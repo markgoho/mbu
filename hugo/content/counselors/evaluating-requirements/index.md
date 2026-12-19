@@ -6,7 +6,7 @@ weight: 50
 
 You aren't grading the Scout. You're checking that they did what the requirement says, the way it says to do it.
 
-{{< mbc/image src="video-session" alt="A counselor on a video call with a Scout in uniform, her parent sitting beside her" >}}
+{{< mbc/image src="video-session" alt="A counselor on a video call with a Scout in uniform, her mom reading in an armchair across the room" >}}
 
 ## The rule
 
