@@ -13,12 +13,12 @@ You aren't grading the Scout. You're checking that they did what the requirement
 > — *Guide to Advancement*, 10.1.2.0
 
 {{< mbc/split >}}
-{{< mbc/card title="No less" mark="✓" >}}
+{{< mbc/card title="No less" icon="list-checks" >}}
 - *Demonstrate* means you watch them do it.
 - *Three* means three.
 - In a group class, every Scout does the work personally (7.0.3.2).
 {{< /mbc/card >}}
-{{< mbc/card title="No more" mark="✕" tone="stop" >}}
+{{< mbc/card title="No more" icon="scroll" >}}
 - No extra length, format, quiz or standard of your own.
 - "The convenience, preferences, or traditions of the person assessing the work must not add to the requirement" (10.1.2.0).
 - Teach the extra mile, but don't make signing off depend on it.
@@ -30,12 +30,12 @@ You aren't grading the Scout. You're checking that they did what the requirement
 The verb decides what you need to see. "Just 'telling' isn't enough" when it says *show* (10.1.2.0).
 
 {{< mbc/verbs >}}
-Discuss | A real back-and-forth with you. | A presentation or written answer. A worksheet alone doesn't count. | 7.0.4.8
-Explain · Describe · Tell | Their own words, spoken or written. | Textbook wording or a set length. |
-Show · Demonstrate | They do it while you watch, in person or on live video. | Telling you how they would do it isn't enough. | 10.1.2.0
-List · Report · Present | The list, report or presentation itself. | Any particular format: typed, handwritten, spoken and photographed all count. | 10.1.2.0
-Make · Build · Collect | The thing itself, or photos or an adult's word if it can't travel. | Your idea of how good it should be. | 7.0.3.1
-Identify | They correctly name or pick out the items. | More items than the requirement asks for. |
+chat-circle-text | Discuss | A real back-and-forth with you. | A presentation or written answer. A worksheet alone doesn't count. | 7.0.4.8
+lightbulb | Explain · Describe · Tell | Their own words, spoken or written. | Textbook wording or a set length. |
+hand-pointing | Show · Demonstrate | They do it while you watch, in person or on live video. | Telling you how they would do it isn't enough. | 10.1.2.0
+list-checks | List · Report · Present | The list, report or presentation itself. | Any particular format: typed, handwritten, spoken and photographed all count. | 10.1.2.0
+hammer | Make · Build · Collect | The thing itself, or photos or an adult's word if it can't travel. | Your idea of how good it should be. | 7.0.3.1
+binoculars | Identify | They correctly name or pick out the items. | More items than the requirement asks for. |
 {{< /mbc/verbs >}}
 
 **"With your parent's or guardian's permission"** is part of the requirement, so ask. For **"Do ONE of the following,"** the Scout chooses. You can suggest an option, but you can't require one.
@@ -48,11 +48,13 @@ The Scout does the work: talks, shows or brings it.
 ? Is every item on the checklist covered? | **Sign it off.** Short and rough answers count. | **Ask a follow-up question.** That often closes the gap on the spot. Still missing? Say **"not yet,"** name the missing piece and how to finish it, and record the partial (7.0.0.3).
 {{< /mbc/flow >}}
 
-### Example checklist
+### Example: Cybersecurity requirement 4d
 
-> Describe what spoofing and phishing are, and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.
+{{< drg/requirement number="4d" >}}
+Describe what spoofing and phishing are, and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.
+{{< /drg/requirement >}}
 
-{{< mbc/card title="Met when the Scout has…" mark="4" >}}
+{{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
 1. described spoofing
 2. described phishing
 3. explained how to spot a message or site that's a trick

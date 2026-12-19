@@ -1,12 +1,13 @@
-{{- /* Verb cards. Inner: one verb per line, "Verb | what you need to see | what isn't required | cite". */ -}}
+{{- /* Verb blocks. Inner: one per line,
+  "icon | Verb | what you need to see | what isn't required | GTA topic". */ -}}
 <ul class="mbc-verbs">
 {{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
   {{- $f := split . "|" }}
-  <li class="mbc-verb">
-    <div class="mbc-verb__word">{{ index $f 0 | strings.TrimSpace }}</div>
-    <p class="mbc-verb__see">{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</p>
-    {{ with index $f 2 | strings.TrimSpace }}<p class="mbc-verb__not">Not required: {{ . | $.Page.RenderString }}</p>{{ end }}
-    {{ if ge (len $f) 4 }}{{ with index $f 3 | strings.TrimSpace }}<span class="mbc-verb__cite">GTA {{ . }}</span>{{ end }}{{ end }}
+  <li class="mbc-block mbc-verb">
+    <div class="mbc-head"><span class="mbc-icon">{{ partial "icon.html" (dict "name" (index $f 0 | strings.TrimSpace)) }}</span><span>{{ index $f 1 | strings.TrimSpace }}</span></div>
+    <p>{{ index $f 2 | strings.TrimSpace | $.Page.RenderString }}</p>
+    {{ with index $f 3 | strings.TrimSpace }}<p class="mbc-verb__not">Not required: {{ . | $.Page.RenderString }}</p>{{ end }}
+    {{ if ge (len $f) 5 }}{{ with index $f 4 | strings.TrimSpace }}<span class="mbc-verb__cite">Guide to Advancement {{ . }}</span>{{ end }}{{ end }}
   </li>
 {{- end }}{{ end }}
 </ul>

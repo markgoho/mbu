@@ -1,12 +1,8 @@
-{{- /* Quick judgment calls. Inner: one per line, "Situation | answer". An answer
-  starting "Yes" or "No" gets that word highlighted. */ -}}
-<div class="mbc-qa">
+{{- /* Question-and-answer rows under a hairline. Inner: one per line,
+  "Situation | answer". */ -}}
+<dl class="mbc-rows">
 {{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
   {{- $f := split . "|" }}
-  {{- $a := index $f 1 | strings.TrimSpace }}
-  <div class="mbc-qa__item">
-    <p class="mbc-qa__q">{{ index $f 0 | strings.TrimSpace | $.Page.RenderString }}</p>
-    <p class="mbc-qa__a">{{ if hasPrefix $a "Yes." }}<span class="yes">Yes.</span> {{ strings.TrimPrefix "Yes." $a | strings.TrimSpace | $.Page.RenderString }}{{ else if hasPrefix $a "No." }}<span class="no">No.</span> {{ strings.TrimPrefix "No." $a | strings.TrimSpace | $.Page.RenderString }}{{ else }}{{ $a | $.Page.RenderString }}{{ end }}</p>
-  </div>
+  <div class="mbc-row"><dt>{{ index $f 0 | strings.TrimSpace | $.Page.RenderString }}</dt><dd>{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</dd></div>
 {{- end }}{{ end }}
-</div>
+</dl>
