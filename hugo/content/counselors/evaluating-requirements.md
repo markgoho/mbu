@@ -14,6 +14,8 @@ The *Guide to Advancement* puts it plainly:
 >
 > — *Guide to Advancement*, 10.1.2.0
 
+The same standard appears where the Guide describes testing: "advancement requirements must be passed as written. If, for example, a requirement uses words like 'show,' 'demonstrate,' or 'discuss,' then that is what Scouts must do" (4.2.0.1). Merit badge counselors "must verify that requirements have actually and personally completed by the Scout, exactly as written" (4.2.1.2).
+
 The rule cuts both ways.
 
 **No less.** If the requirement says *demonstrate*, a good explanation doesn't count. If it says *three*, two isn't enough. When a group session covered the material, each Scout still has to do the work personally. "It is unacceptable to award badges on the basis of sitting in classrooms watching demonstrations, or remaining silent during discussions" (7.0.3.2).
@@ -25,6 +27,8 @@ The rule cuts both ways.
 ## Read the verb
 
 The verb in the requirement tells you what kind of evidence to look for. "If it says, 'Show or demonstrate,' that is what they must do; just 'telling' isn't enough" (10.1.2.0).
+
+The table is a practical reading of common verbs. Rows with a topic number come straight from the Guide. The others apply the "as written" rule to the plain meaning of the word.
 
 | The requirement says | What you need to see | What *isn't* required |
 |---|---|---|
@@ -39,7 +43,7 @@ The verb in the requirement tells you what kind of evidence to look for. "If it 
 Two other phrases come up often:
 
 - **"With your parent's or guardian's permission."** The permission is part of the requirement. Ask whether they had it.
-- **"Do ONE (or THREE) of the following."** The Scout chooses. You can't steer them to the option you'd prefer, and you can't ask for more than the number stated.
+- **"Do ONE (or THREE) of the following."** The Scout chooses. You can suggest an option, but you can't require one, and you can't ask for more than the number stated.
 
 A requirement often has more than one verb. "Describe what X is, and explain how to Y" is two tasks, and both have to be done.
 
@@ -51,10 +55,10 @@ Before a session, turn each requirement into a short checklist of observable thi
 
 **Met when the Scout has:**
 
-- [ ] described spoofing
-- [ ] described phishing
-- [ ] explained how to recognize a message or website that might be a trick
-- [ ] explained what to do to protect themselves and others
+- described spoofing
+- described phishing
+- explained how to recognize a message or website that might be a trick
+- explained what to do to protect themselves and others
 
 Four items, all from the requirement's own words. Nothing about how many warning signs to name, and nothing about vocabulary. If the Scout covers all four in their own words, the requirement is met.
 
@@ -64,7 +68,7 @@ The checklist also tells you which part is missing when an answer falls short. T
 
 When work doesn't meet a requirement, the Guide asks two things of you. You can't accept it, and you have to help the Scout fix it:
 
-> Work that did not meet the requirement as written must not be accepted. The Scout should be gently informed as to why the requirement was not met, and how they can rectify the issue (up to and including repeating the activity, if necessary).
+> […] work that did not meet the requirement as written must not be accepted. The Scout should be gently informed as to why the requirement was not met, and how they can rectify the issue (up to and including repeating the activity, if necessary).
 >
 > — *Guide to Advancement*, 7.0.0.3
 
@@ -73,7 +77,7 @@ In practice:
 1. **Ask before you tell.** A follow-up question often closes the gap on the spot. "You've explained how to spot it. What would you do next?"
 2. **Name the specific missing piece.** "You've covered three of the four parts. The one we still need is what you'd do to protect other people."
 3. **Say how to finish it.** Tell the Scout whether it can be done now, at the next session, or on their own with evidence.
-4. **Record the partial.** Sign off the requirements that are met. Partial work counts with any counselor and doesn't expire until the Scout turns 18 (7.0.3.3).
+4. **Record the partial.** Sign off the requirements that are met. The Scout can finish with you or another counselor. A later counselor may decline partial work, but "this should be rare," and partials don't expire until the Scout turns 18 (7.0.3.3).
 
 "Not yet" isn't a failure, and a Scout shouldn't leave thinking it was.
 
@@ -99,4 +103,4 @@ Once you've approved a merit badge, it's earned (7.0.4.6). The unit leader's con
 
 ---
 
-*Sources: Guide to Advancement (2025 edition, 2026 printing), topics 4.2.3.6, 5.0.1.4, 7.0.0.0, 7.0.0.2, 7.0.0.3, 7.0.3.1, 7.0.3.2, 7.0.3.3, 7.0.4.6, 7.0.4.7, 7.0.4.8, 10.1.2.0, and the "Policy on Unauthorized Changes to Advancement Program." [Read the Guide to Advancement on scouting.org](https://www.scouting.org/resources/guide-to-advancement/).*
+*Sources: Guide to Advancement (2025 edition, 2026 printing), topics 4.2.0.1, 4.2.1.2, 4.2.3.6, 5.0.1.4, 7.0.0.0, 7.0.0.2, 7.0.0.3, 7.0.3.1, 7.0.3.2, 7.0.3.3, 7.0.4.6, 7.0.4.7, 7.0.4.8, 10.1.2.0, and the "Policy on Unauthorized Changes to Advancement Program." [Read the Guide to Advancement on scouting.org](https://www.scouting.org/resources/guide-to-advancement/).*
