@@ -1,0 +1,1 @@
+{{- with .Get "caption" }}*{{ . }}*{{ end -}}
