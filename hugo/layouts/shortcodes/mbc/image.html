@@ -23,12 +23,12 @@
         {{- if eq .id $id }}{{ $entry = . }}{{ end -}}
       {{- end -}}
     {{- end -}}
-    {{- if not $entry.v -}}
+    {{- if not (and $entry (index $entry "v")) -}}
       {{- errorf "mbc/image: %s has no local file and no uploaded entry in images.json (%s)" $id .Page.RelPermalink -}}
     {{- end }}
   {{ partial "imagekit/img.html" (dict
     "path" (printf "/mbu-assets/counselors/%s/%s" .Page.File.ContentBaseName $id)
-    "v" $entry.v "width" $entry.width "height" $entry.height
+    "v" (index $entry "v") "width" (index $entry "width") "height" (index $entry "height")
     "maxWidth" $maxWidth "alt" $alt "sizes" $sizes) }}
   {{- end }}
   {{- with .Get "caption" }}
