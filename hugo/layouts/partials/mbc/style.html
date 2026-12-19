@@ -1,0 +1,36 @@
+{{- /* Scoped styles for the counselor-page shortcodes (mbc/*). Included once by the counselors section layouts. Lives here because uni-theme's critical-css manifest has no
+  slot for consumer component CSS. Intrinsic sizing: grids use auto-fit
+  minmax, nothing has a fixed width. */ -}}
+<style>
+.mbc-split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block:1.5rem}
+.mbc-card{border-radius:var(--radius-lg);padding:1.25rem 1.25rem 1rem;background:var(--surface-sunken);border-top:.35rem solid var(--accent)}
+.mbc-card--warn{border-top-color:var(--amber)}
+.mbc-card--stop{border-top-color:var(--error)}
+.mbc-card__title{display:grid;grid-template-columns:min-content 1fr;gap:.6rem;align-items:center;margin:0 0 .5rem;font-family:var(--font-display);font-size:1.25rem}
+.mbc-card__mark{height:100%;aspect-ratio:1/1;align-self:center;display:grid;place-items:center;border-radius:var(--radius-full);background:var(--accent);color:var(--on-accent);font-size:.9em;padding:.2em}
+.mbc-card--warn .mbc-card__mark{background:var(--amber);color:var(--on-amber-container)}
+.mbc-card--stop .mbc-card__mark{background:var(--error);color:var(--on-accent)}
+.mbc-card>:last-child{margin-bottom:0}
+.mbc-verbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem;margin-block:1.5rem;padding:0;list-style:none}
+.mbc-verb{border:1px solid var(--outline-variant);border-radius:var(--radius-md);padding:.9rem 1rem;background:var(--surface-raised)}
+.mbc-verb__word{font-family:var(--font-display);font-weight:700;font-size:1.1rem;color:var(--accent)}
+.mbc-verb__see{margin:.35rem 0 0}
+.mbc-verb__not{margin:.35rem 0 0;font-size:.875em;color:var(--on-surface-muted)}
+.mbc-verb__cite{font-size:.75em;color:var(--on-surface-muted)}
+.mbc-flow{list-style:none;padding:0;margin-block:1.5rem;display:grid;gap:2rem;justify-items:center}
+.mbc-flow>li{position:relative}
+.mbc-flow>li+li::before{content:"";position:absolute;left:50%;top:-2rem;height:2rem;border-left:2px solid var(--outline)}
+.mbc-flow__step{width:min(100%,30rem);text-align:center;padding:.75rem 1rem;border-radius:var(--radius-md);background:var(--surface-raised);border:1px solid var(--outline-variant)}
+.mbc-flow__q{width:min(100%,30rem);display:grid;gap:.75rem;text-align:center}
+.mbc-flow__ask{padding:.75rem 1rem;border-radius:var(--radius-md);background:var(--accent-container);color:var(--on-accent-container);font-weight:700}
+.mbc-flow__branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.75rem}
+.mbc-flow__branch{padding:.75rem 1rem;border-radius:var(--radius-md);border:2px solid var(--accent);text-align:left}
+.mbc-flow__branch--no{border-style:dashed;border-color:var(--outline);background:var(--amber-container);color:var(--on-amber-container)}
+.mbc-flow__label{display:block;font-weight:700;font-size:.8em;text-transform:uppercase;letter-spacing:.05em}
+.mbc-qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem;margin-block:1.5rem}
+.mbc-qa__item{padding:1rem;border-radius:var(--radius-md);background:var(--surface-sunken)}
+.mbc-qa__q{font-weight:700;margin:0 0 .35rem}
+.mbc-qa__a{margin:0}
+.mbc-qa__a .yes{color:var(--accent);font-weight:700}
+.mbc-qa__a .no{color:var(--error);font-weight:700}
+</style>

@@ -1,0 +1,6 @@
+{{- /* A titled card. Params: title, mark (short glyph), tone (""|warn|stop). */ -}}
+{{- $tone := .Get "tone" -}}
+<section class="mbc-card{{ with $tone }} mbc-card--{{ . }}{{ end }}">
+  <h3 class="mbc-card__title">{{ with .Get "mark" }}<span class="mbc-card__mark" aria-hidden="true">{{ . }}</span>{{ end }}<span>{{ .Get "title" }}</span></h3>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</section>
