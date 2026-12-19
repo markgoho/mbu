@@ -6,7 +6,7 @@ weight: 50
 
 You aren't grading the Scout. You're checking that they did what the requirement says, the way it says to do it.
 
-{{< mbc/image src="video-session" alt="A counselor on a video call with a Scout in uniform, whose parent sits in the room behind her" >}}
+{{< mbc/image src="video-session" alt="A counselor on a video call with a Scout in uniform, her parent sitting beside her" >}}
 
 ## The rule
 
@@ -29,7 +29,7 @@ You aren't grading the Scout. You're checking that they did what the requirement
 
 ## Read the verb
 
-{{< mbc/image src="show-not-tell" alt="Left: a Scout describes pitching a tent while the counselor listens. Right: the same Scout pitches the tent while the counselor watches." caption="Telling isn't showing. If the requirement says demonstrate, watch the Scout do it." >}}
+{{< mbc/image src="show-not-tell" alt="Left: a Scout describes pitching a tent while her buddy and two adults listen. Right: she pitches it with her buddy while both adults watch." caption="Telling isn't showing. If the requirement says demonstrate, watch the Scout do it." >}}
 
 The verb decides what you need to see. "Just 'telling' isn't enough" when it says *show* (10.1.2.0).
 
