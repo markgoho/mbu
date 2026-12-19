@@ -6,6 +6,8 @@ weight: 50
 
 You aren't grading the Scout. You're checking that they did what the requirement says, the way it says to do it.
 
+{{< mbc/image src="video-session" alt="A counselor on a video call with a Scout in uniform, whose parent sits in the room behind her" >}}
+
 ## The rule
 
 > Members must meet current advancement requirements as written … no more and no less.
@@ -26,6 +28,8 @@ You aren't grading the Scout. You're checking that they did what the requirement
 {{< /mbc/split >}}
 
 ## Read the verb
+
+{{< mbc/image src="show-not-tell" alt="Left: a Scout describes pitching a tent while the counselor listens. Right: the same Scout pitches the tent while the counselor watches." caption="Telling isn't showing. If the requirement says demonstrate, watch the Scout do it." >}}
 
 The verb decides what you need to see. "Just 'telling' isn't enough" when it says *show* (10.1.2.0).
 
