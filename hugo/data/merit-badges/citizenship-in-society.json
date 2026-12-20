@@ -4,10 +4,10 @@
   "slug": "citizenship-in-society",
   "url": "https://www.scouting.org/merit-badges/citizenship-in-society/",
   "eagle_required": false,
+  "category": "Personal Development",
   "discontinued": true,
   "discontinued_date": "2026-02-27",
-  "pamphlet_url": "https://www.scouting.org/merit-badges/citizenship-in-society/",
-  "last_updated": "2025-12-26",
+  "last_updated": "2026-12-20",
   "requirements": [
     {
       "req_id": "1",
@@ -143,12 +143,12 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Share with each other what makes the different aspect of your identity meaningful/special to you"
+          "text": "Share with each other what makes the different aspects of your identity meaningful/special to you"
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Share with each other ONE of the following Options:",
+          "text": "Share with each other ONE of the following options:",
           "subrequirements": [
             {
               "req_id": "i",
@@ -222,9 +222,9 @@
           }
         },
         {
-          "req_id": "option3",
-          "path": "6.option3",
-          "text": "c Discuss with your counselor what you learned from the discussion with the other Scout or youth."
+          "req_id": "c",
+          "path": "6.c",
+          "text": "Discuss with your counselor what you learned from the discussion with the other Scout or youth."
         }
       ],
       "subrequirement_mode": {
@@ -259,7 +259,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Document and discuss with your counselor three or more areas in your life outside of Scouting where you feel you can actively provide stronger leadership in.",
+      "text": "Document and discuss with your counselor three or more areas in your life outside of Scouting where you feel you can actively provide stronger leadership in:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -288,7 +288,8 @@
         }
       ],
       "subrequirement_mode": {
-        "type": "all"
+        "type": "select",
+        "count": 3
       }
     },
     {
@@ -327,20 +328,19 @@
           }
         },
         {
-          "req_id": "option3",
-          "path": "11.option3",
-          "text": "c Give three examples of how limiting diverse input can be harmful."
+          "req_id": "c",
+          "path": "11.c",
+          "text": "Give three examples of how limiting diverse input can be harmful."
         },
         {
-          "req_id": "option4",
-          "path": "11.option4",
-          "text": "d Give three examples of how considering diverse opinions can lead to innovation and success."
+          "req_id": "d",
+          "path": "11.d",
+          "text": "Give three examples of how considering diverse opinions can lead to innovation and success."
         }
       ],
       "subrequirement_mode": {
         "type": "all"
       }
     }
-  ],
-  "category": "Personal Development"
+  ]
 }

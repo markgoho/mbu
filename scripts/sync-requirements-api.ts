@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import { resolveAlignedRequirementId } from "./lib/requirement-id-alignment";
 import type { MeritBadge } from "./merit-badges";
 import { findBadgeBySlug } from "./merit-badges";
 
@@ -75,6 +76,11 @@ type SelectMode = {
   type: "all" | "select";
   count?: number;
 };
+
+// Requirements whose req_id came from a real marker in the API row (listNumber,
+// requirementNumber or a named-option heading), not the positional fallback.
+// Kept out of the Requirement type so it never reaches the written JSON.
+const requirementsWithExplicitMarker = new WeakSet<Requirement>();
 
 const SCHEMA_URL = "../../static/schemas/merit-badge.schema.json";
 const DEFAULT_BADGE_SLUG = process.env["BADGE_NAME"] ?? "camping";
@@ -334,7 +340,7 @@ function cloneRequirement({
 }: {
   requirement: Requirement;
 }): Requirement {
-  return {
+  const clonedRequirement: Requirement = {
     ...requirement,
     ...(requirement["resources"] !== undefined && {
       resources: requirement["resources"].map(resource => ({ ...resource })),
@@ -345,6 +351,11 @@ function cloneRequirement({
       ),
     }),
   };
+  if (requirementsWithExplicitMarker.has(requirement)) {
+    requirementsWithExplicitMarker.add(clonedRequirement);
+  }
+
+  return clonedRequirement;
 }
 
 function parseApiBoolean({ value }: { value: boolean | string }): boolean {
@@ -678,7 +689,11 @@ function deriveRequirementId({
 }: {
   requirementRow: NormalizedApiRequirementRow;
   siblingIndex: number;
-}): { requirementId: string; isOption: boolean } {
+}): {
+  requirementId: string;
+  isOption: boolean;
+  hasExplicitMarker: boolean;
+} {
   const listNumberId = parseRequirementIdFromListNumber({
     listNumber: requirementRow["listNumber"],
   });
@@ -691,6 +706,7 @@ function deriveRequirementId({
     return {
       requirementId: listNumberId,
       isOption: optionHeading,
+      hasExplicitMarker: true,
     };
   }
 
@@ -698,6 +714,7 @@ function deriveRequirementId({
     return {
       requirementId: requirementNumberId,
       isOption: optionHeading,
+      hasExplicitMarker: true,
     };
   }
 
@@ -708,12 +725,14 @@ function deriveRequirementId({
     return {
       requirementId: slugifiedOptionId,
       isOption: true,
+      hasExplicitMarker: true,
     };
   }
 
   return {
     requirementId: String(siblingIndex + 1),
     isOption: false,
+    hasExplicitMarker: false,
   };
 }
 
@@ -787,7 +806,7 @@ function buildRequirementsForRows({
   requirementRowsByParentId: Map<string, NormalizedApiRequirementRow[]>;
 }): Requirement[] {
   return requirementRows.map((requirementRow, siblingIndex) => {
-    const { requirementId, isOption } = deriveRequirementId({
+    const { requirementId, isOption, hasExplicitMarker } = deriveRequirementId({
       requirementRow,
       siblingIndex,
     });
@@ -811,7 +830,7 @@ function buildRequirementsForRows({
       ),
     });
 
-    return {
+    const requirement: Requirement = {
       req_id: requirementId,
       path: requirementPath,
       text: requirementRow["text"],
@@ -826,6 +845,11 @@ function buildRequirementsForRows({
         subrequirement_mode: subrequirementMode,
       }),
     };
+    if (hasExplicitMarker) {
+      requirementsWithExplicitMarker.add(requirement);
+    }
+
+    return requirement;
   });
 }
 
@@ -927,7 +951,12 @@ function alignWithExistingRequirements({
         nextRequirement: alignedRequirement,
       })
     ) {
-      alignedRequirement["req_id"] = existingRequirement["req_id"];
+      alignedRequirement["req_id"] = resolveAlignedRequirementId({
+        committedId: existingRequirement["req_id"],
+        freshId: requirement["req_id"],
+        freshIdHasExplicitMarker:
+          requirementsWithExplicitMarker.has(requirement),
+      });
       if (existingRequirement["is_option"] === true) {
         alignedRequirement["is_option"] = true;
       }
