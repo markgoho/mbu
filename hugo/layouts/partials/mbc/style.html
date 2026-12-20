@@ -52,6 +52,7 @@
 .req-content>.mbc-pair:not(.mbc-pair+.mbc-pair){margin-block-start:1.5rem}
 .req-content>.mbc-pair:not(.mbc-pair+.mbc-pair):first-child{margin-block-start:0;border-block-start:0;padding-block-start:0}
 .mbc-pair__req{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.625rem;padding:1rem 1.25rem;background:var(--surface);border-radius:var(--radius-md);align-self:start}
+.mbc-pair__req:is(:hover,:focus-within) .req-verb{color:var(--verb-accent)}
 .mbc-pair__num{color:var(--on-accent-container);font-weight:700}
 .mbc-pair__text>:last-child,.mbc-pair__expect>:last-child{margin-block-end:0}
 .mbc-pair__expect{padding-block:.75rem 0}
