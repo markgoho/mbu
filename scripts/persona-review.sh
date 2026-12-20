@@ -1,0 +1,79 @@
+#!/usr/bin/env bash
+# Run a counselor-guide persona review headlessly.
+#
+#   scripts/persona-review.sh <persona|all> <target> [claude|or|agy] [model]
+#
+#   persona  new-subject-expert | veteran-counselor | progressive-educator
+#            (or dana | hank | ines), or "all" for the three in parallel
+#   target   a badge slug (personal-management) or a page (personal-management/req2)
+#   harness  claude (default): Claude Code
+#            or: claude-or, Claude Code via OpenRouter (default model
+#                deepseek/deepseek-v4.1-flash-1214); the claude-or function
+#                lives in ~/.bashrc, so it runs in an interactive bash
+#            agy: Antigravity CLI
+#   model    optional; passed as --model
+#
+# Each review is written to docs/research/persona-reviews/raw/ (gitignored).
+# The procedure is docs/agents/persona-review.md; the reviewer only reads.
+set -euo pipefail
+
+persona=${1:?persona required (or "all")}
+target=${2:?target required (badge slug or badge/reqN)}
+harness=${3:-claude}
+model=${4:-}
+
+root=$(git rev-parse --show-toplevel)
+outdir="$root/docs/research/persona-reviews/raw"
+mkdir -p "$outdir"
+
+slug_of() {
+  case "$1" in
+    dana | new-subject-expert) echo new-subject-expert ;;
+    hank | veteran-counselor) echo veteran-counselor ;;
+    ines | progressive-educator) echo progressive-educator ;;
+    *) echo "unknown persona: $1" >&2; return 1 ;;
+  esac
+}
+
+harness_name() {
+  case "$1" in
+    claude) echo claude ;;
+    or) echo claude-or ;;
+    agy) echo agy ;;
+    *) echo "unknown harness: $1" >&2; return 1 ;;
+  esac
+}
+
+run_one() {
+  local slug=$1 name prompt out tag
+  name=$(harness_name "$harness")
+  [[ $harness == or && -z $model ]] && model=deepseek/deepseek-v4.1-flash-1214
+  tag=${model:-default}
+  out="$outdir/$(date +%F)-${target//\//-}-$slug-$name-${tag//\//_}.md"
+  prompt="Use the persona-review skill: follow docs/agents/persona-review.md with persona=$slug and target=$target. Harness: $name. Commit: $(git rev-parse --short HEAD). Read files only; do not run commands or edit anything. Reply with the review markdown only."
+
+  case "$harness" in
+    claude)
+      claude -p "$prompt" ${model:+--model "$model"} \
+        --allowedTools "Read" "Grep" "Glob" >"$out"
+      ;;
+    or)
+      bash -ic 'claude-or "$@"' _ -p "$prompt" --model "$model" \
+        --allowedTools "Read" "Grep" "Glob" >"$out"
+      ;;
+    agy)
+      agy -p "$prompt" --mode plan ${model:+--model "$model"} >"$out"
+      ;;
+  esac
+  echo "$out"
+}
+
+cd "$root"
+if [[ $persona == all ]]; then
+  for p in new-subject-expert veteran-counselor progressive-educator; do
+    run_one "$p" &
+  done
+  wait
+else
+  run_one "$(slug_of "$persona")"
+fi

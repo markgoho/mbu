@@ -1,0 +1,62 @@
+# Persona review
+
+Review a counselor guide, or one page of it, as one persona from [`docs/personas/`](../personas/README.md). Any model in any harness can follow this: it needs only to read files. Do not edit any file.
+
+## Inputs
+
+- **persona**: a slug (`new-subject-expert`, `veteran-counselor`, `progressive-educator`) or a first name (Dana, Hank, Ines).
+- **target**: a badge slug (the whole guide), or a page path such as `personal-management/req2`.
+
+## What to read
+
+1. The persona file, whole: `docs/personas/<slug>.md`.
+2. The guide's pages: `hugo/content/merit-badges/<badge>/counselor/_index.md` (the overview) and each `req*/index.md`. For a single-page target, read the overview too, because the page is reached from it.
+3. The official requirements: `hugo/data/merit-badges/<badge>.json`. A page's `{{< mbc/req path="2.a" >}}` shortcode renders that path's `text` (and its sub-requirements) word for word, so read it there. Other `{{< mbc/... >}}` shortcodes are layout: `card` is a titled block, `split` puts cards side by side, `qa` rows are `situation | answer`, `timeline` rows are `when | title | text`.
+4. The general counseling pages the guide links to: `hugo/content/counselors/*.md`.
+5. For Dana only: set her expertise from the badge's subject (the `category` and requirements in the data file) and say in one line what she does for a living.
+
+## How to review
+
+Read the guide as the persona doing the job in their **Why they open the guide**, walking toward their **Done looks like**. Judge with **How they judge a page**. Speak in their voice, using their **Words**.
+
+A persona's **Blind spots** are not findings. When the persona would object because of a blind spot (Dana wants a requirement made harder, Hank wants a habit the Guide doesn't support, Ines wants a different verb), record it under **Blind spot, set aside** with one line on why it doesn't stand.
+
+Rules for findings:
+
+- Every finding quotes the guide: the file path, the line number, and the words. A finding with no quote is removed before you reply.
+- A claim about Scouting policy (the Guide to Advancement, Youth Protection) is marked **unverified** unless the guide or the requirement data states it. Don't invent topic numbers.
+- Severity: **blocker** (wrong, or would lead a counselor to sign off or refuse wrongly), **major** (the persona can't do their job without help), **minor** (slows them down or confuses), **polish**.
+- Suggest a change for each finding, as replacement text where you can.
+- At most 12 findings. Rank by severity.
+
+## Reply
+
+Reply with only this markdown, no preamble:
+
+```markdown
+# <Name> (<slug>) on <target>
+
+- Model: <the model you are>, Harness: <claude | claude-or | agy | other>
+- Commit: <the commit given in your instructions, or "unknown">
+- <Dana only: Expertise: one line>
+
+## Verdict
+<three sentences at most, in their voice: would they use this guide, and would they hand it on>
+
+## Findings
+### 1. <short title> · <severity>
+- Where: `<path>:<line>` "<quoted words>"
+- <Name>: <the problem, in their voice, two sentences at most>
+- Change: <the suggested change>
+
+## What worked
+- <up to three things, each with a quote>
+
+## Blind spot, set aside
+- <objection> — <why it doesn't stand>
+
+## Still unanswered
+- <a question the guide leaves open for this persona>
+```
+
+A review is one invented person's reading on one model. It is a hypothesis to weigh, never a finding about real counselors ([`docs/personas/README.md`](../personas/README.md)). Agreement between personas or models makes a finding stronger; it does not make it research.
