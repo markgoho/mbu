@@ -1,0 +1,16 @@
+{{- /* Quotes a requirement from the badge's synced data. Params: path
+  ("2.c"), badge (optional; see partials/mbc/req-lookup.html). Direct
+  sub-requirements are listed under it. Renders the same markup as
+  uni-theme's drg/requirement. */ -}}
+{{- $r := partial "mbc/req-lookup.html" (dict "page" .Page "path" (.Get "path") "badge" (.Get "badge")) -}}
+<div class="req-requirement{{ if strings.Contains (.Get "path") "." }} req-requirement--sub{{ end }}">
+  <span class="req-requirement__number">{{ $r.label }}.</span>
+  <div class="req-requirement__text">
+    {{ $r.text | markdownify }}
+    {{- with $r.children }}
+    <ol class="mbc-req-children">
+      {{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ .text | markdownify }}</li>{{ end }}
+    </ol>
+    {{- end }}
+  </div>
+</div>

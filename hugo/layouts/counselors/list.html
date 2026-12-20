@@ -3,9 +3,13 @@
 {{ define "main-class" }}req-page-main{{ end }}
 
 {{/* Same as uni-theme's _default/list.html, but pages are ordered by
-     weight: the counselor pages are read in sequence, not alphabetically. */}}
+     weight: the counselor pages are read in sequence, not alphabetically.
+     A badge guide (front matter `badge`) shows its overview prose before
+     the requirement tiles; the section index shows tiles first. */}}
 {{ define "main" }}
+  {{ partial "mbc/style.html" . }}
   {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
+  {{ if .Params.badge }}{{ partial "prose-page.html" (dict "content" .Content) }}{{ end }}
   {{ with .Pages.ByWeight }}
     <div class="index-page">
       <div class="link-tiles">
@@ -13,5 +17,5 @@
       </div>
     </div>
   {{ end }}
-  {{ partial "prose-page.html" (dict "content" .Content) }}
+  {{ if not .Params.badge }}{{ partial "prose-page.html" (dict "content" .Content) }}{{ end }}
 {{- end }}

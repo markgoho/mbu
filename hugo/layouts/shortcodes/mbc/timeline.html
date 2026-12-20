@@ -1,0 +1,12 @@
+{{- /* A plan in stages. Inner: one stage per line, "When | Title | text".
+  Param: label (accessible name). */ -}}
+<ol class="mbc-timeline"{{ with .Get "label" }} aria-label="{{ . }}"{{ end }}>
+{{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
+  {{- $f := split . "|" }}
+  <li class="mbc-block mbc-timeline__stage">
+    <p class="mbc-timeline__when">{{ index $f 0 | strings.TrimSpace }}</p>
+    <h3 class="mbc-timeline__title">{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</h3>
+    <p>{{ index $f 2 | strings.TrimSpace | $.Page.RenderString }}</p>
+  </li>
+{{- end }}{{ end }}
+</ol>

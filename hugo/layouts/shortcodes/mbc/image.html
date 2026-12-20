@@ -1,12 +1,13 @@
 {{- /* mbc/image: an image on a counselor page. Params: src (image id), alt,
   caption.
 
-  Like uni-theme's drg/image, but for hugo/content/counselors/<page>/:
+  Like uni-theme's drg/image, but for hugo/content/counselors/<page>/ (pages may be nested, as in
+  personal-management/req2/):
   - Before upload, a local images/<id>.png or .jpg page resource renders
     through drg/local-image.html.
   - After `bun run migrate:imagekit --only=counselors`, the local file is
     gone and the image is served from ImageKit at
-    /mbu-assets/counselors/<page>/<id>, using width/height/v from the
+    /mbu-assets/counselors/<page path>/<id>, using width/height/v from the
     page's images.json (ADR 0001). */ -}}
 {{- $id := .Get "src" -}}
 {{- $alt := .Get "alt" -}}
@@ -27,7 +28,7 @@
       {{- errorf "mbc/image: %s has no local file and no uploaded entry in images.json (%s)" $id .Page.RelPermalink -}}
     {{- end }}
   {{ partial "imagekit/img.html" (dict
-    "path" (printf "/mbu-assets/counselors/%s/%s" .Page.File.ContentBaseName $id)
+    "path" (printf "/mbu-assets/counselors/%s/%s" (.Page.RelPermalink | strings.TrimPrefix "/counselors/" | strings.TrimSuffix "/") $id)
     "v" (index $entry "v") "width" (index $entry "width") "height" (index $entry "height")
     "maxWidth" $maxWidth "alt" $alt "sizes" $sizes) }}
   {{- end }}

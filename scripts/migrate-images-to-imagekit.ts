@@ -228,7 +228,8 @@ async function migrateDrg(): Promise<void> {
 async function migrateCounselors(): Promise<void> {
   console.log("\n=== Counselor page images ===");
 
-  const glob = new Bun.Glob("*/images.json");
+  // Any depth: badge guides nest pages (personal-management/req2/images.json).
+  const glob = new Bun.Glob("**/images.json");
   for await (const relativePath of glob.scan({ cwd: COUNSELORS_DIRECTORY })) {
     const pageSlug = path.dirname(relativePath);
     const imagesJsonPath = path.join(COUNSELORS_DIRECTORY, relativePath);
