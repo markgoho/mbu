@@ -42,5 +42,6 @@ He'd hand the link to a new counselor without a list of corrections. He found at
 ## Watch for
 
 - Rulings that go beyond or fall short of the requirement text, or cite the wrong topic.
+- The verb, line by line. Check every expectation, Ask line and Situations answer against the requirement's own verb. *View*, *watch*, *read*, *attend* and *participate* ask only that it happened, so asking for a summary, a report or an opener about it adds to the requirement.
 - Missing hard cases: prior work, partials and their expiry, group instruction, worksheets, a Scout who aged out mid-badge, a requirement change mid-badge.
 - Padding: anything he'd skip on the second visit.

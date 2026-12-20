@@ -8,9 +8,9 @@ weight: 6
 ---
 
 {{< mbc/expect path="6" >}}
-For each type, what it protects against and how it works: you pay a premium, and the insurer pays a claim. "You have to have it" isn't why, and "it pays for stuff" isn't how.
+For each type, what it protects against and how it works: you pay a premium, and the insurer pays a claim. "The law requires it" is a why for auto insurance, but not a how; "it pays for stuff" isn't how.
 
-Ask: "Why would someone pay every month for something they hope never to use?"
+**Ask:** "Why would someone pay every month for something they hope never to use?"
 {{< /mbc/expect >}}
 
 ## What to listen for

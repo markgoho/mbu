@@ -10,7 +10,7 @@ weight: 5
 {{< mbc/expect path="5" >}}
 For each one, what it is and how it makes or keeps money, in the Scout's own words. A name with no "how it works" isn't met.
 
-Ask: "If you had $1,000 you wouldn't need for ten years, where might it go? Why?"
+**Ask:** "If you had $1,000 you wouldn't need for ten years, where might it go? Why?"
 {{< /mbc/expect >}}
 
 ## What to listen for
@@ -29,6 +29,6 @@ Ask: "If you had $1,000 you wouldn't need for ten years, where might it go? Why?
 {{< mbc/qa >}}
 CD and savings account sound the same | Ask "What happens if you need the money next week?" The answer shows the difference.
 Life insurance as an investment confuses the Scout | Point them to 6d. Of the two kinds there, only whole life builds cash value.
-The Scout recites a definition | Ask for an example from their own life: "Where have you seen this work?"
+The Scout recites a definition | Ask them to walk through how it works, with made-up numbers if that helps.
 The Scout asks which is best | Don't recommend one. Ask which fits a goal: "Money for a car in a year?"
 {{< /mbc/qa >}}

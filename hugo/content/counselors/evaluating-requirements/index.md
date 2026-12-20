@@ -36,12 +36,14 @@ You aren't grading the Scout. You're checking that they did what the requirement
 The verb decides what you need to see. "Just 'telling' isn't enough" when it says *show* (10.1.2.0).
 
 {{< mbc/verbs >}}
-chat-circle-text | Discuss | A real back-and-forth with you. | A presentation or written answer. A worksheet alone doesn't count. | 7.0.4.8
+chat-circle-text | Discuss | A real back-and-forth with you. | A written product. A worksheet alone doesn't meet it. | 7.0.4.8
 lightbulb | Explain · Describe · Tell | Their own words, spoken or written. | Textbook wording or a set length. |
 hand-pointing | Show · Demonstrate | They do it while you watch, in person or on live video. | Telling you how they would do it isn't enough. | 10.1.2.0
 list-checks | List · Report · Present | The list, report or presentation itself. | Any particular format: typed, handwritten, spoken and photographed all count. | 10.1.2.0
 hammer | Make · Build · Collect | The thing itself, or photos or an adult's word if it can't travel. | Your idea of how good it should be. | 7.0.3.1
 binoculars | Identify | They correctly name or pick out the items. | More items than the requirement asks for. |
+pen-nib | Write · Prepare a written | Something written by the Scout: handwritten, typed or on a phone. | A particular form, template or length. |
+film-slate | View · Read · Attend · Participate | That it happened. The Scout's word is enough. | A summary, report, quiz or explanation, unless the requirement also asks for one. |
 {{< /mbc/verbs >}}
 
 **"With your parent's or guardian's permission"** is part of the requirement, so ask. For **"Do ONE of the following,"** the Scout chooses. You can suggest an option, but you can't require one.
@@ -51,14 +53,12 @@ binoculars | Identify | They correctly name or pick out the items. | More items 
 {{< mbc/flow label="Deciding whether a requirement is met" >}}
 Turn the requirement into a checklist, using only its own words.
 The Scout does the work: talks, shows or brings it.
-? Is every item on the checklist covered? | **Sign it off.** Short and rough answers count. | **Ask a follow-up question.** That often closes the gap on the spot. Still missing? Say **"not yet,"** name the missing piece and how to finish it, and record the partial (7.0.0.3).
+? Is every item on the checklist covered? | **Sign it off.** Short and rough answers count. | **Ask a follow-up question.** That often closes the gap on the spot. Still missing? Say **"not yet,"** name the missing piece and how to finish it, and record the partial (7.0.3.3).
 {{< /mbc/flow >}}
 
 ### Example: Cybersecurity requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Describe what spoofing and phishing are, and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.
-{{< /drg/requirement >}}
+{{< mbc/req path="4.d" badge="cybersecurity" >}}
 
 {{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
 1. described spoofing

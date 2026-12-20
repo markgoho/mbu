@@ -28,7 +28,7 @@ A comparison of expected income with expected expenses. Only one branch applies:
 {{< mbc/expect path="2.d" >}}
 When the budget worked and when it didn't, and what they'd do differently, talked through with you. A budget that missed every week still meets it. The point is understanding why.
 
-Ask: "Which week surprised you? Where did money go that you didn't plan for?"
+**Ask:** "Which week surprised you? Where did money go that you didn't plan for?"
 {{< /mbc/expect >}}
 
 ## Situations

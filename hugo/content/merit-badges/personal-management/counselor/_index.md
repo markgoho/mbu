@@ -27,6 +27,12 @@ Personal Management is required for Eagle, so the 13 weeks often decide when a S
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Personal Management guide](/merit-badges/personal-management/guide/).
 
+## Watch-outs
+
+- **Never one-on-one.** In person or online, a parent, another adult or the Scout's buddy is present, and an adult is copied on every message (7.0.3.1).
+- **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
+- **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
+
 ## The two clocks
 
 {{< mbc/split >}}
@@ -58,7 +64,7 @@ This is a suggestion, not a rule. Nothing requires you to see the budget before 
 A one-day merit badge university | Requirements 1b2, 2c and 8c can't be finished in a day. If the event lists 2 or 8 as prerequisites, you still look at the records yourself and hold 2d and 8d with the Scout; a parent's note or a checked box doesn't meet them. Record what the Scout completed as a partial, on the blue card or in Scoutbook (7.0.3.3). The Guide names Personal Management's calendar requirements as one reason a unit leader may question a badge signed off at an event (7.0.4.7).
 The Scout already tracked 13 weeks before meeting you | Accepting prior work is your call (7.0.0.3). If the budget and the records cover the same 13 consecutive weeks, they can meet 2a and 2c. If the old budget didn't compare expected income with expected expenses, 2b still needs that comparison. 2d always needs the discussion with you. Ask when the budget was written: 2a asks for **expected** income and expenses, so a budget copied from the records doesn't meet it. The Scout can budget, then track, a new 13 weeks.
 Group instruction for 3–7 | Teaching the group is fine: start from the group's own examples, let Scouts explain a concept to a partner, and use the Ask lines to open the conversation. But each Scout has to discuss or explain to you personally (7.0.3.2). Sitting through the class doesn't meet it. Requirement 3's topics are personal. Where you can, hear each Scout's answers apart from the group, still in view of other adults. If there isn't time, record 3 as a partial. Don't take a show of hands.
-The Scout is close to 18 | Requirement 2 can't be shortened, and partials end at 18 (7.0.3.3). If fewer than 13 weeks remain before the 18th birthday, requirement 2 can't be finished: tell the Scout and the unit leader now. If there's more time, start requirement 2 first. Every Eagle requirement has to be done before the 18th birthday.
+The Scout is close to 18 | Requirement 2 can't be shortened, and partials end at 18 (7.0.3.3). If fewer than 13 weeks remain before the 18th birthday, requirement 2 can't be finished: tell the Scout and the unit leader now. If there's more time, start requirement 2 first. Every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0).
 The Scout has little or no income | The requirement sets no minimum. Allowance and gifts count. Don't require a job.
 The family won't share its finances | Requirement 1 asks how the family **would** save, not what it earns. Estimates are fine. Don't ask about family income. Where money is tight or painful to talk about, remember "major" is relative to the family: an item that looks modest to you can be a major expense for them.
 A conversation turns to a worry at home | Don't probe; it isn't part of the badge. If what the Scout says suggests abuse or that they aren't safe, don't promise to keep it secret, and follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
@@ -70,9 +76,4 @@ Big words, thin understanding (4–7) | Ask for an example: "Say you put $100 in
 - **A younger Scout.** A short answer from an 11-year-old may be the whole answer. Ask for one example before deciding it's thin.
 - **A quiet or nervous Scout.** Let them write a few lines first, then talk you through them. Give them the questions a day ahead.
 - **An older Scout.** The bar to sign off is the same. The conversation can go further: "What would a car, college or a first job change in your next budget?" Don't make the sign-off depend on it.
-- **A Scout with special needs.** Requirements can't be changed, but how an answer reaches you often isn't fixed: spoken, written or typed (10.1.2.0). Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.
-
-## Watch-outs
-
-- **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
-- **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
+- **A Scout with special needs.** Requirements can't be changed, but how an answer reaches you often isn't fixed: an explanation can be spoken, written or typed, and a discussion can lean on notes or other aids (10.1.2.0). Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.
