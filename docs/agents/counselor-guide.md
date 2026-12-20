@@ -51,12 +51,12 @@ The step is done when the owner has approved the listed rulings and the PR is me
 Copy the front matter from Personal Management's `_index.md`, including the `cascade` block, and change the badge. Then, in order:
 
 1. **Lede.** Say whether the badge is Eagle-required and what shapes the sessions (a clock, a project, a skill shown in person).
-2. **What sets the schedule.** Use `mbc/split` cards only for a real comparison, like Personal Management's two clocks.
-3. **A plan that works:** `mbc/timeline` rows, `When | Title | text`.
-4. **Requirements at a glance:** `{{< mbc/glance >}}`. It lists the pages and reads each page's `glance` line.
-5. **Judgment calls:** an `mbc/qa` table for events, prior work, group instruction, age 18, and the badge's own cases.
-6. **Different Scouts:** younger, quiet, older, special needs.
-7. **Watch-outs:** privacy, no advice, safety. Keep only the ones that apply.
+2. **Watch-outs:** never one-on-one, privacy, no advice, safety. Keep only the ones that apply. They come early, because they stop harm in the first session.
+3. **What sets the schedule.** Use `mbc/split` cards only for a real comparison, like Personal Management's two clocks; list the Scout's choices (do ONE, do THREE) as `mbc/qa` rows.
+4. **A plan that works:** `mbc/timeline` rows, `When | Title | text`.
+5. **Requirements at a glance:** `{{< mbc/glance >}}`. It lists the pages and reads each page's `glance` line.
+6. **Judgment calls:** an `mbc/qa` table for events, prior work, group instruction, age 18, and the badge's own cases.
+7. **Different Scouts:** younger, quiet, older, special needs.
 
 ### Requirement page: `counselor/reqN/index.md`
 
@@ -81,7 +81,7 @@ Then, in order:
 - When the stem's text is only "Do the following:", leave the stem block out (req2, req10).
 - Use `children="false"` on a stem whose sub-items get their own blocks.
 
-In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `Ask: "…"`, open-ended, never yes/no.
+In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `**Ask:** "…"`, open-ended, never yes/no. An Ask goes only on a requirement whose verb asks for a conversation or an explanation (*discuss*, *explain*, *describe*, *tell*), so it never implies more than the text asks. Situations rows about one sub-requirement start with its id (`4e2: …`) and run in requirement order.
 
 ## Rules for what you write
 
