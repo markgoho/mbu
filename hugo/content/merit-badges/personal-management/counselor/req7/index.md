@@ -22,16 +22,19 @@ The point of this requirement is the cost of borrowing. Listen for whether the S
 
 ## Questions that get the conversation going
 
-- "Have you or your family ever paid for something over time? What did it cost in the end?"
+- "If someone buys a $1,000 laptop and pays it off over two years, what does it cost in the end?"
 - "Why might a store offer you its own credit card at the checkout?"
 
 ## What understanding sounds like
 
+These are one Scout's words, not the words to listen for. A Scout who says APR "shows what a loan really costs" understands it.
+
 {{< mbc/qa >}}
 7a. A loan and APR | Borrowed money you pay back with interest. APR puts the interest and fees into one yearly rate, so loans can be compared.
 7c. The three cards | Debit spends your own money now. Credit borrows the lender's money. A charge card is paid in full every month.
+7c. Costs and pitfalls | Interest and late fees on credit, annual fees, overdraft fees on debit, and how easy it is to spend more than you have.
 7c. Minimum payment | Paying only the minimum leaves most of the balance earning interest, so the debt lasts years and costs much more.
-7d. Credit reports | A record of how you've borrowed and repaid. Lenders, landlords and some employers check it.
+7d. Credit reports | A record of how you've borrowed and repaid. Paying on time builds it; late or missed payments and maxed-out cards hurt it. Lenders, landlords and some employers check it.
 7e. Getting out of debt | Pay more than the minimum, stop adding to it, and pay down one debt at a time (the highest rate first saves the most).
 {{< /mbc/qa >}}
 

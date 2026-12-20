@@ -19,7 +19,7 @@ For **6d**, the Scout also needs the difference: term life covers a set number o
 
 ## Questions that get the conversation going
 
-- "What's the most expensive thing that could go wrong for your family this year?"
+- "What's the most expensive thing that could go wrong for a family in a year?"
 - "Why would someone pay every month for something they hope never to use?"
 
 ## Words that come up

@@ -11,7 +11,11 @@
 #                deepseek/deepseek-v4.1-flash-1214); the claude-or function
 #                lives in ~/.bashrc, so it runs in an interactive bash
 #            agy: Antigravity CLI
-#   model    optional; passed as --model
+#   model    optional; passed as --model (claude defaults to opus)
+#
+# Re-review: set PREVIOUS=<earlier review file> and TRIAGE=<triage file>;
+# the persona checks each finding against the new commit
+# (docs/agents/persona-review.md, "Responding to a round").
 #
 # Each review is written to docs/research/persona-reviews/raw/ (gitignored).
 # The procedure is docs/agents/persona-review.md; the reviewer only reads.
@@ -47,10 +51,16 @@ harness_name() {
 run_one() {
   local slug=$1 name prompt out tag
   name=$(harness_name "$harness")
+  # Pin a model per harness so a re-review runs on the same model as the
+  # review it checks. agy keeps its own default (Gemini).
+  [[ $harness == claude && -z $model ]] && model=opus
   [[ $harness == or && -z $model ]] && model=deepseek/deepseek-v4.1-flash-1214
   tag=${model:-default}
-  out="$outdir/$(date +%F)-${target//\//-}-$slug-$name-${tag//\//_}.md"
+  out="$outdir/$(date +%F)-${target//\//-}-$slug-$name-${tag//\//_}${PREVIOUS:+-recheck}.md"
   prompt="Use the persona-review skill: follow docs/agents/persona-review.md with persona=$slug and target=$target. Harness: $name. Commit: $(git rev-parse --short HEAD). Read files only; do not run commands or edit anything. Reply with the review markdown only."
+  if [[ -n ${PREVIOUS:-} ]]; then
+    prompt="$prompt This is a re-review: your earlier review is $PREVIOUS and the triage of it is ${TRIAGE:?TRIAGE required with PREVIOUS}. Follow step 2 of 'Responding to a round': first a 'Findings re-checked' section with each earlier finding id (from the triage) marked resolved, not resolved (why), or disagree with the decision (why); then review only what changed, in the usual format."
+  fi
 
   case "$harness" in
     claude)

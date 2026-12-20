@@ -35,6 +35,7 @@ This requirement sets the length of the badge, and it's the one most often signe
 
 {{< mbc/qa >}}
 Only income is listed | Ask "Where does it go?" Expenses and savings both need a line.
+The budget was written after the tracking | Not met. 2a asks for expected figures. The Scout budgets, then tracks, a new 13 weeks.
 Every week is the same | That's fine. Ask "Any week that's different? A birthday, a camp fee?"
 {{< /mbc/qa >}}
 

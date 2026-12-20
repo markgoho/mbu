@@ -40,3 +40,32 @@ Still unanswered, from the reviews:
 - How detailed 6a/6b must be (Dana): declined. The "Met when" card already sets the bar: what it protects against, premium and claim
 - Hardship talking about family money (Ines): fixed, in the overview's family-finances row
 - How much scaffolding is too much (Ines): → #363
+
+## Round 2: re-review at 262368ed
+
+Re-reviews:
+- [Hank, Claude Fable 5.2](2026-12-20-personal-management-veteran-counselor-claude-fable-5.2-recheck.md): the script's default model had changed; it now pins `opus`
+- [Dana, Gemini via agy](2026-12-20-personal-management-new-subject-expert-agy-gemini-recheck.md)
+- [Ines, DeepSeek via claude-or](2026-12-20-personal-management-progressive-educator-claude-or-deepseek-v4.1-flash-1214-recheck.md)
+
+Round 1: every finding confirmed resolved, except D1 (waits on #363).
+
+New findings, all in text added in round 1:
+
+| # | Finding | Raised by | Decision | Why / how |
+| --- | --- | --- | --- | --- |
+| R1 | New openers ask about the family's own money | Hank, Dana, Ines | Fixed | Made hypothetical (req 5, 6, 7). Raised by all three, on three models |
+| R2 | "Push for the why" reads as a higher bar for older Scouts | Hank, Dana, Ines | Fixed | Same bar; the conversation can go further; sign-off doesn't depend on it |
+| R3 | "Changes to requirements go through the council" | Hank | Fixed · **Ruling** | Wrong. Requirements can't change; format often isn't fixed (10.1.2.0, checked); else council advancement committee |
+| R4 | 7c costs and pitfalls, 7d behavior missing from model rows | Hank, Dana | Fixed | Rows added |
+| R5 | "A modest purchase works" waives "major" in 1a | Hank | Fixed | "Major" is relative to the family |
+| R6 | A copied budget has no way forward, and isn't on req2 | Hank | Fixed · **Ruling** | Budget, then track, a new 13 weeks; row on req2 |
+| R7 | "Build it together" blurs whose budget it is | Hank | Fixed | Show the layout; the numbers are the Scout's |
+| R8 | "Apart from the group" can't happen at an MBU | Hank | Fixed | "Where you can"; otherwise a partial; no show of hands |
+| R9 | "On the call" may ask more than the Guide | Hank | Fixed | "In the room or on the call". 7.0.3.1: never one-on-one |
+| R10 | req5 still "What to listen for" | Hank | Fixed | Retitled |
+| R11 | req7 model answers lack the "one Scout's words" caution | Ines | Fixed | |
+| R12 | 3d question doesn't ask how hunger affects the Scout | Ines | Fixed | |
+| R13 | Group row should cover family questions in 5–7 | Ines | Declined | R1 made those questions hypothetical |
+
+Still unanswered: a follow-up for one-word answers on 5–10 (Ines); a time-extension route near 18 (Hank, unverified); whether 7.0.3.1 is the right topic for all three of its uses (Hank). → #363.

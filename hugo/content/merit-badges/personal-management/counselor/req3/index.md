@@ -22,7 +22,7 @@ Two of the topics ask for more than an opinion. **3c** includes explaining buyer
 3a. Receiving money | "How did you feel the last time someone gave you money? What did you do with it?"
 3b. Money on hand | "Do you spend more when you have cash in your pocket, or less?"
 3c. Something new | "What did you buy that you were excited about? How did you feel about it three months later? What do people mean by buyer's remorse?"
-3d. Hunger | "What ends up in the cart when you shop hungry?"
+3d. Hunger | "What ends up in the cart when you shop hungry? How is that different from when you're not?"
 3e. Advertising | "What did you buy because of an ad? Was it as good as the ad said?"
 3f. A savings account | "What happens to money in a savings account while it sits there?"
 3g. Charitable giving | "Why do people give money away? What do you think about it?"

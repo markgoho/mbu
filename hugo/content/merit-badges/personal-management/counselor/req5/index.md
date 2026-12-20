@@ -17,10 +17,10 @@ For each of the six, the Scout says **what it is** and **how it works**. Both ha
 
 ## Questions that get the conversation going
 
-- "Where does your family keep money it doesn't need this month?"
+- "Where might someone keep money they don't need this month? Where do you keep yours?"
 - "If you had $1,000 you wouldn't need for ten years, where might it go? Why?"
 
-## What to listen for
+## What understanding sounds like
 
 {{< mbc/qa >}}
 5a. Common stocks | A small share of ownership in a company. Value rises and falls with the company. Some pay dividends.
