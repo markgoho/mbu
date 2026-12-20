@@ -113,7 +113,7 @@ Multi-context layout: `CONTEXT-MAP.md` at the root points to the Hugo-site conte
 
 ### Counselor personas
 
-Three counselor personas (Dana, a subject expert new to counseling; Hank, a veteran counselor; Ines, a progressive educator) review the counselor guides. `/persona-review <persona> <badge or badge/reqN>` runs one in any harness that reads `.agents/skills` (Claude Code, `claude-or`, `agy`); `scripts/persona-review.sh` runs them headlessly. See `docs/personas/README.md` and `docs/agents/persona-review.md`.
+Four counselor personas (Dana, a subject expert new to counseling; Hank, a veteran counselor; Ines, a progressive educator; Theo, an information designer who reviews screenshots from `scripts/capture-pages.sh`) review the counselor guides. `/persona-review <persona> <badge or badge/reqN>` runs one in any harness that reads `.agents/skills` (Claude Code, `claude-or`, `agy`); `scripts/persona-review.sh` runs them headlessly. See `docs/personas/README.md` and `docs/agents/persona-review.md`.
 
 # Intrinsic Web Design & Sizing
 
