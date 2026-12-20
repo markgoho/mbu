@@ -50,7 +50,7 @@
     }}
   {{ end }}
 
-  <div class="req-page req-page--guide">
+  <div class="req-page req-page--guide{{ if $isCounselor }} req-page--counselor{{ end }}">
   {{ partial "drg/sidebar.html" (dict
     "page" .
     "guide_nav" $navInfo.guide_nav
