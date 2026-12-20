@@ -44,3 +44,25 @@ The owner also found a violation before triage: 1a ("View") asked the Scout to s
 | T8 | "Requirement N of M" twice | Declined | Owner-approved in Personal Management round 3 |
 | T9 | Blank band above a first block | Fixed | Specificity bug in the first-child rule |
 | T10 | Hub count; search | Moved → #379 | |
+
+## Recheck (commit c321e74b)
+
+Resolved except D3 and H6 (waiting on #363, as decided). New findings, all minor or polish, all fixed:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H12, D13 | Watch-out still has 5c1 "shown" | Fixed | 5c2 and 5c3 are shown, with secrets hidden |
+| H13, D14 | Buddy online vs the virtual-counseling row | Fixed · **Ruling** | In person: parent, another adult or buddy; online: a parent or another adult on the call |
+| H14 | 4e Ask doesn't fit 4e2 | Fixed | One Ask for each option |
+| H15 | 5c8 "the Scout's word" vs lists | Fixed · **Ruling** | Look at the 5c8 checklist |
+| H16 | 6c4 "if the message comes to you" | Fixed | "If you do make a key…" |
+| H17 | Overview 5c row leaves out the Mac | Fixed | |
+| I8 | Nobody but the hacker is pointed onward | Changed | "A Scout who wants more" line |
+| I9 | 5c discussion reads as optional | Fixed | "The discussion still happens for every task" |
+| I10 | 5c5's "what surprises you" | Fixed | 5c5 bullet |
+| I11 | 2b drops "personal values" | Fixed | |
+| T5 | req6 Situations order | Fixed | |
+| T11 | Ids and order on 1, 3, 8, 9 | Fixed | Already a rule in the skill |
+| T12 | 6c, 8, 9 restate their menus | Fixed for 6c | 8 keeps its group-approval bullets (rulings); 9 keeps "interest isn't required" |
+| T13 | Device line has no lead | Fixed | **Which device:** |
+| T14 | Short ids far from answers | Fixed | `mbc/qa compact="true"` |

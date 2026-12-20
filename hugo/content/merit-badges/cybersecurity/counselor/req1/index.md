@@ -32,8 +32,8 @@ The Scout chooses which app and which settings to show. A phone's location permi
 ## Situations
 
 {{< mbc/qa >}}
-The Scout has no social media | Fine. Games, a phone, a school account or a streaming profile all have a footprint and privacy settings.
-The Scout opens a private account to show you | Ask them to show only the settings page. You don't need to see posts, messages or contacts.
-The parent didn't watch it too | 1a asks for the parent's or guardian's permission, not that they watch.
-"First aid" stops at "take a break" | Ask what they'd do for a minor burn from an overheating device or a strained wrist. A sensible answer meets it; this isn't a first-aid test.
+1a: The parent didn't watch it too | 1a asks for the parent's or guardian's permission, not that they watch.
+1b: The Scout has no social media | Fine. Games, a phone, a school account or a streaming profile all have a footprint and privacy settings.
+1b: The Scout opens a private account to show you | Ask them to show only the settings page. You don't need to see posts, messages or contacts.
+1c: "First aid" stops at "take a break" | Ask what they'd do for a minor burn from an overheating device or a strained wrist. A sensible answer meets it; this isn't a first-aid test.
 {{< /mbc/qa >}}

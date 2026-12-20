@@ -26,14 +26,15 @@ That updates fix security holes that attackers already know about, plus bugs, an
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="5.c" >}}
-Three tasks, the Scout's choice, each done with a parent's or guardian's permission and discussed with you. Only 5c2, 5c3 and 5c7 say demonstrate, and 5c4 says show the results; for the rest, the Scout's word that it's done is enough. Where to take care:
+Three tasks, the Scout's choice, each done with a parent's or guardian's permission and discussed with you. Only 5c2, 5c3 and 5c7 say demonstrate, and 5c4 says show the results. For 5c8, look at the checklist. For the others, the Scout's word that it's done is enough; the discussion still happens for every task. Where to take care:
 
 - **5c1** the Scout explains what makes a password strong; the password itself stays private
 - **5c2, 5c3** shown to you with codes and the vault kept private
+- **5c5** ask what surprised them, as the requirement does
 - **5c6** the Scout needn't understand every line of the output; one connection explained is a good discussion
 - **5c9** only with the system owner's permission
 
-On a phone: 5c1, 5c2, 5c3, 5c7, 5c8. On a Chromebook, also 5c5 (Task Manager, Search + Esc). 5c6 needs a computer with a command line. An iPhone has no virus scan to run.
+**Which device:** a phone does 5c1, 5c2, 5c3, 5c7 and 5c8; a Chromebook also 5c5 (Task Manager, Search + Esc); 5c6 needs a computer with a command line; an iPhone has no virus scan to run, and a Mac needs a free scanner.
 
 **Ask:** "What does this protect you from, and what doesn't it?"
 {{< /mbc/expect >}}

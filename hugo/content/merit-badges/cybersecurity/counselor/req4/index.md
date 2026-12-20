@@ -50,7 +50,7 @@ One option, the Scout's choice.
 - **4e1:** what happened, how it happened as far as the reports say, and the consequences for the victims. "As far as the reports say" is fine.
 - **4e2:** how cybersecurity was shown and how realistic the Scout thinks it was, with an example. Any book or film the parent approved.
 
-**Ask:** "What would you have done if it happened to you?"
+**Ask:** for 4e1, "Who was hurt by it, and how?"; for 4e2, "What did it get right, and what was just for show?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.f" >}}

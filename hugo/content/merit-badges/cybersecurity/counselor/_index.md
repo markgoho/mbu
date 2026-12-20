@@ -29,17 +29,17 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** In person or online, a parent, another adult or the Scout's buddy is present, and an adult is copied on every message (7.0.3.1).
-- **Their passwords stay theirs.** Never ask for a password, a recovery code or a login, and never sign in to a Scout's account or take control of their device. For 5c1 and 5c3, the Scout shows the setting with the password hidden.
+- **Never one-on-one.** In person, a parent, another adult or the Scout's buddy is present; online, a parent or another adult is on the call. An adult is copied on every message (7.0.3.1).
+- **Their passwords stay theirs.** Never ask for a password, a recovery code or a login, and never sign in to a Scout's account or take control of their device. For 5c2 and 5c3, the Scout shows you with codes, passwords and the vault hidden.
 - **Their information stays theirs.** The 4f list and the 1b privacy settings show where a Scout's information lives. Look; don't keep a copy.
 - **Permission first.** 1a, 4e2 and 5c need a parent's or guardian's permission, and 5c9 needs the system owner's. Anything a Scout runs against a network or device they don't own needs the owner's permission, every time.
 - **No product picks.** For antivirus, VPNs, password managers and apps, you're judging the Scout's explanation, not recommending a brand.
 
 ## What the Scout chooses
 
-{{< mbc/qa >}}
+{{< mbc/qa compact="true" >}}
 4e | A news story or a film. A film needs a parent's or guardian's permission.
-5c | Three of nine, with a parent's or guardian's permission. Ask which three early. On a phone: 5c1, 5c2, 5c3, 5c7, 5c8. On a Chromebook, also 5c5. 5c6 needs a computer with a command line. An iPhone has no virus scan to run (5c4).
+5c | Three of nine, with a parent's or guardian's permission. Ask which three early. On a phone: 5c1, 5c2, 5c3, 5c7, 5c8. On a Chromebook, also 5c5. 5c6 needs a computer with a command line. An iPhone has no virus scan to run, and a Mac needs a free scanner (5c4).
 6c | One of four cryptography tasks.
 8 | One of three. 8b and 8c need a group.
 9 | Research a career, or visit an organization.
@@ -79,4 +79,5 @@ A conversation turns to something that happened online | Don't probe; it isn't p
 - **A quiet or nervous Scout.** The demonstrations help: showing a setting is easier than talking. Give them the questions a day ahead.
 - **A Scout who's already hacking.** Steer the interest, don't stamp on it. Requirement 2 is the place: anything done to a system without the owner's permission is wrong, and usually illegal, however curious or harmless it feels. Point them at 8b's competitions, where breaking in is the point.
 - **An older Scout.** A 16- or 17-year-old may drive, work, bank or apply to college. Start there: a car's connected systems (useful for 7), a job or school account, a bank app. Ask what they'll protect on their own in a year.
+- **A Scout who wants more.** Point them at the competitions and camps in 8a, or the careers in 9.
 - **A Scout with special needs.** Requirements can't be changed, but how an answer reaches you often isn't fixed: an explanation can be spoken, written or typed, and a discussion can lean on notes or other aids (10.1.2.0). Talk with the unit leader and parents about what helps. This badge isn't required for Eagle, so if a requirement can't be met as written, another badge is the answer.

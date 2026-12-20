@@ -22,16 +22,14 @@ Three situations, each with the kind of encryption in plain words and why it mat
 {{< mbc/expect path="6.c" >}}
 One option, the Scout's choice.
 
-- **6c1** a message encrypted and decrypted in front of you, and the code's strengths and weaknesses
-- **6c2** the app installed from an official store, what end-to-end means, and why it beats a text message
-- **6c3** a checksum, a change made by you or another Scout, and the new checksum that doesn't match
-- **6c4** a key pair made, the public key shared with you and others, their keys added, and an encrypted message sent
+- **6c1** a breakable code is fine, if the Scout describes its weaknesses
+- **6c4** you need no key of your own; see Situations
 {{< /mbc/expect >}}
 
 ## Situations
 
 {{< mbc/qa >}}
-6c1: The cipher is easy to break | That's expected. The requirement asks the Scout to describe its weaknesses, so a breakable code with an honest answer meets it.
-6c4 and your own key | You don't need one. The Scout shares their public key with you and swaps keys with someone else, such as another Scout or a parent, to send the encrypted message. If the message comes to you, do it on a call with a parent present, or have it encrypted to the parent's key too, so the parent can read it (7.0.3.1).
 6b: The Scout says HTTPS means a site is safe | Ask what a scammer's site would show. The point of 6b is what encryption does and doesn't promise.
+6c1: The cipher is easy to break | That's expected. The requirement asks the Scout to describe its weaknesses, so a breakable code with an honest answer meets it.
+6c4: You have no key of your own | You don't need one. The Scout shares their public key with you and swaps keys with someone else, such as another Scout or a parent, to send the encrypted message. If you do make a key and the message comes to you, do it on a call with a parent present, or have it encrypted to the parent's key too, so the parent can read it (7.0.3.1).
 {{< /mbc/qa >}}

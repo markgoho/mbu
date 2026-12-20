@@ -18,8 +18,8 @@ One option, the Scout's choice.
 ## Situations
 
 {{< mbc/qa >}}
-You weren't there for 8b or 8c | You don't have to be. 8b and 8c ask that it happened, not for a report, so the Scout's word meets them. If you doubt it, check with the unit leader.
-The 8c presentation has no demonstration | Not met. The requirement asks for at least one demonstration or hands-on activity.
-The Scout wants to compete alone online | 8b says with members of a group. Ask them to bring in a friend, their patrol or a school club.
-Another group, not approved ahead of time | Troop, school (8b) and patrol, troop (8c) need no approval. For another group, approve it now if you would have approved it before.
+8b: The Scout wants to compete alone online | 8b says with members of a group. Ask them to bring in a friend, their patrol or a school club.
+8b, 8c: You weren't there | You don't have to be. 8b and 8c ask that it happened, not for a report, so the Scout's word meets them. If you doubt it, check with the unit leader.
+8b, 8c: Another group, not approved ahead of time | Troop, school (8b) and patrol, troop (8c) need no approval. For another group, approve it now if you would have approved it before.
+8c: The presentation has no demonstration | Not met. The requirement asks for at least one demonstration or hands-on activity.
 {{< /mbc/qa >}}

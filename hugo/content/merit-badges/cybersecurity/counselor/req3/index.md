@@ -32,6 +32,6 @@ What each letter means, with an example, and why the three matter together:
 ## Situations
 
 {{< mbc/qa >}}
-Three systems that are really one kind | Ask what makes each different to protect. If the Scout can say why each needs protecting, it's met. A system other people depend on makes a stronger answer, but you can't require one.
-The Scout recites the triad from the pamphlet | Ask for an example from their own life: "When has one of these failed for you?"
+3a: Three systems that are really one kind | Ask what makes each different to protect. If the Scout can say why each needs protecting, it's met. A system other people depend on makes a stronger answer, but you can't require one.
+3b: The Scout recites the triad from the pamphlet | Ask for an example from their own life: "When has one of these failed for you?"
 {{< /mbc/qa >}}

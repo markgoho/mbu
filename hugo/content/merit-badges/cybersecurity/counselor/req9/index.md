@@ -21,7 +21,7 @@ Interest isn't required. "I learned I don't want to do this" meets it.
 ## Situations
 
 {{< mbc/qa >}}
-9a covers only some of the list | Ask about what's missing. 9a lists what to research, so each part needs an answer, even a rough one.
-The figures are guesses | Ask where they came from. A job site, a government career page or a person in the job is fine.
-A video call instead of a visit | 9b says visit. If the Scout can't get to one, 9a is the other option.
+9a: Only some of the list is covered | Ask about what's missing. 9a lists what to research, so each part needs an answer, even a rough one.
+9a: The figures are guesses | Ask where they came from. A job site, a government career page or a person in the job is fine.
+9b: A video call instead of a visit | 9b says visit. If the Scout can't get to one, 9a is the other option.
 {{< /mbc/qa >}}
