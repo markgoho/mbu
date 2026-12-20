@@ -26,7 +26,9 @@ A description of the project.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="9.d" >}}
-A list of resources, and how each one helps reach the goal. Ask "What does this one do for you?"
+A list of resources, and how each one helps reach the goal.
+
+Ask: "What does this one do for you?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="9.e" >}}
@@ -36,5 +38,8 @@ A budget.
 ## Situations
 
 {{< mbc/qa >}}
-The project would cost nothing | Ask what it would need: supplies, food, travel. Most projects cost something. A budget that adds those up meets 9e.
+The project would cost nothing | Ask what it would need: supplies, food, travel. Most projects cost something. A budget that adds those up meets 9e. A budget that lists each need and shows it as donated or $0 is still a budget.
+The Scout brings a plan for a real project (an Eagle proposal, a campout they ran) | The requirement says a project on paper. It counts only if it has every part of 9, including how each resource helps (9d). When in doubt, the Scout writes a new plan.
+The timeline has only two dates | Ask "What has to happen first? What comes after that?" The steps are 9b.
+The description restates the goal | Ask "What would someone see happening on the day?"
 {{< /mbc/qa >}}

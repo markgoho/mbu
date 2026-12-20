@@ -14,17 +14,17 @@ Ask: "If someone buys a $1,000 laptop and pays it off over two years, what does 
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.a" >}}
-Borrowed money you pay back with interest. APR puts the interest and fees into one yearly rate, so loans can be compared.
+A loan is borrowed money you pay back. Interest is what the lender charges for using it. APR puts the interest and most upfront fees into one yearly rate, so loans can be compared. (On a credit card, APR is the yearly interest rate; it leaves out annual and late fees.)
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
-Several ways to borrow, such as banks, credit unions, credit cards, family and student loans, and how their costs differ.
+Several ways to borrow, such as a bank or credit union loan, a credit card, family, or a student loan. Comparing their costs is good conversation, not part of 7b.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.c" >}}
 Three parts, and it's easy to under-answer:
 
-- **Differences:** debit spends your own money now, credit borrows the lender's, and a charge card is paid in full every month
+- **Differences:** debit spends your own money now; credit borrows the lender's money and lets you carry a balance, with interest; a charge card also borrows, but must be paid in full every month
 - **Costs and pitfalls:** interest and late fees, annual fees, overdraft fees, and how easy it is to spend more than you have
 - **Minimum payment:** most of the balance keeps earning interest, so the debt lasts years and costs much more
 {{< /mbc/expect >}}
@@ -34,7 +34,7 @@ A record of how you've borrowed and repaid. Paying on time builds it; late or mi
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.e" >}}
-Pay more than the minimum, stop adding to it, and pay down one debt at a time (the highest rate first saves the most).
+Two or more real ways, such as paying more than the minimum, not adding new debt, cutting spending or earning more, or paying off one debt at a time. Any sensible order counts.
 {{< /mbc/expect >}}
 
 ## Situations

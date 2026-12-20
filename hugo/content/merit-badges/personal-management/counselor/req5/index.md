@@ -5,7 +5,7 @@ req_number: "5"
 description: "What six investments are and how each works, from stocks to savings bonds."
 weight: 5
 ---
-For each of the six, the Scout says **what it is** and **how it works**. Both halves matter.
+Both halves matter: a name with no "how it works" isn't met.
 
 {{< mbc/expect path="5" children="false" >}}
 For each one, what it is and how it makes or keeps money, in the Scout's own words.
@@ -34,7 +34,7 @@ Money kept at a bank, easy to withdraw, earning a little interest.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="5.f" >}}
-A loan to the federal government that pays interest.
+A loan to the U.S. government, bought from the Treasury. It earns interest while you hold it, and you cash it in later. It can't be cashed in the first year, and cashing in within five years gives up some interest.
 {{< /mbc/expect >}}
 
 ## Situations
@@ -42,5 +42,6 @@ A loan to the federal government that pays interest.
 {{< mbc/qa >}}
 CD and savings account sound the same | Ask "What happens if you need the money next week?" The answer shows the difference.
 Life insurance as an investment confuses the Scout | Point them to 6d. Of the two kinds there, only whole life builds cash value.
+The Scout recites a definition | Ask for an example: "What would that look like for a company you know?"
 The Scout asks which is best | Don't recommend one. Ask which fits a goal: "Money for a car in a year?"
 {{< /mbc/qa >}}

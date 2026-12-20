@@ -44,7 +44,7 @@
 .mbc-timeline__when{margin:0;color:var(--accent);font-weight:700}
 .mbc-timeline__title{margin:.25rem 0 .5rem;font-size:1.0625rem;line-height:1.375rem}
 .mbc-timeline__stage p:last-child{margin:0;font-size:1rem;line-height:1.5rem}
-.mbc-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));margin-block:.75rem;border:1px solid var(--outline-variant);border-radius:var(--radius-md);overflow:hidden}
+.mbc-pair{container-type:inline-size;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));margin-block:.75rem;border:1px solid var(--outline-variant);border-radius:var(--radius-md);overflow:hidden}
 .mbc-pair__req{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.625rem;padding:1rem 1.25rem;background:var(--surface)}
 .mbc-pair__num{color:var(--on-accent-container);font-weight:700}
 .mbc-pair__text>:last-child,.mbc-pair__expect>:last-child{margin-block-end:0}
@@ -53,7 +53,7 @@
 .mbc-pair__expect ul{margin-block:.25rem 0;padding-inline-start:1.25rem}
 .req-content>.mbc-pair+.mbc-pair{margin-block-start:.75rem}
 /* The label names the column once per run of blocks, not on every one. */
-.mbc-pair+.mbc-pair .mbc-pair__label{display:none}
+/* Side by side, the column carries the label down the page; stacked, every block keeps it. On a phone the number runs in so the official text gets the full width. */@container (inline-size >= 40rem){.mbc-pair+.mbc-pair .mbc-pair__label{display:none}}@container (inline-size < 30rem){.mbc-pair__req{display:block}.mbc-pair__num{float:inline-start;margin-inline-end:.375rem}}
 .mbc-req-children{list-style:none;padding:0;margin:.5rem 0 0}
 .mbc-req-children li+li{margin-block-start:.25rem}
 .mbc-count{margin:0;color:var(--on-surface-muted)}

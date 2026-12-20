@@ -11,7 +11,7 @@ This requirement sets the length of the badge, and it's the one most often signe
 
 {{< mbc/expect path="2.a" >}}
 - Expected income, expenses and savings
-- 13 consecutive weeks, written before those weeks start
+- 13 consecutive weeks, planned ahead as expected figures, not copied from records afterward. Writing it before week 1 is best but isn't required.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="2.b" >}}
@@ -30,15 +30,15 @@ When the budget worked and when it didn't, and what they'd do differently, talke
 Ask: "Which week surprised you? Where did money go that you didn't plan for?"
 {{< /mbc/expect >}}
 
-{{< mbc/image src="budget-tracking" alt="Maya in uniform at her kitchen table writing in a notebook, a calculator, a savings jar and receipts beside her, a wall calendar of crossed-off days behind her" >}}
-
 ## Situations
 
 {{< mbc/qa >}}
 Only income is listed | Ask "Where does it go?" Expenses and savings both need a line.
 The budget was written after the tracking | Not met. 2a asks for expected figures. The Scout budgets, then tracks, a new 13 weeks.
 Every week is the same | That's fine. Ask "Any week that's different? A birthday, a camp fee?"
-A week is missing | If the Scout can rebuild it from records made at the time (receipts, an app's history), that's a record. A week rebuilt from memory isn't. If it can't be rebuilt, it isn't 13 consecutive weeks yet. Tell them gently what's missing and how to fix it (7.0.0.3).
+A week is missing | If the Scout can rebuild it from records made at the time (receipts, an app's history), that's a record. A week rebuilt from memory isn't. If it can't be rebuilt, it isn't 13 consecutive weeks yet: the Scout budgets and tracks a new 13 weeks. Say "not yet", name what's missing, and record what's done as a partial.
 The records cover different weeks from the budget | Not met as written. The records must cover the weeks the budget planned.
 The numbers look too neat | Ask how they kept track. A believable answer is enough. You're a counselor, not an auditor.
 {{< /mbc/qa >}}
+
+{{< mbc/image src="budget-tracking" alt="Maya in uniform at her kitchen table writing in a notebook, a calculator, a savings jar and receipts beside her, a wall calendar of crossed-off days behind her" >}}
