@@ -5,8 +5,10 @@
   requirement from the badge data (official text cut at 40 characters
   when no page exists) and always appends Extended Learning; a counselor
   guide has neither, so its sidebar lists only written pages, each by
-  its own short title, as the Scout guide does. Previous / Next are
-  recomputed over the kept items.
+  its own short title, as the Scout guide does. A page's `nav_title`
+  replaces its label (the overview is "Planning the badge", not the
+  theme's "Introduction & Overview", which reads like the badge's
+  Overview tab). Previous / Next are recomputed over the kept items.
 
   Params: the current counselor guide Page.
   Returns: the same dict as drg/resolve-nav.html.
@@ -22,8 +24,10 @@
   {{ range .items }}
     {{ $target := $page.Site.GetPage (index (split .url "#") 0) }}
     {{ if and $target (eq $target.Params.counselor true) }}
-      {{ $items = $items | append . }}
-      {{ $flat = $flat | append (dict "url" .url "title" (.page_title | default .title)) }}
+      {{ $item := . }}
+      {{ with $target.Params.nav_title }}{{ $item = merge $item (dict "title" . "page_title" .) }}{{ end }}
+      {{ $items = $items | append $item }}
+      {{ $flat = $flat | append (dict "url" $item.url "title" ($item.page_title | default $item.title)) }}
     {{ end }}
   {{ end }}
   {{ with $items }}

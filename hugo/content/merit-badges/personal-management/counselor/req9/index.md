@@ -3,31 +3,26 @@ title: "A project on paper"
 group_title: "Time and projects"
 req_number: "9"
 description: "A written project plan with a goal, timeline, description, resources and budget. The project is never carried out."
+glance: "A written plan with goal, timeline, description, resources and budget. Not a real project."
 weight: 9
 ---
-
 The plan is the whole requirement. The project doesn't happen.
 
-{{< mbc/req path="9" >}}
+{{< mbc/expect path="9" >}}
+A written plan with all five parts, then a conversation with you about it.
 
-{{< mbc/card title="Met when the written plan has…" icon="list-checks" >}}
-1. a goal and the desired outcome
-2. a timeline from beginning to completion
-3. a description of the project
-4. a list of resources, and how each one helps
-5. a budget
-6. and the Scout has discussed it with you
-{{< /mbc/card >}}
+- **9b** the steps in between, not just a start and end date
+- **9d** how each resource helps reach the goal
+- **9e** expected costs and a total; rough estimates are fine
 
-## Questions that get the conversation going
-
-- "Which part of your plan would be the most fun? Which part is most likely to slip?"
-- "If your budget came in at half, what would you cut?"
+Ask: "Which part of your plan is most likely to slip? If your budget came in at half, what would you cut?"
+{{< /mbc/expect >}}
 
 ## Situations
 
 {{< mbc/qa >}}
-The resources are only a list | 9d also asks how each resource helps reach the goal. Ask "What does this one do for you?"
-The project would cost nothing | Ask what it would need: supplies, food, travel. Most projects cost something. A budget that adds those up meets 9e.
-The timeline is just a start and end date | Ask for the steps in between. 9b asks for the steps from beginning to completion.
+The project would cost nothing | Ask what it would need: supplies, food, travel. Most projects cost something. A budget that adds those up meets 9e. A budget that lists each need and shows it as donated or $0 is still a budget.
+The Scout brings a plan for a real project (an Eagle proposal, a campout they ran) | "On paper" means the project doesn't have to happen, not that it mustn't have. A plan for a real project counts if it has every part of 9, including a budget and how each resource helps (9d). If parts are missing, the Scout adds them or writes a new plan.
+The timeline has only two dates | Ask "What has to happen first? What comes after that?" The steps are 9b.
+The description restates the goal | Ask "What would someone see happening on the day?"
 {{< /mbc/qa >}}

@@ -1,0 +1,7 @@
+{{- /* A glossary, as plain reference. Inner: one per line, "Term | meaning". */ -}}
+<dl class="mbc-terms">
+{{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
+  {{- $f := split . "|" }}
+  <dt>{{ index $f 0 | strings.TrimSpace | $.Page.RenderString }}</dt><dd>{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</dd>
+{{- end }}{{ end }}
+</dl>

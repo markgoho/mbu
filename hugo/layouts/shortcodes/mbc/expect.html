@@ -1,0 +1,22 @@
+{{- /* A requirement beside what it's reasonable to expect. Params: path
+  ("1.b"), badge (optional), children ("false" hides sub-requirements).
+  A stem (a top-level path) labels its expectation "For all of N"; give a
+  sub-requirement its own block only when its expectation adds something
+  the official text doesn't say. */ -}}
+{{- $r := partial "mbc/req-lookup.html" (dict "page" .Page "path" (.Get "path") "badge" (.Get "badge")) -}}
+{{- $stem := not (in (.Get "path") ".") -}}
+<div class="mbc-pair{{ if $stem }} mbc-pair--stem{{ end }}">
+  <div class="mbc-pair__req">
+    <span class="mbc-pair__num">{{ $r.label }}.</span>
+    <div class="mbc-pair__text">
+      {{ $r.text | markdownify }}
+      {{- if ne (.Get "children") "false" }}{{ with $r.children }}
+      <ol class="mbc-req-children">{{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ .text | markdownify }}</li>{{ end }}</ol>
+      {{- end }}{{ end }}
+    </div>
+  </div>
+  <div class="mbc-pair__expect">
+    <p class="mbc-pair__label">{{ if $stem }}For all of {{ $r.label }}{{ else }}Reasonable to expect{{ end }}</p>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+</div>

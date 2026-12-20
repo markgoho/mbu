@@ -37,7 +37,7 @@
       "page" .
       "title" $badgeName
       "accent" (cond $audience $audience.title "Guide")
-      "flag" $flag
+      "flag" (cond $audience "" $flag)
       "tabs" $tabs
       "tabs_label" $badgeName)
     }}
@@ -49,6 +49,7 @@
       "page" .
       "title" $cleanTitle
       "title_vt" (cond (ne $reqKey "") (printf "req-title-%s" $reqKey) "")
+      "meta" (cond (and $isCounselor (ne (string (.Params.req_number | default "")) "")) (slice (printf "Requirement %v of %d" .Params.req_number (sub $pageCount 1))) slice)
       "flag" (cond $audience $flag "")
       "tabs" $tabs
       "tabs_label" $badgeName)
@@ -72,9 +73,19 @@
         {{ $prevTitle := .Params.prev_title | default $navInfo.prev_title }}
         {{ $nextUrl := .Params.next | default $navInfo.next }}
         {{ $nextTitle := .Params.next_title | default $navInfo.next_title }}
+        {{/* The last page leads back to the start instead of stopping
+          (uni-theme DESIGN.md, the way on). */}}
+        {{ $nextLabel := "Next" }}
+        {{ if and (not $nextUrl) (not .IsSection) }}
+          {{ with index $navInfo.guide_nav 0 }}{{ with index .items 0 }}
+            {{ $nextUrl = .url }}{{ $nextTitle = .page_title | default .title }}{{ $nextLabel = "Back to the start" }}
+          {{ end }}{{ end }}
+        {{ end }}
 
         <nav class="req-footer-nav" aria-label="Guide pagination">
-          {{ if and (not .IsSection) $pageIndex }}<p class="req-footer-nav__count">Page {{ $pageIndex }} of {{ $pageCount }}</p>{{ end }}
+          {{/* A counselor guide counts requirements, not pages: its
+            overview is page 1, so "Page 3" would sit on requirement 2. */}}
+          {{ if and (not .IsSection) $pageIndex }}<p class="req-footer-nav__count">{{ if and $isCounselor .Params.req_number }}Requirement {{ .Params.req_number }} of {{ sub $pageCount 1 }}{{ else }}Page {{ $pageIndex }} of {{ $pageCount }}{{ end }}</p>{{ end }}
           {{ with $prevUrl }}
             <a
               href="{{ . }}"
@@ -94,7 +105,7 @@
             <a
               href="{{ . }}"
               class="req-footer-nav__link req-footer-nav__link--next">
-              <span class="req-footer-nav__label">Next</span>
+              <span class="req-footer-nav__label">{{ $nextLabel }}</span>
               <span class="req-footer-nav__title">
                 {{ with $nextTitle }}{{ replaceRE `^(Req|Requirement) [0-9A-Za-z]+([–-][0-9A-Za-z]+)? — ` "" . }}{{ else }}Next Page{{ end }}
               </span>

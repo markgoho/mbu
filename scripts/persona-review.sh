@@ -3,8 +3,11 @@
 #
 #   scripts/persona-review.sh <persona|all> <target> [claude|or|agy] [model]
 #
-#   persona  new-subject-expert | veteran-counselor | progressive-educator
-#            (or dana | hank | ines), or "all" for the three in parallel
+#   persona  new-subject-expert | veteran-counselor | progressive-educator |
+#            information-designer (or dana | hank | ines | theo), or "all"
+#            for the four in parallel. Theo reads screenshots: run
+#            scripts/capture-pages.sh <badge> first, and use a model that
+#            reads images (claude).
 #   target   a badge slug (personal-management) or a page (personal-management/req2)
 #   harness  claude (default): Claude Code
 #            or: claude-or, Claude Code via OpenRouter (default model
@@ -35,6 +38,7 @@ slug_of() {
     dana | new-subject-expert) echo new-subject-expert ;;
     hank | veteran-counselor) echo veteran-counselor ;;
     ines | progressive-educator) echo progressive-educator ;;
+    theo | information-designer) echo information-designer ;;
     *) echo "unknown persona: $1" >&2; return 1 ;;
   esac
 }
@@ -80,7 +84,7 @@ run_one() {
 
 cd "$root"
 if [[ $persona == all ]]; then
-  for p in new-subject-expert veteran-counselor progressive-educator; do
+  for p in new-subject-expert veteran-counselor progressive-educator information-designer; do
     run_one "$p" &
   done
   wait

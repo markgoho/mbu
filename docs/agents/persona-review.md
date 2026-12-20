@@ -4,16 +4,22 @@ Review a counselor guide, or one page of it, as one persona from [`docs/personas
 
 ## Inputs
 
-- **persona**: a slug (`new-subject-expert`, `veteran-counselor`, `progressive-educator`) or a first name (Dana, Hank, Ines).
+- **persona**: a slug (`new-subject-expert`, `veteran-counselor`, `progressive-educator`, `information-designer`) or a first name (Dana, Hank, Ines, Theo).
 - **target**: a badge slug (the whole guide), or a page path such as `personal-management/req2`.
 
 ## What to read
 
 1. The persona file, whole: `docs/personas/<slug>.md`.
 2. The guide's pages: `hugo/content/merit-badges/<badge>/counselor/_index.md` (the overview) and each `req*/index.md`. For a single-page target, read the overview too, because the page is reached from it.
-3. The official requirements: `hugo/data/merit-badges/<badge>.json`. A page's `{{< mbc/req path="2.a" >}}` shortcode renders that path's `text` (and its sub-requirements) word for word, so read it there. Other `{{< mbc/... >}}` shortcodes are layout: `card` is a titled block, `split` puts cards side by side, `qa` rows are `situation | answer`, `timeline` rows are `when | title | text`.
+3. The official requirements: `hugo/data/merit-badges/<badge>.json`. A page's `{{< mbc/req path="2.a" >}}` shortcode renders that path's `text` (and its sub-requirements) word for word, so read it there. `{{< mbc/expect path="2.a" >}}` renders the same official text beside its inner text, what it's reasonable to expect for that requirement. Other `{{< mbc/... >}}` shortcodes are layout: `card` is a titled block, `split` puts cards side by side, `qa` rows are `situation | answer`, `timeline` rows are `when | title | text`.
 4. The general counseling pages the guide links to: `hugo/content/counselors/*.md`.
 5. For Dana only: set her expertise from the badge's subject (the `category` and requirements in the data file) and say in one line what she does for a living.
+6. For Theo only:
+   - The screenshots in `docs/research/persona-reviews/raw/shots/<badge>/`: each page at desktop (1440px) and phone (390px) width, cut top to bottom into tiles named `<page>-<desktop|phone>-NN.png`. `counselors` is the /counselors/ hub and `overview` is the badge's guide overview. Look at every tile.
+   - The site's design rules in `docs/research/persona-reviews/raw/shots/DESIGN.md`.
+   - The component styles in `hugo/layouts/partials/mbc/style.html` and the shortcodes in `hugo/layouts/shortcodes/mbc/`.
+
+   If the screenshots are missing, say so and stop: `scripts/capture-pages.sh <badge>` makes them.
 
 ## How to review
 
@@ -23,7 +29,7 @@ A persona's **Blind spots** are not findings. When the persona would object beca
 
 Rules for findings:
 
-- Every finding quotes the guide: the file path, the line number, and the words. A finding with no quote is removed before you reply.
+- Every finding quotes the guide: the file path, the line number, and the words. Theo may point at a screenshot tile instead (`overview-phone-03.png`), saying what is in it. A finding with no quote or tile is removed before you reply.
 - A claim about Scouting policy (the Guide to Advancement, Youth Protection) is marked **unverified** unless the guide or the requirement data states it. Don't invent topic numbers.
 - Severity: **blocker** (wrong, or would lead a counselor to sign off or refuse wrongly), **major** (the persona can't do their job without help), **minor** (slows them down or confuses), **polish**.
 - Suggest a change for each finding, as replacement text where you can.
@@ -58,6 +64,8 @@ Reply with only this markdown, no preamble:
 ## Still unanswered
 - <a question the guide leaves open for this persona>
 ```
+
+Theo adds a section after the findings: `## Proposed structure`. For each page type (hub, overview, requirement page), give one line on its job and a short outline of what it should hold, top to bottom. Mark any change that needs a new component, or a change to the design system, as a **proposal**.
 
 A review is one invented person's reading on one model. It is a hypothesis to weigh, never a finding about real counselors ([`docs/personas/README.md`](../personas/README.md)). Agreement between personas or models makes a finding stronger; it does not make it research.
 
