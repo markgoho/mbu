@@ -23,7 +23,7 @@ cascade:
 
 Most of this badge is conversation. Two requirements aren't: **requirement 2** runs for 13 weeks and **requirement 8** for one. Plan your sessions around those two.
 
-For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Scouts working on the badge use the [Personal Management guide](/merit-badges/personal-management/guide/).
+For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Personal Management guide](/merit-badges/personal-management/guide/).
 
 ## The two clocks
 
@@ -39,8 +39,8 @@ A to-do list, a seven-day schedule, then a diary of that week. It fits anywhere 
 ## A plan that works
 
 {{< mbc/timeline label="Suggested session plan" >}}
-Week 0 | First session | Look over the 2a budget and the 2b comparison. Agree on how the Scout will track. Start any of 3–7 they're ready for.
-Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work.
+Week 0 | First session | Ask the Scout to bring a draft 2a budget, or start it in the session. You can show the layout, but the numbers are the Scout's. Look over the 2b comparison, agree on how the Scout will track, and start any of 3–7 they're ready for.
+Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work, with a parent or another adult in the room or on the call. No one-on-one contact, and copy an adult on every message (7.0.3.1).
 After week 13 | Final session | The 2c records, the 2d comparison and anything still open.
 {{< /mbc/timeline >}}
 
@@ -64,12 +64,21 @@ This is a suggestion, not a rule. Nothing requires you to see the budget before 
 ## Judgment calls
 
 {{< mbc/qa >}}
-A one-day merit badge university | Requirements 2c and 8c can't be finished in a day. Initial what the Scout completed as a partial (7.0.3.3). The Guide names Personal Management's calendar requirements as one reason a unit leader may question a badge signed off at an event (7.0.4.7).
-The Scout already tracked 13 weeks before meeting you | Accepting prior work is your call (7.0.0.3). If the budget and the records cover the same 13 consecutive weeks, it meets 2 as written.
+A one-day merit badge university | Requirements 2c and 8c can't be finished in a day. Record what the Scout completed as a partial, on the blue card or in Scoutbook (7.0.3.3). The Guide names Personal Management's calendar requirements as one reason a unit leader may question a badge signed off at an event (7.0.4.7).
+The Scout already tracked 13 weeks before meeting you | Accepting prior work is your call (7.0.0.3). If the budget and the records cover the same 13 consecutive weeks, they can meet 2a and 2c. 2b still needs the Scout's comparison, and 2d the discussion with you. Ask when the budget was written: 2a asks for **expected** income and expenses, so a budget copied from the records doesn't meet it. The Scout can budget, then track, a new 13 weeks.
+Group instruction for 3–7 | Teaching the group is fine, but each Scout has to discuss or explain to you personally (7.0.3.2). Sitting through the class doesn't meet it. Requirement 3's topics are personal. Where you can, hear each Scout's answers apart from the group, still in view of other adults. If there isn't time, record 3 as a partial. Don't take a show of hands.
+The Scout turns 18 in less than 13 weeks | Requirement 2 can't be shortened, and partials end at 18 (7.0.3.3). Tell the Scout and the unit leader at the start.
 The Scout has little or no income | The requirement sets no minimum. Allowance and gifts count. Don't require a job.
-The family won't share its finances | Requirement 1 asks how the family **would** save, not what it earns. Estimates are fine. Don't ask about family income.
+The family won't share its finances | Requirement 1 asks how the family **would** save, not what it earns. Estimates are fine. Don't ask about family income. Where money is tight or painful to talk about, remember "major" is relative to the family: an item that looks modest to you can be a major expense for them.
 Big words, thin understanding (4–7) | Ask for an example: "Say you put $100 in. What happens after a year?" A plain answer in their own words meets it.
 {{< /mbc/qa >}}
+
+## Different Scouts
+
+- **A younger Scout.** A short answer from an 11-year-old may be the whole answer. Ask for one example before deciding it's thin.
+- **A quiet or nervous Scout.** Let them write a few lines first, then talk you through them. Give them the questions a day ahead.
+- **An older Scout.** The bar to sign off is the same. The conversation can go further: "What would a car, college or a first job change in your next budget?" Don't make the sign-off depend on it.
+- **A Scout with special needs.** Requirements can't be changed, but how an answer reaches you often isn't fixed: spoken, written or typed (10.1.2.0). Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.
 
 ## Watch-outs
 

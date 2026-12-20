@@ -17,6 +17,11 @@ For each type, the Scout says **why people buy it** and **how it works**.
 
 For **6d**, the Scout also needs the difference: term life covers a set number of years. Whole life lasts for life and builds a cash value.
 
+## Questions that get the conversation going
+
+- "What's the most expensive thing that could go wrong for a family in a year?"
+- "Why would someone pay every month for something they hope never to use?"
+
 ## Words that come up
 
 {{< mbc/qa >}}
@@ -33,5 +38,5 @@ The Scout doesn't need these words, but most good explanations use them.
 {{< mbc/qa >}}
 "You have to have car insurance" | True in most states, but that's not the whole answer. Ask what it pays for after a crash.
 The Scout asks what their family should buy | Don't advise. You're judging the explanation, not the family's coverage.
-Renter's or homeowner's | Ask about both. They work the same way: homeowner's covers the building and belongings, renter's covers belongings.
+Renter's or homeowner's | 6c names them as one type, so either one meets it. Both cover belongings and liability if someone is hurt at your place; homeowner's also covers the building.
 {{< /mbc/qa >}}

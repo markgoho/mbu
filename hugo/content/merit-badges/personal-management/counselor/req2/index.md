@@ -35,6 +35,7 @@ This requirement sets the length of the badge, and it's the one most often signe
 
 {{< mbc/qa >}}
 Only income is listed | Ask "Where does it go?" Expenses and savings both need a line.
+The budget was written after the tracking | Not met. 2a asks for expected figures. The Scout budgets, then tracks, a new 13 weeks.
 Every week is the same | That's fine. Ask "Any week that's different? A birthday, a camp fee?"
 {{< /mbc/qa >}}
 
@@ -60,7 +61,7 @@ Only one branch applies: **2b1** if the budget runs short, **2b2** if there's mo
 {{< /mbc/card >}}
 
 {{< mbc/qa >}}
-A week is missing | If the Scout can rebuild it accurately (receipts, an app's history), that's a record. If not, it isn't 13 consecutive weeks yet. Tell them gently what's missing and how to fix it (7.0.0.3).
+A week is missing | If the Scout can rebuild it from records made at the time (receipts, an app's history), that's a record. A week rebuilt from memory isn't. If it can't be rebuilt, it isn't 13 consecutive weeks yet. Tell them gently what's missing and how to fix it (7.0.0.3).
 The records cover different weeks from the budget | Not met as written. The records must cover the weeks the budget planned.
 The numbers look too neat | Ask how they kept track. A believable answer is enough. You're a counselor, not an auditor.
 Records on a phone or spreadsheet | Fine. The requirement allows the pamphlet's forms, the Scout's own, or a computer.

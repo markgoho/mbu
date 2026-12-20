@@ -21,11 +21,11 @@ Two of the topics ask for more than an opinion. **3c** includes explaining buyer
 {{< mbc/qa >}}
 3a. Receiving money | "How did you feel the last time someone gave you money? What did you do with it?"
 3b. Money on hand | "Do you spend more when you have cash in your pocket, or less?"
-3c. Something new | "What did you buy that you were excited about? How do you feel about it now?"
-3d. Hunger | "What ends up in the cart when you shop hungry?"
+3c. Something new | "What did you buy that you were excited about? How did you feel about it three months later? What do people mean by buyer's remorse?"
+3d. Hunger | "What ends up in the cart when you shop hungry? How is that different from when you're not?"
 3e. Advertising | "What did you buy because of an ad? Was it as good as the ad said?"
 3f. A savings account | "What happens to money in a savings account while it sits there?"
-3g. Charitable giving | "Why do people give money away? Have you?"
+3g. Charitable giving | "Why do people give money away? What do you think about it?"
 3h. Doing better | "What's one thing you'd change about how you handle money?"
 {{< /mbc/qa >}}
 
@@ -33,7 +33,7 @@ Two of the topics ask for more than an opinion. **3c** includes explaining buyer
 
 {{< mbc/qa >}}
 The Scout wants to do all eight | Fine, but you can't require more than five.
-Short, one-word answers | Ask a follow-up: "Why?" or "Tell me about a time." A short honest answer can still meet it.
+Short, one-word answers | Ask a follow-up that points at a moment: "What happened the last time?" or "What would you do differently?" If the Scout has nothing to add, a short honest answer meets it.
 Answers written on a worksheet | Not enough on its own. The requirement says discuss (7.0.4.8). Use the worksheet to start the conversation.
 The Scout doesn't give to charity | 3g asks for the purpose and their thoughts, not a donation. Don't ask how much the family gives.
 {{< /mbc/qa >}}
