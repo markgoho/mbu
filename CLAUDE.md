@@ -111,6 +111,10 @@ Canonical role names are used as-is (`needs-triage`, `needs-info`, `ready-for-ag
 
 Multi-context layout: `CONTEXT-MAP.md` at the root points to the Hugo-site context (root `CONTEXT.md` + `docs/adr/`) and the event-platform context (`api/CONTEXT.md` + `api/docs/adr/`; the app decision is in `app/docs/adr/0002-app-spa-is-sveltekit.md`). See `docs/agents/domain.md`.
 
+### Counselor guides
+
+`/counselor-guide <badge>` writes a badge's counselor guide and takes it through persona review to a signed-off merge. See `docs/agents/counselor-guide.md`; Personal Management is the reference guide.
+
 ### Counselor personas
 
 Four counselor personas (Dana, a subject expert new to counseling; Hank, a veteran counselor; Ines, a progressive educator; Theo, an information designer who reviews screenshots from `scripts/capture-pages.sh`) review the counselor guides. `/persona-review <persona> <badge or badge/reqN>` runs one in any harness that reads `.agents/skills` (Claude Code, `claude-or`, `agy`); `scripts/persona-review.sh` runs them headlessly. See `docs/personas/README.md` and `docs/agents/persona-review.md`.
