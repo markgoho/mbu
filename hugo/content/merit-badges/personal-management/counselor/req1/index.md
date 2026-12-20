@@ -3,6 +3,7 @@ title: "A major family purchase"
 group_title: "Money"
 req_number: "1"
 description: "A written savings plan and shopping strategy for something the family might buy, and three conversations about it."
+glance: "A written savings plan and a written shopping strategy, with prices from at least two sources. Three discussions."
 weight: 1
 ---
 
@@ -13,14 +14,11 @@ Nothing gets bought. The Scout plans how the family **would** save for something
 {{< mbc/expect path="1.a" >}}
 Any item the family would call a major expense. "Major" is relative to the family: a refrigerator, a used car or a family trip all work.
 
-Ask: "Would your family call this a big expense?"
+Ask: "What would make an expense a major one for your family? What's an example?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.b" >}}
-- A written plan for saving toward the item
-- **1b1** discussed with you
-- **1b2** discussed with the family
-- **1b3** a discussion of how other family needs fit around it
+A written plan for saving toward the item, and three conversations about it: with you, with the family, and about how other family needs fit around it.
 
 Ask: "What else does your family need to pay for this year? How would saving for this fit around it?"
 {{< /mbc/expect >}}
@@ -30,6 +28,8 @@ A written strategy that:
 
 - **1c1** judges quality from a consumer publication or rating system
 - **1c2** shows comparison shopping, with prices from at least two different sources, and considers sales or coupons, alternatives, buying used, and waiting for a sale
+
+Ask: "How did you decide which one was worth the money?"
 {{< /mbc/expect >}}
 
 ## Situations

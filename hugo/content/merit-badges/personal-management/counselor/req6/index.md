@@ -3,6 +3,7 @@ title: "Four kinds of insurance"
 group_title: "Investing, insurance and credit"
 req_number: "6"
 description: "Why people buy auto, health, home or renter's, and life insurance, and how each works."
+glance: "Why people buy each type and how it works."
 weight: 6
 ---
 
@@ -17,7 +18,7 @@ Ask: "Why would someone pay every month for something they hope never to use?"
 {{< mbc/qa >}}
 6a. Automobile | Liability coverage, required in most states, pays for injuries and damage you cause to other people. Separate coverage (collision and comprehensive) can pay to fix your own car.
 6b. Health | It helps pay doctor and hospital bills that could be too big for a family to pay alone.
-6c. Homeowner's/renter's | Either one meets it. Both cover belongings, and liability if someone is hurt at your place. Homeowner's also covers the building.
+6c. Homeowner's/renter's | Because of the slash, either one meets it. Both cover belongings, and liability if someone is hurt at your place. Homeowner's also covers the building.
 6d. Whole life and term life | Why: to replace the income of someone others depend on, or cover their debts and expenses. How: both pay the named beneficiary when the insured person dies. Term life covers a set number of years; whole life lasts for life and builds a cash value.
 {{< /mbc/qa >}}
 

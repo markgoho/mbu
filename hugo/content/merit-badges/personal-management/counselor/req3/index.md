@@ -3,6 +3,7 @@ title: "Money and you"
 group_title: "Money"
 req_number: "3"
 description: "Five conversations about how the Scout feels about and handles money. The Scout picks the five."
+glance: "Discuss **five** of eight topics."
 weight: 3
 ---
 

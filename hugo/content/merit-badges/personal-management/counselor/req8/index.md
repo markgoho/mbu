@@ -3,6 +3,7 @@ title: "One week, planned and tracked"
 group_title: "Time and projects"
 req_number: "8"
 description: "A to-do list, a seven-day schedule, a diary of that week, and a review with you."
+glance: "A to-do list, a seven-day schedule, a diary of that week, then a review with you."
 weight: 8
 ---
 The second clock in the badge. The diary has to be kept **day by day** across a real week, so this can't be finished in one sitting.
@@ -12,8 +13,6 @@ The second clock in the badge. The diary has to be kept **day by day** across a 
 {{< mbc/expect path="8" >}}
 A real week, kept day by day, then reviewed with you.
 
-- **8a** a list for the coming week, ranked by what matters to the Scout
-- **8b** the set activities, and when each task will happen between them
 - **8c** an entry for each of the seven days, saying when each task was done against when it was planned
 - **8d** a review of the list, the schedule and the diary with you: when the schedule worked and when it didn't, and what they might do differently next time
 

@@ -3,6 +3,7 @@ title: "A career and its cost"
 group_title: "Careers"
 req_number: "10"
 description: "One career the Scout might want: what it takes to get there, what that costs, and how to pay for it."
+glance: "Discuss qualifications for one career, and explain its costs and how to pay for them."
 weight: 10
 ---
 The career doesn't have to be a commitment. The requirement says one the Scout **might** want to enter.

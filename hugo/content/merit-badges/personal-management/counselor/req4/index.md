@@ -3,6 +3,7 @@ title: "Saving and investing"
 group_title: "Investing, insurance and credit"
 req_number: "4"
 description: "Five concepts the Scout explains in their own words, from simple interest to saving for retirement."
+glance: "Five concepts, explained in the Scout's own words."
 weight: 4
 ---
 You're checking understanding, not testing vocabulary.
@@ -13,6 +14,8 @@ Each of the five in the Scout's own words. A plain explanation with an example m
 
 {{< mbc/expect path="4.a" >}}
 That saving keeps money safe and easy to reach, while investing risks it for a chance to grow more. Money needed soon goes in savings.
+
+Ask: "Where would you keep money for something next month? For something in ten years?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.b" >}}
@@ -35,6 +38,8 @@ Ask: "Why might someone not put all their savings in one company?"
 
 {{< mbc/expect path="4.e" >}}
 That one day the paycheck stops and you need money to live on, and starting early gives compounding decades to work.
+
+Ask: "Why might someone start saving for retirement at 22 instead of 45?"
 {{< /mbc/expect >}}
 
 ## Situations

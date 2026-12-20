@@ -3,6 +3,7 @@ title: "The 13-week budget"
 group_title: "Money"
 req_number: "2"
 description: "What a Scout has to show for the budget, the records and the comparison, and what you can't add."
+glance: "A budget, 13 weeks of records, and a talk about what worked."
 weight: 2
 ---
 This requirement sets the length of the badge, and it's the one most often signed off too early.
@@ -11,7 +12,7 @@ This requirement sets the length of the badge, and it's the one most often signe
 
 {{< mbc/expect path="2.a" >}}
 - Expected income, expenses and savings
-- 13 consecutive weeks, planned ahead as expected figures, not copied from records afterward. Writing it before week 1 is best but isn't required.
+- 13 consecutive weeks of expected figures, not copied from records afterward. Showing it to you before week 1 is best, not required.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="2.b" >}}
@@ -34,7 +35,7 @@ Ask: "Which week surprised you? Where did money go that you didn't plan for?"
 
 {{< mbc/qa >}}
 Only income is listed | Ask "Where does it go?" Expenses and savings both need a line.
-The budget was written after the tracking | Not met. 2a asks for expected figures. The Scout budgets, then tracks, a new 13 weeks.
+The budget was copied from the records | Not met. 2a asks for expected figures, planned ahead. The Scout budgets, then tracks, a new 13 weeks.
 Every week is the same | That's fine. Ask "Any week that's different? A birthday, a camp fee?"
 A week is missing | If the Scout can rebuild it from records made at the time (receipts, an app's history), that's a record. A week rebuilt from memory isn't. If it can't be rebuilt, it isn't 13 consecutive weeks yet: the Scout budgets and tracks a new 13 weeks. Say "not yet", name what's missing, and record what's done as a partial.
 The records cover different weeks from the budget | Not met as written. The records must cover the weeks the budget planned.

@@ -3,6 +3,7 @@ title: "Borrowing and credit"
 group_title: "Investing, insurance and credit"
 req_number: "7"
 description: "Loans, interest and APR, ways to borrow, the three kinds of card, credit reports and getting out of debt."
+glance: "Loans, APR, cards, credit reports and debt."
 weight: 7
 ---
 The point of this requirement is the cost of borrowing. Listen for whether the Scout understands what borrowing costs, not just what it is.
@@ -15,6 +16,8 @@ Ask: "If someone buys a $1,000 laptop and pays it off over two years, what does 
 
 {{< mbc/expect path="7.a" >}}
 A loan is borrowed money you pay back. Interest is what the lender charges for using it. APR puts the interest and most upfront fees into one yearly rate, so loans can be compared. (On a credit card, APR is the yearly interest rate; it leaves out annual and late fees.)
+
+Ask: "Two loans for the same amount: how would you tell which costs more?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
@@ -29,10 +32,14 @@ Three parts, and it's easy to under-answer:
 - **Differences:** debit spends your own money now; credit borrows the lender's money and lets you carry a balance, with interest; a charge card also borrows, but must be paid in full every month
 - **Costs and pitfalls:** interest and late fees, annual fees, overdraft fees, and how easy it is to spend more than you have
 - **Minimum payment:** most of the balance keeps earning interest, so the debt lasts years and costs much more
+
+Ask: "What's the difference between paying with a debit card and a credit card?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.d" >}}
 A record of how you've borrowed and repaid. Paying on time builds it; late or missed payments and maxed-out cards hurt it. Lenders, landlords and some employers check it.
+
+Ask: "Why would a landlord care how you've paid your bills?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.e" >}}

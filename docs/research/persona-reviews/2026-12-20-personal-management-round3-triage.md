@@ -51,3 +51,26 @@ Fresh reviews (not rechecks) at commit 836529d2, after every requirement page mo
 | T10 | Overview has three names | Fixed | Rail and way on say "Overview" |
 | T11 | req2 photo costs a screen | Fixed | Moved below Situations |
 | T12 | Ask prompts in two forms | Fixed | Always its own paragraph |
+
+## Recheck (commit cdcb4449)
+
+All four rechecked their findings. Resolved except: D1 and H9 (waiting on #363, as decided), I6 (declined), I3 (partly), T2 on 1b and 8, D8 (wording). New findings, all minor or polish:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| I3 | Asks missing on 4a, 4e, 7a, 7c, 7d, 1c | Fixed | Ask added to each |
+| I8 | 1a Ask is yes/no | Fixed | Open question |
+| I9 | 5 recitation follow-up fits stocks only | Fixed | "Where have you seen this work?" |
+| T2 | 1b and 8 still restate the official text | Fixed | 1b one sentence; 8a and 8b bullets cut |
+| T13 | Stem block on a phone: two screens of gray | Fixed by T2 | `<details>` proposal not taken |
+| T14 | Gray half stretches to the row height | Fixed | `align-self:start` |
+| T15 | DESIGN.md doesn't record the pair | Moved → authoring skill | DESIGN.md lives in uni-theme; the pair is an mbu shortcode, so record it with the counselor-guide authoring rules |
+| T16 | Glance rows show the meta description | Fixed | `glance` front matter, old row text restored |
+| T17 | Double hairline before a heading | Fixed | Bottom rule only when the pair ends the content |
+| D8 | "Either one meets it" reads as official | Fixed | "Because of the slash, either one meets it." |
+| D12 | 2a contradicts itself | Fixed · **Ruling** (refines H1) | "Showing it to you before week 1 is best, not required" |
+| D13 | 5c says "your family" | Fixed | Named beneficiary, as in 6d |
+| D14, H13 | Real-project row starts a contrast and drops it | Fixed · **Ruling** (refines H6) | "On paper" means it needn't happen, not that it mustn't have |
+| H12 | Age-18 row advice is too late | Fixed · **Ruling** | Fewer than 13 weeks left: requirement 2 can't be finished, say so now |
+| H14 | "Written after the tracking" reads as after week 1 | Fixed | "Copied from the records" |
+| H15 | Youth Protection row: no "don't promise secrecy", no link | Fixed | Both added; link to scouting.org Youth Protection |
