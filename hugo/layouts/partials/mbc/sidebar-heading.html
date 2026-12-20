@@ -1,0 +1,10 @@
+{{/* mbc/sidebar-heading.html
+
+  The head of a counselor guide's page list: an icon box and two lines
+  saying whose guide this is. Returned as an HTML string for
+  merit-badges/guide.html to put inside the theme's sidebar.
+
+  Params: the current counselor guide Page.
+*/}}
+{{ $icon := partial "icon.html" (dict "name" "users-three" "class" "mbc-audience__icon") }}
+{{ return printf `<p class="mbc-audience">%s<strong class="mbc-audience__title">Counselor guide</strong><span class="mbc-audience__note">For merit badge counselors</span></p>` $icon }}

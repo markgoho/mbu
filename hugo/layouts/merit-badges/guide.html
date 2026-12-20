@@ -27,6 +27,8 @@
     {{ end }}
   {{ end }}
   {{ $flag := cond (eq $json.eagle_required true) "Eagle required" "" }}
+  {{/* Every counselor page says who it is for, in the same tag. */}}
+  {{ if $isCounselor }}{{ $flag = "For counselors" }}{{ end }}
 
   {{ if .IsSection }}
     {{ partial "page-head.html" (dict
@@ -45,16 +47,26 @@
       "page" .
       "title" $cleanTitle
       "title_vt" (cond (ne $reqKey "") (printf "req-title-%s" $reqKey) "")
+      "flag" (cond $isCounselor $flag "")
       "tabs" $tabs
       "tabs_label" $badgeName)
     }}
   {{ end }}
 
   <div class="req-page req-page--guide{{ if $isCounselor }} req-page--counselor{{ end }}">
-  {{ partial "drg/sidebar.html" (dict
+  {{ $sidebar := partial "drg/sidebar.html" (dict
     "page" .
     "guide_nav" $navInfo.guide_nav
     "print_page" $printPage) }}
+  {{/* The counselor guide heads its page list with who it is for. The
+    theme's sidebar has no slot for that yet (uni-theme#45), so the
+    heading goes in after the sidebar's opening tag. */}}
+  {{ if $isCounselor }}
+    {{ $heading := partial "mbc/sidebar-heading.html" . }}
+    {{ $sidebar = replace $sidebar `<div class="req-sidebar">` (printf `<div class="req-sidebar">%s` $heading) 1 }}
+    {{ $sidebar = replace $sidebar `<span>Pages in this guide</span>` `<span>Counselor guide pages</span>` 1 }}
+  {{ end }}
+  {{ $sidebar | safeHTML }}
 
   <div class="req-page-body">
     <div class="req-body-grid">
