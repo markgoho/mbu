@@ -44,16 +44,29 @@
 .mbc-timeline__when{margin:0;color:var(--accent);font-weight:700}
 .mbc-timeline__title{margin:.25rem 0 .5rem;font-size:1.0625rem;line-height:1.375rem}
 .mbc-timeline__stage p:last-child{margin:0;font-size:1rem;line-height:1.5rem}
-.mbc-pair{container-type:inline-size;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));margin-block:.75rem;border:1px solid var(--outline-variant);border-radius:var(--radius-md);overflow:hidden}
-.mbc-pair__req{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.625rem;padding:1rem 1.25rem;background:var(--surface)}
+/* A requirement beside its reasonable expectation. No outer box: pairs sit between hairlines like the qa rows, and the gray official half is the only tint. */
+.mbc-pair{container-type:inline-size;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));column-gap:1.25rem;padding-block:1rem;border-block-start:1px solid var(--outline-variant)}
+.mbc-pair:not(:has(+.mbc-pair)){border-block-end:1px solid var(--outline-variant);margin-block-end:1.5rem}
+.req-content>.mbc-pair:not(.mbc-pair+.mbc-pair){margin-block-start:1.5rem}
+.req-content>.mbc-pair:first-child{margin-block-start:0;border-block-start:0;padding-block-start:0}
+.mbc-pair__req{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.625rem;padding:1rem 1.25rem;background:var(--surface);border-radius:var(--radius-md)}
 .mbc-pair__num{color:var(--on-accent-container);font-weight:700}
 .mbc-pair__text>:last-child,.mbc-pair__expect>:last-child{margin-block-end:0}
-.mbc-pair__expect{padding:1rem 1.25rem}
+.mbc-pair__expect{padding-block:.75rem 0}
 .mbc-pair__label{margin:0 0 .25rem;color:var(--on-surface-muted);font-size:.875rem;line-height:1.25rem;font-weight:700}
 .mbc-pair__expect ul{margin-block:.25rem 0;padding-inline-start:1.25rem}
-.req-content>.mbc-pair+.mbc-pair{margin-block-start:.75rem}
-/* The label names the column once per run of blocks, not on every one. */
-/* Side by side, the column carries the label down the page; stacked, every block keeps it. On a phone the number runs in so the official text gets the full width. */@container (inline-size >= 40rem){.mbc-pair+.mbc-pair .mbc-pair__label{display:none}}@container (inline-size < 30rem){.mbc-pair__req{display:block}.mbc-pair__num{float:inline-start;margin-inline-end:.375rem}}
+/* Side by side, the column carries the label down a run of sub-items; stacked, every block keeps it. On a phone the number runs in so the official text gets the full width. */
+@container (inline-size >= 40rem){.mbc-pair:not(.mbc-pair--stem)+.mbc-pair:not(.mbc-pair--stem) .mbc-pair__label{display:none}}
+@container (inline-size < 30rem){.mbc-pair__req{display:block}.mbc-pair__num{float:inline-start;margin-inline-end:.375rem}}
+/* Requirements at a glance: links to each page, not rulings. */
+.mbc-glance{list-style:none;padding:0;margin-block:1.5rem;border-block-end:1px solid var(--outline-variant)}
+.mbc-glance li{padding-block:.75rem;border-block-start:1px solid var(--outline-variant)}
+.mbc-glance a{font-weight:700}
+.req-content .mbc-glance p{margin:.125rem 0 0;color:var(--on-surface-muted)}
+/* A glossary: reference, not rulings. */
+.mbc-terms{margin-block:1rem 1.5rem}
+.mbc-terms dt{font-weight:700}
+.mbc-terms dd{margin:0 0 .75rem}
 .mbc-req-children{list-style:none;padding:0;margin:.5rem 0 0}
 .mbc-req-children li+li{margin-block-start:.25rem}
 .mbc-count{margin:0;color:var(--on-surface-muted)}

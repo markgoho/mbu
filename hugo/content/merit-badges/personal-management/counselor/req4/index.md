@@ -17,6 +17,8 @@ That saving keeps money safe and easy to reach, while investing risks it for a c
 
 {{< mbc/expect path="4.b" >}}
 That return is what you earn, and a chance at a higher return usually means a bigger chance of losing money.
+
+Ask: "Would you put birthday money somewhere it could grow a lot, or lose half? Why?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
@@ -27,6 +29,8 @@ Ask: "If your interest earns interest, what happens over twenty years?"
 
 {{< mbc/expect path="4.d" >}}
 Spreading money across different investments, so one bad one doesn't sink everything.
+
+Ask: "Why might someone not put all their savings in one company?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.e" >}}

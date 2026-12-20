@@ -7,32 +7,14 @@ weight: 9
 ---
 The plan is the whole requirement. The project doesn't happen.
 
-{{< mbc/expect path="9" children="false" >}}
+{{< mbc/expect path="9" >}}
 A written plan with all five parts, then a conversation with you about it.
 
+- **9b** the steps in between, not just a start and end date
+- **9d** how each resource helps reach the goal
+- **9e** expected costs and a total; rough estimates are fine
+
 Ask: "Which part of your plan is most likely to slip? If your budget came in at half, what would you cut?"
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="9.a" >}}
-A goal and the desired outcome.
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="9.b" >}}
-The steps from beginning to completion, not just a start and end date.
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="9.c" >}}
-A description of the project.
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="9.d" >}}
-A list of resources, and how each one helps reach the goal.
-
-Ask: "What does this one do for you?"
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="9.e" >}}
-A budget.
 {{< /mbc/expect >}}
 
 ## Situations

@@ -1,0 +1,7 @@
+{{- /* Requirements at a glance: one row per requirement page in this
+  section, linking to it, with its description. */ -}}
+<ol class="mbc-glance">
+{{- range .Page.Pages.ByWeight }}
+  <li><a href="{{ .RelPermalink }}">{{ with .Params.req_number }}{{ . }}. {{ end }}{{ .Title }}</a><p>{{ .Description }}</p></li>
+{{- end }}
+</ol>

@@ -5,40 +5,32 @@ req_number: "6"
 description: "Why people buy auto, health, home or renter's, and life insurance, and how each works."
 weight: 6
 ---
-Both halves matter: "you have to have it" isn't why, and "it pays for stuff" isn't how.
 
-{{< mbc/expect path="6" children="false" >}}
-For each type, what it protects against and how it works: you pay a premium, and the insurer pays a claim.
+{{< mbc/expect path="6" >}}
+For each type, what it protects against and how it works: you pay a premium, and the insurer pays a claim. "You have to have it" isn't why, and "it pays for stuff" isn't how.
 
 Ask: "Why would someone pay every month for something they hope never to use?"
 {{< /mbc/expect >}}
 
-{{< mbc/expect path="6.a" >}}
-Liability coverage, required in most states, pays for injuries and damage you cause to other people. Separate coverage (collision and comprehensive) can pay to fix your own car.
-{{< /mbc/expect >}}
+## What to listen for
 
-{{< mbc/expect path="6.b" >}}
-It helps pay doctor and hospital bills that could be too big for a family to pay alone.
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="6.c" >}}
-Either one meets it. Both cover belongings, and liability if someone is hurt at your place. Homeowner's also covers the building.
-{{< /mbc/expect >}}
-
-{{< mbc/expect path="6.d" >}}
-Why: to replace the income of someone others depend on, or cover their debts and expenses. How: both pay the named beneficiary when the insured person dies. Term life covers a set number of years; whole life lasts for life and builds a cash value.
-{{< /mbc/expect >}}
+{{< mbc/qa >}}
+6a. Automobile | Liability coverage, required in most states, pays for injuries and damage you cause to other people. Separate coverage (collision and comprehensive) can pay to fix your own car.
+6b. Health | It helps pay doctor and hospital bills that could be too big for a family to pay alone.
+6c. Homeowner's/renter's | Either one meets it. Both cover belongings, and liability if someone is hurt at your place. Homeowner's also covers the building.
+6d. Whole life and term life | Why: to replace the income of someone others depend on, or cover their debts and expenses. How: both pay the named beneficiary when the insured person dies. Term life covers a set number of years; whole life lasts for life and builds a cash value.
+{{< /mbc/qa >}}
 
 ## Words that come up
 
 The Scout doesn't need these words, but most good explanations use them.
 
-{{< mbc/qa >}}
+{{< mbc/terms >}}
 Premium | What you pay for the coverage, often monthly.
 Deductible | What you pay yourself before the insurance pays.
 Claim | Asking the insurer to pay for a loss.
 Coverage | What the policy pays for, and how much.
-{{< /mbc/qa >}}
+{{< /mbc/terms >}}
 
 ## Situations
 

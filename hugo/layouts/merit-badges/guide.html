@@ -49,6 +49,7 @@
       "page" .
       "title" $cleanTitle
       "title_vt" (cond (ne $reqKey "") (printf "req-title-%s" $reqKey) "")
+      "meta" (cond (and $isCounselor (ne (string (.Params.req_number | default "")) "")) (slice (printf "Requirement %v of %d" .Params.req_number (sub $pageCount 1))) slice)
       "flag" (cond $audience $flag "")
       "tabs" $tabs
       "tabs_label" $badgeName)

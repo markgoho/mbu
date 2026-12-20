@@ -19,6 +19,8 @@ A loan is borrowed money you pay back. Interest is what the lender charges for u
 
 {{< mbc/expect path="7.b" >}}
 Several ways to borrow, such as a bank or credit union loan, a credit card, family, or a student loan. Comparing their costs is good conversation, not part of 7b.
+
+Ask: "Where have you seen or heard of people borrowing money?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.c" >}}
@@ -35,6 +37,8 @@ A record of how you've borrowed and repaid. Paying on time builds it; late or mi
 
 {{< mbc/expect path="7.e" >}}
 Two or more real ways, such as paying more than the minimum, not adding new debt, cutting spending or earning more, or paying off one debt at a time. Any sensible order counts.
+
+Ask: "What would help someone pay off a debt faster?"
 {{< /mbc/expect >}}
 
 ## Situations
