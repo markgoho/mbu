@@ -9,7 +9,6 @@
  * what ships, with the theme's own list -- nothing is duplicated here.
  *
  * Not flagged (zero is expected):
- *   - chips: short noun items, never emphasized by design
  *   - boilerplate stems: "Do the following:", "Do ONE of the following:",
  *     "Option A"
  *   - questions: text that is nothing but questions ("What is the
@@ -141,7 +140,6 @@ function isLabelGroup($: CheerioAPI, siblings: Cheerio<Element>): boolean {
   if (siblings.length < 2) return false;
   return siblings.toArray().every(s => {
     const sib = $(s);
-    if (sib.hasClass("req-child--chips")) return true;
     return !hasVerb($, sib) && !SENTENCE_END.test(textOf(ownText($, sib)));
   });
 }
@@ -165,7 +163,6 @@ function auditPage($: CheerioAPI, badge: string) {
   const misses: Miss[] = [];
   const counts = {
     highlighted: 0,
-    chip: 0,
     boilerplate: 0,
     question: 0,
     stem: 0,
@@ -177,7 +174,6 @@ function auditPage($: CheerioAPI, badge: string) {
   $("[data-anchor]").each((_, node) => {
     const el = $(node as Element);
     if (!el.is(".req-card, .req-child")) return;
-    if (el.hasClass("req-child--chips")) return void counts.chip++;
 
     const t = ownText($, el);
     if (t.length === 0) return void counts.noText++;
@@ -216,7 +212,6 @@ const only = process.env.BADGE_SLUGS?.split(",").map(s => s.trim());
 const misses: Miss[] = [];
 const totals = {
   highlighted: 0,
-  chip: 0,
   boilerplate: 0,
   question: 0,
   stem: 0,
@@ -257,7 +252,7 @@ console.log(
   `\n${misses.length} requirement(s) with no highlighted verb.` +
     ` OK: ${totals.highlighted} highlighted, ${totals.boilerplate} boilerplate, ${totals.question} questions, ` +
     `${totals.stem} lead-in stems, ${totals.fragment} stem fragments, ${totals.labels} label-group items, ` +
-    `${totals.chip} chips, ${totals.noText} without a text block.`,
+    `${totals.noText} without a text block.`,
 );
 if (top.length)
   console.log(
