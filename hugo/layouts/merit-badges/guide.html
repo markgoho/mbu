@@ -6,10 +6,15 @@
   {{ $badgePage := .CurrentSection.Parent | default .Parent }}
   {{ $slug := path.Base $badgePage.File.Dir }}
   {{ $json := index hugo.Data "merit-badges" $slug }}
-  {{ $navInfo := partial "drg/resolve-nav.html" . }}
   {{ $badgeName := .Params.badge_name | default (strings.TrimSuffix " Merit Badge" $badgePage.Title) }}
-  {{ $printPage := .Site.GetPage (printf "%sprint/" .CurrentSection.RelPermalink) }}
-  {{ $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" "guide") }}
+  {{/* The same layout serves a badge's counselor guide (counselor/,
+    front matter `counselor: true`): its own tab and accent, the mbc/*
+    shortcode styles, and no print version. */}}
+  {{ $isCounselor := .Params.counselor }}
+  {{ $navInfo := partial (cond $isCounselor "mbc/resolve-nav.html" "drg/resolve-nav.html") . }}
+  {{ $printPage := cond $isCounselor nil (.Site.GetPage (printf "%sprint/" .CurrentSection.RelPermalink)) }}
+  {{ $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" (cond $isCounselor "counselor" "guide")) }}
+  {{ if $isCounselor }}{{ partial "mbc/style.html" . }}{{ end }}
 
   {{/* Where this page sits in the guide, shown with Previous / Next so
     the page head keeps the same shape on every tab. */}}
@@ -22,12 +27,16 @@
     {{ end }}
   {{ end }}
   {{ $flag := cond (eq $json.eagle_required true) "Eagle required" "" }}
+  {{/* A guide written for adults (the counselor guide) says who it is
+    for: uni-theme's `audience` (CONTRACT.md, "Audience guides"). */}}
+  {{ $audience := .Params.audience }}
+  {{ with $audience }}{{ $flag = .tag }}{{ end }}
 
   {{ if .IsSection }}
     {{ partial "page-head.html" (dict
       "page" .
       "title" $badgeName
-      "accent" "Guide"
+      "accent" (cond $audience $audience.title "Guide")
       "flag" $flag
       "tabs" $tabs
       "tabs_label" $badgeName)
@@ -40,16 +49,18 @@
       "page" .
       "title" $cleanTitle
       "title_vt" (cond (ne $reqKey "") (printf "req-title-%s" $reqKey) "")
+      "flag" (cond $audience $flag "")
       "tabs" $tabs
       "tabs_label" $badgeName)
     }}
   {{ end }}
 
-  <div class="req-page req-page--guide">
+  <div class="req-page req-page--guide{{ if $isCounselor }} req-page--counselor{{ end }}{{ if $audience }} req-page--audience{{ end }}">
   {{ partial "drg/sidebar.html" (dict
     "page" .
     "guide_nav" $navInfo.guide_nav
-    "print_page" $printPage) }}
+    "print_page" $printPage
+    "audience" $audience) }}
 
   <div class="req-page-body">
     <div class="req-body-grid">

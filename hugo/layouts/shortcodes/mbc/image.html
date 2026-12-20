@@ -1,16 +1,20 @@
 {{- /* mbc/image: an image on a counselor page. Params: src (image id), alt,
   caption.
 
-  Like uni-theme's drg/image, but for hugo/content/counselors/<page>/:
+  Like uni-theme's drg/image, but for counselor pages: hugo/content/counselors/<page>/
+  and a badge's guide, hugo/content/merit-badges/<slug>/counselor/<page>/:
   - Before upload, a local images/<id>.png or .jpg page resource renders
     through drg/local-image.html.
   - After `bun run migrate:imagekit --only=counselors`, the local file is
     gone and the image is served from ImageKit at
-    /mbu-assets/counselors/<page>/<id>, using width/height/v from the
+    /mbu-assets/counselors/<page>/<id> (a badge guide's page is
+    <slug>/<page>, e.g. personal-management/req2), using width/height/v from the
     page's images.json (ADR 0001). */ -}}
 {{- $id := .Get "src" -}}
 {{- $alt := .Get "alt" -}}
-{{- $maxWidth := 800 -}}
+{{- /* The prose tile runs the page width (uni-theme e3a931a), so serve up
+  to the generated size, 1344px. */ -}}
+{{- $maxWidth := 1344 -}}
 {{- $sizes := printf "(max-width: %dpx) 100vw, %dpx" $maxWidth $maxWidth -}}
 {{- $local := or (.Page.Resources.GetMatch (printf "images/%s.png" $id)) (.Page.Resources.GetMatch (printf "images/%s.jpg" $id)) -}}
 <figure class="req-illustration">
@@ -23,11 +27,14 @@
         {{- if eq .id $id }}{{ $entry = . }}{{ end -}}
       {{- end -}}
     {{- end -}}
+    {{- /* ImageKit folder: the page's path under /counselors/, or for a
+      badge's counselor guide, <slug>/ plus its path under counselor/. */ -}}
+    {{- $key := .Page.RelPermalink | strings.TrimPrefix "/counselors/" | replaceRE `^/merit-badges/([^/]+)/counselor/` "$1/" | strings.TrimSuffix "/" -}}
     {{- if not (and $entry (index $entry "v")) -}}
       {{- errorf "mbc/image: %s has no local file and no uploaded entry in images.json (%s)" $id .Page.RelPermalink -}}
     {{- end }}
   {{ partial "imagekit/img.html" (dict
-    "path" (printf "/mbu-assets/counselors/%s/%s" .Page.File.ContentBaseName $id)
+    "path" (printf "/mbu-assets/counselors/%s/%s" $key $id)
     "v" (index $entry "v") "width" (index $entry "width") "height" (index $entry "height")
     "maxWidth" $maxWidth "alt" $alt "sizes" $sizes) }}
   {{- end }}

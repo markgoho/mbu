@@ -1,0 +1,22 @@
+{{- /* Finds one requirement in hugo/data/merit-badges/<badge>.json by its
+  dotted path ("2.c", "1.b.1"), so counselor pages quote the synced text
+  and never retype it.
+
+  Params (dict): page, path, badge (optional; defaults to the page's or
+  its section's `badge` front matter).
+  Returns: dict {label, text, children}. label is the display number
+  ("2c", "1b1"). Fails the build when the badge or path is missing. */ -}}
+{{- $badge := .badge | default .page.Params.badge | default .page.CurrentSection.Params.badge -}}
+{{- if not $badge }}{{ errorf "mbc/req: no badge for %s (set `badge` in front matter)" .page.RelPermalink }}{{ end -}}
+{{- $data := index hugo.Data "merit-badges" $badge -}}
+{{- if not $data }}{{ errorf "mbc/req: no data file for badge %q" $badge }}{{ end -}}
+{{- $found := false -}}
+{{- $nodes := $data.requirements -}}
+{{- range $i, $seg := split .path "." -}}
+  {{- $next := false -}}
+  {{- range $nodes }}{{ if eq .req_id $seg }}{{ $next = . }}{{ end }}{{ end -}}
+  {{- $found = $next -}}
+  {{- if $next }}{{ $nodes = $next.subrequirements }}{{ end -}}
+{{- end -}}
+{{- if not $found }}{{ errorf "mbc/req: %s has no requirement %q (%s)" $badge .path .page.RelPermalink }}{{ end -}}
+{{- return (dict "label" (replace .path "." "") "text" $found.text "children" ($found.subrequirements | default slice)) -}}

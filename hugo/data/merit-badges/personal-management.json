@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Management.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-20",
   "requirements": [
     {
       "req_id": "1",
@@ -22,6 +22,16 @@
           "req_id": "b",
           "path": "1.b",
           "text": "Write a plan that tells how your family would save money for the purchase identified in requirement 1(a).",
+          "resources": [
+            {
+              "title": "How To Create a Weekly Savings Plan (video)",
+              "url": "https://youtu.be/WG7j91s-E20&t=37"
+            },
+            {
+              "title": "Why and How To Save, Budgeting and Saving (video)",
+              "url": "https://youtu.be/cnW_HDIBmz4"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
@@ -47,16 +57,50 @@
           "req_id": "c",
           "path": "1.c",
           "text": "Develop a written shopping strategy for the purchase identified in requirement 1(a).",
+          "resources": [
+            {
+              "title": "How To Determine Product Quality (website)",
+              "url": "https://awiseconsumer.com/how-to-determine-product-quality-before-buying/"
+            },
+            {
+              "title": "Can You Really Trust Online Reviews? (video)",
+              "url": "https://youtu.be/MfriPbc8hxM"
+            },
+            {
+              "title": "Inside the Consumer Reports Test Lab (video)",
+              "url": "https://youtu.be/nRMp8tVrWk4"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
               "path": "1.c.1",
-              "text": "Determine the quality of the item or service (using consumer publications or rating systems.)"
+              "text": "Determine the quality of the item or service (using consumer publications or rating systems).",
+              "resources": [
+                {
+                  "title": "How To Determine Product Quality (website)",
+                  "url": "https://awiseconsumer.com/how-to-determine-product-quality-before-buying/"
+                },
+                {
+                  "title": "Can You Really Trust Online Reviews? (video)",
+                  "url": "https://youtu.be/MfriPbc8hxM"
+                },
+                {
+                  "title": "Inside the Consumer Reports Test Lab (video)",
+                  "url": "https://youtu.be/nRMp8tVrWk4"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "1.c.2",
-              "text": "Comparison shop for the item. Find out where you can buy the item for the best price. (Provide prices from at least two different price sources.) Call around; study ads. Look for a sale or discount coupon. Consider alternatives. Can you buy the item used? Should you wait for a sale?"
+              "text": "Comparison shop for the item. Find out where you can buy the item for the best price. (Provide prices from at least two different price sources.) Call around; study ads. Look for a sale or discount coupon. Consider alternatives. Can you buy the item used? Should you wait for a sale?",
+              "resources": [
+                {
+                  "title": "Get the Best Value Every Time You Shop (video)",
+                  "url": "https://youtu.be/hFvwIjFfo_s"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -76,7 +120,17 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Prepare a budget reflecting your expected income (allowance, gifts, wages), expenses, and savings for a period of 13 consecutive weeks."
+          "text": "Prepare a budget reflecting your expected income (allowance, gifts, wages), expenses, and savings for a period of 13 consecutive weeks.",
+          "resources": [
+            {
+              "title": "How To Create a Budget for Beginners (video)",
+              "url": "https://youtu.be/-cOjBanoNP0"
+            },
+            {
+              "title": "Budgeting Basics (video)",
+              "url": "https://youtu.be/vUMV-XUdpuM"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -101,7 +155,7 @@
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Track and record your actual income, expenses, and savings for 13 consecutive weeks (the same 13-week period for which you budgeted). (You may use the forms provided in the Personal Management merit badge pamphlet, devise your own, or use a computer-generated version). When complete, present the records showing the results to your counselor."
+          "text": "Track and record your actual income, expenses, and savings for 13 consecutive weeks (the same 13-week period for which you budgeted). (You may use the forms provided in the Personal Management merit badge pamphlet, devise your own, or use a computer-generated version.) When complete, present the records showing the results to your counselor."
         },
         {
           "req_id": "d",
@@ -146,17 +200,35 @@
         {
           "req_id": "f",
           "path": "3.f",
-          "text": "Your understanding of what happens when you put money into a savings account."
+          "text": "Your understanding of what happens when you put money into a savings account.",
+          "resources": [
+            {
+              "title": "How To Choose the Right Savings Account (video)",
+              "url": "https://youtu.be/sCiE4X_y1a0"
+            }
+          ]
         },
         {
           "req_id": "g",
           "path": "3.g",
-          "text": "Charitable giving. Explain its purpose and your thoughts about it."
+          "text": "Charitable giving. Explain its purpose and your thoughts about it.",
+          "resources": [
+            {
+              "title": "What Is a Charity? (video)",
+              "url": "https://youtu.be/PpEOk2botAo"
+            }
+          ]
         },
         {
           "req_id": "h",
           "path": "3.h",
-          "text": "What you can do to better manage your money."
+          "text": "What you can do to better manage your money.",
+          "resources": [
+            {
+              "title": "Manage Money Effectively as a Teen (video)",
+              "url": "https://youtu.be/SgQPzcb8Q-A"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -172,27 +244,61 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "The differences between saving and investing, including reasons for using one over the other."
+          "text": "The differences between saving and investing, including reasons for using one over the other.",
+          "resources": [
+            {
+              "title": "Why Invest? (website)",
+              "url": "https://www.wellsfargo.com/goals-investing/saving-vs-investing/"
+            },
+            {
+              "title": "Saving vs Investing (video)",
+              "url": "https://youtu.be/9tr_HxbAaU4"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "The concepts of return on investment and risk and how they are related."
+          "text": "The concepts of return on investment and risk and how they are related.",
+          "resources": [
+            {
+              "title": "Risk and Return (video)",
+              "url": "https://youtu.be/acbV1-fErSI"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "The concepts of simple interest and compound interest."
+          "text": "The concepts of simple interest and compound interest.",
+          "resources": [
+            {
+              "title": "Simple vs Compound Interest (video)",
+              "url": "https://youtu.be/lMVwYoiiV0w"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "The concept of diversification in investing."
+          "text": "The concept of diversification in investing.",
+          "resources": [
+            {
+              "title": "What Is Diversification? (video)",
+              "url": "https://youtu.be/MZchH0Ddzn8"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "4.e",
-          "text": "Why it is important to save and invest for retirement."
+          "text": "Why it is important to save and invest for retirement.",
+          "resources": [
+            {
+              "title": "Why Plan for Retirement? (video)",
+              "url": "https://youtu.be/J9lTE95LPaA"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -203,6 +309,12 @@
       "req_id": "5",
       "path": "5",
       "text": "Explain to your counselor what the following investments are and how each works:",
+      "resources": [
+        {
+          "title": "Every Type of Investment Explained (video)",
+          "url": "https://youtu.be/i-To1GILOhA"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -243,6 +355,12 @@
       "req_id": "6",
       "path": "6",
       "text": "Explain to your counselor why people might purchase the following types of insurance and how they work:",
+      "resources": [
+        {
+          "title": "Different Types of Insurance and Why You Need Them (website)",
+          "url": "https://www.allstate.com/resources/types-of-insurance"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -277,27 +395,57 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "What a loan is, what interest is, and how the annual percentage rate (APR) measures the true cost of a loan"
+          "text": "What a loan is, what interest is, and how the annual percentage rate (APR) measures the true cost of a loan",
+          "resources": [
+            {
+              "title": "What Is the Difference Between Interest and APR? (website)",
+              "url": "https://www.investopedia.com/ask/answers/100314/what-difference-between-interest-rate-and-annual-percentage-rate-apr.asp"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "The different ways to borrow money"
+          "text": "The different ways to borrow money",
+          "resources": [
+            {
+              "title": "Borrowing Money (video)",
+              "url": "https://www.prageru.com/videos/borrowing"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "The differences between a charge card, debit card, and credit card, including the costs and pitfalls of using these financial tools, and why it is unwise to make only the minimum payment on your credit card"
+          "text": "The differences between a charge card, debit card, and credit card, including the costs and pitfalls of using these financial tools, and why it is unwise to make only the minimum payment on your credit card",
+          "resources": [
+            {
+              "title": "Credit Cards vs Debit Cards (video)",
+              "url": "https://youtu.be/mllbYh0DFMc"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Credit reports and how personal responsibility can affect your credit report"
+          "text": "Credit reports and how personal responsibility can affect your credit report",
+          "resources": [
+            {
+              "title": "Your Credit Score Explained (video)",
+              "url": "https://www.britannica.com/video/explanation-credit-scores/-279958"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "7.e",
-          "text": "Ways to reduce or eliminate debt."
+          "text": "Ways to reduce or eliminate debt.",
+          "resources": [
+            {
+              "title": "Easy Steps to Eliminate Debt (video)",
+              "url": "https://youtu.be/CHiOBzqcMV8"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -308,26 +456,44 @@
       "req_id": "8",
       "path": "8",
       "text": "Demonstrate to your counselor your understanding of time management by doing the following:",
+      "resources": [
+        {
+          "title": "Time Management for Teens (video)",
+          "url": "https://youtu.be/CBEQxJK9Y6Q"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Write a \"to do\" list of tasks or activities, such as homework assignments, chores, and personal projects, that must be done in the coming week. List these in order of importance to you."
+          "text": "Write a to-do list of tasks or activities, such as homework assignments, chores, and personal projects, that must be done in the coming week. List these in order of importance to you.",
+          "resources": [
+            {
+              "title": "Work Smart: How To Write a To-Do List (video)",
+              "url": "https://youtu.be/fjjKuoeYP5A"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Make a seven-day calendar or schedule. Put in your set activities, such as school classes, sports practices or games, jobs or chores, and/or Scout or place of worship or club meetings, then plan when you will do all the tasks from your \"to do\" list between your set activities."
+          "text": "Make a seven-day calendar or schedule. Put in your set activities, such as school classes, sports practices or games, jobs or chores, and/or Scout or place of worship or club meetings, then plan when you will do all the tasks from your to-do list between your set activities.",
+          "resources": [
+            {
+              "title": "Master Time Management Tips for Teens (video)",
+              "url": "https://youtu.be/OMcy0PD1jQc"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Follow the one-week schedule you planned. Keep a daily diary or journal during each of the seven days of this week's activities, writing down when you completed each of the tasks on your \"to do\" list compared to when you scheduled them."
+          "text": "Follow the one-week schedule you planned. Keep a daily diary or journal during each of the seven days of this week's activities, writing down when you completed each of the tasks on your to-do list compared to when you scheduled them."
         },
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "With your counselor, review your \"to do\" list, one-week schedule, and diary/journal to understand when your schedule worked and when it did not work. Discuss what you might do differently the next time."
+          "text": "With your counselor, review your to-do list, one-week schedule, and diary/journal to understand when your schedule worked and when it did not work. Discuss what you might do differently the next time."
         }
       ],
       "subrequirement_mode": {
@@ -338,6 +504,12 @@
       "req_id": "9",
       "path": "9",
       "text": "Prepare a written project plan demonstrating the steps below, including the desired outcome. This is a project on paper, not a real-life project. Examples could include planning a camping trip, developing a community service project or a school or religious event, or creating an annual patrol plan with additional activities not already included in the troop annual plan. Discuss your completed project plan with your counselor.",
+      "resources": [
+        {
+          "title": "How To Create a Project Plan (video)",
+          "url": "https://youtu.be/ntQ1Mx3GZwk"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -377,7 +549,25 @@
         {
           "req_id": "a",
           "path": "10.a",
-          "text": "Choose a career you might want to enter after high school or college graduation. Discuss with your counselor the needed qualifications, education, skills, and experience."
+          "text": "Choose a career you might want to enter after high school or college graduation. Discuss with your counselor the needed qualifications, education, skills, and experience.",
+          "resources": [
+            {
+              "title": "Explore Career Possibilities (website)",
+              "url": "https://bigfuture.collegeboard.org/explore-careers"
+            },
+            {
+              "title": "Career Search: Pursuing Passion (video)",
+              "url": "https://youtu.be/dMe69L-v4pI"
+            },
+            {
+              "title": "The Cost of Education Careers and Education (video)",
+              "url": "https://youtu.be/9TtKUydRfDM"
+            },
+            {
+              "title": "10 Ways To Pay for College (website)",
+              "url": "https://career.cornell.edu/blog/2025/03/05/10-ways-to-pay-for-college-scholarships-grants-and-more/"
+            }
+          ]
         },
         {
           "req_id": "b",

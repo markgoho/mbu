@@ -2,7 +2,8 @@
 
 {{ define "main-class" }}req-page-main{{ end }}
 
-{{/* uni-theme's _default/single.html plus the mbc/* shortcode styles. */}}
+{{/* uni-theme's _default/single.html plus the mbc/* shortcode styles.
+     (A badge's counselor guide uses merit-badges/guide.html instead.) */}}
 {{ define "main" }}
   {{ partial "mbc/style.html" . }}
   {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}

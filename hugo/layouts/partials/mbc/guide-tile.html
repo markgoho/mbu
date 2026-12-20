@@ -1,0 +1,7 @@
+{{- /* A hub tile for one badge's counselor guide (the counselor/ section
+  page): the badge's emblem and name, linking to the guide. */ -}}
+{{- $slug := .Params.badge -}}
+{{- partial "link-tile.html" (dict
+  "url" .RelPermalink
+  "title" (strings.TrimSuffix " Merit Badge" .Parent.Title)
+  "icon" (index (index hugo.Data "badge-icons").badges $slug | default "medal")) -}}

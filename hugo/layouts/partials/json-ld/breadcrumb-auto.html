@@ -1,0 +1,44 @@
+{{- /* mbu override of uni-theme's json-ld/breadcrumb-auto.html: a guide section's `crumb`
+  front matter (the counselor guide's "Counselor guide") replaces the
+  Digital Resource Guide label. Drop once uni-theme#45 lands. */ -}}
+{{- if not .IsHome -}}
+{{- $guideLabel := site.Params.theme.guideLabel | default "Digital Resource Guide" -}}
+{{- /* Build ancestors list by walking up .Parent chain */ -}}
+{{- $ancestors := slice -}}
+{{- $current := . -}}
+{{- range seq 10 -}}
+  {{- with $current.Parent -}}
+    {{- $ancestors = $ancestors | append . -}}
+    {{- $current = . -}}
+  {{- end -}}
+{{- end -}}
+{{- $ancestors = $ancestors | collections.Reverse -}}
+
+{{- /* Build items: ancestors + current page */ -}}
+{{- $items := slice -}}
+{{- $pos := 1 -}}
+{{- range $ancestors -}}
+  {{- $name := .Title -}}
+  {{- if .IsHome -}}{{- $name = "Home" -}}
+  {{- else if and (eq .Layout "guide") .IsSection -}}{{- $name = .Params.crumb | default $guideLabel -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "name" $name "url" (.Permalink | absURL) "position" $pos) -}}
+  {{- $pos = add $pos 1 -}}
+{{- end -}}
+{{- $currentName := $.Title -}}
+{{- if and (eq $.Layout "guide") $.IsSection -}}{{- $currentName = $.Params.crumb | default $guideLabel -}}{{- end -}}
+{{- $items = $items | append (dict "name" $currentName "url" ($.Permalink | absURL) "position" $pos) -}}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {{- range $i, $item := $items -}}
+    {{- if $i }},{{ end -}}
+    { "@type": "ListItem", "position": {{ $item.position }}, "name": "{{ $item.name | safeJS }}", "item": "{{ $item.url | safeJS }}" }
+    {{- end -}}
+  ]
+}
+</script>
+{{- end -}}
