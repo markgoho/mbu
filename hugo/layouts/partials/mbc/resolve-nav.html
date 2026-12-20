@@ -1,0 +1,54 @@
+{{/* mbc/resolve-nav.html
+
+  The counselor guide's navigation: the theme's drg/resolve-nav.html,
+  keeping only items whose page exists. The theme fills every
+  requirement from the badge data (official text cut at 40 characters
+  when no page exists) and always appends Extended Learning; a counselor
+  guide has neither, so its sidebar lists only written pages, each by
+  its own short title, as the Scout guide does. Previous / Next are
+  recomputed over the kept items.
+
+  Params: the current counselor guide Page.
+  Returns: the same dict as drg/resolve-nav.html.
+*/}}
+{{ $page := . }}
+{{ $nav := partial "drg/resolve-nav.html" $page }}
+
+{{ $groups := slice }}
+{{ $flat := slice }}
+{{ range $nav.guide_nav }}
+  {{ $g := . }}
+  {{ $items := slice }}
+  {{ range .items }}
+    {{ $target := $page.Site.GetPage (index (split .url "#") 0) }}
+    {{ if and $target (eq $target.Params.counselor true) }}
+      {{ $items = $items | append . }}
+      {{ $flat = $flat | append (dict "url" .url "title" (.page_title | default .title)) }}
+    {{ end }}
+  {{ end }}
+  {{ with $items }}
+    {{ $groups = $groups | append (dict "group_title" $g.group_title "items" .) }}
+  {{ end }}
+{{ end }}
+
+{{ $prev := "" }}{{ $prevTitle := "" }}{{ $next := "" }}{{ $nextTitle := "" }}
+{{ range $i, $item := $flat }}
+  {{ if eq $item.url $page.RelPermalink }}
+    {{ if gt $i 0 }}
+      {{ $p := index $flat (sub $i 1) }}
+      {{ $prev = $p.url }}{{ $prevTitle = $p.title }}
+    {{ end }}
+    {{ if lt $i (sub (len $flat) 1) }}
+      {{ $n := index $flat (add $i 1) }}
+      {{ $next = $n.url }}{{ $nextTitle = $n.title }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ return merge $nav (dict
+  "guide_nav" $groups
+  "prev" $prev
+  "prev_title" $prevTitle
+  "next" $next
+  "next_title" $nextTitle
+) }}
