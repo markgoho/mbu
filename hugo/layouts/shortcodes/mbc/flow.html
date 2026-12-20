@@ -1,0 +1,18 @@
+{{- /* Vertical flowchart. Inner: one node per line. A plain line is a step.
+  "? Question | yes text | not-yet text" is a decision. Param: label. */ -}}
+<ol class="mbc-flow"{{ with .Get "label" }} aria-label="{{ . }}"{{ end }}>
+{{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
+  {{- if hasPrefix . "?" }}
+    {{- $f := split (strings.TrimPrefix "?" .) "|" }}
+  <li class="mbc-flow__q">
+    <div class="mbc-flow__ask">{{ index $f 0 | strings.TrimSpace | $.Page.RenderString }}</div>
+    <div class="mbc-flow__branches">
+      <div class="mbc-block mbc-flow__branch"><div class="mbc-head"><span class="mbc-icon">{{ partial "icon.html" (dict "name" "shield-check") }}</span><span>Yes</span></div><p>{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</p></div>
+      <div class="mbc-block mbc-flow__branch"><div class="mbc-head"><span class="mbc-icon">{{ partial "icon.html" (dict "name" "chat-circle-text") }}</span><span>Not yet</span></div><p>{{ index $f 2 | strings.TrimSpace | $.Page.RenderString }}</p></div>
+    </div>
+  </li>
+  {{- else }}
+  <li class="mbc-block mbc-flow__step">{{ . | $.Page.RenderString }}</li>
+  {{- end }}
+{{- end }}{{ end }}
+</ol>

@@ -1,0 +1,17 @@
+{{ define "html-class" }}theme-v2{{ end }}
+
+{{ define "main-class" }}req-page-main{{ end }}
+
+{{/* Same as uni-theme's _default/list.html, but pages are ordered by
+     weight: the counselor pages are read in sequence, not alphabetically. */}}
+{{ define "main" }}
+  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
+  {{ with .Pages.ByWeight }}
+    <div class="index-page">
+      <div class="link-tiles">
+        {{ range . }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle) }}{{ end }}
+      </div>
+    </div>
+  {{ end }}
+  {{ partial "prose-page.html" (dict "content" .Content) }}
+{{- end }}

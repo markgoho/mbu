@@ -1,0 +1,8 @@
+{{- /* Question-and-answer rows under a hairline. Inner: one per line,
+  "Situation | answer". */ -}}
+<dl class="mbc-rows">
+{{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
+  {{- $f := split . "|" }}
+  <div class="mbc-row"><dt>{{ index $f 0 | strings.TrimSpace | $.Page.RenderString }}</dt><dd>{{ index $f 1 | strings.TrimSpace | $.Page.RenderString }}</dd></div>
+{{- end }}{{ end }}
+</dl>

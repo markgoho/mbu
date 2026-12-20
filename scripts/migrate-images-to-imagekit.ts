@@ -23,11 +23,12 @@ import { MERIT_BADGES } from "./merit-badges.ts";
 await loadEnvFromRepoRoot();
 
 const MERIT_BADGES_DIRECTORY = path.resolve("hugo/content/merit-badges");
+const COUNSELORS_DIRECTORY = path.resolve("hugo/content/counselors");
 const PREFIX = "/mbu-assets";
 
 interface Args {
   dryRun: boolean;
-  only?: "emblems" | "drg" | "site";
+  only?: "emblems" | "drg" | "site" | "counselors";
   skipExisting: boolean;
 }
 
@@ -41,7 +42,7 @@ function parseArguments(): Args {
       args.skipExisting = true;
     } else if (arg.startsWith("--only=")) {
       const value = arg.slice("--only=".length);
-      if (value === "emblems" || value === "drg" || value === "site") {
+      if (value === "emblems" || value === "drg" || value === "site" || value === "counselors") {
         args.only = value;
       } else {
         console.error(`Invalid --only value: ${value}`);
@@ -220,6 +221,60 @@ async function migrateDrg(): Promise<void> {
   }
 }
 
+// Counselor pages (hugo/content/counselors/<page>/) keep an images.json
+// beside index.md and a freshly generated images/<id>.png or .jpg until
+// upload. Same upload-and-delete flow as DRG images (ADR 0001); the
+// mbc/image shortcode serves /mbu-assets/counselors/<page>/<id>.
+async function migrateCounselors(): Promise<void> {
+  console.log("\n=== Counselor page images ===");
+
+  const glob = new Bun.Glob("*/images.json");
+  for await (const relativePath of glob.scan({ cwd: COUNSELORS_DIRECTORY })) {
+    const pageSlug = path.dirname(relativePath);
+    const imagesJsonPath = path.join(COUNSELORS_DIRECTORY, relativePath);
+    const imagesDirectory = path.join(COUNSELORS_DIRECTORY, pageSlug, "images");
+    const manifest = JSON.parse(await Bun.file(imagesJsonPath).text()) as {
+      images: Array<{ id: string; description: string; width?: number; height?: number; v?: string }>;
+    };
+
+    let changed = false;
+    for (const entry of manifest.images) {
+      let sourcePath: string | undefined;
+      for (const extension of ["png", "jpg"]) {
+        const candidate = path.join(imagesDirectory, `${entry.id}.${extension}`);
+        if (await Bun.file(candidate).exists()) {
+          sourcePath = candidate;
+          break;
+        }
+      }
+      if (!sourcePath) {
+        // Already uploaded: the manifest entry carries width/height/v.
+        if (entry.v === undefined) {
+          console.error(`  ✗ counselors/${pageSlug}: no local file and no upload for ${entry.id}`);
+          failed++;
+        }
+        continue;
+      }
+      const result = await uploadFile({
+        filePath: sourcePath,
+        folder: `${PREFIX}/counselors/${pageSlug}`,
+        fileName: entry.id,
+      });
+      if (result && !args.dryRun) {
+        entry.width = result.width;
+        entry.height = result.height;
+        entry.v = result.v;
+        changed = true;
+        await Bun.file(sourcePath).delete();
+      }
+    }
+
+    if (changed) {
+      await Bun.write(imagesJsonPath, JSON.stringify(manifest, null, 2) + "\n");
+    }
+  }
+}
+
 async function migrateSite(): Promise<{ hero?: { width: number; height: number; v: string }; ogDefault?: { width: number; height: number; v: string } }> {
   console.log("\n=== Site images ===");
 
@@ -258,6 +313,9 @@ async function main(): Promise<void> {
   }
   if (!args.only || args.only === "drg") {
     await migrateDrg();
+  }
+  if (!args.only || args.only === "counselors") {
+    await migrateCounselors();
   }
   if (!args.only || args.only === "site") {
     const site = await migrateSite();

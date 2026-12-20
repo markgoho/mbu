@@ -1,0 +1,6 @@
+{{- /* A hairline block with an icon and a title. Params: title, icon (a
+  uni-theme icon name). */ -}}
+<section class="mbc-block">
+  <h3 class="mbc-head">{{ with .Get "icon" }}<span class="mbc-icon">{{ partial "icon.html" (dict "name" .) }}</span>{{ end }}<span>{{ .Get "title" }}</span></h3>
+  {{ .Inner | .Page.RenderString (dict "display" "block") }}
+</section>

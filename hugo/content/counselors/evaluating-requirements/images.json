@@ -1,0 +1,18 @@
+{
+  "images": [
+    {
+      "id": "video-session",
+      "description": "Over-the-shoulder view of a counselor on a video call with Maya in uniform at her kitchen table, her mom reading in an armchair across the room.",
+      "width": 1344,
+      "height": 756,
+      "v": "3dcea677"
+    },
+    {
+      "id": "show-not-tell",
+      "description": "Two panels with the same group: Maya explains pitching a tent while her buddy James and two adults listen, then Maya pitches it with James's help while both adults watch.",
+      "width": 1344,
+      "height": 756,
+      "v": "cbee1174"
+    }
+  ]
+}

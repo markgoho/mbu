@@ -1,0 +1,10 @@
+{{ define "html-class" }}theme-v2{{ end }}
+
+{{ define "main-class" }}req-page-main{{ end }}
+
+{{/* uni-theme's _default/single.html plus the mbc/* shortcode styles. */}}
+{{ define "main" }}
+  {{ partial "mbc/style.html" . }}
+  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
+  {{ partial "prose-page.html" (dict "content" .Content) }}
+{{- end }}
