@@ -49,13 +49,16 @@ This is a suggestion, not a rule. Nothing requires you to see the budget before 
 ## Requirements at a glance
 
 {{< mbc/qa >}}
-1\. A major family purchase | A written savings plan and a written shopping strategy, with prices from at least two sources. Three discussions.
-2\. The 13-week budget | A budget, 13 weeks of records, and a talk about what worked. [Counselor notes](req2/)
-3\. Money and you | Discuss **five** of eight topics. The Scout picks which five.
-4–7\. Saving, investing, insurance, credit | Explanations in the Scout's own words. You're checking understanding, not giving financial advice.
-8\. Time management | A to-do list, a seven-day schedule, a diary of that week, then a review with you.
-9\. A project on paper | A written plan with goal, timeline, description, resources and budget. Not a real project.
-10\. A career | Discuss qualifications for one career, and explain its costs and how to pay for them.
+[1. A major family purchase](req1/) | A written savings plan and a written shopping strategy, with prices from at least two sources. Three discussions.
+[2. The 13-week budget](req2/) | A budget, 13 weeks of records, and a talk about what worked.
+[3. Money and you](req3/) | Discuss **five** of eight topics. The Scout picks which five.
+[4. Saving and investing](req4/) | Five concepts, explained in the Scout's own words.
+[5. Six kinds of investment](req5/) | What each is and how it works.
+[6. Four kinds of insurance](req6/) | Why people buy each type and how it works.
+[7. Borrowing and credit](req7/) | Loans, APR, cards, credit reports and debt.
+[8. One week, planned and tracked](req8/) | A to-do list, a seven-day schedule, a diary of that week, then a review with you.
+[9. A project on paper](req9/) | A written plan with goal, timeline, description, resources and budget. Not a real project.
+[10. A career and its cost](req10/) | Discuss qualifications for one career, and explain its costs and how to pay for them.
 {{< /mbc/qa >}}
 
 ## Judgment calls
