@@ -7,11 +7,20 @@
 #   badge     e.g. personal-management
 #   base_url  a running site, default http://localhost:1314 (bun run hugo:dev)
 #
-# Needs google-chrome and ffmpeg. Writes
+# Needs ffmpeg and chrome-headless-shell (Playwright's, from
+# `bunx playwright install chromium-headless-shell`, or set CHROME). Full
+# Chrome's headless mode won't make a window narrower than 500px, so a
+# "390px" phone shot from it is a 500px layout cut off at 390. Writes
 #   docs/research/persona-reviews/raw/shots/<badge>/<page>-<desktop|phone>-NN.png
 # Headless Chrome can't scroll, so each page is captured in one tall window
 # and cut into tiles; blank tiles past the end of the page are dropped.
 set -euo pipefail
+
+chrome=${CHROME:-$(ls -d "$HOME"/.cache/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell 2>/dev/null | sort -V | tail -1)}
+if [[ ! -x $chrome ]]; then
+  echo "chrome-headless-shell not found: bunx playwright install chromium-headless-shell, or set CHROME" >&2
+  exit 1
+fi
 
 badge=${1:?badge slug required}
 base=${2:-http://localhost:1314}
@@ -32,7 +41,7 @@ done
 # width, tall window height, tile height
 shoot() {
   local name=$1 url=$2 label=$3 width=$4 height=$5 tile=$6 y=0 n=1 file
-  google-chrome --headless=new --disable-gpu --hide-scrollbars \
+  "$chrome" --disable-gpu --hide-scrollbars \
     --window-size="$width,$height" --virtual-time-budget=4000 \
     --screenshot="$tmp/full.png" "$url" >/dev/null 2>&1
   # The window is taller than any page, and the gap between the page and
