@@ -33,5 +33,5 @@ You're checking understanding, not testing vocabulary. A plain explanation with 
 {{< mbc/qa >}}
 The Scout recites a definition | Ask for an example: "Say you put $100 in at 5%. What do you have after two years, simple and compound?"
 The Scout asks what to invest in | Don't recommend anything. Turn it back: "What would you look at to decide?"
-The explanation has a small error | Correct it and talk it through. If they understand after the conversation, it's met.
+The explanation has a small error | Talk it through, then have the Scout explain it again in their own words.
 {{< /mbc/qa >}}

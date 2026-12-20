@@ -30,6 +30,6 @@ For each of the six, the Scout says **what it is** and **how it works**. Both ha
 
 {{< mbc/qa >}}
 CD and savings account sound the same | Ask "What happens if you need the money next week?" The answer shows the difference.
-Life insurance as an investment confuses the Scout | Point them to 6d, whole life and term life. Only whole life builds cash value.
+Life insurance as an investment confuses the Scout | Point them to 6d. Of the two kinds there, only whole life builds cash value.
 The Scout asks which is best | Don't recommend one. Ask which fits a goal: "Money for a car in a year?"
 {{< /mbc/qa >}}

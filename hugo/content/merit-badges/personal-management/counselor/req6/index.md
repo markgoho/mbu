@@ -33,5 +33,5 @@ The Scout doesn't need these words, but most good explanations use them.
 {{< mbc/qa >}}
 "You have to have car insurance" | True in most states, but that's not the whole answer. Ask what it pays for after a crash.
 The Scout asks what their family should buy | Don't advise. You're judging the explanation, not the family's coverage.
-Renter's or homeowner's | 6c lists both. Explaining either one, or both, is fine.
+Renter's or homeowner's | Ask about both. They work the same way: homeowner's covers the building and belongings, renter's covers belongings.
 {{< /mbc/qa >}}

@@ -45,10 +45,9 @@ Nothing gets bought. The Scout plans how the family **would** save for something
 
 {{< mbc/card title="Met when the written strategy…" icon="list-checks" >}}
 1. judges quality from a consumer publication or rating system
-2. gives prices from at least two different sources
+2. shows comparison shopping for the best price, with prices from at least two different sources
+3. considers sales or coupons, alternatives, buying used, and waiting for a sale
 {{< /mbc/card >}}
-
-The rest of 1c2 (call around, study ads, coupons, used, waiting for a sale) are ideas to consider. Ask which ones the Scout tried.
 
 ## Situations
 

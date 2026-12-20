@@ -12,7 +12,6 @@ This is the most personal requirement in the badge. There are no right answers, 
 
 {{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
 1. discussed **five** of the eight topics with you
-2. chosen which five
 {{< /mbc/card >}}
 
 Two of the topics ask for more than an opinion. **3c** includes explaining buyer's remorse, and **3g** includes explaining the purpose of charitable giving.

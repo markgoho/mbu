@@ -51,7 +51,7 @@ This is a suggestion, not a rule. Nothing requires you to see the budget before 
 {{< mbc/qa >}}
 [1. A major family purchase](req1/) | A written savings plan and a written shopping strategy, with prices from at least two sources. Three discussions.
 [2. The 13-week budget](req2/) | A budget, 13 weeks of records, and a talk about what worked.
-[3. Money and you](req3/) | Discuss **five** of eight topics. The Scout picks which five.
+[3. Money and you](req3/) | Discuss **five** of eight topics.
 [4. Saving and investing](req4/) | Five concepts, explained in the Scout's own words.
 [5. Six kinds of investment](req5/) | What each is and how it works.
 [6. Four kinds of insurance](req6/) | Why people buy each type and how it works.

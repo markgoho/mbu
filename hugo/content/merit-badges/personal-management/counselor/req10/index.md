@@ -22,5 +22,5 @@ The career doesn't have to be a commitment. The requirement says one the Scout *
 The Scout can't pick a career | Ask what they enjoy, then pick something close. Any one career will do.
 A career that needs no college | Fine. Training, tools, licenses and certifications are costs too. The requirement's examples are only examples.
 The costs are guesses | Ask where the numbers came from. A rough figure from a school's website or a person in that job is fine.
-Covering a shortfall | Listen for more than one answer: savings, work, scholarships, financial aid, loans. Loans tie back to 7.
+Covering a shortfall | Any workable plan meets it: savings, work, scholarships, financial aid or loans. Loans tie back to 7.
 {{< /mbc/qa >}}
