@@ -1,0 +1,95 @@
+# Writing a counselor guide
+
+A counselor guide tells a merit badge counselor, for one badge, what each requirement asks for, what it's reasonable to expect, and what to do in the situations that come up. The reference guide is Personal Management: `hugo/content/merit-badges/personal-management/counselor/`. When this doc and that guide disagree, the guide wins; fix this doc.
+
+The reader is an adult volunteer, often a subject expert new to counseling, reading the night before a session or mid-session on a phone. Every page serves one decision: **met, or not yet**.
+
+## Steps
+
+### 1. Clear the badge to be written
+
+Before you write a file, settle where it will live. Guides for Eagle-required badges are free and go in this public repo. For any other badge, ask the owner first, because a paid guide can't be committed here (#365).
+
+The step is done when the owner has said where the guide lives.
+
+### 2. Read the sources
+
+- The official requirements: `hugo/data/merit-badges/<badge>.json`. Read every path and its exact text. The verbs (*discuss*, *explain*, *show*, *prepare*, *do*) set the bar; `hugo/content/counselors/evaluating-requirements/` says what each one asks for.
+- The Scout's guide, `hugo/content/merit-badges/<badge>/guide/`, if it exists. It tells you what the Scout has been told.
+- The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. Otherwise leave it out and say it's unverified in the PR.
+
+The step is done when you can name, for every requirement, its verb, any clock (a span of days or weeks), and anything the Scout makes or keeps.
+
+### 3. Write the overview, then one page per top-level requirement
+
+Use the page anatomy below. Write every requirement page before reviewing any of them.
+
+Run `hugo --quiet` in `hugo/`. The step is done when it builds and every top-level requirement has a page.
+
+### 4. Review with the four personas
+
+Start the dev server on :1314 (`bun run hugo:dev`), run `scripts/capture-pages.sh <badge>`, then `scripts/persona-review.sh all <badge>`. To match the earlier rounds' models, run them one by one: Dana with `agy`, Hank and Theo with `claude`, Ines with `or`.
+
+The step is done when four reviews are in `docs/research/persona-reviews/raw/`.
+
+### 5. Triage, fix, recheck
+
+Follow "Responding to a round" in `docs/agents/persona-review.md`. Write the triage file, fix, and rerun each persona with `PREVIOUS` and `TRIAGE` set. Repeat until a recheck brings only minor findings that you've fixed.
+
+The step is done when the last recheck's findings are fixed or decided in the triage.
+
+### 6. Get rulings signed off, then merge
+
+A **ruling** is any line that changes what a counselor may accept or require: each "Reasonable to expect", each "You can't ask for", and each Situations answer that says met or not met. List every ruling in the PR body, in plain words, and get the owner's explicit OK before merging. Everything else merges on green CI.
+
+The step is done when the owner has approved the listed rulings and the PR is merged.
+
+## Page anatomy
+
+### Overview: `counselor/_index.md`
+
+Copy the front matter from Personal Management's `_index.md`, including the `cascade` block, and change the badge. Then, in order:
+
+1. **Lede.** Say whether the badge is Eagle-required and what shapes the sessions (a clock, a project, a skill shown in person).
+2. **What sets the schedule.** Use `mbc/split` cards only for a real comparison, like Personal Management's two clocks.
+3. **A plan that works:** `mbc/timeline` rows, `When | Title | text`.
+4. **Requirements at a glance:** `{{< mbc/glance >}}`. It lists the pages and reads each page's `glance` line.
+5. **Judgment calls:** an `mbc/qa` table for events, prior work, group instruction, age 18, and the badge's own cases.
+6. **Different Scouts:** younger, quiet, older, special needs.
+7. **Watch-outs:** privacy, no advice, safety. Keep only the ones that apply.
+
+### Requirement page: `counselor/reqN/index.md`
+
+Front matter: `title` (what the requirement is about, in plain words), `group_title` (its group in the side menu), `req_number`, `description` (one sentence for search), `glance` (the bar in one sentence, for the overview), `weight`.
+
+Then, in order:
+
+1. **Lede:** one or two sentences, and only if they say something the blocks don't. "Requirement N of M" comes from the layout.
+2. **You can't ask for:** one bold-lead line naming what counselors wrongly ask for, when there's a real risk of it.
+3. **The blocks:** see the next section.
+4. **What to listen for:** `mbc/qa` rows, when the requirement is a list of named things.
+5. **Words that come up:** `mbc/terms`, only when the Scout's explanations lean on a set of terms.
+6. **Situations:** one `mbc/qa` table, `Situation | what to do`. Write rows for the cases a counselor actually meets: thin answers, the wrong format, a worksheet, a parent's note.
+
+### Choosing blocks
+
+`{{< mbc/expect path="2.a" >}}` shows the official text beside its expectation. A top-level path is the **stem**: its label reads "For all of N".
+
+- A sub-requirement gets its own block when its expectation says something its text doesn't. Personal Management's 1a–1c, 2a–2d, 3a–3h, 4a–4e and 7a–7e are examples.
+- When the sub-items are short, or the expectation would only restate them, use one stem block with its children shown. Add bullets only for the sub-items that add something (req8, req9).
+- When the sub-items are a list of named things (5a "Common stocks"), use a stem block with its children shown, then a "What to listen for" table (req5, req6).
+- When the stem's text is only "Do the following:", leave the stem block out (req2, req10).
+- Use `children="false"` on a stem whose sub-items get their own blocks.
+
+In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `Ask: "…"`, open-ended, never yes/no.
+
+## Rules for what you write
+
+- **As written.** An expectation never adds to the requirement or takes away from it. If the text says "ways", two or more ways meets it. If it lists examples, they're only examples.
+- **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk.
+- **The family's privacy.** Ask for the Scout's work, not the family's income, records or accounts.
+- **No advice** on products, investments or providers. You're judging the Scout's explanation.
+- **Youth Protection.** Never one adult alone with one Scout, in the text or in images. Where a page can surface something personal, include the reporting row from Personal Management's overview.
+- **Accuracy.** Subject facts must hold up to Dana, a professional in the field. Name the specific thing ("the named beneficiary", not "the family").
+- **Images** only when they help a counselor decide, placed after Situations. Use `mbc/image` with `images.json`, feature Maya, and keep image files out of git (ADR 0001).
+- **Style.** Short sentences, plain words, no icons in the article. Cite Guide to Advancement topics in parentheses, `(7.0.3.3)`.
