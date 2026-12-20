@@ -2,9 +2,10 @@
 
 {{ define "main-class" }}req-page-main{{ end }}
 
-{{/* uni-theme's _default/single.html plus the mbc/* shortcode styles. */}}
+{{/* uni-theme's _default/single.html plus the mbc/* shortcode styles and,
+     in a badge's counselor guide, the badge's tabs. */}}
 {{ define "main" }}
   {{ partial "mbc/style.html" . }}
-  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
+  {{ partial "mbc/head.html" . }}
   {{ partial "prose-page.html" (dict "content" .Content) }}
 {{- end }}

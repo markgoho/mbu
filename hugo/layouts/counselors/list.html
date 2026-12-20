@@ -2,20 +2,65 @@
 
 {{ define "main-class" }}req-page-main{{ end }}
 
-{{/* Same as uni-theme's _default/list.html, but pages are ordered by
-     weight: the counselor pages are read in sequence, not alphabetically.
-     A badge guide (front matter `badge`) shows its overview prose before
-     the requirement tiles; the section index shows tiles first. */}}
+{{/* Two kinds of counselor list page:
+     - A badge's counselor guide (merit-badges/<slug>/counselor/, front
+       matter `badge`): overview prose, then a tile per requirement page.
+     - The /counselors/ hub: tiles for the badge-agnostic pages, then the
+       badges that have a counselor guide, Eagle-required first. Only
+       guides that exist are listed; there is no "coming soon" wall.
+     Pages are ordered by weight: they're read in sequence. */}}
 {{ define "main" }}
   {{ partial "mbc/style.html" . }}
-  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
-  {{ if .Params.badge }}{{ partial "prose-page.html" (dict "content" .Content) }}{{ end }}
-  {{ with .Pages.ByWeight }}
-    <div class="index-page">
-      <div class="link-tiles">
-        {{ range . }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle) }}{{ end }}
+  {{ partial "mbc/head.html" . }}
+  {{ if .Params.badge }}
+    {{ partial "prose-page.html" (dict "content" .Content) }}
+    {{ with .Pages.ByWeight }}
+      <div class="index-page">
+        <div class="link-tiles">
+          {{ range . }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle) }}{{ end }}
+        </div>
       </div>
+    {{ end }}
+  {{ else }}
+    {{ $eagle := slice }}
+    {{ $other := slice }}
+    {{ range partial "merit-badges/listed-badges.html" (site.GetPage "/merit-badges").Pages }}
+      {{ with .GetPage "counselor" }}
+        {{ $json := index hugo.Data "merit-badges" .Params.badge }}
+        {{ if $json.eagle_required }}{{ $eagle = $eagle | append . }}{{ else }}{{ $other = $other | append . }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ $eagleTotal := 0 }}
+    {{ range partial "merit-badges/listed-badges.html" (site.GetPage "/merit-badges").Pages }}
+      {{ if (index hugo.Data "merit-badges" .File.ContentBaseName).eagle_required }}{{ $eagleTotal = add $eagleTotal 1 }}{{ end }}
+    {{ end }}
+    <div class="index-page">
+      <section aria-labelledby="mbc-basics">
+        <div class="index-section__head">
+          <h2 class="index-section__title" id="mbc-basics">Counseling basics</h2>
+        </div>
+        <div class="link-tiles">
+          {{ range .Pages.ByWeight }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle) }}{{ end }}
+        </div>
+      </section>
+      {{ with $eagle }}
+        <section aria-labelledby="mbc-eagle">
+          <div class="index-section__head">
+            <h2 class="index-section__title" id="mbc-eagle">Badge guides: Eagle-required</h2>
+            <p class="mbc-count">{{ len . }} of {{ $eagleTotal }} ready</p>
+          </div>
+          <div class="link-tiles">{{ range . }}{{ partial "mbc/guide-tile.html" . }}{{ end }}</div>
+        </section>
+      {{ end }}
+      {{ with $other }}
+        <section aria-labelledby="mbc-other">
+          <div class="index-section__head">
+            <h2 class="index-section__title" id="mbc-other">Badge guides: other badges</h2>
+          </div>
+          <div class="link-tiles">{{ range . }}{{ partial "mbc/guide-tile.html" . }}{{ end }}</div>
+        </section>
+      {{ end }}
     </div>
+    {{ partial "prose-page.html" (dict "content" .Content) }}
   {{ end }}
-  {{ if not .Params.badge }}{{ partial "prose-page.html" (dict "content" .Content) }}{{ end }}
 {{- end }}

@@ -1,0 +1,17 @@
+{{- /* Page head for counselor pages. A badge's counselor guide
+  (merit-badges/<slug>/counselor/, front matter `badge` from the cascade)
+  gets the badge's tabs with "Counselor guide" active, like the Scout
+  guide's head. Other counselor pages get the plain head. */ -}}
+{{- with .Params.badge -}}
+  {{- $badgePage := site.GetPage (printf "/merit-badges/%s" .) -}}
+  {{- $json := index hugo.Data "merit-badges" . -}}
+  {{- $badgeName := strings.TrimSuffix " Merit Badge" $badgePage.Title -}}
+  {{- $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" "counselor") -}}
+  {{- if $.IsSection -}}
+    {{- partial "page-head.html" (dict "page" $ "title" $badgeName "accent" "Counselor guide" "flag" (cond (eq $json.eagle_required true) "Eagle required" "") "lede" $.Description "tabs" $tabs "tabs_label" $badgeName) -}}
+  {{- else -}}
+    {{- partial "page-head.html" (dict "page" $ "title" $.Title "lede" $.Description "tabs" $tabs "tabs_label" $badgeName) -}}
+  {{- end -}}
+{{- else -}}
+  {{- partial "page-head.html" (dict "page" $ "title" $.Title "lede" $.Description) -}}
+{{- end -}}

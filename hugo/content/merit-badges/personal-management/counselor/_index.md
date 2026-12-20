@@ -1,9 +1,12 @@
 ---
-title: "Counseling Personal Management"
-linkTitle: "Personal Management"
-description: "A counselor's guide to the Eagle-required Personal Management badge: how to plan around the 13-week budget, what to look for in each requirement, and the judgment calls that come up."
-weight: 100
+title: "Personal Management counselor guide"
+linkTitle: "Counselor guide"
+description: "How to plan around the 13-week budget, what to look for in each requirement, and the judgment calls that come up."
+type: counselors
 badge: personal-management
+cascade:
+  type: counselors
+  badge: personal-management
 ---
 
 Most of this badge is conversation. Two requirements aren't: **requirement 2** runs for 13 weeks and **requirement 8** for one. Plan your sessions around those two.
@@ -35,7 +38,7 @@ This is a suggestion, not a rule. Nothing requires you to see the budget before 
 
 {{< mbc/qa >}}
 1\. A major family purchase | A written savings plan and a written shopping strategy, with prices from at least two sources. Three discussions.
-2\. The 13-week budget | A budget, 13 weeks of records, and a talk about what worked. [Counselor notes](/counselors/personal-management/req2/)
+2\. The 13-week budget | A budget, 13 weeks of records, and a talk about what worked. [Counselor notes](req2/)
 3\. Money and you | Discuss **five** of eight topics. The Scout picks which five.
 4–7\. Saving, investing, insurance, credit | Explanations in the Scout's own words. You're checking understanding, not giving financial advice.
 8\. Time management | A to-do list, a seven-day schedule, a diary of that week, then a review with you.

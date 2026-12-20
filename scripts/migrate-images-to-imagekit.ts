@@ -228,12 +228,25 @@ async function migrateDrg(): Promise<void> {
 async function migrateCounselors(): Promise<void> {
   console.log("\n=== Counselor page images ===");
 
-  // Any depth: badge guides nest pages (personal-management/req2/images.json).
-  const glob = new Bun.Glob("**/images.json");
-  for await (const relativePath of glob.scan({ cwd: COUNSELORS_DIRECTORY })) {
+  // Two homes, one ImageKit folder (counselors/<pageSlug>), matching
+  // the mbc/image shortcode:
+  // - hugo/content/counselors/<page>/images.json → <page>
+  // - hugo/content/merit-badges/<slug>/counselor/[<page>/]images.json
+  //   → <slug>[/<page>] (a badge's counselor guide)
+  const pages: Array<{ pageSlug: string; pageDirectory: string }> = [];
+  for await (const relativePath of new Bun.Glob("**/images.json").scan({ cwd: COUNSELORS_DIRECTORY })) {
     const pageSlug = path.dirname(relativePath);
-    const imagesJsonPath = path.join(COUNSELORS_DIRECTORY, relativePath);
-    const imagesDirectory = path.join(COUNSELORS_DIRECTORY, pageSlug, "images");
+    pages.push({ pageSlug, pageDirectory: path.join(COUNSELORS_DIRECTORY, pageSlug) });
+  }
+  for await (const relativePath of new Bun.Glob("*/counselor/**/images.json").scan({ cwd: MERIT_BADGES_DIRECTORY })) {
+    const pageDirectory = path.join(MERIT_BADGES_DIRECTORY, path.dirname(relativePath));
+    const [badgeSlug, , ...rest] = path.dirname(relativePath).split(path.sep);
+    pages.push({ pageSlug: [badgeSlug, ...rest].join("/"), pageDirectory });
+  }
+
+  for (const { pageSlug, pageDirectory } of pages) {
+    const imagesJsonPath = path.join(pageDirectory, "images.json");
+    const imagesDirectory = path.join(pageDirectory, "images");
     const manifest = JSON.parse(await Bun.file(imagesJsonPath).text()) as {
       images: Array<{ id: string; description: string; width?: number; height?: number; v?: string }>;
     };
