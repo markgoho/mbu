@@ -135,7 +135,7 @@
              here. Mirrors the same trim req-rail.ts applies when the JS
              scroll-sync takes over on multi-requirement pages, so both
              the pre-JS SSR state and the post-scroll state agree. */}}
-        {{ $railHTML := cond (eq .text_format "html") (.text | safeHTML) (.text | markdownify) }}
+        {{ $railHTML := partial "text/emphasize-verbs.html" (dict "html" (partial "text/render.html" (dict "text" .text "text_format" (.text_format | default "markdown")))) }}
         {{ $railHTML = replaceRE `(?s)<ul[^>]*>.*?</ul>` "" $railHTML }}
         {{ $railHTML = replaceRE `(?s)<ol[^>]*>.*?</ol>` "" $railHTML }}
         <aside class="req-rail" aria-hidden="true" tabindex="-1">
