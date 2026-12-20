@@ -19,6 +19,11 @@ The plan is the whole requirement. The project doesn't happen.
 6. and the Scout has discussed it with you
 {{< /mbc/card >}}
 
+## Questions that get the conversation going
+
+- "Which part of your plan would be the most fun? Which part is most likely to slip?"
+- "If your budget came in at half, what would you cut?"
+
 ## Situations
 
 {{< mbc/qa >}}

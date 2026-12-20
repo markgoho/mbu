@@ -20,6 +20,21 @@ The point of this requirement is the cost of borrowing. Listen for whether the S
 
 **7c** is easy to under-answer. It has three parts: the differences between the cards, their costs and pitfalls, and the minimum payment.
 
+## Questions that get the conversation going
+
+- "Have you or your family ever paid for something over time? What did it cost in the end?"
+- "Why might a store offer you its own credit card at the checkout?"
+
+## What understanding sounds like
+
+{{< mbc/qa >}}
+7a. A loan and APR | Borrowed money you pay back with interest. APR puts the interest and fees into one yearly rate, so loans can be compared.
+7c. The three cards | Debit spends your own money now. Credit borrows the lender's money. A charge card is paid in full every month.
+7c. Minimum payment | Paying only the minimum leaves most of the balance earning interest, so the debt lasts years and costs much more.
+7d. Credit reports | A record of how you've borrowed and repaid. Lenders, landlords and some employers check it.
+7e. Getting out of debt | Pay more than the minimum, stop adding to it, and pay down one debt at a time (the highest rate first saves the most).
+{{< /mbc/qa >}}
+
 ## Situations
 
 {{< mbc/qa >}}

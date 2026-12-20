@@ -47,5 +47,5 @@ Questions that get the conversation going:
 The diary looks written in one go | Ask about a specific day: "What happened Wednesday?" The requirement asks for a daily diary. If it wasn't kept daily, the Scout can plan and track a new week.
 The week fell apart | Still met, if the diary shows what happened. Understanding why is the point of 8d.
 Schedule and diary cover different weeks | Not met. The diary is for the week the Scout scheduled.
-A one-day event | 8c can't be finished in a day. Initial what's done as a partial (7.0.3.3).
+A one-day event | 8c can't be finished in a day. Record what's done as a partial, on the blue card or in Scoutbook (7.0.3.3).
 {{< /mbc/qa >}}
