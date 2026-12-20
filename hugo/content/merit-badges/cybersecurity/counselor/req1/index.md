@@ -7,12 +7,10 @@ glance: "Watch the video, show privacy settings, and discuss screen injuries and
 weight: 1
 ---
 
-**You can't ask for:** proof the video was watched, a particular app or platform, or a look at the Scout's posts, messages or friends list.
+**You can't ask for:** proof the video was watched or a summary of it, a particular app or platform, or a look at the Scout's posts, messages or friends list.
 
 {{< mbc/expect path="1.a" >}}
-The Scout watched it, with a parent's or guardian's permission. Their word is enough. If they can say one thing it covered, it's met.
-
-Ask: "What's one thing from the video you'd tell a younger Scout?"
+The Scout watched it, with a parent's or guardian's permission. Their word is enough. "View" asks for nothing more: no summary, no questions about it.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.b" >}}

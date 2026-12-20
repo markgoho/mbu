@@ -86,7 +86,7 @@ In a block, the expectation says what a reasonable Scout shows, in a sentence or
 ## Rules for what you write
 
 - **As written.** An expectation never adds to the requirement or takes away from it. If the text says "ways", two or more ways meets it. If it lists examples, they're only examples.
-- **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk.
+- **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk. *View*, *watch*, *read* or *attend* on its own asks only that it happened: the Scout's word meets it. Its block gets no Ask line and no "if they can say…". Ask for an explanation only where the requirement's own verb asks for one.
 - **The family's privacy.** Ask for the Scout's work, not the family's income, records or accounts.
 - **No advice** on products, investments or providers. You're judging the Scout's explanation.
 - **Youth Protection.** Never one adult alone with one Scout, in the text or in images. Where a page can surface something personal, include the reporting row from Personal Management's overview.
