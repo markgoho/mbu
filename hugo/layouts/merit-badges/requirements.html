@@ -21,7 +21,7 @@
     else "Requirement N". */}}
   {{ $jump := slice }}
   {{ range $nodes }}
-    {{ $jump = $jump | append (dict "marker" .marker "label" (.title | default (printf "Requirement %s" .marker)) "href" (printf "#%s" .path)) }}
+    {{ $jump = $jump | append (dict "marker" .marker "label" (.title | default (printf "Requirement %v" .marker)) "href" (printf "#%s" .path)) }}
   {{ end }}
 
   {{/* The page head stays the same on all three tabs: title, Eagle tag,
