@@ -7,7 +7,15 @@ group_title: "Getting Started"
 crumb: "Counselor guide"
 counselor: true
 badge: personal-management
+audience:
+  title: "Counselor guide"
+  note: "For merit badge counselors"
+  tag: "For counselors"
 cascade:
+  audience:
+    title: "Counselor guide"
+    note: "For merit badge counselors"
+    tag: "For counselors"
   layout: guide
   counselor: true
   badge: personal-management

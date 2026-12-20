@@ -27,14 +27,16 @@
     {{ end }}
   {{ end }}
   {{ $flag := cond (eq $json.eagle_required true) "Eagle required" "" }}
-  {{/* Every counselor page says who it is for, in the same tag. */}}
-  {{ if $isCounselor }}{{ $flag = "For counselors" }}{{ end }}
+  {{/* A guide written for adults (the counselor guide) says who it is
+    for: uni-theme's `audience` (CONTRACT.md, "Audience guides"). */}}
+  {{ $audience := .Params.audience }}
+  {{ with $audience }}{{ $flag = .tag }}{{ end }}
 
   {{ if .IsSection }}
     {{ partial "page-head.html" (dict
       "page" .
       "title" $badgeName
-      "accent" (cond $isCounselor "Counselor guide" "Guide")
+      "accent" (cond $audience $audience.title "Guide")
       "flag" $flag
       "tabs" $tabs
       "tabs_label" $badgeName)
@@ -47,26 +49,18 @@
       "page" .
       "title" $cleanTitle
       "title_vt" (cond (ne $reqKey "") (printf "req-title-%s" $reqKey) "")
-      "flag" (cond $isCounselor $flag "")
+      "flag" (cond $audience $flag "")
       "tabs" $tabs
       "tabs_label" $badgeName)
     }}
   {{ end }}
 
-  <div class="req-page req-page--guide{{ if $isCounselor }} req-page--counselor{{ end }}">
-  {{ $sidebar := partial "drg/sidebar.html" (dict
+  <div class="req-page req-page--guide{{ if $isCounselor }} req-page--counselor{{ end }}{{ if $audience }} req-page--audience{{ end }}">
+  {{ partial "drg/sidebar.html" (dict
     "page" .
     "guide_nav" $navInfo.guide_nav
-    "print_page" $printPage) }}
-  {{/* The counselor guide heads its page list with who it is for. The
-    theme's sidebar has no slot for that yet (uni-theme#45), so the
-    heading goes in after the sidebar's opening tag. */}}
-  {{ if $isCounselor }}
-    {{ $heading := partial "mbc/sidebar-heading.html" . }}
-    {{ $sidebar = replace $sidebar `<div class="req-sidebar">` (printf `<div class="req-sidebar">%s` $heading) 1 }}
-    {{ $sidebar = replace $sidebar `<span>Pages in this guide</span>` `<span>Counselor guide pages</span>` 1 }}
-  {{ end }}
-  {{ $sidebar | safeHTML }}
+    "print_page" $printPage
+    "audience" $audience) }}
 
   <div class="req-page-body">
     <div class="req-body-grid">
