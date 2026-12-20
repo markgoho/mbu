@@ -25,7 +25,7 @@ A written plan for saving toward the item, and three conversations about it: wit
 A written strategy that:
 
 - **1c1** judges quality from a consumer publication or rating system
-- **1c2** shows comparison shopping: where to buy the item for the best price, with prices from at least two different sources; how the Scout looked (calling around, studying ads); and whether a sale or coupon, an alternative, buying used, or waiting for a sale would help
+- **1c2** shows comparison shopping: where to buy the item for the best price, with prices from at least two different sources. Calling around, ads, sales, coupons, alternatives, buying used and waiting for a sale are ways to get there; none is required on its own
 {{< /mbc/expect >}}
 
 ## Situations

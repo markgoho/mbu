@@ -85,7 +85,7 @@ In a block, the expectation says what a reasonable Scout shows, in a sentence or
 
 ## Rules for what you write
 
-- **As written.** The requirement text is the requirement. Every sentence counts, including ones that read like tips ("Call around; study ads"), and so does every limit ("a project on paper, not a real-life project"). An expectation never adds to it or takes away from it. If the text says "ways", two or more ways meets it. If it lists examples, they're only examples.
+- **As written.** The requirement text is the requirement: read its structure. Its instructions and limits bind ("Provide prices from at least two different price sources", "a project on paper, not a real-life project"). Sentences that list ways to do an instruction are means, not extra requirements (1c2's "Call around; study ads. Look for a sale…" are ways to comparison shop). An expectation never adds to the requirement or takes away from it. If the text says "ways", two or more ways meets it. If it lists examples, they're only examples.
 - **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk. *View*, *watch*, *read* or *attend* on its own asks only that it happened: the Scout's word meets it. Its block gets no Ask line and no "if they can say…". Ask for an explanation only where the requirement's own verb asks for one.
 - **The family's privacy.** Ask for the Scout's work, not the family's income, records or accounts.
 - **No advice** on products, investments or providers. You're judging the Scout's explanation.
