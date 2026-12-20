@@ -10,12 +10,12 @@ You're checking understanding, not testing vocabulary. A plain explanation with 
 
 {{< mbc/req path="4" >}}
 
-{{< mbc/card title="Met when the Scout can explain…" icon="list-checks" >}}
-1. how saving and investing differ, and when to choose each
-2. return and risk, and how they're related
-3. simple and compound interest
-4. diversification
-5. why saving and investing for retirement matters
+{{< mbc/card title="Met when the Scout can explain…" >}}
+- **4a** how saving and investing differ, and when to choose each
+- **4b** return and risk, and how they're related
+- **4c** simple and compound interest
+- **4d** diversification
+- **4e** why saving and investing for retirement matters
 {{< /mbc/card >}}
 
 ## What understanding sounds like

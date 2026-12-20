@@ -8,29 +8,15 @@ weight: 2
 
 This requirement sets the length of the badge, and it's the one most often signed off too early.
 
-{{< mbc/image src="budget-tracking" alt="Maya in uniform at her kitchen table writing in a notebook, a calculator, a savings jar and receipts beside her, a wall calendar of crossed-off days behind her" >}}
-
-{{< mbc/split >}}
-{{< mbc/card title="Required" icon="list-checks" >}}
-- A budget for **13 consecutive weeks**
-- Records for **the same** 13 weeks
-- A talk with you about what worked
-{{< /mbc/card >}}
-{{< mbc/card title="Not required" icon="scroll" >}}
-- Receipts or bank statements
-- A particular form or app
-- A minimum income
-- A budget that came out right
-{{< /mbc/card >}}
-{{< /mbc/split >}}
+**You can't ask for:** receipts or bank statements, a particular form or app, a minimum income, or a budget that came out right.
 
 ## 2a. The budget
 
 {{< mbc/req path="2.a" >}}
 
-{{< mbc/card title="Met when the budget…" icon="list-checks" >}}
-1. covers 13 consecutive weeks
-2. shows expected income, expenses and savings
+{{< mbc/card title="Met when the budget…" >}}
+- covers 13 consecutive weeks
+- shows expected income, expenses and savings
 {{< /mbc/card >}}
 
 {{< mbc/qa >}}
@@ -45,19 +31,19 @@ Every week is the same | That's fine. Ask "Any week that's different? A birthday
 
 Only one branch applies: **2b1** if the budget runs short, **2b2** if there's money left over. A budget that balances exactly needs only the comparison.
 
-{{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
-1. compared expected income with expected expenses
-2. given steps to balance it, or a use for the extra
+{{< mbc/card title="Met when the Scout has…" >}}
+- compared expected income with expected expenses
+- **2b1** given steps to balance it, or **2b2** a use for the extra
 {{< /mbc/card >}}
 
 ## 2c. Thirteen weeks of records
 
 {{< mbc/req path="2.c" >}}
 
-{{< mbc/card title="Met when the records…" icon="list-checks" >}}
-1. show actual income, expenses and savings
-2. cover every one of the 13 budgeted weeks
-3. are shown to you
+{{< mbc/card title="Met when the records…" >}}
+- show actual income, expenses and savings
+- cover every one of the 13 budgeted weeks
+- are shown to you
 {{< /mbc/card >}}
 
 {{< mbc/qa >}}
@@ -67,17 +53,19 @@ The numbers look too neat | Ask how they kept track. A believable answer is enou
 Records on a phone or spreadsheet | Fine. The requirement allows the pamphlet's forms, the Scout's own, or a computer.
 {{< /mbc/qa >}}
 
+{{< mbc/image src="budget-tracking" alt="Maya in uniform at her kitchen table writing in a notebook, a calculator, a savings jar and receipts beside her, a wall calendar of crossed-off days behind her" >}}
+
 ## 2d. Budget against actual
 
 {{< mbc/req path="2.d" >}}
 
-{{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
-1. compared the budget with what actually happened
-2. said when it worked and when it didn't
-3. talked with you about what to do differently
+{{< mbc/card title="Met when the Scout has…" >}}
+- compared the budget with what actually happened
+- said when it worked and when it didn't
+- talked with you about what to do differently
 {{< /mbc/card >}}
 
-Questions that get the conversation going:
+### Questions that get the conversation going
 
 - "Which week surprised you?"
 - "Where did money go that you didn't plan for?"

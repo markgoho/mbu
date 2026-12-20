@@ -9,7 +9,7 @@
      itself uses merit-badges/guide.html. */}}
 {{ define "main" }}
   {{ partial "mbc/style.html" . }}
-  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" .Description) }}
+  {{ partial "page-head.html" (dict "page" . "title" .Title "lede" (.Params.lede | default .Description)) }}
   {{ $eagle := slice }}
   {{ $other := slice }}
   {{ range partial "merit-badges/listed-badges.html" (site.GetPage "/merit-badges").Pages }}
@@ -28,7 +28,7 @@
         <h2 class="index-section__title" id="mbc-basics">Counseling basics</h2>
       </div>
       <div class="link-tiles">
-        {{ range .Pages.ByWeight }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle) }}{{ end }}
+        {{ range .Pages.ByWeight }}{{ partial "link-tile.html" (dict "url" .RelPermalink "title" .LinkTitle "icon" .Params.icon "meta" (.Params.tile_note | default .Description)) }}{{ end }}
       </div>
     </section>
     {{ with $eagle }}

@@ -10,9 +10,9 @@ For each of the six, the Scout says **what it is** and **how it works**. Both ha
 
 {{< mbc/req path="5" >}}
 
-{{< mbc/card title="Met when, for each one, the Scout can say…" icon="list-checks" >}}
-1. what it is
-2. how it makes or keeps money
+{{< mbc/card title="Met when, for each one, the Scout can say…" >}}
+- what it is
+- how it makes or keeps money
 {{< /mbc/card >}}
 
 ## Questions that get the conversation going

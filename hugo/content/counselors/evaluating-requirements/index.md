@@ -2,6 +2,8 @@
 title: "Evaluating Requirements"
 description: "How to tell whether a Scout has met a requirement: as written, no more and no less."
 weight: 50
+icon: "target"
+tile_note: "As written: no more, no less, and what each verb asks for."
 ---
 
 You aren't grading the Scout. You're checking that they did what the requirement says, the way it says to do it.

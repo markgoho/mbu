@@ -5,6 +5,8 @@ description: "How to plan around the 13-week budget, what to look for in each re
 layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
+nav_title: "Planning the badge"
+tile_note: "a 13-week budget and a 7-day diary"
 counselor: true
 badge: personal-management
 audience:
@@ -28,10 +30,10 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## The two clocks
 
 {{< mbc/split >}}
-{{< mbc/card title="13 weeks: requirement 2" icon="wallet" >}}
+{{< mbc/card title="13 weeks: requirement 2" >}}
 The Scout budgets 13 consecutive weeks, then tracks the **same** 13 weeks. This sets the length of the whole badge.
 {{< /mbc/card >}}
-{{< mbc/card title="7 days: requirement 8" icon="pencil-ruler" >}}
+{{< mbc/card title="7 days: requirement 8" >}}
 A to-do list, a seven-day schedule, then a diary of that week. It fits anywhere inside the 13 weeks.
 {{< /mbc/card >}}
 {{< /mbc/split >}}

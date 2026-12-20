@@ -1,7 +1,13 @@
 {{- /* A hub tile for one badge's counselor guide (the counselor/ section
-  page): the badge's emblem and name, linking to the guide. */ -}}
+  page): the badge's emblem and name, linking to the guide, and a muted
+  line: the number of requirements, then the guide's `tile_note` (what
+  sets this badge apart, e.g. its clocks). */ -}}
 {{- $slug := .Params.badge -}}
+{{- $n := len (index hugo.Data "merit-badges" $slug).requirements -}}
+{{- $meta := printf "%d requirements" $n -}}
+{{- with .Params.tile_note }}{{ $meta = printf "%s · %s" $meta . }}{{ end -}}
 {{- partial "link-tile.html" (dict
   "url" .RelPermalink
   "title" (strings.TrimSuffix " Merit Badge" .Parent.Title)
+  "meta" $meta
   "icon" (index (index hugo.Data "badge-icons").badges $slug | default "medal")) -}}

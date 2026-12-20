@@ -10,10 +10,9 @@ The career doesn't have to be a commitment. The requirement says one the Scout *
 
 {{< mbc/req path="10" >}}
 
-{{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
-1. discussed the qualifications, education, skills and experience the career needs
-2. explained what preparing for it might cost
-3. explained how to prepare for those costs and cover a shortfall
+{{< mbc/card title="Met when the Scout has…" >}}
+- **10a** discussed the qualifications, education, skills and experience the career needs
+- **10b** explained what preparing for it might cost, how to prepare for those costs, and how to cover a shortfall
 {{< /mbc/card >}}
 
 ## Questions that get the conversation going

@@ -10,14 +10,15 @@ The plan is the whole requirement. The project doesn't happen.
 
 {{< mbc/req path="9" >}}
 
-{{< mbc/card title="Met when the written plan has…" icon="list-checks" >}}
-1. a goal and the desired outcome
-2. a timeline from beginning to completion
-3. a description of the project
-4. a list of resources, and how each one helps
-5. a budget
-6. and the Scout has discussed it with you
+{{< mbc/card title="Met when the written plan has…" >}}
+- **9a** a goal and the desired outcome
+- **9b** a timeline from beginning to completion
+- **9c** a description of the project
+- **9d** a list of resources, and how each one helps
+- **9e** a budget
 {{< /mbc/card >}}
+
+Then the Scout discusses the finished plan with you.
 
 ## Questions that get the conversation going
 

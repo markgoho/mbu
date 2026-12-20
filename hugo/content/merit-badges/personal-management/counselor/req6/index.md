@@ -10,9 +10,9 @@ For each type, the Scout says **why people buy it** and **how it works**.
 
 {{< mbc/req path="6" >}}
 
-{{< mbc/card title="Met when, for each type, the Scout can say…" icon="list-checks" >}}
-1. what it protects against
-2. how it works: paying a premium, and the insurer paying a claim
+{{< mbc/card title="Met when, for each type, the Scout can say…" >}}
+- what it protects against
+- how it works: paying a premium, and the insurer paying a claim
 {{< /mbc/card >}}
 
 For **6d**, the Scout also needs the difference: term life covers a set number of years. Whole life lasts for life and builds a cash value.

@@ -8,19 +8,7 @@ weight: 1
 
 Nothing gets bought. The Scout plans how the family **would** save for something and shop for it, on paper.
 
-{{< mbc/split >}}
-{{< mbc/card title="Required" icon="list-checks" >}}
-- A written savings plan
-- A written shopping strategy
-- Prices from **at least two** sources
-- Three discussions: with you, with the family, about other family needs
-{{< /mbc/card >}}
-{{< mbc/card title="Not required" icon="scroll" >}}
-- Buying the item
-- The family's real income or savings
-- A particular form or worksheet
-{{< /mbc/card >}}
-{{< /mbc/split >}}
+**You can't ask for:** the purchase itself, the family's real income or savings, or a particular form or worksheet.
 
 ## 1a. The item
 
@@ -32,21 +20,20 @@ Nothing gets bought. The Scout plans how the family **would** save for something
 
 {{< mbc/req path="1.b" >}}
 
-{{< mbc/card title="Met when the Scout has…" icon="list-checks" >}}
-1. a written plan for saving toward the item
-2. discussed it with you
-3. discussed it with the family
-4. discussed how other family needs fit around it
+{{< mbc/card title="Met when the Scout has…" >}}
+- a written plan for saving toward the item
+- **1b1** discussed it with you
+- **1b2** discussed it with the family
+- **1b3** discussed how other family needs fit around it
 {{< /mbc/card >}}
 
 ## 1c. The shopping strategy
 
 {{< mbc/req path="1.c" >}}
 
-{{< mbc/card title="Met when the written strategy…" icon="list-checks" >}}
-1. judges quality from a consumer publication or rating system
-2. shows comparison shopping for the best price, with prices from at least two different sources
-3. considers sales or coupons, alternatives, buying used, and waiting for a sale
+{{< mbc/card title="Met when the written strategy…" >}}
+- **1c1** judges quality from a consumer publication or rating system
+- **1c2** shows comparison shopping for the best price, with prices from at least two different sources, and considers sales or coupons, alternatives, buying used, and waiting for a sale
 {{< /mbc/card >}}
 
 ## Situations

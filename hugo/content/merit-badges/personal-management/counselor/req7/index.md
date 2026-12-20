@@ -10,12 +10,12 @@ The point of this requirement is the cost of borrowing. Listen for whether the S
 
 {{< mbc/req path="7" >}}
 
-{{< mbc/card title="Met when the Scout can explain…" icon="list-checks" >}}
-1. a loan, interest, and how APR shows the true cost
-2. several ways to borrow
-3. charge, debit and credit cards, their costs and pitfalls, and why minimum payments are unwise
-4. credit reports and how behavior affects them
-5. ways to reduce or eliminate debt
+{{< mbc/card title="Met when the Scout can explain…" >}}
+- **7a** a loan, interest, and how APR shows the true cost
+- **7b** several ways to borrow
+- **7c** charge, debit and credit cards, their costs and pitfalls, and why minimum payments are unwise
+- **7d** credit reports and how behavior affects them
+- **7e** ways to reduce or eliminate debt
 {{< /mbc/card >}}
 
 **7c** is easy to under-answer. It has three parts: the differences between the cards, their costs and pitfalls, and the minimum payment.
