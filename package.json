@@ -12,6 +12,7 @@
     "add:schema": "bun scripts/add-schema-property.ts",
     "detect:links": "bun scripts/detect-related-badges.ts",
     "audit:badge-json": "bun scripts/audit-badge-json.ts",
+    "audit:req-verbs": "bun scripts/audit-req-verbs.ts",
     "list:categories": "bun scripts/list-categories.ts",
     "lint": "oxlint .",
     "build:local": "rm -rf hugo/public && cd hugo && hugo && bun run index",
