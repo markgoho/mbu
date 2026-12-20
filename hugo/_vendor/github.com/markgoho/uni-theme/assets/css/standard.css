@@ -307,7 +307,11 @@
   overflow-x: auto;
 }
 
+/* Tabs keep their text width and the row scrolls. Without flex: none
+   they shrink to the 44px tap-target minimum and overlap once a fourth
+   tab (a counselor or leader guide) runs past a phone's width. */
 .page-head__tabs a {
+  flex: none;
   display: inline-flex;
   align-items: center;
   min-block-size: 2.75rem;
