@@ -60,3 +60,9 @@ Reply with only this markdown, no preamble:
 ```
 
 A review is one invented person's reading on one model. It is a hypothesis to weigh, never a finding about real counselors ([`docs/personas/README.md`](../personas/README.md)). Agreement between personas or models makes a finding stronger; it does not make it research.
+
+## Responding to a round
+
+1. **Triage.** For each round, write `docs/research/persona-reviews/<date>-<badge>-triage.md`. Give every finding an id (H1, D3, I7), a decision (fixed, changed, declined, or moved to an issue) and the reason. Mark any change to what a counselor may accept as a **Ruling**; the site owner signs those off before merge.
+2. **Re-review.** Run the same persona on the same model against the new commit, giving it its earlier review and the triage. It answers per finding id: resolved, not resolved (with why), or disagrees with the decision. It then reviews only what changed. A finding that survives a re-review goes back to triage.
+
