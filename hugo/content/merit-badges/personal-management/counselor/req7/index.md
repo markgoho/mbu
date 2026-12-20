@@ -11,19 +11,19 @@ The point of this requirement is the cost of borrowing. Listen for whether the S
 {{< mbc/expect path="7" children="false" >}}
 Each of the five in the Scout's own words. A Scout who says APR "shows what a loan really costs" understands it.
 
-Ask: "If someone buys a $1,000 laptop and pays it off over two years, what does it cost in the end?"
+**Ask:** "If someone buys a $1,000 laptop and pays it off over two years, what does it cost in the end?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.a" >}}
 A loan is borrowed money you pay back. Interest is what the lender charges for using it. APR puts the interest and most upfront fees into one yearly rate, so loans can be compared. (On a credit card, APR is the yearly interest rate; it leaves out annual and late fees.)
 
-Ask: "Two loans for the same amount: how would you tell which costs more?"
+**Ask:** "Two loans for the same amount: how would you tell which costs more?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
 Several ways to borrow, such as a bank or credit union loan, a credit card, family, or a student loan. Comparing their costs is good conversation, not part of 7b.
 
-Ask: "Where have you seen or heard of people borrowing money?"
+**Ask:** "Where have you seen or heard of people borrowing money?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.c" >}}
@@ -33,19 +33,19 @@ Three parts, and it's easy to under-answer:
 - **Costs and pitfalls:** interest and late fees, annual fees, overdraft fees, and how easy it is to spend more than you have
 - **Minimum payment:** most of the balance keeps earning interest, so the debt lasts years and costs much more
 
-Ask: "What's the difference between paying with a debit card and a credit card?"
+**Ask:** "What's the difference between paying with a debit card and a credit card?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.d" >}}
 A record of how you've borrowed and repaid. Paying on time builds it; late or missed payments and maxed-out cards hurt it. Lenders, landlords and some employers check it.
 
-Ask: "Why would a landlord care how you've paid your bills?"
+**Ask:** "Why would a landlord care how you've paid your bills?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.e" >}}
 Two or more real ways, such as paying more than the minimum, not adding new debt, cutting spending or earning more, or paying off one debt at a time. Any sensible order counts.
 
-Ask: "What would help someone pay off a debt faster?"
+**Ask:** "What would help someone pay off a debt faster?"
 {{< /mbc/expect >}}
 
 ## Situations

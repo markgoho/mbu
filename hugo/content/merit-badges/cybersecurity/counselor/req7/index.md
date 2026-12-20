@@ -12,7 +12,7 @@ Four devices the Scout actually encounters, and for each one all three: why bein
 
 For example, a smart speaker: it answers questions and runs the lights; it's always listening and could be misused if someone gets into the account; protect it with a strong password and MFA on the account, updates, and the mute button.
 
-Ask: "Which device in your house would you least want a stranger to control?"
+**Ask:** "Which device in your house would you least want a stranger to control?"
 {{< /mbc/expect >}}
 
 ## Situations

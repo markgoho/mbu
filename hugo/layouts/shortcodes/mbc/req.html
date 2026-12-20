@@ -6,10 +6,10 @@
 <div class="req-requirement{{ if strings.Contains (.Get "path") "." }} req-requirement--sub{{ end }}">
   <span class="req-requirement__number">{{ $r.label }}.</span>
   <div class="req-requirement__text">
-    {{ $r.text | markdownify }}
+    {{ partial "mbc/req-text.html" $r.text }}
     {{- with $r.children }}
     <ol class="mbc-req-children">
-      {{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ .text | markdownify }}</li>{{ end }}
+      {{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ partial "mbc/req-text.html" .text }}</li>{{ end }}
     </ol>
     {{- end }}
   </div>

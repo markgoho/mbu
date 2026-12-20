@@ -15,7 +15,7 @@ One option, the Scout's choice.
 
 Interest isn't required. "I learned I don't want to do this" meets it.
 
-Ask: "What surprised you about how people get into this work?"
+**Ask:** "What surprised you about how people get into this work?"
 {{< /mbc/expect >}}
 
 ## Situations
@@ -23,5 +23,5 @@ Ask: "What surprised you about how people get into this work?"
 {{< mbc/qa >}}
 9a covers only some of the list | Ask about what's missing. 9a lists what to research, so each part needs an answer, even a rough one.
 The figures are guesses | Ask where they came from. A job site, a government career page or a person in the job is fine.
-A video call instead of a visit | 9b says visit. A live call with people at the organization, set up with a parent, lets the Scout ask about roles the way a visit would; a recorded video doesn't. If in doubt, the Scout can do 9a.
+A video call instead of a visit | 9b says visit. If the Scout can't get to one, 9a is the other option.
 {{< /mbc/qa >}}

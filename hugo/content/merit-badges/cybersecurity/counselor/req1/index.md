@@ -19,14 +19,14 @@ The Scout watched it, with a parent's or guardian's permission. Their word is en
 
 The Scout chooses which app and which settings to show. A phone's location permissions count.
 
-Ask: "Who can see your last post or your gamer profile? How do you know?"
+**Ask:** "Who can see your last post or your gamer profile? How do you know?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.c" >}}
-- A few injuries and how to prevent them: eye strain (breaks, distance, brightness), repetitive strain (posture, breaks), and handling devices (heat, damaged batteries, cords)
+- A few injuries, how to prevent them, and basic first aid: eye strain (breaks, distance, brightness; rest the eyes), repetitive strain (posture, breaks; rest a sore wrist), and handling devices (heat, swollen batteries, cords; cool running water for a minor burn, leave a swollen or leaking battery alone)
 - How to stay safe using a phone while walking or biking: put it away, stop to use it, keep headphones low
 
-Ask: "What do you do when your eyes or wrists start to hurt after gaming?"
+**Ask:** "What do you do when your eyes or wrists start to hurt after gaming?"
 {{< /mbc/expect >}}
 
 ## Situations

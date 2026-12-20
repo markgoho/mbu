@@ -11,8 +11,8 @@ weight: 8
 One option, the Scout's choice.
 
 - **8a** the type of activity, the time it takes and the ages it's for, shared with you
-- **8b** a competition with a group you approved, designed by the Scout or on an existing platform
-- **8c** a presentation to a group you approved, with at least one demonstration or hands-on activity
+- **8b** a competition with their troop, school, or another group you approve, designed by the Scout or on an existing platform
+- **8c** a presentation to their patrol, troop, or another group you approve, with at least one demonstration or hands-on activity
 {{< /mbc/expect >}}
 
 ## Situations
@@ -21,5 +21,5 @@ One option, the Scout's choice.
 You weren't there for 8b or 8c | You don't have to be. 8b and 8c ask that it happened, not for a report, so the Scout's word meets them. If you doubt it, check with the unit leader.
 The 8c presentation has no demonstration | Not met. The requirement asks for at least one demonstration or hands-on activity.
 The Scout wants to compete alone online | 8b says with members of a group. Ask them to bring in a friend, their patrol or a school club.
-The group wasn't approved ahead of time | Approve it now if it's one you would have approved: a troop, patrol, school club or similar.
+Another group, not approved ahead of time | Troop, school (8b) and patrol, troop (8c) need no approval. For another group, approve it now if you would have approved it before.
 {{< /mbc/qa >}}

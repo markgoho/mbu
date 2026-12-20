@@ -1,0 +1,6 @@
+{{- /* Requirement text from the badge data, rendered the way the
+  Requirements tab renders it: markdown, with each opening action verb
+  emphasized by uni-theme's text/emphasize-verbs.html. Used by mbc/req
+  and mbc/expect so the counselor guide's official text reads the same
+  as the requirements page. Param: the text (string). Returns HTML. */ -}}
+{{- return partial "text/emphasize-verbs.html" (dict "html" (partial "text/render.html" (dict "text" . "text_format" "markdown"))) -}}

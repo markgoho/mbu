@@ -15,7 +15,7 @@ A written plan with all five parts, then a conversation with you about it.
 - **9d** how each resource helps reach the goal
 - **9e** expected costs and a total; rough estimates are fine
 
-Ask: "Which part of your plan is most likely to slip? If your budget came in at half, what would you cut?"
+**Ask:** "Which part of your plan is most likely to slip? If your budget came in at half, what would you cut?"
 {{< /mbc/expect >}}
 
 ## Situations

@@ -20,19 +20,19 @@ All six parts, each discussed with you.
 
 Each with an example from a site, app or game the Scout uses. The example can be made up; it has to fit the word.
 
-Ask: "Is a weak password a vulnerability, a threat or an exploit?"
+**Ask:** "Is a weak password a vulnerability, a threat or an exploit?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.b" >}}
 One kind of malware: how it gets in, what it does, and the harm it causes. Ransomware, for example, arrives in an attachment, locks the files, and demands payment to unlock them.
 
-Ask: "How would you know if this was on your computer?"
+**Ask:** "How would you know if this was on your computer?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
 Two risks, each with a way to reduce or avoid it. For example, someone on the same network reading what isn't encrypted (use sites with HTTPS, a VPN, or the phone's own data), or a fake network with a real-sounding name (check the name with staff, and don't join open networks automatically).
 
-Ask: "What would you not do on the coffee shop's Wi-Fi?"
+**Ask:** "What would you not do on the coffee shop's Wi-Fi?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.d" >}}
@@ -41,7 +41,7 @@ Ask: "What would you not do on the coffee shop's Wi-Fi?"
 - **Signs:** urgency, a sender or link that doesn't match, requests for passwords or codes, offers too good to be true
 - **What to do:** don't click or reply, check through the real site or app, tell an adult or report it, and warn others it went to
 
-Ask: "Show me a message you'd be suspicious of. What gives it away?"
+**Ask:** "Show me a message you'd be suspicious of. What gives it away?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.e" >}}
@@ -49,20 +49,22 @@ One option, the Scout's choice.
 
 - **4e1:** what happened, how it happened as far as the reports say, and the consequences for the victims. "As far as the reports say" is fine.
 - **4e2:** how cybersecurity was shown and how realistic the Scout thinks it was, with an example. Any book or film the parent approved.
+
+**Ask:** "What would you have done if it happened to you?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.f" >}}
-A list of the Scout's own accounts, apps, devices and networks: every way someone could get at their information. A dozen or more lines is typical. A list that's only "phone, laptop" is thin.
+A list of the Scout's own accounts, apps, devices and networks: every way someone could get at their information. There's no set count: a younger Scout's list is shorter. If it stops at "phone, laptop", ask about accounts, games and the home network.
 
-Ask: "Which item on your list worries you most? Why?"
+**Ask:** "Which item on your list worries you most? Why?"
 {{< /mbc/expect >}}
 
 ## Situations
 
 {{< mbc/qa >}}
-The Scout wants to hand you the 4f list | Look at it together, then give it back. You don't need a copy, and it may name accounts and devices.
-The incident is years old | 4e1 says recent. Ask for one from the last year or two; there are plenty.
-The film is rated beyond what you'd show | The requirement leaves the choice to the parent. Don't second-guess it.
-The 4b answer only names the malware | Ask "How does it get onto a computer, and then what?" 4b asks how it works and the harm it causes.
-The Scout shows a real phishing email | Fine. Ask them not to click anything in it while showing you.
+4b: The answer only names the malware | Ask "How does it get onto a computer, and then what?" 4b asks how it works and the harm it causes.
+4d: The Scout shows a real phishing email | Fine. Ask them not to click anything in it while showing you.
+4e1: The incident is clearly old news | 4e1 says recent. Ask for a newer one; don't set a cutoff.
+4e2: The film is rated beyond what you'd show | The requirement leaves the choice to the parent. Don't second-guess it.
+4f: The Scout wants to hand you the list | Look at it together, then give it back. You don't need a copy, and it may name accounts and devices.
 {{< /mbc/qa >}}

@@ -13,10 +13,12 @@ The second clock in the badge. The diary has to be kept **day by day** across a 
 {{< mbc/expect path="8" >}}
 A real week, kept day by day, then reviewed with you.
 
+- **8a** a written list for the coming week, ranked by importance to the Scout
+- **8b** a seven-day schedule with the set activities, and every task from the list placed between them
 - **8c** an entry for each of the seven days, saying when each task was done against when it was planned
 - **8d** a review of the list, the schedule and the diary with you: when the schedule worked and when it didn't, and what they might do differently next time
 
-Ask: "Which day went the way you planned? What pushed a task off its day?"
+**Ask:** "Which day went the way you planned? What pushed a task off its day?"
 {{< /mbc/expect >}}
 
 ## Situations
