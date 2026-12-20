@@ -27,6 +27,12 @@ Personal Management is required for Eagle, so the 13 weeks often decide when a S
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Personal Management guide](/merit-badges/personal-management/guide/).
 
+## Watch-outs
+
+- **Never one-on-one.** In person or online, a parent, another adult or the Scout's buddy is present, and an adult is copied on every message (7.0.3.1).
+- **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
+- **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
+
 ## The two clocks
 
 {{< mbc/split >}}
@@ -71,8 +77,3 @@ Big words, thin understanding (4–7) | Ask for an example: "Say you put $100 in
 - **A quiet or nervous Scout.** Let them write a few lines first, then talk you through them. Give them the questions a day ahead.
 - **An older Scout.** The bar to sign off is the same. The conversation can go further: "What would a car, college or a first job change in your next budget?" Don't make the sign-off depend on it.
 - **A Scout with special needs.** Requirements can't be changed, but how an answer reaches you often isn't fixed: an explanation can be spoken, written or typed, and a discussion can lean on notes or other aids (10.1.2.0). Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.
-
-## Watch-outs
-
-- **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
-- **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
