@@ -2,10 +2,14 @@
 title: "Personal Management counselor guide"
 linkTitle: "Counselor guide"
 description: "How to plan around the 13-week budget, what to look for in each requirement, and the judgment calls that come up."
-type: counselors
+layout: guide
+group_title: "Getting Started"
+crumb: "Counselor guide"
+counselor: true
 badge: personal-management
 cascade:
-  type: counselors
+  layout: guide
+  counselor: true
   badge: personal-management
 ---
 

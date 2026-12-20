@@ -1,6 +1,7 @@
 ---
-title: "Requirement 2: The 13-week budget"
-linkTitle: "2. The 13-week budget"
+title: "The 13-week budget"
+group_title: "Money"
+req_number: "2"
 description: "What a Scout has to show for the budget, the records and the comparison, and what you can't add."
 weight: 2
 ---

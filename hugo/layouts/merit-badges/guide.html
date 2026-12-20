@@ -8,8 +8,13 @@
   {{ $json := index hugo.Data "merit-badges" $slug }}
   {{ $navInfo := partial "drg/resolve-nav.html" . }}
   {{ $badgeName := .Params.badge_name | default (strings.TrimSuffix " Merit Badge" $badgePage.Title) }}
-  {{ $printPage := .Site.GetPage (printf "%sprint/" .CurrentSection.RelPermalink) }}
-  {{ $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" "guide") }}
+  {{/* The same layout serves a badge's counselor guide (counselor/,
+    front matter `counselor: true`): its own tab and accent, the mbc/*
+    shortcode styles, and no print version. */}}
+  {{ $isCounselor := .Params.counselor }}
+  {{ $printPage := cond $isCounselor nil (.Site.GetPage (printf "%sprint/" .CurrentSection.RelPermalink)) }}
+  {{ $tabs := partial "award-tabs.html" (dict "award" $badgePage "active" (cond $isCounselor "counselor" "guide")) }}
+  {{ if $isCounselor }}{{ partial "mbc/style.html" . }}{{ end }}
 
   {{/* Where this page sits in the guide, shown with Previous / Next so
     the page head keeps the same shape on every tab. */}}
@@ -27,7 +32,7 @@
     {{ partial "page-head.html" (dict
       "page" .
       "title" $badgeName
-      "accent" "Guide"
+      "accent" (cond $isCounselor "Counselor guide" "Guide")
       "flag" $flag
       "tabs" $tabs
       "tabs_label" $badgeName)
