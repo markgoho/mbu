@@ -5,33 +5,32 @@ req_number: "8"
 description: "A to-do list, a seven-day schedule, a diary of that week, and a review with you."
 weight: 8
 ---
-
 The second clock in the badge. The diary has to be kept **day by day** across a real week, so this can't be finished in one sitting.
 
-{{< mbc/req path="8" >}}
+**You can't ask for:** a week that went to plan, a schedule on paper (a phone calendar is fine), or your own order of importance.
 
-**You can't ask for:** a week that went to plan, a schedule on paper (a phone calendar is fine), or your own order of importance. The list is ranked by what matters to the Scout.
+{{< mbc/expect path="8" children="false" >}}
+A real week: planned, kept day by day, then reviewed with you.
+{{< /mbc/expect >}}
 
-## 8a–8c. The list, the schedule, the diary
+{{< mbc/expect path="8.a" >}}
+A list for the coming week, ranked by what matters to the Scout.
+{{< /mbc/expect >}}
 
-{{< mbc/card title="Met when…" >}}
-- **8a** the list covers the coming week, ranked by what matters to the Scout
-- **8b** the schedule shows set activities, and when each task will happen between them
-- **8c** the diary has an entry for each of the seven days, and says when each task was done against when it was planned
-{{< /mbc/card >}}
+{{< mbc/expect path="8.b" >}}
+The set activities, and when each task will happen between them.
+{{< /mbc/expect >}}
 
-## 8d. The review
+{{< mbc/expect path="8.c" >}}
+An entry for each of the seven days, saying when each task was done against when it was planned.
+{{< /mbc/expect >}}
 
-{{< mbc/card title="Met when the Scout has…" >}}
-- reviewed the list, the schedule and the diary with you: when the schedule worked and when it didn't
-- discussed what they might do differently next time
-{{< /mbc/card >}}
+{{< mbc/expect path="8.d" >}}
+- A review of the list, the schedule and the diary with you: when the schedule worked and when it didn't
+- What they might do differently next time
 
-### Questions that get the conversation going
-
-- "Which day went the way you planned?"
-- "What pushed a task off its day?"
-- "What would you schedule differently next week?"
+Ask: "Which day went the way you planned? What pushed a task off its day?"
+{{< /mbc/expect >}}
 
 ## Situations
 

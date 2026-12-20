@@ -5,31 +5,37 @@ req_number: "5"
 description: "What six investments are and how each works, from stocks to savings bonds."
 weight: 5
 ---
-
 For each of the six, the Scout says **what it is** and **how it works**. Both halves matter.
 
-{{< mbc/req path="5" >}}
+{{< mbc/expect path="5" children="false" >}}
+For each one, what it is and how it makes or keeps money, in the Scout's own words.
 
-{{< mbc/card title="Met when, for each one, the Scout can say…" >}}
-- what it is
-- how it makes or keeps money
-{{< /mbc/card >}}
+Ask: "If you had $1,000 you wouldn't need for ten years, where might it go? Why?"
+{{< /mbc/expect >}}
 
-## Questions that get the conversation going
+{{< mbc/expect path="5.a" >}}
+A small share of ownership in a company. Its value rises and falls with the company. Some pay dividends.
+{{< /mbc/expect >}}
 
-- "Where might someone keep money they don't need this month? Where do you keep yours?"
-- "If you had $1,000 you wouldn't need for ten years, where might it go? Why?"
+{{< mbc/expect path="5.b" >}}
+Many people's money pooled to buy a mix of investments, picked by a manager or following an index. It spreads out risk.
+{{< /mbc/expect >}}
 
-## What understanding sounds like
+{{< mbc/expect path="5.c" >}}
+Pays money to your family when you die. Some policies (whole life) also build a cash value over time, which is why it's on this list.
+{{< /mbc/expect >}}
 
-{{< mbc/qa >}}
-5a. Common stocks | A small share of ownership in a company. Value rises and falls with the company. Some pay dividends.
-5b. Mutual funds | Many people's money pooled to buy a mix of investments, picked by a manager or following an index. It spreads out risk.
-5c. Life insurance | Pays money to your family when you die. Some policies (whole life) also build a cash value over time, which is why it appears on this list.
-5d. Certificate of deposit | Money left at a bank for a set time at a set rate. Taking it out early costs a penalty.
-5e. Savings account | Money kept at a bank, easy to withdraw, earning a little interest.
-5f. U.S. savings bond | A loan to the federal government that pays interest.
-{{< /mbc/qa >}}
+{{< mbc/expect path="5.d" >}}
+Money left at a bank for a set time at a set rate. Taking it out early costs a penalty.
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="5.e" >}}
+Money kept at a bank, easy to withdraw, earning a little interest.
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="5.f" >}}
+A loan to the federal government that pays interest.
+{{< /mbc/expect >}}
 
 ## Situations
 

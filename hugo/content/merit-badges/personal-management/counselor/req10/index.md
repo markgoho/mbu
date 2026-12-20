@@ -5,20 +5,21 @@ req_number: "10"
 description: "One career the Scout might want: what it takes to get there, what that costs, and how to pay for it."
 weight: 10
 ---
-
 The career doesn't have to be a commitment. The requirement says one the Scout **might** want to enter.
 
-{{< mbc/req path="10" >}}
+{{< mbc/expect path="10.a" >}}
+One career, and a discussion with you of the qualifications, education, skills and experience it needs.
 
-{{< mbc/card title="Met when the Scout has…" >}}
-- **10a** discussed the qualifications, education, skills and experience the career needs
-- **10b** explained what preparing for it might cost, how to prepare for those costs, and how to cover a shortfall
-{{< /mbc/card >}}
+Ask: "Who do you know who does this job? How did they get there?"
+{{< /mbc/expect >}}
 
-## Questions that get the conversation going
+{{< mbc/expect path="10.b" >}}
+- What preparing for it might cost
+- How to prepare for those costs
+- How to cover a shortfall: savings, work, scholarships, financial aid or loans (loans tie back to 7)
 
-- "Who do you know who does this job? How did they get there?"
-- "What would you do if it cost twice what you expect?"
+Ask: "What would you do if it cost twice what you expect?"
+{{< /mbc/expect >}}
 
 ## Situations
 
@@ -26,5 +27,4 @@ The career doesn't have to be a commitment. The requirement says one the Scout *
 The Scout can't pick a career | Ask what they enjoy, help them name two or three careers close to it, and let the Scout choose. Any one career will do.
 A career that needs no college | Fine. Training, tools, licenses and certifications are costs too. The requirement's examples are only examples.
 The costs are guesses | Ask where the numbers came from. A rough figure from a school's website or a person in that job is fine.
-Covering a shortfall | Any workable plan meets it: savings, work, scholarships, financial aid or loans. Loans tie back to 7.
 {{< /mbc/qa >}}

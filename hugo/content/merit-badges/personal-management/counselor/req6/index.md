@@ -5,24 +5,33 @@ req_number: "6"
 description: "Why people buy auto, health, home or renter's, and life insurance, and how each works."
 weight: 6
 ---
-
 For each type, the Scout says **why people buy it** and **how it works**.
 
-{{< mbc/req path="6" >}}
+{{< mbc/expect path="6" children="false" >}}
+For each type, what it protects against and how it works: you pay a premium, and the insurer pays a claim.
 
-{{< mbc/card title="Met when, for each type, the Scout can say…" >}}
-- what it protects against
-- how it works: paying a premium, and the insurer paying a claim
-{{< /mbc/card >}}
+Ask: "Why would someone pay every month for something they hope never to use?"
+{{< /mbc/expect >}}
 
-For **6d**, the Scout also needs the difference: term life covers a set number of years. Whole life lasts for life and builds a cash value.
+{{< mbc/expect path="6.a" >}}
+It pays for damage and injuries after a crash, including to other people.
+{{< /mbc/expect >}}
 
-## Questions that get the conversation going
+{{< mbc/expect path="6.b" >}}
+It helps pay doctor and hospital bills that could be too big for a family to pay alone.
+{{< /mbc/expect >}}
 
-- "What's the most expensive thing that could go wrong for a family in a year?"
-- "Why would someone pay every month for something they hope never to use?"
+{{< mbc/expect path="6.c" >}}
+Either one meets it. Both cover belongings, and liability if someone is hurt at your place. Homeowner's also covers the building.
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="6.d" >}}
+Both pay the family when the insured person dies, and the difference: term life covers a set number of years; whole life lasts for life and builds a cash value.
+{{< /mbc/expect >}}
 
 ## Words that come up
+
+The Scout doesn't need these words, but most good explanations use them.
 
 {{< mbc/qa >}}
 Premium | What you pay for the coverage, often monthly.
@@ -31,12 +40,9 @@ Claim | Asking the insurer to pay for a loss.
 Coverage | What the policy pays for, and how much.
 {{< /mbc/qa >}}
 
-The Scout doesn't need these words, but most good explanations use them.
-
 ## Situations
 
 {{< mbc/qa >}}
 "You have to have car insurance" | True in most states, but that's not the whole answer. Ask what it pays for after a crash.
 The Scout asks what their family should buy | Don't advise. You're judging the explanation, not the family's coverage.
-Renter's or homeowner's | 6c names them as one type, so either one meets it. Both cover belongings and liability if someone is hurt at your place; homeowner's also covers the building.
 {{< /mbc/qa >}}
