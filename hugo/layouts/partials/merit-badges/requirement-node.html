@@ -13,7 +13,7 @@
   Recursion is ours, not the theme's: req-card.html renders children
   itself, but it needs them already mapped, so this partial walks the
   tree to build nested node dicts. The children-variant dispatch
-  (rail/chips/options) and the per-sibling-group "all titles or none"
+  (rail/options) and the per-sibling-group "all titles or none"
   title suppression are both curation decisions over THIS badge's own
   data (subrequirement_mode, a DRG guide lookup), so they live here too,
   one level up from each child -- see req-children.html's old comment
@@ -45,7 +45,7 @@
   inherited_guide    - the nearest ancestor's own resolved guide Page,
                         or "". A subrequirement with none of its own
                         offers this instead -- see req-guide-fragment.html.
-  variant            - "rail" | "chips" | "options": the variant THIS
+  variant            - "rail" | "options": the variant THIS
                         node is rendered inside (chosen by the parent
                         that's calling us for one of its children).
                         Only meaningful at depth > 1.
@@ -121,16 +121,19 @@
     period ("1.a" -> "a.", "5.b.1" -> "1."), regardless of depth: the
     parent directly above already carries the rest of the path's
     context. Named-option slugs ("beef-cattle") render bare, with no
-    period. Chips and options never show the period -- see
-    req-child-item.html's chips/ring branches, which read as words or a
-    ring label rather than a list marker. */}}
+    period. Options never show the period -- see req-child-item.html's
+    ring branch, which reads as a ring label rather than a list marker.
+    A roman numeral ("ii", "iv") is a list marker, not a slug, even
+    though it is more than one letter: treated as a slug, 6.b.ii lost
+    the ring its sibling 6.b.i kept. */}}
   {{ $segments := split $req.path "." }}
   {{ $ownSegment := index $segments (sub (len $segments) 1) }}
   {{ $nonDigits := findRE "[^0-9]" $req.req_id }}
-  {{ $isSlug := and (gt (len $req.req_id) 1) $nonDigits }}
+  {{ $isRoman := findRE "^(x{0,3})(ix|iv|v?i{0,3})$" $req.req_id }}
+  {{ $isSlug := and (gt (len $req.req_id) 1) $nonDigits (not $isRoman) }}
   {{ $bare := cond $isSlug $req.req_id $ownSegment }}
   {{ $withPeriod := cond $isSlug $req.req_id (printf "%s." $ownSegment) }}
-  {{ $marker = cond (in (slice "chips" "options") $variant) $bare $withPeriod }}
+  {{ $marker = cond (eq $variant "options") $bare $withPeriod }}
 
   {{/* Roman numerals and multi-digit numbers still fit a ring; slugs
     don't. */}}
@@ -160,56 +163,43 @@
   {{ end }}
 {{ end }}
 
-{{/* Dispatch this requirement's own subrequirements to one of three
-  renderings -- precedence top to bottom, first match wins:
-  1. mode.type == "select"                   -> options
-  2. every child is a leaf AND avg text < 60 -> chips
-  3. otherwise                               -> rail
+{{/* Dispatch this requirement's own subrequirements to one of two
+  renderings:
+  1. mode.type == "select" -> options
+  2. otherwise             -> rail
+  The theme's third variant, chips, is never chosen: deciding it from
+  text length put sentence-like tasks ("Explain the concept of fire.")
+  in pills beside sibling requirements that rendered as rows, so the
+  same kind of item looked different from one requirement to the next.
   CARD CHROME ONLY EXISTS AT DEPTH 1 (req-card.html), so this dispatch
   runs the same way regardless of this node's own depth. */}}
 {{ $children := slice }}
 {{ $childVariant := "rail" }}
 {{ if $req.subrequirements }}
   {{ $mode := $req.subrequirement_mode }}
-  {{ $anyChildHasChildren := false }}
-  {{ $totalLen := 0 }}
-  {{ range $req.subrequirements }}
-    {{ if .subrequirements }}
-      {{ $anyChildHasChildren = true }}
-    {{ end }}
-    {{ $totalLen = add $totalLen (len .text) }}
-  {{ end }}
-  {{ $avgLen := div (mul $totalLen 1.0) (len $req.subrequirements) }}
-
   {{ if and $mode (eq $mode.type "select") }}
     {{ $childVariant = "options" }}
-  {{ else if and (not $anyChildHasChildren) (lt $avgLen 60.0) }}
-    {{ $childVariant = "chips" }}
   {{ end }}
 
   {{/* Child titles are all-or-nothing PER GROUP -- a group with some
     titled and some untitled items reads as broken/missing data, so
     titles are resolved once for the whole group here and suppressed
     for everyone unless every child resolves one. A resolved title is
-    also dropped when it merely echoes the child's own verbatim text.
-    Chips never show a title, so they skip the lookup entirely. */}}
+    also dropped when it merely echoes the child's own verbatim text. */}}
   {{ $childLookups := slice }}
-  {{ $allHaveTitles := ne $childVariant "chips" }}
+  {{ $allHaveTitles := true }}
   {{ range $req.subrequirements }}
-    {{ $childLookup := dict }}
-    {{ if ne $childVariant "chips" }}
-      {{ $childLookup = partial "merit-badges/req-guide-lookup.html" (dict "guide" $guide "path" .path "children" .subrequirements) }}
-      {{ $childTitle := $childLookup.title }}
-      {{ if $childTitle }}
-        {{ $normTitle := trim (replaceRE "[^a-z0-9]+" " " (lower $childTitle)) " " }}
-        {{ $normText := trim (replaceRE "[^a-z0-9]+" " " (lower .text)) " " }}
-        {{ if eq $normTitle $normText }}
-          {{ $childLookup = merge $childLookup (dict "title" "") }}
-        {{ end }}
+    {{ $childLookup := partial "merit-badges/req-guide-lookup.html" (dict "guide" $guide "path" .path "children" .subrequirements) }}
+    {{ $childTitle := $childLookup.title }}
+    {{ if $childTitle }}
+      {{ $normTitle := trim (replaceRE "[^a-z0-9]+" " " (lower $childTitle)) " " }}
+      {{ $normText := trim (replaceRE "[^a-z0-9]+" " " (lower .text)) " " }}
+      {{ if eq $normTitle $normText }}
+        {{ $childLookup = merge $childLookup (dict "title" "") }}
       {{ end }}
-      {{ if not $childLookup.title }}
-        {{ $allHaveTitles = false }}
-      {{ end }}
+    {{ end }}
+    {{ if not $childLookup.title }}
+      {{ $allHaveTitles = false }}
     {{ end }}
     {{ $childLookups = $childLookups | append $childLookup }}
   {{ end }}
