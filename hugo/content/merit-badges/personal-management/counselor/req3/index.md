@@ -8,24 +8,57 @@ weight: 3
 
 This is the most personal requirement in the badge. There are no right answers, only honest ones.
 
-{{< mbc/req path="3" >}}
+{{< mbc/expect path="3" children="false" >}}
+A conversation with you about **five** of the eight. The Scout picks which. All eight is fine, but you can't require more than five.
+{{< /mbc/expect >}}
 
-{{< mbc/card title="Met when the Scout has…" >}}
-discussed **five** of the eight topics with you.
-{{< /mbc/card >}}
+{{< mbc/expect path="3.a" >}}
+The Scout names a feeling and a moment. Any honest feeling counts.
 
-Two of the topics ask for more than an opinion. **3c** includes explaining buyer's remorse, and **3g** includes explaining the purpose of charitable giving.
+Ask: "How did you feel the last time someone gave you money? What did you do with it?"
+{{< /mbc/expect >}}
 
-## Questions that get the conversation going
+{{< mbc/expect path="3.b" >}}
+Whether having money with them changes how they spend, with an example.
 
-- **3a** Receiving money: "How did you feel the last time someone gave you money? What did you do with it?"
-- **3b** Money on hand: "Do you spend more when you have cash in your pocket, or less?"
-- **3c** Something new: "What did you buy that you were excited about? How did you feel about it three months later? What do people mean by buyer's remorse?"
-- **3d** Hunger: "What ends up in the cart when you shop hungry? How is that different from when you're not?"
-- **3e** Advertising: "What did you buy because of an ad? Was it as good as the ad said?"
-- **3f** A savings account: "What happens to money in a savings account while it sits there?"
-- **3g** Charitable giving: "Why do people give money away? What do you think about it?"
-- **3h** Doing better: "What's one thing you'd change about how you handle money?"
+Ask: "Do you spend more when you have cash in your pocket, or less?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.c" >}}
+How they felt about something new when they bought it and some time later, and what buyer's remorse is, in their own words.
+
+Ask: "What did you buy that you were excited about? How did you feel about it three months later?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.d" >}}
+How hunger changes what they buy, with an example.
+
+Ask: "What ends up in the cart when you shop hungry?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.e" >}}
+Something bought after an ad, and whether it did what the ad said.
+
+Ask: "What did you buy because of an ad? Was it as good as the ad said?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.f" >}}
+That money in a savings account is kept safe and earns interest.
+
+Ask: "What happens to money in a savings account while it sits there?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.g" >}}
+Why people give to charity, and what the Scout thinks about it. Not a donation, and not what the family gives.
+
+Ask: "Why do people give money away? What do you think about it?"
+{{< /mbc/expect >}}
+
+{{< mbc/expect path="3.h" >}}
+One thing they could do to manage money better.
+
+Ask: "What's one thing you'd change about how you handle money?"
+{{< /mbc/expect >}}
 
 ## Situations
 

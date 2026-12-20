@@ -10,31 +10,23 @@ Nothing gets bought. The Scout plans how the family **would** save for something
 
 **You can't ask for:** the purchase itself, the family's real income or savings, or a particular form or worksheet.
 
-## 1a. The item
+{{< mbc/expect path="1.a" >}}
+Any item the family would call a major expense. "Major" is relative to the family: a refrigerator, a used car or a family trip all work. Ask "Would your family call this a big expense?"
+{{< /mbc/expect >}}
 
-{{< mbc/req path="1.a" >}}
+{{< mbc/expect path="1.b" >}}
+- A written plan for saving toward the item
+- **1b1** discussed with you
+- **1b2** discussed with the family
+- **1b3** a discussion of how other family needs fit around it
+{{< /mbc/expect >}}
 
-"Major" is relative to the family. A refrigerator, a used car or a family trip all work. Ask "Would your family call this a big expense?"
+{{< mbc/expect path="1.c" >}}
+A written strategy that:
 
-## 1b. The savings plan
-
-{{< mbc/req path="1.b" >}}
-
-{{< mbc/card title="Met when the Scout has…" >}}
-- a written plan for saving toward the item
-- **1b1** discussed it with you
-- **1b2** discussed it with the family
-- **1b3** discussed how other family needs fit around it
-{{< /mbc/card >}}
-
-## 1c. The shopping strategy
-
-{{< mbc/req path="1.c" >}}
-
-{{< mbc/card title="Met when the written strategy…" >}}
 - **1c1** judges quality from a consumer publication or rating system
-- **1c2** shows comparison shopping for the best price, with prices from at least two different sources, and considers sales or coupons, alternatives, buying used, and waiting for a sale
-{{< /mbc/card >}}
+- **1c2** shows comparison shopping, with prices from at least two different sources, and considers sales or coupons, alternatives, buying used, and waiting for a sale
+{{< /mbc/expect >}}
 
 ## Situations
 

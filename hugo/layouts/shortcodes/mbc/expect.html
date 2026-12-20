@@ -1,0 +1,26 @@
+{{- /* One requirement beside what's reasonable to expect for it, in one
+  block, so a counselor reads the official words and the bar together
+  and can compare requirement by requirement. Side by side when there's
+  room, stacked on a phone.
+
+  Params: path ("3.a"), children (optional, "false" to leave a stem's
+  sub-requirements out when each gets its own block), badge (optional).
+  Inner: the expectation, Markdown. */ -}}
+{{- $r := partial "mbc/req-lookup.html" (dict "page" .Page "path" (.Get "path") "badge" (.Get "badge")) -}}
+<div class="mbc-pair">
+  <div class="mbc-pair__req">
+    <span class="mbc-pair__num">{{ $r.label }}.</span>
+    <div class="mbc-pair__text">
+      {{ $r.text | markdownify }}
+      {{- if ne (.Get "children") "false" }}{{ with $r.children }}
+      <ol class="mbc-req-children">
+        {{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ .text | markdownify }}</li>{{ end }}
+      </ol>
+      {{- end }}{{ end }}
+    </div>
+  </div>
+  <div class="mbc-pair__expect">
+    <p class="mbc-pair__label">Reasonable to expect</p>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+</div>
