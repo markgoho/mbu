@@ -12,7 +12,9 @@
     page's images.json (ADR 0001). */ -}}
 {{- $id := .Get "src" -}}
 {{- $alt := .Get "alt" -}}
-{{- $maxWidth := 800 -}}
+{{- /* The prose tile runs the page width (uni-theme e3a931a), so serve up
+  to the generated size, 1344px. */ -}}
+{{- $maxWidth := 1344 -}}
 {{- $sizes := printf "(max-width: %dpx) 100vw, %dpx" $maxWidth $maxWidth -}}
 {{- $local := or (.Page.Resources.GetMatch (printf "images/%s.png" $id)) (.Page.Resources.GetMatch (printf "images/%s.jpg" $id)) -}}
 <figure class="req-illustration">
