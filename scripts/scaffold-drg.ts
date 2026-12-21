@@ -1,5 +1,6 @@
 import { $ } from "bun";
 import { join } from "node:path";
+import { numberToPath } from "./lib/requirement-quotes.ts";
 
 type Resource = {
   title: string;
@@ -652,12 +653,17 @@ function buildRequirementShortcodeBlock({
     requirement.is_option === true
       ? extractOptionLabel({ text: requirement.text })
       : undefined;
-  const openingLine =
-    optionLabel === undefined
-      ? `{{< drg/requirement number="${requirementNumber}" >}}`
-      : `{{< drg/requirement number="${requirementNumber}" option="${optionLabel}" >}}`;
-
-  return [openingLine, requirement.text, "{{< /drg/requirement >}}"].join("\n");
+  // Self-closed: the text comes from the badge data through mbu's
+  // drg/requirement-source.html hook (#392). req_path only when the
+  // number does not convert to the path.
+  const attributes = [
+    `number="${requirementNumber}"`,
+    ...(numberToPath(requirementNumber) === requirement.path
+      ? []
+      : [`req_path="${requirement.path}"`]),
+    ...(optionLabel === undefined ? [] : [`option="${optionLabel}"`]),
+  ];
+  return `{{< drg/requirement ${attributes.join(" ")} />}}`;
 }
 
 function buildRequirementDisplayShortcodeBlock({

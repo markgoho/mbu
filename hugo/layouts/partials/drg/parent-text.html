@@ -13,11 +13,8 @@
 {{- $parentText := "" -}}
 {{- if gt (len $parts) 1 -}}
   {{- $parentPath := delimit (first (sub (len $parts) 1) $parts) "." -}}
-  {{- $badgePage := .page.CurrentSection.Parent | default .page.Parent -}}
-  {{- with $badgePage -}}
-    {{- with index hugo.Data "merit-badges" .File.ContentBaseName -}}
-      {{- $parentText = partial "drg/find-requirement-text.html" (dict "requirements" .requirements "path" $parentPath) -}}
-    {{- end -}}
+  {{- with partial "drg/badge-requirements.html" .page -}}
+    {{- $parentText = partial "drg/find-requirement-text.html" (dict "requirements" . "path" $parentPath) -}}
   {{- end -}}
 {{- end -}}
 {{- return $parentText -}}

@@ -173,9 +173,7 @@ Requirements with multiple sub-parts (a, b, c) can be **separate pages** or **co
 Many top-level requirements have vague umbrella text like "Do the following:" or "Explain the following:" that only makes sense when accompanied by the list of sub-requirements. When a page displays such an umbrella requirement via the `drg/requirement` shortcode, **always add a brief intro paragraph immediately after the shortcode** that lists what topics the page covers (as a bulleted list or short narrative). This orients the reader and prevents the page from opening with a confusing standalone phrase. Example:
 
 ```markdown
-{{</* drg/requirement number="4" */>}}
-Explain the following:
-{{</* /drg/requirement */>}}
+{{</* drg/requirement number="4" / */>}}
 
 This requirement covers four topics that every archer needs to understand:
 
@@ -391,12 +389,10 @@ Structure:
 - `req6-{option-slug}.md` or `req6a.md` — Option overview page
 - additional child pages when the option contains nested requirements (for example `req2a1.md`, `req2a1a.md`)
 
-On each option overview page, use the `option` parameter on the `drg/requirement` shortcode:
+On each option overview page, use the `option` parameter on the `drg/requirement` shortcode. Named-option numbers do not convert to a data path, so add `req_path`:
 
 ```markdown
-{{</* drg/requirement number="6" option="Dairy Option" */>}}
-Complete ONE of the following options:
-{{</* /drg/requirement */>}}
+{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Dairy Option" / */>}}
 ```
 
 This renders as "6. Complete ONE of the following options: **Dairy Option**" so the reader immediately knows which option they are viewing. The overview page (`req6.md`) should NOT use the `option` parameter.
@@ -520,12 +516,10 @@ next_title: "{Next Page Title}"
 
 **Content structure:**
 
-1. **Requirement text** — Exact text from `data.json`, displayed via shortcode:
+1. **Requirement text** — Self-closed shortcode; the text comes from the badge data:
 
    ```markdown
-   {{</* drg/requirement number="{N}{letter}" */>}}
-   {exact requirement text}
-   {{</* /drg/requirement */>}}
+   {{</* drg/requirement number="{N}{letter}" / */>}}
    ```
 
 2. **Educational content** — 500–1500 words teaching what the Scout needs to know. Content strategy depends on requirement type:
@@ -619,13 +613,9 @@ The shortcode list below is exhaustive for DRG writing guidance in this skill. D
 Use these Hugo shortcodes throughout the guide:
 
 ```markdown
-{{</* drg/requirement number="1a" */>}}
-Exact requirement text here.
-{{</* /drg/requirement */>}}
+{{</* drg/requirement number="1a" / */>}}
 
-{{</* drg/requirement number="6" option="Dairy Option" */>}}
-Complete ONE of the following options:
-{{</* /drg/requirement */>}}
+{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Dairy Option" / */>}}
 
 {{</* drg/safety-first */>}}
 Safety content here. Direct, authoritative, 2–5 sentences.
@@ -907,7 +897,7 @@ Before considering a requirement page done, ask:
 Requirements for writing:
 
 - Keep all prose specific to the badge.
-- Use exact requirement wording inside `drg/requirement` shortcodes.
+- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Write text inside the shortcode only as a deliberate override, such as a merged parent-and-child label.
 - Match the page structure to the parent-requirement pattern you identified in Phase 1B:
   - **umbrella parent** → brief orienting intro, then child sections or child pages
   - **hybrid parent** → teach the parent's standalone content first, then move into child sections, then add a short synthesis or bridge
@@ -988,7 +978,7 @@ Work page-by-page and turn scaffold placeholders into complete Scout-friendly co
 Requirements for writing:
 
 - Keep all prose specific to the badge.
-- Use exact requirement wording inside `drg/requirement` shortcodes.
+- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Write text inside the shortcode only as a deliberate override, such as a merged parent-and-child label.
 - Match the page structure to the parent-requirement pattern you identified in Phase 1B:
   - **umbrella parent** → brief orienting intro, then child sections or child pages
   - **hybrid parent** → teach the parent's standalone content first, then move into child sections, then add a short synthesis or bridge
