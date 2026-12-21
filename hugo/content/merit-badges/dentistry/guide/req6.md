@@ -19,9 +19,7 @@ Read through all five before choosing.
 
 ## Option a — Build a Model Tooth and Demonstrate Brushing
 
-{{< drg/requirement number="6a" >}}
-Make a model tooth out of soap, clay, papier-mâché, or wax. Using a string and a large hand brush, show your troop or a school class proper tooth-brushing and flossing procedures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This is a teaching demonstration — you build an oversized tooth model and use it to show proper brushing and flossing techniques to an audience.
 
@@ -132,9 +130,7 @@ For each ad, note:
 
 ## Option d — Write a Feature Story
 
-{{< drg/requirement number="6d" >}}
-Write a feature story for your school newspaper on the proper care of teeth and gums. Include in your story how the use of tobacco products can negatively affect a person's oral health.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 A feature story is longer and more engaging than a news article. It tells a story, uses quotes, and draws the reader in with an interesting angle.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4b/"
 next_title: "Showing How a Building Stands"
 ---
 
-{{< drg/requirement number="4a" >}}
-Architectural Model. Design and build a model of a house to a scale of 1⁄4" = 1'0" (1:48 scale). Begin by creating floor plans and elevations. Include windows, doors, and structural elements. Discuss with your counselor the materials you intend to use, the amount of detail required, outside treatment (finish, shrubbery, walks, etc.), and color selections. You may choose to 3D print elements or use laser-cut parts based on using computer design. Present both your design and final model to your counselor for evaluation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 An architectural model is your chance to think like both a designer and a storyteller. A good house model does not just show walls and a roof. It helps your counselor understand how the house is organized, what the outside feels like, and how carefully you can turn two-dimensional drawings into a clean three-dimensional object.
 

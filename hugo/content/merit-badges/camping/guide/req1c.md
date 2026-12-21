@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req2/"
 next_title: "Leave No Trace & Outdoor Code"
 ---
 
-{{< drg/requirement number="1c" >}}
-Show that you know first aid for and how to prevent injuries or illnesses that could occur while camping, including hypothermia, frostbite, heat reactions, dehydration, altitude sickness, insect stings, tick bites, snakebite, blisters, hyperventilation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This requirement covers ten specific conditions you might encounter while camping. For each one, you need to know two things: how to prevent it and how to treat it. Let's walk through them all.
 

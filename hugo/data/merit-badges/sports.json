@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Sports.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,12 +16,40 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely risks you may encounter while participating in sports and what you should do to anticipate, help prevent, mitigate, and respond to these risks."
+          "text": "Explain to your counselor the most likely risks you may encounter while participating in sports and what you should do to anticipate, prevent, mitigate, and respond to those risks.",
+          "resources": [
+            {
+              "title": "Sports Injuries and Prevention (video)",
+              "url": "https://youtu.be/rBntW8FmLvo"
+            },
+            {
+              "title": "Preventing Sports Injuries in Children (video)",
+              "url": "https://youtu.be/WAne1NJJSCY"
+            },
+            {
+              "title": "Safety Tips - Popular Sports (video)",
+              "url": "https://youtu.be/NAcMyn5Vsfc"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Show that you know first aid or understand the treatment for injuries that could occur while participating in sports, including sprains; strains; muscle cramps; contusions; abrasions; blisters; dehydration; heat reactions; fractures; injured teeth; head, neck, and back injuries; and concussions."
+          "text": "Show that you know first aid or understand the treatment for injuries that could occur while participating in sports, including sprains; strains; muscle cramps; contusions; abrasions; blisters; dehydration; heat reactions; fractures; injured teeth; head, neck, and back injuries; and concussions.",
+          "resources": [
+            {
+              "title": "Strains, Tears, and Sprains (video)",
+              "url": "https://youtu.be/hPfXdZLEeNc"
+            },
+            {
+              "title": "First Aid for Fractures (video)",
+              "url": "https://youtu.be/E23pgdfFFlw"
+            },
+            {
+              "title": "Dehydration (video)",
+              "url": "https://youtu.be/KahsIEbFROI"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -36,17 +64,35 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "The importance of the physical exam"
+          "text": "The importance of the physical exam",
+          "resources": [
+            {
+              "title": "Annual Physical Exam (website)",
+              "url": "https://www.scouting.org/health-and-safety/ahmr/"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "The importance of maintaining good health habits for life (such as exercising regularly), and how the use of tobacco products, alcohol, and other harmful substances can negatively affect your health and your performance in sports activities"
+          "text": "The importance of maintaining good health habits for life (such as exercising regularly), and how the use of tobacco products, alcohol, and other harmful substances can negatively affect your health and your performance in sports activities",
+          "resources": [
+            {
+              "title": "Benefits of Playing Sports (video)",
+              "url": "https://youtu.be/hmFQqjMF_f0"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "The importance of maintaining a healthy diet"
+          "text": "The importance of maintaining a healthy diet",
+          "resources": [
+            {
+              "title": "How To Manage Your Mood With Food (video)",
+              "url": "https://youtu.be/CSHO9VdVRfg"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -61,22 +107,46 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "The importance of warming up and cooling down"
+          "text": "The importance of warming up and cooling down",
+          "resources": [
+            {
+              "title": "Stretching and Warming Up (video)",
+              "url": "https://youtu.be/XeEIoGMldyc"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "The importance of weight training"
+          "text": "The importance of weight training",
+          "resources": [
+            {
+              "title": "Benefits of Strength Training (website)",
+              "url": "https://www.uhhospitals.org/blog/articles/2024/01/the-benefits-of-strength-training-for-young-athletes"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "What an amateur athlete is and the differences between an amateur and a professional athlete"
+          "text": "What an amateur athlete is and the differences between an amateur and a professional athlete",
+          "resources": [
+            {
+              "title": "What Is an Amateur (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Sports/amateur_vs_professional.pdf"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "3.d",
-          "text": "The attributes (qualities) of a good sport, the importance of sportsmanship, and the traits of a good team leader and player who exhibits Scout spirit on and off the playing field"
+          "text": "The attributes (qualities) of a good sport, the importance of sportsmanship, and the traits of a good team leader and player who exhibits Scout spirit on and off the playing field",
+          "resources": [
+            {
+              "title": "What Is Good Sportsmanship? (video)",
+              "url": "https://youtu.be/KoDu2FpU57c"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -86,7 +156,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Select TWO of the following sports and discuss with your counselor how you will complete the requirements in 5(a) through 5(h) for each sport: badminton, baseball, basketball, bowling, cross-country, diving, field hockey, flag football, flag team, golf, gymnastics, ice hockey, lacrosse, soccer, softball, spirit/cheerleading, swimming, tackle football, table tennis, tennis, track and field, volleyball, water polo, and/or wrestling. Your counselor may approve in advance other recognized sports, but not any sport that is prohibited by Scouting America. The sports you choose must include regular practice sessions and at least four structured, officiated, scored games, meets, or contests against other competitive individuals or organized teams during the period of participation."
+      "text": "Select TWO of the following sports and discuss with your counselor how you will complete the requirements in 5(a) through 5(h) for each sport: badminton, baseball, basketball, bowling, cross-country, diving, field hockey, flag football, flag team, golf, gymnastics, ice hockey, lacrosse, soccer, softball, spirit/cheerleading, swimming, table tennis, tackle football, tennis, track and field, volleyball, water polo, and/or wrestling. Your counselor may approve in advance other recognized sports, but not any sport that is prohibited by Scouting America. The sports you choose must include regular practice sessions and at least four structured, officiated, scored games, meets, or contests against other competitive individuals or organized teams during the period of participation."
     },
     {
       "req_id": "5",
@@ -96,12 +166,32 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "With guidance from your counselor, establish a suitable personal training program that you will follow throughout your competition season (or for three months)."
+          "text": "With guidance from your counselor, establish a suitable personal training program that you will follow throughout your competition season (or for three months).",
+          "resources": [
+            {
+              "title": "How To PUSH UP (video)",
+              "url": "https://youtu.be/x-bWOeFFQvk"
+            },
+            {
+              "title": "How To PULL UP (video)",
+              "url": "https://youtu.be/eSPO3E7Qoy4"
+            },
+            {
+              "title": "How To SQUAT (video)",
+              "url": "https://youtu.be/GD2F5sqsK1o?"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Create a chart or other tracking system, and document your training, practice, and development during this time."
+          "text": "Create a chart or other tracking system, and document your training, practice, and development during this time.",
+          "resources": [
+            {
+              "title": "7 Powerful Journaling Ideas for Youth Sports Athletes (website)",
+              "url": "https://isport360.com/7-powerful-journaling-ideas-for-youth-sports-athletes/"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -111,17 +201,67 @@
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "List and describe the equipment needed for each sport, including protective equipment and any specialized clothing."
+          "text": "List and describe the equipment needed for each sport, including protective equipment and any specialized clothing.",
+          "resources": [
+            {
+              "title": "Equipment Needed To Play Various Sports (website)",
+              "url": "https://www.spookynooksports.com/blog/manheim/equipment-needed-to-play-sports"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "5.e",
-          "text": "List and explain the rules and proper etiquette of each sport."
+          "text": "List and explain the rules and proper etiquette of each sport.",
+          "resources": [
+            {
+              "title": "Rules of Basketball (video)",
+              "url": "https://youtu.be/oyjYgmsM00Q"
+            },
+            {
+              "title": "How To Play Golf (video)",
+              "url": "https://youtu.be/99nN7WWNF1Q"
+            },
+            {
+              "title": "Rules of Soccer (video)",
+              "url": "https://youtu.be/nT5qyrxoqsA"
+            },
+            {
+              "title": "How To Participate in Cheerleading Competitions (video)",
+              "url": "https://youtu.be/MgzNVaubBNM"
+            },
+            {
+              "title": "Baseball Basics (video)",
+              "url": "https://youtu.be/daiZtbGFdDM"
+            },
+            {
+              "title": "Rules of Fencing (video)",
+              "url": "https://youtu.be/Q6-aH-op4g4"
+            },
+            {
+              "title": "American Football Rules (video)",
+              "url": "https://youtu.be/OFiDged4Z2s"
+            },
+            {
+              "title": "How To Play Volleyball (video)",
+              "url": "https://youtu.be/907TGg-CXYc"
+            },
+            {
+              "title": "Rules of Ice Hockey (video)",
+              "url": "https://youtu.be/H_70vAiyyXM?si=nSUq-mVrpdq-trgs"
+            }
+          ]
         },
         {
           "req_id": "f",
           "path": "5.f",
-          "text": "Draw and explain a diagram of the playing area for each sport."
+          "text": "Draw and explain a diagram of the playing area for each sport.",
+          "resources": [
+            {
+              "title": "Fields of Play for Various Sports (website)",
+              "url": "https://pioneerathletics.com/painting-fields/field-diagrams"
+            }
+          ]
         },
         {
           "req_id": "g",
@@ -146,12 +286,28 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Identify three career opportunities that would use skills and knowledge related to a sport. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career."
+          "text": "Identify three career opportunities that would use skills and knowledge related to a sport. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+          "resources": [
+            {
+              "title": "Sports Jobs for Non-Athletes (video)",
+              "url": "https://youtu.be/--HEntd1wcQ"
+            },
+            {
+              "title": "Career Advice for Pro Athletes (video)",
+              "url": "https://youtu.be/OQipQaPyfvY"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Identify how you might use skills and knowledge related to a sport to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this."
+          "text": "Identify how you might use skills and knowledge related to a sport to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.",
+          "resources": [
+            {
+              "title": "What Happens When You Start Eating Healthy? (video)",
+              "url": "https://youtu.be/3DM3_ocFy0U"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

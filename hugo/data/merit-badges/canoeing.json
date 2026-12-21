@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Canoeing.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,17 +16,75 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Review with your counselor the most likely hazards you may encounter while participating in canoeing activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards."
+          "text": "Review with your counselor the most likely hazards you may encounter while participating in canoeing activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
+          "resources": [
+            {
+              "title": "Canoe Trip Risks (website)",
+              "url": "https://boundarywaters.com/ely-minnesota-outfitter/canoe-trip-risks/"
+            },
+            {
+              "title": "Canoe Safety (video)",
+              "url": "https://youtu.be/bNlnEOblxLw"
+            },
+            {
+              "title": "Golden Rules of Canoeing | How To Stay Safe on the Water (video)",
+              "url": "https://youtu.be/a6Qy5sVRCtk"
+            },
+            {
+              "title": "Safety on Wilderness Canoe Trips (website)",
+              "url": "https://www.bendingbranches.com/blogs/resources/round-up-of-our-best-canoeing-safety-topics"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while canoeing: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, and strains."
+          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while canoeing: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, and strains.",
+          "resources": [
+            {
+              "title": "How To Prevent and Treat Blisters (website)",
+              "url": "https://paddlingmag.com/skills/how-to-prevent-and-treat-blisters/"
+            },
+            {
+              "title": "Cold Water Shock—How To Deal With Cold Water Shock (video)",
+              "url": "https://youtu.be/rH3gZuSr6Y8"
+            },
+            {
+              "title": "Cold Water Paddling Safely (video)",
+              "url": "https://youtu.be/pS0EeinLd3Y"
+            },
+            {
+              "title": "What Happens If You Don't Drink Enough Water (video)",
+              "url": "https://youtu.be/EmNieKLjmH4"
+            },
+            {
+              "title": "Great Ways To Beat the Heat and Avoid Heat-Related Illness on the Water (website)",
+              "url": "https://paddling.com/learn/great-ways-to-beat-the-heat-and-avoid-heat-related-illness-on-the-water"
+            },
+            {
+              "title": "What To Do if You Are Overheated After a Paddling This Summer? (website)",
+              "url": "https://paddling.com/learn/what-to-do-if-you-are-overheated-after-a-paddling-this-summer"
+            },
+            {
+              "title": "What Causes Sunburns (video)",
+              "url": "https://youtu.be/9aFm087_XWg"
+            },
+            {
+              "title": "Sprain Care With RICE Method (video)",
+              "url": "https://youtu.be/z1gbB_peVDQ"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Discuss the Scouting America Safety Afloat policy. Tell how it applies to canoeing activities."
+          "text": "Discuss the Scouting America Safety Afloat policy. Tell how it applies to canoeing activities.",
+          "resources": [
+            {
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,12 +104,36 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Name and point out the major parts of a canoe."
+          "text": "Name and point out the major parts of a canoe.",
+          "resources": [
+            {
+              "title": "Basic Canoe Parts Identified (video)",
+              "url": "https://youtu.be/qSGd6m-BOLM"
+            },
+            {
+              "title": "The Parts of a Canoe (video)",
+              "url": "https://youtu.be/MqnFm-O7A5c"
+            },
+            {
+              "title": "Parts of a Canoe (video)",
+              "url": "https://youtu.be/yKg7UPmhv1w"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Describe how the length and shape of a canoe affect its performance."
+          "text": "Describe how the length and shape of a canoe affect its performance.",
+          "resources": [
+            {
+              "title": "How To Choose the Right Canoe | Comparing Length, Width and Hull Shape (video)",
+              "url": "https://youtu.be/PbBOp8PZiCg"
+            },
+            {
+              "title": "Canoe Design Features and How They Affect Performance (video)",
+              "url": "https://youtu.be/nrZjyCH9zpA"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -66,7 +148,13 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Name and point out the parts of a paddle."
+          "text": "Name and point out the parts of a paddle.",
+          "resources": [
+            {
+              "title": "Parts of a Canoe Paddle Explained (video)",
+              "url": "https://youtu.be/4KSwa6J3Jfw"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -86,7 +174,17 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Review with your counselor the characteristics of life jackets most appropriate for canoeing and tell why a life jacket must always be worn while paddling."
+          "text": "Review with your counselor the characteristics of life jackets most appropriate for canoeing and tell why a life jacket must always be worn while paddling.",
+          "resources": [
+            {
+              "title": "How To Pick & Fit a PFD (video)",
+              "url": "https://youtu.be/aFn7vB-ZHv8"
+            },
+            {
+              "title": "How To Choose the Right Life Jacket (website)",
+              "url": "https://www.nrs.com/learn/choose-the-right-life-jacket"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -96,7 +194,17 @@
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Review the importance of safety and rescue equipment such as a sound signal device, extra paddle, sponge, bailer, bilge pump, rescue sling, ropes, and throw bag."
+          "text": "Review the importance of safety and rescue equipment such as a sound signal device, extra paddle, sponge, bailer, bilge pump, rescue sling, ropes, and throw bag.",
+          "resources": [
+            {
+              "title": "Essential Safety Gear for Canoeing (video)",
+              "url": "https://youtu.be/fq6BvQTP9f0"
+            },
+            {
+              "title": "13 Pieces of Essential Safety Equipment for WW Canoeing (website)",
+              "url": "https://paddling.com/learn/13-pieces-of-essential-safety-equipment-for-ww-canoeing"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -106,7 +214,21 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Review with your counselor the general care and maintenance of canoes, paddles, and other canoeing equipment."
+      "text": "Review with your counselor the general care and maintenance of canoes, paddles, and other canoeing equipment.",
+      "resources": [
+        {
+          "title": "How To Check, Clean, and Dry Your Canoe (video)",
+          "url": "https://youtu.be/A_-5fP3pYGo"
+        },
+        {
+          "title": "Canoe Care and Maintenance (video)",
+          "url": "https://youtu.be/FPVAU5cpj88&t=25"
+        },
+        {
+          "title": "How To Care for an Ultralight Canoe (video)",
+          "url": "https://youtu.be/GIyZORTIbxw"
+        }
+      ]
     },
     {
       "req_id": "7",
@@ -116,7 +238,13 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Safely carry and launch the canoe from a dock or shore (both, if possible)."
+          "text": "Safely carry and launch the canoe from a dock or shore (both, if possible).",
+          "resources": [
+            {
+              "title": "How To Get Into and Out of a Canoe Smoothly and Safely (video)",
+              "url": "https://youtu.be/6xRWA9S0LEM"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -126,12 +254,24 @@
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Demonstrate kneeling and sitting positions in a canoe and explain the proper use for each position."
+          "text": "Demonstrate kneeling and sitting positions in a canoe and explain the proper use for each position.",
+          "resources": [
+            {
+              "title": "Should You Kneel or Sit in a Canoe? (video)",
+              "url": "https://youtu.be/5lyRGXJsaGA&t=20"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Change places while afloat in the canoe."
+          "text": "Change places while afloat in the canoe.",
+          "resources": [
+            {
+              "title": "How To Switch Places in a Canoe (video)",
+              "url": "https://youtu.be/GpBezA6dh5w"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -146,22 +286,62 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Safely exit the canoe in deep water without losing contact with the canoe. Reenter the canoe with the assistance of the other paddler without capsizing the boat."
+          "text": "Safely exit the canoe in deep water without losing contact with the canoe. Reenter the canoe with the assistance of the other paddler without capsizing the boat.",
+          "resources": [
+            {
+              "title": "Getting Into a Canoe From Deep Water (video)",
+              "url": "https://youtu.be/KAbv8CTZ8T0"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Safely perform a controlled capsize of the canoe and demonstrate how staying with a capsized canoe will support both paddlers."
+          "text": "Safely perform a controlled capsize of the canoe and demonstrate how staying with a capsized canoe will support both paddlers.",
+          "resources": [
+            {
+              "title": "How To Deal With a Flipped Canoe | Canoe Rescue Techniques (video)",
+              "url": "https://youtu.be/g3SR1WoDAt0"
+            },
+            {
+              "title": "Capistrano Flip, Canoe Solo Self Rescue (video)",
+              "url": "https://youtu.be/GVXZFwHvfCE"
+            },
+            {
+              "title": "Capsizing a Canoe: What To Do if It Happens to You (website)",
+              "url": "https://www.boat-ed.com/blog/capsizing-a-canoe-what-to-do/"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Swim, tow, or push a swamped canoe 50 feet to shallow water. In the shallow water, empty the swamped canoe and reenter it."
+          "text": "Swim, tow, or push a swamped canoe 50 feet to shallow water. In the shallow water, empty the swamped canoe and reenter it.",
+          "resources": [
+            {
+              "title": "Rescue a Swamped Canoe With the Capistrano Flip (website)",
+              "url": "https://paddlingmag.com/skills/strokes-techniques/capistrano-flip-rescue-swamped-canoe/"
+            },
+            {
+              "title": "Unswamp a Canoe (video)",
+              "url": "https://youtu.be/I8nMtYnshrg"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "In deep water, rescue a swamped canoe and its paddlers. After checking that those in the water do not need immediate assistance, empty the swamped canoe and help the paddlers safely reenter their boat without capsizing."
+          "text": "In deep water, rescue a swamped canoe and its paddlers. After checking that those in the water do not need immediate assistance, empty the swamped canoe and help the paddlers safely reenter their boat without capsizing.",
+          "resources": [
+            {
+              "title": "Canoe Deep Water Rescue (video)",
+              "url": "https://youtu.be/Z_CEeqea41k"
+            },
+            {
+              "title": "Open Canoe to Open Canoe Rescue (video)",
+              "url": "https://youtu.be/0vcuykiqmYc"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -171,7 +351,17 @@
         {
           "req_id": "f",
           "path": "8.f",
-          "text": "Using a rescue (throw) bag from shore, lay the line within 3 feet of a conscious swimmer 30 feet away. Show how to repack the bag when done."
+          "text": "Using a rescue (throw) bag from shore, lay the line within 3 feet of a conscious swimmer 30 feet away. Show how to repack the bag when done.",
+          "resources": [
+            {
+              "title": "Swiftwater Rescue—Throw Bag Toss (video)",
+              "url": "https://youtu.be/c-0MRc8_QJQ"
+            },
+            {
+              "title": "Water Rescue: Throw Bags (video)",
+              "url": "https://youtu.be/eX_39_6PTOE"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -182,11 +372,23 @@
       "req_id": "9",
       "path": "9",
       "text": "With a companion, using a properly equipped canoe to demonstrate the following tandem maneuvers while paddling in unison on opposite sides and without changing sides. Each paddler must demonstrate these maneuvers in both the bow and stern and on both sides of the canoe while maintaining trim and balance of the canoe:",
+      "resources": [
+        {
+          "title": "3 Golden Rules of Canoeing Technique (video)",
+          "url": "https://youtu.be/ecStrF15o-4&t=12"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Pivot (spin) the canoe 180&deg; (half circle) to the right from a stationary position, stop, and return to the starting position by pivoting to the left using draw and pushaway strokes or using forward and reverse sweeps staying within 2 boat lengths of the starting position."
+          "text": "Pivot (spin) the canoe 180° (half circle) to the right from a stationary position, stop, and return to the starting position by pivoting to the left using draw and pushaway strokes or using forward and reverse sweeps staying within 2 boat lengths of the starting position.",
+          "resources": [
+            {
+              "title": "Pivot Turns—Maneuvering a Canoe (video)",
+              "url": "https://youtu.be/Ytf5LMCkKwk"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -201,22 +403,48 @@
         {
           "req_id": "d",
           "path": "9.d",
-          "text": "While in the stern position and without assistance from the bow paddler, paddle in a straight line 15-20 boat lengths using an appropriate steering stroke, e.g., the J-stroke or thumb-down rudder stroke with or without a stern pry."
+          "text": "While in the stern position and without assistance from the bow paddler, paddle in a straight line 15-20 boat lengths using an appropriate steering stroke, e.g., the J-stroke or thumb-down rudder stroke with or without a stern pry.",
+          "resources": [
+            {
+              "title": "How To Do a J-Stroke—Canoe Technique (video)",
+              "url": "https://youtu.be/kSOu0jyuqN8&t=23"
+            },
+            {
+              "title": "Canoe tips with Chris Brain—The J stroke (video)",
+              "url": "https://youtu.be/YpAB5p0ot5g"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "9.e",
-          "text": "Move the canoe in a straight line 15-20 boat lengths with the bow paddler using as necessary the forward stroke, draw stroke or forward sweep and the stern paddler using an appropriate steering stroke, e.g., the J-stroke or thumbdown rudder stroke with or without a stern pry."
+          "text": "Move the canoe in a straight line 15-20 boat lengths with the bow paddler using as necessary the forward stroke, draw stroke or forward sweep and the stern paddler using an appropriate steering stroke, e.g., the J-stroke or thumb-down rudder stroke with or without a stern pry.",
+          "resources": [
+            {
+              "title": "Tandem Canoe Basics (video)",
+              "url": "https://youtu.be/rjdlF7Cnr3E"
+            },
+            {
+              "title": "How To Paddle a Tandem Canoe (video)",
+              "url": "https://youtu.be/aDaqvoIJD-A"
+            }
+          ]
         },
         {
           "req_id": "f",
           "path": "9.f",
-          "text": "While maintaining forward motion, turn the canoe 90&deg; in an arc to the right in 5-10 boat lengths with the bow paddler using as necessary either the draw stroke or forward sweep and the stern paddler using only the forward stroke. Repeat the maneuver turning the canoe 90&deg; to the left."
+          "text": "While maintaining forward motion, turn the canoe 90° in an arc to the right in 5-10 boat lengths with the bow paddler using as necessary either the draw stroke or forward sweep and the stern paddler using only the forward stroke. Repeat the maneuver turning the canoe 90° to the left."
         },
         {
           "req_id": "g",
           "path": "9.g",
-          "text": "Move the canoe backwards in a straight line 3-4 boat lengths using as necessary the back stroke, reverse sweep or draw stroke in the bow or the stern."
+          "text": "Move the canoe backwards in a straight line 3-4 boat lengths using as necessary the back stroke, reverse sweep or draw stroke in the bow or the stern.",
+          "resources": [
+            {
+              "title": "Canoeing—How To Paddle Straight Back (video)",
+              "url": "https://youtu.be/48ihzYwWn1w"
+            }
+          ]
         },
         {
           "req_id": "h",

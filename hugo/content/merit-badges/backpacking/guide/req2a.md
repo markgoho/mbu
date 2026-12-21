@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req2b/"
 next_title: "Reducing Pack Weight"
 ---
 
-{{< drg/requirement number="2a" >}}
-List 10 items that are essential to be carried on any backpacking trek and explain why each item is necessary.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 When you are deep in the backcountry, the gear in your pack is your lifeline. Forgetting a critical item could mean going thirsty, getting lost, or spending a cold night without shelter. The items below form the foundation of every backpacker's gear list — the things you should never leave home without.
 

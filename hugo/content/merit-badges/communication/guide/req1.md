@@ -55,21 +55,13 @@ The average American teenager spends over seven hours per day on screens — not
 
 {{< drg/requirement number="1b" />}}
 
-{{< drg/requirement number="1b.1" >}}
-Obtain information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b.1" req_path="1.b.1" />}}
 
-{{< drg/requirement number="1b.2" >}}
-Be persuaded.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b.2" req_path="1.b.2" />}}
 
-{{< drg/requirement number="1b.3" >}}
-Appreciate or enjoy something.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b.3" req_path="1.b.3" />}}
 
-{{< drg/requirement number="1b.4" >}}
-Understand someone's feelings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b.4" req_path="1.b.4" />}}
 
 This option focuses on the **listening** side of communication. Over three days, you will pay close attention to the different reasons you listen.
 

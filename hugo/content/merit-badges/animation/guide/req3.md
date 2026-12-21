@@ -10,7 +10,7 @@ next_title: "Studio Tour"
 ---
 
 {{< drg/requirement number="3" >}}
-With your counselor's approval, choose two animation techniques and do the following for each:
+Projects. With your counselor's approval, choose two animation techniques and do the following for each:
 
 1. Plan your animation using thumbnail sketches and/or layout drawings either on paper or using an animation software program.
 2. Create the animation.

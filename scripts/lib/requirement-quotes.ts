@@ -15,6 +15,10 @@ export interface DataRequirement {
  * missing: self-closed, but no data at its path: renders nothing.
  * option: keeps its own text and has option=: a curated option label,
  * an explicit override that is never compared or emptied.
+ * extends: keeps its own text, which contains the data's text: a
+ * curated override (a child list inlined after an umbrella parent, or
+ * a parent's verb merged into a child label). Drift in the data's
+ * wording breaks the containment and turns it into differs.
  * match / differs: the quote keeps its own text, equal to / unlike the
  * data. no-path / unmapped: the quote keeps its own text and has no data
  * to compare (path not in the data / number does not convert).
@@ -23,6 +27,7 @@ export type QuoteStatus =
   | "from-data"
   | "missing"
   | "option"
+  | "extends"
   | "match"
   | "differs"
   | "no-path"
@@ -75,6 +80,13 @@ function findText(
   return undefined;
 }
 
+/** The copy has text of its own beyond the data's, which it contains. */
+function extendsData(inner: string, dataText: string): boolean {
+  const copy = normalize(inner).toLowerCase();
+  const data = normalize(dataText).toLowerCase();
+  return data !== "" && copy.length > data.length && copy.includes(data);
+}
+
 function classify(
   attributes: string,
   inner: string | undefined,
@@ -100,7 +112,9 @@ function classify(
         ? "no-path"
         : normalize(dataText) === normalize(inner)
           ? "match"
-          : "differs";
+          : extendsData(inner, dataText)
+            ? "extends"
+            : "differs";
   return { number, path, status };
 }
 
@@ -114,10 +128,25 @@ export function classifyQuotes(
   );
 }
 
+/** Paths of every requirement whose text reads the same as `text`. */
+function pathsWithText(
+  requirements: DataRequirement[],
+  text: string,
+): string[] {
+  return requirements.flatMap(requirement => [
+    ...(normalize(requirement.text) === normalize(text)
+      ? [requirement.path]
+      : []),
+    ...pathsWithText(requirement.subrequirements ?? [], text),
+  ]);
+}
+
 /**
  * The page with each matching quote self-closed, so its text comes from
- * the data through the drg/requirement-source.html hook. Other quotes
- * are left as written.
+ * the data through the drg/requirement-source.html hook. A quote with no
+ * usable path (unmapped, no-path) whose text reads the same as exactly
+ * one requirement gets that requirement's req_path and is self-closed
+ * too. Other quotes are left as written.
  */
 export function emptyMatchingQuotes(
   pageText: string,
@@ -125,9 +154,20 @@ export function emptyMatchingQuotes(
 ): string {
   return pageText.replace(
     QUOTE_PATTERN,
-    (whole: string, attributes: string, inner: string | undefined) =>
-      classify(attributes, inner, requirements).status === "match"
-        ? `{{< drg/requirement ${attributes.trimEnd()} />}}`
-        : whole,
+    (whole: string, attributes: string, inner: string | undefined) => {
+      const { status } = classify(attributes, inner, requirements);
+      if (status === "match") {
+        return `{{< drg/requirement ${attributes.trimEnd()} />}}`;
+      }
+      if ((status === "unmapped" || status === "no-path") && inner) {
+        const paths = pathsWithText(requirements, inner);
+        if (paths.length === 1) {
+          const kept = attributes.replace(/\s*\breq_path="[^"]*"/, "").trim();
+          const [numberAttribute = "", ...rest] = kept.split(/\s+(?=\w+=")/);
+          return `{{< drg/requirement ${[numberAttribute, `req_path="${paths[0]}"`, ...rest].join(" ")} />}}`;
+        }
+      }
+      return whole;
+    },
   );
 }

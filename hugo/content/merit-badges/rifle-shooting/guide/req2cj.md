@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ck/"
 next_title: "Clean a Muzzleloader Properly"
 ---
 
-{{< drg/requirement number="2cj" >}}
-Explain the basic safety rules for cleaning a muzzleloading rifle, and identify the materials needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cj" req_path="2.c.j" />}}
 
 Cleaning a muzzleloading rifle is more involved than cleaning a cartridge rifle and must be done promptly after each shooting session. Black powder fouling is corrosive and hygroscopic (it attracts moisture), which means a muzzleloader left uncleaned after firing will begin to corrode internally within hours.
 

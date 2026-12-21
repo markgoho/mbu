@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bc/"
 next_title: "Safe Storage and Handling"
 ---
 
-{{< drg/requirement number="2B-b" >}}
-Identify principal parts of muzzleloading shotguns and discuss how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-b" req_path="2.B.b" />}}
 
 A muzzleloading shotgun shares the same three major groups as a modern shotgun—stock, action, and barrel—but several parts are unique to the muzzleloading design.
 

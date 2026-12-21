@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req7/"
 next_title: "Execute & Track"
 ---
 
-{{< drg/requirement number="6" >}}
-Outline with your counselor a comprehensive 12-week physical fitness and nutrition program that you will complete based on your improvement goals and ability. The program must incorporate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is the blueprint for your transformation. Your 12-week program is a structured plan that combines all the fitness knowledge you have gathered into a concrete, week-by-week routine. You will design it with your counselor to make sure it is challenging enough to produce results — but realistic enough that you can actually complete it.
 

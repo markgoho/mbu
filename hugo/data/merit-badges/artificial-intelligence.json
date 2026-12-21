@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/artificial-intelligence/",
   "eagle_required": false,
   "category": "Physical Science",
-  "last_updated": "2026-03-30",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -20,7 +20,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Identify ten examples of how AI is currently used in everyday life."
+          "text": "Identify 10 examples of how AI is currently used in everyday life."
         },
         {
           "req_id": "b",
@@ -35,7 +35,7 @@
         {
           "req_id": "d",
           "path": "2.d",
-          "text": "Meet with your counselor and play ten rounds of the \"AI or Not?\" game to determine if the presented scenario utilizes AI. Discuss your answers."
+          "text": "Meet with your counselor and play 10 rounds of the \"AI or Not?\" game to determine if the presented scenario utilizes AI. Discuss your answers."
         },
         {
           "req_id": "e",
@@ -175,7 +175,7 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "With your counselor's approval, design a short lesson plan on AI and teach it to your patrol of a group of Scouts. The lesson should include an AI-generated age-appropriate explanation of AI, examples of how AI is used in both everyday life as well as in the workplace, and an interactive demonstration of how Scouts could utilize AI to assist them with a school assignment, Scouting activity, or rank advancement. Share information on the development process and teaching experience with your counselor."
+          "text": "With your counselor's approval, design a short lesson plan on AI and teach it to your patrol or a group of Scouts. The lesson should include an AI-generated age-appropriate explanation of AI, examples of how AI is used in both everyday life as well as in the workplace, and an interactive demonstration of how Scouts could utilize AI to assist them with a school assignment, Scouting activity, or rank advancement. Share information on the development process and teaching experience with your counselor."
         }
       ],
       "subrequirement_mode": {

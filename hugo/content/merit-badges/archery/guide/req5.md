@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req5-recurve-bow-or-longbow/"
 next_title: "Recurve Bow or Longbow"
 ---
 
-{{< drg/requirement number="5" >}}
-Working under the supervision of a certified USA Archery Level 1 Instructor or a certified long-term camp staff member (i.e., a National Camping School [NCS] Range Activities Director; or a Rangemaster over age 18 who is trained by a NCS Range Activities Director or by a USA Archery Level 1 Instructor), do ONE of the following Options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## Choose Your Path
 

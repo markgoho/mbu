@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req2b/"
 next_title: "Tooth Trauma & Mouth Guards"
 ---
 
-{{< drg/requirement number="2a" >}}
-Tell or write about what causes dental decay and gum disease. Tell how each of the following contributes to dental decay and gum disease: bacterial plaque, sugars, and acid.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Remember those plaque-prone zones you marked on your molar drawing in [Req 1](/merit-badges/dentistry/guide/req1/)? Now you are going to learn exactly what happens in those zones when plaque, sugar, and acid work together to attack your teeth.
 

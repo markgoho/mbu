@@ -17,9 +17,7 @@ This option covers barn design, equine history, horse terminology and color patt
 
 ## Requirement 6a — Horse Barn Design
 
-{{< drg/requirement number="6.horse.a" >}}
-Make a sketch of a useful saddle horse barn and exercise yard.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.horse.a" req_path="6.horse.a" />}}
 
 A well-designed horse barn keeps horses safe, healthy, and comfortable while making daily chores efficient for the caretaker. Your sketch should include:
 
@@ -46,9 +44,7 @@ Fire is the greatest threat to a horse barn. Store hay separately from the barn 
 
 ## Requirement 6b — History and Uses of Horses
 
-{{< drg/requirement number="6.horse.b" >}}
-Tell about the history of the horse and the benefits it has brought to people. Using the four breeds of horses you chose in requirement 1, discuss the different special uses of each breed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.horse.b" req_path="6.horse.b" />}}
 
 ### A Brief History
 
@@ -71,9 +67,7 @@ All modern Thoroughbred racehorses trace their ancestry back to just three found
 
 ## Requirement 6c — Horse Terminology
 
-{{< drg/requirement number="6.horse.c" >}}
-Define the following terms: mare, stallion, gelding, foal, colt, filly; mustang, quarter horse, draft horse, pacer, trotter; pinto, calico, palomino, roan, overo, and tobiano.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.horse.c" req_path="6.horse.c" />}}
 
 **Gender and age terms:**
 - **Mare** — A mature female horse (4 years or older).
@@ -100,9 +94,7 @@ Define the following terms: mare, stallion, gelding, foal, colt, filly; mustang,
 
 ## Requirement 6d — Visit a Horse Farm
 
-{{< drg/requirement number="6.horse.d" >}}
-Visit a horse farm. Describe what you saw and explain what you learned. If you cannot visit a horse farm, view a video from a breed association, or research the internet (with your parent or guardian's permission) for information on horses. Tell about your findings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.horse.d" req_path="6.horse.d" />}}
 
 {{< drg/checklist title="Questions to Ask During Your Visit" subtitle="Or research these topics online" >}}
 - What breeds are kept at this farm and for what purpose?
@@ -115,9 +107,7 @@ Visit a horse farm. Describe what you saw and explain what you learned. If you c
 
 ## Requirement 6e — Horse Feeding and Colic
 
-{{< drg/requirement number="6.horse.e" >}}
-Outline the proper feeding of a horse doing light work. Explain why the amount and kind of feed will change according to the kind of horse and the work it does. Describe what colic is, what can cause it, and its symptoms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.horse.e" req_path="6.horse.e" />}}
 
 ### Feeding a Horse Doing Light Work
 

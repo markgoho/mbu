@@ -73,9 +73,7 @@ Pay attention to behavior, not just appearance. An insect perched on a stem, one
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Make a scrapbook of the 20 insects you observe in 5(b) Include photographs, sketches, illustrations, and articles. Label each insect with its common and scientific names, where possible. Share your scrapbook with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Your scrapbook is the evidence that your observations were organized and thoughtful. It does not need to look fancy, but it does need to be clear. A strong scrapbook page for one insect usually includes a photo or sketch, the date and place observed, the common name, the scientific name if you can determine it, the insect order, and one or two notes about behavior or habitat.
 

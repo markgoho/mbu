@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ab/"
 next_title: "Safe Storage and Handling"
 ---
 
-{{< drg/requirement number="2A-a" >}}
-Identify and explain the principal parts of a shotgun, action types, and how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-a" req_path="2.A.a" />}}
 
 Every shotgun, regardless of action type, has three main groups of parts: the **stock**, the **action** (or receiver), and the **barrel**. Understanding these groups gives you the vocabulary to discuss any shotgun you encounter.
 

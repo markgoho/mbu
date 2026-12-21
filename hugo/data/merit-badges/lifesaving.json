@@ -7,12 +7,18 @@
   "category": "Public Service",
   "eagle_group": "emergency",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Before doing requirements 3 through 15, review with your counselor the principles of Safe Swim Defense."
+      "text": "Before doing requirements 3 through 15, review with your counselor the principles of Safe Swim Defense.",
+      "resources": [
+        {
+          "title": "3. Safe Area (video)",
+          "url": "https://player.vimeo.com/video/187987620"
+        }
+      ]
     },
     {
       "req_id": "2",
@@ -22,7 +28,13 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Earn the [Swimming merit badge](/merit-badges/swimming/)."
+          "text": "Earn the [Swimming merit badge](/merit-badges/swimming/).",
+          "resources": [
+            {
+              "title": "Swimming Merit Badge (website)",
+              "url": "https://www.scouting.org/merit-badges/swimming/"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -42,12 +54,24 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Common drowning situations and how to avoid them, such as unfenced residential pools, drop offs, river currents, rip currents, and medical emergencies."
+          "text": "Common drowning situations and how to avoid them, such as unfenced residential pools, drop offs, river currents, rip currents, and medical emergencies.",
+          "resources": [
+            {
+              "title": "Rip Current Survival Guide (website w/ video)",
+              "url": "https://www.noaa.gov/multimedia/video/video-heading-to-beach-see-our-rip-current-survival-guide-first"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "How to identify persons in the water who need assistance."
+          "text": "How to identify persons in the water who need assistance.",
+          "resources": [
+            {
+              "title": "Can You Spot a Person Drowning? (video)",
+              "url": "https://youtu.be/beNheoRRdKk"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -72,17 +96,39 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Demonstrate \"reaching\" rescues using various items such as arm, leg, towels, shirts, paddles, poles."
+      "text": "Demonstrate \"reaching\" rescues using various items such as arm, leg, towels, shirts, paddles, poles.",
+      "resources": [
+        {
+          "title": "Lifesaving Reaching Rescues—Arm (video)",
+          "url": "https://player.vimeo.com/video/187987272"
+        },
+        {
+          "title": "She Saved Someone From Drowning! More True Stories of Scouts in Action (video)",
+          "url": "https://youtu.be/SsHswwtUaIk"
+        }
+      ]
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Demonstrate \"throwing\" rescues using various items such as a line, ring buoy, rescue bag, and free-floating support. Successfully place at least one such aid within reach of a practice victim 25 feet from shore."
+      "text": "Demonstrate \"throwing\" rescues using various items such as a line, ring buoy, rescue bag, and free-floating support. Successfully place at least one such aid within reach of a practice victim 25 feet from shore.",
+      "resources": [
+        {
+          "title": "Throwing Rescues—Lifejacket (video)",
+          "url": "https://player.vimeo.com/video/187987276"
+        }
+      ]
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "With your counselor's approval, view in-person or on video a rowing rescue performed using a rowboat, canoe, kayak, or stand up paddleboard. Discuss with your counselor how effectively and efficiently the rescue was performed."
+      "text": "With your counselor's approval, view in-person or on video a rowing rescue performed using a rowboat, canoe, kayak, or stand up paddleboard. Discuss with your counselor how effectively and efficiently the rescue was performed.",
+      "resources": [
+        {
+          "title": "Their Kayak Capsized! A True Story of Scouts in Action (video)",
+          "url": "https://youtu.be/CCNtlv9kRYA"
+        }
+      ]
     },
     {
       "req_id": "7",
@@ -93,6 +139,16 @@
       "req_id": "8",
       "path": "8",
       "text": "Correctly demonstrate rescues of a conscious practice subject 30 feet from shore in deep water using two types of buoyant aids provided by your counselor. Use a proper entry and a strong approach stroke. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
+      "resources": [
+        {
+          "title": "He Saved His Grandma From Drowning! A True Story of Scouts in Action (video)",
+          "url": "https://youtu.be/PbRsD-ep2TM"
+        },
+        {
+          "title": "Entry—Stride Jump (video)",
+          "url": "https://player.vimeo.com/video/187987279"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -117,12 +173,28 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Discuss with your counselor the importance of avoiding contact with an active subject and demonstrate lead-and-wait techniques."
+      "text": "Discuss with your counselor the importance of avoiding contact with an active subject and demonstrate lead-and-wait techniques.",
+      "resources": [
+        {
+          "title": "Lead and Wait (video)",
+          "url": "https://player.vimeo.com/video/187987281"
+        },
+        {
+          "title": "Shout and Signal Rescue (video)",
+          "url": "https://youtu.be/HNZd-jBYN5g?si=W0aXzyW1dXBsXCxm"
+        }
+      ]
     },
     {
       "req_id": "11",
       "path": "11",
       "text": "Perform the following nonequipment rescues for a conscious practice subject 30 feet from shore. Begin in the water from a position near the subject. Speak to the subject to determine his or her condition and to provide instructions and encouragement.",
+      "resources": [
+        {
+          "title": "Active Swim Support (video)",
+          "url": "https://player.vimeo.com/video/187982620"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -142,7 +214,13 @@
     {
       "req_id": "12",
       "path": "12",
-      "text": "In deep water, show how to escape from a victim's grasp on your wrist. Repeat for front and rear holds about the head and shoulders."
+      "text": "In deep water, show how to escape from a victim's grasp on your wrist. Repeat for front and rear holds about the head and shoulders.",
+      "resources": [
+        {
+          "title": "Escape: Rear, Head, and Shoulder (video)",
+          "url": "https://player.vimeo.com/video/187987288"
+        }
+      ]
     },
     {
       "req_id": "13",
@@ -177,12 +255,24 @@
         {
           "req_id": "a",
           "path": "14.a",
-          "text": "Recover a 10-pound weight in 8 to 10 feet of water using a feetfirst surface dive."
+          "text": "Recover a 10-pound weight in 8 to 10 feet of water using a feetfirst surface dive.",
+          "resources": [
+            {
+              "title": "Feet First Surface Dive (video)",
+              "url": "https://youtu.be/Lp81Aki77_0"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "14.b",
-          "text": "Repeat using a headfirst surface dive."
+          "text": "Repeat using a headfirst surface dive.",
+          "resources": [
+            {
+              "title": "Head First Surface Dive (video)",
+              "url": "https://youtu.be/tajzE__-B-U"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -197,7 +287,17 @@
         {
           "req_id": "a",
           "path": "15.a",
-          "text": "Discuss the causes, signs, and symptoms of a spinal injury."
+          "text": "Discuss the causes, signs, and symptoms of a spinal injury.",
+          "resources": [
+            {
+              "title": "Head, Neck, and Spine Injuries (video)",
+              "url": "https://youtu.be/x-YYjkokQ6U"
+            },
+            {
+              "title": "Assessing a Head Injury (video)",
+              "url": "https://youtu.be/9hEjyLabTRE"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -218,6 +318,12 @@
       "req_id": "16",
       "path": "16",
       "text": "Demonstrate knowledge of resuscitation procedure:",
+      "resources": [
+        {
+          "title": "How To Perform CPR for a Drowning Victim (video)",
+          "url": "https://youtu.be/mnfhnyY-Udk"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -237,7 +343,13 @@
     {
       "req_id": "17",
       "path": "17",
-      "text": "With your counselor, discuss causes, prevention, and treatment of other injuries or illnesses that could occur while swimming or boating, including hypothermia, dehydration, heat-related illnesses, muscle cramps, sunburn, stings, and hyperventilation."
+      "text": "With your counselor, discuss causes, prevention, and treatment of other injuries or illnesses that could occur while swimming or boating, including hypothermia, dehydration, heat-related illnesses, muscle cramps, sunburn, stings, and hyperventilation.",
+      "resources": [
+        {
+          "title": "10 Common Summer Safety Emergencies (website)",
+          "url": "https://surefirecpr.com/emergency-tips/10-common-summer-safety-emergencies/"
+        }
+      ]
     }
   ]
 }

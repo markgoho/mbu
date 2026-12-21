@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Chemistry.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -172,7 +172,7 @@
           "text": "Design and conduct an experiment to compare at least two different types of waterproofing. Discuss with your counselor which one you would prefer to use on your tent and which one you would prefer to use on your boots, and why.",
           "resources": [
             {
-              "title": "Transforming Paper into a Waterproof Marvel (video)",
+              "title": "Transforming Paper Into a Waterproof Marvel (video)",
               "url": "https://www.youtube.com/shorts/s3fDbnfolCM"
             },
             {
@@ -182,6 +182,10 @@
             {
               "title": "Waterproofing Tent Seams (video)",
               "url": "https://youtu.be/UlHfbltn6hI"
+            },
+            {
+              "title": "How To Waterproof a Tent (video)",
+              "url": "https://youtu.be/XiLeIv7y0KE"
             }
           ]
         },

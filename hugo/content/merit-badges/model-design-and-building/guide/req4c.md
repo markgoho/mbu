@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4d/"
 next_title: "Motion with Simple Machines"
 ---
 
-{{< drg/requirement number="4c" >}}
-Process Model. Design and build a model showing the plumbing system of your house to a scale of 3 ⁄4" =1'0" (1:16 scale) or an agreed upon scale. Show hot and cold-water supply, all waste returns, and venting. After creating your plan, talk to your counselor about how to begin this model, and present the scale and the materials you will use. Build the model using appropriate materials such as tubing, straws, or printed parts. After completion, present your model to your counselor, and be prepared to discuss any problems you had building this model.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A process model helps people understand a system that is usually hidden behind walls. In a plumbing model, the goal is not to make a pretty miniature bathroom. The goal is to show where water enters, where it travels, how waste leaves, and how venting keeps the system working.
 

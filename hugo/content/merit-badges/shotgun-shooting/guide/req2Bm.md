@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req3/"
 next_title: "Pathways, Training, and Goals"
 ---
 
-{{< drg/requirement number="2B-m" >}}
-Shoot a moving target with a muzzleloading shotgun using the four fundamentals of firing a shot position, mount, vision, and movement. Shooting score required: Hit at least 5 out of 15 targets in each of two 15-target groups. The two groups need not be shot in consecutive order. A minimum of 30 shots must be fired. Shooting skill rules: Targets may be thrown by a hand trap, manual mechanical trap, or on any trap or skeet field. If using a hand trap or manual mechanical trap, the trap operator should be at least 5 feet to the right and 3 feet to the rear of the shooter. If throwing left-handed with a hand trap, the trap operator should be at least 5 feet to the left and 3 feet to the rear of the shooter. All targets should be thrown at a reasonable speed and in the same direction. Targets should be generally thrown so as to climb in the air after leaving the trap. Scores may be fired at any time, either in formal competition or in practice, but only under approved supervision and at an approved range as noted in the Scouting America National Range and Target Activities Manual. A 10 gauge or smaller muzzleloading rifle in appropriate size for the participant may be used. Matchlock, wheellock, or flintlock firearms are not approved. Standard clay targets customarily used for trap and skeet are to be used. On a standard trap field, the shooter should be positioned 8 yards behind the trap house. The trap should be set to throw only straightaway targets. If using a skeet field, shoot station 7 low house.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-m" req_path="2.B.m" />}}
 
 This is the scored shooting exercise for the muzzleloading option. The scoring standard and the four fundamentals are the same as Option A, but shooting a muzzleloader adds unique challenges: a longer lock time (the delay between pulling the trigger and the shot leaving the barrel), more recoil, and the need to reload between every shot.
 

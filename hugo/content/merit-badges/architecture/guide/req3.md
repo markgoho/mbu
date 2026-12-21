@@ -57,9 +57,7 @@ When looking at construction drawings, pay attention to the tiny notes and symbo
 
 ## Option B: Visit a Construction Site
 
-{{< drg/requirement number="3b" >}}
-With your parent or guardian's and counselor's permission and approval, arrange to meet with an architect at a construction site. Ask the architect to bring drawings that the builder uses to construct the building. While at the site, discuss why the different building materials being used were selected. Discuss how the different building materials and components are attached to each other during construction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 This option is the most hands-on. You get to see a building in the process of being built — with all the steel, concrete, and framing exposed before it gets covered up by walls and finishes.
 

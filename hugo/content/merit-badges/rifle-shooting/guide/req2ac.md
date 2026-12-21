@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ad/"
 next_title: "Misfire, Hangfire, and Squib Fire"
 ---
 
-{{< drg/requirement number="2ac" >}}
-Identify the two types of cartridges, their parts, and how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ac" req_path="2.a.c" />}}
 
 A modern rifle cartridge is a self-contained unit that holds everything needed to fire one shot. The two types differ in where their primer is located.
 

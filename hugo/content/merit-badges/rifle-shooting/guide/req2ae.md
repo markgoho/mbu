@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2af/"
 next_title: "Range Procedures and Commands"
 ---
 
-{{< drg/requirement number="2ae" >}}
-Explain and demonstrate the five fundamentals of shooting a rifle: aiming, breath control, hold control, trigger control, and follow-through.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ae" req_path="2.a.e" />}}
 
 Every accurate shot is the result of applying five fundamentals in sequence. A breakdown in any one of them opens the door to error. The good news is that all five can be practiced and improved—and a significant portion of that practice can happen without firing a single shot.
 

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Horsemanship.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -50,7 +50,7 @@
           "url": "https://youtu.be/y369q1jh8HQ"
         },
         {
-          "title": "Parts of a Horse (filled) (photo)",
+          "title": "Parts of a Horse (filled) (PDF)",
           "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Horsemanship/Parts%20of%20a%20Horse.jpg"
         },
         {
@@ -110,7 +110,7 @@
       "text": "Explain the importance of hoof care and why a horse might need to wear shoes.",
       "resources": [
         {
-          "title": "How to Clean Horse Hooves (video)",
+          "title": "How To Clean Horse Hooves (video)",
           "url": "https://youtu.be/whbZsicSv-k"
         }
       ]
@@ -125,7 +125,7 @@
           "url": "https://youtu.be/fdGhd2phEHs"
         },
         {
-          "title": "How to Groom a Horse (video)",
+          "title": "How To Groom a Horse (video)",
           "url": "https://youtu.be/9Leym8QeBM8"
         }
       ]
@@ -163,11 +163,11 @@
           "text": "Show how to properly saddle and bridle a horse.",
           "resources": [
             {
-              "title": "How to Saddle a Horse (video)",
+              "title": "How To Saddle a Horse (video)",
               "url": "https://youtu.be/MZHl9zBHD10"
             },
             {
-              "title": "How to Bridle a Horse (video)",
+              "title": "How To Bridle a Horse (video)",
               "url": "https://youtu.be/sI7A5aTFUnE"
             }
           ]
@@ -186,12 +186,24 @@
               "url": "https://youtu.be/p3T7tUwyNBg?si=Rnuup5QA8iw_DLlU"
             },
             {
-              "title": "How to Mount a Horse (video)",
+              "title": "How To Mount a Horse (video)",
               "url": "https://youtu.be/CafSxVC-1I8"
             },
             {
               "title": "How to Ride a Horse (video)",
               "url": "https://youtu.be/NC9Tr2hXfFk?si=-mIGi5Woskl7jBPn"
+            },
+            {
+              "title": "Using a Mounting Block and Adjusting Tack (video)",
+              "url": "https://youtu.be/a40XR220wd8"
+            },
+            {
+              "title": "Mounting and Dismounting a Horse (video)",
+              "url": "https://youtu.be/p3T7tUwyNBg"
+            },
+            {
+              "title": "How To Ride a Horse (video)",
+              "url": "https://youtu.be/NC9Tr2hXfFk"
             }
           ]
         }
@@ -206,7 +218,7 @@
       "text": "Explain and demonstrate how to approach and lead a horse safely from a stall, corral, or field and how to tie the horse securely.",
       "resources": [
         {
-          "title": "How to Lead a Horse (video)",
+          "title": "How To Lead a Horse (video)",
           "url": "https://youtu.be/AsP38UPNHvI"
         }
       ]
@@ -217,16 +229,20 @@
       "text": "On level ground, continuously do the following movements after safely mounting the horse. Do them correctly, at ease, and in harmony with the horse.",
       "resources": [
         {
-          "title": "How to Steer Your Horse (video)",
+          "title": "How To Steer Your Horse (video)",
           "url": "https://youtu.be/uZ_5lxUyCdw"
         },
         {
-          "title": "How to Ride a Horse (video)",
+          "title": "How To Ride a Horse (video)",
           "url": "https://youtu.be/fV7kuUrjutY"
         },
         {
           "title": "Riding Despite Physical Challenges (video)",
           "url": "https://youtu.be/oFy6FqQ_PXM?si=Qk7V2jJdKykcp9il"
+        },
+        {
+          "title": "Riding Despite Physical Challenges (video)",
+          "url": "https://youtu.be/oFy6FqQ_PXM"
         }
       ],
       "subrequirements": [
@@ -246,7 +262,7 @@
           "text": "Trot or jog the horse in a straight line for 60 feet.",
           "resources": [
             {
-              "title": "How to Trot a Horse (video)",
+              "title": "How To Trot a Horse (video)",
               "url": "https://youtu.be/-3CMZSbQRgg"
             }
           ]
@@ -268,7 +284,7 @@
           "text": "Halt straight.",
           "resources": [
             {
-              "title": "How to Stop Your Horse (video)",
+              "title": "How To Stop Your Horse (video)",
               "url": "https://youtu.be/GJ0Y_ZaCSmo"
             }
           ]
@@ -279,7 +295,7 @@
           "text": "Back up straight four paces.",
           "resources": [
             {
-              "title": "How to Back Up a Horse (video)",
+              "title": "How To Back Up a Horse (video)",
               "url": "https://youtu.be/aolJGYfOZI0"
             }
           ]

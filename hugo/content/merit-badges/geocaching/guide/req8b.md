@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req8c/"
 next_title: "Hide and Maintain a Cache"
 ---
 
-{{< drg/requirement number="8b" >}}
-Create a Scouting-related Travel Bug® that promotes one of the values of Scouting. "Release" your Travel Bug into a public geocache and, with your parent or guardian's permission, monitor its progress at www.geocaching.com for 30 days. Keep a log, and share this with your counselor at the end of the 30-day period.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A Travel Bug® turns geocaching into a long-distance story. Instead of finding one container and going home, you create a trackable item with a mission and then watch how other geocachers move it from place to place. This option is fun because it combines creativity, Scouting values, and recordkeeping.
 

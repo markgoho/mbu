@@ -17,9 +17,7 @@ This option covers beef production systems, facility design, meat cuts and gradi
 
 ## Requirement 6a — Visit or Research a Beef Operation
 
-{{< drg/requirement number="6.beef-cattle.a" >}}
-Visit a farm or ranch where beef cattle are produced under any of these systems: Talk with the operator to learn how the cattle were handled, fed, weighed, and shipped. Describe what you saw and explain what you learned. If you cannot visit a cattle ranch or farm, view a video from a breed association, or research the internet (with your parent or guardian's permission) for information on beef cattle production. Tell about your findings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.beef-cattle.a" req_path="6.beef-cattle.a" />}}
 
 There are three main beef production systems, and each plays a different role in getting beef from pasture to plate:
 
@@ -45,9 +43,7 @@ There are three main beef production systems, and each plays a different role in
 
 ## Requirement 6b — Feedlot or Corral Design
 
-{{< drg/requirement number="6.beef-cattle.b" >}}
-Sketch a plan of a feedlot to include its forage and grain storage facilities, and loading chute for 30 or more fattening steers; or sketch a corral plan with cutting and loading chutes for handling 50 or more beef cows and their calves at one time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.beef-cattle.b" req_path="6.beef-cattle.b" />}}
 
 You have two sketch options here. Choose the one that best fits the type of operation you researched in 6a.
 
@@ -81,9 +77,7 @@ Cattle naturally move in curves and follow the animal ahead of them. Design your
 
 ## Requirement 6c — Beef Cuts and USDA Grading
 
-{{< drg/requirement number="6.beef-cattle.c" >}}
-Make a sketch showing the principal wholesale and retail cuts of beef. Tell about the U.S. Department of Agriculture (USDA) dual grading system of beef. Tell the basis of each grade in each system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.beef-cattle.c" req_path="6.beef-cattle.c" />}}
 
 ### Wholesale (Primal) Cuts
 
@@ -117,9 +111,7 @@ USDA beef grading is voluntary — producers pay for the service. However, most 
 
 ## Requirement 6d — Beef Cattle Terminology
 
-{{< drg/requirement number="6.beef-cattle.d" >}}
-Define the following terms: bull, steer, bullock, cow, heifer, freemartin, heiferette, and calf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.beef-cattle.d" req_path="6.beef-cattle.d" />}}
 
 Here are the key beef cattle terms you need to know:
 

@@ -17,9 +17,7 @@ This option covers pork cuts and USDA grading, feeding programs, hands-on experi
 
 ## Requirement 6a — Pork Cuts and USDA Grading
 
-{{< drg/requirement number="6.hog.a" >}}
-Make a sketch showing the principal wholesale and retail cuts of pork. Tell about the recommended USDA grades of pork. Tell the basis for each grade.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.hog.a" req_path="6.hog.a" />}}
 
 ### Primal (Wholesale) Cuts of Pork
 
@@ -55,9 +53,7 @@ Pork is called "the other white meat," but it is actually classified as red meat
 
 ## Requirement 6b — Feeding Programs
 
-{{< drg/requirement number="6.hog.b" >}}
-Outline in writing the proper feeding programs used from the breeding of a gilt or sow through the weaning of the litter. Discuss the feeding programs for the growth and finishing periods.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.hog.b" req_path="6.hog.b" />}}
 
 Hog feeding is divided into distinct phases, each with different nutritional goals. Here is the lifecycle from breeding through market:
 
@@ -112,9 +108,7 @@ The key principle across all phases: match the feed to the animal's current need
 
 ## Requirement 6c — Raise or Visit
 
-{{< drg/requirement number="6.hog.c" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.hog.c" req_path="6.hog.c" />}}
 
 **Option 1:** Raise a feeder pig from weaning to market weight. Keep records of feed intake, weight gains, medication, vaccination, and mortality.
 
@@ -139,9 +133,7 @@ Hog farms have some of the strictest biosecurity in agriculture because pigs are
 
 ## Requirement 6d — Hog Terminology
 
-{{< drg/requirement number="6.hog.d" >}}
-Define the following terms: gilt, sow, barrow, and boar.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.hog.d" req_path="6.hog.d" />}}
 
 - **Gilt** — A young female pig that has not yet had a litter of piglets. Once she farrows (gives birth) for the first time, she becomes a sow.
 - **Sow** — A mature female pig that has had at least one litter.

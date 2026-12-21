@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req5e/"
 next_title: "Pack Inspection"
 ---
 
-{{< drg/requirement number="5d" >}}
-List the outdoor essentials necessary for any campout, and explain why each item is needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 The outdoor essentials are the items that every Scout should carry on every outdoor outing, regardless of how long or how far you are going. These are not optional extras — they are the gear that keeps you safe when things go wrong. A sunny day hike can turn into a cold, rainy night if you get lost or injured. The essentials are what get you through.
 

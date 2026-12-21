@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req5/"
 next_title: "Maps, Compass, and Navigation Choices"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain how the Global Positioning System (GPS) works. Then, using Scouting's Teaching EDGE, demonstrate to your counselor the use of a GPS unit. Include marking and editing a waypoint, changing field functions, and changing the coordinate system in the unit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Your GPS receiver feels almost magical the first time it guides you straight to a hidden container. But the magic is really timing, math, and satellites. Understanding what your device is doing helps you trust it wisely instead of blindly.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bd/"
 next_title: "Grades of Black Powder"
 ---
 
-{{< drg/requirement number="2B-c" >}}
-Identify and demonstrate the rules for safely storing and handling a muzzleloading shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-c" req_path="2.B.c" />}}
 
 The four universal rules of safe gun handling (Req 1b) apply fully to muzzleloaders. But muzzleloading adds several unique considerations because the gun's loaded/unloaded status is harder to verify and because black powder requires special storage precautions.
 

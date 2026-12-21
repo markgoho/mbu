@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req8b/"
 next_title: "Travel Bug Mission"
 ---
 
-{{< drg/requirement number="8a" >}}
-If a Cache to Eagle® series exists in your council, visit at least three of the locations in the series. Describe the projects that each cache you visit highlights, and explain how the Cache to Eagle® program helps share our Scouting service with the public.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 This option turns geocaching into a tour of Scouting service. Instead of finding a cache just for the hunt, you are finding locations that highlight Eagle Scout service projects and the positive changes they created. That makes this option part navigation exercise and part storytelling exercise.
 

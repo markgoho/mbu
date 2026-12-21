@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a5/"
 next_title: "Structures and Scenery"
 ---
 
-{{< drg/requirement number="7a4" >}}
-Locate the website of four model railroad-related manufacturers or magazine publishers. Print information on their products and services and discuss the information with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a4" />}}
 
 This requirement asks you to explore the commercial side of the hobby — the companies that make the trains, the track, the scenery materials, and the publications that document it all. You will visit four websites, gather information, and be ready to discuss what you found.
 

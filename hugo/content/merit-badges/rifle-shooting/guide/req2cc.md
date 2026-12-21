@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cd/"
 next_title: "Grades of Black Powder"
 ---
 
-{{< drg/requirement number="2cc" >}}
-Identify and demonstrate the rules for safely storing and handling a muzzleloading rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cc" req_path="2.c.c" />}}
 
 Muzzleloading rifles have unique storage and handling considerations beyond those for modern cartridge rifles, primarily because of the black powder propellant and the percussion cap ignition system.
 

@@ -6,27 +6,59 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Coin%20Collecting.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Understand how coins are made and where the active U.S. Mint facilities are located."
+      "text": "Understand how coins are made and where the active U.S. Mint facilities are located.",
+      "resources": [
+        {
+          "title": "How Coins Are Made—Inside U.S. Coin Factory (video)",
+          "url": "https://youtu.be/PIwUqiedeRo"
+        },
+        {
+          "title": "US Mint Locations in the US (website)",
+          "url": "https://www.usmint.gov/about/tours-and-locations"
+        }
+      ]
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "Explain the following terms: obverse, reverse, reeding, clad, type set, and date set."
+      "text": "Explain the following terms: obverse, reverse, reeding, clad, type set, and date set.",
+      "resources": [
+        {
+          "title": "Coin Term Glossary (website)",
+          "url": "https://www.usmint.gov/learn/collecting-basics/glossary"
+        },
+        {
+          "title": "Coin Collecting for Beginners; Coin Terminology and Coin Anatomy (video)",
+          "url": "https://youtu.be/-tWMpOVGyOU"
+        }
+      ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Describe three different ways to store a collection, and the benefits, drawbacks, and cost of each method."
+      "text": "Describe three different ways to store a collection, and the benefits, drawbacks, and cost of each method.",
+      "resources": [
+        {
+          "title": "Coin Storage Tips | How and Where to Keep Your Collection Safe (video)",
+          "url": "https://youtu.be/hlrjZhNcaUk"
+        }
+      ]
     },
     {
       "req_id": "4",
       "path": "4",
       "text": "Do the following and explain to your counselor the design features, designer name, designer initials, and where to find them for each item:",
+      "resources": [
+        {
+          "title": "Coin Collecting 101 for Beginners: What You Need to Know to Start Coin Collecting (video)",
+          "url": "https://youtu.be/cdeGZ8yJyZQ"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -46,7 +78,21 @@
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Collect a twenty-five-cent coin from 1965-1998, two examples from the 50-State Quarter&#174; /territories Program 1999-2009, two designs from the America the Beautiful&#174; program 2010-2021 and two designs from the American Woman Quarter&#174; program (2022-2024). Explain the purpose of each of those programs."
+          "text": "Collect a twenty-five-cent coin from 1965-1998, two examples from the 50-State Quarter®/territories Program 1999-2009, two designs from the America the Beautiful® program 2010-2021 and two designs from the American Women Quarter® program (2022-2024). Explain the purpose of each of those programs.",
+          "resources": [
+            {
+              "title": "Collecting State Quarters (video)",
+              "url": "https://youtu.be/aT93UvK8GKs"
+            },
+            {
+              "title": "America the Beautiful Quarters® Program (video)",
+              "url": "https://youtu.be/EhT0DuFrWgY"
+            },
+            {
+              "title": "American Women Quarters® Program (video)",
+              "url": "https://youtu.be/F9vlvwHOQWQ"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -56,7 +102,21 @@
         {
           "req_id": "f",
           "path": "4.f",
-          "text": "Collect a dollar coin from the following design groups: Susan B. Anthony 1979-1981, 1999, Sacagawea 2000-2008, U.S. Presidents 2007-2016, 2020."
+          "text": "Collect a dollar coin from each of the following design groups: Susan B. Anthony (1979-1981, 1999); Sacagawea (2000-2008); and U.S. Presidents (2007-2016, 2020).",
+          "resources": [
+            {
+              "title": "Susan B. Anthony Coins (website)",
+              "url": "https://susanbanthonycoin.com/"
+            },
+            {
+              "title": "Sacagawea Coins (website)",
+              "url": "https://sacagawea-coin.com/"
+            },
+            {
+              "title": "Presidential Dollar Coins (website)",
+              "url": "https://www.usmint.gov/learn/coins-and-medals/collectible-coins/presidential-dollar-coins"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -66,12 +126,28 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Describe and discuss with your counselor the special reverse designs of the quarters, half dollar and dollar coin struck in 1975-1976 to honor the U.S. Bicentennial."
+      "text": "Describe and discuss with your counselor the special reverse designs of the quarters, half dollar, and dollar coin struck in 1975-1976 to honor the U.S. Bicentennial.",
+      "resources": [
+        {
+          "title": "Bicentennial Coins & Medals (website)",
+          "url": "https://www.usmint.gov/learn/coins-and-medals/bicentennial-coins-and-medals"
+        }
+      ]
     },
     {
       "req_id": "6",
       "path": "6",
-      "text": "Identify for your counselor the people depicted on current currency: $1, $2, $5, $10, $20, $50, and $100 notes. Explain where United States currency is printed."
+      "text": "Identify for your counselor the people depicted on current currency: $1, $2, $5, $10, $20, $50, and $100 notes. Explain where United States currency is printed.",
+      "resources": [
+        {
+          "title": "How Money is Made (video)",
+          "url": "https://www.bep.gov/currency/how-money-is-made"
+        },
+        {
+          "title": "Do You Know Who Is on Every US Banknote? (video)",
+          "url": "https://www.youtube.com/shorts/Mdlw67Rt7lA?feature=share"
+        }
+      ]
     },
     {
       "req_id": "7",
@@ -86,12 +162,18 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Collect and identify for your counselor 20 different world paper money from at least 7 different countries. Identify the country, major design elements, and denomination of each."
+          "text": "Collect and identify for your counselor 20 different world paper money from at least seven different countries. Identify the country, major design elements, and denomination of each."
         },
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Collect and identify for your counselor 20 different tokens and/or medals. Identify the issuer and use of each."
+          "text": "Collect and identify for your counselor 20 different tokens and/or medals. Identify the issuer and use of each.",
+          "resources": [
+            {
+              "title": "Exonumia (Tokens and Medals) (website)",
+              "url": "https://stacksbowers.com/coin-resource-center/coin-collectors-guide/exonumia-tokens-medals-guide/"
+            }
+          ]
         },
         {
           "req_id": "d",
@@ -101,22 +183,54 @@
             {
               "req_id": "1",
               "path": "7.d.1",
-              "text": "Attend a coin show."
+              "text": "Attend a coin show",
+              "resources": [
+                {
+                  "title": "National and Regional Coin Shows for Collectors (website)",
+                  "url": "https://www.govmint.com/learn/post/best-national-regional-coin-shows-for-collectors"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "7.d.2",
-              "text": "Attend a coin club meeting."
+              "text": "Attend a coin club meeting",
+              "resources": [
+                {
+                  "title": "Local Coin Club Directory (website)",
+                  "url": "https://www.money.org/club-directory/"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "7.d.3",
-              "text": "Tour a U.S. Mint facility or museum."
+              "text": "Tour a U.S. Mint facility or museum",
+              "resources": [
+                {
+                  "title": "US Mint Locations in the US (website)",
+                  "url": "https://www.usmint.gov/about/tours-and-locations"
+                }
+              ]
             },
             {
               "req_id": "4",
               "path": "7.d.4",
-              "text": "Tour a virtual exhibit (with your parent or guardian's permission) approved by your counselor."
+              "text": "Tour a virtual exhibit (with your parent or guardian's permission) approved by your counselor",
+              "resources": [
+                {
+                  "title": "Virtual Tours (website)",
+                  "url": "https://www.money.org/money-museum/virtual-tours/"
+                },
+                {
+                  "title": "History of Money Exhibit (website)",
+                  "url": "https://www.money.org/money-museum/virtual-exhibits-hom/"
+                },
+                {
+                  "title": "Medal in America Exhibit (website)",
+                  "url": "https://www.money.org/money-museum/virtual-exhibits-mia/"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {

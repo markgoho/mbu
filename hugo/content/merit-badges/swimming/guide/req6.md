@@ -13,9 +13,7 @@ next_title: "Surface Diving"
 
 {{< drg/requirement number="6b" />}}
 
-{{< drg/requirement number="6c" >}}
-While wearing a properly fitted U. S. Coast Guard-approved life jacket, demonstrate the HELP and huddle positions. Explain their purposes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 {{< drg/requirement number="6d" />}}
 

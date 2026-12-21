@@ -70,9 +70,7 @@ A quiver holds your arrows safely and keeps them accessible. Quivers come in sev
 
 ## Requirement 3b — Key Archery Terms
 
-{{< drg/requirement number="3b" >}}
-Explain the following terms: draw length, draw weight, mechanical release, barebow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Understanding these four terms will help you communicate with instructors, shop staff, and fellow archers.
 

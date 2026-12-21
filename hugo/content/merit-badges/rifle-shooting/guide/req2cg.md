@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ch/"
 next_title: "Misfires, Hangfires, and Squib Fires"
 ---
 
-{{< drg/requirement number="2cg" >}}
-Identify proper procedures and accessories used for safely loading a muzzleloading rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cg" req_path="2.c.g" />}}
 
 Loading a muzzleloader requires a specific sequence performed carefully. Following the correct sequence prevents double charges, powder spills, and accidental discharges. Your instructor will supervise every loading operation.
 

@@ -17,9 +17,7 @@ This option covers poultry housing design, overcrowding dangers, egg grading, ch
 
 ## Requirement 6a — Poultry House Design
 
-{{< drg/requirement number="6.avian.a" >}}
-Make a sketch of a layer house or broiler house showing nests, roosts, feeders, waterers, and means of ventilation. Explain how insulation, ventilation, temperature controls, automatic lights, and other environmental controls are used to protect birds from heat, cold, and bad weather. Explain the importance of light for egg production.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.avian.a" req_path="6.avian.a" />}}
 
 ### Layer House Features
 
@@ -64,9 +62,7 @@ A hen's reproductive cycle is tied directly to day length. In nature, hens lay t
 
 ## Requirement 6b — Overcrowding Dangers
 
-{{< drg/requirement number="6.avian.b" >}}
-Explain why overcrowding is dangerous for poultry flocks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.avian.b" req_path="6.avian.b" />}}
 
 Overcrowding is one of the most harmful conditions in poultry production. When too many birds are kept in too little space, problems multiply:
 
@@ -83,9 +79,7 @@ Overcrowding is not just a production issue — it is an animal welfare issue. R
 
 ## Requirement 6c — Egg Grading and Meat Classes
 
-{{< drg/requirement number="6.avian.c" >}}
-Tell about the grading of eggs. Describe the classes of chicken meat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.avian.c" req_path="6.avian.c" />}}
 
 ### Egg Grading
 
@@ -109,9 +103,7 @@ Chicken meat is classified by the age and sex of the bird at harvest:
 
 ## Requirement 6d — Raise or Visit
 
-{{< drg/requirement number="6.avian.d" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.avian.d" req_path="6.avian.d" />}}
 
 **Option 1:** Manage an egg-producing flock for five months. Keep records of feed purchased, eggs sold, medication, vaccination, and mortality.
 
@@ -134,9 +126,7 @@ If you choose to raise chickens from hatching, start with a reliable incubator a
 
 ## Requirement 6e — Poultry Terminology
 
-{{< drg/requirement number="6.avian.e" >}}
-Define the following terms: chick, pullet, hen, cockerel, cock, and capon.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.avian.e" req_path="6.avian.e" />}}
 
 - **Chick** — A newly hatched chicken of either sex.
 - **Pullet** — A young female chicken that has not yet begun laying eggs (typically under 20 weeks old).

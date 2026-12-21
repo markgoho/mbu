@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2a2/"
 next_title: "Touring a News Operation"
 ---
 
-{{< drg/requirement number="2.a.1" >}}
-On the same day, read a local news source or newspaper, a national news source or newspaper, a news magazine (online or printed) and a social media news feed. From each source, clip, read, and compare a story about the same event. Tell your counselor how long each story is and how fair and accurate the stories are in presenting different points of view. Tell how each source handled the story.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2.a.1" req_path="2.a.1" />}}
 
 This is real media analysis. You are not just collecting four articles. You are asking how four different kinds of outlets make choices about the same event.
 

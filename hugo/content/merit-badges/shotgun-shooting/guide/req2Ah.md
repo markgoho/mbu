@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ai/"
 next_title: "Selecting a Shotgun"
 ---
 
-{{< drg/requirement number="2A-h" >}}
-Demonstrate how to clean a shotgun properly and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-h" req_path="2.A.h" />}}
 
 This is a hands-on demonstration. Your counselor will watch you clean a shotgun from start to finish, evaluating both your technique and your safety habits throughout the process.
 

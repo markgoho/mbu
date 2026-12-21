@@ -9,17 +9,11 @@ next: "/merit-badges/artificial-intelligence/guide/req2d/"
 next_title: "AI or Not?"
 ---
 
-{{< drg/requirement number="2a" >}}
-Identify 10 examples of how AI is currently used in everyday life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
-{{< drg/requirement number="2b" >}}
-Identify 5 examples of how AI is currently used in the workplace.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
-{{< drg/requirement number="2c" >}}
-Identify 5 examples of how AI can be used at school or in support of your education.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 AI is not something that exists only in research labs or science fiction movies. It is already woven into the fabric of your daily life — you probably interact with AI dozens of times a day without even thinking about it. Requirements 2A, 2B, and 2C ask you to open your eyes and start noticing.
 

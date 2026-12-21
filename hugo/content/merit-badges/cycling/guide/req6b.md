@@ -27,15 +27,13 @@ All rides for Requirement 6 must be done using the Scouting America buddy system
 
 ### Requirement 6b.1 — Mountain Bike Handling Skills
 
-{{< drg/requirement number="6b.1" >}}
-Demonstrate the following mountain bike handling skills to your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.1" req_path="6.b.1" />}}
 
 Trail riding demands a different set of skills than road riding. Your counselor will want to see that you can handle your bike safely on uneven, unpredictable surfaces.
 
 #### 6b.1.a — Body Positioning
 
-{{< drg/requirement number="6b.1.a" >}}
+{{< drg/requirement number="6b.1.a" req_path="6.b.1.a" >}}
 Neutral position, ready position, bike body separation (side to side, and forward and back), and body positioning for cornering.
 {{< /drg/requirement >}}
 
@@ -69,9 +67,7 @@ Practice bike-body separation in a flat, open area. Set up cones and practice we
 
 #### 6b.1.b — Shifting on Climbs and Obstacles
 
-{{< drg/requirement number="6b.1.b" >}}
-Show shifting skills as applicable to climbs and obstacles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.1.b" req_path="6.b.1.b" />}}
 
 Trail shifting is different from road shifting because terrain changes happen suddenly.
 
@@ -84,9 +80,7 @@ Trail shifting is different from road shifting because terrain changes happen su
 
 #### 6b.1.c — Riding Hills
 
-{{< drg/requirement number="6b.1.c" >}}
-Show proper technique for riding up and down hills, including when you would ride seated, crouched, or standing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.1.c" req_path="6.b.1.c" />}}
 
 **Climbing:**
 - **Seated climbing** (moderate grades): Stay seated, shift to an easier gear, and keep a steady cadence. Scoot forward on the saddle slightly to keep the front wheel weighted and prevent it from lifting.
@@ -107,15 +101,11 @@ Never ride a descent faster than you can stop. If you cannot see the trail clear
 
 ### Requirement 6b.2 — Trail Safety Test
 
-{{< drg/requirement number="6b.2" >}}
-Take a trail safety test with your counselor and demonstrate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.2" req_path="6.b.2" />}}
 
 #### 6b.2.a — Trail Etiquette
 
-{{< drg/requirement number="6b.2.a" >}}
-Show proper trail etiquette to hikers and other cyclists, including when to yield the right-of-way.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.2.a" req_path="6.b.2.a" />}}
 
 On shared-use trails, cyclists must yield to both hikers and horses. The standard right-of-way hierarchy is:
 
@@ -138,9 +128,7 @@ Being polite on the trail is not just good manners — it is what keeps trails o
 
 #### 6b.2.b — Crossing Obstacles
 
-{{< drg/requirement number="6b.2.b" >}}
-Demonstrate how to correctly cross an obstacle by either going over the obstacle on your bike or dismounting your bike and crossing over or around the obstacle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.2.b" req_path="6.b.2.b" />}}
 
 Not every obstacle needs to be ridden over. Knowing when to ride and when to walk is a sign of a smart rider.
 
@@ -161,7 +149,7 @@ Never attempt to ride over an obstacle you have not assessed first. If you canno
 
 #### 6b.2.c — Rocks, Gravel, and Roots
 
-{{< drg/requirement number="6b.2.c" >}}
+{{< drg/requirement number="6b.2.c" req_path="6.b.2.c" >}}
 Cross rocks, gravel, and roots properly.
 {{< /drg/requirement >}}
 
@@ -177,9 +165,7 @@ Cross rocks, gravel, and roots properly.
 
 ### Requirement 6b.3 — Trail Rules
 
-{{< drg/requirement number="6b.3" >}}
-Describe the rules of trail riding, including how to know when a trail is unsuitable for riding.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.3" req_path="6.b.3" />}}
 
 IMBA (International Mountain Bicycling Association) established the **Rules of the Trail** that every mountain biker should follow:
 
@@ -207,9 +193,7 @@ Check trail conditions before you ride. Local mountain bike clubs, trail associa
 
 ### Requirement 6b.4 — Building Your Trail Miles
 
-{{< drg/requirement number="6b.4" >}}
-On mountain biking or multi-use trails approved by your counselor, take two rides of 2 miles each, two rides of 5 miles each, and two rides of 8 miles each. You must make a report of the rides taken. List dates for the routes traveled, and interesting things seen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.4" req_path="6.b.4" />}}
 
 Six rides totaling 30 miles of trail riding will build your off-road skills and confidence. Trail miles are harder than road miles — a 5-mile trail ride can be more demanding than a 15-mile road ride.
 
@@ -230,9 +214,7 @@ Keep a ride report for each outing that includes the date, trail name and locati
 
 ### Requirement 6b.5 — The Capstone Ride
 
-{{< drg/requirement number="6b.5" >}}
-After fulfilling the previous requirement, lay out on a trail map a 22-mile trip. You may include multiple trail systems, if needed. Stay away from main highways. Using your map, complete this ride in one day.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.5" req_path="6.b.5" />}}
 
 A 22-mile trail ride is a serious achievement. You may combine multiple trail systems or use connecting roads to reach your total distance — just stay off main highways.
 

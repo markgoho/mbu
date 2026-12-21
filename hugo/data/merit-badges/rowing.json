@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Rowing.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,17 +16,63 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely hazards you may encounter while participating in rowing activities, including weather- and water-related hazards, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards."
+          "text": "Explain to your counselor the most likely hazards you may encounter while participating in rowing activities, including weather- and water-related hazards, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
+          "resources": [
+            {
+              "title": "5 Common Rowing Injuries and How To Prevent and Treat Them (video)",
+              "url": "https://youtu.be/4hZgnGVo7Og"
+            },
+            {
+              "title": "The Dangers of Cold Water Immersion (video)",
+              "url": "https://youtu.be/fLdw5NBOf6g"
+            },
+            {
+              "title": "How To Stay Safe When Paddling (video)",
+              "url": "https://youtu.be/u-DQpJWCmHs?"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that can occur while rowing: blisters, hypothermia, heat-related illnesses, dehydration, sunburn, sprains, and strains."
+          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that can occur while rowing: blisters, hypothermia, heat-related illnesses, dehydration, sunburn, sprains, and strains.",
+          "resources": [
+            {
+              "title": "How To Prevent and Treat Blisters (website)",
+              "url": "https://paddlingmag.com/skills/how-to-prevent-and-treat-blisters/"
+            },
+            {
+              "title": "OSHA Heat Illness Prevention Campaign (video)",
+              "url": "https://youtu.be/Kr2ouLj1oW0"
+            },
+            {
+              "title": "What Happens if You Don't Drink Enough Water? Signs of Dehydration + 4 Ways To Keep Hydrated (video)",
+              "url": "https://youtu.be/EmNieKLjmH4"
+            },
+            {
+              "title": "Mayo Clinic Minute—Dangers of Heat-Related Illnesses (video)",
+              "url": "https://youtu.be/Rz6Wxiv4aRA"
+            },
+            {
+              "title": "What Causes Sunburns? (video)",
+              "url": "https://youtu.be/9aFm087_XWg"
+            },
+            {
+              "title": "Sprain or Strain: What To Do (video)",
+              "url": "https://youtu.be/hte5VYbRXJw"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Review the Scouting America Safety Afloat policy. Explain to your counselor how this applies to rowing activities."
+          "text": "Review the Scouting America Safety Afloat policy. Explain to your counselor how this applies to rowing activities.",
+          "resources": [
+            {
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -36,12 +82,24 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Before completing requirements 4, 5, 6, and 7, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test."
+      "text": "Before completing requirements 4, 5, 6, and 7, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.",
+      "resources": [
+        {
+          "title": "Swimming Merit Badge Pamphlet (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf"
+        }
+      ]
     },
     {
       "req_id": "3",
       "path": "3",
-      "text": "Review the characteristics of life jackets most appropriate for rowing and why one must always be worn while rowing. Then demonstrate how to select and fit a life jacket."
+      "text": "Review the characteristics of life jackets most appropriate for rowing and why one must always be worn while rowing. Then demonstrate how to select and fit a life jacket.",
+      "resources": [
+        {
+          "title": "How To Choose the Right Life Jacket (video)",
+          "url": "https://youtu.be/4y9XPNy1L1U"
+        }
+      ]
     },
     {
       "req_id": "4",
@@ -61,7 +119,17 @@
             {
               "req_id": "2",
               "path": "4.a.2",
-              "text": "Row in a straight line for 100 yards. Stop, pivot, and return to the starting point."
+              "text": "Row in a straight line for 100 yards. Stop, pivot, and return to the starting point.",
+              "resources": [
+                {
+                  "title": "How To Row Properly (video)",
+                  "url": "https://youtu.be/4TrFtUbat8g"
+                },
+                {
+                  "title": "Rowing Technique: Mastering Oar Placement for Boat Speed (video)",
+                  "url": "https://youtu.be/4j0LFyrJqh8"
+                }
+              ]
             },
             {
               "req_id": "3",
@@ -76,7 +144,17 @@
             {
               "req_id": "5",
               "path": "4.a.5",
-              "text": "Tie the following mooring knots—clove hitch, roundturn with two half-hitches, bowline, Wellman's knot, and mooring hitch."
+              "text": "Tie the following mooring knots—clove hitch, roundturn with two half-hitches, bowline, Wellman's knot, and mooring hitch.",
+              "resources": [
+                {
+                  "title": "Essential Sailing Knots Tutorial: How To Tie Bowline, Reef Knot, Clove Hitch & More (video)",
+                  "url": "https://youtu.be/L-SWGGN3nsM"
+                },
+                {
+                  "title": "Mooring Hitch Knot | How To Tie a Mooring Hitch (video)",
+                  "url": "https://youtu.be/EOEOAaMY_Uo"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -123,7 +201,13 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Alone in a rowboat, push off from the shore or a pier. Row 20 yards to a swimmer. While giving instructions to the swimmer, pivot the boat so that the swimmer can hold on to the stern. Tow the swimmer to shore."
+      "text": "Alone in a rowboat, push off from the shore or a pier. Row 20 yards to a swimmer. While giving instructions to the swimmer, pivot the boat so that the swimmer can hold on to the stern. Tow the swimmer to shore.",
+      "resources": [
+        {
+          "title": "Row Rescue (video)",
+          "url": "https://youtu.be/7Dz4xnkbriY"
+        }
+      ]
     },
     {
       "req_id": "8",
@@ -133,17 +217,35 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Types of craft used in commercial, competitive, and recreational rowing"
+          "text": "Types of craft used in commercial, competitive, and recreational rowing",
+          "resources": [
+            {
+              "title": "8 Things to Know Before You Buy a Rowing Boat (video)",
+              "url": "https://youtu.be/vRTa7w769Rc"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Four common boatbuilding materials. Give some positive and negative points of each"
+          "text": "Four common boatbuilding materials. Give some positive and negative points of each",
+          "resources": [
+            {
+              "title": "Boat Building Basics: Fiberglass, Resin, Composites And Cores (website/videos)",
+              "url": "https://www.boats.com/how-to/boat-building-construction-resin-fiberglass-cores/"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Types of oarlocks used in competitive and recreational rowing"
+          "text": "Types of oarlocks used in competitive and recreational rowing",
+          "resources": [
+            {
+              "title": "Oars, Oarlocks, and Rowing (website)",
+              "url": "https://skills.woodenboat.com/guides/oars-oarlocks-rowing"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -158,7 +260,17 @@
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "The advantage of feathering oars while rowing"
+          "text": "The advantage of feathering oars while rowing",
+          "resources": [
+            {
+              "title": "Squaring and Feathering an Oar in Rowing (video)",
+              "url": "https://youtu.be/Pz6FFr7DEto"
+            },
+            {
+              "title": "Master the Perfect Rowing Technique: Feathering Explained (video)",
+              "url": "https://youtu.be/P66B4GXcgO4"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -168,12 +280,24 @@
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "How to properly fit out and maintain a boat in season, and how to prepare and store a boat for winter"
+          "text": "How to properly fit out and maintain a boat in season, and how to prepare and store a boat for winter",
+          "resources": [
+            {
+              "title": "What Is the Proper Storage Method for a Rowboat? (website)",
+              "url": "https://www.boatingworld.com/question-answer/what-is-the-proper-storage-method-for-a-rowboat/"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "9.d",
-          "text": "How to determine the proper length of oars"
+          "text": "How to determine the proper length of oars",
+          "resources": [
+            {
+              "title": "Oar Length and Adjustment (video)",
+              "url": "https://youtu.be/LPBYJS0G6xE"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -188,7 +312,17 @@
         {
           "req_id": "g",
           "path": "9.g",
-          "text": "The health benefits from rowing for exercise"
+          "text": "The health benefits from rowing for exercise",
+          "resources": [
+            {
+              "title": "Why Is Rowing Good for You? The Full-Body Benefits (website)",
+              "url": "https://biologyinsights.com/why-is-rowing-good-for-you-the-full-body-benefits/"
+            },
+            {
+              "title": "Scenic Rowing: Stunning Loch Lubnaig in Scotland (video)",
+              "url": "https://youtu.be/01CU5zQCNPc"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

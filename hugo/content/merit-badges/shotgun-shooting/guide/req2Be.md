@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bf/"
 next_title: "Components of a Load"
 ---
 
-{{< drg/requirement number="2B-e" >}}
-Discuss proper safety procedures pertaining to black powder storage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-e" req_path="2.B.e" />}}
 
 Black powder is classified as an explosive, not merely a propellant. It is sensitive to spark, flame, friction, and static electricity. Improper storage can cause a fire or explosion. These rules are non-negotiable.
 

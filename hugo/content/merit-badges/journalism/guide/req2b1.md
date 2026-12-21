@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2b2/"
 next_title: "Visiting a Station"
 ---
 
-{{< drg/requirement number="2.b.1" >}}
-All on the same day, watch a local and national network newscast, listen to a radio newscast, and (with your parent or guardian's permission) view a national broadcast news source online. List the different news items and features presented, the different elements used, and the time in minutes and seconds and the online space devoted to each story. Compare the story lists and discuss whether the stories are fair and accurate. Explain why different news outlets treated the stories differently and/or presented a different point of view.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2.b.1" req_path="2.b.1" />}}
 
 Broadcast coverage is like a timed puzzle. Each outlet has only so many minutes, so editors and producers constantly decide which stories deserve the most time and what format will communicate them best.
 

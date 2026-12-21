@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Crime%20Prevention.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,21 +16,25 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Why we have criminal laws.",
+          "text": "Why we have criminal laws",
           "resources": [
             {
               "title": "The Purposes of Criminal Law (video)",
               "url": "https://youtu.be/j9IvbB50YB0"
+            },
+            {
+              "title": "The Purposes of Criminal Law (video)",
+              "url": "https://youtu.be/p8YFYywFfZA"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "What are types of crimes, including property crimes, crimes against people, white collar crime, and environmental crime.",
+          "text": "The types of crimes, including property crimes, crimes against people, white collar crime, and environmental crime",
           "resources": [
             {
-              "title": "7 Types of Crime (video)",
+              "title": "Seven Types of Crime (video)",
               "url": "https://youtu.be/BSyY9RRR6ds"
             }
           ]
@@ -38,7 +42,7 @@
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Why people commit crimes.",
+          "text": "Why people commit crimes",
           "resources": [
             {
               "title": "Why Do People Commit Crimes? (video)",
@@ -49,7 +53,7 @@
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "Why everyone should follow the law even when no one is watching.",
+          "text": "Why everyone should follow the law even when no one is watching",
           "resources": [
             {
               "title": "Why Do We Obey Laws? The Social Contract (video)",
@@ -58,13 +62,21 @@
             {
               "title": "Our Social Contract to Follow the Law (video)",
               "url": "https://youtu.be/Ax2Ig6Y9Ve4?si=BL7BGjL2Flj6DSyV"
+            },
+            {
+              "title": "Why Do We Obey Laws? The Social Contract (video)",
+              "url": "https://youtu.be/PgaLe64jUJk"
+            },
+            {
+              "title": "Our Social Contract to Follow the Law (video)",
+              "url": "https://youtu.be/Ax2Ig6Y9Ve4"
             }
           ]
         },
         {
           "req_id": "e",
           "path": "1.e",
-          "text": "What is the meaning of crime prevention.",
+          "text": "The meaning of crime prevention",
           "resources": [
             {
               "title": "What is Crime Prevention? (video)",
@@ -73,6 +85,14 @@
             {
               "title": "Basic Crime Prevention (video)",
               "url": "https://youtu.be/PS1RmeyTSD0?si=OoWp68p1BqHgG9Hj"
+            },
+            {
+              "title": "What Is Crime Prevention? (video)",
+              "url": "https://youtu.be/RbObl2KKU7A"
+            },
+            {
+              "title": "Basic Crime Prevention (video)",
+              "url": "https://youtu.be/PS1RmeyTSD0"
             }
           ]
         }
@@ -119,7 +139,7 @@
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Neighborhood, social and civic groups, including youth groups",
+          "text": "Neighborhood, social, and civic groups, including youth groups",
           "resources": [
             {
               "title": "Youth Programs Teach Conflict Resolution Skills (video)",
@@ -243,7 +263,7 @@
             {
               "req_id": "1",
               "path": "4.a.1",
-              "text": "How participation in activities of families, churches, sports teams, and clubs prevents crime.",
+              "text": "How participation in activities of families, churches, sports teams, and clubs prevents crime",
               "resources": [
                 {
                   "title": "Church members Escape Crime-Ridden Lives (video)",
@@ -252,16 +272,24 @@
                 {
                   "title": "How Can Boxing Clubs Help Prevent Crime (video)",
                   "url": "https://youtu.be/oEJoZnsgUZA?si=eaTS6FuXVW2mndEo"
+                },
+                {
+                  "title": "Church Members Escape Crime-Ridden Lives (video)",
+                  "url": "https://youtu.be/GG5UkPNxBHU"
+                },
+                {
+                  "title": "How Can Boxing Clubs Help Prevent Crime (video)",
+                  "url": "https://youtu.be/oEJoZnsgUZA"
                 }
               ]
             },
             {
               "req_id": "2",
               "path": "4.a.2",
-              "text": "How designs of houses, neighborhoods, public buildings, stores, streets, and parks prevent crime.",
+              "text": "How designs of houses, neighborhoods, public buildings, stores, streets, and parks prevent crime",
               "resources": [
                 {
-                  "title": "What is CPTED? (video)",
+                  "title": "What Is CPTED? (video)",
                   "url": "https://youtu.be/p3UY1w1O3PA"
                 },
                 {
@@ -287,6 +315,14 @@
             {
               "title": "Camp Security Checklists # 1 and # 2 (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Crime%20Prevention/Camp%20Security%20Checklists%20%231%20%232%2001%202026.pdf"
+            },
+            {
+              "title": "12 Ways to Protect Your Home While You're Away (video)",
+              "url": "https://youtu.be/OJ3evO5eXEM"
+            },
+            {
+              "title": "How To Secure Your Home (website)",
+              "url": "https://www.homedepot.com/c/ah/how-to-secure-your-home/9ba683603be9fa5395fab90180ad1aca"
             }
           ]
         },
@@ -314,7 +350,7 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "The impact of shoplifting and employee theft (also known as shrinkage) and loss prevention on retail finances, customer service, and reputation.",
+          "text": "The impact of shoplifting and employee theft (also known as shrinkage) and loss prevention on retail finances, customer service, and reputation",
           "resources": [
             {
               "title": "The Impact of Shoplifting on the Retail Industry (video)",
@@ -325,10 +361,10 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Techniques used by retail stores to prevent shoplifting.",
+          "text": "Techniques used by retail stores to prevent shoplifting",
           "resources": [
             {
-              "title": "How to Prevent Shoplifting (video)",
+              "title": "How To Prevent Shoplifting (video)",
               "url": "https://youtu.be/j4OJtL7Snko"
             },
             {
@@ -350,14 +386,14 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "When and how to report a crime or an impending crime.",
+          "text": "When and how to report a crime or an impending crime",
           "resources": [
             {
-              "title": "How to Report a Crime (video)",
+              "title": "How To Report a Crime (video)",
               "url": "https://youtu.be/uPWW3S_LLT4"
             },
             {
-              "title": "How to Report a Crime - Public Safety Minute (video)",
+              "title": "How To Report a Crime—Public Safety Minute (video)",
               "url": "https://youtu.be/aMT6wlCOvEM"
             }
           ]
@@ -365,17 +401,17 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "The warning signs for child abuse and domestic violence and how to report these situations."
+          "text": "The warning signs for child abuse and domestic violence and how to report these situations"
         },
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "The three R's of personal safety and protection and how to apply them."
+          "text": "The three R's of personal safety and protection and how to apply them"
         },
         {
           "req_id": "d",
           "path": "6.d",
-          "text": "How reporting a crime can help law enforcement provide resources for crime victims.",
+          "text": "How reporting a crime can help law enforcement provide resources for crime victims",
           "resources": [
             {
               "title": "Importance of Reporting Crime (video)",
@@ -396,18 +432,22 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "The role that peers play in crime, crime prevention, and experiencing crime.",
+          "text": "The role that peers play in crime, crime prevention, and experiencing crime",
           "resources": [
             {
               "title": "Adolescent Risk-Takers: The Power of Peers (video)",
               "url": "https://youtu.be/2Q4tlPEihAM?si=Ov5f_cNp8hXWWKj3"
+            },
+            {
+              "title": "Adolescent Risk-Takers: The Power of Peers (video)",
+              "url": "https://youtu.be/2Q4tlPEihAM"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "How to resist peer influence.",
+          "text": "How to resist peer influence",
           "resources": [
             {
               "title": "Positive Peer Influences (video)",
@@ -422,7 +462,7 @@
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Bullying and hazing behaviors and signs that a friend may be bullying you or someone else.",
+          "text": "Bullying and hazing behaviors and signs that a friend may be bullying you or someone else",
           "resources": [
             {
               "title": "Protect Yourself Rules - Bullying (video)",
@@ -433,15 +473,23 @@
               "url": "https://youtu.be/eAj2kTQyEGw?si=L8hRIgQlj7BzD3Qc"
             },
             {
-              "title": "Bullying and How to Stop it (video)",
+              "title": "Bullying and How To Stop It (video)",
               "url": "https://youtu.be/ffzIhWoi5ac"
+            },
+            {
+              "title": "Protect Yourself Rules—Bullying (video)",
+              "url": "https://youtu.be/4mrE5zgEvt4"
+            },
+            {
+              "title": "The Basics of Bullying (video)",
+              "url": "https://youtu.be/eAj2kTQyEGw"
             }
           ]
         },
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Explain the impact of gangs on communities.",
+          "text": "The impact of gangs on communities",
           "resources": [
             {
               "title": "How Gangs Affect Communities (website)",
@@ -462,7 +510,7 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "The legal and health consequences of using alcohol, tobacco and vaping products, illegal drugs, and diverted prescription drugs.",
+          "text": "The legal and health consequences of using alcohol, tobacco and vaping products, illegal drugs, and diverted prescription drugs",
           "resources": [
             {
               "title": "The Science of Addiction (video)",
@@ -479,13 +527,25 @@
             {
               "title": "Drug Abuse, Causes, Signs and Symptoms, Diagnosis and Treatment (video)",
               "url": "https://youtu.be/b6Dte96WdqM?si=t3-nEWs-vlLETkqL"
+            },
+            {
+              "title": "The Science of Addiction (video)",
+              "url": "https://youtu.be/hBC7i-vHWsU"
+            },
+            {
+              "title": "Electronic Cigarettes and Vaping (video)",
+              "url": "https://youtu.be/9dZS_Rniak0"
+            },
+            {
+              "title": "Drug Abuse, Causes, Signs and Symptoms, Diagnosis and Treatment (video)",
+              "url": "https://youtu.be/b6Dte96WdqM"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "How substance use contributes to violence and property crime and increases a person's risk of becoming a victim of crime.",
+          "text": "How substance use contributes to violence and property crime and increases a person's risk of becoming a victim of crime",
           "resources": [
             {
               "title": "Drugs and Crime (website)",
@@ -500,7 +560,7 @@
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "How drug abuse awareness, prevention, and recovery programs help prevent crime.",
+          "text": "How drug abuse awareness, prevention, and recovery programs help prevent crime",
           "resources": [
             {
               "title": "Reduce Crime AND Save Money (video)",
@@ -511,7 +571,7 @@
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "How to get help if you or someone you know needs help with drugs or alcohol.",
+          "text": "How to get help if you or someone you know needs help with drugs or alcohol",
           "resources": [
             {
               "title": "Finding Help for Drug and Alcohol Disorders (website)",
@@ -536,7 +596,7 @@
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "How to avoid being the victim of online crimes.",
+          "text": "How to avoid being the victim of online crimes",
           "resources": [
             {
               "title": "Top 10 Cyber Crimes (video)",
@@ -545,13 +605,17 @@
             {
               "title": "Protect Your Personal Information From Hackers and Scammers (website)",
               "url": "https://consumer.ftc.gov/protect-your-personal-information-hackers-scammers#keep"
+            },
+            {
+              "title": "Top 10 Cyber Crimes (video)",
+              "url": "https://youtu.be/_IELMnzqVgQ"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Common online financial scams.",
+          "text": "Common online financial scams",
           "resources": [
             {
               "title": "Common Online Scams (video)",
@@ -562,7 +626,7 @@
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "Effective online security.",
+          "text": "Effective online security",
           "resources": [
             {
               "title": "Effective Online Security (video)",
@@ -571,20 +635,28 @@
             {
               "title": "Digital Safety (video)",
               "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod1%20Final%20Master%20Small.mp4?_gl=1*1npxm9d*_ga*MTk1Mzg0NzM1OS4xNzU1NjM1NDc0*_ga_20G0JHESG4*czE3NTc2MjAyMjAkbzIxJGcxJHQxNzU3NjIwMjU2JGoyNCRsMCRoMA..*_gcl_au*MTU0OTgwNjcyLjE3NTU2MzU0NzQ.&_ga=2.243209291.839854577.1757346029-1953847359.1755635474"
+            },
+            {
+              "title": "Effective Online Security (video)",
+              "url": "https://youtu.be/aO858HyFbKI"
+            },
+            {
+              "title": "Digital Safety (video)",
+              "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod1%20Final%20Master%20Small.mp4"
             }
           ]
         },
         {
           "req_id": "d",
           "path": "9.d",
-          "text": "Identity theft and how to prevent it.",
+          "text": "Identity theft and how to prevent it",
           "resources": [
             {
               "title": "Preventing Identity Theft (video)",
               "url": "https://youtu.be/kDFeSUUwRnA"
             },
             {
-              "title": "How to Prevent Identity Theft (video)",
+              "title": "How To Prevent Identity Theft (video)",
               "url": "https://youtu.be/zq8ErbZzcbI"
             }
           ]
@@ -592,25 +664,29 @@
         {
           "req_id": "e",
           "path": "9.e",
-          "text": "How criminals use social media to target victims.",
+          "text": "How criminals use social media to target victims",
           "resources": [
             {
               "title": "How Criminals Use Social Media (video)",
               "url": "https://youtu.be/5bdBvNCBeho?si=qbnnwkHshfttTu8f"
+            },
+            {
+              "title": "How Criminals Use Social Media (video)",
+              "url": "https://youtu.be/5bdBvNCBeho"
             }
           ]
         },
         {
           "req_id": "f",
           "path": "9.f",
-          "text": "How bullying, texting, and sharing photos can become crimes.",
+          "text": "How bullying, texting, and sharing photos can become crimes",
           "resources": [
             {
               "title": "Bullying Awareness (website)",
               "url": "https://www.scouting.org/training/youth/bullying/"
             },
             {
-              "title": "Prevention: Learn How to Identify Bullying and Stand Up to It Safely (website)",
+              "title": "Prevention: Learn How To Identify Bullying and Stand Up to It Safely (website)",
               "url": "https://www.stopbullying.gov/"
             },
             {
@@ -620,6 +696,10 @@
             {
               "title": "Bullying (video)",
               "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod2%20Final%20Master%20Small.mp4"
+            },
+            {
+              "title": "Top 10 Forms of Cyber Bullying (video)",
+              "url": "https://youtu.be/0Xo8N9qlJtk"
             }
           ]
         }

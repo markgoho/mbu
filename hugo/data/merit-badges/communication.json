@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Communication.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -107,6 +107,10 @@
             {
               "title": "Communicating While Climbing (website)",
               "url": "https://scoutlife.org/outdoors/outdoorarticles/3591/calls-for-climbers-and-belayers/"
+            },
+            {
+              "title": "Communicating While Scuba Diving (website)",
+              "url": "https://scoutlife.org/outdoors/181688/how-to-communicate-underwater-when-scuba-diving/"
             }
           ]
         }
@@ -127,7 +131,7 @@
           "text": "Think of a creative way to describe yourself using, for example, a collage, short story or autobiography, drawing or series of photographs, or a song or skit. Using the aid you created, make a presentation to your counselor about yourself.",
           "resources": [
             {
-              "title": "Using Emojis to Communicate the Scout Law (website)",
+              "title": "Using Emojis To Communicate the Scout Law (website)",
               "url": "https://scoutlife.org/the-emoji-scout-law/"
             },
             {
@@ -137,13 +141,21 @@
             {
               "title": "How to Use Visual Aids for Public Speaking (video)",
               "url": "https://youtu.be/KVbRQ0cE0Ok?si=dp8uheIh6njAbGy-  "
+            },
+            {
+              "title": "Writing With Your Audience in Mind (video)",
+              "url": "https://youtu.be/xyH79KQET5E"
+            },
+            {
+              "title": "How To Use Visual Aids for Public Speaking (video)",
+              "url": "https://youtu.be/KVbRQ0cE0Ok"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Choose a concept, product, or service in which you have great confidence. Build a sales plan based on its good points. Try to persuade the counselor to agree with, use, or buy your concept, product or service. After your sales talk, discuss with your counselor how persuasive you were.",
+          "text": "Choose a concept, product, or service in which you have great confidence. Build a sales plan based on its good points. Try to persuade the counselor to agree with, use, or buy your concept, product, or service. After your sales talk, discuss with your counselor how persuasive you were.",
           "resources": [
             {
               "title": "Making a Speech Powerful & Persuasive (video)",
@@ -228,8 +240,12 @@
               "url": "https://scoutlife.org/contact-us/communications-mb/ "
             },
             {
-              "title": "How to Write a Letter to the Editor (video)",
+              "title": "How To Write a Letter to the Editor (video)",
               "url": "https://youtu.be/yxflXSfOalk"
+            },
+            {
+              "title": "Link To Write to the Editors of Scout Life (website)",
+              "url": "https://scoutlife.org/contact-us/communications-mb/"
             }
           ]
         },
@@ -251,7 +267,7 @@
               "url": "https://www.easybib.com/"
             },
             {
-              "title": "How to Proofready Your Blog (video)",
+              "title": "How to Proofread Your Blog (video)",
               "url": "https://vimeo.com/1154745256/49c11cda51?fl=pl&fe=vl"
             }
           ]
@@ -319,7 +335,29 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Find out about three career opportunities in communication. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you."
+      "text": "Find out about three career opportunities in communication. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
+      "resources": [
+        {
+          "title": "Meet Technical Writers at Google (video)",
+          "url": "https://youtu.be/qnnkAWP55Ww"
+        },
+        {
+          "title": "Public Relations Specialists Careers (video)",
+          "url": "https://youtu.be/_C_YAnEwLFI"
+        },
+        {
+          "title": "Broadcast Announcers and Radio Disc Jockeys Careers (video)",
+          "url": "https://youtu.be/ftGPn35lNhw"
+        },
+        {
+          "title": "News Analysts, Reporters, and Journalists Careers (video)",
+          "url": "https://youtu.be/4CCXawD3Z1M"
+        },
+        {
+          "title": "Media and Communication Occupations (website)",
+          "url": "https://www.bls.gov/ooh/media-and-communication/"
+        }
+      ]
     }
   ]
 }

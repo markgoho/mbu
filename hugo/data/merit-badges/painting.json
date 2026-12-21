@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Painting.pdf",
-  "last_updated": "2026-01-10",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,6 +16,14 @@
         {
           "title": "Interior Painting Safety (video)",
           "url": "https://www.youtube.com/watch?v=4vpr3e_erug"
+        },
+        {
+          "title": "Best Safety Equipment for Painting (video)",
+          "url": "https://youtu.be/PPbD206cNKA"
+        },
+        {
+          "title": "PPE for Interior Painting (video)",
+          "url": "https://youtu.be/HWdws9vQ0J4"
         }
       ]
     },
@@ -79,6 +87,10 @@
         {
           "title": "How to Paint a Room (video)",
           "url": "https://www.youtube.com/watch?v=CRXCB_3gLok"
+        },
+        {
+          "title": "How To Paint an Exterior Metal Door (video)",
+          "url": "https://youtu.be/b0QcTu-5D1I"
         }
       ]
     },
@@ -94,6 +106,10 @@
         {
           "title": "Color Wheel from Painting Merit Badge Pamphlet (PDF)",
           "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Painting/Painting_Color%20Wheet%20from%202025%20MBP.pdf"
+        },
+        {
+          "title": "Decorating With a Color Scheme (video)",
+          "url": "https://youtu.be/672JGEhg8vM"
         }
       ]
     },
@@ -109,6 +125,14 @@
         {
           "title": "How to Clean and Store Paint Brushes (video)",
           "url": "https://www.youtube.com/watch?v=u6_e5YXgviY"
+        },
+        {
+          "title": "How To Clean Paint Brushes (video)",
+          "url": "https://youtu.be/H9kbYbWd3AA"
+        },
+        {
+          "title": "How To Use a Paint Sprayer (video)",
+          "url": "https://youtu.be/ygmP3UBnLLU"
         }
       ]
     },
@@ -124,6 +148,10 @@
         {
           "title": "Personal Protective Equipment for Painting (PPE) (video)",
           "url": "https://www.youtube.com/watch?v=67G06bhuxPA"
+        },
+        {
+          "title": "Ladder Safety Tips (website)",
+          "url": "https://www.homedepot.com/c/ab/ladder-safety-tips/9ba683603be9fa5395fab9017d77401c"
         }
       ]
     },
@@ -159,6 +187,18 @@
             {
               "title": "Scenic Painter (video)",
               "url": "https://youtu.be/mWjbRoAId_4"
+            },
+            {
+              "title": "Painters Career Overview (video)",
+              "url": "https://www.youtube.com/watch?v=5glRwgnb5gk"
+            },
+            {
+              "title": "Scenic Painter (video)",
+              "url": "https://www.youtube.com/watch?v=mWjbRoAId_4"
+            },
+            {
+              "title": "Painters (website w/ video)",
+              "url": "https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm"
             }
           ]
         },
@@ -178,6 +218,10 @@
             {
               "title": "Mood-Boosting Paint Colors for Every Room in Your House (website)",
               "url": "https://www.marthastewart.com/8229238/mood-boosting-paint-colors"
+            },
+            {
+              "title": "Easy Wall Painting DIY I Balcony makeover I Yoga wall art (video)",
+              "url": "https://youtu.be/UpImD3qedKw"
             }
           ]
         }

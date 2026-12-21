@@ -17,9 +17,7 @@ next_title: "Extended Learning"
 
 ## Option A: U.S. State Department Website
 
-{{< drg/requirement number="7a" >}}
-Visit the website of the U. S. State Department. Learn more about an issue you find interesting that is discussed on this website.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The U.S. State Department's website is a treasure trove of information about how the United States engages with the rest of the world. You can find country profiles, policy statements, travel advisories, and in-depth discussions of issues like human rights, climate change, arms control, and global health.
 

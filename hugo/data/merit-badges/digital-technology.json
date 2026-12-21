@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Digital%20Technology.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,6 +16,10 @@
         {
           "title": "Personal Safety Awareness \"Digital Safety\" video",
           "url": "https://www.scouting.org/training/youth-protection/scouts-bsa/"
+        },
+        {
+          "title": "Personal Safety Awareness (video)",
+          "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod1%20Final%20Master%20Small.mp4"
         }
       ]
     },
@@ -181,7 +185,7 @@
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Explain what a barcode, a QR code, and an RFID tag are along with the data they contain and two or more examples where each are used."
+          "text": "Explain what a barcode, a QR code, and an RFID tag are along with the data they contain and two or more examples where each is used."
         }
       ],
       "subrequirement_mode": {
@@ -252,11 +256,15 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Using a word processor, write a draft letter to the parents of your troop's Scouts, inviting them to a troop event.",
+          "text": "Using a word processor, write a draft letter inviting the parents or guardians of your troop's Scouts to a troop event.",
           "resources": [
             {
               "title": "Word Processing Tutorial (video)",
               "url": "https://www.youtube.com/watch?v=lrw5t7-Tzb8"
+            },
+            {
+              "title": "Word Processing Tutorial (video)",
+              "url": "https://youtu.be/lrw5t7-Tzb8"
             }
           ]
         },
@@ -340,7 +348,7 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Explain to your counselor each of these protections and why they exist: copyright, patents, trademarks, trade secrets.",
+          "text": "Explain to your counselor each of these protections and why they exist: copyright, patents, trademarks, and trade secrets.",
           "resources": [
             {
               "title": "Explanations of Copyrights, Patents, Trademarks, Trade Secrets (video)",

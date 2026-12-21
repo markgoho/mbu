@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req5/"
 next_title: "Following the News"
 ---
 
-{{< drg/requirement number="4c" >}}
-"E Pluribus Unum," the traditional United States motto.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 **E Pluribus Unum** is a Latin phrase that means **"Out of many, one."** It has been a defining idea of the United States since the very beginning — appearing on the Great Seal of the United States, which was adopted in 1782, even before the Constitution was written.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req4/"
 next_title: "Inspect, Adjust & Repair"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the importance of wearing the right clothing and gear while cycling, including a properly sized and fitted helmet. Know the Scouting America Bike Safety Guidelines.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 The right gear can be the difference between a great ride and a miserable one — or between a minor fall and a serious injury. You don't need to spend a fortune, but you do need to be smart about what you wear and carry.
 

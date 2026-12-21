@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Safety.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -34,7 +34,7 @@
           "text": "Explain what hazards are and how people manage hazards to reduce risks of harm and to improve safety.",
           "resources": [
             {
-              "title": "Hazard and Risk - What's the Difference? (video)",
+              "title": "Hazard and Risk—What's the Difference? (video)",
               "url": "https://youtu.be/_GwVTdsnN1E?si=FyaKmgWPC4Hrod-P"
             }
           ]
@@ -87,6 +87,10 @@
             {
               "title": "5 Causes of Home Fires (website)",
               "url": "https://www.nfpa.org/news-blogs-and-articles/blogs/2020/12/17/most-home-fires-result-from-five-general-causes"
+            },
+            {
+              "title": "5 Most Common Causes of House Fires (website)",
+              "url": "https://www.injurylawyers.com/blog/5-leading-causes-of-house-fires/"
             }
           ]
         },
@@ -156,7 +160,17 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Explain common types of crimes that can affect teens."
+          "text": "Explain common types of crimes that can affect teens.",
+          "resources": [
+            {
+              "title": "What Crimes Do Juveniles Commit the Most: Types and Trends (website)",
+              "url": "https://legalclarity.org/what-crimes-do-juveniles-commit-the-most/"
+            },
+            {
+              "title": "Risk Factors for Youth Violence and Victims (website)",
+              "url": "https://www.cdc.gov/youth-violence/risk-factors/index.html"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -223,7 +237,7 @@
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "The meaning of this saying: \"If You See Something, Say Something&#174;\"",
+          "text": "The meaning of this saying: \"If You See Something, Say Something®\"",
           "resources": [
             {
               "title": "If You See Something, Say Something® (video)",
@@ -255,12 +269,28 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Discuss with your counselor what situations and behaviors would prompt you to Recognize, Resist, and Report a possible abuse situation."
+          "text": "Discuss with your counselor what situations and behaviors would prompt you to Recognize, Resist, and Report a possible abuse situation.",
+          "resources": [
+            {
+              "title": "Personal Safety Awareness (website)",
+              "url": "https://www.scouting.org/training/youth/scouts-bsa/"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Discuss how you, other Scouts, leaders, and anyone can report situations suspicious for abuse through the Scouts First Helpline and other means."
+          "text": "Discuss how you, other Scouts, leaders, and anyone can report situations suspicious for abuse through the Scouts First Helpline and other means.",
+          "resources": [
+            {
+              "title": "When Bullying Becomes Serious (website)",
+              "url": "https://blog.scoutingmagazine.org/2017/10/18/bullying-what-to-do-when-you-spot-it/"
+            },
+            {
+              "title": "We Are All Mandatory Reporters (website)",
+              "url": "https://blog.scoutingmagazine.org/2025/04/14/when-it-comes-to-child-protection-we-are-all-mandatory-reporters/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -363,13 +393,31 @@
             {
               "title": "How Criminals Use Social Media (video)",
               "url": "https://youtu.be/5bdBvNCBeho?si=bJdF2LM50LG_tm74"
+            },
+            {
+              "title": "Together We Can Stop Online Exploitation (video)",
+              "url": "https://youtu.be/PEKAsg9jxtw"
+            },
+            {
+              "title": "MyFriendToo (website)",
+              "url": "https://www.myfriendtoous.org/"
             }
           ]
         },
         {
           "req_id": "f",
           "path": "7.f",
-          "text": "How bullying, texting, and sharing photos can become crimes"
+          "text": "How bullying, texting, and sharing photos can become crimes",
+          "resources": [
+            {
+              "title": "When Bullying Becomes a Crime (video)",
+              "url": "https://youtu.be/d9qpM85HhuM"
+            },
+            {
+              "title": "Cyber-Bullying Facts—Top 10 Forms of Cyber Bullying (video)",
+              "url": "https://youtu.be/0Xo8N9qlJtk"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

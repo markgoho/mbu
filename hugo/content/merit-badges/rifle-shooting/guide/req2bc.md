@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bd/"
 next_title: "The Five Fundamentals of Shooting"
 ---
 
-{{< drg/requirement number="2bc" >}}
-Identify the two most common types of air rifle ammunition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bc" req_path="2.b.c" />}}
 
 The two most common types of air rifle ammunition are **BBs** and **pellets**. They are different in shape, material, and intended use—and they are not interchangeable.
 

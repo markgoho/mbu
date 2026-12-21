@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5d/"
 next_title: "Blacksmith"
 ---
 
-{{< drg/requirement number="5c3" >}}
-Make two molds, one using a pattern provided by your counselor and another one you have made yourself that has been approved by your counselor. Position the pouring gate and vents yourself. Do not use copyrighted materials as patterns.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c3" />}}
 
 This requirement asks you to prove two things: that you can make a working mold, and that you understand why gate and vent placement matter. The casting process starts with the mold, not the metal.
 

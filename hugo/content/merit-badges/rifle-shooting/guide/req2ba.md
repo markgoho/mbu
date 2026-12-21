@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bb/"
 next_title: "Safe Storage and Handling"
 ---
 
-{{< drg/requirement number="2ba" >}}
-Identify the three main parts of an air rifle, and explain how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ba" req_path="2.b.a" />}}
 
 Like any rifle, an air rifle consists of three main parts: the **stock**, the **action**, and the **barrel**. The difference is in how the action generates the force to propel the projectile.
 

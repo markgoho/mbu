@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bg/"
 next_title: "Clean an Air Rifle Properly"
 ---
 
-{{< drg/requirement number="2bf" >}}
-Explain the basic safety rules for cleaning an air rifle, and identify the materials needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bf" req_path="2.b.f" />}}
 
 Air rifles require less frequent cleaning than cartridge rifles because there is no propellant residue. However, lead pellets do deposit residue in the bore over time, and all mechanical parts benefit from periodic light lubrication. The same safety principles apply.
 

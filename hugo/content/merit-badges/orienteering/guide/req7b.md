@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req8/"
 next_title: "Setting Up a Course"
 ---
 
-{{< drg/requirement number="7b" >}}
-After each event, write a report with (1) a copy of the master map and control description sheet, (2) a copy of the route you took on the course, (3) a discussion of how you could improve your time between control points, and (4) a list of your major weaknesses on this course. Describe what you could do to improve.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This requirement is where learning actually happens. Finishing an orienteering course feels great, but the real improvement comes from analyzing what you did afterward — control by control, leg by leg. The best orienteers in the world review every race. You should too.
 

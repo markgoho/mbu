@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cj/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
-{{< drg/requirement number="2ci" >}}
-Demonstrate the knowledge, skills, and attitude necessary to safely shoot a muzzleloading rifle on a range, including understanding and following range procedures and commands.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ci" req_path="2.c.i" />}}
 
 Muzzleloader range procedures follow the same command framework as cartridge and air rifle ranges (see Req 2af). There are additional rules specific to muzzleloaders because the loading process is more involved and black powder introduces specific hazards.
 

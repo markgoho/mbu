@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req2/"
 next_title: "Coin Terminology"
 ---
 
-{{< drg/requirement number="1" >}}
-Understand how coins are made and where the active U. S. Mint facilities are located.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A quarter does not just appear in your pocket. It begins as a sheet of raw metal, gets punched, pressed, and inspected at incredible speed, and travels through one of the most precise manufacturing operations in the country before it ever reaches your hand. Understanding this process will change the way you look at every coin you touch.
 

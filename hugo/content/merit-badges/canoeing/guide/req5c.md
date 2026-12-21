@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req6/"
 next_title: "Equipment Care"
 ---
 
-{{< drg/requirement number="5c" >}}
-Review the importance of safety and rescue equipment such as a sound signal device, extra paddle, sponge, bailer, bilge pump, rescue sling, ropes, throw bag.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 A life jacket keeps you afloat, but it is not the only safety equipment your canoe needs. Each piece of gear listed in this requirement solves a specific problem — and when that problem arises on the water, you will be very glad you brought it.
 

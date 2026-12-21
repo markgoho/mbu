@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req4e/"
 next_title: "The Half Dollar"
 ---
 
-{{< drg/requirement number="4d" >}}
-Collect a twenty-five-cent coin from 1965-1998, two examples from the 50-State Quarter® /territories Program 1999-2009, two designs from the America the Beautiful® program 2010-2021 and two designs from the American Woman Quarter® program (2022-2024). Explain the purpose of each of those programs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 No U.S. coin has gone through more design changes in the past thirty years than the quarter. What was once a single, unchanging design has become a rotating canvas for states, parks, and pioneering women. For this requirement, you will collect seven quarters that span this entire transformation.
 

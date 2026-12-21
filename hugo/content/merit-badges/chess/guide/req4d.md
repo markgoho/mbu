@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req5a/"
 next_title: "Chess Strategy"
 ---
 
-{{< drg/requirement number="4d" >}}
-On a chessboard, demonstrate Scholar's Mate, Fool's Mate, Légal Mate, Fried Liver Attack, and Noah's Ark Trap.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 These five patterns are some of the most famous sequences in chess history. Each one teaches an important lesson about tactics, traps, and what happens when you violate opening principles. Set up a board and follow along.
 

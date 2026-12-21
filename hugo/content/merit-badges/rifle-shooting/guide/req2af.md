@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ag/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
-{{< drg/requirement number="2af" >}}
-Demonstrate the knowledge, skills, and attitude necessary to safely shoot a rifle on a range, including understanding and following range procedures and commands.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2af" req_path="2.a.f" />}}
 
 A shooting range operates on a clear structure of commands and procedures. Everyone on the line follows the same rules at the same time. Your safety and the safety of everyone around you depends on understanding and responding correctly to every command.
 

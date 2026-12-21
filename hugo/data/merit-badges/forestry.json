@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Conservation",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Forestry.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -18,8 +18,12 @@
           "url": "https://youtu.be/06nhKenT4109"
         },
         {
-          "title": "Best Tree ID Apps Reviewed (video)",
+          "title": "Best Tree ID Apps Reviewed (app)",
           "url": "https://youtu.be/AtoSxXlRzsM"
+        },
+        {
+          "title": "How To Press Leaves (video)",
+          "url": "https://youtu.be/06nhKenT410"
         }
       ],
       "subrequirements": [
@@ -31,12 +35,12 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "The habitat in which these trees, shrubs, or vines are found."
+          "text": "The habitat in which these trees, shrubs, or vines are found"
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "The important ways each tree, shrub, or vine is used by humans or wildlife and whether the species is native or was introduced to the area. If it is not native, explain whether it is considered invasive or potentially invasive."
+          "text": "The important ways each tree, shrub, or vine is used by humans or wildlife and whether the species is native or was introduced to the area (If it is not native, explain whether it is considered invasive or potentially invasive.)"
         }
       ],
       "subrequirement_mode": {
@@ -283,7 +287,7 @@
             {
               "req_id": "1",
               "path": "5.b.1",
-              "text": "The species and size of trees harvested or used."
+              "text": "The species and size of trees harvested or used"
             },
             {
               "req_id": "2",
@@ -293,27 +297,27 @@
             {
               "req_id": "3",
               "path": "5.b.3",
-              "text": "The forest's successional stage. What is its future? If it is a past logging operation, note the regeneration that is occurring either planted or natural."
+              "text": "The forest's successional stage, its future, and—if it is a past logging operation—the regeneration that is occurring, whether planted or natural"
             },
             {
               "req_id": "4",
               "path": "5.b.4",
-              "text": "Where the trees are coming from (land ownership) or where they are going (type of mill or processing plant)."
+              "text": "Where the trees are coming from (land ownership) or where they are going (type of mill or processing plant)"
             },
             {
               "req_id": "5",
               "path": "5.b.5",
-              "text": "The products that are made from the trees."
+              "text": "The products that are made from the trees"
             },
             {
               "req_id": "6",
               "path": "5.b.6",
-              "text": "How the products are made and used."
+              "text": "How the products are made and used"
             },
             {
               "req_id": "7",
               "path": "5.b.7",
-              "text": "How waste materials from the logging operation or manufacturing plant are or were disposed of or utilized."
+              "text": "How waste materials from the logging operation or manufacturing plant are or were disposed of or utilized"
             }
           ],
           "subrequirement_mode": {

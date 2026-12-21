@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req5e/"
 next_title: "Solving Mate Problems"
 ---
 
-{{< drg/requirement number="5d" >}}
-With White king on d4, White pawn on e3, and Black king on e6:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 This requirement teaches you the most important concept in king-and-pawn endgames: **opposition**. The same starting position produces completely different results depending on who moves first — a perfect demonstration of zugzwang.
 

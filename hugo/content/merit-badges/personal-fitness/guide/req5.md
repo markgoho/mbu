@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req6/"
 next_title: "The 12-Week Program"
 ---
 
-{{< drg/requirement number="5" >}}
-Before beginning the 12-week program in requirement 7, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This is where theory meets reality. You have learned about the components of fitness, chosen your assessments, and now it is time to test yourself. Your pre-assessment results will serve as the starting line for your 12-week journey.
 

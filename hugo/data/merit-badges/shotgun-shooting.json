@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Shotgun%20Shooting.pdf",
-  "last_updated": "2026-04-06",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,12 +16,28 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations."
+          "text": "Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.",
+          "resources": [
+            {
+              "title": "High-Speed Collisions in Space - Experiments with a Carrot Gun (video)",
+              "url": "https://youtu.be/kStpU1bU-oc&t=119"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain the basic rules of safe gun handling that apply to all firearms."
+          "text": "Explain the basic rules of safe gun handling that apply to all firearms.",
+          "resources": [
+            {
+              "title": "Rules of Gun Safety (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/Rules%20of%20Gun%20Safety.pdf"
+            },
+            {
+              "title": "NRA Gun Safety Rules (website)",
+              "url": "https://gunsafetyrules.nra.org/"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -36,7 +52,13 @@
         {
           "req_id": "e",
           "path": "1.e",
-          "text": "Explain the main points of the laws for owning and using guns in your community and state."
+          "text": "Explain the main points of the laws for owning and using guns in your community and state.",
+          "resources": [
+            {
+              "title": "State Laws for Gun Ownership and Use (website)",
+              "url": "https://www.atf.gov/firearms/tools-and-services-firearms-industry/state-laws-and-published-ordinances-firearms"
+            }
+          ]
         },
         {
           "req_id": "f",
@@ -47,6 +69,12 @@
           "req_id": "g",
           "path": "1.g",
           "text": "Successfully complete a state hunter education course, or obtain a copy of the hunting laws for your state, then do the following:",
+          "resources": [
+            {
+              "title": "NRA Hunter Education (website)",
+              "url": "https://nra.yourlearningportal.com/Course/HuntersEdActivityInfoPage"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
@@ -86,7 +114,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Working under the supervision of a certified National Rifle Association (NRA) Shotgun instructor and a certified range safety officer, at a nationally authorized camp property or at a commercial firearm range (as defined in the Scouting America National Range and Target Activities Manual ), do ONE of the following options:",
+      "text": "Working under the supervision of a certified National Rifle Association (NRA) Shotgun instructor and a certified range safety officer, at a nationally authorized camp property or at a commercial firearm range (as defined in the Scouting America National Range and Target Activities Manual), do ONE of the following options:",
       "subrequirements": [
         {
           "req_id": "A",
@@ -97,17 +125,47 @@
             {
               "req_id": "a",
               "path": "2.A.a",
-              "text": "Identify and explain the principal parts of a shotgun, action types, and how they function."
+              "text": "Identify and explain the principal parts of a shotgun, action types, and how they function.",
+              "resources": [
+                {
+                  "title": "Parts of a Shotgun (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/Parts%20of%20a%20Shotgun.pdf"
+                },
+                {
+                  "title": "Parts of a Shotgun (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/parts_of_shotgun.png"
+                }
+              ]
             },
             {
               "req_id": "b",
               "path": "2.A.b",
-              "text": "Identify and demonstrate the rules for safely storing and handling a shotgun."
+              "text": "Identify and demonstrate the rules for safely storing and handling a shotgun.",
+              "resources": [
+                {
+                  "title": "Rules for Using or Storing a Gun (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/Rules%20for%20Using%20or%20Storing%20a%20Gun.pdf"
+                }
+              ]
             },
             {
               "req_id": "c",
               "path": "2.A.c",
-              "text": "Identify the parts of a shotgun shell and their functions."
+              "text": "Identify the parts of a shotgun shell and their functions.",
+              "resources": [
+                {
+                  "title": "Parts of a Shotgun Shell (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/Parts%20of%20a%20Shotgun%20Shell.pdf"
+                },
+                {
+                  "title": "Shot Size (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/shot_size.jpg"
+                },
+                {
+                  "title": "Shotgun Ammunition (photo)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/shotgun_ammunition.jpg"
+                }
+              ]
             },
             {
               "req_id": "d",
@@ -142,7 +200,7 @@
             {
               "req_id": "j",
               "path": "2.A.j",
-              "text": "Shoot a moving target with a shotgun using the four fundamentals of firing a shot—position, mount, vision, and movement. Shooting score required: Hit at least 12 out of 25 targets (48 percent) in two 25-target groups. The two groups need not be shot in consecutive order. A minimum of 50 shots must be fired. Shooting skill rules: Targets may be thrown by a hand trap, manual mechanical trap, or on any trap or skeet field. If using a hand trap or manual mechanical trap, the trap operator should be at least 5 feet to the right and 3 feet to the rear of the shooter. If throwing left-handed with a hand trap, the trap operator should be at least 5 feet to the left and 3 feet to the rear of the shooter. All targets should be thrown at a reasonable speed and in the same direction. Targets should be generally thrown so as to climb in the air after leaving the trap. Scores may be fired at any time, either in formal competition or in practice, but only under approved supervision and at an approved range as noted in the Scouting America National Range and Target Activities Manual. Modern, age-appropriate, target shotgun models, 12-, 16- or 20-gauge, may be used. Only commercially manufactured ammunition may be used. Reloads may not be used in Scouting America range and target activities. Shooters must shoot in rounds of 25. Rounds need not be shot continuously or on the same day. The term \"round\" refers to a single series of 25 shots. If using a trap field, shoot station 3 with traps set to throw straightaway targets. If using a skeet field, shoot station 7 low house."
+              "text": "Shoot a moving target with a shotgun using the four fundamentals of firing a shot— position, mount, vision, and movement. Shooting score required: Hit at least 12 out of 25 targets (48%) in two 25-target groups. The two groups need not be shot in consecutive order. A minimum of 50 shots must be fired. Shooting skill rules: Targets may be thrown by a hand trap, manual mechanical trap, or on any trap or skeet field. If using a hand trap or manual mechanical trap, the trap operator should be at least 5 feet to the right and 3 feet to the rear of the shooter. If throwing left-handed with a hand trap, the trap operator should be at least 5 feet to the left and 3 feet to the rear of the shooter. All targets should be thrown at a reasonable speed and in the same direction. Targets should be generally thrown so as to climb in the air after leaving the trap. Scores may be fired at any time, either in formal competition or in practice, but only under approved supervision and at an approved range as noted in the Scouting America National Range and Target Activities Manual. Modern, age-appropriate, target shotgun models, 12-, 16-, or 20-gauge, may be used. Only commercially manufactured ammunition may be used. Reloads may not be used in Scouting America range and target activities. Shooters must shoot in rounds of 25. Rounds need not be shot continuously or on the same day. The term \"round\" refers to a single series of 25 shots. If using a trap field, shoot station 3 with traps set to throw straightaway targets. If using a skeet field, shoot station 7 low house."
             }
           ],
           "subrequirement_mode": {
@@ -168,7 +226,13 @@
             {
               "req_id": "c",
               "path": "2.B.c",
-              "text": "Identify and demonstrate the rules for safely storing and handling a muzzleloading shotgun."
+              "text": "Identify and demonstrate the rules for safely storing and handling a muzzleloading shotgun.",
+              "resources": [
+                {
+                  "title": "Rules for Using or Storing a Gun (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Shotgun%20Shooting/Rules%20for%20Using%20or%20Storing%20a%20Gun.pdf"
+                }
+              ]
             },
             {
               "req_id": "d",
@@ -203,7 +267,13 @@
             {
               "req_id": "j",
               "path": "2.B.j",
-              "text": "Explain the basic safety rules for cleaning a muzzleloading shotgun, and identify the materials needed."
+              "text": "Explain the basic safety rules for cleaning a muzzleloading shotgun, and identify the materials needed.",
+              "resources": [
+                {
+                  "title": "The Muzzleloader Shotgun (video)",
+                  "url": "https://youtu.be/oAkZP_dXams"
+                }
+              ]
             },
             {
               "req_id": "k",

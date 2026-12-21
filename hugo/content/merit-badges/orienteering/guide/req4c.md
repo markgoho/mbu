@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req4d/"
 next_title: "Magnetic North-South Lines"
 ---
 
-{{< drg/requirement number="4c" >}}
-Explain the meaning of declination. Tell why you must consider declination when using map and compass together.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Here is a fact that surprises most beginners: your compass does not point to the North Pole. It points to the Earth's *magnetic* north pole, which is located in a different place — currently in the Canadian Arctic, roughly 500 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
 

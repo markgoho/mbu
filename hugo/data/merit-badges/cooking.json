@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cooking.pdf",
-  "last_updated": "2026-03-30",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -44,6 +44,14 @@
             {
               "title": "What to Do When an Adult is Choking (Responsive) (video)",
               "url": "https://youtu.be/8R3RWC-xx1I?si=SzH8cXYSs0BrEKwR"
+            },
+            {
+              "title": "Food Allergy with Anaphylaxis (video)",
+              "url": "https://youtu.be/veHAMX6vukY"
+            },
+            {
+              "title": "What To Do When an Adult Is Choking (Responsive) (video)",
+              "url": "https://youtu.be/8R3RWC-xx1I"
             }
           ]
         },
@@ -381,6 +389,10 @@
             {
               "title": "MyPlate Kitchen (website)",
               "url": "https://www.myplate.gov/myplate-kitchen"
+            },
+            {
+              "title": "Meal Planner (XLS)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cooking/Blank_Menu_Template.xlsx"
             }
           ]
         },
@@ -452,7 +464,7 @@
         {
           "req_id": "g",
           "path": "5.g",
-          "text": "Lead the clean-up of equipment, utensils, and the cooking site thoroughly after each meal. Properly store or dispose unused ingredients, leftover food, dishwater and garbage.",
+          "text": "Lead the clean-up of equipment, utensils, and the cooking site thoroughly after each meal. Properly store or dispose of unused ingredients, leftover food, dishwater and garbage.",
           "resources": [
             {
               "title": "How to Wash Dishes at Camp (video)",
@@ -489,7 +501,7 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Trail and backpacking meals. Do the following:",
+      "text": "Trail and Backpacking Meals. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -503,6 +515,10 @@
             {
               "title": "MyPlate Tools (website)",
               "url": "https://www.myplate.gov/resources/tools"
+            },
+            {
+              "title": "Repackaging Food for Backpacking (video)",
+              "url": "https://youtu.be/r7hQE1zp0uk"
             }
           ]
         },

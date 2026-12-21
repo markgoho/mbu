@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req4/"
 next_title: "How GPS Works and How to Teach It"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the following terms used in geocaching: waypoint, log, cache, accuracy, difficulty and terrain ratings, attributes, trackable. Choose five additional terms to explain to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Every hobby has its own language. In geocaching, the words matter because they help you understand the listing before you ever leave home. A Scout who knows the vocabulary can decide whether a cache is a good fit, what gear to bring, and what to expect once they arrive.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Aj/"
 next_title: "Shooting Moving Targets"
 ---
 
-{{< drg/requirement number="2A-i" >}}
-Discuss what points you would consider in selecting a shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-i" req_path="2.A.i" />}}
 
 Choosing a shotgun is not about buying the most expensive model—it is about matching the gun to the shooter and the intended use. Here are the factors that matter.
 

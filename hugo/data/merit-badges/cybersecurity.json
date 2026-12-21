@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/cybersecurity/",
   "eagle_required": false,
   "category": "Physical Science",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -20,6 +20,10 @@
             {
               "title": "Personal Safety Awareness \"Digital Safety\" (video)",
               "url": "https://www.scouting.org/training/youth-protection/scouts-bsa/"
+            },
+            {
+              "title": "Personal Safety Awareness \"Digital Safety\" (video)",
+              "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod1%20Final%20Master%20Small.mp4"
             }
           ]
         },
@@ -89,7 +93,7 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Discuss with your counselor examples of ethical and unethical behavior in cyberspace. Include how to act responsibly when you encounter situations such as: coming across an unattended or unlocked computer or mobile device; observing someone type their password or seeing it written down near a computer; or discovering a website that is not properly secured. Explain why these situations require good judgement, and how the Scout Law and personal values should guide your actions.",
+          "text": "Discuss with your counselor examples of ethical and unethical behavior in cyberspace. Include how to act responsibly when you encounter situations such as: coming across an unattended or unlocked computer or mobile device; observing someone type their password or seeing it written down near a computer; or discovering a website that is not properly secured. Explain why these situations require good judgment, and how the Scout Law and personal values should guide your actions.",
           "resources": [
             {
               "title": "Ethical Issues in Cybersecurity: CompTIA's Future of Tech (website)",
@@ -345,7 +349,7 @@
             {
               "req_id": "2",
               "path": "5.b.2",
-              "text": "Demonstrate to your counselor how to check for, download, and install the latest updates for your computer or mobile device, or another computer you have permission to use (if you are unable to do this on your computer, you may use an online guide with screenshots to demonstrate this). Show your counselor how to verify that your computer or mobile device is up-to-date.",
+              "text": "Demonstrate to your counselor how to check for, download, and install the latest updates for your computer or mobile device, or another computer you have permission to use. (If you are unable to do this on your computer, you may use an online guide with screenshots to demonstrate this.) Show your counselor how to verify that your computer or mobile device is up-to-date.",
               "resources": [
                 {
                   "title": "Keep Your Device's Operating System and Applications Up to Date | CISA (website)",
@@ -530,7 +534,7 @@
               "text": "Research best practices for protecting a home computer or network, and make a checklist of FIVE things you and your family can do to stay secure.",
               "resources": [
                 {
-                  "title": "How to Secure My Home (website)",
+                  "title": "How To Secure My Home WiFi Network (website)",
                   "url": "https://consumer.ftc.gov/articles/how-secure-your-home-wi-fi-network"
                 },
                 {
@@ -738,6 +742,10 @@
             {
               "title": "National Cyber League (website)",
               "url": "https://nationalcyberleague.org/"
+            },
+            {
+              "title": "AFA CyberCamps (website)",
+              "url": "https://www.uscyberpatriot.org/afa-cybercamp-overview/"
             }
           ]
         },
@@ -755,15 +763,15 @@
               "url": "https://cryptologicfoundation.org/students/games/cybersecurity-computer-gaming.html"
             },
             {
-              "title": "Cyber Threat Defender - The UTSA CIAS (website)",
+              "title": "Cyber Threat Defender—The UTSA CIAS (website)",
               "url": "https://cias.utsa.edu/ctd/"
             },
             {
-              "title": "K-12 Cybersecurity Games - The UTSA CIAS (website)",
+              "title": "K-12 Cybersecurity Games—The UTSA CIAS (website)",
               "url": "https://cias.utsa.edu/k-12/cybersecurity-games/"
             },
             {
-              "title": "picoCTF - CMU Cybersecurity Competition (website)",
+              "title": "picoCTF—CMU Cybersecurity Competition (website)",
               "url": "https://picoctf.org/"
             }
           ]

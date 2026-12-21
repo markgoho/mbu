@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Genealogy.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -59,11 +59,15 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Create a timeline for yourself or for a relative. Then write a short biography based on that time line.",
+          "text": "Create a timeline for yourself or for a relative. Then write a short biography based on that timeline.",
           "resources": [
             {
               "title": "All About Timelines (video)",
               "url": "https://www.youtube.com/watch?v=_hKMBqEUE1w&t=95s"
+            },
+            {
+              "title": "All About Timelines (video)",
+              "url": "https://youtu.be/_hKMBqEUE1w&t=95"
             }
           ]
         },
@@ -228,11 +232,15 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Complete a family group record form, listing yourself and your brothers and sisters as the children. On another family group record form, show one of your parents and his or her brothers and sisters as the children. This requirement may be completed using the chart provided or the genealogy software program of your choice.",
+      "text": "Complete a family group record form, listing yourself and your brothers and sisters as the children. On another family group record form, show your parent or guardian and his or her brothers and sisters as the children. This requirement may be completed using the chart provided or the genealogy software program of your choice.",
       "resources": [
         {
           "title": "How to Use Family Group Sheets (video)",
           "url": "https://www.youtube.com/watch?v=nb2C3z7C_R8"
+        },
+        {
+          "title": "How To Use Family Group Sheets (video)",
+          "url": "https://youtu.be/nb2C3z7C_R8"
         }
       ]
     },

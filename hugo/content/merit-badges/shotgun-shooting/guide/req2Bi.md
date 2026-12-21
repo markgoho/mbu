@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bj/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
-{{< drg/requirement number="2B-i" >}}
-Demonstrate the knowledge, skills, and attitude necessary to safely shoot a muzzleloading shotgun on a range, including understanding and following range procedures and commands.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-i" req_path="2.B.i" />}}
 
 This is a performance evaluation, just as in Option A. Your counselor and the range safety officer will observe your behavior from arrival through your last shot. But muzzleloading ranges have additional procedures because loading happens on the firing line and takes longer.
 

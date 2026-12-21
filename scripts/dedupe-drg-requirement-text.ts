@@ -30,6 +30,7 @@ const totals: Record<QuoteStatus, number> = {
   "from-data": 0,
   missing: 0,
   option: 0,
+  extends: 0,
   match: 0,
   differs: 0,
   "no-path": 0,
@@ -54,7 +55,8 @@ for await (const filePath of new Glob(
   const pageText = await Bun.file(filePath).text();
   for (const quote of classifyQuotes(pageText, requirements)) {
     totals[quote.status] += 1;
-    if (["from-data", "option", "match"].includes(quote.status)) continue;
+    if (["from-data", "option", "extends", "match"].includes(quote.status))
+      continue;
     const lines = review.get(slug) ?? [];
     lines.push(
       `  ${quote.status.padEnd(8)} ${quote.number.padEnd(10)} ${quote.path.padEnd(10)} ${filePath}`,
@@ -77,7 +79,7 @@ for (const slug of [...review.keys()].sort()) {
 }
 console.log();
 console.log(
-  `from-data ${totals["from-data"]}, missing ${totals.missing}, option ${totals.option}, match ${totals.match}, differs ${totals.differs}, no-path ${totals["no-path"]}, unmapped ${totals.unmapped}`,
+  `from-data ${totals["from-data"]}, missing ${totals.missing}, option ${totals.option}, extends ${totals.extends}, match ${totals.match}, differs ${totals.differs}, no-path ${totals["no-path"]}, unmapped ${totals.unmapped}`,
 );
 if (apply)
   console.log(`Self-closed matching quotes in ${filesChanged} file(s).`);

@@ -17,9 +17,7 @@ First, choose whether you want to focus on sheep or goats — then complete all 
 
 ## Requirement 6a — Wholesale and Retail Cuts
 
-{{< drg/requirement number="6.sheep-or-goat.a" >}}
-Make a sketch of a live lamb or goat. Show the location of the various wholesale and retail cuts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.sheep-or-goat.a" req_path="6.sheep-or-goat.a" />}}
 
 Your sketch should show a side view of a lamb or goat with the primal (wholesale) cuts marked.
 
@@ -48,9 +46,7 @@ Goat is the most widely consumed red meat in the world. More people eat goat tha
 
 ## Requirement 6b — Wool Sorting and Grading
 
-{{< drg/requirement number="6.sheep-or-goat.b" >}}
-Discuss how wools are sorted and graded.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.sheep-or-goat.b" req_path="6.sheep-or-goat.b" />}}
 
 After a sheep is shorn, the entire fleece is removed in one piece and must be sorted and graded before it can be processed into yarn and fabric.
 
@@ -87,9 +83,7 @@ If you choose sheep for this option, try to find a local sheep farm during shear
 
 ## Requirement 6c — Milk Products
 
-{{< drg/requirement number="6.sheep-or-goat.c" >}}
-List products that can be made from the milk.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.sheep-or-goat.c" req_path="6.sheep-or-goat.c" />}}
 
 Both sheep and goat milk are used to make a wide range of products:
 
@@ -117,9 +111,7 @@ Sheep's milk contains about twice the fat and 40% more protein than cow's milk, 
 
 ## Requirement 6d — Raise or Visit
 
-{{< drg/requirement number="6.sheep-or-goat.d" >}}
-Based on your choice, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.sheep-or-goat.d" req_path="6.sheep-or-goat.d" />}}
 
 **Option 1:** Raise a lamb or goat from weaning to market weight. Keep records of feed intake, weight gains, medication, vaccination, and mortality.
 
@@ -148,9 +140,7 @@ If you are visiting a farm, ask about:
 
 ## Requirement 6e — Terminology
 
-{{< drg/requirement number="6.sheep-or-goat.e" >}}
-Define the following terms for a sheep (wether, ewe, ram, and lamb) OR a goat (doe, nanny, kid, buck, and billy).
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.sheep-or-goat.e" req_path="6.sheep-or-goat.e" />}}
 
 **Sheep terms:**
 - **Wether** — A castrated male sheep. Wethers are raised for meat and are often used as show animals in 4-H and FFA.

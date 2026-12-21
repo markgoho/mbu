@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req5a/"
 next_title: "Visit an Exploration Organization"
 ---
 
-{{< drg/requirement number="5" >}}
-Exploration in Lab and Field. Do ONE of the following, and share what you learn with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option from this requirement. Both choices put you in contact with real organizations that support discovery, but they emphasize different parts of the exploration world.
 

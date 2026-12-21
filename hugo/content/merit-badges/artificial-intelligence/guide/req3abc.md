@@ -11,13 +11,9 @@ next_title: "How Automation Works"
 
 {{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Identify 5 examples of how automation is currently used in the workplace.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3c" >}}
-Identify 5 examples of how automation can be used at school or in support of your education.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 In [Requirement 2](/merit-badges/artificial-intelligence/guide/req2abc/), you explored where AI shows up in your life. Now we turn to its close relative: **automation**. While AI and automation are related, they are not the same thing. Understanding the difference is one of the key lessons of this merit badge.
 

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Business and Industry",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Exploration.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -98,6 +98,14 @@
             {
               "title": "Why Great Scientists Ask Great Questions? w/ Neil deGrasse Tyson (video)",
               "url": "https://youtu.be/1B9q2eS78Tw?si=BM2e4T2u7pBcTTXq"
+            },
+            {
+              "title": "Why Is It Important To Explore? (video)",
+              "url": "https://youtu.be/IpXlxS1r5NY"
+            },
+            {
+              "title": "Greatest Explorers in History (video)",
+              "url": "https://youtu.be/zKjbCC7rpk4"
             }
           ]
         }
@@ -199,6 +207,14 @@
             {
               "title": "World Wildlife Federation (website)",
               "url": "https://www.worldwildlife.org/"
+            },
+            {
+              "title": "National Geographic Society (website)",
+              "url": "https://www.nationalgeographic.org"
+            },
+            {
+              "title": "American Alpine Club (website)",
+              "url": "https://americanalpineclub.org/"
             }
           ]
         },
@@ -272,11 +288,15 @@
         {
           "req_id": "f",
           "path": "6.f",
-          "text": "Establish safety and first aid procedures (including planning for medical evacuation). Identify the hazards that explorers could encounter on the expedition, and establish procedures to prevent or avoid those hazards.",
+          "text": "Establish safety and first-aid procedures (including planning for medical evacuation). Identify the hazards that explorers could encounter on the expedition and establish procedures to prevent or avoid those hazards.",
           "resources": [
             {
               "title": "Wilderness Primary Care Kit Walkthrough | Essential Expedition Essentials Medical Kit Guide (video)",
               "url": "https://www.youtube.com/watch?v=A-pbC5aDBY0"
+            },
+            {
+              "title": "Essential Expedition Essentials Medical Kit Guide (video)",
+              "url": "https://youtu.be/A-pbC5aDBY0?si=mOFgZoJs9w26Iix6"
             }
           ]
         },
@@ -351,7 +371,7 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Discuss with your counselor about the vital role of outdoor ethics in exploration, explaining how they promote responsible and mindful adventuring. Explain how you applied the outdoor code, Leave No Trace and Tread Lightly! principles during your expedition.",
+          "text": "Discuss with your counselor about the vital role of outdoor ethics in exploration, explaining how they promote responsible and mindful adventuring. Explain how you applied the Outdoor Code, Leave No Trace, and Tread Lightly! principles during your expedition.",
           "resources": [
             {
               "title": "Leave No Trace Basics (video)",
@@ -376,7 +396,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Career Opportunities: Do ONE of the following:",
+      "text": "Career Opportunities. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",

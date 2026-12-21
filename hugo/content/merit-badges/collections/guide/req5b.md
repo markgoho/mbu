@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5c/"
 next_title: "Monetary Value"
 ---
 
-{{< drg/requirement number="5b" >}}
-Show your counselor any two groups from your collection. Explain how you organized your collection and why you chose that method. (Note: if your collection is too large to transport and your counselor is unable to view your collection directly, photographs should be available to share.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Organization is what separates a collection from a hoard. When you can pull out two distinct groups and explain the logic behind each, you demonstrate that you have thought carefully about what you own and how the pieces relate to each other.
 

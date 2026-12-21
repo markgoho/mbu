@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Skating.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -43,7 +43,7 @@
     {
       "req_id": "2",
       "path": "2",
-      "text": "Working under the supervision of an experienced adult, do ONE of the following options.",
+      "text": "Working under the supervision of an experienced adult, do ONE of the following options:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -52,11 +52,11 @@
           "is_option": true,
           "resources": [
             {
-              "title": "How to Play Figure Skating (video)",
+              "title": "How To Figure Skate (video)",
               "url": "https://youtu.be/-53axkfHUHk"
             },
             {
-              "title": "How to Ice Skate (video)",
+              "title": "How To Ice Skate (video)",
               "url": "https://youtu.be/8uDfC7sZ7ag"
             }
           ],
@@ -64,7 +64,13 @@
             {
               "req_id": "1",
               "path": "2.a.1",
-              "text": "Explain the general safety and courtesy guidelines for ice skating."
+              "text": "Explain the general safety and courtesy guidelines for ice skating.",
+              "resources": [
+                {
+                  "title": "Safe Skating Rules (website)",
+                  "url": "https://cdn3.sportngin.com/attachments/document/39da-1736379/Getting_Started.pdf"
+                }
+              ]
             },
             {
               "req_id": "2",
@@ -84,7 +90,7 @@
                   "url": "https://youtu.be/BWLvW-d5jBY"
                 },
                 {
-                  "title": "How to Save Someone Who Falls Through Ice (video)",
+                  "title": "How To Save Someone Who Falls Through Ice (video)",
                   "url": "https://youtu.be/yVXJQq41tTA"
                 }
               ]
@@ -103,7 +109,13 @@
             {
               "req_id": "4",
               "path": "2.a.4",
-              "text": "Describe the proper way to carry ice skates at the rink and for travel."
+              "text": "Describe the proper way to carry ice skates at the rink and for travel.",
+              "resources": [
+                {
+                  "title": "How To Carry Ice Skates (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/how_to_carry_ice_skates.pdf"
+                }
+              ]
             },
             {
               "req_id": "5",
@@ -128,6 +140,10 @@
                 {
                   "title": "Snowplow Stop (video)",
                   "url": "https://youtu.be/rhQY1_bTjVs"
+                },
+                {
+                  "title": "Snowplow Stop (video)",
+                  "url": "https://youtu.be/rhQY1_bTjVs&t=10"
                 }
               ]
             },
@@ -139,6 +155,10 @@
                 {
                   "title": "Forward Stroking (video)",
                   "url": "https://youtu.be/-7QqRz2EZAM"
+                },
+                {
+                  "title": "Forward Stroking (video)",
+                  "url": "https://youtu.be/-7QqRz2EZAM&t=10"
                 }
               ]
             },
@@ -161,6 +181,10 @@
                 {
                   "title": "Skate Backward (video)",
                   "url": "https://youtu.be/dZsfWfYxqzw"
+                },
+                {
+                  "title": "Skate Backward (video)",
+                  "url": "https://youtu.be/dZsfWfYxqzw&t=10"
                 }
               ]
             },
@@ -188,6 +212,14 @@
                 {
                   "title": "How To Do Back Crossovers in a Figure 8 (video)",
                   "url": "https://youtu.be/krBVgF52z8M"
+                },
+                {
+                  "title": "How To Do Front Crossovers in a Figure 8 (video)",
+                  "url": "https://youtu.be/kiixg2aczH4&t=16"
+                },
+                {
+                  "title": "How To Do Back Crossovers in a Figure 8 (video)",
+                  "url": "https://youtu.be/krBVgF52z8M&t=10"
                 }
               ]
             },
@@ -242,7 +274,7 @@
             {
               "req_id": "2",
               "path": "2.b.2",
-              "text": "Discuss the parts and functions of a roller skate and their functions."
+              "text": "Discuss the parts of a roller skate and their functions."
             },
             {
               "req_id": "3",
@@ -337,7 +369,13 @@
             {
               "req_id": "1",
               "path": "2.c.1",
-              "text": "Explain the general safety rules and courtesy guidelines for in-line skating."
+              "text": "Explain the general safety rules and courtesy guidelines for in-line skating.",
+              "resources": [
+                {
+                  "title": "In-Line Skating Safety Rules and Etiquette (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/safety_rules_and_etiquette%20-%20inline_skating.pdf"
+                }
+              ]
             },
             {
               "req_id": "2",
@@ -419,7 +457,7 @@
               "text": "Perform a forward crossover.",
               "resources": [
                 {
-                  "title": "How to Turn on In-Line Skates (video)",
+                  "title": "How To Turn on In-Line Skates (video)",
                   "url": "https://youtu.be/RMIRnNr-PeQ"
                 },
                 {
@@ -486,7 +524,13 @@
             {
               "req_id": "14",
               "path": "2.c.14",
-              "text": "Describe how to pass a pedestrian or another skater from behind."
+              "text": "Describe how to pass a pedestrian or another skater from behind.",
+              "resources": [
+                {
+                  "title": "Passing Another Skater (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/passing_another_skater.pdf"
+                }
+              ]
             },
             {
               "req_id": "15",
@@ -549,7 +593,7 @@
             {
               "req_id": "2",
               "path": "2.d.2",
-              "text": "Describe the benefits of skateboarding (physical fitness, balance, coordination, perseverance, and creativity)",
+              "text": "Describe the benefits of skateboarding (physical fitness, balance, coordination, perseverance, and creativity).",
               "resources": [
                 {
                   "title": "Benefits of Skateboarding (video)",
@@ -571,7 +615,7 @@
                   "url": "https://youtu.be/Yw9bBDZ2kUo"
                 },
                 {
-                  "title": "How to Ride Skateparks for Beginners (video)",
+                  "title": "How To Ride Skateparks for Beginners (video)",
                   "url": "https://youtu.be/zTVb4bmoiw0"
                 },
                 {
@@ -579,8 +623,12 @@
                   "url": "https://youtu.be/qrq6KlaIe8Y?si=4ljJ-qZ2IAeG-tPe"
                 },
                 {
-                  "title": "How to Ride Safely on a Skateboard (video)",
+                  "title": "How To Ride Safely on a Skateboard (video)",
                   "url": "https://player.vimeo.com/video/903371803"
+                },
+                {
+                  "title": "Passing Another Skateboarder (PDF)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/passing_another_skateboarder.pdf"
                 }
               ]
             },
@@ -606,7 +654,7 @@
               "text": "Explain skateboard anatomy (deck, trucks, wheels, hardware, etc.).",
               "resources": [
                 {
-                  "title": "How to Select a Skateboard (video)",
+                  "title": "How To Select a Skateboard (video)",
                   "url": "https://player.vimeo.com/video/901305105"
                 }
               ]
@@ -617,8 +665,12 @@
               "text": "Build a board by assembling all pieces (deck, wheels, trucks, hardware, and grip tape) in the proper order.",
               "resources": [
                 {
-                  "title": "How to Assemble a Skateboard (video)",
+                  "title": "How To Assemble a Skateboard (video)",
                   "url": "https://youtu.be/A6E403WMOXk"
+                },
+                {
+                  "title": "Parts of a Skateboard (video)",
+                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/parts_of_a_skateboard.jpg"
                 }
               ]
             },
@@ -628,7 +680,7 @@
               "text": "Explain skateboard maintenance (cleaning, adjusting bolts, and replacing parts).",
               "resources": [
                 {
-                  "title": "How to Maintain Your Skateboard (website)",
+                  "title": "How To Maintain Your Skateboard (website)",
                   "url": "https://www.skatexs.com/blogs/news/9432593-skateboard-maintenance-for-beginners"
                 }
               ]
@@ -650,11 +702,11 @@
               "text": "Demonstrate how to push, cruise, and carve on flat ground.",
               "resources": [
                 {
-                  "title": "How to Push on a Skateboard (video)",
+                  "title": "How To Push on a Skateboard (video)",
                   "url": "https://player.vimeo.com/video/901305608"
                 },
                 {
-                  "title": "How to Turn on a Skateboard (video)",
+                  "title": "How To Turn on a Skateboard (video)",
                   "url": "https://player.vimeo.com/video/901305658"
                 }
               ]
@@ -665,7 +717,7 @@
               "text": "Show at least two braking and stopping techniques.",
               "resources": [
                 {
-                  "title": "How to Stop a Skateboard (video)",
+                  "title": "How To Stop a Skateboard (video)",
                   "url": "https://youtu.be/gLikGjxWCUQ?si=-VfkhrC8oTh1LEvf"
                 }
               ]
@@ -676,7 +728,7 @@
               "text": "Do a basic ollie and at least one variation.",
               "resources": [
                 {
-                  "title": "How to Ollie on Skateboard (video)",
+                  "title": "How To Ollie on Skateboard (video)",
                   "url": "https://player.vimeo.com/video/901305845"
                 }
               ]
@@ -701,15 +753,15 @@
                       "url": "https://youtu.be/-LwtQJFqNOA"
                     },
                     {
-                      "title": "How to Manual on Skateboard (video)",
+                      "title": "How To Manual on Skateboard (video)",
                       "url": "https://player.vimeo.com/video/901305720"
                     },
                     {
-                      "title": "How to Throwdown on Skateboard (video)",
+                      "title": "How To Throwdown on Skateboard (video)",
                       "url": "https://player.vimeo.com/video/901305789"
                     },
                     {
-                      "title": "How to 180 on a Skateboard (video)",
+                      "title": "How To 180 on a Skateboard (video)",
                       "url": "https://player.vimeo.com/video/901305968"
                     }
                   ]
@@ -762,10 +814,10 @@
                 {
                   "req_id": "e",
                   "path": "2.d.14.e",
-                  "text": "Footplant tricks.",
+                  "text": "Footplant tricks",
                   "resources": [
                     {
-                      "title": "How to Boneless (video)",
+                      "title": "How To Boneless (video)",
                       "url": "https://youtu.be/wUZpFX0CS1g"
                     }
                   ]

@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req2/"
 next_title: "Balanced Fly Tackle"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain how to remove a hook that has lodged in your arm.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Getting hooked is one of the most common accidents in fishing, and it often happens fast. A back cast catches a branch, the line snaps free, and suddenly the fly is in someone's sleeve or skin. This requirement is about understanding the basic response and, just as important, knowing when *not* to try removal yourself.
 

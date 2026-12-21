@@ -619,7 +619,7 @@ async function main(): Promise<void> {
   // drg/requirement quotes (#392): "differs" (own text drifted from the
   // data) and "missing" (self-closed, nothing at its path, renders
   // nothing) fail; "no-path"/"unmapped" own text cannot be checked and
-  // is a review note; "option" text is a curated override, not checked.
+  // is a review note; "option" and "extends" text is a curated override.
   const quoteDrift: string[] = [];
   const quoteNotes: string[] = [];
 

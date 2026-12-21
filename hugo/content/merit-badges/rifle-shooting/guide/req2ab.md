@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ac/"
 next_title: "Two Types of Cartridges"
 ---
 
-{{< drg/requirement number="2ab" >}}
-Identify and demonstrate the rules for safely storing and handling a rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ab" req_path="2.a.b" />}}
 
 Safe storage prevents unauthorized access. Safe handling prevents accidents during use. Both are required for any responsible rifle owner. You must be able to *identify* the rules and *demonstrate* them—meaning your counselor will observe you following them in person.
 

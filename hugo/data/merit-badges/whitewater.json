@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Whitewater.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,17 +16,47 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely hazards you may encounter while participating in whitewater activities, including branches and trees in water along a shore and stretching across the stream, rocks, hydraulics over ledges or lowhead dams, strong wind, low water or air temperature, and thunder and lightning storms. Explain what you should do to anticipate, help prevent, mitigate, and respond to these hazards."
+          "text": "Explain to your counselor the most likely hazards you may encounter while participating in whitewater activities, including branches and trees in water along a shore and stretching across the stream, rocks, hydraulics over ledges or low-head dams, strong wind, low water or air temperature, and thunder and lightning storms. Explain what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
+          "resources": [
+            {
+              "title": "River Features (video)",
+              "url": "https://youtu.be/EwUVNgeO0E8"
+            },
+            {
+              "title": "Low-Head Dams: Get Out and Scout (video)",
+              "url": "https://youtu.be/VuO9ZSCtZN4"
+            },
+            {
+              "title": "What To Do When Kayaking in a Thunderstorm (website)",
+              "url": "https://www.kayakscout.com/kayaking-in-a-thunderstorm/"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Review with your counselor the prevention, symptoms, and first aid treatment for the following injuries or illnesses that could occur while participating in whitewater activities including cold-water shock; hypothermia; head, neck, and back injuries; heat-related illnesses; sunburn; dehydration; blisters; bruises; cuts; sprains and strains; shoulder dislocation; and submersion injuries."
+          "text": "Review with your counselor the prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while participating in whitewater activities: cold-water shock; hypothermia; head, neck, and back injuries; heat-related illnesses; sunburn; dehydration; blisters; bruises; cuts; sprains and strains; shoulder dislocation; and submersion injuries.",
+          "resources": [
+            {
+              "title": "Cold Water Immersion and Drowning (playlist)",
+              "url": "https://youtube.com/playlist?list=PLxKdp8_KfCQnMeVV5WjCGLQtOk0IdR_4S"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Discuss with your counselor the Scouting America Safety Afloat policy and the American Whitewater safety guidelines, including the use of helmet and life jackets."
+          "text": "Discuss with your counselor the Scouting America Safety Afloat policy and the American Whitewater safety guidelines, including the use of helmet and life jackets.",
+          "resources": [
+            {
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
+            },
+            {
+              "title": "American Whitewater Safety Guidelines (website)",
+              "url": "https://www.americanwhitewater.org/explore/safety/safety-code/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -41,17 +71,43 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Demonstrate understanding of the following river features by drawing lines to show the flow of water: upstream V, downstream V, riffle, eddy with an eddy line, ledge, river bend, shallows, current at different depths, drop, horizon line, and hydraulic."
+          "text": "Demonstrate understanding of the following river features by drawing lines to show the flow of water: upstream V, downstream V, riffle, eddy with an eddy line, ledge, river bend, shallows, current at different depths, drop, horizon line, and hydraulic.",
+          "resources": [
+            {
+              "title": "River Hydrology 101—Part 1: How To 'Read' Whitewater Rapids (video)",
+              "url": "https://youtu.be/luOWq1Gdv8c"
+            },
+            {
+              "title": "River Hydrology 101—Part 2: How To 'Read' Whitewater Rapids (video)",
+              "url": "https://youtu.be/nKBrFv164xQ"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Describe how waves form including standing waves and wave trains."
+          "text": "Describe how waves form including standing waves and wave trains.",
+          "resources": [
+            {
+              "title": "Wave Train Rafting: The Pro's Guide to Safe Navigation (website)",
+              "url": "https://raftingescapes.com/wave-train-rafting/"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
           "text": "Explain how to tilt or edge the boat without leaning your body",
+          "resources": [
+            {
+              "title": "Edging Your Whitewater Kayak (video)",
+              "url": "https://youtu.be/Tp9gcA0bBoo"
+            },
+            {
+              "title": "Basic Canoe Control: Edge (video)",
+              "url": "https://youtu.be/TEobm0VU7cs"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
@@ -71,7 +127,13 @@
         {
           "req_id": "d",
           "path": "2.d",
-          "text": "Explain when, why, and how you should scout a river while ashore, while on the river, and when you should portage your boat."
+          "text": "Explain when, why, and how you should scout a river while ashore, while on the river, and when you should portage your boat.",
+          "resources": [
+            {
+              "title": "Advanced River Running—Scouting and Breaking Down Rapids (video)",
+              "url": "https://youtu.be/qBn7YOJMK7g"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -82,6 +144,16 @@
       "req_id": "3",
       "path": "3",
       "text": "Before doing requirements 4 through 12, earn the [Canoeing merit badge](/merit-badges/canoeing/) if you will be using a canoe to earn this merit badge. If you will be using a kayak, earn the [Kayaking merit badge](/merit-badges/kayaking/). Then do ONE of the following:",
+      "resources": [
+        {
+          "title": "Canoeing Merit Badge (website)",
+          "url": "https://www.scouting.org/merit-badges/canoeing/"
+        },
+        {
+          "title": "Kayaking Merit Badge (website)",
+          "url": "https://www.scouting.org/merit-badges/kayaking/"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -107,8 +179,14 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Option A—Tandem Canoest. Do ALL of the following strokes and techniques on calm water:",
+          "text": "Option A—Tandem Canoeist. Do ALL of the following strokes and techniques on calm water:",
           "is_option": true,
+          "resources": [
+            {
+              "title": "Essential Strokes for Tandem Maneuvers (video)",
+              "url": "https://youtu.be/HYvucbWN4co"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
@@ -133,18 +211,46 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Option B—Solo Canoest. Do ALL of the following strokes and techniques on calm water:",
+          "text": "Option B—Solo Canoeist. Do ALL of the following strokes and techniques on calm water:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
               "path": "4.b.1",
-              "text": "Demonstrate the following strokes: cross forward, bow draw, cross bow draw, stern draw, pry, stern pry, sculling draw, and forward with stern pry."
+              "text": "Demonstrate the following strokes: cross forward, bow draw, cross bow draw, stern draw, pry, stern pry, sculling draw, and forward with stern pry.",
+              "resources": [
+                {
+                  "title": "Cross Forward Stroke (video)",
+                  "url": "https://youtu.be/TGE6i_aIvuE"
+                },
+                {
+                  "title": "Stationary Bow Draw (video)",
+                  "url": "https://youtu.be/Un04rB9qb3E"
+                },
+                {
+                  "title": "Cross Bow Draw (video)",
+                  "url": "https://youtu.be/BXc39F1F-pI"
+                },
+                {
+                  "title": "Running Bow Pry (video)",
+                  "url": "https://youtu.be/OlhiyVmFHDg"
+                },
+                {
+                  "title": "Sculling Draw (video)",
+                  "url": "https://youtu.be/0NbWDhmREgo"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "4.b.2",
-              "text": "Demonstrate a high brace, low brace, and righting pry."
+              "text": "Demonstrate a high brace, low brace, and righting pry.",
+              "resources": [
+                {
+                  "title": "How To Keep Your Canoe From Flipping—Low and High Braces (video)",
+                  "url": "https://youtu.be/-HofhF4__ps"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -160,12 +266,40 @@
             {
               "req_id": "1",
               "path": "4.c.1",
-              "text": "Demonstrate the following strokes: bow draw, rudder, and sculling draw."
+              "text": "Demonstrate the following strokes: bow draw, rudder, and sculling draw.",
+              "resources": [
+                {
+                  "title": "The Bow Draw (video)",
+                  "url": "https://youtu.be/iGmQjKKuh10"
+                },
+                {
+                  "title": "Rudder Stroke (video)",
+                  "url": "https://youtu.be/DzO3ef7x45E"
+                },
+                {
+                  "title": "Draw Stroke (video)",
+                  "url": "https://youtu.be/hXT80bHsRKA"
+                },
+                {
+                  "title": "Sculling Draw (video)",
+                  "url": "https://youtu.be/0NbWDhmREgo"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "4.c.2",
-              "text": "Demonstrate a high brace and low brace."
+              "text": "Demonstrate a high brace and low brace.",
+              "resources": [
+                {
+                  "title": "Kayak High Brace (video)",
+                  "url": "https://youtu.be/lTzVPNva_fw"
+                },
+                {
+                  "title": "Kayak Low Brace (video)",
+                  "url": "https://youtu.be/B1YxQJnfFz0"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -186,7 +320,13 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Explain the International Scale of River Difficulty and apply the scale to the stretch of river approved by your counselor."
+          "text": "Explain the International Scale of River Difficulty and apply the scale to the stretch of river approved by your counselor.",
+          "resources": [
+            {
+              "title": "Whitewater Rafting: Rapid Classes Demystified (video)",
+              "url": "https://youtu.be/g0s-MvzFRNM?si=Qy7hha_z5TIivvjk"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -206,7 +346,13 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Explain the importance of communication during every whitewater outing. Demonstrate knowledge and ability to use the following American Whitewater Universal River Signals, both visual and auditory: \"Stop,\" \"Are you OK?,\" \"Help/emergency,\" \"Run river right,\" \"Run river left,\" and \"All clear—come ahead.\""
+      "text": "Explain the importance of communication during every whitewater outing. Demonstrate knowledge and ability to use the following American Whitewater Universal River Signals, both visual and auditory: \"Stop,\" \"Are you OK?,\" \"Help/emergency,\" \"Run river right,\" \"Run river left,\" and \"All clear—come ahead.\"",
+      "resources": [
+        {
+          "title": "Hand Signals on the River (video)",
+          "url": "https://youtu.be/wnD2DQrENiQ"
+        }
+      ]
     },
     {
       "req_id": "7",
@@ -216,12 +362,24 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "If completing this merit badge in a canoe, describe the various types of canoes used on moving water and how they differ in design, materials, and purpose."
+          "text": "If completing this merit badge in a canoe, describe the various types of canoes used on moving water and how they differ in design, materials, and purpose.",
+          "resources": [
+            {
+              "title": "How To Choose a Canoe (website)",
+              "url": "https://redbeardsailing.com/blogs/red-beard-report/canoe-buyers-guide"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "If completing this merit badge in a kayak, describe the various types of kayaks used on moving water and explain how they differ in design, materials, and purpose."
+          "text": "If completing this merit badge in a kayak, describe the various types of kayaks used on moving water and explain how they differ in design, materials, and purpose.",
+          "resources": [
+            {
+              "title": "Kayaking | How To Choose a Kayak (video)",
+              "url": "https://youtu.be/qzgkUM3hoP0"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -232,7 +390,17 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Review with your counselor the personal and group equipment necessary for a safe whitewater outing and how and why it is used."
+      "text": "Review with your counselor the personal and group equipment necessary for a safe whitewater outing and how and why it is used.",
+      "resources": [
+        {
+          "title": "Beginners Guide to Whitewater Kayaking Gear (video)",
+          "url": "https://youtu.be/bu_trV7Kbx8"
+        },
+        {
+          "title": "Top 5 Pieces of Paddling Gear | The Essential Kayak and Canoe Gear (video)",
+          "url": "https://youtu.be/lheh7gnlG3I"
+        }
+      ]
     },
     {
       "req_id": "9",
@@ -243,26 +411,80 @@
       "req_id": "10",
       "path": "10",
       "text": "Wearing a proper life jacket and being appropriately dressed for the weather and water conditions, perform the following skills in moving water in a properly equipped whitewater craft of your choice (tandem canoe, solo canoe, or solo kayak). If a tandem canoe is used, the skills must be demonstrated from both the bow and stern positions.",
+      "resources": [
+        {
+          "title": "Kayaking Tips—Cold Water and Winter Paddling (Wear, Gear and Risks) (video)",
+          "url": "https://youtu.be/xUUX1VI7i1I"
+        },
+        {
+          "title": "How To Choose a Life Jacket for Kayaking and Canoeing (video)",
+          "url": "https://youtu.be/jH99hBZB_l8"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "10.a",
-          "text": "Launch and land."
+          "text": "Launch and land.",
+          "resources": [
+            {
+              "title": "How To Launch and Land Your Kayak (video)",
+              "url": "https://youtu.be/9Tdk0YKflhk"
+            },
+            {
+              "title": "How To Launch and Land a Canoe Smoothly and Safely (video)",
+              "url": "https://youtu.be/78qqDqUIX20&t=24"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "10.b",
-          "text": "Paddle forward in a straight line at least 10 boat lengths."
+          "text": "Paddle forward in a straight line at least 10 boat lengths.",
+          "resources": [
+            {
+              "title": "Whitewater Kayaking for Beginners: The Forward Stroke (video)",
+              "url": "https://youtu.be/3qWfoKl7-Gs"
+            },
+            {
+              "title": "Forward Paddling for Canoes: Generating the Power (video)",
+              "url": "https://youtu.be/GoPN8COLz2A"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "10.c",
-          "text": "Backpaddle in a straight line at least five boat lengths."
+          "text": "Backpaddle in a straight line at least five boat lengths.",
+          "resources": [
+            {
+              "title": "The Back / Reverse Stroke—Sea Kayak Technique (video)",
+              "url": "https://youtu.be/oa7Q_0LM8OQ"
+            },
+            {
+              "title": "Canoeing: Paddling Backwards (video)",
+              "url": "https://youtu.be/XOjH3h5Cao0"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "10.d",
-          "text": "Ferry upstream from both sides of the river."
+          "text": "Ferry upstream from both sides of the river.",
+          "resources": [
+            {
+              "title": "How To Ferry Your Kayak in Current (video)",
+              "url": "https://youtu.be/qPhBCiupQXM"
+            },
+            {
+              "title": "How To Do a Back Ferry While Kayaking (video)",
+              "url": "https://youtu.be/Ug7ITXafAB0"
+            },
+            {
+              "title": "Tandem Front Ferry (video)",
+              "url": "https://youtu.be/5yQSFFn24HY"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -272,12 +494,32 @@
         {
           "req_id": "f",
           "path": "10.f",
-          "text": "Eddy turn from both sides of an eddy."
+          "text": "Eddy turn from both sides of an eddy.",
+          "resources": [
+            {
+              "title": "How To Do a Carving Eddy Turn (video)",
+              "url": "https://youtu.be/92AxG88R1Rc"
+            },
+            {
+              "title": "Tandem Canoe Eddy Turns—Carving Using MITH (video)",
+              "url": "https://youtu.be/1JS-7r697Rc"
+            }
+          ]
         },
         {
           "req_id": "g",
           "path": "10.g",
-          "text": "Peel out from both sides of an eddy."
+          "text": "Peel out from both sides of an eddy.",
+          "resources": [
+            {
+              "title": "How To Catch and Peel Out of an Eddy (video)",
+              "url": "https://youtu.be/OTVIHx48AUM"
+            },
+            {
+              "title": "Eddy Exits Using SHARC (video)",
+              "url": "https://youtu.be/zxJRJMK-fsY"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -292,27 +534,81 @@
         {
           "req_id": "a",
           "path": "11.a",
-          "text": "Self-rescue and procedures when capsized in moving water, including a wet exit if necessary"
+          "text": "Self-rescue and procedures when capsized in moving water, including a wet exit if necessary",
+          "resources": [
+            {
+              "title": "How To Self Rescue in a Whitewater Kayak (video)",
+              "url": "https://youtu.be/rpQ1kuhNxhQ"
+            },
+            {
+              "title": "Canoe Self-Rescue Method: Re-Entry (video)",
+              "url": "https://youtu.be/m-0MeYKgmEs"
+            },
+            {
+              "title": "How To Use a Swim Line to Self Rescue a Canoe (video)",
+              "url": "https://youtu.be/JpF-CoXjfWU?si=huGEf8yBwEUBh-oN"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "11.b",
-          "text": "Proper use of a throw rope to rescue a swimmer in whitewater"
+          "text": "Proper use of a throw rope to rescue a swimmer in whitewater",
+          "resources": [
+            {
+              "title": "Throw Bag Techniques (video)",
+              "url": "https://youtu.be/B6dxD-ttYAw?si=L0aRNmvbjod6IPzV"
+            },
+            {
+              "title": "White Water Swims and Throw Bag Rescues (video)",
+              "url": "https://youtu.be/DbWkLJ2gKTE"
+            },
+            {
+              "title": "How To Perform a Throwbag Rescue (video)",
+              "url": "https://youtu.be/UTzJsbXdHz0"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "11.c",
-          "text": "Proper technique for receiving a throw rope as a swimmer"
+          "text": "Proper technique for receiving a throw rope as a swimmer",
+          "resources": [
+            {
+              "title": "Throw Bag Techniques (video)",
+              "url": "https://youtu.be/B6dxD-ttYAw"
+            },
+            {
+              "title": "White Water Swims and Throw Bag Rescues (video)",
+              "url": "https://youtu.be/DbWkLJ2gKTE"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "11.d",
-          "text": "Portaging-where portaging would be appropriate, and when and how to do it"
+          "text": "Portaging—where portaging would be appropriate, and when and how to do it",
+          "resources": [
+            {
+              "title": "How To Portage a Canoe (video)",
+              "url": "https://youtu.be/wQKTRO-R9Uk"
+            },
+            {
+              "title": "How To Portage for Beginners—Footwear, Gear, Tips and Techniques (video)",
+              "url": "https://youtu.be/hp60rDcov48"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "11.e",
-          "text": "The whitewater buddy system using at least three persons and three craft"
+          "text": "The whitewater buddy system using at least three persons and three craft",
+          "resources": [
+            {
+              "title": "Learning How To Safely Paddle as a Group (video)",
+              "url": "https://youtu.be/BOS2DnTFRSA"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -327,7 +623,13 @@
         {
           "req_id": "a",
           "path": "12.a",
-          "text": "Help to prepare a written plan, specifying the route (put-ins and takeouts), schedule, equipment, safety precautions, and emergency procedures."
+          "text": "Help to prepare a written plan, specifying the route (put-ins and takeouts), schedule, equipment, safety precautions, and emergency procedures.",
+          "resources": [
+            {
+              "title": "Planning Your Kayak Trip Safely (video)",
+              "url": "https://youtu.be/HF98HTAhxuA"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -342,7 +644,17 @@
         {
           "req_id": "d",
           "path": "12.d",
-          "text": "Show how to protect personal and group equipment from water and how to load and secure the containers in boats to be used in the trip. Execute the plans with other paddlers."
+          "text": "Show how to protect personal and group equipment from water and how to load and secure the containers in boats to be used in the trip. Execute the plans with other paddlers.",
+          "resources": [
+            {
+              "title": "How To Pack for a Multi-Day Whitewater Trip (video)",
+              "url": "https://youtu.be/iazzviLCqgo"
+            },
+            {
+              "title": "3 Minutes With a Maine Guide: Packing a Canoe (video)",
+              "url": "https://youtu.be/57ukrEWtvy8"
+            }
+          ]
         },
         {
           "req_id": "e",

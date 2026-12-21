@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2B/"
 next_title: "Option B Overview"
 ---
 
-{{< drg/requirement number="2A-j" >}}
-Shoot a moving target with a shotgun using the four fundamentals of firing a shot—position, mount, vision, and movement. Shooting score required: Hit at least 12 out of 25 targets (48 percent) in two 25-target groups. The two groups need not be shot in consecutive order. A minimum of 50 shots must be fired. Shooting skill rules: Targets may be thrown by a hand trap, manual mechanical trap, or on any trap or skeet field. If using a hand trap or manual mechanical trap, the trap operator should be at least 5 feet to the right and 3 feet to the rear of the shooter. If throwing left-handed with a hand trap, the trap operator should be at least 5 feet to the left and 3 feet to the rear of the shooter. All targets should be thrown at a reasonable speed and in the same direction. Targets should be generally thrown so as to climb in the air after leaving the trap. Scores may be fired at any time, either in formal competition or in practice, but only under approved supervision and at an approved range as noted in the Scouting America National Range and Target Activities Manual. Modern, age-appropriate, target shotgun models, 12-, 16- or 20-gauge, may be used. Only commercially manufactured ammunition may be used. Reloads may not be used in Scouting America range and target activities. Shooters must shoot in rounds of 25. Rounds need not be shot continuously or on the same day. The term "round" refers to a single series of 25 shots. If using a trap field, shoot station 3 with traps set to throw straightaway targets. If using a skeet field, shoot station 7 low house.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-j" req_path="2.A.j" />}}
 
 This is the scored shooting exercise—where you put everything together. You must hit at least 12 out of 25 clay targets in two separate 25-target groups, for a minimum of 50 shots total. The two groups do not have to be shot back-to-back.
 

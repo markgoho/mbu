@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req6/"
 next_title: "Insects in Ecosystems"
 ---
 
-{{< drg/requirement number="5b2" >}}
-2. Study a hive of bees. Remove the combs and find the queen. Estimate the amount of brood and count the number of queen cells. Explain how to determine the amount of honey in the hive. (If you are allergic to bee stings, pick option 1 above.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b2" />}}
 
 Opening a hive is one of the most impressive hands-on experiences in this badge, but it only works well when done with trained supervision. A bee hive is not random. Each frame gives clues about the colony's health, growth, and food supply.
 

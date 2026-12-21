@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/First%20Aid.pdf",
-  "last_updated": "2026-03-17",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -155,6 +155,12 @@
           "req_id": "b",
           "path": "2.b",
           "text": "Using checklists provided in the First Aid merit badge pamphlet or ones approved by your counselor, do the following:",
+          "resources": [
+            {
+              "title": "Personal, Family, and Troop First Aid Kit Checklist (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist%20Version%20Oct%202026.pdf"
+            }
+          ],
           "subrequirements": [
             {
               "req_id": "1",
@@ -801,7 +807,7 @@
         {
           "req_id": "g",
           "path": "7.g",
-          "text": "Identify the typical location(s) of one or more AED(s) at public facilities in your community, such as, your school, place of worship, unit meeting place, sports facilities, and/or camp or by using a smart phone app. Discuss the reasons for choosing locations like these.",
+          "text": "Identify the typical location(s) of one or more AED(s) at public facilities in your community, such as, your school, place of worship, unit meeting place, sports facilities, and/or camp or by using a smartphone app. Discuss the reasons for choosing locations like these.",
           "resources": [
             {
               "title": "Where to Place AEDs (website)",
@@ -890,7 +896,7 @@
             {
               "req_id": "3",
               "path": "8.d.3",
-              "text": "Elastic wrap and cravat bandages for wrist sprain or hand injury.",
+              "text": "Elastic wrap and cravat bandages for wrist sprain or hand injury",
               "resources": [
                 {
                   "title": "Wrist Wrap (video)",
@@ -1167,7 +1173,7 @@
               "url": "https://youtu.be/my6JB41apTw"
             },
             {
-              "title": "C.O.L.D. Guidelines for Staying warm (website)",
+              "title": "C.O.L.D. Guidelines for Staying Warm (website)",
               "url": "https://www.scouting.org/health-and-safety/safety-moments/winter-activity/"
             },
             {
@@ -1175,7 +1181,7 @@
               "url": "https://health.mo.gov/living/healthcondiseases/hypothermia/index.php"
             },
             {
-              "title": "Recognize the \"Umbles\" and Avoid Hypothermia (video)",
+              "title": "How To Recognize and Avoid Hypothermia (video)",
               "url": "https://youtu.be/aDAqWLpHXXU"
             }
           ]
@@ -1193,7 +1199,7 @@
         {
           "req_id": "a",
           "path": "12.a",
-          "text": "Reactions associated with at least three stressful situations, such as mountain backpacking, rappelling, a ropes course, speaking before an audience, making a phone call to an adult, taking a swim test, missing home, lighting a match, trying out for a sports team, meeting someone for the first time, or other stressful circumstances.",
+          "text": "Reactions associated with at least three stressful situations, such as mountain backpacking, rappelling, a ropes course, speaking before an audience, making a phone call to an adult, taking a swim test, missing home, lighting a match, trying out for a sports team, meeting someone for the first time, or other stressful circumstances",
           "resources": [
             {
               "title": "3 Tools for Situational Anxiety (video)",
@@ -1210,13 +1216,17 @@
             {
               "title": "Getting Ready for Tryouts (video)",
               "url": "https://youtu.be/a_dVK2EEWKE"
+            },
+            {
+              "title": "Getting Ready for Tryouts (video)",
+              "url": "https://youtu.be/gTd6Lq1M9Tc"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "12.b",
-          "text": "The actions that you and others should take to prepare for and manage these situations.",
+          "text": "The actions that you and others should take to prepare for and manage these situations",
           "resources": [
             {
               "title": "Techniques to Manage Stress (video)",
@@ -1239,12 +1249,12 @@
         {
           "req_id": "c",
           "path": "12.c",
-          "text": "The indications that someone might be a danger to themselves or others."
+          "text": "The indications that someone might be a danger to themselves or others"
         },
         {
           "req_id": "d",
           "path": "12.d",
-          "text": "The actions that you should take if you suspect that someone might be a danger to themselves or others."
+          "text": "The actions that you should take if you suspect that someone might be a danger to themselves or others"
         }
       ],
       "subrequirement_mode": {
@@ -1350,7 +1360,7 @@
       "text": "With guidance from your counselor, develop a plan to teach a first-aid skill or topic using the EDGE method. Discuss your skill, topic, and plan with your counselor, and then teach your skill or topic to your family or to one or more Scouts.",
       "resources": [
         {
-          "title": "The Teaching EDGE: The best way to teach someone a new skill (website)",
+          "title": "The Teaching EDGE: The Best Way To Teach Someone a New Skill (website)",
           "url": "https://blog.scoutingmagazine.org/2017/05/05/living-on-the-edge-this-is-the-correct-way-to-teach-someone-a-skill/"
         }
       ]

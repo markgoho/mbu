@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bm/"
 next_title: "Shooting Moving Targets"
 ---
 
-{{< drg/requirement number="2B-l" >}}
-Discuss what points you would consider in selecting a muzzleloading shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-l" req_path="2.B.l" />}}
 
 The muzzleloading shotgun market is smaller than the modern shotgun market, but the same core principles apply: match the gun to the shooter and the intended use.
 

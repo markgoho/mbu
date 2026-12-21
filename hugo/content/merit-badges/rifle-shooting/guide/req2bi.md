@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bj/"
 next_title: "Scored Grouping Exercise"
 ---
 
-{{< drg/requirement number="2bi" >}}
-Using a BB gun or pellet rifle and shooting from a benchrest or supported prone position at 15 feet for BB guns or 33 feet for pellet rifles, fire five groups (three shots per group) that can be touched by a quarter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bi" req_path="2.b.i" />}}
 
 This is your first live-fire grouping exercise for Option B. The distance is shorter than Option A, but the quarter standard is identical. Your goal: five three-shot groups, each tight enough that a standard quarter can touch all three holes.
 

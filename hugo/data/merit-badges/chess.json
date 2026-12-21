@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Chess.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,12 +16,32 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Discuss with your counselor the history of the game of chess."
+          "text": "Discuss with your counselor the history of the game of chess.",
+          "resources": [
+            {
+              "title": "A Brief History of Chess (video)",
+              "url": "https://youtu.be/YeB-1F-UKO0"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Research a famous chess player and what accomplishments made him or her famous. Discuss with your counselor."
+          "text": "Research a famous chess player and what accomplishments made him or her famous. Discuss with your counselor.",
+          "resources": [
+            {
+              "title": "Story of World Chess Champion Magnus Carlsen! (video)",
+              "url": "https://youtu.be/TW0yJYab5YA"
+            },
+            {
+              "title": "The 'Queen of Chess' Who Defeated Kasparov (video)",
+              "url": "https://youtu.be/1DgosX9_T2U"
+            },
+            {
+              "title": "Chess Champ Bobby Fischer on 60 Minutes (video)",
+              "url": "https://youtu.be/GPuazOwq0aw"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -36,17 +56,43 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Why chess is considered a game of planning and strategy."
+          "text": "Why chess is considered a game of planning and strategy.",
+          "resources": [
+            {
+              "title": "Why Every Strategist Should Learn Chess (video)",
+              "url": "https://youtu.be/4CVIO3Ey2_Y"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "The benefits of playing chess, including developing critical thinking skills, concentration skills, and decision-making skills, and how these skills can help you in other areas of your life."
+          "text": "The benefits of playing chess, including developing critical thinking skills, concentration skills, and decision-making skills, and how these skills can help you in other areas of your life.",
+          "resources": [
+            {
+              "title": "14 Shocking Benefits of Playing Chess (video)",
+              "url": "https://youtu.be/fyzWEXakASs"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Sportsmanship and chess etiquette"
+          "text": "Sportsmanship and chess etiquette",
+          "resources": [
+            {
+              "title": "The Morals of Chess by Benjamin Franklin (video)",
+              "url": "https://youtu.be/C5LNdtayoKI"
+            },
+            {
+              "title": "Chess Etiquette (video)",
+              "url": "https://youtu.be/71wh24-AYZk"
+            },
+            {
+              "title": "Understanding Resignation and Respect in Chess (video)",
+              "url": "https://www.tiktok.com/@norwaychess/video/7524741028805430550"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -57,26 +103,68 @@
       "req_id": "3",
       "path": "3",
       "text": "Demonstrate to your counselor that you know each of the following. Then, using Scouting EDGE to teach someone who does not know how to play chess:",
+      "resources": [
+        {
+          "title": "The EDGE Method of Teaching (PDF)",
+          "url": "https://www.scouting.org/wp-content/uploads/2019/01/Teaching-Edge-Method.pdf"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "The name of each chess piece"
+          "text": "The name of each chess piece",
+          "resources": [
+            {
+              "title": "Chess 101: Name the Pieces (video)",
+              "url": "https://youtu.be/f8LOIdpLWIk"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "How to set up a chessboard"
+          "text": "How to set up a chessboard",
+          "resources": [
+            {
+              "title": "How to Set Up the Chess Board (video)",
+              "url": "https://youtu.be/NPyuNpYfrDc"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "How each chess piece moves and captures, including: four rules of castling, en passant captures, pawn promotion, check, ways to get out of check, and checkmate."
+          "text": "How each chess piece moves and captures, including: four rules of castling, en passant captures, pawn promotion, check, ways to get out of check, and checkmate",
+          "resources": [
+            {
+              "title": "How To Move the Chess Pieces? (video)",
+              "url": "https://youtu.be/RpbQjiJ5ops"
+            },
+            {
+              "title": "Chess: Castling and En Passant (video)",
+              "url": "https://youtu.be/1Ut3Zw61v9M"
+            },
+            {
+              "title": "Check! | Chess Term (video)",
+              "url": "https://youtu.be/C6bqDvAZVTk"
+            },
+            {
+              "title": "Checkmate | Chess Terms (video)",
+              "url": "https://youtu.be/Svswkqslr9I"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "3.d",
-          "text": "The five ways a game can end in a draw"
+          "text": "The five ways a game can end in a draw",
+          "resources": [
+            {
+              "title": "Draw and Stalemate in Chess Explained (video)",
+              "url": "https://youtu.be/rjHCE3UQY8w"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -91,22 +179,82 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Demonstrate scorekeeping using the algebraic system of chess notation."
+          "text": "Demonstrate scorekeeping using the algebraic system of chess notation.",
+          "resources": [
+            {
+              "title": "Learn How To Record Your Chess Games, Read Books and Communicate (video)",
+              "url": "https://youtu.be/mADPCw-rhPI"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Discuss the differences between the opening, the middle game, and the endgame."
+          "text": "Discuss the differences between the opening, the middle game, and the endgame.",
+          "resources": [
+            {
+              "title": "What Is a Chess Opening? (video)",
+              "url": "https://youtu.be/OYevDf-oCt0"
+            },
+            {
+              "title": "The Dreaded Middlegame (video)",
+              "url": "https://youtu.be/mkOntF0rmSg"
+            },
+            {
+              "title": "What Is the Endgame in Chess? (video)",
+              "url": "https://youtu.be/UL8Jo4lc1Ms"
+            },
+            {
+              "title": "A Beginner's Guide to Chess: Opening, Middlegame, and Endgame Principles (video)",
+              "url": "https://youtu.be/cheyUEMgWDg"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Explain four opening principles. Demonstrate for your counselor the first five moves of the following openings: Ruy Lopez, French Defense, Queen's Gambit Declined, Sicilian Defense."
+          "text": "Explain four opening principles. Demonstrate for your counselor the first five moves of the following openings: Ruy Lopez, French Defense, Queen's Gambit Declined, Sicilian Defense.",
+          "resources": [
+            {
+              "title": "The Ruy Lopez: The Opening Every Chess Player Must Know (video)",
+              "url": "https://youtu.be/nx2HKfOHRBM"
+            },
+            {
+              "title": "The French Defense Chess Opening Explained in 4 Minutes by a Chess Master! (video)",
+              "url": "https://youtu.be/vOw5BQYCfWA"
+            },
+            {
+              "title": "Learn the Queen's Gambit Declined (video)",
+              "url": "https://youtu.be/ZEQWwuAa2-o"
+            },
+            {
+              "title": "Chess Openings: Sicilian Defense (video)",
+              "url": "https://youtu.be/qzydxPgPKzs"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "On a chessboard, demonstrate Scholar's Mate, Fool's Mate, L&eacute;gal Mate, Fried Liver Attack, and Noah's Ark Trap."
+          "text": "On a chessboard, demonstrate Scholar's Mate, Fool's Mate, Légal Mate, Fried Liver Attack, and Noah's Ark Trap.",
+          "resources": [
+            {
+              "title": "Fools Mate Scholar's Mate and a Nice Tactic (video)",
+              "url": "https://youtu.be/jrUalgPaiPQ"
+            },
+            {
+              "title": "Legal's Mate Trap: Chess Opening Trick To Fool Your Opponent & Win Fast (video)",
+              "url": "https://youtu.be/iEu3xT--f_k"
+            },
+            {
+              "title": "The Fried Liver Attack in 1 Minute (video)",
+              "url": "https://youtu.be/EmYD8v81BY8"
+            },
+            {
+              "title": "Chess Trap: Noah's Ark Trap—Guy Lopez (video)",
+              "url": "https://youtu.be/KskXvXxlkCM"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -121,12 +269,52 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Explain four of the following elements of chess strategy: exploiting weaknesses, force, king safety, pawn structure, space, tempo, and clock management."
+          "text": "Explain four of the following elements of chess strategy: exploiting weaknesses, force, king safety, pawn structure, space, tempo, and clock management.",
+          "resources": [
+            {
+              "title": "How To Identify and Exploit Weaknesses (video)",
+              "url": "https://youtu.be/kw5XkhM-DDI"
+            },
+            {
+              "title": "Only One Move Wins! (Understanding Forcing Moves) (video)",
+              "url": "https://youtu.be/6T-Dt1JwANM"
+            },
+            {
+              "title": "The Top 5 Priorities for Any Chess Opening! (video)",
+              "url": "https://youtu.be/4JzL_MWhK8o"
+            },
+            {
+              "title": "Pawn Structures in Chess (video)",
+              "url": "https://youtu.be/iPrSVMKHSgo"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Explain any five of these chess tactics: clearance sacrifice, decoy, discovered attack, double check, double attack, fork, interposing, overloading, overprotecting, pin, skewer, remove the defender, zwischenzug, and zugzwang."
+          "text": "Explain any five of these chess tactics: clearance sacrifice, decoy, discovered attack, double check, double attack, fork, interposing, overloading, overprotecting, pin, skewer, remove the defender, zwischenzug, and zugzwang.",
+          "resources": [
+            {
+              "title": "Everything You Need to Know About Chess: Tactics & Strategy! (video)",
+              "url": "https://youtu.be/yv7_0svOlQU"
+            },
+            {
+              "title": "Every Chess Tactic Explained in 4 Minutes (video)",
+              "url": "https://youtu.be/vdS-uJoHS6g"
+            },
+            {
+              "title": "Decoy vs Deflection (video)",
+              "url": "https://youtu.be/9cwNsRA3txY"
+            },
+            {
+              "title": "Interposing (video)",
+              "url": "https://youtu.be/Yil3YavlOCo"
+            },
+            {
+              "title": "Zugzwang (video)",
+              "url": "https://youtu.be/_evjct0p6-c"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -136,17 +324,17 @@
             {
               "req_id": "1",
               "path": "5.c.1",
-              "text": "White on e1 , the White rooks on a1 and h1 , and the Black king on e5 ."
+              "text": "White king on e1, the White rooks on a1 and h1, and the Black king on e5"
             },
             {
               "req_id": "2",
               "path": "5.c.2",
-              "text": "White King on e1 , White queen on d1 , Black king on e5 ."
+              "text": "White king on e1, White queen on d1, Black king on e5"
             },
             {
               "req_id": "3",
               "path": "5.c.3",
-              "text": "White king on e1 , White rook on a1 , Black king on e5 ."
+              "text": "White king on e1, White rook on a1, Black king on e5"
             }
           ],
           "subrequirement_mode": {
@@ -156,12 +344,12 @@
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "With White king on d4 , White pawn on e3 , and Black king on e6 :",
+          "text": "With White king on d4, White pawn on e3, and Black king on e6:",
           "subrequirements": [
             {
               "req_id": "1",
               "path": "5.d.1",
-              "text": "With White to move, demonstrate how White can force Black to allow his pawn to reach the last rank and be promoted to a queen."
+              "text": "With White to move, demonstrate how White can force Black to allow their pawn to reach the last rank and be promoted to a queen."
             },
             {
               "req_id": "2",
@@ -186,7 +374,37 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Explain to your counselor how chess tournaments are run, including the Swiss system tournament format, the round robin tournament format, pairings for each round, time controls, touch move, scoring, and chess ratings."
+      "text": "Explain to your counselor how chess tournaments are run, including the Swiss system tournament format, the round robin tournament format, pairings for each round, time controls, touch move, scoring, and chess ratings.",
+      "resources": [
+        {
+          "title": "Why Swiss-Style Tournaments Are the BEST Tournaments! (video)",
+          "url": "https://youtu.be/b8oV2dj4dgU"
+        },
+        {
+          "title": "How To Use a Chess Clock (video)",
+          "url": "https://youtu.be/5nTkIEmJE2o"
+        },
+        {
+          "title": "Round Robin Tournament (video)",
+          "url": "https://youtu.be/rKYsPvnm4eU"
+        },
+        {
+          "title": "How To Play: Touch Moves (video)",
+          "url": "https://youtu.be/NPM8py0xHi8"
+        },
+        {
+          "title": "Chess Piece Values—How Much Is Each Chess Piece Worth? (video)",
+          "url": "https://youtu.be/86Is6YemsyA"
+        },
+        {
+          "title": "How the Elo Rating System Works in Chess (video)",
+          "url": "https://youtu.be/o8AWrRk5su0"
+        },
+        {
+          "title": "The Elo Rating System for Math Nerds (video)",
+          "url": "https://youtu.be/AsYfbmp0To0"
+        }
+      ]
     },
     {
       "req_id": "7",
@@ -206,7 +424,13 @@
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Organize and run a chess tournament with at least four players, plus you. Have each competitor play at least two games."
+          "text": "Organize and run a chess tournament with at least four players, plus you. Have each competitor play at least two games.",
+          "resources": [
+            {
+              "title": "Example Tournament Chart (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Chess/chess_tournament_chart_4_players.pdf"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

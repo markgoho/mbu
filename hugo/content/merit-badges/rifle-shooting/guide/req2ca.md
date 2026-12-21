@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cb/"
 next_title: "Principal Parts and How They Work"
 ---
 
-{{< drg/requirement number="2ca" >}}
-Discuss with your counselor a brief history of the development of muzzleloading rifles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ca" req_path="2.c.a" />}}
 
 Muzzleloading rifles have a history spanning nearly five centuries. Understanding that history gives context to why the equipment works the way it does and why the techniques are what they are.
 

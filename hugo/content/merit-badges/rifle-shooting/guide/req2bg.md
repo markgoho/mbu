@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bh/"
 next_title: "Selecting an Air Rifle"
 ---
 
-{{< drg/requirement number="2bg" >}}
-Demonstrate how to clean an air rifle properly and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bg" req_path="2.b.g" />}}
 
 Cleaning an air rifle is simpler and less frequent than cleaning a cartridge rifle, but the same care applies. Your counselor will observe you performing the process.
 

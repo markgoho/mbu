@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Graphic%20Arts.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -77,50 +77,70 @@
         {
           "title": "Prepress Tips - How to Set Up Your Digital Print Files Correctly (video)",
           "url": "https://www.youtube.com/watch?v=QxlB6rl8aNU "
+        },
+        {
+          "title": "Prepress Tips—How To Set Up Your Digital Print Files Correctly (video)",
+          "url": "https://youtu.be/QxlB6rl8aNU"
         }
       ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Offset lithography Make a layout, and produce a plate using a process approved by your counselor. Run the plate and print at least 50 copies.",
+          "text": "Offset lithography. Make a layout, and produce a plate using a process approved by your counselor. Run the plate and print at least 50 copies.",
           "resources": [
             {
               "title": "Offset Lithography Demonstration (video)",
               "url": "https://youtu.be/e4GmiXXAvuA?si=OA6SjlwBdX0iURxc"
+            },
+            {
+              "title": "Offset Lithography Demonstration (video)",
+              "url": "https://youtu.be/e4GmiXXAvuA"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Screen printing Make a hand-cut or photographic stencil and attach it to a screen that you have prepared. Mask the screen and print at least 20 copies.",
+          "text": "Screen printing. Make a hand-cut or photographic stencil and attach it to a screen that you have prepared. Mask the screen and print at least 20 copies.",
           "resources": [
             {
               "title": "The Basics of Screen Printing | Screen Printing Tutorial (video)",
               "url": "https://youtu.be/LB__fEeO6no?si=xnEBGmb6WHEazfXl"
+            },
+            {
+              "title": "Screen Printing Tutorial (video)",
+              "url": "https://youtu.be/LB__fEeO6no"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Electronic/digital printing Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
+          "text": "Electronic/digital printing. Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
           "resources": [
             {
               "title": "What Is Digital Printing? (video)",
               "url": "https://youtube.com/shorts/pxunJD8QqJI?si=gu4SKEaApL3YeDtw"
+            },
+            {
+              "title": "What Is Digital Printing? (video)",
+              "url": "https://youtube.com/shorts/pxunJD8QqJI"
             }
           ]
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Relief printing Prepare a layout or set the necessary type. Make a plate or lock up the form. Use this to print 50 copies.",
+          "text": "Relief printing. Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.",
           "resources": [
             {
               "title": "Relief Printmaking (video)",
               "url": "https://youtu.be/vsMBA-1g-5U?si=MyzHQonzhXqkwloS"
+            },
+            {
+              "title": "Relief Printmaking (video)",
+              "url": "https://youtu.be/vsMBA-1g-5U"
             }
           ]
         }
@@ -174,7 +194,7 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Visit a newspaper printing plant: Follow a story from the editor to the press.",
+          "text": "Visit a newspaper printing plant. Follow a story from the editor to the press.",
           "resources": [
             {
               "title": "How The New York Times Is Made (video)",
@@ -187,6 +207,14 @@
             {
               "title": "How Are Newspapers Made? (video)",
               "url": "https://www.youtube.com/watch?v=dEqMu7IVURE "
+            },
+            {
+              "title": "How The New York Times Is Made (video)",
+              "url": "https://youtu.be/MrWP2z8I0Qk"
+            },
+            {
+              "title": "Free State Journalism—How the Paper is Made (website w/ video)",
+              "url": "https://www.fsfreepressonline.com/video/2026/01/06/video-free-state-journalism-how-the-paper-is-made"
             }
           ]
         },

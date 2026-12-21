@@ -46,9 +46,7 @@ The biggest difference is that the butterfly has a pupal stage and the grasshopp
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Raise an insect through complete metamorphosis from its larval stage to its adult stage (e.g., raise a butterfly or moth from a caterpillar). (Some insects are endangered species and are protected by federal or state law. Every species is found only in its own special type of habitat. Be sure to check natural resources authorities in advance to be sure that you will not be collecting any species that is known to be protected or endangered, or in any habitat where collecting is prohibite(d) In most cases, all specimens should be returned at the location of capture after the requirement has been met. Check with your counselor for those instances where the return of these specimens would not be appropriate.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Watching metamorphosis happen in front of you is one of the coolest parts of this badge. It also teaches patience. You are not just keeping an insect alive. You are creating a safe, suitable setup so you can observe natural development without causing harm.
 

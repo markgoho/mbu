@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cm/"
 next_title: "First Grouping Exercise"
 ---
 
-{{< drg/requirement number="2cl" >}}
-Discuss what points you would consider in selecting a muzzleloading rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cl" req_path="2.c.l" />}}
 
 Selecting a muzzleloading rifle is more complex than selecting a modern rifle because the choices include lock type, barrel type, caliber, and whether you want a historically accurate rifle or a modern inline design. As with Reqs 2ai and 2bh, structure your counselor discussion around a specific purpose.
 

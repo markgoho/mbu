@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bl/"
 next_title: "Selecting a Muzzleloading Shotgun"
 ---
 
-{{< drg/requirement number="2B-k" >}}
-Demonstrate how to clean a muzzleloading shotgun properly and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-k" req_path="2.B.k" />}}
 
 This is a hands-on demonstration. Your counselor will watch you clean the muzzleloader from start to finish, evaluating both technique and safety.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req7/"
 next_title: "Build Your AI Project"
 ---
 
-{{< drg/requirement number="6d" >}}
-Demonstrate 3 examples of writing clear instructions for a school-related task.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 You have learned the principles of prompt engineering. Now it is time to put those skills to work. For this requirement, you will write three sets of clear instructions for school-related tasks and demonstrate them using an AI tool. This is your chance to show your counselor that you can communicate effectively with AI to get genuinely useful results.
 

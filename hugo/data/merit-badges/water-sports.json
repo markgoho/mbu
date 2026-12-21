@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Water%20Sports.pdf",
-  "last_updated": "2026-01-10",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -21,12 +21,40 @@
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while participating in water sports: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, strains, minor cuts and bruises, spinal injury, and concussions and head trauma."
+          "text": "Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while participating in water sports: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, strains, minor cuts and bruises, spinal injury, and concussions and head trauma.",
+          "resources": [
+            {
+              "title": "Cold Water Shock—How To Deal With Cold Water Shock (video)",
+              "url": "https://youtu.be/rH3gZuSr6Y8"
+            },
+            {
+              "title": "What Happens if You Don't Drink Enough Water? Signs of Dehydration + 4 Ways To Keep Hydrated (video)",
+              "url": "https://youtu.be/EmNieKLjmH4"
+            },
+            {
+              "title": "Dangers of Heat-Related Illnesses (video)",
+              "url": "https://youtu.be/Rz6Wxiv4aRA"
+            },
+            {
+              "title": "What Causes Sunburns? (video)",
+              "url": "https://youtu.be/9aFm087_XWg"
+            },
+            {
+              "title": "Sprain Care With RICE Method (video)",
+              "url": "https://youtu.be/z1gbB_peVDQ"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Review the Scouting America Safety Afloat policy. Tell how it applies to water sports."
+          "text": "Review the Scouting America Safety Afloat policy. Tell how it applies to water sports.",
+          "resources": [
+            {
+              "title": "Safety Afloat (website)",
+              "url": "https://www.scouting.org/health-and-safety/safety-moments/safety-afloat/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,7 +74,13 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Review and discuss the Water Sports Safety Code with your counselor. Promise that you will live up to it and follow it in all water work for this merit badge. Review the safety precautions that must be used by the boat operator in pulling waterskiers and wakeboarders."
+          "text": "Review and discuss the Water Sports Safety Code with your counselor. Promise that you will live up to it and follow it in all water work for this merit badge. Review the safety precautions that must be used by the boat operator in pulling waterskiers and wakeboarders.",
+          "resources": [
+            {
+              "title": "Watersports Safety Code (PDF)",
+              "url": "http://www.usscouts.org/mb/docs/Water-Sports-Safety-Code.pdf"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -56,12 +90,24 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Before doing requirements 4 through 6, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test."
+      "text": "Before doing requirements 4 through 6, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.",
+      "resources": [
+        {
+          "title": "Swimming Merit Badge Pamphlet (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf"
+        }
+      ]
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Show the following skier signals to the safety observer in the boat: skier safe, faster, slower, turns, back to dock, cut motor, skier in water."
+      "text": "Show the following skier signals to the safety observer in the boat: skier safe, faster, slower, turns, back to dock, cut motor, skier in water.",
+      "resources": [
+        {
+          "title": "Towed Watersports Hand Signals (PDF)",
+          "url": "https://aceboater.com/common-hand-signals-for-boaters"
+        }
+      ]
     },
     {
       "req_id": "5",
@@ -71,12 +117,44 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Show how to enter the water from a boat and make a deepwater start without help."
+          "text": "Show how to enter the water from a boat and make a deepwater start without help.",
+          "resources": [
+            {
+              "title": "How To Get Up on a Wakeboard (video)",
+              "url": "https://youtu.be/7h9n_qzP6HY"
+            },
+            {
+              "title": "How To Stand Up on Water Skis (video)",
+              "url": "https://youtu.be/e1yqFxHQz6s"
+            },
+            {
+              "title": "How To Water-Ski for Beginners (video)",
+              "url": "https://youtu.be/df9-EjiGy8A"
+            },
+            {
+              "title": "How To Ski on One Ski (video)",
+              "url": "https://youtu.be/rudwod76If8"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Starting from outside the wakes, show you can cross both wakes four times and return to the center of the wake each time, without falling."
+          "text": "Starting from outside the wakes, show you can cross both wakes four times and return to the center of the wake each time, without falling.",
+          "resources": [
+            {
+              "title": "Wakeboad Tutorial: Moving Around/Edging (video)",
+              "url": "https://youtu.be/mSJ8x0vXkWk"
+            },
+            {
+              "title": "How To Carve and Cross the Wake (Wakeboard) (video)",
+              "url": "https://youtu.be/p1BbmMuDbQE"
+            },
+            {
+              "title": "How To Get Started in Water Skiing (video)",
+              "url": "https://youtu.be/0wsEnL763c4"
+            }
+          ]
         },
         {
           "req_id": "c",
