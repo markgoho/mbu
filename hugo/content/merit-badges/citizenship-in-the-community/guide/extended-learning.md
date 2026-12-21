@@ -84,7 +84,7 @@ Understanding budgets also helps you evaluate claims made by politicians and adv
 Seek out these opportunities to deepen your understanding of community citizenship:
 
 {{< drg/tip >}}
-Many of these experiences count toward other merit badges, Eagle Scout service hours, or school community service requirements. Double-check before you start to maximize your effort.
+Some of these may also help with another merit badge or a school service requirement. Service hours count only once for advancement, so ask your counselor or unit leader first. Double-check before you start to maximize your effort.
 {{< /drg/tip >}}
 
 ### Shadow a Local Official

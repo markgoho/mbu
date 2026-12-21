@@ -3,7 +3,7 @@ title: "Cybersecurity counselor guide"
 linkTitle: "Counselor guide"
 description: "How to run the demonstrations safely, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting started"
+group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "much of it shown on a device"

@@ -3,7 +3,7 @@ title: "Citizenship in the Community counselor guide"
 linkTitle: "Counselor guide"
 description: "How to plan around the public meeting, the interview and the eight volunteer hours, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting started"
+group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "a public meeting, an interview and eight hours"
@@ -63,7 +63,7 @@ This is a suggestion, not a rule. The eight requirements can be done in any orde
 
 {{< mbc/qa >}}
 A one-day merit badge university | Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). The meeting (3a), the interview (4b) and the eight hours (7c) happen outside a classroom. 4b, 5 and 7c need your approval, so send families your answers before the event if you can. Hold each Scout's own conversation with you for 1, 3b, 4c, 5, 6 and 7c.
-Prerequisites done before an event | Don't assume they were done: the Guide asks for some evidence (7.0.3.2). A photo, a note from a leader or a signed partial is best, but don't insist on one. If a Scout has only their word, ask what they did and when. The talks for 3b, 4c and 7c usually settle it.
+Prerequisites done before an event | Don't assume they were done: the Guide asks for some evidence (7.0.3.2). A photo, a note from a leader or a signed partial is best, but don't insist on any one kind. If a Scout has only their word, ask what they did and when. The talks for 3b, 4c and 7c usually settle it. If you still can't tell, check with an adult who was there (7.0.3.1), or leave that requirement open on the partial.
 Group instruction | Teaching the group is fine: compare what Scouts saw at different meetings, or let them argue both sides of a local issue. But each Scout does the work and has each discussion with you personally (7.0.3.2). Sitting through the class doesn't meet it.
 Work done before the Scout met you | A Scout may start a badge before contacting a counselor, and accepting prior work is your call (7.0.0.3). Two things the text settles: a 3a meeting other than a council, a school board or a local court session needed your approval in advance, and 7c's hours have to come from while the Scout was working on this badge.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3). If that counselor approved the interview, the movie or the organization, the Scout doesn't need to ask again.

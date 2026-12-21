@@ -66,9 +66,22 @@ Resolved except as below. New and surviving findings:
 | I7 | A question after the presentation | Changed | One line, marked as outside the sign-off |
 | I9 | Event row leaves out talks for 1, 5 and 6 | Fixed | |
 | T2 | Sub-heading size, repeated ids, 12-row run | Fixed | Smaller h3; ids dropped under headings that carry them; 7c split in two |
-| T9 | "Getting Started" in title case | Fixed | All three counselor guides |
+| T9 | "Getting Started" in title case | Moved → uni-theme | The theme sets the label for every guide (`drg/resolve-nav.html`) |
 | T10 | Glance rows uneven | Fixed | Theme list margin |
 | T11 | "The list" undefined in the prior-work row | Fixed | |
 | T (open) | When do Situations get sub-headings? | Fixed | Past ten rows; in the authoring doc |
 
 The Scout's guide said old minutes could stand in for a disagreement at the meeting (3b) and that a counselor will want documentation of the hours (7c). Both now match the rulings here.
+
+## Second recheck, Hank only (commit 711d4c93)
+
+Every earlier finding resolved except H11 (owner to confirm the FAQ). New findings:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H17 | "Another adult" on the 4b phone row | Fixed | A parent or guardian |
+| H18 | Prerequisites row: when the talk doesn't settle it | Fixed · **Ruling** | Check with an adult who was there, or leave it open on the partial |
+| H11 | FAQ still unread at its source | Owner to confirm before merge | In three guides |
+| H19 | Scout's guide hints that hours count twice | Fixed | extended-learning.md |
+
+Not rerun after these four one-line changes.

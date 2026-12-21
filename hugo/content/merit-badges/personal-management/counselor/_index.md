@@ -3,7 +3,7 @@ title: "Personal Management counselor guide"
 linkTitle: "Counselor guide"
 description: "How to plan around the 13-week budget, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting started"
+group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "a 13-week budget and a 7-day diary"
