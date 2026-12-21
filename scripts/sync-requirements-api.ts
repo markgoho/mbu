@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import { decodeEntities, htmlToText } from "./lib/requirement-html-text";
 import { resolveAlignedRequirementId } from "./lib/requirement-id-alignment";
 import type { MeritBadge } from "./merit-badges";
 import { findBadgeBySlug } from "./merit-badges";
@@ -316,23 +317,11 @@ function normalizeWhitespace({ text }: { text: string }): string {
 }
 
 function decodeHtmlEntities({ text }: { text: string }): string {
-  return text
-    .replaceAll(/&nbsp;/g, " ")
-    .replaceAll(/&amp;/g, "&")
-    .replaceAll(/&#39;/g, "'")
-    .replaceAll(/&quot;/g, '"')
-    .replaceAll(/&mdash;/g, "—")
-    .replaceAll(/&ndash;/g, "–")
-    .replaceAll(/&lt;/g, "<")
-    .replaceAll(/&gt;/g, ">");
+  return decodeEntities(text);
 }
 
 function stripHtml({ html }: { html: string }): string {
-  return normalizeWhitespace({
-    text: decodeHtmlEntities({
-      text: html.replaceAll(/<[^>]+>/g, " "),
-    }),
-  });
+  return htmlToText(html);
 }
 
 function cloneRequirement({
