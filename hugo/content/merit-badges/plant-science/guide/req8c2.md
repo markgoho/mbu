@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c3/"
 next_title: "Identification Keys"
 ---
 
-{{< drg/requirement number="8c2" >}}
-Select a study site that is at least 100 by 100 feet. Make a list of 10 woody plants (trees and shrubs) and 10 non-woody plants in the study site. Find out which of these are native plants and which are exotic (or non-native).
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c2" />}}
 
 ## Choosing and Surveying Your Site
 

@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req6b/"
 next_title: "Review a Professional Hazard Tree Report"
 ---
 
-{{< drg/requirement number="6a" >}}
-Inventory the trees within a specific area above (campsite, road, trail, street, etc.) that may be a hazard to structures or people. Note the species and hazardous condition, and suggest a remedy (removal or trimming). Make your list available to the proper authority or agency.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A shady campsite or neighborhood tree can feel safe and welcoming, but trees are living structures. Limbs die, trunks decay, roots weaken, and storms change stability. This requirement teaches you to notice problems before they hurt someone or damage property.
 

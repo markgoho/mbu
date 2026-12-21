@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req4a/"
 next_title: "Build an Electroscope"
 ---
 
-{{< drg/requirement number="4" >}}
-Classic Experiments. Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly 2 options from this requirement.
 

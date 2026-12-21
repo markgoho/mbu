@@ -10,17 +10,13 @@ next: "/merit-badges/traffic-safety/guide/req5/"
 next_title: "Choose Your Roadway Focus"
 ---
 
-{{< drg/requirement number="4" >}}
-Traffic Safety and the Law. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Traffic safety is not just common sense. It is also law. Rules about right-of-way, required documents, school buses, stops, and post-crash duties exist because people have already been hurt when those rules were missing or ignored. This page connects everyday driving behavior to the legal responsibilities behind it.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Describe at least three examples of traffic laws that apply to drivers of motor vehicles and to bicyclists.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Drivers and bicyclists both use public roads, which means both must follow rules that keep traffic predictable. Predictable road users are safer road users.
 
@@ -38,9 +34,7 @@ You could also discuss speed-related rules, signaling turns, lighting requiremen
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain procedures and etiquette a driver should follow if a law enforcement officer stops their vehicle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A traffic stop can feel stressful, but the safest approach is simple: make the officer's job easier and avoid sudden movements that create uncertainty.
 
@@ -61,9 +55,7 @@ A traffic stop can feel stressful, but the safest approach is simple: make the o
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Explain procedures that drivers should follow if they are involved in a car accident.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A crash scene can be confusing, emotional, and dangerous. The first priorities are safety, injuries, and the legal duties that follow.
 
@@ -88,9 +80,7 @@ Never step into moving traffic just to inspect damage. A minor crash can become 
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Name the three documents that drivers are required by law to carry whenever they operate a motor vehicle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 The three documents most drivers are expected to have are:
 

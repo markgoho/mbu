@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10d/"
 next_title: "Single-Pole, Double-Throw Switch"
 ---
 
-{{< drg/requirement number="10c" >}}
-Build a simple rheostat. Show that it works.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10c" />}}
 
 A rheostat is a variable resistor. Instead of just turning a circuit on or off, it lets you change how much current flows. That makes it a great project for understanding control.
 

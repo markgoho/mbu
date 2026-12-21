@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3/"
 next_title: "Choosing Your Five Skills"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement asks you to understand leather as a material before you start building with it. You will explain four connected ideas:
 
@@ -24,9 +22,7 @@ Once you understand those differences, your project choices in [Req 3](/merit-ba
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Where leather comes from
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Leather starts as animal hide. A hide is the skin removed from an animal after slaughter, usually as part of the food industry. Instead of letting that skin go to waste, people preserve and process it into a strong, flexible material. That processing matters because raw hide will stiffen, rot, and break down if it is not treated.
 
@@ -44,9 +40,7 @@ Leather is made mostly from collagen, the same structural protein that helps giv
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Kinds of hides that are used to make leather
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 When leatherworkers talk about hides, they are usually comparing both the animal source and the part of the hide being used.
 
@@ -79,9 +73,7 @@ If a project must keep its shape, avoid very stretchy belly cuts. Firmer parts o
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Five types of leather
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 There are many ways to classify leather, but five types show up often in beginner conversations.
 

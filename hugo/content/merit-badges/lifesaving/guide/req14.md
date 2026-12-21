@@ -9,17 +9,11 @@ next: "/merit-badges/lifesaving/guide/req15/"
 next_title: "Spinal Injury Management"
 ---
 
-{{< drg/requirement number="14" >}}
-Discuss with your counselor how to respond if a victim submerges before being reached by a rescuer, and do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="14" />}}
 
-{{< drg/requirement number="14a" >}}
-Recover a 10-pound weight in 8 to 10 feet of water using a feetfirst surface dive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="14a" />}}
 
-{{< drg/requirement number="14b" >}}
-Repeat using a headfirst surface dive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="14b" />}}
 
 When a victim goes under before you reach them, the rescue becomes a recovery — and the stakes could not be higher. The window between submersion and irreversible brain damage is only 4–6 minutes. Your ability to pinpoint where they went down, dive to the bottom, and bring them back to the surface can determine whether they survive.
 

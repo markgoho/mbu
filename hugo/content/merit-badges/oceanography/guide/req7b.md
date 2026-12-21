@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7c/"
 next_title: "Track Water Conditions"
 ---
 
-{{< drg/requirement number="7b" >}}
-Make a series of models (clay or plaster and wood) of a volcanic island. Show the growth of an atoll from a fringing reef through a barrier reef. Describe the Darwinian theory of coral reef formation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This option is about slow change over a very long time. Your model should show how a coral reef can begin around a volcanic island and end up as a ring-shaped atoll after the island sinks or erodes away.
 

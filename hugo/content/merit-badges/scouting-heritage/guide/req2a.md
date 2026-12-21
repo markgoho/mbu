@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req2a1/"
 next_title: "Daniel Carter Beard"
 ---
 
-{{< drg/requirement number="2a" >}}
-Give a short biographical summary of any TWO of the following, and tell of their roles in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 You need to pick **two** of the nine Scouting leaders listed below. For each person you choose, you will prepare a short biographical summary and explain how they helped Scouting develop and grow in the United States.
 

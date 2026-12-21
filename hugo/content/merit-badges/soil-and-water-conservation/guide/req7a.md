@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a1/"
 next_title: "Agricultural Experiment"
 ---
 
-{{< drg/requirement number="7a" >}}
-Make a trip to TWO of the following places. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 You must choose exactly **two** of these site types. The best choices are the ones that let you clearly observe real conservation practices, ask questions, and take notes that will support a strong report.
 

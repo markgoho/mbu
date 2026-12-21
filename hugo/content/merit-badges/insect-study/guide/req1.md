@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req2/"
 next_title: "Insect Anatomy and Orders"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the two safety problems Scouts are most likely to face while studying insects: ordinary bites and stings, and rare but serious allergic emergencies. Start by learning how to avoid trouble in the field, then make sure you know what to do if someone is stung or has a dangerous reaction.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards associated with exposure to ants and bees and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 An ant hill can look harmless until you kneel in it, and a bee colony can seem calm until a Scout swats at one of its workers. Most insect-study injuries are not dramatic. They come from being surprised, getting too close, or forgetting that you are working around wild animals that defend themselves.
 
@@ -68,9 +64,7 @@ When you talk with your counselor, organize your answer in four parts: anticipat
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of and treatment for health concerns that could occur while working with ants and bees, including insect bites and anaphylactic shock.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A sting is not automatically an emergency, but it is never something to ignore. This requirement asks you to know the difference between a **local reaction** and a **whole-body allergic reaction**.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="3" >}}
-Identify how you could apply the skills and knowledge of safe and responsible use of firearms you learned in this merit badge to pursue a career or personal hobby. Research the additional training and experience you would need, expenses you may incur, and the affiliation with organizations that could help you maximize the positive impact and enjoyment you gain from it. Discuss what you learned with your counselor, and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to think past the merit badge and consider where safe, responsible firearm skills could take you—whether as a career, a competitive sport, a hunting tradition, or a lifelong hobby. Research matters here: your counselor wants specific information, not vague ideas.
 

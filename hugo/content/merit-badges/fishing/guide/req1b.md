@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req1c/"
 next_title: "Removing a Barbed Hook"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of and treatment for the following health concerns that could occur while fishing: cuts and scratches, puncture wounds, insect bites, hypothermia, dehydration, heat exhaustion, heatstroke, and sunburn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A small scrape from a rock may be no big deal. Heatstroke is a medical emergency. This requirement asks you to know the difference and to understand both **prevention** and **treatment** for several problems that are common on fishing trips.
 

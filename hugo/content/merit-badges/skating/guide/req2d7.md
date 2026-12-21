@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d8/"
 next_title: "Skateboard Maintenance"
 ---
 
-{{< drg/requirement number="2d7" >}}
-Build a board by assembling all pieces (deck, wheels, trucks, hardware, and grip tape) in the proper order.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d7" />}}
 
 This hands-on requirement asks you to assemble a complete skateboard from components in the correct sequence. Have all your components ready before you begin.
 

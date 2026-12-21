@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req3/"
 next_title: "Career or Hobby"
 ---
 
-{{< drg/requirement number="2c" >}}
-With your parent or guardian's permission and your counselor's approval, visit a museum, art exhibit, art gallery, artists' co-op, or artist's studio. After your visit, share with your counselor what you have learned. Discuss the importance of visual arts and how it strengthens social tolerance and helps stimulate cultural, intellectual, and personal development.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A sculpture looks different when you stand in the same room with it. Size becomes real. Surface texture catches light differently as you move. The artwork takes up space—and sometimes changes the way you feel about the whole room, hallway, plaza, or park around it. This requirement is about more than "going somewhere." It is about learning how to notice what visual art does to people and places.
 

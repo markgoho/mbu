@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req2/"
 next_title: "Resources From the Ground"
 ---
 
-{{< drg/requirement number="1" >}}
-Define geology. Discuss how geologists learn about rock formations. In geology, explain why the study of the present is important to understanding the past.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A cliff beside the highway can look like a stack of random colors, but to a geologist it is a timeline. One layer may be mud from an ancient sea. Another may be volcanic ash. Another may show a river channel that cut through older rock and filled with gravel. Geology is the science of Earth materials, Earth processes, and Earth's history — and geologists learn to read those clues the way a detective reads evidence at a scene.
 

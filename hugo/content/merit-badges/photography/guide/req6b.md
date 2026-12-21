@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req6c/"
 next_title: "Improve Impact Another Way"
 ---
 
-{{< drg/requirement number="6b" >}}
-Adjust the exposure or make a color correction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Sometimes the camera gets close, but not quite right. Maybe the picture is darker than the scene felt in real life, or maybe indoor lights made everything look yellow or green. This option is about correcting that kind of problem.
 

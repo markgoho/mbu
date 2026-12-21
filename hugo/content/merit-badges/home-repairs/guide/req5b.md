@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5c/"
 next_title: "Repairing a Toilet"
 ---
 
-{{< drg/requirement number="5b" >}}
-Repair a leaky water faucet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A dripping faucet may sound small, but the steady drip tells you a seal, cartridge, or other internal part is no longer doing its job. This requirement is a great lesson in how a tiny part can control a very noticeable problem.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req4c/"
 next_title: "Alignment, Wear & Disposal"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explain the difference between tire manufacturer's and vehicle manufacturer's specifications and show where to find them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Tires are the only part of your vehicle that actually touches the road, which makes them one of the most critical components for safety and performance. Understanding tire specifications helps you choose the right tires and maintain them properly.
 
@@ -57,9 +55,7 @@ Always follow the vehicle manufacturer's recommended inflation pressure — not 
 
 ---
 
-{{< drg/requirement number="4b" >}}
-Demonstrate how to check tire pressure and properly inflate a tire. Check the spare tire and make sure it is ready for use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ## Requirement 4b: Check & Inflate Tires
 

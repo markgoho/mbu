@@ -10,17 +10,13 @@ next: "/merit-badges/truck-transportation/guide/req9/"
 next_title: "Freight Terms You Should Know"
 ---
 
-{{< drg/requirement number="8" >}}
-Assume that you are going to ship by truck 500 pounds of goods (freight class 65) from your town to another town 500 miles away. Your shipment must arrive within three days. Explain in writing:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement puts you in the shipper's role. You need to think through the whole process: how to prepare the freight, how to compare carriers, how to choose one, and how to protect the shipment if something goes wrong. The pamphlet explains that class rate systems, tariffs, bills of lading, and carrier insurance all matter when freight is moving.
 
 ## Requirement 8a
 
-{{< drg/requirement number="8a" >}}
-How to prepare the shipment
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Preparing the shipment well is one of the best ways to avoid delays and damage. For a 500-pound shipment, many shippers would use a pallet if the goods can be stacked safely. The freight should be packed so it can be moved by forklift, identified clearly, and protected from shifting during transit.
 
@@ -60,9 +56,7 @@ If the cargo is fragile, bulky, or sensitive to moisture, your packaging needs t
 
 ## Requirement 8b
 
-{{< drg/requirement number="8b" >}}
-How to compare at least three carriers for time in transit and rates
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 The pamphlet says freight charges are found in **tariffs**, which are schedules of rates, and that almost every carrier has its own set of rates. That means comparison matters. For this shipment, you are not only looking for the lowest price. You also need the freight to arrive within three days.
 
@@ -86,9 +80,7 @@ You could organize your answer in a small comparison table with one row per carr
 
 ## Requirement 8c
 
-{{< drg/requirement number="8c" >}}
-How to choose which carrier to use
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 After you compare three carriers, you need a reasoned choice. The best carrier is the one that meets the delivery deadline, handles the freight safely, and offers a fair overall value.
 
@@ -100,9 +92,7 @@ Use a sentence like this in your write-up: "I would choose Carrier B because it 
 
 ## Requirement 8d
 
-{{< drg/requirement number="8d" >}}
-How to insure the shipment for damages
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 The pamphlet explains that reputable carriers carry insurance, but the level of protection can vary. That means a shipper should not assume every loss will automatically be covered in full. To insure the shipment, you would first ask what liability coverage the carrier already includes, then decide whether extra cargo insurance or declared-value coverage is needed.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req4a/"
 next_title: "Control, Logic & Analog"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers three soldering skills you need to demonstrate:
 

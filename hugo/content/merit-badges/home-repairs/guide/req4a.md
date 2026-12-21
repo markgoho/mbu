@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req4b/"
 next_title: "Cords, Plugs, and Sockets"
 ---
 
-{{< drg/requirement number="4a" >}}
-Locate a main electrical switch box and know how to replace a fuse or reset a circuit breaker.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 When lights go out or a circuit stops working, the fix may be at the panel before it is anywhere else. This requirement teaches you how a home protects itself from overloads and short circuits — and how to respond safely when that protection activates.
 

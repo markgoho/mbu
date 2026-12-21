@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req7c/"
 next_title: "Pottery in History and Culture"
 ---
 
-{{< drg/requirement number="7b" >}}
-Visit a museum, art exhibit, art gallery, artists' co-op, or artist's studio that features pottery. After your visit, share with your counselor what you have learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Pottery looks different when it is right in front of you. Photographs flatten scale, texture, and surface in a way real life does not. This option is about learning to observe carefully, not just strolling past display cases.
 

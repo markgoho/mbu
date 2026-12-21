@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5c3/"
 next_title: "Making & Pouring Your Molds"
 ---
 
-{{< drg/requirement number="5c2" >}}
-Create a sketch of two objects to cast in metal. Include each component's dimensions on your sketch, which need not be to scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c2" />}}
 
 Casting starts long before the metal melts. A good sketch helps you choose an object that can actually be molded, vented, and poured successfully.
 

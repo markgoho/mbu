@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req7/"
 next_title: "Choose Five Energy Systems"
 ---
 
-{{< drg/requirement number="6" >}}
-Prepare pie charts showing the following information, and explain to your counselor the important ideas each chart reveals. Tell where you got your information. Explain how cost affects the use of a nonrenewable energy resource and makes alternatives practical.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement is really about patterns. A pie chart helps you compare parts of a whole quickly, but the chart matters only if you can explain what the slices mean. You are not just drawing circles. You are telling the story behind the data.
 

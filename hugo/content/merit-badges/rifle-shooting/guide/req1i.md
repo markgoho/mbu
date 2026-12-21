@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1j/"
 next_title: "Sources of Information on Firearms"
 ---
 
-{{< drg/requirement number="1i" >}}
-Identify places in your community where you can join or be a part of range and target activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1i" />}}
 
 Knowing where you can shoot legally and safely is the first step toward turning this merit badge into a continuing activity. This requirement asks you to actually go and find out what is available in your area—not just recite that gun clubs exist.
 

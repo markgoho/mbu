@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4b/"
 next_title: "Duathlon Roadmap"
 ---
 
-{{< drg/requirement number="4a3" >}}
-Running
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a3" />}}
 
 The run often feels hardest because it comes after the swim and bike. Good run habits help you stay efficient when your legs are already tired.
 
 ## Requirement 4a3a
 
-{{< drg/requirement number="4a3a" >}}
-Demonstrate a proper run warmup and cool-down. Explain to your counselor the importance of maintaining healthy habits, including hydration, nutrition, injury prevention, and rest.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a3a" />}}
 
 A warmup prepares your muscles, joints, and breathing for movement. A cooldown helps your body settle after the work is done.
 
@@ -58,9 +54,7 @@ Do not assume a driver sees you. Watch driveways, intersections, turning vehicle
 
 ## Requirement 4a3c
 
-{{< drg/requirement number="4a3c" >}}
-Demonstrate important running drills, including high knees, butt kicks, lunges, inchworms, and soldier kicks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a3c" />}}
 
 Drills improve movement quality. They help your body rehearse the patterns that support strong running form.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req6bc/"
 next_title: "Test, Change, Repeat"
 ---
 
-{{< drg/requirement number="6a" >}}
-Prototype your game from requirement 5. If applicable, demonstrate to your counselor that you have addressed player safety through the rules and equipment. Record your work in your game design notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This page is where your game becomes real. A prototype is an early working version built for testing, not perfection. It should be playable enough to reveal what works, what confuses players, and what needs to change.
 

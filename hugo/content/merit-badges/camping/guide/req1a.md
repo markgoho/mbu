@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req1b/"
 next_title: "Weather Awareness"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in camping activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Safety is the foundation of every great camping trip. Before you can enjoy the outdoors, you need to understand the risks — and know how to handle them. This requirement teaches you to think like a prepared camper: someone who sees trouble coming and takes action before it becomes an emergency.
 

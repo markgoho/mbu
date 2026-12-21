@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Discuss with your counselor your understanding of what makes an effective parent or guardian and why, and your thoughts on the parent or guardian's role and responsibilities in the family.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This might be the most thought-provoking requirement in the entire badge. You've spent your whole life being parented — now you're being asked to think about what that actually involves. What makes a parent or guardian effective? What are their responsibilities? And what can you learn from observing the adults who raised you?
 

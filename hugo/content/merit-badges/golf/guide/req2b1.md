@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b2/"
 next_title: "Disc Golf History & Inclusion"
 ---
 
-{{< drg/requirement number="2b1" >}}
-Study the PDGA Official Rules of Disc Golf now in use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b1" />}}
 
 Disc golf feels relaxed compared with many organized sports, but it still depends on clear rules. The PDGA rulebook explains how to take throws, mark lies, count strokes, and share a course fairly with other players. Start here because every later disc golf requirement depends on knowing how the game is supposed to work.
 
@@ -36,9 +34,7 @@ The biggest themes on this page are:
 
 ## Requirement 2b1a
 
-{{< drg/requirement number="2b1a" >}}
-Tell about the six areas of Courtesy (812).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b1a" />}}
 
 Courtesy in disc golf is more than just being polite. It is a set of habits that keeps people safe, preserves concentration, and helps public courses stay welcome in parks. When your counselor asks about Courtesy under rule 812, be ready to explain it in everyday language, not just repeat rule numbers.
 
@@ -83,9 +79,7 @@ If you are trying to remember Courtesy, think of three priorities in order: peop
 
 ## Requirement 2b1b
 
-{{< drg/requirement number="2b1b" >}}
-Describe the seven areas of Scoring (808).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b1b" />}}
 
 Scoring in disc golf sounds simple at first: count every throw until the disc comes to rest in the basket. The details matter because players still need a fair way to handle missed mandatories, penalty throws, out-of-bounds shots, unfinished holes, and score disputes.
 

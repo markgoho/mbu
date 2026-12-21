@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req6a/"
 next_title: "Crop for Stronger Framing"
 ---
 
-{{< drg/requirement number="6" >}}
-Describe how software allows you to enhance your photograph after it is taken. Select a photo you have taken, then do ONE of the following, and share what you have done with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Editing is where you refine the photo you already captured. Good editing does not rescue every weak image, but it can make a strong image clearer, cleaner, and more intentional.
 

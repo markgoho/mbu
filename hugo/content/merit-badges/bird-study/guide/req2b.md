@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req3a/"
 next_title: "Specification Numbers"
 ---
 
-{{< drg/requirement number="2b" >}}
-Sketch or trace an extended wing and label six types of wing feathers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A bird's wing is an engineering marvel. Every feather has a specific job, and together they create the lift, thrust, and maneuverability that make flight possible. This requirement teaches you to identify the six main types of wing feathers so you can understand how a wing works.
 

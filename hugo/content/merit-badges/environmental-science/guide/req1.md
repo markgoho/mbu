@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req2a/"
 next_title: "Observing an Ecosystem"
 ---
 
-{{< drg/requirement number="1" >}}
-Describe the meaning of environmental science in your own words. Explain how you think we can use science to understand, conserve, and improve our environment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## What Is Environmental Science?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req6/"
 next_title: "Rare, Threatened, or Endangered Species"
 ---
 
-{{< drg/requirement number="5" >}}
-Land Pollution. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 **Choose one of the three options below.** Each one examines a different way human activity pollutes the land.
 
@@ -19,9 +17,7 @@ Land Pollution. Do ONE of the following and discuss with your counselor:
 
 ## Option A: Pesticides, Herbicides, and Fertilizers
 
-{{< drg/requirement number="5a" >}}
-In an area (yard, park, golf course, farm, etc.) approved by your counselor, make a list of the pesticides, herbicides, and fertilizers used and how often they are applied. Identify the benefits of their use and the environmental impact, including effects on non-target species (including humans), what happens if the chemicals infiltrate into the groundwater, and what happens to any runoff of the chemicals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 ### Understanding Chemical Treatments
 
@@ -70,9 +66,7 @@ Golf courses and farms are excellent sites for this option because they typicall
 
 ## Option B: Erosion
 
-{{< drg/requirement number="5b" >}}
-Learn about the erosion process and identify an example of where erosion occurs. Determine where the eroded material ends up and how erosion can be minimized.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 ### What Is Erosion?
 
@@ -114,9 +108,7 @@ It takes nature about 500 years to form one inch of topsoil. Erosion can strip a
 
 ## Option C: Superfund Sites
 
-{{< drg/requirement number="5c" >}}
-Learn about a land pollution incident that led to a site being listed on Environmental Protection Agency's Superfund National Priority List. Identify what caused the incident, what the effects were on the environment, what remediation has been done, and the current condition of the site.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 ### What Is the Superfund Program?
 

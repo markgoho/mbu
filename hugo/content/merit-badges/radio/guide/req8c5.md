@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8c5" >}}
-Demonstrate listening to a radio broadcast using a smartphone/cell phone. Include international broadcasts in your demonstration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c5" />}}
 
 ## How to Listen on a Smartphone
 

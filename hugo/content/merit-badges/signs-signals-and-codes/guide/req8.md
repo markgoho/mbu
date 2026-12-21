@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req8a/"
 next_title: "Sports Officiating Signals"
 ---
 
-{{< drg/requirement number="8" >}}
-For THREE of the following activities, demonstrate five signals each. Tell what the signals mean and why they are used:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose **exactly three** of the five options. For each one you choose, you'll demonstrate five specific signals and explain what each means and why it's used. Read the summaries below to help you choose wisely.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-13/"
 next_title: "One-Foot Downhill Slalom"
 ---
 
-{{< drg/requirement number="2c12" >}}
-Perform a mohawk.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c12" />}}
 
 A mohawk is a direction-change technique borrowed from ice skating: you transition from skating forward on one foot to skating backward on the other foot without stopping. The result is a smooth, continuous change of direction. It is one of the most elegant transitions in in-line skating.
 

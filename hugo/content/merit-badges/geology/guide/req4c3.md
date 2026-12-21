@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c3a/"
 next_title: "Build a 10-Specimen Collection"
 ---
 
-{{< drg/requirement number="4c3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c3" />}}
 
 You must choose exactly one of these two paths. Both strengthen your observation skills, but they ask you to show them in different ways.
 

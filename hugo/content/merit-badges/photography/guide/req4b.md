@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req4c/"
 next_title: "Change the Focus"
 ---
 
-{{< drg/requirement number="4b" >}}
-Photograph one subject from two different light sources - artificial and natural.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This exercise proves that light is not just brightness. It also changes color, shadow edges, texture, and mood. The same subject can look warm and friendly in window light, then sharp and dramatic under a lamp or flash.
 

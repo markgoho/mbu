@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4g2/"
 next_title: "Seeds, Leaves, and Plant Records"
 ---
 
-{{< drg/requirement number="4g1" >}}
-In the field, identify 15 species of wild plants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g1" />}}
 
 This requirement rewards slow looking. Plants do not run away, but they can still be tricky because many change with the season, look different when young, or resemble close relatives.
 

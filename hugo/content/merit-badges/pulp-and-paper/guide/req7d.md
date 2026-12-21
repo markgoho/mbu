@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7e/"
 next_title: "Research and Development"
 ---
 
-{{< drg/requirement number="7d" >}}
-Visit a recycled paper collection or sorting facility. Describe the operations there.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 A recycling facility shows you the paper industry's second life. This is where old boxes, office paper, mixed paper, and cardboard are separated, cleaned up, compacted, and prepared to go back into manufacturing. If your visit goes well, you will see that recycling is not magic. It depends on sorting, good equipment, and people keeping contaminants out of the system.
 

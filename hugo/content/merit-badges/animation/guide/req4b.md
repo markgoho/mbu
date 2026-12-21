@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/req5/"
 next_title: "Careers in Animation"
 ---
 
-{{< drg/requirement number="4b" >}}
-Discuss with your counselor how animation might be used in the future to make your life more enjoyable and productive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ## Animation Is Already Everywhere
 

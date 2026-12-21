@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req1e/"
 next_title: "Archery Laws"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain how to safely remove arrows from the target and return them to your quiver.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 ## Why Arrow Retrieval Matters
 

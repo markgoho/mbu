@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req1b/"
 next_title: "First Aid"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while hiking, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Hey there, Scout! Before you lace up those boots and hit the trail, we need to talk about something every great hiker keeps at the front of their mind: safety. Hiking is one of the best ways to see the world, but the wilderness doesn't have a "reset" button. Being prepared isn't just a motto; it’s your best tool for making sure every hike is a great story to tell back at camp.
 

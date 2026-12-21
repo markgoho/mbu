@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req3b/"
 next_title: "pH & Indicators"
 ---
 
-{{< drg/requirement number="3a" >}}
-Perform a Maillard, or browning, reaction. Discuss with your counselor whether a physical or chemical change has occurred, and what happened to molecules in the food during the cooking process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Every time you toast bread, sear a steak, or bake cookies, you are performing one of the most important chemical reactions in cooking: the **Maillard reaction**. Named after French chemist Louis-Camille Maillard, who described it in 1912, this reaction is responsible for the golden-brown color and incredible flavors you associate with perfectly cooked food.
 

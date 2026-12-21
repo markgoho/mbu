@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req4d/"
 next_title: "Emergency Planning"
 ---
 
-{{< drg/requirement number="4c" >}}
-Evaluate the safety of a particular climbing area. Consider weather, visibility, the condition of the climbing surface, and any other environmental hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Two climbing areas rated the same difficulty can have wildly different risk profiles. One crag has solid granite, good bolts, and a flat approach. Another has crumbly sandstone, rusty anchors, and a loose scree slope at the base. The rating tells you how hard the climbing moves are. The site evaluation tells you whether it is safe to climb there today.
 

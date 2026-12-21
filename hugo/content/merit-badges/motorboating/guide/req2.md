@@ -10,17 +10,13 @@ next: "/merit-badges/motorboating/guide/req3/"
 next_title: "Engines, Fuel & On-Water Awareness"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers two simple truths that every boater needs to respect: if you end up in the water, you must be able to handle yourself, and if you wear the wrong life jacket, your safety plan gets weaker fast.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Before doing requirement 5, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The swimmer test is not a formality. It proves that you can stay calm, move with control, and recover in the water without panicking. Those are essential boating skills, even if you never plan to swim for fun during a motorboating trip.
 
@@ -57,9 +53,7 @@ When this requirement mentions the Swimming merit badge, use our own [Swimming m
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Name the different types of personal flotation devices (PFDs), and explain when each type should be used. Show how to choose and properly fit a PFD.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A personal flotation device, usually called a PFD or life jacket, is one of the most important pieces of boating gear you will ever wear. The best PFD is not just approved. It is appropriate for the activity, fits the person wearing it, and stays fastened the whole time.
 

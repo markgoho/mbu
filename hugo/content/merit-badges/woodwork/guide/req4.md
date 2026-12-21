@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req5/"
 next_title: "Design Your Own Project"
 ---
 
-{{< drg/requirement number="4" >}}
-Using a saw, plane, hammer, brace, and bit, make something useful of wood. Cut parts from lumber that you have squared and measured from working drawings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is where everything you have learned comes together. You will take raw lumber, square it up, cut it to size, drill holes, and assemble a finished project — all using hand tools. No power tools needed.
 

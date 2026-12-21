@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req5b/"
 next_title: "Why Your Game Is Fun"
 ---
 
-{{< drg/requirement number="5a" >}}
-Write a vision statement for your game. Identify the medium, player format, objectives, and theme of the game. If suitable, describe the setting, story, and characters.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This is the moment where your own game stops being a vague idea and starts becoming a real design. A good vision statement is short, clear, and focused. It tells you what kind of experience you want to create before you get lost in details.
 

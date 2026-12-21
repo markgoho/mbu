@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c4/"
 next_title: "Types of Snowboards"
 ---
 
-{{< drg/requirement number="7c3" >}}
-Show how to use and maintain your own bindings, and explain the use of the different binding methods. Explain the need for leashes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c3" />}}
 
 Bindings connect your boots to your board. Properly adjusted bindings give you full control over your board. Improperly adjusted or maintained bindings are a safety hazard.
 

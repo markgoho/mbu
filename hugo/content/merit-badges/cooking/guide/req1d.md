@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req1e/"
 next_title: "Reading Food Labels"
 ---
 
-{{< drg/requirement number="1d" >}}
-Discuss with your counselor food allergies, food intolerance, and food-related illnesses and diseases. Explain why someone who handles or prepares food needs to be aware of these concerns.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 As a cook, you are not just making food taste good — you are responsible for the health and safety of everyone who eats what you prepare. Understanding the difference between food allergies, food intolerance, and foodborne illness is essential knowledge for anyone who handles food.
 

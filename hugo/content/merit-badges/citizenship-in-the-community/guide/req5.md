@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-community/guide/req6/"
 next_title: "Taxpayer-Funded Services"
 ---
 
-{{< drg/requirement number="5" >}}
-With the approval of your counselor and a parent or guardian, watch a movie that shows how the actions of one individual or group of individuals can have a positive effect on a community. Discuss with your counselor what you learned from the movie about what it means to be a valuable and concerned member of the community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## The Power of Storytelling
 

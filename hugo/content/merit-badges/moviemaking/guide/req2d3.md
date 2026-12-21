@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req3/"
 next_title: "Pick a Production View"
 ---
 
-{{< drg/requirement number="2d3" >}}
-Shoot a vignette that could be used to train a new Scout in a Scouting skill.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d3" />}}
 
 A training vignette has one main purpose: help someone understand a skill clearly enough to try it correctly. That makes this option different from a short feature. Style still matters, but clarity matters more.
 

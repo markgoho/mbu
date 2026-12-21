@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req4a/"
 next_title: "Offset Lithography Run"
 ---
 
-{{< drg/requirement number="4" >}}
-Produce the design you created for requirement 3 using one of the following printing processes:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers four production paths you can use to turn your design into a real printed job:
 

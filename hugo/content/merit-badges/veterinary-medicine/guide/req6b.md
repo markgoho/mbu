@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7/"
 next_title: "Choose a Career Reflection"
 ---
 
-{{< drg/requirement number="6b" >}}
-Spend as much time as possible with a veterinarian who works in one of the fields listed in requirement 2. Learn what special training beyond veterinary medical school may have been required for that position. Learn about any special or unusual activities required of this position. Prepare a presentation and share what you have learned about this field of veterinary medicine with your counselor. Include how this field serves the needs of the general public.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This option is especially useful if you want to see veterinary medicine outside the exam room. A public-health, government, military, teaching, food-safety, or research veterinarian may spend less time with pet owners and more time protecting communities, guiding policy, or solving system-level problems.
 

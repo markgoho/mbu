@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req5c/"
 next_title: "Reducing Home Energy"
 ---
 
-{{< drg/requirement number="5b" >}}
-List eight ways your family consumes energy, such as gas appliances, electricity, heating systems or cooling systems, and transportation. For one home- and one transportation-related energy use, list three ways to help reduce consumption, reduce your carbon footprint, and be a better steward of this resource.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 ## How Your Family Uses Energy
 

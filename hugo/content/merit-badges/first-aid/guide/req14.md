@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req15/"
 next_title: "Explore EMS Careers"
 ---
 
-{{< drg/requirement number="14" >}}
-With guidance from your counselor, develop a plan to teach a first-aid skill or topic using the EDGE method. Discuss your skill, topic, and plan with your counselor, and then teach your skill or topic to your family or to one or more Scouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="14" />}}
 
 You've learned an enormous amount about first aid. Now you'll pass some of it on — because teaching is one of the deepest forms of learning, and because the whole point of first aid knowledge is for it to spread.
 

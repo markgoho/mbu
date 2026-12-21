@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req2b/"
 next_title: "Dental Health"
 ---
 
-{{< drg/requirement number="2a" >}}
-Discuss with your counselor the importance of having a physical examination each year. Discuss why overall health, immunizations, medications, allergies, and medical history are covered during an examination. Tell your counselor when you last underwent a physical examination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 An annual physical examination is like a tune-up for your body. Just like you would not drive a car for years without checking the oil, brakes, and tires, you should not go year after year without having a healthcare provider take a close look at how your body is doing.
 

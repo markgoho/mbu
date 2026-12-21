@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req4/"
 next_title: "Accessibility Observations"
 ---
 
-{{< drg/requirement number="3" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement gives you five options for learning directly from people with disabilities or experiencing what they experience. You will choose **two** of them. Each option teaches something different — some involve one-on-one conversations, others involve research or hands-on activities.
 

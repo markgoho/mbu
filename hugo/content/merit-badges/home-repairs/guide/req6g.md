@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6h/"
 next_title: "Drawer and Cabinet Hardware"
 ---
 
-{{< drg/requirement number="6g" >}}
-Mend an object made of china, glass, or pottery.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6g" />}}
 
 Fragile repairs demand a different attitude from construction projects. Force does not help. Speed does not help. You succeed by handling pieces gently, understanding how they fit, and giving adhesives the time they need.
 

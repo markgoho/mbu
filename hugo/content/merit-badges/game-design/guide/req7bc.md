@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req8/"
 next_title: "Choose a Professional Path"
 ---
 
-{{< drg/requirement number="7" >}}
-Blind test your game. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers two final design tests that matter a lot:
 
@@ -22,9 +20,7 @@ Blind testing is one of the most honest tools in game design. When you stop expl
 
 ### Requirement 7b: Blind Playtest
 
-{{< drg/requirement number="7b" >}}
-Share your prototype from requirement 6 with a group of players that has not played it or witnessed a previous playtest. Provide them with your instruction sheet(s) and any physical components. Watch them play the game, but do not provide them with instruction. Record their feedback in your game design notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A blind test shows whether your rules, layout, and components really communicate the game. Players who already know your design are often too forgiving. Fresh players reveal the truth quickly.
 
@@ -42,9 +38,7 @@ As you observe, resist the urge to help. If players misread a rule, skip a setup
 
 {{< drg/image src="images/blind-playtest-observation-scene.avif" alt="Blind playtest scene showing new players using a prototype and written instructions while the designer watches silently and takes notes." >}}
 
-{{< drg/requirement number="7c" >}}
-Share your game design notebook with your counselor. Discuss the player reactions to your project and what you learned about the game design process. Based on your testing, determine what you like most about your game and suggest one or more changes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This final conversation is about growth. Your notebook should show the journey from concept to prototype to revised design. Your counselor is not only looking at the finished game. They are also looking at how you learned from the process.
 

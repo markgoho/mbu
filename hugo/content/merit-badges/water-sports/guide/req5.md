@@ -10,17 +10,13 @@ next: "/merit-badges/water-sports/guide/req6/"
 next_title: "Fit and Recover Your Gear"
 ---
 
-{{< drg/requirement number="5" >}}
-Showing reasonable control while using two skis, one ski, or a wakeboard, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is the heart of the badge's action skills. You are showing that you can start under control, move across the wake with balance, and handle an unexpected stop without turning it into a dangerous crash.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Show how to enter the water from a boat and make a deepwater start without help.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A deepwater start often decides how confident the rest of the run will feel. If you rush, fight the boat, or stand too early, the start becomes harder than it needs to be. If you stay compact and let the boat do the work, the start becomes much smoother.
 
@@ -53,9 +49,7 @@ Many beginners fail deepwater starts because they try to muscle the boat. Think 
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Starting from outside the wakes, show you can cross both wakes four times and return to the center of the wake each time, without falling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Wake crossing tests control, not bravado. The goal is to edge smoothly out, cross both wakes, and come back to center without getting bounced off balance.
 
@@ -88,9 +82,7 @@ The requirement is not only about crossing out and back. It is about returning t
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Show you can fall properly to avoid an obstacle. Also show that you can drop handle and coast to a stop without losing your balance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Good riders do not just know how to stay up. They know how to stop a problem before it becomes a worse crash. Sometimes the safest move is to let go, fall away from danger, and protect your body.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req6a/"
 next_title: "Interview a Sales Professional"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly **one** interview path for this requirement. Both options teach you how sales works in the real world, but they show it from different sides.
 

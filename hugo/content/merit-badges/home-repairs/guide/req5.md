@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5a/"
 next_title: "Clearing a Drain or Trap"
 ---
 
-{{< drg/requirement number="5" >}}
-Under the supervision of your parent, guardian, or counselor, locate and know how to turn off the main water source, including well pumps, and do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement begins with the most important plumbing skill of all: knowing how to stop water quickly. After that, you choose exactly **two** plumbing repairs. Some focus on clogs, some on leaks, and some on fixtures, but they all build the same habit — act early before water damage grows.
 

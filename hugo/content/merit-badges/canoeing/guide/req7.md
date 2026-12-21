@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8a/"
 next_title: "Deep Water Exit & Reentry"
 ---
 
-{{< drg/requirement number="7" >}}
-With a companion, use a properly equipped canoe to demonstrate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers four essential on-the-water skills:
 

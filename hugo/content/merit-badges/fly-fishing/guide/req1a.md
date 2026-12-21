@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req1b/"
 next_title: "Preventing Fishing Injuries"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in fly-fishing activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards. Name and explain five safety practices you should always follow while fly-fishing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A fly line whipping through the air with a sharp hook on the end can turn a fun outing into an injury in one second. Add slippery rocks, moving water, hot sun, changing weather, and remote locations, and it becomes clear why safety is the real first skill in fly fishing.
 

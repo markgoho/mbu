@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req5/"
 next_title: "Researching a Business"
 ---
 
-{{< drg/requirement number="4" >}}
-Describe the role of the U.S. Department of Labor. Discuss TWO of the following topics with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 ## The U.S. Department of Labor
 

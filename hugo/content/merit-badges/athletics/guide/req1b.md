@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req2a/"
 next_title: "Physical Examinations"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while participating in athletics events, including sprains, strains, contusions, abrasions, blisters, dehydration, heat reactions, and concussions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Knowing first aid is not optional for an athlete — it is part of being prepared. This page walks through each of the injuries and illnesses listed in the requirement so you understand what they are, how to recognize them, and what to do when they happen.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1g/"
 next_title: "Hunter Education and State Hunting Laws"
 ---
 
-{{< drg/requirement number="1f" >}}
-Explain how hunting is related to the wise use of renewable wildlife resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 Wildlife populations are not static. Animals reproduce, compete for food and habitat, and are subject to disease, predation, and environmental change. When wildlife populations grow beyond what their habitat can support, animals suffer—from starvation, disease outbreaks, and habitat degradation. Regulated hunting is one of the primary tools that wildlife managers use to keep populations in balance.
 

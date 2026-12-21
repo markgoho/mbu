@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d4/"
 next_title: "Protective Gear"
 ---
 
-{{< drg/requirement number="2d3" >}}
-Explain the safety rules and courtesy guidelines for skateboarding, including right-of-way and communication signals and warnings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d3" />}}
 
 Skate parks operate on an informal but important set of rules that protect everyone and make sessions productive and fun. Understanding these rules helps you fit in at any skate park and demonstrates maturity as a skateboarder.
 

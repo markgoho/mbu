@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4b/"
 next_title: "Wildlife Photography Log"
 ---
 
-{{< drg/requirement number="4a" >}}
-Under the guidance of a nature center or natural history museum, make two study skins of rats or mice. Tell the uses of study skins and mounted specimens respectively.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This is one of the most specialized options in the badge. It should only be done with trained guidance, but it gives you a real look at how museum mammalogy works. Study skins are not decorations. They are research tools.
 

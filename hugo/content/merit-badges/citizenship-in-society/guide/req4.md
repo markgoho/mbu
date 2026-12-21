@@ -9,21 +9,13 @@ next: "/merit-badges/citizenship-in-society/guide/req5/"
 next_title: "Welcoming Environments"
 ---
 
-{{< drg/requirement number="4" >}}
-Repeat the Scout Oath and Scout Law for your counselor. Choose TWO of the following scenarios and discuss what you could do as a Scout to demonstrate leadership and your understanding of what it means to help others who may seem different from you:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
-{{< drg/requirement number="4a" >}}
-Scenario 1: While at camp, a youth accidentally spills food on another camper. The camper who gets spilled on gets angry and says something that is offensive to people with disabilities; their friends laugh. What could/should you do?
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
-{{< drg/requirement number="4b" >}}
-Scenario 2: Your friend confides in you that some students in school are making insulting comments about one of their identities, and that those same students created a fake social media account to impersonate your friend online and post messages. What could/should you do?
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
-{{< drg/requirement number="4c" >}}
-Scenario 3: A new student in your class was born in another country (or has a parent who was born in another country). Your friends make rude comments to the student about their speech or clothes and tell the student to "go back home where you came from." What could/should you do?
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is where your understanding of ethical leadership and being an upstander gets put to the test. The requirement gives you three real-world scenarios — situations that could actually happen in your life. You will choose **two** of the three to discuss with your counselor.
 

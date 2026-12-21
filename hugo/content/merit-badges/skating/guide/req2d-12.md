@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-13/"
 next_title: "Drop-In from Coping"
 ---
 
-{{< drg/requirement number="2d12" >}}
-Do a basic ollie and at least one variation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d12" />}}
 
 The ollie is the foundational trick of modern skateboarding. Invented by Rodney Mullen on flat ground in 1982, the ollie makes the board appear to stick to the rider's feet as they leave the ground — without any hand-grab. Every other flip trick, most grinds, and countless other maneuvers start from or are built on the ollie. You need to land a basic ollie and at least one variation.
 

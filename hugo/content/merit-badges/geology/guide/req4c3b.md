@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c4/"
 next_title: "Road-Building Materials"
 ---
 
-{{< drg/requirement number="4c3b" >}}
-With your counselor's assistance, identify 15 different rocks and minerals. List the name of each specimen, tell whether it is a rock or mineral, and give the name of its class (if it is a rock) or list its identifying physical properties (if it is a mineral).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c3b" />}}
 
 This option is about careful comparison. You do not need to own every specimen. You need to observe them closely enough to decide what they are and explain why.
 

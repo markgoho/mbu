@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req7/"
 next_title: "Air, Fuel & Injection"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explain the need for coolant in the cooling system, and the importance of selecting the correct coolant type for a given vehicle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 ## Requirement 6a: Coolant Types & Selection
 
@@ -56,9 +54,7 @@ Coolant has a sweet taste and smell that attracts pets and wildlife, but it is h
 
 ---
 
-{{< drg/requirement number="6b" >}}
-Explain how to flush and change the engine coolant in the vehicle, and how to properly dispose of the used coolant.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 ## Requirement 6b: Coolant Service Procedures
 

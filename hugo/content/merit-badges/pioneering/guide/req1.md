@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req2/"
 next_title: "Core Rope Skills"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Before you pick up a spar or tension a line, you need a safety plan. This requirement covers two connected ideas: spotting the hazards around a pioneering project, and knowing how to prevent or treat the injuries that can happen if something goes wrong.
 
@@ -21,9 +19,7 @@ Before you pick up a spar or tension a line, you need a safety plan. This requir
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you might encounter while participating in pioneering activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A pioneering project can look calm right up until the moment something shifts, slips, or falls. That is why the best builders are always scanning the site. They think about the ground, the weather, the weight of the spars, the path of ropes under tension, and where people are standing.
 
@@ -72,9 +68,7 @@ The official Safe Pioneering video is worth watching before your first large bui
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of, and first-aid treatment for, injuries and conditions that could occur while working on pioneering projects, including rope splinters, rope burns, cuts, scratches, insect bites and stings, hypothermia, dehydration, heat exhaustion, heatstroke, sunburn, and falls.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Most pioneering injuries start small. A dry rope can leave splinters. A quick grab on a moving line can burn your palm. A hot workday can turn into dehydration before anyone notices. Your counselor wants you to know both halves of first aid: how to prevent the problem, and what to do right away if it happens.
 

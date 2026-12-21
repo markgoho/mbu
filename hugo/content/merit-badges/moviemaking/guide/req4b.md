@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="4b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Moviemaking does not have to become a job to matter. It can be a hobby that gets you outdoors, helps you serve your troop, records family stories, or gives you a creative way to solve problems. This option is about building a realistic plan for continuing after the badge.
 

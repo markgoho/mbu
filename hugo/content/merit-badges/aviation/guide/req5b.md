@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req5c/"
 next_title: "Advanced Certificates"
 ---
 
-{{< drg/requirement number="5b" >}}
-Describe the benefits of the instrument rating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 After earning a private pilot certificate, many pilots pursue an **instrument rating** — and for good reason. An instrument rating is not a separate certificate; it is an add-on qualification that dramatically expands what a pilot can do.
 

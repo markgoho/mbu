@@ -10,17 +10,13 @@ next: "/merit-badges/competitive-gaming/guide/req2/"
 next_title: "Living the Scout Oath and Law Online"
 ---
 
-{{< drg/requirement number="1" >}}
-History of Gaming. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is about building context. Before you can talk seriously about esports, you need to know where gaming came from, what makes games different from each other, and what actually separates a casual match from an organized competition. You'll build a decade-by-decade timeline, learn to sort games into genres, draw a clear line between gaming and esports, and trace the milestones that turned competitive gaming into a global industry.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Create a timeline showing how video gaming has evolved since 1958. Include at least one significant event from each decade.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 {{< drg/did-you-know >}}
 The game most historians point to as the first video game, *Tennis for Two*, wasn't built to launch an industry — it was built to give visitors something more interesting to do than stare at nuclear physics displays at a government lab's public open house.
@@ -67,9 +63,7 @@ Use the worksheet above to organize your research decade by decade before you bu
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Identify and define five major video game genres. Provide an example for each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Genre is one of the fastest ways to understand what a game actually asks you to do. Here are a few genres to get you started — pick five (these or others) and define each one in your own words:
 
@@ -103,9 +97,7 @@ Don't just copy this list — for each genre you choose, explain in your own wor
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Explain the difference between video gaming and esports. Include how esports incorporates elements of organized competition such as teams, tournaments, rules, coaching, and spectatorship. Provide two examples of games that are commonly played casually as video games but are also used in organized esports competition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Here's the simplest way to think about it: **every esport is a video game, but not every video game session is esports.** Playing *Rocket League* with your family after dinner is video gaming. Playing *Rocket League* on a registered team, following official rules, with a coach reviewing your replays and an audience watching on a stream — that's esports.
 
@@ -142,9 +134,7 @@ When you explain this to your counselor, use a game you actually play. It's much
 
 ## Requirement 1d
 
-{{< drg/requirement number="1d" >}}
-Identify and define five major moments in the development of esports as an industry since 1990. Include key tournaments, technological advances, and organizations that helped shape competitive gaming globally. Discuss your findings with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 In Req 1c, you learned what separates esports from casual gaming. This subrequirement asks you to trace how that structure actually got built — tournament by tournament, organization by organization. A few milestones worth researching further:
 

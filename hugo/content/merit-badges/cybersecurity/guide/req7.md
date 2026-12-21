@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req8/"
 next_title: "Cybersecurity Activities"
 ---
 
-{{< drg/requirement number="7" >}}
-Connected Devices and Internet of Things (IoT). Describe to your counselor four electronic devices you encounter that could be connected to the internet, why this connectivity can be useful, what risks are posed by the connectivity, and how they could be protected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Your refrigerator can order groceries. Your doorbell can send video to your phone. Your watch can track your heartbeat and upload it to the cloud. Welcome to the **Internet of Things (IoT)** — the network of everyday objects connected to the internet. It is incredibly useful and incredibly risky at the same time.
 

@@ -9,17 +9,13 @@ next: "/merit-badges/digital-technology/guide/req9/"
 next_title: "Tech Careers & Hobbies"
 ---
 
-{{< drg/requirement number="8" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers the environmental impact of digital technology. You will choose **two** of the five options below. Each one explores a different angle of the e-waste problem — from the hazardous chemicals inside your devices to the organizations working to solve the crisis.
 
 ## Option A: Hazardous Chemicals in Devices
 
-{{< drg/requirement number="8a" >}}
-Describe why it is important to properly dispose of digital technology. List at least three hazardous chemicals that could be used to create digital devices or used inside a digital device.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 The world generates over 50 million tons of electronic waste (e-waste) each year — and less than 20% of it is properly recycled. The rest ends up in landfills, incinerators, or informal recycling operations in developing countries where workers — sometimes children — disassemble electronics by hand without protective equipment.
 
@@ -49,9 +45,7 @@ One ton of circuit boards contains roughly 40 times more gold than one ton of go
 
 ## Option B: Certified Recyclers
 
-{{< drg/requirement number="8b" >}}
-Explain to your counselor why it is important to use a certified recycler of digital technology hardware or devices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Not all recycling operations handle e-waste responsibly. **Certified recyclers** meet strict environmental and safety standards that protect workers, communities, and the environment.
 
@@ -75,9 +69,7 @@ Uncertified recyclers may:
 
 ## Option C: Research a Recycling Organization
 
-{{< drg/requirement number="8c" >}}
-Do an internet search for an organization that collects discarded digital technology hardware or devices for repurposing or recycling. Find out what happens to that waste. Share with your counselor what you found.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Many organizations collect old electronics for recycling or refurbishment. Search for organizations in your area using terms like "electronics recycling near me" or "e-waste collection [your city]." Some well-known national organizations include:
 
@@ -93,9 +85,7 @@ When researching, find out:
 
 ## Option D: Visit a Recycling Center
 
-{{< drg/requirement number="8d" >}}
-Visit a recycling center that disposes of digital technology hardware or devices. Find out what happens to that waste. Share what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 If there is an electronics recycling facility near you, arrange a visit. This is the most hands-on option and gives you a firsthand look at the recycling process.
 
@@ -109,9 +99,7 @@ If there is an electronics recycling facility near you, arrange a visit. This is
 
 ## Option E: Battery Recycling
 
-{{< drg/requirement number="8e" >}}
-Find a battery recycling center near you and find out what it does to recycle batteries. Share what you have learned with your counselor about the proper methods for recycling batteries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 Batteries require special recycling because they contain hazardous chemicals and can catch fire if damaged or improperly handled. **Never throw batteries in the regular trash.**
 

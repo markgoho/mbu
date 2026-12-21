@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req7/"
 next_title: "On the Water Basics"
 ---
 
-{{< drg/requirement number="6" >}}
-Review with your counselor the general care and maintenance of canoes, paddles, and other canoeing equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Taking care of your equipment is not just about making it last — it is about making it safe. A cracked paddle, a leaking hull, or a frayed throw bag rope can turn a routine paddle into a dangerous situation. Caring for your gear is part of being a responsible paddler.
 

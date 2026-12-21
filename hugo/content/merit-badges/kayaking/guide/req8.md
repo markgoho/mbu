@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-As a solo paddler, use a properly equipped kayak to demonstrate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This final skills requirement brings everything together. You are no longer just naming strokes. You are using them to make the kayak do exactly what you intend:
 
@@ -25,57 +23,43 @@ This final skills requirement brings everything together. You are no longer just
 
 ## Requirement 8a
 
-{{< drg/requirement number="8a" >}}
-Paddle a straight line for 15 to 20 boat lengths using appropriate strokes while maintaining trim and balance of the kayak.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Paddling straight sounds easy until the kayak starts drifting off course with every stronger stroke. Holding a line means using balanced forward strokes, steady posture, and awareness of how wind, trim, and body position affect tracking.
 
 ## Requirement 8b
 
-{{< drg/requirement number="8b" >}}
-Spin or pivot from a stationary position 180 degrees (half circle) to the right and left within two boat lengths.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 This maneuver shows that you can turn the kayak efficiently without needing lots of forward space. Strong sweeps, edging when taught appropriately, and clean body position all help the kayak rotate in place.
 
 ## Requirement 8c
 
-{{< drg/requirement number="8c" >}}
-Move abeam to the right 10 feet and to the left 10 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Sideways motion is mostly about draw stroke control. The kayak should slide, not accidentally turn or surge ahead. This is a useful skill for docking, grouping up, or making small corrections in tight spaces.
 
 ## Requirement 8d
 
-{{< drg/requirement number="8d" >}}
-Stop the boat in one boat length.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 A quick, controlled stop shows good judgment as much as good technique. You need to recognize momentum, use reverse strokes efficiently, and stay balanced as the boat slows.
 
 ## Requirement 8e
 
-{{< drg/requirement number="8e" >}}
-While maintaining forward motion, turn the kayak 90 degrees to the right and left.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 Turning while still moving ahead is a more realistic paddling skill than turning from a dead stop. It shows you can blend strokes instead of treating each maneuver as a separate event.
 
 ## Requirement 8f
 
-{{< drg/requirement number="8f" >}}
-Move the kayak backward three to four boat lengths using appropriate and effective reverse strokes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8f" />}}
 
 Paddling backward tests awareness and control. The boat may want to wander. Smooth reverse strokes and quick correction help you keep it moving where you want.
 
 ## Requirement 8g
 
-{{< drg/requirement number="8g" >}}
-Paddle the kayak in a buoyed figure 8 course around markers three to four boat lengths apart.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8g" />}}
 
 The figure 8 is where separate skills become actual boat handling. You need direction changes, rhythm, and foresight. If you wait too long to set up the turn, the course gets messy. If you read the line early, the kayak flows through it.
 

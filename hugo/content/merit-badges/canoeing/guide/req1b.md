@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req1c/"
 next_title: "Safety Afloat"
 ---
 
-{{< drg/requirement number="1b" >}}
-Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while canoeing: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, and strains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Canoeing puts you outdoors for hours at a time, often on or near water in varying weather conditions. Knowing how to prevent common injuries — and how to treat them if they happen — is a critical part of being a prepared paddler.
 

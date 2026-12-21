@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req3/"
 next_title: "Morse Code and ASL in Action"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the importance of signaling in emergency communications. Discuss with your counselor the types of emergency or distress signals one might use to attract airborne search-and-rescue personnel if lost in the outdoors or trying to summon assistance during a disaster. Illustrate these signaling examples by the use of photos or drawings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 ## Why Emergency Signaling Is Different
 

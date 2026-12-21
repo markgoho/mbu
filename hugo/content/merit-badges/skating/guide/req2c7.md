@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c8/"
 next_title: "Forward Crossover"
 ---
 
-{{< drg/requirement number="2c7" >}}
-Stop on command on flat pavement using the heel brake.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c7" />}}
 
 The heel brake is the primary stopping device on recreational in-line skates. This requirement asks you to stop on command — meaning your counselor will call for a stop at an unspecified moment during your skating, and you need to execute a complete halt using the heel brake.
 

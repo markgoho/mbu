@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req5a/"
 next_title: "Vision, Theme, and Players"
 ---
 
-{{< drg/requirement number="4d" >}}
-Explain to your counselor how the changes affected the actions and experience of the players. Discuss the accuracy of your predictions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This requirement turns testing into learning. You are not done when the games are over. A designer has to look back and ask: what actually changed, and what does that teach me about rules?
 

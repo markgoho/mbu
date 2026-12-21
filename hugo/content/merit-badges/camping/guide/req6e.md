@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req7/"
 next_title: "Gear Checklist & Packing"
 ---
 
-{{< drg/requirement number="6e" >}}
-Discuss the types of sleeping bags and what kind would be suitable for different conditions. Explain the proper care of your sleeping bag and how to keep it dry. Make a comfortable ground bed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 After a long day of hiking and campcraft, a good night's sleep restores your energy and keeps your spirits high. Your sleeping bag is the piece of gear most responsible for making that happen — especially in cold weather.
 

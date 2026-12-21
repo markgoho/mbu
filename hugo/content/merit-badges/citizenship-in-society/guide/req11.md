@@ -9,25 +9,17 @@ next: "/merit-badges/citizenship-in-society/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Scouting strives to develop young people to be future leaders in their workplaces, schools, and community environments. As you look at your current involvement in school, your family, Scouting, your job, and/or community, think about how you can have a positive impact in diversity, equity, and inclusion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
-{{< drg/requirement number="11a" >}}
-Describe your ideas on how you can and will support others with different identities to feel included and heard at your school, workplace, and/or social settings in your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11a" />}}
 
 {{< drg/requirement number="11b" >}}
 Explain how including diverse thoughts and opinions from others with different identities can: make your interactions more positive, and help everyone benefit by considering different opinions.
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="11c" >}}
-Give three examples of how limiting diverse input can be harmful.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11c" />}}
 
-{{< drg/requirement number="11d" >}}
-Give three examples of how considering diverse opinions can lead to innovation and success.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11d" />}}
 
 This is the capstone requirement — the one that pulls everything together. You have studied the terms, reflected on your own decisions, responded to scenarios, connected across differences, and learned from leaders in your community. Now, build a plan for how *you* will lead.
 

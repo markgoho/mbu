@@ -9,17 +9,13 @@ next: "/merit-badges/architecture/guide/req3/"
 next_title: "Meet an Architect"
 ---
 
-{{< drg/requirement number="2" >}}
-In following the Leave No Trace Seven Principles and the Outdoor Code, Scouts pledge to "Travel and camp on durable surfaces" and to "Leave what you find" and to "Be conservation-minded." Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement connects the Scout values you already practice outdoors — Leave No Trace and the Outdoor Code — to the world of building design. Just as Scouts aim to leave the campsite better than they found it, architects are designing buildings that leave the planet better off too.
 
 ## Requirement 2a: Sustainable Architecture and Green Buildings
 
-{{< drg/requirement number="2a" >}}
-The term sustainable architecture. Identify three features typical of green buildings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 **Sustainable architecture** means designing buildings that meet today's needs without harming the environment or using up resources that future generations will need. A sustainable building uses less energy, wastes less water, produces less pollution, and creates healthier spaces for the people inside.
 
@@ -51,9 +47,7 @@ Buildings account for nearly 40% of all energy used in the United States and abo
 
 ## Requirement 2b: Renewable vs. Recycled Building Materials
 
-{{< drg/requirement number="2b" >}}
-The difference between renewable building materials and recycled building materials, and how each can be used in construction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 These two terms sound similar but mean very different things.
 
@@ -89,9 +83,7 @@ A simple way to remember the difference: **Renewable** = nature makes more. **Re
 
 ## Requirement 2c: Architecture and Its Surroundings
 
-{{< drg/requirement number="2c" >}}
-The relationship of architecture with its surrounding environment and the community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A building never exists in isolation. It sits on a piece of land, in a neighborhood, in a community. Good architecture responds to its surroundings — the climate, the landscape, the culture, and the needs of the people who will use it.
 
@@ -116,9 +108,7 @@ The best architecture makes a community stronger. A well-designed park gives peo
 
 ## Requirement 2d: Adaptive Reuse
 
-{{< drg/requirement number="2d" >}}
-How entire buildings can be reused rather than torn down when they no longer serve their original purpose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 **Adaptive reuse** is the practice of taking an old building that no longer serves its original purpose and transforming it into something new — without tearing it down. This is one of the most sustainable things an architect can do, because the greenest building is often the one that already exists.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/wood-carving/guide/req6/"
 next_title: "Carving in the Round"
 ---
 
-{{< drg/requirement number="5" >}}
-Tell why different woods are used for different projects. Explain why you chose the type of wood you did for your projects in requirements 6 and 7.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A project can fail before the first good cut if the wood is a bad match for the design. Some woods are soft and friendly for beginners. Others are hard, brittle, stringy, or strongly grained. The best choice depends on what you want the finished piece to do and how much carving experience you have.
 

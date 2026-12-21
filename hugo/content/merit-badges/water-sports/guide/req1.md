@@ -10,9 +10,7 @@ next: "/merit-badges/water-sports/guide/req2/"
 next_title: "Gear and Boat Safety"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 These three parts work together like a safety chain. First you learn to spot hazards before they become emergencies. Then you review the injuries and illnesses most likely to happen on the water. Finally, you connect all of that to Scouting America's official Safety Afloat rules so your decisions match the standard your counselor expects.
 
@@ -20,9 +18,7 @@ Focus on one idea as you read: good water-sports safety starts before the skier 
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in water sports activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The most common water-sports hazards are not secret dangers hiding underwater. They are ordinary problems that become serious when people rush, guess, or stop paying attention. In water sports, speed makes small mistakes happen fast, so you have to notice hazards early.
 
@@ -150,9 +146,7 @@ Suspected spinal injury or concussion is never a "shake it off" moment. Stop the
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Review the Scouting America Safety Afloat policy. Tell how it applies to water sports.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Safety Afloat is not just a boating rulebook. For water sports, it is the system that keeps the whole activity organized. The Water Sports merit badge pamphlet points directly to nine Safety Afloat points, and several of them apply almost word-for-word to waterskiing and wakeboarding.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req4/"
 next_title: "Give a Sales Presentation"
 ---
 
-{{< drg/requirement number="3" >}}
-Write and present a sales plan for a product and a sales territory assigned by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A sales plan is like a trail map for selling. Without one, you may know the destination but still wander around. With one, you can explain who your customer is, where you will sell, what message you will use, and how you will know whether the effort worked.
 

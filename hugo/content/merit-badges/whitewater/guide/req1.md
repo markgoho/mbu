@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req2a/"
 next_title: "River Features at a Glance"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement builds your safety foundation before you start reading rapids or practicing maneuvers. You need to know three things first: what can hurt you on a river, what injuries are most likely, and what safety rules guide the whole trip.
 
@@ -22,9 +20,7 @@ This requirement builds your safety foundation before you start reading rapids o
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in whitewater activities, including branches and trees in water along a shore and stretching across the stream, rocks, hydraulics over ledges or lowhead dams, strong wind, low water or air temperature, and thunder and lightning storms. Explain what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A whitewater river does not have just one kind of danger. Some hazards pin boats. Some drain body heat. Some make it hard to steer. Some turn a small mistake into a rescue. Good paddlers scan for trouble early so they still have choices.
 
@@ -263,9 +259,7 @@ You are not expected to become a wilderness doctor for this badge. You are expec
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Discuss with your counselor the Scouting America Safety Afloat policy and the American Whitewater safety guidelines, including the use of helmet and life jackets.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This part names two formal safety systems, so it helps to know what they actually say. **Safety Afloat** is Scouting America's boating safety framework. The **American Whitewater safety guidelines** add whitewater-specific advice about swimming ability, river hazards, helmets, life jackets, and not paddling alone.
 

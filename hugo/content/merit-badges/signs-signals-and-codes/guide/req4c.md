@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req5/"
 next_title: "Reading and Writing Braille"
 ---
 
-{{< drg/requirement number="4c" >}}
-After 4(a) and 4(b) have been completed, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is the hands-on payoff for everything you learned in 4a and 4b. The two tasks are independent: one is about performing semaphore, the other is about identifying and discussing nautical flags. Work through both before your counselor meeting.
 
@@ -65,9 +63,7 @@ Work on the letters of your name in isolation first. Once each individual positi
 
 ## Requirement 4c2 — Nautical Flag Identification
 
-{{< drg/requirement number="4c2" >}}
-Using illustrations or photographs, identify 10 examples of nautical flags and discuss their importance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2" />}}
 
 ### Picking Your Ten Flags
 

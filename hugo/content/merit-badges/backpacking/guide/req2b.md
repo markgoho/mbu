@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req3/"
 next_title: "Crew Organization & Safety"
 ---
 
-{{< drg/requirement number="2b" >}}
-Describe 10 ways you can limit the weight and bulk to be carried in your pack without jeopardizing your health or safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Every ounce in your pack adds up over the miles. Experienced backpackers have a saying: "Ounces equal pounds, and pounds equal pain." The good news is that you can dramatically reduce your pack weight through smart choices — without leaving behind anything you truly need.
 

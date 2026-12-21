@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req7d/"
 next_title: "Commodity Prices and Trends"
 ---
 
-{{< drg/requirement number="7c" >}}
-Learn what metals and minerals are recycled after their original use has ended. List four metals and two nonmetals, and find out how each can be recycled. Find out how recycling affects the sustainability of natural resources and how this idea is related to mining. Discuss what you learn with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Recycling does not replace mining, but it changes the resource picture in an important way. When materials are recovered after use, society can meet part of its demand without starting from untouched ore every time. That can reduce waste, lower energy use for some materials, and stretch natural resources further.
 

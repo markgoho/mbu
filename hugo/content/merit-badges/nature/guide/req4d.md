@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4e/"
 next_title: "Fish and Food Sources"
 ---
 
-{{< drg/requirement number="4d" >}}
-Insects and Spiders. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This option asks you to notice tiny details. It is one of the best parts of the Nature badge because it shows how much life is active all around you, even in a small yard or patch of weeds.
 

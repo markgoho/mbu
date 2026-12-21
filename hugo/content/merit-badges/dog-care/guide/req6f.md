@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7a/"
 next_title: "Handling an Injured Dog"
 ---
 
-{{< drg/requirement number="6f" >}}
-Discuss with your counselor the considerations and advantages of spaying or neutering your dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 Spaying and neutering are important decisions in dog ownership, and good discussions about them are based on facts rather than myths. The right choice may depend on the dog's sex, age, health, breed, local population concerns, and guidance from a veterinarian. This requirement asks you to understand the main considerations and the possible benefits.
 

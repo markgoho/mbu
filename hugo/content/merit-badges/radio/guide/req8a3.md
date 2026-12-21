@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a3" >}}
-Explain at least five Q signals or amateur radio terms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a3" />}}
 
 ## Q Signals
 

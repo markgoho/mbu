@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8e" >}}
-A collection of postal items discovered in your mail by monitoring it over a period of 30 days. Include at least five different types listed in requirement 3.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 This option turns your mailbox into a research site. Instead of building from bought packets or old album pages, you watch real incoming mail for a month and collect the postal clues it carries.
 

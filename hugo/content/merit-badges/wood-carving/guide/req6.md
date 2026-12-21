@@ -10,9 +10,7 @@ next: "/merit-badges/wood-carving/guide/req7/"
 next_title: "Relief or Chip Carving"
 ---
 
-{{< drg/requirement number="6" >}}
-Plan your own or select a project from the Wood Carving merit badge pamphlet and complete a simple carving in the round.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Carving in the round means shaping a piece that has real form and volume, not just a decorated surface. That could be a simple neckerchief slide, a small animal, a walking-stick top, or another modest 3-D project. The word **simple** matters. This requirement is about finishing a clean beginner project, not attempting the hardest design you can imagine.
 

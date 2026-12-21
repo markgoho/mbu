@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req9/"
 next_title: "Astronomy Careers or Hobbies"
 ---
 
-{{< drg/requirement number="8" >}}
-With your counselor's approval and guidance, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is your chance to go beyond learning about astronomy and actually do astronomy. You will choose one of six hands-on projects, each offering a different way to engage with the night sky. Read through all the options, pick the one that excites you most, and get your counselor's approval before you begin.
 
@@ -44,9 +42,7 @@ A planetarium projects a realistic night sky onto a domed ceiling, letting you l
 
 ### Option B: Extended Observation Session
 
-{{< drg/requirement number="8b" >}}
-Plan and participate in an observation session that includes using binoculars or a telescope and includes at least 10 celestial objects beyond those observed in requirement 4. These might be lunar features, Messier objects, additional constellations or planets, or artificial satellites including the International Space Station. List the celestial objects you want to observe and find each in a star chart, guidebook or by using an app. Prepare a log or notebook. Discuss with your counselor what you hope to observe prior to your observation session. Review your log or notebook with your counselor afterward.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 This option is for Scouts who want to go deeper into observing. You will plan a session targeting at least 10 objects you have not yet observed for this badge.
 
@@ -66,9 +62,7 @@ Before your session, make a written target list of 12–15 objects. This gives y
 
 ### Option C: Host a Star Party for Your Troop
 
-{{< drg/requirement number="8c" >}}
-Plan and host a star party for your Scout troop or other group such as your class at school. Use binoculars or a telescope to show and explain celestial objects to the group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 A star party is an event where you invite others to observe the sky with you. Hosting one means you are the guide — sharing your knowledge and excitement about astronomy.
 
@@ -89,9 +83,7 @@ A star party is an event where you invite others to observe the sky with you. Ho
 
 ### Option D: Help an Astronomy Club Star Party
 
-{{< drg/requirement number="8d" >}}
-Help an astronomy club in your community hold a star party that is open to the public.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 Local astronomy clubs regularly host public star parties where experienced members share their telescopes and knowledge with the community. Volunteering with a club lets you learn from experienced astronomers while helping introduce others to the sky.
 
@@ -111,9 +103,7 @@ Local astronomy clubs regularly host public star parties where experienced membe
 
 ### Option E: Astrophotography Project
 
-{{< drg/requirement number="8e" >}}
-Personally take a series of photographs or digital images of the movement of the Moon, a planet, an asteroid, meteor, or a comet. In your visual display, label each image and include the date and time it was taken. Show all positions on a star chart or map. Show your display at school or at a troop meeting. Explain the changes you observed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 This option combines astronomy with photography. You will document the movement of a celestial object over time and create a visual display.
 
@@ -132,9 +122,7 @@ You can do basic astrophotography with just a smartphone. For Moon and planet ph
 
 ### Option F: Online Observing
 
-{{< drg/requirement number="8f" >}}
-With your parent or guardian's and counselor's approval, use online observing opportunities such as SkyNet to observe planets, comets, galaxies, and/or the sun. Describe your experience to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8f" />}}
 
 Several programs let you control real, professional-grade telescopes remotely through the internet. This is an incredible opportunity — you can observe objects that might be impossible from your location due to weather, light pollution, or geographic limitations.
 

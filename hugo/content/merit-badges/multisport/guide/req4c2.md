@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4d/"
 next_title: "Aquabike Roadmap"
 ---
 
-{{< drg/requirement number="4c2" >}}
-Running
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2" />}}
 
 In aquathlon, the run begins after the swim, so your legs may feel strange at first and your breathing may still be settling. Good run habits help you regain rhythm quickly.
 
 ## Requirement 4c2a
 
-{{< drg/requirement number="4c2a" >}}
-Demonstrate a proper run warmup and cool-down. Explain to your counselor the importance of maintaining healthy habits, including hydration, nutrition, injury prevention, and rest.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2a" />}}
 
 Warmups prepare you to move well. Cooldowns help you recover. Hydration, nutrition, injury prevention, and rest make those efforts sustainable across weeks of training.
 
@@ -54,9 +50,7 @@ Stay alert at driveways, intersections, and course crossings. Tired runners stil
 
 ## Requirement 4c2c
 
-{{< drg/requirement number="4c2c" >}}
-Demonstrate important running drills, including high knees, butt kicks, lunges, inchworms, and soldier kicks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2c" />}}
 
 These drills build coordination, mobility, and better movement patterns.
 

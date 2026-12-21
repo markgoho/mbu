@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6c3/"
 next_title: "Record & Graph"
 ---
 
-{{< drg/requirement number="8c6c2" >}}
-Mark off nested plots and inventory two different kinds of plant communities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6c2" />}}
 
 A nested plot places a smaller study area inside a larger one so you can compare different vegetation layers using a consistent layout. In this project, the largest plot is for trees, the middle plot is for trees and shrubs, and the smallest plot is for the ground layer.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req3b/"
 next_title: "Sharpening"
 ---
 
-{{< drg/requirement number="3a" >}}
-Show the proper care, use, and storage of all working tools and equipment that you own or use at home or school.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Good tools, properly maintained, can last a lifetime — or even multiple lifetimes. Many woodworkers use hand planes and chisels that are 50 to 100 years old. The key is knowing how to care for them, use them correctly, and store them so they stay sharp and rust-free.
 

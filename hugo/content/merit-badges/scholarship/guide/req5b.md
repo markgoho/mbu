@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5b" >}}
-Write a report of 250 to 300 words about two careers that interest you and how specific classes and good scholarship in general will help you achieve your career goals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This option helps you connect school to possible futures in a practical way. Instead of writing broadly about education, you focus on two careers that interest you and explain how classes and strong scholarship can help you move toward them.
 

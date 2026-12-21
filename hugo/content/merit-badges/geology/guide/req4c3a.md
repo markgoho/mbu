@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c3b/"
 next_title: "Identify 15 Specimens"
 ---
 
-{{< drg/requirement number="4c3a" >}}
-Collect 10 different rocks or minerals. Record in a notebook where you obtained (found, bought, traded) each one. Label each specimen, identify its class and origin, determine its chemical composition, and list its physical properties. Share your collection with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c3a" />}}
 
 A good geology collection is not about owning the rarest or prettiest pieces. It is about building a set of specimens that teaches you something. Each specimen should have a label, a source, and a reason you chose it.
 

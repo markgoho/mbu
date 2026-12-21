@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b5a/"
 next_title: "Present How Fuels Are Found"
 ---
 
-{{< drg/requirement number="4b5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b5" />}}
 
 You must choose exactly one of these two paths:
 

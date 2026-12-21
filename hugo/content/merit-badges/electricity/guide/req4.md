@@ -9,17 +9,13 @@ next: "/merit-badges/electricity/guide/req5/"
 next_title: "How an Electric Bell Works"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement brings together two big ideas. First, you need to understand the two main ways current moves in a circuit: direct current and alternating current. Second, you need to know that electricity does not just appear at an outlet — it has to be produced somewhere by turning motion, heat, light, water, or nuclear energy into electric power.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain the difference between direct current and alternating current, the advantages and disadvantages of each, and give a practical example of the use of each type.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 **Direct current (DC)** flows in one direction. Batteries provide DC, and so do many solar panels before their output is changed by other equipment. DC is easy to store in batteries and works well in electronics that need steady voltage.
 
@@ -42,9 +38,7 @@ Many modern devices use both. Your wall outlet supplies AC, but your phone charg
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain three ways that electricity is produced.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Even though the sources look very different, most power generation methods rely on the same core idea: making a conductor move through a magnetic field, or a magnetic field move around a conductor. That motion pushes electrons and produces current.
 

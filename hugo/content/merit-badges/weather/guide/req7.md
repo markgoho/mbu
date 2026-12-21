@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req8/"
 next_title: "People, Climate, and Change"
 ---
 
-{{< drg/requirement number="7" >}}
-Draw a diagram of the water cycle and label its major processes. Explain the water cycle to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 The water cycle is one of the most important ideas in weather because it explains where clouds and precipitation come from. The air does not make water out of nothing. It moves water already on Earth from oceans, lakes, soil, plants, clouds, rivers, ice, and groundwater through a repeating cycle.
 

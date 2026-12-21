@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/req3/"
 next_title: "The Scuba Diver"
 ---
 
-{{< drg/requirement number="2" >}}
-Before completing requirements 3 through 6, earn the [Swimming merit badge](/merit-badges/swimming/).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Scuba starts with swimming for a simple reason: the water does not care what kind of tank is on your back. If your mask floods, you lose a fin, the boat drifts, or you need to help a buddy on the surface, basic comfort in the water becomes a safety skill.
 

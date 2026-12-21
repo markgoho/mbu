@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6d/"
 next_title: "Patching Drywall"
 ---
 
-{{< drg/requirement number="6c" >}}
-Install drapery or curtain rods and then hang drapes or curtains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 A curtain rod that is even slightly crooked is easy to notice every time you enter the room. That is why this requirement is really about layout and measuring, not just putting brackets on a wall.
 

@@ -10,17 +10,13 @@ next: "/merit-badges/traffic-safety/guide/req4/"
 next_title: "Traffic Safety and the Law"
 ---
 
-{{< drg/requirement number="3" >}}
-Auto Maintenance and Safety Checkups. With adult supervision and using a vehicle that you have access to, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A safe driver still needs a safe vehicle. This requirement is a hands-on inspection page: lights, windows, wipers, tires, emergency tire tools, and stopping-distance awareness. Treat it like a preflight check for a trip. Small problems that seem annoying in the driveway can become dangerous at speed.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Demonstrate that all driving lights and signaling lights are clear and operational. Show where the switches are for these lights. Explain how drivers use lights to drive safely and courteously and to communicate with other drivers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Lights do two jobs at once: they help you see and they help other people understand what you are about to do. A burned-out signal light or dirty taillight removes information other drivers depend on.
 
@@ -46,9 +42,7 @@ Turn signals are a courtesy and a safety tool. Signal early enough that other dr
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Explain issues that might affect the driver's ability to see through the front, rear, and side windows. Demonstrate with a smear-and-clear test if the windshield wiper blades will clear the windshield completely or need to be replaced. Describe instances in good and bad weather when windshield wipers are important to safe driving.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A driver cannot respond to what they cannot see. Visibility problems include dirt, inside fogging, cracked glass, frost, glare, water film, worn wipers, and clutter stacked so high in the back seat that it blocks the rear window.
 
@@ -70,9 +64,7 @@ Spray washer fluid or water onto the windshield and run the wipers. Good blades 
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Demonstrate how to find the vehicle's recommended tire pressures, how to check tire pressures, and how to check for adequate tire tread depth. Explain why proper tire pressure and tread depth are important to traction, stopping distances, tire wear, and fuel economy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Your tires are the only parts of the vehicle touching the road. All braking, turning, and accelerating depend on those four contact patches. That is why tire condition matters so much.
 
@@ -93,9 +85,7 @@ The recommended tire pressure is usually found on a sticker inside the driver's 
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Check the vehicle for tools needed to change a flat tire or to use tire sealant to fix a puncture. Demonstrate you know how to change a flat tire and how to use tire sealant.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 A flat tire feels like a problem you can solve later until it happens in the rain, after dark, or on a shoulder with traffic rushing by. Knowing where the tools are and how they work turns panic into a checklist.
 
@@ -134,9 +124,7 @@ If you have a flat near fast-moving traffic, your first job is scene safety. Mov
 
 ## Requirement 3e
 
-{{< drg/requirement number="3e" >}}
-In a location away from traffic hazards, mark off the reaction distances and braking distances that a car will travel as it makes an emergency stop at 25, 55, and 70 miles per hour on level dry and level wet pavement. Discuss how these distances change for normal and impaired drivers, for day and night driving, and for weather conditions. Note: Use the graphics template in the Traffic Safety merit badge pamphlet or one approved by your counselor to set up this demonstration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 This is one of the best reality checks in the badge. Many people think of stopping as one event, but it has two major parts:
 

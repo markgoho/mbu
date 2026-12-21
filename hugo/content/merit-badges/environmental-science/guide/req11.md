@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Identify three career opportunities that would use skills and knowledge in the environmental science field. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 ## Careers in Environmental Science
 

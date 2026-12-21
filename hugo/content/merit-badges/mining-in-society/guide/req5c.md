@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5d/"
 next_title: "Mining Equipment in Action"
 ---
 
-{{< drg/requirement number="5c" >}}
-With your parent or guardian's permission and counselor's approval, visit an active mine. Find out about the tasks required to explore, plan, permit, mine, and process the resource mined at that site. Take photographs, if allowed, and request brochures from your visit. Share photos, brochures, and what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This is one of the best ways to understand mining because you can see how many stages connect together. A mine is not only a pit, shaft, or portal. It is a whole system that begins before any material is removed and continues after the rock leaves the site.
 

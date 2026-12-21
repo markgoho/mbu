@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d7/"
 next_title: "Build a Board"
 ---
 
-{{< drg/requirement number="2d6" >}}
-Explain skateboard anatomy (deck, trucks, wheels, hardware, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d6" />}}
 
 Before you build a board in Requirement 2d7, you need to know every part and what it does. Your counselor wants you to explain each component clearly.
 

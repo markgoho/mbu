@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2d1/"
 next_title: "Cover a Court of Honor"
 ---
 
-{{< drg/requirement number="2d" >}}
-Using motion picture shooting techniques, plan ONE of the following programs. Start with a treatment and complete the requirement by presenting this program to a pack or your troop, patrol, or class.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 You must choose exactly one option from this requirement. Each path asks you to plan with a treatment, use real camera techniques, and present the finished program to an audience. The difference is the kind of story you will tell.
 

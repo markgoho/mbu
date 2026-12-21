@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req4/"
 next_title: "What Plants Need to Thrive"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain how honeybees and other pollinating insects are important to plant life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Pollination is the transfer of pollen from the male part of a flower (anther) to the female part (stigma). Without pollination, most flowering plants cannot produce seeds or fruit. While some plants rely on wind or water, the vast majority depend on animals — especially insects — to move pollen from flower to flower.
 

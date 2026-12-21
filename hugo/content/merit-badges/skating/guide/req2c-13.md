@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-14/"
 next_title: "Passing from Behind"
 ---
 
-{{< drg/requirement number="2c13" >}}
-Perform a series of at least four one-footed downhill slaloms on pavement with a gentle slope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c13" />}}
 
 This requirement combines downhill speed management, one-foot balance, and directional control. You need to weave (slalom) around at least four objects while balanced on one foot, on a gently sloped surface. The slope adds an element that flat-pavement skills do not have: gravity continuously accelerating you.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req5d/"
 next_title: "Personnel Plan"
 ---
 
-{{< drg/requirement number="5c" >}}
-Financial
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This is where your business plan goes from "good idea" to "real plan." Numbers do not lie — they tell you whether your business can survive. The financial section answers three critical questions: How much do you need to start? How will you price your offering? Where does the money go?
 

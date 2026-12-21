@@ -9,9 +9,7 @@ next: "/merit-badges/basketry/guide/req3c/"
 next_title: "Campstool Seat"
 ---
 
-{{< drg/requirement number="3b" >}}
-Round basket
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Your second project is a round basket. If the square basket taught you the basics of weaving flat reed in straight lines, the round basket introduces you to working with curves, round reed, and the spoke-and-weaver system. This is where basketry starts to feel like a real craft.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req2/"
 next_title: "The Language of Metal"
 ---
 
-{{< drg/requirement number="1" >}}
-Read the safety rules for metalwork. Discuss how to be safe while working with metal. Discuss with your counselor the additional safety rules that apply to the metalwork option you choose for requirement 5.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Metalworking can be exciting because it gives you the power to change strong materials with heat, force, and sharp tools. That same power is why safety has to come first. In a metal shop, mistakes happen fast: a file can slip, a chip can fly, solder fumes can build up, or a piece that looks cool can still be hot enough to cause a serious burn.
 

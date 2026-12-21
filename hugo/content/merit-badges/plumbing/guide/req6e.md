@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6f/"
 next_title: "Cleaning a Drain Trap"
 ---
 
-{{< drg/requirement number="6e" >}}
-Replace a kitchen or lavatory faucet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Faucet replacement is a great real-world plumbing project because it combines planning, tight-space tool use, shutoff control, and leak checking. It also reminds you that many plumbing jobs are more about patience than strength.
 

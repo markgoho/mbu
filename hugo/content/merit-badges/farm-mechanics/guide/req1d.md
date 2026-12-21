@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req2a/"
 next_title: "Diesel Engines"
 ---
 
-{{< drg/requirement number="1d" >}}
-Describe what a safety data sheet (SDS) is and tell why it is used. Obtain the SDS for any engine coolant, oil, grease, fuel, hydraulic or transmission fluid, or other flammable or hazardous materials you use in meeting the requirements for this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 A Safety Data Sheet (SDS) is your chemical instruction manual. Every hazardous material in your shop — from engine oil to hydraulic fluid to diesel fuel — comes with an SDS that tells you exactly what the chemical is, what hazards it poses, and how to use it safely. If you get a splash, if you spill it, or if someone breathes fumes, the SDS tells you what to do.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req2c/"
 next_title: "Edge Control in Current"
 ---
 
-{{< drg/requirement number="2b" >}}
-Describe how waves form including standing waves and wave trains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A whitewater wave forms when fast-moving water is forced to rise, pile up, and then fall again. Usually that happens because the current is being pushed over a shallow spot, squeezed between obstacles, or dropping over an uneven riverbed. The water wants to keep moving downstream, but the bottom and channel shape force it into a repeating shape you can see from the surface.
 

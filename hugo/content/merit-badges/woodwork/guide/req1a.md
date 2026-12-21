@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req1b/"
 next_title: "First Aid & Protection"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in woodwork activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards. Explain what precautions you should take to safely use your tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A woodworking shop is a place where sharp tools, heavy materials, and powerful machines come together. Understanding the hazards before you start working is what separates a prepared woodworker from a careless one. Every experienced woodworker will tell you: the most dangerous tool in the shop is a person who does not respect safety.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req4c/"
 next_title: "Site Safety Evaluation"
 ---
 
-{{< drg/requirement number="4b" >}}
-Explain the following: top-rope climbing, lead climbing, and bouldering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 These three styles of climbing look similar from a distance — someone going up a wall — but the rope systems, risk profiles, and skills involved are fundamentally different. Understanding these distinctions helps you choose the right style for your experience level and communicate knowledgeably with your counselor.
 

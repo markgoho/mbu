@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req6/"
 next_title: "Hoof Care and Horseshoes"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain what conformation is and why it is important. Explain the difference between lameness and unsoundness.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Two horses can both be healthy, kind, and willing, yet move very differently because of how they are built. That overall build is called conformation. Riders pay attention to it because structure affects balance, athletic ability, comfort under saddle, and how much strain ends up on joints, tendons, and feet.
 

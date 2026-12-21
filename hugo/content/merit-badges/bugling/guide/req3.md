@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req4/"
 next_title: "When Calls Are Used"
 ---
 
-{{< drg/requirement number="3" >}}
-Sound 10 of the following bugle calls: "First Call," "Reveille," "Assembly," "Mess," "Drill," "Fatigue," "Officers," "Recall," "Church," "Swimming," "Fire," "Retreat," "To the Colors," "Call to Quarters," and "Taps."
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This is the heart of the Bugling merit badge. You need to play 10 out of these 15 standard military bugle calls. Below you will find a guide to each call, organized from easiest to most challenging, along with video demonstrations to help you learn.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1e/"
 next_title: "Gun Laws in Your Community and State"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain the need for, types, and use of eye protection and hearing protection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Eye and hearing protection are mandatory on every shooting range. No exceptions. Damage to your eyes or ears from shooting is cumulative and often permanent—meaning each unprotected exposure adds to the total, and the damage does not heal.
 

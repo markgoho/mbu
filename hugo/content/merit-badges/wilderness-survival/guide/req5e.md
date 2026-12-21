@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req6/"
 next_title: "Fire Building"
 ---
 
-{{< drg/requirement number="5e" >}}
-Improvise a natural shelter. For the purpose of this demonstration, use techniques that have little negative impact on the environment. Spend a night in your shelter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Describing how to build a shelter is one thing. Actually building one from scratch, sleeping in it, and discovering what works (and what doesn't) is something entirely different. This requirement combines all your shelter knowledge with real-world testing.
 

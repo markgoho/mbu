@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req7a/"
 next_title: "Mining Beyond Earth"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly one option here. These four paths all look toward the future or the broader resource picture, but they do it in very different ways. One looks outward to space, one downward to the oceans, one back into the recycling stream, and one into prices and market trends.
 

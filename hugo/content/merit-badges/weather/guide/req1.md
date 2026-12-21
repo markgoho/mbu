@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req2/"
 next_title: "Dangerous Weather and Family Safety"
 ---
 
-{{< drg/requirement number="1" >}}
-Define meteorology. Explain what weather is and what climate is. Discuss how the weather affects farmers, sailors, aviators, and the outdoor construction industry. Tell why weather forecasts are important to each of these groups.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A pilot deciding whether to take off, a farmer deciding whether to plant, and a construction crew deciding whether to pour concrete all care about the same thing: what the atmosphere is about to do. This requirement introduces the language of weather science and shows why forecasts are not just interesting—they help people protect lives, equipment, time, and money.
 

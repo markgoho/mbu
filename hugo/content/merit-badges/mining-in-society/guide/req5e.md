@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5f/"
 next_title: "Your Community"
 ---
 
-{{< drg/requirement number="5e" >}}
-Discuss with your counselor two methods used to reduce rock in size, one of which uses a chemical process to extract a mineral. Explain the difference between smelting and refining.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 This requirement is about what happens after ore comes out of the ground. Most mined rock is not pure mineral. Valuable material is mixed with waste rock, so the operation has to break the material down and separate what it wants from what it does not. That can happen with physical size reduction, chemical extraction, or both.
 

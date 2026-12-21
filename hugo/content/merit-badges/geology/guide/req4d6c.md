@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d6d/"
 next_title: "State Fossil Presentation"
 ---
 
-{{< drg/requirement number="4d6c" >}}
-Visit a rock outcrop that contains fossils. Determine what kind of rock contains the fossils, and tell your counselor the kinds of fossil evidence you found at the outcrop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d6c" />}}
 
 A fossil-bearing outcrop lets you see fossils in their original geologic setting. That is powerful because the rock itself helps explain the environment and age, not just the fossil shape.
 

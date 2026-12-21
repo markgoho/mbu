@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req3a/"
 next_title: "Systems to Protect"
 ---
 
-{{< drg/requirement number="2b" >}}
-Discuss with your counselor examples of ethical and unethical behavior in cyberspace. Include how to act responsibly when you encounter situations such as: coming across an unattended or unlocked computer or mobile device; observing someone type their password or seeing it written down near a computer; or discovering a website that is not properly secured. Explain why these situations require good judgement, and how the Scout Law and personal values should guide your actions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 You find an unlocked phone on a library table. The owner stepped away for a moment. You could scroll through their messages, peek at their photos, or post something from their account as a "joke." Nobody would know. What do you do?
 

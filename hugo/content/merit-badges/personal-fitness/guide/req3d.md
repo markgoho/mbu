@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3e/"
 next_title: "Healthy Weight"
 ---
 
-{{< drg/requirement number="3d" >}}
-Discuss how good nutrition is related to the other components of personal fitness, and if you follow a nutritious, balanced diet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Food is fuel. Everything your body does — from pumping blood to solving math problems to running a mile — requires energy, and that energy comes from what you eat. Good nutrition is not a separate topic from fitness; it is the foundation that makes all other fitness possible.
 

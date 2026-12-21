@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1b/"
 next_title: "The Four Rules of Safe Gun Handling"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A projectile is any object propelled forward by a force—in the case of firearms, that force is rapidly expanding gas from burning propellant. The moment the trigger is pressed, the projectile leaves the muzzle at speeds ranging from roughly 400 feet per second for a BB gun up to 3,000 feet per second or more for a high-powered cartridge rifle. Once it leaves the barrel, you have no control over it.
 

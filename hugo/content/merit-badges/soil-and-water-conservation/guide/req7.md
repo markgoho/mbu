@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a/"
 next_title: "Visit Two Conservation Sites"
 ---
 
-{{< drg/requirement number="7" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement is where the badge becomes hands-on. You must choose exactly **two** options. Some options focus on visits and observation. Others focus on planting, mapping, restoration, or designing a project with your counselor.
 

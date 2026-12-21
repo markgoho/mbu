@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7b/"
 next_title: "Railfanning Adventures"
 ---
 
-{{< drg/requirement number="7a8" >}}
-Explain the difference between powering and controlling a model railroad by using direct current, and powering and controlling a model railroad using digital command control.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a8" />}}
 
 This is an explanation requirement — no building or operating is needed. You need to understand how the two main control systems work and be able to clearly explain the difference to your counselor. The key is understanding not just what the names are, but *how* each system controls individual locomotives.
 

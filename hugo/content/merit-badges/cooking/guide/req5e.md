@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5f/"
 next_title: "Camp Meal Evaluation"
 ---
 
-{{< drg/requirement number="5e" >}}
-In the outdoors, using your menu plans and recipes for this requirement, prepare one snack and one dessert. Serve both of these to your patrol or a group of youth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Snacks and desserts are more than treats — they keep energy levels up between meals and give your patrol something to look forward to. Preparing them outdoors adds a fun, creative element to your camp cooking experience.
 

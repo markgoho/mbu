@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req7a/"
 next_title: "Triathlon Simulation"
 ---
 
-{{< drg/requirement number="7" >}}
-After completing requirements 1-6, do ONE of the following (complete all of the activities on the same day and consecutively) for the multisport focus area you selected in requirement 3(d), including demonstrating a smooth and safe transition between each:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly one option from this requirement. This page helps you decide which race simulation matches the format you selected earlier.
 

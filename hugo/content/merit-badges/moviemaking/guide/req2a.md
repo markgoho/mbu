@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2b/"
 next_title: "Build the Storyboard"
 ---
 
-{{< drg/requirement number="2a" >}}
-In a three- or four-paragraph treatment, tell the story you plan to produce, making sure that the treatment conveys a visual picture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A treatment is the movie before the movie. It is not a full script with every line of dialogue. It is a short, readable description of what happens, who it happens to, and what the audience will actually see on screen. If your treatment is clear, storyboarding and filming become much easier.
 

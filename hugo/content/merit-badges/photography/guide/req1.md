@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req2/"
 next_title: "Control Light and Motion"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Photography looks harmless until you are backing toward traffic, standing in the sun for an hour, or posting an image that reveals more than you meant to share. This requirement covers two safety areas every photographer needs to think about before pressing the shutter:
 
@@ -21,9 +19,7 @@ Photography looks harmless until you are backing toward traffic, standing in the
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while working with photography and what you should do to anticipate, mitigate, prevent, and respond to these hazards. Explain how you would prepare for exposure to environmental situations such as weather, sun, and water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A photographer often gets so focused on the shot that they stop noticing the space around them. That is when accidents happen. Good photographers build the habit of doing a quick safety scan before they start.
 

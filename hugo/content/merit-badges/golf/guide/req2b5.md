@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b6/"
 next_title: "Playing a Full Disc Golf Round"
 ---
 
-{{< drg/requirement number="2b5" >}}
-Show the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5" />}}
 
 This requirement is the skill-building center of the disc golf path. It asks you to show grips, footwork, several types of throws, two putting stances, putting mechanics, and the proper use of a mini marker. You do not need pro-level power. You do need to show that you understand what each movement is for and how to perform it with control.
 
@@ -23,9 +21,7 @@ As you work through these skills, keep three ideas in mind:
 
 ## Requirement 2b5a
 
-{{< drg/requirement number="2b5a" >}}
-A good throwing grip
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5a" />}}
 
 A good throwing grip gives you control over both release angle and power. The disc should feel secure in your hand without being squeezed so tightly that your wrist and forearm become rigid. In general, you want the disc tucked into the hand with the fingers positioned to support a clean rip at release.
 
@@ -37,9 +33,7 @@ A counselor will usually notice whether the disc looks loose, unstable, or awkwa
 
 ## Requirement 2b5b
 
-{{< drg/requirement number="2b5b" >}}
-A good runup (X-step) when throwing a disc
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5b" />}}
 
 The X-step is a footwork pattern that helps you build rhythm and transfer energy into the throw. The goal is not to sprint. The goal is to stay balanced while turning your body into position for a smooth release.
 
@@ -51,9 +45,7 @@ A good X-step usually includes controlled timing, a balanced plant foot, and a f
 
 ## Requirement 2b5c
 
-{{< drg/requirement number="2b5c" >}}
-Backhand shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5c" />}}
 
 The backhand is one of the core disc golf throws. Many players learn it first because it can combine distance and control. A strong backhand uses body rotation, weight shift, and a clean release instead of just arm strength.
 
@@ -65,9 +57,7 @@ A good explanation to your counselor would include turning the shoulders, planti
 
 ## Requirement 2b5d
 
-{{< drg/requirement number="2b5d" >}}
-Forehand shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5d" />}}
 
 A forehand, sometimes called a sidearm, is useful when the shape of the hole or an obstacle calls for a different flight than your backhand. The motion is different, but the same rule applies: control matters more than trying to throw too hard.
 
@@ -79,9 +69,7 @@ Many newer players roll their wrist or throw only with the arm. A cleaner foreha
 
 ## Requirement 2b5e
 
-{{< drg/requirement number="2b5e" >}}
-Overhand shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5e" />}}
 
 An overhand shot is a specialty throw. Players may use it to get over obstacles or create a flight shape they cannot get from a backhand or forehand. Because it is a less common shot, you should focus on understanding when it is useful and how to throw it safely under control.
 
@@ -91,9 +79,7 @@ An overhand shot is a specialty throw. Players may use it to get over obstacles 
 
 ## Requirement 2b5f
 
-{{< drg/requirement number="2b5f" >}}
-Rolling shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5f" />}}
 
 A rolling shot, or roller, uses the ground on purpose. Instead of trying to keep the disc flying as long as possible, the player throws a line that causes the disc to roll forward. On the right terrain, that can be a smart way to cover distance or bend around obstacles.
 
@@ -105,9 +91,7 @@ A roller is a good reminder that disc golf is creative. Different holes reward d
 
 ## Requirement 2b5g
 
-{{< drg/requirement number="2b5g" >}}
-A good (in-line) putting stance
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5g" />}}
 
 An in-line putting stance points your body more directly at the target. It can help with alignment and repetition, especially on straightforward putts where you want a simple, consistent motion.
 
@@ -117,9 +101,7 @@ An in-line putting stance points your body more directly at the target. It can h
 
 ## Requirement 2b5h
 
-{{< drg/requirement number="2b5h" >}}
-A good straddle putting stance
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5h" />}}
 
 A straddle stance spreads the feet more evenly and can be especially helpful when you need balance, room around an obstacle, or a different feel from your regular putt. It gives some players a steadier base in tricky situations.
 
@@ -129,9 +111,7 @@ A straddle stance spreads the feet more evenly and can be especially helpful whe
 
 ## Requirement 2b5i
 
-{{< drg/requirement number="2b5i" >}}
-A good putting grip
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5i" />}}
 
 A putting grip should feel repeatable and comfortable. You usually want more touch and face control than raw power. The best grip is one that helps you present the disc cleanly on your intended line again and again.
 
@@ -141,9 +121,7 @@ A putting grip should feel repeatable and comfortable. You usually want more tou
 
 ## Requirement 2b5j
 
-{{< drg/requirement number="2b5j" >}}
-A good putting motion & follow through
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5j" />}}
 
 Putting is about rhythm, commitment, and release angle. A good putting motion stays controlled and finishes toward the target instead of stopping short or jerking off line. The follow-through shows whether you stayed committed to the putt.
 
@@ -153,9 +131,7 @@ Putting is about rhythm, commitment, and release angle. A good putting motion st
 
 ## Requirement 2b5k
 
-{{< drg/requirement number="2b5k" >}}
-The proper use of a mini-marking disc
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5k" />}}
 
 A mini-marking disc is a small but important rules tool. It marks the lie so you know exactly where the next throw must be made. Using it correctly shows respect for the rules and helps avoid confusion during the round.
 

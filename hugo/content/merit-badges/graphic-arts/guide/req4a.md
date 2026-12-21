@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req4b/"
 next_title: "Screen Printing Run"
 ---
 
-{{< drg/requirement number="4a" >}}
-Offset lithography Make a layout, and produce a plate using a process approved by your counselor. Run the plate and print at least 50 copies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Offset lithography is the kind of process that rewards careful setup. Once the plate is right and the press is adjusted, it can produce clean, consistent copies over and over. That is why offset printing is so important in commercial paper printing. For this requirement, your job is to understand the workflow well enough to help make a real run happen.
 

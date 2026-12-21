@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req7a/"
 next_title: "UN Development Goals"
 ---
 
-{{< drg/requirement number="6c" >}}
-Research the impact waste has on the environment (land, water, air). Find out what the trash vortex is and how it was formed. Explain the number system for plastic recyclables and which plastics are more commonly recycled. Identify the average lifespan of one electronic device in your household, and whether it can be recycled in whole or part.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 ## How Waste Affects the Environment
 

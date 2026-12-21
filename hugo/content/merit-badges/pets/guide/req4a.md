@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req4b/"
 next_title: "Teach Tricks and Skills"
 ---
 
-{{< drg/requirement number="4a" >}}
-Show your pet in a pet show.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A pet show is not just "take your animal somewhere and hope for the best." It is a test of preparation. The show environment may be noisy, bright, crowded, and full of unfamiliar smells. Your goal is to present a healthy, well-handled pet that looks comfortable and cared for.
 

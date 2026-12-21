@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d6/"
 next_title: "Skateboard Anatomy"
 ---
 
-{{< drg/requirement number="2d5" >}}
-Describe the two main styles of skateboarding (street and vert), and describe common skatepark features (ramps, manual pad, rails, spine, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d5" />}}
 
 ### The Two Main Styles
 

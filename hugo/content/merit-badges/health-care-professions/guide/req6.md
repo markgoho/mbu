@@ -9,9 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req7/"
 next_title: "Confidentiality and HIPAA"
 ---
 
-{{< drg/requirement number="6" >}}
-Discuss with your counselor your understanding of the meaning of the Physician's Oath.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Before a patient ever trusts a doctor with a diagnosis, surgery, or painful personal question, there has to be something deeper than job training. There has to be an ethical promise. The Physician's Oath is one of medicine's oldest symbols of that promise.
 

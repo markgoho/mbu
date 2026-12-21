@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4d2/"
 next_title: "Aquabike Bike Skills"
 ---
 
-{{< drg/requirement number="4d1" >}}
-Swimming
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1" />}}
 
 The aquabike swim section uses the same swimming foundation as triathlon and aquathlon. You still need the prerequisite badge, Safe Swim Defense knowledge, and an understanding of open-water conditions.
 
 ## Requirement 4d1a
 
-{{< drg/requirement number="4d1a" >}}
-Before doing requirements 5 through 8, earn the Swimming merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1a" />}}
 
 The Swimming merit badge proves you already have the water-safety baseline needed before you combine swimming with the stress of a multisport event.
 
@@ -31,9 +27,7 @@ The Swimming merit badge proves you already have the water-safety baseline neede
 
 ## Requirement 4d1b
 
-{{< drg/requirement number="4d1b" >}}
-Explain the components of the Scouting America Safe Swim Defense guidelines and how you will ensure they are in place when you swim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1b" />}}
 
 You should be able to explain supervision, safe areas, ability groups, buddy systems, and emergency readiness in a way that connects to your actual swim setting.
 
@@ -43,9 +37,7 @@ If the swim setting is poorly supervised, poorly marked, or beyond your ability,
 
 ## Requirement 4d1c
 
-{{< drg/requirement number="4d1c" >}}
-Explain to your counselor the difference between a pool swim and an open water swim, including at what water temperature it is appropriate to wear a wet suit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1c" />}}
 
 Open water demands more navigation, more comfort with uncertainty, and more attention to temperature than a pool swim. Wetsuit use depends on event rules and conditions, not just preference.
 

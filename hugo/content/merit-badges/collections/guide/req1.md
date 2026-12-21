@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req2/"
 next_title: "Growth & Development"
 ---
 
-{{< drg/requirement number="1" >}}
-Prepare a short written report or outline for your counselor, giving a detailed description of your collection, including a short history, why you enjoy your collection, and what you have learned from collecting. Be sure to include why you chose that particular type of collection/collecting method.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A blank page can feel intimidating, but this report is really just you telling the story of your collection — something you already know better than anyone. Your counselor wants to hear your voice and your enthusiasm, not a textbook summary.
 

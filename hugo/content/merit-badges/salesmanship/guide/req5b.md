@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req5c/"
 next_title: "Try Retail Selling"
 ---
 
-{{< drg/requirement number="5b" >}}
-Sell your services such as lawn raking or mowing, pet watching, dog walking, show shoveling, and car washing to your neighbors. Follow up after the service has been completed and determine the customer's satisfaction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Selling a service is different from selling a product because the customer is buying your work, reliability, and results. They cannot inspect a box on a shelf before saying yes. They have to trust that you will do the job well and finish what you promised.
 

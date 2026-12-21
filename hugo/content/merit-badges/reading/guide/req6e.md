@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req7/"
 next_title: "Explore Reading Careers"
 ---
 
-{{< drg/requirement number="6e" >}}
-Organize a book drive to collect books. Donate them to an organization in need.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 A book drive works best when it solves a specific need. "Collect books" is too broad. "Collect gently used picture books for a family shelter" or "collect middle-grade novels for an after-school program" gives people a clear target and helps the receiving organization get books it can really use.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req4b/"
 next_title: "Contribute to a Team Project"
 ---
 
-{{< drg/requirement number="4a" >}}
-Show that you have taken part in an extracurricular school activity, and discuss with your counselor the benefits of participation and what you learned about the importance of teamwork.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Extracurricular activities teach lessons that are hard to get from a desk alone. A rehearsal, a robotics build session, a debate practice, a team workout, or a club meeting all require you to coordinate with other people, carry your share, and keep going even when the group is tired.
 

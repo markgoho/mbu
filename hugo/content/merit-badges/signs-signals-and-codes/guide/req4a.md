@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req4b/"
 next_title: "Semaphore Flags vs. Nautical Flags"
 ---
 
-{{< drg/requirement number="4a" >}}
-Give your counselor a brief explanation about semaphore, why it is used, how it is used, and where it is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ## What Is Semaphore?
 

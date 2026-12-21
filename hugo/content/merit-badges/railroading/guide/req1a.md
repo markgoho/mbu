@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req1b/"
 next_title: "Mapping a Railroad System"
 ---
 
-{{< drg/requirement number="1a" >}}
-Name three types of modern freight trains. Explain why unit trains are more efficient than mixed freight trains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Modern freight railroads do not run one kind of train — they run several, each optimized for a specific cargo or market. For this requirement you need to name three types and explain the efficiency advantage of unit trains over mixed freight trains.
 

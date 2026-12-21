@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req3/"
 next_title: "Practical Camp Builds"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is your rope-and-spar toolkit. You will learn how to keep a rope end from unraveling, how to tie working knots that control load and movement, and how to use lashings to turn separate poles into a stable structure.
 
@@ -22,9 +20,7 @@ This requirement is your rope-and-spar toolkit. You will learn how to keep a rop
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Demonstrate the West Country method of whipping a rope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A rope with a frayed end becomes harder to handle, weaker to use, and more annoying every time you touch it. Whipping fixes that by binding the end tightly so the strands stay together. The West Country method is popular in Scouting because it is simple, quick, and easy to inspect.
 
@@ -60,9 +56,7 @@ These two official videos give you both the specific West Country method and a u
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Demonstrate how to tie a rope tackle and the following knots: clove hitch formed as two half hitches, clove hitch on a bight, butterfly knot, roundturn with two half hitches, and rolling hitch.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 These knots each solve a different problem. That is the key to remembering them. Do not memorize them as a random list. Learn what job each one does.
 
@@ -136,9 +130,7 @@ The sunburn and rope-burn resources from [Req 1](/merit-badges/pioneering/guide/
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Demonstrate and explain when to use the following lashings: square, diagonal, round, shear, tripod, and floor lashing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 If knots are the fasteners of pioneering, lashings are the joints. Each one is built for a different relationship between poles.
 

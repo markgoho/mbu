@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b3/"
 next_title: "Roller Skate Care"
 ---
 
-{{< drg/requirement number="2b2" >}}
-Discuss the parts and functions of a roller skate and their functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b2" />}}
 
 A quad roller skate looks simple but is an engineered piece of equipment with several components, each affecting performance and comfort.
 

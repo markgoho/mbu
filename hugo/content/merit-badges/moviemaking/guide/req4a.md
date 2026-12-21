@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req4b/"
 next_title: "Build a Film Hobby"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Moviemaking careers cover far more than directing. A finished production depends on people who plan, shoot, edit, design, schedule, record sound, and solve technical problems. This requirement asks you to pick one of those jobs and research it like a real opportunity, not just a dream title.
 

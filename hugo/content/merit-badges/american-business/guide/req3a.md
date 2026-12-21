@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req3b/"
 next_title: "Green Marketing & Sustainability"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain the place of profit in business.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 ## What Is Profit?
 

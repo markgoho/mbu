@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req3b/"
 next_title: "Family Music Interview"
 ---
 
-{{< drg/requirement number="3a" >}}
-Attend a live performance, or listen to three hours of recordings from any two of the following musical styles: blues, jazz, classical, country, bluegrass, ethnic, gospel, musical theater, opera. Describe the sound of the music and the instruments used. Identify the composers or songwriters, the performers, and the titles of the pieces you heard. If it was a live performance, describe the setting and the reaction of the audience. Discuss your thoughts about the music.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This requirement turns you into an active listener. Instead of letting music wash over you in the background, you will pay attention to style, instruments, mood, performers, and the way a setting changes what you hear.
 

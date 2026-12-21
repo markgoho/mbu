@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6d/"
 next_title: "Cook on the Trail"
 ---
 
-{{< drg/requirement number="6c" >}}
-Share and discuss your menu and shopping list with your counselor. Your plan must include how to repackage foods for your hike or backpacking trip to eliminate as much bulk, weight, and garbage as possible.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Repackaging is one of the smartest things you can do before a trail trip. Store packaging is designed to look good on a shelf — not to be carried on your back. By repackaging at home, you cut weight, reduce bulk, and minimize the trash you have to pack out.
 

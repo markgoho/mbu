@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a2" >}}
-Explain differences between the Technician, General, and Extra Class license requirements and privileges. Explain who administers amateur radio exams.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a2" />}}
 
 ## The Three License Classes
 

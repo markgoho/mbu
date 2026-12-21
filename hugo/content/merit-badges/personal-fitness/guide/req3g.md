@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req4/"
 next_title: "Fitness Assessments"
 ---
 
-{{< drg/requirement number="3g" >}}
-Discuss whether you spend quality time with your family and friends in social and recreational activities, and how you contribute to creating and maintaining a good home life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 Personal fitness is not just about what you do alone in a gym or on a trail. It is also about the people in your life and the relationships you build with them. Social fitness — the quality of your connections with family and friends — is a powerful contributor to your overall health and well-being.
 

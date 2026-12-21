@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5e/"
 next_title: "Snack & Dessert"
 ---
 
-{{< drg/requirement number="5d" >}}
-In the outdoors, using your menu plans and recipes for this requirement, cook two of the four meals you planned using either a camp stove OR backpacking stove. Use a skillet OR a Dutch oven over campfire coals for the third meal, and cook the fourth meal in a foil pack OR on a skewer. Serve all of these meals to your patrol or a group of youth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 This is the heart of the Cooking merit badge — preparing real meals outdoors for your patrol using three different heat sources. You have planned, shopped, and prepped. Now it is time to cook.
 

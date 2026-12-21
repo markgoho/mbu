@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req2/"
 next_title: "Home Water Systems"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement builds your foundation for the whole badge. Before you cut pipe or replace a faucet, you need to understand why plumbing matters, what local rules are trying to prevent, and how to work without hurting yourself or damaging the home.
 
@@ -22,9 +20,7 @@ This requirement builds your foundation for the whole badge. Before you cut pipe
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Describe how a properly working plumbing system protects your family's health and safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A good plumbing system does much more than move water around. It protects people from germs, contaminated drinking water, sewer gas, hidden leaks, mold, and burns from water that is too hot.
 
@@ -46,9 +42,7 @@ Modern indoor plumbing is one of the biggest public-health improvements in human
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-List five important local health regulations related to plumbing and tell how they protect health and safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Your exact answer should come from your own city, county, or state because plumbing rules vary by place. But most local codes focus on the same health goals. As you research, look for rules that match these common categories:
 
@@ -74,9 +68,7 @@ If code language feels hard to read, look for homeowner guides, permit FAQs, or 
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Describe the safety precautions you must take when making home plumbing repairs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A simple plumbing repair can still involve hot water, slippery floors, sharp edges, sewage, electricity, and chemical exposure. Good plumbers slow down before they start.
 

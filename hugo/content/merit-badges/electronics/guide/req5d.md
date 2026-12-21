@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req6/"
 next_title: "Career Exploration"
 ---
 
-{{< drg/requirement number="5d" >}}
-Explain the differences between Through Hole and Surface Mount assembly technologies and give three advantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 When you built your circuit in [Req 4c](/merit-badges/electronics/guide/req4c/), you probably pushed component leads through holes in a breadboard or circuit board. That method — sticking wire leads through holes — is one of two fundamental ways to assemble electronics. The other method skips the holes entirely and mounts components directly on the surface. Each approach has distinct advantages, and understanding both gives you a fuller picture of how the electronics around you are built.
 

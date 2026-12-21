@@ -9,20 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req2/"
 next_title: "Bedside Care and Fast Decisions"
 ---
 
-{{< drg/requirement number="1" >}}
-Select three of the professions from Group 1 listed below which interest you, then complete the following:
-
-Group 1:
-
-1. Allopathic physician (MD)—all specialties
-1. Osteopathic physician (DO)—all specialties
-1. Podiatrist (DPM)
-1. Chiropractor (DC)
-1. Nurse Practitioner (NP)
-1. Psychologist (PhD or PsyD)
-1. Optometrist (OD)
-1. Audiologist (AudD)
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This first career group is about diagnosing problems, guiding treatment, and helping patients understand what is happening to their bodies and minds. Some of these professionals work from the top down, looking at the whole person. Others focus deeply on one body system, such as the feet, eyes, or hearing. As you read, start narrowing the list to three careers that genuinely interest you.
 
@@ -33,9 +20,7 @@ For this page, focus on two things:
 
 ## Requirement 1a: Roles in Health Care
 
-{{< drg/requirement number="1a" >}}
-Briefly describe to your counselor the roles these professionals play in the delivery of health care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 An ear infection, blurred vision, anxiety, foot pain, or a yearly physical can all send a patient to a different kind of professional. The role of each person depends on what problem needs to be solved and what kind of training that professional has.
 
@@ -75,9 +60,7 @@ When you talk with your counselor, do not just recite job titles. Use a sentence
 
 ## Requirement 1b: Education and Licensing
 
-{{< drg/requirement number="1b" >}}
-Describe to your counselor the educational and licensing requirements for the professionals you selected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Many Scouts are surprised by how different the training paths can be. Two jobs might both involve direct patient care, but one may require a doctoral degree while another requires a master's degree plus national certification. The point of this requirement is not to memorize every exam name. It is to understand the level of education, supervised training, and licensing each career requires.
 

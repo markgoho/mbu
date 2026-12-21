@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req9/"
 next_title: "Careers or Hobbies"
 ---
 
-{{< drg/requirement number="8" >}}
-Conservation. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement asks you to look at insect survival on a bigger scale. One part focuses on migration, where insects travel huge distances through connected habitats. The other focuses on threatened or endangered species and what people can do to help them.
 
 ## Requirement 8a
 
-{{< drg/requirement number="8a" >}}
-Tell the migration route of an insect (e.g., monarch butterfly). Discuss the challenges they face and how Scouts can contribute to their success.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 The monarch butterfly is the best-known example because its migration is astonishing. Monarchs east of the Rocky Mountains generally travel south toward central Mexico for the winter, while many western monarchs move toward the California coast. In spring, later generations travel north again. No single monarch usually completes the whole round trip. Instead, the migration is spread across several generations.
 
@@ -46,9 +42,7 @@ Scouts can help in practical ways. Planting native milkweed and nectar flowers, 
 
 ## Requirement 8b
 
-{{< drg/requirement number="8b" >}}
-Find out about an insect that is a threatened or endangered species. Discuss the challenges they face and how Scouts can contribute to their success.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 For this part, choose one species and learn its story well. It might be a butterfly, beetle, bee, or another insect whose numbers have dropped badly. The exact species matters less than your ability to explain the pressures it faces and what conservation actions help.
 

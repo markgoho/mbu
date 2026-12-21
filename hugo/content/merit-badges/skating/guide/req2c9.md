@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-10/"
 next_title: "Backward Swizzles"
 ---
 
-{{< drg/requirement number="2c9" >}}
-Perform a series of forward, linked swizzles for at least 40 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c9" />}}
 
 A swizzle (also called a "fishbowl" or "scissor") is a two-foot propulsion technique where both feet move outward and inward simultaneously, tracing a lemon or eye shape on the ground. Each swizzle propels you forward. Performing a series of linked swizzles means chaining them together smoothly for at least 40 feet.
 

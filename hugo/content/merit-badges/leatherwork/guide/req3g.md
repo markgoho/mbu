@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3h/"
 next_title: "Smooth Finished Edges"
 ---
 
-{{< drg/requirement number="3g" >}}
-Setting snaps and rivets
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 Snaps and rivets look small, but they change how a leather article works. A snap can create a closure. A rivet can strengthen a stress point or hold layers together quickly. Both reward accuracy because metal hardware does not forgive crooked placement.
 

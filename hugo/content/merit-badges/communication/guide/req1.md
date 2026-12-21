@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req2/"
 next_title: "Creative Presentation"
 ---
 
-{{< drg/requirement number="1" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to take a close look at how communication works in your everyday life. You will pick **one** of four options. Read through all of them before choosing — each one highlights a different side of communication.
 
@@ -19,9 +17,7 @@ This requirement asks you to take a close look at how communication works in you
 
 ## Option A: Communication Log
 
-{{< drg/requirement number="1a" >}}
-For one day, keep a log in which you describe your communication activities. Keep track of the time and different ways you spend communicating, such as talking person-to-person, listening to teachers, listening to the radio or podcasts, watching television, using social media, reading books and other print media, and using any electronic communication device. Discuss with your counselor what your log reveals about the importance of communication in your life. Think of ways to improve your communication skills.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 If you choose this option, you will spend one full day tracking every time you communicate — and how you do it. Most people are amazed at how much time they spend communicating without even realizing it.
 
@@ -57,9 +53,7 @@ The average American teenager spends over seven hours per day on screens — not
 
 ## Option B: Listening Journal
 
-{{< drg/requirement number="1b" >}}
-For three days, keep a journal of your listening experiences. Identify one example of each of the following, and discuss with your counselor when you have listened to:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 {{< drg/requirement number="1b.1" >}}
 Obtain information.
@@ -96,9 +90,7 @@ Each journal entry should note what you heard, which type of listening it was, a
 
 ## Option C: Group Discussion
 
-{{< drg/requirement number="1c" >}}
-In a small-group setting, meet with other Scouts or with friends. Have them share personal stories about significant events in their lives that affected them in some way. Take note of how each Scout participates in the group discussion and how effectively each Scout communicates their story. Report what you have learned to your counselor about the differences you observed in effective communication.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This option lets you observe communication in action. You will gather a small group and watch how different people tell their stories.
 
@@ -124,9 +116,7 @@ Take notes during the discussion, but be discreet — you do not want people to 
 
 ## Option D: Communication Methods
 
-{{< drg/requirement number="1d" >}}
-List as many ways as you can think of to communicate with others (face-to-face, by telephone, letter, email, text messages, social media, and so on). For each type of communication, discuss with your counselor an instance when that method might not be appropriate or effective.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 This option challenges you to think broadly about all the ways humans communicate — and when each method is the right (or wrong) choice.
 

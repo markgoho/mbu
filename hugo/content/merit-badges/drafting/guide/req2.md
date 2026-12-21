@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req3/"
 next_title: "CAD Design"
 ---
 
-{{< drg/requirement number="2" >}}
-Using the formatted sheet of paper you prepared for your manual project, produce a pencil drawing as it would be used for manufacturing. Fill in all title block information. The manual drawing may be any one of the following drawing types:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This is the centerpiece of the merit badge — a hand-drawn technical drawing created with pencil, straightedge, and scale. You will choose **one** of three drawing types: architectural, mechanical, or electrical. Read through all three options below, then pick the one that interests you most and matches your available tools.
 
@@ -21,9 +19,7 @@ This is the centerpiece of the merit badge — a hand-drawn technical drawing cr
 
 ### Option A: Architectural Drawing
 
-{{< drg/requirement number="2a" >}}
-Architectural: Make a scale drawing of an architectural project. The architectural drawing may be a floor plan; electrical, plumbing, or mechanical service plan; elevation plan; or landscaping plan. Use an architect's scale and show dimensions to communicate the actual size of features. Include any important sectional drawings, notes, and considerations necessary for construction. Properly print a bill of materials for at least three of the raw materials or components in the project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 An architectural drawing communicates the design of a building or structure. The most common type for this badge is a **floor plan** — a top-down view showing walls, doors, windows, and room labels as if you sliced the building horizontally about four feet above the floor.
 
@@ -56,9 +52,7 @@ An architect's scale has multiple scales printed on its edges. The most common f
 
 ### Option B: Mechanical Drawing
 
-{{< drg/requirement number="2b" >}}
-Mechanical: Make a scale drawing of some mechanical device or interesting object. The mechanical drawing may be of the orthographic (third-angle) or isometric style. Use an engineer's scale and show dimensions to communicate the actual size of features. Include any important sectional drawings, notes, and manufacturing considerations. Properly print a bill of materials for at least three of the raw materials or components in the assembly.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A mechanical drawing shows a physical object — a tool, a device, a bracket, a toy — with enough detail that someone could manufacture it. The two main styles are:
 
@@ -89,9 +83,7 @@ Orthographic projection has two main systems: third-angle (used in the United St
 
 ### Option C: Electrical Schematic
 
-{{< drg/requirement number="2c" >}}
-Electrical: Draw a simple schematic of a radio or electronic circuit. Properly print a bill of materials including all of the major electrical components used in the circuit. Use standard drawing symbols to represent the electronic components.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 An electrical schematic is a diagram that shows how electronic components connect to form a circuit. Unlike architectural and mechanical drawings, schematics are usually **not drawn to scale** — the layout is arranged for clarity, not to represent physical positions.
 

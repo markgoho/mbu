@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6f/"
 next_title: "Spaying and Neutering"
 ---
 
-{{< drg/requirement number="6e" >}}
-Discuss with your counselor any seasonal conditions (like hot summers, cold winters, or extreme humidity) where you live that need to be considered for your dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Weather changes dog care in a big way. A routine that feels fine in spring may be unsafe in summer heat, winter cold, or long periods of humidity. This requirement is about thinking locally. The right discussion depends on where you live and what your dog actually experiences through the year.
 

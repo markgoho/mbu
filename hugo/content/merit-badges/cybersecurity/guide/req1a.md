@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req1b/"
 next_title: "Digital Footprint"
 ---
 
-{{< drg/requirement number="1a" >}}
-View the Personal Safety Awareness "Digital Safety" video (with your parent or guardian's permission).
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before diving into firewalls and encryption, you need to understand the most basic layer of cybersecurity: keeping *yourself* safe online. The Digital Safety video from Scouting America covers real situations that young people face every day — from online predators to cyberbullying to oversharing personal information.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3f/"
 next_title: "Lacing and Stitching"
 ---
 
-{{< drg/requirement number="3e" >}}
-Applying dye or stain and finish to the project
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 Color can make a project look rich and complete, but it can also highlight every mistake if it is applied carelessly. Dye and stain change appearance. Finish adds protection and can affect the feel, shine, and water resistance of the leather.
 

@@ -10,17 +10,13 @@ next: "/merit-badges/whitewater/guide/req6/"
 next_title: "River Signals That Matter"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement turns river reading into judgment. You are not just naming features anymore. You are deciding how difficult a real stretch of river is, explaining why, and recognizing how changing flow can raise or lower the challenge.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Explain the International Scale of River Difficulty and apply the scale to the stretch of river approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 The Whitewater pamphlet describes the **International Scale of River Difficulty** as a standardized way to compare the difficulty and risks of rapids. It ranges from **Class I** through **Class VI**.
 
@@ -32,9 +28,7 @@ For this badge, your counselor-approved river should fall in the beginner range 
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Identify the specific characteristics of the river that are factors in your classification according to the International Scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Your classification should come from evidence. Factors might include channel width, speed of current, wave size, how many rocks need to be avoided, whether there are clean recovery eddies, how technical the route choice is, and what happens if a paddler swims.
 
@@ -49,9 +43,7 @@ A straightforward Class II rapid usually has a clear line, moderate waves, and r
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Discuss how the level of flow changes a river from one class to another and what effects different flow rates have on the features of a river and its hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Flow level changes everything. The Whitewater pamphlet notes that cold or high water can raise a rapid's difficulty by one or more levels. More water can make waves larger, holes stickier, and eddy lines sharper. It can also push current faster into rocks, undercut banks, or strainers.
 

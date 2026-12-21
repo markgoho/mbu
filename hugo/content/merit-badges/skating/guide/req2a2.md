@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a3/"
 next_title: "Parts of Ice Skates"
 ---
 
-{{< drg/requirement number="2a2" >}}
-Discuss preparations that must be taken when skating outdoors on natural ice. Explain how to make an ice rescue.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a2" />}}
 
 Outdoor ice skating on ponds, lakes, and rivers is a tradition with real risks that indoor rink skating does not have. You need to understand what to check before anyone steps on natural ice — and what to do if someone falls through.
 

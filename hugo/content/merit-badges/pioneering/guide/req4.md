@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req5/"
 next_title: "Splices That Solve Problems"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the differences between synthetic ropes and natural-fiber ropes. Discuss which types of rope are suitable for pioneering work and why. Include the following in your discussion: breaking strength, safe working loads, and the care and storage of rope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 The wrong rope can make a good design fail. Pioneering is not just about how you tie the rope. It is also about what the rope is made from, how strong it is, and how well it has been cared for.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7a/"
 next_title: "Inside a Pulp Mill"
 ---
 
-{{< drg/requirement number="7" >}}
-With your parent or guardian's and counselor's approval, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly **one** option. Each path gives you a different view of the industry: raw fiber, finished paper, box-making, recycling operations, or product development. Your best choice depends on what is available near you and which part of the industry you most want to understand.
 

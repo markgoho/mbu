@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7b/"
 next_title: "Build a Coral Reef Model"
 ---
 
-{{< drg/requirement number="7a" >}}
-Make a plankton net. Tow the net by a dock, wade with it, hold it in a current, or tow it from a rowboat. Do this for about 20 minutes. Save the sample. Examine it under a microscope or high-power glass. Identify the three most common types of plankton in the sample. Note: May be done in lakes or streams.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This option turns you into a field biologist. Instead of only reading about plankton, you collect a real sample and discover what tiny drifting life is present in your local water.
 

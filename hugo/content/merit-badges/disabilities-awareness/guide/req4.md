@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req4-option-a/"
 next_title: "Req 4 Option A — Visible Accessibility"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement asks you to become a detective. You will visit two locations you already know — your school, your place of worship, a Scouting event, or a public attraction — and look at them with fresh eyes. Instead of just walking through the door, you will evaluate how well these places serve people with disabilities.
 

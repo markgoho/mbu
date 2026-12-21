@@ -10,17 +10,13 @@ next: "/merit-badges/sports/guide/req6/"
 next_title: "Choose Your Next Step"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is the heart of the badge. It takes your two chosen sports and turns them into a real season of work. You will plan training, track progress, study technique and equipment, compete in organized events, and then look back at what changed.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-With guidance from your counselor, establish a suitable personal training program that you will follow throughout your competition season (or for three months).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A good training program is specific enough to guide you, but realistic enough that you will actually follow it. It should match the demands of your sports. A cross-country runner needs endurance and recovery. A volleyball player may need jumping power, shoulder strength, and agility. A swimmer needs stroke work, conditioning, and flexibility.
 
@@ -43,9 +39,7 @@ A good training program is specific enough to guide you, but realistic enough th
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Create a chart or other tracking system, and document your training, practice, and development during this time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Tracking turns vague effort into visible progress. Without records, it is hard to tell whether you are improving, staying flat, or heading toward burnout.
 
@@ -67,9 +61,7 @@ Your chart could be a notebook, spreadsheet, calendar, or printed worksheet. The
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Demonstrate proper technique to play each sport effectively and avoid injury.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Technique matters because it affects both performance and safety. In almost every sport, bad form wastes energy and increases injury risk. Good technique usually looks controlled, balanced, and repeatable.
 
@@ -81,9 +73,7 @@ Ask a coach or experienced instructor to name one correction for each sport that
 
 ## Requirement 5d
 
-{{< drg/requirement number="5d" >}}
-List and describe the equipment needed for each sport, including protective equipment and any specialized clothing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 This is more than making a packing list. You should be able to explain what each item does and why it matters.
 
@@ -99,9 +89,7 @@ Instead of saying, "Cleats are needed for soccer," go one step further: "Soccer 
 
 ## Requirement 5e
 
-{{< drg/requirement number="5e" >}}
-List and explain the rules and proper etiquette of each sport.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Rules tell you what is legal. Etiquette tells you what is respectful. Both matter. A skilled athlete who ignores etiquette can still damage a team, a match, or their own reputation.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a8/"
 next_title: "Controlled Run"
 ---
 
-{{< drg/requirement number="7a7" >}}
-On a moderate slope, demonstrate five to 10 christies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a7" />}}
 
 A **christie** (also spelled "christy" or "Christie") is a turn where both skis are brought parallel to each other during the finish of the turn. It is the bridge between wedge skiing and full parallel skiing, and demonstrating christies on a moderate (blue square) slope shows your counselor that your skills are progressing.
 

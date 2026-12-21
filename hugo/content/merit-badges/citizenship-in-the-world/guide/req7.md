@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Do TWO of the following (with your parent or guardian's permission) and share with your counselor what you have learned:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 **You choose TWO of the five options below.** Each one asks you to engage with the world in a different way — through research, conversation, or experience. Read through all five, then pick the two that work best for you.
 
@@ -45,9 +43,7 @@ Pick an issue that connects to something else in this merit badge. If you studie
 
 ## Option B: International News & Human Rights
 
-{{< drg/requirement number="7b" >}}
-Visit the website of an international news organization or foreign government, OR examine a foreign newspaper available at your local library, bookstore, or newsstand. Find a news story about a human right realized in the United States that is not recognized in another country.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This option asks you to find a real-world example of a right that Americans enjoy but people in another country do not. This exercise helps you appreciate what you have and understand that rights are not universal.
 
@@ -78,9 +74,7 @@ Reporters Without Borders publishes an annual World Press Freedom Index that ran
 
 ## Option C: Visit with an International Student or Scout
 
-{{< drg/requirement number="7c" >}}
-Visit with a student or Scout from another country and discuss the typical values, holidays, ethnic foods, and traditions practiced or enjoyed there.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 One of the best ways to learn about another culture is to talk to someone who grew up in it. This option asks you to have a real conversation with someone from another country.
 
@@ -111,9 +105,7 @@ Ask if you can try a traditional food together or attend a cultural event. Hands
 
 ## Option D: WOSM Event
 
-{{< drg/requirement number="7d" >}}
-Attend or participate in a World Organization of the Scouting Movement (WOSM) event such as the World Scout Jamboree, World Scout Moot, World Scout Congress, Jamboree Over The Air, or Jamboree Over The Internet. Attendance at a national or regional Jamboree sponsored by a WOSM-National Scout Organization is also allowed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 WOSM events bring Scouts from around the world together. Some are in-person gatherings, and others happen over the airwaves or the internet — so distance is no barrier.
 
@@ -138,9 +130,7 @@ WOSM events bring Scouts from around the world together. Some are in-person gath
 
 ## Option E: International Event in Your Area
 
-{{< drg/requirement number="7e" >}}
-Participate in or attend an international event in your area, such as an ethnic festival, concert, or play.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 You do not have to travel the world to experience it. Many communities host international events that bring global cultures right to your doorstep.
 

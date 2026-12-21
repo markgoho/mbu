@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Talk with a cabinetmaker or finish carpenter. Learn about training, apprenticeships, career opportunities, work conditions, work hours, pay rates, and union organization that woodworking experts have in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Woodworking is not just a hobby — it is a career path with real demand, good pay, and deep personal satisfaction. Talking with a professional gives you a window into what working with wood every day actually looks like.
 

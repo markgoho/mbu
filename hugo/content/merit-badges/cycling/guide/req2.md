@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req3/"
 next_title: "Clothing, Gear & Helmets"
 ---
 
-{{< drg/requirement number="2" >}}
-Describe your state and local laws concerning bicycles. Discuss what is the same and what is different from laws applying to motor vehicles. Explain where and how you should ride on roads and streets to include lane position, changing lanes, making left and right turns, and riding through intersections.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Bicycles are not toys in the eyes of the law — in most states, a bicycle is a **vehicle**. That means when you ride on the road, you have many of the same rights *and* responsibilities as someone driving a car. Understanding these laws is essential for your safety and for earning this merit badge.
 

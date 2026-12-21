@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7d/"
 next_title: "Map Soils with a Survey Report"
 ---
 
-{{< drg/requirement number="7c" >}}
-Seed an area of at least one-fifth acre for some worthwhile conservation purposes, using suitable grasses or legumes alone or in a mixture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This option is about restoring ground cover on a meaningful patch of land. Grasses and legumes can protect soil quickly, improve infiltration, add organic matter, and create habitat, but only if the mix fits the site and the purpose.
 

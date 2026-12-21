@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req3a/"
 next_title: "Digitizing Text, Sound & Images"
 ---
 
-{{< drg/requirement number="2b" >}}
-Describe what kinds of computers or devices you imagine might be available when you are an adult.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 In 1995, most people could not have imagined carrying a computer in their pocket that shoots 4K video, navigates with satellite GPS, and connects to billions of other devices. Yet here we are. The technology of 2040 will likely seem just as unimaginable to us today — but we can make some educated guesses based on trends already in motion.
 

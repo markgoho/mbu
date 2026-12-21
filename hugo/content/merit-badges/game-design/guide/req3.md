@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req4a/"
 next_title: "Play the Original Game"
 ---
 
-{{< drg/requirement number="3" >}}
-Define the term intellectual property. Describe the types of intellectual property associated with the game design industry. Describe how intellectual property is protected and why protection is necessary. Define and give an example of a licensed property.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You cannot hold an idea in your hand the way you hold a game token or a soccer ball. But ideas, art, names, music, code, stories, and characters still have value. That is why designers need to understand **intellectual property**, often shortened to **IP**.
 

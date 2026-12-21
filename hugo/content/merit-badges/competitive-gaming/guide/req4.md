@@ -10,17 +10,13 @@ next: "/merit-badges/competitive-gaming/guide/req5/"
 next_title: "Technology in Competitive Gaming"
 ---
 
-{{< drg/requirement number="4" >}}
-Gamer Safety and Community Connection. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Gaming is social by design — you're rarely just playing a game, you're playing it with or against other people, often people you've never met. This requirement covers both sides of that: staying safe when you don't know who's on the other end of a match, and turning gaming into a real connection with the people you already know.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain the benefits and risks of gaming online.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Online gaming connects you to friends across town or across the country, teaches teamwork under pressure, and for some players, builds genuine community around a shared hobby. It also opens the door to risks that don't exist when you're playing alone: strangers you can't verify, personal information you might share without thinking, and the harassment and toxicity you already looked at in Req 2a.
 
@@ -40,9 +36,7 @@ The goal here isn't to pick a side — it's to hold both truths at once. A game 
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Research and list ten ways to stay safe when playing video games online.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 {{< drg/safety-first >}}
 Never share your real name, school, home address, or daily schedule with someone you only know from a game — even if they seem friendly and you've played together many times. People misrepresent who they are online more often in gaming spaces than almost anywhere else, precisely because trust builds quickly over shared matches.
@@ -64,9 +58,7 @@ A few categories to research as you build your list of ten: account security (st
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Play one of your favorite games with your parent or guardian for at least 30 minutes. Demonstrate how to use privacy and safety settings, explain what you enjoy about the game, and let them play for part of the session.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is a genuine show-and-tell, not a formality. Pick a game you're actually excited about, and treat your parent or guardian like a real co-player, not a spectator — hand over the controller and let them try it themselves.
 
@@ -86,9 +78,7 @@ This is a genuine show-and-tell, not a formality. Pick a game you're actually ex
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Play an online or local multiplayer game with another Scout, friend, or community member in a cooperative or team-based setting. The match may be casual or competitive. During play, demonstrate positive communication, teamwork, and sportsmanship. Afterward, review the experience with your counselor and describe how cooperation and communication influenced your team's performance and overall enjoyment of the game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 In Req 1c, you learned that coaching and communication are part of what makes a match feel like a real competitive event rather than casual play. This requirement puts that idea into practice — even a casual co-op match goes better when your team actually talks to each other.
 

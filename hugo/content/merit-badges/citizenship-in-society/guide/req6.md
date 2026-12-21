@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-society/guide/req7/"
 next_title: "Community Impact Interview"
 ---
 
-{{< drg/requirement number="6" >}}
-With your parent or guardian's approval, connect with another Scout or youth your own age who has an identity that's different from yours. (This means a trait, belief, or characteristic different from you.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 {{< drg/requirement number="6a" >}}
 Share with each other what makes the different aspect of your identity meaningful/special to you.
@@ -29,9 +27,7 @@ Option 1: A time you felt excluded from a group. What was the situation? How did
 Option 2: This imaginary situation: You're attending a new school and don't know anyone there yet. You notice they dress very differently than you do. At lunchtime, you decide you'll try to sit with a group to get to know other students. People at two tables tell you there is someone sitting at the currently empty seat at their table, so you end up eating by yourself. How would that make you feel? What could the students have done? If that happened at your school, what would you do?
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="6c" >}}
-Discuss with your counselor what you learned from the discussion with the other Scout or youth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This is one of the most meaningful requirements in the entire badge. Instead of reading about diversity and inclusion, you are going to *experience* it — by having a real conversation with someone whose identity is different from yours.
 

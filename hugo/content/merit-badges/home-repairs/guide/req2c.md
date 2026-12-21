@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req2d/"
 next_title: "Patching Concrete or Asphalt"
 ---
 
-{{< drg/requirement number="2c" >}}
-Caulk cracks or joints open to the weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Water is patient. If it finds even a tiny opening around trim, siding, or a window frame, it keeps working on that spot day after day. Exterior caulking is one of the best examples of a small repair that prevents a much bigger one later.
 

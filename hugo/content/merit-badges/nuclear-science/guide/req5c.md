@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req6/"
 next_title: "Choose a Nuclear Energy Path"
 ---
 
-{{< drg/requirement number="5c" >}}
-Visit a place where X-rays are used. Draw a floor plan of this room. Show where the unit, the unit operator, and the patient would be when the X-ray unit is operated. Explain the precautions taken and the importance of those precautions for the safety of the operator.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This requirement shows that radiation safety is often built into the room before the machine is ever turned on. The layout, barriers, procedures, and operator position all work together.
 

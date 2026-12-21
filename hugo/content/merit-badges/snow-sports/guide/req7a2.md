@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a3/"
 next_title: "Types of Alpine Skis"
 ---
 
-{{< drg/requirement number="7a2" >}}
-Explain the American Teaching System and a basic snowskiing progression.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a2" />}}
 
 The **American Teaching System (ATS)** is the national framework used by ski instructors in the United States to teach skiing at every level. It was developed by the Professional Ski Instructors of America (PSIA) to give students a consistent, learner-centered experience at any U.S. ski school.
 

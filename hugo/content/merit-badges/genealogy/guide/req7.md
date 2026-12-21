@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req8abc/"
 next_title: "Technology Changes Genealogy"
 ---
 
-{{< drg/requirement number="7" >}}
-Complete a family group record form, listing yourself and your brothers and sisters as the children. On another family group record form, show one of your parents and his or her brothers and sisters as the children. This requirement may be completed using the chart provided or the genealogy software program of your choice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 A pedigree chart gives you the big picture. A family group record zooms in. Instead of showing many generations at once, it focuses on one household or family unit and captures more detail about parents and children.
 

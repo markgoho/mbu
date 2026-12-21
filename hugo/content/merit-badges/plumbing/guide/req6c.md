@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6d/"
 next_title: "Soldering Copper"
 ---
 
-{{< drg/requirement number="6c" >}}
-Cut PEX pipe; make at least one connection using either a quick-connect fitting or a crimp fitting (using specialized tools).
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 PEX changed home plumbing because it is flexible, fast to route, and compatible with several connection systems. This requirement gives you practice with a material that many modern plumbers use every day.
 

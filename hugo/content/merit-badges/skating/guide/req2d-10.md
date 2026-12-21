@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-11/"
 next_title: "Braking Techniques"
 ---
 
-{{< drg/requirement number="2d10" >}}
-Demonstrate how to push, cruise, and carve on flat ground.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d10" />}}
 
 This requirement tests the three fundamental movement skills on a skateboard: generating speed (pushing), maintaining it (cruising), and steering (carving). All three are demonstrated on flat ground.
 

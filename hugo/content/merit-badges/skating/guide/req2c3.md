@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c4/"
 next_title: "In-Line Skate Care"
 ---
 
-{{< drg/requirement number="2c3" >}}
-Describe the required and recommended safety equipment for in-line skating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c3" />}}
 
 In-line skating gear falls into two categories: equipment that is **required** to skate safely, and equipment that is **recommended** for additional protection. Know both categories and be able to explain why each item matters.
 

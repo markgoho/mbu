@@ -10,17 +10,13 @@ next: "/merit-badges/salesmanship/guide/req3/"
 next_title: "Build a Sales Plan"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain why it is important for a salesperson to do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is a strong example of an **inherited-action** pattern. The parent requirement gives the action — explain **why it is important** — and each child requirement gives a specific habit. Together, they show that good selling is mostly preparation, learning, and follow-through.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Research the market to be sure the product or service meets the needs of customers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ### Why market research matters
 

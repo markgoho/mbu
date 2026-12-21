@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req6a/"
 next_title: "Build the Prototype"
 ---
 
-{{< drg/requirement number="5d" >}}
-Draw the game elements.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 A game lives partly in the player's mind and partly in the things the player sees. The board, cards, pieces, screens, score trackers, maps, or diagrams are not just decoration. They help players understand what actions are possible.
 

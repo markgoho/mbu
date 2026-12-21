@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req2/"
 next_title: "The Story of Human Discovery"
 ---
 
-{{< drg/requirement number="1" >}}
-General Knowledge. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement gives you the foundation for the whole badge. You will first define exploration clearly, then compare how exploration changes in very different environments. Keep these two questions in mind as you read:
 
@@ -21,9 +19,7 @@ This requirement gives you the foundation for the whole badge. You will first de
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Define exploration and explain how it differs from adventure travel, trekking or hiking, tour-group trips, or recreational outdoor adventure trips.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A long bus ride, a hard backpacking trip, and a scientific expedition can all feel exciting, but they are not the same thing. Exploration means entering a subject, place, or problem with the goal of learning something not yet known to you or your team. It has a purpose beyond the experience itself.
 
@@ -63,9 +59,7 @@ The official article below is useful because it compares exploration and adventu
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain how approaches to exploration may differ if it occurs in the ocean, in space, in a jungle, or in a science lab in a city.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Exploration always starts with questions, but the way you answer those questions changes with the environment. The tools, safety issues, team structure, and timeline for an ocean mission are very different from those for a lab study.
 

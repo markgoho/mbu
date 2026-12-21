@@ -9,41 +9,25 @@ next: "/merit-badges/emergency-preparedness/guide/req9/"
 next_title: "First Aid Merit Badge"
 ---
 
-{{< drg/requirement number="8" >}}
-Emergency Service. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
-{{< drg/requirement number="8a" >}}
-Discuss with your counselor the duties that a Scout troop should be prepared to do, the training they need, and the safety precautions they should take for the following emergency services:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
-{{< drg/requirement number="8a1" >}}
-Crowd and traffic control
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a1" />}}
 
-{{< drg/requirement number="8a2" >}}
-Messenger service during an incident
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a2" />}}
 
-{{< drg/requirement number="8a3" >}}
-Collection and distribution services
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a3" />}}
 
 {{< drg/requirement number="8a4" >}}
 Group feeding, shelter, and sanitation.
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="8b" >}}
-Prepare a written plan for mobilizing your troop when needed to do emergency service. If your troop already has a mobilization plan, present the plan to your counselor and tell your part in making the plan work.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
-{{< drg/requirement number="8c" >}}
-Using a checklist in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, prepare or inspect a personal emergency service pack for a mobilization call. Explain the needs and uses of the contents to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
-{{< drg/requirement number="8d" >}}
-Take part in an emergency service project, either a real one or a practice exercise, with a Scouting troop or a community agency or at Scout camp or at a school. Review what you learned and practiced with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 This requirement brings everything together. You have learned about emergency preparedness, made family plans, and studied rescue techniques. Now it is time to put your skills to work — as part of a team, serving your community.
 

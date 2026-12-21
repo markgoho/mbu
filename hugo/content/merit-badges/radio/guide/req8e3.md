@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8e3" >}}
-Use the FRS radios or GMRS walkie talkies with family, friends, or Scouts on a hike, at an event, or in a team game. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e3" />}}
 
 ## Activity Ideas
 

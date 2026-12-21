@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b/"
 next_title: "Disc Golf Roadmap"
 ---
 
-{{< drg/requirement number="2a7" >}}
-Find out about three careers related to traditional golf. Pick one and identify the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this interests you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a7" />}}
 
 Golf includes far more jobs than tournament players. A course needs teachers, turf experts, managers, event staff, rules officials, club fitters, and media professionals. This requirement helps you see golf as an industry as well as a sport.
 

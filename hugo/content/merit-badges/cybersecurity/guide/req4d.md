@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req4e/"
 next_title: "Current Events"
 ---
 
-{{< drg/requirement number="4d" >}}
-Describe what spoofing and phishing are, and how to recognize a message or website that might be trying to trick you. Explain what steps you should take to protect yourself and others if you come across one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 You get an email from your bank: "We detected suspicious activity on your account. Click here to verify your identity immediately." The email looks real — it has the bank's logo, the right colors, even a professional tone. But the link leads to a fake website designed to steal your password. This is **phishing**, and it is the most common cyberattack in the world.
 

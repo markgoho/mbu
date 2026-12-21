@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-15/"
 next_title: "Avoiding Obstacles"
 ---
 
-{{< drg/requirement number="2c14" >}}
-Describe how to pass a pedestrian or another skater from behind.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c14" />}}
 
 Passing someone from behind is one of the most common — and most hazard-prone — situations an in-line skater faces on a shared path. Your counselor wants you to explain the correct process.
 

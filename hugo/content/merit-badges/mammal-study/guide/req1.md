@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req2/"
 next_title: "Classifying Mammals"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain the following terms: animal, invertebrate, vertebrate, and mammal. Name three characteristics that distinguish mammals from all other animals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 If you spot a track in wet sand or see a shadow cross the trail at dusk, this is the first question you need to answer: what kind of animal am I dealing with? Mammal Study starts by sorting living things into the right boxes. Once you understand those boxes, later requirements about classification, habitats, and life histories make much more sense.
 

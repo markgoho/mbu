@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d5/"
 next_title: "Collect or Identify Fossils"
 ---
 
-{{< drg/requirement number="4d4" >}}
-Explain to your counselor how fossils provide information about ancient life, environment, climate, and geography. Discuss the following terms and explain how animals from each habitat obtain food: benthonic, pelagic, littoral, lacustrine, open marine, brackish, fluvial, eolian, and protected reef.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d4" />}}
 
 A fossil is more than a preserved shell, tooth, or leaf. It is a clue about an entire world. The shape of the organism, the rock around it, the other fossils nearby, and the environment suggested by the sediment all help geologists and paleontologists reconstruct what ancient places were like.
 

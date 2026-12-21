@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req7d/"
 next_title: "Aquabike Simulation"
 ---
 
-{{< drg/requirement number="7c" >}}
-Aquathlon (swim 100 m and run 1 km)
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Aquathlon is simpler in gear but still demanding because you leave the water and begin running while your breathing and legs are adjusting.
 

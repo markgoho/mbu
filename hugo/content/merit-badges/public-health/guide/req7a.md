@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req7a1/"
 next_title: "Visit a Public Health Agency"
 ---
 
-{{< drg/requirement number="7a" >}}
-Do ONE of the following
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 You must choose exactly one option from this requirement. Both paths teach you how a health agency works, but one does it through an in-person visit and the other through careful research online.
 

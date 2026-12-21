@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req8b/"
 next_title: "Volunteer Response Paths"
 ---
 
-{{< drg/requirement number="8a" >}}
-Explore careers related to Search and Rescue merit badge or emergency management. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 This requirement is really about learning how a field works, not just choosing a dream job. Search and rescue touches many professions: law enforcement, emergency management, fire and rescue, aviation, dispatch, park services, medicine, weather, mapping, and logistics. Your job is to pick one and study it like an investigator.
 

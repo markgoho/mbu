@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c2/"
 next_title: "Equipment Selection"
 ---
 
-{{< drg/requirement number="7c1" >}}
-Discuss forward-fall injuries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c1" />}}
 
 Snowboarding has a specific injury pattern different from skiing. Because both feet are attached to one board, falls tend to go in one of two predictable directions: forward (onto your hands, wrists, and face) or backward (onto your tailbone, hips, and head). Forward falls are the most common and create distinct injury risks worth understanding before you ever click into a board.
 

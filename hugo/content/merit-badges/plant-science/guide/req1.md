@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req2/"
 next_title: "Photosynthesis and Why Plants Matter"
 ---
 
-{{< drg/requirement number="1" >}}
-Make a drawing and identify five or more parts of a flowering plant. Tell what each part does.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to draw a flowering plant and label at least five parts. Your drawing does not need to be artistic — it needs to be accurate and clearly labeled. Use a real flower if possible; dissecting one will help you see structures that are hard to spot from the outside.
 

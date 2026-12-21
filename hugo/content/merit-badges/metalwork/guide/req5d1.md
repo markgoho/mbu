@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5d2/"
 next_title: "Sketching Your Forged Objects"
 ---
 
-{{< drg/requirement number="5d1" >}}
-Name and describe the use of a blacksmith's basic tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d1" />}}
 
 Blacksmithing tools are designed to heat, hold, support, strike, and shape steel. Each tool has a specific job, and using the right one safely matters as much as using it skillfully.
 

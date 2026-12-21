@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req4/"
 next_title: "Animal Management"
 ---
 
-{{< drg/requirement number="3" >}}
-Draw models of the digestive tracts of ruminants, horses, pigs, and poultry. Explain how the differences in structure and function among these types of digestive tracts affect the nutritional management of these species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to draw four different digestive systems and explain why their differences matter for feeding. Understanding how an animal's gut works is the key to understanding what it should eat.
 

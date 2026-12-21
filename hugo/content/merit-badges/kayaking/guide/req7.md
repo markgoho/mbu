@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req8/"
 next_title: "Maneuvering with Control"
 ---
 
-{{< drg/requirement number="7" >}}
-As a solo paddler, use a properly equipped kayak to demonstrate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers the core strokes that make a kayak respond on purpose instead of by accident. You will demonstrate:
 
@@ -26,41 +24,31 @@ Think of these as the paddler's vocabulary. In [Req 5](/merit-badges/kayaking/gu
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Forward stroke
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The forward stroke is your main engine. A good one moves the kayak ahead efficiently while helping you stay balanced and in rhythm. The stroke begins with a clean catch near your feet, uses torso rotation through the power phase, and finishes around your hip.
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Backstroke
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 The backstroke moves the boat backward and helps with stopping or repositioning. It is especially useful in tight spaces, near docks, or when correcting position before another maneuver. Keep it controlled so the blade does not dive too deep or throw off your balance.
 
 ## Requirement 7c
 
-{{< drg/requirement number="7c" >}}
-Forward sweep
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 A forward sweep turns the kayak by making a wide arcing stroke from front to back. It is larger than a standard forward stroke and is meant to pivot the bow away from the paddling side.
 
 ## Requirement 7d
 
-{{< drg/requirement number="7d" >}}
-Reverse sweep
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 The reverse sweep works in the opposite direction, helping turn the kayak by using an arc from back toward front. Together, the forward and reverse sweeps give you strong turning tools without having to stop completely.
 
 ## Requirement 7e
 
-{{< drg/requirement number="7e" >}}
-Draw stroke
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 The draw stroke moves the kayak sideways. You place the blade out from the boat and draw water toward the hull. This is useful for moving toward a dock, lining up next to another kayak, or making small positioning changes.
 

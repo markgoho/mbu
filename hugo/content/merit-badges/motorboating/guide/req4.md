@@ -10,9 +10,7 @@ next: "/merit-badges/motorboating/guide/req5/"
 next_title: "Boat Handling Underway"
 ---
 
-{{< drg/requirement number="4" >}}
-Show you know safety guidelines for motorboating by doing the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is the most seamanship-heavy requirement in the badge. It pulls together policy, law, equipment, weather, signals, and anchoring. In other words, it teaches you how a responsible operator prepares for a trip before anyone starts talking about fun.
 
@@ -50,9 +48,7 @@ Once underway, the policy is still active. Weather can change. Equipment can fai
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain the rules or laws that apply to recreational boating in your area or state. Have a permit to operate a motorboat, if required by the laws of your state. Discuss how you would find information regarding the boating laws in different states.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Boating law is local in some details and national in others. Your state may set age limits, boater-education requirements, or permit rules. Federal rules affect navigation, required equipment, lighting, sound signals, and many safety standards.
 
@@ -83,9 +79,7 @@ A good answer to your counselor sounds like this: “I would start with my own s
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Discuss how hazards of weather and heavy water conditions can affect safety and performance in motorboating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Weather changes how your boat behaves, how your passengers feel, and how much time you have to fix problems. Wind builds waves. Waves reduce visibility and increase fatigue. Rain hides hazards and makes surfaces slippery. Lightning changes the whole situation from inconvenient to dangerous.
 
@@ -143,9 +137,7 @@ Many serious incidents happen after people decide that a rule can be ignored “
 
 ## Requirement 4e
 
-{{< drg/requirement number="4e" >}}
-Explain and show the correct use of equipment required by both state and federal regulations to be carried aboard a motorboat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Required equipment varies by boat size, location, and state rules, but some categories are common. You should be ready to identify the equipment, explain what it is for, and show where it belongs on the boat.
 
@@ -171,9 +163,7 @@ If your counselor asks about a fire extinguisher, do not just point. Explain whe
 
 ## Requirement 4f
 
-{{< drg/requirement number="4f" >}}
-Explain federal and state rules for a ventilation system, and tell why these rules are required
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 Ventilation is about preventing explosive fuel-vapor buildup and reducing dangerous fumes. Some boats, especially those with enclosed fuel or engine spaces, need powered or natural ventilation systems by law or design standard.
 
@@ -183,9 +173,7 @@ When you explain this to your counselor, connect the rule to the hazard. Ventila
 
 ## Requirement 4g
 
-{{< drg/requirement number="4g" >}}
-Explain the use of lights (sight signals) and sound signals on motorboats.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g" />}}
 
 Lights help other boaters know where you are, what direction you are facing, and whether you are visible in low light. Sound signals help communicate presence or intention when distance, traffic, or visibility makes voice communication impossible.
 
@@ -203,9 +191,7 @@ When discussing signals with your counselor, tie them to collision prevention. S
 
 ## Requirement 4h
 
-{{< drg/requirement number="4h" >}}
-Discuss the common types of anchors used in motorboating and under what conditions each would be preferred. Explain proper anchoring techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4h" />}}
 
 Anchoring sounds simple until wind, bottom type, and swinging room start working against you. A good anchor setup depends on matching the anchor style to the conditions and using patient technique.
 

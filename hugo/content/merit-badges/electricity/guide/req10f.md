@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req11/"
 next_title: "Electricity Careers"
 ---
 
-{{< drg/requirement number="10f" >}}
-Connect two lights together in a series circuit along with a battery and a switch. Then connect the same circuit in parallel. Discuss the differences in the two circuits.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10f" />}}
 
 This option is one of the best hands-on lessons in the badge because it shows that wiring layout changes how a circuit behaves. You use the same battery, the same switch, and the same two lights — but you get very different results depending on whether the lights are in series or in parallel.
 

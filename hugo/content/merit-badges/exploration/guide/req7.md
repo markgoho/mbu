@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req8/"
 next_title: "Carry Out the Expedition"
 ---
 
-{{< drg/requirement number="7" >}}
-Prepare for an Expedition. With your parent or guardian's permission and counselor's approval, prepare for an actual expedition to an area you have not previously explored; the place may be nearby or far away. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement is where planning becomes real. You are no longer talking about a hypothetical expedition. You are preparing for one that you will actually carry out. That means adult supervision, practical decisions, and an honest look at whether your plan is safe and workable.
 
@@ -38,9 +36,7 @@ When you meet with your supervising adult, bring a draft objective, draft schedu
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Use the steps listed in requirement 6 to guide your preparations. List the items of equipment and supplies you will need. Discuss with your counselor why you chose each item and how it will be of value on the expedition. Determine who should go on the expedition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This is your full preparation checkpoint. Every major planning step from Requirement 6 should now appear in your real expedition plan.
 
@@ -73,9 +69,7 @@ Choose people who make the mission safer and more effective. That includes requi
 
 ## Requirement 7c
 
-{{< drg/requirement number="7c" >}}
-Conduct a pre-expedition check, covering the steps in requirement 6, and share the results with your counselor. With your counselor, walk through the Scouting America SAFE Checklist for your expedition. Ensure that all foreseeable hazards for your expedition are adequately addressed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 A pre-expedition check is your last chance to find weaknesses before they become problems. Treat it like a launch check, not a casual conversation.
 

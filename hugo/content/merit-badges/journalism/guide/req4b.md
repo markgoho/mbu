@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req4c/"
 next_title: "Photojournalism Storytelling"
 ---
 
-{{< drg/requirement number="4b" >}}
-Using a radio, television, or podcasting style, write a news story, a feature story, and a critical review of the event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This option asks you to cover one event in three broadcast-friendly ways. That means you are not only reporting facts. You are also shaping tone and purpose for three different kinds of scripts.
 

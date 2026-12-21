@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req2a/"
 next_title: "Wood Samples & Uses"
 ---
 
-{{< drg/requirement number="2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 You choose exactly **one** investigation for this requirement. Each option teaches you a different way to read evidence from trees: from the wood they produce, from the rings they grow, or from the damage they survive.
 

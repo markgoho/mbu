@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14a/"
 next_title: "Flat Ground Tricks"
 ---
 
-{{< drg/requirement number="2d14" >}}
-Demonstrate THREE skateboarding tricks from the following types:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14" />}}
 
 You must choose exactly 3 trick categories from the five listed below and demonstrate at least one trick from each chosen category. Read through all five options and decide which three play to your current skills.
 

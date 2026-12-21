@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1d/"
 next_title: "Eye and Hearing Protection"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe how you would react if a friend visiting your home asked to see your or your family's firearm.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This is one of the most practically important scenarios in the entire badge. Peer pressure around guns happens in real life. Having a clear, confident answer before the moment arrives is the difference between a safe outcome and a serious accident.
 

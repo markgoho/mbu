@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req3b/"
 next_title: "Interview an Influential Person"
 ---
 
-{{< drg/requirement number="3a" >}}
-Choose a current or an unusual event of interest to you, and write either a hard news article OR a feature article about the event. Gear the article for print OR online OR audio OR video journalism. Share your article with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This option turns you into the reporter. Your first job is to choose an event that gives you enough real material to work with. A school performance, local tournament, community cleanup, town decision, or unusual local happening can all work well.
 

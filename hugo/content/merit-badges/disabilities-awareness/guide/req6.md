@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req7/"
 next_title: "Professions"
 ---
 
-{{< drg/requirement number="6" >}}
-Make a commitment to your counselor describing what you will do to show a positive attitude about and toward people with disabilities and to encourage positive attitudes among others. Discuss how your awareness has changed as a result of what you have learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is where everything comes together. You have learned terminology, practiced etiquette, visited an agency, heard from people with disabilities, evaluated accessibility in your community, and taken action as an advocate. Now your counselor is asking two things: What has changed inside you? And what will you do about it going forward?
 

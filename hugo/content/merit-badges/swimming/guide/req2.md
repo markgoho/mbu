@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req3/"
 next_title: "Swimming Strokes"
 ---
 
-{{< drg/requirement number="2" >}}
-Before doing the following requirements, successfully complete the Scouting America swimmer test, found in the Swimming merit badge pamphlet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 ## What Is the Swimmer Test?
 

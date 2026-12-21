@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b5/"
 next_title: "Disc Golf Skills"
 ---
 
-{{< drg/requirement number="2b4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b4" />}}
 
 Disc golf looks easy from a distance. You walk through a park and throw a plastic disc at a basket. But a full round can involve hills, uneven ground, repeated throwing, mental focus, and lots of small decisions. This requirement asks you to connect disc golf to both health and performance.
 
@@ -22,9 +20,7 @@ This page covers two things every player should understand:
 
 ## Requirement 2b4a
 
-{{< drg/requirement number="2b4a" >}}
-Tell how disc golf can contribute to a healthy lifestyle, mentally and physically.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b4a" />}}
 
 Disc golf can support physical health because it gets you moving outdoors. Even a casual round usually includes walking, bending, carrying gear, and repeated throwing motions. On a hilly or wooded course, that movement adds up quickly.
 
@@ -54,9 +50,7 @@ When you explain the health side to your counselor, do not stop at "it is exerci
 
 ## Requirement 2b4b
 
-{{< drg/requirement number="2b4b" >}}
-Tell how a disc golf exercise plan can help you play better. Show two exercises that would help improve your game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b4b" />}}
 
 A good disc golf throw depends on more than arm speed. You need balance, core control, hip rotation, and the ability to stay smooth from the ground up. An exercise plan helps because it improves how your body moves before, during, and after the release.
 

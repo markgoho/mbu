@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req3/"
 next_title: "Preventing Accidents"
 ---
 
-{{< drg/requirement number="2c" >}}
-Using a checklist in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, prepare or inspect a family disaster kit for sheltering-in-place and for evacuation of your home. Review the needs and uses of the items in a kit with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A disaster kit is your family's lifeline when normal systems fail. When the power is out, the water is off, and the stores are closed, your kit is what keeps your family safe, fed, and sheltered.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req3/"
 next_title: "Following Energy Through a System"
 ---
 
-{{< drg/requirement number="2" >}}
-Show you understand energy forms and conversions by doing the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement has two parts that belong together. First, you explain how real devices change energy from one form to another. Then you build a simple system that does at least two conversions so you can see the idea happen in front of you.
 
@@ -21,9 +19,7 @@ This requirement has two parts that belong together. First, you explain how real
 
 ## Requirement 2a: Explain three devices and their conversions
 
-{{< drg/requirement number="2a" >}}
-Explain how THREE of the following devices use energy, and explain their energy conversions: toaster, greenhouse, lightbulb, bow drill, cell phone, nuclear reactor, sauna, or electric vehicles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The easiest way to explain a device is to track three things: the **input energy**, the **useful output**, and the **losses**. If you can name those clearly, you usually understand the conversion.
 
@@ -50,9 +46,7 @@ A strong answer sounds like an explanation, not a label. Do not stop at “A toa
 
 ## Requirement 2b: Build a system with at least two conversions
 
-{{< drg/requirement number="2b" >}}
-Construct a system that makes at least two energy conversions and explain this to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 You do not need a huge engineering project to complete this part. You need a safe, clear system that lets you point to the conversions. The more visible the conversions are, the easier your explanation will be.
 

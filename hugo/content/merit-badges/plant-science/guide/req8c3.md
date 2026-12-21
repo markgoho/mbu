@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c4/"
 next_title: "Pressing & Mounting Plants"
 ---
 
-{{< drg/requirement number="8c3" >}}
-Tell how an identification key works and use a simple key to identify 10 kinds of plants (in addition to those in general requirement 5 above). Tell the difference between common and scientific names and tell why scientific names are important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c3" />}}
 
 An identification key is a step-by-step tool that helps you narrow down a plant by choosing between paired statements. Instead of guessing from one picture, you work through observable features such as leaf arrangement, flower shape, stem type, or fruit structure until only one answer fits.
 

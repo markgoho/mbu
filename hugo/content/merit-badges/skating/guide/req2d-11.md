@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-12/"
 next_title: "Ollie"
 ---
 
-{{< drg/requirement number="2d11" >}}
-Show at least two braking and stopping techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d11" />}}
 
 Skateboards have no mechanical brakes — stopping is entirely a rider skill. You need to demonstrate at least two of the stopping methods below.
 

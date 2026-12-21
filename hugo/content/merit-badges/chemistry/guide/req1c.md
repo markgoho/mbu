@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req1d/"
 next_title: "Chemical Storage"
 ---
 
-{{< drg/requirement number="1c" >}}
-Review the pictograms in Section 2 of each SDS. What do they mean, and how do you see them used in your community?
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 You have probably seen those small diamond-shaped symbols with red borders on cleaning products, paint cans, or laboratory chemicals. Those are **GHS pictograms** — a universal visual language that tells you about a chemical's hazards at a glance, even if you cannot read the label's language.
 

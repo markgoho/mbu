@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req4c/"
 next_title: "Choosing a Campsite"
 ---
 
-{{< drg/requirement number="4b" >}}
-Describe proper methods of handling human and other wastes while on a backpacking trek. Describe the importance of and means to assure personal cleanliness while on a backpacking trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Nobody's favorite topic — but one of the most important. Improper waste disposal contaminates water sources, spreads disease, attracts animals, and ruins the experience for every hiker who comes after you. Staying clean on the trail also protects your health and keeps your crew functioning well.
 

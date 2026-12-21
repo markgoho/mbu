@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req6/"
 next_title: "Reporting Crime"
 ---
 
-{{< drg/requirement number="5" >}}
-Retail Crime Prevention. Research the following topics and review them with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers two aspects of retail crime:
 

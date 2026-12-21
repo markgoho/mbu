@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req5b/"
 next_title: "Planet Visibility Chart"
 ---
 
-{{< drg/requirement number="5a" >}}
-List the names of the five most visible planets. Explain which ones can appear in phases similar to lunar phases and which ones cannot, and explain why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Five planets in our solar system are bright enough to see with your naked eyes, and humans have watched them wander among the stars for thousands of years. In fact, the word "planet" comes from the Greek word *planetes*, meaning "wanderer," because these objects move against the fixed background of stars.
 

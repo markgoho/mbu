@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Mining in Society opens the door to far more careers than “miner.” The field includes geology, surveying, engineering, safety, environmental science, metallurgy, equipment maintenance, reclamation, mapping, laboratory work, and public policy. Some jobs happen at mine sites. Others happen in offices, labs, schools, consulting firms, museums, or government agencies.
 

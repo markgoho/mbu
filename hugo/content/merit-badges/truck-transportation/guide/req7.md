@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req8/"
 next_title: "Shipping 500 Pounds by Truck"
 ---
 
-{{< drg/requirement number="7" >}}
-List five different kinds of trucks. Tell the service each provides.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 The trucking industry uses many truck designs because freight comes in many forms. A truck built for milk, gasoline, or frozen food will not look or work the same as one hauling lumber or furniture. This requirement is about matching the **truck type** to the **service it provides**.
 

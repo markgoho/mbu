@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req3/"
 next_title: "Fibers, Pulp, and Bleaching"
 ---
 
-{{< drg/requirement number="2" >}}
-Learn about the pulp and paper industry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers four connected parts of the industry:
 
@@ -25,9 +23,7 @@ Think of this as the forest-to-factory foundation for the whole badge. Before a 
 
 ## Requirement 2a: Planting, Growing, and Harvesting Trees
 
-{{< drg/requirement number="2a" >}}
-Describe the ways the industry plants, grows, and harvests trees.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The industry begins with fiber supply. In some regions, companies manage their own timberland. In others, they buy wood from private landowners or public sources. Either way, the goal is the same: produce a reliable supply of usable wood fiber.
 
@@ -47,9 +43,7 @@ When you explain this to your counselor, connect the three verbs in order: **pla
 
 ## Requirement 2b: Managing Forests to Match Supply and Demand
 
-{{< drg/requirement number="2b" >}}
-Explain how the industry manages its forests so that the supply of trees keeps pace with the demand.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A mill cannot wait until it runs out of trees and then suddenly grow more. Forest management works on long timelines, so companies forecast future needs years or even decades ahead. They estimate how much fiber their products will require, how fast different forests grow, and how much land must be planted or protected to keep the cycle going.
 
@@ -70,9 +64,7 @@ Supply is also balanced by using more than one source of fiber. Mills may combin
 
 ## Requirement 2c: Sustainable Forest Management
 
-{{< drg/requirement number="2c" >}}
-Tell how the industry has incorporated the concepts of sustainable forest management (SFM).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Sustainable forest management means treating forests as long-term working ecosystems, not one-time mines for wood. In practice, that includes replanting, protecting water quality, reducing soil damage, maintaining wildlife habitat, respecting laws and land-use rules, and keeping records that show how wood was sourced.
 
@@ -95,9 +87,7 @@ A forest can be both productive and renewable, but only if new growth replaces w
 
 ## Requirement 2d: Addressing Pollution
 
-{{< drg/requirement number="2d" >}}
-Describe two ways the papermaking industry has addressed pollution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Papermaking uses large amounts of water, energy, and chemicals, so pollution control is a major part of modern mill design. One way the industry has addressed pollution is by improving **wastewater treatment**. Water used in pulping and papermaking can carry fibers, organic material, and process chemicals. Mills reduce that impact by capturing solids, treating wastewater before discharge, and reusing water inside the plant when possible.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req4a/"
 next_title: "Climb Difficulty Ratings"
 ---
 
-{{< drg/requirement number="3" >}}
-Present yourself properly dressed for belaying, climbing, and rappelling. Explain why you are wearing each piece of gear and discuss qualities of easy movement, entanglement free and good weather protection and comfort.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Your clothing is gear. A loose hoodie string that catches in your belay device. Baggy shorts that snag on a quickdraw. Jeans so stiff you cannot high-step to the next foothold. What you wear directly affects how safely and comfortably you climb. Your counselor will ask you to present yourself dressed and ready — and to explain every choice.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req10/"
 next_title: "Teaching Orienteering"
 ---
 
-{{< drg/requirement number="9" >}}
-Act as an official during an orienteering event. This may be during the running of the course you set up for requirement 8.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Running a course tests your navigation skills. Officiating an event tests something different — organization, fairness, attention to detail, and the ability to keep an event running smoothly while handling the unexpected. This requirement puts you on the other side of the start line.
 

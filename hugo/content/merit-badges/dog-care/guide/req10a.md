@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req10b/"
 next_title: "Dog Skills for Life and Hobbies"
 ---
 
-{{< drg/requirement number="10a" >}}
-Identify three career opportunities that would use skills and knowledge in working with dogs. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
 If you have ever watched a veterinarian, trainer, groomer, shelter worker, or handler and thought, "That would be a cool job," this requirement shows you how to look deeper. Dog-related work can be rewarding, but it also demands patience, training, responsibility, and a realistic understanding of what daily life in that job is really like.
 

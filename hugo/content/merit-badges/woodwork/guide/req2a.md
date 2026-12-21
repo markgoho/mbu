@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req2b/"
 next_title: "Wood Identification"
 ---
 
-{{< drg/requirement number="2a" >}}
-Describe how timber is grown, harvested, and milled. Tell how lumber is cured, seasoned, graded, and sized.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Every piece of lumber in your workshop started as a living tree. Understanding how wood goes from forest to workbench helps you choose the right materials and appreciate the natural resource you are working with.
 

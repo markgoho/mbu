@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req2b/"
 next_title: "First Aid Kits"
 ---
 
-{{< drg/requirement number="2a" >}}
-Obtain a copy of the Scout Annual Health and Medical Record and discuss the importance of the form including information on immunizations, allergies, medications, health history, and medical examinations to providing first aid at Scouting events.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 You can't give good first aid to someone you know nothing about. A Scout with a penicillin allergy and a Scout without one need completely different treatment for the same wound. A Scout on blood thinners bleeds more. A Scout with epilepsy may have a seizure — and their leader needs to know that before it happens, not during.
 

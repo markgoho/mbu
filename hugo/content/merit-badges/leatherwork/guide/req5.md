@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req5a/"
 next_title: "Commercial Tanning"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option from this requirement. Each path teaches something different about leather: how it is made, how to process it yourself, how to care for finished goods, or how the trade works in the real world.
 

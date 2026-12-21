@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6a/"
 next_title: "Search vs. Rescue"
 ---
 
-{{< drg/requirement number="6" >}}
-Search and Rescue Procedures. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly 4 options from this requirement.
 

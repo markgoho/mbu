@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req3/"
 next_title: "Interviewing an Entrepreneur"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain to your counselor why having good skills in the following areas are important for an entrepreneur: communication, planning, organization, problem solving, decision making, basic math, adaptability, technical and social skills, teamwork, and leadership.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Nobody starts a business with just one skill. An entrepreneur who invents a brilliant product but cannot explain it to customers will struggle. Someone who can sell anything but cannot track expenses will run out of money. This requirement asks you to understand ten interconnected skills — and you probably already use most of them in Scouting.
 

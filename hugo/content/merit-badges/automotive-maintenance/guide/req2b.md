@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req2d/"
 next_title: "Lights & Air Filters"
 ---
 
-{{< drg/requirement number="2b" >}}
-Locate the fuse boxes; determine the type and size of fuses. Demonstrate the proper replacement of burned-out fuses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ### Understanding Fuses
 
@@ -72,9 +70,7 @@ Keep a small assortment of spare fuses in your glove compartment. Many auto part
 
 ### Requirement 2c — Belts and Hoses
 
-{{< drg/requirement number="2c" >}}
-Demonstrate how to check the condition and tension of belts and hoses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ### Belts
 

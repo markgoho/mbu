@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="2b7" >}}
-Find out about three careers related to disc golf. Pick one and identify the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this interests you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b7" />}}
 
 Disc golf careers are broader than just becoming a touring professional. The sport needs coaches, event directors, course designers, media workers, retailers, manufacturers, parks partners, and nonprofit leaders. This requirement helps you see disc golf not only as a game you play, but also as a field where people build real jobs.
 

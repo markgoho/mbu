@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req3/"
 next_title: "Psychology of Money"
 ---
 
-{{< drg/requirement number="2d" >}}
-Compare your budget with your actual income and expenses to understand when your budget worked and when it did not work. With your counselor, discuss what you might do differently the next time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 ### Budget vs. Reality
 

@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req2b/"
 next_title: "Interest, Taxes & Spending"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain the three basic types of financial statements (income statement, balance sheet, and statement of cash flows). Discuss with your counselor how each statement can help business leaders make better decisions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ## The Three Financial Statements
 

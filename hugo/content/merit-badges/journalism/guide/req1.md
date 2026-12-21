@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2/"
 next_title: "Choose Your Newsroom"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain what freedom of the press is and how the First Amendment guarantees that you can voice your opinion. In your discussion, tell how to distinguish between fact and opinion, and explain the terms libel, slander, defamation, fair comment and criticism, public figure, privacy, and malice. Discuss how these matters relate to ethics in journalism.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A free press means journalists can gather information, ask hard questions, and publish news without the government deciding which true stories may be told. That freedom matters because communities make better decisions when people can learn what leaders, businesses, and institutions are doing.
 

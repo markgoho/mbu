@@ -10,17 +10,13 @@ next: "/merit-badges/traffic-safety/guide/req3/"
 next_title: "Maintenance and Emergency Stops"
 ---
 
-{{< drg/requirement number="2" >}}
-Vehicle Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Some crashes are prevented by smart driving. Others happen anyway, and then the question becomes: how well does the vehicle protect the people inside it? This requirement focuses on the basics every passenger should understand first — proper restraint and the safety features that help reduce injury.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Demonstrate how to wear a lap and shoulder belt properly. Explain why it is important for the driver and all passengers, including children sitting in age-appropriate seats, to always wear their seat belts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A seat belt works by spreading crash forces across stronger parts of the body and keeping a person from hitting the dashboard, windshield, steering wheel, or another passenger. In a sudden stop, your body keeps moving at the car's original speed until something stops it. A properly worn belt makes sure that "something" is the restraint system, not hard interior surfaces.
 
@@ -50,9 +46,7 @@ Before a trip starts, glance around the vehicle. A driver should never pull away
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-List five safety features found in motor vehicles besides occupant restraint systems. Describe each safety feature, how each works, and how each contributes to safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Seat belts and child seats are restraint systems, so this requirement asks you to look beyond them. Modern vehicles use many other safety features to avoid crashes, reduce severity, or protect the passenger compartment.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req5/"
 next_title: "Reading a Property Deed"
 ---
 
-{{< drg/requirement number="4" >}}
-Use one of the corner markers from requirement 2 as a benchmark with an assumed elevation of 100 feet. Using a level and rod, collect and record measurements, and determine the elevation of the other four corner markers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Maps show position, but surveyors also care about height. Requirement 4 introduces leveling, which is how a crew finds whether points are higher or lower than a benchmark. This matters whenever land will be drained, graded, built on, or connected to roads and utilities.
 

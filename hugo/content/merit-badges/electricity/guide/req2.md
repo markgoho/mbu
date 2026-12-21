@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req3/"
 next_title: "Build an Electromagnet"
 ---
 
-{{< drg/requirement number="2" >}}
-Complete an electrical home safety inspection of your home, using the checklist found in the Electricity merit badge pamphlet or one approved by your counselor. Discuss what you find with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A home safety inspection is like being a detective in your own house. Most electrical problems do not start with a dramatic spark. They start with clues: a loose plug, an overloaded strip, a missing cover plate, or a cord pinched under furniture. Your job is to notice those small warnings before they turn into shock, overheating, or fire hazards.
 

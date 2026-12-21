@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req7a/"
 next_title: "Write Clear Instructions"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following: Note: You must have your counselor's approval of your concept before you begin creating the prototype.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers two connected steps in the same testing cycle:
 
@@ -22,9 +20,7 @@ If Req 6a was about building, this page is about improving. This is where game d
 
 ### Requirement 6b: Playtest and Revise
 
-{{< drg/requirement number="6b" >}}
-Test your prototype with as many other people as you need to meet the player format. Compare the play experience to your descriptions from requirement 5(b). Correct unclear rules, holes in the rules, dead ends, and obvious rule exploits. Change at least one rule, mechanic, or objective from your first version of the game, and describe why you are making the change. Play the game again. Record in your game design notebook whether or not your change had the expected effect.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 The first playtest almost always reveals problems. That is good news. It means the players are teaching you about your design.
 
@@ -63,9 +59,7 @@ For example:
 
 ### Requirement 6c: Repeated Testing
 
-{{< drg/requirement number="6c" >}}
-Repeat 6(b) at least two more times and record the results in your game design notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 One fix is not enough. Games improve through repeated testing. When you repeat the cycle, you learn whether your first solution created a new problem, solved the old problem, or revealed a deeper issue underneath.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a-10/"
 next_title: "Major Ski Organizations"
 ---
 
-{{< drg/requirement number="7a9" >}}
-Demonstrate the ability to ski in varied conditions, including changes in pitch and snow conditions. Maintain your balance and ability to turn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a9" />}}
 
 A mountain is never one single kind of terrain or snow. This requirement asks you to show that your technique holds up when conditions change — not just on the perfect groomer, but when the slope steepens or the snow surface changes underfoot.
 

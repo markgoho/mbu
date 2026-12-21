@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-beef-cattle/"
 next_title: "Beef Cattle Option"
 ---
 
-{{< drg/requirement number="6" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is where you specialize. Requirement 6 asks you to choose **one** of six options and complete all of its sub-requirements. Each option takes you deep into a specific area of animal science — from visiting real operations to learning industry terminology.
 

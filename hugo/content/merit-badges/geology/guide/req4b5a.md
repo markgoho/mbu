@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b5b/"
 next_title: "Visit a Drilling Rig"
 ---
 
-{{< drg/requirement number="4b5a" >}}
-Make a display or presentation showing how oil and gas or coal is found, extracted, and processed. You may use maps, books, articles from periodicals, and research found on the internet (with your parent or guardian's permission). Share the display with your counselor or a small group (such as your class at school) in a five-minute presentation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b5a" />}}
 
 This option asks you to teach the story of a resource from the ground to society. A good five-minute presentation does not try to cover everything. It follows a simple sequence that your audience can remember.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req2b/"
 next_title: "Mold and Cast"
 ---
 
-{{< drg/requirement number="2a" >}}
-Model in clay a life-size human head. Then sculpt in modeling clay, carve in wood or plaster, or use 3D modeling software to make a small-scale model of an animal or person. Explain to your counselor the method and tools you used to sculpt the figure.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A human head is one of the toughest subjects in sculpture because people notice mistakes immediately. If the eyes sit too high, the jaw is too narrow, or the back of the skull is missing, the whole piece feels off—even if no one can explain why. That is why this requirement is so useful. It trains your eye to see proportion and your hands to build form step by step.
 

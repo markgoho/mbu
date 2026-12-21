@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req2e/"
 next_title: "Screen Repair"
 ---
 
-{{< drg/requirement number="2d" >}}
-Repair a break in a concrete or asphalt surface.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 A crack in a driveway or walkway may not look urgent at first. Then water gets in, winter freezing expands it, weeds push through, and the break gets larger every season. This requirement teaches the repairer’s rule of timing: fix small surface damage early, before nature turns it into a larger and more expensive problem.
 

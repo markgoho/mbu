@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a-10/"
 next_title: "Backward Skating"
 ---
 
-{{< drg/requirement number="2a9" >}}
-Glide backward on two feet for at least two times the skater's height.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a9" />}}
 
 Backward movement is one of the most significant milestones for a beginner ice skater. This requirement focuses specifically on a controlled **glide** — not a full backward skate stroke, just a balanced coast backward on two feet. The distance needed is at least twice your height, so if you are 5 feet tall, you need to glide backward at least 10 feet.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3d/"
 next_title: "Carving and Stamping Designs"
 ---
 
-{{< drg/requirement number="3c" >}}
-Punching holes
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A row of crooked holes can make even a well-cut project look rushed. Hole punching is really a measuring skill disguised as a tool skill. The goal is not just making holes — it is making them the right size, in the right place, and spaced evenly enough that stitching or hardware looks intentional.
 

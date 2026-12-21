@@ -9,13 +9,9 @@ next: "/merit-badges/fire-safety/guide/req6/"
 next_title: "Safe Storage & Handling"
 ---
 
- {{< drg/requirement number="5h" >}}
-Explain what to do and what not to do if you smell natural gas and if you smell smoke.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5h" />}}
 
- {{< drg/requirement number="5i" >}}
-Explain how you would report a fire to have the fire department respond.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5i" />}}
 
 Two immediate dangers: the smell of gas (an invisible hazard that can explode) and smoke (a sign fire is already burning). Both demand quick, decisive action.
 

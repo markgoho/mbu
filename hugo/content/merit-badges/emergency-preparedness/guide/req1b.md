@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req2a/"
 next_title: "Family Emergency Plans"
 ---
 
-{{< drg/requirement number="1b" >}}
-Using a chart, spreadsheet, or another method approved by your counselor, demonstrate your understanding of each aspect of emergency preparedness listed in requirement 1(a) (prevention, protection, mitigation, response, and recovery) for 10 emergency situations from the list below. Discuss your findings with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This is one of the biggest requirements in the merit badge — and one of the most important. You will choose 10 emergency situations from the list of 21 below and analyze each one through the five aspects you learned in Requirement 1a: Prevention, Protection, Mitigation, Response, and Recovery.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req1d/"
 next_title: "Safety Data Sheets"
 ---
 
-{{< drg/requirement number="1c" >}}
-Find all the universal warning and safety symbols on a piece of equipment and explain what they mean.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Equipment manufacturers put warning symbols on machines for one reason: to keep you alive. A tractor, a combine, a baler, a grain auger — each one has a collection of stickers and labels that communicate hazards in a language that works even if you do not speak English. Learning to read these symbols is one of your most important skills.
 

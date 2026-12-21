@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6d/"
 next_title: "Using Materials"
 ---
 
-{{< drg/requirement number="6c" >}}
-Understanding Electronics. Using an electronic device such as a smartphone or tablet computer, find out how sound, video, text or images travel from one location to another. Explain how the device was designed for ease of use, function, and durability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 When you send a text message, it leaves your phone as a radio signal, hits a cell tower a mile away, travels through fiber-optic cables at the speed of light, bounces between data centers, and arrives on your friend's phone — all in under a second. The engineering behind this journey involves electronics, telecommunications, software, and materials science all working together.
 

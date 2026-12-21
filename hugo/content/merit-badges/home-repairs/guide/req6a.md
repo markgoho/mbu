@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6b/"
 next_title: "Repairing Flooring"
 ---
 
-{{< drg/requirement number="6a" >}}
-Paint a wall or ceiling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Painting looks simple until you notice all the places where a rushed job gives itself away: roller lines, drips, missed edges, paint on the trim, and thin spots that show through after drying. This requirement teaches that neat finish work starts long before the first stroke.
 

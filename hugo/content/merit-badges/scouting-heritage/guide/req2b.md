@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req2b1/"
 next_title: "Brownsea Island"
 ---
 
-{{< drg/requirement number="2b" >}}
-Discuss the significance to Scouting of any TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 You need to pick **two** of the four milestones below. For each one, you will discuss its significance to the Scouting movement with your counselor.
 

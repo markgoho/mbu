@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req3/"
 next_title: "Build, Launch, Recover"
 ---
 
-{{< drg/requirement number="2" >}}
-Design a collector's card, with a picture on the front and information on the back, about your favorite space pioneer. Share your card and discuss four other space pioneers with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A good collector card does more than list dates. It helps someone understand why a person mattered. Your job is to choose one pioneer, show who they were on the front, and explain their impact on the back in a way that is fast, clear, and memorable.
 

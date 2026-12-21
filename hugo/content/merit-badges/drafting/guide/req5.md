@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req6/"
 next_title: "Lettering Your Opinion"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss with your counselor how fulfilling requirements 2, 3 and 4 differed from each other. Tell about the benefits derived from using CAD for requirements 3 and 4. Include in your discussion the software you used as well as other software options that are available.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You have now created a drawing by hand and a drawing with CAD. You have also gone through the redline and revision process. This requirement asks you to step back and think critically about the differences between these approaches. Your counselor wants to hear your personal observations — not a memorized list of bullet points.
 

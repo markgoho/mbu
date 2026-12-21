@@ -9,21 +9,13 @@ next: "/merit-badges/emergency-preparedness/guide/req8/"
 next_title: "Emergency Service"
 ---
 
-{{< drg/requirement number="7" >}}
-National Incident Management System (NIMS) and Incident Command System (ICS). Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-Describe the National Incident Management System (NIMS) and the local Incident Command System (ICS).
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Find out how your community and its leaders work to manage and to train for disasters. Discuss this information with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
-{{< drg/requirement number="7c" >}}
-Discuss how a Scout troop can help in an emergency situation using ICS.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 When a disaster strikes, dozens — sometimes hundreds — of agencies respond. Fire departments, police, ambulance crews, utility companies, the National Guard, Red Cross volunteers, and more all converge on the scene. Without a common system for organizing all these people, the response would be chaos. That is exactly why NIMS and ICS exist.
 

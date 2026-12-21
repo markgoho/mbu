@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8b/"
 next_title: "Study a Triathlete"
 ---
 
-{{< drg/requirement number="8a" >}}
-Research and identify two ways you can continue participating in multisport after completing this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 The point of this requirement is not just to name two ideas. It is to find two paths you could actually follow after the badge.
 

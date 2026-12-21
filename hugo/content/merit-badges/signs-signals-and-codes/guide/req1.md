@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req2/"
 next_title: "Distress Signals That Get You Found"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss with your counselor the importance of signs, signals, and codes, and why people need these different methods of communication. Briefly discuss the history and development of signs, signals, and codes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## Why We Need More Than Words
 

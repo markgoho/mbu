@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req3/"
 next_title: "Picking Your Event"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is about preparing your body to handle training. It covers three big topics:
 
@@ -24,9 +22,7 @@ You do not build a strong multisport season only during workouts. You also build
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Discuss the importance of having a physical examination each year. Discuss why overall health, immunizations, medications, allergies, and medical history are covered during an examination. Tell your counselor when you last underwent a physical examination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A yearly physical helps catch problems before they become emergencies. In multisport, that matters because training stresses your heart, lungs, joints, and immune system. A physical gives adults and medical professionals a clearer picture of what is normal for you and what needs attention.
 
@@ -51,9 +47,7 @@ When you talk with your counselor, be ready to explain why this information matt
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Explain the importance of maintaining good health habits, especially during training, and how the use of tobacco products, alcohol, and other harmful substances can negatively affect your health and your performance in athletic activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Good training habits are not glamorous, but they are powerful. Sleep, hydration, recovery days, and steady eating habits help your body adapt to training instead of just surviving it.
 
@@ -85,9 +79,7 @@ If a substance affects your breathing, balance, reaction time, or judgment, it a
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Define a healthy diet and explain the importance of maintaining a healthy diet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A healthy diet gives your body the fuel to train, recover, and stay healthy. For a multisport athlete, that usually means a mix of carbohydrates for energy, protein for repair, healthy fats for long-term fuel, and plenty of fruits, vegetables, and fluids.
 

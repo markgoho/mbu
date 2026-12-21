@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req1b/"
 next_title: "Treating Fishing Injuries"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in fishing activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A fishing trip can go from calm to dangerous fast. A hook in skin, lightning moving in over open water, a slip on a muddy bank, or heat building up after hours in the sun can end the day in a hurry. Good anglers do not just react to hazards — they look ahead and reduce the chance of trouble before the first cast.
 

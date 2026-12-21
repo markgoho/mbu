@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req9/"
 next_title: "Exploring Engineering Careers"
 ---
 
-{{< drg/requirement number="8" >}}
-Study the Engineer's Code of Ethics. Explain how it is like the Scout Oath and Law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 In January 1986, engineers at Morton Thiokol told NASA that the rubber O-ring seals on the Space Shuttle Challenger's solid rocket boosters could fail in cold temperatures. Launch morning was 36 degrees Fahrenheit — well below the seals' tested range. Management overruled the engineers and launched anyway. Seventy-three seconds later, Challenger broke apart. Seven crew members died. The Challenger disaster became the defining case study in engineering ethics — a catastrophic example of what happens when ethical engineering judgment is compromised by schedule pressure.
 

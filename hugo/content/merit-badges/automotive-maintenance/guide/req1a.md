@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req1b/"
 next_title: "Safety Equipment & Clothing"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter during automotive maintenance activities, and what you should do to anticipate, help prevent, mitigate, or lessen these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Working on vehicles is rewarding, but a garage or shop is full of real dangers. Heavy parts, toxic chemicals, hot surfaces, and moving components can cause serious injuries if you are not careful. The good news is that almost every accident in a shop is preventable. Knowing the hazards before you start is the first step to staying safe.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req2/"
 next_title: "Know Your Arrows"
 ---
 
-{{< drg/requirement number="1e" >}}
-Tell your counselor about your local and state laws for owning and using archery equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 ## Why Laws Matter
 

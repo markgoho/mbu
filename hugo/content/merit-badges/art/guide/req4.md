@@ -9,41 +9,23 @@ next: "/merit-badges/art/guide/req5/"
 next_title: "Applied Art Projects"
 ---
 
-{{< drg/requirement number="4" >}}
-Render a subject of your choice in FOUR of these ways:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
-{{< drg/requirement number="4a" >}}
-Pen and ink
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
-{{< drg/requirement number="4b" >}}
-Watercolors
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
-{{< drg/requirement number="4c" >}}
-Pencil
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
-{{< drg/requirement number="4d" >}}
-Pastels
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
-{{< drg/requirement number="4e" >}}
-Oil paints
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
-{{< drg/requirement number="4f" >}}
-Tempera
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
-{{< drg/requirement number="4g" >}}
-Acrylics
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g" />}}
 
-{{< drg/requirement number="4h" >}}
-Charcoal
-{{< /drg/requirement >}}
+{{< drg/requirement number="4h" />}}
 
 {{< drg/requirement number="4i" >}}
 Computer drawing or painting.

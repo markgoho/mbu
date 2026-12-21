@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6c/"
 next_title: "PEX Connections"
 ---
 
-{{< drg/requirement number="6b" >}}
-Cut, clean (debur), PVC or CPVC pipe; solvent weld at least three connections to include a coupling, tee, and elbow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This requirement is all about preparation. Solvent welding looks simple from a distance, but good joints depend on clean cuts, smooth pipe ends, correct alignment, and quick assembly before the cement sets.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req5/"
 next_title: "Choose Two Missions"
 ---
 
-{{< drg/requirement number="4" >}}
-Discuss and demonstrate each of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement turns model rocketry into real space science. You need to connect a few core ideas: thrust comes from action and reaction, engines create that thrust, satellites stay up because they are falling around Earth instead of straight down, and images from space only become useful when spacecraft can collect and send data back home.
 

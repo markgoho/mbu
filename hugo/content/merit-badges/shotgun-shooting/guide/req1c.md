@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1d/"
 next_title: "Eye and Hearing Protection"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe how you would react if a friend visiting your home asked to see your or your family's firearm.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This requirement tests whether you can make the right decision under social pressure. A friend asks to see a gun—maybe out of curiosity, maybe to impress someone. What you do next either reinforces safe habits or opens the door to a serious accident.
 

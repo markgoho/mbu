@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req5a/"
 next_title: "Support a Scout Fundraiser"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following and keep a record (cost sheet). Use the sales techniques you have learned, and share your experience with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly **one** option for this requirement. Each option gives you real practice with planning, talking to customers, handling money or pricing, and reviewing what happened afterward.
 

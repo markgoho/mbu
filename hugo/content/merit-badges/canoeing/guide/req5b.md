@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req5c/"
 next_title: "Safety & Rescue Equipment"
 ---
 
-{{< drg/requirement number="5b" >}}
-Demonstrate how to select and properly fit the correct size life jacket.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A life jacket that does not fit properly is almost as dangerous as not wearing one at all. If it is too loose, it can ride up over your face in the water. If it is too tight, it restricts your breathing and movement. Getting the right fit takes less than a minute and could save your life.
 

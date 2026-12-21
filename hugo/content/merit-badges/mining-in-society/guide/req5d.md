@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5e/"
 next_title: "Ore Processing Basics"
 ---
 
-{{< drg/requirement number="5d" >}}
-With your parent or guardian's permission and counselor's approval, visit a mining equipment manufacturer or supplier. Discuss the types of equipment produced or supplied there, and in what part of the mining process this equipment is used. Take photographs if allowed, and request brochures from your visit. Share photos, brochures, and what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Mining equipment tells you a lot about a mine because every machine solves a specific problem. Some tools find deposits. Some break rock. Some move material. Some protect workers. Others process ore or keep the whole site running. This option helps you see mining through an engineering lens.
 

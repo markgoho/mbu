@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req7a/"
 next_title: "Fish Aging from Scales"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Requirement 7 puts you directly into the world of fisheries science — actual techniques used by professional biologists to study fish populations. Choose the one that fits your location and interests:
 

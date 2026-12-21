@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req5a/"
 next_title: "Compare Great Missions"
 ---
 
-{{< drg/requirement number="5" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly two options from this requirement. One good strategy is to pick one option that asks you to study real missions closely and one option that lets you create something of your own.
 

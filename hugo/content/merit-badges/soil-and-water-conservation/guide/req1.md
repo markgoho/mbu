@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req2/"
 next_title: "Understanding Soil Erosion"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement builds your soil vocabulary before you start talking about erosion and conservation. You will learn three connected ideas:
 
@@ -22,9 +20,7 @@ This requirement builds your soil vocabulary before you start talking about eros
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Tell what soil is. Tell how it is formed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Soil is not just crushed rock. It is a living mixture of **mineral particles**, **organic matter**, **water**, **air**, and countless tiny organisms. Good soil has spaces between particles, so roots can grow and water can move. It also contains dead plant material and living organisms such as fungi, insects, worms, and bacteria.
 
@@ -49,9 +45,7 @@ A teaspoon of healthy soil can contain more living organisms than there are peop
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Describe three kinds of soil. Tell how they are different.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The three basic soil particle types are **sand**, **silt**, and **clay**. They differ mainly by particle size, and that size changes how the soil feels and behaves.
 
@@ -75,9 +69,7 @@ If you want to remember the differences, think: **sand drains**, **silt settles*
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Name the three main plant nutrients in fertile soil. Tell how they can be put back when used up.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 The three main plant nutrients are **nitrogen (N)**, **phosphorus (P)**, and **potassium (K)**. You often see them listed on fertilizer labels as the N-P-K numbers.
 

@@ -39,9 +39,7 @@ In this position, with one square separating the kings on the d- and e-files, op
 
 ## Position 1: White to Move — White Wins
 
-{{< drg/requirement number="5d1" >}}
-With White to move, demonstrate how White can force Black to allow his pawn to reach the last rank and be promoted to a queen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d1" />}}
 
 When White moves first, White can outmaneuver Black and escort the pawn to promotion.
 
@@ -62,9 +60,7 @@ The phrase "king in front of the pawn on the 6th rank" is the golden rule of kin
 
 ## Position 2: Black to Move — Black Draws
 
-{{< drg/requirement number="5d2" >}}
-With Black to move, demonstrate how Black can force a draw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d2" />}}
 
 When Black moves first from the same position, Black can hold a draw by maintaining opposition.
 

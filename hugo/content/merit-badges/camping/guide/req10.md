@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-Discuss how the things you did to earn this badge have taught you about personal health and safety, survival, public health, conservation, and good citizenship. In your discussion, tell how Scout spirit and the Scout Oath and Scout Law apply to camping and outdoor ethics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This final requirement asks you to look back at everything you have accomplished and connect it to the bigger picture. Earning the Camping merit badge is not just about checking boxes — it is about becoming a more capable, responsible, and thoughtful person.
 

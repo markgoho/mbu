@@ -9,18 +9,14 @@ next: "/merit-badges/gardening/guide/req2b/"
 next_title: "Growing Flowers"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following, and discuss your observations throughout the process with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement has two hands-on growing projects:
 
 - **Grow six vegetables through harvest**
 - **Use both seeds and seedlings so you experience each starting method**
 
-{{< drg/requirement number="2a" >}}
-Grow six vegetables, three from seeds and three from seedlings, through harvest.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 You can read about gardening forever, but Requirement 2a makes you prove you can actually grow food. That means choosing crops wisely, matching them to your season and space, and staying consistent long enough to reach harvest. This is where gardening turns from an idea into a responsibility.
 

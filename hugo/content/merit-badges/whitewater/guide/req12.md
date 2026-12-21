@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="12" >}}
-Participate in one or more whitewater trips using either a canoe or kayak on a Class I and/or Class II river. The trip(s) must involve at least six hours of paddling time. For each trip:
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 This final requirement is the real-world test of the badge. You are no longer practicing isolated pieces. You are planning, paddling, protecting gear, following safety systems, and then honestly evaluating how the trip went.
 
@@ -50,17 +48,13 @@ Research access early, contact the right land managers, and confirm any permit o
 
 ## Requirement 12c
 
-{{< drg/requirement number="12c" >}}
-Explain what steps have been taken to comply with Scouting America Safety Afloat and the American Whitewater safety guidelines.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12c" />}}
 
 This is where the formal safety systems become visible in the actual plan. You should be able to point to qualified supervision, swimmer ability, life jackets, buddy assignments, equipment checks, emergency planning, and how the group has respected whitewater-specific guidance about hazards, control, and not boating alone.
 
 ## Requirement 12d
 
-{{< drg/requirement number="12d" >}}
-Show how to protect personal and group equipment from water and how to load and secure the containers in boats to be used in the trip. Execute the plans with other paddlers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12d" />}}
 
 Dry gear is not just about comfort. Wet maps, soaked spare layers, and a drowned first-aid kit can quickly turn into safety problems. The Whitewater pamphlet recommends waterproof containers and thoughtful lashing that keeps gear secure without creating entrapment hazards.
 
@@ -70,9 +64,7 @@ Put the heaviest gear where it keeps the boat balanced. Secure items so they do 
 
 ## Requirement 12e
 
-{{< drg/requirement number="12e" >}}
-Explain to your counselor how well your plans worked for each trip taken.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12e" />}}
 
 Reflection matters because paddlers improve by reviewing real results, not by pretending the plan was perfect. Maybe the shuttle timing was too tight. Maybe the water level changed faster than expected. Maybe the gear list was strong but the lunch plan was weak. Honest review is part of becoming a safer trip planner.
 

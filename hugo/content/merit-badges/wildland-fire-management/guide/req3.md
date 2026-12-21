@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req4a/"
 next_title: "Wildfire Prevention"
 ---
 
-{{< drg/requirement number="3" >}}
-Fire as a Management Tool. Discuss with your counselor how prescribed fire is used to accomplish the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to explain five different jobs that fire does when people use it on purpose:
 

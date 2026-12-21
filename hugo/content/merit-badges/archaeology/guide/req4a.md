@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req4b/"
 next_title: "Presenting Your Findings"
 ---
 
-{{< drg/requirement number="4a" >}}
-For EACH site you research, point it out on a map and explain how it became known to archaeologists. Describe some of the information about the past that has been found at each site. Explain how the information gained from the study of these sites answers questions that archaeologists are asking and how the information may be important to modern people. Compare the relative ages of the sites you research.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 For this requirement, you need to research a combined total of five archaeological sites — some inside the United States and some outside. Below, you will find a selection of well-known sites to help you get started. You do not have to use these exact sites — they are examples to show you the kind of information you should look for. Pick sites that genuinely interest you.
 

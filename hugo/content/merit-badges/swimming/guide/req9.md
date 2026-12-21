@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Explain the health benefits of regular aerobic exercise, and discuss why swimming is favored as both fitness and therapeutic exercise.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 ## What Is Aerobic Exercise?
 

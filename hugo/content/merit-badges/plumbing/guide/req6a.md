@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6b/"
 next_title: "Solvent-Welded Plastic Pipe"
 ---
 
-{{< drg/requirement number="6a" >}}
-Visit the plumbing section of a hardware store or home center and identify:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This option turns a store visit into a field study. Instead of walking past shelves of fittings and tools, you will learn to recognize the materials by color, shape, labeling, and common use. That makes every later plumbing task easier.
 

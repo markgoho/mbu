@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req11/"
 next_title: "Areas of Law"
 ---
 
-{{< drg/requirement number="10" >}}
-Tell where people can go to obtain the help of a lawyer if they are unable to pay for one. Tell what you can do if you can afford a lawyer but do not know of any in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 ## Justice Should Not Depend on Your Wallet
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req8/"
 next_title: "Careers in Paper and Packaging"
 ---
 
-{{< drg/requirement number="7e" >}}
-Using books, magazines, your local library, the internet (with your parent or guardian's permission), and any other suitable research tool, find out how paper products are developed. Find out what role research and development play in the papermaking industry. Share what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 A new paper product does not begin with a giant machine. It usually begins with a problem. A package needs to survive shipping but use less material. A food wrapper needs better grease resistance. A tissue needs to feel softer without falling apart. Research and development, often called R&D, is the part of the industry that turns those problems into experiments, tests, and better products.
 

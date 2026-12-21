@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req10/"
 next_title: "Scout Spirit & Reflection"
 ---
 
-{{< drg/requirement number="9c" >}}
-On any of these camping experiences, perform a conservation project approved by the landowner or land managing agency. This can be done alone or with others.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 Conservation is at the heart of Scouting. The places where you camp — forests, parks, rivers, and mountains — are not infinite resources. They need care, protection, and active stewardship to remain healthy for future generations of Scouts and outdoor lovers.
 

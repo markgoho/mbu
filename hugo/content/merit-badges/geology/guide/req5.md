@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req6/"
 next_title: "Career or Hobby Path"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement ties geology to outdoor ethics. You are not just learning how to read land and collect specimens. You are learning how to do it in a way that protects the place, respects other visitors, follows the law, and leaves good opportunities for future Scouts. Requirement 5 has two connected parts:
 
@@ -20,9 +18,7 @@ This requirement ties geology to outdoor ethics. You are not just learning how t
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Discuss with your counselor the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to the study of geology.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Geology can put you in places that feel wild, empty, or tough enough to handle anything: streambeds, gravel bars, fossil sites, road cuts, desert washes, rocky beaches, and outcrops. But those places can be damaged surprisingly fast. A single careless hammer blow can ruin a fossil. Taking more samples than needed can strip an educational site. Walking off-trail on fragile slopes can increase erosion.
 
@@ -51,9 +47,7 @@ Never collect from national parks, protected fossil sites, active road cuts, ste
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Explain how you practiced the Leave No Trace Seven Principles and the Outdoor Code while traveling in natural areas and while collecting rock and fossil specimens for this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This is the part where you make the ideas personal. Your counselor wants to hear what you actually did, not only what the principles say. Good examples include:
 

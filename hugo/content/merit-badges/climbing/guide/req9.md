@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req10/"
 next_title: "Belaying Skills"
 ---
 
-{{< drg/requirement number="9" >}}
-Identify the elements of the CHECK system and describe the meaning of each one to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 A climber ties in, the belayer loads the rope into the device, and someone calls "Climbing!" Everything looks fine — but the belayer's carabiner gate is not locked. One wrong move and the rope unclips from the belay device. This near-miss happens more often than anyone wants to admit, and it is exactly what the CHECK system prevents.
 

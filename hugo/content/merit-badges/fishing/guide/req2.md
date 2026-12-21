@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req3/"
 next_title: "Using Fishing Equipment"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss the differences between two types of fishing outfits. Point out and identify the parts of several types of rods and reels. Explain how and when each would be used. Review with your counselor how to care for this equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Walking into a tackle shop for the first time can feel like walking into a different language. Spinning reel. Baitcaster. Drag. Spool. Rod power. Rod action. The good news is that most fishing outfits follow a few clear patterns, and once you understand those patterns, the gear starts making sense fast.
 

@@ -9,25 +9,15 @@ next: "/merit-badges/athletics/guide/req4a/"
 next_title: "Rules of the Game"
 ---
 
-{{< drg/requirement number="3" >}}
-Select an athletic activity that interests you, then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
-{{< drg/requirement number="3a" >}}
-With guidance from your counselor, establish a personal training program suited to the activity you have chosen. Follow this training program for three months.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Use a chart or other tracking method to monitor your progress during this time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3c" >}}
-Explain to your counselor the equipment necessary to participate in this activity and the appropriate clothing for the activity and the time of year.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
-{{< drg/requirement number="3d" >}}
-At the end of three months, review your records from requirement 3(b), and discuss with your counselor what progress you have made during training. Tell how your development has affected you mentally and physically.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 This is the heart of the Athletics merit badge. You will pick a sport or activity, design a training plan with your counselor, follow it for three months, and then reflect on how you have grown. Let's break it down step by step.
 

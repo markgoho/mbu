@@ -10,17 +10,13 @@ next: "/merit-badges/public-health/guide/req8/"
 next_title: "Explore a Public Health Career"
 ---
 
-{{< drg/requirement number="7b" >}}
-After completing either 7(a) do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This requirement asks you to connect what you observed in 7a to bigger community outcomes. Public health agencies do not just publish facts. They try to lower death rates, reduce disease, respond to outbreaks, and help communities recover from disasters.
 
 ## Requirement 7b1
 
-{{< drg/requirement number="7b1" >}}
-Compare the four leading causes of mortality (death) in your community for any of the past five years with the four leading causes of disease in your community. Explain how the public health agency you visited is trying to reduce the mortality and morbidity rates of these leading causes of illness and death.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b1" />}}
 
 Mortality means death. Morbidity means illness, injury, or the burden of disease. They overlap, but they are not the same thing. A condition can cause a lot of illness without being one of the top causes of death.
 
@@ -42,9 +38,7 @@ Your job is not to solve the whole problem. Your job is to explain how the agenc
 
 ## Requirement 7b2
 
-{{< drg/requirement number="7b2" >}}
-Explain the role of your health agency as it relates to the outbreak of diseases.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b2" />}}
 
 During an outbreak, health agencies track cases, confirm information, identify patterns, warn the public, and coordinate with hospitals, labs, schools, and other partners. They may issue guidance on testing, isolation, vaccination, sanitation, or exposure reduction depending on the situation.
 
@@ -68,9 +62,7 @@ If your counselor asks for the agency's role, answer with verbs: **track, invest
 
 ## Requirement 7b3
 
-{{< drg/requirement number="7b3" >}}
-Discuss the kinds of public assistance the agency is able to provide in case of disasters such as floods, storms, tornadoes, earthquakes, and other acts of destruction. Your discussion can include the cleanup necessary after the disaster.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b3" />}}
 
 After a disaster, public health problems do not end when the wind stops or the floodwater drops. Safe water may be interrupted. Food may spoil. Mold may spread. Sewage systems may fail. People may need shelter, sanitation, vaccination, medical guidance, or help understanding whether an area is safe.
 

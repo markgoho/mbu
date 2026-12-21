@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req5c/"
 next_title: "Checkmate with Major Pieces"
 ---
 
-{{< drg/requirement number="5b" >}}
-Explain any five of these chess tactics: clearance sacrifice, decoy, discovered attack, double check, double attack, fork, interposing, overloading, overprotecting, pin, skewer, remove the defender, zwischenzug, and zugzwang.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Tactics are short, concrete sequences of moves that achieve a specific goal — winning material, delivering checkmate, or gaining a decisive advantage. While strategy is your long-term plan (as you learned in [Req 5a](/merit-badges/chess/guide/req5a/)), tactics are the *weapons* you use to execute that plan. Let's walk through each tactic on the list.
 

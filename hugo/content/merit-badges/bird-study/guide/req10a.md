@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req10b/"
 next_title: "Endangered Species"
 ---
 
-{{< drg/requirement number="10a" >}}
-Explain the differences between extinct, endangered, and threatened.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
 These three terms describe where a species falls on the road to disappearing forever. Understanding the differences — and recognizing how conservation can stop or reverse the decline — is essential knowledge for any birder.
 

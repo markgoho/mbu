@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req8/"
 next_title: "Build a Strong Frame"
 ---
 
-{{< drg/requirement number="7" >}}
-Explain the importance of effectively anchoring a pioneering project. Describe to your counselor the 3-2-1 anchoring system and the log-and-stake anchoring system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 A strong structure can still fail if it is not anchored. Anchoring matters because every pioneering build creates forces that try to pull, lift, twist, or slide the structure out of place. The anchor system resists those forces and sends them safely into the ground.
 

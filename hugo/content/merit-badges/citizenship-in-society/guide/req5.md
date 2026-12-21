@@ -9,21 +9,13 @@ next: "/merit-badges/citizenship-in-society/guide/req6/"
 next_title: "Connecting Across Differences"
 ---
 
-{{< drg/requirement number="5" >}}
-Document and discuss:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
-{{< drg/requirement number="5a" >}}
-Ideas on what you personally can do to create a welcoming environment in your Scouting unit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-An experience you had in which you went out of your way to include another Scout(s) and what you did to make them feel included and welcomed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-Things you can do to help ensure all Scouts in your unit are given an opportunity to be heard and included in decision-making and planning.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 So far in this badge, you have studied big ideas — ethical leadership, decision-making, standing up for others. Now it is time to bring those ideas home to the place where you practice Scouting every week: your unit.
 

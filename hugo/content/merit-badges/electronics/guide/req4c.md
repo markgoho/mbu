@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req5a/"
 next_title: "Ohm"
 ---
 
-{{< drg/requirement number="4c" >}}
-Choose ONE of the following THREE projects. For your project, find or create a schematic diagram. To the best of your ability, explain to your counselor how the circuit you built operates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is where everything comes together. You will choose one of three project types, find or create a schematic, build the circuit, and explain how it works. The three options are:
 

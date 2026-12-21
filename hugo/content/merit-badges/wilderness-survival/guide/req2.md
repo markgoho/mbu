@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req3/"
 next_title: "Avoiding Panic & Maintaining Morale"
 ---
 
-{{< drg/requirement number="2" >}}
-Priorities for Survival. Explain the importance of each of the seven priorities of survival in a wilderness location.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 The seven priorities of survival are a framework for decision-making when everything has gone wrong. They tell you what to focus on first, second, and so on—in order. They're ranked by how quickly each threat can kill you. In a true wilderness emergency, these priorities might save your life because they keep you from wasting energy on less urgent problems.
 

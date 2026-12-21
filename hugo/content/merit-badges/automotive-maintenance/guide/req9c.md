@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req10/"
 next_title: "Brakes"
 ---
 
-{{< drg/requirement number="9c" >}}
-Explain the types of automatic transmission fluid.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 ### Automatic Transmission Fluid (ATF)
 
@@ -42,9 +40,7 @@ Automatic transmission fluid is a petroleum product and should be handled with c
 
 ---
 
-{{< drg/requirement number="9d" >}}
-Explain the types of lubricants used in a standard transmission, and in the differential and transfer case.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9d" />}}
 
 ## Requirement 9d: Transmission & Drivetrain Fluids
 

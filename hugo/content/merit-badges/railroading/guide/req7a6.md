@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a7/"
 next_title: "Switching Contest Skills"
 ---
 
-{{< drg/requirement number="7a6" >}}
-Alone or with others, build a model railroad or modular layout including ballast and scenery. Make electrical connections and operate a train. Describe what you enjoyed most.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a6" />}}
 
 This is the most complete activity in the Model Railroading option. You build a layout — not just a structure or a plan — with ballasted track, basic scenery, and working electrical connections. Then you actually run a train on it and reflect on the experience.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b3/"
 next_title: "Choose a Hands-On Skill"
 ---
 
-{{< drg/requirement number="8b2" >}}
-Explain the following terms: hardiness zone, shade tolerance, pH, moisture requirement, native habitat, texture, cultivar, ultimate size, disease resistance, habit, evergreen, deciduous, annual, and perennial. Find out what hardiness zone you live in and list 10 landscape plants you like that are suitable for your climate, giving the common name and scientific name for each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b2" />}}
 
 These 14 terms are the foundation of every plant-selection conversation a horticulturist has. Learn them well enough to use them naturally—your counselor may ask you to apply them to a specific plant rather than just recite a definition.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7b/"
 next_title: "Inside a Paper Mill"
 ---
 
-{{< drg/requirement number="7a" >}}
-Visit a pulp mill. Describe how the mill converts wood to cellulose fibers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A pulp mill is where the tree stops being a log and starts becoming papermaking fiber. If you visit one, pay attention to the sequence. The requirement is not asking for every machine name. It is asking whether you can explain how wood is changed into cellulose fibers that can later become paper.
 

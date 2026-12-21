@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req5b/"
 next_title: "Line Rescue"
 ---
 
-{{< drg/requirement number="5a" >}}
-Demonstrate water rescue methods by reaching with your arm or leg, by reaching with a suitable object, and by throwing lines and objects. Explain why swimming rescues should not be attempted when a reaching or throwing rescue is possible, and explain why and how a rescue swimmer should avoid contact with the victim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 ## The Order of Rescue: Reach, Throw, Row, Go
 

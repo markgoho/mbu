@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req2/"
 next_title: "Essential Entrepreneur Skills"
 ---
 
-{{< drg/requirement number="1" >}}
-In your own words, define entrepreneurship. Explain to your counselor how entrepreneurs impact the U.S. economy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A corner bakery that has been open for forty years started because one person decided to take a chance. So did every tech giant, food truck, and neighborhood tutoring service. Entrepreneurship is what happens when someone identifies a problem or unmet need — and bets on their own ability to solve it.
 

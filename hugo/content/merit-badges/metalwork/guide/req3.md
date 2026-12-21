@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req4/"
 next_title: "Where Metal Takes You"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is where metal stops being an idea and starts becoming a physical lesson. You are not just hearing that metal can harden or soften—you are being asked to feel the difference in your hands. Pay attention to how much force is needed, what the bend line looks like, and how the metal responds after heating.
 

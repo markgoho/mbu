@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Careers. Explore careers related to traffic safety. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Traffic safety is not one job. It is a whole network of careers that work on human behavior, road design, vehicle systems, law enforcement, emergency response, data analysis, and public education. If this badge made you wonder who decides where crosswalks go, who studies crash patterns, or who keeps work zones safe, this requirement is where you start exploring.
 

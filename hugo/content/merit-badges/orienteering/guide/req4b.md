@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req4c/"
 next_title: "Magnetic Declination"
 ---
 
-{{< drg/requirement number="4b" >}}
-Point out and name 10 symbols on a topographic map.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Contour lines tell you the shape of the land. Map symbols tell you everything *on* the land — roads, rivers, buildings, vegetation, and boundaries. A topographic map uses a standardized symbol system so that anyone, anywhere, can read any map without a tutorial. Your job for this requirement is to recognize at least 10 of these symbols and know what they represent.
 

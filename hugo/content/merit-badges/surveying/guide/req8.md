@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify three career opportunities that would use skills and knowledge in surveying. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement helps you zoom out and ask a practical question: who uses surveying skills in real life, and what does it take to join them? Even if you do not become a surveyor, researching these careers shows how field measurement, mapping, and spatial thinking connect to construction, engineering, land management, and technology.
 

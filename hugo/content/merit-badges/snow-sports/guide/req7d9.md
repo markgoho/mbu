@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d-10/"
 next_title: "Map & Compass"
 ---
 
-{{< drg/requirement number="7d9" >}}
-Demonstrate your ability, on a 2-mile snowshoe hike, to cope with an average variety of snow conditions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d9" />}}
 
 This is the practical capstone for Option D. You will apply everything from Reqs 7d1–7d8 — equipment knowledge, technique, gear choices, and trail awareness — over a 2-mile route in real snow. The route should include enough variety in terrain and snow type to give you a genuine challenge.
 

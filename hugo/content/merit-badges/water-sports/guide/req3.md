@@ -10,9 +10,7 @@ next: "/merit-badges/water-sports/guide/req4/"
 next_title: "Hand Signals That Keep You Safe"
 ---
 
-{{< drg/requirement number="3" >}}
-Before doing requirements 4 through 6, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement exists because every later skill in the badge happens in deep water. If a ski comes off, the handle jerks away, or you have to wait calmly for pickup, you must already be a capable swimmer. Water sports does not treat swimming skill as a bonus. It treats it as a safety minimum.
 

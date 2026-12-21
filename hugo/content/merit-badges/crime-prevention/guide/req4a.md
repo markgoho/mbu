@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req4b/"
 next_title: "Conducting a Security Survey"
 ---
 
-{{< drg/requirement number="4a" >}}
-Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This requirement covers two topics about how everyday life and physical spaces help prevent crime:
 

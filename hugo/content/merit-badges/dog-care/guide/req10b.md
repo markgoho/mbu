@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10b" >}}
-Identify how you might use the skills and knowledge in working with dogs to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
 Not every Scout who loves working with dogs wants a dog-related career. Sometimes the better fit is a hobby, sport, art form, volunteer role, or active routine that keeps dogs part of your life in a healthy and enjoyable way. This requirement is about seeing dog care as something you can keep doing long after the badge is finished.
 

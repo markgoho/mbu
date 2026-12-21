@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req9/"
 next_title: "Acting as an Official"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement asks you to shift from competitor to course designer. You choose one of two options:
 
@@ -22,9 +20,7 @@ Both options require a master map and a control description sheet. Read through 
 
 ## Option A — Cross-Country Course
 
-{{< drg/requirement number="8a" >}}
-Set up a cross-country course that is at least 2,000 meters long with at least five control markers. Prepare the master map and control description sheet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 A cross-country course visits controls in a fixed sequence. Competitors must find them in order. Designing one teaches you to think about leg difficulty, route choice, and how terrain creates navigation challenges.
 
@@ -57,9 +53,7 @@ Walk the entire course yourself before anyone else runs it. Verify that each con
 
 ## Option B — Score Course
 
-{{< drg/requirement number="8b" >}}
-Set up a score orienteering course with at least 12 control points and a time limit of at least 60 minutes. Set point values for each control. Prepare the master map and control description sheet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A score course has no required order. Competitors choose which controls to visit within a time limit. Harder-to-find or more distant controls are worth more points. Designing one teaches you about risk-reward tradeoffs and terrain difficulty assessment.
 

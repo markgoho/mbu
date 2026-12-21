@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5e/"
 next_title: "Cleaning or Replacing a Sprinkler Head"
 ---
 
-{{< drg/requirement number="5d" >}}
-Repair a leaky hose or connector.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 A hose leak often looks dramatic because the water sprays in all directions, but the underlying cause is usually simple: a split hose end, worn washer, loose fitting, or damaged connector. This requirement is a good reminder that some of the best repairs start with the smallest parts.
 

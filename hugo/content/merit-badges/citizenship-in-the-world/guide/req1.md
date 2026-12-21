@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/req2/"
 next_title: "U.S. Citizenship & Comparing Countries"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain what citizenship in the world means to you and what you think it takes to be a good world citizen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to think — really think — about what it means to be a citizen of something bigger than your town, your state, or even your country. There is no single "right answer" here, but your counselor will want to see that you have given it serious thought.
 

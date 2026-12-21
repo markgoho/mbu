@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b5b/"
 next_title: "Fruit, Berry & Nut Crops"
 ---
 
-{{< drg/requirement number="8b5a" >}}
-Bedding Plants
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5a" />}}
 
 This track follows bedding plants from propagation through end-of-season care. All four sub-requirements must be completed. They build on each other in sequence—start with 8b5a1, then proceed through the season.
 
@@ -53,9 +51,7 @@ Bring this record to your counselor conference—it demonstrates you maintained 
 
 ## Requirement 8b5a3
 
-{{< drg/requirement number="8b5a3" >}}
-Demonstrate mulching, fertilizing, watering, weeding, and deadheading, and tell how each practice helps your plants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5a3" />}}
 
 You must be able to demonstrate all five practices—not just discuss them. Be ready to show your counselor (or document with photos) that you performed each one. Here's what to know about each:
 
@@ -77,9 +73,7 @@ You must be able to demonstrate all five practices—not just discuss them. Be r
 
 ## Requirement 8b5a4
 
-{{< drg/requirement number="8b5a4" >}}
-Tell some differences between gardening with annuals and perennials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5a4" />}}
 
 This is a discussion requirement—prepare to speak to at least four or five clear differences.
 

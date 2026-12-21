@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9d/"
 next_title: "Create a Prevention Message"
 ---
 
-{{< drg/requirement number="9c" >}}
-Conduct a Firewise assessment of a home or a building in the wildland-urban interface, which could include a Scout camp building or facility. Identify potential risks and fire hazards. With your counselor's approval, complete a project to reduce the wildfire risk and increase the preparedness of the building. Write a brief report about what you did and learned from the assessment and project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 This is the only option in Requirement 9 that leaves something behind. When you finish, a real building is measurably harder to ignite than it was before — and that is a genuinely satisfying way to end a badge.
 

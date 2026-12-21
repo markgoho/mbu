@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3c/"
 next_title: "Compare Fabric Structures"
 ---
 
-{{< drg/requirement number="3b" >}}
-Weave a belt, headband, place mat or wall hanging. Use a simple loom that you have made yourself.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Weaving looks simple until you try to keep every strand in order. That is what makes this option so valuable. Once you build a loom and weave your own project, terms like warp, weft, shed, and tension stop being vocabulary words and become something you can feel in your hands.
 

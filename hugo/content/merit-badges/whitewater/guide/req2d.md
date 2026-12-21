@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req3/"
 next_title: "Build on Your Paddling Base"
 ---
 
-{{< drg/requirement number="2d" >}}
-Explain when, why, and how you should scout a river while ashore, while on the river, and when you should portage your boat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Good whitewater judgment is often simple: if you do not know what is around the bend, do not charge into it. Scouting means stopping to gather information before committing your boat to a rapid. Portaging means carrying your boat around a hazard instead of running it. Both are signs of skill, not fear.
 

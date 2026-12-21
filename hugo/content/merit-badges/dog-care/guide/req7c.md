@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7d/"
 next_title: "Dressings and Bandages"
 ---
 
-{{< drg/requirement number="7c" >}}
-Explain how to treat wounds. Explain first aid for a dog bite.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 A small cut and a deep wound are not the same problem, and a dog bite has its own risks because teeth drive bacteria deep into tissue. This requirement is about knowing the basics of first aid, staying calm, and recognizing when home care is not enough.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req1b/"
 next_title: "First Aid for Observers"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in astronomy activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Astronomy takes you outdoors at night — sometimes to remote locations far from streetlights and help. That combination of darkness, unfamiliar terrain, and cold temperatures creates hazards you need to understand before you head out. The good news? Nearly every stargazing hazard is preventable with a little planning.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req4/"
 next_title: "How the Command System Works"
 ---
 
-{{< drg/requirement number="3" >}}
-Maps. Using a map, a compass and a GPS device or app approved by your counselor, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about turning a flat sheet of paper or a phone screen into a search picture. Searchers use maps to understand where the subject was last seen, how far that person could travel, what terrain might slow or attract them, and which boundaries can help contain the search.
 
@@ -70,9 +68,7 @@ Searchers do not just ask, "How far is it?" They ask, "How hard is it to travel,
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Show a hypothetical place last seen and point out an area on your map that could be used for containment using natural or human-made boundaries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 This is where map reading becomes SAR planning. A place last seen is your starting point. From there, planners think about where the subject could go and what boundaries might stop, channel, or reveal that movement.
 

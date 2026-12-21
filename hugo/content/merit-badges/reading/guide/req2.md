@@ -10,17 +10,13 @@ next: "/merit-badges/reading/guide/req3/"
 next_title: "Choose How to Share What You Read"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is about moving from random reading to intentional reading. You will start with an author you already enjoy, then look outward at recommendation lists to find new possibilities. Good readers do both: they follow what already works for them, and they stay open to books they have not met yet.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Identify a book you have enjoyed. Find out what other books the author has written.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 If you have ever finished a book and thought, "I want more like that," you are already thinking like a reader. Authors often return to similar themes, settings, or styles. An author who wrote one mystery you loved may have written a whole series. A nonfiction author who explained one topic clearly may have written others on related subjects.
 
@@ -37,9 +33,7 @@ When you tell your counselor about the author, mention one thing beyond the book
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Look at one or more "best books" lists. These can be based on year, subject, or even all time. Identify at least one book you would like to read.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Best-books lists are useful because they help you discover titles outside your usual habits. But they are not magic. A great list reflects someone's purpose. One list may focus on classics, another on recent releases, and another on books for teens interested in science or sports. The smart move is to ask why a book made the list.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c3/"
 next_title: "Bindings & Leashes"
 ---
 
-{{< drg/requirement number="7c2" >}}
-Show your ability to select the correct equipment for snowboarding and to use it for safety and comfort.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c2" />}}
 
 Choosing the right snowboard setup for your size, ability, and riding style makes learning safer and faster. The main components are the board, bindings, and boots — and they need to work together.
 

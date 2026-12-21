@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c8/"
 next_title: "Ollie, Nose-End Grab & Wheelie"
 ---
 
-{{< drg/requirement number="7c7" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c7" />}}
 
 Requirement 7c7 has two parts: basic maneuvers on a gentle slope (7c7a), then traversing on slightly steeper terrain (7c7b). Master the gentle slope skills before moving to steeper ground.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Investigate and report on career opportunities in sales, then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Sales includes much more than cash registers and cold calls. People work in retail sales, technical sales, real estate, insurance, fundraising, account management, wholesale supply, advertising, recruiting, and many other roles. Some careers are fast-paced and public-facing. Others involve longer relationships and deep product expertise.
 
@@ -23,9 +21,7 @@ This requirement covers two connected tasks:
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Prepare a written statement of your qualifications and experience. Include relevant classes you have taken in school and merit badges you have earned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This is like a first draft of a resume or personal summary. You are not expected to have a long job history. Your goal is to show evidence that you are building useful skills.
 
@@ -66,9 +62,7 @@ Instead of writing, "I am hardworking," prove it with examples:
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Discuss with your counselor what education, experience, or training you should obtain so you are prepared to serve in a sales position.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This part is about looking ahead. Different sales roles require different preparation. Some entry-level retail roles provide training on the job. Other roles, such as technical sales or pharmaceutical sales, may require college coursework, industry knowledge, or certifications.
 

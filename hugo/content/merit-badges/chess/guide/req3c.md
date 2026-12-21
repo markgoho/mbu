@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req3d/"
 next_title: "Five Ways to Draw"
 ---
 
-{{< drg/requirement number="3c" >}}
-How each chess piece moves and captures, including: four rules of castling, en passant captures, pawn promotion, check, ways to get out of check, and checkmate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This is one of the most content-heavy requirements in the Chess merit badge. You need to understand how every piece moves, how it captures, and all the special rules that make chess so rich. Let's work through each one.
 

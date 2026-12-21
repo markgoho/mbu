@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req4c/"
 next_title: "Installing a Light Switch"
 ---
 
-{{< drg/requirement number="4b" >}}
-Replace an electrical cord or repair a plug or lamp socket.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A damaged cord or loose lamp socket is a common household problem, but it is not something to ignore. Frayed insulation, bent prongs, or a broken connection can create heat, sparks, or shock hazards.
 

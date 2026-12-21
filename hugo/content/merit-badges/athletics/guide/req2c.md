@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req3/"
 next_title: "Personal Training Program"
 ---
 
-{{< drg/requirement number="2c" >}}
-Describe the elements of a nutritious, balanced diet, and explain what you do to maintain a healthy diet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Food is fuel. Just like a car will not run well on the wrong type of gas, your body will not perform at its best without the right nutrients. A balanced diet gives you the energy to train, the building blocks to grow and repair muscle, and the vitamins and minerals to keep every system in your body running smoothly.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req3/"
 next_title: "Dating the Past"
 ---
 
-{{< drg/requirement number="2" >}}
-Describe the following steps of the archaeological process: site location, development of background research and a research design, site survey and fieldwork, artifact identification and examination, interpretation, preservation, and information sharing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Archaeology is not just digging holes and hoping to find something cool. It is a structured, step-by-step scientific process. Every archaeological project follows the same basic sequence, and each step builds on the one before it. Let's walk through each stage.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7e/"
 next_title: "How Stamps Are Made"
 ---
 
-{{< drg/requirement number="7d" >}}
-Research and report on a famous stamp-related personality or the history behind a particular stamp.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 This option is where stamp collecting becomes history research. You can follow the life of an important collector, printer, postal reformer, or designer, or you can trace the story of one famous stamp issue.
 

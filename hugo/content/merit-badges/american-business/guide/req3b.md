@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req3c/"
 next_title: "Business Ethics"
 ---
 
-{{< drg/requirement number="3b" >}}
-Describe to your counselor green marketing and sustainable business practices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ## What Is Green Marketing?
 

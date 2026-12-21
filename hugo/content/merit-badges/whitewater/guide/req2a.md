@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req2b/"
 next_title: "How Whitewater Waves Form"
 ---
 
-{{< drg/requirement number="2a" >}}
-Demonstrate understanding of the following river features by drawing lines to show the flow of water: upstream V, downstream V, riffle, eddy with an eddy line, ledge, river bend, shallows, current at different depths, drop, horizon line, and hydraulic.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Reading whitewater is like reading a moving map. The shapes on the surface tell you where the current accelerates, where it slows, where the bottom is shallow, and where the consequences get more serious. If you can sketch the flow lines correctly, you are proving that you understand what the water is doing before your boat reaches it.
 

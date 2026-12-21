@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req7/"
 next_title: "Songs & Calls"
 ---
 
-{{< drg/requirement number="6" >}}
-Describe to your counselor how certain orders of birds are uniquely adapted to a specific habitat. In your description, include characteristics such as the size and shape of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers four types of physical adaptations that help birds thrive in their habitats:
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req4b/"
 next_title: "Tape and Pencil Method"
 ---
 
-{{< drg/requirement number="4a" >}}
-Make both rolled and plain impressions. Make these on an 8-by-8-inch fingerprint identification card, available from your local police department or your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This requirement is straightforward but important: you're going to create a real, official fingerprint record just like the ones that go into law enforcement databases. You'll make both rolled and plain impressions, which are the two standard ways fingerprints are recorded. Let's learn the process.
 

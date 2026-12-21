@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req8a/"
 next_title: "Interview a Game Developer"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You only need to complete **one** of these two options. Both are about learning from real people, but they give you different kinds of insight.
 

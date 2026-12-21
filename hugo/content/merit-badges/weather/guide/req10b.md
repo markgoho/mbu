@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req11/"
 next_title: "Teach Weather Safety"
 ---
 
-{{< drg/requirement number="10b" >}}
-Visit a National Weather Service office or talk with a local radio or television weathercaster, private meteorologist, local agricultural extension service officer, or university meteorology instructor. Find out what type of weather is most dangerous or damaging to your community. Determine how severe weather and flood warnings reach the homes in your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
 This option is about local knowledge. Weather is never completely generic. A mountain town, farming region, coastline, desert city, and river valley can all face very different hazards. By talking with a weather professional, you learn what matters most where you live and how warnings actually reach the people who need them.
 

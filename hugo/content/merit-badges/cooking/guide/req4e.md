@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4f/"
 next_title: "Evaluate & Reflect"
 ---
 
-{{< drg/requirement number="4e" >}}
-Time your cooking to have each meal ready to serve at the proper time. Have an adult verify the preparation of the meal to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 You learned the theory of meal timing in [Req 3c](/merit-badges/cooking/guide/req3c/). Now you are putting it into practice. This requirement asks you to demonstrate that you can manage your time in the kitchen — getting every component of a meal ready to serve together, at the time you planned.
 

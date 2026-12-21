@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req4/"
 next_title: "First Aid & Survival Kits"
 ---
 
-{{< drg/requirement number="3" >}}
-Avoiding Panic: Describe ways to avoid panic and to maintain a high level of morale when lost, and explain why this is important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Panic kills faster than cold, thirst, or hunger. A panicked person makes reckless decisions—they wander deeper into the wilderness instead of staying put, they waste energy on activities that don't help, they become unable to think clearly. Survivors of wilderness emergencies consistently credit staying calm and maintaining morale as the reason they made it out alive.
 

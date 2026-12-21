@@ -9,17 +9,11 @@ next: "/merit-badges/camping/guide/req8b/"
 next_title: "Stove Types"
 ---
 
-{{< drg/requirement number="8a" >}}
-Explain the safety procedures for:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
-{{< drg/requirement number="8a1" >}}
-Using a propane or butane/propane stove
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a1" />}}
 
-{{< drg/requirement number="8a2" >}}
-Using a liquid fuel stove
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a2" />}}
 
 {{< drg/requirement number="8a3" >}}
 Proper storage of extra fuel.

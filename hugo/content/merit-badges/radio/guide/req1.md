@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="1" >}}
-Radio Safety. Explain the safety precautions for working with radio gear, including:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Radio equipment runs on electricity, connects to outdoor antennas, and increasingly uses lithium-ion batteries — three things that can hurt you if handled carelessly. Before you build your first circuit or raise your first antenna, you need to understand the hazards and how to manage them. This requirement covers grounding, electrical burns, and battery safety.
 

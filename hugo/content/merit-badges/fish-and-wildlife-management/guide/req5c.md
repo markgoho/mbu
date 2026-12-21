@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req5d/"
 next_title: "Wildlife Blind"
 ---
 
-{{< drg/requirement number="5c" >}}
-Develop and implement a fishery improvement project or a backyard wildlife habitat improvement project. Share the results with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This option gives you the most flexibility of the four — and the highest potential for lasting impact. You're not just observing wildlife or building structures for them. You're diagnosing a real habitat problem, designing a solution, carrying it out, and evaluating what happened. That's exactly what professional habitat managers do, scaled down to something you can accomplish with the resources available to you.
 

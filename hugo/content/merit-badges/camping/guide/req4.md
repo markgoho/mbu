@@ -9,13 +9,9 @@ next: "/merit-badges/camping/guide/req5a/"
 next_title: "Camping Clothing"
 ---
 
-{{< drg/requirement number="4a" >}}
-Make a duty roster showing how your patrol is organized for an actual overnight campout. List assignments for each member.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
-{{< drg/requirement number="4b" >}}
-Help a Scout patrol or a Webelos Scout unit in your area prepare for an actual campout, including creating the duty roster, menu planning, equipment needs, general planning, and setting up camp.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Camping is a team effort. The patrol method — where a small group works together with shared responsibilities — is what makes Scout camping run smoothly. A duty roster is the tool that makes sure everyone knows their role and no task falls through the cracks.
 

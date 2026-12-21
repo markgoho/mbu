@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req6/"
 next_title: "Plan Your Invention"
 ---
 
-{{< drg/requirement number="5" >}}
-Choose a commercially available product that you have used on an overnight camping trip with your troop. Make recommendations for improving the product, and make a sketch that shows your recommendations. Discuss your recommendations with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement turns you from observer to improver. Instead of inventing from scratch, you start with a real camping product and ask a powerful inventor question: **What is the weak point?** The answer might be comfort, weight, durability, ease of use, weather resistance, setup time, storage, or safety.
 

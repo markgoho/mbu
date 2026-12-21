@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-If regulations and health concerns permit, clean and cook a fish you have caught. If you are unable to catch a fish for eating, acquire a fish, clean the fish you acquired, and cook the fish you acquired. Note: It is not required that you eat the fish.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 This final requirement connects fishing to responsibility. If a fish is going to become food, the angler should handle it lawfully, humanely, and cleanly. If local advisories, seasons, or regulations make that a bad idea, the requirement wisely allows you to work with an acquired fish instead.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req2d/"
 next_title: "Compare Research Methods"
 ---
 
-{{< drg/requirement number="2c" >}}
-Using a daily planner, show your counselor how you keep track of assignments and activities, and discuss how you manage your time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A planner is one of the simplest tools in this badge, but it may be one of the most powerful. Many school problems are not caused by lack of ability. They are caused by forgotten deadlines, rushed work, crowded schedules, and the feeling that everything is due at once.
 

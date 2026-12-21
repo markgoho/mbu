@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req7/"
 next_title: "Professional Engineer Registration"
 ---
 
-{{< drg/requirement number="6g" >}}
-Building an Engineering Project. Enter a project in a science or engineering fair or similar competition. (This requirement may be met by participation on an engineering competition project team.) Discuss with your counselor what your project demonstrates, the kinds of questions visitors to the fair asked you, and how well you were able to answer their questions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6g" />}}
 
 Science and engineering fairs are where you stop learning about engineering and start *doing* engineering. You identify a problem, design a solution, build it, test it, and then explain your work to judges and visitors. It is the same process professional engineers follow — just scaled to your level.
 

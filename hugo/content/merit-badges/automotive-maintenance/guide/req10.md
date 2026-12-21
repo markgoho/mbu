@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req11/"
 next_title: "Choose Two Projects"
 ---
 
-{{< drg/requirement number="10a" >}}
-Explain the brake system (including antilock systems) and how it operates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
 ## Requirement 10a: Brake Operation & ABS
 
@@ -47,9 +45,7 @@ When ABS activates, do not lift your foot off the brake pedal. Press and hold fi
 
 ---
 
-{{< drg/requirement number="10b" >}}
-Explain the differences between disc and drum brake systems.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
 ## Requirement 10b: Disc vs. Drum Brake Systems
 
@@ -86,9 +82,7 @@ The front brakes do the majority of the stopping work because when you brake, th
 
 ---
 
-{{< drg/requirement number="10c" >}}
-Demonstrate how to check the condition of a vehicle's brake system. After checking, make recommendations for repairs (if necessary).
-{{< /drg/requirement >}}
+{{< drg/requirement number="10c" />}}
 
 ## Requirement 10c: Brake System Inspection
 

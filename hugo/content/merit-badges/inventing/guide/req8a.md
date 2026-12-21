@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req8b/"
 next_title: "Visit an Inventing Exhibit"
 ---
 
-{{< drg/requirement number="8a" >}}
-Participate with a club or team (robotics team, science club, or engineering club) that builds a useful item. Share your experience with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Inventing is often pictured as one person alone at a workbench, but many real inventions come from teams. A robotics club, science club, engineering team, or maker group can show you how ideas improve when several people bring different skills to the same problem.
 

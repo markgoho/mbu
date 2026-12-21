@@ -10,17 +10,13 @@ next: "/merit-badges/small-boat-sailing/guide/req5/"
 next_title: "Read the Wind"
 ---
 
-{{< drg/requirement number="4" >}}
-Before going afloat, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is the pre-launch discipline of sailing. It covers the safety system Scouting expects, the local rules that keep boats from colliding, the weather judgment that keeps a fun day from becoming an emergency, the float plan someone on shore depends on, and the clothing and gear that keep you working well on the water.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Discuss the nine points of the Scouting America Safety Afloat plan.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This is the full policy framework behind safe sailing. You already saw the nine points in [Req 1](/merit-badges/small-boat-sailing/guide/req1/). Here, the goal is to discuss them confidently before the boat ever leaves shore.
 
@@ -49,9 +45,7 @@ This is the full policy framework behind safe sailing. You already saw the nine 
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain the rules of the road in general and any specific rules or laws that apply to your area or state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The rules of the road are the shared system boaters use to avoid confusion and collision. They cover who gives way, how to behave in channels and traffic areas, and how to operate legally on the waters where you sail.
 
@@ -73,9 +67,7 @@ If your counselor asks how you would learn the local rules, say you would check 
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Explain how water conditions, the hazards of weather, and heavy winds can affect both safety and performance in sailing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Sailing performance and sailing safety are tied together. The same wind that makes the boat move also decides how hard the boat heels, how quickly the sails load up, and how much recovery time you have when something goes wrong.
 
@@ -97,9 +89,7 @@ Do not confuse “the boat is still moving” with “the situation is under con
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Discuss the warning signs of inclement weather and what to do should heavy winds develop or a storm approach.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 The key skill here is early recognition. Good sailors notice the day changing before the storm is overhead.
 
@@ -130,9 +120,7 @@ If heavy winds build or a storm approaches, shorten the problem immediately. Hea
 
 ## Requirement 4e
 
-{{< drg/requirement number="4e" >}}
-Prepare a typical float plan.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 A float plan is the message you leave with someone on shore so they know where you are, what boat you are using, when you expect to return, and what to do if you do not check in.
 
@@ -157,9 +145,7 @@ A float plan is not paperwork for its own sake. It is what helps people start th
 
 ## Requirement 4f
 
-{{< drg/requirement number="4f" >}}
-Discuss the proper clothing, footwear, and personal gear required for small-boat sailing in warm weather and in cool weather. Explain how choosing the proper clothing, footwear, and personal gear will help keep you comfortable and safe while sailing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 Sailing clothing is about function first. You need gear that helps you move, stay warm enough or cool enough, grip wet surfaces, and avoid preventable problems like sunburn or cold stress.
 

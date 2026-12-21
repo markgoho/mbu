@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req8b/"
 next_title: "Strains, Tears & Tendons"
 ---
 
-{{< drg/requirement number="8a" >}}
-Explain the similarities and differences in a strain, a muscle tear, a tendon rupture, a sprain, a dislocation, a simple fracture, and a compound fracture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Every hike, climb, and game of capture-the-flag carries a chance of injuring a muscle, tendon, or bone. Being able to distinguish between these injury types — and knowing why it matters — is the foundation of Requirement 8. This page focuses purely on understanding what these injuries are, before you move into treatment and splinting.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req6/"
 next_title: "Plan an Expedition That Works"
 ---
 
-{{< drg/requirement number="5b" >}}
-With permission and approval, visit either in person or via the internet a science lab, astronomical observatory, medical research facility, or similar site. Learn what exploration is done in this facility.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This option gives you a close-up view of where exploration work actually happens. A research facility may not have the drama of a summit camp or a research ship, but it is often where raw observations turn into knowledge.
 

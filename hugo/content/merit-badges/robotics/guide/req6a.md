@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req6b/"
 next_title: "Compare Youth Leagues"
 ---
 
-{{< drg/requirement number="6a" >}}
-Attend a robotics competition and report to your counselor what you saw and learned about the competition and how teams are organized and managed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A robotics competition is one of the fastest ways to understand how real engineering teams work under pressure. You see more than machines. You see planning, teamwork, deadlines, repairs, scouting, strategy, judging, and communication all happening at once.
 

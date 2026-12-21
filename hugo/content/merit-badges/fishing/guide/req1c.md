@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req1d/"
 next_title: "Core Fishing Safety Practices"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain how to remove a barbed hook that is lodged in someone's arm.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A barbed hook is designed not to back out easily. That is great when you are fighting a fish, but terrible when the hook is in a person's arm. This is one of the most memorable fishing safety topics because it feels very specific, very real, and very important.
 

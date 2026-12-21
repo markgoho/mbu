@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req8/"
 next_title: "Career Opportunities"
 ---
 
-{{< drg/requirement number="7d" >}}
-Make a freshwater aquarium. Include at least four species of native plants and four species of animal life, such as whirligig beetles, freshwater shrimp, tadpoles, water snails, and golden shiners. After 60 days of observation, discuss with your counselor the life cycles, food chains, and management needs you have recognized. Before completing this requirement, check local laws on releasing these organisms back into the wild, and follow your counselor's direction in disposing of these organisms humanely and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 Most aquariums are displays — you observe what happens. A native freshwater aquarium is an experiment. You're creating a miniature ecosystem, stocking it with organisms that interact as they would in a real pond or stream, and watching 60 days of ecological relationships unfold in a glass box. Every food chain, every competition for territory, every life cycle you witness is the same dynamic that a fisheries manager sees at lake scale. The difference is that you can watch it from 12 inches away.
 

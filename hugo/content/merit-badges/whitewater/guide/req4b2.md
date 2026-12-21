@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4c/"
 next_title: "Solo Kayak Control"
 ---
 
-{{< drg/requirement number="4b2" >}}
-Demonstrate a high brace, low brace, and righting pry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b2" />}}
 
 A solo canoe can feel lively, which is part of the fun and part of the challenge. Braces let you recover when the hull starts tipping too far. On whitewater later, that can be the difference between a quick recovery and an unnecessary swim.
 

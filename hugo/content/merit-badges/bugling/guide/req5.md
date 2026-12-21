@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req6/"
 next_title: "Three Months of Service"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain how to care for, clean, and maintain a bugle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A well-maintained bugle sounds better, plays easier, and lasts for decades. Taking care of your instrument is part of being a responsible bugler — just like keeping your gear in order is part of being a good Scout.
 

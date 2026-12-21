@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req4/"
 next_title: "Catalogs and Condition"
 ---
 
-{{< drg/requirement number="3" >}}
-Show at least ONE example of each of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This page is your stamp collector's vocabulary lab. You are not just memorizing words — you are learning to look at a stamp or envelope and notice the clues that collectors use to describe it correctly.
 
@@ -24,9 +22,7 @@ Bring real examples whenever you can. A real stamp, envelope, booklet pane, or p
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Perforated and imperforate stamps
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A **perforated stamp** has small holes punched between stamps so they can be separated neatly. An **imperforate stamp** was issued without those holes. Early stamps were often cut apart with scissors, so seeing whether a stamp has perforations is one of the fastest ways to classify it.
 
@@ -42,9 +38,7 @@ Look at the stamp's edges. Tiny even holes usually mean perforated. Smooth cut e
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Mint and used stamps
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A **mint stamp** has never been postally used. If it still has original gum on the back with no hinge disturbance, collectors may call it **mint never hinged (MNH)**. A **used stamp** has been canceled or otherwise shows postal use.
 
@@ -57,9 +51,7 @@ This difference matters because mint and used examples often have different valu
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Sheet, booklet, and coil stamps
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A **sheet stamp** comes from a large flat sheet sold in panes. A **booklet stamp** is cut and packaged in a booklet or folded pane for convenience. A **coil stamp** comes in a long roll, often used in vending machines or by businesses that mail a lot.
 
@@ -71,9 +63,7 @@ You can often tell them apart by the way the edges are perforated, by spacing, o
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Numbers on plate block, booklet, coil, or marginal markings
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Collectors pay attention to numbers and markings printed in the margin around stamps. A **plate block** includes part of the sheet margin with the plate number that identifies the printing plate. Booklets, coils, and other formats may have counting numbers, position numbers, or markings that help identify how the stamp was produced.
 
@@ -85,9 +75,7 @@ These details are useful because they prove where on the sheet the stamp came fr
 
 ## Requirement 3e
 
-{{< drg/requirement number="3e" >}}
-Overprint and surcharge
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 An **overprint** is extra text or a symbol printed on a stamp after the original design was made. A **surcharge** is an overprint that changes the stamp's value. Postal services use overprints for new governments, special purposes, emergencies, or rate changes.
 
@@ -103,9 +91,7 @@ If you show an example, point out what was added later. The added printing is th
 
 ## Requirement 3f
 
-{{< drg/requirement number="3f" >}}
-Metered mail
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 **Metered mail** uses a postage meter imprint instead of an adhesive stamp. Businesses, schools, and offices often use it for large amounts of outgoing mail. The printed mark shows postage paid, and it may include a town, date, slogan, or permit information.
 
@@ -122,9 +108,7 @@ This is a good example to collect from everyday envelopes at home because metere
 
 ## Requirement 3g
 
-{{< drg/requirement number="3g" >}}
-Definitive, commemorative, semipostal, and airmail stamps
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 These four categories tell you what job a stamp was made to do.
 
@@ -153,9 +137,7 @@ If you show examples, explain what features helped you sort them into these cate
 
 ## Requirement 3h
 
-{{< drg/requirement number="3h" >}}
-Cancellation and postmark
-{{< /drg/requirement >}}
+{{< drg/requirement number="3h" />}}
 
 A **cancellation** is the mark that prevents a stamp from being reused. A **postmark** usually includes the place and date where the item entered the mail. Sometimes the two are part of the same marking, but collectors still talk about their different purposes.
 
@@ -167,9 +149,7 @@ If you have a used stamp on cover, point out where the date and location appear 
 
 ## Requirement 3i
 
-{{< drg/requirement number="3i" >}}
-First day cover
-{{< /drg/requirement >}}
+{{< drg/requirement number="3i" />}}
 
 A **first day cover** is an envelope bearing a stamp canceled on the stamp's first official day of sale. Many first day covers also include a cachet related to the stamp's theme. Collectors like them because they tie together the stamp, the envelope, the cancellation, and the event.
 
@@ -181,9 +161,7 @@ The envelope itself is part of the collectible, so keep it flat and protected.
 
 ## Requirement 3j
 
-{{< drg/requirement number="3j" >}}
-Postal stationery (aerogramme, stamped envelope, and postal card)
-{{< /drg/requirement >}}
+{{< drg/requirement number="3j" />}}
 
 **Postal stationery** is mail material with postage already printed or embossed into it. An **aerogramme** is a lightweight folded letter sheet for airmail. A **stamped envelope** is an envelope with a stamp design already on it. A **postal card** is like a postcard with postage already included.
 

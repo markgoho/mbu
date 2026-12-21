@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req2b/"
 next_title: "How Potters"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain the properties and ingredients of a good clay body for the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 This requirement covers two different pottery jobs, and they do not ask the clay to behave the same way:
 

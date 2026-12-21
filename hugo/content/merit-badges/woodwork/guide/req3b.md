@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req4/"
 next_title: "Build with Basic Tools"
 ---
 
-{{< drg/requirement number="3b" >}}
-Sharpen correctly the cutting edges of two different tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A sharp tool cuts cleanly, requires less effort, and is actually safer to use than a dull one. Sharpening is a skill that every woodworker must learn, and once you get the feel for it, you will find it surprisingly satisfying.
 

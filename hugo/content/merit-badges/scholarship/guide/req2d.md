@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req3/"
 next_title: "Character, Leadership, and Service"
 ---
 
-{{< drg/requirement number="2d" >}}
-Discuss the advantages and disadvantages of the different methods of research available to you for school assignments, such as the library, books and periodicals, and the internet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Research is not just about finding information fast. It is about finding information you can trust, understand, and use well. Different tools are better for different jobs. A library and a search engine do not work the same way, and neither of them should be treated as magic.
 

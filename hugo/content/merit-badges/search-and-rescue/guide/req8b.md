@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8b" >}}
-Explore how you could use knowledge and skills from this merit badge to serve as a volunteer on a disaster relief team, a wilderness rescue team, or a ski patrol. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Not every SAR path begins with a full-time job. Many communities rely on volunteers who build skill gradually through training, exercises, and service. This option is about seeing how the badge could become the beginning of that path.
 

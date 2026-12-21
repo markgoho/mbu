@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/req1b/"
 next_title: "History of Animation"
 ---
 
-{{< drg/requirement number="1a" >}}
-In your own words, describe to your counselor what animation is.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ## The Core Idea
 

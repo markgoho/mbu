@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req1b/"
 next_title: "First Aid for Athletes"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter during athletics activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you step onto any field, court, track, or pool deck, you need to know what can go wrong — and how to keep it from happening. The best athletes do not just train hard. They train smart, which means understanding the risks of their sport and preparing for them.
 

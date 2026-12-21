@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req2b/"
 next_title: "Wing Feathers"
 ---
 
-{{< drg/requirement number="2a" >}}
-Sketch or trace a perched bird and then label 15 different parts of the bird.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Knowing the parts of a bird is like knowing the positions on a soccer field — it gives you a shared language to describe what you see. When you spot a bird and want to identify it or describe it to someone else, you need to know whether that flash of color was on the bird's **crown**, its **nape**, or its **rump**. This requirement builds that vocabulary.
 

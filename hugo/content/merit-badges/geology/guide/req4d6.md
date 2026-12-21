@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d6a/"
 next_title: "Museum Fossil Visit"
 ---
 
-{{< drg/requirement number="4d6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d6" />}}
 
 You must choose exactly one final path:
 

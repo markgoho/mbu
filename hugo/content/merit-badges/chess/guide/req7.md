@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is the capstone requirement — where you take everything you have learned and put it into practice. You choose **one** of three options:
 
@@ -21,9 +19,7 @@ This is the capstone requirement — where you take everything you have learned 
 
 ## Option A: Play Three Games
 
-{{< drg/requirement number="7a" >}}
-Play at least three games of chess with other Scouts and/or your counselor. Replay the games from your score sheets and discuss with your counselor how you might have played each game differently.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This is the most accessible option. You play at least three recorded games and then analyze them with your counselor.
 
@@ -47,9 +43,7 @@ If you played your games online (with your counselor's approval), you can use th
 
 ## Option B: Play in a Tournament
 
-{{< drg/requirement number="7b" >}}
-Play in a scholastic (youth) chess tournament and use your score sheets from that tournament to replay your games with your counselor. Discuss with your counselor how you might have played each game differently.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This option takes things to the next level. A real tournament gives you the experience of tournament pairings, time controls, and the atmosphere of competitive play — all concepts you studied in [Req 6](/merit-badges/chess/guide/req6/).
 
@@ -81,9 +75,7 @@ First tournaments can feel intimidating. Here is how to handle it:
 
 ## Option C: Organize a Tournament
 
-{{< drg/requirement number="7c" >}}
-Organize and run a chess tournament with at least four players, plus you. Have each competitor play at least two games.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This option develops leadership and organizational skills. You are not just a player — you are the tournament director.
 

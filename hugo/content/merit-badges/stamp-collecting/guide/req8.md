@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8a/"
 next_title: "250 Stamps From 15 Countries"
 ---
 
-{{< drg/requirement number="8" >}}
-Mount and show, in a purchased or homemade album, ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly one option from this requirement. This is your final big collection project, so choose the one that best matches the stamps you can realistically gather and the story you want your album to tell.
 

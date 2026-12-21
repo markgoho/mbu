@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req5/"
 next_title: "Caring for Your Bugle"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain when each of the calls in requirement 3 is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Knowing how to play a bugle call is one thing. Knowing *when* and *why* it is sounded is what separates a musician from a bugler. Every call has a specific purpose, a specific time, and often a specific protocol that goes with it.
 

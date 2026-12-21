@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req4b/"
 next_title: "What Would You Do?"
 ---
 
-{{< drg/requirement number="4a" >}}
-Research ethical concerns and responsible use in AI, including bias, privacy, and AI decision-making.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Up to this point, we have explored what AI is, where it shows up, and how it works. Now comes arguably the most important topic of the entire merit badge: **ethics**. Technology is a tool, and like any tool, it can be used well or used poorly. Understanding the ethical challenges of AI is what separates someone who just uses technology from someone who uses it responsibly.
 

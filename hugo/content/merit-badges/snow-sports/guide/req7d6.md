@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d7/"
 next_title: "Benefits of Snowshoeing"
 ---
 
-{{< drg/requirement number="7d6" >}}
-Describe areas that are best for snowshoeing. Discuss some advantages and dangers of backcountry snowshoeing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d6" />}}
 
 ## Best Areas for Snowshoeing
 

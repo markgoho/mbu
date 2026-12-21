@@ -10,17 +10,13 @@ next: "/merit-badges/nature/guide/req4f/"
 next_title: "Shells, Mollusks, and Crustaceans"
 ---
 
-{{< drg/requirement number="4e" >}}
-Fish. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Fish are harder to study than many land animals because much of their world is hidden under the surface. This option asks you to connect identification with feeding ecology.
 
 ## Requirement 4e1
 
-{{< drg/requirement number="4e1" >}}
-Identify two species of fish native to your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e1" />}}
 
 Look for native species in the lakes, ponds, streams, rivers, or coastal waters near you. Pay attention to body shape, fin placement, mouth shape, color pattern, and habitat. A fish that stays near the bottom may look very different from one built for open-water swimming.
 

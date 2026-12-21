@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain to your counselor, either verbally or in a written report, five career possibilities in the textile industry. Tell about two positions that interest you the most and the education, cost of training and specific duties those positions require.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Many Scouts hear "textiles" and think only about fashion design. The industry is much bigger than that. Textile work includes chemistry, machinery, safety gear, sports equipment, interiors, manufacturing, testing, sales, sourcing, sustainability, and research.
 

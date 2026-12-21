@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a/"
 next_title: "Agronomy Overview"
 ---
 
-{{< drg/requirement number="8" >}}
-Choose ONE of the following options and complete each requirement:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is the capstone of the badge. You will pick one branch and follow it all the way through. Each branch gives you a different kind of plant-science experience, so choose the one that best fits your interests, your location, and the time you have available.
 

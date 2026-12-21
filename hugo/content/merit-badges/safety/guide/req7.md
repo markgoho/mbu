@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req8/"
 next_title: "Safer Ways to Travel"
 ---
 
-{{< drg/requirement number="7" >}}
-Online Safety. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Online safety is real-world safety. A stolen password can drain money. A fake message can steal an account. A shared photo can damage trust, reputation, and mental health. This requirement uses an inherited-action structure because each topic asks you to discuss how a different kind of digital risk works and how to lower it.
 

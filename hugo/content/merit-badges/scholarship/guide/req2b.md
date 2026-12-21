@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req2c/"
 next_title: "Use a Planner Well"
 ---
 
-{{< drg/requirement number="2b" >}}
-With your counselor's and your parent or guardian's approval, interview two professionals (other than teachers or other professionals at your school) with established careers. Find out where they were educated, what training they received, and how their education and training have helped prepare them for the career they have chosen. Find out how they continue to educate themselves. Discuss what you find out with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This requirement helps you see education as something that keeps going long after graduation. Adults in established careers often have very different paths. One may have a college degree. Another may have technical certifications, military training, apprenticeships, or years of on-the-job learning. Both can teach you something useful.
 

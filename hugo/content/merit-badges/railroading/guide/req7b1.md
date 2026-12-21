@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7b2/"
 next_title: "Ride a Historic Railroad"
 ---
 
-{{< drg/requirement number="7b1" >}}
-Visit a railroad museum, historical display, or a prototype railroad sponsored public event. With permission, photograph, digitally record, or sketch items of interest. Explain what you saw and describe your photos, sketches, or video.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b1" />}}
 
 This requirement gets you out to a real place where railroad history is preserved, displayed, or celebrated. Your job is to observe carefully, document what you find interesting, and be able to talk about it with your counselor.
 

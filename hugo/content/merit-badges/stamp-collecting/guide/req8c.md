@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8d/"
 next_title: "A Thematic Collection"
 ---
 
-{{< drg/requirement number="8c" >}}
-A collection of 100 or more different stamps from either one country or a group of closely related countries
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 This option trades breadth for depth. Instead of sampling many places, you focus on one country or a connected region and learn to notice changes across time, design, and postal history.
 

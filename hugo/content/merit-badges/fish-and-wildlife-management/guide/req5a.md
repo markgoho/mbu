@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req5b/"
 next_title: "Bird Feeders"
 ---
 
-{{< drg/requirement number="5a" >}}
-Construct, erect, and check regularly at least two artificial nest boxes (wood duck, bluebird, squirrel, etc.) and keep written records for one nesting season.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 The Eastern bluebird nearly disappeared from most of the eastern United States by the 1970s — outcompeted for natural tree cavities by starlings and house sparrows that European settlers had introduced. What brought them back? Nest boxes. Thousands of volunteers installed millions of boxes along "bluebird trails," and populations rebounded dramatically. What you're about to do has a direct and documented track record of working. That's not a metaphor — it's measurable, repeatable conservation.
 

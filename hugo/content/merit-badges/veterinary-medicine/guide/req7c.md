@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7d/"
 next_title: "What Might Surprise You"
 ---
 
-{{< drg/requirement number="7c" >}}
-What would be the biggest challenges in doing this job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Every veterinary field has hard parts. If you can describe them honestly, you understand the career much better than someone who only sees the exciting moments.
 

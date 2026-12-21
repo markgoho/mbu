@@ -9,13 +9,9 @@ next: "/merit-badges/citizenship-in-the-community/guide/req4/"
 next_title: "Investigating a Community Issue"
 ---
 
-{{< drg/requirement number="3a" >}}
-Attend an in-person meeting of your city, town, or county council or school board, local court session; OR another state or local governmental meeting approved in advance by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Choose one of the issues discussed at the meeting where a difference of opinions was expressed, and explain to your counselor why you agree with one opinion more than you do another one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ## Requirement 3a: Attend a Government Meeting
 

@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req3a/"
 next_title: "Reinforcement Materials"
 ---
 
-{{< drg/requirement number="2b" >}}
-Compare the similarities and differences between composites and wood, aluminum, copper, and steel. Describe the physical, electrical, mechanical, corrosive, flammability, cost, and other such properties. For each of these raw materials, give one example of how it can be shaped and used for a specific application.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Engineers choose materials the way a chef chooses ingredients — each one has strengths, weaknesses, and a price tag. Understanding how composites compare to wood, aluminum, copper, and steel will help you see why composites replace traditional materials in some applications and why they do not in others.
 

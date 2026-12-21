@@ -9,13 +9,9 @@ next: "/merit-badges/fire-safety/guide/req4/"
 next_title: "Fire Origins"
 ---
 
- {{< drg/requirement number="3c" >}}
-Identify the most frequent causes of burn injuries and how to prevent them.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="3c" />}}
 
- {{< drg/requirement number="3d" >}}
-Review the prevention of, symptoms and signs of, and treatment of airway burns and carbon monoxide (CO) poisoning.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="3d" />}}
 
 Burns come from many sources, not just direct contact with flames. And carbon monoxide—a gas you cannot see, smell, or taste—kills hundreds of Americans every year. Understanding both helps you stay safe and help others.
 

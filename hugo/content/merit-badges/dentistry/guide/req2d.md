@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req3/"
 next_title: "Visiting the Dentist"
 ---
 
-{{< drg/requirement number="2d" >}}
-Discuss how the use of tobacco products can negatively affect your oral health.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 When most people think about tobacco and health, they think about lungs. But your mouth is the first place tobacco touches — and the damage it does there is severe, visible, and sometimes deadly.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req2b/"
 next_title: "Healthy Habits"
 ---
 
-{{< drg/requirement number="2a" >}}
-Discuss the importance of having a physical examination each year. Discuss why overall health, immunizations, medications, allergies, and medical history are covered during an examination. Tell your counselor when you last underwent a physical examination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Think of an annual physical exam like a pre-flight check for an airplane. Before every flight, pilots walk around the plane and inspect everything — engines, tires, fuel, instruments. They do this even when the plane looks perfectly fine, because catching a small problem on the ground is much better than finding it at 30,000 feet. Your body works the same way. An annual physical catches issues early, when they are easiest to fix.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req2/"
 next_title: "Researching a Nation"
 ---
 
-{{< drg/requirement number="1" >}}
-Identify the different American Indian cultural areas. Explain what makes them each unique.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A kayak built for Arctic waters, a buffalo-hide tipi on the Plains, and a multistory pueblo in the Southwest did not appear by accident. Each one reflects a different environment, different materials, and different ways communities met daily needs. That is the heart of cultural areas: they help you compare how Native nations adapted to different places without pretending every nation was identical.
 

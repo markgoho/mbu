@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req3/"
 next_title: "Writing & Delivering a Speech"
 ---
 
-{{< drg/requirement number="2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement asks you to step into the spotlight. You will pick **one** of two options: presenting yourself creatively to your counselor, or building a persuasive sales pitch. Both options challenge you to organize your thoughts, create a visual aid, and deliver a confident presentation.
 
@@ -19,9 +17,7 @@ This requirement asks you to step into the spotlight. You will pick **one** of t
 
 ## Option A: Describe Yourself Creatively
 
-{{< drg/requirement number="2a" >}}
-Think of a creative way to describe yourself using, for example, a collage, short story or autobiography, drawing or series of photographs, or a song or skit. Using the aid you created, make a presentation to your counselor about yourself.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 This option is all about self-expression. You get to choose your medium — and there is no wrong answer. The key is that your presentation gives your counselor a real sense of who you are.
 
@@ -53,9 +49,7 @@ Creating the visual aid is only half the job. You also need to present it. Here 
 
 ## Option B: Persuasive Sales Talk
 
-{{< drg/requirement number="2b" >}}
-Choose a concept, product, or service in which you have great confidence. Build a sales plan based on its good points. Try to persuade the counselor to agree with, use, or buy your concept, product or service. After your sales talk, discuss with your counselor how persuasive you were.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This option challenges you to be persuasive. You will pick something you believe in and convince your counselor that it is worth their attention.
 

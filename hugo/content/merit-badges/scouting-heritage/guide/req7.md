@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req8/"
 next_title: "Interview Former Scouts"
 ---
 
-{{< drg/requirement number="7" >}}
-Reproduce the equipment for an old-time Scouting game such as those played at Brownsea Island. You may find one on your own (with your counselor's approval) or pick one from the Scouting Heritage merit badge pamphlet. Teach and play the game with other Scouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement has three parts: find a game, make the equipment, and teach and play it with other Scouts.
 

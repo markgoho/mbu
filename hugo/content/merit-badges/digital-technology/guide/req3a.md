@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req3b/"
 next_title: "Lossy vs. Lossless Compression"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain to your counselor how text, sound, and pictures are digitized for storage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Everything on your phone — every song, every photo, every text message — is stored as nothing more than long strings of ones and zeros. It seems impossible that two simple digits could capture the richness of a symphony or the detail of a photograph, but that is exactly what digitization does. Understanding how it works is one of the most fundamental concepts in all of computing.
 

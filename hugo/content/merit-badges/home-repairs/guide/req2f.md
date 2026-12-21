@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3/"
 next_title: "Shop and Structure Projects"
 ---
 
-{{< drg/requirement number="2f" >}}
-Replace a pane of glass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2f" />}}
 
 Broken glass changes the tone of a repair job immediately. What might look like a simple replacement becomes a safety-first project because sharp fragments, old glazing, and exposed window openings can all cause injuries if you rush.
 

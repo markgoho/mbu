@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4b/"
 next_title: "Mammal Signs and Tracks"
 ---
 
-{{< drg/requirement number="4a" >}}
-Birds. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This field starts with looking up and listening carefully. Then it asks you to make a small improvement to habitat and watch what happens over time.
 

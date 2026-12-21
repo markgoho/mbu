@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5f/"
 next_title: "Identification Marks"
 ---
 
-{{< drg/requirement number="5e" >}}
-List the national, state, or local association(s) related to or associated with your collection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Collector associations are the backbone of the hobby world. They publish research, set standards, host events, advocate for collectors' interests, and create communities where knowledge flows freely. Knowing which organizations exist for your hobby — and what they offer — connects you to a much larger world.
 

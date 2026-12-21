@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req12/"
 next_title: "Plan and Paddle a Real Trip"
 ---
 
-{{< drg/requirement number="11" >}}
-Explain and demonstrate the following to your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 Rescue skills are what keep a bad moment from becoming a crisis. The Whitewater pamphlet emphasizes a simple priority: people first, gear second. Boats and paddles can be replaced. People cannot.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4a/"
 next_title: "Choose the Mission"
 ---
 
-{{< drg/requirement number="4" >}}
-Design, Build, Program, Test. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is the heart of the Robotics merit badge. You are no longer just discussing robots. You are creating one project from start to finish.
 

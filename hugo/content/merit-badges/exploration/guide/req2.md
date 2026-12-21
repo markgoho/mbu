@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req3/"
 next_title: "Why Exploration Matters"
 ---
 
-{{< drg/requirement number="2" >}}
-History of Exploration. Discuss with your counselor the history of exploration. Select a field of study with a history of exploration to illustrate the importance of exploration in the development of that field (for example, aerospace, oil industry, paleontology, oceanography, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 The history of exploration is really the history of people pushing past the edge of what they knew. Sometimes they crossed oceans. Sometimes they descended into caves, drilled into ice, looked through stronger telescopes, or built tools that could detect things no human eye can see. Every time explorers asked a better question or reached a new place, the field they worked in changed.
 

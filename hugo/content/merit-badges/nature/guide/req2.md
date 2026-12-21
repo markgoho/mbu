@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req3/"
 next_title: "Food Chains in Action"
 ---
 
-{{< drg/requirement number="2" >}}
-Name three ways in which animals are important to plants. Name an animal that is protected in your state or region, and explain why it is at risk.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Plants may stay rooted in one place, but they are not on their own. Many depend on animals to move pollen, spread seeds, protect soil, or even recycle nutrients back into the ground.
 

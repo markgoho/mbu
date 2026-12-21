@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req7/"
 next_title: "Careers in Dentistry"
 ---
 
-{{< drg/requirement number="6" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement asks you to teach others about dental health. Pick **two** of the five options below. Each one challenges you to communicate what you have learned in a creative way — through models, art, analysis, writing, or illustration.
 
@@ -63,9 +61,7 @@ Practice your demonstration before presenting to your audience. Keep it to about
 
 ## Option b — Create a Prevention Poster
 
-{{< drg/requirement number="6b" >}}
-Make a poster on the prevention of dental disease. Show the importance of good oral health.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 A good prevention poster communicates a clear message visually. It should be eye-catching enough to make someone stop and read it.
 
@@ -100,9 +96,7 @@ Choose a focused message. "Take care of your teeth" is too vague. Instead, pick 
 
 ## Option c — Analyze Toothpaste Advertisements
 
-{{< drg/requirement number="6c" >}}
-Collect at least five advertisements for different toothpastes. List the claims that each one makes. Tell about the accuracy of the advertisements.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This option builds critical thinking skills. Toothpaste ads make a lot of claims — some backed by science, some stretched thin, and some that are technically true but misleading.
 
@@ -163,9 +157,7 @@ A feature story is longer and more engaging than a news article. It tells a stor
 
 ## Option e — Draw the Stages of Decay
 
-{{< drg/requirement number="6e" >}}
-Make drawings and write about the progress of dental decay. Describe the types of dental filling and treatments a dentist can use to repair dental decay problems.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 This option combines art and science. You will create a visual progression of how decay develops and then explain how dentists fix it at each stage.
 

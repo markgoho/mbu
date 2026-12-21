@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req7/"
 next_title: "Choose a Future Path"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers two linked ideas:
 
@@ -21,9 +19,7 @@ This requirement covers two linked ideas:
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Explain what succession is to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Succession is the natural process by which a habitat changes over time. Bare ground may become grassland. Grassland may become shrubland. Shrubland may become young forest, and young forest may later become mature forest. Not every place follows the exact same pattern, but the big idea is that communities of plants and animals shift as conditions change.
 
@@ -43,9 +39,7 @@ Some habitats that look “messy,” like weedy fields and shrubby edges, are ac
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Visit a natural area (forest, grassland, meadow, water feature) and explain what stage of succession (both plant and animal) the area is in. Talk about what community/succession stages may have been there before and what community/succession stages may replace what you see now. Discuss what disturbances or changes have taken place in the past to create this landscape and what changes may occur in the future to change the landscape further.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This is where the idea becomes real. You are acting like a field ecologist, using clues to reconstruct the past and predict possible futures.
 

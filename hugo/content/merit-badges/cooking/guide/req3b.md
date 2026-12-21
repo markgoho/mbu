@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req3c/"
 next_title: "Meal Timing"
 ---
 
-{{< drg/requirement number="3b" >}}
-Discuss the benefits of using a camp stove on an outing vs. a charcoal or wood fire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 When you cook outdoors, you have a choice: use a camp stove or build a fire. Both work, but they have very different advantages and tradeoffs. Understanding when to use each one makes you a more capable and responsible outdoor cook.
 

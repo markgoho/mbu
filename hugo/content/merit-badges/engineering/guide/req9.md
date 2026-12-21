@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Engineering is consistently ranked among the most rewarding career paths in the country — combining strong salaries, job security, and the satisfaction of building things that matter. But "engineer" is not one career; it is dozens of specialties, each with its own education path, work environment, and career trajectory. This requirement asks you to research one specific engineering career in depth.
 

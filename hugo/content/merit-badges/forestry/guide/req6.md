@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req6a/"
 next_title: "Hazard Tree Inventory"
 ---
 
-{{< drg/requirement number="6" >}}
-In your camp, local recreation area (park or equivalent), or neighborhood, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You choose exactly **one** hazard tree activity. Both options are about safety, but they teach slightly different skills.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5a/"
 next_title: "Collector Vocabulary"
 ---
 
-{{< drg/requirement number="4" >}}
-Demonstrate your knowledge of collecting and investing. Discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers three financial aspects of collecting:
 

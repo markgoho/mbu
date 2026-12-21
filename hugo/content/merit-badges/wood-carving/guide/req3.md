@@ -10,17 +10,13 @@ next: "/merit-badges/wood-carving/guide/req4/"
 next_title: "Practice the Basic Cuts"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about control. Before you can carve cleanly, you need to know what each tool is meant to do and how to keep its edge ready for work. A carver who understands tools can work more safely and with much less frustration.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Explain to your counselor, orally or in writing, the care and use of five types of tools that you may use in a carving project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 You do not need a giant toolkit to carve well, but you do need to know what each tool is for. Here are five common tool types you can discuss confidently with your counselor.
 
@@ -62,9 +58,7 @@ When your tool starts tearing fibers instead of slicing them cleanly, do not kee
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Tell your counselor how to care for and use several types of sharpening devices, then demonstrate that you know how to use these devices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Sharpening is one of the most important carving skills you can learn. A carver with ordinary talent and sharp tools often does better work than a talented carver using dull ones.
 

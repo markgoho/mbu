@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req4a/"
 next_title: "Boat Handling Skills"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly **one** path for this requirement. One path focuses on practical boat handling in a rowboat. The other focuses on joining a real competitive crew and racing as part of a team.
 

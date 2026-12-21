@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req1c/"
 next_title: "Totin"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries that could occur while woodworking, including splinters, scratches, cuts, severe bleeding, and shock. Tell what precautions must be taken to help prevent loss of eyesight or hearing, and explain why and when it is necessary to use a dust mask.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Knowing how to respond to injuries is just as important as knowing how to prevent them. In a woodworking shop, even small injuries need proper attention, and knowing how to handle a serious cut could save someone's life.
 

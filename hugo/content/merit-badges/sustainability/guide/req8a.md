@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req8b/"
 next_title: "Scout Values & Sustainability"
 ---
 
-{{< drg/requirement number="8" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 **Complete ALL of requirements 8a, 8b, and 8c.**
 
-{{< drg/requirement number="8a" >}}
-On a campout or other outdoor Scouting activity that you attend, make notes on the sustainability practices you and your fellow Scouts practice. Observe transportation, forestry, soil conservation, water resources, habitat, buildings, campsites, and sanitation. Share what you observed and learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 ## Sustainability in the Field
 

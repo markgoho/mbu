@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req7b/"
 next_title: "Whitewater Kayak Designs"
 ---
 
-{{< drg/requirement number="7a" >}}
-If completing this merit badge in a canoe, describe the various types of canoes used on moving water and how they differ in design, materials, and purpose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Whitewater canoes are built to turn, recover, and survive bumps better than typical flatwater canoes. Even so, not all moving-water canoes are meant for the same kind of river use.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3e/"
 next_title: "Fixing a Sagging Door or Gate"
 ---
 
-{{< drg/requirement number="3d" >}}
-Paint or varnish a piece of furniture, a door, or trim on a house.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 A bad paint job is easy to spot: drips, brush marks, missed edges, dust stuck in the finish, or a surface that starts peeling early. A good finish looks smooth because most of the work happened before the paint or varnish went on.
 

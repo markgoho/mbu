@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req3e/"
 next_title: "Computer Networks"
 ---
 
-{{< drg/requirement number="3d" >}}
-Discuss the similarities and differences between computers, mobile devices, and gaming consoles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 A laptop, a smartphone, and a PlayStation all have processors, memory, storage, and screens. They all run software. They all connect to the internet. So what actually makes them different? The answer lies in what each one is **designed to do best** — and the trade-offs that come with that focus.
 

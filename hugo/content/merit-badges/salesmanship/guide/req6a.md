@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req6b/"
 next_title: "Interview a Store Owner"
 ---
 
-{{< drg/requirement number="6a" >}}
-Interview a salesperson and learn the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This page follows an inherited-action pattern. The parent requirement tells you to interview a salesperson, and the numbered parts show what you should learn from that conversation. The goal is not to rush through the questions. The goal is to understand how a real person thinks about the work.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req1b/"
 next_title: "Mental, Emotional & Social Fitness"
 ---
 
-{{< drg/requirement number="1a" >}}
-Describe a person who is physically fit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 What does it mean to be physically fit? You might picture a professional athlete or a bodybuilder, but physical fitness is not about extremes. A physically fit person is someone whose body works well for the life they lead. They have the energy, strength, and endurance to handle daily activities and still have something left for fun, emergencies, and unexpected challenges.
 

@@ -10,17 +10,13 @@ next: "/merit-badges/soil-and-water-conservation/guide/req6/"
 next_title: "Water Pollution & Waste Treatment"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Water is always moving. In this requirement, you will connect the hydrologic cycle to real land-use questions: how water moves through soil, how vegetation changes runoff, and how forests, farms, rangelands, and industry affect usable water supplies.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Make a drawing to show the hydrologic cycle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 The **hydrologic cycle** is the continuous movement of water between the land, oceans, atmosphere, plants, and ground. In the pamphlet, it is described as water traveling from the sea through the air by means of clouds, and back to Earth again as precipitation.
 
@@ -42,9 +38,7 @@ A strong drawing should include these labeled parts:
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Demonstrate at least two of the following actions of water in relation to soil: percolation, capillary action, precipitation, evaporation, and transpiration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Pick two actions you can show clearly and safely. The easiest pair for many Scouts is **percolation** and **capillary action** because they are simple to demonstrate with cups, soil, water, and paper materials.
 
@@ -74,9 +68,7 @@ These are also good choices if you can show them clearly. For example, you might
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Explain how removal of vegetation will affect the way water runs off a watershed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Removing vegetation usually makes runoff faster, dirtier, and more damaging. Leaves and stems soften the impact of raindrops. Roots hold soil in place. Plant cover also helps water soak into the ground.
 
@@ -95,9 +87,7 @@ When vegetation is removed:
 
 ## Requirement 5d
 
-{{< drg/requirement number="5d" >}}
-Tell how uses of forest, range, and farmland affect usable water supply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Different land uses affect water in different ways.
 
@@ -119,9 +109,7 @@ Farmland can either protect or damage usable water supply depending on managemen
 
 ## Requirement 5e
 
-{{< drg/requirement number="5e" >}}
-Explain how industrial use affects water supply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Industry affects water supply in two main ways: **quantity** and **quality**. Some industries use huge amounts of water for cooling, washing, processing, or power generation. That can reduce what is available locally, especially in dry areas. Industry can also affect quality if wastewater, heat, or chemicals are not well controlled.
 

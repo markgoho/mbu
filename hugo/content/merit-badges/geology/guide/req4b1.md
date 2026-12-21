@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b2/"
 next_title: "Source, Trap, and Reservoir"
 ---
 
-{{< drg/requirement number="4b1" >}}
-List the top five Earth resources used to generate electricity in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1" />}}
 
 This requirement sounds simple, but it is more useful than it first appears. It reminds you that geology is tied directly to modern energy systems. Electricity does not come from a wall outlet by magic. It comes from fuels and materials that were formed in Earth systems and then extracted for human use.
 

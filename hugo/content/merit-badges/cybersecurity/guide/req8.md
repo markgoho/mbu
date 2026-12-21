@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req9/"
 next_title: "Careers"
 ---
 
-{{< drg/requirement number="8" >}}
-Cybersecurity Activities. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement takes everything you have learned and puts it into action. Choose one of the three options — learning about a competition, participating in one, or giving a presentation.
 
@@ -19,9 +17,7 @@ This requirement takes everything you have learned and puts it into action. Choo
 
 ### Option A: Learn About a Competition or Activity
 
-{{< drg/requirement number="8a" >}}
-Learn about a cybersecurity competition, camp, or other activity you could participate in (either now or in the future). Share what you learned with your counselor, including the type of activity, time commitment, and age of participants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 The cybersecurity community runs competitions and activities specifically designed for young people. Here are some of the most well-known:
 
@@ -57,9 +53,7 @@ Start with picoCTF's practice challenges at picoctf.org. They are free, availabl
 
 ### Option B: Participate in a Competition
 
-{{< drg/requirement number="8b" >}}
-Participate in a cybersecurity competition with members of your troop, school, or some other group approved by your counselor. Either design your own competition or use an existing platform.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 If you choose this option, you need to actually compete — either using an existing platform or creating your own challenge for your troop.
 
@@ -81,9 +75,7 @@ Professional cybersecurity experts regularly compete in CTF competitions to shar
 
 ### Option C: Give a Presentation
 
-{{< drg/requirement number="8c" >}}
-Give a presentation to your patrol, troop, or another group approved by your counselor, on a cybersecurity topic of your choice. Your presentation must include at least one demonstration and/or hands-on activity.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 This option develops your communication skills alongside your technical knowledge. A good presentation teaches others what you have learned.
 

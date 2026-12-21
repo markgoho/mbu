@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b3/"
 next_title: "Types of Nordic Skis"
 ---
 
-{{< drg/requirement number="7b2" >}}
-Explain the reasons for common rules, including no walking on ski trails, one-way ski direction, no pets, and no skiing on snowmobile trails.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b2" />}}
 
 Nordic trail rules exist to protect the trail surface, ensure everyone's safety, and keep the experience enjoyable. Each rule has a clear, practical reason behind it.
 

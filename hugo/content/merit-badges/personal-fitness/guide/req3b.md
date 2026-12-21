@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3c/"
 next_title: "Vaccinations"
 ---
 
-{{< drg/requirement number="3b" >}}
-Discuss what harmful substances you consciously avoid, and how these actions affect your risk factors now and in the future.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 One of the most important fitness decisions you make every day is what you choose *not* to put into your body. Avoiding harmful substances is not about following rules for the sake of rules — it is about protecting the body and brain you are still building.
 

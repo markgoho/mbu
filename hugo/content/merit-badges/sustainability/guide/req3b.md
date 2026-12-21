@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req3c/"
 next_title: "Reducing Food Waste"
 ---
 
-{{< drg/requirement number="3b" >}}
-Identify four factors that limit the availability of food in different regions of the world. Discuss how each factor influences the sustainability of worldwide food supplies. Share three ways individuals, families, or your community can create their own food sources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ## What Limits Food Availability?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req5/"
 next_title: "Water Treatment & Hydration"
 ---
 
-{{< drg/requirement number="4c" >}}
-Tell what factors are important in choosing a campsite.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 After a long day on the trail, choosing the right place to camp is one of the most important decisions you will make. A good campsite keeps you safe, comfortable, and minimizes your impact on the environment. A poor choice can mean a sleepless night — or a dangerous one.
 

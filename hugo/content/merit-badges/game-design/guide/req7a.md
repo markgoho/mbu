@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req7bc/"
 next_title: "Blind Test and Reflect"
 ---
 
-{{< drg/requirement number="7a" >}}
-Write an instruction sheet that includes all of the information needed to play the game. Clearly describe how to set up the game, play the game, and end the game. List the game objectives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A great game is not truly finished until new players can learn it. That is why instruction writing is a design skill, not just a writing task. If your players cannot set up the game, understand their options, or tell when the game ends, the design will fail even if the idea itself is strong.
 

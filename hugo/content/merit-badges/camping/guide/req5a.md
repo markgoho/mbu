@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req5b/"
 next_title: "Footwear"
 ---
 
-{{< drg/requirement number="5a" >}}
-Prepare a list of clothing you would need for overnight campouts in both warm and cold weather. Explain the term "layering."
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 What you wear while camping can make the difference between a great trip and a miserable one. The right clothing keeps you warm when it is cold, cool when it is hot, dry when it is wet, and protected from sun, insects, and brush. The wrong clothing — especially cotton — can actually put you in danger.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c5/"
 next_title: "Rare Plants"
 ---
 
-{{< drg/requirement number="8c4" >}}
-After gaining permission, collect, identify, press, mount, and label 10 different plants that are common in your area. Tell why voucher specimens are important for documentation of a field botanist's discoveries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c4" />}}
 
 A pressed plant specimen is more than a souvenir. It is a record of what was found, where it was found, and when it was collected. That is why botanists call well-documented specimens **voucher specimens**—they support later study and prove that an identification was made from a real plant.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req2/"
 next_title: "Strategy, Benefits & Etiquette"
 ---
 
-{{< drg/requirement number="1b" >}}
-Research a famous chess player and what accomplishments made him or her famous. Discuss with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Every generation has produced chess players whose brilliance, personality, or achievements reshaped the game. For this requirement, you will research one player in depth — but first, here is a guide to help you choose. These are some of the most influential players in chess history, along with what made each one stand out.
 

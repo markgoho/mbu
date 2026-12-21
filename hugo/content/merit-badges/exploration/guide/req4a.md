@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req4b/"
 next_title: "Study a Scientific Expedition"
 ---
 
-{{< drg/requirement number="4a" >}}
-Learn about a living explorer. Create a short report or presentation (verbal, written, or multimedia slide presentation) on this individual's objectives and the achievements of one of the explorer's expeditions. Share what you have learned with your counselor and unit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This option works best when you choose someone whose work is clear, specific, and recent enough that you can find interviews, articles, mission reports, or talks. You are not just making a biography. You are explaining what this person set out to do and what one expedition achieved.
 

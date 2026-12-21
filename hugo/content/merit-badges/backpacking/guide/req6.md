@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req7/"
 next_title: "Weather Preparedness"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers three navigation skills every backpacker must master:
 
@@ -21,9 +19,7 @@ This requirement covers three navigation skills every backpacker must master:
 
 ### Requirement 6a: Reading Topographic Maps
 
-{{< drg/requirement number="6a" >}}
-Demonstrate that you can read topographic maps.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A **topographic map** (or "topo map") uses contour lines to show the three-dimensional shape of the land on a flat piece of paper. Unlike a road map that just shows streets, a topo map reveals ridges, valleys, cliffs, lakes, and streams — everything you need to plan a route through the backcountry.
 
@@ -55,9 +51,7 @@ Practice reading topo maps at home before your trek. Print out the map for a loc
 
 ### Requirement 6b: Establishing Your Position
 
-{{< drg/requirement number="6b" >}}
-While on a trek, use a map and compass to establish your position on the ground at three different locations, OR use a GPS receiver to establish your position on a topographic map and on the ground at three different locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Knowing where you are on the map at any given moment is the core skill of backcountry navigation. Here are two methods:
 
@@ -81,9 +75,7 @@ GPS satellites orbit about 12,550 miles above Earth and your GPS receiver commun
 
 ### Requirement 6c: Staying Found
 
-{{< drg/requirement number="6c" >}}
-Explain how to stay found, and what to do if you get lost.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 The best navigation strategy is to never get lost in the first place. Experienced backpackers call this **"staying found"** — constantly keeping track of where you are so you never reach a point of confusion.
 

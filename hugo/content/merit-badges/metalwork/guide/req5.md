@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5a/"
 next_title: "Sheet Metal Mechanic/Tinsmith"
 ---
 
-{{< drg/requirement number="5" >}}
-After completing the first four requirements, complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 The first four requirements gave you the foundation — safety, metallurgy vocabulary, hands-on work-hardening and annealing experiments, and a look at where metalworking can take you professionally or personally. Now you get to choose a craft and put those skills to real use.
 

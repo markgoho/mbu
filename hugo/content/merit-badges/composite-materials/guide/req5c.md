@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req6/"
 next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="5c" >}}
-With your counselor, determine how the finished projects will be evaluated. Using those guidelines, evaluate the completed projects with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Building something is only half the job. Knowing whether you built it well — and being honest about what went right and wrong — is what separates a craftsperson from someone who just got lucky.
 

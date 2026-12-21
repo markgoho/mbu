@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8c/"
 next_title: "Give an Oceanography Speech"
 ---
 
-{{< drg/requirement number="8b2" >}}
-Oceanographic institute, marine laboratory, or marine aquarium
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b2" />}}
 
 This option lets you see ocean science in a place built for research, teaching, conservation, or animal care. A marine lab and an aquarium are not exactly the same, but both can reveal how people study and explain the ocean.
 

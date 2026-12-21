@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5g/"
 next_title: "Cleanup & Storage"
 ---
 
-{{< drg/requirement number="5f" >}}
-After each meal, have those you served evaluate the meal on presentation and taste, and then evaluate your own meal. Discuss what you learned with your counselor, including any adjustments that could have improved or enhanced your meals. Tell how planning and preparation help ensure successful outdoor cooking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 Feedback at camp is even more valuable than feedback at home. Outdoor cooking has more variables — wind, weather, fire management, limited equipment — and every meal teaches you something new.
 

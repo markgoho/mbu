@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req4a/"
 next_title: "Nosebleeds & Mild Bleeding"
 ---
 
-{{< drg/requirement number="3" >}}
-Wounds with No External Bleeding. Describe the symptoms and signs of, show first aid for, and explain prevention of these wounds:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This page is a quick field guide. For each injury, know what it looks like, the first thing to do, and how to avoid it.
 

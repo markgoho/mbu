@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7a/"
 next_title: "Design Work"
 ---
 
-{{< drg/requirement number="7" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly 2 options from this requirement. These choices let you shape the badge around your interests: art, research, visiting real stamp spaces, writing, or building a display.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req7/"
 next_title: "Explore Sales Careers"
 ---
 
-{{< drg/requirement number="6b" >}}
-Interview a retail store owner and learn the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This option flips the viewpoint. Instead of hearing from the person doing the selling, you hear from the person being approached by sales representatives. That helps you understand what buyers value, what annoys them, and what earns their trust.
 

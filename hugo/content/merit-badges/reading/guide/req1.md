@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req2/"
 next_title: "Choose Books You"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement gives you the basic moves every library user needs. You will tour a library, learn how the catalog is organized, search by different clues, find books on the shelves, and understand how a library card works. By the end, you should feel comfortable walking into a library and using it without guessing.
 
@@ -86,9 +84,7 @@ Two books about the same topic may end up in very different parts of the library
 
 ## Requirement 1d
 
-{{< drg/requirement number="1d" >}}
-With the assistance of your counselor or the librarian, see if you can locate on the shelves the six books you selected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Finding a book on the shelf means translating catalog information into real-world location. Start with the call number. In many public and school libraries, fiction may be shelved alphabetically by the author's last name, while nonfiction often uses a number system. Read the shelf signs carefully, then narrow down from section to shelf to exact spot.
 
@@ -103,9 +99,7 @@ If you cannot find a book, that is normal. It may be checked out, waiting to be 
 
 ## Requirement 1e
 
-{{< drg/requirement number="1e" >}}
-Explain what a library card is, why it is needed, and how to get one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 A library card is your borrowing account. It tells the library who has checked out an item and when it is due back. It also unlocks digital borrowing, online databases, and sometimes computers, printers, or study room reservations.
 

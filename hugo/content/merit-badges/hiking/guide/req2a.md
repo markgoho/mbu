@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req2b/"
 next_title: "Leave No Trace"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain and, where possible, show the points of good hiking practices including proper outdoor ethics, hiking safety in the daytime and at night, courtesy to others, choice of footwear, and proper care of feet and footwear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Hiking is one of the best ways to explore the great outdoors, but it isn’t just "walking in the woods." To have a successful trek, you need to master the art of being a prepared, responsible, and safe hiker. Whether you are heading out for a two-mile stroll or a twenty-mile expedition, the way you treat the trail, the people you meet, and—most importantly—your own feet will determine how much fun you have.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-society/guide/req2/"
 next_title: "Ethical Leadership"
 ---
 
-{{< drg/requirement number="1" >}}
-Before beginning work on other requirements for this merit badge, research the following terms and explain to your counselor how you feel they relate to the Scout Oath and Scout Law: identities, diversity, equality, equity, inclusion, discrimination, ethical leadership, and upstander.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is your foundation. Before you dive into the rest of the badge, you need to understand the language — the key terms that will come up again and again. These are not just vocabulary words for a test. They are ideas that shape how people treat each other every single day.
 

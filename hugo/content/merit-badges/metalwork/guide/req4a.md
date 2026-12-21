@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req4b/"
 next_title: "Metalworking as a Hobby"
 ---
 
-{{< drg/requirement number="4a" >}}
-Identify three career opportunities that would use skills and knowledge in metalworking. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Metalworking careers are much broader than "person with hammer." Some jobs focus on fabrication, some on repair, some on design, and some on precision finishing. This requirement is really about learning how to compare a career path in a practical way—not just whether it sounds interesting.
 

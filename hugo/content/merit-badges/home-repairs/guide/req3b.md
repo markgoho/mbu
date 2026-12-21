@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3c/"
 next_title: "Furniture Repair"
 ---
 
-{{< drg/requirement number="3b" >}}
-Build a workbench.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A workbench is more than a table. It is a surface designed to stay steady while you measure, clamp, sand, drill, or assemble. Building one teaches some of the most useful ideas in repair work: level surfaces, square corners, strong joints, and support where weight actually lands.
 

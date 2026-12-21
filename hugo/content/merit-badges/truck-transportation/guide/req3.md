@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req4/"
 next_title: "Inside a Truck Terminal"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe the difference between the gasoline engine and the diesel engine that power trucks. List the advantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A truck engine has to do hard work: move heavy weight, climb hills, pull away from stops, and keep running for long hours. That is why many trucks use diesel engines, while some lighter trucks use gasoline engines. Both are **internal combustion engines**, which means they create power by burning fuel inside the engine. The big difference is how they do it and what jobs they are best suited for.
 

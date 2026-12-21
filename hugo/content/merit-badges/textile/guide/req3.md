@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3a/"
 next_title: "Behind the Scenes of Textile Production"
 ---
 
-{{< drg/requirement number="3" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You must choose exactly **two** options for this requirement. Think of this page as your project-planning station: one option might help you learn by visiting and observing, while the other might let you learn by making, testing, or demonstrating something with your own hands.
 

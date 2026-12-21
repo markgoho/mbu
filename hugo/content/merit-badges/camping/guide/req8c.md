@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req8d/"
 next_title: "Cook Your Meals"
 ---
 
-{{< drg/requirement number="8c" >}}
-Prepare a camp menu. Explain how the menu would differ from a menu for a backpacking or float trip. Give recipes and make a food list for your patrol. Plan two breakfasts, three lunches, and two suppers. Discuss how to protect your food against bad weather, animals, and contamination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Meal planning is a skill that separates a well-run patrol from a chaotic one. Good camp food keeps your energy up, your spirits high, and your waste to a minimum. This requirement asks you to think through every aspect of feeding your patrol in the outdoors.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req1c/"
 next_title: "Safety Data Sheets"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain the precautions that must be taken when handling, storing, and disposing of resins, reinforcements, and other materials used in composites. Include in your discussion the importance of health, safety, and environmental responsibility and awareness.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Knowing how to wear the right PPE is only half the safety picture. The other half is knowing how to handle, store, and get rid of composite materials so they do not hurt you, other people, or the environment. A sealed can of polyester resin is harmless on a shelf — but store it wrong, and it can overheat, leak fumes, or contaminate soil and groundwater.
 

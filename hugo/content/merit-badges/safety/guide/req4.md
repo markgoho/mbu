@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req5/"
 next_title: "Keeping Scouting Safe"
 ---
 
-{{< drg/requirement number="4" >}}
-Safety in Public Places. Explain each of the following to your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is an **inherited-action** pattern. The main action word is "explain," and each child topic asks you to explain what a Scout should do in a different public setting. The key skill is not memorizing a script. It is recognizing the environment, knowing your safest options, and moving early instead of late.
 

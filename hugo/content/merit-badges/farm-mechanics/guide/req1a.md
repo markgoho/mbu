@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req1b/"
 next_title: "Design a Safe Farm Shop"
 ---
 
-{{< drg/requirement number="1a" >}}
-Discuss with your counselor the safety equipment, tools, and clothing used while checking or repairing farm equipment. Use this equipment, tools, and/or clothing (when needed or called for) in meeting the requirements for this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you touch a wrench or step near a running engine, you need the right protective gear. Farms are unforgiving environments — heavy equipment, sharp edges, rotating parts, and hazardous chemicals demand respect. Personal protective equipment (PPE) is not optional; it is the difference between a safe day and a trip to the emergency room.
 

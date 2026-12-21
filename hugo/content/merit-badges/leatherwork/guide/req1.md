@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req2/"
 next_title: "Hides, Leather Types, and Best Uses"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Before you make anything out of leather, you need two foundation skills: working safely and knowing basic first aid. This requirement covers both parts.
 
@@ -20,9 +18,7 @@ Before you make anything out of leather, you need two foundation skills: working
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while using leatherwork tools and materials, and what you should do to anticipate, help prevent, mitigate, or lessen these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A leather bench can look calm right up until a blade slips, a punch skids, or a strong finish smell tells you the room is not ventilated well enough. In leatherwork, most injuries come from a small set of predictable problems: sharp tools, striking tools, chemicals, clutter, and rushing. If you learn to notice those hazards early, you prevent most of them before they happen.
 
@@ -75,9 +71,7 @@ If you feel a cut beginning to wander or the leather starts moving unexpectedly:
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while working with leather, including minor cuts and scratches, puncture wounds, ingested poisoning, and reactions from exposure to chemicals such as dyes, cements, and finishes used in leatherworking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Even careful leatherworkers sometimes get nicked by a blade, poked by an awl, or irritated by a finish. Good first aid starts with staying calm, stopping the activity, and dealing with the real problem instead of panicking.
 

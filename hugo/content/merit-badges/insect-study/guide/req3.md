@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req4/"
 next_title: "Observe, Record, and Interpret"
 ---
 
-{{< drg/requirement number="3" >}}
-Life Cycles. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to do two related things. First, compare two insects that grow in very different ways. Then use that knowledge in real life by raising an insect through complete metamorphosis and watching the changes happen stage by stage.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Compare the life histories of a butterfly and a grasshopper. Tell how they are different.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A butterfly and a grasshopper may both start as eggs, but after that their lives follow different patterns. A butterfly goes through **complete metamorphosis**, which means it changes through four very different stages: egg, larva, pupa, and adult. A grasshopper goes through **incomplete metamorphosis**, which means it changes more gradually: egg, nymph, and adult.
 

@@ -142,9 +142,7 @@ guide_nav:
         url: "/merit-badges/home-repairs/guide/extended-learning/"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the two habits that matter before any repair begins: spotting hazards and practicing safe routines. First you will learn what can go wrong around tools, ladders, glass, dust, electricity, and sharp edges. Then you will build a safety mindset you can carry into every project in the rest of this badge.
 
@@ -153,9 +151,7 @@ This requirement covers the two habits that matter before any repair begins: spo
 
 ## Requirement 1a: Hazards, Safety Gear, and Clothing
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while working on home repairs and what you should do to anticipate, mitigate and prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working on home repairs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A home repair project can feel harmless right up until something slips, shatters, sparks, or falls. Most injuries do not happen because a person meant to be careless. They happen because someone rushed, guessed, or forgot that a house is full of edges, loads, power, chemicals, and moving parts.
 
@@ -224,9 +220,7 @@ Lay out your safety gear before you bring out the main tools. If your glasses, g
 
 ## Requirement 1b: General Precautions and Safe Practices
 
-{{< drg/requirement number="1b" >}}
-Discuss general precautions related to home repairs. Name at least 10 safe practices that every home repairer should exercise.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Safe repairers build habits, not just knowledge. You do not want to make one good decision by luck. You want a repeatable routine that protects you on a paint job, a plumbing fix, a workshop project, or a simple hinge adjustment.
 

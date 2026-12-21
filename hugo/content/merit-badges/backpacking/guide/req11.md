@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 This is the capstone of the Backpacking merit badge — a five-day, 30-mile trek that you plan from start to finish. It covers:
 
@@ -21,9 +19,7 @@ This is the capstone of the Backpacking merit badge — a five-day, 30-mile trek
 
 ### Requirement 11a: The Trek Plan
 
-{{< drg/requirement number="11a" >}}
-Write a plan for a backpacking trek of at least five days using at least three different campsites and covering at least 30 miles. Your plan must include a description of and route to the trek area, a schedule (including a daily schedule), a list of food and equipment needs, a safety and emergency plan, and a budget.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11a" />}}
 
 This plan is significantly more detailed than the one you wrote for Requirement 9. A five-day trek requires careful logistics — you need to carry more food, plan for more variables, and think further ahead.
 
@@ -83,9 +79,7 @@ Your safety plan should be more detailed than for a weekend trip because you wil
 
 ### Requirement 11b: Execute the Trek
 
-{{< drg/requirement number="11b" >}}
-Following the Leave No Trace Seven Principles and the Outdoor Code, take the trek as planned in requirement 11(a) that is at least five full days, covering at least 30 miles and utilizing at least three different campsites. While on trek, complete at least one service project approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11b" />}}
 
 This is the adventure you have been building toward. Five days in the backcountry, covering at least 30 miles, sleeping at three or more different campsites, and completing a service project along the way.
 
@@ -112,9 +106,7 @@ Scouting's highest-profile backpacking experience is a trek at Philmont Scout Ra
 
 ### Requirement 11c: The Daily Journal
 
-{{< drg/requirement number="11c" >}}
-Keep a daily journal during the trek that includes a day-by-day description of your activities, including notes about what worked well and thoughts about improvements that could be made for the next trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11c" />}}
 
 Your journal is both a personal record and a learning tool. At the end of each day, take 15–20 minutes to write about your experience.
 

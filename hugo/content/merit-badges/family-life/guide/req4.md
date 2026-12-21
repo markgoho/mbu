@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req5/"
 next_title: "Family Project"
 ---
 
-{{< drg/requirement number="4" >}}
-With the approval of your parent or guardian and your counselor, decide on and carry out an individual project that you would do around the home that would benefit your family. After completion, discuss the objective or goal and the results of the project with your family and then your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is your chance to step up and take ownership of something meaningful. Unlike daily chores, this is a one-time project that you plan, execute, and complete on your own. It should make a real, visible difference in your home or your family's life.
 

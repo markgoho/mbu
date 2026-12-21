@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req2/"
 next_title: "Forests, Fiber, and Stewardship"
 ---
 
-{{< drg/requirement number="1" >}}
-Tell the history of papermaking. Describe the part paper products play in our society and economy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 If paper disappeared for one week, you would notice fast. Shipping would slow down, food packaging would change, labels would go missing, schools and offices would scramble, and stores would run short of cartons, tissues, receipts, and paper towels. That is why this requirement is about more than old mills and ancient history. It is about how one material became part of almost every daily system people rely on.
 

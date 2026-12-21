@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req1b/"
 next_title: "The Industrial Revolution"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain four features of the free enterprise system in the United States. Describe the difference between freedom and license. Tell how the Scout Oath and Scout Law apply to business and free enterprise.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ## What Is the Free Enterprise System?
 

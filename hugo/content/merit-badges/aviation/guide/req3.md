@@ -9,17 +9,13 @@ next: "/merit-badges/aviation/guide/req4/"
 next_title: "Airport Operations"
 ---
 
-{{< drg/requirement number="3" >}}
-Flight Operations. Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Now it is time to experience the real world of aviation operations. You will choose **two** of the five options below. Each one gives you hands-on exposure to a different part of how aircraft actually get from point A to point B safely.
 
 ### Option A: Flight Simulator
 
-{{< drg/requirement number="3a" >}}
-Using a flight simulator software package, set a course and fly the headings you have established with a successful take-off and landing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Flight simulators are not just video games — they are training tools used by real pilots. Modern simulators model realistic physics, weather, and aircraft systems. For this requirement, you will plan a course with specific headings, then fly that course from takeoff to landing.
 
@@ -39,9 +35,7 @@ Fly the route several times in good weather conditions before trying it with cro
 
 ### Option B: Preflight Inspection
 
-{{< drg/requirement number="3b" >}}
-Under supervision, perform a preflight inspection of an aircraft.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Every flight begins on the ground with a **preflight inspection** — a careful, methodical walk-around of the aircraft to check that everything is safe and ready to fly. No pilot skips this step, no matter how experienced they are.
 
@@ -70,9 +64,7 @@ A preflight inspection is not optional. It is the pilot's responsibility to ensu
 
 ### Option C: Aircraft Maintenance
 
-{{< drg/requirement number="3c" >}}
-Observe and/or participate in an aircraft maintenance activity. Describe the maintenance schedule and requirements for an aircraft of your choice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Aircraft maintenance is the behind-the-scenes work that keeps flying safe. Every aircraft has a required maintenance schedule set by the manufacturer and enforced by the FAA.
 
@@ -92,9 +84,7 @@ An aircraft engine gets an oil change roughly every 50 flight hours. Compare tha
 
 ### Option D: Aeronautical Charts
 
-{{< drg/requirement number="3d" >}}
-Obtain and learn how to read an aeronautical chart. Measure a true course on the chart; correct it for magnetic variation, compass deviation, and wind drift to determine a navigational heading for an aircraft.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 An **aeronautical chart** (also called a sectional chart) is a pilot's map. It shows airports, airspace boundaries, terrain elevations, radio navigation aids, and obstacles like towers and power lines. Learning to read one is like learning a new language — but once you understand the symbols, a huge amount of information fits on a single sheet.
 
@@ -125,9 +115,7 @@ An **aeronautical chart** (also called a sectional chart) is a pilot's map. It s
 
 ### Option E: Discovery Flight
 
-{{< drg/requirement number="3e" >}}
-With your parent or guardian's permission, take a discovery flight in an aircraft. Record the date, place, type of aircraft, and duration of flight. Report on your impressions of the flight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 A **discovery flight** is an introductory flight lesson with a certified flight instructor. You will sit in the pilot's seat, and after the instructor handles the takeoff, you will actually take the controls and fly the airplane. This is not a passenger ride — you are the pilot (with the instructor right beside you).
 

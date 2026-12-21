@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req9/"
 next_title: "Skills and Careers of Inventors"
 ---
 
-{{< drg/requirement number="8b" >}}
-Visit a museum or exhibit dedicated to an inventor or invention, and create a presentation of your visit to share with a group such as your troop or patrol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A great museum visit can make inventing feel real. You get to see the object, the time period, the problem it solved, and the story behind the people who built it. Good exhibits do more than display old things behind glass. They show how ideas changed lives.
 

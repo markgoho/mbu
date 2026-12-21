@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c5c/"
 next_title: "Geology in Construction"
 ---
 
-{{< drg/requirement number="4c5b" >}}
-With your counselor, choose two examples of rocks and two examples of minerals. Discuss the mining of these materials and describe how each is used by society.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c5b" />}}
 
 This option works best when you choose materials with very different uses. For example, you might compare limestone and granite as rocks, then quartz and gypsum as minerals. The contrast helps you show how varied mineral resources really are.
 

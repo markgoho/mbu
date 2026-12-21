@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req5/"
 next_title: "Choose a Forestry Field Experience"
 ---
 
-{{< drg/requirement number="4" >}}
-Describe what forest management means, including the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers five ideas that help explain how foresters make decisions:
 

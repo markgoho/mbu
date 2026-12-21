@@ -9,17 +9,13 @@ next: "/merit-badges/electricity/guide/req7/"
 next_title: "Room Wiring Diagram"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement is about one of the most practical parts of the whole badge: understanding what your home wiring is trying to protect you from. Circuits are designed to carry only a certain amount of current. When you ask them to carry too much, wires heat up, insulation can fail, and fire risk increases. Fuses and breakers are there to interrupt that danger before the wiring becomes the problem.
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Define what overloading an electric circuit means. Tell what you have done to make sure your home circuits are not overloaded.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 An **overload** happens when a circuit is asked to supply more current than it is designed to handle safely. A common branch circuit in a home may be rated for 15 or 20 amps. If too many devices run at once, especially high-wattage devices, the current can climb too high.
 
@@ -39,9 +35,7 @@ When your counselor asks what you have done at home, be specific. You might say,
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Determine if there is an overload on a branch circuit by either getting the current draw from all the equipment plugged into the circuit or use the power equation to calculate the current draws.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This is where electrical vocabulary becomes useful. The power equation is:
 
@@ -80,9 +74,7 @@ That would overload a 15-amp or 20-amp branch circuit.
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Explain why a fuse blows and a circuit breaker trips.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 A fuse or breaker does not fail randomly. It responds to dangerous current levels.
 
@@ -98,9 +90,7 @@ A short circuit can cause current to rise so fast that a breaker trips almost in
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Tell how to find a blown fuse and a tripped circuit breaker in your home. Show how to safely reset the circuit breaker.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 To find a **blown fuse**, go to the fuse box and look for the affected branch. Depending on the type, the blown fuse may show a broken internal element, discoloration, or a visible indicator.
 

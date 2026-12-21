@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10e/"
 next_title: "How a 3-Way Switch Works"
 ---
 
-{{< drg/requirement number="10d" >}}
-Build a single-pole, double-throw switch. Show that it works.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10d" />}}
 
 A **single-pole, double-throw (SPDT)** switch has one input connection and two possible output connections. Instead of simply opening and closing a circuit, it chooses which of two paths the current will take.
 

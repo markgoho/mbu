@@ -9,9 +9,7 @@ next: "/merit-badges/american-cultures/guide/req3/"
 next_title: "Customs and Commonalities"
 ---
 
-{{< drg/requirement number="2" >}}
-Imagine that one of the groups had always lived alone in a city or country to which no other groups ever came. Tell what you think the city or country might be like today. Now tell what you think it might be like if the three groups you chose lived there at the same time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is a thought experiment — and it is one of the most creative parts of the badge. You are not looking for a "right answer." You are using your imagination and your knowledge of real cultures to think about how diversity shapes the world.
 

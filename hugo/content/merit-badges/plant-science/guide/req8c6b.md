@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6b1/"
 next_title: "Visit Two Sites"
 ---
 
-{{< drg/requirement number="8c6b" >}}
-Transect Study
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6b" />}}
 
 A transect study helps you compare two plant communities in a structured way. Instead of wandering and taking random notes, you study what happens along a defined line and record the plants close to it.
 

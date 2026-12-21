@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2A/"
 next_title: "Option A Overview"
 ---
 
-{{< drg/requirement number="2" >}}
-Working under the supervision of a certified National Rifle Association (NRA) Shotgun instructor and a certified range safety officer, at a nationally authorized camp property or at a commercial firearm range (as defined in the Scouting America National Range and Target Activities Manual ), do ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 You will complete exactly one of the two options below. Read through both before deciding, and talk with your counselor about which option your authorized range supports. Your choice may be largely determined by what equipment is available where your counselor operates.
 

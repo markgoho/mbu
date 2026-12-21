@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req2/"
 next_title: "Core Design Terms"
 ---
 
-{{< drg/requirement number="1b" >}}
-Describe four types of play value and provide an example of a game built around each concept. Discuss with your counselor other reasons people play games.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Some games are exciting because they test skill. Others are fun because they tell a story, make people laugh, or let friends spend time together. Designers call these different kinds of enjoyment **play value**. If you understand what kind of value a game offers, you are much better at explaining why players come back.
 

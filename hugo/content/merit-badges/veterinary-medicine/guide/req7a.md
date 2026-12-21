@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7b/"
 next_title: "What You Would Enjoy"
 ---
 
-{{< drg/requirement number="7a" >}}
-Why would one choose this particular career field?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 People choose veterinary fields for different reasons. One person may want hands-on surgery. Another may care most about wildlife conservation, food safety, or disease prevention. Your job in this reflection is to match the career to the purpose behind it.
 

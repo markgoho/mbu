@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req1c/"
 next_title: "Removing a Hook Safely"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of and treatment for the following health concerns that could occur while fly-fishing: cuts and scratches, puncture wounds, insect bites, hypothermia, dehydration, heat exhaustion, heatstroke, and sunburn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A day of fly fishing can put you in cold water, bright sun, rough brush, and buggy places all at once. Most fishing-related medical problems are preventable, but only if you recognize them early and respond before a small problem grows into a serious one.
 

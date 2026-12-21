@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4/"
 next_title: "Pick Your Option"
 ---
 
-{{< drg/requirement number="3" >}}
-Review a geologic map of your area or an area approved by your counselor, and discuss the different rock types and estimated ages of rocks represented. Determine whether the rocks are sedimentary, metamorphic, or igneous. Explain if the geologic map shows horizontal, folded, faulted, or intrusive rocks, and explain how you arrived at your conclusion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A geologic map can look confusing at first — bright colors, symbols, lines, and abbreviations spread across a landscape. But each color patch stands for real rock at the surface, and the symbols tell you how those rocks are tilted, broken, or related in age. Once you know how to read the legend and look for patterns, a geologic map becomes one of the most powerful tools in geology.
 

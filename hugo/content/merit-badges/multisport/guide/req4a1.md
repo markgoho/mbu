@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4a2/"
 next_title: "Triathlon Bike Skills"
 ---
 
-{{< drg/requirement number="4a1" >}}
-Swimming
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1" />}}
 
 Swimming is the first discipline in a triathlon and often the one that feels most intimidating. This page covers three connected skills: proving that you already have the Swimming merit badge foundation, understanding Safe Swim Defense, and knowing how open water changes the challenge.
 
 ## Requirement 4a1a
 
-{{< drg/requirement number="4a1a" >}}
-Before doing requirements 5 through 8, earn the Swimming merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1a" />}}
 
 This requirement is here for a reason. In triathlon, swimming happens first, when the field is crowded and your body is still settling into race mode. The Swimming merit badge gives you the basic water safety, stamina, and confidence you need before adding race pressure.
 
@@ -35,9 +31,7 @@ It means you should already know how to move in the water calmly, follow safety 
 
 ## Requirement 4a1b
 
-{{< drg/requirement number="4a1b" >}}
-Explain the components of the Scouting America Safe Swim Defense program and how you will ensure they are in place when you swim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1b" />}}
 
 Safe Swim Defense is the system Scouting uses to reduce swimming risk. You should be ready to explain its parts and how they apply in your own training.
 
@@ -58,9 +52,7 @@ In open water or any unfamiliar setting, do not assume a place is safe just beca
 
 ## Requirement 4a1c
 
-{{< drg/requirement number="4a1c" >}}
-Explain to your counselor the difference between a pool swim and an open water swim, including at what water temperature it is appropriate to wear a wet suit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1c" />}}
 
 A pool is controlled. The lines are clear, the temperature is more predictable, and you can stop at the wall. Open water removes those comforts. You may deal with current, waves, poor visibility, cold water, and the need to sight your direction while still swimming efficiently.
 

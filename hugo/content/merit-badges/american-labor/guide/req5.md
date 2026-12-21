@@ -9,25 +9,15 @@ next: "/merit-badges/american-labor/guide/req6/"
 next_title: "Globalization"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
-{{< drg/requirement number="5a" >}}
-Develop a time line of significant events in the history of the American labor movement from the 1770s to the present.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Prepare an exhibit, a scrapbook, or a computer presentation, such as a slide show, illustrating three major achievements of the American labor movement and how those achievements affect American workers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-With your counselor's and parent or guardian's approval and permission, watch a movie that addresses organized labor in the United States. Afterward, discuss the movie with your counselor and explain what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
-{{< drg/requirement number="5d" >}}
-Read a biography (with your counselor's approval) of someone who has made a contribution to the American labor movement. Explain what contribution this person has made to the American labor movement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 **Choose ONE of these four options.** Each one gives you a different way to explore the history of American labor. Read through all four before deciding which one fits your interests and skills best.
 

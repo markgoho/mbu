@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5c/"
 next_title: "Freeze or Follow Action"
 ---
 
-{{< drg/requirement number="5b" >}}
-Two to three people interacting
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A strong interaction photo shows a relationship, not just multiple bodies in the same frame. The goal is to capture people doing something with each other: talking, laughing, working, teaching, cheering, or reacting.
 

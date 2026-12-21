@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="4" >}}
-Information by Radio. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A raw radio wave by itself carries no information — it's just a steady oscillation. To send a voice, a song, or a data file, you have to modify ("modulate") the wave in a way that encodes the information. This requirement covers the classic analog methods, modern digital standards, the relationship between encoding and range, and how wireless compares to wired connections.
 

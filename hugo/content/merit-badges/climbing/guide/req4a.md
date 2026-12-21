@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req4b/"
 next_title: "Climbing Styles"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explain how the difficulty of climbs is classified, and apply classifications to the rock faces or walls where you will demonstrate your climbing skills.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 You arrive at a crag and see routes labeled 5.6, 5.10a, and 5.12c. Without understanding the rating system, those numbers are meaningless. With it, you can instantly gauge whether a route is within your ability — or whether you should build more skill before attempting it.
 

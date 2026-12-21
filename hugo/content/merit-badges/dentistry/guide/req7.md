@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Identify three career opportunities that would use skills and knowledge in dentistry. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Dentistry is not just one job — it is an entire ecosystem of careers. Some require a decade of education. Others can launch in two years or less. All of them help people keep their mouths healthy.
 

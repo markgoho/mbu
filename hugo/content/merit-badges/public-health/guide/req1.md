@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req2/"
 next_title: "Immunization Basics"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement gives you the language of public health. You will define the field, trace how infections and other hazards reach people, and organize diseases by type, transmission, prevention, and treatment. Instead of memorizing facts one by one, look for patterns.
 
@@ -23,9 +21,7 @@ This requirement gives you the language of public health. You will define the fi
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain what public health is.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Public health is the work of protecting and improving the health of groups of people rather than treating one patient at a time. A doctor may treat one person with food poisoning. Public health asks why several people got sick, whether the source was a restaurant, and how to stop more cases.
 
@@ -44,9 +40,7 @@ One contaminated well, one unsafe kitchen, or one broken sewer line can affect h
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain how Escherichia coli (E. coli), tetanus, AIDS, encephalitis, salmonellosis, Lyme disease, and coronavirus (COVID-19) are contracted.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 These seven examples show several different transmission routes.
 

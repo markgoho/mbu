@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req9/"
 next_title: "Choose Two Field Challenges"
 ---
 
-{{< drg/requirement number="8b" >}}
-Choose a reptile or amphibian that you can observe or foster at a local zoo, aquarium, nature center, local rescue, or other such exhibit (such as your classroom or school). Study the specimen weekly for a period of three months. At each visit, sketch the specimen in its captive habitat and note any changes in its coloration, shedding of skins, and general habits and behavior. Discuss with your counselor how the animal you observed was cared for to include its housing and habitat, how the lighting, temperature, and humidity were maintained, and any veterinary care requirements. Find out, either from information you locate on your own or by talking to the caretaker, what this species eats and what are its native habitat and home range, preferred climate, average life expectancy, and natural predators. Also, identify any human-caused threats to its population and any laws that protect the species and its habitat. After the observation period, share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 This option turns you into a long-term observer. Instead of caring for the animal yourself every day, you return week after week and learn how its behavior, body condition, and enclosure fit together.
 

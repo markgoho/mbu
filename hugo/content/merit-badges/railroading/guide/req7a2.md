@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a3/"
 next_title: "Scales and Gauges"
 ---
 
-{{< drg/requirement number="7a2" >}}
-Build one model railroad car kit or one locomotive kit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a2" />}}
 
 This is a hands-on construction requirement. You buy a kit — a box with parts, instructions, and hardware — and assemble it into a finished model. The result is a car or locomotive ready to go on a layout or into a display case.
 

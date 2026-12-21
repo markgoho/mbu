@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req6/"
 next_title: "The Four Steps to Finding a Cache"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers two connected ideas:
 
@@ -22,9 +20,7 @@ If your battery dies, your phone loses signal, or your receiver acts strangely u
 
 ## Requirement 5a: Why Map and Compass Still Matter
 
-{{< drg/requirement number="5a" >}}
-Show you know how to use a map and compass and explain why this is important for geocaching.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A GPS can tell you where you are standing. A map and compass help you understand the bigger picture: ridges, streams, roads, trails, property boundaries, and safer routes. That wider view is one reason traditional navigation is still important.
 
@@ -53,9 +49,7 @@ Never keep walking toward a coordinate if your route on the ground looks unsafe.
 
 ## Requirement 5b: GPS Navigation vs. Map Reading
 
-{{< drg/requirement number="5b" >}}
-Explain the similarities and differences between GPS navigation and standard map-reading skills and describe the benefits of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 GPS and map reading are both navigation systems, but they do not think the same way.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d/"
 next_title: "Snowshoeing"
 ---
 
-{{< drg/requirement number="7c11" >}}
-Name the major snowboarding organizations in the United States and explain their functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c11" />}}
 
 Several organizations shape snowboarding in the United States — from instruction and certification to competition and professional sports.
 

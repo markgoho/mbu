@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req3/"
 next_title: "Home Duties & Chores"
 ---
 
-{{< drg/requirement number="2" >}}
-List several reasons why you are important to your family and discuss this with your parent or guardian and with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement might feel a little awkward at first. It's not easy to talk about why you matter — especially to the people you see every day. But this is one of the most meaningful exercises in the entire merit badge. Understanding your value to your family builds confidence, strengthens your relationships, and helps you see yourself as a contributor, not just a passenger.
 

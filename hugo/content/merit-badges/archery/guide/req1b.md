@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req1c/"
 next_title: "Whistle Commands"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain the five range safety rules.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 ## The Five Range Safety Rules
 

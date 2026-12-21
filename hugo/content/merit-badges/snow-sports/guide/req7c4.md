@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c5/"
 next_title: "Riding a Lift"
 ---
 
-{{< drg/requirement number="7c4" >}}
-Discuss the four types of snowboards. Demonstrate how to carry a snowboard easily and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c4" />}}
 
 Different snowboards are designed for different terrain and riding styles. Knowing the four main types helps you understand why boards are shaped differently and how to choose the right tool for your riding.
 

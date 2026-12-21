@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req5/"
 next_title: "Manual vs. CAD Discussion"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement introduces you to one of the most important processes in professional drafting: the review-and-revise cycle. No drawing ships without being checked, marked up, corrected, and documented. This is how errors get caught before anything gets built.
 
@@ -19,9 +17,7 @@ This requirement introduces you to one of the most important processes in profes
 
 ### Part A: Presenting Your Drawings for Review
 
-{{< drg/requirement number="4a" >}}
-Present a copy of your drawings from Requirements 2 and 3, either in paper or digital format to your counselor. Your counselor will return a redlined version of your drawings indicating to add/remove/change a feature, material, BOM QTY, etc.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ## Requirement 4a: Presenting Drawings for Review
 
@@ -63,9 +59,7 @@ In the construction industry, the cost of fixing an error found on a drawing is 
 
 ### Part B: Making Corrections and Adding Revision Tracking
 
-{{< drg/requirement number="4b" >}}
-Make the correction from the redline, identify it on the drawings with a revision marker, and add a revision block.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ## Requirement 4b: Processing Redlines and Revisions
 

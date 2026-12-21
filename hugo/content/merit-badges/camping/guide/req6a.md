@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req6b/"
 next_title: "Sanitation & Water Treatment"
 ---
 
-{{< drg/requirement number="6a" >}}
-Describe the features of four types of tents, when and where they could be used, and how to care for tents. Working with another Scout, pitch a tent.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Your tent is your home in the outdoors. It protects you from rain, wind, insects, and cold. Choosing the right tent for your trip — and knowing how to set it up properly — is a core camping skill.
 

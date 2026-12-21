@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4a/"
 next_title: "Triathlon Roadmap"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement helps you choose your path through the rest of the badge. You will look honestly at your experience, compare the three disciplines, gather the right gear, and decide which race format makes the most sense for you.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Discuss with your counselor your level of familiarity and experience with the multisport events (swimming, biking, and running) and the order and distance of each sports segment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Start by being honest, not impressive. Your counselor does not need a speech about being “good at sports.” They need to understand what you have actually done.
 
@@ -44,9 +40,7 @@ A good answer for your counselor includes both comfort level and evidence. “I 
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Explain to your counselor which multisport event (swimming, biking, or running) you feel is your strongest and which you could improve upon the most.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Everyone has a natural entry point. Some Scouts are calm and efficient in the water. Others have strong cycling confidence or a runner’s rhythm. There is no single “best” discipline. The best starting point is the one that helps you build confidence while still challenging you.
 
@@ -63,9 +57,7 @@ When you explain your strongest and weakest areas, think in terms of **skills**,
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Identify the required equipment for each of the three common multisport events (swimming, biking, and running).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 You do not need fancy equipment, but you do need the right basics.
 

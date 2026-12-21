@@ -10,17 +10,13 @@ next: "/merit-badges/nature/guide/req4d/"
 next_title: "Insects and Spiders Up Close"
 ---
 
-{{< drg/requirement number="4c" >}}
-Reptiles and Amphibians. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Reptiles and amphibians are easy to overlook because many stay hidden, blend into their surroundings, or appear only in the right weather. This option teaches you to identify them safely by sight, sound, and field signs.
 
 ## Requirement 4c1
 
-{{< drg/requirement number="4c1" >}}
-Show that you can recognize the venomous snakes in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1" />}}
 
 Start with your own state or region. Do not try to memorize every venomous snake in North America. Learn the species that actually live near you, where they are found, and what markings, head shape, body pattern, and habitat clues can help you recognize them.
 

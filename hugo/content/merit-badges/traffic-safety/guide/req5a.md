@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req5b/"
 next_title: "Reading Signs, Signals, and Markings"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain how road designs for intersections, medians, and road shoulders contribute to traffic safety. Discuss safety features of interstate highways.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A safer road is not an accident. Engineers shape roads so drivers get clearer information, fewer surprise conflicts, and more space to recover from mistakes. This requirement asks you to look at common road features and explain how each one reduces risk.
 

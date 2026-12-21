@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req15b/"
 next_title: "Interview an EMS Professional"
 ---
 
-{{< drg/requirement number="15a" >}}
-Visit an emergency medical station house or training center in person. From the medical first responders that you meet during your visit, learn about how they serve their community and about their careers. Discuss with your counselor what you learned during your tour and interviews.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15a" />}}
 
 This option puts you face to face with the professionals who do emergency medicine every day — not through a screen, but in person, in the spaces where they train and respond. Most EMS stations, fire departments with EMS capability, and ambulance corps welcome Scout visits.
 

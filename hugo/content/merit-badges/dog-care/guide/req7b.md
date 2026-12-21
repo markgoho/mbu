@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7c/"
 next_title: "Wounds and Dog Bites"
 ---
 
-{{< drg/requirement number="7b" >}}
-Show how to put on an emergency muzzle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 An emergency muzzle can protect people from being bitten while first aid is given, but it must be used with care and only in the right situation. A dog in pain may bite even if it is normally gentle. Learning this skill helps you protect everyone involved without adding panic to an already stressful moment.
 

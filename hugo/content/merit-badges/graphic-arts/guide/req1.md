@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req2/"
 next_title: "Images, Halftones, and Digital Files"
 ---
 
-{{< drg/requirement number="1" >}}
-Review with your counselor the processes for producing printed communications: offset lithography, screen printing, electronic/digital, relief, and gravure. Collect samples of three products, each one produced using a different printing process, or draw diagrams to help you with your description.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A pizza box, a concert T-shirt, a newspaper insert, and a candy wrapper may all look like "printed stuff," but they were not necessarily made the same way. Graphic arts starts with recognizing that different printing processes solve different problems. Some are best for huge runs. Some are better for fabric. Some are fast for one-day jobs. Your goal in this requirement is to learn what each process does well and how to spot clues in real products.
 

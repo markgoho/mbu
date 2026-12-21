@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req2a/"
 next_title: "How It Makes Sound"
 ---
 
-{{< drg/requirement number="1" >}}
-Give a brief history of the bugle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 The bugle has one of the longest histories of any instrument still in regular use. Understanding where it came from helps you appreciate every note you play.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8f/"
 next_title: "Throw Bag Rescue"
 ---
 
-{{< drg/requirement number="8e" >}}
-Perform a canoe rescue of a conscious swimmer.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 A swimmer in the water — whether they fell out of their own boat, jumped in to cool off and got into trouble, or capsized a watercraft — needs to be rescued efficiently without capsizing your canoe in the process. This skill bridges canoe handling with water rescue.
 

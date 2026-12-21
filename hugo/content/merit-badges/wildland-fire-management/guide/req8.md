@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9/"
 next_title: "Choose Your Project"
 ---
 
-{{< drg/requirement number="8" >}}
-Wildfire Suppression Tools. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Structural firefighting is built around water. Wildland firefighting is built around a hole in the ground — a strip of bare dirt, cut by hand, sometimes for miles. That is why wildland fire has its own family of tools that exist nowhere else, several of which were invented by firefighters who got tired of carrying two things.
 
@@ -23,9 +21,7 @@ This requirement has two parts:
 
 ## Requirement 8a: Three Hand Tools and a Fireline
 
-{{< drg/requirement number="8a" >}}
-Demonstrate the use of three hand tools unique to wildland fire suppression. Use one of these tools to demonstrate how to construct a fireline.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 You will need real tools in your hands for this one. Sources worth asking: your local fire department (many have a wildland cache), a state forestry office, a national forest or park district, a Firewise community group, or your council camp ranger. Many departments are genuinely glad to show Scouts their equipment.
 
@@ -92,9 +88,7 @@ Ask your counselor to time you on a short stretch of practice line, then extend 
 
 ## Requirement 8b: Seven Other Tools, Equipment, or Apparatus
 
-{{< drg/requirement number="8b" >}}
-Discuss seven other tools, equipment, or apparatus that are unique to wildland fire suppression and explain how these resources are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 You need seven, and you get to choose which seven — so pick items you can genuinely explain rather than the seven you can name fastest. The catalog below is deliberately longer than seven; choose from it, or bring something you have seen in your own area that is not on the list.
 

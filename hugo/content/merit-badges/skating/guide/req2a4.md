@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a5/"
 next_title: "Storing Skates"
 ---
 
-{{< drg/requirement number="2a4" >}}
-Describe the proper way to carry ice skates at the rink and for travel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a4" />}}
 
 Ice skate blades are sharp and can cause cuts or damage a bag if handled carelessly. Carrying them correctly protects both you and the equipment.
 

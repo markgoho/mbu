@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b3a/"
 next_title: "Propagation Methods"
 ---
 
-{{< drg/requirement number="8b3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3" />}}
 
 You must complete exactly **one** of the four options below. Each develops a different core horticultural skill; pick the one that fits your situation and interest.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req3/"
 next_title: "Reading the Map Like a Searcher"
 ---
 
-{{< drg/requirement number="2" >}}
-Staying and Getting Found. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A search that never has to happen is the best kind. These five skills work together: make a real plan, notice how weather changes that plan, know how to signal, practice using your signaling tools, and understand how locator beacons fit into the bigger rescue system.
 
@@ -28,9 +26,7 @@ When counselors hear "staying found," they are usually listening for prevention 
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain how a trip plan and the buddy system help Scouts with staying found and getting found.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A trip plan is a written answer to the question, "Where are we going, when should we be back, and what should someone do if we are late?" It helps you stay found because it forces you to think ahead. It helps you get found because it gives rescuers a starting point.
 
@@ -48,9 +44,7 @@ The buddy system adds a second safety net. Buddies notice if one person is laggi
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Explain how seasonal and daily weather changes affect Trip Plans.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Weather changes where you can travel, how fast you can move, what gear you need, and how visible you will be. A route that feels easy on a cool spring morning can become dangerous in afternoon heat, winter ice, monsoon lightning, or an early sunset.
 
@@ -67,9 +61,7 @@ Page 41 of the merit badge pamphlet warns Scouts to know the weather where they 
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Explain and show how a lost Scout could send signals that would alert a ground, airborne, or water SAR team to their location.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A good signal is noticeable, repeatable, and easy to interpret as human-made. Searchers on foot may hear a whistle or see bright fabric. Air crews may notice movement, reflective flashes, or large ground-to-air signals. Water teams may notice color contrast, strobe lights, or paddle and hand motions.
 
@@ -90,9 +82,7 @@ Stay in the most open safe spot nearby. Use your whistle and mirror, then wave a
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Demonstrate how to use a signaling mirror.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 A signaling mirror is one of the best daylight tools for long-distance signaling because the flash can travel much farther than your voice. To use one well, face the sun, make a bright spot with the mirror, and sweep that flash across the target such as an aircraft, distant ridge, boat, or search team.
 
@@ -102,9 +92,7 @@ If your mirror has a sighting hole, hold it near your eye and align the reflecte
 
 ## Requirement 2e
 
-{{< drg/requirement number="2e" >}}
-Explain how a Personal Locator Beacon (PLB) works and the role of the Air Force Rescue Coordination Center (AFRCC).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 A Personal Locator Beacon is an emergency device that sends a distress signal through a satellite system when activated. Unlike a normal text message, it is built for rescue, not everyday communication. Many PLBs also transmit location information from an internal GPS receiver, which helps rescuers narrow the search area faster.
 

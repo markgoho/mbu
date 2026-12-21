@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a4/"
 next_title: "U.S. Crop Regions"
 ---
 
-{{< drg/requirement number="8a3" >}}
-Explain one important insect pest and one important disease that damage each of the following: corn, small grains, and cotton. Collect and name five weeds that compete with crops in your locality. Tell how to control these weeds without harming people, wildlife, or useful insects.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a3" />}}
 
 Healthy crops compete against insects, diseases, and weeds all season long. Agronomists study these threats so they can protect yield without creating bigger problems for soil, wildlife, or people.
 

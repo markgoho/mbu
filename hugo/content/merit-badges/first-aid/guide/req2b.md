@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req3/"
 next_title: "Burns, Bites & Skin Injuries"
 ---
 
-{{< drg/requirement number="2b" >}}
-Using checklists provided in the First Aid merit badge pamphlet or ones approved by your counselor, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This requirement has two parts: building your own personal first aid kit for hiking and backpacking, and then inspecting a larger shared kit (your unit's, a vehicle kit, or a home kit) with your counselor.
 

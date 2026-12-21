@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8/"
 next_title: "Choose Your Garden Project"
 ---
 
-{{< drg/requirement number="7" >}}
-Identify five garden pests (insects, diseased plants). Recommend two solutions for each pest. At least one of the two solutions must be an organic method.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Nothing tests a gardener's patience like walking outside and finding holes in leaves, sticky stems, yellowing spots, or a plant that seemed healthy yesterday but looks terrible today. Requirement 7 is not asking you to panic. It is asking you to identify problems accurately and think in solutions.
 

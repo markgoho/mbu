@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req8/"
 next_title: "Choose Your Adventure"
 ---
 
-{{< drg/requirement number="7c" >}}
-Identify at least one red star, one blue star, and one yellow star (other than the Sun). Explain the meaning of these colors.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Look carefully at the stars on a clear night and you will notice they are not all the same color. Some glow warm orange-red, others shine bright white, and a few blaze blue-white. These colors are not random — they tell you something fundamental about each star: its **surface temperature**.
 

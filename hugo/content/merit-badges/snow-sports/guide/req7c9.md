@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c-10/"
 next_title: "Varied Conditions"
 ---
 
-{{< drg/requirement number="7c9" >}}
-Make a controlled run down an intermediate slope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c9" />}}
 
 A controlled run demonstrates that you can ride an intermediate (blue square) slope from top to bottom with consistent speed management, safe line selection, and confident technique. This is the same idea as the Alpine skiing controlled run — but on a snowboard.
 

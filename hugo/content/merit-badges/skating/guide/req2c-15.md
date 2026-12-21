@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-16/"
 next_title: "Curb Techniques"
 ---
 
-{{< drg/requirement number="2c15" >}}
-Describe at least three ways to avoid an unforeseen obstacle while skating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c15" />}}
 
 An "unforeseen obstacle" is something that appears suddenly — a pothole you did not see, a dog that darts into your path, a pedestrian stepping sideways. At skating speed, you need pre-practiced techniques to respond instantly. Your counselor wants you to describe at least three.
 

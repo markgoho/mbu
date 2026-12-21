@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/req6/"
 next_title: "Careers Below the Surface"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain what an ecosystem is, and describe four aquatic ecosystems a diver might experience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A dive site is more than “water with stuff in it.” It is a living system. An **ecosystem** is a community of living things interacting with one another and with the nonliving parts of their environment, such as temperature, sunlight, salinity, depth, current, and seafloor shape.
 

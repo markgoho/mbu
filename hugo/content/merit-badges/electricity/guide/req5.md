@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req6/"
 next_title: "Overloads, Fuses, and Breakers"
 ---
 
-{{< drg/requirement number="5" >}}
-Make a simple drawing to show how a battery and an electric bell work. Describe the purpose of each of the components.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 An electric bell is a great badge example because it combines several ideas you already met: a battery provides current, a switch closes the circuit, and an electromagnet does mechanical work. Press the button and electricity turns into motion and sound almost instantly.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8b/"
 next_title: "Visit an Ocean Science Site"
 ---
 
-{{< drg/requirement number="8a" >}}
-Write a 500-word report on a book about oceanography approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 A good book report does more than prove you read something. It shows that you can pull out the main ideas, explain what you learned, and connect the book to the badge.
 

@@ -9,21 +9,13 @@ next: "/merit-badges/lifesaving/guide/req16/"
 next_title: "CPR & Rescue Breathing"
 ---
 
-{{< drg/requirement number="15" >}}
-Demonstrate management of a spinal injury to your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="15" />}}
 
-{{< drg/requirement number="15a" >}}
-Discuss the causes, signs, and symptoms of a spinal injury.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15a" />}}
 
-{{< drg/requirement number="15b" >}}
-Support a faceup subject in calm water of standing depth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15b" />}}
 
-{{< drg/requirement number="15c" >}}
-Turn a subject from a facedown to a faceup position in water of standing depth while maintaining support.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15c" />}}
 
 A spinal injury in the water is one of the most dangerous situations you can encounter — not because of the water, but because of what happens next. Moving a person with a spinal injury incorrectly can cause permanent paralysis or death. Your job as a rescuer is to **stabilize** the victim's head and spine, keep them breathing, and wait for professional medical help.
 

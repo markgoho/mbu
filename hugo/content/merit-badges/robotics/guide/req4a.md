@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4b/"
 next_title: "Sketch the System"
 ---
 
-{{< drg/requirement number="4a" >}}
-With your counselor's approval, choose a task for the robot or robotic subsystem that you plan to build. Include sensor feedback and programming in the task. Document this information in your robot engineering notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A robot project goes wrong fastest when the mission is fuzzy. “Build a cool robot” is not a mission. “Build a robot that drives to a line, stops within 2 inches, and raises a small arm when a button is pressed” is a mission. The clearer the task, the easier it is to design, build, program, and test.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a2/"
 next_title: "Build a Rolling Stock Kit"
 ---
 
-{{< drg/requirement number="7a1" >}}
-Draw a layout of your own model railroad or one that could be built in your home. Design a point-to-point track or loop with different routings. Include one of the following: turnaround or terminal or yard or siding.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a1" />}}
 
 This requirement is about design thinking — not construction. You are creating a track plan on paper (or digitally) that shows how a model railroad could fit in a real space. A well-thought-out layout drawing demonstrates that you understand how tracks connect, how trains move, and how the space works.
 

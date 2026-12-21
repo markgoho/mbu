@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7/"
 next_title: "Choose a Special Interest"
 ---
 
-{{< drg/requirement number="6" >}}
-Do EACH of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Trains cannot steer or stop quickly, so railroads rely on a sophisticated communication system—signals along the line, horn patterns at crossings, and devices at the rear of trains—to coordinate safe movement and alert people to a train's presence and intentions. Requirement 6 asks you to understand how that system works from the ground up.
 
@@ -22,9 +20,7 @@ Work through all four sections. For 6a, you should be able to describe two signa
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Explain how railroad signals operate and show two basic signal types using color or configuration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Railroad signals communicate track conditions to train crews. Unlike highway traffic lights, which operate on a time cycle, railroad signals respond directly to the position of trains detected in track circuits. Understanding how they work—and what two basic types look like—is what this section requires.
 
@@ -82,9 +78,7 @@ For your counselor, describe each signal type by its physical appearance first (
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Explain the meaning of three horn signals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Train horn signals are a standardized communication system described in FRA regulations (49 CFR Part 222). Engineers sound the horn to alert pedestrians and drivers at crossings, communicate with crew members, and signal movement intentions. The patterns use long blasts (—) and short blasts (•).
 
@@ -132,9 +126,7 @@ The — — • — crossing signal is so well-established that railroad fans ca
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Describe a way to signal a train for an emergency stop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 If you witness an emergency at or near a railroad track—a stalled vehicle, a person on the tracks, a structural failure on a bridge ahead—the fastest ways to stop a train involve both direct signaling and calling the dispatcher.
 
@@ -174,9 +166,7 @@ Your counselor will most likely ask you to describe the ENS system in detail and
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Explain the use and function of the EOTD (end-of-train device), or FRED (flashing rear end device), used on the last car of most freight trains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 The **End-of-Train Device (EOTD)**—informally called **FRED** (Flashing Rear End Device)—is a small electronic unit attached to the rear coupler of the last car on a freight train. It replaced the traditional caboose beginning in the 1980s and is now required on most freight trains in North America.
 

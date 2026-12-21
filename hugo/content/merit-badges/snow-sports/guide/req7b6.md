@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b7/"
 next_title: "Map & Compass"
 ---
 
-{{< drg/requirement number="7b6" >}}
-List the items you would take on a one-day ski tour.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b6" />}}
 
 A one-day ski tour takes you away from groomed trails and lodge facilities into terrain where you are self-sufficient. Planning what you carry matters — the right gear can mean the difference between a great day and a dangerous situation.
 

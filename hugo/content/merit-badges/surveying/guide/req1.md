@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req2/"
 next_title: "Radial Measurements and GPS Checks"
 ---
 
-{{< drg/requirement number="1" >}}
-Show that you know first aid for the types of injuries that could occur while surveying, including cuts, scratches, snakebite, insect stings, tick bites, heat and cold reactions, dehydration. Explain to your counselor why a surveyor should be able to identify the poisonous plants and poisonous animals that are found in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A survey crew may spend hours in brush, sun, cold wind, rocky ground, or overgrown property corners. That means Requirement 1 is not extra background knowledge. It is part of doing the job well. If someone gets hurt far from the truck or overlooks a poisonous plant patch, the whole crew's work stops.
 

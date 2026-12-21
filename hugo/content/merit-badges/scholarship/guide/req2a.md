@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req2b/"
 next_title: "Interview Working Adults"
 ---
 
-{{< drg/requirement number="2a" >}}
-Make a list of educational places located where you live (other than schools). Visit one, and report on how you used the place for self-education.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Learning does not stop when the school bell rings. A good museum exhibit, public library, science center, historic site, nature center, archive, planetarium, courthouse, or cultural center can teach you things that feel more real because you are standing in the middle of them.
 

@@ -9,22 +9,16 @@ next: "/merit-badges/gardening/guide/req2a/"
 next_title: "Growing Vegetables"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers two basic skills every gardener needs before planting much of anything:
 
 - **How to recognize hazards in the garden**
 - **How to prevent and treat common gardening injuries and health problems**
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards associated with gardening and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of and treatment for health concerns that could occur while gardening, including cuts, scratches, puncture wounds, insect bites, anaphylactic shock, heat reactions, and reactions from exposure to pesticides and fertilizers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A garden may look peaceful, but it contains plenty of ways to get hurt if you stop paying attention. Sharp tools, hidden thorns, hot sun, heavy lifting, biting insects, and chemical products can all turn a fun work session into a problem fast. Safe gardening is not about being nervous. It is about noticing hazards early and building habits that keep small problems from becoming serious ones.
 

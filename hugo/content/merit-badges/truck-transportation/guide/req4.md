@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req5/"
 next_title: "Company Departments and Jobs"
 ---
 
-{{< drg/requirement number="4" >}}
-Visit a truck terminal and complete items 4(a) through 4(e). After your visit, share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A truck terminal is where freight, equipment, drivers, maintenance staff, and dispatch all come together. This requirement works best if you treat your visit like a field study. Bring a notebook, pay attention to safety rules, and ask clear questions so you can explain what you learned later.
 
@@ -22,9 +20,7 @@ Truck terminals are active workplaces. Stay with your host, wear any required sa
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Find out what kind of maintenance program the company follows to help keep its fleet, drivers, and the roadway safe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A trucking company's maintenance program is one of its biggest safety tools. Safe fleets do not wait for breakdowns. They use **preventive maintenance**, which means inspecting and servicing trucks on a planned schedule.
 
@@ -51,9 +47,7 @@ A strong maintenance program usually includes tire checks, brake inspections, fl
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Find out how dispatchers maintain communication with drivers on the road.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Dispatchers help keep drivers informed, legal, and on schedule. They may use phones, radios, satellite systems, messaging apps, onboard computers, and fleet-management software. Their communication is not just about asking, "Where are you?" It also includes weather updates, routing changes, pickup instructions, delay notices, breakdown help, and safety alerts.
 
@@ -69,9 +63,7 @@ When you visit, ask whether the company uses paper dispatch sheets, mobile apps,
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Talk with a professional truck driver about safety. Learn about the truck driver's rules of the road for safe driving. List five safe-driving rules every professional truck driver must follow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 The pamphlet's safety section makes the driver's first priority very clear: safety comes before speed, convenience, or schedule pressure. A professional driver has to protect the truck, the cargo, and everyone else on the road.
 
@@ -105,9 +97,7 @@ The pamphlet also highlights two more major safety ideas: never exceed the speed
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Review the driver's log and find out what kind of information the log contains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 The driver log is a safety record, not just paperwork. The pamphlet explains that every interstate driver must complete a driver's log for each day worked so hours-of-service rules can be followed. It says the daily log shows the driver's name, the date, and the number of miles driven that day, and that drivers keep a logbook containing all their daily logs.
 
@@ -120,9 +110,7 @@ In practice, a driver log may also show duty status changes such as driving, on 
 
 ## Requirement 4e
 
-{{< drg/requirement number="4e" >}}
-Learn about important federal regulations that help ensure public safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Federal regulations exist because trucking affects everyone on the road. The pamphlet points to the U.S. Department of Transportation and several agencies under it that directly affect trucking safety.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req6b/"
 next_title: "Sketching Moon Phases"
 ---
 
-{{< drg/requirement number="6a" >}}
-Sketch the face of the Moon and indicate five seas and five craters. Label these landmarks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 The Moon is the easiest and most rewarding celestial object to observe. Even your naked eyes can see large features on its surface, and binoculars or a small telescope reveal a landscape of stunning detail — craters, mountain ranges, valleys, and vast dark plains. For this requirement, you will sketch the Moon and label some of its most prominent features.
 

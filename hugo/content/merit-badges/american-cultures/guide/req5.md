@@ -9,9 +9,7 @@ next: "/merit-badges/american-cultures/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Give a talk to your Scout unit or class at school on how people from different groups have gotten along together. Lead a discussion on what can be done to help various groups understand one another better.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This is the capstone of the American Cultures merit badge. Everything you have learned — the festivals you attended, the customs you compared, the contributions you researched — comes together here. You will share what you have discovered and then guide your audience through a real conversation about understanding across differences.
 

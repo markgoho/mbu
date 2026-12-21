@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req4c/"
 next_title: "Teaching Crime Prevention"
 ---
 
-{{< drg/requirement number="4b" >}}
-Conduct a security survey of a home, a neighborhood, a park, or a camp building with adult supervision and following youth protection guidelines using a security checklist in the Crime Prevention merit badge pamphlet or one approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A security survey is a systematic walkthrough where you evaluate a location for vulnerabilities — places where crime could happen — and strengths — features that already deter crime. Think of yourself as a consultant: your job is to assess the situation and recommend improvements.
 

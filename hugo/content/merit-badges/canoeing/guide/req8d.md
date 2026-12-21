@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8e/"
 next_title: "Swimmer Rescue from Canoe"
 ---
 
-{{< drg/requirement number="8d" >}}
-In deep water, rescue a swamped canoe and its paddlers. After checking that those in the water do not need immediate assistance, empty the swamped canoe and help the paddlers safely reenter their boat without capsizing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 The canoe-over-canoe rescue (also called the T-rescue) is the classic deep-water technique for emptying a capsized or swamped canoe without going to shore. You perform it from your own canoe while the other paddlers float in the water. It is a team effort that requires communication, coordination, and practice.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req9/"
 next_title: "Head, Neck & Back"
 ---
 
-{{< drg/requirement number="8e" >}}
-Demonstrate the proper procedures for handling and splinting of suspected closed or open fractures or dislocations of the:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 A splint immobilizes a suspected fracture or dislocation to prevent further injury, reduce pain, and protect blood vessels and nerves near the break. The rule is **"splint it as it lies"** — don't try to straighten or realign the injury. You immobilize the joint above and the joint below the fracture.
 

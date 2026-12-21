@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req3/"
 next_title: "Map & Navigation"
 ---
 
-{{< drg/requirement number="2" >}}
-Learn the Leave No Trace Seven Principles and the Outdoor Code, and explain what they mean. Write a personal and group plan for implementing these principles on your next outing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Every time you camp, you leave a mark on the land — or at least you could. The Leave No Trace Seven Principles and the Outdoor Code exist to make sure that mark is as small as possible. These are not just rules to memorize; they are a way of thinking about your relationship with the outdoors.
 

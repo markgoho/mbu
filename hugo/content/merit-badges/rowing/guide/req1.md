@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req2/"
 next_title: "Swimmer Test Readiness"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers three parts of safe rowing:
 
@@ -24,9 +22,7 @@ A rowing boat moves quietly, which can make risk easy to miss. Wind builds one g
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in rowing activities, including weather- and water-related hazards, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A rower is low on the water, often far enough from shore that a fast exit is not possible. That means you should think about hazards in layers: the **sky above you**, the **water under you**, and the **boat around you**.
 

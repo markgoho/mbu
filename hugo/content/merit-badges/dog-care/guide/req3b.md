@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req3c/"
 next_title: "Choosing the Right Dog"
 ---
 
-{{< drg/requirement number="3b" >}}
-Explain what "responsible pet ownership" means.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A dog depends on people for almost everything. That means responsible pet ownership is not just liking dogs, playing with them, or buying them fun things. It means making steady, thoughtful choices that protect the dog's health, safety, training, and quality of life every day for the dog's entire life.
 

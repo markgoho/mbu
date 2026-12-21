@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req3abc/"
 next_title: "Nutritional Value of Garden Crops"
 ---
 
-{{< drg/requirement number="2b" >}}
-Grow six flowers, three from seeds and three from seedlings, through flowering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Flowers ask you to notice a different kind of success than vegetables do. With vegetables, you are usually aiming for something to eat. With flowers, you are watching for buds, bloom timing, color, plant shape, and pollinator activity. That makes this requirement a great test of patience and observation.
 

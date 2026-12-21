@@ -9,29 +9,17 @@ next: "/merit-badges/swimming/guide/req4/"
 next_title: "Endurance Swim"
 ---
 
-{{< drg/requirement number="3" >}}
-Correctly perform the following strokes:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
-{{< drg/requirement number="3a" >}}
-Demonstrate the front crawl or the trudgen using good form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Demonstrate the back crawl using good form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3c" >}}
-Demonstrate the sidestroke using good form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
-{{< drg/requirement number="3d" >}}
-Demonstrate the breaststroke using good form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
-{{< drg/requirement number="3e" >}}
-Demonstrate the elementary backstroke using good form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 For this requirement, you need to demonstrate five swimming strokes with good form. Your counselor will watch your technique and provide feedback. Below is a breakdown of each stroke — what it looks like, what makes it "good form," and common mistakes to avoid.
 

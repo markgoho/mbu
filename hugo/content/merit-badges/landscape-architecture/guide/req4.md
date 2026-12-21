@@ -9,9 +9,7 @@ next: "/merit-badges/landscape-architecture/guide/req5/"
 next_title: "Exploring Landscape Architecture Careers"
 ---
 
-{{< drg/requirement number="4" >}}
-After obtaining permission from the appropriate authority, look at and study a place of worship, school grounds, or a public building and identify where most people arrive by bus or car. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement turns you into a field investigator and a beginner designer. You will measure an arrival area, map what is already there, study how water moves, and then propose changes that make the place safer and more comfortable.
 
@@ -23,9 +21,7 @@ This page covers three connected tasks:
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Using a measuring tape, measure and draw the main site entry and its nearby area. Define the scale of your drawing. Be sure to include the driveway and sidewalk or path that leads to the building's main entry. Indicate any sidewalks, structures, trees and plants, lights, drains, utilities, or other site furnishings within the study area. Make two copies of this plan and save the original, then do 4(b) and 4(c) using the copies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A site plan is a top-down view of a place. It does not need to look fancy, but it must be clear and accurate enough that someone else could understand the layout.
 
@@ -55,9 +51,7 @@ Start by choosing a study area that is large enough to show how people arrive an
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-On one copy of your site plan, use directional arrows to indicate where the water drains across the site, where ditches occur, and where water stands for a longer period of time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This step is about seeing a site the way water sees it. Rain does not care where you hoped people would walk. It follows gravity. If the grading is poor, water can make entries muddy, icy, slippery, or inaccessible.
 
@@ -89,9 +83,7 @@ You do not need a perfect engineering drainage map. You do need a thoughtful, ev
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Decide how you can make the place safer and more comfortable for those using it. Redesign the area on another copy of the plan. You may want to include new walks, covered waiting areas, benches, space-defining plantings of trees and shrubs, and drainage structures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Now you get to think like a problem solver. Your redesign should respond to the issues you observed, not just add random features. If people stand in the rain near the curb, a covered waiting area may make sense. If runoff crosses the main path, you may need grading changes, a drain, or a rain garden. If the entrance is hard to find, a wider walk, better planting frame, or clearer lighting might help.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req10/"
 next_title: "Lessons From a Catastrophic Fire"
 ---
 
-{{< drg/requirement number="9e" >}}
-Meet with a meteorologist or someone familiar with fire weather and discuss the fire weather concerns and typical fire seasons that exist in your area. Discuss the conditions that lead to a Fire Weather Watch or a Red Flag Warning. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9e" />}}
 
 Fire weather forecasters occupy a strange position: they issue a product, and thousands of people change what they do because of it. Burn permits get suspended. Utilities cut power to whole neighborhoods. Fire agencies staff extra engines and stage them at high-risk locations. Land managers cancel prescribed burns they have waited two years to conduct. All of that turns on a forecast of humidity and wind.
 

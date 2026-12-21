@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req3a/"
 next_title: "Write a Thoughtful Review"
 ---
 
-{{< drg/requirement number="3" >}}
-Read four different types of books, such as poetry, fiction, nonfiction, or biographies. Do one of the following for each book you have read:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You must choose exactly one option for each book, but you do not have to use the same option every time. One book might work best as a written review. Another might be perfect for a book talk. Another may lead to a strong book-versus-movie comparison. The point is to show that you did more than finish the pages — you thought about what you read.
 

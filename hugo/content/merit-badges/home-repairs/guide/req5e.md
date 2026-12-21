@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6/"
 next_title: "Interior Repair Options"
 ---
 
-{{< drg/requirement number="5e" >}}
-Clean or replace a sprinkler head.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 When a sprinkler sprays crookedly, misses part of the lawn, or spits more than it sprays, the cause is often dirt, damage, or wear in the head itself. This requirement shows how outdoor plumbing can be about accuracy, not just flow.
 

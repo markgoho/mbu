@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8e" >}}
-Volunteer at a local multisport event, running race, biking event, swim meet, or adaptive sporting event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 Volunteering teaches you how events work from the inside. You see how courses are managed, how athletes are supported, and how much planning goes into safety.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5a/"
 next_title: "Compare Two Virtual Mine Tours"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option for this requirement. Each path teaches something different about mining, so the best choice depends on what access you have, how much travel is realistic, and whether you are most interested in history, equipment, processing, or seeing mining in action.
 

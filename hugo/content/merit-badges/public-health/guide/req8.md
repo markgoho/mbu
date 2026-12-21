@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Pick a profession in the public health sector that interests you. Find out the education, training, and experience required to work in this profession. Discuss what you learn with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Public health is not one job. It is a team made up of many kinds of professionals who solve different parts of the same problem. Some work in labs. Some inspect restaurants or water systems. Some study disease patterns with data. Some lead emergency response. Some teach communities how to lower risk.
 

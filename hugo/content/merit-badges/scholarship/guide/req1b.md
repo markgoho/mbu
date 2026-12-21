@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req2/"
 next_title: "Choose Two Learning Tools"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that for one term or semester you have improved your school grades over the previous period.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Improvement matters because it proves you can change your habits and get a better result. A Scout who raises grades has learned something important: school success is not fixed. It can move when your effort, systems, and choices improve.
 

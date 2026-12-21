@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4e/"
 next_title: "Designing a Scaled Passenger Vehicle"
 ---
 
-{{< drg/requirement number="4d" >}}
-Mechanical Model. Build a model of a mechanical device that incorporates at least two of the six simple machines. You can use digital tools to design and simulate the device before constructing it. Once your design is approved by your counselor, build a working physical model using materials such as wood, plastic, or 3D printed parts. Present your models to your counselor and be prepared to discuss materials used, the machine's function, and challenges you encountered during the construction process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This option is about function first. Your model is not finished just because it looks interesting. It should actually do something, and that means your design has to move, transfer force, lift, guide, rotate, or otherwise perform a task in a repeatable way.
 

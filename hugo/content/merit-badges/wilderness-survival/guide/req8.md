@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req9/"
 next_title: "Wild Food Safety"
 ---
 
-{{< drg/requirement number="8" >}}
-Water. Demonstrate three ways to treat water found in the outdoors to prepare it for drinking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You can survive weeks without food but only days without water. Finding water in the wilderness is often easy—streams, lakes, and springs are common. The problem: untreated water contains parasites, bacteria, and viruses that cause dangerous illnesses. You must treat water before drinking it. This requirement teaches you three reliable treatment methods.
 

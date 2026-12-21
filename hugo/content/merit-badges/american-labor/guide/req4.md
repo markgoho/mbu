@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req5/"
 next_title: "Labor History Projects"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain what is meant by the adversarial model of labor-management relations, compared with a cooperative-bargaining style.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 ### Two Ways to Sit at the Table
 

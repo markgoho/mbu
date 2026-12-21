@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req2a/"
 next_title: "Bird Body Parts"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain the need for bird study and why birds are useful indicators of the quality of the environment. Describe how birds are part of the ecosystem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to understand three big ideas:
 

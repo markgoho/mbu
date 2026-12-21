@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8b1" >}}
-Discuss with your counselor FCC broadcast regulations. Include power levels, frequencies, and the regulations for low-power stations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b1" />}}
 
 ## Power Levels
 

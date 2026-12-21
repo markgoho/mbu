@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req4c/"
 next_title: "Malware & Protection"
 ---
 
-{{< drg/requirement number="4b" >}}
-Name four software programs or mobile apps you or your family use, and explain how each one helps you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 You probably use dozens of apps every day without thinking much about them. This requirement asks you to slow down and actually consider *why* you use specific software — what problem does each one solve, and how would your life be different without it?
 

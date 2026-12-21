@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7b" >}}
-Identify how you might use the skills and knowledge in Nature to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Not every passion needs to become a career. Nature skills can grow into hobbies that keep you outdoors, sharpen your observation, and connect you to a community for years.
 

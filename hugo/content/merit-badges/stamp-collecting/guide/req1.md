@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req2/"
 next_title: "Types of Collections"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement answers the question every new collector eventually asks: why save stamps at all? These two parts show how stamps can teach you about the world and how the postal system grew into a huge public service.
 
@@ -25,9 +23,7 @@ This requirement answers the question every new collector eventually asks: why s
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Discuss how you can better understand people, places, institutions, history, and geography as a result of collecting stamps.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A good stamp collection is like a shelf of tiny history books. One stamp might honor a scientist, another might show a mountain range, and another might celebrate a national holiday. When you study why a country chose those images, you learn what matters to the people who live there.
 
@@ -76,9 +72,7 @@ When you bring stamps to your counselor, do not just show the stamp. Tell the st
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Briefly describe some aspects of the history, growth, and development of the United States postal system. Tell how it is different from postal systems in other countries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The United States postal system grew along with the country itself. In the early years, mail moved slowly by horse, ship, and stagecoach. As roads improved and railroads expanded, the mail moved faster. Later came airmail, ZIP Codes, automated sorting, and the huge national network run today by the U.S. Postal Service.
 

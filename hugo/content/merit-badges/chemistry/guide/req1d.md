@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req2a/"
 next_title: "Soap & Alcohol"
 ---
 
-{{< drg/requirement number="1d" >}}
-Discuss the safe storage of chemicals. How does the safe storage of chemicals apply to your home, school, community, and the environment?
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Storing chemicals safely is not just a lab rule — it is something that affects every home, school, and community. When chemicals are stored incorrectly, the consequences can range from minor spills to fires, poisonings, and environmental contamination.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req1b/"
 next_title: "Basic Essentials That Keep You Alive"
 ---
 
-{{< drg/requirement number="1a" >}}
-Show or explain first aid for, and prevention of, injuries and conditions that searchers and subjects could develop during an SAR situation, including:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A search can fall apart fast when one small problem becomes two emergencies. A blister slows a team. A missed tick turns into illness days later. Heatstroke, shock, or a snakebite can turn a searcher into the person who now needs help. This page gives you quick, Scout-level first-aid and prevention guidance for the field problems SAR teams watch closely.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req4a/"
 next_title: "Design a Community"
 ---
 
-{{< drg/requirement number="3c" >}}
-Develop a plan to reduce your household food waste in a sustainable manner. Establish a baseline and then track and record your results for two weeks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 ## The Food Waste Problem
 

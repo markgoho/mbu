@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req7a/"
 next_title: "Composition of the Sun"
 ---
 
-{{< drg/requirement number="6d" >}}
-With the aid of diagrams, explain the relative positions of the Sun, Earth, and the Moon at the times of lunar and solar eclipses, and at the times of new, first-quarter, full, and last-quarter phases of the Moon.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Understanding the geometry of the Sun, Earth, and Moon is the key to understanding both Moon phases and eclipses. Everything comes down to one simple idea: we see the Moon by reflected sunlight, and the amount of the sunlit side we can see depends on the Moon's position relative to Earth and the Sun.
 

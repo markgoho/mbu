@@ -9,17 +9,11 @@ next: "/merit-badges/lifesaving/guide/req9/"
 next_title: "Nonbuoyant Aid Rescue"
 ---
 
-{{< drg/requirement number="8" >}}
-Correctly demonstrate rescues of a conscious practice subject 30 feet from shore in deep water using two types of buoyant aids provided by your counselor. Use a proper entry and a strong approach stroke. Speak to the subject to determine his or her condition and to provide instructions and encouragement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
-{{< drg/requirement number="8a" >}}
-Present one aid to a subject, release it, and swim at a safe distance as the subject moves to safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
-{{< drg/requirement number="8b" >}}
-In a separate rescue, present the other aid to a subject and use it to tow the subject to safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 This is where your training shifts from knowledge to action. You are entering the water, swimming 30 feet to a conscious person, and performing a real rescue using buoyant aids. These two rescues teach two fundamentally different strategies — one where you let the victim save themselves, and one where you actively tow them in.
 

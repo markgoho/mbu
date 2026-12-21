@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req7a/"
 next_title: "Copyrights, Patents & Trademarks"
 ---
 
-{{< drg/requirement number="6" >}}
-Do THREE of the following. For each project you complete, copy the files to a backup device and share the finished projects with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is the hands-on heart of the Digital Technology merit badge. You will choose **three** of the eight options below and create real digital projects. Each one builds practical skills with different types of software. Remember: for every project, you must **back up your files** to a separate device (USB drive, cloud storage, or external hard drive) and **share the finished work** with your counselor.
 
@@ -21,9 +19,7 @@ Pick projects that interest you and that you can connect to real Scouting activi
 
 ## Option A: Spreadsheet or Database Project
 
-{{< drg/requirement number="6a" >}}
-Using a spreadsheet or database program, develop a food budget for a patrol weekend campout OR create a troop roster that includes the name, rank, patrol, and telephone number of each Scout. Show your counselor that you can sort the roster by each of the following categories: rank, patrol, and alphabetically by name.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 **Tools you can use:** Google Sheets, Microsoft Excel, LibreOffice Calc, Apple Numbers
 
@@ -46,9 +42,7 @@ Using a spreadsheet or database program, develop a food budget for a patrol week
 
 ## Option B: Word Processing Letter
 
-{{< drg/requirement number="6b" >}}
-Using a word processor, write a draft letter to the parents of your troop's Scouts, inviting them to a troop event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 **Tools you can use:** Google Docs, Microsoft Word, LibreOffice Writer, Apple Pages
 
@@ -63,9 +57,7 @@ Focus on using word processing features like headers, bold/italic text, bulleted
 
 ## Option C: Graphics Design Project
 
-{{< drg/requirement number="6c" >}}
-Using a graphics program, design and draw a campsite plan for your troop OR create a flyer for an upcoming troop event, incorporating text and some type of visual such as a photograph or an illustration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 **Tools you can use:** Google Drawings, Canva, Microsoft Publisher, GIMP (free), Adobe Express
 
@@ -83,9 +75,7 @@ Using a graphics program, design and draw a campsite plan for your troop OR crea
 
 ## Option D: Presentation
 
-{{< drg/requirement number="6d" >}}
-Using a presentation software program, develop a report about a topic approved by your counselor. For your presentation, create at least five slides, with each one incorporating text and some type of visual such as a photograph or an illustration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 **Tools you can use:** Google Slides, Microsoft PowerPoint, Apple Keynote, LibreOffice Impress
 
@@ -98,9 +88,7 @@ Using a presentation software program, develop a report about a topic approved b
 
 ## Option E: Digital Photography
 
-{{< drg/requirement number="6e" >}}
-Using a digital device, take a picture of a troop activity. Send or transfer this image to a device where it can be shared with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 **What you will demonstrate:**
 - Taking a clear, well-composed photograph of a real troop activity
@@ -111,9 +99,7 @@ This is the most straightforward option, but take it seriously — focus on gett
 
 ## Option F: Voice Recording
 
-{{< drg/requirement number="6f" >}}
-Make a digital recording of your voice, transfer the file to a different device, and have your counselor play back the recording.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 **Tools you can use:** Voice Memos (iPhone), Sound Recorder (Android/Windows), Audacity (free, all platforms)
 
@@ -123,9 +109,7 @@ Make a digital recording of your voice, transfer the file to a different device,
 
 ## Option G: Blog
 
-{{< drg/requirement number="6g" >}}
-Create a blog and use it as an online journal of your Scouting activities, including group discussions and meetings, campouts, and other events. Include at least five entries and two photographs or illustrations. Share your blog with your counselor. You need not post the blog to the internet; however, if you choose to go live with your blog, you must first share it with your parent or guardian AND counselor AND get their approval.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6g" />}}
 
 **Tools you can use:** WordPress.com, Blogger, Google Sites, Wix, or even a Google Doc formatted as a blog
 
@@ -140,9 +124,7 @@ If you choose to publish your blog publicly, you must get approval from **both**
 
 ## Option H: Webpage
 
-{{< drg/requirement number="6h" >}}
-Create a webpage for your troop, patrol, school, or place of worship. Include at least three articles and two photographs or illustrations. Include at least one link to a website of interest to your audience. You need not post the page to the internet; however, if you decide to do so, you must first share the webpage with your parent or guardian AND counselor AND get their approval.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6h" />}}
 
 **Tools you can use:** Google Sites, WordPress.com, Wix, or even hand-coded HTML in a text editor
 

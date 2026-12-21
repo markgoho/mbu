@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req3c/"
 next_title: "Ensemble or Solo Service"
 ---
 
-{{< drg/requirement number="3b" >}}
-Interview an adult member of your family about music. Find out what the most popular music was when he or she was your age. Find out what his or her favorite music is now, and listen to three of your relative's favorite tunes with him or her. How do those favorites sound to you? Had you ever heard any of them? Play three of your favorite songs for your relative, and explain why you like these songs. Ask what he or she thinks of your favorite music.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A family conversation about music can reveal more than favorite songs. It can show how music is tied to age, culture, technology, memory, and important moments in a person's life.
 

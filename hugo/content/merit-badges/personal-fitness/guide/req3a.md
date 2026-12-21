@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3b/"
 next_title: "Avoiding Harmful Substances"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain the physical exercise you regularly do, whether your routine includes all four components of physical fitness (cardiorespiratory fitness, muscular strength and endurance, flexibility, and body composition), and how your current practices increase or decrease your likelihood of developing cardiovascular disease or other conditions in adulthood.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This requirement asks you to take an honest look at your current exercise habits. Not what you wish you did, or what you plan to do someday — what you actually do right now. Let's break down the four components so you can figure out where you stand.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req4a/"
 next_title: "Bias, Privacy & Decisions"
 ---
 
-{{< drg/requirement number="3e" >}}
-Create a timeline with five significant milestones in automation development.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 Automation did not start with computers. Humans have been building machines to do repetitive work for thousands of years. Your timeline for this requirement tells the story of how we went from water wheels to warehouse robots.
 

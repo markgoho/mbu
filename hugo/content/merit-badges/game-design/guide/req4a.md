@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req4b/"
 next_title: "Predict Rule Changes"
 ---
 
-{{< drg/requirement number="4a" >}}
-Pick a game where the players can change the rules or objectives (examples: basketball, hearts, chess, kickball). Briefly summarize the standard rules and objectives and play through the game normally.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Some of the best game design lessons happen when you start with an existing game instead of a blank page. This requirement is your control test. Before you change anything, you need to understand how the original version works.
 

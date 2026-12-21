@@ -9,17 +9,13 @@ next: "/merit-badges/graphic-arts/guide/req6/"
 next_title: "Choose a Graphic Arts Visit"
 ---
 
-{{< drg/requirement number="5" >}}
-Postpress Operations. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers two parts of the job that happen after ink reaches the page: finishing operations and binding. Printing is only part of graphic arts. A stack of printed sheets is not finished until it is cut, shaped, organized, and sometimes fastened together in a way that fits the purpose of the project.
 
 ## Requirement 5a: Finishing Operations
 
-{{< drg/requirement number="5a" >}}
-Discuss the finishing operations of padding, drilling, cutting, and trimming with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A project can be printed perfectly and still fail if the finishing is sloppy. Imagine a notepad with pages glued unevenly, a booklet cut crooked, or a form with holes punched in the wrong place. Finishing operations turn raw printed sheets into useful final products.
 

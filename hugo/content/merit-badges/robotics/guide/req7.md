@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req7a/"
 next_title: "Explore Robotics Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly one option from this requirement.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req3c/"
 next_title: "Give a Book Talk"
 ---
 
-{{< drg/requirement number="3b" >}}
-Watch a movie based on the book. What was the same between the book and movie? What was different? Which did you enjoy more? Discuss this with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 The fastest way to see how storytelling works is to compare the same story in two formats. A book can spend pages inside a character's thoughts. A movie has to show that feeling through acting, music, camera work, or dialogue. That means changes are almost guaranteed.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req8/"
 next_title: "Managing Your Time"
 ---
 
-{{< drg/requirement number="7e" >}}
-Ways to reduce or eliminate debt.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 ### Getting Out of Debt
 

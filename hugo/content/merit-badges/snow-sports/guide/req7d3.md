@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d4/"
 next_title: "Care & Maintenance"
 ---
 
-{{< drg/requirement number="7d3" >}}
-Describe the different types of snowshoes and their specialized uses. Discuss factors to consider when choosing a snowshoe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d3" />}}
 
 Snowshoes are not all the same. Different designs are built for different terrain and uses. Understanding the types helps you choose the right tool for your outing.
 

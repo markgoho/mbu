@@ -9,9 +9,7 @@ next: "/merit-badges/art/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Find out about three career opportunities in art. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Art is not just a hobby — it is a career path that millions of people follow every day. Chances are, almost everything you have touched, worn, or looked at today was shaped by someone with art skills. Your phone was designed by an industrial designer. The app icons were drawn by a graphic designer. The movie you watched was created by animators, set designers, and visual effects artists. Art careers are everywhere, and many of them pay well and are in high demand.
 

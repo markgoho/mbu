@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req5c/"
 next_title: "X-Ray Room Safety"
 ---
 
-{{< drg/requirement number="5b" >}}
-Describe how radon is detected in homes. Discuss the steps taken for the long-term and short-term test methods, tell how to interpret the results, and explain when each type of test should be used. Explain the health concerns related to radon gas and tell what steps can be taken to reduce radon in buildings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Radon is one of the most important everyday radiation topics because it can build up indoors without any smell, color, or warning sign. That makes testing essential. You cannot judge radon by guessing.
 

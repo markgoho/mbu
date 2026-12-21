@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req9/"
 next_title: "Choose Your Line"
 ---
 
-{{< drg/requirement number="8" >}}
-Review with your counselor the personal and group equipment necessary for a safe whitewater outing and how and why it is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 The Whitewater pamphlet gives useful equipment lists because river trips fail in very ordinary ways: people get cold, gear gets soaked, a paddle breaks, somebody scrapes up a hand, or the group has no easy way to help a swimmer. Good packing is really risk management.
 

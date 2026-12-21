@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4c/"
 next_title: "Share Your Plan"
 ---
 
-{{< drg/requirement number="4b" >}}
-Find recipes for each meal. Create a shopping list for your meals showing the amount of food needed to prepare for the number of people you will serve. Determine the cost for each meal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 With your menu planned, it is time to find the recipes, figure out exactly what you need to buy, and calculate what it will cost. This is where cooking meets real-world planning — budgeting, math, and organization all come into play.
 

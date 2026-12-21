@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Identify three career opportunities that would use skills and knowledge in the areas of biometrics and/or fingerprinting. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 There are more careers using fingerprinting and biometric skills than most people realize. They range from law enforcement forensic work to tech industry security to airport and border control. In this requirement, you'll explore three career options, choose one to research deeply, and evaluate whether it interests you.
 

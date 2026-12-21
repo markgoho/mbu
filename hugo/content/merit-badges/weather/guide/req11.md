@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req12/"
 next_title: "Careers in Meteorology"
 ---
 
-{{< drg/requirement number="11" >}}
-Give a talk of at least five minutes to a group (such as your unit or a Cub Scout pack) explaining the outdoor safety rules in the event of lightning, flash floods, and tornadoes. Before your talk, share your outline with your counselor for approval.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 Knowing safety rules is important. Being able to explain them clearly to someone else is even better. This requirement asks you to organize what you learned into a talk that is simple, accurate, and useful for real outdoor situations.
 

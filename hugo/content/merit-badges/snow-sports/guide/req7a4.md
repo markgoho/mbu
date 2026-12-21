@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a5/"
 next_title: "Beginning Maneuvers"
 ---
 
-{{< drg/requirement number="7a4" >}}
-Demonstrate how to ride one kind of lift and explain how to ride two others.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a4" />}}
 
 Lifts are how you get to the top of the mountain. The most common types are chairlifts, gondolas, and surface lifts. You need to demonstrate one type and explain two others — your counselor will confirm which you demonstrate based on what is available at your ski area.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req3e/"
 next_title: "Tying on the Fly"
 ---
 
-{{< drg/requirement number="3d" >}}
-Add a tippet to a leader using a surgeon's knot or a loop-to-loop connection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Tippet is the final, finer section between your leader and your fly. It is what you replace most often because it gets shortened by reties, scraped on rocks, or weakened by fish and branches. Knowing how to add fresh tippet keeps your rig fishing properly.
 

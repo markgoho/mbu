@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req3d/"
 next_title: "Interview a Rail Professional"
 ---
 
-{{< drg/requirement number="3c" >}}
-Name four rail support industries. Describe the function of each one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Railroads do not build their own locomotives, manufacture their own rails, or develop all of their own software. A large ecosystem of specialized industries supplies the equipment, materials, and services that keep the rail network running. These are the **rail support industries**.
 

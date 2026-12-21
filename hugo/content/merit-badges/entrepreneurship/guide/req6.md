@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-When you believe your business idea is feasible, imagine your business idea is now up and running. What successes and problems might you experience? How would you overcome any failures? Discuss with your counselor any ethical questions you might face and how you would deal with them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Your business plan is written. The numbers work. The marketing strategy is ready. Now close your eyes and fast-forward three months — your business has launched, you have real customers, and real money is changing hands. What happens next?
 

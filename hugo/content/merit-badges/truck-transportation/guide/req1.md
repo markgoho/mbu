@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req2/"
 next_title: "How Freight Moves"
 ---
 
-{{< drg/requirement number="1" >}}
-List the major truck lines serving your town.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 The trucks you see on the highway are only part of the story. Your town is probably served by a mix of national carriers, regional freight companies, package delivery services, local construction haulers, fuel distributors, food-service fleets, and specialized carriers. This requirement is really about learning who connects your community to the wider freight network.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req5/"
 next_title: "Field Notebook"
 ---
 
-{{< drg/requirement number="4" >}}
-Demonstrate that you know how to use a bird field guide. Show your counselor that you are able to understand a range map by locating in the book and pointing out the wintering range, the breeding range, and/or the year-round range of one species of each of the following types of birds:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers two essential birding skills and asks you to demonstrate them for six different bird types:
 

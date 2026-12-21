@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req4b/"
 next_title: "Malware"
 ---
 
-{{< drg/requirement number="4a" >}}
-Define the terms vulnerability, threat, and exploit, and give an example of each that might apply to a website or software product you use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 These three words — vulnerability, threat, and exploit — are the building blocks of cybersecurity language. Every attack, every defense, every news story about a breach comes back to these concepts. Understanding how they fit together is like learning the basic vocabulary of a new language.
 

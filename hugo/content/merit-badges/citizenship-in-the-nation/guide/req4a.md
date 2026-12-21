@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req4b/"
 next_title: "Bill of Rights & 14th Amendment"
 ---
 
-{{< drg/requirement number="4a" >}}
-Declaration of Independence
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 The Declaration of Independence is the document that started the United States. Adopted on July 4, 1776, it announced to the world that the thirteen American colonies were breaking away from British rule and forming a new, independent nation. But it did much more than declare independence — it laid out a philosophy of government that still shapes the country today.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3d/"
 next_title: "Make Felt by Hand"
 ---
 
-{{< drg/requirement number="3c" >}}
-With a magnifying glass, examine a woven fabric, a nonwoven fabric, and a knitted fabric. Sketch what you see. Explain how the three constructions are different.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This option trains your eyes. From a few feet away, many fabrics just look like fabric. Under magnification, though, their structure becomes obvious, and that structure explains why one material stretches, another frays, and another feels more like a sheet of pressed fibers than cloth.
 

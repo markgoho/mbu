@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req10a/"
 next_title: "Careers Working With Dogs"
 ---
 
-{{< drg/requirement number="10" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This final requirement asks you to choose exactly one path. You can either explore dog-related careers or think about how dog-care skills could become part of a hobby or healthy lifestyle.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6a/"
 next_title: "Vaccination Planning"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain the correct way to obedience train a dog and what equipment you would need. Show with your dog any three of these commands: "come," "sit," "down," "heel," "stay," "fetch," "get it," "drop it."
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Teaching obedience is really teaching communication. A dog does not automatically understand English words, hand signals, or family rules. Good obedience training shows the dog what you want, rewards success, and builds the behavior step by step. If training feels like a fight, something in the method probably needs to change.
 

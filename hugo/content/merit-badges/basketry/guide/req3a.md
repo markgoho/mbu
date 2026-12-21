@@ -9,9 +9,7 @@ next: "/merit-badges/basketry/guide/req3b/"
 next_title: "Round Basket"
 ---
 
-{{< drg/requirement number="3a" >}}
-Square basket
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This is the first of three weaving projects for the Basketry merit badge. A square basket is an excellent starting point because the flat, straight sides teach you the fundamentals of planning, measuring, and weaving with flat reed.
 

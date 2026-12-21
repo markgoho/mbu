@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d5/"
 next_title: "Street vs. Vert Styles"
 ---
 
-{{< drg/requirement number="2d4" >}}
-Explain the protective gear needed to skate safely, including helmet, knee pads, elbow pads, and wrist guards, and show how to wear them correctly.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d4" />}}
 
 This requirement has two parts: explain what each piece of gear does, and **show** how to wear it correctly. Bring your gear to the counselor meeting and demonstrate proper fitting for each piece.
 

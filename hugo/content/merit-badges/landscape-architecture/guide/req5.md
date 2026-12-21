@@ -9,9 +9,7 @@ next: "/merit-badges/landscape-architecture/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Identify three career opportunities that would use skills and knowledge in landscape architecture. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Landscape architecture is not just one job. It is a family of careers built around design, plants, land, public space, construction, and environmental problem-solving. If you liked visiting sites, studying circulation, choosing plants, and redesigning outdoor areas in this badge, you have already tried some of the core skills these careers use.
 

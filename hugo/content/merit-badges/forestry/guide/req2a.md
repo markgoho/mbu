@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req2b/"
 next_title: "Reading Tree Rings"
 ---
 
-{{< drg/requirement number="2a" >}}
-Collect and identify wood samples of 10 species of trees. List several ways the wood of each species can be used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Wood may look simple from the outside, but it is one of the most versatile natural materials on Earth. Different tree species produce wood with different strength, weight, grain, hardness, rot resistance, and workability. This requirement helps you see that “wood” is not just one thing — it is a whole category of materials with very different uses.
 

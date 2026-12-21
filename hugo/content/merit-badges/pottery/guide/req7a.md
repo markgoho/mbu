@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req7b/"
 next_title: "Learn from Pottery in Person"
 ---
 
-{{< drg/requirement number="7a" >}}
-Visit the kiln yard at a local college or other craft school. Learn how the different kinds of kilns work, including low fire electric, gas or propane high fire, wood or salt/soda, and raku.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A kiln yard is where pottery shifts from wet clay to finished ceramic. If you choose this option, your job is not just to walk around and say "that kiln looks big." Your job is to notice what kind of heat each kiln uses, how the atmosphere changes the results, and why potters choose one firing style over another.
 

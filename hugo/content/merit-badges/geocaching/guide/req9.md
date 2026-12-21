@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Plan a geohunt for a youth group such as your troop or a neighboring pack, at school, or your place of worship. Choose a theme, set up a course with at least four waypoints, teach the players how to use a GPS unit, and play the game. Tell your counselor about your experience, and share the materials you used and developed for this event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement asks you to stop being just a participant and become the organizer. A good geohunt is part navigation challenge, part lesson, and part game. If it is well planned, the players have fun and learn real GPS skills at the same time.
 

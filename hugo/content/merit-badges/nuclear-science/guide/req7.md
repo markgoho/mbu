@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req8/"
 next_title: "Explore a Nuclear Science Career"
 ---
 
-{{< drg/requirement number="7" >}}
-Beneficial Applications of Nuclear Science. Give an example of each of the following and explain how nuclear science is used in these applications: nuclear medicine, environmental applications, industrial applications, space exploration, and radiation therapy. For each example, explain the application and its significance to nuclear science.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 One of the best parts of this badge is realizing how often nuclear science helps people without drawing attention to itself. The field is not only reactors and warning symbols. It also helps doctors diagnose disease, engineers inspect materials, scientists track pollution, and spacecraft reach places where solar power is not enough.
 

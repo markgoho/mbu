@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req5a/"
 next_title: "Safer Roads by Design"
 ---
 
-{{< drg/requirement number="5" >}}
-Road Designs and Signs. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly **one** option for this requirement. Both paths teach how roads communicate safety, but they do it in different ways. One focuses on the physical design of the roadway. The other focuses on the visual system drivers read every second.
 

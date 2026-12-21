@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req5d/"
 next_title: "Observing a Planet"
 ---
 
-{{< drg/requirement number="5c" >}}
-Describe the motion of the planets across the sky.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Planets do not stay in one spot in the sky like stars do. Over weeks and months, they slowly drift through the constellations of the zodiac, following the same general band of sky as the Sun and Moon. But their motion is not as simple as just moving in one direction — planets occasionally do something strange that puzzled astronomers for thousands of years.
 

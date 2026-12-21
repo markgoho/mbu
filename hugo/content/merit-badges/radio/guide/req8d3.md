@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8d3" >}}
-Build a simple directional antenna for either of the two frequencies used in ARDF.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d3" />}}
 
 ## The Tape-Measure Yagi (2 Meters)
 

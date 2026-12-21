@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6g/"
 next_title: "Mending China, Glass, or Pottery"
 ---
 
-{{< drg/requirement number="6f" >}}
-Reinforce a picture frame.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 Picture frames often fail at the corners because that is where the parts meet and where the whole frame resists twisting. Reinforcing a frame teaches a compact version of a bigger structural lesson: corners matter.
 

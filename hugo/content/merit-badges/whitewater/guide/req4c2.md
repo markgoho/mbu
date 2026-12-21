@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req5/"
 next_title: "Classifying the River"
 ---
 
-{{< drg/requirement number="4c2" >}}
-Demonstrate a high brace and low brace.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2" />}}
 
 A kayak brace is a fast recovery move that uses the paddle to support you while your hips snap the boat back underneath your body. The low brace is the more common and more naturally protected option. The high brace offers stronger support in some situations, but it requires careful shoulder-safe mechanics.
 

@@ -17,9 +17,7 @@ This is where theory meets reality. You have learned about the components of fit
 
 ### Requirement 5a: Take Your Baseline Tests
 
-{{< drg/requirement number="5a" >}}
-Complete each of the assessments you defined in requirement 4, and record your results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Take each test you chose in [Requirement 4](/merit-badges/personal-fitness/guide/req4/) and record your results carefully. These numbers are your baseline — the "before" picture that you will compare against during and after your program.
 
@@ -38,9 +36,7 @@ Do not be discouraged by your starting numbers. Everyone starts somewhere. The p
 
 ### Requirement 5b: Identify Fitness Gaps
 
-{{< drg/requirement number="5b" >}}
-Identify your weakest and strongest area of physical fitness, and choose an area to target for improvement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Look at your results across all three areas — cardiorespiratory, muscular strength/endurance, and flexibility. Compare them to age-appropriate benchmarks (your counselor can help with this, or use the comparison PDFs from Scouting America).
 
@@ -55,9 +51,7 @@ Your target area does not have to be your absolute weakest area — it should be
 
 ### Requirement 5c: Track Your Eating Habits
 
-{{< drg/requirement number="5c" >}}
-Keep a log of what you eat and drink for a period of three days.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 For three consecutive days (ideally two weekdays and one weekend day), write down **everything** you eat and drink. Include:
 
@@ -78,9 +72,7 @@ Most people significantly underestimate how much they eat and overestimate how m
 
 ### Requirement 5d: Set Nutrition Goals
 
-{{< drg/requirement number="5d" >}}
-Based on your diet log, identify at least two improvement goals related to diet and nutrition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Review your food log and look for patterns. Then choose at least two specific, achievable goals for improvement. Good goals are:
 

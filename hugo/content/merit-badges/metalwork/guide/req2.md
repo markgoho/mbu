@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req3/"
 next_title: "Hardening, Softening & Tempering"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the following terms: native metal, malleable, metallurgy, alloy, nonferrous, and ferrous. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you the vocabulary that makes the rest of the badge easier to understand. You are learning what metals are, how they are grouped, and how people change their properties. Once those ideas make sense, the hands-on work in the next requirements feels much less mysterious.
 
@@ -27,9 +25,7 @@ This requirement gives you the vocabulary that makes the rest of the badge easie
 
 ## Requirement 2a: Early Nonferrous Alloys
 
-{{< drg/requirement number="2a" >}}
-Name two nonferrous alloys used by pre-Iron Age metalworkers. Name the metals that are combined to form these alloys.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Two strong examples are:
 
@@ -46,9 +42,7 @@ The Bronze Age is named after an alloy, not a pure metal. That tells you how imp
 
 ## Requirement 2b: Modern Ferrous Alloys
 
-{{< drg/requirement number="2b" >}}
-Name three ferrous alloys used by modern metalworkers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Three common ferrous alloys are:
 
@@ -62,9 +56,7 @@ When your counselor asks about ferrous alloys, do not stop at the name. Be ready
 
 ## Requirement 2c: Work-Hardening
 
-{{< drg/requirement number="2c" >}}
-Describe how to work-harden a metal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Work-hardening happens when you deform certain metals without heating them enough to reset their structure. Hammering, bending, peening, or rolling can make the metal harder and less willing to move. In simple terms, the metal becomes tougher to shape because you have already strained it.
 
@@ -76,9 +68,7 @@ A metal getting harder to bend is not the tool becoming weaker—it is a sign th
 
 ## Requirement 2d: Annealing
 
-{{< drg/requirement number="2d" >}}
-Describe how to anneal a nonferrous and a ferrous metal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 **Annealing** means heating a metal in a controlled way so it becomes softer and easier to work.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req7c/"
 next_title: "Organize a Safety Event"
 ---
 
-{{< drg/requirement number="7b" >}}
-Write a personal traffic safety pledge, addressing three of your most concerning issues relating to traffic safety. Discuss your pledge with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A pledge matters only if it is honest. This is not about writing a perfect-sounding paragraph. It is about identifying three traffic-safety issues that genuinely concern you and turning them into clear promises you can keep.
 

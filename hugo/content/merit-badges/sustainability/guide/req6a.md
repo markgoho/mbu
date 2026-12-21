@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req6b/"
 next_title: "Impact of Too Much Stuff"
 ---
 
-{{< drg/requirement number="6" >}}
-Stuff. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 **Choose ONE of requirements 6a, 6b, or 6c.** This page covers option 6a. Read all three options before deciding which one interests you most.
 
-{{< drg/requirement number="6a" >}}
-Create a list of 15 items of your personal "stuff." Classify each item as an essential need (such as soap) or a desirable want (such as a video game). Identify any excess "stuff" you no longer need, working with your family, if possible. Donate, repurpose, or recycle those items you can.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 ## Needs vs. Wants
 

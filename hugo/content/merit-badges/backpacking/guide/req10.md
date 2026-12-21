@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req11/"
 next_title: "The Big Trek"
 ---
 
-{{< drg/requirement number="10" >}}
-Following the Leave No Trace Seven Principles and the Outdoor Code, participate in at least three backpacking treks of at least three days each and at least 15 miles each, and using at least two different campsites on each trek. Carry everything you will need throughout the trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This is where the Backpacking merit badge gets real. Three separate treks — each at least three days long and covering at least 15 miles — with everything you need on your back. These treks are your chance to put every skill you have learned into practice.
 

@@ -142,9 +142,7 @@ guide_nav:
         url: "/merit-badges/home-repairs/guide/extended-learning/"
 ---
 
-{{< drg/requirement number="2" >}}
-Under the supervision of your parent, guardian, or counselor, do THREE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you six outdoor and exterior repair choices, and you must complete exactly **three** of them. All six teach a similar lesson: weather, dirt, water, and everyday wear slowly damage tools and surfaces, but careful maintenance can stop small problems from spreading.
 

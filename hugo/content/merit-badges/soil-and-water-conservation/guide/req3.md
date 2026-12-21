@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req4/"
 next_title: "Watersheds, Basins & Aquifers"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Now that you know how soil is lost, this requirement focuses on how people keep it in place. You will define conservation practices, look at three types of erosion-control methods, and then document real examples you can see or sketch.
 
@@ -22,9 +20,7 @@ Now that you know how soil is lost, this requirement focuses on how people keep 
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Tell what is meant by conservation practices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 **Conservation practices** are planned actions people use to protect soil, water, plants, and other natural resources. A good conservation practice does not just fix damage after it happens. It changes the way land is managed so damage is less likely to happen at all.
 
@@ -40,9 +36,7 @@ The main goal is usually one or more of these:
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Describe the effect of three kinds of erosion-control practices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Here are three strong examples you can describe to your counselor.
 
@@ -66,9 +60,7 @@ Streamside buffers, filter strips, wattles, and silt fences trap moving sediment
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Take pictures of or draw three kinds of erosion-control practices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Look for practices that are easy to explain from the picture itself. You want your counselor to be able to say, "Yes, that Scout knows what this practice is doing."
 

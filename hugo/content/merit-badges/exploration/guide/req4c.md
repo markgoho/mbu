@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req5/"
 next_title: "Choose a Place to Learn"
 ---
 
-{{< drg/requirement number="4c" >}}
-Learn about types of exploration that may take place in a laboratory or scientific research facility (medicine, biology, chemistry, physics, astronomy, etc.). Explain to your counselor how laboratory research and exploration are similar to field research and exploration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A lab may not look like an expedition base camp, but it can still be a place of real exploration. In a research facility, scientists are often working at the edge of what people know. They ask questions, test ideas, collect evidence, and revise their understanding based on results. That is exploration.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req2/"
 next_title: "Vehicle Safety Basics"
 ---
 
-{{< drg/requirement number="1" >}}
-Preventing Impaired Driving. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A crash rarely starts with the impact. It usually starts earlier, when a driver looks down at a phone, gets behind the wheel after drinking, pushes through exhaustion, or makes a beginner mistake without realizing how fast the risk is growing. This requirement covers four ways judgment gets weakened before a vehicle ever leaves the lane.
 
@@ -23,9 +21,7 @@ A crash rarely starts with the impact. It usually starts earlier, when a driver 
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain why a distracted driver must not operate a motor vehicle. List five common distractions, explain how driver distractions contribute to traffic accidents, and tell how drivers can minimize distractions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Looking away for only a few seconds can mean traveling the length of a basketball court without really seeing the road. A distracted driver is dangerous because driving is not one skill. It is many skills happening at once: steering, scanning, judging speed, reading signs, watching mirrors, and predicting what everyone else might do next.
 
@@ -70,9 +66,7 @@ If something inside the car suddenly demands attention, do not try to solve it w
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain why a driver impaired by alcohol, drugs, or other substances must not operate a motor vehicle. Describe how alcohol, cold medications, and prescription and illegal drugs affect driving abilities. For the state where you live, find out what is the legal blood alcohol concentration and what are the consequences for driving while intoxicated or driving under the influence. Find out what the open-container law is in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Alcohol and drugs change the very abilities driving depends on: judgment, coordination, reaction time, attention, and self-control. A person who is impaired may feel confident, but confidence is not the same thing as control. In fact, impairment often makes people worse at noticing how unsafe they have become.
 
@@ -130,9 +124,7 @@ Use official state sources whenever possible.
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Explain why a fatigued driver must not operate a motor vehicle. Describe how drivers must plan to be alert for safely transporting families, friends, Scouts, and themselves.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Fatigue is tricky because a tired driver may look fine right up until something goes wrong. Sleep loss weakens attention, slows decisions, and can cause brief lapses called **microsleeps** — a few seconds when the brain partly shuts down. At highway speed, that can be enough time to drift into another lane or off the road.
 
@@ -174,9 +166,7 @@ Fresh air, loud music, or an open window might help for a minute, but they do no
 
 ## Requirement 1d
 
-{{< drg/requirement number="1d" >}}
-Describe mistakes that new drivers make, how those mistakes increase their risk of collisions, how drivers can reduce this risk, and how driving behavior affects automobile insurance rates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 New drivers are still building automatic habits. That means simple tasks take more mental energy, leaving less attention for surprises. The most common beginner mistakes are not just "bad driving." They are signs that a driver is overloaded, underprepared, or overconfident.
 

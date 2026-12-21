@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req6a/"
 next_title: "Road Biking Option"
 ---
 
-{{< drg/requirement number="5" >}}
-Demonstrate basic bicycle handling skills to your counselor, to include how to properly mount your bicycle, starting and stopping (to include emergency stops), riding in a straight line, turning, shifting gears, scanning, and signaling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is all about demonstrating that you can control your bike confidently and safely. Your counselor will watch you perform each of these skills, so practice them until they feel natural.
 

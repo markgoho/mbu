@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1b/"
 next_title: "Safe Gun Handling Rules"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A projectile is any object propelled forward by a force. In a shotgun, that force is rapidly expanding gas from burning propellant inside a shotshell. When the trigger is pulled, a charge of pellets (shot) exits the muzzle at roughly 1,100 to 1,300 feet per second. A slug—a single solid projectile sometimes fired from a shotgun—can exceed 1,600 feet per second. Once shot leaves the barrel, you have zero control over where it goes.
 

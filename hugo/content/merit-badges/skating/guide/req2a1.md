@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a2/"
 next_title: "Outdoor Ice & Ice Rescue"
 ---
 
-{{< drg/requirement number="2a1" >}}
-Explain the general safety and courtesy guidelines for ice skating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a1" />}}
 
 Before you step onto the ice, you need to understand the rules that keep every skater safe and the ice session enjoyable for everyone. Your counselor wants you to explain these guidelines in your own words — not just recite a list, but show that you understand why each rule matters.
 

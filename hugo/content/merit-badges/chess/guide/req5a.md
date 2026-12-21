@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req5b/"
 next_title: "Chess Tactics"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain four of the following elements of chess strategy: exploiting weaknesses, force, king safety, pawn structure, space, tempo, and clock management.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Strategy is your long-term plan — the "big picture" that guides your moves across 10, 20, or 30 turns. In [Req 2](/merit-badges/chess/guide/req2/), you learned that strategy and tactics work together. Now let's dive deeper into the seven strategic elements you need to understand. You will explain four of these to your counselor, but learning all seven will make you a stronger player.
 

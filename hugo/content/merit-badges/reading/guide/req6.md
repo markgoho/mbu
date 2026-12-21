@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6a/"
 next_title: "Read Aloud for Comfort"
 ---
 
-{{< drg/requirement number="6" >}}
-With your counselor's and parent or guardian's permission, choose ONE of the following activities and devote at least four hours of service to that activity. Discuss your participation with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Choose exactly one option for this requirement. The point is not just to read more. It is to use reading to help someone else. Some options focus on direct service to people. Others focus on access to books and literacy materials. All of them ask you to give your time in a way that matters.
 

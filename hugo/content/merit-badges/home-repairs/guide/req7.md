@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req7a/"
 next_title: "Exploring a Home Repair Career"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This final requirement asks you to choose one future-facing path. You can either explore a **career** related to home repairs or think about how these skills could support a **hobby or healthy lifestyle**. Both options are about seeing this badge as the beginning of something larger, not the end of a checklist.
 

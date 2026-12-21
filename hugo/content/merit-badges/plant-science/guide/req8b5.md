@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b5a/"
 next_title: "Bedding Plants"
 ---
 
-{{< drg/requirement number="8b5" >}}
-Do ALL of the requirements in ONE of the following alternatives:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5" />}}
 
 This is the most substantial requirement in Option B. You must complete **every sub-requirement** within **one** of the four project tracks—not just selected steps. Each track spans at least one growing season, so choose early and start planting or planning as soon as possible.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req6/"
 next_title: "Fainting, Seizures & Drowning"
 ---
 
-{{< drg/requirement number="5" >}}
-Breathing Emergencies. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions affecting breathing:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 The airway is a short, narrow tube between the outside world and the lungs. It doesn't take much to block it — a piece of food, a swollen airway, smoke inhalation, or altitude-induced fluid in the lungs can all cause the same terrifying result: the victim can't breathe. This requirement covers five breathing emergencies:
 

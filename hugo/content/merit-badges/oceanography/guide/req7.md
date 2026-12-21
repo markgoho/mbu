@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7a/"
 next_title: "Catch & Identify Plankton"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly one investigation for this requirement. Each option teaches real oceanography, but they use different tools and different kinds of evidence.
 

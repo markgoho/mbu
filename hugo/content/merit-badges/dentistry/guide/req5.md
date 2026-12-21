@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req6/"
 next_title: "Dental Health Outreach"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss with your counselor the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers two topics that show how deeply dentistry connects to overall health:
 
@@ -22,9 +20,7 @@ This requirement covers two topics that show how deeply dentistry connects to ov
 
 ## Requirement 5a: Fluoride and Tooth Decay Prevention
 
-{{< drg/requirement number="5a" >}}
-How fluorides help prevent tooth decay and the ways fluorides can be provided to the teeth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 In [Req 2a](/merit-badges/dentistry/guide/req2a/), you learned that acid dissolves minerals out of enamel (demineralization) and saliva deposits minerals back (remineralization). Fluoride supercharges that repair process and makes teeth more resistant to future acid attacks.
 
@@ -65,9 +61,7 @@ After a professional fluoride treatment, you are usually told not to eat or drin
 
 ## Requirement 5b: The Mouth-Body Connection
 
-{{< drg/requirement number="5b" >}}
-How the mouth is related to the rest of the body. Topics might include chewing, saliva, enzymes, nutrition, and speech.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Your mouth is not an isolated system — it is the gateway to the rest of your body. Nearly everything your body needs passes through your mouth first, and the health of your mouth directly affects your overall health.
 

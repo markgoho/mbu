@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req5d/"
 next_title: "Aviation Organizations"
 ---
 
-{{< drg/requirement number="5c" >}}
-Explain the following: the commercial pilot certificate, the airline transport pilot certificate, and certified flight instructor (CFI).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 These three certificates represent the upper tiers of pilot certification. Each one opens new doors — from getting paid to fly, to commanding an airliner, to teaching the next generation of pilots.
 

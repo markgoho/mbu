@@ -9,17 +9,13 @@ next: "/merit-badges/aviation/guide/req5a/"
 next_title: "Pilot Certificates"
 ---
 
-{{< drg/requirement number="4" >}}
-Airport Operations. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Airports are where aviation meets the ground. They are complex operations with strict rules designed to keep everyone safe — from the passengers in the terminal to the mechanics on the ramp to the controllers in the tower. For this requirement, you will choose **one** of the four visit options below and report on what you learned.
 
 ### Option A: Visit an Airport
 
-{{< drg/requirement number="4a" >}}
-Visit an airport. After the visit, report on how the facilities are used, how runways are numbered, and how runways are determined to be "active."
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Visiting a general aviation airport (not just a big commercial terminal) is a great way to see the full scope of airport operations. Many small airports welcome visitors and some even have observation areas.
 
@@ -51,9 +47,7 @@ Large airports with multiple runways sometimes use letters to distinguish parall
 
 ### Option B: Visit an FAA Facility
 
-{{< drg/requirement number="4b" >}}
-Visit a Federal Aviation Administration facility: Airport Traffic Control Tower (ATCT), Terminal Radar Approach Control (TRACON), Air Route Traffic Control Center (ARTCC), or Flight Standards District Office (FSDO). Report on the operation and your impressions of the facility.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The FAA operates different types of facilities, each with a specific role in keeping the airspace safe:
 
@@ -68,9 +62,7 @@ Contact the facility well in advance to schedule a tour. FAA facilities sometime
 
 ### Option C: Visit a Military Aviation Facility
 
-{{< drg/requirement number="4c" >}}
-Visit a military aviation facility. Learn how that facility supports defense and/or civilian activities. Report on the operation and your impressions of the facility.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Military bases with aviation units — Air Force bases, Naval Air Stations, Army airfields, and Coast Guard air stations — offer a unique perspective on how aviation serves national defense and public safety.
 
@@ -89,9 +81,7 @@ Military bases with aviation units — Air Force bases, Naval Air Stations, Army
 
 ### Option D: Visit an Aviation Museum or Air Show
 
-{{< drg/requirement number="4d" >}}
-Visit an aviation museum or attend an air show. Report on your impressions of the museum or show, and what you learned from the experience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Aviation museums and air shows bring the history and excitement of flight to life in ways that textbooks cannot.
 

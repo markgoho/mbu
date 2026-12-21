@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-12/"
 next_title: "Mohawk"
 ---
 
-{{< drg/requirement number="2c11" >}}
-From a strong pace, perform a lunge turn around an object predetermined by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c11" />}}
 
 A lunge turn is a dynamic direction change executed from significant speed — you drop into a low lunge position to lower your center of gravity and use edge control to steer sharply around an object. Your counselor will place an object (typically a cone) and you must approach at a strong pace and turn cleanly around it.
 

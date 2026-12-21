@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6b3/"
 next_title: "Record & Graph"
 ---
 
-{{< drg/requirement number="8c6b2" >}}
-Use the transect method to study the two different kinds of plant communities. The transects should be at least 500 feet long.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6b2" />}}
 
 A transect is a measured line laid across a habitat so you can sample what occurs along it in a repeatable way. The point is not to study everything everywhere. The point is to study one line carefully enough that you can compare two places fairly.
 

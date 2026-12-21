@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req4/"
 next_title: "Labor Laws & Protections"
 ---
 
-{{< drg/requirement number="3d" >}}
-Discuss the differences between operating a brick-and-mortar business versus an online business.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 ## Two Ways to Do Business
 

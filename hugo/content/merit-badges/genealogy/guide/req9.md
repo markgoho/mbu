@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Discuss what you have learned about your family and your family members through your genealogical research.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 After all the charts, records, and interviews, this requirement brings you back to the real point of genealogy: understanding people. Family history is not just about collecting facts. It is about seeing how those facts reveal lives, choices, challenges, traditions, and connections.
 

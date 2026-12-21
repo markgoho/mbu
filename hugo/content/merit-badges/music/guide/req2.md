@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req3/"
 next_title: "Choose Your Music Experiences"
 ---
 
-{{< drg/requirement number="2" >}}
-Name the five general groups of musical instruments. Create an illustration that shows how tones are generated and how instruments produce sound.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Every musical instrument starts with vibration. Something moves back and forth, pushes air, and creates sound waves that your ears can detect. The five general groups of instruments are really five different ways to make that vibration happen.
 

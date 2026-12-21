@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req3/"
 next_title: "Soldering Techniques"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers two related tasks:
 

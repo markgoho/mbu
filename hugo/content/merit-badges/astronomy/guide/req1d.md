@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req2/"
 next_title: "Light Pollution"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain how to safely observe the Sun, objects near the Sun and solar eclipses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 The Sun is the most spectacular object you can observe, but it is also the most dangerous. The Sun emits intense visible light, ultraviolet radiation, and infrared radiation — all of which can damage your eyes in a fraction of a second if you look at it without proper protection. This is the one area of astronomy where there is absolutely no room for shortcuts or mistakes.
 

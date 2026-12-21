@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req1d/"
 next_title: "Labor Unions"
 ---
 
-{{< drg/requirement number="1c" >}}
-Identify and describe to your counselor the five primary areas of business.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 ## The Five Primary Areas of Business
 

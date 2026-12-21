@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req2c/"
 next_title: "Art in Public and Community Life"
 ---
 
-{{< drg/requirement number="2b" >}}
-Make a plaster mold of a fruit or vegetable. In this mold, make a copy of the fruit or vegetable. Explain to your counselor the method and tools you used to make the copy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This requirement teaches one of the most important ideas in sculpture: the difference between an **original form** and a **cast** made from it. A banana, pear, pepper, or apple may seem simple, but fruits and vegetables are full of curves, ridges, stems, dimples, and surface texture. That makes them excellent practice subjects for mold making.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req3/"
 next_title: "Plan Two Real Projects"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers four connected ideas every painter needs to understand:
 
@@ -25,9 +23,7 @@ A good painter does not start by asking, "What color should I use?" A good paint
 
 ## Requirement 2a: Why coatings improve a surface
 
-{{< drg/requirement number="2a" >}}
-Explain three ways that coatings can improve a surface.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Coatings improve surfaces in at least three big ways.
 
@@ -53,9 +49,7 @@ Even a clear finish with no added color is still a coating. Its job may be prote
 
 ## Requirement 2b: Oil-based, acrylic-based, and water-based paints
 
-{{< drg/requirement number="2b" >}}
-Explain the differences between oil-based paints, acrylic-based paints, and water-based paints.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 These names describe how the paint is made and how it behaves. They affect drying time, cleanup, smell, flexibility, and durability.
 
@@ -91,9 +85,7 @@ Do not assume "water-based" means "works everywhere." Always match the product t
 
 ## Requirement 2c: Enamel, flat paint, stain, varnish, and sheen
 
-{{< drg/requirement number="2c" >}}
-Explain where you would apply enamel paint, flat paint, wood stain, and varnish, and explain the importance of sheen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ### Enamel paint
 
@@ -128,9 +120,7 @@ Sheen is how shiny a finish looks when light hits it. It matters because it affe
 
 ## Requirement 2d: Why each finish is best for its use
 
-{{< drg/requirement number="2d" >}}
-Tell why each is best for these uses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This part is about reasoning, not memorizing brand names. Your counselor wants to hear why one product fits one job better than another.
 

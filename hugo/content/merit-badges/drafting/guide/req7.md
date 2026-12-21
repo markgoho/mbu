@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req8/"
 next_title: "Drafting Career Exploration"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement connects your badge work to the professional drafting world. You will choose **one** of two paths: visiting a workplace where drafting happens, or researching the history and evolution of drafting tools and media. Read through both options and pick the one that works best for your situation.
 
@@ -21,17 +19,13 @@ This requirement connects your badge work to the professional drafting world. Yo
 
 ### Option A: Visit a Drafting Workplace
 
-{{< drg/requirement number="7a" >}}
-Visit a facility or industry workplace where drafting is part of the business. Ask to see an example of the work that is done there, the different drafting facilities, and the tools used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A workplace visit brings everything you have learned in this badge to life. You will see how professional drafters and engineers use the same skills — drawing, dimensioning, revising — in a real business setting. The requirement asks you to investigate three specific areas during your visit:
 
 #### Sub-requirement 7a(1): Manual vs. CAD in the Workplace
 
-{{< drg/requirement number="7a1" >}}
-Find out how much of the drafting done there is manual and how much is done using CAD. If CAD is used, find out what software is used and how and why it was chosen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a1" />}}
 
 Most modern workplaces use CAD almost exclusively, but you might be surprised to find manual skills still in play — especially during design brainstorming, field sketches, or in shops that maintain older equipment with legacy drawings.
 
@@ -43,9 +37,7 @@ Most modern workplaces use CAD almost exclusively, but you might be surprised to
 
 #### Sub-requirement 7a(2): Who Uses the Drawings?
 
-{{< drg/requirement number="7a2" >}}
-Ask about the drafting services provided. Ask who uses the designs produced in the drafting area and how those designs are used. Discuss how the professionals who perform drafting cooperate with other individuals in the drafting area and other areas of the business.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a2" />}}
 
 Drawings are communication tools — they carry information from the designer to the builder, installer, inspector, and maintenance crew. Understanding who reads the drawings helps you understand why accuracy and clarity matter so much.
 
@@ -57,9 +49,7 @@ Drawings are communication tools — they carry information from the designer to
 
 #### Sub-requirement 7a(3): Drafting's Role in the Business
 
-{{< drg/requirement number="7a3" >}}
-Ask how important the role of drafting is to producing the end product or service that this business supplies. Find out how drafting contributes to the company's end product or service.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a3" />}}
 
 This question gets at the big picture — how does drafting fit into the company's overall mission? In some businesses, drafting is the core product (architecture and engineering firms sell drawings). In others, drafting supports manufacturing, construction, or maintenance.
 
@@ -86,17 +76,13 @@ Places to look for a visit: architecture firms, engineering consulting companies
 
 ### Option B: Research the Drafting Trade
 
-{{< drg/requirement number="7b" >}}
-Using resources you find on your own such as at the library and on the internet (with your parent or guardian's permission), learn more about the drafting trade and discuss the following with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 If a workplace visit is not feasible, this option lets you research the history and evolution of drafting tools and media. You will investigate three topics:
 
 #### Sub-requirement 7b(1): Evolution of Drafting Tools
 
-{{< drg/requirement number="7b1" >}}
-The drafting tools used in the past - why and how they were used. Explain which tools are still used today and how their use has changed with the advent of new tools. Discuss which tools are being made obsolete by newer tools in the industry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b1" />}}
 
 The history of drafting tools stretches back thousands of years. Here are some starting points for your research:
 
@@ -116,9 +102,7 @@ The history of drafting tools stretches back thousands of years. Here are some s
 
 #### Sub-requirement 7b(2): Drawing Media Through History
 
-{{< drg/requirement number="7b2" >}}
-Tell what media types were used in the past and how drawings were used, stored, and reproduced. Tell how the advent of CAD has changed the media used, and discuss how these changes affect the storage or reproduction of drawings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b2" />}}
 
 **Historical media:**
 - **Vellum** — Translucent drafting paper that allowed blueprinting (light-sensitive copying)
@@ -135,9 +119,7 @@ The blueprint process, invented in 1842 by Sir John Herschel (son of the astrono
 
 #### Sub-requirement 7b(3): New Media and New Uses
 
-{{< drg/requirement number="7b3" >}}
-Discuss whether the types of media have changed such that there are new uses the drawings, or other outputs, produced by designers. Briefly discuss how new media types are used in the industry today.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b3" />}}
 
 The shift from paper to digital has not just changed how drawings are made — it has changed what drawings can do:
 

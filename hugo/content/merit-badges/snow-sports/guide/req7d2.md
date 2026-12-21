@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d3/"
 next_title: "Types & Specialized Uses"
 ---
 
-{{< drg/requirement number="7d2" >}}
-Explain how to choose the correct size of snowshoe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d2" />}}
 
 Snowshoe sizing is primarily based on your total weight — meaning the combined weight of your body *plus* everything you are carrying (pack, clothing, gear, water, food). Bigger and heavier total loads require larger snowshoes.
 

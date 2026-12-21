@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req6d/"
 next_title: "Backpacks"
 ---
 
-{{< drg/requirement number="6c" >}}
-Describe the factors to be considered in deciding where to pitch your tent.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Choosing the right spot for your tent is one of the most important decisions you make when you arrive at camp. A great campsite means a comfortable, safe night. A poor choice can mean a sleepless night in a puddle, a tent flattened by wind, or worse. Here are the factors you need to consider.
 

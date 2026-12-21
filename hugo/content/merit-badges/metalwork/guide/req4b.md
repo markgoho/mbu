@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5/"
 next_title: "Choose Your Craft"
 ---
 
-{{< drg/requirement number="4b" >}}
-Identify how you might use the skills and knowledge in metalworking to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A hobby does not have to become a job to matter. Metalworking can be a satisfying personal practice because it gives you visible progress: flat stock becomes a finished box, plain steel becomes decorative hardware, or scrap becomes sculpture. This requirement asks you to imagine what it would take to keep learning after the badge.
 

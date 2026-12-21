@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Find out about career opportunities in pottery. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A career in pottery does not have to mean only "selling handmade bowls." Clay work connects to teaching, studio ownership, industrial ceramics, museum work, materials science, and design. This requirement asks you to look at the real path behind one job and decide whether it fits your interests.
 

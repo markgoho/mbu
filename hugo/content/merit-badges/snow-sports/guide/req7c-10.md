@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c-11/"
 next_title: "Major Snowboarding Organizations"
 ---
 
-{{< drg/requirement number="7c10" >}}
-Demonstrate your ability to ride in varied conditions, including changes in pitch, snow conditions, and moguls. Maintain your balance and ability to turn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c10" />}}
 
 Real mountain terrain is rarely uniform. This requirement asks you to show that your riding technique holds up when conditions change — steeper pitches, different snow types, and bumpy mogul terrain.
 

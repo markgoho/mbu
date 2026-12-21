@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req7/"
 next_title: "Government Agencies"
 ---
 
-{{< drg/requirement number="6" >}}
-Identify five fields of chemistry. Briefly describe each, tell how each applies to your life and how they interact.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 In the Introduction, we touched on the major branches of chemistry. Now it is time to go deeper. For this requirement, you need to identify five fields, describe what each one does, explain how it connects to your daily life, and discuss how the fields work together.
 

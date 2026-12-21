@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="15d" >}}
-Identify how you might use the skills and knowledge in the field of emergency medical services to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15d" />}}
 
 Not everyone who earns First Aid merit badge will become an EMT or paramedic. But the knowledge you've built in this badge doesn't have to stay on a shelf until a career decides. This option asks you to think about how EMS skills fit into the life you're already living or planning to live.
 

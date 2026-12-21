@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b5c/"
 next_title: "Woody Ornamentals"
 ---
 
-{{< drg/requirement number="8b5b" >}}
-Fruit, Berry, and Nut Crops
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5b" />}}
 
 This track focuses on woody and semi-woody food plants—fruit trees, berry bushes, grapevines, and nut trees. All four sub-requirements must be completed. Begin planting as early in the season as possible; fruit and nut plants need a full growing season to observe properly.
 
@@ -52,9 +50,7 @@ Explain to your counselor *why* each cut you make is necessary—not just where 
 
 ## Requirement 8b5b3
 
-{{< drg/requirement number="8b5b3" >}}
-Demonstrate one type of graft and tell why this method is useful.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5b3" />}}
 
 Grafting joins the **scion** (desired fruiting variety) to a **rootstock** (chosen for vigor, size control, or disease resistance). Nearly all commercial fruit trees are grafted—it's how nurseries propagate cultivars that won't come true from seed and how they control tree size.
 
@@ -79,9 +75,7 @@ Secure with grafting tape or strips and protect the union until the scion begins
 
 ## Requirement 8b5b4
 
-{{< drg/requirement number="8b5b4" >}}
-Describe how one fruit, nut, or berry crop is processed for use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5b4" />}}
 
 Choose any one crop and describe the steps from harvest to a finished product. You don't have to process the crop yourself—describe the process accurately.
 

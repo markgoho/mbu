@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req8b/"
 next_title: "Meet a Game Design Educator"
 ---
 
-{{< drg/requirement number="8a" >}}
-With your parent or guardian's permission and your counselor's approval, visit with a professional in the game development industry and ask them about their job and how it fits into the overall development process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 A finished game may look like one smooth product, but it is usually the result of many specialists working together. Designers, writers, artists, programmers, producers, audio teams, quality assurance testers, community managers, and marketers all contribute in different ways.
 

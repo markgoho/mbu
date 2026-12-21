@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req10/"
 next_title: "Interviewing a Professional"
 ---
 
-{{< drg/requirement number="9" >}}
-Online Crime and You. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement covers six topics about staying safe in the digital world:
 

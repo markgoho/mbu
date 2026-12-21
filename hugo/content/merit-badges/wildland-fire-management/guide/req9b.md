@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9c/"
 next_title: "Firewise Assessment & Project"
 ---
 
-{{< drg/requirement number="9b" >}}
-Visit with a state or federal forestry official or your local fire warden. Discuss the causes of and types of wildland fire that occur in your area. Discuss the prime fire season(s) in your area. Identify the agency responsible for wildland fire suppression in your area. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 Everything in this guide so far has been national. This option makes it local, and the difference is bigger than you would expect. Fire in coastal South Carolina, the Colorado Front Range, the Minnesota Northwoods, and central Texas are four genuinely different problems with different causes, different seasons, and different agencies in charge — and the person who works your county can explain yours in twenty minutes better than any website can.
 

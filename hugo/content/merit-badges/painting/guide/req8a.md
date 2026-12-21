@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req8b/"
 next_title: "Make Painting Part of Your Life"
 ---
 
-{{< drg/requirement number="8a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 A good painting career is about much more than putting color on a wall. It can involve repair work, coating technology, design decisions, safety planning, customer communication, estimating jobs, and leading a crew. This requirement asks you to zoom in on one real path and learn what the job actually looks like.
 

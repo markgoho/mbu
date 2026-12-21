@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Find out about three career opportunities in farm mechanics. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Farm mechanics is not just a skill — it is the foundation for real careers with good pay, job security, and advancement opportunities. This requirement asks you to explore three different paths and then dive deep into one that excites you.
 

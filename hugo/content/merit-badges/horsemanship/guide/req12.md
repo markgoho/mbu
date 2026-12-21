@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req12a/"
 next_title: "Careers Working With Horses"
 ---
 
-{{< drg/requirement number="12" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 You must choose exactly one option for this requirement. One path helps you investigate a horse-related career. The other helps you think about horsemanship as a hobby, sport, or healthy part of your life outside merit badge work.
 

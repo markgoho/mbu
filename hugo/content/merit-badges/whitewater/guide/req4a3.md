@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4b/"
 next_title: "Solo Canoe Control"
 ---
 
-{{< drg/requirement number="4a3" >}}
-Demonstrate a high brace, low brace, and righting pry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a3" />}}
 
 Braces are recovery strokes. You use them when the canoe starts tipping farther than you want and you need quick support from the paddle. Practicing them on calm water helps you build reactions before current and waves add stress.
 

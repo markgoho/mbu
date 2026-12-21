@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req3d/"
 next_title: "Cataloging Your Collection"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain to your counselor the events available for a hobbyist of this collection, including shows, seminars, conventions, contests, and museum programs and exhibits.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Collecting can feel like a solo hobby until you walk into your first show and realize thousands of people share your passion. Events are where collectors learn, trade, buy, sell, and connect. Knowing what is available in your hobby helps you grow faster and enjoy collecting more.
 

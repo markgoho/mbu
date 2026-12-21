@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req6/"
 next_title: "Courtroom Experience"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss with your counselor several laws that were passed to protect the consumer and the seller. Describe several organizations that provide help to consumers and sellers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## Why Consumer and Seller Protections Matter
 

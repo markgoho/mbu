@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1f/"
 next_title: "Airfoils & Lift"
 ---
 
-{{< drg/requirement number="1e" >}}
-Using a model aircraft, describe the four forces that act on an aircraft in flight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Grab a model airplane — a plastic kit, a balsa wood glider, even a paper airplane will do. Hold it in front of you. There are four invisible forces acting on every aircraft in flight, and understanding them is the key to understanding everything else in aviation.
 

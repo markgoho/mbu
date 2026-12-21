@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4/"
 next_title: "Choose Your Investigation"
 ---
 
-{{< drg/requirement number="3c" >}}
-From study and reading, write a simple life history of one nongame mammal that lives in your area. Tell how this mammal lived before its habitat was affected in any way by humans. Tell how it reproduces, what it eats, and its natural habitat. Describe its dependency upon plants and other animals (including humans), and how they depend upon it. Describe how humans have benefited from the mammal you have chosen and whether the mammal has benefited from association with humankind.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This option is less about spotting one animal in the wild and more about telling that animal's story accurately. A strong life history explains how a species survives, what it needs, how it reproduces, and how people have changed its world.
 

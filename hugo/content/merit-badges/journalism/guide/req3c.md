@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req3d/"
 next_title: "Cover a Scouting Event"
 ---
 
-{{< drg/requirement number="3c" >}}
-With your parent or guardian's permission and counselor's approval, read an autobiography written by a journalist you want to learn more about. Write an article that tells what you learned about this person and the contributions this person has made to the field of journalism.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This option lets you learn journalism by studying someone who practiced it at a high level. An autobiography can show not only what a journalist accomplished, but also how they made decisions, handled pressure, and thought about truth, fairness, and risk.
 

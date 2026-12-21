@@ -9,17 +9,11 @@ next: "/merit-badges/lifesaving/guide/req17/"
 next_title: "Other Injuries & Illnesses"
 ---
 
-{{< drg/requirement number="16" >}}
-Demonstrate knowledge of resuscitation procedure:
-{{< /drg/requirement >}}
+{{< drg/requirement number="16" />}}
 
-{{< drg/requirement number="16a" >}}
-Describe how to recognize the need for rescue breathing and CPR.
-{{< /drg/requirement >}}
+{{< drg/requirement number="16a" />}}
 
-{{< drg/requirement number="16b" >}}
-Demonstrate CPR knowledge and skills, including rescue breathing, on a mannequin under the guidance of a current CPR/AED instructor trained by a nationally certified provider.
-{{< /drg/requirement >}}
+{{< drg/requirement number="16b" />}}
 
 CPR — cardiopulmonary resuscitation — is the skill that bridges the gap between a rescue and survival. Getting a victim out of the water is not enough if they are not breathing and their heart is not beating. CPR keeps oxygen flowing to the brain until professional medical help arrives.
 

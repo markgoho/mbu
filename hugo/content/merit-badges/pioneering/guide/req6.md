@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req7/"
 next_title: "Keep the Structure Put"
 ---
 
-{{< drg/requirement number="6" >}}
-Using a rope-making device or machine, make a rope at least 6 feet long consisting of three strands, each having three yarns. Whip the ends.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Making rope teaches you what rope really is: not one thing, but a system of smaller pieces working together. Once you understand yarns, strands, lay, and tension, you start to see why some rope feels balanced and some wants to kink or untwist.
 

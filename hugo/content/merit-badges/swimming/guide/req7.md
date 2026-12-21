@@ -9,21 +9,13 @@ next: "/merit-badges/swimming/guide/req8/"
 next_title: "Standing & Shallow Dives"
 ---
 
-{{< drg/requirement number="7" >}}
-In water over your head, but not to exceed 10 feet, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-Use the feetfirst method of surface diving and bring an object up from the bottom.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Do a headfirst surface dive (pike or tuck), and bring the object up again.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
-{{< drg/requirement number="7c" >}}
-Do a headfirst surface dive to a depth of at least 5 feet and swim underwater for three strokes. Come to the surface, take a breath, and repeat the sequence twice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Surface diving is the technique of going from swimming at the surface to diving underwater — without jumping off a board or deck. These skills are essential for recovering objects from the bottom, checking underwater conditions, and advanced swimming activities like snorkeling.
 

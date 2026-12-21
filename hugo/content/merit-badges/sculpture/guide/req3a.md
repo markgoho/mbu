@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req3b/"
 next_title: "Build a Hobby Path"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A sculpture-related career does not have to mean "famous gallery artist." The Sculpture pamphlet points out that people can work around art in many roles: sculptor, mold maker, foundry worker, gallery owner, art consultant, art historian, conservator, museum educator, teacher, writer, and more. That is good news, because it means you can match your interests to the part of the art world that fits you best.
 

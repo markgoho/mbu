@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req4b/"
 next_title: "Compose a 12-Measure Piece"
 ---
 
-{{< drg/requirement number="4a" >}}
-Teach three songs to a group of people. Lead them in singing the songs, using proper hand motions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Teaching songs is a different skill from simply knowing them yourself. You have to break the music into learnable pieces, keep the group together, and use clear gestures so people know when to start, stop, and sing with confidence.
 

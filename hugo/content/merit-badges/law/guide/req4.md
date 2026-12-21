@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req5/"
 next_title: "Consumer & Seller Protections"
 ---
 
-{{< drg/requirement number="4" >}}
-Ask five people (not more than one from your immediate family) about the role of law enforcement officers in our society. Discuss their answers with them. Report your findings to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 ## Why This Requirement Matters
 

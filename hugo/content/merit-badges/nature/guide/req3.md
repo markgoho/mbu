@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4/"
 next_title: "Choose Your Five Field Studies"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the term "food chain." Give an example of a four-step land food chain and a four-step water food chain.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A food chain shows how energy moves through living things. It usually starts with a **producer**, such as a plant or algae, which makes its own food using sunlight. Then it moves to animals that eat plants, animals that eat those animals, and finally to top predators or decomposers that recycle what is left.
 

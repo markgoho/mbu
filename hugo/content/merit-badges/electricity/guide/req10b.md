@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10c/"
 next_title: "Build a Rheostat"
 ---
 
-{{< drg/requirement number="10b" >}}
-Make and run a simple electric motor (from a kit is acceptable, if approved by your counselor ahead of time).
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
 A motor is one of the clearest examples of electricity turning into motion. Inside even a very simple motor, current creates magnetic forces that push a coil or armature around. That spinning motion is what powers fans, drills, toys, pumps, and countless tools.
 

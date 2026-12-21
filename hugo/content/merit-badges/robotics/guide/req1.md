@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req2/"
 next_title: "Robots in Action"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Robotics mixes electricity, moving parts, sharp tools, batteries, heat, and crowded workspaces. That means safety is not a side topic. It is part of every build, every test run, and every competition day.
 
@@ -23,9 +21,7 @@ This requirement covers two connected jobs:
 
 ## Requirement 1a:
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while working with robots and what you should do to anticipate, mitigate and prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working with robotics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A robotics workspace can look harmless right up until something spins, slips, sparks, or tips over. Good builders learn to scan the area before they start. Ask yourself three questions: **What can move? What can get hot? What can cut, pinch, shock, or fall?** That simple habit catches most problems early.
 
@@ -81,9 +77,7 @@ When your team starts testing, assign one person to be the caller. That Scout sa
 
 ## Requirement 1b:
 
-{{< drg/requirement number="1b" >}}
-Discuss first aid and prevention for the types of injuries that could occur while participating in robotics activities and competitions, including cuts, eye injuries, and burns (chemical or heat).
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Most robotics injuries are minor, but minor injuries still need quick, correct care. The goal is simple: stop the harm, protect the injured area, and get adult or medical help when needed.
 

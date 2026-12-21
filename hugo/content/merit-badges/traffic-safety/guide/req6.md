@@ -10,17 +10,13 @@ next: "/merit-badges/traffic-safety/guide/req7/"
 next_title: "Choose Your Community Impact"
 ---
 
-{{< drg/requirement number="6" >}}
-Sharing the Road. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Most serious road conflicts happen because one person forgets that somebody else is there. This requirement shifts your attention outward: to cyclists and pedestrians at night, people walking near roads, children around school buses, and drivers hidden in blind spots. Good traffic safety means noticing the most vulnerable road users before they are in danger.
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Describe the difference in nighttime visibility between a properly lit bicycle and rider (or a pedestrian) wearing reflective material and a bicycle and rider with no lights (or a pedestrian) dressed in dark clothing without reflective material.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 At night, visibility can mean the difference between "I saw them in time" and "I never saw them at all." A bicycle with lights and reflectors, or a pedestrian wearing reflective material, gives drivers earlier warning. A dark bicycle or person in dark clothing may blend into the background until they are dangerously close.
 
@@ -44,9 +40,7 @@ Drivers should never assume a dark roadway is empty. At night, reduce speed, sca
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Name at least four safety measures that pedestrians, including hikers, should follow as they walk along or across streets or roadways.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Pedestrian safety is about visibility, predictability, and choosing the safest place to move. Four strong measures to discuss are:
 
@@ -67,9 +61,7 @@ If you are walking with a group, do not spread across the shoulder or cross casu
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Name at least four safety measures that drivers of motor vehicles should follow if they approach a school bus making its stops at pick-up and drop-off locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 School bus stops are high-risk places because children can be small, hard to see, and unpredictable in movement. Drivers must be extra cautious, not just legally but morally.
 
@@ -88,9 +80,7 @@ Different states have specific rules about divided and undivided roads, so learn
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Discuss the risks associated with blind spots on cars and trucks and how drivers can prevent lane change crashes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Mirrors do not show everything. Blind spots are areas beside or behind a vehicle that a driver cannot see clearly in the mirrors alone. Trucks have especially large blind spots, but passenger cars have them too.
 

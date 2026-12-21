@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a7/"
 next_title: "Christies"
 ---
 
-{{< drg/requirement number="7a6" >}}
-On slightly steeper terrain, show linked wedge turns.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a6" />}}
 
 Linked wedge turns move you from braking to actual turning. Instead of just wedging to slow down and stop, you steer the wedge left and right in a continuous, rhythmic S-pattern. This is a major milestone — controlling your speed by *turning*, not just stopping.
 

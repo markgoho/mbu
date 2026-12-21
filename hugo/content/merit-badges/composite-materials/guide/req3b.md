@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req3c/"
 next_title: "New Resin Applications"
 ---
 
-{{< drg/requirement number="3b" >}}
-Discuss three different resins used in composites, their positive and negative characteristics, and their uses. Obtain the SDS for each one and discuss the toxicity, disposal, and safe-handling sections for these materials. Include thermoset resins and thermoplastic resins in your discussion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 In [Req 3a](/merit-badges/composite-materials/guide/req3a/), you learned about the fibers that carry loads in a composite. Now you meet the matrix — the resin that binds those fibers together, transfers stress between them, and protects them from moisture and chemicals. The resin you choose determines how the composite is manufactured, how it performs, and how it can (or cannot) be recycled.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req9/"
 next_title: "Careers in Archaeology"
 ---
 
-{{< drg/requirement number="8" >}}
-Research a group of people who lived in your area more than 100 years ago. Find out about their ways of life, including housing, clothing, arts and crafts, tools, trade and markets, rituals and religions, and diets, and their relationships with other groups of people in the area. Describe what you would expect to find at an archaeological site where these people lived. Explain how these people influenced your current community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement brings archaeology home — literally. Every place where people live today has a history that stretches back far longer than the current buildings, roads, and neighborhoods. Your job is to find and tell that story.
 

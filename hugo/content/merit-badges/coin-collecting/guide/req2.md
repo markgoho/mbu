@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req3/"
 next_title: "Storing Your Collection"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the following terms: obverse, reverse, reeding, clad, type set, and date set.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Every hobby has its own vocabulary, and coin collecting is no exception. These six terms are the building blocks of numismatic language. Once you know them, you will be able to talk with any collector — from a casual hobbyist to a professional dealer — and understand exactly what they mean.
 

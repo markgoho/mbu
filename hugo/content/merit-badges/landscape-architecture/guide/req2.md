@@ -9,9 +9,7 @@ next: "/merit-badges/landscape-architecture/guide/req3/"
 next_title: "Choosing Trees, Shrubs, and Ground Covers"
 ---
 
-{{< drg/requirement number="2" >}}
-After completing requirement 1, discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement asks you to look at one completed project from four different angles. You are studying how the site is organized, how built features fit the plan, how the place supports people, and how plant choices affect both beauty and performance.
 
@@ -22,9 +20,7 @@ This requirement asks you to look at one completed project from four different a
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Tell whether the design had separate spaces, a defined point of entry, a clear path system, and sun and shade variety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A strong landscape usually feels easy to understand. You can tell where it begins, where it leads, and what each area is for. That does not happen by accident. Designers use edges, paving, plantings, grade changes, and structures to organize outdoor space.
 
@@ -51,9 +47,7 @@ A strong landscape usually feels easy to understand. You can tell where it begin
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Discuss how any structures, the designated seating, eating, or parking areas suited the overall design.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Outdoor structures and activity areas should feel like they belong to the same project. A bench, pavilion, bike rack, parking lot, trash enclosure, or picnic area can either strengthen the design or fight against it.
 
@@ -71,9 +65,7 @@ When you talk about structures or seating, do more than say whether you like the
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Explain how the design reflected consideration for the comfort, shelter, and security of the users.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This may be the most human-centered part of the badge. A beautiful place can still fail if people do not feel comfortable or safe using it.
 
@@ -102,9 +94,7 @@ That kind of analysis sounds much more like the work of a designer.
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Discuss how the choice of trees, shrubs, and ground covers used in the project contributed to its appeal and function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Plants do much more than decorate. In landscape architecture, they are design tools with jobs to do.
 

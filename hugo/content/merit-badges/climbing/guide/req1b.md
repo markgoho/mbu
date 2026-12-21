@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req1c/"
 next_title: "CPR Readiness"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for and how to prevent injuries or illnesses that could occur during climbing activities, including heat and cold reactions, dehydration, stopped breathing, sprains, abrasions, fractures, rope burns, blisters, snakebite, concussions, and insect bites or stings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A climber reaches the top of a route on a 95-degree afternoon, unclips, and sits down at the anchor. Her hands are shaking, she feels dizzy, and she has stopped sweating. Those are warning signs of heat stroke — and at the top of a cliff, getting her down safely requires quick thinking and calm action. Knowing first aid for climbing-specific injuries is not optional. It is part of the job.
 

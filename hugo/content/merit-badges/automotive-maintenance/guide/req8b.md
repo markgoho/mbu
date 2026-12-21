@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req8d/"
 next_title: "Jump-Starting a Battery"
 ---
 
-{{< drg/requirement number="8b" >}}
-Explain the engine's firing order.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 ### What Is Firing Order?
 
@@ -42,9 +40,7 @@ When discussing firing order with your counselor, explain why it matters — not
 
 ---
 
-{{< drg/requirement number="8c" >}}
-Explain the purpose of the spark gap.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 ## Requirement 8c: Spark Plug Gap Function
 

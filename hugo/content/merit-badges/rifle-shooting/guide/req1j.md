@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2/"
 next_title: "Pick Your Option"
 ---
 
-{{< drg/requirement number="1j" >}}
-Discuss with your counselor a list of sources you could contact for information on firearms and their use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1j" />}}
 
 Part of being a responsible shooter is knowing where to find accurate, reliable information—and knowing the difference between a credible source and unreliable internet opinion. This requirement asks you to build a personal reference list you could actually use.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4g2a/"
 next_title: "Collect and Label Specimens"
 ---
 
-{{< drg/requirement number="4g2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g2" />}}
 
 You choose exactly one of these two plant-record paths. Both options build the same skill: careful comparison and accurate labeling. The difference is whether you create a physical collection or a visual catalog.
 

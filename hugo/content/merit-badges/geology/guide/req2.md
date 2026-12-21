@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req3/"
 next_title: "Geologic Maps"
 ---
 
-{{< drg/requirement number="2" >}}
-Pick three resources that can be extracted or mined from Earth for commercial use. Discuss with your counselor how each product is discovered and processed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Flip a light switch, drive on a highway, hold a phone, or drink from a glass bottle, and you are using geology. This requirement asks you to choose three Earth resources and tell the story of each one from discovery to processing. The best discussions do not try to cover everything on Earth. They follow three good examples in detail.
 

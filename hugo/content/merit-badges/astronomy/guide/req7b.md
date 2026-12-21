@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req7c/"
 next_title: "Star Colors"
 ---
 
-{{< drg/requirement number="7b" >}}
-Define sunspots and describe some of the effects they may have on solar radiation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 If you safely observe the Sun through a solar filter or by projection (as described in Requirement 1d), you may notice dark patches on its surface. These are **sunspots** — one of the most fascinating and important features of solar astronomy.
 

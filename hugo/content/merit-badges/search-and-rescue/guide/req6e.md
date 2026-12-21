@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req7/"
 next_title: "Plan and Run a Practice Search"
 ---
 
-{{< drg/requirement number="6e" >}}
-Explain the following terms:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 This requirement is a vocabulary toolbox for the rest of the badge. These terms show up when teams plan the mission, deploy the first resources, protect clues, and decide how carefully to search.
 

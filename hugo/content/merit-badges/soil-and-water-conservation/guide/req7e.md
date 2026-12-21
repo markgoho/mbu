@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7f/"
 next_title: "Design Your Own Conservation Project"
 ---
 
-{{< drg/requirement number="7e" >}}
-Make a list of places in your neighborhood, camps, school ground, or park that have erosion, sedimentation, or pollution problems. Describe how these could be corrected through individual or group action.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 This option is one of the most useful in the whole badge because it trains you to see problems that other people walk past every day.
 

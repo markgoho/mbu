@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req11/"
 next_title: "Walk, Trot, Halt, and Dismount"
 ---
 
-{{< drg/requirement number="10" >}}
-Explain and demonstrate how to approach and lead a horse safely from a stall, corral, or field and how to tie the horse securely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 A horse's first few seconds with you matter. If you approach carelessly in a stall, rush it through a gate, or tie it where it can panic and get trapped, you create risk before the ride even starts. Good ground handling should look calm, ordinary, and safe.
 

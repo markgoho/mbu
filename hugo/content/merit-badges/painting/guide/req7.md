@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req8/"
 next_title: "Choose a Painting Path"
 ---
 
-{{< drg/requirement number="7" >}}
-Explain some of the environmental and health issues concerning removing paint, applying paint, and discarding old paint.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Paint seems harmless when you only notice the color. This requirement asks you to notice the hidden side: what gets into the air, what ends up on the ground, and what happens to leftover product after the job is done. Responsible painters do more than finish the surface. They control the whole mess.
 

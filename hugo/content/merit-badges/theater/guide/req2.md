@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3/"
 next_title: "Theater Safety"
 ---
 
-{{< drg/requirement number="2" >}}
-Write a one-act play that will take at least 10 minutes to perform. The play must have a main character, conflict, and a climax.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Now it is your turn to create. Writing a play is different from writing a story or an essay — everything has to come through what people say and do on stage. There is no narrator telling the audience what a character is thinking. You have to show it through dialogue, action, and the choices your characters make.
 

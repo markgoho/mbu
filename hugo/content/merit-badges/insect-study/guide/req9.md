@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req9a/"
 next_title: "Research an Insect Study Career"
 ---
 
-{{< drg/requirement number="9" >}}
-Careers and Hobbies. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 You must choose exactly one option here. One path asks you to research a career that uses insect-study knowledge. The other asks you to think about how insect study could become a personal hobby with goals, costs, and useful organizations.
 

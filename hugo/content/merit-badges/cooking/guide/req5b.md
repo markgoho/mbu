@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5c/"
 next_title: "Share Camp Plan"
 ---
 
-{{< drg/requirement number="5b" >}}
-Find or create recipes for the four meals, the snack, and the dessert you have planned. Adjust menu items in the recipes for the number to be served. Create a shopping list and budget to determine the per-person cost.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Cooking for a patrol is a different math problem than cooking for two. You need to scale recipes, buy in bulk where it makes sense, and figure out what each person owes. Good budgeting is a leadership skill — it builds trust and keeps things fair.
 

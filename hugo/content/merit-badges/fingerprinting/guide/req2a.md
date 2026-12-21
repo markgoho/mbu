@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req2b/"
 next_title: "Authentication in Daily Life"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain the difference between the automated fingerprint identification systems (AFIS) now used by law enforcement agencies and the biometric fingerprint systems used to control access to computers and places like buildings and airports.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Both AFIS and biometric fingerprint systems use your fingerprints to identify or verify you. But they work differently, are used for different purposes, and operate in completely different environments. Let's explore what makes each one special.
 

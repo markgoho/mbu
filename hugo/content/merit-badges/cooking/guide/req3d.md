@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4a/"
 next_title: "Menu Planning"
 ---
 
-{{< drg/requirement number="3d" >}}
-Explain and give examples of how taste, texture, and smell impact what we eat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Eating is a full-sensory experience. The way food tastes, feels in your mouth, and smells all work together to create what scientists call **flavor.** Understanding these three elements makes you a better cook — because great cooking is not just about following recipes, it is about creating an experience.
 

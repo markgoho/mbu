@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c2/"
 next_title: "What Makes a Mineral"
 ---
 
-{{< drg/requirement number="4c1" >}}
-Define rock. Discuss the three classes of rocks including their origin and characteristics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1" />}}
 
 A rock is not just "a thing you pick up outside." In geology, a **rock** is a naturally occurring solid material made of one or more minerals, mineraloids, volcanic glass, or fragments of older rocks. The important part is how it formed, because that is what places it into one of the three major rock classes.
 

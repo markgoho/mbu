@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req4/"
 next_title: "Pick Two Creative Experiments"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the basic parts and operation of a camera. Explain how an exposure is made when you take a picture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A camera is a light-tight box with a very organized job: let in the right amount of light, focus it, record it, and save the result. Once you know the main parts, the camera becomes much less mysterious.
 

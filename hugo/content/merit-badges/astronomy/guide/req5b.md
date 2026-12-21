@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req5c/"
 next_title: "Planetary Motion"
 ---
 
-{{< drg/requirement number="5b" >}}
-Using the internet (with your parent or guardian's permission) and other resources, find out when each of the five most visible planets that you identified in requirement 5(a) will be observable in the evening sky during the next 12 months, then compile this information in the form of a chart or table.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This requirement puts you in the role of a real astronomer — researching, planning, and organizing data about upcoming celestial events. When you are finished, you will have a personalized guide to planet-watching for the next year.
 

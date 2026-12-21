@@ -9,21 +9,13 @@ next: "/merit-badges/emergency-preparedness/guide/req6/"
 next_title: "Moving an Injured Person"
 ---
 
-{{< drg/requirement number="5" >}}
-Signaling for Help. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
-{{< drg/requirement number="5a" >}}
-Show three ways of attracting and communicating with rescue aircraft or drones.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Show ways to attract the attention of searchers on the ground if you are lost in the wilderness.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-Show ways to attract the attention of searchers on the water if you are stranded with a capsized or disabled motorboat or sailboat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 When you are lost, stranded, or injured, being found is everything. Signaling is the art of making yourself visible, audible, or detectable to the people searching for you. The right signal at the right time can save your life.
 

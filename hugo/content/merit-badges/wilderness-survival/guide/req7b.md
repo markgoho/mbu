@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req7c/"
 next_title: "Ground-to-Air Signals"
 ---
 
-{{< drg/requirement number="7b" >}}
-Demonstrate how to use a signal mirror.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A signal mirror is one of the most effective rescue tools you can carry. A small mirror, lighter and smaller than your whistle, can be seen by aircraft 10+ miles away on a clear day. It's silent (works in any weather), requires no fuel, and lasts forever.
 

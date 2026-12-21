@@ -10,17 +10,13 @@ next: "/merit-badges/wood-carving/guide/req2/"
 next_title: "Totin"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the two habits that make every later project possible: preventing injuries and knowing what to do if something still goes wrong. Start by thinking about where the blade, the wood, and your hands are at every moment.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while wood carving, and what you should do to anticipate, help prevent, mitigate, or lessen these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A carving knife is small enough to feel harmless right up until it slips. Most wood-carving injuries are not caused by wild mistakes. They happen during ordinary moments: rushing one cut, carving while distracted, using a dull edge, or holding the wood where the blade will travel if it keeps going.
 
@@ -69,9 +65,7 @@ If you are unsure where the blade will go if it slips, do not make the cut yet. 
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries that could occur while wood carving, including minor cuts and scratches and splinters.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A tiny slip can become a bigger problem if you panic or try to hide it. Your counselor is looking for calm, simple first aid: stop the bleeding, clean the injury, protect the area, and get an adult if the wound is more serious than a minor scrape.
 

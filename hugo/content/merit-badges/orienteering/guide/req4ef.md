@@ -9,13 +9,9 @@ next: "/merit-badges/orienteering/guide/req5/"
 next_title: "Pace Counting"
 ---
 
-{{< drg/requirement number="4e" >}}
-Show how to measure distances on a map using an orienteering compass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
-{{< drg/requirement number="4f" >}}
-Show how to orient a map using a compass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 These two skills are the final pieces of the map-reading puzzle. Measuring distance tells you *how far* you need to go. Orienting the map tells you *which way the world lines up* around you. Together with bearings and declination, you now have a complete navigation toolkit.
 

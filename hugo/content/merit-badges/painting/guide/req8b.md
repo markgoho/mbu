@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Painting does not have to become your job to become an important part of your life. For some people, it becomes a creative hobby. For others, it becomes a way to improve their home, serve their community, reduce stress, or make ordinary spaces feel more personal.
 

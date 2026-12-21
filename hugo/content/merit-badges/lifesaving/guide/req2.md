@@ -9,13 +9,9 @@ next: "/merit-badges/lifesaving/guide/req3a/"
 next_title: "Drowning Situations"
 ---
 
-{{< drg/requirement number="2a" >}}
-Earn the Swimming merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
-{{< drg/requirement number="2b" >}}
-Swim continuously for 400 yards using each of the following strokes in a strong manner, in good form with rhythmic breathing, for at least 50 continuous yards: front crawl, sidestroke, breaststroke, and elementary backstroke.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ## Requirement 2a: Swimming Merit Badge
 

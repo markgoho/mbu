@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="2a" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 This requirement asks you to create a visual map of the radio spectrum — the range of frequencies that carry everything from AM broadcast to Wi-Fi. You'll draw a chart, label the major frequency bands, and place at least eight real radio services on it. By the end, you'll be able to look at any frequency and know roughly what lives there.
 

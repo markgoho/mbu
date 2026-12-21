@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-sprinting/"
 next_title: "Sprinting"
 ---
 
-{{< drg/requirement number="5" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This is the hands-on core of the Athletics merit badge. You will choose **four** of the nine options below, perform the activities in each one, and demonstrate measurable improvement over three months. This is where your [training program from Requirement 3](/merit-badges/athletics/guide/req3/) pays off.
 

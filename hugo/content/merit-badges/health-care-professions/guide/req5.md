@@ -9,9 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req6/"
 next_title: "The Physician"
 ---
 
-{{< drg/requirement number="5" >}}
-Select one career from any of the lists in Requirements 1, 2, 3, or 4 and arrange to visit that professional at their workplace. Discuss with your counselor the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement turns health care from a list on a page into a real place with real people. A workplace visit helps you notice details you would never get from a career website alone: the pace, the sounds, the teamwork, the tools, and the way a professional talks to patients and coworkers.
 
@@ -19,9 +17,7 @@ Before you visit, make a plan. Know which career you are exploring, bring a note
 
 ## Requirement 5a: Why They Chose the Career
 
-{{< drg/requirement number="5a" >}}
-Why did they choose their particular career?
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Career choices are often more personal than Scouts expect. One professional may have been inspired by a family member's illness. Another may have loved biology, anatomy, or engineering. Someone else may have chosen a path because they wanted direct patient contact, predictable hours, or the chance to work in emergencies.
 
@@ -29,9 +25,7 @@ When you ask this question, listen for turning points. Did a volunteer experienc
 
 ## Requirement 5b: What They Like Most
 
-{{< drg/requirement number="5b" >}}
-What do they most like about their job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 The answer to this question reveals what makes the work meaningful. Some professionals love solving difficult cases. Others love helping patients through scary moments. A therapist may enjoy watching progress over time. A lab or imaging professional may love accuracy, technology, and helping the team reach the right diagnosis.
 
@@ -39,9 +33,7 @@ Try to notice whether the person's favorite part matches what you would enjoy. A
 
 ## Requirement 5c: Biggest Challenges
 
-{{< drg/requirement number="5c" >}}
-What are their biggest challenges in doing their job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Every health care job comes with pressure. Challenges may include long hours, emotional situations, difficult paperwork, shift work, emergencies, or the responsibility of avoiding mistakes when patients are counting on you.
 
@@ -53,9 +45,7 @@ If the professional gives a short answer like "time pressure," ask a respectful 
 
 ## Requirement 5d: Tools and Instruments
 
-{{< drg/requirement number="5d" >}}
-Identify the tools/instruments that may be used in their jobs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Tools tell you a lot about a career. A pharmacist may rely on dispensing systems, medication databases, and barcode checks. A podiatrist may use imaging, exam tools, and casting materials. A sonographer depends on ultrasound equipment. An EMT uses airway tools, stretchers, and monitors.
 
@@ -74,9 +64,7 @@ Look for both physical tools and digital tools. In health care, computers, imagi
 
 ## Requirement 5e: Most Surprising Aspect
 
-{{< drg/requirement number="5e" >}}
-What has been the most surprising aspect of their career?
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 This answer often gives the most memorable insight. A professional may say the biggest surprise was how much of the job involves communication, paperwork, teaching, or teamwork instead of just science. Someone else may say the surprise was how emotionally intense the work can be.
 
@@ -84,9 +72,7 @@ A good surprise answer helps you move past stereotypes. For example, a pharmacis
 
 ## Requirement 5f: Continuing Education
 
-{{< drg/requirement number="5f" >}}
-What continuing education requirements are required to maintain certification?
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 Finishing school does not mean learning stops. Many health care professionals must complete continuing education to renew licenses or certifications. That may include formal classes, online courses, conferences, skills refreshers, or proof of ongoing clinical practice.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req5c/"
 next_title: "Modern Technology"
 ---
 
-{{< drg/requirement number="5b" >}}
-Explain the terms pure breeding and cross breeding.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 These are two fundamental breeding strategies, and every livestock producer uses one or both depending on their goals. Understanding the difference — and the advantages of each — is essential to animal science.
 

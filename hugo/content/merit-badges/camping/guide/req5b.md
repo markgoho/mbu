@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req5c/"
 next_title: "Gear Care & Storage"
 ---
 
-{{< drg/requirement number="5b" >}}
-Discuss footwear for different kinds of weather and how the right footwear is important for protecting your feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Your feet carry you everywhere on a campout. They are your primary mode of transportation, and if they are hurting, your whole trip suffers. Choosing the right footwear for the conditions is one of the most important gear decisions you will make.
 

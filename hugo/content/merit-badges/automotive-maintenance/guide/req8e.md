@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req9a/"
 next_title: "Drive Train & Transmissions"
 ---
 
-{{< drg/requirement number="8e" >}}
-Discuss with your counselor what factors can affect range on an electrified vehicle. Explain the procedure for recharging an electric or plug-in hybrid vehicle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 If you drive a battery electric vehicle (BEV) or plug-in hybrid (PHEV), understanding what affects your range — and how to recharge efficiently — is just as important as knowing where the nearest gas station is for a conventional vehicle.
 
@@ -75,9 +73,7 @@ Most EV owners do about 80% of their charging at home, overnight — just like c
 
 ---
 
-{{< drg/requirement number="8f" >}}
-Explain what other vehicle systems are dependent on a reliable electrical system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8f" />}}
 
 ## Requirement 8f: Electrical System Dependencies
 

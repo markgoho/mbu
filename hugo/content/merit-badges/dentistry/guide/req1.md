@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req2a/"
 next_title: "Causes of Decay & Gum Disease"
 ---
 
-{{< drg/requirement number="1" >}}
-Using X-ray (radiographic) films or images and with your counselor's guidance, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to do four things, all centered on studying and drawing a lower molar:
 

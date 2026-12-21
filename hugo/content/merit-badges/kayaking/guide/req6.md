@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req7/"
 next_title: "Essential Kayak Strokes"
 ---
 
-{{< drg/requirement number="6" >}}
-Using a properly equipped kayak with an open cockpit, a sit-on-top, or an inflatable kayak, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement is all about what happens when kayaking stops going perfectly. You will practice five rescue and recovery skills:
 
@@ -25,9 +23,7 @@ These skills are not “extra credit.” They are the difference between panic a
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Safely capsize and perform a wet exit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 The first time a kayak flips can feel startling, even in controlled practice. That is why the wet exit is so important. It teaches you that being upside down does not mean being trapped forever. With the right setup and calm steps, you can get out cleanly.
 
@@ -49,9 +45,7 @@ Wet exits should be learned under trained supervision in controlled conditions b
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Reenter the kayak with assistance from a buddy boat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 An assisted reentry shows why group paddling matters. Your buddy's kayak adds stability while you climb back in. The key ideas are communication, staying with the boat, and doing the steps smoothly rather than rushing.
 
@@ -63,9 +57,7 @@ During any assisted reentry, talk clearly and keep instructions short. Rescue at
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Demonstrate a kayak-over-kayak rescue.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 The kayak-over-kayak rescue is a classic assisted rescue. One kayak supports the flooded kayak while the rescuers empty water and stabilize it for reentry. The goal is to make the swamped boat lighter and more usable again.
 
@@ -82,9 +74,7 @@ If you try to rush a kayak-over-kayak rescue, the flooded boat may slip away or 
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Demonstrate the HELP position.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 HELP stands for **Heat Escape Lessening Posture**. It is used in cold water to reduce heat loss while waiting for rescue. The idea is to draw your body into a position that protects the areas where heat escapes fastest.
 
@@ -104,9 +94,7 @@ Even if your life jacket keeps you afloat, cold water can still drain body heat 
 
 ## Requirement 6e
 
-{{< drg/requirement number="6e" >}}
-Capsize the kayak, swim it and the paddle to shore, and empty water from the kayak with assistance if needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Sometimes the best rescue is not a fancy on-water reentry. Sometimes the best choice is to swim the boat to shore, maintain control of the gear, and solve the problem on land. That is especially true when the paddler is tired, conditions are worsening, or reentry is not working.
 

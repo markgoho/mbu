@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5f/"
 next_title: "Photograph a Person Intentionally"
 ---
 
-{{< drg/requirement number="5e" >}}
-Nature shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 A nature shot is more than "I saw a tree." It works when you notice something specific the viewer might otherwise miss: light through leaves, frost on a fence, a trail disappearing into fog, bark texture, storm clouds, or the shape of a single feather.
 

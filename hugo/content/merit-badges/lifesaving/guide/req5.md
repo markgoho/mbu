@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req6/"
 next_title: "Rowing Rescue"
 ---
 
-{{< drg/requirement number="5" >}}
-Demonstrate "throwing" rescues using various items such as a line, ring buoy, rescue bag, and free-floating support. Successfully place at least one such aid within reach of a practice victim 25 feet from shore.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 When a victim is beyond your reach, the next safest option is to throw them something that floats. Throwing rescues keep you on solid ground while extending your effective rescue range to 50 feet or more. The key is accuracy — a flotation device that lands 10 feet away from a drowning person might as well be on the moon.
 

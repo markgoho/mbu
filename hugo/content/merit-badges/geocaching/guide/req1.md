@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req2/"
 next_title: "Geocaching Etiquette and Leave No Trace"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the three habits that make every geocaching trip better:
 
@@ -23,9 +21,7 @@ Geocaching feels like a game, but it happens in real places with real weather, t
 
 ## Requirement 1a: Common Hazards on a Geocaching Trip
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in geocaching activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A geocache can be hidden almost anywhere legal and appropriate: beside a trail, near a fence line, in a city park, along a shoreline, or at the edge of the woods. That variety is what makes geocaching fun, but it also means the hazards change from place to place. The smartest geocachers do not just ask, "Where is the cache?" They ask, "What could go wrong here, and how do I avoid it?"
 
@@ -75,9 +71,7 @@ If a location seems wrong, trust your judgment. The posted coordinates might be 
 
 ## Requirement 1b: First Aid and Prevention for Common Problems
 
-{{< drg/requirement number="1b" >}}
-Discuss first aid and prevention for the types of injuries or illnesses that could occur while participating in geocaching activities, including cuts, scrapes, snakebite, insect stings, tick bites, exposure to poisonous plants, heat and cold reactions (sunburn, heatstroke, heat exhaustion, hypothermia), and dehydration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Most geocaching first aid is simple, but simple only works if you remember the basics. Your job is not to be a doctor. Your job is to prevent problems when possible, recognize trouble early, and respond calmly.
 
@@ -132,9 +126,7 @@ A small first-aid kit belongs in your geocaching bag, but prevention matters eve
 
 ## Requirement 1c: Planning a GPS-Based Activity
 
-{{< drg/requirement number="1c" >}}
-Discuss how to properly plan an activity that uses GPS, including using the buddy system, sharing your plan with others, and considering the weather, route, and proper attire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Good geocaching trips start before anyone leaves home. GPS is helpful, but it does not replace planning. Batteries die. Signals drift. Trails close. A cache that looks close on a map might actually require a much longer walk.
 

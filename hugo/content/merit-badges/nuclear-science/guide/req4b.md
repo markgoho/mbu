@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req4c/"
 next_title: "Model Half-Life"
 ---
 
-{{< drg/requirement number="4b" >}}
-Make a cloud chamber. Show how it can be used to see the tracks caused by radiation. Explain what is happening.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A working cloud chamber feels like science fiction the first time you see it. Out of nowhere, thin white streaks appear and vanish in the chamber. Those streaks are evidence of ionizing particles moving through vapor and leaving a trail of ions behind them.
 

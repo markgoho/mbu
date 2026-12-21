@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req2a/"
 next_title: "Timeline & Biography"
 ---
 
-{{< drg/requirement number="2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 For this requirement, you choose exactly **one** path. Both options teach an important genealogy lesson: family history is not just names and dates. It is also the story of real people's lives.
 

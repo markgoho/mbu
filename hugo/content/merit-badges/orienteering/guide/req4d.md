@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req4ef/"
 next_title: "Distances and Orienting a Map"
 ---
 
-{{< drg/requirement number="4d" >}}
-Show a topographic map with magnetic north-south lines.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 In [Req 4c](/merit-badges/orienteering/guide/req4c/), you learned that the gap between true north and magnetic north — declination — can throw your bearings off significantly. Drawing magnetic north-south lines directly on your map is the most practical way to eliminate that problem. Once these lines are in place, you align your compass with them instead of the map's printed grid lines, and declination is automatically corrected every time you take a bearing.
 

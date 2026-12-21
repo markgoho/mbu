@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6c/"
 next_title: "Understanding Electronics"
 ---
 
-{{< drg/requirement number="6b" >}}
-Using Electricity. Make a list of 10 electrical appliances in your home. Find out approximately how much electricity each uses in one month. Learn how to find out the amount and cost of electricity used in your home during periods of light and heavy use. List five ways to conserve electricity.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Your home's electricity bill is a mystery to most people — a number shows up, you pay it, and that is the end of the thought. But behind that number is a fascinating system of generation, transmission, and consumption that electrical engineers designed. Understanding how much electricity your appliances use gives you the power to make smarter decisions about energy.
 

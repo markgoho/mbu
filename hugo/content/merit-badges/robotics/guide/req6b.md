@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req7/"
 next_title: "Choose Your Future Path"
 ---
 
-{{< drg/requirement number="6b" >}}
-Learn about three youth robotics competitions. Tell your counselor about these, including the type of competition, time commitment, age of the participants, and how many teams are involved.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This option helps you compare the youth robotics world from a bigger view. Different leagues are built for different ages, budgets, build styles, and time commitments. Learning those differences can help you find a competition program that fits your goals.
 

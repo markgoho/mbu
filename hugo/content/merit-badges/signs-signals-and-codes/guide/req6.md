@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req7/"
 next_title: "Trail Markers With Outdoor Ethics"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers two complementary signal systems: sound signals that work across distance and without line of sight, and silent Scout signals that allow a patrol or troop to maneuver quietly in the field. They solve different problems—6a is about knowledge and comparison, 6b is about demonstration.
 
@@ -20,9 +18,7 @@ This requirement covers two complementary signal systems: sound signals that wor
 
 ## Requirement 6a — Sound Signals
 
-{{< drg/requirement number="6a" >}}
-Describe to your counselor six sound-only signals that are in use today. Discuss the pros and cons of using sound signals versus other types of signals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 ### Six Sound-Only Signals in Use Today
 
@@ -85,9 +81,7 @@ Your counselor will want a genuine pros-and-cons comparison. Here's a framework:
 
 ## Requirement 6b — Silent Scout Signals
 
-{{< drg/requirement number="6b" >}}
-Demonstrate to your counselor six different silent Scout signals. Use these Scout signals to direct the movements and actions of your patrol or troop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 ### Why Silent Signals?
 

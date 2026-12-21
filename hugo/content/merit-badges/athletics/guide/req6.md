@@ -9,13 +9,9 @@ next: "/merit-badges/athletics/guide/req7/"
 next_title: "Careers & Lifestyle"
 ---
 
-{{< drg/requirement number="6a" >}}
-Prepare plans for conducting a sports meet or field day that includes 10 activities, at least five of which must come from the groups mentioned in requirement 5. Outline the duties of each official needed and list the equipment the meet will require.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
-{{< drg/requirement number="6b" >}}
-With your parent or guardian's and counselor's approval, serve as an official or volunteer at a sports meet to observe officials in action. Tell your counselor about your responsibilities at the meet and discuss what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Planning and officiating a sports meet puts you on the other side of athletics. Instead of competing, you are organizing, managing, and leading — skills that are just as valuable as physical performance.
 

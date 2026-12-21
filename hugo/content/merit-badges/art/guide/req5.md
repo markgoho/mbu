@@ -9,21 +9,13 @@ next: "/merit-badges/art/guide/req6/"
 next_title: "Visiting Art in Person"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
-{{< drg/requirement number="5a" >}}
-Design something useful. Make a sketch or model of your design. With your counselor's approval, create a promotional piece for the item using a picture or pictures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Tell a story with a picture or pictures or using a 3-D rendering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-Design a logo. Share your design with your counselor and explain the significance of your logo. Then, with your parent or guardian's permission and your counselor's approval, put your logo on Scout equipment, furniture, ceramics, or fabric.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This requirement bridges art and real-world application. You will pick **one** of the three options and carry it through from idea to finished product. All three options ask you to think like a designer — someone who uses art to solve a problem, tell a story, or communicate an identity.
 

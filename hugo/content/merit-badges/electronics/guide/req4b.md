@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req4c/"
 next_title: "Build a Circuit Project"
 ---
 
-{{< drg/requirement number="4b" >}}
-Show how to change three decimal numbers into binary numbers and three binary numbers into decimal numbers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 In [Req 4a](/merit-badges/electronics/guide/req4a/), you learned that digital electronics speak in binary — a number system with only two digits: 0 and 1. Now you need to become fluent in translating between the decimal system (the base-10 system you use every day) and binary (the base-2 system that every computer uses internally).
 

@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3a/"
 next_title: "Exercise & the Four Components"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain why it is important to have a routine dental examination. Explain what preventive or corrective treatments your dentist can provide, and why daily oral care is an important part of staying well. Tell your counselor when you last underwent a dental examination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Your mouth is the gateway to your body, and dental health is far more connected to your overall fitness than most people realize. A routine dental exam is not just about avoiding cavities — it is about protecting your whole-body health.
 

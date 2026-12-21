@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req3d/"
 next_title: "Adapting Rescue Techniques"
 ---
 
-{{< drg/requirement number="3c" >}}
-The order of methods in water rescue.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 When you see someone in trouble in the water, your first instinct might be to jump in and swim to them. But that is actually the **last** option, not the first. Water rescue follows a specific order designed to keep the rescuer as safe as possible while still getting help to the victim quickly.
 

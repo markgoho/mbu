@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req4c/"
 next_title: "Explore Discovery in the Lab"
 ---
 
-{{< drg/requirement number="4b" >}}
-Learn about an actual scientific exploration expedition. Gather information about the mission objectives and the expedition's most interesting or important discoveries. Share what you have learned with your counselor and unit. Tell how the information gained from this expedition helped scientists answer important questions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This option is all about the mission itself. Instead of centering your report on one person, center it on the expedition's goal, the tools it used, the discoveries it made, and the questions those discoveries helped answer.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req8a/"
 next_title: "Research an SAR Career"
 ---
 
-{{< drg/requirement number="8" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly one option from this requirement.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req5/"
 next_title: "Shooting Options Overview"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers four topics that every archer needs to understand:
 

@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b3/"
 next_title: "Disc Design & Disc Golf Leaders"
 ---
 
-{{< drg/requirement number="2b2" >}}
-Tell about the history of disc golf and why it is an inclusive game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b2" />}}
 
 Disc golf grew from a simple idea: take a flying disc, aim at a target, and make the game challenging enough that skill matters. Long before permanent baskets were common, people played informal object courses by throwing at poles, trees, trash cans, or other agreed targets. Over time, the game developed official equipment, standard targets, published rules, and organized events.
 

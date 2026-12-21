@@ -9,17 +9,13 @@ next: "/merit-badges/aviation/guide/req3/"
 next_title: "Flight Operations"
 ---
 
-{{< drg/requirement number="2" >}}
-Principles of Flight. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This is where you take everything you have learned about lift, drag, thrust, and weight and put it to the test with your own hands. You will pick **one** of the three options below, build (or obtain) a flying machine, and fly it. Each option teaches a different set of skills.
 
 ### Option A: Build an FPG-9 Glider
 
-{{< drg/requirement number="2a" >}}
-Build a model FPG-9. Get others in your troop or patrol to make their own model, then organize a competition to test the precision of flight and landing of the models.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 An **FPG-9** (Foam Plate Glider — 9 inch) is a simple, elegant glider made from a foam plate. It has no engine — you launch it by hand, and it glides on lift and momentum alone. The beauty of the FPG-9 is that small adjustments to the wing shape, tail angle, or center of gravity can dramatically change how it flies.
 
@@ -42,9 +38,7 @@ The FPG-9 is a perfect way to see the four forces in action. When you adjust the
 
 ### Option B: Build a Rubber-Band Airplane
 
-{{< drg/requirement number="2b" >}}
-Build a rubber-band driven balsa wood airplane. Fly the plane for 25 feet in a straight line, with a smooth landing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A **rubber-band powered balsa wood airplane** uses a wound-up rubber band to spin a propeller, providing thrust. As the rubber band unwinds, the propeller pulls the airplane forward through the air, and the wings generate lift — just like a real piston-powered airplane.
 
@@ -66,9 +60,7 @@ A **rubber-band powered balsa wood airplane** uses a wound-up rubber band to spi
 
 ### Option C: Fly a Powered Model or Drone
 
-{{< drg/requirement number="2c" >}}
-Build (or obtain) a fuel-driven or battery-powered electric model aircraft or drone. Obtain The Recreational UAS Safety Test (TRUST) certification, and fly the aircraft with a successful take-off and landing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This option puts you in the pilot's seat of a powered model airplane or a drone. Before you fly, though, there is an important legal requirement: you must pass **The Recreational UAS Safety Test (TRUST)**.
 

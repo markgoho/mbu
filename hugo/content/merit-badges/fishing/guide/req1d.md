@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req2/"
 next_title: "Fishing Outfits & Equipment Care"
 ---
 
-{{< drg/requirement number="1d" >}}
-Name and explain five safety practices you should always follow while fishing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 The word **always** matters here. Some fishing decisions depend on species, season, or location. Safety habits do not. The best anglers follow the same core practices whether they are on a quiet farm pond or a crowded pier.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req3/"
 next_title: "Three Branches of Government"
 ---
 
-{{< drg/requirement number="2" >}}
-List the six purposes for creating the United States Constitution set forth in the Preamble to the Constitution. How do these purposes affect your family and community?
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 The Preamble is the opening statement of the Constitution. It is only one sentence long, but it packs in six powerful reasons for creating the entire system of government. Think of the Preamble as a mission statement — it tells you what the Constitution is trying to accomplish.
 

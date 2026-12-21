@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="3" >}}
-How Radio Waves Travel. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Understanding propagation — how radio waves get from point A to point B — is the key to knowing why you can hear a station in Japan on a shortwave radio at midnight but not at noon. This requirement covers the three main propagation modes, the role of time-signal stations WWV and WWVH, and the difference between local and distant (DX) stations.
 
@@ -217,9 +215,7 @@ Your diagram should clearly show the Earth's curved surface, the ionosphere as a
 
 ## Requirement 3b: WWV and WWVH
 
-{{< drg/requirement number="3b" >}}
-Explain how the radio stations WWV and WWVH can be used to help determine what you can expect to hear when you listen to a shortwave radio.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 **WWV** (Fort Collins, Colorado) and **WWVH** (Kauai, Hawaii) are time-and-frequency stations operated by the National Institute of Standards and Technology (NIST). They broadcast continuously on 2.5, 5, 10, 15, and 20 MHz.
 
@@ -247,9 +243,7 @@ Explain how the radio stations WWV and WWVH can be used to help determine what y
 
 ## Requirement 3c: DX vs. Local
 
-{{< drg/requirement number="3c" >}}
-Explain the difference between a distant (DX) and a local station.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 - **Local station:** A station close enough that its signal reaches you via ground wave or direct line of sight. You can usually hear it reliably any time of day with a strong, clear signal. Your local AM and FM stations are local.
 

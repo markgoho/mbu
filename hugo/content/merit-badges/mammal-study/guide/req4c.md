@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4d/"
 next_title: "Tracking Pit Investigation"
 ---
 
-{{< drg/requirement number="4c" >}}
-Write a life history of a native game mammal that lives in your area, covering the points outlined in requirement 3(c). List sources for this information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This option builds directly on [Req 3c](/merit-badges/mammal-study/guide/req3c/), but now your subject is a **native game mammal**. That adds a management angle because game species are often studied carefully for population health, habitat use, seasons, and sustainable harvest rules.
 

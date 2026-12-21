@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req1b/"
 next_title: "First Aid for Cyclists"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in cycling activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards. Explain to your counselor how to ride predictably, be conspicuous, think ahead, and ride ready.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you clip in and start pedaling, every smart cyclist needs to understand the hazards that come with riding — and how to deal with them. The good news? Most cycling accidents are preventable. By thinking ahead and developing safe habits, you can enjoy thousands of miles of riding with confidence.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req3b/"
 next_title: "Identifying Distress"
 ---
 
-{{< drg/requirement number="3a" >}}
-Common drowning situations and how to avoid them, such as unfenced residential pools, drop offs, river currents, rip currents, and medical emergencies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Drowning does not look like what you see in the movies. There is usually no screaming, no dramatic splashing, no waving arms. It happens quietly, quickly, and in places that seem perfectly safe. Understanding where and how drowning happens is your first step toward preventing it.
 

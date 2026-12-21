@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6e/"
 next_title: "Trail Meal Evaluation"
 ---
 
-{{< drg/requirement number="6d" >}}
-While on a trail hike or backpacking trip, prepare and serve two meals and a snack from the menu planned for this requirement. At least one of those meals must be cooked over a fire, or an approved trail stove (with proper supervision).
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 You are on the trail with your group, your food is packed, and it is time to cook. Trail cooking is the ultimate test of preparation — everything you planned at home is now being executed in the field with minimal equipment and no second chances to run to the store.
 

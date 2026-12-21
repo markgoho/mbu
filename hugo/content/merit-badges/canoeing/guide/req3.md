@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req4/"
 next_title: "Paddle Anatomy & Sizing"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers two topics about your canoe:
 

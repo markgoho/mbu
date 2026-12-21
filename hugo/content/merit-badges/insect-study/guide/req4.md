@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req5a/"
 next_title: "Social vs. Solitary Insects"
 ---
 
-{{< drg/requirement number="4" >}}
-Observation and Analysis. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is where insect study becomes real fieldwork. You will apply outdoor ethics, observe live species in their habitats, organize those observations into a scrapbook, and then think about what those insects are doing in the ecosystem.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to insect study. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code during field observation, specimen collection, and identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Insect study can be low-impact science, but only if you make good choices. The Leave No Trace Seven Principles and the Outdoor Code remind you that learning about nature does not give you permission to damage it.
 
@@ -42,9 +38,7 @@ When you explain this to your counselor, use a real example from your own outing
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Observe 20 different live species of insects in their habitat. In your observations, include at least four orders of insects.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This is a field-observation challenge, not a race. The goal is to notice living insects where they actually belong. You are more likely to succeed if you visit several micro-habitats instead of standing in one place and hoping for twenty species.
 
@@ -114,9 +108,7 @@ If you cannot identify every insect all the way to species, be honest about it. 
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-From your scrapbook collection, select eight species of insects and identify what role they play in the ecosystem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This is where you move from naming insects to understanding their jobs. Insects can be pollinators, decomposers, predators, prey, herbivores, scavengers, or parasites. Some do more than one job during different life stages.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req2/"
 next_title: "Instrument Families and Sound"
 ---
 
-{{< drg/requirement number="1" >}}
-Sing or play a simple song or hymn chosen by your counselor, using good technique, phrasing, tone, rhythm, and dynamics. Read all the signs and terms of the score.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A simple song can still be hard to perform well. The difference between "just getting through the notes" and making the music sound alive usually comes from five things: technique, phrasing, tone, rhythm, and dynamics.
 

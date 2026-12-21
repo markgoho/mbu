@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Find out about three career opportunities in animal science. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Animal science opens the door to a wide range of careers — far more than most people realize. You do not have to grow up on a farm to build a career in this field. Here is a look at some of the many career paths available, organized by area of focus.
 

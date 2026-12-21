@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c/"
 next_title: "In-Line Skating Overview"
 ---
 
-{{< drg/requirement number="2b13" >}}
-While skating, dribble a basketball at least 40 feet, then back to your starting position, OR push a hockey ball with a stick at least 40 feet, then back to your starting position.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b13" />}}
 
 This final Option B requirement combines skating skill with ball-handling coordination. You must travel at least 40 feet and back (80 feet total), either dribbling a basketball or pushing a hockey ball with a stick — all while maintaining control of both your skates and the ball.
 

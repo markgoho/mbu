@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-society/guide/req11/"
 next_title: "Your DEI Action Plan"
 ---
 
-{{< drg/requirement number="10" >}}
-Discuss with your counselor how stereotyping people can be harmful, and how stereotypes can lead to prejudice and discrimination. Share ideas you have for challenging assumptions and celebrating individuality.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 Stereotypes are everywhere — in movies, in jokes, in the assumptions people make about each other before they even say hello. This requirement asks you to understand how stereotypes work, why they are harmful, and what you can do to push back against them.
 

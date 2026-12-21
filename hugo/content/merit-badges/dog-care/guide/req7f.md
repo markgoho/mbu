@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7g/"
 next_title: "Limits of Home Treatment"
 ---
 
-{{< drg/requirement number="7f" >}}
-List the things needed in every dog owner's first-aid kit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 A first-aid kit is most useful before an emergency starts. If you wait until the dog is bleeding, limping, or vomiting to gather supplies, you lose time and add stress. A smart dog first-aid kit is organized, easy to grab, and stocked with items that solve common problems safely.
 

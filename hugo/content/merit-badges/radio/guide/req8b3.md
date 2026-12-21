@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8b3" >}}
-Listen to and properly log 15 broadcast stations. Determine the program format and target audience for five of these stations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3" />}}
 
 ## How to Log a Broadcast Station
 

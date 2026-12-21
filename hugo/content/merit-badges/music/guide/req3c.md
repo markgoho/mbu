@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req3d/"
 next_title: "Influential Americans in Music"
 ---
 
-{{< drg/requirement number="3c" >}}
-Serve for six months as a member of a school band, choir, or other organized musical group, or perform as a soloist in public six times.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This option is about consistency. Music gets stronger when you show up again and again, listen to feedback, and learn how to perform even when you are tired, nervous, or not yet perfect.
 

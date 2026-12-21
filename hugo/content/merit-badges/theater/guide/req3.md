@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3a/"
 next_title: "Acting"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss with your counselor the safety precautions that should be practiced when working in a theater to protect the cast and crew. Then do THREE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A theater is an exciting place, but it is also a workspace full of potential hazards. Heavy scenery, electrical equipment, elevated platforms, power tools, and dark backstage areas all require careful attention to safety. Before you dive into any of the hands-on options in Requirement 3, you need to understand how to keep yourself and everyone around you safe.
 

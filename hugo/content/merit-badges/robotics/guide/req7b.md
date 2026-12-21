@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7b" >}}
-Identify how you might use the skills and knowledge in robotics to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Robotics does not have to become your job to become part of your life. The same skills you used in this badge — designing, wiring, coding, testing, and improving — fit naturally into many hobbies. That makes robotics one of the most flexible skills a Scout can learn.
 

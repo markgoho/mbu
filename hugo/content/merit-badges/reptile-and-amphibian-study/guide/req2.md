@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req3/"
 next_title: "Spot the Differences"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss with your counselor the approximate number of species and general geographic distribution of reptiles and amphibians in the United States. Prepare a list of the most common species found in your local area or state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A species list for the whole United States is interesting, but a species list for your own area is useful. This requirement helps you move from broad facts to local knowledge: what lives near you, where it is likely to be found, and why.
 

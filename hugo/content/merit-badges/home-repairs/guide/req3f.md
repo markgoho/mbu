@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3g/"
 next_title: "Fence Repair"
 ---
 
-{{< drg/requirement number="3f" >}}
-Repair a loose step or railing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 A loose railing or shifting stair tread is not just annoying. It is a direct safety hazard because people trust those surfaces with their full weight. This requirement teaches how important secure connections are in parts of a home people use every day without thinking.
 

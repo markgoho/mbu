@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req8/"
 next_title: "Careers in Mining and Minerals"
 ---
 
-{{< drg/requirement number="7d" >}}
-With your parent or guardian's permission, use the internet and other resources to determine the current price of gold, copper, aluminum, or other commodities like cement or coal, and find out the five-year price trend for two of these. Report your findings to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 This option shows that mining is not only a geology and engineering field. It is also shaped by markets. Commodity prices rise and fall because of supply, demand, transportation costs, energy prices, world events, industrial growth, and investor expectations. Those price changes can influence whether a mine expands, slows down, or becomes too expensive to operate.
 

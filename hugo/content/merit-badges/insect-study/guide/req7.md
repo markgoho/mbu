@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req8/"
 next_title: "Migration and Conservation"
 ---
 
-{{< drg/requirement number="7" >}}
-Insects and People. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement looks at two big connections between insects and human life. First, bees and people depend on each other in important ways. Second, farmers and gardeners need ways to protect crops without relying only on insecticides.
 
@@ -55,9 +53,7 @@ When bee colonies struggle, pollination can drop. That can reduce crop yields, r
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Describe three alternatives to insecticides as a way of preventing crop injury and subsequent yield loss. Explain the advantages and disadvantages of these alternatives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Insecticides are only one tool, and sometimes not the best first choice. Farmers often use **integrated pest management**, or **IPM**, which combines several methods to reduce damage while limiting harm to helpful insects and the environment.
 

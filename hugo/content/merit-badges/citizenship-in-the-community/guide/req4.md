@@ -9,21 +9,13 @@ next: "/merit-badges/citizenship-in-the-community/guide/req5/"
 next_title: "Community on Screen"
 ---
 
-{{< drg/requirement number="4" >}}
-Choose an issue that is important to the citizens of your community; then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
-{{< drg/requirement number="4a" >}}
-Find out which branch of local government is responsible for this issue.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
-{{< drg/requirement number="4b" >}}
-With your counselor's and a parent or guardian's approval, interview one person from the branch of government you identified in requirement 4(a). Ask what is being done about this issue and how young people can help.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
-{{< drg/requirement number="4c" >}}
-Share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 ## Choosing Your Issue
 

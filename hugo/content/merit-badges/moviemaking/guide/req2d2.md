@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2d3/"
 next_title: "Teach a Scout Skill"
 ---
 
-{{< drg/requirement number="2d2" >}}
-Create a short feature of your own design, using the techniques you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d2" />}}
 
 This option gives you the most creative freedom. You decide what kind of story to tell, what tone it should have, and how the audience should feel at the end. That freedom is exciting, but it also means you must make more decisions before filming starts.
 

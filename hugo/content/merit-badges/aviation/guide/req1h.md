@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req2/"
 next_title: "Build & Fly"
 ---
 
-{{< drg/requirement number="1h" >}}
-Explain the purposes and functions of the various instruments found in a typical single-engine aircraft: attitude indicator, heading indicator, altimeter, airspeed indicator, turn and bank indicator, vertical speed indicator, compass, navigation, communication, and engine performance indicators.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1h" />}}
 
 Step inside the cockpit of a single-engine airplane and you will see a panel full of dials, gauges, and displays. It can look overwhelming at first, but each instrument has a specific job. A pilot scans these instruments constantly to know exactly what the airplane is doing — even when they cannot see the ground or the horizon.
 

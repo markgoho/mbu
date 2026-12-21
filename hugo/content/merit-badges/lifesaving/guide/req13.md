@@ -9,21 +9,13 @@ next: "/merit-badges/lifesaving/guide/req14/"
 next_title: "Submerged Victim Recovery"
 ---
 
-{{< drg/requirement number="13" >}}
-Perform the following rescues for an unconscious practice subject at or near the surface 30 feet from shore. Use a proper entry and strong approach stroke. Speak to the subject and splash water on the subject to determine his or her condition before making contact. Quickly remove the victim from the water, with assistance if needed, and position for CPR.
-{{< /drg/requirement >}}
+{{< drg/requirement number="13" />}}
 
-{{< drg/requirement number="13a" >}}
-Perform an equipment assist using a buoyant aid.
-{{< /drg/requirement >}}
+{{< drg/requirement number="13a" />}}
 
-{{< drg/requirement number="13b" >}}
-Perform a front approach and wrist tow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="13b" />}}
 
-{{< drg/requirement number="13c" >}}
-Perform a rear approach and armpit tow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="13c" />}}
 
 Rescuing an unconscious victim is a race against time. An unconscious person in the water cannot breathe, cannot hold onto a device, and cannot assist in their own rescue. The clock is ticking from the moment they go unresponsive — brain damage begins within 4–6 minutes without oxygen. Speed, proper technique, and a plan for what happens after the rescue are all critical.
 

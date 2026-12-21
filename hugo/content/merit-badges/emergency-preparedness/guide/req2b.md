@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req2c/"
 next_title: "Family Disaster Kit"
 ---
 
-{{< drg/requirement number="2b" >}}
-Develop and practice a plan of escape for your family in case of fire in your home. Draw a floor plan with escape routes and a map with a safe meeting place. Discuss your family's home escape plan with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A home fire gives you very little time. You may have as little as two minutes to get out safely once a smoke alarm sounds. That is why every family needs a fire escape plan that is practiced, not just discussed.
 

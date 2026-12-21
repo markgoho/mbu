@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req5c/"
 next_title: "Third Language Project"
 ---
 
-{{< drg/requirement number="5b" >}}
-In the second language and environment, write or modify a program, debug and demonstrate, and explain as above.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Your second project is your chance to compare. After building one program already, you now know the badge is not only about getting code to run. It is about noticing how different languages and development environments solve similar problems in different ways.
 

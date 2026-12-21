@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3g/"
 next_title: "Lighting Design"
 ---
 
-{{< drg/requirement number="3f" >}}
-With your counselor's approval, help with the building and painting of the scenery for a theatrical production.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 Every set starts as a design on paper — but somebody has to actually build it. Scenery builders are the carpenters, painters, and craftspeople who turn sketches and models into the full-size, three-dimensional world the audience sees on stage. This is hands-on work that combines construction skills, artistic ability, and creative problem-solving.
 

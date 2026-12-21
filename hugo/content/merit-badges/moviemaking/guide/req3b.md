@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req4/"
 next_title: "Choose Your Next Step"
 ---
 
-{{< drg/requirement number="3b" >}}
-Explain to your counselor the elements of the zoom lens and three important parts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A zoom lens lets a filmmaker change focal length without swapping lenses. That means one lens can move from a wider view to a tighter view, which is useful when you need flexibility during events, documentaries, or fast-moving shoots. Understanding a zoom lens also helps you explain why a shot looks the way it does.
 

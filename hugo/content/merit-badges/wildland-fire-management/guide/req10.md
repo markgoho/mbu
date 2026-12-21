@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req11/"
 next_title: "Careers in Wildland Fire"
 ---
 
-{{< drg/requirement number="10" >}}
-Apply Your Learning to a Real Event. Research an historic catastrophic wildland fire incident that occurred in the United States. Discuss with your counselor and/or your troop or a group approved by your counselor the conditions that led to the incident, how the incident was managed, and how the incident could have been prevented. Explain what lessons were learned and how this incident affected future fire suppression policy or suppression tactics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 On August 5, 1949, sixteen smokejumpers parachuted into Mann Gulch in Montana to catch what looked like a routine fire. Less than two hours later, thirteen of them were dead. The foreman, Wag Dodge, did something nobody had seen before: with the fire closing in and no chance of outrunning it uphill, he lit a patch of grass in front of himself, let it burn clear, and lay down in the ashes. He survived. Two others survived by finding a gap in the rimrock. Everyone else died on the slope.
 

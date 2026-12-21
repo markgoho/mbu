@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6c/"
 next_title: "Repackaging & Reducing Waste"
 ---
 
-{{< drg/requirement number="6b" >}}
-Create a shopping list for your meals, showing the amount of food needed to prepare and serve each meal, and the cost for each meal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Trail food shopping is different from grocery shopping for home cooking. You are optimizing for weight and shelf stability, not just taste and nutrition. Every item on your list needs to earn its place in your pack.
 

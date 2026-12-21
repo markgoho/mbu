@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14c/"
 next_title: "Grind & Slide Tricks"
 ---
 
-{{< drg/requirement number="2d14b" >}}
-Flip and shove-it tricks
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14b" />}}
 
 Flip and shove-it tricks involve the board rotating beneath the rider while the rider is airborne. The skater launches the board into a specific rotation, then catches it with their feet as it completes the rotation. Demonstrate at least one trick from this category.
 

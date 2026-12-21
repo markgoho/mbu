@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d3/"
 next_title: "Burial, Fossils, and Extinction"
 ---
 
-{{< drg/requirement number="4d2" >}}
-Explain the theory of plate tectonics. Make a chart explaining, or discuss with your counselor, how the processes of plate tectonics work. Discuss how plate tectonics determines the distribution of most of the Earth's volcanoes, earthquakes, and mountain belts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2" />}}
 
 Earth's crust is not one unbroken shell. It is divided into large plates that move slowly over the softer, deeper part of the mantle. That movement is small on a human time scale, but over millions of years it changes oceans, continents, mountain belts, and the locations of many major geologic hazards.
 

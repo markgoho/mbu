@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify three career opportunities that would use skills and knowledge in Drafting. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Drafting skills open doors to careers that most people do not even know exist. The ability to read, create, and modify technical drawings is valuable across dozens of industries — from designing skyscrapers to engineering spacecraft. This requirement asks you to explore three career paths and dive deep into one.
 

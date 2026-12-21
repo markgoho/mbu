@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req3/"
 next_title: "Becoming a Veterinarian"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss with your counselor the roles a veterinarian plays in the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Req 1 focused on clinical settings where veterinarians care directly for animals. This requirement shifts outward. These careers still depend on animal health, but they also protect communities, support national service, improve science, and shape public policy. This page covers five big areas:
 

@@ -10,17 +10,13 @@ next: "/merit-badges/nuclear-science/guide/req3a/"
 next_title: "How Accelerators Work"
 ---
 
-{{< drg/requirement number="2" >}}
-Basic Nuclear Science. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you the vocabulary and models that make the rest of the badge easier to understand. First you learn the parts of matter and the language scientists use. Then you turn those ideas into something you can build and explain with your own hands.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain the following terms: atom, nucleus, proton, neutron, electron, quark, isotope; alpha particle, beta particle, gamma ray, X-ray; ionization, radioactivity, radioisotope, and stability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A strong explanation connects the terms instead of listing them like flash cards.
 
@@ -60,9 +56,7 @@ If you are explaining these terms to your counselor, build from the inside out: 
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Choose an element from the periodic table. Construct 3-D models for the atoms of three isotopes of this element, showing neutrons, protons, and electrons. Write down the isotope notation for each model including the atomic and mass numbers. In a separate model or diagram, explain or show how quarks make up protons and neutrons.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This is where the badge stops being only words and turns into a model you can point to. Pick an element with several common isotopes so the pattern is easy to see. Hydrogen, carbon, oxygen, and chlorine all work well.
 

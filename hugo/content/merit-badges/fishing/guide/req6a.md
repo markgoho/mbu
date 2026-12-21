@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req6b/"
 next_title: "Catch and Release"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explain the importance of practicing Leave No Trace Seven Principles and the Outdoor Code. Discuss the positive effects of Leave No Trace Seven Principle and the Outdoor Code on fishing resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A beautiful fishing spot can be ruined quietly. Not by one giant disaster, but by dozens of small bad choices: discarded line, trampled banks, bait containers left behind, fish cleaned where they should not be, and people pushing into habitat without care. This requirement is about understanding that fishing is not just a sport — it is a responsibility.
 

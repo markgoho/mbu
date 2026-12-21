@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req3/"
 next_title: "Language, Place, and Leaders"
 ---
 
-{{< drg/requirement number="2" >}}
-Research an American Indian tribe, group, or nation. Tell your counselor about traditional dwellings, way of life, tribal government, religious beliefs, family and clan relationships, language, clothing styles, arts and crafts, food cultivation, foraging and preparation, means of getting around, games, customs in warfare, and where and how they live today.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Trying to cover this requirement by memorizing random facts is a fast way to get overwhelmed. A much better approach is to choose one nation, build a research frame, and gather details category by category. When you do that, the pieces start connecting: homes match climate, food matches geography, clothing matches materials, and government reflects community values.
 

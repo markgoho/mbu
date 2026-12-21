@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5d/"
 next_title: "Grading & Classification"
 ---
 
-{{< drg/requirement number="5c" >}}
-Explain the monetary value of your collection and where you learned about those values.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Knowing what your collection is worth is not about bragging — it is a practical skill. You need value information for insurance, for making smart purchases, for trades, and for understanding the market you are part of. But figuring out value is trickier than it sounds, because "value" means different things in different contexts.
 

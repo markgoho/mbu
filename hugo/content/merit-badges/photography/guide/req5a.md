@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5b/"
 next_title: "Capture Interaction"
 ---
 
-{{< drg/requirement number="5a" >}}
-Close-up of a person
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A close-up works because it removes distractions. Instead of showing everything around a person, it lets the viewer focus on expression, eyes, and detail.
 

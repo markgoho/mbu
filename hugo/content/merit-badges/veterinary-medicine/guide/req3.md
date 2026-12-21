@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req4/"
 next_title: "Veterinary Technicians in Action"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe the training required to become a veterinarian. Where is the veterinary medical college in your state or nearest to you? Describe the prerequisites for applying to veterinary school.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Wanting to work with animals is a good start, but veterinary medicine is also a science-heavy profession that asks you to keep learning for years. The training path is long because veterinarians need to understand anatomy, disease, surgery, pharmacology, communication, ethics, and public health across many species.
 

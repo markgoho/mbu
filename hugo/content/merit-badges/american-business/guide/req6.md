@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 **Choose the option that interests you most.** Both paths will deepen your understanding of business careers and leadership.
 
@@ -19,9 +17,7 @@ Do ONE of the following:
 
 ## Option A: Research a Business Career
 
-{{< drg/requirement number="6a" >}}
-Choose one of the primary areas of business and identify three career opportunities. Select one and research the education, training, and experience required for this career. Discuss this with your counselor and explain why this interests you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 ### Step 1: Pick an Area
 
@@ -63,9 +59,7 @@ The Bureau of Labor Statistics Occupational Outlook Handbook is the best free re
 
 ## Option B: Interview a Business Leader
 
-{{< drg/requirement number="6b" >}}
-Select a business leader and interview this individual to learn more about his or her company and career path. Discuss the role ethics plays in making business decisions. Share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 ### Finding a Business Leader to Interview
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req4/"
 next_title: "Fitness for Snow Sports"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the international trail-marking system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Every ski resort in North America uses the same trail-marking system, and most resorts worldwide use a similar one. Knowing these symbols before you get on the mountain is not just helpful — it is a safety requirement. Choosing a trail that is beyond your skill level puts you and others at risk.
 

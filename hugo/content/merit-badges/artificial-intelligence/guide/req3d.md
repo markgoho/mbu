@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req3e/"
 next_title: "Automation Timeline"
 ---
 
-{{< drg/requirement number="3d" >}}
-Explain how automation performs repetitive tasks without human intervention and how it reduces human error and optimizes resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Now that you can identify automation in the real world, let's go deeper. How does automation actually work? And why do businesses, schools, and governments rely on it so heavily?
 

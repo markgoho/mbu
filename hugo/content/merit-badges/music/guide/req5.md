@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req6/"
 next_title: "Choose Your Next Step"
 ---
 
-{{< drg/requirement number="5" >}}
-Define for your counselor intellectual property (IP). Explain how to properly obtain and share recorded music.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 The internet makes music easy to copy, send, clip, remix, and repost. That convenience is useful, but it also raises an important question: who owns creative work, and what counts as fair, legal sharing?
 

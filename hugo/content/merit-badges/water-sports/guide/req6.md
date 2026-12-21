@@ -10,9 +10,7 @@ next: "/merit-badges/water-sports/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-While on shore, show that you know how to properly adjust the bindings of your ski(s) or wakeboard to fit yourself. Then, in deep water, show you can adjust bindings to fit. Recover and put on your ski(s) or wakeboard that has come off during a fall.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A ski or wakeboard only works well when it matches the rider. Bindings that are too loose can let your foot slip at the wrong moment. Bindings that are too tight can be painful, hard to adjust, or unsafe in a fall. This requirement is about showing that you respect your equipment enough to fit it correctly on shore and manage it calmly in deep water.
 

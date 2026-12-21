@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req6/"
 next_title: "Sound Signals and Silent Scout Signals"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain the braille reading technique and how it helps individuals with sight impairment to communicate. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## What Is Braille?
 
@@ -100,9 +98,7 @@ If decoding by touch, practice on embossed braille paper—printer embossing ser
 
 ## Requirement 5b — Write Braille
 
-{{< drg/requirement number="5b" >}}
-Create a message in braille at least six words long, and share this with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 ### Creating Your Braille Message
 

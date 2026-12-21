@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1a/"
 next_title: "Projectiles and Why They Demand Respect"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Requirement 1 has ten sub-requirements (1a through 1j), and together they form the safety and responsibility foundation for the entire badge. Work through each one carefully before your first range session if possible.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req2/"
 next_title: "Leave No Trace & Outdoor Code"
 ---
 
-{{< drg/requirement number="1c" >}}
-Identify the conditions that must exist before performing CPR on a person.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A climbing partner takes a long fall, swings hard into the wall, and hangs motionless on the rope. Your belayer lowers them to the ground. They are not moving. You shout their name — no response. In that moment, you need to know exactly when CPR is appropriate and when it is not. Starting CPR on someone who does not need it can cause harm. Not starting it on someone who does can cost their life.
 

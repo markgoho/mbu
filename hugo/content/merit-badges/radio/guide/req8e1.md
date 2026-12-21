@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8e1" >}}
-Explain what the Family Radio Service (FRS) and General Mobile Radio Service (GMRS) are and how they are different from each other, from other commercial two-way radios, and from Citizens Band (CB) & Amateur Radio (HAM).
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e1" />}}
 
 ## FRS vs. GMRS vs. CB vs. Amateur Radio
 

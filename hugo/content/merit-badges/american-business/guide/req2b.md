@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req2c/"
 next_title: "Raising Capital"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain how changes in interest rates, taxes, and government spending affect the flow of money into or out of business and industry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ## Three Levers That Move Money
 

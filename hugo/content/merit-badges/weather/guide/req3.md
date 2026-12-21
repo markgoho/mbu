@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req4/"
 next_title: "Pressure Systems and Fronts"
 ---
 
-{{< drg/requirement number="3" >}}
-Identify at least two sources of weather forecasts that can be used to prepare for hikes, overnight camping, and other outdoor activities. Name two sources of emergency weather warnings both at home and during outdoor Scout functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Checking the weather should be part of trip planning, not an afterthought in the parking lot. A Scout heading outdoors needs two kinds of information: a forecast that helps with planning ahead, and a warning system that can get urgent hazard information to you fast.
 

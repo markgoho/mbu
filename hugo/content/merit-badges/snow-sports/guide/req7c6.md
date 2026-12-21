@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c7/"
 next_title: "Beginning & Intermediate Maneuvers"
 ---
 
-{{< drg/requirement number="7c6" >}}
-Demonstrate the basic principles of waxing a snowboard.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c6" />}}
 
 Waxing a snowboard is similar to waxing Alpine skis. The goal is to protect the base and reduce friction for better glide. A properly waxed board is faster, smoother, and has a longer-lasting base.
 

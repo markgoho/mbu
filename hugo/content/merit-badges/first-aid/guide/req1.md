@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req2a/"
 next_title: "Health Records"
 ---
 
-{{< drg/requirement number="1" >}}
-Handling a First Aid Emergency. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A campsite accident. A car crash on the side of the road. A teammate who suddenly collapses. In any emergency, the first 60 seconds set the tone for everything that follows. Requirement 1 builds your foundational response — the mental model you'll fall back on no matter what kind of emergency you're facing. This page covers all seven sub-requirements in order:
 
@@ -28,9 +26,7 @@ A campsite accident. A car crash on the side of the road. A teammate who suddenl
 
 ## Requirement 1a: Assess and Handle Any Emergency
 
-{{< drg/requirement number="1a" >}}
-Explain the steps necessary to assess and handle a first aid emergency, including a safety evaluation of the scene.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The first question every rescuer asks is not "What's wrong?" — it's "Is this scene safe?" Rushing to help someone who's been electrocuted, without checking for live wires, can turn a one-victim emergency into a two-victim emergency.
 
@@ -72,9 +68,7 @@ Never move an injured person unless the scene is immediately life-threatening (f
 
 ## Requirement 1b: Getting Emergency Help
 
-{{< drg/requirement number="1b" >}}
-Tell how you would obtain emergency medical assistance from your home and from a remote location on a wilderness camping trip.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Calling for help sounds simple — until you're the one who has to do it clearly and calmly while someone next to you is in crisis.
 
@@ -133,9 +127,7 @@ Before any backcountry trip, build a simple plan with your group:
 
 ## Requirement 1c: Infection Control
 
-{{< drg/requirement number="1c" >}}
-Demonstrate the precautions you must take to reduce the risk of transmitting an infection between you and the victim while administering first aid, including the safe disposal of used first aid supplies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Blood and bodily fluids can carry pathogens — disease-causing organisms — including HIV, Hepatitis B, and Hepatitis C. **Standard precautions** means treating every patient's blood as potentially infectious, every time, no exceptions.
 
@@ -185,9 +177,7 @@ Good Samaritan laws in every U.S. state provide some legal protection when you g
 
 ## Requirement 1d: Airway and Breathing
 
-{{< drg/requirement number="1d" >}}
-Demonstrate evaluation of and management of a patient's airway and breathing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 The brain begins to die within 4–6 minutes without oxygen. An obstructed airway or stopped breathing is an immediate life threat. Your job is to open the airway and verify that the patient is actually breathing.
 
@@ -224,9 +214,7 @@ After opening the airway, spend no more than **10 seconds** checking for breathi
 
 ## Requirement 1e: Head-to-Toe Examination
 
-{{< drg/requirement number="1e" >}}
-Demonstrate a thorough examination of an accident victim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 A conscious patient can usually tell you what hurts. An unconscious or confused patient cannot — so you systematically examine the entire body, looking for injuries that may not be obvious.
 
@@ -278,9 +266,7 @@ Work systematically from head to toe, looking, feeling, and comparing left to ri
 
 ## Requirement 1f: Shock
 
-{{< drg/requirement number="1f" >}}
-Discuss why shock is an emergency.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 "Shock" in everyday conversation means being startled or upset. In medicine, shock is something far more dangerous: **the body's circulation is failing to deliver enough oxygen to the tissues**. Left untreated, shock kills.
 
@@ -336,9 +322,7 @@ Shock is a downward spiral — a patient who appears stable can deteriorate quic
 
 ## Requirement 1g: Triage
 
-{{< drg/requirement number="1g" >}}
-Define the term triage and describe examples of triage situations that you may encounter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g" />}}
 
 **Triage** (from the French word meaning "to sort") is the process of prioritizing patients when there are more victims than rescuers can immediately help. In a single-victim emergency, you give that person everything you have. In a multi-victim emergency, you have to make rapid decisions about who needs care first.
 

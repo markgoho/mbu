@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req6a/"
 next_title: "Newspaper Printing Visit"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following, and then describe the highlights of your visit:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option. This requirement is about seeing graphic arts in the real world, not just reading about it. Each option helps you follow information, design, and production through a different kind of environment.
 

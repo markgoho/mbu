@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d4/"
 next_title: "Fossils as Ancient Clues"
 ---
 
-{{< drg/requirement number="4d3" >}}
-Explain to your counselor the processes of burial and fossilization, and discuss the concept of extinction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d3" />}}
 
 Most living things do not become fossils. They decay, get eaten, or break apart long before they can be preserved. That is why fossils are special. They represent the rare situations where burial and chemistry work in just the right way.
 

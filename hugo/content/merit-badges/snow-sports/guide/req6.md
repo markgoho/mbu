@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7/"
 next_title: "Pick Your Snow Sport"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Requirement 6 covers the three safety codes that every snow sport participant — beginner or expert, skier or snowshoer — must understand and follow. Know them cold before you head to the mountain.
 
@@ -63,9 +61,7 @@ Snow sport areas concentrate many people of varying skill levels on the same ter
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Explain the SMART Style safety program. Tell why it is important and how it applies to participants at snow sport venues like terrain parks and pipes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 **SMART Style** is the safety program specifically developed for terrain parks, halfpipes, and freestyle features. Standard Your Responsibility Code rules apply everywhere on the mountain, but terrain parks add additional risks — people launching into the air, features that can cause head and neck injuries, and traffic coming from multiple directions. SMART Style addresses those specific risks.
 
@@ -94,9 +90,7 @@ Terrain parks and halfpipes are the most injury-dense locations at any ski resor
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Explain the precautions pertaining to avalanche safety, including the responsibility of individuals regarding avalanche safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Avalanches kill more than 25 people in the United States each year, and the vast majority are triggered by the victims themselves or their companions. Most avalanche deaths happen in the backcountry — areas outside ski resort boundaries — but avalanche awareness applies wherever you travel in mountainous winter terrain.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5c/"
 next_title: "Surname Organization"
 ---
 
-{{< drg/requirement number="5b" >}}
-A professional genealogist (someone who gets paid for doing genealogical research)
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Sometimes a family reaches a dead end and needs expert help. Maybe the records are in another country, maybe several people have the same name, or maybe the evidence is confusing. That is when a professional genealogist can make a big difference.
 

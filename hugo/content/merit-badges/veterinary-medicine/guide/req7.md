@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7a/"
 next_title: "Why This Career Fits"
 ---
 
-{{< drg/requirement number="7" >}}
-Select one career from any of the lists in requirements 1 or 2. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly **one** veterinary career from Req 1 or Req 2, then use that same career for all five reflection pages that follow. This requirement is not asking for the "best" career. It is asking you to think honestly about fit.
 

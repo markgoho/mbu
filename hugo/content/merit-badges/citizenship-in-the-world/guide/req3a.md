@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/req3b/"
 next_title: "A Country"
 ---
 
-{{< drg/requirement number="3a" >}}
-Pick a current world event. In relation to this current event, discuss with your counselor how a country's national interest and its relationship with other countries might affect areas such as its security, its economy, its values, and the health of its citizens.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This requirement asks you to connect the dots between what is happening in the news and the bigger forces that drive how countries behave. You are not just reading a headline — you are analyzing _why_ countries act the way they do.
 

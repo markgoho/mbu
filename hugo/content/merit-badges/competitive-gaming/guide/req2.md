@@ -10,9 +10,7 @@ next: "/merit-badges/competitive-gaming/guide/req3/"
 next_title: "Gamer Health and Balance"
 ---
 
-{{< drg/requirement number="2" >}}
-Living the Scout Oath and Law Online. Do the following: Note: View the Personal Safety Awareness "Digital Safety" video (with your parent or guardian's permission.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A stranger's screen name and a muted microphone can make it feel like nobody's really watching how you act online. That's exactly why the Scout Oath and Law matter more, not less, once you put on a headset. Before working through the sections below, watch the Digital Safety video linked in the Official Resources section — with your parent or guardian's permission — since it sets up the online safety habits the rest of this requirement builds on.
 
@@ -41,9 +39,7 @@ It helps to have the Scout Oath and Law in front of you while you work through t
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Define the term "toxicity in gaming." Describe a real or hypothetical example of toxic behavior in online play and outline how the situation could be prevented or resolved by applying the Scout Oath and Law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 **Toxicity in gaming** describes behavior that makes an online space worse for the people in it — trash talk that turns into harassment, intentionally sabotaging teammates, hate speech, or targeted bullying of a specific player. It's called "toxic" because, like a toxin, it spreads: one player's bad behavior often triggers more of the same from others in the same match.
 
@@ -69,9 +65,7 @@ When you describe your example, be specific. What actually happened? Who was aff
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-List five strategies for handling negative online gaming experiences. Describe how each strategy reflects a point of the Scout Oath or Law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Handling a bad online experience well is its own skill — one you'll use far more often than you'd like. A few strategies worth considering (pick five, and be ready to tie each to a specific Scout Oath or Law point):
 
@@ -97,9 +91,7 @@ For each strategy, explain the *connection* explicitly. "Muting a toxic player r
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Research the Entertainment Software Rating Board (ESRB) rating system. Record the ratings of the video games you own and compare them to your age group. Explain to your counselor whether you agree with the ESRB descriptions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 The **ESRB** rates games the way the movie industry rates films — but instead of just an age category, it also lists specific **content descriptors** (like "Violence," "Strong Language," or "In-Game Purchases") explaining exactly why a game earned its rating.
 
@@ -128,9 +120,7 @@ When you compare your own games' ratings to your age group, be honest about what
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-List five ways to create a positive online gaming environment for yourself and others. Demonstrate one of these methods with your troop, patrol, or family.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Building a good gaming environment is proactive, not just reactive — it's not only about handling bad moments (that was Req 2b), it's about actively making a space better. A few ideas to draw from:
 

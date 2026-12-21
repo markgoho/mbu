@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req8d/"
 next_title: "Cache In Trash Out Leadership"
 ---
 
-{{< drg/requirement number="8c" >}}
-Set up and hide a public geocache, following the guidelines in the Geocaching merit badge pamphlet. Before doing so, share with your counselor a three-month maintenance plan for the geocache where you are personally responsible for those three months. After setting up the geocache, with your parent or guardian's permission, follow the logs online for 30 days and share them with your counselor. You must archive the geocache when you are no longer maintaining it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Hiding a cache may sound like the most exciting option in Requirement 8, but it is also the most serious. The moment your cache goes public, other people begin trusting you. They trust you to choose a safe location, write an accurate listing, keep the container in good shape, and remove it when you can no longer care for it.
 

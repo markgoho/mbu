@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req2d/"
 next_title: "Scout, Portage, Decide"
 ---
 
-{{< drg/requirement number="2c" >}}
-Explain how to tilt or edge the boat without leaning your body
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Edging means tipping the boat while keeping your upper body balanced over the hull instead of flopping sideways with it. That one skill makes eddy turns cleaner, ferries smoother, and sudden catches less likely. In moving water, the current reacts to the shape of the hull, so a small change in boat angle can completely change what happens next.
 

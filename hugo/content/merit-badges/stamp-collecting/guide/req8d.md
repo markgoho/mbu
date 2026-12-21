@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8e/"
 next_title: "A 30-Day Mail Study"
 ---
 
-{{< drg/requirement number="8d" >}}
-A collection of 75 or more different stamps on a single topic. (Some interesting topics are Scouting, birds, insects, the Olympics, sports, flowers, animals, ships, holidays, trains, famous people, space, and medicine). Stamps may be from different countries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 This option is the clearest example of topical collecting in action. You choose one topic and then build a collection that explores it across many countries.
 

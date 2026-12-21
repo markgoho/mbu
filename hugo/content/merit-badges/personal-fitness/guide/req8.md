@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Future Career or Lifestyle. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You have spent 12 weeks building your fitness and learning about your body. Now it is time to look ahead. This final requirement asks you to explore how personal fitness can shape your future — either through a career or through a lifelong hobby. **Choose ONE** of the two options below.
 
@@ -19,9 +17,7 @@ You have spent 12 weeks building your fitness and learning about your body. Now 
 
 ### Option A — Explore Fitness Careers
 
-{{< drg/requirement number="8a" >}}
-Explore three careers related to personal fitness. Research one career area by interviewing an expert in the field, visiting a site, or using other resources. Learn about training, education, expenses, job outlook, salary, and advancement. Discuss your findings and career interest with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 The fitness and health industry is one of the fastest-growing sectors in the economy. If you enjoy helping people get healthier and stronger, there are many career paths to explore. Here are some to consider:
 
@@ -49,9 +45,7 @@ When researching a career, try to interview someone who actually does the job. A
 
 ### Option B — Explore Fitness as a Lifestyle
 
-{{< drg/requirement number="8b" >}}
-Explore how an area of personal fitness could contribute to a hobby or healthy lifestyle. Research education, costs, and organizations related to this activity. Discuss your findings and goals with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Not everyone will pursue a fitness career — but everyone benefits from making fitness part of their lifestyle. This option asks you to explore a specific activity that could become a lifelong source of health and enjoyment.
 

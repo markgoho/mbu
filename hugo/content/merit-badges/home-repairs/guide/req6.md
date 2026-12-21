@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6a/"
 next_title: "Painting a Wall or Ceiling"
 ---
 
-{{< drg/requirement number="6" >}}
-Under the supervision of your parent, guardian, or counselor, do THREE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement focuses on the parts of a home people see and use every day: walls, floors, window coverings, drywall, anchors, frames, pottery, drawers, and cabinet hardware. You must choose exactly **three** options, and these projects all teach a common lesson: neat, careful interior work depends on prep, alignment, and patience.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8/"
 next_title: "Choose a Plant Science Track"
 ---
 
-{{< drg/requirement number="7b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Plant science is not just a career path — for millions of people it is a deeply satisfying way to spend free time, grow food, create beauty, and connect with the natural world. This option asks you to pick a plant-based hobby that genuinely interests you and research it well enough to talk about it with your counselor.
 

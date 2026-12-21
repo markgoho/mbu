@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req2c/"
 next_title: "Activity & Calories"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain why you should limit your intake of oils and sugars.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 You may have noticed that MyPlate does not have a section for oils and sugars. That is intentional — they are not a food group. Small amounts of healthy oils are necessary, but added sugars and excess oils provide calories without the nutrients your body needs.
 

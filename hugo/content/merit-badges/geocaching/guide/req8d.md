@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req9/"
 next_title: "Plan and Run a Geohunt"
 ---
 
-{{< drg/requirement number="8d" >}}
-Explain what Cache In Trash Out (CITO) means, and describe how you have practiced CITO at public geocaches or at a CITO event. Then, either create CITO containers to leave at public caches, or host a CITO event for your unit or for the public.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 CITO stands for **Cache In Trash Out**. It is one of the clearest examples of geocaching at its best. Instead of only enjoying parks, trails, and public spaces, geocachers also help care for them. That turns a treasure hunt into stewardship.
 

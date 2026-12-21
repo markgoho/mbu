@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3e/"
 next_title: "Dye, Stain, and Finish"
 ---
 
-{{< drg/requirement number="3d" >}}
-Carving or stamping surface designs
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 This is the step where your project starts looking less like cut material and more like your own design. Carving cuts lines into the leather surface, while stamping presses repeated shapes or textures into it. Both reward planning and steady hands.
 

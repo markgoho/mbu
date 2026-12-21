@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req3/"
 next_title: "Six Fields of Engineering"
 ---
 
-{{< drg/requirement number="2" >}}
-Select an engineering achievement that has had a major impact on society. Using resources such as the internet (with your parent or guardian's permission), books, and magazines, find out about the engineers who made this engineering feat possible, the special obstacles they had to overcome, and how this achievement has influenced the world today. Tell your counselor what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 The Golden Gate Bridge almost wasn't built. Critics said San Francisco Bay's powerful tides, howling winds, and thick fog made a suspension bridge impossible at that location. Chief engineer Joseph Strauss and structural engineer Charles Ellis spent years proving them wrong — designing a bridge that could flex 27 feet sideways in high winds while supporting the weight of six lanes of traffic. When it opened in 1937, it was the longest suspension span in the world. Every great engineering achievement has a story like this — ambitious people overcoming obstacles that others called impossible.
 

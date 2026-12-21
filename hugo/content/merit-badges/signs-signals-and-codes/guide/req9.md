@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req10/"
 next_title: "Secret Codes and Cryptography"
 ---
 
-{{< drg/requirement number="9" >}}
-Share with your counselor 10 examples of symbols used in everyday life. Design your own symbol. Share it with your counselor and explain what it means. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 ## Symbols Everywhere You Look
 
@@ -44,9 +42,7 @@ Good symbol design is simple. The best symbols—the recycling arrow, the peace 
 
 ## Requirement 9a — Traffic Signs
 
-{{< drg/requirement number="9a" >}}
-Show examples of 10 traffic signs and explain their meaning.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Traffic signs use three systems to communicate: **shape**, **color**, and **symbol or text**. Even without reading, drivers can understand sign messages from these cues.
 
@@ -83,9 +79,7 @@ For your counselor meeting, bring photos, printed images, or a drawing of your 1
 
 ## Requirement 9b — Topographic Map Legend
 
-{{< drg/requirement number="9b" >}}
-Using a topographical map, explain what a map legend is and discuss its importance. Point out 10 map symbols and explain the meaning of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 ### What Is a Map Legend?
 
@@ -126,9 +120,7 @@ If you've completed the [Orienteering merit badge](/merit-badges/orienteering/) 
 
 ## Requirement 9c — Text Symbols and Emoticons
 
-{{< drg/requirement number="9c" >}}
-Discuss text-message symbols and why they are commonly used. Give examples of your favorite 10 text symbols or emoticons. Then see if your parent, guardian, or counselor can identify the meaning or usage of each symbol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 ### Why Text Symbols Exist
 

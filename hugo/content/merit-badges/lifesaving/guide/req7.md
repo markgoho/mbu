@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req8/"
 next_title: "Buoyant Aid Rescues"
 ---
 
-{{< drg/requirement number="7" >}}
-List various items that can be used as aids in a "go" rescue. Explain why buoyant aids are preferred.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 When you must enter the water to rescue someone — the "Go" in Reach-Throw-Row-Go — never go empty-handed. Bringing a rescue aid with you dramatically increases the safety of the rescue for both you and the victim. The type of aid you bring can mean the difference between a controlled rescue and a dangerous struggle.
 

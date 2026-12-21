@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req7/"
 next_title: "Prototype, Test, Improve"
 ---
 
-{{< drg/requirement number="6" >}}
-Think of an item you would like to invent that would solve a problem for your family, troop, chartered organization, community, or a special-interest group. Then do the following, while keeping a notebook to record your progress.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers the full planning stage of inventing. You will identify a real problem, talk with people who would use your invention, sketch and describe your idea, build a model, and gather feedback before creating a working prototype in the next requirement.
 
@@ -23,9 +21,7 @@ A notebook matters here because inventing is a process, not a single moment. You
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Talk to potential users of your invention and determine their needs. Then, based on what you have learned, write a statement describing the invention and how it would help solve a problem. This statement should include a detailed sketch of the invention.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Do not start by falling in love with your first idea. Start with the people who have the problem.
 
@@ -64,9 +60,7 @@ If your sketch feels weak, imagine a builder who has never met you. Could that p
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Create a model of the invention using clay, cardboard, or any other readily available material. List the materials necessary to build a working prototype of the invention.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 A **model** is not the same thing as a fully working prototype. A model helps you test size, layout, shape, and how parts fit together. Cardboard, paper, foam board, tape, string, clay, and recycled materials are all fine for this step.
 
@@ -98,9 +92,7 @@ Choose prototype materials that match your skill level and available supervision
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Share the idea and the model with your counselor and potential users of your invention. Record their feedback in your notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This step can be hard because it asks you to let other people criticize your idea. But that is exactly what good inventors do. Feedback is not a sign that your idea failed. It is how your idea gets better.
 

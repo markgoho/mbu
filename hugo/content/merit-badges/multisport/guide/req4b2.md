@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4c/"
 next_title: "Aquathlon Roadmap"
 ---
 
-{{< drg/requirement number="4b2" >}}
-Running
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b2" />}}
 
 Duathlon begins and ends with running, so efficient form and smart pacing matter even more. The first run should leave something in the tank for the bike and the final run.
 
 ## Requirement 4b2a
 
-{{< drg/requirement number="4b2a" >}}
-Demonstrate a proper run warmup and cool-down. Explain to your counselor the importance of maintaining healthy habits, including hydration, nutrition, injury prevention, and rest.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b2a" />}}
 
 A good warmup prepares you to run well from the first minutes instead of spending the first part of the session feeling stiff and awkward. A cooldown helps you recover more smoothly.
 
@@ -54,9 +50,7 @@ Watch intersections, parked cars, driveways, and cyclists. Safe runners pay atte
 
 ## Requirement 4b2c
 
-{{< drg/requirement number="4b2c" >}}
-Demonstrate important running drills, including high knees, butt kicks, lunges, inchworms, and soldier kicks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b2c" />}}
 
 These drills help you move better, not just warm up longer. They support posture, stride rhythm, balance, and flexibility.
 

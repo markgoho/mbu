@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req12/"
 next_title: "Mental Health First Aid"
 ---
 
-{{< drg/requirement number="11" >}}
-Heat- and Cold-Related Conditions. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions associated with exertion and/or heat or cold exposure:
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 The outdoors is full of thermal hazards. Scouts have died from heat stroke in summer camp and from hypothermia on autumn backpacking trips in conditions that seemed manageable. These emergencies are almost entirely preventable — and highly treatable when caught early. This requirement covers six conditions:
 

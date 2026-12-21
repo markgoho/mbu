@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req4c/"
 next_title: "Opening Principles & Openings"
 ---
 
-{{< drg/requirement number="4b" >}}
-Discuss the differences between the opening, the middle game, and the endgame.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Every chess game passes through three distinct phases, each with its own goals, strategies, and character. Understanding what to focus on in each phase is one of the biggest jumps in chess skill.
 

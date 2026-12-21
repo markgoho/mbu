@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req13/"
 next_title: "Storing Your Gear"
 ---
 
-{{< drg/requirement number="12" >}}
-Rappelling. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 This requirement has three parts:
 

@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req3b/"
 next_title: "Taking a Compass Bearing"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain how a compass works. Describe the features of an orienteering compass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Pick up a compass and the needle swings, wobbles, and settles — pointing roughly north every single time. It does this without batteries, without satellites, without any signal at all. Understanding *why* is the first step to trusting this tool with your navigation.
 

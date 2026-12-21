@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req4/"
 next_title: "Choose a Scouting History Experience"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss with your counselor how Scouting's programs have developed over time and been adapted to fit different age groups and interests (Cub Scouting, Scouts BSA, Exploring, Venturing).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Scouting started as a single program for older boys. Over the decades it grew into a family of programs that serves youth of every age and interest. This page gives you the background you need to have a strong discussion with your counselor.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7h/"
 next_title: "Major Dog Diseases"
 ---
 
-{{< drg/requirement number="7g" >}}
-Tell the dangers of home treatment of a serious ailment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7g" />}}
 
 Home treatment can be helpful for minor, clearly understood problems, but it becomes dangerous fast when a dog has a serious illness. One of the biggest mistakes an owner can make is thinking, "I'll wait and see" when the dog actually needs urgent veterinary care. Serious problems can get worse quietly, and dogs are often good at hiding pain until they are in bad shape.
 

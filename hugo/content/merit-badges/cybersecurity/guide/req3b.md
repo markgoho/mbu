@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req4a/"
 next_title: "Threats & Vulnerabilities"
 ---
 
-{{< drg/requirement number="3b" >}}
-Explain the "C.I.A. Triad"—Confidentiality, Integrity, and Availability—and why these three principles are fundamental to cybersecurity.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Every cybersecurity decision — every firewall rule, every password policy, every encryption algorithm — traces back to three principles. They are so central to the field that professionals call them the **CIA Triad** (no relation to the government agency). If you understand these three concepts, you have the foundation for understanding everything else in cybersecurity.
 

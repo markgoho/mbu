@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req6a/"
 next_title: "Personal Protective Equipment"
 ---
 
-{{< drg/requirement number="5" >}}
-Fire Behavior. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Everything operational in this badge rests on this page. Suppression tactics, safety doctrine, prescribed fire prescriptions, and evacuation timing are all attempts to predict what a fire will do next. This requirement has three parts:
 
@@ -24,9 +22,7 @@ The diagram you make for 5c is not busywork, either — you will use it again in
 
 ## Requirement 5a: The Fire Environment
 
-{{< drg/requirement number="5a" >}}
-Discuss with your counselor how the fire environment affects wildland fire behavior. Include examples of the influences of weather, topography, and fuel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Two identical fires do not exist. Light a match in cured cheatgrass on a 20 percent slope at 3 p.m. with 15 percent humidity and a 20 mph wind, and you get a fire that outruns a person. Light the same match in the same grass at 5 a.m. in a valley bottom with 80 percent humidity and no wind, and it may barely creep. The fuel did not change. Everything around it did.
 
@@ -88,9 +84,7 @@ When your counselor asks for "examples," give paired ones. *Weather:* a cold fro
 
 ## Requirement 5b: Removing Heat, Fuel, or Oxygen
 
-{{< drg/requirement number="5b" >}}
-Explain how a wildfire can be suppressed by removing heat, fuel, or oxygen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Combustion is a chemical reaction that needs three ingredients at once, and the **fire triangle** is the shorthand: **heat**, **fuel**, and **oxygen**. Remove any one side and combustion stops. Every suppression action ever taken is one of those three moves, and being able to sort tactics by which side they attack is exactly what this requirement is testing.
 
@@ -144,9 +138,7 @@ Fire needs roughly 16 percent oxygen to keep burning; normal air is about 21 per
 
 ## Requirement 5c: Draw a Diagram of the Parts of a Wildfire
 
-{{< drg/requirement number="5c" >}}
-Draw a diagram to illustrate the parts of a wildfire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Every wildland firefighter uses the same vocabulary to describe a fire's shape, because on a radio there is no time for "the part over on the side near the road." Learn these terms and your diagram will practically draw itself.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req10/"
 next_title: "Choose Your Weather Project"
 ---
 
-{{< drg/requirement number="9" >}}
-Describe how the tilt of Earth's axis helps determine the climate of a region near the equator, near the poles, and across the area in between.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 If Earth were not tilted, climates around the globe would feel very different. Seasons would be far weaker, and the difference between tropical, temperate, and polar regions would not work the same way it does now. This requirement is really about sunlight: where it hits most directly, where it arrives at a shallow angle, and how that pattern changes through the year.
 

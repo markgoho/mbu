@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req2d/"
 next_title: "Business Insurance"
 ---
 
-{{< drg/requirement number="2c" >}}
-Explain how a sole proprietorship, partnership, or limited liability company gets its capital. Discuss and explain four ways a corporation obtains capital.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ## What Is Capital?
 

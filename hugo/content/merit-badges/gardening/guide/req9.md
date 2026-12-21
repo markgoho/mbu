@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req9a/"
 next_title: "Gardening Careers"
 ---
 
-{{< drg/requirement number="9" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 For this final requirement, you choose **exactly one** path. One option looks outward at professional work in gardening-related fields. The other looks inward at how gardening can shape your own health, habits, and long-term goals.
 

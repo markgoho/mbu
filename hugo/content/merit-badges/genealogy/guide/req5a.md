@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5b/"
 next_title: "Professional Genealogist"
 ---
 
-{{< drg/requirement number="5a" >}}
-A genealogical or lineage society
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 If you are new to genealogy, it can feel like you have to figure everything out alone. A genealogical or lineage society shows that family history is often a team effort. These groups bring people together to share research skills, local knowledge, records, and encouragement.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5d/"
 next_title: "Repairing a Hose or Connector"
 ---
 
-{{< drg/requirement number="5c" >}}
-Repair a flush toilet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Most toilet problems feel mysterious until you lift the tank lid and watch how the parts work together. This requirement teaches a powerful home-repair lesson: many systems become easier once you can see the sequence of what is supposed to happen.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req4c/"
 next_title: "Digital Printing Run"
 ---
 
-{{< drg/requirement number="4b" >}}
-Screen printing Make a hand-cut or photographic stencil and attach it to a screen that you have prepared. Mask the screen and print at least 20 copies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Screen printing feels different from press-based paper printing because you can see the image form right through the stencil. One pull of ink, one pass across the screen, and the design appears on the surface below. That hands-on quality is one reason this method is popular for shirts, posters, signs, and other bold graphic pieces.
 

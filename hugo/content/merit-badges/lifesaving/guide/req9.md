@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req10/"
 next_title: "Lead-and-Wait Techniques"
 ---
 
-{{< drg/requirement number="9" >}}
-Discuss with your counselor when it is appropriate to remove heavy clothing before attempting a swimming rescue. Remove street clothes in 20 seconds or less, enter the water, and approach a conscious practice subject 30 feet from shore in deep water. Speak to the subject and use a nonbuoyant aid, such as a shirt or towel, to tow the subject to safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Real emergencies do not happen when you are already in your swimsuit at the pool. They happen when you are fully dressed — walking along a riverbank, hanging out at a dock, or standing beside a lake at a picnic. This requirement prepares you for that reality: getting out of heavy clothing fast, entering the water, and performing a rescue with nothing but a piece of cloth.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 You do not need a geology degree to keep geology in your life. Many people turn it into a hobby through rockhounding, mineral collecting, fossil clubs, hiking with a geologic purpose, museum volunteering, photography of landforms, or travel focused on Earth science sites.
 

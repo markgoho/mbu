@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to plant science. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code while in natural areas during field observation, specimen collection, and identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Plant science puts you in places where a careless step can crush seedlings, spread invasive seeds, or damage habitat that took years to grow. Outdoor ethics matter here because the plants you study are often rooted in one place. They cannot move away from your impact.
 

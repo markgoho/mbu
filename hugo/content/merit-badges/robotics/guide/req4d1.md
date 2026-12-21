@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4d2/"
 next_title: "Map the Logic"
 ---
 
-{{< drg/requirement number="4d1" >}}
-Program your robot to perform the task you chose for your robot in 4(a). Include a sample of your program's source code in your robot engineering notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1" />}}
 
 This option is about turning your design into behavior. Your code does not have to be huge. It does have to be understandable. When your counselor looks at it, they should be able to see how the program helps the robot sense, decide, and act.
 

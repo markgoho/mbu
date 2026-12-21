@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Find out about three career opportunities in graphic arts. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Graphic arts is not one job. It is a network of creative, technical, and production careers. Some people focus on visual communication. Some run equipment. Some prepare files. Some manage clients, schedules, or packaging systems. This requirement helps you see that the badge is not only about making one project. It can also introduce you to a future path.
 

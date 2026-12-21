@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c5/"
 next_title: "Forward Skating"
 ---
 
-{{< drg/requirement number="2c4" >}}
-Explain four essential steps to good in-line skate care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c4" />}}
 
 Properly maintained in-line skates are safer, faster, and longer-lasting. Here are the four essential care steps.
 

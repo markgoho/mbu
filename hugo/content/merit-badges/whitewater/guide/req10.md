@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req11/"
 next_title: "Rescue and Recovery Skills"
 ---
 
-{{< drg/requirement number="10" >}}
-Wearing a proper life jacket and being appropriately dressed for the weather and water conditions, perform the following skills in moving water in a properly equipped whitewater craft of your choice (tandem canoe, solo canoe, or solo kayak). If a tandem canoe is used, the skills must be demonstrated from both the bow and stern positions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This requirement is the heart of whitewater boat handling. Every move here shows up on real rivers, often in sequence. The current may be gentle enough for practice, but the habits you build need to be strong enough to survive noise, waves, and pressure later.
 

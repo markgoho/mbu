@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c2/"
 next_title: "Study Site Inventory"
 ---
 
-{{< drg/requirement number="8c1" >}}
-Visit a park, forest, Scout camp, or other natural area near your home. While you are there:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c1" />}}
 
 All three sub-requirements (a, b, c) are completed on the same visit—or a series of visits to the same site. Go prepared: bring a field notebook, pencil, and a regional plant field guide or plant ID app. Take photos to jog your memory later, but write observations down on the spot too. You cannot reconstruct what you didn't record.
 
@@ -32,9 +30,7 @@ Record species names (even if provisional), relative abundance (dominant, common
 
 ## Requirement 8c1b
 
-{{< drg/requirement number="8c1b" >}}
-Using information from maps, textbooks, or the internet, describe the environmental factors that may influence the presence of plants on your site, including latitude, climate, air and soil temperature, soil type and pH, geology, hydrology, and topography.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c1b" />}}
 
 This requirement is research-based—you gather information from outside sources and then connect it to what you saw on the ground. Work through each factor:
 
@@ -61,9 +57,7 @@ Write your description as a paragraph (or organized list) that links each factor
 
 ## Requirement 8c1c
 
-{{< drg/requirement number="8c1c" >}}
-Record any differences in the types of plants you see at the edge of a forest, near water, in burned areas, or near a road or railroad.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c1c" />}}
 
 These are all **edge or disturbance habitats**—places where conditions differ from the undisturbed interior. They typically host different species than the core habitat because:
 

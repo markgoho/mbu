@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req7/"
 next_title: "Choose a Fish Study Activity"
 ---
 
-{{< drg/requirement number="6c" >}}
-Start a scrapbook of North American fish and wildlife. Insert markers to divide the book into separate parts for mammals, birds, reptiles, amphibians, and fish. Collect articles on such subjects as life histories, habitat, behavior, and feeding habits on all of the five categories and place them in your notebook accordingly. Articles and pictures may be taken from newspapers or science, nature, and outdoor magazines, or from other sources including the internet (with your parent or guardian's permission). Enter at least five articles on mammals, five on birds, five on reptiles, five on amphibians, and five on fish. Put each animal on a separate sheet in alphabetical order. Include pictures whenever possible.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 A well-built wildlife scrapbook isn't just a homework assignment you hand to your counselor — it's a reference you'll actually use. Professional naturalists, wildlife biologists, and outdoor writers all keep personal reference collections because published information about a specific species is scattered across dozens of sources. Your job is to pull it together for 25 species (five per group) in a format you can find quickly.
 

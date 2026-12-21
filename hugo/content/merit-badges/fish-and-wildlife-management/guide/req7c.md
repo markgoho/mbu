@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req7d/"
 next_title: "Freshwater Aquarium"
 ---
 
-{{< drg/requirement number="7c" >}}
-Examine the stomach contents of three fish and record the findings. It is not necessary to catch any fish for this option.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Every fish you've ever seen in a lake or stream is either hunting or being hunted. The stomach contents of a fish are a snapshot of that fish's role in the food web — what it eats, when it eats, how successful it was, and sometimes, what parasites and non-food items it's accidentally consumed. Fisheries biologists call this **diet analysis**, and it's one of the most revealing ways to understand the ecology of a water body.
 

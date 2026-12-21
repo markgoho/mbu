@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req2c/"
 next_title: "Alcohol & Microbes"
 ---
 
-{{< drg/requirement number="2b" >}}
-Coat your hands with a mixture of cooking oil and a nontoxic powder, such as sand or cocoa. Wash your hands with water and observe what happens. Coat your hands again, then wash with soap and water. Discuss the differences with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This is one of the most satisfying experiments in the Chemistry merit badge. You are going to see — right on your own hands — why soap is so much better at cleaning than water alone. The answer lies in the chemistry of **polarity**.
 

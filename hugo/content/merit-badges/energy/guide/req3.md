@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req4/"
 next_title: "Home Energy Audit"
 ---
 
-{{< drg/requirement number="3" >}}
-Show you understand energy efficiency by explaining to your counselor a common example of a situation where energy moves through a system to produce a useful result. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about seeing the whole chain, not just one device. Pick one common system and follow energy from source to result. Good choices include a refrigerator, a bicycle and rider, a hair dryer, a home heating system, a toaster oven, or a phone charger.
 
@@ -20,9 +18,7 @@ A strong system for this requirement has clear parts, a clear source, an obvious
 
 ## Requirement 3a: Identify the parts of the system
 
-{{< drg/requirement number="3a" >}}
-Identify the parts of the system that are affected by the energy movement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Suppose you choose a refrigerator. The parts include the electrical cord, compressor, refrigerant, coils, insulated walls, interior air, food inside, and the room air around it. Energy is moving through that whole system, not just one component.
 
@@ -34,9 +30,7 @@ Ask yourself, “If I removed this part, would the system behave differently?”
 
 ## Requirement 3b: Name the primary source of energy
 
-{{< drg/requirement number="3b" >}}
-Name the system's primary source of energy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 The primary source is where the chain begins. In a plugged-in appliance, that source may be electrical energy. In a bicycle, it is chemical energy from food in your body. In a gasoline lawn mower, it is chemical energy in the fuel. In a solar-powered device, it is radiant energy from the Sun.
 
@@ -44,9 +38,7 @@ Be careful not to confuse the **carrier** with the **source**. Electricity often
 
 ## Requirement 3c: Identify the useful outcomes
 
-{{< drg/requirement number="3c" >}}
-Identify the useful outcomes of the system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 The useful outcome is the job you actually wanted done. In a refrigerator, the useful result is keeping food cold. In a hair dryer, it is warm moving air that dries hair. In a bicycle, it is motion that gets you somewhere. In a phone charger, it is stored energy in the battery.
 
@@ -54,9 +46,7 @@ This matters because efficiency is judged against the useful outcome, not just a
 
 ## Requirement 3d: Identify the energy losses
 
-{{< drg/requirement number="3d" >}}
-Identify the energy losses of the system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 No real system is perfect. Some energy always ends up where you do not want it. Losses often appear as heat, sound, vibration, friction, air resistance, or wasted light.
 

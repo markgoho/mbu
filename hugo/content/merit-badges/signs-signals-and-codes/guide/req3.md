@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req4a/"
 next_title: "How Semaphore Works"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers two very different communication systems that solve the same fundamental problem: getting a message across when speech alone isn't enough. Morse code turns language into patterns of sound or light. American Sign Language turns language into movement and shape. Both are worth knowing—and both take hands-on practice to master.
 
@@ -22,9 +20,7 @@ Read the section for each sub-requirement, then spend time actually practicing b
 
 ## Requirement 3a — Morse Code
 
-{{< drg/requirement number="3a" >}}
-Describe what Morse code is and the various means by which it can be sent. Spell your first name using Morse code. Send or receive a message of six to 10 words using Morse code.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 ### What Is Morse Code?
 
@@ -99,9 +95,7 @@ Before your counselor meeting:
 
 ## Requirement 3b — American Sign Language
 
-{{< drg/requirement number="3b" >}}
-Describe what American Sign Language (ASL) is and how it is used today. Spell your first name using American Sign Language. Send or receive a message of six to 10 words using ASL.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ### What Is ASL?
 

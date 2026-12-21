@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5a/"
 next_title: "Genealogical or Lineage Society"
 ---
 
-{{< drg/requirement number="5" >}}
-Contact ONE of the following individuals or institutions. Ask what genealogical services, records, or activities this individual or institution provides, and report the results:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 For this requirement, you will contact exactly **one** kind of helper. The goal is not just to make contact. It is to understand what role that person or institution plays in genealogy and how they support researchers.
 

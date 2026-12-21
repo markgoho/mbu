@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req4c/"
 next_title: "Make and Play a Traditional Instrument"
 ---
 
-{{< drg/requirement number="4b" >}}
-Compose and write the score for a piece of music of 12 measures or more, and play this music on an instrument.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Composing can feel intimidating until you remember that every big piece starts with a small idea. A short rhythm, a two-note pattern, or a melody that rises and falls in a satisfying way can become the seed of your whole piece.
 

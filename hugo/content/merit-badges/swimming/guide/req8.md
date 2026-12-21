@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req9/"
 next_title: "Fitness Benefits"
 ---
 
-{{< drg/requirement number="8" >}}
-Following the guidelines set in the Scouting America Safe Swim Defense guidelines, in water at least 7 feet deep, show a standing headfirst dive from a dock or pool deck. Show a long shallow dive, also from the dock or pool deck. Note: If your state, city, or local community requires a water depth greater than 7 feet, it is important to abide by that mandate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 ## Two Types of Dives
 

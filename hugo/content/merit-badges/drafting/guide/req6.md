@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req7/"
 next_title: "Workplace Visit or Research"
 ---
 
-{{< drg/requirement number="6" >}}
-Using single-stroke slant or vertical Gothic lettering (without the aid of a template or lettering guide), write a brief explanation of what you consider to be the most important benefit in using CAD in a particular industry (aerospace, electronics, manufacturing, architectural, or other). Use the experience gained in fulfilling requirements 2 through 5 to support your opinion. Use the formatted sheet of paper you prepared in requirement 1 for your lettering project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement brings together two skills: the Gothic lettering you practiced in [Requirement 1b](/merit-badges/drafting/guide/req1b/) and the understanding of CAD benefits you developed in [Requirements 2 through 5](/merit-badges/drafting/guide/req5/). You will hand-letter a short essay — in proper Gothic lettering, without templates — on the formatted sheet you prepared at the start of the badge.
 

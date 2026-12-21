@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req6a/"
 next_title: "Encryption Uses"
 ---
 
-{{< drg/requirement number="5c" >}}
-System security. With your parent or guardian's permission, do THREE of the following using a computer or mobile device, and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This is the hands-on heart of the Cybersecurity merit badge. You will pick three of the nine options below and actually *do* them — not just read about them. Each option teaches a different practical security skill. Read through all nine, then choose the three that interest you most or that you have access to complete.
 
@@ -19,9 +17,7 @@ This is the hands-on heart of the Cybersecurity merit badge. You will pick three
 
 ### Option 1: Strong Passwords
 
-{{< drg/requirement number="5c1" >}}
-Describe what makes a good password and why. Set or change an account password to one that is "strong."
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c1" />}}
 
 A strong password is your first defense against unauthorized access. Here is what makes one strong:
 
@@ -36,9 +32,7 @@ A strong password is your first defense against unauthorized access. Here is wha
 
 ### Option 2: Multi-Factor Authentication (MFA)
 
-{{< drg/requirement number="5c2" >}}
-Describe multi-factor authentication (MFA) and how it can be used to improve security. Demonstrate how to use an authenticator app or other MFA function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c2" />}}
 
 MFA requires two or more forms of proof before granting access. The three factors are:
 
@@ -56,9 +50,7 @@ SMS text message codes are better than no MFA, but they can be intercepted throu
 
 ### Option 3: Password Manager
 
-{{< drg/requirement number="5c3" >}}
-Install and set up a password manager. Demonstrate how it works to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c3" />}}
 
 A **password manager** stores all your passwords in an encrypted vault protected by one strong master password. It can generate unique, complex passwords for every account and auto-fill them when you log in.
 
@@ -68,9 +60,7 @@ Popular free options include Bitwarden (open source) and the built-in password m
 
 ### Option 4: Virus Scan
 
-{{< drg/requirement number="5c4" >}}
-Run a virus scan. Show the results to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c4" />}}
 
 Run a full system scan using your device's built-in antivirus (Windows Defender on Windows, XProtect on macOS) or a reputable third-party scanner. A full scan examines every file on your device and compares it against known malware signatures.
 
@@ -80,9 +70,7 @@ Before scanning, make sure your antivirus definitions are up to date. The scan m
 
 ### Option 5: Running Processes
 
-{{< drg/requirement number="5c5" >}}
-Using a command line or other built-in tool, see what programs or processes are running on your computer. Discuss with your counselor what you see and what surprises you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c5" />}}
 
 Your computer runs dozens (sometimes hundreds) of processes simultaneously — most of them in the background without you knowing. This option teaches you to peek behind the curtain.
 
@@ -96,9 +84,7 @@ Look for processes you recognize (your browser, games) and ones you do not. Rese
 
 ### Option 6: Network Connections
 
-{{< drg/requirement number="5c6" >}}
-Use a command line interface to view your computer's open network connections. Discuss the results with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c6" />}}
 
 Every program that communicates over the internet opens a **network connection**. You can see all active connections using the command line:
 
@@ -111,9 +97,7 @@ The output shows which programs are connected to which remote servers, on which 
 
 ### Option 7: Data Backup
 
-{{< drg/requirement number="5c7" >}}
-Demonstrate how to back up your data from a mobile device to a local computer or the cloud.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c7" />}}
 
 Backups are your last line of defense against ransomware, hardware failure, and accidental deletion. If your data exists in only one place, it is not safe.
 
@@ -126,9 +110,7 @@ Show your counselor the backup process and verify that the backup completed succ
 
 ### Option 8: Home Network Security Checklist
 
-{{< drg/requirement number="5c8" >}}
-Research best practices for protecting a home computer or network, and make a checklist of FIVE things you and your family can do to stay secure.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c8" />}}
 
 Research home network security from sources like CISA, the NSA, and the FTC (links below). Then create a practical checklist your family can actually follow. Your five items might include changing the default router password, enabling WPA3 encryption, setting up a guest network, enabling automatic updates, or disabling remote management.
 
@@ -146,9 +128,7 @@ Research home network security from sources like CISA, the NSA, and the FTC (lin
 
 ### Option 9: Find and Fix a Vulnerability
 
-{{< drg/requirement number="5c9" >}}
-Identify one or more other vulnerabilities on your home computer or network or another computer or network you have permission to use and discuss with your counselor. With permission from the system owner, take the necessary actions to fix it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c9" />}}
 
 This is the most advanced option. Look for real vulnerabilities in your own environment — a router with the default password, an old device that is not getting updates, a shared account without MFA, or an unused service that is still running. With permission, fix what you find and document what you did.
 

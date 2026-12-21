@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify three career opportunities that would use skills and knowledge in energy. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Energy is not one career field. It is a huge collection of jobs involving science, construction, maintenance, policy, transportation, utilities, data analysis, manufacturing, and public safety. That means you can approach this requirement from many directions.
 

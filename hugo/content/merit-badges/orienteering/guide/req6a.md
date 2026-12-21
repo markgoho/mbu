@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req6b/"
 next_title: "Control Description Sheets"
 ---
 
-{{< drg/requirement number="6a" >}}
-Identify 20 international control description symbols. Tell the meaning of each symbol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 When you arrive at a control circle on your orienteering map, you know the general area — but the control flag could be on a boulder, behind a tree, next to a stream junction, or in a depression. The **control description symbols** are an international pictorial language that tells you the exact feature and its precise location, without using any written words. This system, maintained by the International Orienteering Federation (IOF), works the same whether you are competing in Sweden, Japan, or Ohio.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req6/"
 next_title: "Choose an Interview Path"
 ---
 
-{{< drg/requirement number="5c" >}}
-Earn money through retail selling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Retail selling means helping customers choose and buy products in a sales setting. That might be a shop, stand, booth, school store, or another approved environment. The pace is often faster than service selling because customers may arrive one after another and expect quick answers.
 

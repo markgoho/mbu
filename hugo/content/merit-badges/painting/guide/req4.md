@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req5/"
 next_title: "Use and Care for Your Tools"
 ---
 
-{{< drg/requirement number="4" >}}
-Prepare and paint an item using harmonizing colors that you have selected using the color wheel in the Painting merit badge pamphlet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Two colors can be perfectly nice on their own and still look awkward together. This requirement teaches an important part of painting that beginners often miss: good color choices are planned, not guessed.
 

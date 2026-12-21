@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req9/"
 next_title: "Career Exploration"
 ---
 
-{{< drg/requirement number="8c" >}}
-Identify 5 behavioral changes that you and your family can make to improve the sustainability of your household. Share and discuss each with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 ## Making Sustainability a Habit
 

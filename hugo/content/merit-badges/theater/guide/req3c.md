@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3d/"
 next_title: "Costume Design"
 ---
 
-{{< drg/requirement number="3c" >}}
-Design the set for a play or a theatrical production. Make a model of it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 When the curtain opens, the set is the first thing the audience sees — before a single word is spoken. A great set design instantly tells the audience where and when the story takes place, and it sets the emotional tone for everything that follows. Is the play set in a cozy kitchen? A spooky forest? A king's palace? The set designer makes that world real.
 

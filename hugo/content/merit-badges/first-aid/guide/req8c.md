@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req8d/"
 next_title: "Bandaging Techniques"
 ---
 
-{{< drg/requirement number="8c" >}}
-Describe the symptoms and signs of, and potential complications of, a sprain, a fracture, and a dislocation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 This requirement focuses specifically on the **symptoms, signs, and potential complications** of these three injury types. Understanding complications is critical — it's what determines whether "wrap it and walk" is appropriate or whether the patient needs emergency evacuation.
 

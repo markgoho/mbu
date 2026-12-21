@@ -9,17 +9,11 @@ next: "/merit-badges/family-life/guide/req6a/"
 next_title: "Planning Family Meetings"
 ---
 
-{{< drg/requirement number="5" >}}
-Plan and carry out a project that involves the participation of your family. After completing the project, discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
-{{< drg/requirement number="5a" >}}
-The objective or goal of the project
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-How individual members of your family participated
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 {{< drg/requirement number="5c" >}}
 The results of the project.

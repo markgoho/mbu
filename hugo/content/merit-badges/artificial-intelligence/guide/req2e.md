@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req3abc/"
 next_title: "Automation All Around You"
 ---
 
-{{< drg/requirement number="2e" >}}
-Create a timeline with five key milestones in the development of artificial intelligence.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 The history of artificial intelligence is a story of big dreams, long winters, and explosive breakthroughs. Understanding where AI came from helps you appreciate how far the technology has come — and where it might be headed.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req5/"
 next_title: "Leave No Trace and the Outdoor Code"
 ---
 
-{{< drg/requirement number="4d6d" >}}
-Prepare a display or presentation on your state fossil. Include an image of the fossil, the age of the fossil, and its classification. You may use maps, books, articles from periodicals, and research found on the internet (with your parent or guardian's permission). Share the display with your counselor or a small group (such as your class at school). If your state does not have a state fossil, you may select a state fossil from a neighboring state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d6d" />}}
 
 This option lets you combine geology, paleontology, and communication. A good state-fossil presentation is not just a poster with a picture and a date. It explains why that fossil matters and what it tells you about the place where it was found.
 

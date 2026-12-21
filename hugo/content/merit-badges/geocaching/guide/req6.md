@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req7/"
 next_title: "Research and Find a Public Cache"
 ---
 
-{{< drg/requirement number="6" >}}
-Describe to your counselor the four steps to finding your first cache. Then mark and edit a waypoint.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Your first successful cache find usually feels the same for almost everyone. First you think, "This seems easy." Then you get close and realize the container is much better hidden than you expected. Then, after slowing down and looking carefully, you finally spot it. That little moment of discovery is the reward geocachers come back for.
 

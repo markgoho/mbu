@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req7b/"
 next_title: "Build a Robotics Hobby"
 ---
 
-{{< drg/requirement number="7a" >}}
-Identify three career opportunities that would use skills and knowledge in Robotics. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Robotics is not one job. It is a cluster of careers that mix mechanical design, software, electrical systems, testing, manufacturing, research, and field support. That means this requirement is really about finding where your interests fit inside a larger world.
 

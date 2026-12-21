@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req8b/"
 next_title: "Study an Animal in Captivity"
 ---
 
-{{< drg/requirement number="8a" >}}
-Take custody of one or more reptiles or amphibians in a manner approved by your counselor. Maintain one or more reptiles or amphibians for at least a month. Record food accepted, eating methods, changes in coloration, shedding of skins, and general habits; or keep the eggs of a reptile from the time of laying until hatching; or keep the eggs of an amphibian from the time of laying until their transformation into tadpoles (frogs) or larvae (salamanders). Whichever you chose, keep records of and report to your counselor how you cared for your animal/eggs/larvae to include lighting, habitat, temperature and humidity maintenance and any veterinary care requirements. Unless you are the long-term owner, at the conclusion of this study, turn the animal(s) over to another responsible party approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 This option is real animal care, not pretend pet-sitting. The best work on this requirement shows that you understood the species' needs every day, paid attention to changes, and put the animal's welfare ahead of your convenience.
 

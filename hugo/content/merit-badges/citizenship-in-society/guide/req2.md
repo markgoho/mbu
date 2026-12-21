@@ -9,13 +9,9 @@ next: "/merit-badges/citizenship-in-society/guide/req3/"
 next_title: "Ethical Decisions"
 ---
 
-{{< drg/requirement number="2" >}}
-Document and discuss with your counselor what leadership means to you. Share what it means to make ethical decisions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
-{{< drg/requirement number="2a" >}}
-Research and share with your counselor an individual you feel has demonstrated positive leadership while having to make an ethical decision. (It could be someone in history, a family member, a teacher, a coach, a counselor, a clergy member, a Scoutmaster, etc.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 {{< drg/requirement number="2b" >}}
 Explain what decision and/or options that leader had, why you believe they chose their final course of action, and the outcome of that action.

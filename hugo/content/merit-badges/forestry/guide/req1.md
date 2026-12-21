@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req2/"
 next_title: "Choose a Tree Investigation"
 ---
 
-{{< drg/requirement number="1" >}}
-Prepare a field notebook, make a collection, and identify 15 species of trees, wild shrubs, or vines in a local forested area. Write a description in which you identify and discuss the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is where forestry stops being a topic and starts becoming something you can actually do. Instead of just talking about forests, you will go outside, study real plants, and learn to notice the clues that separate one species from another. By the time you finish, your notebook should show that you can identify 15 species and explain what each one tells you about the place where it grows.
 

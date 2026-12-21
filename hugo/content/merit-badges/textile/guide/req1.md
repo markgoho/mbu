@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req2/"
 next_title: "From Fiber to Fabric"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss with your counselor the importance of textiles. Explain the terms fiber, fabric, and textile. Give examples of textiles you use every day.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 If all the fabric disappeared from your day, you would notice fast. No T-shirts, towels, sleeping bags, bandannas, shoelaces, backpack straps, flags, curtains, or car upholstery. Textiles are easy to ignore because they are everywhere, but that is exactly why they are important.
 

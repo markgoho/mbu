@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req8/"
 next_title: "Pottery Careers"
 ---
 
-{{< drg/requirement number="7c" >}}
-Using resources from the library, magazines, the internet (with your parent or guardian's permission), and other outlets, learn about the historical and cultural importance of pottery. Share what you discovered with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Pottery matters to history because it lasts. A broken basket disappears. A burned wooden spoon disappears. A fired clay jar may survive for hundreds or even thousands of years. That makes pottery one of the best clues people leave behind.
 

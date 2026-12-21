@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req3a/"
 next_title: "America in the News"
 ---
 
-{{< drg/requirement number="2" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 **Choose TWO of the four options below.** Each one explores a different way that people and organizations have shaped America's heritage. Read through all four options to decide which two interest you most.
 
@@ -19,9 +17,7 @@ Do TWO of the following:
 
 ## Option A: Political Leader & Private Citizen
 
-{{< drg/requirement number="2a" >}}
-Select two individuals from American history, one a political leader (a president, senator, etc.) and the other a private citizen (a writer, religious leader, etc.). Find out about each person's accomplishments and compare the contributions each has made to America's heritage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 This option asks you to explore how *different kinds* of people shape a country. Political leaders pass laws and lead armies — but writers, activists, and religious leaders change the way people think.
 
@@ -55,9 +51,7 @@ Once you have researched both people, think about these questions:
 
 ## Option B: An Organization That Changed America
 
-{{< drg/requirement number="2b" >}}
-With your counselor's approval, choose an organization that has promoted some type of positive change in American society. Find out why the organization believed this change was necessary and how it helped to accomplish the change. Discuss how this organization is related to events or situations from America's past.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Many of the biggest changes in American history were driven not by a single person but by organized groups of people working together toward a shared goal.
 
@@ -93,9 +87,7 @@ When studying your chosen organization, find out:
 
 ## Option C: Interview Two Veterans
 
-{{< drg/requirement number="2c" >}}
-With your counselor's approval, interview two veterans of the U.S. military. Find out what their experiences were like. Ask the veterans what they believe they accomplished.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Veterans carry firsthand knowledge of American history that you will not find in any book. Their stories connect national events to personal experience.
 
@@ -131,9 +123,7 @@ Always get your counselor's approval before conducting interviews. Be respectful
 
 ## Option D: Interview Three Community Members
 
-{{< drg/requirement number="2d" >}}
-With your counselor's approval, interview three people in your community of different ages and occupations. Ask these people what America means to them, what they think is special about this country, and what American traditions they feel are important to preserve.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This option helps you discover that American heritage is not just one story — it is millions of stories. Different people experience America differently depending on their age, background, and life experiences.
 

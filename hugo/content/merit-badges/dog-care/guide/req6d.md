@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6e/"
 next_title: "Seasonal Safety"
 ---
 
-{{< drg/requirement number="6d" >}}
-Discuss the benefits of grooming your dog's coat and nails on a regular basis.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 A dog's coat and nails can tell you a lot about its health. A shiny, clean coat and comfortable nail length do not happen by accident. Regular grooming removes dirt, reduces tangles, helps you spot skin problems early, and keeps the dog more comfortable in daily life.
 

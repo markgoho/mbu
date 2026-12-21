@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req9b/"
 next_title: "Identify Eight Species by Sight"
 ---
 
-{{< drg/requirement number="9a" >}}
-Identify at night three kinds of toads or frogs by their voices. Imitate the song of each for your counselor. Stalk each with a flashlight and discover how each sings and from where.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 A spring pond after dark can sound like a full orchestra. This requirement teaches you to sort those sounds into individual species, then track down who is making them and how.
 

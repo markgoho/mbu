@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req6/"
 next_title: "Explore Textile Careers"
 ---
 
-{{< drg/requirement number="5" >}}
-List the advantages and disadvantages of natural plant fibers, natural animal fibers, cellulosic manufactured fibers, and synthetic manufactured fibers. Identify and discuss at least four ecological concerns regarding the production and care of textiles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 There is no perfect fiber category. Every textile choice involves tradeoffs in comfort, durability, cost, care, and environmental impact. This requirement is about comparing those tradeoffs honestly.
 

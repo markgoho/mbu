@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req2/"
 next_title: "American Leaders & Change-Makers"
 ---
 
-{{< drg/requirement number="1" >}}
-Read the Declaration of Independence. Pay close attention to the section that begins with "We hold these truths to be self-evident" and ends with "to provide new Guards for their future security." Rewrite that section in your own words, making it as easy to understand as possible. Then, share your writing with your counselor and discuss the importance of the Declaration to all Americans.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## Understanding the Declaration
 

@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req7b/"
 next_title: "The Incident Command System"
 ---
 
-{{< drg/requirement number="7a" >}}
-Alone or with a small team, using the diagram you created in Requirement 5(c) or a map of a wildfire, and tokens to represent firefighting resources, demonstrate the following wildland fire suppression tactics. Explain under which conditions each tactic would be used:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This is a hands-on requirement, and it is one of the most enjoyable in the badge — essentially a tabletop wargame where the opponent is a fire. You will move tokens across the diagram you drew for [Req 5c](/merit-badges/wildland-fire-management/guide/req5/) and talk your way through six tactics:
 

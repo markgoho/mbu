@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5c/"
 next_title: "Inspecting With Magnifiers"
 ---
 
-{{< drg/requirement number="5b" >}}
-Water and tray
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Collectors use water and a tray to remove many used stamps from envelope paper. This is a practical skill because stamps are often easiest to save straight from everyday mail.
 

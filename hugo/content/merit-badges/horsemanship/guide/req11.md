@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req12/"
 next_title: "Choose Your Path"
 ---
 
-{{< drg/requirement number="11" >}}
-On level ground, continuously do the following movements after safely mounting the horse. Do them correctly, at ease, and in harmony with the horse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 This requirement covers seven riding skills that show whether you can stay balanced, communicate clearly, and keep the horse moving with steadiness instead of confusion.
 
@@ -39,25 +37,19 @@ The goal is not flashy riding. The goal is quiet control. A rider in harmony wit
 
 ## Requirement 11a
 
-{{< drg/requirement number="11a" >}}
-Walk the horse in a straight line for 60 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11a" />}}
 
 Straightness starts with your own body. Look ahead, keep even rein contact, sit centered, and use both legs evenly so the horse does not drift. The walk should feel relaxed, not rushed.
 
 ## Requirement 11b
 
-{{< drg/requirement number="11b" >}}
-Walk the horse in a half-circle of not more than 16 feet in radius.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11b" />}}
 
 A circle asks the horse to bend through the body. Your inside leg helps keep energy and shape, while the outside aids help prevent the shoulder from drifting out. Think “curve,” not “sharp turn.”
 
 ## Requirement 11c
 
-{{< drg/requirement number="11c" >}}
-Trot or jog the horse in a straight line for 60 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11c" />}}
 
 At the trot or jog, straightness becomes harder because the gait has more energy. Keep your eyes up, hands quiet, and legs supportive. Try not to balance on the reins.
 
@@ -67,9 +59,7 @@ At the trot or jog, straightness becomes harder because the gait has more energy
 
 ## Requirement 11d
 
-{{< drg/requirement number="11d" >}}
-Trot or jog the horse in a half-circle of not more than 30 feet in radius.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11d" />}}
 
 This movement combines bend and impulsion. You need enough forward energy to keep the trot, but enough organization that the horse does not fall in or drift out through the shoulder.
 
@@ -81,9 +71,7 @@ This movement combines bend and impulsion. You need enough forward energy to kee
 
 ## Requirement 11e
 
-{{< drg/requirement number="11e" >}}
-Halt straight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11e" />}}
 
 A good halt should feel balanced, not abrupt. Close your aids, steady your body, and ask the horse to stop without throwing its head or stepping crooked.
 
@@ -93,9 +81,7 @@ A good halt should feel balanced, not abrupt. Close your aids, steady your body,
 
 ## Requirement 11f
 
-{{< drg/requirement number="11f" >}}
-Back up straight four paces.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11f" />}}
 
 Backing should be calm and deliberate. The horse should step back in balance instead of raising its head or twisting. Straight backing shows the horse understands your aids and is staying attentive.
 
@@ -105,9 +91,7 @@ Backing should be calm and deliberate. The horse should step back in balance ins
 
 ## Requirement 11g
 
-{{< drg/requirement number="11g" >}}
-Halt and dismount.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11g" />}}
 
 Finish as carefully as you started. Bring the horse to a quiet halt, prepare yourself, and dismount with control so the horse stays calm and balanced.
 

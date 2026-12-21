@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req5e/"
 next_title: "Aviation Careers"
 ---
 
-{{< drg/requirement number="5d" >}}
-Identify an Aviation Exploring Post and/or Civil Air Patrol facility in your area. Learn about their activities and membership requirements.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 You do not have to wait until you are 17 to start your aviation journey. Two organizations — Aviation Exploring and the Civil Air Patrol — offer young people hands-on aviation experience right now. This requirement asks you to find one (or both) in your area and learn what they do.
 

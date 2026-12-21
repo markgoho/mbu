@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1d/"
 next_title: "How Engines Work"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain the difference between a fixed wing and a rotary wing aircraft, and the benefits of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 All aircraft that are heavier than air need wings to fly. The big question is: how do those wings move through the air to generate lift? That single question divides aircraft into two major families.
 

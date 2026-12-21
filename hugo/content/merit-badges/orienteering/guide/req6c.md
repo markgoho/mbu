@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req7a/"
 next_title: "Orienteering Events"
 ---
 
-{{< drg/requirement number="6c" >}}
-Explain the following terms and tell when you would use them: attack point, collecting feature, catching feature, aiming off, contouring, reading ahead, handrail, relocation, and rough versus fine orienteering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 If compass bearings and pace counting are the engine of orienteering, these nine techniques are the steering wheel. They are what separate a beginner stumbling through the woods from a confident navigator who moves decisively from control to control. Learn them here, then practice each one on a real course.
 

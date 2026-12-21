@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req4a/"
 next_title: "How Communities Prevent Crime"
 ---
 
-{{< drg/requirement number="3b" >}}
-Record notes on which law enforcement agencies and courts were involved in the pursuit of justice for the victims and the accused person, why you think these crimes were committed, and what could be done to prevent similar crimes. Review your research with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Now it's time to think critically about the three crimes you researched in Req 3a. This requirement asks you to move beyond "what happened" and dig into "who responded," "why did it happen," and "how could it have been prevented."
 

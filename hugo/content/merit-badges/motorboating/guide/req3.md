@@ -10,17 +10,13 @@ next: "/merit-badges/motorboating/guide/req4/"
 next_title: "Rules, Weather & Required Gear"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about understanding the boat as a machine and as a shared space. You will compare motor types, learn fueling and storage precautions, review winterizing, and think about how your decisions affect swimmers, skiers, and passengers nearby.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Explain inboard, outboard, and inboard/outboard motors, and the uses and advantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 The three main motor layouts each solve a different problem. When you explain them to your counselor, focus on **where the motor sits**, **how power gets to the propeller**, and **what kind of boating each setup suits best**.
 
@@ -72,9 +68,7 @@ A strong answer compares the tradeoffs. For example: “An outboard saves space 
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Explain the safety procedures and precautions involving handling fuel and engine servicing, and equipment storage and placement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Fueling and servicing are low-speed jobs, but they deserve high attention. Many accidents happen while people are relaxed at the dock and rushing to get underway.
 
@@ -109,9 +103,7 @@ Never treat the engine compartment or stern area like storage space for random l
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Explain how to winterize a boat motor and tell why this procedure is necessary.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Winterizing means preparing a boat motor and related systems for long storage, especially freezing temperatures. Water left where it should not be can freeze, expand, and crack engine parts. Fuel left untreated can break down. Batteries can weaken. Corrosion can get a head start before next season even begins.
 
@@ -136,9 +128,7 @@ One forgotten pocket of water in the wrong place can crack expensive engine comp
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Explain the safety procedures and precautions involving swimmers and skiers in the water, passenger positions underway, and boat wakes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 This part of the requirement is really about awareness. A motorboat operator is responsible not only for the boat, but also for the moving zone around it.
 

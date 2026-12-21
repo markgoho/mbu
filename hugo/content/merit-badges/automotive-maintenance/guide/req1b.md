@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req1c/"
 next_title: "Vehicle Power Types"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss with your counselor the safety equipment, tools, and clothing used while checking or repairing a motor vehicle. Use this equipment, tools, and/or clothing (when needed or called for) in meeting the requirements for this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Before you touch a single bolt, you need the right gear. Just like a firefighter would never enter a burning building without protective equipment, you should never work on a vehicle without the proper safety gear, tools, and clothing. The right equipment protects you from the hazards we discussed in Requirement 1a and makes every job easier and safer.
 

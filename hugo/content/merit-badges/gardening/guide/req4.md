@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req5/"
 next_title: "Visiting Garden Experts"
 ---
 
-{{< drg/requirement number="4" >}}
-Test 100 seeds for germination. Determine the percentage of seeds that germinate. Explain why you think some did not germinate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Gardeners do not just plant seeds and hope. Good gardeners test, compare, and learn. This requirement introduces one of the most practical science skills in gardening: checking whether seed is still alive and likely to grow well before you depend on it for a project.
 

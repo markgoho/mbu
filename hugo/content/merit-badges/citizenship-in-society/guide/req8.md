@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-society/guide/req9/"
 next_title: "Leadership Beyond Scouting"
 ---
 
-{{< drg/requirement number="8" >}}
-With the help of your parent or guardian, study an event that had a positive outcome on how society viewed a group of people and made them feel more welcome. Describe to your counselor the event and what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement asks you to look at history through a specific lens: find a moment when society's attitude toward a group of people changed for the better. Not all progress happens overnight — sometimes it takes years, decades, or even centuries — but there are defining events that mark turning points.
 

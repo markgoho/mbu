@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-community/guide/req7/"
 next_title: "Charitable Organizations & Volunteering"
 ---
 
-{{< drg/requirement number="6" >}}
-List some of the services (such as the library, recreation center, public transportation, and public safety) your community provides that are funded by taxpayers. Tell your counselor why these services are important to your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 ## What Are Taxpayer-Funded Services?
 

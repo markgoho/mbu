@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req5c/"
 next_title: "HTTPS & Security Certificates"
 ---
 
-{{< drg/requirement number="5b" >}}
-Using an internet search engine (with a parent or guardian's permission), find ideas from at least three different websites about how to conduct a troop court of honor or campfire program. Present the ideas to your counselor and explain how you used a search engine to find this information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Billions of webpages exist on the internet, and search engines are the tools that help you find the right one in seconds. But getting useful results requires more than typing a few words and clicking the first link. This requirement teaches you how to search effectively — a skill you will use for the rest of your life.
 

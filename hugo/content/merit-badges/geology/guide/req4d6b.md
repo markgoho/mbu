@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d6c/"
 next_title: "Fossil Outcrop Visit"
 ---
 
-{{< drg/requirement number="4d6b" >}}
-Visit a structure in your area that was built using fossiliferous rocks. Determine what kind of rock was used and tell your counselor the kinds of fossil evidence you found there.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d6b" />}}
 
 Geology does not only live in wild places. It also appears in polished floors, walls, columns, and building facades. Limestones used in buildings often preserve shells, crinoid pieces, coral fragments, or other fossils.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req1e/"
 next_title: "Maintenance Schedules"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain the different ways motor vehicles are powered.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Not every vehicle on the road runs on the same type of fuel or uses the same kind of engine. Understanding how different powertrains work is important because each type has its own maintenance needs, safety considerations, and environmental impact. Let's explore the major ways vehicles are powered today.
 
@@ -86,9 +84,7 @@ When discussing vehicle power types with your counselor, be ready to compare the
 
 ### Requirement 1d — High-Voltage Safety
 
-{{< drg/requirement number="1d" >}}
-Explain the safety considerations when performing maintenance on a vehicle equipped with a high-voltage electrical system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Hybrid, plug-in hybrid, and battery electric vehicles use high-voltage battery systems that operate between 200 and 800 volts. For comparison, a standard household outlet in the United States is 120 volts — and that is already dangerous enough to be fatal. The high-voltage systems in these vehicles demand serious respect and specific safety precautions.
 

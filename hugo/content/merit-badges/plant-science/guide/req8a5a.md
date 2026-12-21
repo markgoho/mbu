@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5b/"
 next_title: "Cotton"
 ---
 
-{{< drg/requirement number="8a5a" >}}
-Corn
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5a" />}}
 
 Corn is one of the most important crops in the United States. This track combines hands-on growing, large-scale farming, and crop-protection questions. Start by planning your corn plot, because the later discussion makes more sense once you have watched real plants grow.
 
@@ -40,9 +38,7 @@ Record the exact seed variety or code number from the packet. That detail matter
 
 ## Requirement 8a5a2
 
-{{< drg/requirement number="8a5a2" >}}
-Tell about modern methods of commercial corn farming and the contributions that corn makes to today's food and fuel supply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5a2" />}}
 
 Modern corn farming relies on GPS-guided planting, improved seed genetics, soil testing, fertilizer timing, pest scouting, and large harvesting equipment. Farmers aim for even spacing, healthy root development, and efficient use of water and nutrients.
 
@@ -50,9 +46,7 @@ Corn contributes to today's food supply in several ways. People eat sweet corn d
 
 ## Requirement 8a5a3
 
-{{< drg/requirement number="8a5a3" >}}
-Tell about an insect that can damage corn, and explain how it affects corn production and how it is controlled.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5a3" />}}
 
 One important corn insect is the **corn earworm**. The caterpillars feed on kernels and ears, reducing yield and making the crop less marketable. Feeding damage also opens the way for molds and rot.
 

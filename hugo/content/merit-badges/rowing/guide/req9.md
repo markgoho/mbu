@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Discuss the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement gathers the kind of rowing knowledge that helps you sound like a real rower instead of someone who only memorized a few strokes. It covers technique, weather judgment, maintenance, gear sizing, and how rowing supports health.
 

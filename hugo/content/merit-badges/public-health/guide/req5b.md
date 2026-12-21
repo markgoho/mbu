@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req6/"
 next_title: "Pollution and Substance Risks"
 ---
 
-{{< drg/requirement number="5b" >}}
-Visit a food service facility, such as a restaurant or school cafeteria.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This option shows how public health works minute by minute. In a kitchen, safety depends on many small decisions: where food is stored, how hands are washed, whether raw meat touches ready-to-eat food, and whether someone checks temperatures instead of guessing.
 
@@ -65,9 +63,7 @@ A pan of food can look hot on the outside and still be unsafe in the middle. Tha
 
 ## Requirement 5b3
 
-{{< drg/requirement number="5b3" >}}
-Discuss the importance of using a thermometer to check food temperatures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b3" />}}
 
 A thermometer replaces guessing with evidence. You cannot tell a safe internal temperature just by looking at meat, casseroles, or leftovers. Color, texture, and steam can fool you.
 
@@ -83,9 +79,7 @@ If you want one of the strongest takeaways from this entire option, remember thi
 
 ## Requirement 5b4
 
-{{< drg/requirement number="5b4" >}}
-Discuss your visit and what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b4" />}}
 
 When you report back, focus on what the facility does to prevent a problem before anyone gets sick. That is the public health mindset.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6e/"
 next_title: "Core SAR Terms"
 ---
 
-{{< drg/requirement number="6d" >}}
-Explain how predictions of "lost person behavior" determine SAR search plans for a young child, a teenager, and an adult.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Search teams do not search every acre the same way. They use lost person behavior to ask, "What is this person likely to do next?" That prediction does not guarantee the answer, but it helps teams decide where to send the first resources.
 

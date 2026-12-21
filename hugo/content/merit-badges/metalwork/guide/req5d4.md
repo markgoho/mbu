@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5d4" >}}
-Using low-carbon steel at least 1/4 inch thick, make the two objects you sketched that require hot-forging. Be sure you have your counselor's approval before you begin.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d4" />}}
 
 This final forge requirement is where practice becomes craftsmanship. Your two objects should show that you can move hot steel intentionally, not just strike it until it changes shape. Each heat should have a purpose.
 

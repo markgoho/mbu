@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req6a/"
 next_title: "Fission and Chain Reactions"
 ---
 
-{{< drg/requirement number="6" >}}
-Nuclear Energy. Do ONE of the following; then discuss with your counselor how nuclear energy is used to produce electricity:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option. Both choices lead to the same big idea: nuclear energy becomes electricity by releasing heat, making steam, and turning turbines. The difference is whether you want to focus first on the physics of fission or the operation of a real plant.
 

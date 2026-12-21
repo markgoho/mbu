@@ -9,13 +9,9 @@ next: "/merit-badges/artificial-intelligence/guide/req8/"
 next_title: "AI Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Practical Application. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-With your counselor's approval, choose an artificial intelligence project based on your personal interest or a community need. Develop a plan outlining the project's objectives, data requirements, and potential ethical considerations. Implement the project utilizing appropriate artificial intelligence tools, languages, or platforms. Share your project with your counselor. Discuss the steps you followed to create the project and your experience during the process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 {{< drg/requirement number="7b" >}}
 With your counselor's approval, design a short lesson plan on AI and teach it to your patrol or a group of Scouts. The lesson should include an AI-generated age-appropriate explanation of AI, examples of how AI is used in both everyday life as well as in the workplace, and an interactive demonstration of how Scouts could utilize AI to assist them with a school assignment, Scouting activity, or rank advancement. Share information on the development process and teaching experience with your counselor.

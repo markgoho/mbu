@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req1d/"
 next_title: "Allergies & Food Illness"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe how meat, fish, chicken, eggs, dairy products, and fresh vegetables should be stored, transported, and properly prepared for cooking. Explain how to prevent cross-contamination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Food safety is invisible. You cannot see, smell, or taste the bacteria that cause foodborne illness — but they are there, multiplying fast if you give them the chance. This requirement teaches you how to handle the most common food groups safely from the moment you buy them to the moment they hit the plate.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5e/"
 next_title: "Measuring With a Perforation Gauge"
 ---
 
-{{< drg/requirement number="5d" >}}
-Hinges and stamp mounts
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Hinges and mounts both attach stamps to album pages, but they do it in different ways. Knowing when to use each one shows that you understand both presentation and preservation.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/req5/"
 next_title: "Train, Compete, and Reflect"
 ---
 
-{{< drg/requirement number="4" >}}
-Select TWO of the following sports and discuss with your counselor how you will complete the requirements in 5(a) through 5(h) for each sport: badminton, baseball, basketball, bowling, cross-country, diving, field hockey, flag football, flag team, golf, gymnastics, ice hockey, lacrosse, soccer, softball, spirit/cheerleading, swimming, tackle football, table tennis, tennis, track and field, volleyball, water polo, and/or wrestling. Your counselor may approve in advance other recognized sports, but not any sport that is prohibited by Scouting America. The sports you choose must include regular practice sessions and at least four structured, officiated, scored games, meets, or contests against other competitive individuals or organized teams during the period of participation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is the decision point for the badge. You are not just picking two sports you like in theory. You are picking two sports that give you a real chance to complete the full season-style work in Req 5: training, tracking, technique, equipment, rules, diagrams, competition, and reflection.
 

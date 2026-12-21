@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req2b/"
 next_title: "Ecosystem Components"
 ---
 
-{{< drg/requirement number="2a" >}}
-Choose an area approved by your counselor and observe (sight, sound, and smell) its ecosystem over a two-day period.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ## What Is an Ecosystem?
 

@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8c2" >}}
-Listen to several medium-wave stations for two one-hour periods, one period during daylight hours and one period at night. Log the stations properly and locate them on a map, globe, or web-based mapping service.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c2" />}}
 
 ## Medium-Wave (AM Broadcast Band)
 

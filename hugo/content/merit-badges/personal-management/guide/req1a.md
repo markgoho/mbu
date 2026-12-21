@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req1b/"
 next_title: "Creating a Savings Plan"
 ---
 
-{{< drg/requirement number="1a" >}}
-Choose an item that your family might want to purchase that is considered a major expense.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ### What Counts as a "Major Expense"?
 

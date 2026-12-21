@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req7e/"
 next_title: "Species Decline"
 ---
 
-{{< drg/requirement number="7d" >}}
-Learn how the world's population affects the sustainability of Earth. Discuss three human activities that may contribute to putting Earth at risk, now and in the future.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 ## Population and the Planet
 

@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req3/"
 next_title: "Intellectual Property & Patents"
 ---
 
-{{< drg/requirement number="2b" >}}
-Read about three inventors. Select the one you find most interesting and tell your counselor what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This option lets you compare three inventors and notice something important: inventors do not all work the same way. Some were trained scientists. Some were mechanics, entrepreneurs, or curious problem-solvers who learned by doing. Some invented one famous thing. Others improved many tools over a lifetime.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c/"
 next_title: "Field Botany Overview"
 ---
 
-{{< drg/requirement number="8b5d" >}}
-Home Gardening
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5d" />}}
 
 This track creates a designed mixed garden that serves both human enjoyment and wildlife habitat. All four sub-requirements must be completed—they build on each other from design through ongoing care and ecological awareness. Begin planning before the season starts so you're ready to plant as soon as conditions allow.
 
@@ -59,9 +57,7 @@ When your counselor asks why you selected particular varieties, connect your cho
 
 ## Requirement 8b5d3
 
-{{< drg/requirement number="8b5d3" >}}
-Demonstrate soil preparation, staking, watering, weeding, mulching, composting, fertilizing, pest management, and pruning. Tell why each technique is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5d3" />}}
 
 Nine techniques must be demonstrated. Here is what to know about each and *why* it matters:
 
@@ -99,9 +95,7 @@ Nine techniques must be demonstrated. Here is what to know about each and *why* 
 
 ## Requirement 8b5d4
 
-{{< drg/requirement number="8b5d4" >}}
-Tell four types of things you could provide to make your home landscape or park a better place for birds and wildlife. List the common and scientific names of 10 kinds of native plants that are beneficial to birds and wildlife in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5d4" />}}
 
 **Four types of habitat improvements** (be specific, not just general categories):
 

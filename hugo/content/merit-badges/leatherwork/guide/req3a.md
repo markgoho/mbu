@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3b/"
 next_title: "Clean Cutting"
 ---
 
-{{< drg/requirement number="3a" >}}
-Pattern layout and transfer
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A project can go wrong before the knife ever touches the leather. If your pattern is crooked, too close to the edge, or transferred in the wrong place, every later step becomes harder. Good layout is the quiet skill that makes the rest of the project look easy.
 

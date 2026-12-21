@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req1a/"
 next_title: "Modern Freight Trains"
 ---
 
-{{< drg/requirement number="1" >}}
-Do THREE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Requirement 1 has four options. You must complete exactly **three** of them. Each option builds a different kind of rail knowledge — train types, network geography, car identification, or locomotive technology. The four options stack well together; there is no wrong combination.
 

@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req7b/"
 next_title: "Planetary Life-Support Systems"
 ---
 
-{{< drg/requirement number="7" >}}
-Do TWO of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 **Choose TWO of requirements 7a through 7f.** This page covers option 7a. Read all six options before deciding which two interest you most.
 
-{{< drg/requirement number="7a" >}}
-The United Nations lists 17 Sustainable Development Goals. These include Zero Hunger, Clean Water and Sanitation, Affordable and Clean Energy, Sustainable Cities and Community, Responsible Consumption and Production, Climate Action, Life Below Water, and Life on Land. Pick one of these eight and summarize the goal and its current and future impact on you, your family, community, and the world.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 ## What Are the Sustainable Development Goals?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req3/"
 next_title: "Life Jackets & Rescue Equipment"
 ---
 
-{{< drg/requirement number="2" >}}
-Before doing requirements 3 through 8, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A kayak adds flotation only while you stay with it and stay in control. The swimmer test matters because kayaking includes wet exits, rescues, and the possibility of ending up in the water away from shore. If you cannot swim confidently, it is much harder to stay calm and make good decisions when a capsize happens.
 

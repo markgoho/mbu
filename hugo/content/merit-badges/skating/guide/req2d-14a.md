@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14b/"
 next_title: "Flip & Shove-It Tricks"
 ---
 
-{{< drg/requirement number="2d14a" >}}
-Flat ground tricks
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14a" />}}
 
 Flat ground tricks are performed on level pavement without ramps, rails, or obstacles. They are the most accessible trick category for beginners — all you need is a smooth surface. Demonstrate at least one clear flat ground trick for your counselor.
 

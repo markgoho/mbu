@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain the following: proscenium arch, central or arena staging, center stage, stage right, stage left, downstage, upstage, stage crew, flies, portal, cyclorama, stage brace, spotlight, floodlight, lighting control board, sound mixing desk, thrust staging, ground plans, and sightlines.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Every profession has its own vocabulary, and theater is no exception. Knowing these terms is essential for communicating clearly with directors, designers, and crew members. When someone says "cross downstage left," everyone in the room needs to know exactly what that means — no confusion, no wasted time.
 

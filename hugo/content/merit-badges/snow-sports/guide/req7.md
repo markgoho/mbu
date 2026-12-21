@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a/"
 next_title: "Downhill (Alpine) Skiing"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You have completed the safety, first aid, fitness, and equipment requirements that every snow sport participant needs. Now it is time to go deep on one specific discipline. Choose the option that best fits your access, interests, and skill level.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req2abc/"
 next_title: "AI All Around You"
 ---
 
-{{< drg/requirement number="1" >}}
-Key Concepts. Define the following terms and share the meaning of each with your counselor: artificial intelligence (AI), artificial intelligence agents, automation, basic programming, bots, data, databases, digital workers, general AI, machine learning (ML), narrow AI, superintelligent AI, tasks, triggers, workflows, and variables.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is your vocabulary boot camp. Before you can build, discuss, or critique AI, you need to speak the language. These 16 terms are the building blocks you will use throughout the rest of this merit badge. Think of them like trail markers — once you know what each one means, you will never feel lost in a conversation about artificial intelligence.
 

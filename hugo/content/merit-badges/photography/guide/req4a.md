@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req4b/"
 next_title: "Change the Light"
 ---
 
-{{< drg/requirement number="4a" >}}
-Photograph one subject from two different angles or perspectives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A subject does not change just because it is interesting. It changes because you move. One photo taken from standing height and one photo taken from ground level can feel like two different stories.
 

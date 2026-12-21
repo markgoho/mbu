@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req10b/"
 next_title: "Visit a Weather Expert"
 ---
 
-{{< drg/requirement number="10a" >}}
-Make one of the following instruments: wind vane, anemometer, rain gauge, hygrometer. Keep a daily weather log for one week using information from this instrument as well as from other sources such as local radio and television stations, NOAA Weather Radio All Hazards, and internet sources (with your parent or guardian's permission). Record the following information at the same time every day: wind direction and speed, temperature, precipitation, and types of clouds. Be sure to make a note of any morning dew or frost. In the log, also list the weather forecasts from radio or television at the same time each day and show how the weather really turned out.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
 This option turns you into a weather observer. Instead of only reading forecasts, you will build a simple tool, collect data at the same time each day, and compare predictions with what the sky actually did. That is exactly the kind of habit that helps meteorologists spot patterns.
 

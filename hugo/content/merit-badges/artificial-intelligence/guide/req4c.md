@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req4d/"
 next_title: "The Turing Test"
 ---
 
-{{< drg/requirement number="4c" >}}
-Develop your own ethical guidelines for the use of AI.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 You have studied AI bias, privacy, and decision-making. You have wrestled with tough "What Would You Do?" scenarios. Now comes the creative part: writing your own set of rules for how AI should — and should not — be used. Think of this as your personal "AI Code of Ethics."
 

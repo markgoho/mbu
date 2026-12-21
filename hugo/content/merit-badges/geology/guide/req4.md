@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a/"
 next_title: "Streams Shape the Land"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is where the Geology merit badge becomes personal. You will pick exactly one path, and each path shows a different side of geology:
 

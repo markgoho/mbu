@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req5/"
 next_title: "Obedience Basics"
 ---
 
-{{< drg/requirement number="4" >}}
-For two months, keep and care for your dog. Maintain a log of your activities during this period that includes these items: feeding schedule, types of food used, amount fed, exercise periods, training schedule, a weekly body weight record, grooming and bathing schedules, veterinary care, if necessary, and costs. Also include a brief description of the type of housing/shelter arrangements you have for your dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is where dog care becomes real. It is easy to say you care for a dog. It is harder — and much more useful — to record what that care actually looks like over two months. A log helps you notice patterns, build responsibility, and spot problems before they become serious.
 

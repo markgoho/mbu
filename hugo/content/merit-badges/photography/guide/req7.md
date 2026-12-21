@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req8/"
 next_title: "Explore Photography Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Using images other than those created for requirements 4, 5, and 6, produce a visual story to document an event to photograph OR choose a topic that interests you to photograph. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 A visual story is more than a collection of good photos. It is a sequence that helps someone understand what happened, why it mattered, and what details made the event or topic feel real.
 

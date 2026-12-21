@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req5a/"
 next_title: "How Engines Work"
 ---
 
-{{< drg/requirement number="4c" >}}
-Explain why wheel alignment is important to the life of a tire. Explain caster, camber, and toe-in adjustments on wheel alignment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Wheel alignment refers to the precise angles at which your wheels are set relative to the vehicle and the road surface. When your wheels are properly aligned, your tires wear evenly, your vehicle handles predictably, and your fuel efficiency is maximized. When alignment is off, tires can wear out thousands of miles early, the vehicle may pull to one side, and steering can feel unstable.
 
@@ -58,9 +56,7 @@ If your vehicle's steering wheel is off-center when driving straight, or if the 
 
 ---
 
-{{< drg/requirement number="4d" >}}
-Explain the purpose of the lateral-wear bar indicator.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 ## Requirement 4d: Reading the Wear Bars
 
@@ -83,9 +79,7 @@ A classic quick test: insert a penny into a tire groove with Lincoln's head faci
 
 ---
 
-{{< drg/requirement number="4e" >}}
-Explain how to dispose of old tires in accordance with local laws and regulations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 ## Requirement 4e: Proper Tire Disposal
 

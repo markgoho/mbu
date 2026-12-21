@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="5" >}}
-Radio Hardware and Services. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement moves from theory to hardware. You'll learn the difference between block diagrams and schematics, draw a station block diagram, catalog the radio devices you use every day, and understand two important applications: NOAA Weather Radio and RFID.
 
@@ -182,9 +180,7 @@ This requirement moves from theory to hardware. You'll learn the difference betw
 
 ## Requirement 5a: Block Diagrams vs. Schematics
 
-{{< drg/requirement number="5a" >}}
-Explain the differences between a block diagram and a schematic diagram.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 | Feature | Block Diagram | Schematic Diagram |
 |---------|--------------|-------------------|
@@ -238,9 +234,7 @@ A transceiver contains both a transmitter and a receiver, but you should still d
 
 ## Requirement 5c: Consumer Radio Devices
 
-{{< drg/requirement number="5c" >}}
-List consumer devices and services that use analog or digital radio communications.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 You interact with radio-based devices far more often than you probably realize. Here's a starter list — aim for at least 10 items in your counselor discussion:
 
@@ -271,9 +265,7 @@ You interact with radio-based devices far more often than you probably realize. 
 
 ## Requirement 5d: NOAA Weather Radio
 
-{{< drg/requirement number="5d" >}}
-Explain how NOAA Weather Radio (NWR) can alert you to danger.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 **NOAA Weather Radio (NWR)** is a nationwide network of radio stations broadcasting continuous weather information directly from the National Weather Service. It operates on seven VHF frequencies between 162.400 MHz and 162.550 MHz.
 
@@ -295,9 +287,7 @@ A portable NOAA Weather Radio with SAME capability and battery backup should be 
 
 ## Requirement 5e: RFID
 
-{{< drg/requirement number="5e" >}}
-Explain how RFID works and what are some of its uses in everyday life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 **RFID (Radio-Frequency Identification)** uses radio waves to read information from a small electronic tag attached to an object or embedded in a card.
 

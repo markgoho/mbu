@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req4d/"
 next_title: "Sportsmanship"
 ---
 
-{{< drg/requirement number="4c" >}}
-Explain to your counselor what an amateur athlete is and the differences between an amateur and a professional athlete.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 You have probably heard the words "amateur" and "professional" when people talk about sports, but the line between them has changed a lot over the years. Understanding the difference helps you appreciate where you stand as a young athlete and the paths that lie ahead.
 

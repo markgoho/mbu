@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req6a/"
 next_title: "Research a Music Career"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly **one** option here. Both choices ask you to think beyond the badge and imagine how music could stay part of your life after this merit badge is done.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req6/"
 next_title: "Choose Your Field Experience"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss with your counselor the role a veterinarian plays in the human-animal bond.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 When a family rushes a sick dog into a clinic, the veterinarian is not only treating an animal. They are also caring for a relationship that may involve love, trust, responsibility, grief, and hope. That relationship is the **human-animal bond**.
 

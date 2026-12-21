@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req3d/"
 next_title: "Brick-and-Mortar vs. Online"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain how ethics plays a role in business decision making.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 ## What Are Business Ethics?
 

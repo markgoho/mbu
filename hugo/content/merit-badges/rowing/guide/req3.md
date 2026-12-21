@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req4/"
 next_title: "Choose Your Rowing Path"
 ---
 
-{{< drg/requirement number="3" >}}
-Review the characteristics of life jackets most appropriate for rowing and why one must always be worn while rowing. Then demonstrate how to select and fit a life jacket.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A rowboat can feel stable right up until it is not. A shift in balance, a bad landing, cold water, or a surprise wake can put you in the water faster than you can think about reaching for gear. That is why rowers wear a life jacket instead of stowing one nearby.
 

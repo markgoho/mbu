@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req2a/"
 next_title: "Physical Examinations"
 ---
 
-{{< drg/requirement number="1e" >}}
-Discuss how each aspect of personal fitness relates to the Scout Oath and Scout Law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 The Scout Oath and Scout Law are not just words you recite at meetings. They are a framework for living — and personal fitness connects to them in ways you might not have considered. Let's break down the connections.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5a2/"
 next_title: "Sketching Your Sheet Metal Objects"
 ---
 
-{{< drg/requirement number="5a1" >}}
-Name and describe the use of the basic sheet metalworking tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a1" />}}
 
 Sheet metalworking tools fall into a few main jobs: measuring and marking, cutting, bending, shaping, supporting, and joining. A Scout does not need to memorize every specialty tool in a professional shop, but you should understand the basic ones your counselor uses and what each one is meant to do.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req6/"
 next_title: "Cloud Clues"
 ---
 
-{{< drg/requirement number="5" >}}
-Tell what causes wind, why it rains, and how lightning and hail are formed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement gets to the moving parts of weather. Instead of memorizing vocabulary, think about what the atmosphere is always trying to do: balance differences in temperature, pressure, and moisture. Wind, rain, lightning, and hail are all results of that constant movement and energy transfer.
 

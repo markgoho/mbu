@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req2a/"
 next_title: "What Are Composites?"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe what a safety data sheet (SDS) is and tell why it is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 You just learned general rules for handling and disposing of composite materials in [Req 1b](/merit-badges/composite-materials/guide/req1b/). But every resin, hardener, solvent, and fiber product has its own specific hazards, exposure limits, and emergency procedures. A Safety Data Sheet is where all of that information lives.
 

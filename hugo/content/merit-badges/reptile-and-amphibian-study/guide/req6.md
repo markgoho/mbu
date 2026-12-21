@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req7/"
 next_title: "Venomous Species and Bite Response"
 ---
 
-{{< drg/requirement number="6" >}}
-From observation, describe how snakes move forward. Describe the functions of the muscles, ribs, and belly plates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A snake can climb, swim, push through grass, and cross sand without a single leg. That looks almost magical until you understand the body parts doing the work.
 

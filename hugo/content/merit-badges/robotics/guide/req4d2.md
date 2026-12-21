@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4e/"
 next_title: "Test, Record, Improve"
 ---
 
-{{< drg/requirement number="4d2" >}}
-Prepare a flowchart of the desired steps to program your robot for accomplishing the task in 4(a). Include procedures that show activities based on sensor inputs. Place this in your robot engineering notebook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2" />}}
 
 A flowchart is a picture of your robot's thinking. It helps you show the order of actions, the decision points, and what happens when the sensor sees one thing instead of another. This option is great because it proves you understand the logic even if you are not presenting full code.
 

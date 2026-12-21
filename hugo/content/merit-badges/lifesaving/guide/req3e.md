@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req4/"
 next_title: "Reaching Rescues"
 ---
 
-{{< drg/requirement number="3e" >}}
-Situations for which in-water rescues should not be undertaken.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 This may be the most important page in this entire guide. Knowing when **not** to attempt a swimming rescue is just as critical as knowing how to perform one. An untrained or ill-prepared rescuer who enters the water can quickly become a second victim — doubling the emergency instead of solving it.
 

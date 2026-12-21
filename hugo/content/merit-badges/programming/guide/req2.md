@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req3/"
 next_title: "Languages and Everyday Code"
 ---
 
-{{< drg/requirement number="2" >}}
-History. Discuss with your counselor the history of programming and the evolution of programming languages, including at least three milestones related to the advancement or development of programming over time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Programming history is really the story of people trying to make machines do more useful things with less effort. At first, programming meant giving extremely detailed instructions to giant machines. Over time, languages became easier for humans to read, computers became faster and smaller, and programming spread from research labs into homes, schools, businesses, and pockets.
 

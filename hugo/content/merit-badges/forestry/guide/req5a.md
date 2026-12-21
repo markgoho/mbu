@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req5b/"
 next_title: "Logging or Wood Products Visit"
 ---
 
-{{< drg/requirement number="5a" >}}
-Visit a managed public or private forest area with the manager or a forester who is familiar with it. Write a brief report describing the type of forest, the management objectives, and the forestry techniques used to achieve the objectives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This option is your chance to see forest management where it actually happens. Instead of looking at a forest as one big green background, you will look at it the way a forester does: as a place with goals, constraints, and history.
 

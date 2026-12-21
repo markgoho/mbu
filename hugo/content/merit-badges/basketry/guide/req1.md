@@ -9,9 +9,7 @@ next: "/merit-badges/basketry/guide/req2/"
 next_title: "Basket Types & Weaves"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers two important safety topics you need to discuss with your counselor:
 
@@ -22,9 +20,7 @@ This requirement covers two important safety topics you need to discuss with you
 
 ## Requirement 1a — Basketry Hazards
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while using basketry tools and materials, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Basketry might seem like a calm, low-risk activity — and compared to something like rock climbing, it is. But every craft has its hazards, and knowing about them ahead of time is what keeps a minor annoyance from becoming a real problem.
 
@@ -77,9 +73,7 @@ Set up your workspace before you start weaving. Place your tools on one side, yo
 
 ## Requirement 1b — First Aid for Basketry Injuries
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention of and first-aid treatment for injuries, including cuts, scratches, and scrapes, that could occur while working with basketry tools and materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Most basketry injuries are minor — a small cut from a reed cutter, a scratch from a rough splint, or a splinter from an unfinished edge. But treating even minor injuries properly keeps them from becoming infected or slowing you down.
 

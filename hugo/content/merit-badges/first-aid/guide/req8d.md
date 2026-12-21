@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req8e/"
 next_title: "Splinting Fractures"
 ---
 
-{{< drg/requirement number="8d" >}}
-Demonstrate bandages for these injuries:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 Bandaging is a hands-on skill. Reading about it helps you understand the technique, but your counselor will want to see you actually apply each bandage. This requirement covers three categories of bandaging:
 

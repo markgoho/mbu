@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req5a/"
 next_title: "Energy Sources"
 ---
 
-{{< drg/requirement number="4c" >}}
-Identify five sustainability factors in housing and rate your own home's sustainability against these factors.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 ## Sustainability Starts at Home
 

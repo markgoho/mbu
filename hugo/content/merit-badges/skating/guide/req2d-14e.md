@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="2d14e" >}}
-Footplant tricks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14e" />}}
 
 Footplant tricks involve the skater briefly removing one foot from the board, planting it on a surface (the ramp lip, a ledge, or the ground), and then returning the foot to the board to continue riding. They combine aerial balance with precise foot timing. Demonstrate at least one trick from this category.
 

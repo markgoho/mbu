@@ -10,9 +10,7 @@ next: "/merit-badges/competitive-gaming/guide/req6a/"
 next_title: "Teach Digital Citizenship"
 ---
 
-{{< drg/requirement number="6" >}}
-Leadership and Service in Competitive Gaming. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Pick exactly one of the three options below. Each one asks you to step outside your own gaming habits and engage with the wider gaming and esports world — whether by teaching others, studying how a broadcast works, or experiencing the energy of a live event in person.
 

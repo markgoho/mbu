@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6a/"
 next_title: "Tree Inventory"
 ---
 
-{{< drg/requirement number="8c6" >}}
-Do ALL of the requirements in ONE of the following alternatives:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6" />}}
 
 You must choose exactly one project. Each option teaches field botany in a different way, so pick the project that best matches your access, skill level, and time.
 

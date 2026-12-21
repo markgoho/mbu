@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req8/"
 next_title: "Stoves & Backcountry Cooking"
 ---
 
-{{< drg/requirement number="7" >}}
-Tell how to properly prepare for and deal with inclement weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 In the backcountry, you cannot duck into a coffee shop when it starts raining. Weather is one of the biggest variables on any trek, and being prepared for it separates safe backpackers from miserable ones. The wilderness does not care about your itinerary — rain, wind, lightning, and sudden temperature drops can happen on any trip.
 

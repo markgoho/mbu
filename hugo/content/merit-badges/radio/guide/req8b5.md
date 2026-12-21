@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8b5" >}}
-Discuss with your counselor alternative radio platforms such as internet streaming, satellite radio, and podcasts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5" />}}
 
 Traditional broadcast radio — a tower transmitting over the airwaves to anyone with a receiver — is no longer the only way to deliver audio content. Three major alternatives have emerged:
 

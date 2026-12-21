@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1g/"
 next_title: "Hunter Education and State Hunting Laws"
 ---
 
-{{< drg/requirement number="1f" >}}
-Explain how hunting is related to the wise use of renewable wildlife resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 Wildlife is a renewable resource—populations reproduce and grow naturally. But "renewable" does not mean "unlimited." Without management, wildlife populations can crash from habitat loss, disease, or overharvest. Hunting, when properly regulated, is one of the most effective tools for keeping wildlife populations healthy and in balance with their habitat.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req9/"
 next_title: "Jobs in Law"
 ---
 
-{{< drg/requirement number="8" >}}
-Explain the requirements for becoming a lawyer in your state. Describe how judges are selected in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 ## The Path to Becoming a Lawyer
 

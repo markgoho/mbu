@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4b2/"
 next_title: "Duathlon Run Skills"
 ---
 
-{{< drg/requirement number="4b1" >}}
-Biking
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1" />}}
 
 The bike section in duathlon uses the same core cycling habits as triathlon: be visible, stay predictable, and make sure your equipment is safe before every ride.
 
 ## Requirement 4b1a
 
-{{< drg/requirement number="4b1a" >}}
-Explain to your counselor how to ride predictably, be conspicuous, think ahead, and ride ready.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1a" />}}
 
 Good riding is about being easy to understand. Hold your line, signal your choices, and scan ahead for hazards before they become emergencies.
 
@@ -30,9 +26,7 @@ Good riding is about being easy to understand. Hold your line, signal your choic
 
 ## Requirement 4b1b
 
-{{< drg/requirement number="4b1b" >}}
-Discuss what should be checked regularly to make sure the bicycle is safe to ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1b" />}}
 
 Before each ride, check tires, brakes, chain, pedals, and helmet. A bike that is “almost fine” can become unsafe quickly once speed and fatigue enter the picture.
 
@@ -50,9 +44,7 @@ Before each ride, check tires, brakes, chain, pedals, and helmet. A bike that is
 
 ## Requirement 4b1c
 
-{{< drg/requirement number="4b1c" >}}
-Explain the importance of wearing a properly sized and fitted helmet while cycling and of wearing the right clothing for the weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1c" />}}
 
 Helmets reduce risk only when they fit right. Weather-appropriate clothing also matters because a rider who is overheating, shivering, or poorly visible is more likely to make mistakes.
 

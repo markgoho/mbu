@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5c2/"
 next_title: "Sketching Your Cast Objects"
 ---
 
-{{< drg/requirement number="5c1" >}}
-Name and describe the use of the basic parts of a two-piece mold. Name at least three different types of molds.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c1" />}}
 
 A two-piece mold works like a carefully fitted sandwich. Each half holds part of the cavity, and together they create the shape the molten metal will fill. If the halves do not align well, the casting will not come out correctly.
 

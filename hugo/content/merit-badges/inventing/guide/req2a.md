@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req2b/"
 next_title: "Study Inventors"
 ---
 
-{{< drg/requirement number="2a" >}}
-With your parent or guardian's permission and counselor's approval, interview an adult who has invented a useful item or process. Report what you learned to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A good inventor interview is not about getting perfect answers. It is about discovering what inventing looks like in real life. How did the person notice the problem? What failed at first? Who helped? What changed between the first idea and the final result? Those details are where the best learning happens.
 

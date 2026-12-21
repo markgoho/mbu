@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req9/"
 next_title: "Earth"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify some human activities that can alter the environment, and describe how they affect the climate and people.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Weather happens naturally, but people can change the conditions that shape climate and daily life. This requirement asks you to think bigger than a single storm. It asks how human choices affect air, land, water, temperature, and the way communities experience weather hazards.
 

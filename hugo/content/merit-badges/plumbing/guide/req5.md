@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6/"
 next_title: "Choose Four Supervised Tasks"
 ---
 
-{{< drg/requirement number="5" >}}
-Name the kinds of pipe that are used most often in a plumbing system. Explain why these pipes are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Not every plumbing job uses the same material. A pipe that works well for pressurized drinking water may be a poor choice for a drain line. A pipe that handles heat well may cost more or require more skill to install. Plumbers choose materials based on pressure, temperature, durability, corrosion resistance, local code, and cost.
 

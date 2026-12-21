@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req9/"
 next_title: "Technique, Weather & Boat Care"
 ---
 
-{{< drg/requirement number="8" >}}
-Describe the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers the equipment side of rowing:
 

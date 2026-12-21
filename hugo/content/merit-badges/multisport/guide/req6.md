@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req7/"
 next_title: "Choose Your Race Simulation"
 ---
 
-{{< drg/requirement number="6" >}}
-Learn the methods of setting up your transition area, which is where your bike equipment and/or running gear will be. Discuss with your counselor how to smoothly and safely transition from one element to the next, such as mounting and dismounting your bike or adjusting your gear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A messy transition area creates stress, confusion, and lost time. A good one feels simple. You should know where each item goes, what order you will use it in, and how to move through the area without rushing into mistakes.
 

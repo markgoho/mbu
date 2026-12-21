@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req5b/"
 next_title: "Installing Updates"
 ---
 
-{{< drg/requirement number="5a" >}}
-Describe three technologies that are used to defend a computer or network, such as access controls, antivirus software, firewall, intrusion detection/prevention systems, and Virtual Private Network.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 You have spent the last several requirements learning how attackers operate. Now it is time to switch sides and learn about the tools defenders use. Every technology described here exists as a direct response to the threats you studied — firewalls block unauthorized traffic, antivirus catches malware, and VPNs encrypt your connection on risky networks.
 

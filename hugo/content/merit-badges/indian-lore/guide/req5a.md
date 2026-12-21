@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req5b/"
 next_title: "Contemporary Gathering"
 ---
 
-{{< drg/requirement number="5a" >}}
-Visit a museum either in-person or virtually to see American Indian exhibitions and collections. Discuss with your counselor what you observed or learned from two exhibitions and identify 10 artifacts by tribe or nation, their shape, size, and use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A museum case can look quiet at first glance, but it is full of clues. The shape of a bowl, the weave of a basket, the curve of a canoe paddle, or the design on a shirt can tell you about materials, climate, travel, trade, and ceremony. This requirement is really about learning to observe carefully instead of walking past objects too fast.
 

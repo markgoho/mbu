@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req4/"
 next_title: "Safe Electrical Repairs"
 ---
 
-{{< drg/requirement number="3g" >}}
-Repair a fence.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 A fence has one job: hold its line while facing weather, ground movement, and repeated use. When a section leans, loosens, or breaks, the real question is not just how to reattach a board. It is what part of the fence system failed.
 

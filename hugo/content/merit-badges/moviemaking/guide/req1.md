@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2a/"
 next_title: "Write the Treatment"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss and demonstrate the proper elements of a good motion picture. In your discussion, include visual storytelling, rhythm, the 180-axis rule, camera movement, framing and composition of camera shots, and lens selection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A good movie does not happen by accident. Every shot answers a question for the audience: Where should I look? What should I feel? What matters most right now? When you talk with your counselor about this requirement, think less about memorizing definitions and more about showing how each choice changes the story.
 

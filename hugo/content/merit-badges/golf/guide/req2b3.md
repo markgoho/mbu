@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b4/"
 next_title: "Fitness for Disc Golf"
 ---
 
-{{< drg/requirement number="2b3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3" />}}
 
 This requirement connects four parts of disc golf that belong together: the sport's history, one of its most influential innovators, the changing design of the disc itself, and the achievements of elite players. If you understand all four, you can explain not just how disc golf is played, but how it became the game people know today.
 
@@ -28,9 +26,7 @@ This page covers:
 
 ## Requirement 2b3a
 
-{{< drg/requirement number="2b3a" >}}
-Tell about the history of disc golf and why it is an inclusive game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3a" />}}
 
 By now you have already seen that disc golf grew from informal throwing games into an organized sport with rules, courses, and tournaments. A good answer here should mention that the sport spread because it was fun, relatively affordable, and easy to introduce in parks and schools. Many players could join without the cost and formality of some other sports.
 
@@ -40,9 +36,7 @@ When you explain the history, try to connect the growth of the sport to the grow
 
 ## Requirement 2b3b
 
-{{< drg/requirement number="2b3b" >}}
-Discuss with your counselor the contributions Ed Headrick made to the sport of disc golf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3b" />}}
 
 Ed Headrick is one of the most important people in disc golf history. He is often called the **father of disc golf** because he helped turn scattered throwing games into a more standardized sport. One of his biggest contributions was developing and promoting the modern disc golf target, which made it possible for courses in different places to use a recognizable, repeatable goal.
 
@@ -60,9 +54,7 @@ One invention can change an entire sport. In disc golf, better target design hel
 
 ## Requirement 2b3c
 
-{{< drg/requirement number="2b3c" >}}
-Describe the evolution of disc design.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3c" />}}
 
 Early flying discs were general-purpose toys. As disc golf developed, players and manufacturers learned that different shapes and rim styles produced different flight patterns. That led to more specialized discs designed for distance, control, approach shots, and putting.
 
@@ -86,9 +78,7 @@ Disc design also changed through plastic blends, rim widths, and stability diffe
 
 ## Requirement 2b3d
 
-{{< drg/requirement number="2b3d" >}}
-Tell about the accomplishments of a top disc golfer of your choice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3d" />}}
 
 For this part, choose a real player and focus on actual accomplishments you can describe clearly. That might include world titles, major tournament wins, long-term rankings, influence on the sport, or a reputation for a specific skill. You do not need to choose the most famous name. You need to choose someone you can explain well.
 

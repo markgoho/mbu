@@ -9,17 +9,11 @@ next: "/merit-badges/lifesaving/guide/req12/"
 next_title: "Escape Techniques"
 ---
 
-{{< drg/requirement number="11" >}}
-Perform the following nonequipment rescues for a conscious practice subject 30 feet from shore. Begin in the water from a position near the subject. Speak to the subject to determine his or her condition and to provide instructions and encouragement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
-{{< drg/requirement number="11a" >}}
-Perform an armpit tow for a calm, responsive, tired swimmer resting with a back float.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11a" />}}
 
-{{< drg/requirement number="11b" >}}
-Perform a cross-chest carry for an exhausted, responsive subject treading water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11b" />}}
 
 Contact tows are the rescues where you physically hold the victim and swim them to safety — no equipment, no flotation device, just your body and your training. These are the most physically demanding rescues you will learn, and they require a cooperative (or at least non-combative) victim.
 

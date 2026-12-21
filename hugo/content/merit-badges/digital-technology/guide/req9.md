@@ -9,17 +9,13 @@ next: "/merit-badges/digital-technology/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement asks you to look ahead — either toward a potential career in digital technology or toward a hobby you could pursue using the skills you have built throughout this badge. Choose **one** of the two options below.
 
 ## Option A: Explore a Tech Career
 
-{{< drg/requirement number="9a" >}}
-Explore careers related to the Digital Technology merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Digital technology careers are among the fastest-growing and highest-paying fields in the economy. Here are some paths worth researching:
 
@@ -80,9 +76,7 @@ Digital technology careers are among the fastest-growing and highest-paying fiel
 
 ## Option B: Explore a Tech Hobby
 
-{{< drg/requirement number="9b" >}}
-Explore how you could use knowledge and skills from the Digital Technology merit badge to pursue a hobby or interest. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 The skills from this badge open doors to hobbies that are creative, social, and technically rewarding. Here are some ideas:
 

@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req2/"
 next_title: "Animals Support Plant Life"
 ---
 
-{{< drg/requirement number="1" >}}
-Name three ways in which plants are important to animals. Name a plant that is protected in your state or region, and explain why it is at risk.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Take plants out of an ecosystem and animals begin to disappear fast. A squirrel, deer, butterfly, duck, or fox may seem very different, but all of them depend on plants either directly or indirectly.
 

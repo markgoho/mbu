@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req5/"
 next_title: "Deepfakes"
 ---
 
-{{< drg/requirement number="4d" >}}
-What is the Turing test?
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 The Turing Test is one of the most famous ideas in the history of artificial intelligence. It was proposed in 1950 — before AI even had a name — and it is still debated today. Understanding it gives you insight into the deepest question in the field: Can machines truly think?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req3/"
 next_title: "Intellectual Property"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss with your counselor FIVE of the following 17 game design terms. For each term that you pick, describe how it relates to a specific game: story, setting, characters, play sequence, level design, interface design, difficulty, balance, depth, pace, replay value, age appropriateness, single-player vs. multiplayer, cooperative vs. competitive, turn-based vs. real-time, strategy vs. reflex vs. chance, or abstract vs. thematic.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers many terms, but they all help answer one question: what kind of experience is this game trying to create?
 

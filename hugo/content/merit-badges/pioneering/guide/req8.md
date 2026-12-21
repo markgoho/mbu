@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req9/"
 next_title: "Choose Your Big Build"
 ---
 
-{{< drg/requirement number="8" >}}
-Describe the lashings that are used when building a trestle, how the poles are positioned, and how X braces contribute to the overall structural integrity of a pioneering project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A trestle is one of the most important building blocks in large pioneering projects. Bridges, towers, and platforms often depend on trestles because they create a stable support frame that can carry load downward while resisting sideways movement.
 

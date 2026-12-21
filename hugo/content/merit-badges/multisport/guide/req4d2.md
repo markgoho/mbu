@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req5/"
 next_title: "Build Your Four-Week Plan"
 ---
 
-{{< drg/requirement number="4d2" >}}
-Biking
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2" />}}
 
 In aquabike, the bike leg is your finish. That means you want to start it safely, settle into a sustainable pace, and keep your equipment dependable from beginning to end.
 
 ## Requirement 4d2a
 
-{{< drg/requirement number="4d2a" >}}
-Explain to your counselor how to ride predictably, be conspicuous, think ahead, and ride ready.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2a" />}}
 
 Safe riders are steady, visible, and alert. They scan ahead, communicate clearly, and begin the ride with equipment that works.
 
@@ -30,9 +26,7 @@ Safe riders are steady, visible, and alert. They scan ahead, communicate clearly
 
 ## Requirement 4d2b
 
-{{< drg/requirement number="4d2b" >}}
-Discuss what should be checked regularly to make sure the bicycle is safe to ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2b" />}}
 
 Check tires, brakes, chain, controls, and fit before every ride. A small problem found early is easier to fix than a failure on course.
 
@@ -42,9 +36,7 @@ Check tires, brakes, chain, controls, and fit before every ride. A small problem
 
 ## Requirement 4d2c
 
-{{< drg/requirement number="4d2c" >}}
-Explain the importance of wearing a properly sized and fitted helmet while cycling and of wearing the right clothing for the weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d2c" />}}
 
 Helmets protect only when they fit well. Clothing helps regulate temperature and visibility, which directly affect judgment and safety.
 

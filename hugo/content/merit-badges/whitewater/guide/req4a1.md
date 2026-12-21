@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4a2/"
 next_title: "Stern Strokes for Tandem Canoes"
 ---
 
-{{< drg/requirement number="4a1" >}}
-Demonstrate the following strokes in the bow: cross forward, bow draw, cross bow draw, bow pry, and sculling draw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1" />}}
 
 The bow paddler often makes the canoe's first conversation with the water. These strokes help the front of the boat move sideways, set angle, or recover before the stern paddler finishes the correction.
 

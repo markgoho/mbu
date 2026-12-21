@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req5a/"
 next_title: "How Data Travels Online"
 ---
 
-{{< drg/requirement number="4d" >}}
-Explain what a barcode, a QR code, and an RFID tag are along with the data they contain and two or more examples where each are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Pick up almost any product around you — a snack bar, a textbook, a water bottle — and you will find some form of machine-readable code on it. These codes are the silent workhorses of modern commerce, logistics, and information sharing. They let machines read data instantly without anyone typing a single character.
 

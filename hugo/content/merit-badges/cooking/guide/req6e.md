@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6f/"
 next_title: "Load Sharing & Food Storage"
 ---
 
-{{< drg/requirement number="6e" >}}
-After each meal, have those you served evaluate the meal on presentation and taste, then evaluate your own meal. Discuss what you learned with your counselor, including any adjustments that could have improved or enhanced your meals. Tell how planning and preparation help ensure successful trail hiking or backpacking meals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 By now, you have evaluated meals at home and at camp. Trail meal evaluation adds one more dimension: you are also evaluating how well your food performed as trail food — not just whether it tasted good.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req5/"
 next_title: "Seawater Chemistry"
 ---
 
-{{< drg/requirement number="4" >}}
-Draw a cross-section of underwater topography. Name and put on your drawing the following: seamount, guyot, rift valley, canyon, trench, and oceanic ridge. Compare the depths in the oceans with the heights of mountains on land. Show what is meant by:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement starts with a drawing because oceanography becomes much easier once you can picture the seafloor. Your cross-section should show the coast, shallow continental edge, steep drop-off, broad deep basin, and major underwater mountains and valleys.
 

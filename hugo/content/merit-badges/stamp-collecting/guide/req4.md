@@ -10,17 +10,13 @@ next: "/merit-badges/stamp-collecting/guide/req5/"
 next_title: "Choosing Your Tools"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 These two parts teach a lesson that every collector learns sooner or later: a stamp's value is never just one number. You need a catalog to identify what you have, and you need careful observation to judge its condition.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Demonstrate the use of ONE standard catalog for several different stamp issues. Explain why catalog value can vary from the corresponding purchase price.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A standard catalog helps you identify a stamp and gives a reference value. The Scott catalog is one common example in the United States. A listing can tell you the country, issue date, denomination, color, printing method, catalog number, and separate values for mint and used examples.
 
@@ -66,9 +62,7 @@ Here are a few reasons catalog value and purchase price can differ:
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain the meaning of the term condition as used to describe a stamp. Show examples that illustrate the different factors that affect a stamp's value.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 In stamp collecting, **condition** means the physical quality of the stamp. Condition is one of the biggest factors in value. Two copies of the same stamp can be worth very different amounts if one is clean and well centered and the other is damaged.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 A hobby is one of the best ways to keep exploration alive after the badge is finished. Hobbies give you repeated chances to practice the habits you have been learning: planning, observation, documentation, and reflection.
 

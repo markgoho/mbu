@@ -9,17 +9,11 @@ next: "/merit-badges/archaeology/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Under the supervision of a qualified archaeologist or instructor, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
-{{< drg/requirement number="11a" >}}
-Help prepare an archaeological exhibit for display in a museum, visitor center, school, or other public area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11a" />}}
 
-{{< drg/requirement number="11b" >}}
-Use the methods of experimental archaeology to re-create an item or to practice a skill from the past. Write a brief report explaining the experiment and its results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11b" />}}
 
 Archaeology does not end when artifacts are pulled from the ground. The final step — and one of the most important — is sharing what was learned. This requirement gives you two ways to do that: creating an exhibit for the public or using experimental archaeology to understand the past by doing.
 

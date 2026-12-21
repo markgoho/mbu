@@ -9,13 +9,9 @@ next: "/merit-badges/archaeology/guide/req6/"
 next_title: "Being a Steward"
 ---
 
-{{< drg/requirement number="5a" >}}
-Learn about the federal laws and international conventions that protect archaeological sites. Find out if your state, county, or local government has regulations that apply to archaeological or historic sites.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Identify a national, international, or local organization that helps to protect archaeological sites.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 ## Requirement 5a: Protection Laws and Regulations
 

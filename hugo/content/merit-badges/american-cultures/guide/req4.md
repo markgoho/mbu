@@ -9,9 +9,7 @@ next: "/merit-badges/american-cultures/guide/req5/"
 next_title: "Leading a Discussion"
 ---
 
-{{< drg/requirement number="4" >}}
-Tell about a contribution made to our country by three different people, each from a different racial, ethnic, or religious background.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 America's greatest achievements are not the work of one group — they are the combined contributions of people from every background imaginable. This requirement asks you to research and share the stories of three individuals who made a real difference, each from a different racial, ethnic, or religious background.
 

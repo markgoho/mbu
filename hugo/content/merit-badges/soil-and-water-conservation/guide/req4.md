@@ -10,17 +10,13 @@ next: "/merit-badges/soil-and-water-conservation/guide/req5/"
 next_title: "The Water Cycle & Runoff"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is about reading the landscape. You will define a watershed, trace drainage areas on a contour map, and connect surface water to larger river basins and underground aquifers.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain what a watershed is.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A **watershed** is all the land area that drains water to the same place. That place might be a ditch, creek, pond, river, lake, or estuary. If two raindrops land on opposite sides of a ridge and flow to different streams, they are in different watersheds.
 
@@ -40,9 +36,7 @@ You can think of a watershed like a giant bowl. The ridges and high ground form 
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Outline the smallest watershed that you can find on a contour map.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The smallest watershed on a map is usually the drainage area feeding a tiny stream, draw, or hollow. To outline it, find the low point where water exits the area, then trace the surrounding high ground that would divide runoff from neighboring areas.
 
@@ -57,9 +51,7 @@ A contour map helps because contour lines show elevation. Water flows downhill a
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Outline, as far as the map will allow, the next larger watershed that also has the smallest one in it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This part teaches an important idea: watersheds are nested. A tiny tributary watershed sits inside a larger creek watershed, which sits inside a still larger river watershed.
 
@@ -71,9 +63,7 @@ Use two different colored pencils when you trace. One color for the smallest wat
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Explain what a river basin is. Tell why all people living in a river basin should be concerned about land and water use in the basin.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 A **river basin** is a large area of land drained by a river and all its tributaries. In the Soil and Water Conservation pamphlet, the idea is framed this way: all river basins are large watersheds, but not every watershed is large enough to be called a river basin.
 
@@ -93,9 +83,7 @@ When you explain why river basin planning matters, use a chain of cause and effe
 
 ## Requirement 4e
 
-{{< drg/requirement number="4e" >}}
-Explain what an aquifer is and why it can be important to communities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 An **aquifer** is a layer of rock, sand, or gravel underground that stores and transmits water. It is not usually an underground lake or cave full of open water. More often, the water sits in tiny spaces between particles or in cracks in rock.
 

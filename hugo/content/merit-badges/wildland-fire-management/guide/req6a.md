@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req6b/"
 next_title: "The 10, the 18, and LCES"
 ---
 
-{{< drg/requirement number="6a" >}}
-Discuss with your counselor the personal protective equipment used by wildland firefighters and its use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A structural firefighter running into a burning building wears about 45 pounds of turnout gear and a self-contained breathing apparatus, and is inside for maybe 20 minutes. A wildland firefighter may hike three miles uphill with a 45-pound pack and then swing a tool for 14 hours in 95-degree heat. Those are completely different problems, so the gear is completely different too.
 

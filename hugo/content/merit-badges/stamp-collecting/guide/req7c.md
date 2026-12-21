@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7d/"
 next_title: "Research Stamp History"
 ---
 
-{{< drg/requirement number="7c" >}}
-Write a review of an interesting article from a stamp newspaper, magazine, book, or website (with your parent or guardian's permission).
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 A review is more than a summary. It tells what the article covered, what made it interesting, and whether it helped you understand stamp collecting better.
 

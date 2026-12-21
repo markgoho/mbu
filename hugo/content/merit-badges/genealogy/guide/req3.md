@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req4ab/"
 next_title: "Physical and Digital Sources"
 ---
 
-{{< drg/requirement number="3" >}}
-With your parent or guardian's help, choose a relative or a family acquaintance you can interview in person, by telephone, or by email or letter. Record the information you collect so you do not forget it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 One conversation can uncover stories that never made it into any official record. A relative might remember why the family moved, what a great-grandparent was like, or how a nickname began. Those details can disappear if nobody asks.
 

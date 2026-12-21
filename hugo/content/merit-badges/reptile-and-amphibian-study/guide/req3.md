@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req4/"
 next_title: "Why They Matter"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe the main differences between
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers four pairs that people often confuse. The goal is not just to memorize names. It is to notice the body features, habitats, and behaviors that separate one kind of animal from another.
 

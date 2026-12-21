@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req4/"
 next_title: "Law Enforcement in Society"
 ---
 
-{{< drg/requirement number="3" >}}
-Tell what civil law is; tell what criminal law is. Tell the main differences between them. Give examples of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 ## Two Branches, One System
 

@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req5a/"
 next_title: "Managed Forest Visit"
 ---
 
-{{< drg/requirement number="5" >}}
-With your parent or guardian's and counselor's approval, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You choose exactly **one** field experience for this requirement. The goal is to see forestry as a real-world practice, not just a set of definitions. Each option teaches you to observe, ask questions, and write a short report based on what you learned.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8b/"
 next_title: "Vermicompost Bin Project"
 ---
 
-{{< drg/requirement number="8a" >}}
-Build a compost bin and maintain it for 90 days.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Compost is one of gardening's best magic tricks. You take scraps, dead leaves, and yard waste that look useless, and over time they become dark, crumbly material that improves soil. But the process is not really magic. It is biology. Tiny organisms are doing the work, and your job is to create the conditions they need.
 

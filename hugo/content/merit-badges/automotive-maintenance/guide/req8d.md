@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req8e/"
 next_title: "Electric Vehicles"
 ---
 
-{{< drg/requirement number="8d" >}}
-Demonstrate how to safely connect jumper cables to your car battery.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 A dead battery is one of the most common roadside problems. Knowing how to safely jump-start a vehicle is a practical skill that every driver — and every Scout — should have. The process is straightforward, but the order of the connections matters for safety.
 

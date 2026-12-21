@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req3a/"
 next_title: "Tool Care & Storage"
 ---
 
-{{< drg/requirement number="2b" >}}
-Collect and label blocks of six kinds of wood useful in woodworking. Describe the chief qualities of each. Give the best uses of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Different woods have different personalities. Some are hard and strong, perfect for furniture that will last generations. Others are soft and easy to carve, ideal for a beginner's first project. Learning to identify wood species by sight, touch, and even smell is a fundamental woodworking skill.
 

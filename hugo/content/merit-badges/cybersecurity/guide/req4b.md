@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req4c/"
 next_title: "Public Wi-Fi Risks"
 ---
 
-{{< drg/requirement number="4b" >}}
-Pick one type of malware (such as virus, worm, Trojan, backdoor, spyware, or ransomware) and find out how it works. Explain what it does and the harm it can cause.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 **Malware** — short for "malicious software" — is any software designed to damage, disrupt, or gain unauthorized access to computer systems. It is the weapon of choice for most cyberattacks. Understanding how malware works is like learning how a burglar thinks — it helps you lock the right doors.
 

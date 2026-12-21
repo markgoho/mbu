@@ -9,9 +9,7 @@ next: "/merit-badges/architecture/guide/req4/"
 next_title: "Floor Plan Drawing"
 ---
 
-{{< drg/requirement number="3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement gives you three options — you only need to complete **one**. Read through all three and choose the one that works best for your situation. Each option connects you with the professional side of architecture in a different way.
 
@@ -19,9 +17,7 @@ This requirement gives you three options — you only need to complete **one**. 
 
 ## Option A: Visit an Architect's Office
 
-{{< drg/requirement number="3a" >}}
-With your parent or guardian's and counselor's permission and approval, arrange to meet with an architect. Ask to see the scale model of a building and the drawings that a builder would use to construct this building. Discuss why the different building materials were selected. Look at the details in the drawings and the model to see how the materials and components are attached to each other during construction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This option takes you inside an architect's office — the place where buildings are born on paper (or on screen) before they become reality.
 
@@ -94,9 +90,7 @@ Ask the architect why specific materials were chosen for each part of the buildi
 
 ## Option C: Interview a Client
 
-{{< drg/requirement number="3c" >}}
-Interview someone who might be your client (such as a prospective homeowner or business owner) if you were an architect. Find out what your client's requirements would be for designing a new home or business building. Write a short program including a list of requirements for the project, the functions of the building and site, how the functions relate to one another, and the goals of the project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This option lets you step into the architect's shoes. Instead of observing an architect, you *become* one — at least for this exercise. Your job is to interview a "client" and create an **architectural program** (a written document that lists everything the building needs to do).
 

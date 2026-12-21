@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req6/"
 next_title: "Sharing the Road Safely"
 ---
 
-{{< drg/requirement number="5b" >}}
-Explain how color and shape help drivers recognize and understand the information presented on traffic and roadway signs. Explain the purpose of different types of signs, signals, and pavement markings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Drivers do not have time to read long explanations at 45 or 65 miles per hour. That is why road communication uses color, shape, symbols, and line patterns that can be recognized almost instantly. A good driver reads this visual language without hesitation.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req6d/"
 next_title: "Writing Clear Instructions"
 ---
 
-{{< drg/requirement number="6c" >}}
-Explain the importance of prompt engineering when using AI to create better output.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 You have learned five methods of communicating with AI. Now it is time to learn how to communicate **well**. This is called **prompt engineering** — the skill of crafting your input to an AI system so that you get the best possible output. It is one of the most practical skills you will learn in this merit badge, and you will use it every time you interact with an AI chatbot or generative AI tool.
 

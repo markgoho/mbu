@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req5/"
 next_title: "Choose a Safety Investigation"
 ---
 
-{{< drg/requirement number="4c" >}}
-Perform an experiment demonstrating half-life. Discuss decay chains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Half-life is one of the most important ideas in nuclear science because it shows how something can be random for each atom but still predictable for a large group. You cannot point to one unstable atom and know exactly when it will decay, but you can predict how a big sample will change over time.
 

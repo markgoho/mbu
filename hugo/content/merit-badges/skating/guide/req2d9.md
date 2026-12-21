@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-10/"
 next_title: "Push, Cruise & Carve"
 ---
 
-{{< drg/requirement number="2d9" >}}
-Explain the difference between regular and goofy stance, and demonstrate your preferred stance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d9" />}}
 
 Your stance determines which foot is at the front of the board. This affects everything — how you push, turn, and perform tricks. Understanding both stances (and why people have different ones) is fundamental skateboarding knowledge.
 

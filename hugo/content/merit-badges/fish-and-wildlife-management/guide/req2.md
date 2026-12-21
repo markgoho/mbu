@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req3/"
 next_title: "How Everyone Can Help"
 ---
 
-{{< drg/requirement number="2" >}}
-List and discuss at least three major problems that continue to threaten your state's fish and wildlife resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Your counselor will want you to connect the major threats to the specific wildlife in your home state — so while this page covers the national picture, your job is to think locally. A Scout in Louisiana faces different pressures than one in Montana, even though the categories of threats are the same. Read through the major threat categories below, then research which two or three have the biggest impact on your state. Your state fish and wildlife agency's website is the best place to start.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10b/"
 next_title: "Simple Electric Motor"
 ---
 
-{{< drg/requirement number="10a" >}}
-Connect a buzzer, bell, or light with a battery. Have a key or switch in the line.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
 This is the simplest complete electrical system you can build: a source, a path, a control, and a load. Even though it is basic, it teaches one of the most important truths in electricity: current only flows when the path is complete.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req3/"
 next_title: "Mine Safety and Protective Gear"
 ---
 
-{{< drg/requirement number="2" >}}
-Obtain a map of your state or region showing major cities, highways, rivers, and railroads. Mark the locations of five mining enterprises. Find out what resource is processed at each location, and identify the mine as a surface or underground operation. Discuss with your counselor how the resources mined at these locations are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement turns mining from an idea into a place. A map helps you notice patterns: mines often sit near a geologic deposit, but processing plants and shipping routes also matter. Cities, highways, rivers, and railroads are not just background details. They show how a mined resource moves from the ground to a mill, factory, power plant, construction site, or export terminal.
 

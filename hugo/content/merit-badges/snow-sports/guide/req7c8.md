@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c9/"
 next_title: "Controlled Run"
 ---
 
-{{< drg/requirement number="7c8" >}}
-On a moderate slope, demonstrate an ollie, a nose-end grab, and a wheelie.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c8" />}}
 
 These three maneuvers introduce basic freestyle technique on a moderate (blue square) slope. They are foundational moves — once you understand how the board flexes and responds to weight shifts, more advanced tricks build on the same principles.
 

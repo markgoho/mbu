@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req2/"
 next_title: "Your Role in the Family"
 ---
 
-{{< drg/requirement number="1" >}}
-Prepare an outline on what a family is and discuss this with your counselor. Tell why families are important to individuals and to society. Discuss how the actions of one member can affect other members.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to think deeply about something you experience every day: your family. You probably don't spend a lot of time defining what "family" means — it's just the people around you. But when you stop and really think about it, the idea of family is rich, complex, and incredibly important.
 

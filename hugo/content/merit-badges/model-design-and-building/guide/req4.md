@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4a/"
 next_title: "House in Miniature"
 ---
 
-{{< drg/requirement number="4" >}}
-Build Your Model. Do ONE of the following using physical and/or computer design methods. Before beginning any model, discuss your approach with your counselor, including the possible use of computer design software such as CAD or 3D modeling tools. Present your plans and completed model to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly **one** option from this requirement. Each path teaches the same design habits — planning, scale, material choice, and revision — but each one emphasizes a different kind of thinking.
 

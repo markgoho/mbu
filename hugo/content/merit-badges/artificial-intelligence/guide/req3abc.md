@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req3d/"
 next_title: "How Automation Works"
 ---
 
-{{< drg/requirement number="3a" >}}
-Identify 10 examples of how automation is currently used in everyday life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 {{< drg/requirement number="3b" >}}
 Identify 5 examples of how automation is currently used in the workplace.

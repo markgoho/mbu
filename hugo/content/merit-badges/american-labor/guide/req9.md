@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Learn about opportunities in the field of labor relations. Choose one career in which you are interested and discuss with your counselor the major responsibilities of that position and the qualifications, education, and training such a position requires.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 ### Your Future in Labor Relations
 

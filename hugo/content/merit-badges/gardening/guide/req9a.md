@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req9b/"
 next_title: "Gardening as a Hobby & Healthy Lifestyle"
 ---
 
-{{< drg/requirement number="9a" >}}
-Identify three career opportunities that would use skills and knowledge in gardening. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Gardening is not only a hobby. It can lead to real work in science, design, food production, education, public spaces, and environmental care. This requirement asks you to think past the backyard and into professions where plant knowledge matters every day.
 

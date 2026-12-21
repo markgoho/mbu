@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8/"
 next_title: "Choose a Reporting Project"
 ---
 
-{{< drg/requirement number="7f" >}}
-With your counselor's and parent or guardian's approval and permission, track and monitor satellite images available on the internet for a specific location for three weeks. Describe what you have learned to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 This option makes you an ocean observer from space. Instead of collecting one sample at one moment, you follow the same location over three weeks and look for changing patterns.
 

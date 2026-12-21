@@ -9,17 +9,11 @@ next: "/merit-badges/archaeology/guide/req7/"
 next_title: "Artifacts Tell Stories"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explain why it is important to protect archaeological sites.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
-{{< drg/requirement number="6b" >}}
-Explain what people should do if they think they have found an artifact.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
-{{< drg/requirement number="6c" >}}
-Describe the ways in which you can be a protector of the past.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 You have learned about the laws and organizations that protect archaeological sites. Now it is time to think about your own role. Every person — including you — has the power to either protect or destroy the past. This requirement is about making the right choice.
 

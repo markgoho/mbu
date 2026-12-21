@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req5a/"
 next_title: "Waste and Wastewater Systems"
 ---
 
-{{< drg/requirement number="5" >}}
-With your parent or guardian's and counselor's approval, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option from this requirement. Both options show public health at work in the real world, but they focus on different systems and different risks.
 

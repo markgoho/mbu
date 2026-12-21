@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req3/"
 next_title: "Dressing for the Climb"
 ---
 
-{{< drg/requirement number="2" >}}
-Learn the Leave No Trace Seven Principles and the Outdoor Code and explain what they mean.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A popular climbing crag gets trashed over a single weekend — chalk graffiti on the rock, granola bar wrappers stuffed in cracks, and a fire ring built on fragile soil at the base. The landowner closes the area to climbers permanently. This has happened at real climbing areas across the country. Leave No Trace is not just an ideal — it is how climbers keep their access to outdoor spaces.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req6a/"
 next_title: "Leave No Trace While Fishing"
 ---
 
-{{< drg/requirement number="5" >}}
-Name and identify five basic artificial lures and five natural baits and explain how to fish with them. Explain why baitfish are not to be released.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 The bait or lure you choose sends a message to the fish: "This looks like food." Sometimes that message is a natural smell and taste. Sometimes it is flash, movement, vibration, or color. Understanding the difference between **natural bait** and **artificial lures** is one of the biggest steps from beginner fishing to intentional fishing.
 

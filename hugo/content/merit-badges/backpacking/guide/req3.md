@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req4a/"
 next_title: "Leave No Trace"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers four topics about organizing and leading a safe backpacking crew:
 
@@ -22,9 +20,7 @@ This requirement covers four topics about organizing and leading a safe backpack
 
 ### Requirement 3a: Trek Crew Size
 
-{{< drg/requirement number="3a" >}}
-Define limits on the number of backpackers appropriate for a trek crew.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 The size of your crew affects everything — safety, environmental impact, group dynamics, and logistics. Too few people and you lack support in an emergency. Too many and you damage the trail, overwhelm campsites, and move at the pace of your slowest member.
 
@@ -41,9 +37,7 @@ For Scouting activities, BSA policy requires a minimum of four people (two of wh
 
 ### Requirement 3b: Crew Organization
 
-{{< drg/requirement number="3b" >}}
-Describe how a trek crew should be organized.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A well-organized crew runs like a team where everyone has a job. Here are the key roles:
 
@@ -63,9 +57,7 @@ Not every trek needs all of these as separate people. On a small crew, one perso
 
 ### Requirement 3c: Minimizing Risk
 
-{{< drg/requirement number="3c" >}}
-Tell how you would minimize risk on a backpacking trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Risk management is about thinking ahead. You cannot eliminate all risk in the backcountry — that is part of the adventure — but you can reduce it dramatically with good planning.
 
@@ -86,9 +78,7 @@ The number one rule of risk management is this: no summit, campsite, or mile mar
 
 ### Requirement 3d: Emergency Response Plan
 
-{{< drg/requirement number="3d" >}}
-Explain the purpose of an emergency response plan.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 An **emergency response plan** is a written document that your crew creates before the trek. It answers one critical question: *"If something goes wrong, what do we do?"*
 

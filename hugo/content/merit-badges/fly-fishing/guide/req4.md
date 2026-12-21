@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req5/"
 next_title: "Casting with Control"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain how and when each of the following types of flies is used: dry flies, wet flies, nymphs, streamers, bass bugs, poppers, and saltwater flies. Tell what each one imitates. Tie at least two types of the flies mentioned in this requirement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A fish does not know the name of your fly. It reacts to what the fly *looks* like, where it is in the water, and how it moves. This requirement is about learning the big fly categories so you can understand what each one imitates and when anglers choose it.
 

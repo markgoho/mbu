@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req6c/"
 next_title: "Waste & Recycling"
 ---
 
-{{< drg/requirement number="6b" >}}
-List five ways having too much "stuff" affects you, your family, your community, AND the world. For each of the five ways, consider the following aspects: the financial impact, time spent, maintenance, health, storage, and waste generation. Identify practices that can be used to avoid accumulating too much "stuff."
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 ## The Hidden Cost of Too Much Stuff
 

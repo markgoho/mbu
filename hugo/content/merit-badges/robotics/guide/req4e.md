@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req5/"
 next_title: "Show and Explain Your Robot"
 ---
 
-{{< drg/requirement number="4e" >}}
-Test your robot and record the results in your robot engineering notebook. Include suggestions on how you could improve your robot, as well as pictures or sketches of your finished robot.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Testing is where engineering becomes honest. A design sketch can look perfect. A finished robot can still drift left, miss a target, stall under load, or misread a sensor. That is why good builders do not ask, “Did it work once?” They ask, “How well does it work, and what does the evidence show?”
 

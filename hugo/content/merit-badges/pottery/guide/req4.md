@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req5/"
 next_title: "Build, Throw, and Fire"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the meaning of the following pottery terms: bat, wedging, throwing, leather hard, bone dry, greenware, bisque, terra-cotta, grog, slip, score, earthenware, stoneware, porcelain, pyrometric cone, and glaze.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Pottery has a lot of special vocabulary because clay changes so much from start to finish. Some words describe tools. Some describe materials. Some describe stages in a piece's life. If you can explain these terms clearly, you will sound like someone who understands the process instead of someone guessing from the outside.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d2/"
 next_title: "Plate Tectonics"
 ---
 
-{{< drg/requirement number="4d1" >}}
-Create a chart showing suggested geological eras and periods. Determine which period the rocks in your region might have been formed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d1" />}}
 
 Human history feels long until geology enters the room. In geology, a road cut might expose layers that formed hundreds of millions of years before the first humans appeared. This requirement asks you to place your local rocks into that deep-time framework.
 

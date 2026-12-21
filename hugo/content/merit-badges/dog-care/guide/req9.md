@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req10/"
 next_title: "Careers or Hobbies"
 ---
 
-{{< drg/requirement number="9" >}}
-Know the laws and ordinances involving dogs that are in force in your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 A responsible dog owner needs more than affection and supplies. They also need to know the rules. Local dog laws exist to protect dogs, owners, neighbors, wildlife, and the public. If you do not know your community's ordinances, it is easy to break them by accident.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/art/guide/req3/"
 next_title: "Principles of Design"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss with your counselor the following terms and elements of art: line, value, shape, form, space, color, and texture. Show examples of each element.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Think of the elements of art as the basic ingredients in a recipe. Just as every meal starts with individual ingredients — flour, salt, eggs — every piece of art is built from these seven fundamental elements. Once you can recognize them, you will start seeing them everywhere: in paintings, photographs, buildings, nature, and even your cereal box.
 

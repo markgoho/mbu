@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b-12/"
 next_title: "Stepover"
 ---
 
-{{< drg/requirement number="2b11" >}}
-Perform a series of two consecutive spins on skates, OR hop, skip, and jump on skates for at least 10 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b11" />}}
 
 You get to choose between two skill options here. Pick whichever plays to your strengths or interests.
 

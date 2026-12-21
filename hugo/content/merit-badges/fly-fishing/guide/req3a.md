@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req3b/"
 next_title: "Backing to the Fly Line"
 ---
 
-{{< drg/requirement number="3a" >}}
-Tie backing to the arbor of a fly reel spool using an arbor knot.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 When a fish makes a long run, the extra line that saves the day is called **backing**. It is the thin line stored under your fly line on the reel. Before it can help, though, it has to be attached securely to the reel spool, also called the **arbor**.
 

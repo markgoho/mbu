@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8d4" >}}
-Participate in a simple fox hunt using your antenna along with a provided receiver.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d4" />}}
 
 ## How a Fox Hunt Works
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d6/"
 next_title: "Best Areas & Backcountry"
 ---
 
-{{< drg/requirement number="7d5" >}}
-List the items you would take on a one-day snowshoe hike.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d5" />}}
 
 Snowshoeing takes you into winter terrain where the right gear can keep you comfortable and safe — and the wrong gear (or missing gear) can ruin your day or worse.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This final requirement asks you to look beyond the badge and imagine where composites knowledge could take you — either as a career or as a lifelong hobby. Choose **one** of the two options below.
 

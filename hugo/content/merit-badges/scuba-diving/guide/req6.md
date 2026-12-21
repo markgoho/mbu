@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Find out about three career opportunities in the scuba industry. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement asks you to look past the fun part of diving and see the work behind it. Scuba careers are broader than many Scouts expect. Some professionals teach new divers. Some protect reefs. Some use diving as one tool inside a much bigger science, safety, or industrial job.
 

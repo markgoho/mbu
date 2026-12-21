@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req5b/"
 next_title: "Market Analysis"
 ---
 
-{{< drg/requirement number="5a" >}}
-Product or Service
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This is the first section of your written business plan. In [Req 4](/merit-badges/entrepreneurship/guide/req4/), you chose your best business idea. Now you need to describe it clearly enough that someone who has never heard of it can understand exactly what you are offering, why it matters, and how you will deliver it.
 

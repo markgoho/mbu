@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req5/"
 next_title: "Choose Your Dockside Skill"
 ---
 
-{{< drg/requirement number="4b" >}}
-Participate as a rowing team member in a competitive rowing meet. The team may be sponsored by a school, club, or Scout unit. The meet must include competition between two or more teams with different sponsors. Complete at least 10 hours of team practice prior to the meet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A rowing race may only last a few minutes, but the real work happens in practice. This requirement is about showing that you can be part of a crew: arrive prepared, listen to coaching, row in time with others, and contribute to a team performance under pressure.
 

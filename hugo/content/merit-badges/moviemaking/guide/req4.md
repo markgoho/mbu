@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req4a/"
 next_title: "Research a Film Career"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly one option from this requirement. Both options ask you to look beyond the badge and think about where moviemaking skills could take you next.
 

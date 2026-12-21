@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req6/"
 next_title: "Mining, Reclamation, and Sustainability"
 ---
 
-{{< drg/requirement number="5f" >}}
-Learn about the history of a local mine, including what is or was mined there, how the deposit was found, the mining techniques and processes used, and how the mined resource is or was used. Find out from a historian, community leader, or business person how mining has affected your community. Note any social, cultural, or economic consequences of mining in your area. Share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 This option is about more than geology. It asks you to study a mine as part of a community story. A mine can create jobs, attract railroads, change land use, shape neighborhoods, affect water and air, inspire local pride, and leave long-term environmental or economic challenges after production slows or stops.
 

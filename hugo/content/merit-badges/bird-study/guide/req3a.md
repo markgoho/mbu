@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req3b/"
 next_title: "Focus & Adjustment"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain what the specification numbers mean on binoculars, a spotting scope, or a monocular.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Every pair of binoculars, every spotting scope, and every monocular has a set of numbers printed on it — something like **8x42** or **10x50**. These numbers tell you exactly what the optic can do. Understanding them will help you choose the right tool for the job and explain your choice to your counselor.
 

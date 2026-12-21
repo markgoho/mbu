@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req4a/"
 next_title: "Change Your Angle"
 ---
 
-{{< drg/requirement number="4" >}}
-Do TWO of the following, then share your work with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly two options from this requirement. Each one asks you to keep the subject mostly the same while changing one photography variable on purpose. That is what makes this requirement such good practice: you get to see how a single decision changes the final image.
 

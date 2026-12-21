@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req7/"
 next_title: "Match the Boat to the Water"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain the importance of communication during every whitewater outing. Demonstrate knowledge and ability to use the following American Whitewater Universal River Signals, both visual and auditory: "Stop," "Are you OK?," "Help/emergency," "Run river right," "Run river left," and "All clear—come ahead."
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 On a noisy river, normal conversation disappears fast. Water drowns out voices, distance spreads the group out, and paddlers may need an answer right now, not after a long explanation. That is why whitewater groups use a small set of clear, universal signals.
 

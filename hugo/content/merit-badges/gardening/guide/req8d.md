@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8e/"
 next_title: "Honey Super Project"
 ---
 
-{{< drg/requirement number="8d" >}}
-Build one water garden, either in a container (at least 12 by 6 inches and 6 inches deep), or in the ground as a small, decorative pond no larger than 6 by 3 feet and 24 inches deep. Maintain the water garden for 90 days.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 A water garden feels different from other gardening projects the moment you see it. The surface reflects the sky, moisture changes the air around it, and the plants are adapted to an environment where too much water is not a problem but the whole point. This option is part gardening, part design, and part habitat building.
 

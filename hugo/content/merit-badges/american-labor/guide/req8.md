@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req9/"
 next_title: "Careers in Labor Relations"
 ---
 
-{{< drg/requirement number="8" >}}
-Discuss with your counselor the different goals that may motivate the owners of a business, its stockholders, its customers, its employees, the employees' representatives, the community, and public officials. Explain why agreements and compromises are made and how they affect each group in achieving its goals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 ### Everyone Has a Stake
 

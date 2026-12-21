@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req4/"
 next_title: "Choose a Music Project"
 ---
 
-{{< drg/requirement number="3d" >}}
-List five people who are important in the history of American music and explain to your counselor why they continue to be influential. Include at least one composer, one performer, one innovator, and one person born more than 100 years ago.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 American music did not grow from one single style. It was shaped by composers, performers, inventors, arrangers, producers, educators, and culture-builders whose ideas spread far beyond their own lifetimes.
 

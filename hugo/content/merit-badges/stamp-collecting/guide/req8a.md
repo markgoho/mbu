@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8b/"
 next_title: "50 Countries on Maps"
 ---
 
-{{< drg/requirement number="8a" >}}
-A collection of 250 or more different stamps from at least 15 countries
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 This option is about range. You are building a collection wide enough to show that you can sort, organize, and mount many different stamps from many different postal systems.
 

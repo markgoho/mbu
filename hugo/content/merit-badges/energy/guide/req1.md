@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req2/"
 next_title: "Forms & Conversions"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement has two connected parts. First, you find one energy-related source and talk about what catches your attention. Later, after finishing the rest of the badge, you come back to that same source and explain what you understand better now.
 
@@ -21,9 +19,7 @@ This requirement has two connected parts. First, you find one energy-related sou
 
 ## Requirement 1a: Find a source and ask better questions
 
-{{< drg/requirement number="1a" >}}
-With your parent or guardian's permission, use the internet to find a blog, podcast, website, or an article on the use or conservation of energy. Discuss with your counselor what details in the article were interesting to you, the questions it raises, and what ideas it addresses that you do not understand.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A good source for this requirement does not need to be perfect or advanced. It just needs to give you something real to react to. You might choose a news article about electric vehicles, a podcast about power outages, a website about solar panels, or a post about saving energy at home. The point is not to become an instant expert. The point is to notice what stands out, what seems important, and what you still do not understand.
 
@@ -53,9 +49,7 @@ Do not try to sound impressive. A simple honest question like “Why does wastin
 
 ## Requirement 1b: Revisit the source after the badge
 
-{{< drg/requirement number="1b" >}}
-After you have completed requirements 2 through 8, revisit your source for requirement 1(a). Explain to your counselor what you have learned in completing the requirements that helps you better understand the article.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This is where the badge comes full circle. After you work through forms of energy, efficiency, home audits, waste, charts, energy systems, and careers, you return to the same source with a much stronger mental toolbox. You will probably notice that words like **conversion**, **efficiency**, **losses**, **renewable**, **nonrenewable**, **cost**, and **trade-off** now mean something more precise than they did at the start.
 

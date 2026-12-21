@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1i/"
 next_title: "Shotgun Sports and Local Opportunities"
 ---
 
-{{< drg/requirement number="1h" >}}
-Explain to your counselor the proper hygienic guidelines followed while shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1h" />}}
 
 Shooting exposes you to lead, carbon residue, and chemical by-products of combustion. These hazards are manageable if you follow consistent hygiene practices, and dangerous if you ignore them. Lead is the primary concern: it is present in shot pellets, primers, and the residue that accumulates on hands, clothing, and surfaces at a range.
 

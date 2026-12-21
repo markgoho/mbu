@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req4/"
 next_title: "Forest Management Basics"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers two big ideas that belong together:
 

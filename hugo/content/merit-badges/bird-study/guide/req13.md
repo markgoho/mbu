@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="13" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="13" />}}
 
 For this requirement, choose **one** of two paths:
 

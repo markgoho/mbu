@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req11/"
 next_title: "Non-Native Birds"
 ---
 
-{{< drg/requirement number="10c" >}}
-Explain how we can address birds that are in decline before they get to an endangered or threatened list. List how we can protect habitat. Identify threats that migratory birds face and how to protect food supply for birds.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10c" />}}
 
 Prevention is always better than a crisis response. By the time a bird reaches the endangered list, its population may already be dangerously small and recovery is expensive and uncertain. This requirement asks you to think about proactive conservation — catching declines early and acting before the situation becomes critical.
 

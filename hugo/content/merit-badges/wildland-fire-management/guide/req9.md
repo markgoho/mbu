@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9a/"
 next_title: "Build a Fire Readiness Plan"
 ---
 
-{{< drg/requirement number="9" >}}
-Taking Action. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Everything up to this point has been study. Requirement 9 is where you put it to work, and **you choose exactly one** of five very different paths. Two are planning projects, two are conversations with professionals, and one is hands-on work on a real building.
 

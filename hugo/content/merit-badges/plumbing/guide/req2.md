@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req3/"
 next_title: "Essential Plumbing Tools"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This page covers the two big halves of home plumbing:
 

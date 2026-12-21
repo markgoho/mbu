@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b3d/"
 next_title: "Planting a Tree or Shrub"
 ---
 
-{{< drg/requirement number="8b3c" >}}
-Demonstrate good pruning techniques and tell why pruning is important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3c" />}}
 
 Pruning is the deliberate removal of plant parts to improve the plant's health, structure, appearance, or productivity. It looks simple but requires knowing *where* to cut, *when* to cut, and *why* each cut is being made.
 

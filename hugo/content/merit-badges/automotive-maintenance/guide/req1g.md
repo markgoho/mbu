@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req2a/"
 next_title: "Checking Fluids"
 ---
 
-{{< drg/requirement number="1g" >}}
-Find out the requirements for your state's emissions and safety inspections (as applicable), including how often a vehicle needs to be inspected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g" />}}
 
 Many states require vehicles to pass periodic inspections before they can be legally driven on public roads. These inspections are designed to keep unsafe and heavily polluting vehicles off the road, protecting both drivers and the environment.
 
@@ -53,9 +51,7 @@ Research your own state's inspection requirements before meeting with your couns
 
 ### Requirement 1h — Vehicle Registration
 
-{{< drg/requirement number="1h" >}}
-Explain the importance of registering a vehicle and find out the annual registration fee for renewing your family car's registration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1h" />}}
 
 ### Why Registration Matters
 

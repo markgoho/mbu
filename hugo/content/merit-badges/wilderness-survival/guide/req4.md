@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req5a/"
 next_title: "Exposure Conditions"
 ---
 
-{{< drg/requirement number="4" >}}
-First Aid Kits. Put together a personal first aid kit and a personal survival kit. Show how items in the kits are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A first aid kit and a survival kit are different. A first aid kit treats injuries. A survival kit keeps you alive when you're stranded. Both need to be built, organized, and—most importantly—actually carried with you on every outing.
 

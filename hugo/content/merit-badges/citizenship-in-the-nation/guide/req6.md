@@ -9,33 +9,19 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req7/"
 next_title: "Exploring National Sites"
 ---
 
-{{< drg/requirement number="6" >}}
-With your counselor's approval, choose a speech of national historical importance. Explain:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
-{{< drg/requirement number="6a" >}}
-Who the author was
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
-{{< drg/requirement number="6b" >}}
-What the historical context was
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
-{{< drg/requirement number="6c" >}}
-What difficulties the nation faced that the author wished to discuss
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
-{{< drg/requirement number="6d" >}}
-What the author said
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
-{{< drg/requirement number="6e" >}}
-Why the speech is important to the nation's history
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
-{{< drg/requirement number="6f" >}}
-Choose a sentence or two from the speech that has significant meaning to you, and tell your counselor why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 Throughout American history, leaders have used speeches to inspire, challenge, comfort, and unite the nation. The right words at the right moment can change the course of history. This requirement asks you to choose one of these speeches, study it deeply, and explain why it still matters.
 

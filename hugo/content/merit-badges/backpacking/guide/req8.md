@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req9/"
 next_title: "Planning & Packing"
 ---
 
-{{< drg/requirement number="8" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers everything about cooking in the backcountry:
 
@@ -22,9 +20,7 @@ This requirement covers everything about cooking in the backcountry:
 
 ### Requirement 8a: Backpacking Stove Types
 
-{{< drg/requirement number="8a" >}}
-Explain the advantages and disadvantages of the different types of backpacking stoves using at least three different types of fuel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 There are several types of backpacking stoves, each using a different fuel. Understanding the trade-offs helps you choose the right stove for your trek conditions and crew needs.
 
@@ -68,9 +64,7 @@ For your Backpacking merit badge, a canister stove is usually the best choice fo
 
 ### Requirement 8b: Safe Stove Operation
 
-{{< drg/requirement number="8b" >}}
-Demonstrate that you know how to operate a backpacking stove safely and to handle liquid fuel safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 {{< drg/safety-first >}}
 Backpacking stoves produce open flames and use flammable fuels. Treat every stove with respect. Never operate a stove inside a tent or enclosed space — carbon monoxide buildup can be fatal, and a spill could turn your shelter into a fire hazard.
@@ -94,9 +88,7 @@ Backpacking stoves produce open flames and use flammable fuels. Treat every stov
 
 ### Requirement 8c: Trail Meals
 
-{{< drg/requirement number="8c" >}}
-Prepare three meals using a stove and fuel you can carry in a backpack.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Backcountry cooking is about efficiency: maximum calories, minimum weight, and fast preparation. Here are ideas for three classic backpacking meals:
 
@@ -115,9 +107,7 @@ A backpacker on a strenuous multi-day trek burns 3,000 to 5,000 calories per day
 
 ### Requirement 8d: Cleanup and Food Storage
 
-{{< drg/requirement number="8d" >}}
-Demonstrate that you know how to keep cooking and eating gear clean and sanitary, and that you practice proper methods for food storage while on a backpacking trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 **Cleaning cookware:**
 

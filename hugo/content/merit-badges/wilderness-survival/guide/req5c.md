@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req5d/"
 next_title: "Building Survival Shelters"
 ---
 
-{{< drg/requirement number="5c" >}}
-Explain how to protect yourself from bears and raccoons.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Most Scout camping trips won't encounter bears or raccoons, but many will. Both are smart, food-motivated animals that can cause serious problems for unprepared campers. Understanding their behavior and knowing how to manage your camp prevents dangerous situations.
 

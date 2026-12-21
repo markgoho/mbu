@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req2a/"
 next_title: "Choose Two Scouting Leaders"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss with your counselor the life and times of Lord Baden-Powell of Gilwell. Explain why he felt a program like Scouting would be good for the young men of his day. Include in your discussion how Scouting was introduced in the United States, and the origins of Boy Scouting and Cub Scouting under Baden-Powell.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to understand three things: who Baden-Powell was, why he created Scouting, and how the movement spread to America. Below is the background you need to prepare a solid discussion with your counselor.
 

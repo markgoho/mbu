@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req4c/"
 next_title: "Sustainable Housing"
 ---
 
-{{< drg/requirement number="4b" >}}
-Identify one unsustainable practice in your community and develop a written plan to fix it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ## Finding Unsustainable Practices
 

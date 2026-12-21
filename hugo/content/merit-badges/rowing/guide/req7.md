@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req8/"
 next_title: "Craft, Materials & Oarlocks"
 ---
 
-{{< drg/requirement number="7" >}}
-Alone in a rowboat, push off from the shore or a pier. Row 20 yards to a swimmer. While giving instructions to the swimmer, pivot the boat so that the swimmer can hold on to the stern. Tow the swimmer to shore.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 A swimmer rescue from a rowboat is a control problem before it is a strength problem. If you rush the approach, let the swimmer grab the wrong part of the boat, or forget to talk, the rescue can become less stable for both of you.
 

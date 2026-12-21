@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req3d/"
 next_title: "Tippet Connections"
 ---
 
-{{< drg/requirement number="3c" >}}
-Attach a leader to the fly line using a nail (tube) knot or a loop-to-loop connection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 By the time energy reaches the end of your fly line, it still needs one more job done: turning over the fly gently enough that it lands naturally. That is the leader's job. This requirement asks you to connect the leader to the fly line using one of two common methods.
 

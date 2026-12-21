@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req10a/"
 next_title: "Build an Instrument and Keep a Log"
 ---
 
-{{< drg/requirement number="10" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This requirement covers two different paths, and you should choose the one that fits your interests, schedule, and access to local resources.
 

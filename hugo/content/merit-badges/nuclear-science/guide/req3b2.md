@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req4/"
 next_title: "Pick Two Classic Experiments"
 ---
 
-{{< drg/requirement number="3b2" >}}
-List three particle accelerators and describe several experiments conducted and their associated basic science and practical applications.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b2" />}}
 
 This option is less about visiting one place and more about seeing the range of work particle accelerators can do. The best answers compare machines with different purposes instead of picking three versions of the same idea.
 

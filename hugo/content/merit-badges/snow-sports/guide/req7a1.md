@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a2/"
 next_title: "American Teaching System"
 ---
 
-{{< drg/requirement number="7a1" >}}
-Show how to wax and maintain your skis and use/maintain your release bindings. Explain the international DIN standard and what it means to skiers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a1" />}}
 
 Before your first run, you need to know how to care for your equipment. Well-maintained skis slide faster and turn better. Properly set bindings protect your knees and legs when you fall. This is a show-and-tell requirement — bring your skis (or access to a pair) and demonstrate these tasks.
 

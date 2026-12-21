@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req2/"
 next_title: "Choose Your Drawing Type"
 ---
 
-{{< drg/requirement number="1b" >}}
-Using either single-stroke vertical or slant Gothic lettering, fill in all important information in the title block sections of the formatted paper.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The title block is the professional ID card of every engineering drawing. It sits in the lower-right corner of the sheet and tells anyone who picks up the drawing exactly what they are looking at, who made it, when it was made, and at what scale. A drawing without a properly filled title block is like a letter without a return address — useless in a professional setting.
 

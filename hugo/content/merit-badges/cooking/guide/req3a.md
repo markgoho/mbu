@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req3b/"
 next_title: "Stoves vs. Fires"
 ---
 
-{{< drg/requirement number="3a" >}}
-Discuss the following cooking methods. For each one, describe the equipment needed, how temperature control is maintained, and name at least one food that can be cooked using that method: baking, boiling, broiling, pan frying, simmering, microwaving, air frying, grilling, foil cooking, and Dutch oven.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This is one of the most important requirements in the entire merit badge. These ten cooking methods are the foundation of everything you will cook — at home, at camp, and on the trail. You will use at least five of them when you prepare your home meals in [Req 4](/merit-badges/cooking/guide/req4d/), and several more when you cook outdoors in [Req 5](/merit-badges/cooking/guide/req5d/).
 

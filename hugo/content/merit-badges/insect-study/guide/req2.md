@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req3/"
 next_title: "Life Cycles and Rearing"
 ---
 
-{{< drg/requirement number="2" >}}
-Anatomy. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you the basic language of insect study. You will learn how to separate insects from other animals, compare them with spiders and millipedes, identify the main body parts, and notice the traits that sort insects into major orders.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Tell how insects are different from other animals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 If you can explain what makes an insect an insect, you are already thinking like an entomologist. Insects belong to a huge group of animals called **arthropods**, which are animals with jointed legs and an external skeleton called an **exoskeleton**. But not every arthropod is an insect.
 
@@ -49,9 +45,7 @@ You can explain this requirement by naming a few clear traits:
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Show how insects are different from millipedes and spiders.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This part matters because beginners often call every small crawling creature a bug. In science, that is not accurate. Spiders are **arachnids**, millipedes belong to a different arthropod group, and neither one is an insect.
 
@@ -79,9 +73,7 @@ When you are unsure in the field, count legs first. Six means insect. Eight poin
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Point out and name the main parts of an insect.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 For this requirement, you should be able to look at a picture, model, or real insect and identify the major parts. Start with the big three body sections.
 
@@ -101,9 +93,7 @@ A dragonfly's compound eyes can contain tens of thousands of tiny visual units. 
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Describe the characteristics that distinguish the major orders of insects.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 An **order** is a major category of insects. You do not need to memorize every insect order on Earth, but you should know that orders are sorted by traits such as wing structure, mouthparts, body shape, and how the young develop.
 

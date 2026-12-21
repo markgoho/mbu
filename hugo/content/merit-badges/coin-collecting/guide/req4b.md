@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req4c/"
 next_title: "The Ten-Cent Coin"
 ---
 
-{{< drg/requirement number="4b" >}}
-Collect two five-cent coins, one from each of these year groups: 1959-2003 and 2006-present. Explain how and why the five-cent coins issued in 2004-2005 were different from either of the other two year groups.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The nickel has one of the most interesting stories in modern American coinage. For decades, Jefferson's Monticello sat quietly on the reverse. Then, in 2004 and 2005, the Mint turned the nickel into a history lesson — and even gave Jefferson himself a brand-new look.
 

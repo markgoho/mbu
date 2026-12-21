@@ -9,21 +9,13 @@ next: "/merit-badges/american-labor/guide/req3/"
 next_title: "What Labor Unions Do"
 ---
 
-{{< drg/requirement number="2" >}}
-With your counselor's and parent or guardian's approval and permission, visit the office or attend a meeting of a local union, a central labor council, or an employee organization, or contact one of these organizations via the internet. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
-{{< drg/requirement number="2a" >}}
-Find out what the organization does.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
-{{< drg/requirement number="2b" >}}
-Share the list of issues and concerns you made for requirement 1. Ask the people you communicate with which issues are of greatest interest or concern to them and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
-{{< drg/requirement number="2c" >}}
-Draw a diagram showing how the organization is structured, from the local to the national level, if applicable.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ### Connecting with Real People
 

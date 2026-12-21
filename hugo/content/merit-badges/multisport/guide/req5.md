@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req6/"
 next_title: "Set Up Your Transition Area"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement turns practice into a plan. You will design four weeks of training, track what you do, set a personal goal, and reflect on how you changed.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-With guidance from your counselor, establish a four-week training plan that combines your chosen multisport format to develop proper techniques, gain self-confidence, and increase endurance. Each session should last at least 25 minutes and include a proper warmup before the session and stretching afterward.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A good training plan is realistic, not heroic. It should match your current level, use the format you chose in Requirement 3d, and give you enough work to improve without overloading your body.
 
@@ -54,9 +50,7 @@ A simple four-week plan usually includes:
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Use a chart or other tracking method to monitor your training and development during this period.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Tracking matters because memory is unreliable. If you only guess how often you trained or how well you felt, it is hard to see progress clearly.
 

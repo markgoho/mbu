@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req3b/"
 next_title: "National Symbols"
 ---
 
-{{< drg/requirement number="3a" >}}
-Select a topic related to the United States that is currently in the news. Describe to your counselor what is happening. Explain how today's events are related to or affected by the events and values of America's past.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 ## Connecting Today to Yesterday
 

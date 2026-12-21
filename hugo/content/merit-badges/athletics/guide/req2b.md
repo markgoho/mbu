@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req2c/"
 next_title: "Balanced Diet"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain how you maintain good health habits, especially during training, and how the use of tobacco products, alcohol, and other harmful substances can negatively affect your health and your performance in athletic activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Great athletic performance does not come from training alone. What you do in the other 22 hours of the day — how you sleep, how you recover, and what you put into your body — has a massive impact on how well you perform and how quickly you improve.
 

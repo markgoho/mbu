@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2a7/"
 next_title: "Careers in Traditional Golf"
 ---
 
-{{< drg/requirement number="2a6" >}}
-Play a minimum of two nine-hole rounds or one 18-hole round of golf with another golfer about your age and with your counselor, or an adult approved by your counselor. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a6" />}}
 
 This requirement is where the traditional golf path becomes real. The round is not only about score. It is about showing that you can follow the rules, practice etiquette, and treat other people with respect while you play.
 
@@ -23,25 +21,19 @@ Watch the video with a beginner's question in mind: "What habits make someone pl
 
 ## Requirement 2a6a
 
-{{< drg/requirement number="2a6a" >}}
-Follow the Rules of Golf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a6a" />}}
 
 During your round, this means playing honestly, taking proper penalties when needed, and not improving your lie unfairly. You do not need to know every rule in the book from memory, but you should be able to handle basic situations with integrity. If a question comes up, ask the supervising adult or make a note to discuss it later.
 
 ## Requirement 2a6b
 
-{{< drg/requirement number="2a6b" >}}
-Practice good golf etiquette.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a6b" />}}
 
 Etiquette during a real round means being ready to play, staying quiet when others hit, caring for the course, and keeping a pace that respects other groups. Replace divots if the course expects it, repair marks on the green, and leave bunkers in good condition. These small actions show that you understand the spirit of the game.
 
 ## Requirement 2a6c
 
-{{< drg/requirement number="2a6c" >}}
-Show respect to fellow golfers, committee, sponsor, and gallery.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a6c" />}}
 
 Not every Scout will play with a committee, sponsor, or gallery nearby, but the idea is still important. Golf asks you to show respect to everyone connected to the event or course. That includes your playing partners, the people maintaining the facility, and anyone watching. Respect looks like good sportsmanship, patience, honesty, and calm behavior even after a poor shot.
 

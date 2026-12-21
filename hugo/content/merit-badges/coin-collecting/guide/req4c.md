@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req4d/"
 next_title: "The Quarter"
 ---
 
-{{< drg/requirement number="4c" >}}
-Collect a ten-cent coin from 1965-present.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 The Roosevelt dime is a coin with a straightforward requirement — but its story is richer than its small size suggests. This tiny coin honors a president who transformed America and helped defeat polio, and its design has barely changed in nearly eighty years.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req1d/"
 next_title: "How Locomotives Make Power"
 ---
 
-{{< drg/requirement number="1c" >}}
-Using models or pictures, identify 10 types of railroad freight or passenger cars. Explain the purpose of each type of car.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 You need to identify ten car types and explain what each one does. "Using models or pictures" means you can work from photographs, diagrams, or physical models — you do not need to go out and find the cars in person. A printed or on-screen reference sheet works perfectly.
 

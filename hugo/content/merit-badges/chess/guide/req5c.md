@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req5d/"
 next_title: "King & Pawn Endgames"
 ---
 
-{{< drg/requirement number="5c" >}}
-Set up a chessboard as follows and with White to move first, demonstrate how to force checkmate on the Black king:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This requirement tests three essential endgame checkmates. Each position has White forcing checkmate against a lone Black king. These are fundamental skills — if you reach an endgame with a queen or rooks, you *must* know how to finish the job.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b5d/"
 next_title: "Home Gardening"
 ---
 
-{{< drg/requirement number="8b5c" >}}
-Woody Ornamentals
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5c" />}}
 
 This track focuses on trees and shrubs grown for their landscape value—form, foliage, flowers, and ecological contributions. All five sub-requirements must be completed. Start planting as early in the season as possible; woody plants need time to establish and for you to observe them adequately.
 
@@ -60,9 +58,7 @@ Be prepared to explain each cut you make to your counselor and why it was necess
 
 ## Requirement 8b5c3
 
-{{< drg/requirement number="8b5c3" >}}
-List 10 trees (in addition to those listed in general requirement 6 above) and tell your counselor how each is used in the landscape. Give the common and scientific names.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5c3" />}}
 
 Your list must be trees you haven't already discussed in req 6. For each entry, note its primary landscape use—shade, screening, specimen focal point, street tree, wildlife value, seasonal color, etc.
 
@@ -84,9 +80,7 @@ Spend time at a nursery or arboretum to observe real specimens—you'll give a m
 
 ## Requirement 8b5c4
 
-{{< drg/requirement number="8b5c4" >}}
-Describe the size, texture, color, flowers, leaves, fruit, hardiness, cultural requirements, and any special characteristics that make each type of tree or shrub attractive or interesting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5c4" />}}
 
 For each of the 10 trees from 8b5c3, you should be able to describe:
 
@@ -104,9 +98,7 @@ You can use a plant database, nursery catalog, or the USDA Plants Database to ga
 
 ## Requirement 8b5c5
 
-{{< drg/requirement number="8b5c5" >}}
-Tell five ways trees help improve the quality of our environment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b5c5" />}}
 
 Be specific and ready to explain each:
 

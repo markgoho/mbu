@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req6/"
 next_title: "Rope Care & Management"
 ---
 
-{{< drg/requirement number="5" >}}
-Verbal signals. Explain the importance of using verbal signals during every climb and rappel, and while bouldering. With the help of the counselor or another Scout, demonstrate the verbal signals used by each of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers the verbal signals used by four roles:
 

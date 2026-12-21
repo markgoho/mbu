@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req4d/"
 next_title: "Famous Checkmates & Traps"
 ---
 
-{{< drg/requirement number="4c" >}}
-Explain four opening principles. Demonstrate for your counselor the first five moves of the following openings: Ruy Lopez, French Defense, Queen's Gambit Declined, Sicilian Defense.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 In [Req 4b](/merit-badges/chess/guide/req4b/), you learned that the opening is about development, center control, and king safety. Now let's get specific: four principles to guide your opening play, and four of the most important openings in chess history.
 

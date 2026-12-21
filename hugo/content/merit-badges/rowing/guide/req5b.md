@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req6/"
 next_title: "Swamped Boat Recovery"
 ---
 
-{{< drg/requirement number="5b" >}}
-In a sliding-seat rowboat, come alongside a pier and, with your buddy assisting you, get out onto the pier. Help your buddy into the boat. Reverse roles with your buddy and repeat the procedure.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A sliding-seat rowboat is usually lighter, narrower, and less forgiving than a camp rowboat. That means pier work has to be calm and deliberate. This requirement is about safe exchange, not speed. If it looks rushed, it is probably wrong.
 

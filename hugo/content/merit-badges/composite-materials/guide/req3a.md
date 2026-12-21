@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req3b/"
 next_title: "Resins"
 ---
 
-{{< drg/requirement number="3a" >}}
-Discuss three different composite reinforcement materials, their positive and negative characteristics, and their uses. Obtain the SDS for each one and discuss the toxicity, disposal, and safe-handling sections for these materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 If the matrix is the body of a composite, the reinforcement is its skeleton. Reinforcement fibers carry the loads, resist the forces, and give composites their remarkable strength-to-weight ratio. In this requirement, you will choose three reinforcement materials, understand what each does best (and worst), and read their Safety Data Sheets — putting the SDS knowledge from [Req 1c](/merit-badges/composite-materials/guide/req1c/) to real use.
 

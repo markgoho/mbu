@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Name five professions that provide services to people with disabilities. Pick one that interests you and find out the education, training, and experience required for this profession. Discuss what you learn with your counselor, and tell why this profession interests you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Millions of professionals dedicate their careers to helping people with disabilities live fuller, more independent lives. Some work one-on-one with individuals. Others design the technology, build the policies, or create the programs that make inclusion possible. This requirement asks you to explore five of these professions and dig deeper into one that catches your interest.
 

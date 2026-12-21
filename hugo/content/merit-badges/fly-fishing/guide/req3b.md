@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req3c/"
 next_title: "Leader to Fly Line"
 ---
 
-{{< drg/requirement number="3b" >}}
-Tie backing to the fly line using a nail (tube) knot.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 The connection between backing and fly line needs to be smooth enough to move through guides and strong enough to hold if a fish takes you deep into the reel. One classic way to make that connection is the **nail knot**, often tied with a small tube or knot tool to guide the wraps.
 

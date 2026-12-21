@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req8/"
 next_title: "Surveying Career Paths"
 ---
 
-{{< drg/requirement number="7" >}}
-Tell what GPS is; discuss with your counselor the importance of GPS and how it is changing the field of surveying.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 GPS stands for **Global Positioning System**. It is a satellite-based system that helps a receiver figure out position by comparing signals from multiple satellites. For everyday users, that might mean getting directions on a phone. For surveyors, it means locating points on Earth with far greater speed and reach than older methods alone could provide.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7/"
 next_title: "Choose an Ocean Investigation"
 ---
 
-{{< drg/requirement number="6" >}}
-Describe some of the biologically important properties of seawater. Define benthos, nekton, and plankton. Name some of the plants and animals that make up each of these groups. Describe the place and importance of phytoplankton in the oceanic food chain.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 For marine life, seawater is not just a place to live. Its temperature, salt content, light levels, oxygen, and movement decide where organisms can survive. This requirement is about the living side of oceanography and the major groups scientists use to organize ocean life.
 

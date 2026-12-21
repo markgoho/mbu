@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req5d/"
 next_title: "Drawing Game Elements"
 ---
 
-{{< drg/requirement number="5c" >}}
-Make a preliminary list of the rules of the game. Define the resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 A game idea becomes playable when players know what they can do, what they are trying to do, and what tools they need. That is what rules and resources are for.
 

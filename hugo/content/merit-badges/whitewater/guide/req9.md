@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req10/"
 next_title: "Core Moving-Water Maneuvers"
 ---
 
-{{< drg/requirement number="9" >}}
-Demonstrate your ability to read a Class II section of river approved by your counselor. Describe the most desirable paths or lines of travel as well as alternative routes and options. Point out how to use the existing water features to your advantage, and explain how to best avoid the hazards present.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement is where your earlier skills come together. You are reading surface clues, judging difficulty, spotting hazards, and deciding how the boat should move through the rapid—not after you are in trouble, but before you commit.
 

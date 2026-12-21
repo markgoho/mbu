@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req4c/"
 next_title: "Observe New Reactions"
 ---
 
-{{< drg/requirement number="4b" >}}
-Propose changes to several rules or objectives. Predict how each change will affect gameplay.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This is where game design starts to feel like science. You are making a hypothesis: “If I change this rule, I think players will behave this way.” Good designers do not change rules randomly. They predict cause and effect.
 

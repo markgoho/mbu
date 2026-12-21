@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req9/"
 next_title: "What You Learned About Family"
 ---
 
-{{< drg/requirement number="8" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers three big changes that transformed genealogy:
 

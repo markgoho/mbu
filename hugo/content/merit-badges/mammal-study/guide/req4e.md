@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4f/"
 next_title: "Mammal Book Report"
 ---
 
-{{< drg/requirement number="4e" >}}
-Visit a natural history museum. Report on how specimens are prepared and cataloged. Explain the purposes of museums.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 A natural history museum is more than a building full of displays. The exhibit hall is only the public face. Behind the scenes, many museums hold large research collections that scientists use to identify species, compare changes over time, and preserve records from places that may look very different today.
 

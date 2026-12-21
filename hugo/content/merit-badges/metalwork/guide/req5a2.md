@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5a3/"
 next_title: "Cutting, Bending & Joining"
 ---
 
-{{< drg/requirement number="5a2" >}}
-Create a sketch of two objects to make from sheet metal. Include each component's dimensions on your sketch, which need not be to scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a2" />}}
 
 Good sheet metal projects begin on paper. A sketch does not need to look like professional drafting, but it does need to communicate shape, size, and parts clearly enough that you and your counselor can understand how the object will be made.
 
