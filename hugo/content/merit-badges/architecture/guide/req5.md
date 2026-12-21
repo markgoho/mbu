@@ -9,9 +9,7 @@ next: "/merit-badges/architecture/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Find out about three career opportunities in architecture. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## Careers in Architecture
 

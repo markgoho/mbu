@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6/"
 next_title: "Engineering Activities"
 ---
 
-{{< drg/requirement number="5" >}}
-Use the systems engineering approach to design an original piece of patrol equipment, a toy or a useful device for the home, office or garage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A 13-year-old Scout was tired of losing tent stakes in the dark. So he designed a tent stake with a glow-in-the-dark head, a built-in pull loop for easy removal, and a wider foot plate to hold in sandy soil. He didn't just draw a picture — he defined the problem, listed his requirements, sketched three different designs, picked the best one, and built a prototype from a wooden dowel and some craft supplies. That is systems engineering in action.
 

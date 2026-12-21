@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6g/"
 next_title: "Building an Engineering Project"
 ---
 
-{{< drg/requirement number="6f" >}}
-Moving People. Find out the different ways people in your community get to work. Make a study of traffic flow (number of vehicles and relative speed) in both heavy and light traffic periods. Discuss with your counselor what might be improved to make it easier for people in your community to get where they need to go.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 Every morning, millions of people across the country are solving the same problem at the same time: how do I get from where I am to where I need to be? Transportation engineers design the roads, traffic signals, transit systems, sidewalks, and bike lanes that make this possible. When traffic flows smoothly, people barely notice. When it doesn't — gridlock, missed buses, dangerous intersections — the failure of engineering is painfully obvious.
 

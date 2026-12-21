@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c/"
 next_title: "Snowboarding"
 ---
 
-{{< drg/requirement number="7b11" >}}
-Demonstrate several methods of dealing with steep hills or difficult conditions. Include traverses and kick turns going uphill and downhill, sidesteps, and pole drag.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b11" />}}
 
 Nordic skis are designed for forward motion on moderate terrain, but ski tours frequently involve steep sections. These techniques allow you to navigate challenging slopes safely when your normal forward stride would send you sliding out of control.
 

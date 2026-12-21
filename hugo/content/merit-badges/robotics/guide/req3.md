@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4/"
 next_title: "From Idea to Finished Robot"
 ---
 
-{{< drg/requirement number="3" >}}
-General Knowledge. Discuss with your counselor three of the five major fields of robotics (human-robot interface, mobility, manipulation, programming, sensors) and their importance to robotics development. Discuss either the three fields as they relate to a single robot system OR talk about each field in general. Find pictures or at least one video to aid your discussion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Imagine a robot delivering medicine in a hospital. It has to move down hallways, detect people, carry a load, follow software instructions, and give humans a way to tell it where to go. That one machine already uses all five major fields of robotics. This requirement helps you understand those fields so you can talk about a robot as a complete system instead of just a pile of parts.
 

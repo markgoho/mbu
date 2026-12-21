@@ -9,13 +9,9 @@ next: "/merit-badges/fire-safety/guide/req5c/"
 next_title: "Candle Safety"
 ---
 
- {{< drg/requirement number="5a" >}}
-Describe how to prevent the frequent causes of home fires, including unattended cooking, electricity, smoking, clothes dryers, and rechargeable batteries.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5a" />}}
 
- {{< drg/requirement number="5b" >}}
-Describe how to prevent frequent causes of seasonal and holiday-related home fires, including fires related to home heating, holiday trees, candles, and fireworks.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5b" />}}
 
 The statistics are stark: Every 87 seconds, a home fire is reported in the United States. Most are preventable. This requirement is about understanding the specific hazards in your home and taking action.
 

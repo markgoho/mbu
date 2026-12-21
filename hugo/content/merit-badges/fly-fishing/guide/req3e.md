@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req4/"
 next_title: "Fly Types and Imitation"
 ---
 
-{{< drg/requirement number="3e" >}}
-Tie a fly onto the terminal end of the leader using an improved clinch knot.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 After all the rod rigging, backing knots, and leader connections, everything finally ends here: one small knot holding the fly you want the fish to eat. The **improved clinch knot** is one of the most common fishing knots because it is compact, reliable, and practical for tying flies and hooks.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req5/"
 next_title: "Write About Your Future"
 ---
 
-{{< drg/requirement number="4b" >}}
-Discuss your participation in a school project during the past semester where you were a part of a team. Tell about the positive contributions you made to the team and the project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Group projects can be frustrating, but they are also realistic. In school, work, and Scouting, you will often need to build something with other people who think, plan, and work differently than you do. This requirement asks you to look honestly at how you helped a team project move forward.
 

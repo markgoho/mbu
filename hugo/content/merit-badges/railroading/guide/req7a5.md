@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a6/"
 next_title: "Build and Run a Layout"
 ---
 
-{{< drg/requirement number="7a5" >}}
-Build one railroad structure (from scratch or using a kit), paint and weather the structure, mount it on your layout or diorama, and make the surrounding area on the diorama scenic.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a5" />}}
 
 This requirement combines building, painting, weathering, and scenic landscaping into one complete project. The result is a finished diorama — a small, self-contained scenic scene with a structure at its center.
 

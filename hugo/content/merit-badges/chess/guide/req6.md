@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req7/"
 next_title: "Play & Review Games"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain to your counselor how chess tournaments are run, including the Swiss system tournament format, the round robin tournament format, pairings for each round, time controls, touch move, scoring, and chess ratings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Understanding how tournaments work is essential whether you plan to enter one for [Req 7b](/merit-badges/chess/guide/req7/) or organize one for [Req 7c](/merit-badges/chess/guide/req7/). Let's break down each element.
 

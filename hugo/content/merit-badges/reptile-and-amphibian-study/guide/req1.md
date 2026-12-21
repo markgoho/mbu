@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req2/"
 next_title: "Species Around You"
 ---
 
-{{< drg/requirement number="1" >}}
-Describe the identifying characteristics of six species of reptiles and four species of amphibians found in the United States. For any four of these, make sketches from your own observations or take photographs. Show markings, color patterns, or other characteristics that are important in the identification of each of the four species. Discuss the habits and habitats of all 10 species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A green frog and a green snake may both be green, but they do not live the same way, move the same way, or show the same field marks. This requirement is about learning to notice the details that turn a quick sighting into a confident identification.
 

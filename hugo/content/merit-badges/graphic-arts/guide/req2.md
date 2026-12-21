@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req3/"
 next_title: "Design Choices and Production Planning"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the differences between continuous tone, line, and halftone artwork. Describe how digital images can be created and/or stored in a computer.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A photograph of your troop at camp, a black-and-white logo, and a comic-style dot pattern may all end up on the same printed page, but they are not built the same way. Printers need to know what kind of artwork they are handling because each type behaves differently when ink hits paper. This requirement is about learning how images are translated from art into printable information.
 

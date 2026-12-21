@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req4/"
 next_title: "Mime & Pantomime"
 ---
 
-{{< drg/requirement number="3j" >}}
-Serve as musical director for a musical theater production.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3j" />}}
 
 The musical director is the person responsible for everything the audience hears musically in a production — from the opening overture to the final curtain call. They teach the cast their songs, lead the orchestra or band, and ensure the music and the dramatic action work together seamlessly. If you play an instrument, sing, or have a strong ear for music, this role lets you combine your musical skills with the excitement of live theater.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8a/"
 next_title: "Compost Bin Project"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following and record weekly observations. Discuss the results of your project with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 For this requirement, you choose **exactly one** project. Each option teaches gardening in a different way. Some focus on soil building, some on growing systems, and some on pollinators or water features. Read the options as project paths, not just as a list.
 

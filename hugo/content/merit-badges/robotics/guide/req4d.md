@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4d1/"
 next_title: "Write the Code"
 ---
 
-{{< drg/requirement number="4d" >}}
-Discuss with your counselor the programming options available for your robot. Then do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 You must choose exactly one option from this requirement.
 

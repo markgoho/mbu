@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req7b/"
 next_title: "Mining the Oceans"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explore the anticipated benefits of interplanetary mining. Learn how NASA and private investors may search for, extract, and process minerals in outer space, and the primary reasons for mining the moon, other planets, or near- Earth asteroids. Find out how exploration and mineral processing in space differ from exploration on Earth. Share what you have learned with your counselor, and discuss the difficulties encountered in exploring, collecting, and analyzing surface or near-surface samples in space.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Space mining sounds like science fiction, but the ideas behind it are very practical. Launching every ounce of fuel, water, oxygen, shielding, and construction material from Earth is expensive. If future explorers can use resources already on the Moon, Mars, or asteroids, missions could travel farther and stay longer.
 

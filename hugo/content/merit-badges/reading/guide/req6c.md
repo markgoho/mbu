@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6d/"
 next_title: "Run a Book Swap"
 ---
 
-{{< drg/requirement number="6c" >}}
-Read stories to younger children, in a group or individually.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Reading to younger children is active work. You are not just saying words out loud. You are helping them follow the story, stay engaged, and enjoy the experience. That means your voice, pace, and energy matter.
 

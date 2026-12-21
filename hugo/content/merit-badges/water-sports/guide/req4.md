@@ -10,9 +10,7 @@ next: "/merit-badges/water-sports/guide/req5/"
 next_title: "Starts, Wakes, and Falls"
 ---
 
-{{< drg/requirement number="4" >}}
-Show the following skier signals to the safety observer in the boat: skier safe, faster, slower, turns, back to dock, cut motor, skier in water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A rider behind the boat cannot tap the driver on the shoulder and ask for a slower speed. Once the engine is running, hand signals become the language that keeps everyone coordinated. This is why standard skier signals matter so much: they replace guesswork.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req8/"
 next_title: "Fishing Regulations"
 ---
 
-{{< drg/requirement number="7b" >}}
-Discuss the meaning and importance of catch and release. Describe how to properly release a fish safely to the water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Catch and release means returning a fish to the water after it is caught instead of keeping it. For many fly anglers, it is not just a rule. It is a conservation habit that helps protect fish populations, preserve quality fishing, and respect the resource.
 

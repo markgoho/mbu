@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="9" >}}
-Careers. Do ONE of the following.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 The final requirement asks you to look beyond the badge itself. Choose **one** of two paths: research a professional career in radio, or explore radio as a hobby or volunteer service.
 

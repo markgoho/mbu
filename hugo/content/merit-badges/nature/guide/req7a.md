@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req7b/"
 next_title: "Nature as a Lifelong Hobby"
 ---
 
-{{< drg/requirement number="7a" >}}
-Identify three career opportunities that would use skills and knowledge in Nature. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This requirement asks you to think like both a naturalist and a planner. Nature knowledge can lead to work in science, education, conservation, outdoor leadership, parks, land management, agriculture, environmental policy, and more.
 

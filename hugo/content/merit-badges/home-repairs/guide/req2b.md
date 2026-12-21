@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req2c/"
 next_title: "Exterior Caulking"
 ---
 
-{{< drg/requirement number="2b" >}}
-Weather strip a window or door.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 If you have ever felt cold air sneaking past a closed door in winter or warm outdoor air leaking in during summer, you have already met the problem weatherstripping solves. It is one of the simplest home repairs in this badge, but it can make a room quieter, more comfortable, and less expensive to heat or cool.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req7/"
 next_title: "Debating Labor Issues"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain the term globalization. Discuss with your counselor some effects of globalization on the workforce in the United States. Explain how this global workforce fits into the economic system of this country.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 ### A World Without Walls
 

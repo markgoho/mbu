@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req3d/"
 next_title: "Care & Storage"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain the purposes of three instruments used with astronomical telescopes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A telescope by itself is just a light-gathering tool. What makes it truly powerful is the instruments astronomers attach to it. These instruments analyze the light in ways that reveal far more than what you can see with your eye alone — the temperature of a star, the composition of a distant galaxy, or the speed at which an object is moving. Here are some of the most important instruments used in astronomy.
 

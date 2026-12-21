@@ -10,9 +10,7 @@ next: "/merit-badges/small-boat-sailing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-With your counselor, review sailing terminology and the points of sail. Discuss various types of sailboats in use today and explain their differences.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This final requirement ties the badge together. By now, you have worked through safety, boat parts, weather, wind, maneuvers, and seamanship. Here, you prove that you can speak the language of sailing and compare different kinds of boats in a way that shows real understanding.
 

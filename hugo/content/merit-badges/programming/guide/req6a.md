@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req6b/"
 next_title: "Build a Programming Hobby"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A programming career can mean far more than "someone who sits and types code all day." Some professionals build apps, some test software, some automate factories, some protect systems, and some analyze huge amounts of data. This requirement asks you to zoom in on one path and understand what the real work looks like.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req2/"
 next_title: "The Preamble"
 ---
 
-{{< drg/requirement number="1" >}}
-What is the Constitution of the United States? What does the Constitution do? What principles does it reflect? Why is it important to have a Constitution?
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 The Constitution of the United States is the supreme law of the land. Written in 1787 and ratified in 1788, it is the document that created the federal government, defined its powers, and set the rules for how the country operates. Every law passed by Congress, every decision made by the President, and every ruling handed down by the courts must follow the Constitution. If a law conflicts with it, that law can be struck down.
 

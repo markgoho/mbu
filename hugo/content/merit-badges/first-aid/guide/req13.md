@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req14/"
 next_title: "Teaching with EDGE"
 ---
 
-{{< drg/requirement number="13" >}}
-Miscellaneous Conditions. Describe the symptoms and signs of, show first aid for, and explain prevention of the following conditions:
-{{< /drg/requirement >}}
+{{< drg/requirement number="13" />}}
 
 This final medical conditions requirement covers five situations that don't fit neatly into the previous categories — but that Scouts commonly encounter at campouts, games, and in daily life:
 

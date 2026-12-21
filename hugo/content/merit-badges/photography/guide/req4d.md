@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5/"
 next_title: "Pick Three Subject Types"
 ---
 
-{{< drg/requirement number="4d" >}}
-Photograph one subject with two different compositional techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Composition is the photographer's way of saying, "Look here first." Two photos of the same subject can feel completely different depending on how you arrange the frame.
 

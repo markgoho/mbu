@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-community/guide/req3/"
 next_title: "Attending a Government Meeting"
 ---
 
-{{< drg/requirement number="2b" >}}
-Chart the organization of your local or state government. Show the top offices and tell whether they are elected or appointed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ## How Is Your Government Organized?
 

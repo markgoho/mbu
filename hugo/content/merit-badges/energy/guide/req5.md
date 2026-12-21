@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req6/"
 next_title: "Energy by the Numbers"
 ---
 
-{{< drg/requirement number="5" >}}
-In a notebook, identify and describe five examples of energy waste in your school or community. Suggest in each case possible ways to reduce this waste. Describe the idea of trade-offs in energy use. In your response, do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement asks you to become an observer. Waste is often hiding in plain sight: lights on in empty rooms, doors propped open while heat or air conditioning escapes, engines idling, old equipment running longer than needed, or buildings heated and cooled at the same time.
 
@@ -20,9 +18,7 @@ Your job is not to shame people. Your job is to notice patterns, suggest realist
 
 ## Requirement 5a: Explain how your changes would help
 
-{{< drg/requirement number="5a" >}}
-Explain how the changes you suggest would lower costs, reduce pollution, or otherwise improve your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Every strong suggestion should connect to a clear benefit. If classroom lights are left on all evening, turning them off lowers electricity use and saves money. If school buses or family pickup lines sit idling for long stretches, reducing idling can save fuel and reduce air pollution near where students walk. If an old refrigerator in a concession stand runs inefficiently, replacing it may cut both cost and wasted energy.
 
@@ -45,9 +41,7 @@ Community improvements can also make spaces more comfortable and reliable. Bette
 
 ## Requirement 5b: Explain habits, convenience, and resistance
 
-{{< drg/requirement number="5b" >}}
-Explain what changes to routines, habits, or convenience are necessary to reduce energy waste. Tell why people might resist the changes you suggest.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This is where energy gets interesting. Most waste does not continue because people love wasting energy. It continues because routines are easy and change can feel annoying, slow, expensive, or unfamiliar.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req3d/"
 next_title: "Taste, Texture & Smell"
 ---
 
-{{< drg/requirement number="3c" >}}
-Describe for your counselor how to manage your time when preparing a meal so components for each course are ready to serve at the correct time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 One of the hardest things about cooking is not the cooking itself — it is getting everything done at the same time. Cold mashed potatoes next to a perfectly cooked steak is not a great meal. Timing is what separates a good cook from a great one.
 

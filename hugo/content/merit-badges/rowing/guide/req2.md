@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req3/"
 next_title: "Life Jacket Choice and Fit"
 ---
 
-{{< drg/requirement number="2" >}}
-Before completing requirements 4, 5, 6, and 7, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A rower plans not to go in the water, but smart rowers prepare as if they might. That is why this requirement comes before your on-the-water skills. If a boat swamps, a launch goes wrong, or you have to help someone else, your swimming ability becomes part of the rescue.
 

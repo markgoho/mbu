@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req6b/"
 next_title: "Meeting Agenda Topics"
 ---
 
-{{< drg/requirement number="6a" >}}
-Discuss with your counselor how to plan and carry out a family meeting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Family meetings might sound formal — like something from a boardroom, not a living room. But a family meeting is simply a time when your family sits down together, on purpose, to talk about things that matter. No screens, no distractions — just real conversation.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5c/"
 next_title: "Founder"
 ---
 
-{{< drg/requirement number="5b3" >}}
-Make two objects out of 18- or 20-gauge sheet copper. Use patterns either provided by your counselor or made by you and approved by your counselor. Both objects must include a soldered joint. If you have prior silversmithing experience, you may substitute sterling silver, nickel silver, or lead-free pewter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b3" />}}
 
 This requirement brings the whole silversmith path together. You will shape, join, and finish two objects, and both must prove that you can make a clean soldered joint. That means careful fit-up, controlled heat, and good surface preparation.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="13" >}}
-Demonstrate ways to store rope, hardware, and other gear used for climbing, rappelling, and belaying.
-{{< /drg/requirement >}}
+{{< drg/requirement number="13" />}}
 
 The climbing day is done. Everyone is safe on the ground, shoes are off, and it is tempting to toss everything into the trunk and head home. But how you store your gear determines how long it lasts and whether it remains safe to use. A rope coiled wet in a hot trunk can develop hidden mildew damage. A carabiner thrown into a bucket with other metal hardware can develop gate-weakening micro-cracks. Gear storage is the final act of every climbing day — and it matters.
 

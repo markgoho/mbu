@@ -142,9 +142,7 @@ guide_nav:
         url: "/merit-badges/home-repairs/guide/extended-learning/"
 ---
 
-{{< drg/requirement number="3" >}}
-Under the supervision of your parent, guardian, or counselor, do THREE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement moves from outdoor maintenance to workshop and structure projects. You still choose exactly **three** options, but these jobs focus more on alignment, support, fastening, finish work, and how everyday objects hold together.
 

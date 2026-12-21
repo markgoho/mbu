@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req5/"
 next_title: "Hike Reports"
 ---
 
-{{< drg/requirement number="4" >}}
-Take four 10-mile hikes and one 20-mile hike, each on a different day, and each of continuous miles. Prepare a written hike plan before each hike and share it with your counselor or a designee for approval before starting the hike. Include map routes, a clothing and equipment list, and a list of items for a trail lunch. You may stop for as many short rest periods as needed, as well as one meal, during each hike, but not for an extended period such as overnight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is it—the heart of the Hiking merit badge! After all your conditioning in Requirement 3, you are finally ready to "hit the trail" for the big miles. These five hikes are where your preparation meets the pavement (or the dirt, more likely).
 

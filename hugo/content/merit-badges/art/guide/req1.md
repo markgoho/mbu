@@ -9,17 +9,11 @@ next: "/merit-badges/art/guide/req2/"
 next_title: "Elements of Art"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
-{{< drg/requirement number="1a" >}}
-What art is and what some of the different forms of art are
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
-{{< drg/requirement number="1b" >}}
-The importance of art to humankind
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 {{< drg/requirement number="1c" >}}
 What art means to you and how art can make you feel.

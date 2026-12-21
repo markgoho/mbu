@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c-11/"
 next_title: "Lunge Turn"
 ---
 
-{{< drg/requirement number="2c10" >}}
-Skate backward for at least 40 feet in a series of linked, backward swizzles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c10" />}}
 
 The backward swizzle uses the same outward-and-inward arc motion as the forward swizzle, but propels you in the opposite direction. You need to chain them together for at least 40 feet — no pausing between cycles.
 

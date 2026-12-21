@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req5/"
 next_title: "Public Meeting Report"
 ---
 
-{{< drg/requirement number="4" >}}
-Interview someone you know fairly well, like, or respect because of his or her position, talent, career, or life experiences. Listen actively to learn as much as you can about the person. Then prepare and deliver to your counselor an introduction of the person as though this person were to be a guest speaker, and include reasons why the audience would want to hear this person speak. Show how you would call to invite this person to speak.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement combines several communication skills into one powerful exercise: interviewing, active listening, writing, and public speaking. You will interview someone interesting, craft a compelling introduction, and even demonstrate a professional phone call. Let's break it down step by step.
 

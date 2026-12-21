@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Not every interest has to become a job to matter. Sometimes the best outcome is a hobby that keeps you active, observant, responsible, and connected to a community. This requirement asks you to imagine what life with pets could look like as an ongoing positive part of who you are.
 

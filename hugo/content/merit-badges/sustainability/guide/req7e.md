@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req7f/"
 next_title: "Climate Change"
 ---
 
-{{< drg/requirement number="7e" >}}
-Explain the term species (plant or animal) decline. Share the human activities that contribute to species decline, what can be done to help reverse the decline, and its impact on a sustainable environment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 ## What Is Species Decline?
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b-10/"
 next_title: "Shuttle Skate"
 ---
 
-{{< drg/requirement number="2b9" >}}
-Skate backward in a slalom pattern for at least 15 feet on two skates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b9" />}}
 
 The backward slalom combines backward propulsion (from Req 2b7) with the directional control of a slalom (from Req 2b8). You need to weave backward through a cone pattern for at least 15 feet on two skates.
 

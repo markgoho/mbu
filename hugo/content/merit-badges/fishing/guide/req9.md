@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req10/"
 next_title: "Cleaning and Cooking Your Catch"
 ---
 
-{{< drg/requirement number="9" >}}
-Catch one fish and identify it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement sounds simple, but it combines almost everything you have learned so far. To catch one fish and identify it, you need safe habits, suitable gear, good knot tying, a smart bait or lure choice, patience, and enough observation skill to know what you actually caught.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req3c/"
 next_title: "Events for Collectors"
 ---
 
-{{< drg/requirement number="3b" >}}
-Explain how best to display your collection, keeping in mind preserving as discussed above.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A collection hidden in boxes is like a library with locked doors — it has value, but nobody gets to appreciate it. A good display shows off your best pieces while keeping them safe. The trick is balancing visibility with the preservation principles you learned in [Req 3a](/merit-badges/collections/guide/req3a/).
 

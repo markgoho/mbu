@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req4/"
 next_title: "Water Pollution"
 ---
 
-{{< drg/requirement number="3" >}}
-Air Pollution. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 **Choose one of the three options below.** Each option explores a different angle of air pollution. Read through all three, pick the one that interests you most, and dive in.
 
@@ -19,9 +17,7 @@ Air Pollution. Do ONE of the following and discuss with your counselor:
 
 ## Option A: Particulate Matter
 
-{{< drg/requirement number="3a" >}}
-Learn what Particulate Matter (PM) is, how PM gets into the air, what the harmful effects of PM are, and what is being done to reduce PM in the air. Then, perform an experiment to test for particulates that contribute to air pollution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 ### What Is Particulate Matter?
 
@@ -67,9 +63,7 @@ For a stronger experiment, place cards at different heights (ground level, waist
 
 ## Option B: Air Pollution and Transportation
 
-{{< drg/requirement number="3b" >}}
-Discuss how air pollution and transportation affect each other by giving at least three examples. Then, compare two modes of transportation (e.g., gasoline-powered v. electric vehicles, gasoline-powered car v. bicycle, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ### The Connection Between Transportation and Air Pollution
 
@@ -104,9 +98,7 @@ A fully loaded city bus can replace 40 to 60 individual cars on the road. Public
 
 ## Option C: The Clean Air Act
 
-{{< drg/requirement number="3c" >}}
-Learn about the Clean Air Act. Make notes on when it was passed, its environmental goals, what progress has been made and what remains to be done to achieve the law's goals. Describe the impact, benefits, and costs of the law as well as what is required to implement and enforce the law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 ### What Is the Clean Air Act?
 

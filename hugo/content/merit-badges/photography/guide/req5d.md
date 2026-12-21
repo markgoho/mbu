@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5e/"
 next_title: "Notice the Outdoors"
 ---
 
-{{< drg/requirement number="5d" >}}
-Animal shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Animal photography teaches patience faster than almost any other kind of subject. Animals do not care about your timing, and they rarely hold still exactly where you want them.
 

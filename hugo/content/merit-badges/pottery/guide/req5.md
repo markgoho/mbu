@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req6/"
 next_title: "The U.S. Ceramic Industry"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following: Each piece is to be painted, glazed, or otherwise decorated by you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is where pottery becomes real. You are not just talking about clay anymore. You are shaping it in several different ways, finishing the surface yourself, and learning what happens before a piece is ready for the kiln.
 

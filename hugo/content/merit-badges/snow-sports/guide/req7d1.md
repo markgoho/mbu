@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d2/"
 next_title: "Choosing the Right Size"
 ---
 
-{{< drg/requirement number="7d1" >}}
-Name the parts of a snowshoe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d1" />}}
 
 Modern snowshoes are built from aluminum frames or molded plastic decks with a binding system in the center. Knowing the names of the parts helps you understand how snowshoes work and how to discuss maintenance and selection intelligently.
 

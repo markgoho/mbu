@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8c4" >}}
-Compare your medium-wave broadcast station logs and explain why some distant stations are heard at your location only during the night.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c4" />}}
 
 ## The Science of Nighttime AM
 

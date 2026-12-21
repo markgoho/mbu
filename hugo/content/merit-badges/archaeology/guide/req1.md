@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req2/"
 next_title: "The Archaeological Process"
 ---
 
-{{< drg/requirement number="1" >}}
-Tell what archaeology is and explain to your counselor how it differs or relates to other fields of study such as anthropology, geology, paleontology, and history. Explain how archaeology is different than artifact collecting or treasure hunting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Archaeology is the study of past human life and cultures through physical evidence — the things people made, used, and left behind. Archaeologists dig up objects like pottery, tools, bones, and building foundations, but they are not just collecting cool stuff. They are piecing together the story of how people lived, what they believed, and how their world changed over time.
 

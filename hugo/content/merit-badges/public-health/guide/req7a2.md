@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req7b/"
 next_title: "How Agencies Protect Communities"
 ---
 
-{{< drg/requirement number="7a2" >}}
-Familiarize yourself with your city, county, state, or a federal health agency's website.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a2" />}}
 
 A good health agency website is a public health tool. It tells people what risks are current, what services are available, where to get help, and how to prepare. When you explore the site, do not skim randomly. Hunt for evidence of what the agency actually does.
 

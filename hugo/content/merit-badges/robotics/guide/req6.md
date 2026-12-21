@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req6a/"
 next_title: "Attend and Observe"
 ---
 
-{{< drg/requirement number="6" >}}
-Competitions. Do ONE of the following.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option from this requirement.
 

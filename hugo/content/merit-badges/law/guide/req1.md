@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req2/"
 next_title: "Landmarks in Legal History"
 ---
 
-{{< drg/requirement number="1" >}}
-Define law. Tell some of its sources. Describe the functions it serves.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## What Is Law?
 

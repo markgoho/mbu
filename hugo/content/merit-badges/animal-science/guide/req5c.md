@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6/"
 next_title: "Choose Your Specialty"
 ---
 
-{{< drg/requirement number="5c" >}}
-List two modern technologies used in the production of horses, dairy cattle, beef cattle, sheep, hogs, poultry, or goats, and tell what the advantages are of using the technology.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Technology is changing animal agriculture at an incredible pace. From the genetics lab to the barn, modern tools help producers raise healthier animals, make smarter decisions, and use resources more efficiently. You need to identify two technologies — here is a look at some of the most important ones to choose from.
 

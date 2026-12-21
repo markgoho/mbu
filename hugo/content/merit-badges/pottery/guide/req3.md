@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req4/"
 next_title: "Pottery Vocabulary"
 ---
 
-{{< drg/requirement number="3" >}}
-Make two drawings of pottery forms, each on an 8&frac12;-by-11-inch sheet of paper. One must be a historical pottery style. The other must be of your own design.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Before clay ever touches a wheel or table, a potter often starts with a drawing. Sketching helps you think about proportion, balance, handles, rims, feet, and decoration before you commit to a form that might take hours to build.
 

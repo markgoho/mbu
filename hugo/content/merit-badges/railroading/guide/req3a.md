@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req3b/"
 next_title: "Rail Jobs That Interest You"
 ---
 
-{{< drg/requirement number="3a" >}}
-Name four departments of a railroad company. Describe what each department does.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A Class I freight railroad is one of the most complex businesses in America — it operates across thousands of miles, employs tens of thousands of people, and manages billions of dollars in assets. Like any large company, it is divided into departments, each responsible for a piece of the whole operation.
 

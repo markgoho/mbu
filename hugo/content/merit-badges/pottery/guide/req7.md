@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req7a/"
 next_title: "Visit a Kiln Yard"
 ---
 
-{{< drg/requirement number="7" >}}
-With your parent or guardian's permission and your counselor's approval, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly **one** option for this requirement. The best choice is the one you can actually complete well, with good notes and a thoughtful conversation afterward.
 

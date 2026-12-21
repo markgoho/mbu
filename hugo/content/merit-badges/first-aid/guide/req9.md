@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req10/"
 next_title: "Patient Transport"
 ---
 
-{{< drg/requirement number="9" >}}
-Head and Spine Injuries. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 The spine is the most unforgiving structure in the human body. A fractured vertebra that hasn't yet injured the spinal cord can become permanently paralytic with a single wrong movement. That's why head and spine injuries demand a different approach from every other injury in this badge — your default is to treat every unconscious trauma patient as if they have a spinal injury until proven otherwise.
 

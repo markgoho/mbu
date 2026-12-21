@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req2/"
 next_title: "Know Your Pet Well"
 ---
 
-{{< drg/requirement number="1" >}}
-Present evidence that you have cared for a pet for four months. Get approval before you start. Note: Work done for other merit badges cannot be used for this requirement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A pet does not care whether you *meant* to feed it, clean its habitat, refill its water, or notice a health problem. It needs those things done every day. This requirement is really about proving that you can be dependable over time, not just enthusiastic for a weekend.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3f/"
 next_title: "Make Fabric Resist Water"
 ---
 
-{{< drg/requirement number="3e" >}}
-Make two natural dyes and use them to dye a garment or a piece of fabric.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 Dyeing lets you see fabric finishing in action. The color of a textile is not just decoration. It affects how a finished item looks, feels, and sometimes even how you care for it. Natural dyeing is especially interesting because the color often comes from plants, food scraps, bark, or other materials that release pigment into water.
 

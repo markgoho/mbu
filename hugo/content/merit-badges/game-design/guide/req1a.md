@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req1b/"
 next_title: "Why People Play"
 ---
 
-{{< drg/requirement number="1a" >}}
-Analyze four games you have played, each from a different medium. Identify the medium, player format, objectives, rules, resources, and theme (if relevant). Discuss with your counselor the play experience, what you enjoy in each game, and what you dislike. Make a chart to compare and contrast the games.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A fast phone game, a sport on a field, a card game at a table, and a story-heavy video game may feel completely different, but they all answer the same basic design questions. Who is playing? What are they trying to do? What rules guide them? What tools or materials do they need?
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b-11/"
 next_title: "Spins or Hop-Skip-Jump"
 ---
 
-{{< drg/requirement number="2b10" >}}
-Shuttle skate once around the rink, bending twice along the way, without stopping.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b10" />}}
 
 A shuttle skate is a continuous circuit around the rink that includes two intentional bends — meaning you crouch down low (bending at the knees and hips) at two designated points during the lap without stopping your forward momentum. This tests your ability to stay low, maintain balance, and change body position while in motion.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8c/"
 next_title: "Lead a Training Group"
 ---
 
-{{< drg/requirement number="8b" >}}
-Research an Olympic, Paralympic, or professional triathlete (past or current). Share information on their background in the sport and what inspires you most about this individual.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A good athlete profile is more than a list of medals. Look at how the person entered the sport, what obstacles they faced, what strengths defined them, and what lessons a Scout could learn from their story.
 

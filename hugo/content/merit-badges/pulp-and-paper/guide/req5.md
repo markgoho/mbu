@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req6/"
 next_title: "Paper Products Around You"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain what coated paper is and why it is coated. Describe the major uses for different kinds of coated papers. Describe one other way that paper is changed by chemical or mechanical means to make new uses possible.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Some paper is meant to absorb ink quickly. Some is meant to resist grease. Some needs to look bright and glossy under store lights. Coated and specialty papers exist because plain paper cannot do every job equally well. This requirement is about how manufacturers tune the surface and structure of paper to match a purpose.
 

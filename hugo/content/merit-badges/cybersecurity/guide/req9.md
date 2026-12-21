@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Cybersecurity has a massive workforce shortage — there are hundreds of thousands of unfilled cybersecurity jobs in the United States alone. This means opportunity for you. Whether you choose Option A or B, you will discover that cybersecurity careers are diverse, well-paying, and in extremely high demand.
 
@@ -19,9 +17,7 @@ Cybersecurity has a massive workforce shortage — there are hundreds of thousan
 
 ### Option A: Research a Career
 
-{{< drg/requirement number="9a" >}}
-Identify three career opportunities that would use skills and knowledge in cybersecurity. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Here are cybersecurity career paths to consider. Choose three that interest you, then deep-dive into one.
 
@@ -73,9 +69,7 @@ When researching your chosen career, cover these areas:
 
 ### Option B: Visit a Cybersecurity Organization
 
-{{< drg/requirement number="9b" >}}
-Visit a business or organization that does work in cybersecurity. Find out about different work roles, what they do, and how they acquired their knowledge through college degrees or certifications. Share what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 If you choose this option, look for organizations in your area:
 - **Technology companies** with security teams

@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req3/"
 next_title: "Waves, Breakers & Rip Currents"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the following terms: salinity, temperature, and density. Describe how these important properties of seawater are measured by an oceanographer. Discuss the circulation and currents of the ocean. Describe the effects of the oceans on weather and climate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A glass of ocean water may look simple, but it holds clues about heat, salt, motion, and weather. This requirement is about the basic properties that help oceanographers explain why some water sinks, some rises, and some travels across whole ocean basins.
 

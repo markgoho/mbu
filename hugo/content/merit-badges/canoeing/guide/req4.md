@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req5a/"
 next_title: "Life Jacket Selection"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers two topics about your paddle:
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req6/"
 next_title: "Responsibility, SMART Style & Avalanche"
 ---
 
-{{< drg/requirement number="5" >}}
-Present yourself properly clothed and equipped for the option you choose in requirement 7. Discuss how the clothing you have chosen will help keep you warm and protected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 For this requirement you need to show up dressed and geared for your chosen snow sport, then explain to your counselor *why* each layer and piece of equipment you are wearing keeps you safe and warm. This is a "show and tell" — come ready to present.
 

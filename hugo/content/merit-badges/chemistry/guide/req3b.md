@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req4/"
 next_title: "Camping Chemistry"
 ---
 
-{{< drg/requirement number="3b" >}}
-Prepare and use red cabbage indicator to measure the pH of five common household liquids, including water. Discuss your observations with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Red cabbage might not look like a chemistry tool, but it contains a natural pigment that changes color depending on whether a solution is acidic, neutral, or basic. In this experiment, you will make your own **pH indicator** and use it to test common household liquids.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req7a/"
 next_title: "Ground Rescue Signals"
 ---
 
-{{< drg/requirement number="6" >}}
-Fire Building. Using three different methods (other than matches), build and light three fires.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Fire is ancient technology, but it's one of the most important survival skills. In the wilderness, fire provides warmth, purifies water, signals rescuers, and boosts morale. The challenge: you won't always have matches. This requirement teaches you three reliable methods to build fire without them.
 

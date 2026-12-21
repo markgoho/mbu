@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req3/"
 next_title: "Know Your Camera"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain how the following elements and terms can affect the quality of a picture:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is the heart of photography. If you understand how light, exposure, focus, composition, and timing work together, you can stop hoping for a good picture and start building one on purpose.
 

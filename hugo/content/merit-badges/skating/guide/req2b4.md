@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b5/"
 next_title: "One-Foot Glide"
 ---
 
-{{< drg/requirement number="2b4" >}}
-Skate forward with smooth, linked strokes on two feet for at least 100 feet in both directions around the rink and demonstrate proper techniques for stopping.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b4" />}}
 
 This is your first performance requirement for Option B. You need to demonstrate:
 1. Smooth, linked forward strokes for at least 100 feet going around the rink in both the normal direction and the reverse direction.

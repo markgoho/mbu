@@ -1,0 +1,24 @@
+{{- /* drg/requirement-source.html -- mbu override of the uni-theme hook.
+
+  Resolves a drg/requirement shortcode's text from the badge's
+  requirement data when the shortcode has no .Inner, so Scout guides
+  quote the synced text and never keep a copy (#392). The badge is the
+  guide section's parent (else the page's parent), via
+  drg/badge-requirements.html. The path is req_path when given; else it comes
+  from number, but only when number is plain digit runs each followed by
+  at most one letter ("1a2" -> "1.a.2"). Other numbers ("6bii", "6b.2")
+  need req_path.
+
+  Params (dict): page, number, req_path. Returns: the text, or "".
+*/ -}}
+{{- $path := .req_path -}}
+{{- if and (not $path) (findRE `^([0-9]+[a-z]?)+$` (lower .number)) -}}
+  {{- $path = delimit (findRE `[0-9]+|[a-z]` (lower .number)) "." -}}
+{{- end -}}
+{{- $text := "" -}}
+{{- with $path -}}
+  {{- with partial "drg/badge-requirements.html" $.page -}}
+    {{- $text = partial "drg/find-requirement-text.html" (dict "requirements" . "path" $path) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $text -}}

@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4a/"
 next_title: "Birds in the Field"
 ---
 
-{{< drg/requirement number="4" >}}
-Do all the requirements in FIVE of the following fields:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers eight different field-study paths, but you complete exactly five of them. Your goal is not to rush through the easiest choices. Pick five that fit your location, season, and access to habitats so you can make careful observations.
 

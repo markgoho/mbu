@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-With a companion, using a properly equipped canoe to demonstrate the following tandem maneuvers while paddling in unison on opposite sides and without changing sides. Each paddler must demonstrate these maneuvers in both the bow and stern and on both sides of the canoe while maintaining trim and balance of the canoe:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement covers eight tandem maneuvers that put everything you have learned together. You and your partner will demonstrate these while paddling on opposite sides without switching, from both bow and stern positions. These are the strokes that make a canoe do exactly what you want it to do.
 

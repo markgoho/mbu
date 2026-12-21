@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req8/"
 next_title: "Suppression Tools & Equipment"
 ---
 
-{{< drg/requirement number="7b" >}}
-Draw a diagram of the Incident Command System. Alone or with your team, explain the responsibilities of the Command and General Staff positions on a wildfire incident.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A large wildfire can draw 3,000 people from a hundred different agencies, states, and private contractors, most of whom have never met. They arrive over a few days, feed and house themselves in a tent city in a hayfield, coordinate a dozen aircraft, spend a million dollars a day, and go home. Nobody planned that specific organization in advance.
 

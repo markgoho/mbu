@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req9/"
 next_title: "Tandem Maneuvers"
 ---
 
-{{< drg/requirement number="8f" >}}
-Using a rescue (throw) bag from shore, lay the line within 3 feet of a conscious swimmer 30 feet away. Show how to repack the bag when done.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8f" />}}
 
 A throw bag is one of the simplest and most effective rescue tools in paddlesports. It is a nylon bag filled with coiled rope. You hold the free end, throw the bag to a swimmer, and the rope pays out in flight. When it works — and with practice, it works reliably — you can get a line to a swimmer 30 feet or more away in seconds.
 

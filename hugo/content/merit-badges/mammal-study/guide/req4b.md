@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4c/"
 next_title: "Game Mammal Life History"
 ---
 
-{{< drg/requirement number="4b" >}}
-Take good pictures of two kinds of mammals in the wild. Record the date(s), time of day, weather conditions, approximate distance from the animal, habitat conditions, and any other factors you feel may have influenced the animal's activity and behavior.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A good wildlife photograph is more than proof that you saw something. For this requirement, the picture is only half the job. The other half is documenting the conditions that may explain what the mammal was doing.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7f/"
 next_title: "Build a Stamp Display"
 ---
 
-{{< drg/requirement number="7e" >}}
-Describe the steps taken to produce a stamp. Include the methods of printing, types of paper, perforation styles, and how they are gummed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 This option is a production story. It asks you to explain how a stamp goes from idea to finished postal product.
 

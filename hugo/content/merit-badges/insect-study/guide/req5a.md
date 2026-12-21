@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req5b/"
 next_title: "Pick Your Colony Project"
 ---
 
-{{< drg/requirement number="5a" >}}
-Tell things that make social insects different from solitary insects.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A praying mantis, tiger beetle, or many kinds of wasps live mostly on their own. An ant colony or honey bee hive works in a completely different way. That difference is the heart of this requirement.
 

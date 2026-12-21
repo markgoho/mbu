@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req6/"
 next_title: "Hands-On Digital Projects"
 ---
 
-{{< drg/requirement number="5c" >}}
-Use a web browser to connect to an HTTPS (secure) website (with your parent or guardian's permission). Explain to your counselor how to tell whether the site's security certificate can be trusted, and what it means to use this kind of connection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Every time you log into a website, check your grades, or buy something online, you are trusting that nobody in between — no hacker at the coffee shop, no rogue network operator — can read what you are sending. That trust rests on a system called **HTTPS** and the security certificates that power it.
 

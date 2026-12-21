@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c6/"
 next_title: "Waxing a Snowboard"
 ---
 
-{{< drg/requirement number="7c5" >}}
-Demonstrate how to ride one kind of lift and explain how to ride two others.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c5" />}}
 
 Riding a chairlift on a snowboard is different from skiing because you need to ride with your rear foot **unstrapped** — snowboard bindings do not allow you to skate or walk normally with both feet locked in. You skate to the lift with your front foot strapped in and your rear foot free.
 

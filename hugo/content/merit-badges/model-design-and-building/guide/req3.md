@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4/"
 next_title: "Pick Your Model Path"
 ---
 
-{{< drg/requirement number="3" >}}
-Planning Your Project. With your counselor's advice, select a subject from requirement 4 for your model project. (You must not use a pre-made kit; your project must be your original design.) Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This parent requirement matters because it turns your build from a cool idea into a workable plan. Before you start cutting material or opening software, decide what you are making, why it interests you, what scale it will use, and which tools you actually have access to. A strong plan saves material, prevents frustration, and makes your counselor conversation much more productive.
 
@@ -29,9 +27,7 @@ The best first project is not the fanciest one. Pick an idea that is interesting
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Prepare the necessary plans to the proper scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A scale drawing is the bridge between your idea and your build. It tells you how big each part should be and how those parts relate to each other. Without a scale plan, modelmaking turns into guessing.
 
@@ -49,9 +45,7 @@ Use clear dimensions even if your drawing is not perfect art. Straight lines, la
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Make a list of materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A materials list should do more than name what you hope to use. It should explain what each material is for and how much you need. That keeps you from buying too much, forgetting a critical piece, or choosing a material that does not match the job.
 
@@ -68,9 +62,7 @@ Think about finish materials too. Paint, primer, glue, sandpaper, and labels are
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Create a list of the required tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Your tool list should match your design honestly. If your project needs a drill, clamps, hobby knife, square, cutting mat, sanding block, and paintbrushes, list them. If it needs a computer, CAD software, 3D printer, calipers, or a laser cutter supervised by an adult, list those too.
 
@@ -88,9 +80,7 @@ If the third group is long, simplify the project.
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-This model should be your own original work. Tell why you selected this subject.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Your counselor wants to hear your reason, not the "right" answer. Maybe you chose a house model because you like architecture. Maybe you chose a structural corner because you want to understand how buildings really stand up. Maybe a fantasy spacecraft gives you room to be inventive.
 
@@ -109,9 +99,7 @@ Professional designers often pitch several ideas before choosing one to develop.
 
 ## Requirement 3e
 
-{{< drg/requirement number="3e" >}}
-Discuss with your counselor if you plan to integrate computer design tools to complete your project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 You do not have to use computer tools for every project, but you should think seriously about where they help. Digital tools are great for repeated parts, precise dimensions, and trying out changes without wasting material. Hand methods are great for quick sketching, direct problem solving, and working with simple materials on a bench.
 

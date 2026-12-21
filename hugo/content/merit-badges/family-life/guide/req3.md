@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req4/"
 next_title: "Individual Home Project"
 ---
 
-{{< drg/requirement number="3" >}}
-Prepare a list of your regular home duties or chores (at least five) and do them for 90 days. Keep a record of how often you do each of them. Discuss with your counselor the effect your chores had on your family.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is the longest one in the badge — not because it's the hardest, but because it takes 90 days of consistent effort. That's about three months of showing up, doing the work, and proving that you can be counted on. By the end, you'll have built habits that serve you for the rest of your life.
 

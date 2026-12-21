@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5b/"
 next_title: "Organizing & Showing Groups"
 ---
 
-{{< drg/requirement number="5a" >}}
-Discuss with your counselor at least 10 terms commonly used to describe your collection and be prepared to discuss the definition of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Every hobby has its own language. When stamp collectors say "FDC," coin collectors say "toning," and card collectors say "centering," they are using vocabulary that would confuse an outsider. Learning these terms is like getting a key to a locked room — suddenly conversations, listings, and reference guides make sense.
 

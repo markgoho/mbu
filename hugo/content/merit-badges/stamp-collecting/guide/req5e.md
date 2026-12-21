@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5f/"
 next_title: "Safe Storage Sleeves"
 ---
 
-{{< drg/requirement number="5e" >}}
-Perforation gauge
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 A perforation gauge measures the number of perforation holes within a set distance. The merit badge pamphlet explains that collectors use it to tell apart stamps that may look alike but were issued with different perforation styles.
 

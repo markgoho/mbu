@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req2a/"
 next_title: "Financial Statements"
 ---
 
-{{< drg/requirement number="1e" >}}
-Discuss with your counselor how business impacts the local, national, and global economy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 ## Business and the Economy Are Connected
 

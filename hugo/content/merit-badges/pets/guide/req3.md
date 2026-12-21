@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req4/"
 next_title: "Show Time or Trick Time"
 ---
 
-{{< drg/requirement number="3" >}}
-Show that you have read a book or pamphlet, approved by your counselor, about your kind of pet. Discuss with your counselor what you have learned from what you read.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Pets are easy to love and surprisingly easy to misunderstand. A book or pamphlet approved by your counselor helps you move past guesses, family habits, and internet myths. This requirement is about learning from a source that is focused, organized, and worth trusting.
 

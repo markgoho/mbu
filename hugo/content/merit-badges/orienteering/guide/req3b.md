@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req4a/"
 next_title: "Terrain Features"
 ---
 
-{{< drg/requirement number="3b" >}}
-In the field, show how to take a compass bearing and follow it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Knowing what a compass is means nothing if you cannot use it to get from Point A to Point B through unmarked terrain. Taking a bearing — and then walking that bearing accurately — is the single most fundamental orienteering skill. Master this, and every other technique in this badge builds on top of it.
 

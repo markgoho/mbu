@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req7/"
 next_title: "Choosing Your Field Experience"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain the scope of the ceramic industry in the United States. Tell some things made other than craft pottery.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 If you only picture handmade mugs and art fair bowls, you are seeing just one corner of the ceramic world. In the United States, ceramics shows up in homes, schools, hospitals, vehicles, factories, and electronics. Pottery is the artistic doorway into a much bigger materials field.
 

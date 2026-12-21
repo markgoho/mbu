@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7b/"
 next_title: "Visit the Stamp World"
 ---
 
-{{< drg/requirement number="7a" >}}
-Design a stamp, cancellation, or cachet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This option lets you step into the role of designer. Instead of only studying what other people created, you decide what message your image should send and how it should fit the purpose of a stamp, cancellation, or cachet.
 

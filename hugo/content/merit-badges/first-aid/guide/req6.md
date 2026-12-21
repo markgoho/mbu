@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req7/"
 next_title: "CPR and AED"
 ---
 
-{{< drg/requirement number="6" >}}
-Loss of Consciousness. Describe the symptoms and signs of, show first aid for, and explain prevention of these conditions causing loss of consciousness:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 When someone loses consciousness, it's immediately alarming — and a whole range of different causes require different responses. This requirement covers seven causes of loss of consciousness:
 

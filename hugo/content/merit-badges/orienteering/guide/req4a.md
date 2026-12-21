@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req4b/"
 next_title: "Map Symbols"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explain how a topographic map shows terrain features. Point out and name five terrain features on a map and in the field.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A trail map tells you where the paths are. A topographic map tells you what the *land* looks like — every hill, valley, cliff, and saddle, all represented by brown contour lines on a flat sheet of paper. Learning to read those lines is like learning a new language, and once you are fluent, you can "see" the terrain from the map before you ever set foot on it.
 

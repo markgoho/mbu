@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req3/"
 next_title: "Pollinators at Work"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain photosynthesis and tell why this process is important. Tell at least five ways that humans depend on plants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Photosynthesis is the process that powers nearly all life on Earth. Understanding it is essential to every topic you will encounter in this badge — from growing crops to protecting wild ecosystems.
 

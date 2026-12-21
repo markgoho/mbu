@@ -9,9 +9,7 @@ next: "/merit-badges/public-speaking/guide/req3/"
 next_title: "Impromptu Speaking"
 ---
 
-{{< drg/requirement number="2" >}}
-Prepare a three- to five-minute talk on a topic of your choice that incorporates body language and visual aids.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 In Requirement 1, you introduced yourself using just your words. Now it is time to level up. This requirement asks you to add two powerful tools to your speaking toolkit: body language and visual aids. When you combine strong words with confident body language and clear visuals, your message becomes much harder to forget.
 

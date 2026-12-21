@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8d/"
 next_title: "Deep Water Canoe Rescue"
 ---
 
-{{< drg/requirement number="8c" >}}
-Swim, tow, or push a swamped canoe 50 feet to shallow water. In the shallow water, empty the swamped canoe and reenter it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 A swamped canoe — one that is full of water but still floating — is heavy and awkward, but it is not hopeless. You can move it to shallow water, drain it, and get back to paddling. This is a fundamental self-rescue skill that every canoeist needs.
 

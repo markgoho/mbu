@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6c1/"
 next_title: "Visit Two Sites"
 ---
 
-{{< drg/requirement number="8c6c" >}}
-Nested Plot
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6c" />}}
 
 A nested plot study compares vegetation at more than one scale. Instead of looking only at big trees or only at tiny ground plants, you study large, medium, and small plots inside one another.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req6a/"
 next_title: "Observe a Veterinary Facility"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly **one** option for this requirement. Both choices ask you to observe, take notes, and prepare a presentation, but the kind of veterinary work you will see is different.
 

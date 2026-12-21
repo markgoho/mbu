@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req3c/"
 next_title: "Positive Identification"
 ---
 
-{{< drg/requirement number="3b" >}}
-Name the two basic principles supporting the science of fingerprints and give a brief explanation of each principle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 The entire science of fingerprinting rests on two simple but powerful ideas. Every match made by law enforcement, every phone unlocked by biometric, every criminal caught through fingerprint evidence—all of it depends on these two principles. Let's learn them.
 

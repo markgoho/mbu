@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c6/"
 next_title: "One-Foot Glide"
 ---
 
-{{< drg/requirement number="2c5" >}}
-Skate forward with smooth, linked strokes on two feet for at least 100 feet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c5" />}}
 
 Your first performance skill in Option C: demonstrate controlled, efficient forward skating for at least 100 feet with smooth, linked strokes — meaning each stroke flows directly into the next without hesitation or shuffling.
 

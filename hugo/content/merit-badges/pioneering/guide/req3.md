@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req4/"
 next_title: "Rope for Real Loads"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This is where pioneering starts to feel real. You are taking the knots and lashings from [Req 2](/merit-badges/pioneering/guide/req2/) and turning them into camp gadgets people can actually use.
 
@@ -22,9 +20,7 @@ This is where pioneering starts to feel real. You are taking the knots and lashi
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Using square and tripod lashings from requirement 2(c), build a Tripod Wash Station (or with your counselor's permission, another camp gadget of your own design).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A tripod wash station is a great first build because it does real work in camp and clearly shows whether your lashings are doing their job. If the tripod spreads evenly and the hanging water or soap setup stays balanced, your build works. If it leans, twists, or slides, you get instant feedback.
 
@@ -57,9 +53,7 @@ The whipping videos below are also relevant here because wash stations get handl
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Using rolling hitches or roundturns with two half hitches, and round lashings from requirements 2(b) and 2(c), build a 15-foot Scout Stave Flagpole (or with your counselor's permission, another camp gadget of your own design).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A flagpole build teaches one of the most important ideas in pioneering: tall structures magnify small mistakes. A loose joint that barely matters on a wash station can become a major wobble on a 15-foot pole.
 
@@ -111,9 +105,7 @@ These knot videos are especially useful here because the flagpole option depends
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Using shear, square, and floor lashings, clove hitches on a bight, and rope tackles from requirements 2(b) and 2(c), build a Simple Camp Table (or with your counselor's permission, another camp gadget of your own design).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A camp table forces you to think in rectangles instead of triangles. That means alignment matters more. If one leg spreads too wide or one crosspiece sits too high, the whole tabletop can wobble.
 

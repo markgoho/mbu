@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/req6a/"
 next_title: "Explore a Sports Career"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option from this requirement. Both options ask you to think beyond your current season, but they point in different directions.
 

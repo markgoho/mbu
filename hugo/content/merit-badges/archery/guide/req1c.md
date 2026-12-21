@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req1d/"
 next_title: "Retrieving Arrows"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain the four whistle commands used on the range.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 ## Why Whistles?
 

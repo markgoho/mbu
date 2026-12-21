@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req7b/"
 next_title: "Event Reports"
 ---
 
-{{< drg/requirement number="7a" >}}
-Take part in three orienteering events. One of these must be a cross-country course. Note: While orienteering is primarily an individual sport, Scouting America Youth Protection procedures call for using the buddy system. Requirement 7(a) can be completed by pairs or groups of Scouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 All the map reading, compass work, and technique study you have done so far leads to this: getting out into the woods and putting your skills to the test on a real course. Three events. At least one cross-country. It is time to compete.
 

@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8e2" >}}
-Explain each of the following for using a FRS radio or GMRS walkie talkie:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e2" />}}
 
 This requirement has seven parts (a through g). Prepare to discuss all of them with your counselor.
 

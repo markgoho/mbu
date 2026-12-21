@@ -9,9 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req8/"
 next_title: "Recent Medical Breakthroughs"
 ---
 
-{{< drg/requirement number="7" >}}
-Describe the role of confidentiality between a patient and the health care provider. What is HIPAA?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 A patient will not always tell the truth if they do not feel safe. If someone thinks their medical information will be shared carelessly, they may hide symptoms, skip questions, or avoid getting help at all. That is why confidentiality is not just a courtesy in health care. It is part of good care.
 

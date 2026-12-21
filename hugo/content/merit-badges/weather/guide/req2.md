@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req3/"
 next_title: "Forecasts and Warnings"
 ---
 
-{{< drg/requirement number="2" >}}
-Name five dangerous weather-related conditions. Give the safety rules for each when outdoors and explain the difference between a severe weather watch and a warning. Discuss the safety rules with your family.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A beautiful day can turn dangerous fast. The goal of this requirement is not to memorize scary weather facts. It is to help you recognize hazards early, know the right outdoor response, and make sure your family has talked through what to do before a storm, flood, or temperature emergency ever starts.
 

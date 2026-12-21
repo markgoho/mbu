@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req1c/"
 next_title: "Safety Pictograms"
 ---
 
-{{< drg/requirement number="1b" >}}
-What types of personal protective equipment (PPE) are recommended for each, and why? How does the recommended PPE change with toxicity and route of exposure?
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Now that you know how to read a Safety Data Sheet, let's talk about the gear that stands between you and chemical hazards: **personal protective equipment**, or PPE. This is the clothing and equipment designed to protect your body from chemical splashes, fumes, dust, and heat.
 

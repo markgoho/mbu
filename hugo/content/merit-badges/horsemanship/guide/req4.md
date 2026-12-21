@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req5/"
 next_title: "Conformation, Lameness, and Unsoundness"
 ---
 
-{{< drg/requirement number="4" >}}
-Describe the symptoms of colic. Name and describe four other horse health problems.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A horse with colic may not look dramatic at first. It may paw, look at its side, or act restless. But colic can become life-threatening fast, which is why horse people take even mild signs seriously. This requirement is really about learning to notice when a horse's normal behavior has changed and knowing that early action matters.
 

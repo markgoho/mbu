@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8e/"
 next_title: "Volunteer at an Event"
 ---
 
-{{< drg/requirement number="8d" >}}
-Sign up for and participate in a sanctioned multisport event in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 A sanctioned event follows the rules and safety systems of an official governing body. That usually means clearer course support, better supervision, and stronger event standards than an informal race.
 

@@ -9,21 +9,13 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req4a/"
 next_title: "Declaration of Independence"
 ---
 
-{{< drg/requirement number="3" >}}
-List the three branches of the United States government. Explain:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
-{{< drg/requirement number="3a" >}}
-The function of each branch of government
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Why it is important to divide powers among different branches
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3c" >}}
-How each branch checks and balances the others
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 {{< drg/requirement number="3d" >}}
 How citizens can be involved in each branch of government.

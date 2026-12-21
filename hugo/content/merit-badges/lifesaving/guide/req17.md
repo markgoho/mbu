@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="17" >}}
-With your counselor, discuss causes, prevention, and treatment of other injuries or illnesses that could occur while swimming or boating, including hypothermia, dehydration, heat-related illnesses, muscle cramps, sunburn, stings, and hyperventilation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="17" />}}
 
 Water emergencies are not limited to drowning. Swimmers and boaters face a range of hazards — from the sun beating down overhead to the cold water below, from invisible jellyfish to the body's own reaction to overexertion. Understanding these conditions will make you a more complete rescuer and a safer Scout.
 

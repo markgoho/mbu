@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req1e/"
 next_title: "Scout Oath and Law"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain why it is important to be fit in all of these ways.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 You have explored four dimensions of fitness — physical, mental, emotional/social, and spiritual. Each one matters on its own, but the real power comes when they work together. Think of personal fitness as a table with four legs. If one leg is shorter than the others, the table wobbles. If one leg is missing entirely, the table falls over.
 

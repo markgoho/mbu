@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req3c/"
 next_title: "Programmable Devices"
 ---
 
-{{< drg/requirement number="3b" >}}
-Describe the difference between lossy and lossless data compression, and give an example where each might be used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A single three-minute song stored as raw digital audio takes up about 30 megabytes. An uncompressed photo from a modern camera can be 50 megabytes or more. If we stored everything at full size, your phone would run out of space after a handful of photos and songs. **Data compression** solves this problem by making files smaller — and there are two fundamentally different ways to do it.
 

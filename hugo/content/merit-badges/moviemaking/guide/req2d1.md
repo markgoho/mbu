@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2d2/"
 next_title: "Create a Short Feature"
 ---
 
-{{< drg/requirement number="2d1" >}}
-Film a court of honor and show it to an audience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d1" />}}
 
 A court of honor is one of the best event-filming challenges in Scouting because the important moments are real and usually cannot be repeated. You must be ready before the action starts. That means knowing where people will stand, when awards are presented, and what moments matter most to the audience.
 

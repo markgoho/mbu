@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req3b/"
 next_title: "Displaying Your Collection"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain the precautions you need to take to preserve your collection, including:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This requirement covers three essential preservation skills:
 

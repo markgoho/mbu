@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9b/"
 next_title: "Talk With a Forestry Official"
 ---
 
-{{< drg/requirement number="9a" >}}
-Develop a fire readiness plan for a wildland area with which you are familiar. The plan should include a map showing available resources, water supplies, natural and manmade barriers, and access. The plan should discuss fuel loads, available fire apparatus, structure protection needs, values at risk, medical and evacuation considerations and potential fire suppression tactics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 This is the closest thing in the badge to what a real fire planner does. Pick a place you know well — your Scout camp is the ideal choice — and answer the question a duty officer has to answer at 2 p.m. on a red flag day: *if a fire starts here, what happens next?*
 

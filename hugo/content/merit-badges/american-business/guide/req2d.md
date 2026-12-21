@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req3a/"
 next_title: "The Role of Profit"
 ---
 
-{{< drg/requirement number="2d" >}}
-Name five kinds of insurance useful to business. Describe their purposes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 ## Why Businesses Need Insurance
 

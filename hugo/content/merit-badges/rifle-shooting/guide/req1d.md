@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1e/"
 next_title: "Gun Laws in Your Community and State"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain the need for, types, and use of eye protection and hearing protection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Eye and hearing protection are not optional on any shooting range. They protect against two hazards that are permanent and irreversible: eye injury from debris and noise-induced hearing loss.
 

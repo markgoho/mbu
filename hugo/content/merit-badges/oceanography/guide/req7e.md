@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7f/"
 next_title: "Track Satellite Images"
 ---
 
-{{< drg/requirement number="7e" >}}
-Make a wave generator. Show reflection and refraction of waves. Show how groins, jetties, and breakwaters affect these patterns.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 This option lets you see wave behavior instead of just imagining it. A ripple tank or shallow wave tray can make reflection, refraction, and the effect of coastal structures visible in just a few minutes.
 

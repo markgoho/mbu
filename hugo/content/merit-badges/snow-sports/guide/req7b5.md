@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b6/"
 next_title: "One-Day Tour Gear"
 ---
 
-{{< drg/requirement number="7b5" >}}
-Discuss the differences between cross-country, backcountry/ski touring, ski mountaineering, and downhill/telemark skiing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b5" />}}
 
 Nordic skiing encompasses a wide range of disciplines that differ in terrain, equipment, technique, and objective. Here is a comparison of the four styles this requirement asks about.
 

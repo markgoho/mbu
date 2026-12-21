@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req2/"
 next_title: "Swimming Prerequisites"
 ---
 
-{{< drg/requirement number="1" >}}
-Before doing requirements 3 through 15, review with your counselor the principles of Safe Swim Defense.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Before you learn a single rescue technique, you need to understand the system that keeps everyone safe in the water. The BSA's **Safe Swim Defense** is a set of eight principles that apply to every aquatic activity in Scouting — from swimming at summer camp to canoeing on a lake. Think of it as the rulebook that prevents emergencies from happening in the first place.
 

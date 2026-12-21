@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req8/"
 next_title: "Career Exploration"
 ---
 
-{{< drg/requirement number="7" >}}
-Identify three government agencies that oversee or provide guidance on the use of chemicals for personal, pharmaceutical, commercial, or industrial use, and discuss the agencies' history and responsibilities with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Chemicals are everywhere — in your food, medicine, cleaning products, and the air you breathe. Without oversight, companies and individuals could use chemicals in ways that harm people and the environment. That is why the United States has several government agencies dedicated to chemical safety. Here are the three most important ones.
 

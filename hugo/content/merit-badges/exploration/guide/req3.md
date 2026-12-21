@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req4/"
 next_title: "Choose a Real-World Exploration Path"
 ---
 
-{{< drg/requirement number="3" >}}
-Importance of Exploration. Explain to your counselor why it is important to explore. Discuss the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to move from definitions and history to meaning. Exploration matters because it turns curiosity into understanding. On this page, you will look at three connected ideas:
 

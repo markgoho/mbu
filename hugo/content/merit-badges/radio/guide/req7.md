@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="7" >}}
-Cell Phones Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Your cell phone is the most sophisticated radio device most people will ever own. It contains multiple radio systems working simultaneously — cellular, Wi-Fi, Bluetooth, GPS, and NFC — all in a package that fits in your pocket. This requirement asks you to understand how cellular technology differs from other radio systems, what Airplane Mode does, how your phone knows the time and your location, its role in emergencies, and how wireless charging works.
 
@@ -184,9 +182,7 @@ Your cell phone is the most sophisticated radio device most people will ever own
 
 ## Requirement 7a: Cellular vs. Other Radio
 
-{{< drg/requirement number="7a" >}}
-Explain how cellular systems differ from broadcast and hobby radio.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 | Feature | Cellular | Broadcast | Hobby (Amateur) |
 |---------|----------|-----------|-----------------|
@@ -203,9 +199,7 @@ Explain how cellular systems differ from broadcast and hobby radio.
 
 ## Requirement 7b: Airplane Mode
 
-{{< drg/requirement number="7b" >}}
-Explain what Airplane Mode is and why it is important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 **Airplane Mode** is a phone setting that turns off all radio transmitters in the device — cellular, Wi-Fi, Bluetooth, and GPS (in some implementations). The phone can still function for non-radio tasks (calculator, camera, reading downloaded content), but it cannot send or receive any wireless signals.
 
@@ -224,9 +218,7 @@ On most phones, you can re-enable Wi-Fi and Bluetooth individually while Airplan
 
 ## Requirement 7c: Time, Location, and Elevation
 
-{{< drg/requirement number="7c" >}}
-Explain how cell phones keep the correct time and show locations and elevations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 ### Time
 
@@ -249,9 +241,7 @@ Elevation comes from the GPS calculation (the vertical component of the 3D fix).
 
 ## Requirement 7d: Cell Phones in Emergencies
 
-{{< drg/requirement number="7d" >}}
-Explain the benefits and limitations of cell phones in emergencies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 ### Benefits
 
@@ -277,9 +267,7 @@ Never rely solely on a cell phone for emergency communication in the backcountry
 
 ## Requirement 7e: Wireless Charging
 
-{{< drg/requirement number="7e" >}}
-Explain wireless charging for cell phones and other devices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 Wireless charging transfers electrical energy from a charging pad to a device without any physical cable connection. It uses **electromagnetic induction** — the same principle that makes a transformer work.
 

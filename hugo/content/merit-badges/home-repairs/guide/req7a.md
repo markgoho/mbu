@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req7b/"
 next_title: "Building a DIY Hobby or Lifestyle"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 When a water heater leaks, a stair rail loosens, or a building needs constant upkeep, someone with real skill gets called in. Home repair careers matter because they keep homes, schools, stores, and public buildings working safely every day.
 

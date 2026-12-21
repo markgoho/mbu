@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req3b/"
 next_title: "Global Food Supply"
 ---
 
-{{< drg/requirement number="3" >}}
-Food. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 **Choose ONE of requirements 3a, 3b, or 3c.** This page covers option 3a. Read all three options before deciding which one interests you most.
 
-{{< drg/requirement number="3a" >}}
-Explore the sustainability of different types of plant-based, animal-based and aquaculture food. Identify where four different foods (such as milk, eggs, tuna fish, avocados, or ketchup) come from and how they are processed and transported from the source to you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 ## From Farm to Fork
 

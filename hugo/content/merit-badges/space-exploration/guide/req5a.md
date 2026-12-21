@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req5b/"
 next_title: "Build a Mission Story"
 ---
 
-{{< drg/requirement number="5a" >}}
-Discuss with your counselor a robotic space exploration mission and a historic crewed mission. Tell about each mission's major discoveries, its importance, and what was learned from it about the planets, moons, or regions of space explored.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This option works best when you compare missions that reveal different strengths. Robotic missions can go farther, stay longer, and survive harsher places. Crewed missions can adapt quickly, make decisions on the spot, and do complex work with human hands and eyes.
 

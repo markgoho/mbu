@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1i/"
 next_title: "Range and Target Activities Near You"
 ---
 
-{{< drg/requirement number="1h" >}}
-Explain to your counselor the proper hygienic guidelines followed while shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1h" />}}
 
 Lead is the primary health hazard on a shooting range. When a cartridge fires, lead from the bullet and the primer vaporizes and becomes airborne fine particles that settle on skin, clothing, and surfaces. Lead is a cumulative toxin—it builds up in the body over time, and it is especially harmful to children and adolescents. Following good hygiene on the range is not just courtesy; it protects your long-term health.
 

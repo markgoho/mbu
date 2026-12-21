@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req5b/"
 next_title: "Sell a Neighborhood Service"
 ---
 
-{{< drg/requirement number="5a" >}}
-Help your unit raise funds through sales of merchandise or of tickets to a Scout event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Fundraiser sales are often a Scout's first real sales experience. You are not just offering an item. You are also explaining a purpose: camp, equipment, activities, travel, or another troop goal. That makes this option a good place to practice short, clear, confident selling.
 

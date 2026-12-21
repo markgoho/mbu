@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req3b/"
 next_title: "Understand the Zoom Lens"
 ---
 
-{{< drg/requirement number="3a" >}}
-With your parent or guardian's permission and your counselor's approval, visit a film set or television production studio and watch how production work is done.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A working set can look calm one second and extremely busy the next. That is because many people are doing specialized jobs at the same time. Watching a production in person helps you understand that moviemaking is not one talent — it is teamwork organized around time, safety, and communication.
 

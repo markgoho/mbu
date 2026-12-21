@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-Tell five superstitions or false beliefs about reptiles and amphibians and give a correct explanation for each. Give seven examples of unusual behavior or other true facts about reptiles and amphibians.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 Few animals collect myths as easily as snakes, frogs, salamanders, and lizards. Some of those stories come from fear. Some come from misunderstanding. This requirement helps you separate folklore from biology.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req6a/"
 next_title: "Observe 25 Species"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Requirement 6 asks you to conduct a wildlife observation or research activity — choose the one that fits your available time, interests, and resources:
 

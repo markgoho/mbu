@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req6b/"
 next_title: "Fix Exposure or Color"
 ---
 
-{{< drg/requirement number="6a" >}}
-Crop your photograph.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Cropping changes the frame after the picture is taken. It can remove distractions, improve balance, and move the viewer's attention toward the main subject.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req7/"
 next_title: "Forest Threats & Wildfire Response"
 ---
 
-{{< drg/requirement number="6b" >}}
-Review a hazardous tree report done by a professional for this area and visit those trees and the results of the prescription to prune or remove them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This option teaches you how professional tree risk assessment works in the real world. Instead of making your own full inventory, you study a report prepared by someone with training and then compare that report with what happened on the ground.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2a/"
 next_title: "Print, Magazine & Online Reporting"
 ---
 
-{{< drg/requirement number="2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers two different newsroom paths. You will choose exactly one:
 

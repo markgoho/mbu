@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req10/"
 next_title: "Myths, Legends, and True Stories"
 ---
 
-{{< drg/requirement number="9c" >}}
-Using visual aids, give a brief talk to a small group on three different reptiles and amphibians.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 The fastest way to find out whether you really understand a subject is to teach it. This requirement asks you to take what you have learned and turn it into a short, clear talk that other people can follow.
 

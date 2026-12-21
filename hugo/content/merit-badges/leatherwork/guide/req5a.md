@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req5b/"
 next_title: "Tanning a Small Hide"
 ---
 
-{{< drg/requirement number="5a" >}}
-Learn about the commercial tanning process. Report about it to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Commercial tanning is what turns huge numbers of raw hides into material that factories, saddle makers, boot companies, and leathercrafters can actually use. Your goal here is not to memorize every chemical name. It is to understand the sequence and be able to explain what each stage accomplishes.
 

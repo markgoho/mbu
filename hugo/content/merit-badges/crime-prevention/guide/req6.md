@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req7/"
 next_title: "Peers and Crime"
 ---
 
-{{< drg/requirement number="6" >}}
-Reporting Crime. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers four critical topics about reporting crime and protecting yourself and others:
 

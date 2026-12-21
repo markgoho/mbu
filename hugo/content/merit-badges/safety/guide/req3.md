@@ -10,17 +10,13 @@ next: "/merit-badges/safety/guide/req4/"
 next_title: "Public Place Emergencies"
 ---
 
-{{< drg/requirement number="3" >}}
-Safety from Crime. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This section is about awareness, not paranoia. The goal is to understand the kinds of crimes that can affect teens, then look at your own home the way a criminal might: Where are the weak points? What makes the place easier or harder to target?
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Explain common types of crimes that can affect teens.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Teens can be affected by crimes in person, online, at school, during travel, or through someone they know. Some crimes involve direct violence. Others involve pressure, deception, or taking advantage of trust.
 
@@ -53,9 +49,7 @@ Crime prevention often starts before the crime is complete. Warning signs may in
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Using a Home Security Checklist in the Safety merit badge pamphlet or one approved by your counselor, inspect your home or a similar building for crime security measures with an adult. Review your checklist and findings with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Home security is about making a place harder to enter, easier to observe, and less attractive to target. During your inspection, pay attention to what slows a criminal down and what gives them privacy.
 

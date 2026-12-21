@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req6d/"
 next_title: "Professional Websites Research"
 ---
 
-{{< drg/requirement number="6c" >}}
-Visit a school's graphic arts program. Find out what courses are available and what the prerequisites are.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 One of the best ways to picture your future in graphic arts is to visit a place where people are learning it on purpose. A school program can show you how skills are taught step by step, from basic design and computer tools to printing, production, packaging, photography, and portfolio building.
 

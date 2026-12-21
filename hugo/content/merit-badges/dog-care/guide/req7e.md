@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7f/"
 next_title: "Dog First-Aid Kit"
 ---
 
-{{< drg/requirement number="7e" >}}
-Explain what to do if a dog is hit by a car.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 A dog hit by a car may have injuries you can see and injuries you cannot. Broken bones, internal bleeding, shock, head trauma, and fear are all possible. This is a true emergency. The goal is not to fully treat the dog on the roadside. The goal is to keep everyone safe, reduce further harm, and get the dog to veterinary care fast.
 

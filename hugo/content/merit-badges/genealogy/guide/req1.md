@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req2/"
 next_title: "Tell a Personal Story"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement introduces three basic ideas that every genealogist uses:
 

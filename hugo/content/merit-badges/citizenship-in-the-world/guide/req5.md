@@ -9,17 +9,11 @@ next: "/merit-badges/citizenship-in-the-world/guide/req6/"
 next_title: "How Nations Connect"
 ---
 
-{{< drg/requirement number="5a" >}}
-Discuss the differences between constitutional and nonconstitutional governments.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Name at least five different types of governments currently in power in the world.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-Show on a world map countries that use each of these five different forms of government.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 These three sub-requirements build on each other. First you learn the big divide (constitutional vs. nonconstitutional), then you identify specific government types, and finally you place them on a map.
 

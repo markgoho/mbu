@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7c/"
 next_title: "The Hardest Parts of the Job"
 ---
 
-{{< drg/requirement number="7b" >}}
-What would you like about this job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This reflection is about the rewarding parts of the work. Think about what would keep you interested on an ordinary day, not just on exciting days.
 

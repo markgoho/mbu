@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req1b/"
 next_title: "The Seven Dog Groups"
 ---
 
-{{< drg/requirement number="1a" >}}
-Briefly discuss the historical origin and domestication of the dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The dog sleeping on a couch today has deep roots in the wild. Long before there were collars, leashes, and chew toys, the ancestors of dogs were wolf-like animals living near human camps. Learning how that relationship changed helps explain why dogs are still so good at reading people and living alongside us.
 

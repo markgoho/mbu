@@ -9,9 +9,7 @@ next: "/merit-badges/architecture/guide/req2/"
 next_title: "Sustainable Architecture"
 ---
 
-{{< drg/requirement number="1b" >}}
-Select a historical architectural achievement that has had a major impact on society. Using resources such as the internet (with your parent or guardian's permission), books, and magazines, find out how this achievement has influenced the world today. Tell your counselor what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 ## What Makes an Architectural Achievement "Major"?
 

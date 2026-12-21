@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req4c/"
 next_title: "Practice With Flags"
 ---
 
-{{< drg/requirement number="4b" >}}
-Explain to your counselor the difference between semaphore flags and nautical flags.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ## Two Flag Systems, Two Different Purposes
 

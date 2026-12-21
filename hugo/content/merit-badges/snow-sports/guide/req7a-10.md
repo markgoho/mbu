@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b/"
 next_title: "Cross-Country (Nordic) Skiing"
 ---
 
-{{< drg/requirement number="7a10" >}}
-Name the major ski organizations in the United States and explain their functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a10" />}}
 
 The world of skiing in the United States is supported by several key organizations. Each one has a different focus — from teaching and instruction to competition to safety on the slopes. Know who they are and what they do.
 

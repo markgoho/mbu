@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req6/"
 next_title: "Signals, Horns, and Rear-End Devices"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain the appearance and meaning of the following rail signs and signals:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Every railroad crossing and adjacent corridor is marked by a system of signs and devices that work together to tell a driver or pedestrian exactly what to expect and what to do. Some signs are static—they give information. Others are active—they change state when a train is detected. Knowing the difference, and what each specific sign looks like and requires of you, is what this requirement tests.
 

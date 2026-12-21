@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req4a/"
 next_title: "Metalworking Careers"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly one option from this requirement. Both paths ask you to think beyond a single project and imagine what metalworking could become in your life. One option focuses on careers. The other focuses on hobbies, clubs, and long-term personal goals.
 

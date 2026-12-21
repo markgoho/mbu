@@ -9,17 +9,13 @@ next: "/merit-badges/electricity/guide/req10/"
 next_title: "Choose Your Circuit Projects"
 ---
 
-{{< drg/requirement number="9" >}}
-Explain the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement is your electrical vocabulary toolkit. These are the words people use when they talk about circuits, power systems, devices, and safety. If you understand the terms, diagrams, instructions, and badge projects become much easier to follow.
 
 ## Requirement 9a
 
-{{< drg/requirement number="9a" >}}
-Electrical terms - Current, energy, power, resistance, and voltage
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 - **Current:** the flow of electric charge through a conductor.
 - **Energy:** the total amount of electrical work used over time.
@@ -31,9 +27,7 @@ A good analogy is water in pipes. Voltage is like pressure, current is like flow
 
 ## Requirement 9b
 
-{{< drg/requirement number="9b" >}}
-Units of measure - Ampere (amps), ohms, volts, watts, and watt-hours
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 - **Ampere (amp):** unit of current.
 - **Ohm:** unit of resistance.
@@ -45,9 +39,7 @@ If a device is using 100 watts, that tells you the rate of energy use at that mo
 
 ## Requirement 9c
 
-{{< drg/requirement number="9c" >}}
-Electrical conditions - Generating source with example, ground, open circuit, overvoltage, potential difference, and short circuit
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 - **Generating source:** the part of a system that produces electrical energy, such as a battery, generator, or solar panel.
 - **Ground:** a reference point in a circuit and, in many systems, a safe path for fault current.
@@ -60,9 +52,7 @@ A short circuit is especially important to understand because it can cause sudde
 
 ## Requirement 9d
 
-{{< drg/requirement number="9d" >}}
-Equipment and their use - circuit, conductor, Ground Fault Circuit Interrupter (GFCI), insulator, inverter, rectifier, rheostat, substation, surge protection, solar panel, transformer, transmission and distribution systems, and wind turbine.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9d" />}}
 
 Here is a clear one-line guide to each term:
 

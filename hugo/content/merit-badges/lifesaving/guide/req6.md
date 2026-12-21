@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req7/"
 next_title: "Go Rescue Aids"
 ---
 
-{{< drg/requirement number="6" >}}
-With your counselor's approval, view in-person or on video a rowing rescue performed using a rowboat, canoe, kayak, or stand up paddleboard. Discuss with your counselor how effectively and efficiently the rescue was performed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 The "Row" step in Reach-Throw-Row-Go uses a watercraft to bring the rescuer close to the victim without entering the water. A boat, canoe, kayak, or stand up paddleboard gives you speed, stability, and a large buoyant platform — advantages that swimming simply cannot match.
 

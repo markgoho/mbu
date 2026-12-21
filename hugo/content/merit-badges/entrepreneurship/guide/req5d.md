@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req5e/"
 next_title: "Promotion & Marketing"
 ---
 
-{{< drg/requirement number="5d" >}}
-Personnel
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Even a one-person business has a personnel plan — it just happens to be a plan about you. This section of your business plan explains who does the work, what qualifications they need, and whether you will need to bring anyone else on board.
 

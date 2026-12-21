@@ -10,17 +10,13 @@ next: "/merit-badges/competitive-gaming/guide/req6/"
 next_title: "Leadership and Service in Competitive Gaming"
 ---
 
-{{< drg/requirement number="5" >}}
-Technology in Competitive Gaming. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Every competitive game runs on hardware, and that hardware shapes what's possible — how fast you can react, how smooth the game looks, and how much you can customize your setup. This requirement moves from theory (comparing platforms) to hands-on testing (playing across platforms) to design (building your own dream gaming PC on paper).
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Explain the difference between console gaming and PC gaming. List the advantages and disadvantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 **Consoles** — like PlayStation, Xbox, and Nintendo Switch — are built around fixed hardware that every owner shares. **PC gaming** runs on hardware you choose and can upgrade piece by piece.
 
@@ -40,9 +36,7 @@ Competitive scenes often reflect this split, too — some esports titles are con
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Play the same game on at least two different platforms. Describe the similarities and differences in gameplay and performance. Note: Any game may be used, including free games, on any platform (phone, tablet, PC, laptop, console, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Pick a game available on at least two of your devices — a free-to-play title is a great choice here since it removes the cost barrier. As you play, pay attention to more than just "it looks different." Consider:
 
@@ -56,9 +50,7 @@ If you can, play both versions on the same day, back to back. The differences ar
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Visit a PC builder website such as PCPartPicker or Micro Center. Design your ideal gaming PC and create a parts list that includes: central processing unit (CPU), motherboard, random access memory (RAM), hard drive, power supply, graphics card, fans, case. Discuss your selections with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Building a PC on paper is one of the best ways to actually understand what each component does — because a builder tool will stop you if you pick parts that don't work together.
 

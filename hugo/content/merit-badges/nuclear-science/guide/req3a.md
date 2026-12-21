@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req3b/"
 next_title: "Choose an Accelerator Path"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain how a particle accelerator works.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A particle accelerator is a machine that gives charged particles more and more energy, then guides them where scientists want them to go. Think of it like a super-precise racetrack for tiny particles. Instead of using gasoline, it uses electric fields to speed particles up and magnets to steer and focus them.
 

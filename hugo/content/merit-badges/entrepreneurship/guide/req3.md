@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req4/"
 next_title: "Brainstorming Business Ideas"
 ---
 
-{{< drg/requirement number="3" >}}
-Identify and interview an individual who has started a business. Learn about this person's educational background, early work experiences, where the idea for the business came from, and what was involved in starting the business. Find out how the entrepreneur raised the capital (money) to start the business, examples of successes and challenges faced, and how the business is currently doing (if applicable). Discuss with your counselor what you have learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Reading about entrepreneurship in a book is one thing. Sitting across from someone who actually took the leap — who risked their savings, lost sleep over payroll, and figured things out on the fly — is something else entirely. This requirement puts you face-to-face with the real deal.
 

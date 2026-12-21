@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req11/"
 next_title: "Clean and Cook Your Catch"
 ---
 
-{{< drg/requirement number="10" >}}
-Catch one fish on a fly and identify it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This requirement sounds simple, but it combines almost everything in the badge. You need safe habits, balanced gear, solid knots, casting control, smart fly choice, and enough observation to recognize what species you caught. It is the moment where your preparation finally meets a real fish.
 

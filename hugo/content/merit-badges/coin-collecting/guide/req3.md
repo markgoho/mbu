@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req4a/"
 next_title: "The One-Cent Coin"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe three different ways to store a collection, and the benefits, drawbacks, and cost of each method.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A coin that survived 100 years in a bank vault can be ruined in a week by improper storage. The oils on your fingers, the chemicals in cheap plastic holders, and even the humidity in your bedroom can damage a coin's surface permanently. Before you start building your collection, you need to know how to protect it.
 

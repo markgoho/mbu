@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req6/"
 next_title: "Careers in Design and Building"
 ---
 
-{{< drg/requirement number="5" >}}
-Special-Effects Fantasy Model. Design and build a fantasy spacecraft model suitable for a science-fiction film, using traditional modeling and/or computer design techniques. Determine an appropriate scale for your design—one that makes practical sense. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement takes everything you learned about real models and pushes it into imaginative design. Even though the spacecraft is fictional, it still needs to feel believable. That usually happens when the design borrows logic from real machines: clear purpose, sensible scale, visible systems, and shapes that look like they could actually operate.
 
@@ -20,9 +18,7 @@ You are not just doodling a spaceship. You are designing a vehicle for a film au
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Research real-world aircraft, submarines, and naval ships for design inspiration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 The best fantasy spacecraft designs usually have a backbone of real engineering. Aircraft teach you about control surfaces, cockpit visibility, engines, and lightweight structure. Submarines teach pressure-hull thinking, tight interior planning, and the idea that external shape often follows mission. Naval ships teach deck arrangement, mass, layered systems, and how a large vehicle announces its purpose from far away.
 
@@ -34,9 +30,7 @@ Many famous movie spacecraft feel believable because their designers studied rea
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Design individual components (such as the cockpit, living areas, engines, and storage).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Break the spacecraft into functional zones. A cockpit is about visibility, controls, and crew access. Living areas are about rest, movement, and limited space. Engines are about power, heat, and thrust. Storage is about mission needs: cargo, supplies, tools, fuel, or escape gear.
 
@@ -51,9 +45,7 @@ Thinking in components keeps the design from becoming one vague shell. Even if y
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Produce a final sketch or a rendered image of the complete model from multiple angles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 This step turns your ideas into something another person can evaluate. Multiple angles are important because a great side view can hide a weak top view, and a cool front silhouette may not make sense from the rear.
 
@@ -65,9 +57,7 @@ If one angle keeps looking wrong, do not keep decorating it. Step back and fix t
 
 ## Requirement 5d
 
-{{< drg/requirement number="5d" >}}
-Discuss your design process and scale choices with your counselor. Describe the materials (physical and/or digital) you used, how you engineered your model and discuss any difficulties you encountered and what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 This final discussion is where you prove that your design was thoughtful. Explain how your research influenced your choices, why the scale makes sense, which materials or software you used, and how you solved problems along the way.
 

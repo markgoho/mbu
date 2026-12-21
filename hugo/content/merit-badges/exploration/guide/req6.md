@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req7/"
 next_title: "Prepare for the Real Thing"
 ---
 
-{{< drg/requirement number="6" >}}
-Expedition Planning. Discuss with your counselor each of the following steps for conducting a successful exploration activity. Explain the need for each step.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement is the planning backbone of the badge. Each part covers a step that turns a vague idea into a real expedition. Think of it as a mission checklist built in the right order:
 
@@ -27,9 +25,7 @@ This requirement is the planning backbone of the badge. Each part covers a step 
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Identify the objectives (establish goals).
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A mission without a clear objective is just a trip. Your objective tells the team what success looks like. It also helps you decide where to go, what tools to bring, who needs to come, and how much time to allow.
 

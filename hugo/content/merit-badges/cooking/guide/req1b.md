@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req1c/"
 next_title: "Safe Food Storage"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for and how to prevent injuries or illnesses that could occur while preparing meals and eating, including burns and scalds, cuts, choking, and allergic reactions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Knowing how to prevent kitchen injuries is half the battle. The other half is knowing what to do when something goes wrong. This requirement focuses on the four most common kitchen emergencies — and the first aid that goes with each one.
 

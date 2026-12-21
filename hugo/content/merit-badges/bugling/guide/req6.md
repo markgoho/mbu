@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Serve as bugler in your troop for three months.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is where everything comes together. For three months, you will be your troop's official bugler — the person everyone counts on to mark the rhythm of camp life and ceremonies. This requirement is not about practicing alone in your room. It is about showing up, playing with purpose, and serving your troop through music.
 

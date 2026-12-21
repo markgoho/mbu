@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req9/"
 next_title: "Build for Birds"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 For this requirement, you choose **one** of three birding experiences. Read through all three options below, then pick the one that works best for your location and interests.
 

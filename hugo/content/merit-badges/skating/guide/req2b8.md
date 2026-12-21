@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b9/"
 next_title: "Backward Slalom"
 ---
 
-{{< drg/requirement number="2b8" >}}
-Skate forward in a slalom pattern for at least 40 feet on two skates, then for at least 20 feet on one skate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b8" />}}
 
 A slalom pattern means weaving side to side around a series of cones or markers — like a ski slalom course on wheels. This requirement tests your directional control: first weaving on two skates for 40 feet, then weaving on one skate for 20 feet.
 

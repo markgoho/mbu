@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req6b/"
 next_title: "Communicating with AI"
 ---
 
-{{< drg/requirement number="6a" >}}
-Discuss the learning process for AI and its limitations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 When we say an AI system "learns," we do not mean it learns the way you do. You can read a single story and understand its meaning. You can learn from one mistake and never make it again. AI is very different. Understanding how AI learns — and the real limits of that process — is essential to using AI wisely.
 

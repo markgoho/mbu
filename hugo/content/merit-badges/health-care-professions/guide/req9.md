@@ -9,9 +9,7 @@ next: "/merit-badges/health-care-professions/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-With your parent or guardian's and counselor's approval, serve as a volunteer at a health-related event or facility in your community (e.g. blood drive, health fair, blood pressure screening event). Report to your counselor what you did and learned from the experience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement is where the badge stops being only about careers and starts being about service. Health care is not just a collection of jobs. It is a commitment to helping people. Even a short volunteer experience can teach you how much preparation, teamwork, and respect go into serving a community well.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Visit one or more local foresters and write a brief report about the person (or persons) OR write about a forester's occupation including the education, qualifications, career opportunities, and duties related to forestry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 By this point in the badge, you have already been thinking like a forester: observing species, reading sites, noticing damage, thinking about wildfire, and asking how forests should be managed. This requirement helps you connect those skills to real people and real jobs.
 

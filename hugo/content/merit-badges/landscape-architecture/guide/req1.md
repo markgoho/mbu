@@ -9,9 +9,7 @@ next: "/merit-badges/landscape-architecture/guide/req2/"
 next_title: "What Makes a Site Work"
 ---
 
-{{< drg/requirement number="1" >}}
-Go to a completed landscape project that a landscape architect has designed. Before you visit the site, obtain a plan of the design from the landscape architect if one is available.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A finished site can look simple at first glance: a walkway, some trees, a bench, maybe a lawn or a plaza. But every one of those choices may have been made for a reason. This requirement trains you to slow down, compare the built place to the design plan, and notice how people, plants, structures, and water all fit together.
 

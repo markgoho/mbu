@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d9/"
 next_title: "Stance"
 ---
 
-{{< drg/requirement number="2d8" >}}
-Explain skateboard maintenance (cleaning, adjusting bolts, and replacing parts).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d8" />}}
 
 A well-maintained skateboard is safer and more responsive. Your counselor wants you to explain the three maintenance areas: cleaning, adjusting bolts, and replacing parts.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req3/"
 next_title: "Canoe Anatomy & Design"
 ---
 
-{{< drg/requirement number="2" >}}
-Before doing the following requirements, successfully complete the Scouting America swimmer test, found in the Swimming merit badge pamphlet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is a gate — you must pass the BSA swimmer test before you can work on any of the remaining requirements. The test ensures that if you end up in the water (and at some point during this badge, you will), you can handle yourself.
 

@@ -9,17 +9,11 @@ next: "/merit-badges/citizenship-in-the-community/guide/req8/"
 next_title: "Your Community Presentation"
 ---
 
-{{< drg/requirement number="7a" >}}
-Identify three charitable organizations outside of Scouting that interest you and bring people in your community together to work for the good of your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Pick ONE of the organizations you chose for requirement 7(a). Using a variety of resources (including newspapers, fliers and other literature, the internet, volunteers, and employees of the organization), find out more about this organization.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
-{{< drg/requirement number="7c" >}}
-With your counselor's and your parent or guardian's approval, contact the organization you chose for requirement 7(b), and find out what young people can do to help. While working on this merit badge, volunteer at least eight hours of your time for the organization. After your volunteer experience is over, discuss what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 ## The Role of Charitable Organizations
 

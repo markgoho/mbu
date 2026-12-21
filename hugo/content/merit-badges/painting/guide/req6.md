@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req7/"
 next_title: "Paint, Health, and the Environment"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain the importance of ladder safety, personal hygiene, and the use of personal protective equipment when painting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A paint job can go wrong fast when a painter gets careless above the ground, ignores what is getting on their skin, or skips protective gear because "it will only take a minute." This requirement is really about preventing simple mistakes from becoming injuries.
 

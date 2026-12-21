@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req5/"
 next_title: "Future Paths With Pets"
 ---
 
-{{< drg/requirement number="4b" >}}
-Train a pet in three or more tricks or special abilities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Teaching a trick is really teaching communication. Your pet does not understand your goal at the start. It learns by repetition, timing, reward, and trust. When training goes well, you can almost see the moment when the animal connects the action to the reward.
 

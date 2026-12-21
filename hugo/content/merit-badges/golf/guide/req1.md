@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2/"
 next_title: "Traditional Golf or Disc Golf?"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss safety on the golf course. Show that you know first aid for injuries or illnesses that could occur while golfing, including lightning, heat reactions, sunburn, dehydration, blisters, animal or bug bites, poison ivy exposure, sprains, and strains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A golf course can look calm and peaceful, but it still has real hazards. A fast-moving golf ball, a metal club in a thunderstorm, hours in hot sun, uneven ground, and insects or plants along the edge of play can all turn a fun round into an emergency. This requirement is about learning to notice those risks early and respond the right way.
 

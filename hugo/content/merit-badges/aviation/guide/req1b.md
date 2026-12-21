@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1c/"
 next_title: "Fixed Wing vs. Rotary Wing"
 ---
 
-{{< drg/requirement number="1b" >}}
-Provide a brief overview of the evolution of flight, and discuss three notable times in history important to aviation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The story of flight is one of the greatest adventure stories ever told. It stretches from ancient myths to the edge of space, and almost every chapter involves someone who was told "that's impossible" and did it anyway.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req2/"
 next_title: "Bicycle Laws"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while cycling, including cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites, and snakebite. Explain to your counselor why you should be able to identify the poisonous plants and poisonous animals that are found in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Cycling takes you through a wide variety of environments — city streets, country roads, forest trails, and everything in between. Knowing how to handle injuries and illnesses on the ride is just as important as knowing how to ride the bike itself. Let's walk through the first-aid skills your counselor will want to see.
 

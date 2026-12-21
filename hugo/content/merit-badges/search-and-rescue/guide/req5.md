@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6/"
 next_title: "Choose Four Search Procedure Skills"
 ---
 
-{{< drg/requirement number="5" >}}
-SAR Teams. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 The words "search and rescue team" sound like one thing, but real SAR uses many team types. Some find clues, some search fast, some care for patients, and some work only in special environments such as swiftwater, snow, or collapsed structures.
 
@@ -24,9 +22,7 @@ This page covers three connected questions:
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Explain the official duties of a search and rescue team.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A SAR team's duty is not just "go look around." A real team is expected to search assigned areas safely, observe and report clues accurately, communicate with command, help locate the subject, and support rescue or evacuation once the subject is found.
 
@@ -34,9 +30,7 @@ That means searchers must do more than move fast. They must stay disciplined, av
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Explain the differences between wilderness, urban, and water SARs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 | Environment | Main challenges | Common priorities |
 | --- | --- | --- |
@@ -52,9 +46,7 @@ Water rescue and technical rescue are highly specialized for a reason. Strong sw
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Identify four types of search and rescue teams and explain situations where they are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Here are more than four common examples. You only need four for the requirement, but knowing a wider range helps you understand how missions are built.
 

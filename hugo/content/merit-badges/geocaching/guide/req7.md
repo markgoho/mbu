@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req8/"
 next_title: "Pick Your Geocaching Project"
 ---
 
-{{< drg/requirement number="7" >}}
-With your parent or guardian's permission, go to www.geocaching.com. Type in your city and state to locate public geocaches in your area. Share with your counselor the posted information about three of those geocaches. Then, pick one of the three and find the cache. Note: To fulfill this requirement, you will need to set up a free user account with www.Geocaching.com. Before doing so, ask your parent for permission and help.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is the requirement where geocaching becomes real. You are no longer just learning definitions or talking through examples. You are researching actual caches near you, comparing them, and then going out to make a find. That means good choices matter.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req2c/"
 next_title: "Outdoor Code"
 ---
 
-{{< drg/requirement number="2b" >}}
-Read aloud or recite the Leave No Trace Seven Principles, and discuss why each is important while hiking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 When you step onto a trail, you are more than just a visitor; you are a steward of the land. The **Leave No Trace Seven Principles** provide a framework of outdoor ethics that helps us minimize our impact so the trails we love remain healthy for those who follow us. Think of Leave No Trace (LNT) as the "Golden Rule" of the outdoors—a mindset of respect for nature, wildlife, and other people.
 

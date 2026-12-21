@@ -10,17 +10,13 @@ next: "/merit-badges/nature/guide/req4g1/"
 next_title: "Wild Plant Identification"
 ---
 
-{{< drg/requirement number="4f" >}}
-Mollusks and Crustaceans. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 This option brings you into the world of invertebrates with shells, jointed legs, antennae, and soft bodies. You will identify species and organize physical evidence carefully.
 
 ## Requirement 4f1
 
-{{< drg/requirement number="4f1" >}}
-Identify five species of mollusks and crustaceans.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f1" />}}
 
 Mollusks include animals such as snails, clams, mussels, slugs, and squid. Crustaceans include crayfish, crabs, shrimp, pill bugs, and lobsters. One quick difference is that crustaceans have segmented bodies and jointed legs, while many mollusks have soft bodies protected by shells.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/basketry/guide/req3a/"
 next_title: "Square Basket"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers two topics that build your basketry knowledge:
 
@@ -22,9 +20,7 @@ This requirement covers two topics that build your basketry knowledge:
 
 ## Requirement 2a — Identifying Basket Types
 
-{{< drg/requirement number="2a" >}}
-Show your counselor that you are able to identify the following types of baskets: plaited, coiled, ribbed, and wicker.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 You got a preview of these four basket types on the Introduction page. Now let's go deeper so you can confidently identify each one when your counselor shows you examples.
 
@@ -90,9 +86,7 @@ When identifying a basket, start by looking at the base. Plaited baskets have a 
 
 ## Requirement 2b — Types of Weaves
 
-{{< drg/requirement number="2b" >}}
-Describe three different types of weaves to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A "weave" is the specific pattern used to interlace the materials. Different weaves create different textures, strengths, and visual effects. Here are the most common weaves you should know:
 

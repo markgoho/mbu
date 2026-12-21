@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Identify three career opportunities that would use skills and knowledge in journalism. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Journalism skills reach far beyond one job title. People who gather facts, verify claims, interview sources, tell stories clearly, and communicate to the public work in many different settings.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req2a/"
 next_title: "Household Water Usage"
 ---
 
-{{< drg/requirement number="1" >}}
-Describe the meaning of sustainability in your own words. Explain the importance of sustainability to society and how you can contribute to fulfilling the needs of current generations without compromising the needs of future generations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## What Does Sustainability Mean?
 

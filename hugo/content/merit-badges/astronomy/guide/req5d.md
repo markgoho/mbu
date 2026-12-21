@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req6a/"
 next_title: "Lunar Seas & Craters"
 ---
 
-{{< drg/requirement number="5d" >}}
-Observe a planet and describe what you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 This is where all your learning comes together — you are going outside and looking at a real planet. Whether you use your naked eyes, binoculars, or a telescope, you will be amazed at what you can see. Here is how to plan a successful planet observation and what to report to your counselor.
 

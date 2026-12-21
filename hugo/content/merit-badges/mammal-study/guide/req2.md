@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req3/"
 next_title: "Choose Your Field Study"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain how the animal kingdom is classified. Explain where mammals fit in the classification of animals. Classify three mammals from phylum through species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A raccoon, a moose, and a bat do not look much alike, but classification helps scientists explain why they are still related. Taxonomy is the system used to organize living things into groups based on shared traits and evolutionary relationships. In Mammal Study, classification helps you move from general observations to precise identification.
 

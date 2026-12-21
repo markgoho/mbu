@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req2/"
 next_title: "Swimmer Test"
 ---
 
-{{< drg/requirement number="1c" >}}
-Discuss the Scouting America Safety Afloat policy. Tell how it applies to canoeing activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Safety Afloat is the Scouting America policy that governs every activity involving watercraft — from canoes and kayaks to sailboats and motorboats. It is not a suggestion. It is a requirement for every Scout water activity, and your counselor will expect you to know it and explain how each point applies to canoeing.
 

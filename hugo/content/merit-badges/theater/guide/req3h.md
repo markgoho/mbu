@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3i/"
 next_title: "Stage Management"
 ---
 
-{{< drg/requirement number="3h" >}}
-With your counselor's approval, help install, focus, equalize, program, and operate the sound for a theatrical production.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3h" />}}
 
 Sound design is the invisible art of theater. When it is done well, the audience does not even think about it — they just feel the thunder rumble through the seats, hear every word the actors say clearly, and get swept away by the music. When it is done poorly, it can ruin an otherwise great production. Sound designers and operators are the people who make sure every audience member hears exactly what they need to hear.
 

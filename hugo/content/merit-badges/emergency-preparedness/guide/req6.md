@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req7/"
 next_title: "NIMS and ICS"
 ---
 
-{{< drg/requirement number="6" >}}
-Moving an Injured Person. With another person, show two good ways to transport an injured person out of a remote area using improvised stretchers to conserve the energy of rescuers while ensuring the well-being and protection of the injured person.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Moving an injured person is one of the most physically demanding and mentally challenging tasks in emergency response. Done wrong, it can make injuries worse — especially spinal injuries. Done right, it can get a person to safety when professional help is far away.
 

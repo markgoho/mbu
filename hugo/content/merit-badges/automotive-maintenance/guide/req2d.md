@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req3/"
 next_title: "Dashboard & Driver Info"
 ---
 
-{{< drg/requirement number="2d" >}}
-Check the vehicle for proper operation of its lights, including the interior overhead lights, instrument lights, warning lights, and exterior bulbs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Your vehicle's lights are essential for safety — they let you see the road and let other drivers see you. A burned-out brake light or headlight can lead to an accident or a traffic citation. Checking your lights is quick and easy, and it is something you should do regularly.
 
@@ -57,9 +55,7 @@ If you find a burned-out bulb:
 
 ### Requirement 2e — Air Filters
 
-{{< drg/requirement number="2e" >}}
-Locate and check the air filter(s).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 ### Engine Air Filter
 

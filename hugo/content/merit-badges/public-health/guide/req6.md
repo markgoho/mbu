@@ -10,17 +10,13 @@ next: "/merit-badges/public-health/guide/req7a/"
 next_title: "Choose Your Agency Research Path"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement looks at health dangers that do not all spread the same way. Some come from polluted environments. Some come from substances people choose to use. Public health studies both because both can harm individuals, families, and whole communities.
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Describe the health dangers from air, water, and noise pollution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 **Air pollution** can irritate the eyes and lungs, worsen asthma, damage the heart and blood vessels, and make outdoor activity less safe on poor-air-quality days. Smoke from wildfires, traffic emissions, and industrial pollutants are all examples.
 
@@ -34,9 +30,7 @@ Hearing damage is often permanent. If you need to shout to be heard at arm's len
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Describe health dangers from tobacco use and alcohol and drug abuse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Tobacco harms nearly every part of the body. It damages the lungs, raises the risk of cancer, harms the heart and blood vessels, and exposes other people through secondhand smoke or aerosol.
 
@@ -50,9 +44,7 @@ Secondhand smoke is not just unpleasant. It exposes nearby people to many of the
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Describe the health dangers from abusing illegal and prescription drugs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Illegal drugs can cause poisoning, addiction, dangerous behavior, and overdose. Prescription drugs can also become dangerous when misused — for example, taken in the wrong amount, used without a prescription, mixed with other substances, or taken for the feeling instead of the medical purpose.
 

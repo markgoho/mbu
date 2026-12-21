@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req4/"
 next_title: "Using a Field Guide"
 ---
 
-{{< drg/requirement number="3d" >}}
-Describe when and where each type of viewing device would be most effective.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Binoculars, spotting scopes, and monoculars each have strengths and limitations. The best birders know when to reach for each one — and sometimes they use more than one on the same outing.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req7/"
 next_title: "Towing a Swimmer"
 ---
 
-{{< drg/requirement number="6" >}}
-Participate in a swamped boat drill including righting and stabilizing the craft, reboarding in deep water, and making headway. Tell why you should stay with a swamped boat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A swamped boat drill is where rowing safety becomes real. It is cold, awkward, and tiring even in controlled conditions. That is exactly why you practice it before you ever need it for real.
 

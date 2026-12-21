@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req9c/"
 next_title: "Teach a Short Talk"
 ---
 
-{{< drg/requirement number="9b" >}}
-Identify by sight eight species of reptiles or amphibians.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 This requirement is short on words but demanding in practice. A fast, correct visual identification means you noticed the features that matter before the animal disappeared.
 

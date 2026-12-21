@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req5b1/"
 next_title: "Inside an Ant Colony"
 ---
 
-{{< drg/requirement number="5b" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 You must choose exactly one option for this requirement. Both options teach you how social insects organize a colony, but they do it in different settings and with different equipment, risks, and observation styles.
 

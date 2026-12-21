@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req6/"
 next_title: "A Historic Speech"
 ---
 
-{{< drg/requirement number="5" >}}
-Watch the national evening news for five days in a row or read the main stories in a national media organization (e.g., a newspaper or news website) for five days in a row. Discuss the national issues that you learned about with your counselor. Choose one issue and explain how it affects you, your family, and community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 An informed citizen pays attention to what is happening in the country. This requirement asks you to do something that every good citizen should do regularly: follow the news. For five days, you will keep track of what is happening at the national level and think critically about how these issues affect real people — including you.
 

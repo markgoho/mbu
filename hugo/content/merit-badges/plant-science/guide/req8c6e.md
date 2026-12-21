@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req9/"
 next_title: "Leave No Trace & Plant Science"
 ---
 
-{{< drg/requirement number="8c6e" >}}
-Plant Conservation Organization Visit
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6e" />}}
 
 This option connects plant science to real conservation work. Instead of studying specimens or plots alone, you learn from people whose job is protecting habitats and rare plant populations.
 
@@ -24,9 +22,7 @@ Start with state natural heritage programs, botanical gardens, land trusts, nati
 
 ## Requirement 8c6e2
 
-{{< drg/requirement number="8c6e2" >}}
-Tell about the activities of the organization in studying and protecting rare plants and natural areas.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6e2" />}}
 
 Activities may include field surveys, seed banking, restoration planting, land management, invasive-species control, monitoring rare populations, education, and policy work. Listen for how the organization balances science, public access, and long-term stewardship.
 

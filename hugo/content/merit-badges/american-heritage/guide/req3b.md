@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req3c/"
 next_title: "Your Family"
 ---
 
-{{< drg/requirement number="3b" >}}
-For the following, describe its adoption, tell about any changes since its adoption, and explain how each one continues to influence Americans today: the flag, the Pledge of Allegiance, the Great Seal of the United States, the motto, and the national anthem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 ## America's National Symbols
 

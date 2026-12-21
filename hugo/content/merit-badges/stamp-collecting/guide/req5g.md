@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req6/"
 next_title: "Mounting and Protecting a Collection"
 ---
 
-{{< drg/requirement number="5g" >}}
-Watermark fluid
-{{< /drg/requirement >}}
+{{< drg/requirement number="5g" />}}
 
 A watermark is a design pressed into stamp paper during manufacturing. Sometimes it is invisible until you use a watermark detector dish and watermark fluid. The merit badge pamphlet explains that this hidden mark can help identify the exact stamp issue.
 

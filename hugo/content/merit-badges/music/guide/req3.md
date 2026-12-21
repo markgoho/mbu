@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req3a/"
 next_title: "Listen and Describe"
 ---
 
-{{< drg/requirement number="3" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement gives you four different ways to engage with music. You will choose exactly **two** options, so pick the pair that matches your interests, schedule, and access to performances or groups.
 

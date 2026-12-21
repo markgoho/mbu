@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req4/"
 next_title: "Review & Revision Process"
 ---
 
-{{< drg/requirement number="3" >}}
-Produce a computer-aided design (CAD) drawing as it would be used in manufacturing. Fill in all title block information. The CAD drawing may be any one of the following drawing types:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Now you shift from pencil and paper to a computer screen. Computer-aided design (CAD) software lets you create precise drawings using a mouse, keyboard, and digital tools that replace your T-square, triangles, and compass. You will choose **one** of the same three drawing types — architectural, mechanical, or electrical — and produce a CAD version.
 
@@ -21,9 +19,7 @@ Now you shift from pencil and paper to a computer screen. Computer-aided design 
 
 ### Option A: Architectural CAD Drawing
 
-{{< drg/requirement number="3a" >}}
-Architectural: Make a scale drawing of an architectural project. The architectural drawing may be a floor plan; electrical, plumbing, or mechanical service plan; elevation plan; or landscaping plan. Use an architect's scale and show dimensions to communicate the actual size of features. Include any important sectional drawings, notes, and considerations necessary for construction.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 In CAD, you draw at **full scale** — a 12-foot wall is drawn as 12 feet in the software. The program handles scaling when you print or export the drawing. This is one of the biggest advantages of CAD over hand drawing: you never have to calculate scale conversions while you draw.
 
@@ -42,9 +38,7 @@ If you drew a floor plan by hand for Requirement 2, try drawing the same plan in
 
 ### Option B: Mechanical CAD Drawing
 
-{{< drg/requirement number="3b" >}}
-Mechanical: Make a scale drawing of some mechanical device or interesting object. The mechanical drawing may be of the orthographic (third-angle) or isometric style. Use an engineer's scale and show dimensions to communicate the actual size of features. Include any important sectional drawings, notes, and manufacturing considerations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Mechanical CAD shines when you need precise geometry and easy modifications. Drawing a circle in CAD is a matter of clicking a center point and typing a radius. Drawing that same circle by hand requires a compass, a steady hand, and hope that you do not smudge it.
 
@@ -58,9 +52,7 @@ Mechanical CAD shines when you need precise geometry and easy modifications. Dra
 
 ### Option C: Electrical CAD Schematic
 
-{{< drg/requirement number="3c" >}}
-Electrical: Draw a simple schematic of a radio or electronic circuit. Properly print a bill of materials including all of the major electrical components used in the circuit. Use standard drawing symbols to represent the electronic components.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Electrical schematics are where CAD truly outshines hand drawing. Schematic capture software includes libraries of standard component symbols — resistors, capacitors, transistors, integrated circuits — that you simply drag into place and connect with wires. The software can also check your circuit for errors, generate netlists for circuit board layout, and produce a bill of materials automatically.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req4/"
 next_title: "Read to Build a Skill"
 ---
 
-{{< drg/requirement number="3c" >}}
-Give a book talk to your class, troop, or patrol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A book talk is part summary, part sales pitch, and part conversation starter. Your goal is not to retell the whole book. Your goal is to make your listeners curious enough to read it themselves.
 

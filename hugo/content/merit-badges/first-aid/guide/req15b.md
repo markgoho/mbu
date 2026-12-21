@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req15c/"
 next_title: "Research an EMS Career"
 ---
 
-{{< drg/requirement number="15b" >}}
-Interview an emergency medical services professional about their work. Learn about how they chose this career and about their duties. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15b" />}}
 
 A great interview is a conversation, not a questionnaire. This option gives you the chance to understand the human story behind an EMS career — what drew someone to this work, what keeps them in it, and what the reality of the job is when the adrenaline fades.
 

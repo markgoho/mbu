@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7c/"
 next_title: "Review a Stamp Article"
 ---
 
-{{< drg/requirement number="7b" >}}
-Visit a post office, stamp club, or stamp show with an experienced collector. Explain what you saw and learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This option is about learning from real people in real places. A visit helps you see how stamp collecting works outside your own album — how material is bought, sold, displayed, discussed, and cared for.
 

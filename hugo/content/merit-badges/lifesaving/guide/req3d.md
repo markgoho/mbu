@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req3e/"
 next_title: "When NOT to Rescue"
 ---
 
-{{< drg/requirement number="3d" >}}
-How rescue techniques vary depending on the setting and the condition of the person needing assistance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 You have learned the Reach-Throw-Row-Go sequence, but rescue is not a one-size-fits-all operation. The method you use depends on two key factors: **where** the emergency is happening and **what condition** the victim is in. A tired swimmer at the edge of a pool requires a very different response than an unconscious person in the middle of a lake.
 

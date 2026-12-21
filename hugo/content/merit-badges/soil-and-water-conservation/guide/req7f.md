@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7f" >}}
-Carry out any other soil and water conservation project approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 This option gives you freedom, but the words **approved by your counselor** matter. The project should clearly protect soil, protect water, or improve the way land is managed. The stronger your plan, the easier it will be for your counselor to say yes.
 

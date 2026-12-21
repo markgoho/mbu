@@ -1,0 +1,13 @@
+{{- /* drg/badge-requirements.html -- the requirement tree of the badge a
+  guide page belongs to: hugo.Data "merit-badges" <slug>, where the badge
+  is the guide section's parent (else the page's parent). Shared by the
+  drg/parent-text.html and drg/requirement-source.html overrides.
+
+  Params: the guide Page. Returns: the requirements slice, or nil. */ -}}
+{{- $requirements := false -}}
+{{- with .CurrentSection.Parent | default .Parent -}}
+  {{- with index hugo.Data "merit-badges" .File.ContentBaseName -}}
+    {{- $requirements = .requirements -}}
+  {{- end -}}
+{{- end -}}
+{{- return $requirements -}}

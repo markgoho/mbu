@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b2/"
 next_title: "Parts of a Roller Skate"
 ---
 
-{{< drg/requirement number="2b1" >}}
-Explain the general safety rules and etiquette guidelines for roller skating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b1" />}}
 
 Roller rinks have clear safety rules that protect everyone on the floor. Your counselor wants you to explain these in your own words — showing you understand not just the rules, but why each one matters.
 

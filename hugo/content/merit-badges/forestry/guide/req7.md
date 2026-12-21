@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req8/"
 next_title: "Foresters & Forestry Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers three connected topics:
 

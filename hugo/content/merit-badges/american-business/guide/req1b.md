@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req1c/"
 next_title: "Areas of Business"
 ---
 
-{{< drg/requirement number="1b" >}}
-Describe the Industrial Revolution and tell about the major developments that marked the start of the modern industrial era in the United States. Discuss three people who had a great influence on business or industry in the United States and describe what each did.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 ## What Was the Industrial Revolution?
 

@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req3b/"
 next_title: "Kayak Skills Check"
 ---
 
-{{< drg/requirement number="3a" >}}
-If you will be using a canoe to earn this merit badge, demonstrate strokes and maneuvers from the [Canoeing merit badge](/merit-badges/canoeing/) to the satisfaction of your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Whitewater canoeing assumes you already know how to move the boat on purpose. Your counselor is not looking for fancy freestyle paddling here. They want to see that your flatwater and basic moving-water canoe foundation is solid enough that the rest of the badge can build on it safely.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req9/"
 next_title: "Online Crime and You"
 ---
 
-{{< drg/requirement number="8" >}}
-Substance Use and Crime. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers four topics connecting substance use to crime and prevention:
 

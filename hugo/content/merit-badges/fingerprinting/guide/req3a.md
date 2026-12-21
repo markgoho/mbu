@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req3b/"
 next_title: "Principles of Fingerprint Science"
 ---
 
-{{< drg/requirement number="3a" >}}
-Name the surfaces of the body where friction or papillary ridges are found.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Look at the skin on your fingertips right now. You'll notice parallel lines running across your fingers. Those lines are friction ridges, also called papillary ridges. They cover more of your body than most people realize, and they all serve the same basic purpose: grip.
 

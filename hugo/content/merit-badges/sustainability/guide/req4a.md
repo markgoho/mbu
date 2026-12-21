@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req4b/"
 next_title: "Fix an Unsustainable Practice"
 ---
 
-{{< drg/requirement number="4" >}}
-Community. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 **Choose ONE of requirements 4a, 4b, or 4c.** This page covers option 4a. Read all three options before deciding which one interests you most.
 
-{{< drg/requirement number="4a" >}}
-Create a sketch depicting how you would design a sustainable community and be prepared to explain how the housing, work locations, shops, schools, and transportation systems affect energy, pollution, natural resources, and the economy of the community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ## What Makes a Community Sustainable?
 

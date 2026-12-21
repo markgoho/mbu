@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req4b/"
 next_title: "Software You Use"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explain what a program or software application or "app" is and how a computer uses a CPU and memory to execute it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 When you tap an app icon on your phone, a chain of events fires off in milliseconds: the processor loads instructions from storage, shuffles data through memory, and paints results on your screen — billions of operations happening faster than you can blink. Understanding how this works gives you a deeper appreciation for every piece of software you use.
 

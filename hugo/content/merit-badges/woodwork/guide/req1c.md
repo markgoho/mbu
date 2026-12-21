@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req2a/"
 next_title: "From Tree to Lumber"
 ---
 
-{{< drg/requirement number="1c" >}}
-Earn the Totin' Chip recognition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 The Totin' Chip is Scouting America's certification that you have learned to safely handle and care for woods tools. Think of it as your "license" to use saws, axes, and knives. You cannot complete the Woodwork merit badge without it.
 

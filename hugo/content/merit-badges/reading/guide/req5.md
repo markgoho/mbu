@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6/"
 next_title: "Choose a Reading Service Project"
 ---
 
-{{< drg/requirement number="5" >}}
-Read about the world around you from any two sources: books, magazines, newspapers, the internet (with your parent or guardian's permission), field manuals, etc. Topics may include Scouting, sports, environmental problems, politics, social issues, current events, nature, religion, etc. Discuss what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A strong reader does not stop at one source. If you read about a topic in two different places, you start to notice what they agree on, what each one emphasizes, and what might be missing. That is how reading becomes understanding instead of just exposure.
 

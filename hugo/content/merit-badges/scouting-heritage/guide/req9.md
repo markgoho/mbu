@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req9a/"
 next_title: "Careers Related to Scouting"
 ---
 
-{{< drg/requirement number="9" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This final requirement asks you to look ahead. You must choose **one** of two options that explore how your Scouting knowledge could become a career or a lifelong volunteer commitment.
 

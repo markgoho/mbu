@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req7d/"
 next_title: "Population & Sustainability"
 ---
 
-{{< drg/requirement number="7c" >}}
-Identify how product life cycles (the cycle of design, sourcing, production, use, and disposal or reuse) influence current and future sustainability. Choose one common product to demonstrate how the full product life cycle would apply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 ## What Is a Product Life Cycle?
 

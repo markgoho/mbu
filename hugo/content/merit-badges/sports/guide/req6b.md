@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6b" >}}
-Identify how you might use skills and knowledge related to a sport to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Not every valuable sports path becomes a career. Many become something just as important: a hobby you love, a fitness habit that keeps you healthy, or a community activity that gives you purpose for years.
 

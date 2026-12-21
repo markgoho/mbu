@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req5a/"
 next_title: "Time, Distance, and Shielding"
 ---
 
-{{< drg/requirement number="5" >}}
-Radiation Safety. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option from this requirement. Each one teaches radiation safety, but from a different angle.
 

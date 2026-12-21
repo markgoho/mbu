@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req5/"
 next_title: "Coatings and Specialty Papers"
 ---
 
-{{< drg/requirement number="4" >}}
-Describe how paper is made. Discuss how paper is recycled. Make a sheet of paper by hand.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A paper mill is really a giant water-management and fiber-alignment system. Pulp starts as a wet suspension of loose fibers. The mill spreads those fibers into a thin layer, drains and presses out water, dries the sheet, and winds it into rolls. Recycling runs that process in reverse first: used paper is collected, sorted, pulped again, cleaned, and then turned into new products.
 

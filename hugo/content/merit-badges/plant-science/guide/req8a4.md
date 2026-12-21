@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5/"
 next_title: "Choose a Crop"
 ---
 
-{{< drg/requirement number="8a4" >}}
-On a map of the United States, identify the chief regions where corn, cotton, forage crops, small grain crops, and oil crops grow. Tell how the climate and location of these regions make them leaders in the production of these crops.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a4" />}}
 
 Crops are not grown evenly across the United States. They cluster in regions where temperature, rainfall, soil, length of growing season, and transportation all line up in the crop's favor.
 

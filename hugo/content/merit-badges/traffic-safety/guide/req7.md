@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req7a/"
 next_title: "Interview a Safety Professional"
 ---
 
-{{< drg/requirement number="7" >}}
-Traffic, Your Community, and You. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly **one** option. This requirement is where the badge moves beyond observation and into community action. Each option helps you connect traffic safety to real people, real local problems, and real decisions.
 

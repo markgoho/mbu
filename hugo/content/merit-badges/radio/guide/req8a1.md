@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a1" >}}
-Tell why the FCC has an amateur radio service. Describe activities that amateur radio operators can do on the air, once they have earned an amateur radio license.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a1" />}}
 
 ## Why the FCC Created Amateur Radio
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a8/"
 next_title: "T-Position Stroking"
 ---
 
-{{< drg/requirement number="2a7" >}}
-After skating forward, glide forward on two feet, then on one foot, first right and then left.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a7" />}}
 
 Gliding is the foundation of balance on ice. This requirement tests whether you can maintain a centered, controlled glide — first with the security of two feet on the ice, then balancing entirely on a single skate.
 

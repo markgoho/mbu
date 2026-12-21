@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6c/"
 next_title: "Read to Younger Children"
 ---
 
-{{< drg/requirement number="6b" >}}
-Perform volunteer work at your school library or a public library.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Libraries run on far more than checkouts. Books must be shelved, displays refreshed, carts sorted, event spaces prepared, and materials kept in order. Volunteering shows you how much invisible work goes into making a library easy for other people to use.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2a3/"
 next_title: "Golf History & Great Players"
 ---
 
-{{< drg/requirement number="2a2" >}}
-Tell about your understanding of the World Handicap System.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a2" />}}
 
 A handicap lets golfers of different ability levels compete on fairer terms. Without one, a beginner and an experienced golfer could play the same course, but the raw scores would not tell the whole story. The World Handicap System, often shortened to **WHS**, gives golfers a way to compare performance across courses and playing conditions.
 

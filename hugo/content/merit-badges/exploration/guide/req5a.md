@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req5b/"
 next_title: "Visit a Research Facility"
 ---
 
-{{< drg/requirement number="5a" >}}
-With your parent or guardian's permission and counselor's approval, visit either in person or via the internet an exploration sponsoring organization (such as The Explorers Club, National Geographic Society, Smithsonian Institution, American Alpine Club, World Wildlife Fund, or similar organization). Find out what type(s) of exploration the organization supports.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This requirement is about the support system behind exploration. Expeditions and research projects rarely happen because one person decides to go. They happen because organizations provide funding, training, equipment, experts, publications, networks, and public attention.
 

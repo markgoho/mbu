@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Discuss with your counselor the career opportunities in American heritage. Pick one that interests you and explain how to prepare for this career. Discuss what education and training are required for this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 ## Careers in American Heritage
 

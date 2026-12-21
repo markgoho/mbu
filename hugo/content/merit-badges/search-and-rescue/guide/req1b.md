@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req1c/"
 next_title: "What Goes in an SAR Pack"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain how the Scout Basic Essentials address hazards outdoors and help lost Scouts stay safe before they are rescued.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Most lost-person incidents start with a chain of small mistakes: no light, not enough water, poor navigation, bad clothing choices, or no way to signal. The Scout Basic Essentials break that chain. They are not just a packing checklist. They are a hazard-control system that helps you prevent trouble, stay functional if plans change, and give searchers a better chance of finding you quickly.
 

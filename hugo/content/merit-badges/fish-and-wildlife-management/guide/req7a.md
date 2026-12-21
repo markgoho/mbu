@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req7b/"
 next_title: "Creel Census"
 ---
 
-{{< drg/requirement number="7a" >}}
-Determine the age of five species of fish from scale samples or identify various age classes of one species in a lake and report the results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A bass you pull from a farm pond looks like any other bass. But on each of its scales is a record of its entire life, written in rings the way a tree records growth in its trunk. Reading those rings — a technique called **scale annuli analysis** — is one of the fundamental skills of a fisheries biologist. You're about to do something that professional biologists do every week to manage real fish populations.
 

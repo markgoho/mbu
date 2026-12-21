@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6b/"
 next_title: "Volunteer at a Library"
 ---
 
-{{< drg/requirement number="6a" >}}
-Read to a sick, blind, or homebound person in a hospital or in an extended-care facility.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 When you read aloud in this setting, the book is only part of what you are giving. You are also giving company, attention, and calm. For someone who cannot easily get out, hold a book, or read on their own, your voice may turn an ordinary afternoon into something they look forward to.
 

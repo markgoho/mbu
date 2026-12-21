@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a3/"
 next_title: "Crop Pests, Diseases & Weeds"
 ---
 
-{{< drg/requirement number="8a2" >}}
-Make and use a seed germination tester to test 50 seeds of four of the following plants: corn, cotton, alfalfa, soybeans, clover, wheat, rice, rye, or barley. Determine the percentage of live seeds.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a2" />}}
 
 A germination test answers a simple question: if you plant these seeds, how many are likely to sprout? Farmers and gardeners do not assume a bag of seed is perfect. They test it so they know how much seed to plant and whether the lot is still worth using.
 

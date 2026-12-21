@@ -10,9 +10,7 @@ next: "/merit-badges/motorboating/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-With your counselor or other adults on board, demonstrate proper boat-handling procedures and skills by doing the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This final requirement is where knowledge turns into visible skill. The common thread through all eight parts is control. You are showing that you can handle the boat smoothly, keep people safe, and avoid creating extra problems while completing routine tasks.
 
@@ -151,9 +149,7 @@ Lines, anchor, paddles, first-aid kit, throwable flotation, and personal gear sh
 
 ## Requirement 5h
 
-{{< drg/requirement number="5h" >}}
-Demonstrate knots used in boating: cleating hitch, bowline, clove hitch, anchor bend, sheet bend.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5h" />}}
 
 Boating knots are small skills with big consequences. A knot that slips at the wrong time can damage the boat, injure someone, or turn a simple landing into a mess.
 

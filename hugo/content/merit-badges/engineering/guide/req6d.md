@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6e/"
 next_title: "Converting Energy"
 ---
 
-{{< drg/requirement number="6d" >}}
-Using Materials. Do experiments to show the differences in strength and heat conductivity in wood, metal, and plastic. Discuss with your counselor what you have learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 An engineer designing a cooking pot chooses metal because it conducts heat quickly and evenly. The same engineer puts a plastic handle on the pot because plastic is a terrible heat conductor — which means it stays cool enough to grab. The pot sits on a wooden cutting board because wood insulates the countertop from heat and resists scratching. Every material choice in engineering is a deliberate decision based on properties like strength, heat conductivity, weight, and cost.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req4/"
 next_title: "Seed Germination Testing"
 ---
 
-{{< drg/requirement number="3" >}}
-Give the nutritional value of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers three groups of crops that gardeners commonly grow and eat:
 
@@ -19,13 +17,9 @@ This requirement covers three groups of crops that gardeners commonly grow and e
 - **Vegetables that bear above the ground**
 - **Fruits**
 
-{{< drg/requirement number="3a" >}}
-Three root or tuber crops
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Three vegetables that bear above the ground
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 {{< drg/requirement number="3c" >}}
 Three fruits.

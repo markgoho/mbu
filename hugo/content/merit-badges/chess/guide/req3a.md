@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req3b/"
 next_title: "Setting Up the Board"
 ---
 
-{{< drg/requirement number="3a" >}}
-The name of each chess piece
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 For this requirement, you need to know each piece by name — and then teach those names to someone new using the Scouting EDGE method (Explain, Demonstrate, Guide, Enable). Let's get to know each member of your chess army.
 

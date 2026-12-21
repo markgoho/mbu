@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req8/"
 next_title: "Pollination"
 ---
 
-{{< drg/requirement number="7" >}}
-Pollution Prevention, Resource Recovery, and Conservation. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 **Choose one of the three options below.** Each focuses on how you can reduce waste, conserve resources, and protect the environment through everyday actions.
 
@@ -19,9 +17,7 @@ Pollution Prevention, Resource Recovery, and Conservation. Do ONE of the followi
 
 ## Option A: Conserving Resources
 
-{{< drg/requirement number="7a" >}}
-Determine five ways to conserve resources or use resources more efficiently in your home, school, or camp. Practice at least two of these methods for at least one week.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 ### What Does Conservation Look Like in Daily Life?
 
@@ -64,9 +60,7 @@ For your one-week practice, choose methods you can measure. For example, time yo
 
 ## Option B: Resource Recovery and the Three Rs
 
-{{< drg/requirement number="7b" >}}
-Explain Resource Recovery and why it is important to reduce pollution. Collect samples or take photos of ten items that can demonstrate the principle of Reduce, Reuse, Recycle. Explain your collection, how these materials are currently handled, and potential improvements.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 ### What Is Resource Recovery?
 
@@ -106,9 +100,7 @@ Recycling one aluminum can saves enough energy to run a television for three hou
 
 ## Option C: Household Hazardous Waste
 
-{{< drg/requirement number="7c" >}}
-Identify five items in your household that will become hazardous waste. Explain how they should be properly stored, what special care is needed for disposal, and proper disposal options available in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 ### What Is Household Hazardous Waste?
 

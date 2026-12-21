@@ -10,17 +10,13 @@ next: "/merit-badges/competitive-gaming/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Exploring Professions in the Competitive Gaming Industry. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Professional player is the job most people think of first when they hear "esports career" — but it's a tiny fraction of the industry's actual jobs. Behind every tournament are dozens of roles: coaches, broadcast producers, event coordinators, statisticians, and network engineers, to name just a few. This requirement asks you to research that wider industry from three angles: college pathways, career roles, and real job postings from major publishers.
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Research two colleges that offer varsity esports programs. Record the following information for each: availability and amount of gaming scholarships, offered gaming or IT-related degrees, games played by the esports team, league or association in which the team competes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Collegiate esports has grown fast — hundreds of colleges and universities now field varsity esports teams, many with scholarship money attached, the same way a school might fund a soccer or debate team. As you research your two colleges, look beyond just "do they have a team" and dig into the specifics.
 
@@ -40,9 +36,7 @@ Use the College Esports Programs section of the worksheet above to record your f
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Research three gaming-adjacent careers that support or connect to the esports industry but are not esports athlete roles. Examples may include: game designer or developer, shoutcaster or broadcast producer, data analyst or statistician, marketing or event coordinator, IT or network support specialist. For each career, identify the main responsibilities, education or training requirements, and how the role contributes to the success of the gaming or esports ecosystem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Every professional tournament you might have watched for Req 6b runs on the work of people who never touch a controller during the broadcast. A shoutcaster needs to know the game inside and out to call the action live. A network support specialist keeps the servers running so a match doesn't lag out in front of a hundred thousand viewers. A data analyst studies match statistics to help teams prepare strategy.
 
@@ -66,9 +60,7 @@ Record each career's core responsibilities, the education or training path peopl
 
 ## Requirement 7c
 
-{{< drg/requirement number="7c" >}}
-Visit the "Careers" or "Jobs" page of a major game publisher (such as Blizzard, Riot, Epic or Nintendo). Choose three jobs that interest you. For each, identify the required education, skills, and experience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This is where research turns concrete. Real job postings tell you exactly what a company expects — not a generalized description, but an actual list of required degrees, years of experience, and specific skills.
 

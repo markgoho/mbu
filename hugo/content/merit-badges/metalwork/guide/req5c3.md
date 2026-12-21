@@ -18,17 +18,13 @@ This requirement asks you to prove two things: that you can make a working mold,
 
 ## Requirement 5c3a
 
-{{< drg/requirement number="5c3a" >}}
-Using lead-free pewter, make a casting using a mold provided by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c3a" />}}
 
 A counselor-provided mold gives you a controlled first test. It lets you focus on the pouring process, observing metal flow, and learning what a successful fill looks like.
 
 ## Requirement 5c3b
 
-{{< drg/requirement number="5c3b" >}}
-Using lead-free pewter, make a casting using the mold that you have made.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c3b" />}}
 
 Your self-made mold is the real proof of understanding. If the cavity, gate, and vent work together, the metal should fill cleanly and release a recognizable casting. If the result is imperfect, that also teaches you something valuable about the design.
 

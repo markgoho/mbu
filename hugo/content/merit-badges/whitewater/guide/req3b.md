@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4/"
 next_title: "Pick Your Practice Track"
 ---
 
-{{< drg/requirement number="3b" >}}
-If you will be using a kayak to earn this merit badge, demonstrate strokes and maneuvers from the [Kayaking merit badge](/merit-badges/kayaking/) to the satisfaction of your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A whitewater kayak gives you more contact with the boat than an open canoe, but that does not make the basics optional. Your counselor wants to see that you already understand forward power, turning, edging, support strokes, and safe recovery habits before you add rapids to the picture.
 

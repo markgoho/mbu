@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4b2/"
 next_title: "Bracing a Solo Canoe"
 ---
 
-{{< drg/requirement number="4b1" >}}
-Demonstrate the following strokes: cross forward, bow draw, cross bow draw, stern draw, pry, stern pry, sculling draw, and forward with stern pry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b1" />}}
 
 Solo canoeing asks one paddler to do everything a tandem team splits between two people. That is why this stroke set matters so much. You need strokes that create power, change direction, correct drift, and keep the canoe responsive without wasting energy.
 

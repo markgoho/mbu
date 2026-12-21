@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req7b/"
 next_title: "Signal Mirror"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explain and show how lost or stranded Scouts could send signals to attract the attention of ground, airborne, or water search teams.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Signaling is how rescuers find you. If you're lost or stranded, the best survival skills are useless if no one knows where you are. Effective signaling means your rescue turns into a quick recovery instead of a tragedy.
 

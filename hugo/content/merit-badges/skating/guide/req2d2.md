@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d3/"
 next_title: "Safety Rules & Courtesy"
 ---
 
-{{< drg/requirement number="2d2" >}}
-Describe the benefits of skateboarding (physical fitness, balance, coordination, perseverance, and creativity)
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d2" />}}
 
 The requirement gives you the five categories to cover: physical fitness, balance, coordination, perseverance, and creativity. Explain each in your own words with specific examples.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req8/"
 next_title: "Feeding a Horse"
 ---
 
-{{< drg/requirement number="7" >}}
-Demonstrate how to groom a horse, including picking hooves and caring for a horse after a ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Good grooming is not just about making a horse look nice. It is a full-body safety check. When you curry, brush, pick hooves, and cool down a horse after riding, you are checking skin, legs, tack areas, feet, and attitude all at once.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req2e/"
 next_title: "Food Label Terms"
 ---
 
-{{< drg/requirement number="2d" >}}
-Discuss your current eating habits with your counselor and what you can do to eat healthier, based on the MyPlate food guide.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This requirement is personal. It asks you to honestly look at what you eat and think about where you can improve. Nobody has a perfect diet — the goal is progress, not perfection.
 

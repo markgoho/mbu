@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req8/"
 next_title: "Becoming a Lawyer or Judge"
 ---
 
-{{< drg/requirement number="7" >}}
-Arrange a visit with a lawyer who works for a business, bank, title company, or government agency. Find out his or her duties and responsibilities. Report what you have learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 ## Not All Lawyers Are in Courtrooms
 

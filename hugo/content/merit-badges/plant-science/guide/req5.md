@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req6/"
 next_title: "Native, Cultivated, and Invasive Plants"
 ---
 
-{{< drg/requirement number="5" >}}
-Tell how to propagate plants by seeds, roots, cuttings, tubers, and grafting. Grow a plant by ONE of these methods.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Plant propagation is the process of creating new plants. There are two broad categories: **sexual propagation** (using seeds) and **vegetative (asexual) propagation** (using plant parts other than seeds). This requirement asks you to understand five specific methods and actually grow a plant using one of them.
 

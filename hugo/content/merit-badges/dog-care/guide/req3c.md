@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req4/"
 next_title: "Two-Month Care Log"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain what issues (including temperament) must be considered when deciding on what breed of dog to get as a family pet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A dog may live with a family for ten to fifteen years or more, so choosing the right dog is a major decision. People sometimes fall in love with a look, a trend, or a funny online video and forget to ask the harder question: does this dog actually fit our home, schedule, budget, and experience? Good matches lead to safer, happier dogs and families. Poor matches often lead to stress, behavior problems, or surrender.
 

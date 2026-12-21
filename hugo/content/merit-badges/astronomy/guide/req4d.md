@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req5a/"
 next_title: "Visible Planets & Phases"
 ---
 
-{{< drg/requirement number="4d" >}}
-Explain what we see when we look at the Milky Way.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 On a truly dark night, far from city lights, a pale band of light stretches across the sky from horizon to horizon. It looks like a river of soft, glowing clouds — but it is not clouds at all. That glowing band is the **Milky Way**, and what you are seeing is the combined light of hundreds of billions of stars in our own galaxy, so far away and so densely packed that your eyes blend them into a continuous glow.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7e/"
 next_title: "Find and Fix Local Problems"
 ---
 
-{{< drg/requirement number="7d" >}}
-Study a soil survey report. Describe the things in it. Using tracing paper and a pen, trace over any of the soil maps, and outline an area with three or more different kinds of soil. List each kind of soil by full name and map symbol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 A soil survey report is like a field guide for land. It tells you what soil types occur in an area and what those soils mean for farming, building, drainage, vegetation, and conservation.
 

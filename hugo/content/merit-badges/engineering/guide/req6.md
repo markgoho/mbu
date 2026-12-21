@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6a/"
 next_title: "Transforming Motion"
 ---
 
-{{< drg/requirement number="6" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement puts engineering knowledge into practice. You will choose **two** of seven activities, each exploring a different area of engineering. Read through all the options below, then pick the two that interest you most.
 

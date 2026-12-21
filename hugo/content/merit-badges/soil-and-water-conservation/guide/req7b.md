@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7c/"
 next_title: "Seed a Conservation Plot"
 ---
 
-{{< drg/requirement number="7b" >}}
-Plant 100 trees, bushes, and/or vines for a good purpose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This requirement is about purposeful planting, not just hitting a number. Your plants should solve a real problem or create a real benefit, such as stabilizing soil, shading a stream, building wildlife habitat, restoring native cover, or reducing erosion on a slope.
 

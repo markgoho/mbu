@@ -10,17 +10,13 @@ next: "/merit-badges/water-sports/guide/req3/"
 next_title: "Pass the Swimmer Test"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement brings safety down to the equipment and crew level. A good life jacket protects the rider in the water, and a good driver-observer team protects the rider before, during, and after every pull.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Discuss with your counselor the characteristics of life jackets most appropriate for water sports, and tell why one must always be worn while waterskiing or wakeboarding. Then demonstrate how to select and fit a life jacket for water sports activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A water-sports life jacket is not just something you wear because the rule says so. It keeps your airway above water after a fall, adds visibility during pickup, and gives you flotation if you are stunned, tired, or fighting cold-water shock.
 
@@ -58,9 +54,7 @@ Life belts and ski belts are not acceptable substitutes for a proper life jacket
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Review and discuss the Water Sports Safety Code with your counselor. Promise that you will live up to it and follow it in all water work for this merit badge. Review the safety precautions that must be used by the boat operator in pulling waterskiers and wakeboarders.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This requirement names a formal safety artifact, so you should be ready to discuss its actual points instead of speaking only in general terms. The Water Sports merit badge pamphlet lists the Water Sports Safety Code in two parts: things you should **always** do and things you should **never** do.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req3c/"
 next_title: "Rail Support Industries"
 ---
 
-{{< drg/requirement number="3b" >}}
-Tell about the opportunities in railroading that interest you most and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 This is the most personal option in Requirement 3 — there is no right answer, only your honest thinking. Your counselor wants to hear which part of railroading appeals to you and why you find it interesting. The depth of your explanation is what matters more than the specific jobs you name.
 

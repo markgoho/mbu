@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req7/"
 next_title: "Writing & Publishing"
 ---
 
-{{< drg/requirement number="6" >}}
-With your counselor's approval, develop a plan to teach a skill or inform someone about something. Prepare teaching aids for your plan. Carry out your plan. With your counselor, determine whether the person has learned what you intended.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Teaching is one of the highest forms of communication. When you teach someone a skill, you have to understand the subject deeply, organize your thoughts clearly, and adjust your approach based on how your learner responds. If you can teach something well, you truly understand it.
 

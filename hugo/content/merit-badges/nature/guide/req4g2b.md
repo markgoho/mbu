@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4h/"
 next_title: "Soils and Rocks"
 ---
 
-{{< drg/requirement number="4g2b" >}}
-Photograph the seeds of six plants OR the leaves of 12 plants and create a catalog of your photos.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g2b" />}}
 
 This option is great if you want strong records without removing as much material from the environment. The hard part is making photos useful enough to identify and compare later.
 

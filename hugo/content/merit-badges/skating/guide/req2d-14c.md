@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14d/"
 next_title: "Air & Grab Tricks"
 ---
 
-{{< drg/requirement number="2d14c" >}}
-Grind and slide tricks
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14c" />}}
 
 Grind and slide tricks involve the skateboard (or specifically, the trucks) making contact with and traveling along a rail, ledge, or coping. The board "grinds" on the metal trucks or "slides" on the deck surface. These tricks require enough speed to get onto the obstacle, balance while grinding, and a clean exit. Demonstrate at least one trick from this category.
 

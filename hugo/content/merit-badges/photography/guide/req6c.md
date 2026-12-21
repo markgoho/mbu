@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req7/"
 next_title: "Tell a Visual Story"
 ---
 
-{{< drg/requirement number="6c" >}}
-Show another way you could improve your picture for impact.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This option is about judgment. Maybe your image does not need a crop or color correction. Maybe it needs a straighter horizon, stronger contrast, black-and-white conversion, noise reduction, or a small cleanup that removes a distracting spot.
 

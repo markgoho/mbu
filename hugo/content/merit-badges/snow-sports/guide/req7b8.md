@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b9/"
 next_title: "Propulsion Technique"
 ---
 
-{{< drg/requirement number="7b8" >}}
-On a gentle, packed slope, show some basic ways to control speed and direction. Include the straight run, traverse, side slip, step turn, wedge stop, and wedge turn maneuvers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b8" />}}
 
 Cross-country skiing is not just about flat terrain and forward motion. Ski tours frequently involve descents — and on Nordic gear, with a free heel and lighter boots, controlling speed downhill requires specific techniques. Practice all six maneuvers on a gentle, packed slope.
 

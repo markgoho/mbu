@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req6/"
 next_title: "Choose a Space Home"
 ---
 
-{{< drg/requirement number="5c" >}}
-Design a robotic mission to another planet, moon, comet, or asteroid that will return samples of its surface to Earth. Name the planet, moon, comet, or asteroid your spacecraft will visit. Show how your design will cope with the conditions of the environments of the planet, moon, comet, or asteroid.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Sample-return missions are some of the hardest robotic missions ever attempted. A spacecraft has to travel to another world, arrive safely, collect material without contaminating it, launch or depart again, and then get the sample home in one piece. That means your design should solve a chain of problems, not just draw a cool spacecraft.
 

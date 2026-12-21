@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req2b/"
 next_title: "Home Fire Escape Plan"
 ---
 
-{{< drg/requirement number="2a" >}}
-At a family meeting, discuss the situations on the chart you created for requirement 1(b) and make emergency plans for sheltering-in-place and for evacuation of your home. Discuss your family meeting and plans with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Now it is time to take what you learned in Requirements 1a and 1b and bring it home — literally. This requirement asks you to sit down with your family and talk through real emergency plans. This is one of the most practical things you will do in Scouting, and your family will benefit from it for years to come.
 

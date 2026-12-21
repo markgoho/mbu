@@ -10,17 +10,13 @@ next: "/merit-badges/safety/guide/req6/"
 next_title: "Avoiding Assault Risks"
 ---
 
-{{< drg/requirement number="5" >}}
-Safeguarding Youth. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is about how a safe Scouting culture is built. The policies matter, but so do the habits behind them: clear boundaries, group accountability, speaking up, and reporting concerns instead of trying to handle abuse situations alone.
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Discuss Scouting America's Safeguarding Youth guidelines that adults and Scouts must follow so that everyone is safe at Scouting activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Safeguarding rules are designed to remove secrecy, reduce opportunities for abuse, and make expectations clear. Different trainings and updates may use slightly different wording over time, but the big ideas stay consistent.
 
@@ -48,9 +44,7 @@ If a rule designed to protect youth gets treated as optional, that is a warning 
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Discuss with your counselor what situations and behaviors would prompt you to Recognize, Resist, and Report a possible abuse situation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 The phrase **Recognize, Resist, and Report** gives you a simple structure:
 
@@ -82,9 +76,7 @@ If you are ever unsure whether something "counts," report the concern anyway. It
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-Discuss how you, other Scouts, leaders, and anyone can report situations suspicious for abuse through the Scouts First Helpline and other means.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 A strong safety culture makes reporting easy to understand. People should know **who to tell**, **what to say**, and **why quick reporting matters**.
 

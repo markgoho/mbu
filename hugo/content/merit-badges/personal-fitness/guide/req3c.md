@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3d/"
 next_title: "Nutrition"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain what common diseases can be prevented or mitigated by vaccinations, and whether you are immunized according to the advice of your healthcare provider and the direction of your parent or guardian.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Vaccines are one of the most powerful tools in the history of medicine. They have saved hundreds of millions of lives and eliminated or dramatically reduced diseases that once killed or disabled huge numbers of people — including children. Understanding how vaccines work and which ones you need is an important part of personal fitness.
 

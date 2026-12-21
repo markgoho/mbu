@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req4a/"
 next_title: "Two Written Styles"
 ---
 
-{{< drg/requirement number="4" >}}
-Attend a public event and do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers three ways to tell the story of a public event:
 

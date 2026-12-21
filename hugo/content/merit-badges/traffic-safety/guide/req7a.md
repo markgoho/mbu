@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req7b/"
 next_title: "Write Your Traffic Safety Pledge"
 ---
 
-{{< drg/requirement number="7a" >}}
-Interview a traffic law enforcement officer or a traffic safety professional in your community to identify what three traffic safety problems the officer is most concerned about. Discuss with your counselor possible ways to solve one of those problems.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This option helps you move from guessing about traffic problems to hearing from someone who sees them up close. A school resource officer, police officer, traffic engineer, crossing-safety coordinator, or highway-safety educator can tell you what causes the most trouble in your area and why.
 

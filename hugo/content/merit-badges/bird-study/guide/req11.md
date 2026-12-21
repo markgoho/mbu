@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req12/"
 next_title: "Leave No Trace"
 ---
 
-{{< drg/requirement number="11" >}}
-Identify a non-native bird (introduced to North America from a foreign country since 1800). Describe how non-native birds may become damaging to the ecosystem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 A **non-native** (or **introduced**) bird is a species that did not originally live in North America but was brought here — intentionally or accidentally — by humans. Some introduced species have become **invasive**, meaning they spread aggressively, outcompete native species, and damage ecosystems. This requirement asks you to identify one and understand why non-native species can be harmful.
 

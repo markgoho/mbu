@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8d2" >}}
-Describe what frequencies and equipment are used for ARDF or fox hunting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d2" />}}
 
 ## ARDF Frequencies
 

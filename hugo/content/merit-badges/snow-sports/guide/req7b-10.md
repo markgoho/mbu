@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b-11/"
 next_title: "Steep Hills & Difficult Conditions"
 ---
 
-{{< drg/requirement number="7b10" >}}
-Demonstrate your ability, on a 4-mile tour, to cope with an average variety of snow conditions. Note: Adaptive skiers may complete a 1-mile tour with prior approval from their counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b10" />}}
 
 The 4-mile tour is the capstone of the Nordic option. It brings together all your skills — technique, fitness, equipment, and judgment — and asks you to demonstrate them over a sustained distance in real-world conditions.
 

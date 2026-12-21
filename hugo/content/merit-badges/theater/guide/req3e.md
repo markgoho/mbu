@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3f/"
 next_title: "Scenery Building"
 ---
 
-{{< drg/requirement number="3e" >}}
-Show skill in hair and makeup design. Make up yourself or a friend as a historical figure, a clown, an extraterrestrial, or a monster as directed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 Stage makeup is an essential part of theater — and it is very different from everyday cosmetics. Under bright stage lights, an actor's natural features can wash out and become invisible to the audience. Makeup restores those features, adds character details, and can even transform a young person into an elderly one or a human into a creature.
 

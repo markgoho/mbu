@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3b/"
 next_title: "Weave on a Homemade Loom"
 ---
 
-{{< drg/requirement number="3a" >}}
-Visit a textile plant, textile products manufacturer or textile school or college. Report on what you saw and learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A textile visit turns this badge from theory into reality. You stop thinking only about cloth on a shelf and start seeing machines, people, testing labs, design spaces, and quality checks that all work together before a finished product reaches a store.
 

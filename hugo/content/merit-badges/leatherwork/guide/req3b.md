@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3c/"
 next_title: "Punching Accurate Holes"
 ---
 
-{{< drg/requirement number="3b" >}}
-Cutting leather
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A rough cut announces itself right away. Wavy lines, overcut corners, and ragged edges are hard to hide later. Cutting leather well is mostly about control: the right blade, the right backing surface, and the patience to let the tool do the work.
 

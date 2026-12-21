@@ -9,9 +9,7 @@ next: "/merit-badges/public-speaking/guide/req2/"
 next_title: "Prepared Talk with Visuals"
 ---
 
-{{< drg/requirement number="1" >}}
-Give a three- to five-minute introduction of yourself to an audience such as your troop, class at school, or some other group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This is where your public speaking journey begins — and it starts with the topic you know best: yourself. A self-introduction might seem simple, but organizing your thoughts and delivering them clearly to a group is a real skill. This requirement is designed to get you comfortable standing up and speaking, using a subject where you are already the expert.
 

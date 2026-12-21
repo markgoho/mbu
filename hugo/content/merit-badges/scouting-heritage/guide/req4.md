@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req4a/"
 next_title: "Jamboree or High Adventure Journal"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Requirement 4 moves you from reading and discussion into hands-on experience. You will choose **one** of three options and connect with Scouting history in a real, personal way.
 

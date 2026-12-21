@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req8a/"
 next_title: "Understanding Injuries"
 ---
 
-{{< drg/requirement number="7" >}}
-Heart Attack. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Cardiac arrest is the single most common cause of adult death in the United States. Every minute without CPR reduces survival by 7–10%. The skills in this requirement — recognizing a heart attack, performing CPR, and using an AED — could realistically save someone you know. This requirement covers seven sub-requirements:
 

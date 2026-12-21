@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req3a/"
 next_title: "Training Foundations"
 ---
 
-{{< drg/requirement number="2" >}}
-Point out on a dog or a sketch at least 10 body parts. Give the correct name of each one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 When a veterinarian, groomer, trainer, or dog owner talks about a dog's body, they need clear words. If you can point to the hock, muzzle, withers, or pastern and use the right term, you can describe health problems, grooming needs, and movement much more accurately. This requirement is really about learning the language of dog care.
 

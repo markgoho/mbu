@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6f/"
 next_title: "Moving People"
 ---
 
-{{< drg/requirement number="6e" >}}
-Converting Energy. Do an experiment to show how mechanical, heat, chemical, solar, and/or electrical energy may be converted from one or more types of energy to another. Explain your results. Describe to your counselor what energy is and how energy is converted and used in your surroundings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Rub your hands together vigorously for ten seconds. Your palms get warm. You just converted **mechanical energy** (the motion of your hands) into **heat energy** (the warmth you feel). Energy conversion is happening all around you, all the time — your body converts chemical energy from food into motion and heat, a light bulb converts electrical energy into light and heat, and a solar panel converts light energy into electrical energy.
 

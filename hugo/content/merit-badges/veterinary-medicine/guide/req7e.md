@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7e" >}}
-What continuing education requirements are required to maintain certification for this job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 Veterinary work changes constantly. New medicines appear, disease threats shift, regulations change, and better ways of caring for animals keep developing. That is why learning does not end at graduation.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req6/"
 next_title: "Government Agencies and Their Roles"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A trucking company may look simple from the highway, but behind every truck is a network of people doing different jobs. This requirement asks you to understand both the **departments** that keep the company running and the **positions** people hold inside those departments.
 
@@ -21,9 +19,7 @@ A trucking company may look simple from the highway, but behind every truck is a
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Outline the general organization of a trucking company. Describe what each department does.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Not every trucking company has the exact same structure, but most have several core departments.
 
@@ -45,9 +41,7 @@ When outlining the organization, show who supports whom. For example, dispatch w
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-List five positions with trucking companies and describe each one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 You can choose many different positions, but it helps to pick jobs from different parts of the company so your answer shows the full picture. Here are five strong examples:
 

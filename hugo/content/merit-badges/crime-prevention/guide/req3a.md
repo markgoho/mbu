@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req3b/"
 next_title: "Analyzing Your Research"
 ---
 
-{{< drg/requirement number="3a" >}}
-With your parent or guardian's permission and the approval of your counselor, research local, state, or national news coverage of three crimes of different types. Research how common these types of crimes are in your state or in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This is your chance to be an investigator. You'll dig into real news stories about three different crimes, then research the bigger picture — how common are these types of crime where you live?
 

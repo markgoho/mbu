@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5d/"
 next_title: "Educational Facility"
 ---
 
-{{< drg/requirement number="5c" >}}
-A surname organization, such as your family's organization
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Some genealogical groups are built around one family name. If your last name is unusual, there may already be an organization, newsletter, online group, or family association connected to it. These groups are called surname organizations.
 

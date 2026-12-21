@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req5/"
 next_title: "Who Does What on SAR Teams"
 ---
 
-{{< drg/requirement number="4" >}}
-Incident Command System (ICS). Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A search mission can involve deputies, firefighters, park staff, dog teams, medics, air crews, and volunteers. Without a clear system, those people would duplicate work, miss information, and put each other in danger. ICS gives everyone a shared structure.
 
@@ -23,9 +21,7 @@ This requirement covers two big ideas:
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain how a local ICS is organized and how it compares with Scouting's patrol method.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 At a Scout-friendly level, ICS has one incident commander at the top and then sections or leaders who handle different parts of the mission. The merit badge pamphlet lists major general-staff areas such as operations, planning, logistics, and finance/administration.
 
@@ -53,9 +49,7 @@ The planning section chief in the pamphlet is described as the person responsibl
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Explain how local community agencies work to train for and manage search and rescue situations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 No single agency does everything alone. Local SAR often involves sheriff's offices, fire and rescue departments, emergency management, park agencies, public works, volunteer SAR teams, and sometimes state or federal partners.
 

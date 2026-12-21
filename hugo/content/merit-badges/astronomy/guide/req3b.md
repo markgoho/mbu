@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req3c/"
 next_title: "Telescope Instruments"
 ---
 
-{{< drg/requirement number="3b" >}}
-Describe the similarities and differences of several types of astronomical telescopes, including at least one that observes light beyond the visible part of the spectrum (i.e., radio, X-ray, ultraviolet, or infrared).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Not all telescopes are created equal. Different designs use different methods to collect and focus light, and each type has strengths and trade-offs. Understanding the main types will help you talk knowledgeably about telescopes with your counselor and make smart choices if you ever buy one.
 

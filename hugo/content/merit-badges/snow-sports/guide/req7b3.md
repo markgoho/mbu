@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b4/"
 next_title: "Waxing for Touring"
 ---
 
-{{< drg/requirement number="7b3" >}}
-Discuss classic, skating, touring, and telemark skis.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b3" />}}
 
 Nordic skiing covers several distinct disciplines, and each uses equipment designed for that specific style of movement and terrain.
 

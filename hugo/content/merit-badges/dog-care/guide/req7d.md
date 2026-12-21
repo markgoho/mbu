@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7e/"
 next_title: "If a Dog Is Hit by a Car"
 ---
 
-{{< drg/requirement number="7d" >}}
-Show how to put on a simple dressing and bandage the foot, body, or head of your dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 A dressing covers a wound. A bandage holds that dressing in place and adds protection. This skill matters because dogs do not sit still and protect injuries the way people do. They lick, scratch, shake, and move, which means a poorly placed bandage can slip off or create new problems.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req5ef/"
 next_title: "Smoke & CO Alarms"
 ---
 
- {{< drg/requirement number="5d" >}}
-Using the Home Fire Safety Checklist in the Fire Safety merit badge pamphlet or one approved by your counselor, and with the help of an adult, inspect a home (or a similar building near where you live or at a camp) for fire safety hazards. Present your completed checklist to your counselor and discuss your findings.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5d" />}}
 
 This is hands-on learning. You'll walk through a real home (your own, a relative's, or a similar building) and systematically identify fire hazards. This trains your eye to spot risks that others miss.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req4e/"
 next_title: "Where Records Live"
 ---
 
-{{< drg/requirement number="4c" >}}
-Obtain at least one genealogical document that supports an event that is or can be recorded on your pedigree chart or family group record.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A single record can move your family history from "someone told me" to "I have evidence." That is why this requirement matters. It asks you to find a document that supports an event you could place on your pedigree chart or family group record, such as a birth, marriage, death, residence, or family relationship.
 

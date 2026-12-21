@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req5/"
 next_title: "Systems Engineering Design Project"
 ---
 
-{{< drg/requirement number="4" >}}
-Visit with an engineer (who may be your counselor, parent or guardian) and do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement has five parts that together give you a real-world window into what engineers actually do every day:
 

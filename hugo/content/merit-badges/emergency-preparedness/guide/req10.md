@@ -9,21 +9,13 @@ next: "/merit-badges/emergency-preparedness/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
-{{< drg/requirement number="10a" >}}
-Interview an emergency services coordinator or a civil servant about their work in disaster management. Learn about how they chose this career and about their duties. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10a" />}}
 
-{{< drg/requirement number="10b" >}}
-Identify three career opportunities that would use skills and knowledge in emergency services. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
-{{< drg/requirement number="10c" >}}
-Identify how you might use the skills and knowledge in the field of emergency preparedness to pursue a personal hobby and/or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10c" />}}
 
 The skills you learn in this merit badge are not just for earning a badge — they open doors to meaningful careers and lifelong hobbies. Choose one of the three options below and explore how emergency preparedness connects to your future.
 

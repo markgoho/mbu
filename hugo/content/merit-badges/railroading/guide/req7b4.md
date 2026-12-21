@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7b4" >}}
-Plan a trip by rail between two points. Obtain a schedule and explain when the train should arrive at two intermediate points. Purchase the tickets and make the trip. Explain to your counselor what you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b4" />}}
 
 This requirement puts you in the planner's seat. You research a real route, read an actual schedule to identify intermediate stops and arrival times, buy the tickets, ride the train, and report back. It is both a practical exercise in using modern rail services and a genuine travel experience.
 

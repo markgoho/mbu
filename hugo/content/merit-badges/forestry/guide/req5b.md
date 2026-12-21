@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req5c/"
 next_title: "Fire Prevention Campaign"
 ---
 
-{{< drg/requirement number="5b" >}}
-With a knowledgeable individual, visit a current or past logging operation or wood-using manufacturing plant. Write a brief report describing the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This requirement covers seven topics that help you follow the story of wood from the forest to the final product:
 

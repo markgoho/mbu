@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req1g/"
 next_title: "Inspections & Registration"
 ---
 
-{{< drg/requirement number="1e" >}}
-Review the maintenance chart in the vehicle owner's manual. Explain the requirements and time limits.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Every vehicle comes with an owner's manual, and inside it is one of the most important sections you can read: the **maintenance schedule**. This chart tells you exactly what maintenance needs to be done and when — based on mileage, time, or both. Following this schedule is the single best thing you can do to keep a vehicle running reliably and hold its resale value.
 
@@ -72,9 +70,7 @@ Skipping scheduled maintenance might save a little money in the short term, but 
 
 ### Requirement 1f — Safety Belts & Passive Restraints
 
-{{< drg/requirement number="1f" >}}
-Explain the purpose, importance, and limitations of safety belts and passive restraints.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 Safety belts and passive restraints are your vehicle's most important safety features. They are designed to keep you in your seat and slow your body's forward motion during a crash, reducing the force of impact on your body.
 

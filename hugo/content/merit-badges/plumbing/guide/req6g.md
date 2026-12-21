@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req7/"
 next_title: "Exploring Plumbing Careers"
 ---
 
-{{< drg/requirement number="6g" >}}
-Properly apply pipe thread tape to a pipe or a plumbing connector.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6g" />}}
 
 Thread tape looks simple, but it only works well when it is wrapped in the right direction and used on the right kind of connection. This is a small skill that teaches precision and attention to detail.
 

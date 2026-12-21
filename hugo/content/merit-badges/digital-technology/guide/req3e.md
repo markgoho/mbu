@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req4a/"
 next_title: "Programs, Apps & How They Run"
 ---
 
-{{< drg/requirement number="3e" >}}
-Explain what a computer network is and the difference between a local area network (LAN) versus a wide area network (WAN).
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 When you send a text to a friend across town or share a file with your patrol over Wi-Fi, you are using a computer network. Networks are the invisible highways that let devices share data, resources, and communication — and understanding how they work is fundamental to understanding the digital world.
 

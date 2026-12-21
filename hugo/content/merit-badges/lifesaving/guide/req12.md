@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req13/"
 next_title: "Unconscious Rescue"
 ---
 
-{{< drg/requirement number="12" >}}
-In deep water, show how to escape from a victim's grasp on your wrist. Repeat for front and rear holds about the head and shoulders.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 This is the requirement that could save your life as a rescuer. No matter how careful you are — no matter how well you use lead-and-wait and buoyant aids — there may come a moment when a panicking victim grabs you. If that happens, you need to know how to break free immediately, before they push you underwater.
 

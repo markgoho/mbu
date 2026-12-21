@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req6c/"
 next_title: "Crypto Hands-On"
 ---
 
-{{< drg/requirement number="6b" >}}
-Show how you can know if your connection to a website is encrypted.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Every modern browser gives you clear visual signals about whether your connection is encrypted. Learning to read these signals takes about 30 seconds — and it is a habit that will protect you for life.
 

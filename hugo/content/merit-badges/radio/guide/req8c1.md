@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8c1" >}}
-Listen across several shortwave bands for four one-hour periods-at least one period during daylight hours and at least one period at night. Log the stations properly and locate them geographically on a map, globe, or web-based mapping service.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c1" />}}
 
 ## Planning Your Sessions
 

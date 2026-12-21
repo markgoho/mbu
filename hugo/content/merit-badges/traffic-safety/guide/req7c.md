@@ -10,9 +10,7 @@ next: "/merit-badges/traffic-safety/guide/req8/"
 next_title: "Careers in Traffic Safety"
 ---
 
-{{< drg/requirement number="7c" >}}
-Initiate and organize an activity or event to demonstrate the importance of traffic safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This option asks you to lead. A good safety event does not have to be huge, but it should help people notice one risk clearly and leave with a better habit than they had before.
 

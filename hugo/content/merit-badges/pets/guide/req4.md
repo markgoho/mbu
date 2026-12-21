@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req4a/"
 next_title: "Step Into a Pet Show"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement gives you two different ways to prove that you can work with your pet beyond basic care. You must choose exactly **one** option.
 

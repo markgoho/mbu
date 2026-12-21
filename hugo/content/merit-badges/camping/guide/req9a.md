@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req9b/"
 next_title: "Adventure Activities"
 ---
 
-{{< drg/requirement number="9a" >}}
-Camp for at least 20 nights at designated Scouting activities or events. One long-term camping experience of up to six consecutive nights may be applied toward this requirement. Two nights may be counted toward the total for each additional long-term camping trip. Each night must be spent either under the sky, in a tent you have pitched yourself (if a tent is provided and already set up, you do not need to pitch your own), in a hammock that is safely strung outdoors, in a lean-to, or other three-sided shelter with an open front. Nights spent in indoor lock-in events, cabin camping, hotel stays, or other covered accommodations do not count toward the 20 nights.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Twenty nights of camping. That is the heart of this merit badge — real experience in the outdoors, building your skills one campout at a time. There is no shortcut for this requirement, and that is by design. You cannot learn to camp from a book. You learn by doing it, night after night, in different seasons and conditions.
 

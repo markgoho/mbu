@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req4/"
 next_title: "Local History & Landmarks"
 ---
 
-{{< drg/requirement number="3c" >}}
-Research your family's history. Find out how various events and situations in American history affected your family. If your family immigrated to America, tell the reasons why. Share what you find with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 ## Your Family Is Part of American History
 

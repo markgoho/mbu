@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req2b/"
 next_title: "Ethical Behavior"
 ---
 
-{{< drg/requirement number="2a" >}}
-Relate three points of the Scout law to things people do on the internet or with computers, phones, and other connected electronic devices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The Scout Law was written long before the internet existed, but every one of its twelve points applies directly to how you behave online. The challenge is that the internet makes it easy to forget them. Screens create a sense of distance — it is harder to see the impact of your words when you cannot see the other person's face. This requirement asks you to bridge that gap.
 

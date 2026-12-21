@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req4a/"
 next_title: "Join an Activity"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement focuses on teamwork in a school setting. You must complete exactly **one** option, and both ask you to do more than simply show up. They ask you to notice what participation taught you about working with other people.
 

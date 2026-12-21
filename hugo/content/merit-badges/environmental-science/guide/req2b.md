@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req3/"
 next_title: "Air Pollution"
 ---
 
-{{< drg/requirement number="2b" >}}
-Make notes about the living, nonliving (e.g. rocks) and formerly living components. Include information about interactions among the components, including the food chain, predators, native species, and invasive species) and identify how human activities have affected the ecosystem.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ## Sorting Your Observations
 

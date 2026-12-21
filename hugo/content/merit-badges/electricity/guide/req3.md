@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req4/"
 next_title: "AC, DC, and Power Generation"
 ---
 
-{{< drg/requirement number="3" >}}
-Make a simple electromagnet and use it to show magnetic attraction and repulsion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A permanent magnet always acts like a magnet. An **electromagnet** only becomes magnetic when electric current flows through it. That makes electromagnets one of the coolest examples in this badge, because they show electricity doing real physical work.
 

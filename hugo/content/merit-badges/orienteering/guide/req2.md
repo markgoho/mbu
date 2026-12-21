@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req3a/"
 next_title: "How a Compass Works"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain what orienteering is.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Hand someone a map, a compass, and a list of checkpoints hidden in the woods. Tell them the clock is running. That, in its simplest form, is orienteering — the sport of navigating through unfamiliar terrain using only a detailed map and a compass to find a series of control points as quickly as possible.
 

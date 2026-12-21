@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req5b/"
 next_title: "Careers and Classes"
 ---
 
-{{< drg/requirement number="5a" >}}
-Write a report of 250 to 300 words about how the education you receive in school will be of value to you in the future and how you will continue to educate yourself in the future.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This report is personal, but it does not need to be dramatic. You are explaining how school matters to your future and how learning will continue after you leave your current classes behind. The best reports sound thoughtful and specific, not inflated.
 

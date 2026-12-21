@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req5b/"
 next_title: "Instrument Rating"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain the following: the student pilot, the recreational pilot, the remote pilot, and the private pilot certificates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 If you want to fly, you need a certificate from the FAA. Think of it like a driver's license — but for the sky. Each certificate has different privileges, requirements, and limitations. Let's walk through the four certificates you need to know.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2a/"
 next_title: "Traditional Golf Roadmap"
 ---
 
-{{< drg/requirement number="2" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 You must choose exactly one option from this requirement. Both paths teach rules, history, fitness, skills, and careers, but the equipment, places you play, and style of the game are different.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req5/"
 next_title: "Fluoride & the Mouth-Body Connection"
 ---
 
-{{< drg/requirement number="4" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement offers three options — pick the **two** that interest you most:
 
@@ -25,9 +23,7 @@ Each option gives you a different hands-on perspective on dentistry. Read throug
 
 ## Option a — Dental Instruments & Equipment
 
-{{< drg/requirement number="4a" >}}
-Name at least five instruments and five pieces of equipment a dentist uses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 If you visited a dental office for [Req 3](/merit-badges/dentistry/guide/req3/), you probably saw many of these in action. There is an important distinction: **instruments** are handheld tools the dentist uses directly on your teeth, while **equipment** refers to the larger devices and machines in the office.
 
@@ -67,9 +63,7 @@ For this requirement, you need to name at least five of each. Do not just memori
 
 ## Option b — Making a Dental Stone Cast
 
-{{< drg/requirement number="4b" >}}
-With the help of a dentist, prepare a dental stone cast using a vibrator, a mixing bowl, a water measure, a plastic measure, model stone, and a spatula.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A dental stone cast is a hard, precise replica of a patient's teeth and gums. Dentists use these models to study a patient's bite, plan treatments, and create custom appliances like retainers, mouth guards, and crowns. Making one is a real hands-on lab skill.
 
@@ -102,9 +96,7 @@ The water-to-powder ratio matters. Too much water makes a weak, porous cast. Too
 
 ## Option c — Three-Day Food Diary
 
-{{< drg/requirement number="4c" >}}
-Keep a record of everything you eat for three days. Circle those items that may provide the sugars that bacterial plaque needs to make acid. List snacks that you should avoid to help maintain the best oral health.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This option connects directly to what you learned in [Req 2a](/merit-badges/dentistry/guide/req2a/) about how sugars fuel bacterial acid production. Tracking your own diet for three days will show you exactly how much sugar your teeth are exposed to.
 

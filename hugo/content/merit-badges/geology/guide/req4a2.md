@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a3/"
 next_title: "Reading Stream Features"
 ---
 
-{{< drg/requirement number="4a2" >}}
-Using topographical maps provided by your counselor, plot the stream gradients (different elevations divided by distance) for four different stream types (straight, meandering, dendritic, trellis). Explain which ones flow fastest and why, and which ones will carry larger grains of sediment and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2" />}}
 
 A stream does not need to look wild to be powerful. The slope of the land underneath it matters a lot. A stream dropping quickly over a short distance usually has more energy than one crossing a broad, gentle floodplain. Gradient gives you a way to compare that energy.
 

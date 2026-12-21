@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req7a/"
 next_title: "Biomass & Waste-to-Energy"
 ---
 
-{{< drg/requirement number="7" >}}
-Tell what is being done to make FIVE of the following energy systems produce more usable energy. In your explanation, describe the technology, cost, environmental impacts, and safety concerns.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly **five** of the nine options in this requirement. This page is here to help you decide which five will give you the strongest comparison and the most interesting discussion with your counselor.
 

@@ -9,17 +9,13 @@ next: "/merit-badges/insect-study/guide/req7/"
 next_title: "Bees, Crops, and Pest Control"
 ---
 
-{{< drg/requirement number="6" >}}
-Ecology. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement moves from individual insects to whole ecosystems. You will look at insects as food, as hunters, and as pollinators — three roles that help explain why insect decline can affect much more than insects alone.
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Tell how insects fit in the food web of other insects, fish, birds, and mammals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Insects are all over the food web. Some eat plants. Some hunt other insects. Some break down dead material. And many become food for animals much larger than themselves. If insects disappeared, entire food webs would wobble or collapse.
 
@@ -41,9 +37,7 @@ A single little brown bat can eat hundreds of insects in one hour. That makes ba
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Explain the role insects serve as pollinators for plants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Pollination happens when pollen moves from one flower part to another so seeds and fruit can develop. Wind can do some of this work, but insects handle an enormous share of it. Bees are the most famous pollinators, yet butterflies, moths, flies, beetles, and wasps can pollinate plants too.
 

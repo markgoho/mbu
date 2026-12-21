@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req4/"
 next_title: "Five Management Practices"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe some ways in which everyone can help with fish and wildlife conservation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Fish and wildlife management is not just for the professionals with the badges and the binoculars. Every person with a backyard, a fishing license, a car, or a garden makes dozens of decisions each year that add up to either wildlife conservation or wildlife decline. The good news: the actions that help wildlife are often free, straightforward, and deeply satisfying.
 

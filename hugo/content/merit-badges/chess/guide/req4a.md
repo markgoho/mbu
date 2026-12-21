@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req4b/"
 next_title: "Opening, Middle & Endgame"
 ---
 
-{{< drg/requirement number="4a" >}}
-Demonstrate scorekeeping using the algebraic system of chess notation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Every serious chess game is recorded move by move. Algebraic notation is the universal language for writing down chess moves — once you learn it, you can read games played by grandmasters, record your own games for review, and communicate positions with anyone in the world.
 

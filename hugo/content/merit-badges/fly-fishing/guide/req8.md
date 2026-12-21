@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req9/"
 next_title: "Sportsmanship for Anglers"
 ---
 
-{{< drg/requirement number="8" >}}
-Obtain and review a copy of the regulations affecting game fishing where you live or where you plan to fish. Explain why they were adopted and what is accomplished by following them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Fishing regulations are not random obstacles created to annoy anglers. They are tools used by wildlife agencies to protect fish populations, habitat, and fair access. If you want to be a responsible fly angler, you need to know not only *what* the rules say, but *why* they exist.
 

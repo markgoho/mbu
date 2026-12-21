@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req2/"
 next_title: "Collector Card Mission"
 ---
 
-{{< drg/requirement number="1" >}}
-Tell the purpose of space exploration and include the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers four big ideas: where the drive to explore came from, what scientists want to learn right away, how space work helps people on Earth, and why many missions depend on countries working together. If you can explain all four clearly, you are no longer just naming space facts — you are explaining why space exploration matters.
 

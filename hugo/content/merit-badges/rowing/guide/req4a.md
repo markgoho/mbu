@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req4b/"
 next_title: "Race Day as a Teammate"
 ---
 
-{{< drg/requirement number="4a" >}}
-Alone or with a passenger, do the following in either a fixed-seat or sliding-seat rowboat:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This option is a complete small-boat handling workout. You are not just rowing for distance. You are launching cleanly, controlling direction, backing, turning, landing safely, and finishing with the knots that secure the craft.
 

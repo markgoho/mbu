@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a/"
 next_title: "Ice Skating Overview"
 ---
 
-{{< drg/requirement number="2" >}}
-Working under the supervision of an experienced adult, do ONE of the following options.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 You must choose exactly one of the four options below. Each option is a complete set of skills and knowledge requirements for a specific skating discipline. Read through all four options before deciding — your best choice is the one where you have access to the right equipment, venue, and a qualified adult supervisor who can work with you on that discipline.
 

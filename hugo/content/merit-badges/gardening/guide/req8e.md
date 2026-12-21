@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8f/"
 next_title: "Soil Garden Project"
 ---
 
-{{< drg/requirement number="8e" >}}
-Prepare a honey super for use on a hive or colony. Remove a filled honey super from the hive or colony and prepare the honey for sale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8e" />}}
 
 This is the most specialized option in Requirement 8. It connects gardening to pollination, beekeeping, and food production all at once. A **honey super** is the box section of a hive where bees store surplus honey. Working with one helps you see how managed bees support crops and how beekeepers harvest honey responsibly.
 

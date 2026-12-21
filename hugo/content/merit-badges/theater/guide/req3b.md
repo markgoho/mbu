@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3c/"
 next_title: "Set Design"
 ---
 
-{{< drg/requirement number="3b" >}}
-Direct a play. Cast, rehearse, and stage it. The play must be at least 10 minutes long.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A director is the person who holds the whole vision of a production in their head. They choose the play, cast the actors, guide the rehearsals, and make hundreds of creative decisions that shape what the audience ultimately sees. If acting is about becoming one character, directing is about understanding every character, every scene, and every moment in the entire play.
 

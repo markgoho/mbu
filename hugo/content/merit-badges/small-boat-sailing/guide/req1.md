@@ -10,17 +10,13 @@ next: "/merit-badges/small-boat-sailing/guide/req2/"
 next_title: "Swimmer Test Readiness"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This opening requirement gives you the safety mindset for the whole badge. It covers three connected ideas: the hazards you are most likely to meet while sailing, the injuries and illnesses that can happen on the water, and the Safety Afloat system that Scouting uses to reduce preventable risk.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in small-boat sailing activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A small sailboat feels peaceful right up until something changes fast. Wind shifts, the boom swings, a squall builds, or someone loses balance during a maneuver. Your counselor wants you to think like a sailor before things go wrong, not after.
 
@@ -107,9 +103,7 @@ A sailor who is getting quiet, clumsy, or slow to answer may not just be “tire
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Discuss the Scouting America Safety Afloat policy. Tell how it applies to small-boat sailing activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Safety Afloat is the safety system behind every Scout boating activity. In sailing, it matters because small boats react quickly to weather, balance changes, and crew decisions. The policy gives structure to those decisions before the boat even launches.
 

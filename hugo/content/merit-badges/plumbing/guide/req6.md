@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6a/"
 next_title: "Hardware Store Field ID"
 ---
 
-{{< drg/requirement number="6" >}}
-Do FOUR of the following, each under the supervision of a knowledgeable adult:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must complete exactly **four** options from this list. This page helps you choose wisely before you start buying materials or taking apart fixtures.
 

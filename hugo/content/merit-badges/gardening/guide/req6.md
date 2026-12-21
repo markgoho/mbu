@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req7/"
 next_title: "Garden Pests & Organic Solutions"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain to your counselor how and why honeybees are used in pollinating food crops and the problems that face the bee population today. Discuss what the impact to humanity would be if there were no pollinators.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A garden can be full of healthy plants and still fail if pollination does not happen. Flowers are not just decoration. For many crops, they are the stage where fruits, seeds, and future harvests begin. Honeybees are one of the best-known pollinators, which is why gardeners, farmers, and beekeepers care so much about them.
 

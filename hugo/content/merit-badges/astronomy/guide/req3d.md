@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req4a/"
 next_title: "Constellations"
 ---
 
-{{< drg/requirement number="3d" >}}
-Describe the proper care and storage of telescopes and binoculars both at home and in the field.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Telescopes and binoculars are precision optical instruments. Their lenses and mirrors are ground to incredibly exact shapes — sometimes accurate to within a fraction of a wavelength of light. Proper care protects that precision and ensures your equipment performs well for decades. The good news is that caring for optics is mostly about what you do NOT do.
 

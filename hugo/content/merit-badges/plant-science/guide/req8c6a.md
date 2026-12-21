@@ -10,17 +10,13 @@ next: "/merit-badges/plant-science/guide/req8c6b/"
 next_title: "Transect Study"
 ---
 
-{{< drg/requirement number="8c6a" >}}
-Tree Inventory
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6a" />}}
 
 A tree inventory is part field survey, part identification exercise, and part record keeping. You will build a list of the trees in one defined area and document enough detail that someone else could understand what grows there.
 
 ## Requirement 8c6a1
 
-{{< drg/requirement number="8c6a1" >}}
-Identify the trees of your neighborhood, a park, a section of your town, or a Scout camp.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6a1" />}}
 
 Choose one area and stay consistent. Walk it carefully and make provisional identifications as you go. Look at leaves, bark, buds, branching pattern, fruit, and overall shape. In winter, twigs and buds matter more than leaves.
 
@@ -38,17 +34,13 @@ Collect only what you are allowed to take, and only enough to document the tree.
 
 ## Requirement 8c6a3
 
-{{< drg/requirement number="8c6a3" >}}
-List the types of trees by scientific name and give common names. Note the number and size (diameter at 4&frac12; feet above ground) of trees observed and determine the largest of each species in your study area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6a3" />}}
 
 Diameter at 4½ feet above ground is called **diameter at breast height**, or **DBH**. This standard measurement lets foresters and botanists compare trees consistently. Record the number of individuals for each species and note the largest example you found.
 
 ## Requirement 8c6a4
 
-{{< drg/requirement number="8c6a4" >}}
-Show two or more people how to use a leaf or twig key to identify at least five species of trees or shrubs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6a4" />}}
 
 Teaching is part of this project. When you show other people how to use a key, slow down and explain each choice. The goal is not just to get an answer but to show how the process works.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req3c/"
 next_title: "How Pieces Move & Capture"
 ---
 
-{{< drg/requirement number="3b" >}}
-How to set up a chessboard
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Setting up the board correctly is the first thing you do in any chess game — and getting it wrong is one of the most common beginner mistakes. Here is how to do it right, every time.
 

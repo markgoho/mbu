@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req6b/"
 next_title: "How Plants Make Electricity"
 ---
 
-{{< drg/requirement number="6a" >}}
-Make a drawing showing how nuclear fission happens. Observe a mousetrap reactor (setup by an adult) and use it to explain how a chain reaction could be started. Explain how a chain reaction could be stopped or controlled in a nuclear reactor. Explain what is meant by a "critical mass."
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Nuclear fission happens when a heavy nucleus, such as uranium-235, absorbs a neutron and becomes unstable enough to split. When it splits, it releases energy, smaller nuclei, and more neutrons. Those neutrons can trigger additional fissions, which is how a chain reaction begins.
 

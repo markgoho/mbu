@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b4/"
 next_title: "Subsurface Structure Maps"
 ---
 
-{{< drg/requirement number="4b3" >}}
-Explain how each of the following items is used in subsurface exploration to locate oil or gas: reflection seismic, electric well logs, stratigraphic correlation, offshore platform, geologic map, subsurface structure map, subsurface isopach map, and core samples and cutting samples.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b3" />}}
 
 Geologists cannot usually see an oil or gas reservoir directly. Instead, they build an underground picture from many partial clues. Each tool in this requirement adds one piece of that hidden puzzle.
 

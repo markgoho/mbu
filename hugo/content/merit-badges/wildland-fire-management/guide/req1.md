@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req2/"
 next_title: "The Harms of Wildfire"
 ---
 
-{{< drg/requirement number="1" >}}
-History of Wildland Fire. Research and discuss with your counselor the history of wildland fire, its suppression, prevention, and management in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 On the morning of August 21, 1910, a Forest Service ranger named Ed Pulaski led 45 firefighters into a mine tunnel on the Coeur d'Alene River while a firestorm roared over the top of them. He held the men inside at gunpoint when panic set in, soaked blankets to hang across the entrance, and passed out from the smoke. Forty-one of them walked out alive. Pulaski later invented the combination axe-and-hoe tool that every wildland firefighter in America still carries — and still calls a **pulaski**.
 

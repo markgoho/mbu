@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req3cd/"
 next_title: "Burns & Carbon Monoxide"
 ---
 
- {{< drg/requirement number="3b" >}}
-Describe how clothing fires occur, how to prevent them, and how clothing can prevent or contribute to burn injuries.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="3b" />}}
 
 Clothing is a tool—it can protect you from burns or increase your risk of severe injury, depending on what it is and how you use it around heat and flames.
 

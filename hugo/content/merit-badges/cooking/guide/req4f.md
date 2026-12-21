@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5a/"
 next_title: "Camp Menu Planning"
 ---
 
-{{< drg/requirement number="4f" >}}
-After each meal, ask a person you served to evaluate the meal on presentation and taste, then evaluate your own meal. Discuss what you learned with your counselor, including any adjustments that could have improved or enhanced your meals. Tell how planning and preparation help ensure a successful meal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 Cooking does not end when you set the plate on the table. The best cooks reflect on every meal — what worked, what did not, and what they would change next time. This habit is what turns a beginner into a confident cook.
 

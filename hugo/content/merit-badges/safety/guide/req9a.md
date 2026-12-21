@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req9b/"
 next_title: "Safety in Service and Lifestyle"
 ---
 
-{{< drg/requirement number="9a" >}}
-Explore careers related to Safety merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 This option is really about learning how a professional solves safety problems for a living. That could mean preventing workplace injuries, inspecting buildings, investigating accidents, training employees, designing safer systems, or helping communities prepare for emergencies.
 

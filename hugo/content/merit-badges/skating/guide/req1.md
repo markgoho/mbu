@@ -10,17 +10,13 @@ next: "/merit-badges/skating/guide/req2/"
 next_title: "Pick Your Option"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Requirement 1 applies to every Scout taking this badge, regardless of which skating discipline you choose. It has two closely related parts: first, you need to explain the hazards that come with skating and how to handle them; second, you need to demonstrate first-aid knowledge for the injuries and conditions a skater might face. Complete both subrequirements before moving on to Requirement 2.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards associated with skating and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Skating hazards vary by discipline, but the framework for thinking about them is the same for all four options. Your counselor wants you to use four verbs — **anticipate**, **prevent**, **mitigate**, and **respond** — to show that you think about safety proactively, not just reactively.
 
@@ -73,9 +69,7 @@ Learn to fall safely before you try speed or advanced skills. Bend your knees wh
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while skating, including hypothermia, frostbite, lacerations, abrasions, fractures, sprains and strains, concussions, blisters, heat-related reactions, and shock.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Your counselor needs to see that you can describe the signs, symptoms, and correct first-aid response for each condition on the list. You do not need to demonstrate every skill on a real patient — explaining the steps clearly and correctly is what counts. Work through each condition so you can speak to it confidently.
 

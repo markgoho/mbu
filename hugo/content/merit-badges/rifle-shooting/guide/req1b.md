@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1c/"
 next_title: "A Friend Asks to See the Gun"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain the basic rules of safe gun handling that apply to all firearms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Four rules form the foundation of firearm safety. They apply to every firearm—rifle, handgun, shotgun—whether loaded or unloaded, in the field or in your hands at home. Follow all four rules all the time, and a negligent discharge cannot cause injury. Violate even one, and the margin for error shrinks dangerously.
 

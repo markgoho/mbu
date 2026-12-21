@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req6b/"
 next_title: "Using Electricity"
 ---
 
-{{< drg/requirement number="6a" >}}
-Transforming Motion. Using common materials or a construction set, make a simple model that will demonstrate motion. Explain how the model uses basic mechanical elements like levers and inclined planes to demonstrate motion. Describe an example where this mechanism is used in a real product.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Every machine — from a bicycle to a crane to a car engine — transforms motion. It takes force applied in one direction and converts it into useful movement in another. The six **simple machines** that make this possible have been used by humans for thousands of years, and they are still the building blocks of every mechanical system today.
 

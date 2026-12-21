@@ -10,17 +10,13 @@ next: "/merit-badges/exploration/guide/req9/"
 next_title: "Choose Your Next Path"
 ---
 
-{{< drg/requirement number="8" >}}
-Go on an Expedition. Complete the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is where the badge becomes real. A plan on paper matters, but now you have to carry it out, make decisions in real conditions, practice outdoor ethics, and come home with useful records.
 
 ## Requirement 8a
 
-{{< drg/requirement number="8a" >}}
-With your parent or guardian's permission and under the supervision of your counselor or a counselor-approved qualified person, use the planning steps you learned in requirement 6 and the preparations you completed in requirement 7 to personally undertake an actual expedition to an area you have not previously explored.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Your expedition does not have to be extreme to count. What matters is that it takes you to a place you have not previously explored and that you approach it with an explorer's mindset. That means you have an objective, use a plan, gather observations, and work under proper supervision.
 
@@ -39,9 +35,7 @@ Your best expedition notes usually come from short, frequent observations. Write
 
 ## Requirement 8b
 
-{{< drg/requirement number="8b" >}}
-Discuss with your counselor about the vital role of outdoor ethics in exploration, explaining how they promote responsible and mindful adventuring. Explain how you applied the outdoor code, Leave No Trace and Tread Lightly! principles during your expedition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Exploration should increase knowledge without carelessly damaging the place being explored. Outdoor ethics matter because discovery is not an excuse to leave a mess, disturb wildlife, damage habitat, or make the experience worse for other people.
 
@@ -76,9 +70,7 @@ Ethics and safety often work together. Staying on appropriate routes, respecting
 
 ## Requirement 8c
 
-{{< drg/requirement number="8c" >}}
-After you return, compile a report on the results of your expedition and how you accomplished your objective(s). Include a statement of the objectives, note your findings and observations, include photos, note any discoveries, report any problems or adverse events, and have a conclusion (whether you reached your objective or not). The post-expedition report must be at least one page and no more than three; one page can be photos, graphs, or figures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 The report is where your expedition becomes a finished exploration project. A good report is honest, specific, and organized.
 

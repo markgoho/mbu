@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d2/"
 next_title: "Benefits of Skateboarding"
 ---
 
-{{< drg/requirement number="2d1" >}}
-Explain the history and evolution of skateboarding.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d1" />}}
 
 Your counselor wants you to explain skateboarding's history — not just recite dates, but show that you understand how the sport evolved from a surf-inspired pastime to an Olympic discipline.
 

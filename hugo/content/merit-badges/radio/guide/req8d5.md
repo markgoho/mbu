@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8d5" >}}
-Show, on a map, how you located the "fox" using your receiver.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d5" />}}
 
 ## Creating Your Fox Hunt Map
 

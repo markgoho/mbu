@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req5b/"
 next_title: "Turn Pet Skills Into a Hobby"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Working with pets can sound fun from the outside, but real animal-care careers combine compassion with science, communication, physical work, and responsibility. This requirement asks you to go past the dream version and look at the job as it really is.
 

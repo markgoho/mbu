@@ -10,17 +10,13 @@ next: "/merit-badges/welding/guide/req6/"
 next_title: "Beads and Basic Joints"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement connects theory to shop action. First you compare welding processes and the equipment each one needs. Then you pick one process and build a safe, ready-to-inspect setup for the welds in [Req 6](/merit-badges/welding/guide/req6/).
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Select two welding processes, and make a list of the different components of the equipment required for each process. Discuss one advantage and one limitation for each process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A good comparison does more than name the process. It shows that you understand what parts make the process work and what shop situations each process handles well.
 
@@ -78,9 +74,7 @@ You could also compare TIG and oxy-fuel, or stick and TIG, depending on what you
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Choose one welding process. Set up the process you have chosen, including gas regulators, work clamps, cables, filler materials, and equipment settings. Have your counselor inspect and approve the area for the welding process you have chosen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This is a setup requirement, not a speed requirement. Your goal is to create a clean, safe, organized station that your counselor can inspect with confidence before you begin welding.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req5/"
 next_title: "Postpress and Binding"
 ---
 
-{{< drg/requirement number="4d" >}}
-Relief printing Prepare a layout or set the necessary type. Make a plate or lock up the form. Use this to print 50 copies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Relief printing lets you feel the roots of graphic arts in your hands. Instead of sending a file to a machine and letting the system hide the mechanics, you build the image physically. Raised areas take ink. Pressure transfers the image. Every step makes the printing idea visible.
 

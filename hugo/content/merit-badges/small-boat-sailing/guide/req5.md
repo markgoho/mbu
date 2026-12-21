@@ -10,9 +10,7 @@ next: "/merit-badges/small-boat-sailing/guide/req6/"
 next_title: "Sailing Skills Underway"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss with your counselor how to identify the wind direction and wind indicators. Explain the importance of this task before setting sail.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A sailor who cannot read the wind is guessing. Before you launch, you should know where the wind is coming from, whether it is steady or shifting, and how the water and nearby objects confirm what you think you see. Wind direction tells you how you will leave the dock, what points of sail are possible, and where the harder parts of the trip will happen.
 

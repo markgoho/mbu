@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req6e/"
 next_title: "Lead a Book Drive"
 ---
 
-{{< drg/requirement number="6d" >}}
-Organize a book swap in your troop, school, or place of worship.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 A book swap is a simple idea with real impact: one person's finished book becomes another person's next favorite book. To make it work, you need a plan for collecting, sorting, exchanging, and cleaning up — not just a pile of books on a table.
 

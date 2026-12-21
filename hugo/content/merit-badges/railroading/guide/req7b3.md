@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7b4/"
 next_title: "Plan and Take a Rail Trip"
 ---
 
-{{< drg/requirement number="7b3" >}}
-Locate the website of four rail historical groups, then find information on the history of the rail preservation operations and purpose of each group. Talk with a member of one of the groups and find out how you might help.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b3" />}}
 
 This requirement has two parts: research and a conversation. You research four organizations online to understand what they do and why, then you reach out to a member of one and learn about volunteer or participation opportunities.
 

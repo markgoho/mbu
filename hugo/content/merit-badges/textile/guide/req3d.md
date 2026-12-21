@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3e/"
 next_title: "Dye Fabric with Natural Color"
 ---
 
-{{< drg/requirement number="3d" >}}
-Make a piece of felt.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Felt is a great reminder that fabric does not always need to be woven or knitted. Instead of building cloth from yarn, you can mat and lock loose fibers together. That makes felt one of the simplest ways to experience textile construction directly.
 

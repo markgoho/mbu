@@ -9,9 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req9/"
 next_title: "Volunteer in Health Care"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify a medical advancement or discovery that has been in the news recently. Discuss with your counselor how this can affect patient care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A medical breakthrough is exciting only if it helps real patients. New ideas appear in headlines all the time, but the most important question is not "Is this cool?" It is "How could this change what happens to a patient in a clinic, ambulance, hospital, or recovery program?"
 

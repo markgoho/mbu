@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req2a/"
 next_title: "Head and Figure Study"
 ---
 
-{{< drg/requirement number="2" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers three different ways to learn sculpture, and you must complete exactly **two** of them. One path focuses on modeling a human head and then building a second figure. One path teaches mold making and casting. One path sends you into an art space to look, think, and discuss what visual art does in a community.
 

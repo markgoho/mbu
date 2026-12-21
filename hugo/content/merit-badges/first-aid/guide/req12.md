@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req13/"
 next_title: "Eyes, Teeth & Strokes"
 ---
 
-{{< drg/requirement number="12" >}}
-Mental Health Conditions. Describe the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 First aid has always been about responding to physical injury. But requirement 12 broadens that definition: fear, anxiety, stress, and the mental states that make someone a danger to themselves or others are legitimate first aid situations. This requirement covers four sub-requirements:
 

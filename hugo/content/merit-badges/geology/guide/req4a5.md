@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b/"
 next_title: "Energy Underground"
 ---
 
-{{< drg/requirement number="4a5" >}}
-Visit a nearby stream. Find clues that show the direction of water flow, even if the water is missing. Record your observations in a notebook, and sketch those clues you observe. Discuss your observations with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a5" />}}
 
 An empty stream channel is not silent to a geologist. Even when the water is gone, the banks, gravel bars, ripple marks, and deposited branches can still show where the current moved and where it had enough energy to erode or deposit material.
 

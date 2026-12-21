@@ -9,17 +9,11 @@ next: "/merit-badges/citizenship-in-the-world/guide/req7/"
 next_title: "World Exploration Activities"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explain how a government is represented abroad and how the United States government is accredited to international organizations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
-{{< drg/requirement number="6b" >}}
-Describe the roles of the following in the conduct of foreign relations: ambassador, consul, Bureau of Global Public Affairs, United States and Foreign Commercial Service.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
-{{< drg/requirement number="6c" >}}
-Explain the purpose of a passport and visa for international travel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Diplomacy is how countries talk to each other without fighting. It is a complex system of people, offices, and agreements that keeps the world running. This requirement takes you behind the scenes of how nations connect.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3b/"
 next_title: "Directing"
 ---
 
-{{< drg/requirement number="3a" >}}
-Act a major part in a full-length play; or act a part in three one-act plays.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Standing on stage in front of a live audience is one of the most thrilling things you can do. Acting is not about pretending — it is about truthfully living as another person in imagined circumstances. Whether you are playing a king, a detective, or a talking animal, your job is to make the audience believe.
 

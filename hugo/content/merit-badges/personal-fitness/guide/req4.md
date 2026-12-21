@@ -24,9 +24,7 @@ Think of these assessments as your fitness "scorecard." They give you hard numbe
 
 ### Requirement 4a: Mile Walk or Run Test
 
-{{< drg/requirement number="4a" >}}
-Include a measure of cardiorespiratory (aerobic) fitness: Record the time required to complete a mile walk or run as fast as you can. If you are unable to walk or run as a result of a disability that is permanent or is expected to last for longer than two years, work with your counselor to define a test with a similar degree of aerobic challenge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 The **one-mile walk/run** is a classic test of aerobic fitness. It is simple, requires no equipment, and produces a clear, measurable result — your time.
 
@@ -44,9 +42,7 @@ Do not sprint the first quarter-mile and then walk the rest. Pace yourself. A st
 
 ### Requirement 4b: Strength and Endurance Tests
 
-{{< drg/requirement number="4b" >}}
-Include two measures of muscular strength and endurance: Record either the number of sit-ups done in 60 seconds OR how long a plank was held; AND, record the number of either push-ups OR pull-ups done in 60 seconds. If you are unable to complete one of these exercises safely and correctly, work with your counselor to replace it with a different exercise that measures strength and endurance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 You need **two** tests here — one for your core and one for your upper body.
 
@@ -66,9 +62,7 @@ Proper form matters more than high numbers. A sit-up done with poor form can str
 
 ### Requirement 4c: Flexibility Assessment
 
-{{< drg/requirement number="4c" >}}
-Include at least one measure of flexibility, such as a back-saver sit-and-reach test or a back scratch test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 **Back-saver sit-and-reach:** Sit on the floor with one leg extended and the other bent with the foot flat against the inner thigh of the straight leg. Reach forward along the extended leg as far as you can. Measure the distance. Repeat with the other leg.
 

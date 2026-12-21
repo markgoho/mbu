@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req2b/"
 next_title: "Future Technology"
 ---
 
-{{< drg/requirement number="2a" >}}
-Give a brief history of the changes in digital technology over time. Discuss with your counselor how digital technology in your lifetime compares with that of your parent's, grandparent's, or other adult's lifetime.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Your grandparents probably did not have a computer in their house growing up. Your parents might remember a time before smartphones. You have never known a world without the internet. Each generation has experienced a completely different relationship with digital technology — and understanding that arc of change helps you appreciate just how fast things are moving.
 

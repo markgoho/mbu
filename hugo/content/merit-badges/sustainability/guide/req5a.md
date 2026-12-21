@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req5b/"
 next_title: "Family Energy Use"
 ---
 
-{{< drg/requirement number="5" >}}
-Energy. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 **Choose ONE of requirements 5a, 5b, or 5c.** This page covers option 5a. Read all three options before deciding which one interests you most.
 
-{{< drg/requirement number="5a" >}}
-Learn about the sustainability of different energy sources, including coal, gas, geothermal, hydro power, nuclear, petroleum, solar, and wind. Identify three common energy sources in the United States and describe how the production and consumption of each of these energy sources affects sustainability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 ## Understanding Energy Sources
 

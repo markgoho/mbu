@@ -10,17 +10,13 @@ next: "/merit-badges/public-health/guide/req3/"
 next_title: "Safe Water and Clean Gear"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers three linked ideas: what immunization is, which diseases vaccines help prevent, and where vaccines are not currently available. Public health is strongest when people understand both the power and the limits of immunization.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain the meaning of immunization.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Immunization is the process of helping the body build protection against a disease, usually through vaccination. A vaccine trains your immune system to recognize a germ or part of a germ so your body can respond faster and more effectively later.
 
@@ -34,9 +30,7 @@ Some vaccines do not just protect the person who gets the shot. They also help p
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Name eight diseases against which a young child should be immunized, two diseases against which everyone should be reimmunized periodically, and one immunization everyone should receive annually.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 For this discussion, focus on the pattern rather than trying to sound perfect from memory. Your counselor wants to know that you understand how vaccine schedules work.
 
@@ -52,9 +46,7 @@ Do not guess when you talk with your counselor. Bring a current schedule from a 
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Using the list of diseases and conditions in requirement 1, discuss with your counselor those which currently have no immunization available.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This part matters because vaccines are powerful, but they do not exist for everything. Some conditions in Requirement 1 are not prevented by routine vaccination at all. Lead poisoning is an exposure problem, not an infectious disease. Emphysema is usually prevented by avoiding tobacco smoke and harmful inhaled irritants. Lyme disease prevention mainly depends on avoiding tick bites. Salmonellosis prevention depends heavily on safe food handling.
 

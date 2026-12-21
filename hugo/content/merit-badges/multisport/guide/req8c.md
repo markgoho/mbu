@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8d/"
 next_title: "Enter a Sanctioned Event"
 ---
 
-{{< drg/requirement number="8c" >}}
-Demonstrate leadership by starting a training group and educating your peers on the importance of physical activity, nutrition, and the disciplines of multisport.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Leadership here does not mean acting like an expert coach. It means organizing people, keeping the activity safe, and helping others learn something useful.
 

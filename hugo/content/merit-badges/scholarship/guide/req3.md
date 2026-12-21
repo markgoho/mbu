@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req4/"
 next_title: "Teamwork Through Participation"
 ---
 
-{{< drg/requirement number="3" >}}
-Get a note from the principal of your school (or another school official named by the principal) that states that during the past year your behavior, leadership, and service have been satisfactory. Note: If you are home-schooled or your school environment does not include a principal, you may obtain a note from a counterpart such as your parent or guardian.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Scholarship is not only about grades. Schools and counselors also care about how you carry yourself around other people. A student with strong scholarship is expected to be dependable, respectful, willing to help, and able to contribute to a community.
 

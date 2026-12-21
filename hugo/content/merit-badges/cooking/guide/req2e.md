@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req3a/"
 next_title: "Cooking Methods"
 ---
 
-{{< drg/requirement number="2e" >}}
-Discuss the following food label terms: calorie, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrate, dietary fiber, sugar, and protein. Explain how to calculate total carbohydrates and nutritional values for two servings, based on the serving size specified on the label.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 In [Req 1e](/merit-badges/cooking/guide/req1e/), you learned how to read food labels to spot allergens. Now you are going deeper — understanding what each nutrition term means and how to use those numbers to make smart food choices.
 

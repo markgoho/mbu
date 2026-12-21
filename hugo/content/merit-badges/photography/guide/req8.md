@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Identify three career opportunities in photography. Pick one and explain to your counselor how to prepare for such a career. Discuss what education and training are required, and why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Photography careers are broader than many Scouts realize. Some photographers create art, but many others solve practical problems: documenting events, explaining products, reporting news, recording scientific evidence, or helping businesses communicate visually.
 

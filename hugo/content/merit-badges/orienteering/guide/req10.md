@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-Teach orienteering techniques to your patrol, troop or crew.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 Teaching is the ultimate test of understanding. If you can explain magnetic declination to a Scout who has never held a compass, you truly know it. This final requirement asks you to pass your orienteering knowledge forward — and in the process, solidify your own mastery.
 

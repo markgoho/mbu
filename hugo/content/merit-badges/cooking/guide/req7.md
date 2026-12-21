@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Careers and Hobbies. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is a **choose one** requirement. Read both options below, pick the one that interests you most, and complete it. Both paths ask you to research, reflect, and discuss your findings with your counselor.
 
@@ -19,9 +17,7 @@ This is a **choose one** requirement. Read both options below, pick the one that
 
 ### Option A — Cooking Careers
 
-{{< drg/requirement number="7a" >}}
-Identify three career opportunities that would use skills and knowledge in cooking. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The culinary world offers a wide range of careers — far beyond what most people think of when they hear "cooking job." Here are several paths to consider (you need to identify three and research one in depth):
 
@@ -69,9 +65,7 @@ When researching a career, look at the Bureau of Labor Statistics (BLS) Occupati
 
 ### Option B — Cooking as a Hobby or Healthy Lifestyle
 
-{{< drg/requirement number="7b" >}}
-Identify how you might use the skills and knowledge in cooking to pursue a personal hobby or healthy lifestyle. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Cooking is one of the best hobbies you can have — it is creative, practical, social, and directly improves your health. Here are ways to turn your merit badge skills into a lifelong pursuit:
 

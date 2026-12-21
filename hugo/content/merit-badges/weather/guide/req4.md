@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req5/"
 next_title: "Wind, Rain, Lightning, and Hail"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the difference between high and low pressure systems in the atmosphere. Tell which is related to good and to poor weather. Draw cross sections of a cold front and a warm front, showing the location and movements of the cold and warm air, the frontal slope, the location and types of clouds associated with each type of front, and the location of precipitation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A weather map can look crowded with lines, arrows, and symbols, but it is really showing one big story: where air is sinking, where air is rising, and where different air masses are meeting. Once you understand pressure systems and fronts, a forecast starts to make much more sense.
 

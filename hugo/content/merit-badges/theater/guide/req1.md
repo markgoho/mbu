@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req2/"
 next_title: "Writing a One-Act Play"
 ---
 
-{{< drg/requirement number="1" >}}
-See or read three full-length plays. Write a review of each. Discuss with your counselor the plot or story. If you chose to watch the plays, comment on the acting and the staging. Note: Watching plays on television, video, or as a movie is not permitted.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Before you can create theater, you need to experience it. This requirement asks you to see or read three full-length plays — and then think critically about what you experienced. You are not just watching for fun (although it should be fun). You are learning to be an informed audience member who can recognize good storytelling, strong acting, and effective staging.
 

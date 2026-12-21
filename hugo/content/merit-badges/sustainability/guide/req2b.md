@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req2c/"
 next_title: "Floods & Droughts"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain why water is necessary in our lives. Create a diagram to show how your household gets its clean water from a natural source and what happens with the water after you use it. Tell two ways to preserve your community's access to clean water in the future.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 ## Why Water Is Essential
 

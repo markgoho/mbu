@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3g/"
 next_title: "Snaps and Rivets"
 ---
 
-{{< drg/requirement number="3f" >}}
-Assembly by lacing or stitching
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 This is the step where separate pieces become one finished article. Good assembly is more than just getting the parts attached. It affects strength, appearance, flexibility, and how long the project survives real use.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4d/"
 next_title: "Pick Your Programming Path"
 ---
 
-{{< drg/requirement number="4c" >}}
-Build a robot or robotic subsystem of your original design to accomplish the task you chose for requirement 4(a).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Building is where your ideas meet reality. Holes do not line up perfectly. Wires end up longer than expected. A mechanism that seemed smooth on paper may bind or wobble in real life. That is normal. The goal is not perfection on the first try. The goal is building a version that works well enough to test and improve.
 

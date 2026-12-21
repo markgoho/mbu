@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req3a/"
 next_title: "Two Habitats, Six Hours"
 ---
 
-{{< drg/requirement number="3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement gives you three very different ways to study mammals. You will pick exactly one option. One path emphasizes comparing habitats, one rewards repeated visits to the same place, and one is a research-based life-history project.
 

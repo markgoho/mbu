@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req2c/"
 next_title: "Tree Damage Detectives"
 ---
 
-{{< drg/requirement number="2b" >}}
-Find and examine three stumps, logs, or core samples that show variations in the growth rate of their ring patterns. In the field notebook you prepared for requirement 1, describe the location or origin of each example (including elevation, aspect, slope, and the position on the slope), and discuss possible reasons for the variations in growth rate. Photograph or sketch each example.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A stump can look like just a cut tree, but to a forester it is a timeline. Every ring records a season of growth, and the spacing of those rings can reveal wet years, dry years, crowding, release from competition, storm damage, fire, insects, and changing light conditions. This requirement teaches you how to look at wood like a history book.
 

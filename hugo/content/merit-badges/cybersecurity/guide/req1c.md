@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req2a/"
 next_title: "Scout Law Online"
 ---
 
-{{< drg/requirement number="1c" >}}
-Discuss first aid and prevention for potential injuries, such as eye strain, repetitive injuries, and handling electronics devices, that could occur during repeated use. Discuss how to keep yourself physically safe while using a mobile device (for example while walking or biking).
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Cybersecurity is not only about protecting data — it is also about protecting your body. Hours spent staring at screens, hunched over keyboards, and scrolling on phones take a real physical toll. These injuries develop slowly, which makes them easy to ignore until they become serious.
 

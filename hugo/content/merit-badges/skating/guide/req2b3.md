@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b4/"
 next_title: "Forward Skating & Stop"
 ---
 
-{{< drg/requirement number="2b3" >}}
-Describe five essential steps to good roller skate care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b3" />}}
 
 Well-maintained roller skates perform better, last longer, and are safer to ride. Here are the five essential care steps your counselor expects you to describe.
 

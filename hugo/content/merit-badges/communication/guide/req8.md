@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req9/"
 next_title: "Career Exploration"
 ---
 
-{{< drg/requirement number="8" >}}
-Plan a troop or crew court of honor, campfire program, or an interfaith worship service. Have the patrol leaders' council approve it, then write the script and prepare the program. Serve as master of ceremonies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Being a master of ceremonies (MC) is one of the biggest communication challenges in this badge — and one of the most rewarding. You are not just speaking; you are leading an entire event. You will plan the program, write the script, get approval from your patrol leaders' council (PLC), and then guide the audience through the experience from start to finish.
 

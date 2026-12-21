@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req5/"
 next_title: "Outdoor Ethics in Nature Study"
 ---
 
-{{< drg/requirement number="4h" >}}
-Soils and Rocks. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4h" />}}
 
 Nature study is not only about living things. Soil and rock shape which plants can grow, how water moves, and what habitats develop. This option helps you read the ground beneath your feet.
 

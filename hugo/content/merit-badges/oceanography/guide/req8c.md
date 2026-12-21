@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req9/"
 next_title: "Tools of Ocean Science"
 ---
 
-{{< drg/requirement number="8c" >}}
-Explain to your troop, in a five-minute prepared speech "Why Oceanography Is Important," or describe "Career Opportunities in Oceanography." (Before making your speech, show your speech outline to your counselor for approval.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 This option is about explaining ocean science clearly to other people. A five-minute talk is not very long, so your job is to organize your ideas and choose a few strong examples instead of trying to say everything.
 

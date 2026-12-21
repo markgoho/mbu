@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req5/"
 next_title: "Rethink a Camping Product"
 ---
 
-{{< drg/requirement number="4" >}}
-Discuss with your counselor the types of inventions that are appropriate to share with others, and explain why. Tell your counselor about one unpatented invention and its impact on society.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Some inventions should be shared widely because they improve safety, health, learning, or everyday problem-solving. Other ideas may need careful limits, either because they could be dangerous if misused or because the inventor is still deciding how to protect and release them. This requirement asks you to think not just like a builder, but like a responsible citizen.
 

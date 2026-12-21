@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req8/"
 next_title: "Substance Use and Crime"
 ---
 
-{{< drg/requirement number="7" >}}
-Peers and Crime. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers four topics about the role peers play in crime:
 

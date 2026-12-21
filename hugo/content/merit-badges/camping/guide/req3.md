@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req4/"
 next_title: "Duty Roster & Leadership"
 ---
 
-{{< drg/requirement number="3" >}}
-Make a written plan for an overnight trek and show how to get to your camping spot by using a topographical map and one of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 *Choose ONE of the following navigation tools to pair with your topographic map:*
 

@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req4/"
 next_title: "Explore the Industry"
 ---
 
-{{< drg/requirement number="3c" >}}
-For each of the three resins you chose for requirement 3(b), think of a new application that might be worth developing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This requirement turns you from a student into an innovator. You already know what epoxy, polyester, and nylon (or whichever resins you chose) do well and where they fall short. Now your job is to match those properties to a problem that has not been solved — or to an existing product that could be made better with composites.
 

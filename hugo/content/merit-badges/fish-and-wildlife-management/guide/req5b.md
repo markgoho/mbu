@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req5c/"
 next_title: "Habitat Improvement Project"
 ---
 
-{{< drg/requirement number="5b" >}}
-Construct, erect, and check regularly bird feeders and keep written records daily over a two-week period of the kinds of birds visiting the feeders.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Every morning, somewhere around 50 million Americans look out a window and watch birds at a feeder. Most of them see this as a relaxing hobby. You're going to turn it into something more disciplined — a systematic observation project that mirrors the kind of population monitoring real wildlife managers conduct. Two weeks of daily written records, feeder placement analyzed by habitat and season, and species you may never have noticed are right outside your window.
 

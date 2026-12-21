@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req5hi/"
 next_title: "Gas, Smoke & Reporting Fires"
 ---
 
- {{< drg/requirement number="5g" >}}
-Develop a home fire-escape plan and a fire-drill schedule with your family, draw a floor plan of your home with exits marked and a map showing your family meeting point, and conduct a home fire drill.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5g" />}}
 
 A fire escape plan is the difference between panicking and acting. When smoke is thick and disorientation sets in, you need to know exactly where to go.
 

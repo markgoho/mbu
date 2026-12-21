@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req3a/"
 next_title: "Chess Piece Names"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss with your counselor the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers three topics you will discuss with your counselor:
 

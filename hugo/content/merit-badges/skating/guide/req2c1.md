@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c2/"
 next_title: "Parts of In-Line Skates"
 ---
 
-{{< drg/requirement number="2c1" >}}
-Explain the general safety rules and courtesy guidelines for in-line skating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c1" />}}
 
 In-line skating often happens outdoors — on bike paths, sidewalks, and paved trails — sharing space with cyclists, pedestrians, and sometimes motor vehicles. Safety rules and courtesy guidelines protect everyone in these shared environments.
 

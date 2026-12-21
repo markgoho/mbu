@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req6/"
 next_title: "Drones and Laser Scanning"
 ---
 
-{{< drg/requirement number="5" >}}
-Get a copy of the deed to a piece of property approved by your counselor, from the local courthouse or title agency. Discuss with your counselor the different parts of the deed and their importance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A surveyor's work does not live only in the field. It also lives in records. A deed is one of the key documents that describes who owns a property and how that property is identified. Reading one carefully helps you see why written land descriptions must be clear, complete, and legally dependable.
 

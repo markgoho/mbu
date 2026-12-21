@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is your chance to see chemistry in action beyond the classroom. You will choose **one** of three options: visiting a research laboratory, touring a chemical plant, or researching a chemistry career. Each option gives you a real-world connection to the science you have been studying.
 
@@ -25,9 +23,7 @@ Read through all three options and choose the one that works best for you.
 
 ### Option A: Visit a Research Laboratory
 
-{{< drg/requirement number="8a" >}}
-Visit a research laboratory, and discuss the research performed there with a chemist or chemical technician. Learn what education and training they received.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 A research laboratory is where new chemistry happens — where scientists ask questions nobody has answered yet and design experiments to find out. Research labs exist at universities, government agencies, hospitals, and private companies.
 
@@ -52,9 +48,7 @@ Prepare your questions in advance and bring a notebook to write down answers. Sc
 
 ### Option B: Visit a Chemical Company or Plant
 
-{{< drg/requirement number="8b" >}}
-Visit a company or plant that makes chemical products or uses chemical processes. Learn about their products or processes, and talk with someone who works there. Learn what they do, and what education and training they received.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Chemistry is the backbone of many industries. Companies that manufacture paints, medicines, plastics, food products, cosmetics, fertilizers, and cleaning supplies all rely on chemical processes every day.
 
@@ -78,9 +72,7 @@ Chemistry is the backbone of many industries. Companies that manufacture paints,
 
 ### Option C: Research Chemistry Careers
 
-{{< drg/requirement number="8c" >}}
-Identify three career opportunities that would use skills and knowledge in chemistry. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Chemistry opens doors to a wide range of careers. Here are several to consider — but remember, you need to identify at least three and research one in depth.
 

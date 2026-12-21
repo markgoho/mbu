@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req8/"
 next_title: "Choose Your Adventure"
 ---
 
-{{< drg/requirement number="7" >}}
-Explain the function of a bird's song. Be able to identify five of the 20 species in your field notebook by song or call alone. Explain the difference between songs and calls. For each of these five species, enter a description of the song or call, and note the behavior of the bird making the sound. Note why you think the bird was making the call or song that you heard.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Birding by ear is one of the most powerful skills you can develop. On a typical morning walk through a forest, you might see a handful of birds — but you can hear dozens. Learning to identify birds by their sounds will dramatically increase the number of species you can detect, and it will deepen your understanding of bird behavior.
 

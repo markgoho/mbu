@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a5" >}}
-Explain the differences between handheld, mobile, and base station transceivers and their uses. Explain the use of amateur radio repeaters.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5" />}}
 
 ## Types of Transceivers
 

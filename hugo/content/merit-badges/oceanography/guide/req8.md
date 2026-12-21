@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8a/"
 next_title: "Read and Report on a Book"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly one path for this requirement. Each option asks you to turn oceanography learning into a report or presentation, but the kind of experience is very different.
 

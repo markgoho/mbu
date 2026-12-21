@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req6c/"
 next_title: "Wildlife Scrapbook"
 ---
 
-{{< drg/requirement number="6b" >}}
-List the wildlife species in your state that are classified as endangered, threatened, exotic, non-native, game species, furbearers, or migratory game birds. Discuss with your counselor management practices in place or being developed for at least three of these species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Wildlife doesn't exist in a single regulatory category — it's sorted into a complex web of classifications that determines whether you can hunt it, protect it, manage it, or control it. Understanding how your state classifies its wildlife gives you a map of how management priorities are set and where resources are directed. This requirement asks you to build that map for your home state.
 

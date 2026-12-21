@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Not every Scout who enjoys home repairs wants a construction job, but many Scouts do want the confidence that comes from being able to fix real problems. That is what makes this option so practical. Repair skills can become a hobby, a family contribution, and a lifelong habit of taking care of the places where you live.
 

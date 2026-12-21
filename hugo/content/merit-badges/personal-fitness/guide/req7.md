@@ -9,17 +9,13 @@ next: "/merit-badges/personal-fitness/guide/req8/"
 next_title: "Future Career or Lifestyle"
 ---
 
-{{< drg/requirement number="7" >}}
-Complete the Program. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is it — the main event. You have learned the knowledge, chosen your assessments, taken your baseline, and designed your program. Now you do the work. Twelve weeks of consistent effort will change your body, sharpen your mind, and build habits that can last a lifetime.
 
 ### Requirement 7a: Complete Your Workout Log
 
-{{< drg/requirement number="7a" >}}
-Complete and keep a log, over 12 consecutive weeks, of the physical fitness and nutrition program you have outlined. (If your program is interrupted by illness or unavoidable conflicts for less than two weeks, you may resume where you left off, adding the missed days or weeks at the end).
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Your log is the proof of your commitment. Every workout, every meal, every rest day — write it down. A good log includes:
 
@@ -53,9 +49,7 @@ Around weeks 3–5, many Scouts hit a motivation slump. The excitement of starti
 
 ### Requirement 7b: Retest Your Fitness
 
-{{< drg/requirement number="7b" >}}
-During week 4 and week 8 of your program, repeat the assessments you did in requirement 5(a) before you began. Repeat the same tests for a final assessment within two weeks after completing the 12-week program. Show improvement over your pre-assessment results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 You will take the same fitness tests at four points:
 
@@ -74,9 +68,7 @@ Most people see the biggest percentage improvements between their baseline and t
 
 ### Requirement 7c: Track Diet Progress
 
-{{< drg/requirement number="7c" >}}
-For three days during week 8, and again during week 12, keep a log of what you eat and drink. Show improvement toward the diet and nutrition goals you set in requirement 5(d).
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 You will repeat the 3-day food log twice more — once during week 8 and once during week 12. Compare these logs to your original baseline log from Requirement 5c. Look for evidence that your two nutrition goals are working:
 
@@ -89,9 +81,7 @@ The goal is **progress, not perfection**. If your diet has genuinely improved co
 
 ### Requirement 7d: Discuss Your Results
 
-{{< drg/requirement number="7d" >}}
-Discuss your results, improvements, insights, and experiences with your counselor after completing the program and assessments.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 After your final assessment, meet with your counselor to talk about the full 12-week experience. Come prepared to discuss:
 

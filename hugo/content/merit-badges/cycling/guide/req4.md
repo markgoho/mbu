@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/req5/"
 next_title: "Basic Bike Handling"
 ---
 
-{{< drg/requirement number="4" >}}
-Using a bicycle safety checklist, clean and adjust a bicycle and present it to your counselor for inspection. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A well-maintained bicycle is a safe bicycle. Knowing how to inspect, adjust, and repair your bike is one of the most practical skills you will learn in this merit badge. It saves money, keeps you safe, and builds the confidence to ride anywhere.
 
@@ -35,9 +33,7 @@ The ABC Quick Check takes less than 60 seconds once you get the hang of it. Make
 
 ### Requirement 4a — Safety Inspection Points
 
-{{< drg/requirement number="4a" >}}
-Show points that should be checked regularly to make sure the bicycle is safe to ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Beyond the pre-ride ABC check, there are deeper inspection points to check on a regular basis (weekly for frequent riders, or before longer rides):
 
@@ -55,9 +51,7 @@ Beyond the pre-ride ABC check, there are deeper inspection points to check on a 
 
 ### Requirement 4b — Saddle and Handlebar Fit
 
-{{< drg/requirement number="4b" >}}
-Show how to adjust the saddle and handlebars for a proper fit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 A properly fitted bike prevents injury and makes riding more comfortable and efficient. Two adjustments matter most: saddle height and handlebar position.
 
@@ -85,9 +79,7 @@ Professional cyclists spend hours in wind tunnels perfecting their bike fit. Eve
 
 ### Requirement 4c — Brakes and Derailleurs
 
-{{< drg/requirement number="4c" >}}
-Show how to adjust brakes and gear shifting (derailleurs).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 #### Brake Adjustment
 
@@ -110,9 +102,7 @@ Derailleur adjustment can be tricky. If you are new to it, watch a tutorial vide
 
 ### Requirement 4d — Lubrication Points
 
-{{< drg/requirement number="4d" >}}
-Show all points that need regular lubrication.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 A properly lubricated bike runs quieter, shifts better, and lasts longer. Here are the key points that need regular lubrication:
 
@@ -133,9 +123,7 @@ Never get lubricant on your brake pads, brake rotors, or wheel rims. Oil on brak
 
 ### Requirement 4e — Fixing a Flat Tire
 
-{{< drg/requirement number="4e" >}}
-Show how to repair a flat by removing the tire, replacing or patching the tube, and remounting the tire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Flat tires happen to everyone. Being able to fix one on the side of the road is an essential cycling skill. Practice this at home until you can do it confidently.
 
@@ -160,9 +148,7 @@ Flat tires happen to everyone. Being able to fix one on the side of the road is 
 
 ### Requirement 4f — Meeting Local Laws
 
-{{< drg/requirement number="4f" >}}
-Show that the bicycle meets local laws.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 This ties back to what you learned in Requirement 2. Most local laws require:
 

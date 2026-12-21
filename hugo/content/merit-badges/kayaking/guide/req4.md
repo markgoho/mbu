@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req5/"
 next_title: "Paddle Skills & Paddle Care"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is about understanding the kayak as a tool, not just a place to sit. You will learn:
 
@@ -21,9 +19,7 @@ This requirement is about understanding the kayak as a tool, not just a place to
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Name and point out the major parts of a kayak.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A kayak becomes easier to control once you know what you are looking at. The **bow** is the front, and the **stern** is the rear. The **hull** is the bottom of the boat, while the **deck** is the top surface. If the kayak has a cockpit, that is the opening where the paddler sits.
 
@@ -55,9 +51,7 @@ When you first look at a kayak, trace it from bow to stern with your hand and sa
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Review the differences in the design between recreational, whitewater, and sea or touring kayaks. Include how length, width, stability, and rocker are involved in the design of each type.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Kayak design is always a tradeoff. A boat that turns quickly may not track straight as well. A boat that feels very stable at rest may be slower or less responsive. That is why different styles of kayaking use different boats.
 
@@ -96,9 +90,7 @@ Imagine taking a short, highly maneuverable whitewater kayak on a long, windy la
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Explain the care, maintenance, and storage of a kayak.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A kayak lasts much longer when it is cleaned, checked, and stored correctly. Dirt, sun, dragging, and poor support can all shorten the life of the boat. Plastic boats are tough, but they can still warp or crack. Composite boats can be lighter and faster, but they can be damaged by impact.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req3ab/"
 next_title: "Forest Benefits & Your Watershed"
 ---
 
-{{< drg/requirement number="2c" >}}
-Find and examine two types of animal, insect, or disease damage to trees. In the field notebook you prepared for requirement 1, identify the damage, explain how the damage was caused, and describe the effects of the damage on the trees. Photograph or sketch each example.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Healthy forests still contain stressed, injured, and dying trees. That is normal. Forestry is not about expecting every tree to be perfect. It is about recognizing what caused damage, how serious it is, and what the damage means for the rest of the stand. This requirement turns you into a forest health investigator.
 

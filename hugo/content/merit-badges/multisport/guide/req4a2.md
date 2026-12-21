@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4a3/"
 next_title: "Triathlon Run Skills"
 ---
 
-{{< drg/requirement number="4a2" >}}
-Biking
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2" />}}
 
 The bike leg covers the most ground and usually creates the highest speeds in your multisport event. This section focuses on control, awareness, and equipment care.
 
 ## Requirement 4a2a
 
-{{< drg/requirement number="4a2a" >}}
-Explain to your counselor how to ride predictably, be conspicuous, think ahead, and ride ready.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2a" />}}
 
 A safe rider is not mysterious to everyone else on the road or trail. Predictable riders hold their line, signal clearly, and avoid sudden moves.
 
@@ -35,9 +31,7 @@ A safe rider is not mysterious to everyone else on the road or trail. Predictabl
 
 ## Requirement 4a2b
 
-{{< drg/requirement number="4a2b" >}}
-Discuss what should be checked regularly to make sure the bicycle is safe to ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2b" />}}
 
 A quick bike check can prevent a long walk home or a dangerous crash. Look at your brakes, tires, chain, handlebars, seat, and quick releases if your bike has them.
 
@@ -61,9 +55,7 @@ A simple beginner habit is the **ABC quick check**:
 
 ## Requirement 4a2c
 
-{{< drg/requirement number="4a2c" >}}
-Explain the importance of wearing a properly sized and fitted helmet while cycling and of wearing the right clothing for the weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2c" />}}
 
 A helmet only helps if it fits correctly. It should sit level on your head, low on your forehead, and stay put when you move. Straps should form a snug V shape under each ear.
 

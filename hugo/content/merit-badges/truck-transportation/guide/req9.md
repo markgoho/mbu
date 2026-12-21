@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req10/"
 next_title: "Exploring Trucking Careers"
 ---
 
-{{< drg/requirement number="9" >}}
-Explain the following terms: bill of lading, ETA, logbook, intermodal, containers, tariff, shippers, carrier, consignee, drayage, and cartage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Trucking has its own working vocabulary. If you understand these words, freight paperwork, terminal conversations, and shipment planning all make much more sense. Several of these definitions are given directly in the truck transportation pamphlet, and others become clearer when you connect them to real shipping situations.
 

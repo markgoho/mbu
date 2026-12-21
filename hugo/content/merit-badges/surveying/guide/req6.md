@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req7/"
 next_title: "Why GPS Matters in Surveying"
 ---
 
-{{< drg/requirement number="6" >}}
-Discuss emerging surveying technology such as drones and laser scanning and the strengths and weaknesses of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Surveying is still built on accuracy, field judgment, and careful records, but the tools keep changing. Requirement 6 asks you to look at two important technologies that can capture data faster and in new ways: drones and laser scanning. Neither tool is magic. Each one works best in certain situations and comes with tradeoffs.
 

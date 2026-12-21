@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req5/"
 next_title: "Choose Your Field Investigation"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain what a vector is and how insects and rodents can be controlled in your home, in your community, and at camp. Tell why this is important. In your discussion, explain which vectors can be easily controlled by individuals and which ones require long-term, collective action.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A vector is a living organism that carries a disease-causing germ from one host to another. Mosquitoes, ticks, fleas, and some rodents are classic examples. The vector may not be the disease itself, but it can be the vehicle that moves the disease.
 

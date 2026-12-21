@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req6b/"
 next_title: "Classify State Species"
 ---
 
-{{< drg/requirement number="6a" >}}
-Observe and record 25 species of wildlife. Your list may include mammals, birds, reptiles, amphibians, and fish. Write down when and where each animal was seen.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Twenty-five species sounds like a lot until you actually start looking. A morning at a local park can yield a dozen bird species before breakfast. A walk along a stream bank can add frogs, turtles, and fish. A backyard at dusk produces bats and deer. The challenge of this requirement isn't finding 25 species — it's training yourself to actually see what's around you instead of walking past it.
 

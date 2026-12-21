@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5c/"
 next_title: "Forage Crops"
 ---
 
-{{< drg/requirement number="8a5b" >}}
-Cotton
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5b" />}}
 
 Cotton is both a field crop and an industrial crop. This track helps you connect the biology of the plant with the economics of fiber, seed, and pest control. If you live outside a warm cotton-growing region, talk with your counselor early about how you will observe or document the growing portion of the requirement.
 
@@ -26,9 +24,7 @@ If you are able to grow cotton, document the plot with dates and photos. Your co
 
 ## Requirement 8a5b2
 
-{{< drg/requirement number="8a5b2" >}}
-Tell about modern methods of commercial cotton farming, and about the uses of cotton fiber and seed and the economic value of this crop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5b2" />}}
 
 Modern cotton farming uses precision planting, irrigation where needed, pest scouting, mechanical harvesters, and ginning equipment that separates fiber from seed. Cotton fiber is turned into clothing, medical textiles, thread, and other fabric products. Cottonseed is also valuable: it can be crushed for oil, and the remaining meal can be used in animal feed.
 
@@ -42,9 +38,7 @@ Cotton matters economically because one harvest produces both fiber and seed pro
 
 ## Requirement 8a5b3
 
-{{< drg/requirement number="8a5b3" >}}
-Tell about an insect that can damage cotton, and explain how it affects cotton production and how it is controlled.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5b3" />}}
 
 One important cotton pest is the **cotton fleahopper**. It feeds on small buds and developing fruiting structures, which can reduce the number of bolls the plant produces. Other important pests include bollworms and aphids, but you only need to explain one clearly.
 

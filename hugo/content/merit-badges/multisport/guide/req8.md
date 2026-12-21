@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8a/"
 next_title: "Keep Participating"
 ---
 
-{{< drg/requirement number="8" >}}
-Do TWO of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly 2 options from this requirement. This page helps you compare the choices so you can pick the two that fit your interests, opportunities, and long-term goals.
 

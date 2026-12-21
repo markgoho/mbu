@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req6/"
 next_title: "How Snakes Move"
 ---
 
-{{< drg/requirement number="5" >}}
-Compare how reptiles reproduce to how amphibians reproduce.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A frog's life often begins in water and changes shape dramatically before adulthood. A turtle or snake usually starts life looking like a miniature version of the adult. That difference is one of the clearest ways to compare amphibians and reptiles.
 

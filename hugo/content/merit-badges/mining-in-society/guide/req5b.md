@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5c/"
 next_title: "Visit an Active Mine"
 ---
 
-{{< drg/requirement number="5b" >}}
-With your parent or guardian's permission and counselor's approval, visit a mining or minerals exhibit at a museum. Find out about the history of the museum's exhibit and the type of mining it represents. Give three examples of how mineral resources have influenced history.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Museums are useful because they slow mining down. In a working operation, you may only catch quick glimpses. In an exhibit, you can study old tools, minerals, maps, models, and photos closely enough to understand how people mined in a different time and why it mattered.
 

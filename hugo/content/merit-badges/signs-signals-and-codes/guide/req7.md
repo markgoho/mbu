@@ -10,9 +10,7 @@ next: "/merit-badges/signs-signals-and-codes/guide/req8/"
 next_title: "Choose Three Real-World Signal Systems"
 ---
 
-{{< drg/requirement number="7" >}}
-On a Scout outing, lay out a trail for your patrol or troop to follow. Cover at least one mile in distance and use at least six different trail signs and markers. After the Scouts have completed the trail, follow the Leave No Trace Seven Principles and the Outdoor Code by replacing or returning trail markers to their original locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 ## Trail Signs as Communication
 

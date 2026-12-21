@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req6/"
 next_title: "Personal Commitment"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain what advocacy is. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement has two parts: first, you need to understand what advocacy means. Then you choose **one** of three action options to put advocacy into practice.
 

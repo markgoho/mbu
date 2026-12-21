@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req4/"
 next_title: "Choose Your Event Coverage Format"
 ---
 
-{{< drg/requirement number="3d" >}}
-Attend a Scouting event and write a 200-word article (feature or hard news) about the event. Use either the inverted pyramid style or the chronological style. Review the article with your counselor, then submit it to your community newspaper or Scouting America local council or district newsletter for consideration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 This option is the closest thing in the badge to a real assignment from an editor. You have a specific audience, a short word count, and a requirement to send your work out when you are done.
 

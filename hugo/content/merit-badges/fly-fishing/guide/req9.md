@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req10/"
 next_title: "Catch and Identify a Fish"
 ---
 
-{{< drg/requirement number="9" >}}
-Explain what good outdoor sportsmanlike behavior is and how it relates to anglers. Tell how the Leave No Trace Seven Principles and the Outdoor Code relate to a fishing sports enthusiast, including the aspects of littering, trespassing, courteous behavior, and obeying fishing regulations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Outdoor sportsmanship is what turns someone from a person who fishes into an angler others trust and respect. It means you care about more than your own success. You care about the fish, the water, the landowner, the rules, and the other people sharing the place with you.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req2/"
 next_title: "Major Threats to Fish and Wildlife"
 ---
 
-{{< drg/requirement number="1" >}}
-Describe the meaning and purposes of fish and wildlife conservation and management.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A river in Montana holds more trout today than it did thirty years ago — not because trout spontaneously rebounded, but because fisheries managers studied the population, identified what was limiting it, and took targeted action. That's fish and wildlife management in a single sentence: science-driven intervention on behalf of wild animal populations. But to understand management, you first need to understand what it's managing *for* — and that's where conservation comes in.
 

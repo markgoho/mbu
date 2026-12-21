@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req7c/"
 next_title: "Product Life Cycles"
 ---
 
-{{< drg/requirement number="7b" >}}
-Identify how the planetary life-support systems (soil, climate, freshwater, atmospheric, nutrient, oceanic, ecosystems, and species) support life on Earth and interact with one another. Share what happens to the planet's sustainability when these systems are disrupted by natural events or human activity.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 ## Earth's Life-Support Systems
 

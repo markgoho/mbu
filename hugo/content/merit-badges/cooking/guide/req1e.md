@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req2a/"
 next_title: "MyPlate Food Groups"
 ---
 
-{{< drg/requirement number="1e" >}}
-Discuss with your counselor why reading food labels is important. Explain how to identify common allergens such as peanuts, tree nuts, milk, eggs, wheat, soy, and shellfish.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Food labels are your most powerful tool for protecting yourself and others from allergens, hidden ingredients, and unhealthy choices. Every packaged food sold in the United States is required by law to carry a label — and knowing how to read one is a skill every cook needs.
 

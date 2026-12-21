@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req7c/"
 next_title: "Fish Stomach Contents"
 ---
 
-{{< drg/requirement number="7b" >}}
-Conduct a creel census on a small lake to estimate catch per unit effort and report the results to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A fisheries biologist sitting at a boat launch with a clipboard isn't wasting time — they're conducting one of the most important and widely used tools in fisheries management. A **creel census** (also called a creel survey) interviews anglers about what they caught, how long they fished, and how many fish they kept. The resulting data — catch per unit effort, or CPUE — tells managers more about a lake's fish population than almost any other technique.
 

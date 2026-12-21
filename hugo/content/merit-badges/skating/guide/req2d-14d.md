@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14e/"
 next_title: "Footplant Tricks"
 ---
 
-{{< drg/requirement number="2d14d" >}}
-Air and grab tricks
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d14d" />}}
 
 Air tricks involve the skater leaving the skating surface — most often launching above the lip of a ramp or bowl — and grabbing part of the board during the airborne phase. The grab stabilizes the board, adds style, and in more advanced tricks, allows rotations. Demonstrate at least one trick from this category.
 

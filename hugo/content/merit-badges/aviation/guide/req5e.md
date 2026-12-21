@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5e" >}}
-Identify three career opportunities that would use skills and knowledge in aviation. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Aviation is not just about pilots. Thousands of careers keep aircraft flying safely, and many of them do not involve sitting in a cockpit at all. This requirement asks you to explore three of those careers, then take a deep dive into one.
 

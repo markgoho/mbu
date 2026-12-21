@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5a/"
 next_title: "Using Stamp Tongs"
 ---
 
-{{< drg/requirement number="5" >}}
-Demonstrate the use of at least THREE of the following stamp collector's tools:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly 3 options from this requirement. This overview page helps you pick tools that match the kinds of stamps and projects you expect to handle most often.
 

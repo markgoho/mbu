@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7/"
 next_title: "Choose Two Conservation Projects"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement moves from water supply to water quality. You will define water pollution, identify common pollution sources, learn the basic stages of waste treatment, and sketch how a complete treatment system works.
 
@@ -26,9 +24,7 @@ This requirement moves from water supply to water quality. You will define water
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Tell what is meant by water pollution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 **Water pollution** means adding substances or energy to water in ways that make the water less safe, less healthy, or less useful. The pollutant might be sediment, sewage, fertilizer, oil, chemicals, trash, harmful bacteria, or even heat.
 
@@ -36,9 +32,7 @@ The key point is not just that something entered the water. It is that the water
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Describe common sources of water pollution and explain the effects of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Common pollution sources include:
 
@@ -59,9 +53,7 @@ A strong answer names both the source and the result. For example, fertilizer ru
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Explain the terms: primary water treatment, secondary waste treatment, and biochemical oxygen demand.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 These terms are closely connected, so learn them as parts of one system.
 
@@ -87,9 +79,7 @@ Dirty-looking water is not always the worst water, and clear water is not always
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Make a drawing showing the principles of complete waste treatment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Your drawing does not need to look like an engineering blueprint. It needs to show the main flow and purpose of each stage.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req3c/"
 next_title: "Rescue Order"
 ---
 
-{{< drg/requirement number="3b" >}}
-How to identify persons in the water who need assistance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 One of the most important lifesaving skills is not physical — it is visual. Being able to **see** that someone is in trouble, even when they cannot call for help, can mean the difference between a rescue and a tragedy. The challenge is that real drowning looks nothing like drowning in movies or on TV.
 

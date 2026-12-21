@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req3a/"
 next_title: "Researching Crimes"
 ---
 
-{{< drg/requirement number="2" >}}
-Groups Working to Prevent Crime. Research how the following groups contribute to crime prevention and share your findings with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Crime prevention is a team effort. No single group — not even the police — can prevent crime alone. This requirement asks you to research how seven different groups contribute, from ordinary citizens to the courts. Here's a guide to what each group does and how they work together.
 

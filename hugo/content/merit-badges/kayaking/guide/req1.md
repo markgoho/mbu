@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req2/"
 next_title: "Swimmer Test Readiness"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Before you worry about speed, strokes, or turning, you need a safety mindset. This requirement covers three parts of safe kayaking:
 
@@ -23,9 +21,7 @@ A kayak puts you low on the water, which makes you feel close to the action. Tha
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while participating in kayaking activities, including weather and water-related hazards, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A breezy afternoon can feel harmless from shore. Once you are in a kayak, that same wind can push you away from the launch, turn small waves into splashing faces, and make every forward stroke harder. Kayaking hazards are often not dramatic at first. They build one small mistake at a time: the wrong clothing, late launch, poor weather check, no rescue plan, or paddling water beyond your skill level.
 
@@ -72,9 +68,7 @@ If you hear thunder, see lightning, or watch dark storm clouds building fast, ge
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that can occur while kayaking: blisters, cold-water shock and hypothermia, heat-related illnesses, dehydration, sunburn, sprains, and strains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Kayaking injuries are often simple at first: a hot spot on your hand, a sore shoulder, not enough water, too much sun. The danger comes when a small problem grows into poor judgment or loss of strength on the water. A paddler with numb hands, dizziness, or painful muscle strain does not paddle well and may not be able to help during a rescue.
 
@@ -121,9 +115,7 @@ Cold shock can happen so fast that a strong swimmer may struggle before they eve
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Review the Scouting America Safety Afloat policy. Explain to your counselor how this applies to kayaking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Safety Afloat is not just a list to memorize. It is a system for making good decisions before and during any boating activity. In kayaking, it matters because paddlers are small, exposed, and affected by conditions quickly. Safety Afloat helps leaders and Scouts reduce preventable risk by thinking ahead.
 

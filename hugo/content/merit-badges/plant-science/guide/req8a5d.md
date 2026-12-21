@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5e/"
 next_title: "Oil Crops"
 ---
 
-{{< drg/requirement number="8a5d" >}}
-Small Grains
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5d" />}}
 
 Small grains such as wheat, oats, barley, and rye are major food and feed crops. This track helps you connect official production data, field work, and the businesses that move grain from farms to food systems.
 
@@ -53,9 +51,7 @@ The soybean harvest video is still useful because many harvest-loss ideas carry 
 
 ## Requirement 8a5d3
 
-{{< drg/requirement number="8a5d3" >}}
-Visit a grain elevator, flour mill, cereal plant, feed or seed company. Talk with the operator. Take notes, and describe the processes used and tell your patrol, troop, or class about your visit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5d3" />}}
 
 This requirement is about following the crop after harvest. A grain elevator stores and moves grain. A mill grinds it. A cereal plant processes it into food. A seed company cleans, sorts, and packages seed for planting.
 

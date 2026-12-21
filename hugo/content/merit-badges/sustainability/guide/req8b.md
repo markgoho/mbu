@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req8c/"
 next_title: "Household Behavior Changes"
 ---
 
-{{< drg/requirement number="8b" >}}
-Discuss with your counselor how living by the Scout Oath, Scout Law, Leave No Trace Seven Principles and the Outdoor Code in your daily life helps promote sustainability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 ## Scouting Values Are Sustainability Values
 

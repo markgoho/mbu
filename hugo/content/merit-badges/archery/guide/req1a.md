@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/req1b/"
 next_title: "Range Safety Rules"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain what a projectile is, and why any device that shoots a projectile at high speed must be handled with care and respect, and used only in approved locations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ## What Is a Projectile?
 

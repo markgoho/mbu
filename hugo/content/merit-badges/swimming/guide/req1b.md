@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req2/"
 next_title: "Swimmer Test"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss the prevention and treatment of health concerns that could occur while swimming, including hypothermia, dehydration, sunburn, heat exhaustion, heatstroke, muscle cramps, hyperventilation, spinal injury, stings and bites, and cuts and scrapes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Swimming is a fantastic activity, but the combination of water, sun, and physical exertion creates health risks you need to understand. Your counselor will want you to discuss each of these concerns — what causes them, how to prevent them, and what to do if they happen.
 

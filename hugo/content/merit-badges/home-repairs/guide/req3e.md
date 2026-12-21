@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3f/"
 next_title: "Repairing Steps and Railings"
 ---
 
-{{< drg/requirement number="3e" >}}
-Repair a sagging door or gate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 A sagging door tells you something important: parts that used to share weight correctly no longer do. The latch may miss, the bottom edge may rub, or the whole door may lean. This requirement teaches you to look at hinges, screws, framing, and support as a system.
 

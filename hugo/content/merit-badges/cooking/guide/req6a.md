@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6b/"
 next_title: "Trail Shopping List"
 ---
 
-{{< drg/requirement number="6a" >}}
-Using the MyPlate food guide or the current USDA nutrition model, plan a day of meals for trail hiking or backpacking that includes one breakfast, one lunch, one dinner, and one snack. These meals must consider weight, not require refrigeration and are to be consumed by three to five people (including you). List the equipment and utensils needed to prepare and serve these meals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Trail cooking is the most challenging type of cooking you will do in this merit badge — and the most stripped-down. Every ounce you carry matters, refrigeration does not exist, and your "kitchen" is whatever you can fit in a backpack. This is cooking at its most resourceful.
 

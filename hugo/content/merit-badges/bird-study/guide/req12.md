@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req13/"
 next_title: "Careers or Hobbies"
 ---
 
-{{< drg/requirement number="12" >}}
-Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to bird study. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code while in natural areas during field observation, specimen collection, and identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 Bird study takes you into natural areas where your actions directly affect the wildlife you are there to observe. The Leave No Trace Seven Principles and the Outdoor Code are not just rules to follow — they are the foundation of ethical birding. This requirement asks you to connect these principles specifically to your bird study activities.
 

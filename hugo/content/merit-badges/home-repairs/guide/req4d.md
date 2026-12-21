@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5/"
 next_title: "Water Shutoffs and Plumbing Fixes"
 ---
 
-{{< drg/requirement number="4d" >}}
-Replace an electrical wall outlet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Outlets seem ordinary because you use them every day, but they are one of the main access points to household electricity. Replacing one safely means working methodically and treating every connection as important.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req6/"
 next_title: "Careers & Leadership"
 ---
 
-{{< drg/requirement number="5" >}}
-Choose a business and research how it applies to each of the primary areas of business (accounting, finance, economics, marketing, and management). Share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## Your Chance to Be a Business Analyst
 

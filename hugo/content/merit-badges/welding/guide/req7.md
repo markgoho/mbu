@@ -10,17 +10,13 @@ next: "/merit-badges/welding/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This final requirement looks beyond the practice plate. Welding is not just a shop exercise for a merit badge. It is a huge field with career paths in construction, manufacturing, energy, transportation, maintenance, fabrication, and inspection. It also has professional organizations that help set standards and support training.
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Find out about three career opportunities in the welding industry. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why the profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 Here are three welding-related careers you could use for your discussion:
 
@@ -60,9 +56,7 @@ You could just as easily choose structural welding, pipe welding, robotic weldin
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Discuss the role of the American Welding Society in the welding profession.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 The American Welding Society, usually called **AWS**, is one of the most important professional organizations in the welding world. Its role is much bigger than publishing a magazine or running meetings.
 

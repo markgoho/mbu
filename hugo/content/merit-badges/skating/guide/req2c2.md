@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c3/"
 next_title: "Required Safety Gear"
 ---
 
-{{< drg/requirement number="2c2" >}}
-Describe the parts of an in-line skate and their functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c2" />}}
 
 An in-line skate has several distinct components, each affecting how the skate performs. Understanding each part helps you maintain skates, troubleshoot problems, and buy appropriate replacements.
 

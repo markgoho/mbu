@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req1b/"
 next_title: "Handling, Storage & Disposal"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while working with composite materials and what you should do to anticipate, mitigate, and prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working with composite materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A single drop of uncured epoxy resin on bare skin might not look like a big deal — but repeated exposure can trigger a lifelong allergic reaction that means you can never work with epoxy again. Composite materials produce real chemical and physical hazards, and understanding them before you start is not optional. It is the foundation everything else in this badge builds on.
 

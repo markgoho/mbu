@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req7/"
 next_title: "Careers in Graphic Arts"
 ---
 
-{{< drg/requirement number="6d" >}}
-With your parent or guardian's permission, visit three websites that belong to graphic arts professional organizations and/or printing-related companies (suppliers, manufacturers, printers). Print out or download product or service information from two of the sites.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 This option is a good reminder that graphic arts is much bigger than one local print shop. Professional organizations, suppliers, manufacturers, and printers all play different roles in the field. By comparing websites, you can see how the industry talks about itself, what services matter most, and what kinds of tools or support different groups provide.
 

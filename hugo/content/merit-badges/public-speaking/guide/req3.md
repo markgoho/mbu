@@ -9,9 +9,7 @@ next: "/merit-badges/public-speaking/guide/req4/"
 next_title: "Researched Speech"
 ---
 
-{{< drg/requirement number="3" >}}
-Give an impromptu talk of at least two minutes, either as part of a group discussion or before your counselor. Use a subject selected by your counselor that is interesting to you but that is not known to you in advance and for which you do not have time to prepare.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 So far, you have had time to plan, practice, and polish your speeches. Now the training wheels come off. Impromptu speaking means standing up and talking about a topic you did not know about in advance — no notes, no rehearsal, just you and your thoughts. This might sound terrifying, but it is actually a skill you already use every day. Every time you answer a question in class, explain something to a friend, or share your opinion at a patrol meeting, you are speaking impromptu.
 

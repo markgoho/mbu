@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7d/"
 next_title: "Model Sediment Movement"
 ---
 
-{{< drg/requirement number="7c" >}}
-Measure the water temperature at the surface, midwater, and bottom of a body of water four times daily for five consecutive days. You may measure depth with a rock tied to a line. Make a Secchi disk to measure turbidity (how much suspended sedimentation is in the water). Measure the air temperature. Note the cloud cover and roughness of the water. Show your findings (air and water temperature, turbidity) on a graph. Tell how the water temperature changes with air temperature.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This option is a real field study. You are not trying to get a perfect laboratory dataset. You are learning how repeated observations reveal patterns that one quick measurement would miss.
 

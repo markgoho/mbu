@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req4/"
 next_title: "Track Safety and Safe Behavior"
 ---
 
-{{< drg/requirement number="3d" >}}
-With your parent or guardian's and counselor's approval, interview someone employed in the rail industry. Learn what that person does and how this person became interested in railroading. Find out what type of schooling and training is required for this position.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Option 3d asks you to have a real conversation with a real person who works in the rail industry. You need to come away knowing three things: what they do, how they got into it, and what education and training their job requires. This is the most hands-on and potentially most memorable option in Requirement 3.
 

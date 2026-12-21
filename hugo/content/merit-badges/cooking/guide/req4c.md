@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4d/"
 next_title: "Cook & Serve"
 ---
 
-{{< drg/requirement number="4c" >}}
-Share and discuss your meal plan and shopping list with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Before you start cooking, you need to walk your counselor through your entire plan. This is not just a formality — it is your chance to get feedback, catch any gaps, and make sure your plan is solid before you spend money and time executing it.
 

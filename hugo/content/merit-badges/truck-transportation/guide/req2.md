@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req3/"
 next_title: "Gasoline vs. Diesel"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement connects three ideas that belong together: why trucking matters to commerce, where trucks fit in the supply chain, and how a shipment can move from another country all the way to a store in the United States. Think of it as zooming from the big picture to one specific freight trip.
 
@@ -22,9 +20,7 @@ This requirement connects three ideas that belong together: why trucking matters
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Describe the role of truck transportation within commerce (the movement of goods, funds, and information).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Truck transportation is one of the main ways commerce happens in daily life. Commerce is more than buying and selling. It includes the movement of **goods**, **funds**, and **information**. Trucks touch all three.
 
@@ -44,9 +40,7 @@ Many products you see in one store may have ridden on several different trucks b
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Describe how trucks fit into a company's supply chain. This could be a manufacturer, importer, wholesaler, or retailer.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A **supply chain** is the full path goods take from raw materials to the final customer. Trucks fit into almost every stage of that path because they are flexible. They can go where trains, ships, and planes cannot: directly to farms, factories, warehouses, loading docks, and stores.
 
@@ -83,9 +77,7 @@ A manufacturer may depend on trucks to bring in parts and ship out finished prod
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-On paper, map out how goods that are manufactured overseas are transported to a retailer in this country.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This part asks you to turn a supply chain into a clear step-by-step route. Your map does not need to be artistic. It needs to show the **sequence** of the shipment and the points where responsibility changes.
 

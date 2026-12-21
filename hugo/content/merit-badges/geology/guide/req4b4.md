@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b5/"
 next_title: "Show or Visit a Drilling Operation"
 ---
 
-{{< drg/requirement number="4b4" >}}
-Using at least 20 data points provided by your counselor, create a subsurface structure map and use it to explain how subsurface geology maps are used to find oil, gas, or coal resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b4" />}}
 
 This is one of the most authentic geology tasks in the badge. You are taking scattered data points — probably depths or elevations from wells — and turning them into a map that shows the shape of a buried surface. That is exactly the kind of interpretation geologists use when searching for resources.
 

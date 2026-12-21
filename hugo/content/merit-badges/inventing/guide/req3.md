@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req4/"
 next_title: "Inventions That Should Be Shared"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement introduces one of the biggest questions in inventing: if you create something useful, how do you protect it? You will learn what intellectual property is, how patents work, how to look up a real patent on gear you use, and what happens when someone copies protected work without permission.
 
@@ -22,9 +20,7 @@ This requirement introduces one of the biggest questions in inventing: if you cr
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Define the term intellectual property. Explain which government agencies oversee the protection of intellectual property, the types of intellectual property that can be protected, how such property is protected, and why protection is necessary.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 **Intellectual property** means creations of the mind that the law can protect. That includes inventions, written and artistic works, brand names, logos, and certain confidential business information.
 
@@ -57,9 +53,7 @@ A quick way to remember the difference is this: patents protect inventions, trad
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Explain the components of a patent and the different types of patents available.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A patent is more than a certificate. It is a detailed legal and technical document. When you look at a patent, you will usually find these parts:
 
@@ -93,9 +87,7 @@ A design patent can protect the look of a product even when the product's basic 
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Examine your Scouting gear and find a patent number on a camping item you have used. With your parent or guardian's permission, use the internet to find out more about that patent. Compare the finished item with the claims and drawings in the patent. Report what you learned to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 This is where the topic becomes hands-on. Look at real gear you have used, such as a stove, lantern, cooler latch, water bottle cap, folding chair, trekking pole lock, or tent hardware. Many products have a patent number molded, stamped, printed, or labeled somewhere on the item or packaging.
 
@@ -127,9 +119,7 @@ This requirement connects directly to [Req 5](/merit-badges/inventing/guide/req5
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Explain to your counselor the term patent infringement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 **Patent infringement** happens when a person or company makes, uses, sells, offers to sell, or imports something covered by another person's valid patent claims without permission.
 

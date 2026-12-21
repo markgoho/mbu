@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req8a/"
 next_title: "Build with a Team"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly one option for this requirement. Both choices take inventing out of your own notebook and place it in a wider world. One shows how teams build useful things together. The other shows how museums and exhibits preserve the stories behind inventions.
 

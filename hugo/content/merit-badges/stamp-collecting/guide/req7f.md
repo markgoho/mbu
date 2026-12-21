@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8/"
 next_title: "Choose Your Album Project"
 ---
 
-{{< drg/requirement number="7f" >}}
-Prepare a two- to three-page display involving stamps. Using ingenuity, as well as clippings, drawings, etc., tell a story about the stamps , and how they relate to history, geography, or a favorite topic of yours.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 This option is about storytelling. Instead of mounting stamps in a simple list, you organize them so a viewer can follow an idea from beginning to end.
 

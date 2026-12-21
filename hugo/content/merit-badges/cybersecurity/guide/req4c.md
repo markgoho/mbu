@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req4d/"
 next_title: "Spoofing & Phishing"
 ---
 
-{{< drg/requirement number="4c" >}}
-Identify two risks of using public Wi-Fi and describe how to reduce or avoid those risks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 You walk into a coffee shop, a library, or an airport and connect to the free Wi-Fi without a second thought. Millions of people do this every day. But that open network — the one that does not even require a password — is one of the easiest places for an attacker to steal your information. Here is why.
 

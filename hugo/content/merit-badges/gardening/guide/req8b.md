@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8c/"
 next_title: "Hydroponic Garden Project"
 ---
 
-{{< drg/requirement number="8b" >}}
-Build a vermipost bin (worm compost bin) and maintain it for 90 days.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A vermicompost bin is like a tiny recycling system run by living workers. Instead of relying mostly on heat and microbes in a larger pile, this project uses composting worms to break down food scraps into nutrient-rich castings. If you like close observation and systems that change week by week, this is an excellent option.
 

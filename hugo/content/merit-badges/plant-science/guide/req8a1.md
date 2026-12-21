@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a2/"
 next_title: "Seed Germination Tester"
 ---
 
-{{< drg/requirement number="8a1" >}}
-Describe how to prepare a seedbed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a1" />}}
 
 A seedbed is the part of the soil where seeds will be planted and expected to sprout. A good seedbed gives seeds three things at the same time: close contact with moist soil, enough air for roots, and a surface that is even enough for consistent planting depth.
 

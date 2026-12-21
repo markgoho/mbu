@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5h/"
 next_title: "Leave No Trace"
 ---
 
-{{< drg/requirement number="5g" >}}
-Lead the clean-up of equipment, utensils, and the cooking site thoroughly after each meal. Properly store or dispose unused ingredients, leftover food, dishwater and garbage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5g" />}}
 
 Cleanup is not optional — it is a critical part of outdoor cooking. A dirty camp kitchen attracts wildlife, breeds bacteria, and makes the next meal harder to prepare. As the cook, you are responsible for leading the cleanup effort.
 

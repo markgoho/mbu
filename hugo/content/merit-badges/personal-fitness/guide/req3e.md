@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3f/"
 next_title: "Sleep"
 ---
 
-{{< drg/requirement number="3e" >}}
-Discuss what a healthy weight is for you, and what you do to maintain a healthy weight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 "Healthy weight" is one of those terms that sounds simple but is actually more nuanced than most people think. It is not a single number on a scale. A healthy weight depends on your age, height, body type, muscle mass, and stage of development. What is healthy for you may be very different from what is healthy for your friend — and that is completely normal.
 

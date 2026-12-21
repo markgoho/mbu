@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req7c/"
 next_title: "Recycling and Resource Recovery"
 ---
 
-{{< drg/requirement number="7b" >}}
-Identify three minerals found dissolved in seawater or found on the ocean floor, and list three places where the ocean is mined today. Share this information with your counselor, and discuss the chief incentives for mining the oceans for minerals, the reclamation necessary after mining is over, and any special concerns when mining minerals from the ocean. Find out what sustainability problems arise from mining the oceans. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Ocean mining includes more than one thing. Some minerals are recovered from seawater or from salty brines connected to the sea. Others are found on or beneath the ocean floor. This requirement asks you to identify examples, but it also asks you to wrestle with why people want these materials and why the environmental questions are so difficult.
 

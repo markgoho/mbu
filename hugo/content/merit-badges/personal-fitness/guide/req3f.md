@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req3g/"
 next_title: "Social & Family Time"
 ---
 
-{{< drg/requirement number="3f" >}}
-Explain why getting adequate sleep is important, and whether you get enough hours of sleep each night.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 Sleep is the hidden superpower of personal fitness. While you are sleeping, your body is doing some of its most important work — repairing muscles, consolidating memories, regulating hormones, and recharging your brain. Cutting your sleep short is like trying to charge your phone to 30% and expecting it to last all day.
 

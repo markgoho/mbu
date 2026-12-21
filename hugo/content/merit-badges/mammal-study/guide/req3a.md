@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req3b/"
 next_title: "Five-Day Observation Log"
 ---
 
-{{< drg/requirement number="3a" >}}
-Spend three hours in two different kinds of natural habitats or at different elevations for a total of 6 hours. List the different mammal species and how many of each you identified by sight or sign. Tell why all mammals do not live in the same kind of habitat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 This option turns you into a field detective. You are not just making a list of mammals. You are comparing two places and asking why different species show up in one habitat but not the other. That is the heart of ecology.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req6b/"
 next_title: "International Space Station"
 ---
 
-{{< drg/requirement number="6a" >}}
-Space shuttle or any other crewed orbital vehicle, whether government-owned (U.S. or foreign) or commercial
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This page asks you to describe three things about a crewed orbital vehicle: its purpose, how it operates, and its major components. A strong answer should show how all three connect. The vehicle exists to carry people and cargo safely, it operates through launch-orbit-reentry stages, and each major component supports one of those stages.
 

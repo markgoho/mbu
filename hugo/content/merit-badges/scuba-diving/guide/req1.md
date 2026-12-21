@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/req2/"
 next_title: "Swimming Before Scuba"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers two safety skills that support everything else in the badge:
 
@@ -23,9 +21,7 @@ A scuba problem rarely starts with a dramatic movie moment. More often, it start
 
 ## Requirement 1a:
 
-{{< drg/requirement number="1a" >}}
-Show that you know first aid for injuries or illnesses that could occur while scuba diving, including hypothermia, hyperventilation, squeezes, decompression illness, nitrogen narcosis, motion sickness, fatigue, overexertion, heat reactions, dehydration, injuries by aquatic life, and cuts and scrapes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Scuba first aid is about two things at once: **recognizing what kind of problem is happening** and **acting early enough to keep it from becoming an emergency**. Some dive problems are caused by cold or heat. Some come from pressure changes. Others happen because a diver is worn down before the dive even starts.
 
@@ -83,9 +79,7 @@ Never try to “tough out” ear pain, confusion, breathing trouble, or unusual 
 
 ## Requirement 1b:
 
-{{< drg/requirement number="1b" >}}
-Identify the conditions that must exist before performing CPR on a person, and explain how to recognize such conditions. Demonstrate the proper technique for performing CPR using a training device approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A diver can have a breathing emergency on a boat, dock, beach, or pool deck. That is why CPR belongs in a scuba badge. Your job here is not to become casual about CPR. It is to understand that CPR is used only in a very specific kind of emergency, and that your counselor expects you to demonstrate it correctly on a training manikin.
 

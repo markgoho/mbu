@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req6/"
 next_title: "Matching the Hatch"
 ---
 
-{{< drg/requirement number="5" >}}
-Demonstrate the ability to cast a fly 30 feet consistently and accurately using both overhead and roll cast techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Thirty feet is not a giant cast in fly fishing, but it is far enough to expose weak timing, poor loop control, and sloppy aim. This requirement is really about control. A shorter accurate cast that lands softly is much more useful than a longer cast that crashes down or misses the target.
 

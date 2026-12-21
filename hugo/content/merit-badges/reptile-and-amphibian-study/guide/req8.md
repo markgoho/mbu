@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req8a/"
 next_title: "Care for a Captive Animal"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You complete exactly **one** option here. Both options teach close observation, careful recordkeeping, and responsible animal care, but they fit different situations.
 

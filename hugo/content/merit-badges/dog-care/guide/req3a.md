@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req3b/"
 next_title: "Responsible Pet Ownership"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain the importance of house-training, obedience training, and socialization training for your dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A dog is not born knowing where to go to the bathroom, how to walk politely on a leash, or how to react calmly when meeting strangers. Dogs learn those things through training and experience. Good training is not about control for the sake of control. It is about helping a dog understand the human world so it can live safely and confidently in it.
 

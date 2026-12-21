@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req2/"
 next_title: "Atoms, Isotopes, and Particles"
 ---
 
-{{< drg/requirement number="1" >}}
-Radiation. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the ideas that make the rest of the badge possible:
 
@@ -26,9 +24,7 @@ If you can explain these five parts clearly, you will sound much more like a sci
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain radiation and the difference between ionizing and nonionizing radiation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Radiation is energy moving from one place to another. Sometimes that energy travels as waves, and sometimes it travels as particles. Sunlight is radiation. Heat from a campfire is radiation. So are alpha particles and gamma rays.
 
@@ -55,9 +51,7 @@ Visible light from a flashlight and gamma rays from radioactive material are bot
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain the ALARA principle. Explain what process you would go through to ensure your dose is kept ALARA when performing the requirements in this merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 **ALARA** means **As Low As Reasonably Achievable**. It does not mean "be fearless" and it does not mean "panic about every tiny dose." It means planning your activity so you receive as little radiation as practical while still doing the job.
 
@@ -84,9 +78,7 @@ ALARA is about control, not luck. Do not touch sources, shielding, or x-ray equi
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Describe the radiation hazard symbol and explain where it should be used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 The standard radiation hazard symbol is a trefoil: a center circle with three blades around it. It warns that ionizing radiation may be present and that special controls are needed. The exact colors may vary by setting, but the message is the same: stop, think, and follow trained procedures.
 
@@ -114,9 +106,7 @@ If your counselor asks where the symbol belongs, answer in terms of **real hazar
 
 ## Requirement 1d
 
-{{< drg/requirement number="1d" >}}
-Explain how we are exposed to ionizing radiation from outside the earth as well as on earth every day. List four examples of Naturally Occurring Radioactive Materials (NORM) that are in your house or grocery store and explain why they are radioactive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 You live in a radiation environment all the time. Some of it comes from **space**, especially cosmic rays striking Earth from outside the planet. Some comes from **Earth itself**, because rocks, soil, air, water, and living things contain naturally occurring radioactive atoms.
 
@@ -147,9 +137,7 @@ Your own body is naturally radioactive because it contains potassium, including 
 
 ## Requirement 1e
 
-{{< drg/requirement number="1e" >}}
-Explain the difference between radiation exposure and contamination. Describe the hazards of radiation to humans, the environment, and wildlife. Calculate your approximate annual radiation dose and compare it to a typical expected dose of someone who works in a nuclear power plant.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 **Exposure** means radiation is passing through or reaching you. **Contamination** means radioactive material is actually on you, in you, or where it should not be. A person can be exposed without being contaminated, just as you can stand in sunlight without carrying the sun away with you.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/motorboating/guide/req2/"
 next_title: "Swim Readiness & Life Jackets"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This opening requirement covers the safety foundation for the whole badge. You need to understand three connected ideas:
 
@@ -24,9 +22,7 @@ If you learn these three pieces together, the rest of the badge makes much more 
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Discuss with your counselor the following hazards you might encounter while motorboating: flammable fuel; carbon monoxide; propellers; collisions; falls overboard; capsize; or running aground. Explain what you should do to anticipate, prevent, mitigate and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A gas can, a spinning propeller, and an open stretch of water do not look equally dangerous, but all three can injure people fast. The key word in this requirement is not just **respond**. It is also **anticipate**. Good motorboaters notice danger early enough that the emergency never fully develops.
 
@@ -95,9 +91,7 @@ A passenger slips while the boat is slowing for a dock.
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain first aid for injuries or illnesses that could occur while motorboating, including hypothermia, heat reactions, dehydration, motion sickness, bug bites, blisters.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Motorboating may feel cooler than hiking because of wind across the water, but that can fool you. Sun, glare, spray, and constant motion create their own medical problems. You do not need to become a doctor for this requirement. You do need to recognize trouble early and know the right first steps.
 
@@ -155,9 +149,7 @@ Build a boating first-aid mindset around three questions: Is this getting worse?
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Discuss the Scouting America Safety Afloat policy. Tell how it applies to motorboating activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Safety Afloat is the operating system behind safe Scout boating. It is not just a list to memorize for your counselor. It is a way to think before the dock line ever leaves shore.
 

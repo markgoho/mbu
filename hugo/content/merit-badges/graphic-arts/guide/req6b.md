@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req6c/"
 next_title: "School Program Visit"
 ---
 
-{{< drg/requirement number="6b" >}}
-Visit a retail, commercial, or in-plant printing facility. Follow a project from beginning to end.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 A commercial print job often starts with a customer problem: "We need event programs by Friday," or "We need product labels that hold up in a freezer," or "We need an employee handbook that looks professional and opens flat." This option helps you see how graphic arts professionals turn those requests into finished products through planning, production, finishing, and delivery.
 

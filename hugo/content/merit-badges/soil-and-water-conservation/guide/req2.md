@@ -10,9 +10,7 @@ next: "/merit-badges/soil-and-water-conservation/guide/req3/"
 next_title: "Erosion-Control Practices"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Erosion is what happens when soil starts moving instead of staying in place. This requirement covers four parts of that story:
 
@@ -23,9 +21,7 @@ Erosion is what happens when soil starts moving instead of staying in place. Thi
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Define soil erosion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 **Soil erosion** is the wearing away and movement of soil by water, wind, ice, or gravity. The key idea is movement. Soil is not just breaking apart — it is being carried from one place to another.
 
@@ -37,9 +33,7 @@ That matters most when the soil being lost is **topsoil**, the dark upper layer 
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Tell why soil erosion is important and how it affects you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Erosion is important because it damages land twice. First, it removes useful soil from the place where you need it. Second, it drops that soil somewhere else as **sediment**, which can clog ditches, cover stream bottoms, fill reservoirs, and muddy drinking-water sources.
 
@@ -63,9 +57,7 @@ Sediment is one of the most common pollutants in surface water. A stream can loo
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Name three kinds of soil erosion. Describe each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Three common kinds of erosion are **sheet erosion**, **rill erosion**, and **gully erosion**.
 
@@ -87,9 +79,7 @@ A useful way to remember the pattern is: **sheet is spread out, rills are small 
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Take pictures of or draw two kinds of soil erosion.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This is a field observation job, not an art contest. Your goal is to show that you can recognize real erosion and label what you are seeing.
 

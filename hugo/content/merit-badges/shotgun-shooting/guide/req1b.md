@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1c/"
 next_title: "A Friend Asks to See the Gun"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain the basic rules of safe gun handling that apply to all firearms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 These rules are universal. They apply to shotguns, rifles, handguns, air guns, and muzzleloaders. They apply whether the firearm is loaded, unloaded, on a range, in a home, or in transit. Memorize them, internalize them, and follow them every single time.
 

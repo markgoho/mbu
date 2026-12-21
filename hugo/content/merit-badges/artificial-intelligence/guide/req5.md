@@ -9,13 +9,9 @@ next: "/merit-badges/artificial-intelligence/guide/req6a/"
 next_title: "How AI Learns"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain what a deepfake is and how it can affect an individual.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
-{{< drg/requirement number="5b" >}}
-Describe what actions to take if you or someone you know is impacted by a deepfake.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Of all the topics in this merit badge, deepfakes may be the most important one for your everyday life right now. A deepfake is AI-generated or AI-manipulated media — video, audio, or images — that makes it look or sound like a real person is saying or doing something they never actually said or did. The technology has advanced so quickly that even experts sometimes struggle to tell the difference between real and fake.
 

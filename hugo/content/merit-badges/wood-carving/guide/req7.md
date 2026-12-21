@@ -10,9 +10,7 @@ next: "/merit-badges/wood-carving/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Complete a simple low-relief OR a chip carving project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement gives you two different ways to finish the badge. Both start with a flat piece of wood, but they create very different results.
 

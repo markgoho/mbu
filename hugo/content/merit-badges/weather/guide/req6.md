@@ -10,9 +10,7 @@ next: "/merit-badges/weather/guide/req7/"
 next_title: "The Water Cycle in Motion"
 ---
 
-{{< drg/requirement number="6" >}}
-Identify and describe clouds in the low, middle, and upper levels of the atmosphere. Relate these to specific types of weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Clouds are one of the easiest weather tools to use because you can see them without special equipment. A Scout who learns to recognize a few common cloud families can often guess whether the weather is staying calm, changing gradually, or building toward rain or storms.
 

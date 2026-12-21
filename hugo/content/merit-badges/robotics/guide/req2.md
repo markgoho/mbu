@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req3/"
 next_title: "Core Robotics Systems"
 ---
 
-{{< drg/requirement number="2" >}}
-Robotics Industry. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you the industry tour. You will look at where robots are useful, how different control styles change what a robot can do, and why engineers pick one movement system over another. If Req 1 was about working safely, Req 2 is about learning to see robots as tools built for a specific job.
 

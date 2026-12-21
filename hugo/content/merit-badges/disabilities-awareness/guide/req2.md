@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req3/"
 next_title: "Personal Experiences"
 ---
 
-{{< drg/requirement number="2" >}}
-Visit an agency that works with people with physical, mental, emotional, or educational disabilities. Collect and read information about the agency's activities. Learn about opportunities its members have for training, employment, and education. Discuss what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Reading about disabilities in a book is one thing. Walking through the doors of an organization that serves people with disabilities every day is something else entirely. This requirement gets you out of the classroom and into the real world — where you will see how communities support people with disabilities through programs, services, and advocacy.
 

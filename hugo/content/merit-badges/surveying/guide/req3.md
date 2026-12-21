@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req4/"
 next_title: "Finding Elevations from a Benchmark"
 ---
 
-{{< drg/requirement number="3" >}}
-From the field notes gathered for requirement 2, and using a protractor and scale, plot the points you measured and draw to scale a map of your survey which includes a north arrow, scale bar, title, date and a diagram of the lot you measured. Submit a neatly drawn copy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This is where your field notes become something another person can understand. A survey map is not just a picture of a lot. It is a clear, scaled record of where points are and how they relate to each other. If Requirement 2 was about collecting data, Requirement 3 is about communicating it.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req5/"
 next_title: "Identifying Fingerprint Patterns"
 ---
 
-{{< drg/requirement number="4b" >}}
-Using clear adhesive tape, a pencil, and plain paper, record your own fingerprints or those of another person.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 You can create a complete set of fingerprints without fingerprint ink, official cards, or a police station. This simple method—using tape, pencil, and paper—has been used for years in schools and forensic science classes. It's exactly how forensic examiners sometimes develop latent fingerprints at crime scenes. You're going to learn this technique.
 

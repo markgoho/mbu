@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b-13/"
 next_title: "Dribble or Hockey Ball"
 ---
 
-{{< drg/requirement number="2b12" >}}
-Perform a stepover.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b12" />}}
 
 A stepover is a footwork pattern in which you step one foot completely over the other while skating, crossing your legs. It is a building block for dance skating moves and demonstrates balance and coordination on wheels.
 

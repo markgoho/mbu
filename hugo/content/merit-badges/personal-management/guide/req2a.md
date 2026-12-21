@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req2b/"
 next_title: "Balancing Your Budget"
 ---
 
-{{< drg/requirement number="2a" >}}
-Prepare a budget reflecting your expected income (allowance, gifts, wages), expenses, and savings for a period of 13 consecutive weeks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ### What Is a Budget?
 

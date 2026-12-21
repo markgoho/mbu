@@ -9,9 +9,7 @@ next: "/merit-badges/american-cultures/guide/req4/"
 next_title: "Contributions to America"
 ---
 
-{{< drg/requirement number="3" >}}
-Tell about some differences between the religious and social customs of the three groups. Tell about some ideas or ways of doing things that are similar in the three groups.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to look at your three chosen groups side by side. What makes each one unique? And — just as importantly — what do they share? You might be surprised at how much common ground exists between groups that seem very different on the surface.
 

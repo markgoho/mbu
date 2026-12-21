@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3d/"
 next_title: "Painting and Varnishing"
 ---
 
-{{< drg/requirement number="3c" >}}
-Repair a piece of furniture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A loose chair rung, broken sofa leg, or separated drawer front can make a good piece of furniture feel ready for the trash. Furniture repair teaches the opposite idea: many everyday items can be restored if you understand where the failure happened and fix the real cause instead of hiding the symptom.
 

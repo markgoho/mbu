@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req5b/"
 next_title: "Sliding-Seat Dock Exchange"
 ---
 
-{{< drg/requirement number="5a" >}}
-In a fixed-seat rowboat, come alongside a pier and help a passenger into the boat. Pull away from the pier, change positions with your passenger, and demonstrate sculling over the stern or side. Resume your rowing position, return alongside the pier, and help your passenger out of the boat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This requirement tests quiet control in the place where many boats feel least comfortable: right next to a pier with another person moving around. You are showing that you can manage balance, communicate clearly, and keep the boat calm while people get in, switch places, and get out.
 

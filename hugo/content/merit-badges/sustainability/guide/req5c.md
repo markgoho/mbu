@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req6a/"
 next_title: "Needs vs. Wants"
 ---
 
-{{< drg/requirement number="5c" >}}
-List five ways you and your family could reduce energy consumption in your home, such as adjusting your thermostat, window shades, opening windows, reducing hot-water temperature, and minimizing water consumption. Identify the benefits and risks of each idea and implement if possible.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 ## Practical Energy Reductions
 

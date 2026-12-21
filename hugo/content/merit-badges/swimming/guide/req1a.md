@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req1b/"
 next_title: "Health Concerns"
 ---
 
-{{< drg/requirement number="1a" >}}
-Review with your counselor how Scouting America's Safe Swim Defense guidelines anticipates and deals with common drowning situations such as unfenced residential pools, nonswimmers entering deep water, risky behaviors, medical impairment in the water, drop-offs, cold water, murky water, river currents, rip currents, and surf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ## What Is Safe Swim Defense?
 

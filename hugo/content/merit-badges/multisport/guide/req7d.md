@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req8/"
 next_title: "Pick Your Next Two Steps"
 ---
 
-{{< drg/requirement number="7d" >}}
-Aquabike (swim 100 m and bike 3 km)
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 Aquabike trades the run finish for a longer feeling of sustained effort on the bike. The transition still matters, but once you are riding, your main job is to settle into a smooth, safe pace.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req2a/"
 next_title: "History of Digital Technology"
 ---
 
-{{< drg/requirement number="1" >}}
-View the Personal Safety Awareness "Digital Safety" video (with your parent or guardian's permission).
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A single click on the wrong link can expose your personal information to strangers, install malware on your device, or create a digital trail that follows you for years. Before you dive into the exciting parts of digital technology — building projects, exploring networks, and learning how data works — you need to understand how to protect yourself in the digital world.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c5b/"
 next_title: "Two Rocks and Two Minerals"
 ---
 
-{{< drg/requirement number="4c5a" >}}
-With your parent or guardian's and counselor's approval, visit an active mining site, quarry, or sand and gravel pit. Tell your counselor what you learned about the resources extracted from this location and how these resources are used by society.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c5a" />}}
 
 A working extraction site makes geology feel immediate. You can see the material in place, the equipment used to remove it, and the huge scale needed to supply construction, manufacturing, or energy.
 

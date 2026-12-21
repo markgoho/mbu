@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Programming does not have to become your job to become an important part of your life. It can support hobbies, creative projects, outdoor activities, and personal goals. This option is about asking, "How could coding make something I already enjoy even better?"
 

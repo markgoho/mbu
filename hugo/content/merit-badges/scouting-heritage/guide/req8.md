@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req9/"
 next_title: "Choose Careers or Volunteer Service"
 ---
 
-{{< drg/requirement number="8" >}}
-Interview at least three people (different from those you interviewed for requirement 5) over the age of 40 who were Scouts. Find out about their Scouting experiences. Ask about the impact that Scouting has had on their lives. Share what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is one of the most personal requirements in the badge. You will hear firsthand how Scouting shaped real lives over decades — and you will likely be surprised by what people remember and value.
 

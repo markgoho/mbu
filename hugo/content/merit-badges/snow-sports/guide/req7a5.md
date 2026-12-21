@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a6/"
 next_title: "Linked Wedge Turns"
 ---
 
-{{< drg/requirement number="7a5" >}}
-On a gentle slope, demonstrate some of the beginning maneuvers learned in skiing. Include the straight run, gliding wedge, wedge stop, sidestep, and herringbone maneuvers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a5" />}}
 
 These five maneuvers are the building blocks of skiing. Practice each one until it feels comfortable before moving to the next. Your counselor will observe you demonstrating all five on a gentle (green circle) slope.
 

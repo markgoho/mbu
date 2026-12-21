@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1e/"
 next_title: "Four Forces of Flight"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain the operation of piston, turbine, and jet engines.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Every powered aircraft needs an engine to generate thrust — the force that pushes (or pulls) the aircraft through the air. There are three main types of aircraft engines, and they each work in a different way. Let's break them down.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6c/"
 next_title: "Dental Care"
 ---
 
-{{< drg/requirement number="6b" >}}
-Discuss the control methods for preventing fleas, ticks, heartworms, and intestinal parasites (worms) for a dog in your area from puppyhood through adulthood.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Parasites are one of the easiest dog health problems to underestimate. A flea looks small. A tick may go unnoticed. Worms live out of sight. But these pests can spread disease, steal nutrients, damage organs, and make a dog miserable. Good parasite control is not a one-time fix. It is a year-round plan based on the risks where you live.
 

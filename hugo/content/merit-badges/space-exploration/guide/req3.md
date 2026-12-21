@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req4/"
 next_title: "Rockets, Orbits, and Images"
 ---
 
-{{< drg/requirement number="3" >}}
-Build, launch, and recover a model rocket. Make a second launch to accomplish a specific objective. Identify and explain the following rocket parts: Safety Note: Rocket must be built to meet the safety code of the National Association of Rocketry. See the "Model Rocketry" chapter of the Space Exploration merit badge pamphlet. Alternative Requirement: If local laws prohibit launching model rockets, do the following activity: Make a model of a NASA rocket. Explain the functions of the parts. Give the history of the rocket. Identify and explain the following rocket parts:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This is a hybrid requirement. You are not only naming rocket parts — you are building or modeling a rocket, launching and recovering it when allowed, and showing that you understand how every major piece contributes to safe flight. Think of the rocket as a team: each part has a job, and the flight only works when those jobs fit together.
 

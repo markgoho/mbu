@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5/"
 next_title: "Research Helpers Overview"
 ---
 
-{{< drg/requirement number="4e" >}}
-Tell a likely place to find these type of genealogical records: marriage record, census record, birth record, and burial information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 If you know what kind of record you need but do not know where to search, genealogy can feel frustrating fast. This requirement helps you match common record types with the places that usually hold them.
 

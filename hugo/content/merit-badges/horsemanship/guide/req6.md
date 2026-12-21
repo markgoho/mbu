@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req7/"
 next_title: "Grooming and After-Ride Care"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain the importance of hoof care and why a horse might need to wear shoes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Horse people say, “No hoof, no horse,” because the feet support every ride, every turn, and every step in the barn aisle. A horse may look strong and healthy everywhere else, but if the hooves are sore, cracked, infected, or overgrown, the whole animal can become uncomfortable or unusable.
 

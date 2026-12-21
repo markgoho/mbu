@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req2/"
 next_title: "Physical Readiness and Nutrition"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the two safety habits that support every other part of the badge:
 
@@ -23,9 +21,7 @@ If you can recognize trouble early, you are much more likely to finish training 
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter during multisport activities and what you should do to anticipate, prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A multisport event can move you from a pool deck or shoreline to a bike course and then onto a run route. Each setting has its own risks. Good athletes do not just react to hazards. They look ahead and reduce risk before the starting horn ever sounds.
 
@@ -79,9 +75,7 @@ When your counselor asks about hazards, do not just list them. Explain what you 
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while participating in multisport events, including abrasions, blisters, concussions, contusions, dehydration, hypothermia, overheating, sprains, and strains.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This is practical first aid. You are not expected to be a doctor. You are expected to recognize common problems, stop the activity when needed, and give smart basic care.
 

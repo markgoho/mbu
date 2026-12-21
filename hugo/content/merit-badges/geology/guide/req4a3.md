@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a4/"
 next_title: "Tiny Sediment, Big Clues"
 ---
 
-{{< drg/requirement number="4a3" >}}
-On a stream diagram, show areas where you will find the following features: cut bank, fill bank, point bar, medial channel bars, lake delta. Describe the relative sediment grain size found in each feature.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a3" />}}
 
 A meandering stream is always doing two jobs at once: eroding in some places and depositing in others. If you can spot where the current is strongest and where it slows down, you can predict what features will form and what sediment size is most likely to collect there.
 

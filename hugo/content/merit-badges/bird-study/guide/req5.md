@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req6/"
 next_title: "Habitat Adaptations"
 ---
 
-{{< drg/requirement number="5" >}}
-Observe and be able to identify 20 species of wild birds. Prepare a field notebook, making a separate entry for each species, and record the following information from your field observations and other references.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is the heart of the Bird Study merit badge. You will go outside, observe real birds, and build a field notebook with 20 species entries. For each species, you need to record:
 

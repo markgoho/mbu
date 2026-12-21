@@ -9,17 +9,13 @@ next: "/merit-badges/golf/guide/req2b7/"
 next_title: "Careers in Disc Golf"
 ---
 
-{{< drg/requirement number="2b6" >}}
-Play a minimum of 18-holes of disc golf with another disc golfer about your age and with your counselor, or an adult approved by your counselor. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b6" />}}
 
 This requirement is where the disc golf path becomes real. A practice field lets you focus on one skill at a time, but a full round asks you to combine rules, courtesy, shot choices, and self-control over many holes. The round is not just about how well you throw. It is about how responsibly you play.
 
 ## Requirement 2b6a
 
-{{< drg/requirement number="2b6a" >}}
-Follow the PDGA Official Rules of Disc Golf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b6a" />}}
 
 Following the rules during a real round means more than knowing that the PDGA has a rulebook. It means taking throws from the correct lie, counting every stroke honestly, handling penalties correctly, and asking questions calmly if something is unclear.
 
@@ -27,9 +23,7 @@ You do not need to memorize every detail of tournament play. You do need to show
 
 ## Requirement 2b6b
 
-{{< drg/requirement number="2b6b" >}}
-Practice good disc golf etiquette.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b6b" />}}
 
 Etiquette during a round means being the kind of player others want to share the course with. Stay quiet when others throw. Keep up with the pace of play. Help watch where discs land. Do not leave trash behind. Be ready when it is your turn.
 
@@ -37,9 +31,7 @@ In disc golf, etiquette also includes awareness of the park around you. Many cou
 
 ## Requirement 2b6c
 
-{{< drg/requirement number="2b6c" >}}
-Show respect to fellow disc golfers and other people in the park along with any wildlife, trees, and plants on the property.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b6c" />}}
 
 This part is one of the clearest signs that disc golf is often played in shared natural spaces. Respect means more than being nice to your friends. It means treating the course as a public place that deserves care.
 

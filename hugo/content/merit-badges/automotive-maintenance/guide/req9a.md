@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req9c/"
 next_title: "Fluids & Drive Configurations"
 ---
 
-{{< drg/requirement number="9a" >}}
-Diagram the drive train and explain the different parts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 The **drive train** (also called the **drivetrain** or **powertrain**) is the system that transfers power from the engine to the wheels. Understanding its components helps you appreciate how a vehicle actually moves — and why proper maintenance of these parts is essential.
 
@@ -43,9 +41,7 @@ When creating your drive train diagram for your counselor, draw it from a top-do
 
 ---
 
-{{< drg/requirement number="9b" >}}
-Explain the difference between automatic and standard transmissions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 ## Requirement 9b: Manual vs. Automatic Transmissions
 

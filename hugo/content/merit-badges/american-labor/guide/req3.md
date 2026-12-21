@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req4/"
 next_title: "Bargaining Models"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain to your counselor what labor unions are, what they do, and what services they provide to members. In your discussion, show that you understand the concepts of labor, management, collective bargaining, negotiation, union shops, open shops, grievance procedures, mediation, arbitration, work stoppages, strikes, and lockouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 ### The Language of Labor
 

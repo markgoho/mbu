@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req7b/"
 next_title: "Hobbies and Healthy Living"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This option helps you connect a badge to the real world of jobs. Mammal knowledge can be part of careers in biology, wildlife management, rehabilitation, research, conservation law, education, photography, veterinary work, and museum collections.
 

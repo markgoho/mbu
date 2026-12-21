@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a2/"
 next_title: "Stream Gradients"
 ---
 
-{{< drg/requirement number="4a1" >}}
-Conduct an experiment approved by your counselor that demonstrates how sediments settle from suspension in water. Explain to your counselor what the exercise shows and why it is important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a1" />}}
 
 Shake a jar of muddy water and, for a few seconds, it can look like one uniform mixture. Wait a little longer and the materials start separating. Gravel drops first, then sand, then silt, while the finest clay may stay cloudy for a long time. That simple experiment reveals one of the most important ideas in sedimentary geology: moving water sorts material.
 

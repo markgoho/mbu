@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req9a/"
 next_title: "20 Nights of Camping"
 ---
 
-{{< drg/requirement number="8d" >}}
-While camping in the outdoors, cook at least one breakfast, one lunch, and one dinner for your patrol from the meals you have planned for requirement 8(c). At least one of those meals must be a trail meal requiring the use of a lightweight stove.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d" />}}
 
 This is where all your planning comes to life. Cooking for your patrol in the outdoors is one of the most satisfying parts of camping — and one of the best ways to build teamwork.
 

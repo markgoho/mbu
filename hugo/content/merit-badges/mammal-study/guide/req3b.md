@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req3c/"
 next_title: "Nongame Mammal Life History"
 ---
 
-{{< drg/requirement number="3b" >}}
-Spend three hours on five different days in at least a 4-acre area (about the size of 3 football fields) for a total of 15 hours. List the mammal species you identified by sight or sign.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A single visit gives you a snapshot. Five visits give you a pattern. This option is about learning one place well enough that you start noticing changes in timing, behavior, weather effects, and signs that a quick walk would miss.
 

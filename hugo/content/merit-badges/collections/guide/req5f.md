@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req6/"
 next_title: "Future Plans"
 ---
 
-{{< drg/requirement number="5f" >}}
-Explain to your counselor the purpose of and reason for the identification number (if applicable), series, brand name (if any), and any other special identification marks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 Every collectible tells a story through its markings. A coin's mint mark reveals which factory struck it. A stamp's Scott number lets collectors worldwide refer to the exact same issue. A trading card's serial number proves it is one of a limited run. Learning to read these marks is like learning to read a secret language printed right on the items you already own.
 

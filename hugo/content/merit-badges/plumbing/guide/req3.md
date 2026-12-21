@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req4/"
 next_title: "Plumbing Parts and Terms"
 ---
 
-{{< drg/requirement number="3" >}}
-Show how to use five important plumber's tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A good plumber is not someone who owns the most tools. A good plumber knows which tool fits the job, how to use it without damaging the pipe or fitting, and when to stop before too much force turns a minor repair into a broken part.
 

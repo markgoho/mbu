@@ -9,17 +9,11 @@ next: "/merit-badges/athletics/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-Explore three careers related to athletics. Research one career area by interviewing an expert in the field, visiting a site, or using other resources. Learn about training, education, expenses, job outlook, salary, and advancement. Discuss your findings and career interest with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Explore how an area of athletics could contribute to a hobby or healthy lifestyle. Research education, costs, and organizations related to this activity. Discuss your findings and goals with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Athletics does not end when the final whistle blows. The skills, habits, and passion you build through sports can shape your career, your hobbies, and your health for the rest of your life. For this requirement, choose **one** of the two options below.
 

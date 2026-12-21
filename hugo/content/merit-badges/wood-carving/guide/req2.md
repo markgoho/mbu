@@ -10,17 +10,13 @@ next: "/merit-badges/wood-carving/guide/req3/"
 next_title: "Tools and Sharpening"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement connects general knife safety to carving-specific safety. One part proves you already understand woods-tool responsibility. The other part narrows that responsibility to the habits that keep carving projects safe at home, at camp, or in a shop.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Earn the Totin' Chip recognition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The Totin' Chip is your baseline woods-tool credential. It shows that you understand that knives, saws, and axes are tools, not toys, and that safe use depends on attention, care, and self-control.
 
@@ -42,9 +38,7 @@ If you already earned Totin' Chip a while ago, review the rules before meeting w
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Discuss with your counselor your understanding of the Safety Checklist for Carving.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 The Safety Checklist for Carving turns broad knife safety into specific carving habits. The pamphlet highlights five big areas: personal maturity and judgment, caring for tools, controlling the work environment, handling knives, and making the right choices. If you can talk through those five areas using your own words and examples, you are ready for this discussion.
 

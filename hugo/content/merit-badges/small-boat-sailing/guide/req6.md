@@ -10,17 +10,13 @@ next: "/merit-badges/small-boat-sailing/guide/req7/"
 next_title: "Knots, Lines & Seamanship"
 ---
 
-{{< drg/requirement number="6" >}}
-Following the Scouting America Safety Afloat plan, show that you and a buddy can sail a boat properly. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement is the practical center of the badge. It covers the full cycle of a small-boat outing: preparing the boat, launching, sailing the course, handling direction changes, stopping or recovering when things go wrong, helping with towing and rescue situations, and securing the boat when you are done.
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Prepare a boat for sailing, including a safety inspection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Before a good sailing session, the boat is inspected on land. Check the hull for damage, confirm the rudder and centerboard are ready, inspect lines and fittings, make sure sails are usable, and verify that required safety gear is present.
 
@@ -94,9 +90,7 @@ Jibes deserve respect. The crew should know the maneuver is coming, stay low, an
 
 ## Requirement 6e
 
-{{< drg/requirement number="6e" >}}
-Demonstrate getting out of irons.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 A boat is **in irons** when it points into the wind and loses forward motion so completely that the rudder no longer steers effectively. The pamphlet explains that a cat-rigged boat may be backed into reverse briefly with tiller and boom used to push the bow off, while a sloop-rigged boat often gets out of irons by backing the jib until the bow turns away from the wind.
 
@@ -108,9 +102,7 @@ If your first reaction in irons is to move faster and pull harder on everything,
 
 ## Requirement 6f
 
-{{< drg/requirement number="6f" >}}
-Demonstrate the safety position.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 The pamphlet describes the **safety position** as a convenient way to stop temporarily without going into irons. You place the boat on a close reach and ease the sheets so the sails luff fully. The boat slows to a stop and drifts slowly while staying ready to sail again.
 
@@ -118,9 +110,7 @@ This is useful when you need a pause to get bearings, wait for another boat, tal
 
 ## Requirement 6g
 
-{{< drg/requirement number="6g" >}}
-Demonstrate capsize procedures and the rescue of a person overboard. Note: Capsize procedures should be conducted under the close supervision of the counselor. A rescue boat should be standing by to assist, if necessary, and to tow the capsized craft to shore. Self-bailing boats are acceptable for this requirement. Extreme care should be taken to avoid personal injury and damage to the boat or equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6g" />}}
 
 This is one of the most serious requirements in the badge. The goal is not to show bravery. The goal is to show calm, correct procedure under close supervision.
 
@@ -132,9 +122,7 @@ Do not practice capsize recovery casually. This requirement specifically calls f
 
 ## Requirement 6h
 
-{{< drg/requirement number="6h" >}}
-Demonstrate the procedure to take after running aground.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6h" />}}
 
 If the boat runs aground, stop making the problem worse. Reduce power in the sails, protect the rudder and centerboard, check whether anyone is hurt, and work through the recovery method your counselor teaches for the boat and bottom conditions. Groundings are as much about judgment as technique.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5d4/"
 next_title: "Forging Your Two Objects"
 ---
 
-{{< drg/requirement number="5d3" >}}
-Using low-carbon steel at least 1/4 inch thick, perform the following exercises:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d3" />}}
 
 These exercises are the forge equivalent of scales in music. They teach the basic moves that show up later in your finished projects. Do not treat them as throwaway practice. Each one teaches control over where the metal moves.
 

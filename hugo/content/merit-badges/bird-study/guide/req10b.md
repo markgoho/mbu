@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req10c/"
 next_title: "Protecting Birds in Decline"
 ---
 
-{{< drg/requirement number="10b" >}}
-Identify a bird species that is on the endangered or threatened list. Explain what caused their decline. Discuss with your counselor what can be done to reverse this trend and what can be done to help remove the species from the endangered or threatened list.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10b" />}}
 
 For this requirement, you need to research one specific endangered or threatened bird species in depth. You will explain what went wrong, what is being done to fix it, and what needs to happen for the species to recover. Here are several species you might choose from, with background to get your research started.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req6a/"
 next_title: "Control Description Symbols"
 ---
 
-{{< drg/requirement number="5" >}}
-Set up a 100-meter pace course. Determine your walking and running pace for 100 meters. Tell why it is important to pace-count.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You have a bearing. You know the distance from the map. But after 300 meters of walking through featureless forest, how do you know when you have gone far enough? You cannot see your destination yet. There are no trail markers to count. The only measuring device you have is your own stride — and that is exactly what pace counting uses.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/energy/guide/req5/"
 next_title: "Community Energy Waste"
 ---
 
-{{< drg/requirement number="4" >}}
-Conduct an energy audit of your home. Keep a 14 day log that records what you and your family did to reduce energy use. Include the following in your report and, after the 14-day period, discuss what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement turns the badge from theory into real life. You are not just talking about energy anymore. You are observing how your household uses it, where it costs money, and what changes actually make a difference.
 
@@ -25,9 +23,7 @@ You have two jobs here:
 
 ## Requirement 4a: Identify the energy you use and how it is measured
 
-{{< drg/requirement number="4a" >}}
-List the types of energy used in your home such as electricity, wood, oil, liquid petroleum, and natural gas, and tell how each is delivered and measured, and the current cost; OR record the transportation fuel used, miles driven, miles per gallon, and trips using your family car or another vehicle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A home energy audit starts with noticing inputs. Many homes use more than one kind of energy. Electricity may power lights, refrigerators, computers, and air conditioning. Natural gas might heat water or air. Some homes use propane, heating oil, wood, or other fuels. If your family prefers, you can track a vehicle instead and focus on fuel use, mileage, and trips.
 
@@ -43,9 +39,7 @@ If you choose the transportation path, track practical data: what fuel the vehic
 
 ## Requirement 4b: Track wiser use for 14 days
 
-{{< drg/requirement number="4b" >}}
-Describe ways you and your family can use energy resources more wisely. In preparing your discussion, consider the energy required for the things you do and use on a daily basis (cooking, showering, using lights, driving, watching TV, using the computer). Explain what is meant by sustainable energy sources. Explain how you can change your energy use through reuse and recycling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This part is about habits. You do not need a giant home renovation. Small repeatable actions matter because households do the same things over and over: lighting rooms, heating water, washing clothes, driving, and running electronics.
 

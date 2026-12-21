@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req6a/"
 next_title: "Types of Tents"
 ---
 
-{{< drg/requirement number="5e" >}}
-Present yourself to your Scoutmaster with your pack for inspection. Be correctly clothed and equipped for an overnight campout.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 This requirement is your chance to show that you can put it all together. You are not just packing a bag — you are demonstrating that you understand what you need, why you need it, and how to organize it for a real campout. Think of this as a dress rehearsal for the field.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req11/"
 next_title: "Climbing Technique"
 ---
 
-{{< drg/requirement number="10" >}}
-Belaying. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This requirement covers five belaying tasks:
 

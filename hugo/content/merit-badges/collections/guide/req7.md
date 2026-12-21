@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Find out about career opportunities in collecting. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 The skills you are building as a collector — research, evaluation, preservation, organization — are the same skills used by professionals who work with collections every day. For some people, what starts as a childhood hobby becomes a lifelong career.
 

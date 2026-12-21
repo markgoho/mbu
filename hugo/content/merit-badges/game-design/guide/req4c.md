@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req4d/"
 next_title: "Analyze the Results"
 ---
 
-{{< drg/requirement number="4c" >}}
-Play the game with one rule or objective change, observing how the players' actions and emotional experiences are affected by the rule change. Repeat this process with two other changes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Now you test your ideas in the real world. This is not about whether your changes are “good” or “bad.” It is about what actually happened when players met the new rules.
 

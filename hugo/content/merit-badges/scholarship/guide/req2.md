@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req2a/"
 next_title: "Learn From Local Places"
 ---
 
-{{< drg/requirement number="2" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers four different ways to become a stronger learner. You must complete exactly **two** options, and each one develops a useful skill you can keep using long after this badge is finished.
 

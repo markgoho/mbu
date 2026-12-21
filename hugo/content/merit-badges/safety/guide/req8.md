@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req9/"
 next_title: "Choose Your Safety Path"
 ---
 
-{{< drg/requirement number="8" >}}
-Travel Safety. Explain guidelines for traveling safely:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Travel safety changes with the vehicle and the setting, but the pattern stays familiar: notice the environment, reduce risk before problems start, and know what to do if something feels wrong. This page uses the inherited-action pattern because each child topic asks for guidelines in a different travel situation.
 

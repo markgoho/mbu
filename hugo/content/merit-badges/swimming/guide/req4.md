@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req5a/"
 next_title: "Rescue Methods"
 ---
 
-{{< drg/requirement number="4" >}}
-Swim continuously for 150 yards in a strong manner using each of the following strokes in any order; front crawl or trudgen (25 yards); back crawl (25 yards); sidestroke (25 yards); breaststroke (25 yards); and elementary backstroke (50 yards).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 ## Understanding the Endurance Swim
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a7/"
 next_title: "Forward Glide"
 ---
 
-{{< drg/requirement number="2a6" >}}
-Skate forward at least 40 feet and come to a complete stop. Use either a two-foot snowplow stop or a one-foot snowplow stop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a6" />}}
 
 This is your first performance requirement. Your counselor needs to see you skate continuously for at least 40 feet with reasonable control, then come to a **complete stop** using a snowplow technique. Partial stops or coasting into the boards do not count.
 

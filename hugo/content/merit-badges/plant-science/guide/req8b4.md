@@ -10,17 +10,13 @@ next: "/merit-badges/plant-science/guide/req8b5/"
 next_title: "Choose a Growing Project"
 ---
 
-{{< drg/requirement number="8b4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b4" />}}
 
 This requirement has three discussion-based sub-requirements. All three are completed on this page—there are no additional child pages. Prepare to explain each concept to your counselor in your own words, using specific examples.
 
 ## Requirement 8b4a
 
-{{< drg/requirement number="8b4a" >}}
-Explain the importance of good landscape design and selection of plants that are suitable for particular sites and conditions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b4a" />}}
 
 Good landscape design does more than look attractive—it reduces maintenance, conserves water, and ensures plants survive long-term. The core principle is **right plant, right place**: matching a plant's requirements to the conditions a site actually provides.
 
@@ -38,9 +34,7 @@ Good design also considers function—privacy screens, stormwater management, wi
 
 ## Requirement 8b4b
 
-{{< drg/requirement number="8b4b" >}}
-Tell why it is important to know how big a plant will grow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b4b" />}}
 
 Ultimate size is one of the most underestimated factors in landscape planting. A shrub labeled "compact" at the nursery may still reach 6 feet tall and wide at maturity. Problems caused by underestimating mature size include:
 
@@ -60,9 +54,7 @@ The solution is to research the **ultimate size** (from the plant tag, a reputab
 
 ## Requirement 8b4c
 
-{{< drg/requirement number="8b4c" >}}
-Tell why slower-growing landscape plants are sometimes a better choice than faster-growing varieties.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b4c" />}}
 
 Faster isn't always better in the landscape. Fast-growing trees and shrubs often sacrifice other qualities to achieve rapid growth:
 

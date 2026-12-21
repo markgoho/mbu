@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req10/"
 next_title: "Three-Day Treks"
 ---
 
-{{< drg/requirement number="9" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement brings everything together — planning a real backpacking hike, inspecting gear, packing your pack, fitting it properly, and hitting the trail. It covers:
 
@@ -23,9 +21,7 @@ This requirement brings everything together — planning a real backpacking hike
 
 ### Requirement 9a: Writing a Hike Plan
 
-{{< drg/requirement number="9a" >}}
-Write a plan that includes a schedule for a patrol/crew backpacking hike of at least 2 miles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 A good hike plan is your roadmap for the day. It keeps your crew organized, on schedule, and safe. Here is what to include:
 
@@ -62,9 +58,7 @@ A common hiking pace with a loaded pack is about 2 miles per hour on flat terrai
 
 ### Requirement 9b: Pre-Hike Inspection
 
-{{< drg/requirement number="9b" >}}
-Conduct a prehike inspection of the patrol and its equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 Before anyone shoulders a pack, the crew leader should conduct a thorough inspection. This is your last chance to catch problems before you are on the trail.
 
@@ -89,9 +83,7 @@ At Philmont Scout Ranch, crews go through a formal "shakedown" where rangers ins
 
 ### Requirement 9c: Packing Your Gear
 
-{{< drg/requirement number="9c" >}}
-Show that you know how to properly pack your personal gear and your share of the crew's gear and food.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 How you pack your backpack affects your balance, comfort, and ability to access critical items. The general principle is simple: **heavy items close to your back and centered between your shoulder blades and hips.**
 
@@ -112,9 +104,7 @@ Shared crew gear (stove, fuel, cook pot, water filter, trowel, food) should be d
 
 ### Requirement 9d: Fitting Your Pack
 
-{{< drg/requirement number="9d" >}}
-Show you can properly shoulder your pack and adjust it for proper wear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9d" />}}
 
 A poorly adjusted pack causes sore shoulders, back pain, and blisters on your hips. A properly adjusted pack feels like it is part of your body.
 
@@ -135,9 +125,7 @@ A poorly adjusted pack causes sore shoulders, back pain, and blisters on your hi
 
 ### Requirement 9e: Your 2-Mile Hike
 
-{{< drg/requirement number="9e" >}}
-While using the plan you developed for requirement 9(a), carry your fully loaded pack to complete a hike of at least 2 miles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9e" />}}
 
 This is where the planning meets the trail. Use the plan you wrote in 9a, carry your fully loaded pack, and complete a hike of at least 2 miles. Treat this as a real trek — follow your schedule, use your navigation tools, take breaks at planned stops, and practice the skills you have learned.
 

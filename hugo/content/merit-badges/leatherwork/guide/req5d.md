@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5d" >}}
-Visit a leather-related business. This could be a leathercraft supply company, a tannery, a leather goods or shoe factory, or a saddle shop. Report on your visit to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 A real shop or business can teach you things a video cannot: how the work smells, sounds, and flows; how tools are organized; what problems workers solve all day; and how design, repair, and customer needs shape the craft.
 

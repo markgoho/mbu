@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8c/"
 next_title: "Swamped Canoe Recovery"
 ---
 
-{{< drg/requirement number="8b" >}}
-Safely perform a controlled capsize of the canoe and demonstrate how staying with a capsized canoe will support both paddlers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Capsizing — intentionally tipping your canoe over — is one of the most valuable exercises in this merit badge. It teaches you that a capsize is not a disaster. When you know what to expect, you can stay calm, stay with the boat, and take care of yourself and your partner.
 

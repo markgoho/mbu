@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a6/"
 next_title: "Forward Skating & Stop"
 ---
 
-{{< drg/requirement number="2a5" >}}
-Describe how to store ice skates for long periods of time, such as seasonal storage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a5" />}}
 
 Proper off-season storage extends the life of your blades and boots. Skates that are stored incorrectly — with damp blades, in compressed bags, or in extreme heat — can arrive next fall rusty, cracked, or misshapen.
 

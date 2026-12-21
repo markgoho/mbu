@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5b/"
 next_title: "Soaking With Water and a Tray"
 ---
 
-{{< drg/requirement number="5a" >}}
-Stamp tongs
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Stamp tongs are tweezers made for collectors. They let you pick up a stamp without touching it with your fingers, which helps prevent bent corners, skin oil stains, and accidental tears.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req6a/"
 next_title: "Research a Programming Career"
 ---
 
-{{< drg/requirement number="6" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly **one** option for this requirement. Both choices ask you to look beyond the badge, but they point in different directions:
 

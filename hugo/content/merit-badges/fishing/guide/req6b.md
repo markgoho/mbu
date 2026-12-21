@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req7/"
 next_title: "Fishing Regulations"
 ---
 
-{{< drg/requirement number="6b" >}}
-Discuss the meaning and importance of catch and release. Describe how to properly release a fish safely to the water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Catch and release means catching a fish and returning it to the water alive instead of keeping it. Done well, it helps protect fish populations, preserve quality fishing, and support conservation. Done poorly, it can still injure or kill fish even if they swim away at first.
 

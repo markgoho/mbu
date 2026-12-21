@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req3/"
 next_title: "Aerobic Activity"
 ---
 
-{{< drg/requirement number="2c" >}}
-Read aloud or recite the Outdoor Code, and give examples of how to follow it on a hike.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 When you step onto a trail, you aren't just a visitor; you are a guest in a massive, living home shared by thousands of species of plants and animals. Being a Scout means taking on the responsibility of stewardship—the idea that we must protect and care for the land so that others can enjoy it long after we are gone.
 

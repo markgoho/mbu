@@ -10,9 +10,7 @@ next: "/merit-badges/small-boat-sailing/guide/req3/"
 next_title: "Know Your Boat"
 ---
 
-{{< drg/requirement number="2" >}}
-Before doing the following requirements, successfully complete the Scouting America swimmer test. Note: See the Swimming merit badge pamphlet for details about the Scouting America swimmer test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 A sailor plans to stay in the boat, but smart sailors prepare for the moment something goes wrong. A capsize, a slip at the dock, or a rescue drill can put you in the water fast. That is why this requirement comes early. Your counselor needs to know that you can stay calm and function in the water before you begin the badge's hands-on sailing work.
 

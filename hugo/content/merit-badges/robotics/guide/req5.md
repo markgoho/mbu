@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req6/"
 next_title: "Choose a Competition Path"
 ---
 
-{{< drg/requirement number="5" >}}
-Demonstrate. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is your chance to show that the project is real. Your counselor is not just looking for a robot that moves. They are looking for evidence that you understand what it was supposed to do, how well it did it, and what you learned from the design process.
 
@@ -23,9 +21,7 @@ This requirement covers two connected jobs:
 
 ## Requirement 5a:
 
-{{< drg/requirement number="5a" >}}
-Demonstrate for your counselor the robot you built in requirement 4.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A good demonstration is simple and repeatable. Start by explaining the task from Req 4a in one sentence. Then run the robot through the main action you designed it to do.
 

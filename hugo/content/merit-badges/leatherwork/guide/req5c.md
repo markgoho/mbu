@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req5d/"
 next_title: "Visiting a Leather Business"
 ---
 
-{{< drg/requirement number="5c" >}}
-Recondition or show that you can take proper care of your shoes, a baseball glove, a saddle, furniture, or other articles of leather. Discuss with your counselor the advantages or disadvantages of leather vs. synthetic materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Leather lasts longest when people treat it like a material with needs, not like plastic. Dirt dries it out. Water can stain or stiffen it. Too much heat can crack it. Good care means cleaning gently, conditioning when needed, and storing the item so it can keep its shape.
 

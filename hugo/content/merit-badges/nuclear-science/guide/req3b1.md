@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req3b2/"
 next_title: "Compare Major Accelerators"
 ---
 
-{{< drg/requirement number="3b1" >}}
-Visit an accelerator, research lab, or university and discuss with a scientist how they study the properties of the nucleus or nucleons.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b1" />}}
 
 This option is about learning how real scientists think. Even a short visit can teach you a lot if you arrive ready to listen, observe, and ask questions that go beyond "What do you do here?"
 

@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req2/"
 next_title: "Home Safety Plans"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety and Hazards. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the two big ideas that hold the rest of the badge together:
 
@@ -24,9 +22,7 @@ If you can explain those clearly, the rest of the badge will make a lot more sen
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain what safety is and what it means to be safe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Being safe does **not** mean nothing dangerous exists. It means you understand the dangers well enough to lower the chance of harm. A campsite can have knives, fire, and an axe yard and still be safe because people use rules, training, distance, and supervision to control those hazards.
 
@@ -79,9 +75,7 @@ That answer is short, but it shows you understand the idea instead of just repea
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain what hazards are and how people manage hazards to reduce risks of harm and to improve safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A **hazard** is anything that can cause harm. That harm might be physical, financial, emotional, or digital. A wet floor is a hazard. So is an overloaded extension cord, a phishing email, an unlocked second-floor window, or a crowd pushing toward a narrow exit.
 

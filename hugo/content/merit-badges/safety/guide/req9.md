@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req9a/"
 next_title: "Safety Careers"
 ---
 
-{{< drg/requirement number="9" >}}
-Careers. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 For this requirement, you choose **exactly one** option. One path helps you research a safety-related profession. The other helps you explore how safety knowledge can shape service, volunteer work, or a long-term hobby. Both are useful. The best choice depends on whether you want to focus on a job path or a practical life path.
 

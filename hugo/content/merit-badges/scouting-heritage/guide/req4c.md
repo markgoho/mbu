@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req5/"
 next_title: "Research Your Scouting Community"
 ---
 
-{{< drg/requirement number="4c" >}}
-Visit an exhibit of Scouting memorabilia or a local museum with a Scouting history gallery, or (with your parent or guardian's permission and counselor's approval) visit with someone in your council who is recognized as a dedicated Scouting historian or memorabilia collector. Learn what you can about the history of Scouting America. Give a short report to your counselor on what you saw and learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is often the most accessible of the three options for Requirement 4. You do not need to travel to a national site — you can find Scouting history right in your own community.
 

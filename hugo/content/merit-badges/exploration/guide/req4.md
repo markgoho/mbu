@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req4a/"
 next_title: "Profile a Living Explorer"
 ---
 
-{{< drg/requirement number="4" >}}
-Real-Life Exploration. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly one option from this requirement. Each option lets you study exploration in a different way: through a person, through a mission, or through a research setting.
 

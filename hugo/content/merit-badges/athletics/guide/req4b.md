@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req4c/"
 next_title: "Amateur vs. Professional"
 ---
 
-{{< drg/requirement number="4b" >}}
-Discuss the importance of warming up and cooling down before and after each training session or event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Imagine starting your car on a freezing morning and immediately flooring the gas pedal. The engine would sputter, strain, and might even stall. Your body works the same way. It needs time to shift from rest mode to performance mode — and time to shift back again when you are done.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req4/"
 next_title: "Choose Harmonizing Colors"
 ---
 
-{{< drg/requirement number="3" >}}
-Prepare and paint two different surfaces using patching materials or caulking and the proper primers and topcoats. Suggested projects include an interior or exterior wall, a door, a piece of furniture, a concrete wall or floor, a porch rail, or a fence. Your counselor must preapprove the projects.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is where the badge stops being mostly talk and becomes real craft. One surface may forgive a small mistake. Two different surfaces force you to think like a painter: what material am I working on, what problems does it have, and what coating system fits it best?
 

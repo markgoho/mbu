@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req7a/"
 next_title: "Mammal-Related Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This final requirement asks you to look ahead. You will choose exactly one path: explore a career connected to Mammal Study or explore a hobby or healthy lifestyle that uses the same skills.
 

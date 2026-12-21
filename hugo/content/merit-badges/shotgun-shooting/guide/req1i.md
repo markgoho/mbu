@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1j/"
 next_title: "Sources of Information on Firearms"
 ---
 
-{{< drg/requirement number="1i" >}}
-List and explain three shotgun sports. Identify places in your community where you could practice these sports, and explain how you can join or be a part of range and target activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1i" />}}
 
 Shotgun sports revolve around breaking clay targets (also called "birds" or "clays") launched from mechanical traps. Each sport presents targets differently, and each develops a different set of skills. Here are the three most widely available sports you should know:
 

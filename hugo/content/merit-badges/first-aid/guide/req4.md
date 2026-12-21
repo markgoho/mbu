@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req5/"
 next_title: "Choking, Asthma & Altitude"
 ---
 
-{{< drg/requirement number="4" >}}
-Bleeding Wounds. Describe the symptoms and signs of, show first aid for, and explain prevention of these wounds:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Uncontrolled bleeding is one of the most preventable causes of death in traumatic emergencies. In combat and civilian trauma, the simple skills you'll learn in this requirement — direct pressure, wound packing, and proper tourniquet use — save lives every year. This requirement covers four scenarios:
 

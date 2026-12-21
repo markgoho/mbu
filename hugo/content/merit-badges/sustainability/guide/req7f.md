@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req8a/"
 next_title: "Campout Observations"
 ---
 
-{{< drg/requirement number="7f" >}}
-Find a world map that shows the pattern of temperature change for a period of at least 100 years. Identify three factors that scientists believe affect the global weather and temperature. Discuss how climate change impacts sustainability of food, water, or other resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 ## Temperature Change Over 100+ Years
 

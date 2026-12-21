@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req1c/"
 next_title: "Breeds and Breed Stories"
 ---
 
-{{< drg/requirement number="1b" >}}
-Describe some common characteristics of the dogs that make up each of the seven major dog groups.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 If you have ever wondered why a greyhound moves differently from a beagle, or why a border collie seems ready to work all day, the answer often starts with dog groups. These groups were created to organize breeds by the kinds of jobs they were developed to do. Group names do not tell you everything about an individual dog, but they do give you useful clues about behavior, energy, body shape, and instincts.
 

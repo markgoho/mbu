@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b3c/"
 next_title: "Pruning Techniques"
 ---
 
-{{< drg/requirement number="8b3b" >}}
-Transplant 12 seedlings or rooted cuttings to larger containers and grow them for at least one month.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3b" />}}
 
 Transplanting is one of the most common operations in horticulture. Done correctly it accelerates growth; done carelessly it causes transplant shock—wilting, stunted growth, or death. This requirement gives you hands-on practice with the full process and a month to observe results.
 

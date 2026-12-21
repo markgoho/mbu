@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req7a/"
 next_title: "Whitewater Canoe Designs"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You must choose exactly one option from this requirement. Boat design matters because hull shape, outfitting, and materials all affect how a craft turns, resurfaces, carries gear, and handles hits from rocks.
 

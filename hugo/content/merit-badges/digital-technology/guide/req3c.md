@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req3d/"
 next_title: "Computers, Mobile & Consoles"
 ---
 
-{{< drg/requirement number="3c" >}}
-Describe two digital devices and how they are made more useful by their programming.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 A smartphone with no software is a paperweight. A game console without games is a plastic box. The hardware gives a device its potential, but **programming** is what unlocks that potential and turns raw circuits into tools that solve real problems. This requirement asks you to think about how software transforms hardware from something that *could* do things into something that *actually does* them.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req1d/"
 next_title: "Safe Solar Observation"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe the proper clothing and other precautions for safely making observations at night and in cold weather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 When you are stargazing, you are not hiking or running — you are standing or sitting still for long periods. That makes a huge difference in how cold you get. A temperature that feels comfortable while you are walking can feel freezing when you have been motionless for an hour. Dressing properly and taking smart precautions will keep you comfortable so you can focus on the sky instead of your shivering.
 

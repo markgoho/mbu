@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req7/"
 next_title: "Essential Climbing Knots"
 ---
 
-{{< drg/requirement number="6" >}}
-Rope. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement covers five topics about climbing rope:
 

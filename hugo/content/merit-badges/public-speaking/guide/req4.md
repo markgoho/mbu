@@ -9,9 +9,7 @@ next: "/merit-badges/public-speaking/guide/req5/"
 next_title: "Parliamentary Procedure"
 ---
 
-{{< drg/requirement number="4" >}}
-Select a topic of interest to your audience. Collect and organize information about the topic and prepare an outline. Write an eight- to 10-minute speech, practice it, then deliver it in a conversational way.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is it — the centerpiece of the Public Speaking merit badge. Everything you have learned so far — structuring your thoughts, using body language, thinking on your feet — comes together in this requirement. You will research a topic, organize your ideas, write a full speech, rehearse it, and deliver it to a real audience. Eight to ten minutes is a serious speech, and completing it is something to be proud of.
 

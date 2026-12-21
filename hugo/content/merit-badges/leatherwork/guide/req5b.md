@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req5c/"
 next_title: "Care, Repair, and Comparison"
 ---
 
-{{< drg/requirement number="5b" >}}
-Tan the skin of a small animal. Describe the safety precautions you will take and the tanning method that you used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This option is hands-on and serious. You are working with an actual hide, biological material, sharp tools, and possibly chemicals depending on the method. That means safety and adult supervision are not side notes here — they are central to the requirement.
 

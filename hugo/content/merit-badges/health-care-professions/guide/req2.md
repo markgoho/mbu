@@ -9,21 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req3/"
 next_title: "Recovery, Communication, and Movement"
 ---
 
-{{< drg/requirement number="2" >}}
-Select three of the professions from Group 2 listed below which interest you, then complete the following:
-
-Group 2:
-
-1. Physician Assistant (PA)
-1. Registered Nurse (RN)
-1. Certified Nurse Midwife (CNM)
-1. Certified Nurse Assistant (CNA)
-1. Licensed Practical Nurse (LPN/LVN)
-1. Nurse Anesthetist (CRNA)
-1. Pharmacist (PharmD)
-1. Pharmacy Technician
-1. Emergency Medical Technician (EMT)/Paramedic
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This group is about care that happens up close and in real time. These professionals give medicines, watch for changes, comfort patients, support births, respond to emergencies, and keep treatment moving safely. If Group 1 was about diagnosis and specialty expertise, Group 2 shows how much health care depends on people who are present, practical, and ready to act.
 
@@ -35,9 +21,7 @@ To make sense of this list, think about three themes:
 
 ## Requirement 2a: Roles in Health Care
 
-{{< drg/requirement number="2a" >}}
-Briefly describe to your counselor the roles these professionals play in the delivery of health care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A hospital room at 2 a.m., an ambulance at a car crash, a pharmacy counter, and a delivery room all depend on different people doing the right job at the right time. Group 2 careers often involve close patient contact, strong teamwork, and fast decision-making.
 
@@ -81,9 +65,7 @@ Emergency scenes can be chaotic and dangerous. EMTs and paramedics must protect 
 
 ## Requirement 2b: Education and Licensing
 
-{{< drg/requirement number="2b" >}}
-Describe to your counselor the educational and licensing requirements for the professionals you selected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Group 2 is a great reminder that "health care job" does not mean one standard training path. Some careers begin with a certificate program. Others require doctoral education. Some professionals must renew national certifications and complete continuing education every few years.
 

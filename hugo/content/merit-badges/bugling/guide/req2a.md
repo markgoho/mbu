@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req2b/"
 next_title: "Compose a Bugle Call"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain and demonstrate how the bugle makes sound, and explain how the bugle is related to other brass wind instruments.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 This requirement has two parts: understanding the physics of how a bugle produces sound, and understanding where the bugle fits in the brass instrument family.
 

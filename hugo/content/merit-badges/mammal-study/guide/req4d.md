@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4e/"
 next_title: "Natural History Museum Visit"
 ---
 
-{{< drg/requirement number="4d" >}}
-Make and bait a tracking pit. Report what mammals and other animals came to the bait.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 A tracking pit is a simple field experiment. Instead of trying to chase wildlife, you prepare a surface that can record visits while you are away. When it works, you get a snapshot of what passed through and sometimes even how it moved.
 

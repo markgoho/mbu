@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req7c/"
 next_title: "IP Disputes in the News"
 ---
 
-{{< drg/requirement number="7b" >}}
-Explain when it is permissible to accept a free copy of a program from a friend.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Your friend offers you a copy of a game that costs $60. "I already bought it — just copy it from my USB drive." It seems harmless. But is it legal? The answer depends entirely on the **license** that came with the software.
 

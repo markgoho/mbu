@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req8/"
 next_title: "Choose an Inventing Experience"
 ---
 
-{{< drg/requirement number="7" >}}
-Build a working prototype of the item you invented for requirement 6. Test and evaluate the invention. Among the aspects to consider in your evaluation are cost, usefulness, marketability, appearance, and function. Describe how your original vision and expectations for your invention are similar or dissimilar to the prototype you built. Have your counselor evaluate and critique your prototype. Note: Before you begin building the prototype, you must have your counselor's approval, based on the design and building plans you have already shared.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is the moment when your invention stops being mostly an idea and starts becoming real. A working prototype does not have to be perfect, pretty, or ready for store shelves. It does need to perform the main job you designed it to do.
 

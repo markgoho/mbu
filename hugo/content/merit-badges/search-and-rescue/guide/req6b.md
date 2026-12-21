@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6c/"
 next_title: "Clear Communication"
 ---
 
-{{< drg/requirement number="6b" >}}
-Explain the difference between PLS (place last seen) and LKP (last known point)
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 The terms look similar, but they are not identical. In the merit badge pamphlet, the **PLS** is where someone who can positively identify the subject actually saw that person. The **LKP** may be the same spot, but it can also be the place the subject was known to have been based on evidence instead of direct sight.
 

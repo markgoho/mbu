@@ -9,9 +9,7 @@ next: "/merit-badges/art/guide/req4/"
 next_title: "Creating in Different Media"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss with your counselor the six principles of design: rhythm, balance, proportion, variety, emphasis, and unity.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 If the elements of art are your ingredients, the principles of design are your recipe. They tell you *how* to arrange those ingredients — line, shape, color, value, form, space, and texture — into a composition that works. A painting might use beautiful colors, but if the composition feels lopsided, cluttered, or boring, something is off. The six principles of design help you figure out what.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req4b/"
 next_title: "Waste & Hygiene"
 ---
 
-{{< drg/requirement number="4a" >}}
-Describe the importance of following the Leave No Trace Seven Principles and the Outdoor Code while backpacking, and at least five ways you can lessen the crew's impact on the environment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 The backcountry is not a theme park — there is no maintenance crew sweeping up after you leave. Every footprint, fire ring, and food wrapper has a lasting impact on the landscape, the wildlife, and the next group of hikers who walk the same trail. Leave No Trace is the ethical framework that keeps wild places wild.
 

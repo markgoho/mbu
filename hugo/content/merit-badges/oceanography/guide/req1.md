@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req2/"
 next_title: "Seawater, Currents & Climate"
 ---
 
-{{< drg/requirement number="1" >}}
-Name four branches of oceanography. Describe at least five reasons why it is important for people to learn about the oceans.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 When people hear "oceanography," they sometimes picture only scuba divers or scientists on ships. The field is much bigger than that. Oceanography combines several kinds of science so people can understand how the ocean moves, what it is made of, what lives in it, and what the seafloor looks like.
 

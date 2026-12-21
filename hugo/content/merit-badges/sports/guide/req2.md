@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/req3/"
 next_title: "Preparation, Strength, and Sportsmanship"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is about the habits that make athletic effort sustainable. Talent matters, but healthy routines matter more over time. Physical exams, everyday choices, and nutrition all work together to keep you available for practice, ready for competition, and strong enough to improve.
 

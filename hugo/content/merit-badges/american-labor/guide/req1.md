@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req2/"
 next_title: "Visiting a Labor Organization"
 ---
 
-{{< drg/requirement number="1" >}}
-Using resources available to you, learn about working people and work-related concerns. List and briefly describe or give examples of at least EIGHT concerns of American workers. These may include, but are not limited to, working conditions, workplace safety, hours, wages, seniority, job security, equal-opportunity employment and discrimination, guest workers, automation and technologies that replace workers, unemployment, layoffs, outsourcing, and employee benefits such as health care, child care, profit sharing, continuing education, and retirement benefits.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ### What Do Workers Care About?
 

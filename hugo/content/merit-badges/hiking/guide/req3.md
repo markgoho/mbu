@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req4/"
 next_title: "Your Hikes"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain how hiking is an aerobic activity. Develop a plan for conditioning yourself for 10-mile hikes, and describe how you will increase your fitness for longer hikes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 ### Hiking: The Ultimate Aerobic Adventure
 

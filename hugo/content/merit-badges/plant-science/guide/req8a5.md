@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5a/"
 next_title: "Corn"
 ---
 
-{{< drg/requirement number="8a5" >}}
-Do ALL of the requirements in ONE of the following alternatives:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5" />}}
 
 This is your hands-on crop study. You will choose one path and follow every part of it. Pick the crop that best matches what you can grow, visit, or observe in your region.
 

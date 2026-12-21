@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req8a/"
 next_title: "Electrical System Diagrams"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explain how the air and fuel systems work together and why it is necessary to have an air filter and fuel filter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 ## Requirement 7a: Air & Fuel System Interaction
 
@@ -60,9 +58,7 @@ A single fuel injector can spray fuel at pressures up to 2,000 PSI (pounds per s
 
 ---
 
-{{< drg/requirement number="7b" >}}
-Explain how a how a fuel injection system works and how an onboard computer works with the fuel injection system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 ## Requirement 7b: Fuel Injection System Operation
 

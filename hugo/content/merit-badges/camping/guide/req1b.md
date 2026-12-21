@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req1c/"
 next_title: "Camping First Aid"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss with your counselor why it is important to be aware of weather conditions before and during your camping activities. Tell how you can prepare should the weather turn bad during your campouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Weather is the single biggest factor that can change a camping trip from amazing to miserable — or even dangerous. Unlike most other hazards, weather affects everything: your shelter, your clothing, your food prep, your trail conditions, and your mood. The good news is that weather is also the most predictable hazard, as long as you pay attention.
 

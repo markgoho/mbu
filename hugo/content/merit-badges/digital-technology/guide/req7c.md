@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req8/"
 next_title: "Responsible Tech Disposal"
 ---
 
-{{< drg/requirement number="7c" >}}
-Discuss with your counselor an article or (with your parent or guardian's permission) a report on the internet about a recent legal case involving an intellectual property dispute.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Intellectual property disputes are not abstract legal theory — they involve billions of dollars, shape the technology products you use every day, and set the rules for how companies compete. Finding and analyzing a real case brings everything you learned in [Req 7a](/merit-badges/digital-technology/guide/req7a/) to life.
 

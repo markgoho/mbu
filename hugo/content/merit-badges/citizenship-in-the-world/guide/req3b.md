@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/req4/"
 next_title: "Law, Trade & Global Organizations"
 ---
 
-{{< drg/requirement number="3b" >}}
-Select a foreign country and discuss with your counselor how its geography, natural resources, and climate influence its economy and its global partnerships with other countries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Geography is destiny — or at least a big part of it. Where a country sits on the map, what resources lie beneath its soil, and what kind of weather it gets all play a huge role in how wealthy it becomes, who it trades with, and what alliances it forms.
 

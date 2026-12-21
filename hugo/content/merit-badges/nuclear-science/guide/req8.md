@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Careers. Explore careers related to nuclear science. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement is your chance to connect the badge to a real person doing real work. Nuclear science careers are broader than many Scouts expect. Some professionals work at reactors or national labs, but others work in hospitals, universities, Navy programs, manufacturing, environmental monitoring, or radiation safety.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req3/"
 next_title: "Stamp Terms in Action"
 ---
 
-{{< drg/requirement number="2" >}}
-Define topical stamp collecting. Name and describe three other types of stamp collections.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 One of the first big choices in this hobby is deciding what kind of collection you want to build. Without a focus, a pile of stamps can feel random. With a focus, even a small group of stamps starts to tell a story.
 

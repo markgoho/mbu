@@ -10,17 +10,13 @@ next: "/merit-badges/competitive-gaming/guide/req4/"
 next_title: "Gamer Safety and Community Connection"
 ---
 
-{{< drg/requirement number="3" >}}
-Gamer Health and Balance. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement runs on real data — your own. Over the next few sections, you'll research what the science actually says about gaming's effects, then spend two weeks tracking three things about yourself: how much you game, how much you move, and how much you sleep. Requirements 3b, 3c, and 3d all happen during that same two-week window, so plan to track all three at once rather than doing them one after another.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Read two credible articles describing positive aspects of video gaming and two describing negative aspects. Create a chart showing where the articles agree or disagree.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Gaming research is more nuanced than "good" or "bad" headlines suggest. Some studies link gaming to improved reaction time, problem-solving, and even social connection. Others link heavy gaming to sleep disruption, reduced physical activity, and attention problems. Both can be true — the effect often depends on *how much*, *what kind* of game, and *what else* gaming is replacing in your day.
 
@@ -69,9 +65,7 @@ As you read your four articles, build a simple comparison chart: list each artic
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Track the amount of gaming you do each day for two weeks. Record and summarize your results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 This is where the two-week tracking window starts. Every day, log how long you spent gaming — console, PC, or mobile, it all counts. You can track by hand with the worksheet above, or use a screen-time tool built into your device or console.
 
@@ -90,9 +84,7 @@ At the end of the two weeks, summarize what you find: What was your daily averag
 
 ## Requirement 3c
 
-{{< drg/requirement number="3c" >}}
-Track your daily physical activity for the same two weeks. Compare your results to the CDC recommendation of one hour of moderate-to-vigorous activity per day for youth ages 6-17.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Run this tracking log alongside Req 3b, for the exact same two weeks. "Moderate-to-vigorous activity" means anything that gets your heart rate up — a bike ride, a pickup basketball game, a Scout hike, even a brisk walk to school. It doesn't have to be organized sports.
 
@@ -111,9 +103,7 @@ When you compare your results to the CDC's one-hour target, be honest about the 
 
 ## Requirement 3d
 
-{{< drg/requirement number="3d" >}}
-Track your daily sleep for the same two weeks. Compare your results to the CDC recommendation of 9-12 hours for ages 6-12 and 8-10 hours for ages 13-18.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Sleep is the tracking log most Scouts underestimate — and the one most affected by gaming, since a "just one more round" mentality is easy to lose track of late at night. Log your actual bedtime and wake time each day, not the time you planned to go to sleep.
 
@@ -132,9 +122,7 @@ Once your two weeks are up, compare your nightly average to the CDC range for yo
 
 ## Requirement 3e
 
-{{< drg/requirement number="3e" >}}
-After completing 3(b), 3(c), and 3(d), create a one-week balanced schedule that includes healthy sleep, physical activity, and agreed-upon gaming time. Follow this schedule and summarize your results.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3e" />}}
 
 Now put your three tracking logs to work. Look at your gaming, activity, and sleep summaries side by side and identify where the imbalance actually is — maybe gaming isn't the problem at all, and the real issue is a late bedtime on weekends. Build your one-week schedule around fixing what your own data shows, not just cutting gaming time by default.
 

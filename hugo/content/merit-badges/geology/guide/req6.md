@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req6a/"
 next_title: "Geology Careers"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option for this final requirement. Both paths ask you to research and discuss geology beyond the badge, but they focus on different goals:
 

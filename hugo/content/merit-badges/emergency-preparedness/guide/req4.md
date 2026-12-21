@@ -9,21 +9,13 @@ next: "/merit-badges/emergency-preparedness/guide/req5/"
 next_title: "Signaling for Help"
 ---
 
-{{< drg/requirement number="4" >}}
-Dangerous Situations. Show how you could save a person from the following dangerous situations without putting yourself in danger:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
-{{< drg/requirement number="4a" >}}
-Live household electric wire
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
-{{< drg/requirement number="4b" >}}
-A structure filled with carbon monoxide
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
-{{< drg/requirement number="4c" >}}
-Clothes on fire
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 {{< drg/requirement number="4d" >}}
 Drowning, using nonswimming rescues (including accidents on ice).

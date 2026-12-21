@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="2b" >}}
-Discuss the following topics with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Before you can understand how different radio systems work, you need a clear definition of radio itself and the ability to distinguish the major categories. This is a counselor discussion — prepare to explain these concepts in your own words, not just recite definitions.
 

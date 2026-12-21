@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req1c/"
 next_title: "Clothing & Night Precautions"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain first aid for injuries or illnesses such as heat and cold reactions, dehydration, bites and stings, and damage to your eyes that could occur during observations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Knowing first aid is an essential part of being prepared for any outdoor activity, and stargazing is no exception. Because observation sessions often last several hours in darkness, injuries can sneak up on you. Here is what you need to know about treating the most common problems.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req9/"
 next_title: "Local Dog Laws"
 ---
 
-{{< drg/requirement number="8" >}}
-Visit a veterinary hospital or an animal shelter and give a report about your visit to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement takes you beyond reading and talking. It puts you in a place where dog care happens for real every day. Whether you visit a veterinary hospital or an animal shelter, you will see how much teamwork, planning, and responsibility go into helping dogs stay healthy and safe.
 

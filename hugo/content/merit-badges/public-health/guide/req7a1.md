@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req7a2/"
 next_title: "Investigate an Agency Website"
 ---
 
-{{< drg/requirement number="7a1" >}}
-Visit your city, county, state or federal public health agency.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a1" />}}
 
 If you visit an agency, pay attention to what it actually does for the community each day. Public health agencies are not just office buildings. They may manage inspections, disease reporting, maternal and child health programs, environmental testing, vaccination efforts, emergency planning, or public messaging.
 

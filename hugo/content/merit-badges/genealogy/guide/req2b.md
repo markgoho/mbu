@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req3/"
 next_title: "Interview a Relative"
 ---
 
-{{< drg/requirement number="2b" >}}
-Keep a journal for six weeks. You must write in it at least once a week.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Most people think family history lives only in the distant past. But one of the smartest things a genealogist can do is record the present before it turns into memory. A six-week journal may sound simple, yet it creates a first-person record of your life that future relatives could one day treasure.
 

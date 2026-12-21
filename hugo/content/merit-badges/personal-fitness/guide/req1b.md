@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req1c/"
 next_title: "Spiritual Fitness"
 ---
 
-{{< drg/requirement number="1b" >}}
-Describe a person who is mentally, emotionally and socially fit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Physical fitness gets a lot of attention, but there is a whole other side of being fit that happens above your shoulders. Mental, emotional, and social fitness are about how well your mind works, how you handle your feelings, and how you connect with other people. These three areas are deeply linked — when one is strong, it supports the others.
 

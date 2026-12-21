@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5b2/"
 next_title: "Sketching Your Silver Objects"
 ---
 
-{{< drg/requirement number="5b1" >}}
-Name and describe the use of a silversmith's basic tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b1" />}}
 
 Silversmithing tools are smaller than many blacksmithing or sheet-metal tools, but they are just as specialized. Each one supports a controlled action: marking, sawing, filing, shaping, soldering, or finishing.
 

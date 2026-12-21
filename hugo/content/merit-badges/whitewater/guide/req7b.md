@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req8/"
 next_title: "Pack for a Safe Run"
 ---
 
-{{< drg/requirement number="7b" >}}
-If completing this merit badge in a kayak, describe the various types of kayaks used on moving water and explain how they differ in design, materials, and purpose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Whitewater kayaks come in several styles because river running is not just one activity. Some kayaks are built for learning and downriver travel. Others are built to surf waves, spin in holes, or handle steeper, more technical runs.
 

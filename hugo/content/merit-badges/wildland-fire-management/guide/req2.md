@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req3/"
 next_title: "Prescribed Fire"
 ---
 
-{{< drg/requirement number="2" >}}
-Harms of Wildfire. Research the harm caused by wildfire in the United States, including annual acres burned for the past three years. Discuss with your counselor. Include the negative impacts that wildfire has on the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement has two halves. First you research the national picture and come to your counselor with real numbers for **annual acres burned in each of the last three years.** Then you work through six specific kinds of damage:
 

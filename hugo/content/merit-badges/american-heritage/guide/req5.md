@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req6/"
 next_title: "Heritage Careers"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 **Choose ONE of the three options below.** Each one uses a different type of media — film, books, or music — as a lens for understanding American heritage. Pick the one that fits your interests.
 
@@ -19,9 +17,7 @@ Do ONE of the following:
 
 ## Option A: Historical Films
 
-{{< drg/requirement number="5a" >}}
-Watch two motion pictures (with the approval and permission of your counselor and parent or guardian) that are set in some period of American history. Describe to your counselor how accurate each film is with regard to the historical events depicted and also with regard to the way the characters are portrayed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Movies bring history to life in vivid ways — but they also take creative liberties. Your job is to watch with a critical eye and separate the facts from the fiction.
 
@@ -70,9 +66,7 @@ After watching each film, use this process to evaluate it:
 
 ## Option B: A Biography
 
-{{< drg/requirement number="5b" >}}
-Read a biography (with your counselor's approval) of someone who has made a contribution to America's heritage. Tell some things you admire about this individual and some things you do not admire. Explain why you think this person has made a positive or a negative contribution to America's heritage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A biography takes you deep into one person's life — their struggles, decisions, and impact. This is your chance to understand a historical figure as a real human being, not just a name in a textbook.
 
@@ -103,9 +97,7 @@ Keep a reading journal as you go through the biography. Jot down quotes, events,
 
 ## Option C: Songs from American History
 
-{{< drg/requirement number="5c" >}}
-Listen to recordings of popular songs from various periods of American history. Share five of these songs with your counselor, and describe how each song reflects the way people felt about the period in which it was popular. If a recording is not available, have a copy of the lyrics available.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Music captures the mood of a moment in a way that speeches and documents cannot. Songs from different periods of American history tell you how people felt — their hopes, fears, anger, and joy.
 

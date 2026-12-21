@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req5/"
 next_title: "Throwing Rescues"
 ---
 
-{{< drg/requirement number="4" >}}
-Demonstrate "reaching" rescues using various items such as arm, leg, towels, shirts, paddles, poles.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Reaching rescues are the first method in the Reach-Throw-Row-Go sequence — and for good reason. They are the safest type of rescue because you never leave solid ground. Your feet stay planted on the pool deck, dock, or shoreline while you extend something for the victim to grab.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req2b/"
 next_title: "Weatherstripping a Door or Window"
 ---
 
-{{< drg/requirement number="2a" >}}
-Maintain or recondition a yard tool and show that you know how to clean up and properly store this equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A rusty shovel, sticky pruners, or a hoe with a loose handle is more than annoying. It is less effective, harder to control, and sometimes unsafe. This requirement teaches one of the most practical repair lessons in the whole badge: tools last longer and work better when you take care of them before they fail.
 

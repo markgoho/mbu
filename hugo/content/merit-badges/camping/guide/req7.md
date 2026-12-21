@@ -9,13 +9,9 @@ next: "/merit-badges/camping/guide/req8a/"
 next_title: "Stove Safety"
 ---
 
-{{< drg/requirement number="7a" >}}
-Make a checklist of personal and patrol gear that will be needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Pack your own gear and your share of the patrol equipment and food for proper carrying. Show that your pack is right for quickly getting what is needed first, and that it has been assembled properly for comfort, weight, balance, size, and neatness.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A well-organized gear checklist and a properly packed backpack are the difference between a smooth campout and a frustrating mess. This requirement brings together everything you have learned about clothing, gear, and equipment into a practical system.
 

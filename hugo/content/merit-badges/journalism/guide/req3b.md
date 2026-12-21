@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req3c/"
 next_title: "Profile a Journalist"
 ---
 
-{{< drg/requirement number="3b" >}}
-With your parent or guardian's permission and counselor's approval, interview someone in your community who is influential because of his or her leadership, talent, career, or life experiences. Then present to your counselor either a written or oral report telling what you learned about this person.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 A strong interview is more than a list of questions. It is a conversation designed to uncover details, stories, and insight that people would not learn from a short biography.
 

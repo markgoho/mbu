@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req8c/"
 next_title: "Menu Planning"
 ---
 
-{{< drg/requirement number="8b" >}}
-Discuss the advantages and disadvantages of different types of lightweight cooking stoves.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 Choosing the right camp stove depends on your trip type, group size, weather conditions, and personal preferences. Each stove type has strengths and trade-offs.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req3/"
 next_title: "Read and Report"
 ---
 
-{{< drg/requirement number="2" >}}
-Write in 200 words or more about the care, feeding, and housing of your pet. Tell some interesting facts about it. Tell why you have this kind of pet. Give local laws, if any, relating to the pet you keep.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 If a friend had to care for your pet for one week, could you hand them clear instructions that would keep the animal healthy and safe? That is the real test behind this requirement. Your writing should show that you understand not only *what* you do, but *why* your pet needs it.
 

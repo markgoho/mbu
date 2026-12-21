@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b/"
 next_title: "Roller Skating Overview"
 ---
 
-{{< drg/requirement number="2a14" >}}
-Perform a hockey stop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a14" />}}
 
 The hockey stop is one of the most dramatic and satisfying techniques in ice skating — a sudden, powerful halt that sends a spray of ice shavings forward. It is the standard stopping method for hockey players and is more advanced than the snowplow stop you learned in Requirement 2a6.
 

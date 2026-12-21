@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Name your representatives in the United States Congress. Write to your representative in Congress explaining your views on a national issue. Show your correspondence, along with any response you receive, to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This is where everything comes together. You have learned about the Constitution, the branches of government, your rights, and the national issues that affect your life. Now it is time to do what citizens do — contact your elected representatives and tell them what you think.
 

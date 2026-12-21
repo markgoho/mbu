@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req4a/"
 next_title: "Teach and Lead Songs"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly **one** project for this requirement. Each option asks you to make music in a different way: by leading other people, by composing your own piece, or by building and playing an instrument.
 

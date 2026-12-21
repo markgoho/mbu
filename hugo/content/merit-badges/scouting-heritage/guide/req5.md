@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req6/"
 next_title: "Build a Memorabilia Collection"
 ---
 
-{{< drg/requirement number="5" >}}
-Research the history of your unit, council, summer camp, or Order of the Arrow lodge. With the permission of a parent or guardian, your research methods may include an internet or library search, interviews with Scout leaders, or visits to locations where you learn about your topic. Prepare an oral or written report, a presentation, or a video of your research and review it with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement brings Scouting history home. Instead of studying national figures and events, you will uncover the story of *your own* Scouting community.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req4/"
 next_title: "Why Abandoned Mines Are Dangerous"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss with your counselor the potential hazards a miner may encounter at an active mine and the protective measures used by miners. In your discussion, explain how:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about matching a hazard to the tool or habit that reduces it. Mines can involve falling rock, moving equipment, dust, loud noise, low visibility, unstable ground, poor air, and emergency situations where every second matters. Good mine safety is not one single rule. It is layers of protection working together.
 

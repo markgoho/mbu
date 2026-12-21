@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req6/"
 next_title: "Life in Seawater"
 ---
 
-{{< drg/requirement number="5" >}}
-List the main salts, gases, and nutrients in seawater. Describe some important properties of water. Tell how the animals and plants of the ocean affect the chemical composition of seawater. Explain how differences in evaporation and precipitation affect the salt content of the oceans.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Seawater is much more than "water with salt in it." It is a chemical mixture that carries minerals, dissolved gases, and nutrients needed by living things. This requirement helps you see the ocean as a giant chemical system that is always changing.
 

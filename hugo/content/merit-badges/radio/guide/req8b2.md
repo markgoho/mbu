@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8b2" >}}
-Prepare a program schedule for radio station "KBSA" of exactly one-half hour, including music, news, commercials, and proper station identification. Record your program on audiotape or in a digital audio format, using proper techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b2" />}}
 
 ## Planning Your Program Schedule
 

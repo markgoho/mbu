@@ -9,9 +9,7 @@ next: "/merit-badges/family-life/guide/req7/"
 next_title: "Understanding Parenthood"
 ---
 
-{{< drg/requirement number="6b" >}}
-Prepare a meeting agenda that includes the following topics, review it with your parent or guardian, and then carry out one or more family meetings:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This requirement asks you to cover seven specific topics in your family meetings. You don't have to tackle all seven in a single meeting — in fact, spreading them across two or three meetings is often better. Some of these topics are personal and sensitive. Take your time with them.
 
@@ -19,9 +17,7 @@ This requirement asks you to cover seven specific topics in your family meetings
 
 ### Topic 1: Scout Oath and Scout Law in Family Life
 
-{{< drg/requirement number="6b1" >}}
-How living the principles of the Scout Oath and Scout Law contributes to your family life
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b1" />}}
 
 You already live by the Scout Oath and Scout Law at troop meetings and campouts. But how do those same principles show up at home?
 
@@ -46,9 +42,7 @@ Pick two or three points from the Scout Oath or Scout Law that resonate most wit
 
 ### Topic 2: Dangers and Addictions Facing Youth
 
-{{< drg/requirement number="6b2" >}}
-The greatest dangers and addictions facing youth in today's society (examples include mental health challenges, use of tobacco products, alcohol, or drugs and other items such as debts, social media, etc.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b2" />}}
 
 This is one of the most important conversations you can have with your family. The dangers facing young people today are real, but they are also manageable when you have good information and a support system.
 
@@ -77,9 +71,7 @@ Peer pressure is one of the biggest challenges you'll face as a teenager. Here's
 
 ### Topic 3: Growing Up and Changing
 
-{{< drg/requirement number="6b3" >}}
-Discuss with a parent or guardian how bodily changes can affect the choices you make as you physically and mentally mature.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b3" />}}
 
 Your body and brain are changing — and those changes affect how you think, feel, and make decisions. This is a conversation to have privately with your parent or guardian, not necessarily in the full family meeting.
 
@@ -99,9 +91,7 @@ This conversation can feel awkward, and that's okay. You might start by saying s
 
 ### Topic 4: Personal and Family Finances
 
-{{< drg/requirement number="6b4" >}}
-Personal and family finances
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b4" />}}
 
 Money is one of the most common sources of stress in families, but it doesn't have to be. Understanding how money works — earning, saving, spending, and sharing — is a life skill that serves you forever.
 
@@ -128,9 +118,7 @@ According to the National Endowment for Financial Education, 69% of parents repo
 
 ### Topic 5: Family Crisis Situations
 
-{{< drg/requirement number="6b5" >}}
-A crisis situation within your family and whom you can turn to for support during these situations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b5" />}}
 
 Every family faces difficult times — job loss, illness, divorce, the death of a loved one, natural disasters, or other unexpected events. A crisis doesn't mean your family is broken. It means your family is being tested, and how you respond makes all the difference.
 
@@ -159,9 +147,7 @@ Every family faces difficult times — job loss, illness, divorce, the death of 
 
 ### Topic 6: Technology's Effect on Your Family
 
-{{< drg/requirement number="6b6" >}}
-The effect of technology on your family
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b6" />}}
 
 Technology connects us to the world, but it can also disconnect us from the people sitting right next to us. This topic asks you to look honestly at how devices, apps, and screens affect your family's relationships.
 

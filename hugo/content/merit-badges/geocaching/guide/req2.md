@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req3/"
 next_title: "Geocaching Terms and Ratings"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is about the rules that protect geocaching itself. It covers three big ideas:
 
@@ -23,9 +21,7 @@ A geocache may be small, but bad behavior around one can damage trails, disturb 
 
 ## Requirement 2a: Why You Never Bury a Cache
 
-{{< drg/requirement number="2a" >}}
-Why you should never bury a cache
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 If a cache were buried, seekers would have to dig for it. That simple fact creates a long list of problems. Digging damages roots, disturbs soil, increases erosion, and can harm fragile plants or habitat. It also makes public land managers much less likely to support geocaching, because buried objects can look suspicious and destructive.
 
@@ -47,9 +43,7 @@ Never dig, pry up rocks, tear apart logs, or break branches while looking for a 
 
 ## Requirement 2b: Geocaching Etiquette for Hiding, Seeking, and Maintaining
 
-{{< drg/requirement number="2b" >}}
-How to use proper geocaching etiquette when hiding or seeking a cache, and how to properly hide, post, maintain, and dismantle a geocache
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Geocaching works because people trust one another. Cache owners trust finders to put things back correctly. Finders trust owners to choose safe, legal, well-maintained locations. Good etiquette is what keeps that trust working.
 

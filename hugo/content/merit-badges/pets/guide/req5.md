@@ -10,9 +10,7 @@ next: "/merit-badges/pets/guide/req5a/"
 next_title: "Explore Pet Careers"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This final requirement asks you to look beyond the badge itself. You must choose exactly **one** option: either explore a pet-related career or explore how pet knowledge could become a hobby or healthy lifestyle.
 

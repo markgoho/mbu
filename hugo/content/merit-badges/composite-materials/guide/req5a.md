@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req5b/"
 next_title: "Finding a Workspace"
 ---
 
-{{< drg/requirement number="5a" >}}
-Use composite materials to complete two projects, at least one of which must come from the Composite Materials merit badge pamphlet. The second project may come from the pamphlet OR may be one you select on your own that has been approved by your counselor in advance.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This is where everything you have learned comes together — safety gear, material properties, resin chemistry, and reinforcement behavior — all applied to building something real with your own hands. You will complete two projects, and the process of making them will teach you more than any reading ever could.
 

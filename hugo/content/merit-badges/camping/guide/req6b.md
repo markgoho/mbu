@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req6c/"
 next_title: "Campsite Selection"
 ---
 
-{{< drg/requirement number="6b" >}}
-Discuss the importance of camp sanitation and tell why water treatment is essential. Then demonstrate two ways to treat water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 A clean camp is a healthy camp. Poor sanitation in the outdoors can spread illness through your entire patrol in hours. And untreated water — even from a crystal-clear mountain stream — can contain invisible organisms that will make you seriously sick. Understanding sanitation and water treatment is not glamorous, but it is essential.
 

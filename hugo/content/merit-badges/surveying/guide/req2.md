@@ -10,9 +10,7 @@ next: "/merit-badges/surveying/guide/req3/"
 next_title: "Plotting Your Survey Map"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers two connected jobs. First, you collect distances and angles from one setup point to corners and topographic features. Then you check part of that work with GPS. Together, those steps teach an important surveying lesson: measurements become more trustworthy when you understand both the method and its limits.
 

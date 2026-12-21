@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req7/"
 next_title: "Future Paths in Home Repairs"
 ---
 
-{{< drg/requirement number="6h" >}}
-Fix a drawer slide or fix/replace cabinet pulls.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6h" />}}
 
 When a drawer sticks or a cabinet pull starts loosening, people often keep using it until the damage gets worse. This requirement teaches a better habit: address hardware problems while they are still small and before screw holes, slides, or drawer faces wear out further.
 

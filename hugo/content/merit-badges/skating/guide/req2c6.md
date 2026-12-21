@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c7/"
 next_title: "Heel Brake Stop"
 ---
 
-{{< drg/requirement number="2c6" >}}
-Skate forward and glide at least 15 feet on one skate, then on the other skate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c6" />}}
 
 Gliding on a single in-line skate is similar to the same skill on roller skates (Req 2b5) but requires slightly more lateral ankle stability because the wheel row is narrower. You need 15 feet on each foot.
 

@@ -10,17 +10,13 @@ next: "/merit-badges/plant-science/guide/req8c6c/"
 next_title: "Nested Plot"
 ---
 
-{{< drg/requirement number="8c6b3" >}}
-At each site, record observations about the soil and other influencing factors AND do the following. Then make a graph or chart to show the results of your studies.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6b3" />}}
 
 This is the data page for your transect study. Begin by recording the conditions that may explain plant-community differences: soil moisture, texture, slope, shade, recent disturbance, nearby water, and anything else that changes how plants grow at the two sites.
 
 ## Requirement 8c6b3a
 
-{{< drg/requirement number="8c6b3a" >}}
-Identify each tree within 10 feet of the transect line.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6b3a" />}}
 
 Work steadily down the full transect and look 10 feet to each side. Use the same width the whole way so your study stays fair. List each tree by common and scientific name if you can. If you are unsure in the field, make a careful note and verify the name later.
 

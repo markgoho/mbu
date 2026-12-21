@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req4b/"
 next_title: "Broadcast Scripts and Reviews"
 ---
 
-{{< drg/requirement number="4a" >}}
-Write two articles about the event, one using the inverted pyramid style and one using the chronological style.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This option is all about structure. You are using the same event, facts, and observations twice — but arranging them in two very different ways.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6b/"
 next_title: "PLS and LKP"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explain the difference between search and rescue.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 People often say "search and rescue" as if it were one job, but the two words describe different parts of the mission.
 

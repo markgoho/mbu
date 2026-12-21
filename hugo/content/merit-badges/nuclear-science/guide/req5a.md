@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req5b/"
 next_title: "Radon at Home"
 ---
 
-{{< drg/requirement number="5a" >}}
-Using a radiation survey meter and a radioactive source, show how the counts per minute change as the source gets closer to or farther from the radiation detector. Place three different materials between the source and the detector, then explain any differences in the measurements per minute. Explain how time, distance, and shielding can reduce an individual's radiation dose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This requirement puts ALARA into action. Instead of talking about safety in theory, you measure how the setup changes the reading. That makes the three main protection tools feel real.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b8/"
 next_title: "Speed & Direction Control"
 ---
 
-{{< drg/requirement number="7b7" >}}
-Demonstrate the proper use of a topographic map and compass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b7" />}}
 
 A GPS is useful, but in cold temperatures batteries drain fast and electronics can fail. Knowing how to navigate with a map and compass is an essential skill for any backcountry or cross-country ski tour.
 

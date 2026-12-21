@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d/"
 next_title: "Skateboarding Overview"
 ---
 
-{{< drg/requirement number="2c16" >}}
-Describe two ways to get on and off a curb, and demonstrate at least one of these methods.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c16" />}}
 
 Curbs are among the most common obstacles on urban skating routes. Knowing how to handle them safely allows you to skate on real city sidewalks and paths. You need to describe two techniques and demonstrate at least one.
 

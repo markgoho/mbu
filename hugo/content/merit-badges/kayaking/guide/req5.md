@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req6/"
 next_title: "Capsize Recovery Skills"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement focuses on the paddle itself and the habits that make it work well. You will cover:
 

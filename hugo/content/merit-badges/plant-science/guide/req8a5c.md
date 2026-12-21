@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a5d/"
 next_title: "Small Grains"
 ---
 
-{{< drg/requirement number="8a5c" >}}
-Forage Crops
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5c" />}}
 
 Forage crops connect plant science directly to animal agriculture. This track asks you to observe useful plants, problem plants, and the way soil, legumes, and livestock all affect one another.
 
@@ -26,9 +24,7 @@ For each useful grass or legume, note how it is used: hay, pasture, silage, eros
 
 ## Requirement 8a5c2
 
-{{< drg/requirement number="8a5c2" >}}
-Explain how legumes can be used to enrich the soil and how they may deplete it under certain conditions. Explain how livestock may enrich or deplete the soil.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5c2" />}}
 
 Legumes such as clover and alfalfa can enrich soil because bacteria in their root nodules help fix nitrogen. That added nitrogen can benefit later crops or mixed pasture systems.
 
@@ -46,9 +42,7 @@ But legumes can also deplete soil if the crop is removed and nutrients are not r
 
 ## Requirement 8a5c3
 
-{{< drg/requirement number="8a5c3" >}}
-Name five poisonous plants that are dangerous to livestock, and tell the different ways of using forage crops as feed for livestock.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5c3" />}}
 
 The exact poisonous plants depend on your region, so use local extension or veterinary sources. Common examples in some parts of the country include poison hemlock, water hemlock, lupine, jimsonweed, and oleander. Do not guess—get local names right.
 

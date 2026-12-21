@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c/"
 next_title: "Rocks, Minerals, and Society"
 ---
 
-{{< drg/requirement number="4b5b" >}}
-With your parent or guardian's and counselor's permission and assistance, arrange for a visit to an operating drilling rig. While there, talk with a geologist and ask to see what the geologist does onsite. Ask to see cutting samples taken at the site.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b5b" />}}
 
 A drilling rig visit can turn a textbook idea into something real fast. Instead of imagining buried formations, you get to see the machinery, samples, and decision-making that help geologists understand what is happening underground.
 

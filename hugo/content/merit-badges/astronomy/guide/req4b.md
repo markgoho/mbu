@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req4c/"
 next_title: "Sketching the Big Dipper"
 ---
 
-{{< drg/requirement number="4b" >}}
-Identify in the sky eight conspicuous stars, five of which are of magnitude 1 or brighter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Once you can find constellations, the next step is learning to identify individual stars by name. The brightest stars have been known by name for thousands of years — many of their names come from Arabic, Greek, and Latin. Learning to recognize these stars by sight builds your confidence navigating the sky and helps you find dimmer objects nearby.
 

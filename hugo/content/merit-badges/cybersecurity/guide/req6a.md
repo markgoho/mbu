@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req6b/"
 next_title: "Encrypted Connections"
 ---
 
-{{< drg/requirement number="6a" >}}
-Research and explain to your counselor three situations where encryption is used in cybersecurity. For each situation, describe what kind of encryption is used and why it is important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Encryption is the art of turning readable information into scrambled nonsense that only authorized people can unscramble. It has been used for thousands of years — Julius Caesar shifted letters in his military messages, and the Enigma machine encrypted Nazi communications in World War II. Today, encryption is everywhere. Every time you see a padlock icon in your browser, encryption is at work.
 

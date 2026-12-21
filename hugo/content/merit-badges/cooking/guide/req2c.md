@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req2d/"
 next_title: "Healthy Eating Habits"
 ---
 
-{{< drg/requirement number="2c" >}}
-Track your daily level of activity and your daily caloric need based on your activity for five days. Then, based on the MyPlate food guide, discuss with your counselor an appropriate meal plan for yourself for one day.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This requirement connects what you eat to how you move. The food you eat is fuel — and the amount of fuel you need depends on how active you are. Tracking your activity and matching it to your calorie needs is one of the most practical nutrition skills you can develop.
 

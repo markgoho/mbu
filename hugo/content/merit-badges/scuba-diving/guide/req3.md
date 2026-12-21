@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/req4/"
 next_title: "Earning Open Water Certification"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss the Scuba Diver's Code with your counselor, and explain the importance of each guideline to a scuba diver's safety.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Scuba safety is not only about gear and skills. It is also about habits. The Scuba Diver's Code is a short way of saying, “This is how responsible divers think before, during, and after a dive.” If you can explain *why* each point matters, you are much closer to thinking like a real diver.
 

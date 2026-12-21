@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req2/"
 next_title: "Reading & Drawing Schematics"
 ---
 
-{{< drg/requirement number="1" >}}
-Describe the safety precautions you must exercise when using, building, altering, or repairing electronic devices.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A short circuit can destroy a component in a fraction of a second. A soldering iron tip reaches over 600 degrees Fahrenheit. A capacitor can hold a dangerous charge long after a device has been unplugged. Electronics work is rewarding, but it demands respect for the real hazards involved. Understanding these precautions is not just a requirement — it is the foundation that makes everything else in this badge possible.
 

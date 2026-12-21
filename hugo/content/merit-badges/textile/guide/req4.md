@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req5/"
 next_title: "Compare Fibers and Their Footprint"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the meaning of 10 of the following terms: warp, harness, heddle, shed, aramid, spandex, sliver, yarn, spindle, distaff, loom, cellulose, sericulture, extrusion, carbon fibers, spinneret, staple, worsted, nonwoven, and greige goods.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You only need to explain 10 terms, but learning more than 10 will make the rest of the badge much easier. These words describe the materials, tools, and processes that textile makers use all the time. If you can connect each term to a clear image or example, you will remember it much better.
 

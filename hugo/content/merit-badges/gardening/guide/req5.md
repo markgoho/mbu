@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req6/"
 next_title: "Pollinators & Honeybees"
 ---
 
-{{< drg/requirement number="5" >}}
-Visit your county extension agent's office, local university, agricultural college, nursery, farm, or a botanical garden or arboretum. Report on what you learned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A great gardener learns from plants, but also from people who work with plants every day. Requirement 5 gets you out of your own yard and into places where gardening knowledge is organized, tested, and shared. This visit should give you ideas you could not get from guessing on your own.
 

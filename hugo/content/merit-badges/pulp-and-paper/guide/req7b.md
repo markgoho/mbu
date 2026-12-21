@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7c/"
 next_title: "Boxes and Corrugated Containers"
 ---
 
-{{< drg/requirement number="7b" >}}
-Visit a paper mill and get a sample of the paper made there. Describe the processes used for making this paper. Tell how it will be used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 A paper mill takes pulp and turns it into a product with a specific job: writing, printing, wrapping, absorbing, or packaging. Your sample matters because it gives you something concrete to discuss with your counselor. The best description connects the product's use to the way the mill made it.
 

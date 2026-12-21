@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req3d/"
 next_title: "Choosing Your Optics"
 ---
 
-{{< drg/requirement number="3c" >}}
-Show how to properly care for and clean the lenses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Your binoculars are your most important birding tool. Dirty lenses mean blurry views, and careless cleaning can scratch the coatings that make those lenses work. Learning to care for your optics properly will keep them performing well for years.
 

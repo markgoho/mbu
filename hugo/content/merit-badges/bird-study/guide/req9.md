@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req10a/"
 next_title: "Extinct, Endangered, Threatened"
 ---
 
-{{< drg/requirement number="9" >}}
-Do ONE of the following. For the item you choose, describe what birds you hope to attract, and why. Describe the necessary maintenance required with the item that you choose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 For this requirement, you choose **one** project and build or design it. For every option, you must also explain:
 

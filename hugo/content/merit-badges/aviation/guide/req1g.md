@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1h/"
 next_title: "Flight Instruments"
 ---
 
-{{< drg/requirement number="1g" >}}
-Identify and describe the aerodynamic control surfaces on the aircraft of your choice, and explain how they operate to control its attitude and direction of flight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g" />}}
 
 You already know the four forces and how a wing generates lift. Now it is time to learn how a pilot actually steers the airplane. Unlike a car, which turns left and right on a flat surface, an airplane moves in three dimensions — it can pitch up and down, roll side to side, and yaw left and right. Each of these movements is controlled by a specific set of **control surfaces**.
 

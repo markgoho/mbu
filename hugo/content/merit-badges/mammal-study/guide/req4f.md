@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4g/"
 next_title: "Food Chains to a Carnivore"
 ---
 
-{{< drg/requirement number="4f" >}}
-Write a report of 500 words on a book about a mammal species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 This option sounds simple, but a strong book report does more than summarize chapters. It shows that you understood the species, noticed key facts, and can explain what the book taught you about the mammal's life and environment.
 

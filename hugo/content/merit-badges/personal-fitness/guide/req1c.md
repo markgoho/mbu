@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req1d/"
 next_title: "Why Fitness Matters"
 ---
 
-{{< drg/requirement number="1c" >}}
-Describe a person who is spiritually fit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Spiritual fitness is the dimension of personal fitness that deals with your sense of purpose, values, and connection to something bigger than yourself. It is not limited to any one religion or belief system. Spiritual fitness is about knowing what you stand for, finding meaning in your life, and living in a way that aligns with your deepest values.
 

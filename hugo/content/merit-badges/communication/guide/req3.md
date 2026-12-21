@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req4/"
 next_title: "Conducting an Interview"
 ---
 
-{{< drg/requirement number="3" >}}
-Write a five-minute speech. Give it at a meeting of a group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Public speaking is one of the most valuable skills you can develop — and one of the most feared. Surveys consistently show that many people rank public speaking as their number-one fear, even above heights or spiders. But here is the truth: public speaking is a skill, not a talent. Anyone can learn to do it well, and this requirement will show you how.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1f/"
 next_title: "Hunting and Wildlife Resources"
 ---
 
-{{< drg/requirement number="1e" >}}
-Explain the main points of the laws for owning and using guns in your community and state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Firearms laws vary significantly by state and even by city or county. Your job for this requirement is to research the laws that apply where you actually live—not general national rules.
 

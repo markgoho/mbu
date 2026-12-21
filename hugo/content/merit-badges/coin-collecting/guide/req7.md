@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This final requirement gives you a choice: explore the world through coins, paper money, or tokens — or experience the collecting community firsthand. Read through all four options below, then pick the one that excites you most.
 
@@ -24,9 +22,7 @@ This final requirement gives you a choice: explore the world through coins, pape
 
 ## Option A: World Coins
 
-{{< drg/requirement number="7a" >}}
-Collect and identify for your counselor 20 different world coins from at least seven different countries. Identify the country, major design elements, and denomination of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 World coins open a window to other cultures, histories, and artistic traditions. A coin from Japan looks nothing like a coin from South Africa, and both look nothing like a coin from Brazil. The variety is staggering.
 
@@ -52,9 +48,7 @@ Organize your world coins by continent or region. Group your European coins toge
 
 ## Option B: World Paper Money
 
-{{< drg/requirement number="7b" >}}
-Collect and identify for your counselor 20 different world paper money from at least 7 different countries. Identify the country, major design elements, and denomination of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 World paper money (called **banknotes**) showcases some of the most elaborate artwork and security features of any printed material in the world. Many countries use polymer (plastic) banknotes with transparent windows, holographic strips, and color-shifting elements that make U.S. bills look plain by comparison.
 
@@ -80,9 +74,7 @@ Australia was the first country to issue polymer (plastic) banknotes in 1988. Po
 
 ## Option C: Tokens and Medals
 
-{{< drg/requirement number="7c" >}}
-Collect and identify for your counselor 20 different tokens and/or medals. Identify the issuer and use of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Tokens and medals look like coins but serve different purposes. A **token** substitutes for money in a specific context (arcade tokens, transit tokens, trade tokens). A **medal** commemorates a person, event, or achievement but has no monetary value.
 
@@ -114,9 +106,7 @@ Some items blur the lines. A challenge coin used by military units looks like a 
 
 ## Option D: Experience the Hobby
 
-{{< drg/requirement number="7d" >}}
-Complete one of the following and report to your counselor what you experienced:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 This option asks you to step outside your own collection and experience the coin collecting community. Complete **one** of these:
 

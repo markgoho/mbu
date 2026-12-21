@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3h/"
 next_title: "Sound Design"
 ---
 
-{{< drg/requirement number="3g" >}}
-With your counselor's approval, design the lighting for a play; or help install, focus, color, program, and operate the lighting for a theatrical production.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 Lighting is one of the most powerful tools in theater. It tells the audience where to look, what time of day it is, what the mood should be, and how to feel. A scene lit in warm golden tones feels completely different from the same scene lit in cold blue — even though nothing else on stage has changed. Lighting designers and operators work behind the scenes to create this invisible magic.
 

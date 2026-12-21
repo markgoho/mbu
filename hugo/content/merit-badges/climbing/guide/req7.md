@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req8/"
 next_title: "Personal Protective Equipment"
 ---
 
-{{< drg/requirement number="7" >}}
-Knots. Demonstrate the ability to tie each of the following knots. Give at least one example of how each knot is used in belaying, climbing, or rappelling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement covers five knots:
 

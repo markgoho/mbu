@@ -10,9 +10,7 @@ next: "/merit-badges/wood-carving/guide/req5/"
 next_title: "Choosing the Right Wood"
 ---
 
-{{< drg/requirement number="4" >}}
-Using a piece of scrap wood or a project on which you are working, show your counselor that you know how to do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is an inherited-action requirement: the real task is to **show** each cut clearly and under control. Think of these cuts as the carving alphabet. Most projects in [Req 6](/merit-badges/wood-carving/guide/req6/) and [Req 7](/merit-badges/wood-carving/guide/req7/) are built from them.
 

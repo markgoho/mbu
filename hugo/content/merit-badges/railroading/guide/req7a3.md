@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a4/"
 next_title: "Makers and Magazines"
 ---
 
-{{< drg/requirement number="7a3" >}}
-Name the scale of four popular model railroad gauges. Identify the scale of four model cars or locomotives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a3" />}}
 
 This is a knowledge and identification requirement. You need to learn the vocabulary that every model railroader uses — "scale" and "gauge" — and apply it to real equipment. The difference between these two words trips up a lot of beginners, so let's start there.
 

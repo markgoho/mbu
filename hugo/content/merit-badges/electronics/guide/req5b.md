@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req5c/"
 next_title: "Resistor Color Codes"
 ---
 
-{{< drg/requirement number="5b" >}}
-Tell about the need for and the use of test equipment in electronics. Name three types of test equipment. Tell how they operate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 You can look at a circuit board all day and never know whether it is working correctly. Electricity is invisible. You cannot see voltage, feel current (safely), or hear resistance. Test equipment gives you eyes into the invisible world of electrical signals — and without it, troubleshooting a broken circuit is nothing more than guesswork.
 

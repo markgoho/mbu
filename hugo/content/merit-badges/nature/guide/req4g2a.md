@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4g2b/"
 next_title: "Build a Photo Catalog"
 ---
 
-{{< drg/requirement number="4g2a" >}}
-Collect and label the seeds of six plants OR the leaves of 12 plants.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g2a" />}}
 
 This option turns field observation into a physical reference set. The challenge is not only gathering material. It is keeping each specimen organized, legal to collect, and labeled clearly enough that another person could understand what it is.
 

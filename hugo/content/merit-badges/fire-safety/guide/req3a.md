@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req3b/"
 next_title: "Clothing Fires"
 ---
 
- {{< drg/requirement number="3a" >}}
-Explain and demonstrate the technique of stop, drop, roll, cool, and call.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="3a" />}}
 
 If someone's clothing catches fire, the first few seconds are critical. This simple five-step technique can prevent severe burns and save a life. It's designed to be instinctive—so simple that a young child can remember it under stress.
 

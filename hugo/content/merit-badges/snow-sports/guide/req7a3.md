@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a4/"
 next_title: "Riding a Lift"
 ---
 
-{{< drg/requirement number="7a3" >}}
-Discuss the different types of Alpine skis. Demonstrate two ways to carry skis and poles safely and easily.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a3" />}}
 
 Modern Alpine skis are designed for specific terrain and skiing styles. Knowing the differences helps you choose the right equipment and talk knowledgeably with your counselor about what you are using.
 

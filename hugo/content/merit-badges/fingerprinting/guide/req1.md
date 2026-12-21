@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req2a/"
 next_title: "AFIS and Biometric Systems"
 ---
 
-{{< drg/requirement number="1" >}}
-Give a short history of fingerprinting. Tell the difference between civil and criminal identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 ## A Brief History of Fingerprinting
 

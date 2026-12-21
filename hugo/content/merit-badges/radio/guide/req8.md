@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" >}}
-Amateur and Professional Radio. Do ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 Requirement 8 is the hands-on core of the Radio merit badge. You choose **one** of five options and complete all sub-requirements within it. Read through all five before committing — each involves different equipment, skills, and time commitments.
 

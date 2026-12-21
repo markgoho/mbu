@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req1f/"
 next_title: "Hunting and Wildlife Resources"
 ---
 
-{{< drg/requirement number="1e" >}}
-Explain the main points of the laws for owning and using guns in your community and state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Firearm laws in the United States operate at three levels: federal, state, and local. A responsible shooter knows the basics at all three levels. Your counselor will ask you to explain laws relevant to your own state and community, so you need to do some research specific to where you live.
 

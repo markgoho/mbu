@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req8c/"
 next_title: "Sprains, Fractures & Dislocations"
 ---
 
-{{< drg/requirement number="8b" >}}
-Describe the symptoms and signs of and first aid for a muscle strain, a muscle tear, and a tendon rupture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 In Req 8a, you learned the difference between a strain, a muscle tear, and a tendon rupture. Now you'll focus on the specific symptoms and first aid for each. Note that the management of soft tissue injuries follows a consistent framework — the differences are mainly in severity and what to do about returning to activity.
 

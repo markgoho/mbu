@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req3a/"
 next_title: "Friction Ridges on the Body"
 ---
 
-{{< drg/requirement number="2b" >}}
-Discuss how our society uses identification systems based on tokens, passwords, and biometrics.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Every day, you prove who you are dozens of times. You unlock your phone. You log into email. You swipe a student ID card. You might even use your fingerprint to access your parents' computer. Modern society relies on three main ways to verify identity: tokens (physical objects), passwords (secret knowledge), and biometrics (your body). Let's explore each one and see how they fit into your daily life.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req5/"
 next_title: "Propagation in Practice"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain how water, light, air, temperature, and pests affect plants. Describe the nature and function of soil and explain its importance. Tell about the texture, structure, and composition of fertile soil. Tell how soil may be improved.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement covers the environmental factors every plant needs — and the soil that ties them all together. Understanding these factors is the foundation for everything in Requirements 5 through 8.
 

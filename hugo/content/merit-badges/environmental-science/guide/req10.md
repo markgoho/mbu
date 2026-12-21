@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req11/"
 next_title: "Career Exploration"
 ---
 
-{{< drg/requirement number="10" >}}
-Identify the environmental impact topics that would need to be addressed for a construction project such as building a house, adding a new building to your Scout camp, or one you create on your own that is approved by your counselor. Evaluate the purpose and benefit of the proposed project, alternatives (including a no-action alternative), and any environmental consequences. Discuss with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 ## What Is an Environmental Impact Assessment?
 

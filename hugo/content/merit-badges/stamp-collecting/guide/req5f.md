@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5g/"
 next_title: "Finding Watermarks"
 ---
 
-{{< drg/requirement number="5f" >}}
-Glassine envelopes and cover sleeves
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 Collectors need safe temporary storage, not just display pages. Glassine envelopes and cover sleeves help protect stamps and covers while you sort, transport, or organize them.
 

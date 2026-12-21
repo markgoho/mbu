@@ -10,17 +10,13 @@ next: "/merit-badges/welding/guide/req3/"
 next_title: "Welding Terms and Process Basics"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement turns safety from an idea into a routine. You will learn how to read hazard information, dress correctly for the job, and care for your tools so the work area stays predictable and safe. The theme here is simple: good welding starts before the weld starts.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-With your counselor, discuss general safety precautions and safety data sheets (SDS) related to welding. Explain the importance of the SDS.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 An SDS, or Safety Data Sheet, is one of the best examples of a named safety tool that welders actually use. It gives you practical information about a chemical or material: what the hazards are, how to handle it, how to store it, what PPE to use, and what first aid to give if exposure happens.
 
@@ -73,9 +69,7 @@ When talking with your counselor, do not just say, "The SDS is important for saf
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Describe the appropriate safety gear and clothing that must be worn when welding. Then, present yourself properly dressed for welding—in protective equipment, clothing, and footwear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Dressing properly for welding is not about looking like a welder. It is about blocking sparks, arc rays, hot metal, and flying debris before they reach your skin or eyes. Each part of your clothing system has a job.
 
@@ -115,9 +109,7 @@ Clothing that looks harmless in a classroom can be dangerous in a welding bay. S
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Explain and demonstrate the proper care and storage of welding equipment, tools, and protective clothing and footwear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Taking care of equipment is part of safety, not just housekeeping. Cables that are frayed, helmets with cracked lenses, damp gloves, and regulators tossed into a drawer all increase the chance of injury or poor weld quality.
 

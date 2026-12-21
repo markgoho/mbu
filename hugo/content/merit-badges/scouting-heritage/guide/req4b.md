@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req4c/"
 next_title: "Local Scouting History Visit"
 ---
 
-{{< drg/requirement number="4b" >}}
-Write or visit the National Scouting Museum. Obtain information about this facility. Give a short report on what you think the role of this museum is in the Scouting program.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The National Scouting Museum is the official museum of Scouting America, dedicated to preserving and sharing the history of the Scouting movement in the United States. It houses one of the most extensive collections of Scouting artifacts in the world.
 

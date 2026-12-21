@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req8a/"
 next_title: "Research a Painting Career"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 For this requirement, you choose **exactly one** option. One option focuses on painting as a career. The other focuses on painting as a hobby, creative outlet, or healthy long-term interest.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req4c/"
 next_title: "Reptiles and Amphibians"
 ---
 
-{{< drg/requirement number="4b" >}}
-Mammals. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Mammals are often harder to spot than birds, so this section teaches a different skill: reading evidence. Fur, droppings, tracks, feeding marks, and travel paths all tell a story.
 

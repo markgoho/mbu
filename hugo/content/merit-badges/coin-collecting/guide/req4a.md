@@ -9,13 +9,9 @@ next: "/merit-badges/coin-collecting/guide/req4b/"
 next_title: "The Five-Cent Coin"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following and explain to your counselor the design features, designer name, designer initials, and where to find them for each item:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
-{{< drg/requirement number="4a" >}}
-Collect a one-cent coin from the year group: 1959-2008 (that is, dated between 1959 and 2008) and a one-cent coin from the year group 2010-present. Explain how and why the one-cent coins issued in 2009 were different from either of the other two year groups.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 The Lincoln cent is the longest-running coin design in U.S. history — Abraham Lincoln has appeared on the obverse since 1909. But the reverse has changed dramatically, and 2009 was a year unlike any other. Finding these coins is straightforward, but understanding their story is what sets you apart as a collector.
 

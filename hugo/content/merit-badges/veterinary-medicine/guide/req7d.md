@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req7e/"
 next_title: "Learning Never Stops"
 ---
 
-{{< drg/requirement number="7d" >}}
-What to you has been the most surprising aspect of this job?
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 The most surprising part of a veterinary career is often something people do not notice from the outside. They may imagine the animals, but not the paperwork, communication, research, ethics, regulations, or teamwork behind the scenes.
 

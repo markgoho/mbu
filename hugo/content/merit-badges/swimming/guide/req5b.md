@@ -9,9 +9,7 @@ next: "/merit-badges/swimming/guide/req6/"
 next_title: "Floating & Survival"
 ---
 
-{{< drg/requirement number="5b" >}}
-With a helper and a practice victim, show a line rescue both as tender and as rescuer. The practice victim should be approximately 30 feet from shore in deep water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 ## What Is a Line Rescue?
 

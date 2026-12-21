@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req7/"
 next_title: "Expanding Your Horizons"
 ---
 
-{{< drg/requirement number="6" >}}
-Identify for your counselor the people depicted on current currency: $1, $2, $5, $10, $20, $50, and $100 notes. Explain where United States currency is printed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Coins are minted. Paper money is **printed** — and the distinction matters. While the U.S. Mint handles coins, paper currency comes from a completely separate government agency with its own fascinating history.
 

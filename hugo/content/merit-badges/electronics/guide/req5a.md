@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req5b/"
 next_title: "Test Equipment"
 ---
 
-{{< drg/requirement number="5a" >}}
-Show how to solve a simple problem involving current, voltage, and resistance using Ohm's law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 If electronics has one law you absolutely must know, this is it. Ohm's law describes the relationship between voltage, current, and resistance in every electrical circuit. Once you understand it, you can predict how a circuit will behave, calculate the right component values, and troubleshoot problems logically instead of guessing.
 

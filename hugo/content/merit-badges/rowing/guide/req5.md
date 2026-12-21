@@ -10,9 +10,7 @@ next: "/merit-badges/rowing/guide/req5a/"
 next_title: "Passenger Handling & Sculling"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly **one** option here. Both options are about control next to a pier, where many rowing mistakes happen because the boat is close to hard surfaces, changing balance, and other people.
 

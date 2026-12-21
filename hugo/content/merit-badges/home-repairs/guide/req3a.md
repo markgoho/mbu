@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req3b/"
 next_title: "Building a Workbench"
 ---
 
-{{< drg/requirement number="3a" >}}
-Install or build equipment for storing tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A cluttered tool area slows every job down. It wastes time, hides sharp edges, and makes it easy to lose the exact tool you need. This requirement teaches that organization is not just neatness. It is part of safe, efficient repair work.
 

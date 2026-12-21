@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req3b/"
 next_title: "The CIA Triad"
 ---
 
-{{< drg/requirement number="3a" >}}
-Describe three types of computer systems that need protecting and explain why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 When most people hear "computer system," they think of a laptop or desktop. But the reality is far bigger. Computer systems run hospitals, control traffic lights, purify drinking water, and fly airplanes. When these systems get attacked, the consequences go way beyond a frozen screen or lost files — people's lives can be at risk.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5b3/"
 next_title: "Sawing, Sinking & Soldering"
 ---
 
-{{< drg/requirement number="5b2" >}}
-Create a sketch of two objects to make from sheet silver. Include each component's dimensions on your sketch, which need not be to scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b2" />}}
 
 Silversmithing projects usually look simple when finished, which means planning matters even more. A good sketch helps you think through shape, scale, and where each joint or formed area will go before you commit to cutting metal.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/american-heritage/guide/req5/"
 next_title: "Heritage Through Media"
 ---
 
-{{< drg/requirement number="4" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 **Choose TWO of the five options below.** Each one helps you explore history right where you live. No matter where you are in America, there is history within walking — or at least driving — distance.
 
@@ -19,9 +17,7 @@ Do TWO of the following:
 
 ## Option A: The National Register of Historic Places
 
-{{< drg/requirement number="4a" >}}
-Explain the National Register of Historic Places and how a property becomes eligible for listing in the National Register of Historic Places. Make a map of your local area, marking the points of historical interest. Tell about any National Register properties in your area. Share the map with your counselor, and describe the historical points you have indicated.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ### What Is the National Register?
 
@@ -57,9 +53,7 @@ Start with the National Register database to find listed properties near you. Th
 
 ## Option B: A Local Historical Event
 
-{{< drg/requirement number="4b" >}}
-Research an event of historical importance that took place in or near your area. If possible, visit the place. Tell your counselor about the event and how it affected local history. Describe how the area looked then and what it now looks like.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Every community has been shaped by events — some famous, some forgotten. This option asks you to find one and bring it to life.
 
@@ -87,9 +81,7 @@ Historical markers exist in every state. The Historical Marker Database (HMdb.or
 
 ## Option C: Your Town's Origins
 
-{{< drg/requirement number="4c" >}}
-Find out when, why, and how your town or neighborhood started, and what ethnic, national, or racial groups played a part. Find out how the area has changed over the past 50 years and try to explain why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Every town has an origin story. Some were founded as trading posts, military forts, or railroad stops. Others grew around factories, farms, churches, or schools. Understanding *why* your town exists helps you understand the community you live in.
 
@@ -110,9 +102,7 @@ Compare old photographs of your town with how it looks today. Many libraries and
 
 ## Option D: A History Program
 
-{{< drg/requirement number="4d" >}}
-Take an active part in a program about an event or person in American history. Report to your counselor about the program, the part you took, and the subject.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This option gets you involved — not just reading about history, but actively participating in bringing it to life.
 
@@ -139,9 +129,7 @@ After your participation, tell your counselor:
 
 ## Option E: A Historic Trail or Walk
 
-{{< drg/requirement number="4e" >}}
-Visit a historic trail or walk in your area. After your visit, share with your counselor what you have learned. Discuss the importance of this location and explain why you think it might qualify for National Register listing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Historic trails and walks let you literally walk in the footsteps of history. These can range from formal National Historic Trails to local walking tours through historic districts.
 

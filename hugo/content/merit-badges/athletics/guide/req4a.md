@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req4b/"
 next_title: "Warm-Ups & Cool-Downs"
 ---
 
-{{< drg/requirement number="4a" >}}
-Explain the rules for two athletic activities, one of which is the activity you chose for requirement 3.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Every sport has rules, and understanding them is not just about avoiding penalties — it is about playing safely, fairly, and with respect for everyone involved. For this requirement, you need to know the rules for **two** activities: the one you chose for your training program in [Requirement 3](/merit-badges/athletics/guide/req3/) and one additional activity.
 

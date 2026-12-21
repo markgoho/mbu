@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c9/"
 next_title: "Forward Swizzles"
 ---
 
-{{< drg/requirement number="2c8" >}}
-Perform a forward crossover.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c8" />}}
 
 The forward crossover on in-line skates uses the same mechanics as in ice and roller skating: you cross one foot over the other while turning to maintain speed through a curve. The narrower in-line chassis makes the motion slightly different in feel but the technique is the same.
 

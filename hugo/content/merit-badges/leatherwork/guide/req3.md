@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req3a/"
 next_title: "Patterns and Transfer"
 ---
 
-{{< drg/requirement number="3" >}}
-Make one or more articles of leather that use at least five of the following steps:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You must choose exactly 5 options from this requirement. This page is here to help you decide which skills belong in your project before you start cutting leather.
 

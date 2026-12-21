@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5d/"
 next_title: "Cook Outdoors"
 ---
 
-{{< drg/requirement number="5c" >}}
-Share and discuss your menu plans and shopping list with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Just as you did for home cooking in [Req 4c](/merit-badges/cooking/guide/req4c/), you need to review your camp cooking plan with your counselor before heading to the store or the campsite. Camp cooking has additional complexity that your counselor can help you navigate.
 

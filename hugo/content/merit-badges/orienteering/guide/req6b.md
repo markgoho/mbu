@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req6c/"
 next_title: "Navigation Techniques"
 ---
 
-{{< drg/requirement number="6b" >}}
-Show a control description sheet and explain the information provided.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Every orienteering event gives you two essential documents: a map and a **control description sheet** (also called "clue sheet" or "control card"). The map shows *where* each control circle is located. The control description sheet tells you *exactly what feature* the flag is on and where on that feature to find it. Without it, you would arrive at the general area of a control and have to search blindly — a massive waste of time in competition.
 

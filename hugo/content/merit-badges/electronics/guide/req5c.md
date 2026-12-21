@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req5d/"
 next_title: "Through Hole vs. Surface Mount"
 ---
 
-{{< drg/requirement number="5c" >}}
-Demonstrate to your counselor how to read the colored bands of a resistor to determine its resistance value.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Resistors are too small to print numbers on, so manufacturers use a system of colored bands painted around the body of the resistor to indicate its value. Once you learn the code, you can pick up any resistor and read its value in seconds — a skill that will serve you every time you build or repair a circuit.
 

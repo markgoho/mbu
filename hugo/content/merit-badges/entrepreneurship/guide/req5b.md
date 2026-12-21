@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req5c/"
 next_title: "Financial Plan"
 ---
 
-{{< drg/requirement number="5b" >}}
-Market Analysis
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This section of your business plan forces you to step outside your own enthusiasm and look at your idea through the eyes of the market. You might love your product, but the real question is: **Will other people pay for it?**
 

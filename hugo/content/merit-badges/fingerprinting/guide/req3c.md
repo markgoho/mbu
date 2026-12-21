@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req4a/"
 next_title: "Official Fingerprint Cards"
 ---
 
-{{< drg/requirement number="3c" >}}
-Explain what it takes to positively identify a person using fingerprints.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Saying "two fingerprints match" sounds simple, but in reality, positive identification is a sophisticated process. It requires skill, specific criteria, and often multiple points of comparison. Let's explore what forensic examiners actually need to say, "Yes, this is definitely the same person."
 

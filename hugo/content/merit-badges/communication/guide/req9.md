@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Find out about three career opportunities in communication. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Communication skills are used in every career, but some professions make communication the entire job. This requirement asks you to explore three communication careers, then dive deep into one that interests you most.
 

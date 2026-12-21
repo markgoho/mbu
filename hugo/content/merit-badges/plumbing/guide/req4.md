@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req5/"
 next_title: "Common Pipe Materials"
 ---
 
-{{< drg/requirement number="4" >}}
-Identify and explain the following terms: washer, retaining nut, plunger (rubber force cup), solder, flux, elbow, tee, nipple, coupling, plug, union, trap, drainpipe, and water meter.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Plumbing has its own vocabulary, and many terms sound simple until you see the parts in real life. The easiest way to learn them is to group them by what they do: sealing, joining, changing direction, draining, or measuring water use.
 

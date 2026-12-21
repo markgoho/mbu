@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b3b/"
 next_title: "Transplanting Seedlings"
 ---
 
-{{< drg/requirement number="8b3a" >}}
-Explain the difference between vegetative and sexual propagation methods, and tell some horticultural advantages of each. Grow a plant from a stem or root cutting or graft.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3a" />}}
 
 Plant propagation is how horticulturists multiply plants. There are two fundamentally different strategies, and understanding both is essential to this requirement.
 

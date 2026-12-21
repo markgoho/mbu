@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req5/"
 next_title: "Choose Your Sales Project"
 ---
 
-{{< drg/requirement number="4" >}}
-Make a sales presentation of a product assigned by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A sales presentation is not just a speech. It is a conversation designed to help someone understand why a product or service may be worth choosing. The best presentations are clear, short, honest, and focused on the customer's needs.
 

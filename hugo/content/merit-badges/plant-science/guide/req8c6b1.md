@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6b2/"
 next_title: "Run the Transect"
 ---
 
-{{< drg/requirement number="8c6b1" >}}
-Visit two sites, at least one of which is different from the one you visited for Field Botany requirement 1.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6b1" />}}
 
 The best transect study compares sites that are clearly different. Good examples include forest edge versus forest interior, dry slope versus streamside ground, or mowed field versus native meadow.
 

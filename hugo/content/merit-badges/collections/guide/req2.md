@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req3a/"
 next_title: "Handling, Cleaning & Storage"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain the growth and development of your collection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Every collection has a story arc. It starts somewhere — maybe a single coin your uncle handed you — and it evolves as your knowledge, taste, and ambitions grow. This requirement asks you to step back and look at the big picture: how did your collection get from Point A to where it is today?
 

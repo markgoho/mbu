@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/req4b/"
 next_title: "The Future of Animation"
 ---
 
-{{< drg/requirement number="4a" >}}
-Tour an animation studio or a business where animation is used, either in person, via video, or via the internet. Share what you have learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ## What to Look For
 

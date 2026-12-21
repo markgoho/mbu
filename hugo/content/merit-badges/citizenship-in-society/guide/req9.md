@@ -9,29 +9,17 @@ next: "/merit-badges/citizenship-in-society/guide/req10/"
 next_title: "Stereotypes & Individuality"
 ---
 
-{{< drg/requirement number="9" >}}
-Document and discuss with your counselor three or more areas in your life outside of Scouting where you feel you can actively provide stronger leadership in:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
-{{< drg/requirement number="9a" >}}
-Making others feel included.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
-{{< drg/requirement number="9b" >}}
-Practicing active listening.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
-{{< drg/requirement number="9c" >}}
-Creating an environment where others feel comfortable to share their ideas and perspectives.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
-{{< drg/requirement number="9d" >}}
-Helping others feel valued for their input and suggestions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9d" />}}
 
-{{< drg/requirement number="9e" >}}
-Standing up for others.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9e" />}}
 
 Everything you have learned so far in this badge — the terms, the ethical decisions, the scenarios, the conversations — leads to this question: *Where will you lead?*
 

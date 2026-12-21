@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5a/"
 next_title: "Make a Strong Close-Up"
 ---
 
-{{< drg/requirement number="5" >}}
-Photograph THREE of the following, then share your work with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly three options from this requirement. This section helps you practice with different kinds of subjects, not just different camera settings. Each choice pushes you to notice a different challenge: expression, relationship, motion, patience, environment, or timing.
 

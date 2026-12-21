@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5d3/"
 next_title: "Hot-Forging Exercises"
 ---
 
-{{< drg/requirement number="5d2" >}}
-Make a sketch of two objects to hot-forge. Include each component's dimensions on your sketch, which need not be to scale.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d2" />}}
 
 A blacksmith sketch should help you think through proportion, stock size, and the order of operations. Unlike a sheet-metal pattern, a forged object sketch often represents what the project will become after the metal has been stretched, bent, or twisted.
 

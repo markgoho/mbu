@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req2/"
 next_title: "Engineering That Changed the World"
 ---
 
-{{< drg/requirement number="1" >}}
-Select a manufactured item in your home (such as a toy or an appliance) and, under adult supervision and with the approval of your counselor, investigate how and why it works as it does. Find out what sort of engineering activities were needed to create it. Discuss with your counselor what you learned and how you got the information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A toaster seems simple — you push down a lever, bread goes in, toast comes out. But inside that metal box, an electrical engineer designed nichrome wire heating elements that glow red-hot without melting. A mechanical engineer designed the spring-loaded carriage and the latch mechanism. A materials engineer chose plastics that won't warp from heat and metals that conduct electricity efficiently. Even a "simple" household item is the result of multiple engineering disciplines working together.
 

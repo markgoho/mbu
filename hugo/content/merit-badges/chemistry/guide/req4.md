@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req5/"
 next_title: "Reducing Environmental Impact"
 ---
 
-{{< drg/requirement number="4" >}}
-Chemistry and Camping. After successfully completing requirement 1, do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Chemistry and camping go hand-in-hand in ways you might not expect. From keeping your gear dry to understanding how fires work, chemistry is at the heart of outdoor skills. For this requirement, you will choose **two** of the four options below.
 
@@ -26,9 +24,7 @@ Read through all four options to decide which two interest you most, then dive d
 
 ### Option A: Waterproofing Experiment
 
-{{< drg/requirement number="4a" >}}
-Design and conduct an experiment to compare at least two different types of waterproofing. Discuss with your counselor which one you would prefer to use on your tent and which one you would prefer to use on your boots, and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Waterproofing is chemistry in action. There are several approaches, and each works through a different chemical mechanism:
 
@@ -52,9 +48,7 @@ For your experiment, cut identical swatches of fabric (old cotton T-shirt materi
 
 ### Option B: Fire Classes and Extinguishers
 
-{{< drg/requirement number="4b" >}}
-Describe the four classes of fires, and the four classes of fire extinguishers. Discuss with your counselor how sand, baking soda, and the four classes of extinguishers work to put out fires.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 Fire needs three things to burn — heat, fuel, and oxygen. This is called the **fire triangle**. Fire extinguishers work by removing one or more of these elements.
 
@@ -90,9 +84,7 @@ Never use water on a Class B (grease/oil) fire — water can cause the burning o
 
 ### Option C: Flame Tests
 
-{{< drg/requirement number="4c" >}}
-Under your counselor's supervision and/or the supervision of a knowledgeable adult approved in advance by your counselor, conduct flame tests of at least five elements using a kitchen or propane torch.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Flame tests are one of the most visually stunning experiments in chemistry. When certain elements are heated in a flame, they emit light at specific wavelengths — producing distinctive, beautiful colors. This is the same principle behind fireworks.
 
@@ -126,9 +118,7 @@ The colors you see in fireworks come from the exact same chemistry as flame test
 
 ### Option D: Synthesize Nylon
 
-{{< drg/requirement number="4d" >}}
-Under your counselor's supervision and/or the supervision of a knowledgeable adult approved in advance by your counselor, synthesize nylon (may be from a kit).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Nylon was the first commercially successful synthetic polymer, invented by Wallace Carothers at DuPont in 1935. Making nylon from its raw chemicals is called the **nylon rope trick** because you literally pull a continuous strand of nylon from a beaker — it looks like magic, but it is pure chemistry.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6c/"
 next_title: "Hanging Curtains or Drapes"
 ---
 
-{{< drg/requirement number="6b" >}}
-Repair or replace damaged tile, linoleum, or vinyl flooring.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Flooring repairs demand accuracy because the finished surface is used constantly and seen from every angle. A patch that is slightly high, poorly aligned, or badly trimmed will remind people of the repair every time they walk across it.
 

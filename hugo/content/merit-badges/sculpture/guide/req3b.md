@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="3b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Not every meaningful skill has to become a career. Sculpture can be a hobby that helps you observe more carefully, work with your hands, solve design problems, and make space in your life for patience and creativity. This requirement is about proving that a hobby can still be serious, structured, and worth growing.
 

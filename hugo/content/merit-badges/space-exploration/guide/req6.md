@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req6a/"
 next_title: "Crewed Orbital Vehicles"
 ---
 
-{{< drg/requirement number="6" >}}
-Describe the purpose, operation, and components of ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 You must choose exactly one option from this requirement. Both choices focus on how humans live and work in orbit, but they do it at different scales.
 

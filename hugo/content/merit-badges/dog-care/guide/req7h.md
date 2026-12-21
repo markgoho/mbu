@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req8/"
 next_title: "Veterinary Hospital or Shelter Visit"
 ---
 
-{{< drg/requirement number="7h" >}}
-Briefly discuss the cause and method of spread, the signs and symptoms and the methods of prevention of rabies, parvovirus, distemper, and heartworms in dogs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7h" />}}
 
 This requirement asks you to think like a prevention-minded owner. Each of these diseases has a different cause and spreads in a different way, but all four can be serious or deadly. If you understand how they spread, you will better understand why vaccines, mosquito control, and safe social contact matter so much.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req7/"
 next_title: "IoT Devices"
 ---
 
-{{< drg/requirement number="6c" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This is where cryptography stops being theory and becomes something you can touch. Pick one of the four options below — each one lets you work with real encryption tools and see how they function.
 
@@ -19,9 +17,7 @@ This is where cryptography stops being theory and becomes something you can touc
 
 ### Option 1: Create Your Own Cipher
 
-{{< drg/requirement number="6c1" >}}
-Create your own encryption code, such as a substitution cipher or code book, and demonstrate using it to encrypt and decrypt a message. Describe the strengths and weaknesses of your code.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c1" />}}
 
 A **substitution cipher** replaces each letter with a different letter, number, or symbol. The simplest version is the Caesar cipher — shift every letter by a fixed number of positions. If you shift by 3, A becomes D, B becomes E, and so on.
 
@@ -42,9 +38,7 @@ Try encoding a message for a friend or fellow Scout, then give them the key and 
 
 ### Option 2: End-to-End Encrypted Messaging
 
-{{< drg/requirement number="6c2" >}}
-Download and set up an app (from an official app store) that uses end-to-end encryption. Explain to your counselor what this means, how it works, and why it is more secure than other forms of communication (e.g. SMS).
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c2" />}}
 
 **End-to-end encryption (E2EE)** means that messages are encrypted on your device and can only be decrypted on the recipient's device. Nobody in between — not the app company, not your internet provider, not a hacker — can read the message.
 
@@ -62,9 +56,7 @@ For your counselor, install Signal or another E2EE app (with parental permission
 
 ### Option 3: Hashing and Checksums
 
-{{< drg/requirement number="6c3" >}}
-Use a hashing tool (for example, using SHA or MD5) to create a checksum for a file, document, or piece of text. Have a fellow Scout or your counselor make a change to it, then recreate the checksum and compare the new checksum to the original as a demonstration of file integrity checking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c3" />}}
 
 A **hash** is a fixed-size digital fingerprint of data. Feed any file — no matter how large — through a hashing algorithm, and it produces a unique string of characters. Change even a single character in the file, and the hash changes completely. This makes hashing perfect for verifying that data has not been tampered with.
 
@@ -88,9 +80,7 @@ Hashing is a one-way function — you can create a hash from data, but you canno
 
 ### Option 4: PGP Email Encryption
 
-{{< drg/requirement number="6c4" >}}
-Create your own PGP (pretty good privacy) email key. Share your public key with others (and your counselor). Also, get their public keys and add them to your computer's key ring. Send a message that has been digitally encrypted.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c4" />}}
 
 **PGP (Pretty Good Privacy)** uses public-key cryptography to encrypt emails. You create a key pair — a public key that anyone can use to encrypt messages *to* you, and a private key that only you have to decrypt those messages.
 

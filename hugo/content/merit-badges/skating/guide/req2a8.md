@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a9/"
 next_title: "Backward Glide"
 ---
 
-{{< drg/requirement number="2a8" >}}
-Starting from a T position, stroke forward around the test area, avoiding the use of toe picks if wearing figure skates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a8" />}}
 
 The T position is the standard ready stance for ice skaters — heels together, toes pointing outward so the feet form a T shape. Starting from this position teaches you to initiate forward movement correctly using the inside edge, not the toe pick.
 

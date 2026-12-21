@@ -9,17 +9,13 @@ next: "/merit-badges/archery/guide/req3/"
 next_title: "Accessories & Terminology"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement covers everything about arrows — their parts, types, shaft materials, and how to build, repair, and care for them.
 
 ## Requirement 2a — Parts of an Arrow
 
-{{< drg/requirement number="2a" >}}
-Name and point to the parts of an arrow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Every arrow, regardless of its type or material, has the same basic components. Learning to name and identify each part is your first step toward understanding how arrows work.
 
@@ -45,9 +41,7 @@ When your counselor asks you to "point to" the parts, practice with a real arrow
 
 ## Requirement 2b — Types of Arrows
 
-{{< drg/requirement number="2b" >}}
-Describe three or more different types of arrows.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Arrows are designed for specific purposes. The type of arrow you use depends on what you are shooting at and what kind of bow you are using. Here are some of the most common types:
 
@@ -77,9 +71,7 @@ Flu-flu arrows were originally developed for shooting birds in flight and for tr
 
 ## Requirement 2c — Arrow Shaft Materials
 
-{{< drg/requirement number="2c" >}}
-Name the four principal materials for making arrow shafts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 The shaft is the backbone of the arrow, and the material it is made from affects weight, stiffness, durability, and cost. The four principal materials are:
 
@@ -105,9 +97,7 @@ Always flex-test carbon arrows before shooting. Bend the shaft gently and listen
 
 ## Requirement 2d — Make or Repair Arrows
 
-{{< drg/requirement number="2d" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 For this requirement, you choose one option:
 
@@ -138,9 +128,7 @@ If you are working at a camp archery range, ask your instructor if they have a f
 
 ## Requirement 2e — Arrow Care and Storage
 
-{{< drg/requirement number="2e" >}}
-Explain how to properly care for and store arrows.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 Arrows are precision instruments. Treating them well means they will fly straight, last longer, and keep you safe.
 

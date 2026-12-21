@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a-14/"
 next_title: "Hockey Stop"
 ---
 
-{{< drg/requirement number="2a13" >}}
-Explain to your counselor the safety considerations for participating in an ice-skating race.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a13" />}}
 
 Ice racing — whether informal at the rink or competitive speed skating — creates unique hazards compared to recreational public skating. High speeds, close proximity to other skaters, and sharp corners demand extra preparation and awareness.
 

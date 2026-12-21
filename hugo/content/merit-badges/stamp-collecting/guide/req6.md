@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req7/"
 next_title: "Pick Two Stamp Projects"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement moves from collecting individual items to building a collection that looks organized and stays safe over time. One part is about how you mount and present material. The other is about how you protect it from the enemies every collector worries about: moisture, sunlight, rough handling, and poor storage.
 
@@ -22,9 +20,7 @@ This requirement moves from collecting individual items to building a collection
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Show a stamp album and how to mount stamps with or without hinges. Show at least ONE page that displays several stamps.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 An album does two jobs at once: it organizes your collection and protects it. A good album page lets your counselor see that the stamps belong together and that you know how to handle them properly.
 
@@ -47,9 +43,7 @@ Before mounting anything, lay the stamps on the page without attaching them. Tha
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Discuss at least THREE ways you can help to preserve stamps, covers, and albums in first-class condition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Collectors preserve stamps by controlling the environment and reducing handling damage. Here are more than three good methods to explain to your counselor.
 

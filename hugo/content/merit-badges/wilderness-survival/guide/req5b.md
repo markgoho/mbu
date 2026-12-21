@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req5c/"
 next_title: "Animal Safety"
 ---
 
-{{< drg/requirement number="5b" >}}
-Show that you know the proper clothing to wear while in the outdoors during extremely hot and cold weather and during wet conditions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Your clothing is your first line of defense against the environment. A Scout in the right gear can hike comfortably all day; the same Scout in wrong clothes will be miserable in minutes. Clothing systems work by trapping air layers next to your skin—the more you understand about how to layer, the more you control your survival.
 

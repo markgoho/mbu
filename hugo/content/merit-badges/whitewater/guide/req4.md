@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4a/"
 next_title: "Tandem Canoe Control"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 You must choose exactly one option from this requirement. This is the last big calm-water checkpoint before the badge shifts fully into reading rapids, rescue, and real river travel. Each option builds the stroke habits you will need once current starts pushing on the hull.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b2/"
 next_title: "Horticulture Terms & Hardiness"
 ---
 
-{{< drg/requirement number="8b1" >}}
-Visit one of the following places and tell what you learned about horticulture there: public garden, arboretum, retail nursery, wholesale nursery, production greenhouse, or conservatory greenhouse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b1" />}}
 
 Any one of the six venues qualifies. Choose whichever is most accessible to you—a local nursery counts just as well as a botanical garden. The goal is to observe plants being grown or displayed professionally and connect what you see to what horticulturists actually do.
 

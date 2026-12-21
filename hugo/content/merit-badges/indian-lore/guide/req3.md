@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req4/"
 next_title: "Influence and Exchange"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement pulls together three ways Native identity stays visible in everyday life: words, place names, and people. You will learn a few real terms from a Native language, uncover Native meanings hidden in modern maps, and study leaders whose choices changed history or continue shaping it today.
 
@@ -21,9 +19,7 @@ This requirement pulls together three ways Native identity stays visible in ever
 
 ## Requirement 3a: Language Terms
 
-{{< drg/requirement number="3a" >}}
-Learn 10 common terms in an American Indian language and their meanings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A language is more than a code for replacing English words. It carries sound patterns, relationships, humor, values, and ways of describing the world. That is why this part of the badge works best when you learn terms from one specific language instead of collecting random words from many nations.
 
@@ -44,9 +40,7 @@ During both World Wars, Native speakers used their languages in military communi
 
 ## Requirement 3b: Place Names
 
-{{< drg/requirement number="3b" >}}
-Identify the meaning of 10 place names of American Indian origin in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Maps are full of Native words, even when people no longer notice them. State names, rivers, counties, and towns often come from Native languages. Some describe a physical feature such as a great river, red earth, or crooked water. Others come from nation names, village names, or words filtered through French, Spanish, or English spellings.
 
@@ -63,9 +57,7 @@ If you find several different meanings for a place name, tell your counselor tha
 
 ## Requirement 3c: Leaders
 
-{{< drg/requirement number="3c" >}}
-Name five well-known American Indian leaders, either from the past or people of today. Give their tribes or nations. Describe what they did or do now that makes them notable.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Leadership does not look only one way. Some Native leaders are remembered for diplomacy, resistance, or military leadership. Others are known for protecting language, defending treaty rights, leading tribal governments, creating art, or speaking for their communities in public life.
 

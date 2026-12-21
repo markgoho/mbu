@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req4/"
 next_title: "Pick Your Production Path"
 ---
 
-{{< drg/requirement number="3" >}}
-Design a printed piece (flyer, T-shirt, program, form, etc.). Explain your decisions for the typeface or typefaces you use and the way you arrange the elements in your design. Explain which printing process is best suited for printing your design. If desktop publishing is available, identify what hardware and software would be appropriate for outputting your design.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A good printed piece does more than look cool. It has a job to do. A flyer must be readable at a glance. A form must guide the eye in the right order. A T-shirt design has to be bold enough to print well on fabric. This requirement asks you to think like a designer and a production planner at the same time.
 

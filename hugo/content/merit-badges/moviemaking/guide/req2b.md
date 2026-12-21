@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2c/"
 next_title: "Master Camera Moves"
 ---
 
-{{< drg/requirement number="2b" >}}
-Prepare a storyboard for your motion picture. Note: This can be done with rough sketches and stick figures.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A storyboard is your movie broken into pictures before you film it. It lets you test the order of shots, camera angles, and important actions while changes are still easy. Your drawings do not have to look impressive. They only need to communicate what the camera sees.
 

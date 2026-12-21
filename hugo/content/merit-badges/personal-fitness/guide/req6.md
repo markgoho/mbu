@@ -21,9 +21,7 @@ Your program must include all six of the following components. Let's break each 
 
 #### Requirement 6a: Warm-Up Routine
 
-{{< drg/requirement number="6a" >}}
-Warm-up: low-intensity movement or gentle muscle stretching before each more rigorous workout
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Every workout should begin with a warm-up. A good warm-up gradually increases your heart rate, loosens your joints, and prepares your muscles for the work ahead. It also reduces your risk of injury.
 
@@ -39,9 +37,7 @@ Never skip the warm-up. Starting intense exercise with cold muscles is one of th
 
 #### Requirement 6b: Aerobic Workouts
 
-{{< drg/requirement number="6b" >}}
-Cardiorespiratory (aerobic) element: an activity that raises your heart and respiratory rate for 15 to 30 minutes at least three times per week
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This is the heart of your program (literally). Choose activities you enjoy — you are much more likely to stick with something you find fun.
 
@@ -62,9 +58,7 @@ You can tell if you are working at the right aerobic intensity with the "talk te
 
 #### Requirement 6c: Strength Training
 
-{{< drg/requirement number="6c" >}}
-Muscular strength and endurance element: repetitive exercises that target different muscles - upper body, core, and/or legs - based on your improvement goals and potential
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Strength training does not require a gym membership or expensive equipment. Many effective exercises use just your body weight.
 
@@ -93,9 +87,7 @@ Design your strength routine around your target area from Requirement 5b. If you
 
 #### Requirement 6d: Flexibility Training
 
-{{< drg/requirement number="6d" >}}
-Flexibility element: movements that arch/lower/stretch/relax your back, rotate your trunk, or stretch your hamstrings
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Flexibility work should happen **after** your muscles are warm — either during your cool-down or as a separate session. Hold each stretch for 15–30 seconds without bouncing.
 
@@ -109,9 +101,7 @@ Key stretches to include:
 
 #### Requirement 6e: Cool-Down Routine
 
-{{< drg/requirement number="6e" >}}
-Cool-down: low-intensity movement or gentle stretching to prevent muscle cramps and enhance the benefits of exercise
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Your cool-down brings your heart rate back to normal gradually and helps prevent muscle cramps and soreness. It should last **5–10 minutes** and include:
 

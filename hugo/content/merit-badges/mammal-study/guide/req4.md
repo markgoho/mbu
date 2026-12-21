@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req4a/"
 next_title: "Museum Study Skins"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement is a choose-your-own investigation. You will pick exactly one option, and the choices range from hands-on museum specimen work to field photography to book analysis. Each one teaches a different way scientists and naturalists learn about mammals.
 

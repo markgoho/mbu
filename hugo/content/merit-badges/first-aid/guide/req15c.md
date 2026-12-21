@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req15d/"
 next_title: "EMS as a Lifestyle"
 ---
 
-{{< drg/requirement number="15c" >}}
-Identify three career opportunities that would use skills and knowledge in emergency medical services. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="15c" />}}
 
 This option asks you to treat the research itself as seriously as any other research project — which means going beyond the first search result. Real career research tells you what a job actually costs to enter (time and money), what the entry-level experience is really like, and where the career can go over 10–20 years.
 

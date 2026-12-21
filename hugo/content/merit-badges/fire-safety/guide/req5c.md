@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req5d/"
 next_title: "Home Fire Hazard Inspection"
 ---
 
- {{< drg/requirement number="5c" >}}
-Demonstrate how to safely light and extinguish a candle. Discuss with your counselor, then with your family, how to safely use candles.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5c" />}}
 
 Candles are everywhere—in homes, churches, temples, restaurants, and campsites. Knowing how to use them safely, and being able to teach others, is a practical skill.
 

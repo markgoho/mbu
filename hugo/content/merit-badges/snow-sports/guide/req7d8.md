@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d9/"
 next_title: "2-Mile Snowshoe Hike"
 ---
 
-{{< drg/requirement number="7d8" >}}
-Demonstrate the most efficient ways to break trail, climb uphill, travel downhill and traverse a slope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d8" />}}
 
 These four techniques represent the core movement skills of snowshoeing. Each addresses a different terrain challenge you will encounter on almost any real-world snowshoe outing.
 

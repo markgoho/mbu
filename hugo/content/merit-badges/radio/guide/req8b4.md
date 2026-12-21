@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8b4" >}}
-Explain to your counselor at least eight terms used in commercial broadcasting, such as segue, cut, fade, continuity, remote, Emergency Alert System, network, cue, dead air, PSA, and playlist.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b4" />}}
 
 You need to explain at least eight of these terms. Here are all eleven mentioned in the requirement, plus a few extras:
 

@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6e/"
 next_title: "Using Drywall Anchors"
 ---
 
-{{< drg/requirement number="6d" >}}
-Repair a hole in drywall.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Drywall holes are common because walls take bumps from doorknobs, furniture, and everyday accidents. What makes this repair satisfying is that it turns obvious damage into a smooth surface again — but only if you build the patch in stages instead of trying to hide the hole all at once.
 

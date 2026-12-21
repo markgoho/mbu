@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req6b/"
 next_title: "Shadow a Public-Service Veterinarian"
 ---
 
-{{< drg/requirement number="6a" >}}
-Visit a veterinary clinic, hospital, or veterinary referral teaching hospital that does work in one of the practices listed in requirement 1. Spend as much time as you can observing the veterinarians and their staff. Prepare a presentation on what you observed and learned at the facility and share with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A veterinary facility can look calm from the waiting room and still be full of fast decision-making behind the scenes. One patient may need vaccines, another may need surgery, and another may arrive as an emergency. This requirement is your chance to notice how the team works together when real animals and real owners are involved.
 

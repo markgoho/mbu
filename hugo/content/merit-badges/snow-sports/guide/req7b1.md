@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b2/"
 next_title: "Trail Rules"
 ---
 
-{{< drg/requirement number="7b1" >}}
-Show your ability to select, use, and maintain equipment for cross-country skiing in safety and comfort.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b1" />}}
 
 Cross-country skiing gear is built around one defining feature: a **free heel**. Unlike Alpine ski boots that are locked at both toe and heel, Nordic boots attach only at the toe, allowing your heel to lift with each stride. This is what makes propulsion possible.
 

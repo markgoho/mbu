@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req4/"
 next_title: "Investing, Buying & Selling"
 ---
 
-{{< drg/requirement number="3d" >}}
-Explain to your counselor how you keep track of your collection. Describe your cataloging method.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Without a catalog, your collection is just a pile of stuff you like. With one, it becomes an organized, searchable, insurable record of everything you own. A good catalog answers three questions instantly: *What do I have? Where is it? What is it worth?*
 

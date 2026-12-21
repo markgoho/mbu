@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req2a/"
 next_title: "Interview an Inventor"
 ---
 
-{{< drg/requirement number="2" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 For this requirement, you will choose exactly one path. Both options teach you how inventors think, work, and solve problems. The difference is whether you learn from a living inventor in a conversation or from inventors through reading and research.
 

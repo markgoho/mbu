@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Discuss with your counselor the diverse skills, education, training, and experience it takes to be an inventor. Discuss how you can prepare yourself to be creative and inventive to solve problems at home, in school, and in your community. Discuss three career fields that might utilize the skills of an inventor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 Inventors are not all the same kind of person. Some are engineers. Some are designers. Some are mechanics, coders, medical researchers, teachers, or entrepreneurs. What connects them is not one job title. It is a set of habits: curiosity, observation, persistence, problem-solving, and the willingness to improve an idea instead of quitting when the first version fails.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req8c/"
 next_title: "One Country or Region"
 ---
 
-{{< drg/requirement number="8b" >}}
-A collection of a stamp from each of 50 different countries, mounted on maps to show the location of each
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 This option mixes collecting with geography. The stamps are important, but so is showing where each country belongs in the world.
 

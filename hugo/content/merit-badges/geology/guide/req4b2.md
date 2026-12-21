@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b3/"
 next_title: "Tools for Finding Oil and Gas"
 ---
 
-{{< drg/requirement number="4b2" >}}
-Discuss source rock, trap, and reservoir rock—the three components necessary for the occurrence of oil and gas underground.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b2" />}}
 
 Oil and gas do not just sit in giant underground caves waiting to be found. They are part of a geologic system. If one key piece is missing, the resource may never accumulate in a useful amount.
 

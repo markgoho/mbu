@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req5a/"
 next_title: "Product or Service"
 ---
 
-{{< drg/requirement number="4" >}}
-Think of as many ideas for a business as you can, and write them down. From your list, select three ideas you believe represent the best opportunities. Choose one of these and explain to your counselor why you selected it and why you feel it can be successful.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 The entrepreneur you interviewed in [Req 3](/merit-badges/entrepreneurship/guide/req3/) started with a single idea. But that idea probably was not the first one they ever had — it was the one that survived scrutiny. This requirement puts you through the same process: generate many ideas, narrow them down, and defend your best pick.
 

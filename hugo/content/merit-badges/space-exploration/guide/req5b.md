@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req5c/"
 next_title: "Design a Sample Return"
 ---
 
-{{< drg/requirement number="5b" >}}
-Using articles from the internet, photographs and text, create a blog, website, or slide show about a current planetary mission or use magazine photographs, news clippings, and articles from the internet to make a scrapbook about a current planetary mission.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This option is about storytelling with evidence. Your final product should help someone else understand a mission that is happening now or very recently, not just dump facts onto a page. Good mission storytelling answers three questions: what is the mission trying to do, how is it doing it, and why should anyone care?
 

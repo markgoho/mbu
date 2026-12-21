@@ -9,9 +9,7 @@ next: "/merit-badges/bugling/guide/req3/"
 next_title: "Sound Ten Calls"
 ---
 
-{{< drg/requirement number="2b" >}}
-Compose a bugle call for your troop or patrol to signal a common group activity, such as assembling for mealtime or striking a campsite. Play the call that you have composed before your unit or patrol.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This is your chance to be a composer. You will create an original bugle call and perform it for your troop or patrol. Here is how to approach it.
 

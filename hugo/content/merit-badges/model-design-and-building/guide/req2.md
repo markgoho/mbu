@@ -10,17 +10,13 @@ next: "/merit-badges/model-design-and-building/guide/req3/"
 next_title: "Planning Your Original Project"
 ---
 
-{{< drg/requirement number="2" >}}
-Types of Models and Materials. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement introduces the big picture. You will compare why different kinds of models exist, how traditional and digital tools help at different stages, and which materials make sense for different jobs. Once you understand those relationships, it becomes much easier to choose a project that matches your interests and skill level.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain the uses for each of the following types of models: architectural, structural, process, mechanical, and industrial.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 The easiest way to remember model types is to ask what question the model answers.
 
@@ -40,9 +36,7 @@ When you talk with your counselor, do not just define each model type. Give an e
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Explain to your counselor how either traditional and/or computer design tools can be used to create plans, simulate function, visualize models, and assist in constructing or fabricating parts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Traditional tools and digital tools often do the same jobs in different ways.
 
@@ -62,9 +56,7 @@ To **assist in construction**, traditional tools help you mark, cut, clamp, sand
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Describe to your counselor traditional and modern materials and fabrication methods that can be used for making these models. Include physical and digital materials and methods.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Different materials are good at different jobs. Cardboard is cheap, easy to cut, and perfect for quick mock-ups. Foam board is light and clean for architectural walls and presentation pieces. Basswood and balsa wood are common when you want strength with a finished look. Styrene sheet and rod are popular for detail work because they cut cleanly and can be shaped accurately.
 

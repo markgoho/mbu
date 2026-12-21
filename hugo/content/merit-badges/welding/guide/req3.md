@@ -10,9 +10,7 @@ next: "/merit-badges/welding/guide/req4/"
 next_title: "Mechanical and Thermal Cutting"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the terms welding, electrode, slag, and oxidation. Describe the welding process, how heat is generated, what kind of filler metal is added (if any), and what protects the molten metal from the atmosphere.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is the "why it works" part of the badge. Once you understand the basic terms, welding stops looking like random sparks and starts making sense as a controlled process: heat creates a molten puddle, filler may be added, and the weld must be protected from the surrounding air while it solidifies.
 

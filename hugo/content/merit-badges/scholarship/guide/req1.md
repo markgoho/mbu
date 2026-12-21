@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req1a/"
 next_title: "Keeping a B Average"
 ---
 
-{{< drg/requirement number="1" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement gives you two valid ways to show academic progress. You must complete exactly **one** option, and each one highlights a different kind of success.
 

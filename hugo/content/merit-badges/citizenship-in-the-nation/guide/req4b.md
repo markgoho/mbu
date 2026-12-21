@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-nation/guide/req4c/"
 next_title: "E Pluribus Unum"
 ---
 
-{{< drg/requirement number="4b" >}}
-Bill of Rights (the first 10 Amendments to the Constitution) and the 14th Amendment
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 When the Constitution was first written, it focused on the structure of the government — how Congress works, what the President does, how courts operate. But many people were worried. Where were the protections for individual citizens? What would stop the new government from trampling on the very freedoms the Revolution was fought to win?
 

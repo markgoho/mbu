@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req5e/"
 next_title: "Collector Associations"
 ---
 
-{{< drg/requirement number="5d" >}}
-Explain how your collection is graded for value, physical defects, size, and age. Show the various classifications or ratings used in your collection.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Grading is the universal language of condition in the collecting world. When a seller says a coin is "VF-30" or a card is "PSA 9," experienced collectors know exactly what to expect without seeing the item. Understanding your hobby's grading system is one of the most important skills you can develop.
 

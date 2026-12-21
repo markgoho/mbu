@@ -9,9 +9,7 @@ next: "/merit-badges/entrepreneurship/guide/req6/"
 next_title: "Running the Business"
 ---
 
-{{< drg/requirement number="5e" >}}
-Promotion and Marketing
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 You could have the best product in the world, but if nobody knows about it, you will not sell a single unit. Marketing is how you get your business in front of the right people. Promotion is how you convince them to buy.
 

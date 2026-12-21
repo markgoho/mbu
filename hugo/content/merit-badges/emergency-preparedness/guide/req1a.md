@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req1b/"
 next_title: "10 Emergency Scenarios"
 ---
 
-{{< drg/requirement number="1a" >}}
-Discuss with your counselor the aspects of emergency preparedness and include in your discussion the kinds of questions that are important to ask yourself as you consider each of these: prevention, protection, mitigation, response, and recovery.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you can prepare for an emergency, you need a framework — a way of thinking about emergencies that covers every angle. The five aspects of emergency preparedness give you that framework. Think of them as five lenses you can use to examine any emergency situation, from a kitchen fire to a hurricane.
 

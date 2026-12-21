@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req3a/"
 next_title: "Write the Story"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss the differences between a hard news story and a feature story. Explain what the five W's and H are. Then do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement has two parts before you make your choice:
 

@@ -9,15 +9,11 @@ next: "/merit-badges/archery/guide/req4/"
 next_title: "Formats & Scoring"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 ## Requirement 3a — Archery Accessories
 
-{{< drg/requirement number="3a" >}}
-Explain the proper use, care, and storage of, as well as the reasons for using tabs, arm guards, shooting gloves, and quivers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Archery accessories are not optional extras — they protect your body and keep your equipment organized. Here is what each one does and why you need it.
 

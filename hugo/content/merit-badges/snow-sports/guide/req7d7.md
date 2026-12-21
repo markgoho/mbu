@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d8/"
 next_title: "Trail Techniques"
 ---
 
-{{< drg/requirement number="7d7" >}}
-Discuss the benefits of snowshoeing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d7" />}}
 
 Snowshoeing is one of the most accessible outdoor winter activities available. Its benefits are physical, mental, and social — and it removes the barrier of high cost or technical skill that can make other winter sports difficult to start.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/small-boat-sailing/guide/req9/"
 next_title: "Sailing Terms and Sailboat Types"
 ---
 
-{{< drg/requirement number="8" >}}
-Describe how you would care for and maintain a sailboat and its gear throughout the year.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A sailboat lasts because people take care of it between trips, not because it is tough enough to survive neglect. This requirement is about thinking like a skipper or fleet manager: what needs to be rinsed, dried, inspected, repaired, covered, or stored so the boat is ready and safe next time.
 

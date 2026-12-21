@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req5b/"
 next_title: "Second Language Project"
 ---
 
-{{< drg/requirement number="5a" >}}
-In the first language and environment, write or modify a program, debug and demonstrate, and explain as above.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Your first project is where you build the pattern you will repeat for the rest of this badge: plan a small program, make it work, debug it, and explain it clearly. This is a great place to choose a language that feels readable and an environment that gives you quick feedback.
 

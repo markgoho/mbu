@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req3b/"
 next_title: "Compare Book and Movie"
 ---
 
-{{< drg/requirement number="3a" >}}
-Write a review of the book. Include what you liked and/or didn't like about the book. Include whether you would recommend this book, and if so, who might enjoy reading it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A good book review sounds like a real reader talking to another real reader. It is not a plot summary, and it is not a school report that tries to sound fancy. Your job is to explain your reaction clearly enough that another person could decide whether the book might fit them.
 

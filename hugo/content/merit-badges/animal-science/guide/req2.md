@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req3/"
 next_title: "Digestive Systems"
 ---
 
-{{< drg/requirement number="2" >}}
-List two diseases that afflict the animals in each of the classifications in requirement 1. Describe the symptoms of each disease and explain how each is contracted and how it could be prevented.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Keeping livestock healthy is one of the most important responsibilities in animal science. Diseases can spread quickly through a herd or flock, causing suffering, lost production, and economic hardship. This requirement asks you to identify two diseases for each of the seven livestock categories and understand how they work — symptoms, transmission, and prevention.
 

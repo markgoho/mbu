@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req2/"
 next_title: "Dog Body Parts"
 ---
 
-{{< drg/requirement number="1c" >}}
-Tell some specific characteristics of seven breeds of dogs (one from each major group), OR give a short history of one breed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This requirement asks you to move from broad groups to real breeds. That means noticing what makes one breed stand out from another: size, coat, energy, temperament, work history, and special instincts. Your goal is not to memorize a giant list. Your goal is to be able to talk clearly about what makes a breed unique and why that matters in daily care.
 

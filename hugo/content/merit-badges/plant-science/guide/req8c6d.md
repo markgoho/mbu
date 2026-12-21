@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6e/"
 next_title: "Conservation Organization"
 ---
 
-{{< drg/requirement number="8c6d" >}}
-Herbarium Visit
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6d" />}}
 
 An herbarium is a library of preserved plants. Instead of books, it stores labeled specimens that researchers can study for decades or even centuries. This option is a strong choice if you want to see how plant records support science.
 
@@ -30,17 +28,13 @@ If you visit in person, contact the herbarium ahead of time. These are research 
 
 ## Requirement 8c6d2
 
-{{< drg/requirement number="8c6d2" >}}
-Tell how the specimens are arranged and how they are used by researchers. If possible, observe voucher specimens of a plant that is rare in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6d2" />}}
 
 Specimens are usually arranged by plant family, genus, and species so related plants stay together. Researchers use them to verify identifications, map where species have been found, study change over time, and compare older records to current populations.
 
 ## Requirement 8c6d3
 
-{{< drg/requirement number="8c6d3" >}}
-Tell how a voucher specimen is mounted and prepared for permanent storage. Tell how specimens should be handled so that they will not be damaged.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6d3" />}}
 
 Voucher specimens are dried, mounted on archival paper, labeled carefully, and stored in cabinets that protect them from moisture, light, and pests. Handle them gently, keep them supported, and avoid touching brittle plant parts more than necessary.
 
@@ -52,9 +46,7 @@ Voucher specimens are dried, mounted on archival paper, labeled carefully, and s
 
 ## Requirement 8c6d4
 
-{{< drg/requirement number="8c6d4" >}}
-Tell about the tools and references used by botanists in an herbarium.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6d4" />}}
 
 Common tools include hand lenses, microscopes, forceps, mounting supplies, taxonomic keys, floras, maps, and digital databases. Modern herbaria also use scanners and imaging systems so specimens can be studied online.
 

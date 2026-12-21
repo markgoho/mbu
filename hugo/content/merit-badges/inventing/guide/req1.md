@@ -9,9 +9,7 @@ next: "/merit-badges/inventing/guide/req2/"
 next_title: "Choose Your Research Path"
 ---
 
-{{< drg/requirement number="1" >}}
-In your own words, define inventing. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to do two connected jobs. First, decide what *inventing* means to you. Then look outward at how inventions have shaped the United States and everyday life. You will talk about the role inventors play in the economy and choose examples of inventions that clearly helped people.
 
@@ -20,9 +18,7 @@ This requirement asks you to do two connected jobs. First, decide what *inventin
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the role of inventors and their inventions in the economic development of the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The United States grew through invention. Farms produced more food because of improved tools and machines. Factories made goods faster because inventors developed better equipment and production methods. Railroads, telephones, electric power, refrigeration, and computers all changed how people lived and worked.
 
@@ -68,9 +64,7 @@ If you get stuck during your counselor discussion, use a simple sentence frame: 
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-List three inventions and state how they have helped humankind.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This part sounds simple, but it is really about choosing examples with clear human impact. Your counselor is not looking for a random list. Pick inventions you can explain.
 

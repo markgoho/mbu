@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Describe four methods that marine scientists use to investigate the ocean, underlying geology, and organisms living in the water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 The ocean is too big, too deep, and too dark to study with one tool. Marine scientists use many methods, each answering a different kind of question.
 

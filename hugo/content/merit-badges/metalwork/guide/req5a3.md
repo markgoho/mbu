@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5b/"
 next_title: "Silversmith"
 ---
 
-{{< drg/requirement number="5a3" >}}
-Make two objects out of 24- or 26-gauge sheet metal. Use patterns either provided by your counselor or made by you and approved by your counselor. Construct these objects using a metal that is appropriate to the object's ultimate purpose, and using cutting, bending, edging, and either soldering or brazing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a3" />}}
 
 This is where tinsmithing becomes real fabrication. You are taking your approved plan and turning it into finished objects with accurate cuts, square bends, and secure joints. The exact objects may differ, but the core lesson is the same: every step affects the next one.
 

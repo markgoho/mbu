@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req6a/"
 next_title: "Trail Menu Planning"
 ---
 
-{{< drg/requirement number="5h" >}}
-Discuss how you followed the Leave No Trace Seven Principles and the Outdoor Code when preparing your meals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5h" />}}
 
 Cooking outdoors comes with a responsibility: leave the land better than you found it. The Leave No Trace Seven Principles and the Outdoor Code are not just guidelines — they are commitments every Scout makes to the environment and to future visitors.
 

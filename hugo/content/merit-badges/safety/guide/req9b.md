@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9b" >}}
-Explore how you could use knowledge and skills related to safety to pursue a hobby, lifestyle, or service as a volunteer. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 Safety skills are not only for professionals. They also matter to people who volunteer, lead outdoor groups, coach youth, patrol trails, assist at events, or make preparedness part of daily life. This option asks you to picture what safety looks like when it becomes part of who you are, not just what job you do.
 

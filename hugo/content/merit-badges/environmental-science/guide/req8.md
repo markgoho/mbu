@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req9/"
 next_title: "Invasive Species"
 ---
 
-{{< drg/requirement number="8" >}}
-Pollination. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 **Choose one of the three options below.** Each explores pollination from a different angle — investigation, field observation, or agriculture.
 
@@ -39,9 +37,7 @@ About 75% of all flowering plants and roughly 35% of the world's food crops depe
 
 ## Option A: Investigating Pollination
 
-{{< drg/requirement number="8a" >}}
-Investigate pollination and its importance to our environment and ecosystems. Make a list of five pollinators and the plants that attract them in your region. Explain the importance of pollinators and what Scouts can do to support pollinators in their area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 ### Finding Pollinators in Your Region
 
@@ -79,9 +75,7 @@ When listing your five pollinators and their plants, be specific. Instead of jus
 
 ## Option B: Field Observation of Pollination
 
-{{< drg/requirement number="8b" >}}
-Visit an area with flowering plants during pollination season for an hour to observe pollination. Record which pollinators are attracted to which plant. Explain the importance of pollinators and what Scouts can do to support pollinators in their area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 ### Planning Your Observation
 
@@ -124,9 +118,7 @@ For each observation, note:
 
 ## Option C: Pollination and Agriculture
 
-{{< drg/requirement number="8c" >}}
-Learn about the importance of pollination to agriculture, including the economic costs and benefits. Identify four crop-pollinator pairs. Explain the relationship of pollinators to agriculture.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 ### Why Agriculture Depends on Pollinators
 

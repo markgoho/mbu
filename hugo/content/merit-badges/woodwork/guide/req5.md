@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req6/"
 next_title: "Advanced Projects"
 ---
 
-{{< drg/requirement number="5" >}}
-Create your own woodworking project. Begin by making working drawings, list the materials you will need to complete your project, and then build your project. Keep track of the time you spend and the cost of the materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This is the most creative requirement in the Woodwork merit badge. Instead of following someone else's plan, you are the designer. You will imagine something useful, draw it out, estimate the cost, build it, and track every hour and dollar along the way.
 

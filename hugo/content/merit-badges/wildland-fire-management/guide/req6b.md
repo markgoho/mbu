@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req7a/"
 next_title: "Suppression Tactics"
 ---
 
-{{< drg/requirement number="6b" >}}
-Discuss the following with your counselor, including why each is an important consideration for maintaining personal safety and situational awareness during wildland fire suppression activities:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Wildland firefighters call these three items "the 10, the 18, and LCES," and they are printed together on the back cover of the orange **Incident Response Pocket Guide** that every firefighter carries. That is not decoration. Almost every line of them was written after somebody died.
 

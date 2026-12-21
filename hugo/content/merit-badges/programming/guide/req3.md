@@ -10,17 +10,13 @@ next: "/merit-badges/programming/guide/req4/"
 next_title: "Intellectual Property and Software Use"
 ---
 
-{{< drg/requirement number="3" >}}
-General Knowledge. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement helps you see programming from two angles. First, you will compare languages and the jobs they are good at. Then you will look around your own day and notice how many ordinary devices depend on code.
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Create a list of five popular programming languages in use today and describe which industry or industries they are primarily used in and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A programming language is a tool, not a trophy. No language is best at everything. Different industries choose languages based on speed, reliability, available libraries, hardware limits, team experience, and the kinds of problems they solve most often.
 
@@ -47,9 +43,7 @@ For each language on your list, be ready to answer two questions: "What is it of
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Describe three different programmed devices you rely on every day.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 This part is about noticing the invisible software around you. Many devices do not look like computers, but they still run programs that take input, make decisions, and produce output.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req3/"
 next_title: "Explore Railroading Careers"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Requirement 2 has two parts, both required. Part 2a takes you into the history and structure of Amtrak and asks you to plan a real trip using a timetable. Part 2b surveys all the forms of rail transit that move people in American cities. Together they give you a complete picture of passenger rail in the United States.
 
@@ -20,9 +18,7 @@ Requirement 2 has two parts, both required. Part 2a takes you into the history a
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain the purpose and formation of Amtrak. Explain, by the use of a timetable, a plan for making a trip by rail between two cities at least 500 miles apart. List the times of departure and arrival at your destination, the train number and name, and the type of service you want.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ### Why Amtrak Was Created
 
@@ -89,9 +85,7 @@ You do not need to actually purchase a ticket — you are planning a hypothetica
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-List and explain the various forms of public/mass transit using rail.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Rail transit is not one thing — it is a family of systems, each designed for a different scale of city and density of ridership. Know the distinctions between the main types.
 

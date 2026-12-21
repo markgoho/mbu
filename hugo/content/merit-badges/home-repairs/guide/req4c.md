@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req4d/"
 next_title: "Replacing an Outlet"
 ---
 
-{{< drg/requirement number="4c" >}}
-Install a single-pole light switch.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 A single-pole switch is one of the simplest wall devices in a house, but the repair still demands exact shutdown and careful reconnection. The reward is learning how a very common home control works from the inside.
 

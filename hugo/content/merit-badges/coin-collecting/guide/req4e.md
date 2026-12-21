@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req4f/"
 next_title: "The Dollar Coin"
 ---
 
-{{< drg/requirement number="4e" >}}
-Collect a half dollar coin from 1965-present.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 The Kennedy half dollar is a coin most people have heard of but few have in their pockets. Although the Mint still produces it, the half dollar rarely circulates — most are saved by collectors or sit in bank vaults. Finding one is part of the adventure.
 

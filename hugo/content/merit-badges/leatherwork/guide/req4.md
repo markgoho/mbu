@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req5/"
 next_title: "Pick Your Leather Path"
 ---
 
-{{< drg/requirement number="4" >}}
-Braid or plait an article out of leather, vinyl lace, or paracord.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Braiding feels different from cutting and stitching because the material stays in motion. Instead of shaping flat pieces, you are building a pattern strand by strand. The challenge is keeping tension even so the braid looks organized instead of lumpy.
 

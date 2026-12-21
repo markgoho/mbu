@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req5b/"
 next_title: "Fitting a Life Jacket"
 ---
 
-{{< drg/requirement number="5a" >}}
-Review with your counselor the characteristics of life jackets most appropriate for canoeing and tell why a life jacket must always be worn while paddling.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A life jacket — officially called a **personal flotation device (PFD)** — is the single most important piece of safety equipment in canoeing. It is not optional. It is not something you put on "when things get rough." You wear it from the moment you step into the canoe until you are back on solid ground.
 

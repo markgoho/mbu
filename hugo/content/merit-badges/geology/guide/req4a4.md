@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a5/"
 next_title: "Clues in a Dry Streambed"
 ---
 
-{{< drg/requirement number="4a4" >}}
-Conduct an experiment approved by your counselor that shows how some sedimentary material carried by water may be too small for you to see without a magnifier.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a4" />}}
 
 A stream can look clear enough to wade, yet still be carrying a huge load of very fine sediment. Some grains are too small to pick out with your eyes alone, especially once they spread through moving water. This requirement helps you realize that what you cannot easily see can still matter a lot in geology.
 

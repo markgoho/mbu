@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req5b/"
 next_title: "Pure & Cross Breeding"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain how agricultural producers make desired improvements to their stock through breeding practices and programs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Breeding is the engine that drives livestock improvement. Every generation is an opportunity to make a herd or flock a little better — more productive, healthier, or better adapted to its environment. But improvements do not happen by accident. They require a plan.
 

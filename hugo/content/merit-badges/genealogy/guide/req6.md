@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req7/"
 next_title: "Family Group Records"
 ---
 
-{{< drg/requirement number="6" >}}
-Begin your family tree by listing yourself and include at least two additional generations. You may complete this requirement by using the chart provided in the Genealogy merit badge pamphlet or the genealogy software program of your choice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A blank pedigree chart can look intimidating at first, but this is where your research starts to come together. Instead of keeping names and dates in separate notes, you will place people into a structure that shows how each generation connects to the next.
 

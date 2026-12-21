@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4e/"
 next_title: "Meal Timing"
 ---
 
-{{< drg/requirement number="4d" >}}
-Using at least five of the 10 cooking methods from requirement 3, prepare and serve yourself and at least one adult (parent, family member, guardian, or other responsible adult) one breakfast, one lunch, one dinner, and one dessert from the meals you planned.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This is it — time to cook. You have planned your menus, found your recipes, bought your ingredients, and discussed your plan with your counselor. Now you put it all into action.
 

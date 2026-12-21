@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="12" >}}
-Find out about three career opportunities in the automotive industry. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12" />}}
 
 The automotive industry is one of the largest employers in the United States, supporting millions of jobs — and it is not just about turning wrenches. From designing the next generation of electric vehicles to developing self-driving software, from running a repair shop to crash-testing new safety features, the automotive world offers career paths for almost every interest and skill set.
 

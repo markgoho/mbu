@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req2/"
 next_title: "Mapping Mines and Resources"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement has three connected parts. You will build a mineral-to-product list, explain how mining supports things that are grown, and then trace the minerals you chose to the countries where they are found. Think of it as a chain: **mineral → product → place**.
 
@@ -22,9 +20,7 @@ This requirement has three connected parts. You will build a mineral-to-product 
 
 ## Requirement 1a: Minerals and the products they make possible
 
-{{< drg/requirement number="1a" >}}
-Select 10 different minerals. For each one, name a product for which the mineral is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The trick here is not to memorize a random list. It is to choose minerals from several different categories so you can show your counselor how broad mining really is. If all 10 minerals come from electronics, you will miss the bigger story. Try mixing building materials, metals, agriculture minerals, and minerals used in technology.
 
@@ -48,9 +44,7 @@ If you get stuck, walk through a room and ask what each object is made from. Wal
 
 ## Requirement 1b: Mining and the things that are grown
 
-{{< drg/requirement number="1b" >}}
-Explain the role mining has in producing and processing things that are grown.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 At first glance, farming may seem completely separate from mining. Plants grow in soil, not in tunnels or quarries. But modern agriculture depends on mined materials at almost every step.
 
@@ -68,9 +62,7 @@ A good counselor discussion explains that mining supports growing in three ways:
 
 ## Requirement 1c: Where minerals are found
 
-{{< drg/requirement number="1c" >}}
-From the list of minerals you chose for requirement 1(a), determine the countries where those minerals can be found, and discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Now you are taking your list from Req 1a and making it global. Different minerals occur in different geologic settings, so the world supply is spread unevenly. One country may produce a great deal of copper, another may dominate potash, and another may be known for bauxite, lithium, or phosphate. That matters because manufacturers and governments depend on reliable access to these materials.
 

@@ -9,21 +9,13 @@ next: "/merit-badges/archaeology/guide/req8/"
 next_title: "Local History Research"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following and discuss your findings with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-Visit a museum to observe how artifacts aid in conveying history.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Present to your counselor a significant family artifact/heirloom and discuss its history.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
-{{< drg/requirement number="7c" >}}
-Make a list of the trash your family throws out during one week. Discuss with your counselor what archaeologists might learn about you and your family if they found your trash a thousand years from now.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 This requirement gives you three ways to explore a core idea in archaeology: **objects tell stories about the people who made and used them.** Choose the option that works best for you, and read the guidance below to get the most out of the experience.
 

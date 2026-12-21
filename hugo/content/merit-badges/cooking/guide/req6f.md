@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req7/"
 next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="6f" >}}
-Explain to your counselor how you should divide the food and cooking supplies among the patrol in order to share the load. Discuss how to properly clean the cooking area and store your food to protect it from animals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 On the trail, nobody should carry everything — and nobody should carry nothing. Distributing the load fairly is a leadership skill, and storing food properly is a safety imperative.
 

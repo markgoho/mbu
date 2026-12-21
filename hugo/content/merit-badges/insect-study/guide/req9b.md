@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9b" >}}
-Identify how you might use the skills and knowledge in Insect Study to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 A hobby is one of the best outcomes of a merit badge because it keeps going after the requirement is done. Insect study can grow into several hobbies, and they do not all require the same level of cost or commitment.
 

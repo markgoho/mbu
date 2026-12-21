@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req6b/"
 next_title: "Geology as a Hobby or Lifestyle"
 ---
 
-{{< drg/requirement number="6a" >}}
-Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Geology careers are much broader than "person who studies rocks." Some geologists work outdoors mapping formations and collecting samples. Others work in labs, at computers, at construction sites, in museums, on drilling projects, or with environmental teams protecting water and land.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req2/"
 next_title: "Home Safety Inspection"
 ---
 
-{{< drg/requirement number="1" >}}
-Demonstrate that you know how to respond to electrical emergencies by doing the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Electricity can injure you before you have time to think, which is why this requirement is really about building automatic habits. You need to know how to cut power, avoid becoming a second victim, treat injuries correctly, and respond to fires and storms. Each part of this requirement is connected by one big idea: **slow down, spot the hazard, and make the scene safer before you try to help.**
 
@@ -28,9 +26,7 @@ Electricity can injure you before you have time to think, which is why this requ
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain how to turn off power for a particular circuit and the whole house in the event of an emergency.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A sparking outlet or a smoking appliance is not the time to start guessing which switch does what. If you know where your panel is and how the breakers are labeled, you can shut off power quickly and stop a bad situation from getting worse.
 
@@ -58,9 +54,7 @@ Walk through your home with a parent or guardian before your counselor meeting. 
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Demonstrate how to rescue a person touching a live wire in the home.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The biggest mistake in an electrical rescue is touching the victim too soon. If the person is still part of the circuit, touching them can send the current through you too.
 
@@ -84,9 +78,7 @@ Never use metal, anything wet, or anything you are not sure is nonconductive. Wa
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Describe how to safely get out of a car in an accident if you suspect a utility wire is on the car.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A car can act like a protective shell if a power line falls on it. The electricity may travel over the outside of the vehicle and into the ground while the people inside remain safer than they would be if they stepped out normally.
 
@@ -106,9 +98,7 @@ If fire or another immediate danger forces you to leave, you must get out withou
 
 ## Requirement 1d
 
-{{< drg/requirement number="1d" >}}
-Show how to render first aid to a person who is unconscious from an apparent electrical shock.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 An unconscious electrical-shock victim may have breathing problems, cardiac arrest, burns, or a fall-related injury. Once the electrical hazard is gone, treat the person like any other seriously injured patient — but keep the shock mechanism in mind.
 
@@ -126,9 +116,7 @@ This requirement connects directly to first-aid skills. If you have also worked 
 
 ## Requirement 1e
 
-{{< drg/requirement number="1e" >}}
-Show how to treat an electrical burn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Electrical burns can look small on the surface but still cause serious damage deeper inside the body. That is why they should be treated carefully and taken seriously.
 
@@ -147,9 +135,7 @@ A person grabs a damaged extension cord and ends up with a small burned spot on 
 
 ## Requirement 1f
 
-{{< drg/requirement number="1f" >}}
-Explain what to do in the event of an electrical fire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 An electrical fire is dangerous because the wiring or energized equipment can keep feeding the problem. The right response starts with removing the power source if you can do so safely.
 
@@ -168,9 +154,7 @@ Never throw water on an electrical fire. Water conducts electricity and can turn
 
 ## Requirement 1g
 
-{{< drg/requirement number="1g" >}}
-Explain what to do if caught out in the open during an electrical storm.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g" />}}
 
 If you can hear thunder, you are close enough to be struck by lightning. An open field, hilltop, isolated tree, dock, or metal fence line becomes much more dangerous during a storm.
 

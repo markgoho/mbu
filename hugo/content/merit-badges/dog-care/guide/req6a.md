@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6b/"
 next_title: "Parasite Prevention"
 ---
 
-{{< drg/requirement number="6a" >}}
-Discuss the proper vaccination schedule for a dog in your area from puppyhood through adulthood.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Puppies explore the world with their noses, mouths, and paws, which means they can also run into dangerous diseases early in life. Vaccines protect dogs before they meet those threats. This requirement is not asking you to memorize one perfect national schedule forever. It is asking you to understand that vaccination plans change with age, local law, risk level, and veterinary guidance in your area.
 

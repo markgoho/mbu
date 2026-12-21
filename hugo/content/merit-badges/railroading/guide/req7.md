@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a/"
 next_title: "Model Railroading Projects"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following special-interest options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Requirement 7 is your chance to go deep on the side of railroading that excites you most. You choose **one** of two paths — hands-on model railroading or real-world railfanning — and then complete two activities within that path.
 

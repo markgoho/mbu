@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req6/"
 next_title: "Ladder Safety and PPE"
 ---
 
-{{< drg/requirement number="5" >}}
-Show the right way to use, clean, maintain, and store painting equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 A cheap brush can still do decent work if it is clean and cared for. A great brush can be ruined in one afternoon if paint dries deep in the bristles or the roller gets left in a tray overnight. Tool care is part of painting skill, not a chore added at the end.
 

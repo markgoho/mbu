@@ -10,17 +10,13 @@ next: "/merit-badges/multisport/guide/req4c2/"
 next_title: "Aquathlon Run Skills"
 ---
 
-{{< drg/requirement number="4c1" >}}
-Swimming
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1" />}}
 
 Aquathlon begins in the water, so the swim foundation still matters. This page mirrors the key swim ideas from the triathlon branch because the same safety rules apply.
 
 ## Requirement 4c1a
 
-{{< drg/requirement number="4c1a" >}}
-Before doing requirements 5 through 8, earn the Swimming merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1a" />}}
 
 The Swimming merit badge gives you the safety, stamina, and confidence needed before you add multisport transitions and race pressure.
 
@@ -31,9 +27,7 @@ The Swimming merit badge gives you the safety, stamina, and confidence needed be
 
 ## Requirement 4c1b
 
-{{< drg/requirement number="4c1b" >}}
-Explain the components of the Scouting America Safe Swim Defense guidelines and how you will ensure they are in place when you swim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1b" />}}
 
 Safe Swim Defense means qualified supervision, a safe area, trained response, ability groups, buddy checks, and clear discipline. You should be able to explain how these show up in your actual swim setting, not just recite them from memory.
 
@@ -43,9 +37,7 @@ Open water adds variables like cold, current, and visibility. That makes supervi
 
 ## Requirement 4c1c
 
-{{< drg/requirement number="4c1c" >}}
-Explain to your counselor the difference between a pool swim and an open water swim, including at what water temperature it is appropriate to wear a wet suit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1c" />}}
 
 Pool swims are controlled. Open water swims require more navigation, more comfort with uncertainty, and more awareness of temperature and conditions.
 

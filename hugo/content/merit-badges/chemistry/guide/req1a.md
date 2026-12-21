@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req1b/"
 next_title: "Personal Protective Equipment"
 ---
 
-{{< drg/requirement number="1a" >}}
-Obtain safety data sheets (SDS) for sucrose (sugar), isopropyl alcohol (rubbing alcohol), and a waterproofing spray. Compare their properties and potential hazard(s), including handling and disposal guidelines and toxicity information.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you pick up a single beaker or light a single burner, you need to know how to handle chemicals safely. That starts with one of the most important documents in all of chemistry: the **Safety Data Sheet**, or SDS.
 

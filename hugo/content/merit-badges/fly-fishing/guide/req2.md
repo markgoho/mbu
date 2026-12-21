@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req3a/"
 next_title: "Backing to the Reel"
 ---
 
-{{< drg/requirement number="2" >}}
-Demonstrate how to match a fly rod, line, and leader to achieve a balanced system. Discuss several types of fly lines, and explain how and when each would be used. Review with your counselor how to care for this equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Fly tackle works best when the parts are matched like members of the same team. If your rod, line, and leader do not fit together, casting feels awkward, accuracy drops, and the fly lands poorly. A balanced system helps the rod load correctly, the line turn over smoothly, and the fly reach the fish in a natural way.
 

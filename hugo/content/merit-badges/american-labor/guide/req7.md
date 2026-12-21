@@ -9,9 +9,7 @@ next: "/merit-badges/american-labor/guide/req8/"
 next_title: "Stakeholder Goals"
 ---
 
-{{< drg/requirement number="7" >}}
-Choose a labor issue of widespread interest to American workers - an issue in the news currently or known to you from your work on this merit badge. Before your counselor, or in writing, argue both sides of the issue, first taking management's side, then presenting labor's or the employee's point of view. In your presentation, summarize the basic rights and responsibilities of employers and employees, including union members and nonunion members.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 ### Seeing Both Sides
 

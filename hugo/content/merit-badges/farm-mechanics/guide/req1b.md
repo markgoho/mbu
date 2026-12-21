@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req1c/"
 next_title: "Safety Symbols & Warnings"
 ---
 
-{{< drg/requirement number="1b" >}}
-Draw a plan showing a well-equipped farm shop. Point out the shop's mandatory safety devices and features.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A well-designed farm shop is not just about having tools — it is about creating an environment where people work safely, efficiently, and confidently. Your plan does not need to be an architectural drawing; it just needs to show that you understand the safety principles that make a farm shop functional and compliant.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req1b/"
 next_title: "Injuries & First Aid"
 ---
 
-{{< drg/requirement number="1a" >}}
-Review with your counselor the most likely hazards you may encounter while participating in canoeing activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you launch a canoe, you need to understand what can go wrong — and how to keep it from happening. Canoeing is a safe activity when you respect the water and prepare properly, but every paddler should be able to recognize hazards and respond calmly.
 

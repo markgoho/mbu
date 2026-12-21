@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req4d/"
 next_title: "Barcodes, QR Codes & RFID"
 ---
 
-{{< drg/requirement number="4c" >}}
-Describe what malware is, and explain how to protect your digital devices and the information stored on them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 In 2017, a single piece of malware called WannaCry infected more than 200,000 computers across 150 countries in just a few days. It locked users out of their files and demanded ransom payments. Hospitals cancelled surgeries. Factories shut down production lines. The attack exploited a known vulnerability that many organizations had simply failed to patch. Understanding malware and knowing how to defend against it is not optional — it is a survival skill for the digital world.
 

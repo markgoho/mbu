@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req5d/"
 next_title: "Photograph Animals Patiently"
 ---
 
-{{< drg/requirement number="5c" >}}
-Action shot
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 An action shot captures movement at the moment it matters. That could mean freezing the peak of a jump, catching the instant a ball leaves a hand, or following motion with just enough blur to show speed.
 

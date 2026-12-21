@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req5/"
 next_title: "Choose Your Experience"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement asks you to think in two directions at once. First, it asks how European settlers depended on Native knowledge to survive and adapt. Second, it asks you to notice how Native ideas, materials, foods, and activities spread far beyond the communities where they began.
 
@@ -21,9 +19,7 @@ This requirement asks you to think in two directions at once. First, it asks how
 
 ## Requirement 4a: Settlers and Survival
 
-{{< drg/requirement number="4a" >}}
-Describe how life might have been different for the European settlers if there had been no Native Americans to meet them when they came to this continent.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Imagine arriving in a place where you do not know the seasons, edible plants, river routes, local climate, or farming cycle. That was the situation many European settlers faced. Native peoples already knew how to travel the land, when to plant, which foods could be preserved, how to build for local weather, and how to move through forests, rivers, wetlands, and plains.
 
@@ -31,9 +27,7 @@ Without Native help, many settler communities would have struggled even more wit
 
 ## Requirement 4b: Things Others Adopted
 
-{{< drg/requirement number="4b" >}}
-Describe eight things adopted by others from American Indians.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This part is easier if you think in categories instead of hunting for one long list. You might describe foods, technologies, place-based skills, games, political ideas, or artistic influences.
 
@@ -56,9 +50,7 @@ For your eight examples, try to explain both the thing itself and why it was ado
 
 ## Requirement 4c: Teach a Traditional Game
 
-{{< drg/requirement number="4c" >}}
-Learn a game played by a group or tribe. Teach and lead it with a Scout group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is the most active part of the badge. Your goal is not just to run any game with a Native-sounding name. Your goal is to learn enough about one traditional game to explain where it came from, how it is played, and how to teach it respectfully.
 

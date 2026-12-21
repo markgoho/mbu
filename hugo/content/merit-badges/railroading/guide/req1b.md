@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req1c/"
 next_title: "Freight and Passenger Cars"
 ---
 
-{{< drg/requirement number="1b" >}}
-Name one Class I or regional railroad. Explain what major cities it serves, the locations of major terminals, service facilities, and crew change points, and the major commodities it carries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This requirement asks you to study a real railroad as a complete system — not just its name, but its geography, its infrastructure, and its business. Think of it as building a mental map of one railroad's world.
 

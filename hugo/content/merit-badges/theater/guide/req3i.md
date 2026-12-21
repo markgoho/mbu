@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3j/"
 next_title: "Musical Direction"
 ---
 
-{{< drg/requirement number="3i" >}}
-Serve as the stage manager for a theatrical production. Document all cues and stage setups in your calling script.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3i" />}}
 
 If the director is the architect of a production, the stage manager is the general contractor who makes everything actually happen. The stage manager is the most organized person in the building — they track every detail, manage every rehearsal, coordinate every department, and during performances, they call every single cue. Without a good stage manager, even the most talented cast and crew would be lost.
 

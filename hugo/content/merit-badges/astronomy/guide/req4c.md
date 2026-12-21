@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req4d/"
 next_title: "The Milky Way"
 ---
 
-{{< drg/requirement number="4c" >}}
-Make two sketches of the Big Dipper or Cassiopeia from direct observation. In one sketch, show the Big Dipper's or Cassiopeia's orientation in the early evening sky. Make another sketch, showing its position several hours later. In both sketches, show the North Star and the horizon. Record the date and time each sketch was made.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This requirement gets you doing real observational astronomy — recording what you see, when you see it, and noticing how the sky changes over time. Sketching is one of the oldest astronomical traditions. Before cameras existed, every astronomical discovery was recorded by hand. You are following in the footsteps of Galileo, who sketched the Moon and Jupiter's moons in his notebook more than 400 years ago.
 

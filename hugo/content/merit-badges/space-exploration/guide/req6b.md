@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req7/"
 next_title: "Design a Space Base"
 ---
 
-{{< drg/requirement number="6b" >}}
-International Space Station
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 The International Space Station is both a spacecraft and a place to live. Its purpose is to support long-term human life in orbit while giving scientists a laboratory where they can study microgravity, Earth, technology, and the human body.
 

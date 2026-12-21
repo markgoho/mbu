@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a-13/"
 next_title: "Ice Race Safety"
 ---
 
-{{< drg/requirement number="2a12" >}}
-Perform forward crossovers in a figure-eight pattern.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a12" />}}
 
 Forward crossovers are how skaters maintain and build speed while turning. Instead of gliding through a curve, you actively cross one foot over the other to push through each arc. Performing them in a figure-eight pattern means completing a full circle to one side, then reversing through a full circle to the other side.
 

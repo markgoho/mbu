@@ -9,9 +9,7 @@ next: "/merit-badges/drafting/guide/req1b/"
 next_title: "Title Block Lettering"
 ---
 
-{{< drg/requirement number="1a" >}}
-Make a rough sketch for each of your project drawings to determine the correct size of paper to format.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you lay a straightedge on a fresh sheet of drawing paper, you need to know what you are drawing and how big it needs to be. Professional drafters never jump straight to the final drawing — they start with a rough sketch. Think of it as a rehearsal: you figure out the layout, the scale, and the paper size before committing to the real thing.
 

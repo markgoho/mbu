@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4c2/"
 next_title: "Bracing a Kayak"
 ---
 
-{{< drg/requirement number="4c1" >}}
-Demonstrate the following strokes: bow draw, rudder, and sculling draw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c1" />}}
 
 These three strokes help a kayaker shape direction without simply paddling harder forward. They are about placement, control, and keeping the hull aligned with what the current—or future current—will demand.
 

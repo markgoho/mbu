@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req7b/"
 next_title: "Duathlon Simulation"
 ---
 
-{{< drg/requirement number="7a" >}}
-Triathlon (swim 100 m, bike 3 km, and run 1 km)
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 This option gives you the full multisport experience. You will complete all three disciplines in order and show that you can transition smoothly without losing focus.
 

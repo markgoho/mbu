@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b/"
 next_title: "Horticulture Overview"
 ---
 
-{{< drg/requirement number="8a5e" >}}
-Oil Crops
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5e" />}}
 
 Soybeans are the main oil crop in this requirement, and they matter because they provide both edible oil and protein-rich meal. This track combines field observation with the larger role soybeans play in agriculture and food systems.
 
@@ -32,9 +30,7 @@ Young soybean plants are especially important to watch because early damage can 
 
 ## Requirement 8a5e2
 
-{{< drg/requirement number="8a5e2" >}}
-Tell about modern methods of growing soybeans on a commercial scale, and discuss the contributions soybeans make to our food supply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5e2" />}}
 
 Modern soybean production often includes row planting, inoculated seed, GPS-guided equipment, herbicide and weed-management planning, and timely harvest. Soybeans are commonly rotated with corn because the rotation can help manage pests and spread out nutrient demands.
 
@@ -49,9 +45,7 @@ Soybeans contribute to the food supply through soybean oil, tofu, soy milk, edam
 
 ## Requirement 8a5e3
 
-{{< drg/requirement number="8a5e3" >}}
-Explain why a hard frost can be dangerous to soybeans just after emergence.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a5e3" />}}
 
 Right after emergence, soybean seedlings are small, tender, and exposed. A hard frost can kill or damage the growing point, blacken tissues, and reduce the plant stand before the crop has really begun. If enough seedlings are lost, the field may need to be replanted.
 

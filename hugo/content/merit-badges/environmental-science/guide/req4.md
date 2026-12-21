@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req5/"
 next_title: "Land Pollution"
 ---
 
-{{< drg/requirement number="4" >}}
-Water Pollution. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 **Choose one of the three options below.** Each explores a different aspect of water and its environmental challenges.
 
@@ -19,9 +17,7 @@ Water Pollution. Do ONE of the following and discuss with your counselor:
 
 ## Option A: Your Community's Water Supply
 
-{{< drg/requirement number="4a" >}}
-Identify where your community sources water, how it is treated, and disposed. Obtain and review a water quality report from your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ### Where Does Your Water Come From?
 
@@ -69,9 +65,7 @@ Search for your water quality report at the EPA's website or simply search "[you
 
 ## Option B: Flooding and Drought
 
-{{< drg/requirement number="4b" >}}
-Identify a local or regional area that experiences periodic flooding and/or drought. Collect facts on prior event(s) and investigate the environmental impacts of these extreme events.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ### Understanding Extreme Water Events
 
@@ -110,9 +104,7 @@ Watersheds connect distant places in surprising ways. Rain that falls on a parki
 
 ## Option C: The Clean Water Act
 
-{{< drg/requirement number="4c" >}}
-Learn about the Clean Water Act. Make notes on when it was passed, its environmental goals, what progress has been made and what remains to be done to achieve the law's goals. Describe the impact, benefits, and costs of the law as well as what is required to implement and enforce the law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 ### What Is the Clean Water Act?
 

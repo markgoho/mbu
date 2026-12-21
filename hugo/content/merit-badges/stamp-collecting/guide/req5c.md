@@ -10,9 +10,7 @@ next: "/merit-badges/stamp-collecting/guide/req5d/"
 next_title: "Hinges and Mounts"
 ---
 
-{{< drg/requirement number="5c" >}}
-Magnifiers
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 A magnifier helps you see the tiny details that often decide what a stamp is worth and how it should be identified. Without magnification, you can miss damaged perforations, small tears, color differences, printing dots, or faint overprints.
 

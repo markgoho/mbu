@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b7/"
 next_title: "Backward Skating"
 ---
 
-{{< drg/requirement number="2b6" >}}
-Perform a forward crossover.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b6" />}}
 
 A forward crossover lets you maintain and build speed while turning. Instead of gliding through a curve, you actively cross one foot over the other to generate continuous push through the arc. This technique is used constantly by advanced rink skaters.
 

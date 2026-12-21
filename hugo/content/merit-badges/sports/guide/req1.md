@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/req2/"
 next_title: "Health Habits That Support Performance"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers the foundation of every good sports season: knowing what can go wrong and knowing how to respond. Before you think about performance, think about safety. A smart athlete notices risks early, uses gear correctly, and treats small problems before they become big ones.
 
@@ -21,9 +19,7 @@ This requirement covers the foundation of every good sports season: knowing what
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely risks you may encounter while participating in sports and what you should do to anticipate, help prevent, mitigate, and respond to these risks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A rolled ankle in practice, a heat problem on a hot field, or a collision during a game usually does not happen out of nowhere. Most sports injuries grow out of patterns: poor preparation, bad technique, rushing back too soon, ignoring warning signs, or using the wrong equipment. Your job in this requirement is to show that you can see those patterns before they turn into trouble.
 
@@ -74,9 +70,7 @@ Any possible head, neck, or back injury should be treated seriously. Do not move
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid or understand the treatment for injuries that could occur while participating in sports, including sprains; strains; muscle cramps; contusions; abrasions; blisters; dehydration; heat reactions; fractures; injured teeth; head, neck, and back injuries; and concussions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A sports season almost guarantees minor injuries and sometimes brings serious ones. This requirement does not expect you to become a doctor. It expects you to recognize common problems, give sensible first aid within your training, and know when the situation is bigger than basic care.
 

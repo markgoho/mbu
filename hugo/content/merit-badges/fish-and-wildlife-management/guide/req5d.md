@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req6/"
 next_title: "Choose an Observation or Research Activity"
 ---
 
-{{< drg/requirement number="5d" >}}
-Design and construct a wildlife blind near a game trail, water hole, salt lick, bird feeder, or birdbath and take good photographs or make sketches from the blind of any combination of 10 wild birds, mammals, reptiles, or amphibians.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Wildlife photographers say the secret isn't the camera — it's the patience to wait in a spot where animals feel safe enough to behave naturally. A blind removes you from the visible, noisy, obviously-human equation. You become, for an hour or a morning, just another part of the landscape. What you see from inside a well-placed blind is wildlife doing what wildlife actually does: grooming, foraging, communicating, chasing, resting. No field guide prepares you for that.
 

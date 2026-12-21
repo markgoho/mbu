@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req12/"
 next_title: "Rappelling Technique"
 ---
 
-{{< drg/requirement number="11" >}}
-Climbing. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 This requirement has two parts:
 

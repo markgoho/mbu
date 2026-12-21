@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req6e/"
 next_title: "Sleeping Bags"
 ---
 
-{{< drg/requirement number="6d" >}}
-Tell the difference between internal- and external-frame packs. Discuss the advantages and disadvantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Your backpack is the piece of gear that carries everything else. Choosing the right type of pack affects your comfort, balance, and how much you can bring. There are two main categories: internal-frame and external-frame packs.
 

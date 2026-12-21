@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req7c/"
 next_title: "Cards & Their Costs"
 ---
 
-{{< drg/requirement number="7b" >}}
-The different ways to borrow money
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 ### Borrowing Options
 

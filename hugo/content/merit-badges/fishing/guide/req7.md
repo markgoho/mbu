@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req8/"
 next_title: "Sportsmanship for Anglers"
 ---
 
-{{< drg/requirement number="7" >}}
-Obtain and review the regulations affecting gamefishing where you live. Explain why they were adopted and what is accomplished by following them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Fishing regulations are not random rules made to annoy anglers. They are tools for protecting fish populations, habitat, public access, and fairness. This requirement asks you to find the real regulations where you live and understand the reason behind them.
 

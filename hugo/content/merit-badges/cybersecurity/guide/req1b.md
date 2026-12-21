@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req1c/"
 next_title: "Physical Safety"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain to your counselor how to protect your digital footprint, such as while using social media, mobile device apps, and online gaming. Show how to set privacy settings to protect your personal information, including photos of yourself or your location.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Every search you make, every post you like, every game you play online — each action adds another piece to your **digital footprint**. It is the collection of all the data you leave behind as you use the internet. Some of it you create on purpose, like a social media post. Some of it is collected without you even realizing, like a website tracking which pages you visit. And once information is out there, getting it back is nearly impossible.
 

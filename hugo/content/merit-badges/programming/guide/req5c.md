@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req6/"
 next_title: "Careers or Coding for Life"
 ---
 
-{{< drg/requirement number="5c" >}}
-In the third language and environment, write or modify a program, debug and demonstrate, and explain as above.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 By the time you reach this third project, you are no longer just trying to prove that you can get a program to run. You are showing that the big ideas of programming transfer across tools. Input, decisions, computations, output, and debugging are still the core — even when the language or environment changes.
 

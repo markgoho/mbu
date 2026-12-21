@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8b2/"
 next_title: "Visit a Marine Lab or Aquarium"
 ---
 
-{{< drg/requirement number="8b1" >}}
-Oceanographic research ship
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b1" />}}
 
 A research ship is like a floating science lab. It is not only transportation. It is a place where scientists deploy instruments, collect samples, map the seafloor, and process data while still at sea.
 

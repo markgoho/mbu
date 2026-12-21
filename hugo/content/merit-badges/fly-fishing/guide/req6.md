@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req7a/"
 next_title: "Leave No Trace on the Water"
 ---
 
-{{< drg/requirement number="6" >}}
-Go to a suitable fishing location and observe what fish may be eating both above and beneath the water's surface. Explain the importance of matching the hatch.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A fish rising on the surface is giving you a clue, not a guarantee. To solve the puzzle, you have to observe the whole food scene: what is drifting on top, what is moving below, what insects are hatching, and how fish are feeding. That process is called **matching the hatch**.
 

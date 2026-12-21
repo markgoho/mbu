@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req7/"
 next_title: "Careers or Hobbies"
 ---
 
-{{< drg/requirement number="6" >}}
-List by common name at least 10 native plants and 10 cultivated plants that grow near your home. List five invasive non-native plants in your area and tell how they may be harmful. Tell how the spread of invasive plants may be avoided or controlled in ways that are not damaging to humans, wildlife, and the environment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement sends you into your own neighborhood to observe and categorize the plants around you. You will need three lists: native plants, cultivated plants, and invasive species.
 

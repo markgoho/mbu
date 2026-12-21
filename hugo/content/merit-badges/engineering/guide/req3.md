@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req4/"
 next_title: "Interview with an Engineer"
 ---
 
-{{< drg/requirement number="3" >}}
-Explain the work of six types of engineers. Pick two of the six types and explain how their work is related to engineering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A single skyscraper requires civil engineers to design the foundation, structural engineers to calculate the steel frame, mechanical engineers to plan the heating and cooling, electrical engineers to wire the power and lighting, environmental engineers to manage water and waste, and fire protection engineers to design the sprinkler systems. Engineering is not one profession — it is dozens of specialties that constantly overlap and collaborate.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b5/"
 next_title: "Skiing Styles Compared"
 ---
 
-{{< drg/requirement number="7b4" >}}
-Discuss the basic principles of waxing for cross-country ski touring.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b4" />}}
 
 Nordic waxing is a science and an art. The right wax transforms a cross-country ski from a plank that slides backward into a tool that grips going uphill and glides efficiently on flat and downhill terrain. Understanding the basic principles — even if you use no-wax skis — makes you a more knowledgeable Nordic skier.
 

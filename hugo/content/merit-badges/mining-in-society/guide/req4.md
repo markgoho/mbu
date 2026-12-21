@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5/"
 next_title: "Choose Your Mining Experience"
 ---
 
-{{< drg/requirement number="4" >}}
-Discuss with your counselor the dangers someone might encounter at an abandoned mine or quarry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A quiet mine site can fool people. A hole in a hillside, an old quarry wall, a rusty building, or a shallow-looking pool may seem like an interesting place to explore. In reality, abandoned mines and quarries are some of the most dangerous human-made landscapes outdoors because the hazards are often hidden until someone gets too close.
 

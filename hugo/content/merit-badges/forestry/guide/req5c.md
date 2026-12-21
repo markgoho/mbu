@@ -9,9 +9,7 @@ next: "/merit-badges/forestry/guide/req6/"
 next_title: "Choose a Hazard Tree Activity"
 ---
 
-{{< drg/requirement number="5c" >}}
-Take part in a forest-fire prevention campaign in cooperation with your local fire warden, state wildfire agency, forester, or counselor. Write a brief report describing the campaign, how it will help prevent wildfires, and your part in it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Wildfire prevention work can seem small compared with a giant fire on the news, but that is exactly the point. Prevention tries to keep small mistakes from becoming major disasters. This option puts you on the prevention side of forestry and public safety.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/req4b/"
 next_title: "Binary & Decimal Conversion"
 ---
 
-{{< drg/requirement number="4a" >}}
-Discuss each of the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This requirement asks you to understand and discuss three topics:
 

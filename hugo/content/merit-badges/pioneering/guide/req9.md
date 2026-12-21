@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req9-option1/"
 next_title: "Double A-Frame Monkey Bridge"
 ---
 
-{{< drg/requirement number="9" >}}
-Working in a group, (or individually with the help of your counselor) build a full size pioneering structure, using one of the following designs in the Pioneering merit badge pamphlet:Carefully plan the project, assembling and organizing all the materials, referring to the points under Safe Pioneering, and complying with the height restrictions in the Guide to Safe Scouting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 You must choose exactly one option for this final requirement. This is the capstone build of the badge, so your job is not just to pick the most impressive-looking structure. Pick the one your team can plan, anchor, and build safely with the time, space, materials, and skill level you actually have.
 

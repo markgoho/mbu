@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2a2/"
 next_title: "Understanding the Handicap System"
 ---
 
-{{< drg/requirement number="2a1" >}}
-Study the USGA Rules of Golf now in use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a1" />}}
 
 This requirement is about more than memorizing rule numbers. It teaches you how golfers keep the game fair even when no referee is standing nearby. The three parts below fit together: etiquette tells you how to behave, terminology helps you discuss the game clearly, and amateur status explains how competition stays true to the spirit of the sport.
 
@@ -33,9 +31,7 @@ Knowing your clubs supports the rules because many golf terms are tied to how an
 
 ## Requirement 2a1a
 
-{{< drg/requirement number="2a1a" >}}
-Tell about the three categories of golf etiquette.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a1a" />}}
 
 Golf etiquette is usually grouped into three big ideas: **safety**, **consideration for others**, and **care of the course**. Safety means you never hit until the players ahead are clearly out of range, you stay clear of another player's swing, and you warn others if a ball is heading toward them. Consideration means keeping noise down, being ready when it is your turn, and not distracting another player. Care of the course means repairing ball marks, replacing divots when required, raking bunkers, and leaving the course better than you found it.
 
@@ -48,9 +44,7 @@ A good way to explain these categories to your counselor is to connect each one 
 
 ## Requirement 2a1b
 
-{{< drg/requirement number="2a1b" >}}
-Demonstrate that you understand the definitions of golf terms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a1b" />}}
 
 Golf has its own vocabulary, and learning it makes the game far less confusing. Words like **par**, **birdie**, **bogey**, **tee box**, **fairway**, **rough**, **hazard**, **bunker**, **green**, **stroke**, and **penalty area** come up constantly. You do not need to sound like a TV announcer. You do need to understand what the terms mean so you can follow directions, talk with your counselor, and know what is happening during play.
 
@@ -66,9 +60,7 @@ Do not study golf terms as a random list. Group them by place on the course, sco
 
 ## Requirement 2a1c
 
-{{< drg/requirement number="2a1c" >}}
-Show that you understand the Rules of Amateur Status.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a1c" />}}
 
 Amateur status is about keeping the game based on skill, competition, and integrity rather than turning every event into a money contest. In simple terms, amateur golfers may compete and win certain prizes under the rules, but there are limits on accepting prize money or acting like a professional player without changing status. You should understand that the rules protect fairness and keep amateur competition separate from professional golf.
 

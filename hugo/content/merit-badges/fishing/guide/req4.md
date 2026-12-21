@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req5/"
 next_title: "Lures, Baits, and Baitfish"
 ---
 
-{{< drg/requirement number="4" >}}
-Demonstrate how to tie the following knots: improved clinch knot, Palomar knot, uni knot, uni to uni knot, and arbor knot. Explain how and when each knot is used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Fish do not care how expensive your rod is if your knot fails. A good knot transfers strength from line to hook, lure, swivel, or reel spool. A bad knot slips, cuts into itself, or weakens the line so badly that even a small fish can break it.
 

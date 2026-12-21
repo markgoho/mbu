@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req7a/"
 next_title: "Exploring Plant Science Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Requirement 7 asks you to connect what you have learned to life beyond this badge — either by exploring a plant science career or by developing a plant-based hobby. **You only complete one option.** Read both descriptions below, pick the one that genuinely interests you, and tell your counselor your choice before you start researching.
 

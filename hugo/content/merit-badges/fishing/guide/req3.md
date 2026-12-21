@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req4/"
 next_title: "Essential Fishing Knots"
 ---
 
-{{< drg/requirement number="3" >}}
-Demonstrate the proper use of two different types of fishing equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement is about action. Your counselor wants to see that you can actually handle equipment correctly, not just talk about it. The best way to prepare is to choose two types of gear and practice the basic motions until they feel controlled and safe.
 

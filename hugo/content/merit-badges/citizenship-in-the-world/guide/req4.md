@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/req5/"
 next_title: "Types of Government"
 ---
 
-{{< drg/requirement number="4" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 **You choose TWO of the three options below.** Read through all three to decide which ones interest you the most, then focus your preparation on those two.
 
@@ -19,9 +17,7 @@ Do TWO of the following:
 
 ## Option A: International Law
 
-{{< drg/requirement number="4a" >}}
-Explain international law and how it differs from national law. Explain the role of international law and how international law can be used as a tool for conflict resolution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 ### What Is International Law?
 
@@ -66,9 +62,7 @@ The International Court of Justice, located in The Hague, Netherlands, has settl
 
 ## Option B: International Trade
 
-{{< drg/requirement number="4b" >}}
-Using resources such as major daily newspapers, the internet (with your parent or guardian's permission), and news magazines, observe a current issue that involves international trade, foreign exchange, balance of payments, tariffs, and free trade. Explain what you have learned. Include in your discussion an explanation of why countries must cooperate in order for world trade and global competition to thrive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 ### Key Trade Concepts
 
@@ -109,9 +103,7 @@ Search for news stories about trade disputes, tariff changes, or new trade agree
 
 ## Option C: Global Organizations
 
-{{< drg/requirement number="4c" >}}
-Select TWO of the following organizations and describe their role in the world.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 **Choose TWO of the nine organizations below.** For each one you select, be ready to explain what it does, why it exists, and how it affects people around the world.
 

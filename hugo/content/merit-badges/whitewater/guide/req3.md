@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req3a/"
 next_title: "Canoe Skills Check"
 ---
 
-{{< drg/requirement number="3" >}}
-Before doing requirements 4 through 12, earn the [Canoeing merit badge](/merit-badges/canoeing/) if you will be using a canoe to earn this merit badge. If you will be using a kayak, earn the [Kayaking merit badge](/merit-badges/kayaking/). Then do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You must choose exactly one option from this requirement. This is really a commitment point: pick the craft you will use for the badge, make sure you have already earned the matching flatwater badge, and then prove that your core strokes are ready for moving water.
 

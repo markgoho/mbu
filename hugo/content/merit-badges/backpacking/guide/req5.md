@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req6/"
 next_title: "Navigation"
 ---
 
-{{< drg/requirement number="5" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement covers two essential water topics:
 
@@ -20,9 +18,7 @@ This requirement covers two essential water topics:
 
 ### Requirement 5a: Water Treatment
 
-{{< drg/requirement number="5a" >}}
-Demonstrate two ways to treat water and tell why water treatment is essential.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Water from streams, lakes, and springs in the backcountry may look crystal clear, but it can contain invisible threats: bacteria (like E. coli and Salmonella), protozoa (like Giardia and Cryptosporidium), and viruses (like norovirus). Drinking untreated water can cause severe gastrointestinal illness — vomiting, diarrhea, and cramps — that can be debilitating when you are miles from the trailhead.
 
@@ -70,9 +66,7 @@ Carry at least two treatment methods on every trek. If your filter breaks or you
 
 ### Requirement 5b: Staying Hydrated
 
-{{< drg/requirement number="5b" >}}
-Explain to your counselor the importance of staying well-hydrated during a trek.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Water makes up about 60% of your body weight and plays a role in nearly every bodily function. When you are hiking with a heavy pack, your body works harder, sweats more, and needs significantly more water than it does during a normal day.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5b" >}}
-Attend a contemporary American Indian gathering. Discuss with your counselor proper etiquette for attending as well as what you learned and observed during your visit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 A contemporary Native gathering is not a historical reenactment. It is a real community event with its own purpose, rules, and tone. Depending on the event, you may see dancing, singing, vendors, honoring ceremonies, food, regalia, social visiting, and announcements that connect the present-day community to older traditions.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10f/"
 next_title: "Series vs. Parallel Circuits"
 ---
 
-{{< drg/requirement number="10e" >}}
-Explain how 3-way switch wiring works in a lighting circuit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10e" />}}
 
 A 3-way lighting circuit lets **two different switches control one light**. That is useful in places like hallways, staircases, and large rooms with more than one entrance.
 

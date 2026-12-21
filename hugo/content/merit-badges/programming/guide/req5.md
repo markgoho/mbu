@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req5a/"
 next_title: "First Language Project"
 ---
 
-{{< drg/requirement number="5" >}}
-Project. With your counselor's guidance, select three different programming languages and development environments. For each sub-requirement below, do the following: Write or modify a program using the indicated programming language and development environment. The program must take input and produce output based on computations and decisions made on the input. Debug and demonstrate the program to your counselor. Explain how each program processes inputs, makes decisions based on those inputs, and provides outputs based on computations and decision making.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly **three** options here — and in this badge, that means all three project pages. The real choice is not whether to do three projects. It is **which three languages and development environments** will help you learn the most.
 

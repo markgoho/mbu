@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d6/"
 next_title: "Visit, Observe, or Present Fossils"
 ---
 
-{{< drg/requirement number="4d5" >}}
-Collect 10 different fossil plants or animals OR (with your counselor's assistance) identify 15 different fossil plants or animals. Record in a notebook where you obtained (found, bought, traded) each one. Classify each specimen to the best of your ability, and explain how each one might have survived and obtained food. Tell what else you can learn from these fossils.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d5" />}}
 
 This requirement turns you into a fossil investigator. Whether you collect ten specimens or identify fifteen, the goal is not just naming them. The real goal is using each fossil as evidence.
 

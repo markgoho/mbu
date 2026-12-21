@@ -9,17 +9,13 @@ next: "/merit-badges/golf/guide/req2a5/"
 next_title: "Traditional Golf Skills"
 ---
 
-{{< drg/requirement number="2a4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a4" />}}
 
 This requirement covers two related ideas. First, golf can help your physical and mental health. Second, smart exercise makes your swing more stable, repeatable, and powerful. Golf improvement is not just about buying better clubs. It is about building a body that can move well.
 
 ## Requirement 2a4a
 
-{{< drg/requirement number="2a4a" >}}
-Tell how golf can contribute to a healthy lifestyle, mentally and physically.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a4a" />}}
 
 Golf gets you outside, keeps you walking, and asks you to focus for long stretches of time. Even a casual round can involve several miles of movement. Beyond the physical side, golf also trains patience, emotional control, and decision-making. A bad shot is not the end of the round. You reset, think, and try again.
 
@@ -31,9 +27,7 @@ Physical benefits can include walking, balance, coordination, and flexibility. M
 
 ## Requirement 2a4b
 
-{{< drg/requirement number="2a4b" >}}
-Tell how a golf exercise plan can help you play better. Show two exercises that would help improve your game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a4b" />}}
 
 A golf swing is an athletic movement. To repeat it well, you need balance, rotation, and control. An exercise plan helps by improving mobility in the hips and shoulders, strength in the legs and core, and stability through the swing.
 

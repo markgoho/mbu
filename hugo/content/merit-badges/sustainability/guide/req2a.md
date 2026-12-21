@@ -9,15 +9,11 @@ next: "/merit-badges/sustainability/guide/req2b/"
 next_title: "Water Systems"
 ---
 
-{{< drg/requirement number="2" >}}
-Water. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 **Choose ONE of requirements 2a, 2b, or 2c.** This page covers option 2a. Read all three options before deciding which one interests you most.
 
-{{< drg/requirement number="2a" >}}
-Evaluate your household water usage. If available, review water bills from the past year and evaluate the seasonal changes in water use. Identify three ways to help reduce water consumption.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 ## Understanding Your Water Footprint
 

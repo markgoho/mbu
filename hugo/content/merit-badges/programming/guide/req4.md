@@ -10,17 +10,13 @@ next: "/merit-badges/programming/guide/req5/"
 next_title: "Choosing Your Three Projects"
 ---
 
-{{< drg/requirement number="4" >}}
-Intellectual Property. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Programming is creative work. When someone writes software, designs a logo, creates documentation, or invents a new technical process, the law may protect that work in different ways. This requirement helps you understand the main protection types and the rules that tell people how software may be used.
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain the four types of intellectual property used to protect computer programs.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 The four big types are **copyright, trademark, patent, and trade secret**.
 
@@ -54,9 +50,7 @@ A trade secret protects valuable information a company keeps private, such as an
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-Describe the difference between licensing and owning software.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 When you buy software, you often are not buying full ownership of the software itself. You are usually buying a **license**, which is permission to use it under certain rules.
 
@@ -75,9 +69,7 @@ If you ever wonder whether you own software or only have permission to use it, r
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-Describe the differences between freeware, open source, and commercial software, and why it is important to respect the terms of use of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 These three categories are easy to mix up, but they are not the same.
 

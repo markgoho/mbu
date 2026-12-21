@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req5/"
 next_title: "Reading Railroad Signs"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Rail safety is not just a rule—it is the reason railroading can exist as a public good. Requirement 4 asks you to learn where these rules come from (4a), what they say about the track itself (4b), what they say about walking near tracks (4c), how drivers should behave at crossings (4d), and how to stay safe on light rail and commuter trains (4e). Work through all five sections and be ready to explain each one in your own words.
 
@@ -24,9 +22,7 @@ The railroad right-of-way is private property. Trains cannot swerve, brake quick
 
 ## Requirement 4a
 
-{{< drg/requirement number="4a" >}}
-Explain the purpose of Operation Lifesaver and its mission.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Operation Lifesaver (OL) is a nonprofit public-education program founded in 1972 in Idaho after a series of crossing accidents. It has since grown into a national effort involving railroads, state agencies, law enforcement, and volunteer presenters. The Federal Railroad Administration (FRA) supports it as the country's primary rail-safety outreach program.
 
@@ -57,9 +53,7 @@ Operation Lifesaver's "See Tracks? Think Train!" campaign is one of the most wid
 
 ## Requirement 4b
 
-{{< drg/requirement number="4b" >}}
-List 9 track basic safety tips to remember when you are around a railroad track.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 The requirement asks you to **list** nine tips. You should be able to say them aloud or write them from memory. These come directly from Operation Lifesaver and FRA guidance.
 
@@ -85,9 +79,7 @@ Your counselor will likely ask you to say all nine without looking. Read the lis
 
 ## Requirement 4c
 
-{{< drg/requirement number="4c" >}}
-List 9 safety considerations that should be followed when walking near a railroad track.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 These nine considerations are specifically for pedestrians who may be legitimately near (but not on) a railroad corridor—for example, walking on a road that parallels tracks, crossing a street at a grade crossing, or waiting at a station.
 
@@ -111,9 +103,7 @@ Distraction is the number-one factor in pedestrian incidents at crossings. Even 
 
 ## Requirement 4d
 
-{{< drg/requirement number="4d" >}}
-Tell your counselor what a driver can do to safely operate near tracks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 This is a "tell" requirement—prepare a clear explanation, not just a list. Organize your answer around what happens **before**, **at**, and **after** a grade crossing.
 
@@ -145,9 +135,7 @@ Freight trains traveling at highway speed can take a mile or longer to stop afte
 
 ## Requirement 4e
 
-{{< drg/requirement number="4e" >}}
-Explain safety precautions when using a light rail or commuter train.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 Light rail (streetcar-style systems in cities like Dallas, Denver, and Portland) and commuter rail (regional trains like Metra, LIRR, and Caltrain) share tracks and stations with pedestrian traffic. The precautions are distinct from highway-crossing safety.
 

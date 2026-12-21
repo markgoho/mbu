@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req5/"
 next_title: "Reproduction and Life Cycles"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain how reptiles and amphibians are an important component of the natural environment. List four species that are officially protected by the federal government or by the state you live in, and tell why each is protected. List three species of reptiles and three species of amphibians found in your local area that are not protected. Discuss the food habits of all 10 species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 A wetland without frogs, salamanders, turtles, or snakes is missing a big part of its food web. This requirement asks you to think like an ecologist: which species live in your area, what they eat, what eats them, and why some need legal protection.
 

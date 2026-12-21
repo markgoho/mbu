@@ -9,9 +9,7 @@ next: "/merit-badges/american-cultures/guide/req2/"
 next_title: "Imagining a Single-Culture World"
 ---
 
-{{< drg/requirement number="1" >}}
-Do TWO of the following, choosing a different group for each:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is your chance to step into someone else's world. You will choose **two** of the five options below, and each one must involve a **different cultural group**. For example, you might attend a Diwali festival (Hindu tradition) for one option and visit a historically Black university for another.
 
@@ -25,9 +23,7 @@ Pick your three cultural groups for the entire badge early on. Requirements 2, 3
 
 ### Option A: Attend a Festival or Celebration
 
-{{< drg/requirement number="1a" >}}
-Go to a festival, celebration, or other event identified with one of the groups. Report on what you see and learn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Cultural festivals are some of the most exciting and welcoming ways to experience another group's traditions. Many communities hold public celebrations that are open to everyone.
 
@@ -62,9 +58,7 @@ It is completely normal to feel a little awkward when you are the newcomer. Here
 
 ### Option B: Visit a Place of Worship, School, or Institution
 
-{{< drg/requirement number="1b" >}}
-Go to a place of worship, school, or other institution identified with one of the groups. Report on what you see and learn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Institutions tell you a lot about what a community values. A place of worship reveals spiritual beliefs and rituals. A school shows how a community educates its children and preserves its language. A cultural center or museum shows how a group wants to be remembered and understood.
 
@@ -92,9 +86,7 @@ Before visiting a place of worship, contact them to ask about visitor policies. 
 
 ### Option C: Talk with a Person from the Group
 
-{{< drg/requirement number="1c" >}}
-Talk with a person from one of the groups about the heritage and traditions of the group. Report on what you learn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A one-on-one conversation can teach you things no book or website ever could. Hearing someone describe their own heritage — in their own words — gives you a personal connection to a culture that statistics and history lessons cannot match.
 
@@ -124,9 +116,7 @@ Bring a notebook and ask permission before taking notes. People appreciate when 
 
 ### Option D: Learn and Teach a Song, Dance, Poem, or Story
 
-{{< drg/requirement number="1d" >}}
-Learn a song, dance, poem, or story that is traditional to one group, and teach it to a group of your friends.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 This option asks you to go beyond observing — you actually learn a piece of a culture and then share it with others. Teaching something forces you to understand it deeply. And when you share a tradition with your friends, you are building a small bridge between cultures.
 
@@ -158,9 +148,7 @@ The tradition of oral storytelling — passing down history, lessons, and values
 
 ### Option E: Visit a Library or Museum Program
 
-{{< drg/requirement number="1e" >}}
-Go to a library or museum to see a program or exhibit featuring one group's traditions. Report on what you see and learn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1e" />}}
 
 Libraries and museums are treasure troves of cultural knowledge. Many host rotating exhibits, film screenings, lectures, and hands-on programs that bring a culture to life.
 

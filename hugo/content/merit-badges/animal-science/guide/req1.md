@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req2/"
 next_title: "Livestock Diseases"
 ---
 
-{{< drg/requirement number="1" >}}
-Name two breeds of livestock in each of the following classifications: horses, dairy cattle, beef cattle, sheep, hogs, poultry, and goats. Tell their principal uses and merits. Tell where the breeds originated.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement asks you to survey seven categories of livestock and pick two breeds from each. You need to know what each breed is best at, why farmers choose it, and where it came from. Below is a guide to help you explore each category — but remember, the goal is for **you** to select the breeds that interest you most and research them.
 

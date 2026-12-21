@@ -9,9 +9,7 @@ next: "/merit-badges/woodwork/guide/req7/"
 next_title: "Woodworking Careers"
 ---
 
-{{< drg/requirement number="6" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement pushes your skills further. You will choose two of the five options below, each involving a different advanced technique. Read through all five before deciding — pick the two that excite you the most or that stretch your abilities in new directions.
 
@@ -19,9 +17,7 @@ This requirement pushes your skills further. You will choose two of the five opt
 
 ## Option A: Beveled or Rounded Edges
 
-{{< drg/requirement number="6a" >}}
-Make working drawings of a project needing beveled or rounded edges and build it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A **bevel** is an angled cut along an edge — instead of a sharp 90-degree corner, the edge slopes at an angle (commonly 30° or 45°). A **rounded edge** (also called a "roundover") turns a sharp corner into a smooth curve.
 
@@ -48,9 +44,7 @@ Mark your bevel angle with a sliding bevel gauge before cutting. Set the gauge t
 
 ## Option B: Curved or Incised Cuttings
 
-{{< drg/requirement number="6b" >}}
-Make working drawings of a project needing curved or incised cuttings and build it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 **Curved cutting** means shaping wood along a curved line — think of the graceful legs of a chair or the arched top of a mirror frame. **Incised cutting** means carving a design into the surface of the wood without cutting all the way through.
 
@@ -82,9 +76,7 @@ Make working drawings of a project needing curved or incised cuttings and build 
 
 ## Option C: Miter, Dowel, or Mortise and Tenon Joints
 
-{{< drg/requirement number="6c" >}}
-Make working drawings of a project needing miter, dowel, or mortise and tenon joints and build it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 These joints are the building blocks of fine woodworking. Each serves a different purpose and tests a different skill.
 
@@ -128,9 +120,7 @@ Mortise and tenon joints have been found in ancient Egyptian furniture dating ba
 
 ## Option D: Hinged Cabinet or Box
 
-{{< drg/requirement number="6d" >}}
-Make a cabinet, box, or something else with a door or lid fastened with inset hinges.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Inset hinges (also called "mortised hinges") sit flush with the surface of the wood instead of being screwed to the face. Installing them requires careful chisel work to cut a shallow recess (a "hinge mortise") in both the door and the frame.
 
@@ -159,9 +149,7 @@ When chiseling hinge mortises, always chisel toward the center of the mortise, n
 
 ## Option E: Service Project
 
-{{< drg/requirement number="6e" >}}
-Help make wooden toys for underprivileged children; OR help carry out a woodworking service project approved by your counselor for a charitable organization.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 This option combines your woodworking skills with service to others. Many organizations coordinate toy-building drives, and your skills can bring real joy to children who need it.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req3g/"
 next_title: "Identify Fibers"
 ---
 
-{{< drg/requirement number="3f" >}}
-Waterproof a fabric.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3f" />}}
 
 Outdoor gear works only if the fabric helps keep water where it belongs. This project helps you think about finishing, not just fiber content. A fabric may start out absorbent, but a finish or coating can change how water behaves on the surface.
 

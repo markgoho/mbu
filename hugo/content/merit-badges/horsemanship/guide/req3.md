@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req4/"
 next_title: "Colic and Common Health Problems"
 ---
 
-{{< drg/requirement number="3" >}}
-Name four breeds of horses. Explain the special features for which each breed is known.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 If you watch a powerful ranch horse turn hard after a calf, then watch a tall elegant dressage horse float across an arena, you can see immediately that not all horses are built for the same job. Breeds developed over time because people selected horses for certain traits like speed, calmness, endurance, pulling power, or smooth movement.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req5/"
 next_title: "Journalism Careers"
 ---
 
-{{< drg/requirement number="4c" >}}
-Take a series of photographs to help tell the story of the event in pictures. Include news photos and feature photos in your presentation. Write a brief synopsis of the event as well as captions for your photos.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Photojournalism is reporting with a camera. Your job is not to collect random pictures. Your job is to choose images that explain what happened, who was there, and why the event mattered.
 

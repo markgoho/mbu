@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req2b/"
 next_title: "Composites vs. Traditional Materials"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain what composite materials are. Include a brief history of composites and how they have developed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Pick up a piece of plywood and try to snap it. Now try the same with a single thin sheet of wood veneer. The veneer breaks easily; the plywood resists. That is a composite in action — two or more materials combined to create something better than either one alone.
 

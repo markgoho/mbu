@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1b/"
 next_title: "History of Flight"
 ---
 
-{{< drg/requirement number="1a" >}}
-Define "aircraft." Describe three kinds of aircraft today, and their typical uses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Let's start with the most basic question in aviation: what exactly is an aircraft?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/indian-lore/guide/req5a/"
 next_title: "Museum Visit"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 You must choose exactly one option for this requirement. Both paths are good, but they teach different skills. One trains your eye for objects, materials, and interpretation. The other teaches you how to observe a living community event with good etiquette and attention.
 

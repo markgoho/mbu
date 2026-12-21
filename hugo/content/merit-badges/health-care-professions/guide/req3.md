@@ -9,20 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req4/"
 next_title: "Testing, Imaging, and Behind-the-Scenes Care"
 ---
 
-{{< drg/requirement number="3" >}}
-Select three of the professions from Group 3 listed below which interest you, then complete the following:
-
-Group 3:
-
-1. Physical Therapist (DPT)
-1. Occupational Therapist (OT)
-1. Orthotist/Prosthetist
-1. Medical Appliance Technician
-1. Respiratory Therapist (RT)
-1. Medical Assistant
-1. Dietitian (RD)
-1. Speech-Language Pathologist (Speech Therapist) (SLP)
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A patient may leave the emergency room alive but still need months of work to get back to normal life. That is where Group 3 careers stand out. These professionals help people move, breathe, eat, communicate, use adaptive equipment, and manage everyday tasks after illness, injury, or disability.
 
@@ -30,9 +17,7 @@ This page is about care that often happens step by step. Progress may be slow, b
 
 ## Requirement 3a: Roles in Health Care
 
-{{< drg/requirement number="3a" >}}
-Briefly describe to your counselor the roles these professionals play in the delivery of health care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Learning to walk again after surgery, using a new prosthetic leg, speaking clearly after a stroke, or managing asthma treatments at home all require different kinds of help. Group 3 professionals often work with patients repeatedly over time, which means they build strong relationships and celebrate many small wins.
 
@@ -74,9 +59,7 @@ A simple way to explain these careers is to finish this sentence: "This professi
 
 ## Requirement 3b: Education and Licensing
 
-{{< drg/requirement number="3b" >}}
-Describe to your counselor the educational and licensing requirements for the professionals you selected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Training in this group ranges from certificate-level programs to doctoral degrees. A good comparison should show not only how much school each career requires, but also how much patient evaluation, planning, and independence the job includes.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req7b/"
 next_title: "Emergency Muzzle"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explain precautions to take in handling a hurt dog.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A hurt dog may be scared, confused, and in pain. Even a gentle family pet can snap or bite when it thinks it needs to protect itself. That is why the first rule of dog first aid is simple: protect yourself first so you can help safely.
 

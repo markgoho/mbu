@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Learn about career opportunities in the sustainability field. Pick one and find out the education, training, and experience required. Discuss what you have learned with your counselor and explain why this career might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 ## Careers in Sustainability
 

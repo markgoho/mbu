@@ -9,17 +9,13 @@ next: "/merit-badges/citizenship-in-society/guide/req8/"
 next_title: "A Positive Turning Point"
 ---
 
-{{< drg/requirement number="7" >}}
-Identify and interview an individual in your community, school, and/or Scouting who has had a significant positive impact in promoting diversity, equity, and inclusion. If you feel your community, school, or local Scouting group does not have such an individual, then research a historical figure who meets these criteria, and discuss that person with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 {{< drg/requirement number="7a" >}}
 Discover what inspired the individual, learn about the challenges they faced, and share what you feel attributed to their success.
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="7b" >}}
-Discuss with your counselor what you learned and how you can apply it in your life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 In Requirement 2, you studied a leader who made an ethical decision. Now you are going deeper — finding someone whose life's work has been promoting diversity, equity, and inclusion, and learning from them directly.
 

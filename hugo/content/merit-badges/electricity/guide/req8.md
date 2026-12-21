@@ -9,17 +9,13 @@ next: "/merit-badges/electricity/guide/req9/"
 next_title: "Essential Electrical Terms"
 ---
 
-{{< drg/requirement number="8" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement takes you from wires inside the house to the cost of the power coming into it. You will read a meter or bill, figure out how much energy was used, understand why the total is more than just the energy charge, and think about ways your family can conserve power without making life miserable.
 
 ## Requirement 8a
 
-{{< drg/requirement number="8a" >}}
-Read a meter associated with an electric bill. Determine the total power used since the bill, and the cost of that power.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 Most home electric bills measure **energy**, not just instant power. The usual unit is the **kilowatt-hour (kWh)**. One kilowatt-hour means using 1,000 watts for one hour.
 
@@ -38,9 +34,7 @@ In everyday conversation, people often say "power bill," but the bill mainly ref
 
 ## Requirement 8b
 
-{{< drg/requirement number="8b" >}}
-Explain other charges on the bill that were taxes or fees.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 The total on an electric bill is often larger than the energy-use line alone. Utilities may include:
 
@@ -60,9 +54,7 @@ Bring a marked-up copy of the bill to your counselor. Circle the energy-use line
 
 ## Requirement 8c
 
-{{< drg/requirement number="8c" >}}
-Discuss with your counselor five ways your family can conserve energy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Energy conservation works best when it focuses on habits and high-impact devices. Good ideas usually save the most when they target things that run a lot, produce heat, or cool air.
 

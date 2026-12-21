@@ -9,9 +9,7 @@ next: "/merit-badges/kayaking/guide/req4/"
 next_title: "Kayak Parts, Design & Care"
 ---
 
-{{< drg/requirement number="3" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement covers the gear that keeps a kayaking problem from becoming an emergency. You will focus on two big ideas:
 
@@ -20,9 +18,7 @@ This requirement covers the gear that keeps a kayaking problem from becoming an 
 
 ## Requirement 3a
 
-{{< drg/requirement number="3a" >}}
-Review the characteristics of life jackets most appropriate for kayaking and understand why one must always be worn while paddling. Then demonstrate how to select and fit a life jacket for kayaking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A life jacket for kayaking should let you paddle freely, stay secure in the water, and remain comfortable long enough that you will actually wear it. That usually means a paddling-specific design with large arm openings, a cut that works with a seated position, and enough adjustment points to create a snug fit.
 
@@ -57,9 +53,7 @@ Wear your life jacket every time you paddle, even on warm, shallow, familiar wat
 
 ## Requirement 3b
 
-{{< drg/requirement number="3b" >}}
-Review the importance of safety equipment such as a signal device, extra paddle, sponge, bilge pump, flotation bags, and throw bag.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Good safety gear gives you options. It buys time, improves communication, and helps solve problems before they grow. Each piece of equipment has a specific job.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req8/"
 next_title: "Choose Your Career Path"
 ---
 
-{{< drg/requirement number="7" >}}
-Plan and Complete a Search. Do the following with a team of Scouts, friends, or family to execute a practice SAR exercise:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement is where the badge becomes real. You are no longer just talking about clues, maps, and command systems. You are building a small practice mission that uses them. The goal is not to act like a dramatic TV rescue. The goal is to run a safe, organized exercise and learn what good planning feels like in motion.
 
@@ -59,9 +57,7 @@ A useful beginner IAP includes:
 
 ## Requirement 7c
 
-{{< drg/requirement number="7c" >}}
-Before the search begins, conduct a PAUSE briefing to review hazards, safety concerns, personal and shared Scout Basic Essentials, and other gear.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Even if your local team or counselor uses different wording, the point of a PAUSE briefing is the same: stop before movement, look at the risk picture, and make sure the team is ready.
 
@@ -92,9 +88,7 @@ Useful habits during execution:
 
 ## Requirement 7e
 
-{{< drg/requirement number="7e" >}}
-After the search, hold a team debriefing to discuss the search, problems, successful and unsuccessful tactics, and ideas for improvement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7e" />}}
 
 Debriefing is where the learning becomes permanent. A team that skips the debrief misses half the value of the exercise.
 

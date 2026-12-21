@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req6/"
 next_title: "Teach a Skill"
 ---
 
-{{< drg/requirement number="5" >}}
-Attend a public meeting (city council, school board, debate) approved by your counselor where several points of view are given on a single issue. Practice active listening skills and take careful notes of each point of view. Prepare an objective report that includes all points of view that were expressed, and share this with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement takes your communication skills out of the meeting room and into the real world. You will attend an actual public meeting, listen to real people debating real issues, and write a fair, balanced report. This is the kind of communication that keeps communities and democracies running.
 

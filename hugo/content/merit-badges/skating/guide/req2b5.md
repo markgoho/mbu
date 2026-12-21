@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b6/"
 next_title: "Forward Crossover"
 ---
 
-{{< drg/requirement number="2b5" >}}
-Skate forward and glide at least 15 feet on one skate, then on the other skate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b5" />}}
 
 Gliding on a single skate tests your balance and weight transfer — skills that feed directly into crossovers, spins, and almost every advanced skating move. You need to sustain a 15-foot glide on each foot separately.
 

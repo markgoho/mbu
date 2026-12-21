@@ -9,9 +9,7 @@ next: "/merit-badges/orienteering/guide/req2/"
 next_title: "What Is Orienteering?"
 ---
 
-{{< drg/requirement number="1" >}}
-Show that you know first aid for the following types of injuries that could occur while orienteering: cuts, scratches, blisters, snakebite, insect stings, tick bites, heat and cold reactions (sunburn, heatstroke, heat exhaustion, hypothermia), dehydration. Explain to your counselor why you should be able to identify poisonous plants and poisonous animals that are found in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 You are a quarter-mile into the woods, racing to your next control point, when your foot catches a root and you skid across a rocky slope. Your knee is bleeding, your palms are scraped, and the nearest road is 20 minutes away. What you do in the next 60 seconds determines whether this is a minor setback or a trip to the emergency room.
 

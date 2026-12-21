@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req2/"
 next_title: "Seven Priorities of Survival"
 ---
 
-{{< drg/requirement number="1c" >}}
-Explain how a trip plan could help prevent a wilderness survival situation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A trip plan is your insurance policy against getting lost or stranded. It tells someone where you're going, when you'll be back, and what to do if you don't return on time. It also forces you to think through your route, check weather, and ensure you have the right gear. Most wilderness emergencies are preventable with good planning.
 

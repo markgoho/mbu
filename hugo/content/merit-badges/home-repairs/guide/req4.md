@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req4a/"
 next_title: "Breakers and Fuses"
 ---
 
-{{< drg/requirement number="4" >}}
-Under the supervision of your parent, guardian, or counselor, do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Electricity is the part of home repair where confidence must stay matched to caution. You must choose exactly **two** of these options, and every one starts with the same first step: make the circuit safe before touching any electrical part.
 

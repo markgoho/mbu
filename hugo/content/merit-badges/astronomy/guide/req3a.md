@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req3b/"
 next_title: "Types of Telescopes"
 ---
 
-{{< drg/requirement number="3a" >}}
-Explain why binoculars and telescopes are important astronomical tools. Demonstrate or explain how these tools are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 Your eyes are amazing instruments — they can detect individual photons of light in ideal conditions. But even the best human eyes have limits. The pupil of your eye opens to about 7 millimeters in the dark, which means it can only collect a small amount of light. Binoculars and telescopes solve this problem by using much larger lenses or mirrors to gather far more light than your eye alone, revealing objects that are too faint, too small, or too distant to see unaided.
 

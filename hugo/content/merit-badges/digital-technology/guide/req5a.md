@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req5b/"
 next_title: "Search Engine Research"
 ---
 
-{{< drg/requirement number="5a" >}}
-Describe at least two different ways data can be transferred through the internet.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 When you stream a video, the data does not travel in one continuous stream from a server to your screen. Instead, it gets chopped into tiny pieces, each piece takes its own path through a maze of routers and cables, and they all arrive at your device where they are reassembled in the correct order — often in less than a second. Here is how the internet actually moves data.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req5/"
 next_title: "Laws That Protect Sites"
 ---
 
-{{< drg/requirement number="4b" >}}
-Choose ONE of the sites you picked and give a short presentation about your findings to a Cub Scout pack, your Scout troop, your school class, or another group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 You have done the research — now it is time to share what you learned. Giving a presentation is a skill that archaeologists use all the time. Whether they are speaking at a conference, leading a museum tour, or teaching a class, archaeologists need to communicate their discoveries in a way that gets people excited about the past.
 

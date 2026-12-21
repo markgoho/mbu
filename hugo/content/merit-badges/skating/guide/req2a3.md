@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a4/"
 next_title: "Carrying Skates"
 ---
 
-{{< drg/requirement number="2a3" >}}
-Discuss the parts and functions of the different types of ice skates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a3" />}}
 
 There are three main types of ice skates — figure skates, hockey skates, and speed skates — and each is engineered for a specific purpose. Understanding the parts of each type will help you choose the right skate and discuss them confidently with your counselor.
 

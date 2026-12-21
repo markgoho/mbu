@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a6" >}}
-Using proper call signs, Q signals, and abbreviations, carry on a 10-minute real or simulated amateur radio contact using voice, Morse code, or digital mode. Properly log the real or simulated amateur radio contact, and record the signal report. Note: Licensed amateur radio operators may substitute five QSL cards as evidence of contacts with five amateur radio operators.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a6" />}}
 
 This is the capstone of Option A — you put everything you've learned into practice by conducting (or simulating) an actual radio contact.
 

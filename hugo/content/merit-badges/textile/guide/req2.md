@@ -10,17 +10,13 @@ next: "/merit-badges/textile/guide/req3/"
 next_title: "Pick Your Two Projects"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement gives you the foundation for the rest of the badge. You will gather real samples, compare what they are made from, trace how fibers become yarn and fabric, and then use that knowledge to make a smart buying choice. If Req 1 taught you why textiles matter, Req 2 shows you how textile thinking actually works.
 
 ## Requirement 2a: Build a Swatch Set
 
-{{< drg/requirement number="2a" >}}
-Get swatches of two natural fiber fabrics (100 percent cotton, linen, wool or silk; no blends). Get swatches of two synthetic fiber fabrics (nylon, polyester, acrylic, olefin, or spandex). Get a sample of one cellulosic fabric (rayon, acetate or lyocell).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A swatch is a small sample that lets you compare materials side by side. This part works best when you can touch, bend, wrinkle, stretch, and closely inspect each sample. Ask at a fabric store, sewing space, upholstery shop, thrift store, or at home from damaged or scrap items.
 
@@ -50,9 +46,7 @@ Label each swatch as soon as you get it. Small scraps all start to look alike on
 
 ## Requirement 2b: Explain the Fibers
 
-{{< drg/requirement number="2b" >}}
-Give the origin, major characteristics, and general content of each type of fiber obtained for 2(a). Explain the difference between a cellulosic manufactured fiber and a synthetic manufactured fiber.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 This is where your swatch set becomes evidence. Your counselor wants to hear where each fiber comes from, how it usually behaves, and what makes one category different from another.
 
@@ -95,9 +89,7 @@ Watch for the tradeoffs in the video, not just the labels. No fiber is automatic
 
 ## Requirement 2c: From Raw Fiber to Yarn to Fabric
 
-{{< drg/requirement number="2c" >}}
-Describe the main steps in making raw fiber into yarn, and yarn into fabric.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This process changes loose material into something useful and durable.
 
@@ -147,9 +139,7 @@ In weaving, the warp yarns act like the fabric's skeleton. The fill or weft yarn
 
 ## Requirement 2d: Choose a Smart Purchase
 
-{{< drg/requirement number="2d" >}}
-Assume you will soon buy a new garment or other textile item. Tell your counselor what fiber or blend of fibers you want the item to be, and give reasons for your choice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 A smart answer starts with the item and the job it must do. A winter hat, soccer jersey, bath towel, dress shirt, and backpack do not need the same fiber properties.
 

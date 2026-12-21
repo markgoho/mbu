@@ -10,17 +10,13 @@ next: "/merit-badges/snow-sports/guide/req3/"
 next_title: "Trail Marking System"
 ---
 
-{{< drg/requirement number="2" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Requirements 2a and 2b move from theory to action. You now know what injuries can happen — these requirements ask you to explain *why* you must be ready to help and *how* to get the right people involved when a serious accident occurs.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain why every snow sport participant should be prepared to render first aid in the event of an accident.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Ski patrol and emergency services may be minutes away or farther. On a backcountry trail or a remote run, they may be much farther. In a medical emergency, minutes matter.
 
@@ -40,9 +36,7 @@ The most important first aid steps are often the simplest: stay calm, protect th
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Explain the procedure used to report an accident to the local ski patrol or local emergency personnel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Ski patrol is the professional first-response team at most ski resorts. They carry first aid supplies, sleds (tobogans), and communications equipment. Your job is to alert them accurately and quickly.
 

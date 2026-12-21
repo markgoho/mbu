@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req1b/"
 next_title: "Disability Etiquette"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain and discuss with your counselor the following disabilities awareness terms: disability, accessibility, adaptation, accommodation, invisible disability, and person-first language.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Words shape how we think about people. The wrong word can reduce a person to their condition — "the blind kid," "a cripple," "the autistic one." The right word sees the person first and the disability second. This requirement asks you to learn six foundational terms and understand why each one matters.
 

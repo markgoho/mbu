@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req4cd/"
 next_title: "Finding and Evaluating a Document"
 ---
 
-{{< drg/requirement number="4" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This part of Requirement 4 covers three skills that work together:
 

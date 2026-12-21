@@ -9,20 +9,7 @@ next: "/merit-badges/health-care-professions/guide/req5/"
 next_title: "Making the Most of a Workplace Visit"
 ---
 
-{{< drg/requirement number="4" >}}
-Select three of the professions from Group 4 listed below which interest you, then complete the following:
-
-Group 4:
-
-1. Biomedical Engineer (BME)
-1. Medical Technologist
-1. Phlebotomist
-1. Radiology Technologist
-1. Sonographer
-1. Medical Records Specialist
-1. Cytopathologist
-1. Histotechnologist
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Some of the most important people in health care are not the ones a patient remembers by name. They are the people who draw the blood sample, prepare tissue slides, run the lab test, capture the image, protect the medical record, or design the machine that everyone else depends on. Group 4 shows how modern medicine relies on precision, data, and technology.
 
@@ -30,9 +17,7 @@ These careers are a great fit for Scouts who like science, computers, machines, 
 
 ## Requirement 4a: Roles in Health Care
 
-{{< drg/requirement number="4a" >}}
-Briefly describe to your counselor the roles these professionals play in the delivery of health care.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 A doctor may suspect pneumonia, a tumor, anemia, or internal bleeding. But to move from suspicion to evidence, the care team often needs help from specialists in testing, imaging, and records.
 
@@ -74,9 +59,7 @@ Many Group 4 careers involve safety rules that are easy to overlook because the 
 
 ## Requirement 4b: Education and Licensing
 
-{{< drg/requirement number="4b" >}}
-Describe to your counselor the educational and licensing requirements for the professionals you selected.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This group includes one of the widest training ranges in the badge. Some careers start with technical programs or associate degrees. Others require physician-level or engineering-level education.
 

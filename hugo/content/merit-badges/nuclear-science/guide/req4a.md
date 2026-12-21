@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req4b/"
 next_title: "See Tracks in a Cloud Chamber"
 ---
 
-{{< drg/requirement number="4a" >}}
-Build an electroscope. Show how it works. Place a radiation source near the electroscope ball and explain the effect it causes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 An electroscope is one of the simplest devices for showing that invisible things can produce measurable effects. Charge the metal part of the device, and the leaves or indicator separate because like charges repel. When ionizing radiation affects the air around the electroscope, the air becomes more conductive, and the stored charge leaks away faster.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req15a/"
 next_title: "Visit an EMS Station"
 ---
 
-{{< drg/requirement number="15" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="15" />}}
 
 The final requirement shifts from emergency skills to the world of people who live this work professionally. Requirement 15 asks you to pick **one** path to explore emergency medical services — the careers, the people, and the role EMS plays in your community.
 

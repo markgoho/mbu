@@ -9,9 +9,7 @@ next: "/merit-badges/fly-fishing/guide/req7b/"
 next_title: "Catch and Release"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explain the importance of practicing Leave No Trace Seven Principles and the Outdoor Code. Discuss the positive effects of the Leave No Trace Seven Principles and the Outdoor Code on fly-fishing resources.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The best fly-fishing spots stay productive only if people treat them with care. A stream bank trampled into mud, a shoreline littered with line, or a spawning area walked over carelessly can hurt fish long after the angler has gone home. This requirement asks you to connect outdoor ethics to the health of fishing water.
 

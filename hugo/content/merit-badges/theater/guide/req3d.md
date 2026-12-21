@@ -9,9 +9,7 @@ next: "/merit-badges/theater/guide/req3e/"
 next_title: "Hair & Makeup"
 ---
 
-{{< drg/requirement number="3d" >}}
-Design the costumes for five characters in a theatrical production set in a historical time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Costumes do far more than just dress an actor. They are visual storytelling tools that instantly communicate who a character is — their social status, personality, occupation, and even their emotional state. When an audience sees a character walk on stage, their costume is the first clue about who that person is before they say a single word.
 

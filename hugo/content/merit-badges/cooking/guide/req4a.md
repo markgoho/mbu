@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req4b/"
 next_title: "Recipes & Shopping"
 ---
 
-{{< drg/requirement number="4a" >}}
-Using the MyPlate food guide or the current USDA nutrition model, plan menus for three full days of meals (three breakfasts, three lunches, and three dinners) plus one dessert. Your menus should include enough to feed yourself and at least one adult, keeping in mind any special needs (such as food allergies) and how you keep your foods safe and free from cross-contamination. List the equipment and utensils needed to prepare and serve these meals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This is where everything comes together. You have learned about food groups, nutrition labels, cooking methods, and food safety. Now you are going to plan real meals for real people — starting with three full days of home cooking.
 

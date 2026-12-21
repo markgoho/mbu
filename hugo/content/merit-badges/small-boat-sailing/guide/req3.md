@@ -10,9 +10,7 @@ next: "/merit-badges/small-boat-sailing/guide/req4/"
 next_title: "Planning, Weather & Gear"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe the boat you will be using for the sailing requirement, naming all of the major parts and the function of those parts. Note: The skills may be demonstrated on any boat available to the Scout; sailboards are not acceptable. While no specific sail plan is recommended, it is suggested that the craft be smaller than 20 feet. The boat must be capsizable and have the capability of sailing to windward.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You cannot handle a sailboat well if every part of it is just “that rope” or “that pole.” This requirement is about knowing what the boat is called and what each part actually does. When your counselor says “ease the mainsheet” or “watch the tiller,” you should know immediately what that means.
 

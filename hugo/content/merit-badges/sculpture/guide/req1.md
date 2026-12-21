@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req2/"
 next_title: "Choose Your Projects"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain to your counselor the precautions that must be followed for the safe use and operation of a sculptor's tools, equipment, and other materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A sculpture studio can look calm, but it contains real hazards. Sharp tools can slip. Dust can get into your lungs. A kiln or oven can produce dangerous heat and fumes. Wet clay and plaster seem harmless until you forget to wash up, leave food nearby, or let dust build up on surfaces. This requirement is really about showing your counselor that you know how to think ahead before you make art.
 

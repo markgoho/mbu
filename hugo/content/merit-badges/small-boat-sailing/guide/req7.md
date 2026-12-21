@@ -10,17 +10,13 @@ next: "/merit-badges/small-boat-sailing/guide/req8/"
 next_title: "Care for Boat and Gear"
 ---
 
-{{< drg/requirement number="7" >}}
-Demonstrate a working knowledge of marlinespike seamanship. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement is about practical ropework. Sailors handle lines all day: tying off, securing the boat, throwing a line, coiling it so it runs cleanly, and choosing the right kind of rope for the job. “Working knowledge” means you can actually use these skills, not just name them.
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Show how to tie a square (reef) knot, clove hitch, two half hitches, bowline, cleat hitch, and figure-eight knot. Demonstrate the use of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The knot matters, but the use matters too.
 
@@ -37,9 +33,7 @@ When you practice, say the use out loud while tying the knot. That helps your ha
 
 ## Requirement 7b
 
-{{< drg/requirement number="7b" >}}
-Show how to heave a line, coil a line, and fake down a line.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 These are small skills that make a big difference in real boat handling.
 
@@ -57,9 +51,7 @@ To **fake down** a line is to lay it out in a way that lets it run without tangl
 
 ## Requirement 7c
 
-{{< drg/requirement number="7c" >}}
-Discuss the kinds of lines used on sailboats and the types of fibers used in their manufacture. Explain the advantages and disadvantages of each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Sailboats use different lines for different jobs. A halyard, mainsheet, dock line, and tow line may all need different qualities.
 

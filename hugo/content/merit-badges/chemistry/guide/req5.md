@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req6/"
 next_title: "Five Fields of Chemistry"
 ---
 
-{{< drg/requirement number="5" >}}
-Describe how chemistry can be used to reduce the environmental impacts of single-use items, such as water bottles, bags, straws, or batteries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Every year, humans produce over 400 million tons of plastic — and most of it is designed to be used once and thrown away. Single-use water bottles, shopping bags, straws, and disposable batteries create enormous environmental problems when they end up in landfills, oceans, and waterways. The good news? Chemistry is at the center of the solutions.
 

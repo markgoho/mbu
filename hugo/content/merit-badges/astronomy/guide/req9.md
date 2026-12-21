@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This final requirement asks you to think about how astronomy could fit into your future — either as a career or as a lifelong hobby. You only need to complete ONE of the two options below.
 
@@ -19,9 +17,7 @@ This final requirement asks you to think about how astronomy could fit into your
 
 ### Option A: Astronomy Careers
 
-{{< drg/requirement number="9a" >}}
-Identify three career opportunities that would use skills and knowledge in astronomy. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Astronomy opens doors to many career paths — not just "astronomer." The skills you develop in astronomy (observation, data analysis, math, physics, problem-solving, and technical writing) are valuable across many fields.
 
@@ -69,9 +65,7 @@ When researching a career for your counselor discussion, use the Bureau of Labor
 
 ### Option B: Astronomy as a Hobby
 
-{{< drg/requirement number="9b" >}}
-Identify how you might use the skills and knowledge in astronomy to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 Astronomy is one of the most accessible and rewarding hobbies in the world. You can start with nothing more than your eyes and a curiosity about the sky, and over time build a sophisticated personal observatory in your own backyard. Here are some hobby paths to explore:
 

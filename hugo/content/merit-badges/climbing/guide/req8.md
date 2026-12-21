@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req9/"
 next_title: "Pre-Climb Safety Check"
 ---
 
-{{< drg/requirement number="8" >}}
-Harness, Helmet & Gloves. Explain the purpose of each of the following and demonstrate how to put them on correctly.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 This requirement covers three pieces of personal protective equipment:
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-If regulations and health concerns permit, clean and cook a fish you have caught. If you are unable to catch a fish for eating, acquire a fish, clean the fish you acquired, and cook the fish you acquired. Note: It is not required that you eat the fish.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 This final requirement brings fishing full circle. Catching a fish is exciting, but using it responsibly for food teaches another level of outdoor skill and respect. It reminds you that fish are not just trophies. They are a natural resource that should be handled carefully and never wasted.
 

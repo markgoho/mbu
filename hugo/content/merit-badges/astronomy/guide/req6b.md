@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req6c/"
 next_title: "Moon"
 ---
 
-{{< drg/requirement number="6b" >}}
-Sketch the phase and position of the Moon, at the same hour and place, for four nights (or days) within a one-week period by direct observation. Include landmarks on the horizon such as hills, trees, and buildings. Explain the changes you observe.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This requirement asks you to be a careful observer over several nights. By recording the Moon's phase and position at the same time from the same location, you will see two changes happening at once — the Moon's shape is changing and its position in the sky is shifting. These changes reveal important clues about the Moon's orbit around Earth.
 

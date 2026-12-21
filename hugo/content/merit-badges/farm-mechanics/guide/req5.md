@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req6/"
 next_title: "Maintenance Procedures"
 ---
 
-{{< drg/requirement number="5" >}}
-Visit an implement dealer. Interview the dealer technician or service manager for hints on good preventive maintenance. Ask why it is important, the costs, and what causes wear or damage. Report what you learn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Implement dealers are goldmines of knowledge. They see dozens of pieces of equipment every year in all states of repair — from brand-new machines to ones that have been abused, neglected, or maintained religiously. A service manager or technician can tell you exactly what happens when maintenance is skipped and how much it costs to fix.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req5b/"
 next_title: "Camp Recipes & Budget"
 ---
 
-{{< drg/requirement number="5a" >}}
-Using the MyPlate food guide or the current USDA nutrition model, plan a menu that includes four meals, one snack, and one dessert for your patrol (or a similar size group of up to eight youth, including you) on a camping trip. These four meals must include two breakfasts, one lunch, and one dinner. Additionally, you must plan one snack and one dessert. Your menus should include enough food for each person, keeping in mind any special needs (such as food allergies) and how you keep your foods safe and free from cross-contamination. List the equipment and utensils needed to prepare and serve these meals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Welcome to camp cooking — where everything gets more challenging and more rewarding. You are no longer cooking in a comfortable kitchen with running water and a full-size refrigerator. You are cooking outdoors, for a group, with limited equipment. The planning you do now is even more important than it was for home cooking.
 

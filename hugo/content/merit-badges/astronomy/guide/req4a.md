@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req4b/"
 next_title: "Bright Stars"
 ---
 
-{{< drg/requirement number="4a" >}}
-Identify in the sky 10 constellations, at least four of which are in the zodiac.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 Constellations are patterns of stars that humans have grouped together and named for thousands of years. Today, the International Astronomical Union officially recognizes 88 constellations that divide the entire sky into regions, like countries on a map. Learning constellations is the first step to navigating the night sky — once you can recognize a few key patterns, you can use them to find stars, planets, and deep-sky objects.
 

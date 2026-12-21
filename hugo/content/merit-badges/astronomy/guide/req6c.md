@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req6d/"
 next_title: "Eclipses & Moon Phases"
 ---
 
-{{< drg/requirement number="6c" >}}
-List the factors that keep the Moon in orbit around Earth.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Why does the Moon circle Earth instead of flying off into space or crashing into us? The answer involves a beautiful balance between two factors — gravity pulling the Moon inward and the Moon's velocity carrying it forward. Together, they create a stable orbit that has lasted for billions of years.
 

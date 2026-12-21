@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req5/"
 next_title: "Communication on the Wall"
 ---
 
-{{< drg/requirement number="4d" >}}
-Determine how to summon aid to the climbing area in case of an emergency. Discuss what medical training is needed for your group when climbing and rappelling in remote areas.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 A climber breaks an ankle on a ledge forty feet up. The nearest road is a twenty-minute hike through the woods. Cell service is spotty. Who calls for help? What do you tell them? How does the rescue team find you? These questions need answers *before* anyone ties into the rope — not while someone is screaming in pain on the wall.
 

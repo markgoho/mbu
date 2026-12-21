@@ -10,9 +10,7 @@ next: "/merit-badges/exploration/guide/req9a/"
 next_title: "Research an Exploration Career"
 ---
 
-{{< drg/requirement number="9" >}}
-Career Opportunities: Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 You must choose exactly one option from this requirement. Both options ask you to look beyond the badge, but they point in different directions.
 

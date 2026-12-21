@@ -10,9 +10,7 @@ next: "/merit-badges/welding/guide/req2/"
 next_title: "Safety Gear, SDS, and Equipment Care"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This opening requirement covers the most important lesson in the whole badge: no weld is worth an injury. You need to recognize the main hazards in a welding area and know what immediate first aid looks like if something still goes wrong. Think in two layers as you read: **How do I prevent this?** and **What do I do first if it happens anyway?**
 
@@ -26,9 +24,7 @@ This opening requirement covers the most important lesson in the whole badge: no
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while welding, and what you should do to anticipate, help prevent, mitigate, or lessen these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The most common welding hazards are not mysterious. They are the predictable result of intense heat, bright arc light, electricity, hot metal, compressed gases, and airborne contaminants all happening in a small space. Good welders do not rely on luck. They build habits that reduce those hazards before the machine is even turned on.
 
@@ -110,9 +106,7 @@ If your counselor asks, "What hazard are you most likely to encounter?" a good a
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for, and the prevention of, injuries or illnesses that could occur while welding, including electrical shock, eye injuries, burns, fume inhalation, dizziness, skin irritation, and exposure to hazardous chemicals, including filler metals and welding gases.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This requirement is about staying calm and taking the correct first step. You are not trying to become a doctor. You are showing that you can recognize the problem, stop the hazard, begin basic first aid, and get qualified adult or emergency help when needed.
 

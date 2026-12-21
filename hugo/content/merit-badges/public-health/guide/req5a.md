@@ -10,17 +10,13 @@ next: "/merit-badges/public-health/guide/req5b/"
 next_title: "Food Safety in Action"
 ---
 
-{{< drg/requirement number="5a" >}}
-Visit a municipal wastewater treatment facility or a solid-waste management operation in your community.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This option is about hidden systems. Most people flush, throw something away, and stop thinking about it. Public health workers cannot do that. They have to make sure sewage and trash are collected, separated, treated, and disposed of in ways that do not contaminate water, soil, food, or air.
 
 ## Requirement 5a1
 
-{{< drg/requirement number="5a1" >}}
-Describe how the facility safely treats and disposes of sewage or solid waste.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a1" />}}
 
 If you visit a **wastewater treatment plant**, watch for stages such as screening, settling, biological treatment, disinfection, and careful release or reuse. Each step removes something different: large debris, solids, organic waste, or harmful microbes.
 
@@ -41,9 +37,7 @@ A strong answer to your counselor explains the process in order and ties each st
 
 ## Requirement 5a2
 
-{{< drg/requirement number="5a2" >}}
-Discuss your visit and what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a2" />}}
 
 Do not just retell the tour in order. Pull out the most important ideas.
 
@@ -60,9 +54,7 @@ Bring notes, a sketch of the process, or a short list of observations. Specific 
 
 ## Requirement 5a3
 
-{{< drg/requirement number="5a3" >}}
-Describe how sewage and solid waste should be disposed of under wilderness camping conditions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a3" />}}
 
 In the wilderness, you do not have pipes, pumps, or engineered landfills. That means your patrol has to use outdoor ethics and sanitation skills to keep the environment — and other people — safe.
 

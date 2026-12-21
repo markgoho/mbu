@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req8/"
 next_title: "Reading Your Electric Bill"
 ---
 
-{{< drg/requirement number="7" >}}
-Make a floor plan wiring diagram of the lights, switches, and outlets for a room in your home. Show which fuse or circuit breaker protects each one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement turns your home into a map-reading exercise. Instead of just using a room, you are learning to notice its electrical layout: where the loads are, how the switches control lighting, and which protective device serves each part of the room. That is the kind of observation that helps you understand a house as a system rather than a collection of separate gadgets.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req5d/"
 next_title: "Outdoor Essentials"
 ---
 
-{{< drg/requirement number="5c" >}}
-Explain the proper care and storage of camping equipment (clothing, footwear, bedding).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Your camping gear is an investment. A good sleeping bag can last 10 years or more — if you take care of it. But gear that is stuffed away dirty and wet will break down fast, lose its performance, and end up in the trash. Proper care and storage keeps your equipment working when you need it most.
 

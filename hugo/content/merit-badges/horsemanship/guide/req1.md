@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req2/"
 next_title: "Parts of the Horse"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers two safety areas that every rider learns first: how to handle a horse without getting stepped on, kicked, pinned, or dragged, and how to reduce fire danger in a barn where animals may panic and escape routes can disappear fast.
 
@@ -22,9 +20,7 @@ A horse does not have to be mean to hurt someone. One startled step sideways, on
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Describe the safety precautions you should take when handling and caring for a horse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A horse can weigh 900 to 1,200 pounds, yet it reacts like a prey animal. That means it may jump away first and understand later. Your job is to make your movements predictable so the horse does not feel trapped or surprised.
 
@@ -77,9 +73,7 @@ You bring a horse into the aisle to groom it, and suddenly a loud clang from a d
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Describe the fire safety precautions you should take in a barn and around horses.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 A barn fire is especially dangerous because hay, bedding, dust, wood, and old wiring can help flames spread fast. Horses may panic in smoke and become hard to catch or lead. Fire safety in a barn is mostly about prevention, because once a fire gets going, evacuation becomes difficult very quickly.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/public-health/guide/req4/"
 next_title: "Vectors and Pest Control"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss the importance of safe drinking water in terms of the spread of disease. Then, demonstrate two ways for making water safe to drink that can be used while at camp. In your demonstration, explain how dishes and utensils should be washed, dried, and kept sanitary at home and in camp.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 A single bottle of stream water can look crystal clear and still carry bacteria, viruses, or parasites. At camp, water safety is public health in miniature: one bad source or one sloppy cleanup routine can turn a fun weekend into a campwide outbreak of stomach illness.
 

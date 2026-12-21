@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req8/"
 next_title: "Choose Your Observation Project"
 ---
 
-{{< drg/requirement number="7" >}}
-Describe in detail six venomous snakes and the one venomous lizard found in the United States. Describe their habits and geographic range. Tell what you should do in case of a bite by a venomous species.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement is about recognition and response, not fear. The safest Scout is the one who can identify the main venomous species in the United States, respect their space, and react correctly in an emergency.
 

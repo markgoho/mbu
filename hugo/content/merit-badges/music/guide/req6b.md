@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Not every Scout wants music to become a job, but music can still become a powerful lifelong hobby. A hobby can bring friendship, stress relief, service opportunities, creative challenge, and a reason to keep learning for years.
 

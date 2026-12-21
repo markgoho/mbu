@@ -9,33 +9,19 @@ next: "/merit-badges/citizenship-in-society/guide/req4/"
 next_title: "Responding to Scenarios"
 ---
 
-{{< drg/requirement number="3" >}}
-Consider ethical decision-making.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
-{{< drg/requirement number="3a" >}}
-Think about a time you faced an ethical decision.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3a1" >}}
-Discuss the situation, what you did, and how it made you feel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a1" />}}
 
-{{< drg/requirement number="3a2" >}}
-Share if you would do anything differently in the future and if so, what that would be.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a2" />}}
 
-{{< drg/requirement number="3b" >}}
-List three examples of ethical decisions you might have to make in the future at school, at home, in the workplace, or in your community, and what you would do.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3b1" >}}
-Share how your actions represent alignment with the Scout Oath and Scout Law.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b1" />}}
 
-{{< drg/requirement number="3c" >}}
-Explain to your counselor how you plan to use what you have learned to assist you when that time comes, and what action(s) you can take to serve as an upstander and help other people at all times.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 In Requirement 2, you studied ethical leadership in someone else. Now it is time to turn the lens on yourself. This requirement asks you to reflect on your *own* ethical decisions — one you have already made and several you might face in the future.
 

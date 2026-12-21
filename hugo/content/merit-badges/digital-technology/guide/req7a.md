@@ -9,9 +9,7 @@ next: "/merit-badges/digital-technology/guide/req7b/"
 next_title: "Software Sharing Ethics"
 ---
 
-{{< drg/requirement number="7a" >}}
-Explain to your counselor each of these protections and why they exist: copyright, patents, trademarks, trade secrets.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 If you spent months building an app, writing a song, or designing a logo, you would not want someone to copy it and claim it as their own. **Intellectual property (IP) law** exists to protect the things people create with their minds — giving creators the right to control and benefit from their work. In the digital world, where copying is as easy as pressing Ctrl+C, these protections matter more than ever.
 

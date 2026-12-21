@@ -8,6 +8,7 @@
  */
 
 import { Glob } from "bun";
+import { classifyQuotes } from "./lib/requirement-quotes.ts";
 
 interface Requirement {
   req_id: string;
@@ -615,6 +616,12 @@ async function main(): Promise<void> {
 
   const mismatches: RequirementUsage[] = [];
   let totalChecks = 0;
+  // drg/requirement quotes (#392): "differs" (own text drifted from the
+  // data) and "missing" (self-closed, nothing at its path, renders
+  // nothing) fail; "no-path"/"unmapped" own text cannot be checked and
+  // is a review note; "option" text is a curated override, not checked.
+  const quoteDrift: string[] = [];
+  const quoteNotes: string[] = [];
 
   for (const slug of badgeSlugs) {
     const badgePath = `hugo/data/merit-badges/${slug}.json`;
@@ -629,6 +636,17 @@ async function main(): Promise<void> {
     );
     for await (const filePath of guideGlob.scan(".")) {
       fileCache.set(filePath, await Bun.file(filePath).text());
+    }
+
+    for (const [filePath, content] of fileCache) {
+      for (const quote of classifyQuotes(content, badgeData.requirements)) {
+        const line = `- ${slug} ${quote.number}${quote.path ? ` (${quote.path})` : ""}: ${filePath}`;
+        if (quote.status === "differs" || quote.status === "missing") {
+          quoteDrift.push(`${line} [${quote.status}]`);
+        } else if (quote.status === "no-path" || quote.status === "unmapped") {
+          quoteNotes.push(`${line} [${quote.status}]`);
+        }
+      }
     }
 
     let badgeMismatchCount = 0;
@@ -706,14 +724,34 @@ async function main(): Promise<void> {
   console.log(
     "================================================================================",
   );
+  console.log(
+    "REQUIREMENT TEXT (quote text differs from the data, or no data for a self-closed quote)",
+  );
+  console.log(
+    "================================================================================",
+  );
+  for (const line of quoteDrift) console.log(line);
+  if (quoteNotes.length > 0) {
+    console.log();
+    console.log(
+      "Not checked (no path in the data, or the number needs req_path):",
+    );
+    for (const line of quoteNotes) console.log(line);
+  }
+  console.log();
+
+  console.log(
+    "================================================================================",
+  );
   console.log("SUMMARY");
   console.log(
     "================================================================================",
   );
   console.log(`  Total child requirements checked: ${totalChecks}`);
   console.log(`  Mismatches found:                 ${mismatches.length}`);
+  console.log(`  Requirement text drift:           ${quoteDrift.length}`);
 
-  if (mismatches.length > 0) {
+  if (mismatches.length > 0 || quoteDrift.length > 0) {
     process.exitCode = 1;
   }
 }

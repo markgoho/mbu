@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req2/"
 next_title: "Passenger Rail in America"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain how a modern diesel or electric locomotive develops power. Explain the terms dynamic braking and radial steering trucks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 Modern locomotives are engineering marvels — not purely mechanical machines but hybrid electrical systems that convert fuel or grid power into precise traction. This requirement covers three distinct concepts: the diesel-electric drive system, dynamic braking, and radial steering trucks. Learn all three.
 

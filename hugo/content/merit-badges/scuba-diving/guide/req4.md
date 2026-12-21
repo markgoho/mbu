@@ -10,9 +10,7 @@ next: "/merit-badges/scuba-diving/guide/req5/"
 next_title: "Aquatic Ecosystems"
 ---
 
-{{< drg/requirement number="4" >}}
-Earn an Open Water Diver Certification from a scuba organization recognized by the Scouting America scuba policy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This is the requirement where scuba stops being mostly preparation and becomes real diver training. An Open Water certification is not a classroom report. It is a structured course that combines knowledge, confined-water skills, and open-water dives with a qualified instructor.
 

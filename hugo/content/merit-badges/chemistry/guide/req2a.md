@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req2b/"
 next_title: "How Soap Works"
 ---
 
-{{< drg/requirement number="2a" >}}
-Discuss with your counselor why you think soap and alcohol are used to clean cuts and scrapes. Discuss how you could test your hypotheses with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 When you get a cut or scrape, one of the first things someone tells you is "wash it with soap and water" or "put some rubbing alcohol on it." But have you ever stopped to think about *why* those two substances are used? The answer comes down to chemistry.
 

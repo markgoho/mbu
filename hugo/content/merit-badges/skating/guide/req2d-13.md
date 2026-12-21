@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d-14/"
 next_title: "Three Trick Types"
 ---
 
-{{< drg/requirement number="2d13" >}}
-Show how to drop-in from coping.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d13" />}}
 
 Dropping in is one of the most psychologically challenging beginner skills in skateboarding — and one of the most rewarding to conquer. You stand at the top of a ramp with your tail on the coping (the metal pipe at the lip of a ramp), lean forward, and commit your weight forward to ride down the transition.
 

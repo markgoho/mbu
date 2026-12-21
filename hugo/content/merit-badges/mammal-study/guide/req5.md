@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req6/"
 next_title: "Outdoor Ethics in Mammal Study"
 ---
 
-{{< drg/requirement number="5" >}}
-Working with your counselor, select and carry out one project that will influence the numbers of one or more mammals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This requirement is where Mammal Study becomes action. You are not just learning about mammals anymore. You are doing something that can help or influence how many mammals use an area.
 

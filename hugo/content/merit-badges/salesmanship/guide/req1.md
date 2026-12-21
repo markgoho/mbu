@@ -10,9 +10,7 @@ next: "/merit-badges/salesmanship/guide/req2/"
 next_title: "Research, Product Knowledge, and Follow-Up"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers two big ideas every Scout should understand before trying to sell anything:
 
@@ -23,9 +21,7 @@ A good salesperson does much more than ask for money. They learn what the custom
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain the responsibilities of a salesperson and how a salesperson serves customers and helps stimulate the economy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A salesperson's job starts long before the moment of purchase. Think about a Scout trying to sell camp cards, a worker helping someone choose boots at an outdoor store, or a company representative introducing a new product to a school district. In each case, the salesperson has to understand the product, listen carefully, and match the offer to what the customer actually needs.
 
@@ -87,9 +83,7 @@ Imagine two Scouts selling tickets to a troop pancake breakfast. One says, "Do y
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain the differences between a business-to-business salesperson and a consumer salesperson.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 This part compares two major kinds of selling.
 

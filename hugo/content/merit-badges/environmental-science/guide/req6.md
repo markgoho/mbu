@@ -9,9 +9,7 @@ next: "/merit-badges/environmental-science/guide/req7/"
 next_title: "Pollution Prevention & Conservation"
 ---
 
-{{< drg/requirement number="6" >}}
-Rare, Threatened, or Endangered Species. Do ONE of the following and discuss with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 **Choose one of the three options below.** Each one explores a different side of species conservation — from species in danger, to success stories, to hands-on habitat restoration.
 
@@ -35,9 +33,7 @@ The Endangered Species Act has a success rate of over 99% — fewer than 1% of s
 
 ## Option A: An Endangered Species in Your State
 
-{{< drg/requirement number="6a" >}}
-Do research on one endangered species found in your state. Learn about its natural habitat, why it is endangered, what is being done to preserve it, and how many individual species are left in the wild. Prepare a 100-word report about the species and include a drawing or photo. Present your report to your patrol or troop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 ### How to Choose a Species
 
@@ -74,9 +70,7 @@ Practice presenting your report to a family member before you present to your pa
 
 ## Option B: A Conservation Success Story
 
-{{< drg/requirement number="6b" >}}
-Do research on one species that was endangered or threatened but that has now recovered. Learn about how the species recovered, and what its new status is. Prepare a 100-word report on the species and include a drawing or photo. Present your report to your patrol or troop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 ### Recovery Stories Worth Knowing
 
@@ -110,9 +104,7 @@ Look for common themes in your chosen species' recovery:
 
 ## Option C: Habitat Restoration Site Visit
 
-{{< drg/requirement number="6c" >}}
-With your parent or guardian and counselor's approval, work with a natural resource professional to identify a completed project that has been designed to improve the habitat for a threatened or endangered species in your area. Visit the site and report on what you saw to your patrol or troop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 ### Finding a Habitat Restoration Project
 

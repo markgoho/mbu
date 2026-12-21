@@ -10,9 +10,7 @@ next: "/merit-badges/welding/guide/req7/"
 next_title: "Careers and the American Welding Society"
 ---
 
-{{< drg/requirement number="6" >}}
-After successfully completing requirements 1 through 5, use the equipment you prepared for the welding process in 5(b) to do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This is the practical heart of the badge. You are moving from setup and vocabulary into actual bead control and simple joint work. The goal is not perfection. The goal is to show your counselor that you can prepare the material, control the process, accept feedback, and improve from one weld to the next.
 
@@ -22,9 +20,7 @@ Before every practice plate, pause for the same three checks: clean metal, stabl
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Using a metal scribe or soapstone, sketch your initial onto a metal plate, and weld a bead on the plate following the pattern of your initial.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 This exercise teaches control. Straight lines are useful, but curves and corners quickly reveal whether your travel speed, hand position, and arc control are consistent.
 
@@ -42,9 +38,7 @@ Use the scribe or soapstone mark as a path, not as a target to completely bury. 
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Cover a small plate (approximately 3" x 3" x 1/4") with weld beads side by side.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This is one of the classic beginner welding exercises because it teaches bead spacing, puddle control, and consistency. Each bead should sit next to the last one with a similar rhythm and appearance.
 
@@ -63,9 +57,7 @@ This is one of the classic beginner welding exercises because it teaches bead sp
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Tack two plates together in a square groove butt joint.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 A tack weld is a small weld that holds the parts in alignment before the full weld is made. In a butt joint, the edges meet in the same plane. Your tacks should hold the plates square and keep the gap and alignment acceptable for the full weld.
 
@@ -82,9 +74,7 @@ A tack weld is a small weld that holds the parts in alignment before the full we
 
 ## Requirement 6d
 
-{{< drg/requirement number="6d" >}}
-Weld the two plates together from 6(c) on both sides.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 Once the tack welds have locked the butt joint in place, you are ready to complete the joint. Welding both sides helps you practice controlling heat and penetration while keeping the joint from distorting too much.
 
@@ -101,9 +91,7 @@ Once the tack welds have locked the butt joint in place, you are ready to comple
 
 ## Requirement 6e
 
-{{< drg/requirement number="6e" >}}
-Tack two plates together in a T joint, have your counselor inspect it, then weld a T joint with fillet weld on both sides.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 A T joint places one piece against another at roughly a right angle. The weld that usually joins them is a fillet weld. This is a very common joint shape in fabrication because brackets, frames, and supports often meet this way.
 
@@ -123,9 +111,7 @@ The tack stage is where your counselor can still help you fix fit-up problems. I
 
 ## Requirement 6f
 
-{{< drg/requirement number="6f" >}}
-Tack two plates together in a lap joint, have your counselor inspect it, then weld a lap joint with fillet weld on both sides.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 In a lap joint, one plate overlaps another. This setup changes how heat moves through the metal, and beginners sometimes melt the edge of the top piece if they stay too long in one place.
 

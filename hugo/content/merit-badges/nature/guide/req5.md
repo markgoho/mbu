@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req6/"
 next_title: "Reading Ecological Succession"
 ---
 
-{{< drg/requirement number="5" >}}
-Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code and how they relate to nature. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code while in natural areas during field observation, specimen collection, and identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Nature study can be harmful if it is done carelessly. A Scout who tramples a wetland edge, flips logs without putting them back, or disturbs nesting animals may learn something in the moment but leave the habitat worse than it was. That is why this requirement matters.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/collections/guide/req7/"
 next_title: "Careers in Collecting"
 ---
 
-{{< drg/requirement number="6" >}}
-Discuss with your counselor the plans you have to continue with the collection in the future.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 A collection without a plan is just accumulation. The difference between a casual hobbyist and a serious collector is *intentionality* — knowing where you want your collection to go and having a roadmap to get there. This requirement asks you to think beyond the next acquisition and consider the long game.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a-12/"
 next_title: "Forward Crossovers"
 ---
 
-{{< drg/requirement number="2a11" >}}
-After gaining forward speed, glide forward on two feet, making a turn of 180 degrees around a cone, first to the right and then to the left.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a11" />}}
 
 This requirement tests your ability to control a two-foot glide through a turn. Starting from forward speed, you will drop into a two-foot glide and steer around a cone in a full half-circle — once clockwise (turning right) and once counterclockwise (turning left).
 

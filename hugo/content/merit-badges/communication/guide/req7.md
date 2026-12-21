@@ -9,9 +9,7 @@ next: "/merit-badges/communication/guide/req8/"
 next_title: "Master of Ceremonies"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This requirement puts your written communication skills to the test. You will pick **one** of three options: writing a letter to the editor, creating a website or blog, or producing a printed publication. Each option challenges you to organize your ideas, write clearly, and present information in a polished format.
 
@@ -19,9 +17,7 @@ This requirement puts your written communication skills to the test. You will pi
 
 ## Option A: Letter to the Editor
 
-{{< drg/requirement number="7a" >}}
-Write to the editor of a magazine or your local newspaper to express your opinion or share information on any subject you choose. Send your message by fax, email, or regular mail.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A letter to the editor is one of the most direct ways to make your voice heard in your community. Newspapers and magazines publish letters from readers to encourage public discussion about important topics.
 
@@ -88,9 +84,7 @@ If you plan to publish your site online, show it to your parent or guardian and 
 
 ## Option C: Desktop Publishing
 
-{{< drg/requirement number="7c" >}}
-Use desktop publishing to produce a newsletter, brochure, flyer, or other printed material for your troop or crew, class at school, or other group. Include at least one article and one photograph or illustration.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Desktop publishing means using a computer to design professional-looking printed materials. This is a practical skill used by businesses, schools, and organizations every day.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c5a/"
 next_title: "Visit a Mine, Quarry, or Pit"
 ---
 
-{{< drg/requirement number="4c5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c5" />}}
 
 You must choose exactly one of these final Mineral Resources paths:
 

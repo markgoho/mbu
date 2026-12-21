@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7b3/"
 next_title: "Rail Preservation Groups"
 ---
 
-{{< drg/requirement number="7b2" >}}
-Purchase tickets and ride a scenic or historic railroad. Under supervision, photograph the equipment and discuss with your counselor the historic significance of the operation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b2" />}}
 
 This requirement asks you to experience a preserved or scenic railroad as a passenger — to purchase your own ticket, ride the train, photograph the equipment, and understand why this particular operation matters historically.
 

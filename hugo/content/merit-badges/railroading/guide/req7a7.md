@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a8/"
 next_title: "DC and DCC Control"
 ---
 
-{{< drg/requirement number="7a7" >}}
-Participate in a switching contest on a timesaver layout and record your time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a7" />}}
 
 The Timesaver is a classic model railroad puzzle invented by John Allen in the 1960s. It is a small, specialized track arrangement — not a scenic layout — designed to challenge the operator's ability to move freight cars to their correct destinations in as few moves as possible. Switching contests are a staple at model railroad clubs and conventions.
 

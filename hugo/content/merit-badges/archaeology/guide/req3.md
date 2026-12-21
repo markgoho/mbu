@@ -9,9 +9,7 @@ next: "/merit-badges/archaeology/guide/req4a/"
 next_title: "Researching Archaeological Sites"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe at least two ways in which archaeologists determine the age of sites, structures, or artifacts. Explain what absolute dating and relative dating are.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 One of the first questions anyone asks about an archaeological discovery is: "How old is it?" Figuring out the age of a site, a structure, or an artifact is one of the most important — and most fascinating — parts of archaeology. Archaeologists use two broad categories of dating methods: **relative dating** and **absolute dating**.
 

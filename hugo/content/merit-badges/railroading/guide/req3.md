@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req3a/"
 next_title: "Inside a Railroad Company"
 ---
 
-{{< drg/requirement number="3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Requirement 3 has four options. You complete exactly **one**. Each option explores a different dimension of how railroading works as a business and a career field. Choose the path that matches how you learn best and what interests you most.
 

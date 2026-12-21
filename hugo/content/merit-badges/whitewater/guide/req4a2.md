@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4a3/"
 next_title: "Bracing a Tandem Canoe"
 ---
 
-{{< drg/requirement number="4a2" >}}
-Demonstrate the following strokes in the stern: stern draw, stern pry, sculling draw, and forward with stern pry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a2" />}}
 
 The stern paddler is often the closer on a tandem team. These strokes help the back paddler steer, trim angle, and keep the canoe from wandering after the bow initiates the move.
 

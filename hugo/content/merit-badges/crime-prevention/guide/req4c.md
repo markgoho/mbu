@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req5/"
 next_title: "Retail Crime Prevention"
 ---
 
-{{< drg/requirement number="4c" >}}
-Use information from your survey for requirement 4(b) and the EDGE method to develop a lesson about how a family or Scouts can protect themselves from crime. Review your teaching plan with your counselor, then present your lesson to your family or to Scouts.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This is where your security survey turns into action. You've found the vulnerabilities — now you'll teach others how to fix them using the EDGE method, a teaching framework that Scouts use across many badges and leadership positions.
 

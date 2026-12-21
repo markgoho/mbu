@@ -9,9 +9,7 @@ next: "/merit-badges/fingerprinting/guide/req6/"
 next_title: "Exploring Forensic Careers"
 ---
 
-{{< drg/requirement number="5" >}}
-Show your counselor you can identify the three basic types of fingerprint patterns and their subcategories. Using your own hand, identify the types of patterns you see.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 All fingerprints fall into one of three basic pattern categories: arches, loops, and whorls. Within each category are subcategories. By learning to recognize these patterns, you'll understand how fingerprint examiners organize and classify fingerprints. Let's explore each pattern, then you'll look at your own hand and identify your patterns.
 

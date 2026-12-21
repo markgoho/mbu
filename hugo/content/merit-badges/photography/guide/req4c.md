@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req4d/"
 next_title: "Change the Composition"
 ---
 
-{{< drg/requirement number="4c" >}}
-Photograph one subject with two different depth of fields.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Depth of field changes what the viewer notices first. A blurry background can make one face or object stand out immediately. A deep focus image can show a subject in context.
 

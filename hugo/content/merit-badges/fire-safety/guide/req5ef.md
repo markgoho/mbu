@@ -9,13 +9,9 @@ next: "/merit-badges/fire-safety/guide/req5g/"
 next_title: "Home Fire Escape Plan"
 ---
 
- {{< drg/requirement number="5e" >}}
-Determine if, and what types of, smoke and CO alarms are required in homes in your community. List what types of smoke and CO alarms your home has, their locations, and their expiration dates.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5e" />}}
 
- {{< drg/requirement number="5f" >}}
-Demonstrate maintenance of smoke and CO alarms to your counselor and review plans to replace expired alarms.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="5f" />}}
 
 Smoke and CO alarms are the difference between escaping a fire and not. They give you precious minutes to evacuate. But they only work if installed correctly, maintained, and not expired.
 

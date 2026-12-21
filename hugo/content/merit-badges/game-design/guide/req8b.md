@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8b" >}}
-Meet with a professional in game development education and discuss the skills they emphasize in the classroom.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 A teacher or mentor in game development education can give you a different kind of insight than an industry interview. Instead of focusing mostly on one job, they can explain what skills students need to practice before they are ready for bigger projects.
 

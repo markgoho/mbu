@@ -10,9 +10,7 @@ next: "/merit-badges/sports/guide/req4/"
 next_title: "Pick Sports You Can Really Commit To"
 ---
 
-{{< drg/requirement number="3" >}}
-Discuss the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement moves from physical preparation to character. A good athlete prepares the body, understands what kind of competition they are entering, and acts with respect no matter what the scoreboard says.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req4/"
 next_title: "Dental Tools & Hands-On Skills"
 ---
 
-{{< drg/requirement number="3" >}}
-Arrange for a visit with a dentist. Before you go, ask whether your visit can include a dental examination and a plaque-control demonstration. Afterward, ask questions about things you want to know. Then tell your counselor what the dentist does during a checkup examination.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This is one of the most hands-on requirements in the badge — you are going to see a real dental professional at work and learn by watching. A little preparation will make this visit far more valuable than a routine cleaning appointment.
 

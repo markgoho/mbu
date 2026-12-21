@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req5b/"
 next_title: "Engine Oil"
 ---
 
-{{< drg/requirement number="5a" >}}
-Explain how an internal combustion engine operates. Tell the differences between gasoline and diesel engines. Explain how a gasoline-electric hybrid vehicle is powered.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 The engine is the heart of a vehicle. Understanding how it works gives you the foundation for everything else in automotive maintenance. Let's break down the three major powertrain types you need to know.
 

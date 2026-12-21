@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement helps you connect hobby skills to real jobs. The same habits you used in this badge — planning, scale drawing, digital modeling, prototyping, testing, and explaining your choices — are valuable in many careers. Some of those careers focus on buildings, some on products, some on machines, and some on entertainment design.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req3/"
 next_title: "Drawing Pottery Forms"
 ---
 
-{{< drg/requirement number="2b" >}}
-Tell how three different kinds of potter's wheels work.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A potter's wheel has one main job: spin the clay smoothly so your hands can shape it evenly from all sides. The big difference between wheel types is how that spinning starts, how fast it stays, and how much physical effort the potter has to supply.
 

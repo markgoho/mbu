@@ -9,9 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req6/"
 next_title: "Coolant & Cooling"
 ---
 
-{{< drg/requirement number="5b" >}}
-Discuss the purpose of engine oil. Explain the API service code, the SAE number, and the viscosity rating.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Engine oil is one of the most important fluids in your vehicle. Without it, an engine would destroy itself in minutes. Understanding what oil does and how to read the labels on an oil bottle will help you make informed maintenance decisions.
 
@@ -71,9 +69,7 @@ Synthetic oil is not actually "made" from oil at all — it is engineered in a l
 
 ---
 
-{{< drg/requirement number="5c" >}}
-Explain where to find the recommended oil type and the amount of oil to be used in the vehicle engine.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 ## Requirement 5c: Finding Recommended Oil
 

@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req2/"
 next_title: "Groups Working to Prevent Crime"
 ---
 
-{{< drg/requirement number="1" >}}
-Laws and Society. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers five foundational topics about law and crime:
 

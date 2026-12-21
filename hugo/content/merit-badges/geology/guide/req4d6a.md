@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d6b/"
 next_title: "Fossils in Building Stone"
 ---
 
-{{< drg/requirement number="4d6a" >}}
-Visit a science museum or the geology department of a local university that has fossils on display. With your parent or guardian's and counselor's approval, before you go, make an appointment with a curator or guide who can show you how the fossils are preserved and prepared for display.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d6a" />}}
 
 Museums and university collections show fossils in context. Instead of one specimen in your hand, you may see how fossils are labeled, compared, prepared, and preserved for research or education.
 

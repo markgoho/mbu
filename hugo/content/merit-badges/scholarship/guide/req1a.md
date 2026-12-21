@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req1b/"
 next_title: "Showing Improvement"
 ---
 
-{{< drg/requirement number="1a" >}}
-Show that you have had an average grade of B or higher (80 percent or higher) for one term or semester.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A B average does not mean every assignment was easy. It usually means you stayed steady. You turned work in on time, recovered from a few rough days, and kept enough control of your classes that one bad quiz did not wreck the whole term.
 

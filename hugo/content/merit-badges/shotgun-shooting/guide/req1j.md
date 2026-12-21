@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2/"
 next_title: "Pick Your Option"
 ---
 
-{{< drg/requirement number="1j" >}}
-Discuss with your counselor a list of sources you could contact for information on firearms and their use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1j" />}}
 
 This requirement asks you to think about where you would go for reliable, trustworthy information about firearms—not random internet searches, but established sources with genuine expertise.
 

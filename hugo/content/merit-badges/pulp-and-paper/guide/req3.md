@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req4/"
 next_title: "From Pulp to Paper"
 ---
 
-{{< drg/requirement number="3" >}}
-Name at least four types of trees that are major sources of papermaking fibers. Then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement moves from the forest into the fiber itself. Before you start the subrequirements, be ready to name at least four important papermaking trees. Common examples include **pine**, **spruce**, **fir**, and **hemlock** from the softwood group, plus **eucalyptus**, **birch**, **aspen**, and **poplar** from the hardwood group.
 
@@ -24,9 +22,7 @@ Softwoods often provide longer fibers that help with strength. Hardwoods often p
 
 ## Requirement 3a: Other Uses for Trees and Forestland
 
-{{< drg/requirement number="3a" >}}
-Discuss what other uses are made of the trees and the forestland owned by the pulp and paper industry.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
 A tree grown on industrial forestland is not useful only for paper. Different parts of the same tree may end up in different industries. Straight, high-quality sections may become lumber or plywood. Smaller logs, chipped residues, or lower-grade wood may be used for pulp. Bark and other byproducts may be used as fuel or soil products in some operations.
 
@@ -41,9 +37,7 @@ That is why foresters think in terms of **multiple use**. A working forest can p
 
 ## Requirement 3b: Two Ways of Getting Fibers From Wood
 
-{{< drg/requirement number="3b" >}}
-Describe two ways of getting fibers from wood, and explain the major differences between them.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 The two big approaches are **mechanical pulping** and **chemical pulping**.
 
@@ -74,9 +68,7 @@ If your counselor asks for the "major differences," talk about three things: **h
 
 ## Requirement 3c: Why Some Pulps Are Bleached
 
-{{< drg/requirement number="3c" >}}
-Tell why some pulps are bleached, and describe the process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Not every paper product needs bright white pulp. Shipping boxes and some packaging grades can work well with brown or unbleached pulp. But products such as office paper, some tissues, high-brightness printing paper, and certain packaging grades may need lighter color and cleaner-looking fiber.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req5/"
 next_title: "Choose a Hands-On Project"
 ---
 
-{{< drg/requirement number="4" >}}
-List and describe five major fish and wildlife management practices used by managers in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement asks you to identify five management practices *used in your state*, so the examples you give your counselor should reflect your actual location. The practices covered here are used across North America — your job is to research which specific programs and tools your state agency runs. Think of this page as a menu: your counselor will want you to describe five, so pick the ones most relevant to where you live.
 

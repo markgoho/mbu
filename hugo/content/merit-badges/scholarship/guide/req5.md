@@ -10,9 +10,7 @@ next: "/merit-badges/scholarship/guide/req5a/"
 next_title: "Your Education Story"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 This final requirement asks you to put your thinking into writing. You must complete exactly **one** option, and both choices ask you to connect school to the future in a thoughtful, personal way.
 

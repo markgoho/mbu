@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req6f/"
 next_title: "Reinforcing a Picture Frame"
 ---
 
-{{< drg/requirement number="6e" >}}
-Secure a picture, plant hanger, or other object approved by your parent or guardian to drywall using anchors.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6e" />}}
 
 Drywall looks solid, but by itself it is not meant to hold much weight from a single screw. This requirement teaches an important idea: the visible surface is not always the thing doing the real work. The anchor is what spreads the load and keeps the object secure.
 

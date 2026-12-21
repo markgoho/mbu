@@ -9,9 +9,7 @@ next: "/merit-badges/camping/guide/req9c/"
 next_title: "Conservation Project"
 ---
 
-{{< drg/requirement number="9b" >}}
-On any of these camping experiences, you must do TWO of the following, only with proper preparation and under qualified supervision.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 *Choose TWO of the following activities:*
 

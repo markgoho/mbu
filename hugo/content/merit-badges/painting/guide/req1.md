@@ -10,9 +10,7 @@ next: "/merit-badges/painting/guide/req2/"
 next_title: "Coatings, Paint Types & Sheen"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain the proper safety procedures to follow when preparing surfaces and applying coatings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 The most dangerous part of a paint job is often not the painting. It is the sanding dust in the air, the cleaner on your hands, the ladder you climbed without thinking, or the fumes building up in a closed room. A smart painter treats prep and application as a safety job from start to finish.
 

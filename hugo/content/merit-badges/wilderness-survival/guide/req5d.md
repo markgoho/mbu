@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req5e/"
 next_title: "Improvised Natural Shelter"
 ---
 
-{{< drg/requirement number="5d" >}}
-Describe how to build or find survival shelters in a forest or in snow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 A survival shelter is built from whatever materials the environment provides. You won't have nails, saws, or a tent—only branches, leaves, snow, and your hands. Understanding how to improvise shelter in a forest or snow conditions means understanding what materials work and why they work.
 

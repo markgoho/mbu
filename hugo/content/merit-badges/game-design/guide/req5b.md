@@ -9,9 +9,7 @@ next: "/merit-badges/game-design/guide/req5c/"
 next_title: "Rules and Resources"
 ---
 
-{{< drg/requirement number="5b" >}}
-Describe the reason that someone would want to play your game.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This sounds simple, but it is one of the hardest questions in design. A game is not interesting just because it exists. Players need a reason to care.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req1h/"
 next_title: "Hygiene on the Range"
 ---
 
-{{< drg/requirement number="1g" >}}
-Successfully complete a state hunter education course, or obtain a copy of the hunting laws for your state, then do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g" />}}
 
 This requirement has two parts: **how you get the information** and **what you do with it**. You have two paths for gathering the information, and then you must complete both sub-requirements 1g1 and 1g2 regardless of which path you take.
 
@@ -30,9 +28,7 @@ Talk with your counselor before committing to a path. If you have already comple
 
 ## Requirement 1g1
 
-{{< drg/requirement number="1g1" >}}
-Explain the main points of hunting laws in your state, and any special laws on the use of guns and ammunition, AND
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g1" />}}
 
 Your state's hunting regulations will cover several main categories. Look for and be ready to explain each:
 
@@ -52,9 +48,7 @@ Your state's hunting regulations will cover several main categories. Look for an
 
 ## Requirement 1g2
 
-{{< drg/requirement number="1g2" >}}
-List the kinds of wildlife that can be legally hunted in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1g2" />}}
 
 Your state regulations will have a complete list of game species. Typical categories include:
 

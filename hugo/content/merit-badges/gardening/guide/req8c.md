@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req8d/"
 next_title: "Water Garden Project"
 ---
 
-{{< drg/requirement number="8c" >}}
-Build a hydroponic garden containing three vegetables or herbs, or three ornamental plants. Maintain this garden through harvest or flowering, or for 90 days.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c" />}}
 
 Hydroponics surprises many people the first time they see it. Plants are growing strongly, but there is no garden soil anywhere. That works because soil is not food for the plant. Soil is mostly a support system and nutrient-holding environment. In hydroponics, water and dissolved nutrients replace many of soil's jobs.
 

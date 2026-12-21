@@ -10,17 +10,13 @@ next: "/merit-badges/safety/guide/req3/"
 next_title: "Crime Awareness and Home Security"
 ---
 
-{{< drg/requirement number="2" >}}
-Family and Home Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement is about turning your home into a safer place on purpose. You will look at the injuries and fires that happen most often, then build two plans families actually need: how to get out of a burning building and how to leave or shelter during a disaster.
 
 ## Requirement 2a
 
-{{< drg/requirement number="2a" >}}
-Explain common causes of and prevention of home injuries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Most home injuries come from ordinary moments: carrying laundry down stairs, reaching for a pan, stepping on clutter in the dark, or using the wrong tool in a hurry. Familiar places can trick people into relaxing their attention.
 
@@ -68,9 +64,7 @@ A safer home usually comes from small repeatable actions:
 
 ## Requirement 2b
 
-{{< drg/requirement number="2b" >}}
-Discuss the dangers involved with the use of fireworks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Fireworks combine flame, explosive force, flying debris, and crowds. That makes them dangerous even when they look fun and familiar. A sparkler may seem harmless, but it burns hot enough to cause serious skin injury. Larger fireworks can tip over, misfire, or send flaming material into dry grass, roofs, or people.
 
@@ -99,9 +93,7 @@ The safest choice is to watch a public fireworks show run by trained professiona
 
 ## Requirement 2c
 
-{{< drg/requirement number="2c" >}}
-Explain common causes of and prevention of home fires.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 Home fires often start from ordinary routines: cooking left unattended, dryers clogged with lint, space heaters too close to blankets, candles burning in the wrong place, or overloaded outlets. Most of these are preventable.
 
@@ -135,9 +127,7 @@ Cooking is one of the leading causes of home fires. A single distracted phone ca
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Using the Home Safety Checklist in the Safety merit badge pamphlet, or one approved by your counselor, inspect your home or a similar building for hazards with an adult. Review your checklist and findings with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This part is where safety stops being theory. You are not just saying homes can have hazards. You are proving you know how to find them.
 

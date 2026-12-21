@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req8b1/"
 next_title: "Tour a Research Ship"
 ---
 
-{{< drg/requirement number="8b" >}}
-Visit one of the following and write a 500-word report about your visit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 You must choose exactly one visit option for this requirement. Both options help you see oceanography as a real working field, but they highlight different parts of the job.
 

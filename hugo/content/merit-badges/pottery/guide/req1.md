@@ -10,9 +10,7 @@ next: "/merit-badges/pottery/guide/req2a/"
 next_title: "Clay Bodies for Two Jobs"
 ---
 
-{{< drg/requirement number="1" >}}
-Explain to your counselor the precautions that must be followed for the safe use and operation of a potter's tools, equipment, and other materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 A pottery studio can feel calm and creative, but it includes the same kind of hazards you would find in a shop class: airborne dust, sharp tools, spinning machinery, heavy shelves, and extreme heat. Safe potters pay attention before they begin, not after something goes wrong.
 

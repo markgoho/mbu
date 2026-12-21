@@ -9,15 +9,11 @@ next: "/merit-badges/cybersecurity/guide/req5c/"
 next_title: "System Security"
 ---
 
-{{< drg/requirement number="5b" >}}
-Installing updates. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 This requirement covers two connected tasks: understanding *why* updates matter and demonstrating *how* to install them.
 
-{{< drg/requirement number="5b1" >}}
-Explain to your counselor the importance of installing the latest updates on your computer, why they are needed, and what kinds of problems they can prevent.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b1" />}}
 
 ## Why Updates Matter
 
@@ -51,9 +47,7 @@ Enable **automatic updates** on every device you own. On most computers and phon
 
 ---
 
-{{< drg/requirement number="5b2" >}}
-Demonstrate to your counselor how to check for, download, and install the latest updates for your computer or mobile device, or another computer you have permission to use (if you are unable to do this on your computer, you may use an online guide with screenshots to demonstrate this). Show your counselor how to verify that your computer or mobile device is up-to-date.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b2" />}}
 
 ## How to Update Your Devices
 

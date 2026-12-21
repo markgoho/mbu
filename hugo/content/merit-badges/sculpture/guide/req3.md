@@ -10,9 +10,7 @@ next: "/merit-badges/sculpture/guide/req3a/"
 next_title: "Research a Sculpture Career"
 ---
 
-{{< drg/requirement number="3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement asks you to choose one future-facing path. You can investigate a **career** connected to sculpture, or you can explore how sculpture could become a **hobby** that keeps growing after the badge ends. Both options matter because they help you move beyond one-time badge work and think about how art fits into real life.
 

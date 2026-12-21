@@ -9,21 +9,15 @@ next: "/merit-badges/swimming/guide/req7/"
 next_title: "Surface Diving"
 ---
 
-{{< drg/requirement number="6a" >}}
-Float faceup in a resting position for at least three minutes with minimal movement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
-{{< drg/requirement number="6b" >}}
-Demonstrate survival floating for at least five minutes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 {{< drg/requirement number="6c" >}}
 While wearing a properly fitted U. S. Coast Guard-approved life jacket, demonstrate the HELP and huddle positions. Explain their purposes.
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="6d" >}}
-Explain why swimming or survival floating will hasten the onset of hypothermia in cold water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 This requirement is about survival — the skills that keep you alive when you are in the water for an extended time. Whether you fall off a boat, get caught in a current, or find yourself stranded in open water, these techniques conserve your energy and body heat until help arrives.
 

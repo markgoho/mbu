@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req6d/"
 next_title: "Lost Person Behavior"
 ---
 
-{{< drg/requirement number="6c" >}}
-Explain the importance of effective communication in SAR operations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Search teams work with scattered clues, moving people, and changing hazards. If information is late, vague, or wrong, teams may search the wrong place, duplicate effort, miss the subject, or create new safety problems.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req6b/"
 next_title: "Commercial Printing Visit"
 ---
 
-{{< drg/requirement number="6a" >}}
-Visit a newspaper printing plant: Follow a story from the editor to the press.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A newspaper story does not begin on the press floor. It starts with reporting, editing, layout, headlines, photo selection, and deadline decisions. By the time ink finally hits paper, many people have already shaped that story. This option is valuable because it shows how graphic arts connects writing, design, and high-speed printing in one fast-moving system.
 

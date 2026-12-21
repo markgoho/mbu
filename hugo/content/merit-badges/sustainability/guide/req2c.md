@@ -9,9 +9,7 @@ next: "/merit-badges/sustainability/guide/req3a/"
 next_title: "Food Sources"
 ---
 
-{{< drg/requirement number="2c" >}}
-Different areas of the world are affected by either too much (flooding) or too little (drought) water. Explore whether either or both affect where you live. Identify three water conservation or flood mitigation practices (successful or unsuccessful) that have been tried where you live or in an area of the world that interests you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ## Too Much or Too Little
 

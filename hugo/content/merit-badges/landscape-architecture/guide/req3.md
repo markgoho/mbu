@@ -9,9 +9,7 @@ next: "/merit-badges/landscape-architecture/guide/req4/"
 next_title: "Mapping Water, Access, and Comfort"
 ---
 
-{{< drg/requirement number="3" >}}
-Identify five shrubs, five trees, and one ground cover, being sure that you select examples of different shapes, sizes, and textures. With the help of your counselor or a local nursery, choose plants that will grow in your area. Bring pictures of the different planting materials or, if possible, examples of their branches, leaves, or flowers to a group such as your troop or class at school. Be prepared to tell how you might use each in the design of a landscape and the maintenance that would follow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 This requirement moves you from studying finished places to choosing the living materials that help create them. Landscape architects do not just ask, "What plant looks nice?" They ask, "What will this plant do here over the next 10 or 20 years?" Size, shape, texture, climate fit, and maintenance all matter.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/bird-study/guide/req3c/"
 next_title: "Lens Care"
 ---
 
-{{< drg/requirement number="3b" >}}
-Show how to adjust the eyepiece and how to focus for proper viewing.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Getting a sharp, comfortable view through binoculars is not just about turning the focus wheel. You need to calibrate the optics to your own eyes first. Most people's eyes are slightly different from each other, and binoculars are designed to compensate for that. Here is how to set them up properly.
 

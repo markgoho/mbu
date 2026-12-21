@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req7b/"
 next_title: "Sunspots"
 ---
 
-{{< drg/requirement number="7a" >}}
-Describe the composition of the Sun, its relationship to other stars, and some effects of its radiation on Earth's weather and communications.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 The Sun is the star at the center of our solar system — a massive ball of hot gas (plasma) that produces energy through nuclear fusion. It is the source of almost all light, heat, and energy on Earth. Understanding the Sun helps you understand every other star you see in the night sky, because the Sun is a star, just like those distant points of light, only much closer.
 

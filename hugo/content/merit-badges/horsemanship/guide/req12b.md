@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="12b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="12b" />}}
 
 Not every Scout who loves horses wants a horse career. Some want riding lessons, trail miles, volunteer work, or a healthy activity that builds confidence and responsibility for years. This option helps you think about how horsemanship could fit into your real life after the badge is done.
 

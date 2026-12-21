@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c5/"
 next_title: "Visit or Investigate Resource Use"
 ---
 
-{{< drg/requirement number="4c4" >}}
-List three of the most common road building materials used in your area. Explain how each material is produced and how each is used in road building.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c4" />}}
 
 Roads are geology you drive on. Under the pavement or concrete are crushed rock, sand, gravel, and other materials chosen for strength, drainage, and durability. This requirement asks you to connect a local road to the materials that make it possible.
 

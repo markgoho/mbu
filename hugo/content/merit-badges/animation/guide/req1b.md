@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/req2/"
 next_title: "The 12 Principles"
 ---
 
-{{< drg/requirement number="1b" >}}
-Discuss with your counselor a brief history of animation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 ## The Early Experiments (1800s)
 

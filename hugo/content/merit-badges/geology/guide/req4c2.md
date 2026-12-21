@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c3/"
 next_title: "Collect or Identify Specimens"
 ---
 
-{{< drg/requirement number="4c2" >}}
-Define mineral. Discuss the origin of minerals and their chemical composition and identification properties, including hardness, specific gravity, color, streak, cleavage, luster, and crystal form.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c2" />}}
 
 A **mineral** is a naturally occurring, inorganic solid with a definite chemical composition and an ordered crystal structure. That sounds technical, but each part matters. Minerals form in nature, are not living, stay solid under ordinary conditions, have chemistry that fits within a specific range, and build their atoms in repeating patterns.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b8/"
 next_title: "Forward Slalom"
 ---
 
-{{< drg/requirement number="2b7" >}}
-Skate backward for at least 40 feet on two skates, then for at least 15 feet on one skate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b7" />}}
 
 This requirement has two parts: backward skating on two skates for 40 feet, then backward on one skate for 15 feet. The one-skate portion requires the same balance principles from Requirement 2b5, applied while moving in reverse.
 

@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8c3" >}}
-Compare your daytime and nighttime logs; note the frequencies on which your selected stations were loudest during each session. Explain differences in the signal strength from one period to the next.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c3" />}}
 
 ## How to Compare Your Logs
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6/"
 next_title: "Choose a Field Study"
 ---
 
-{{< drg/requirement number="8c5" >}}
-Obtain a list of rare plants of your state. Tell what is being done to protect rare plants and natural areas in your state. Write a paragraph about one of the rare plants in your state.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c5" />}}
 
 Rare plants are often rare for a reason: they may need unusual soil, a narrow climate range, a special pollinator, or a habitat that has mostly disappeared. This requirement asks you to move from field observation into conservation work.
 

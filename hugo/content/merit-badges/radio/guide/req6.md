@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="6" >}}
-Radio Regulation. Discuss the following with your counselor:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Radio waves don't stop at borders or property lines. Without regulation, every transmitter would interfere with every other transmitter, and the spectrum would be useless chaos. This requirement covers the two organizations that prevent that chaos, the call sign system that identifies every station, and the phonetic alphabet that makes voice communication clear.
 

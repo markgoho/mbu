@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req2d/"
 next_title: "Tobacco & Oral Health"
 ---
 
-{{< drg/requirement number="2c" >}}
-Explain the first-aid procedure for saving a tooth that has been knocked out.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 A permanent tooth gets knocked out during a basketball game. What happens in the next 30 minutes determines whether that tooth survives or is lost forever. This is one of the few first-aid situations where your knowledge can literally save a body part.
 

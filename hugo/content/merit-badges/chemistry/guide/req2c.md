@@ -9,9 +9,7 @@ next: "/merit-badges/chemistry/guide/req3a/"
 next_title: "The Maillard Reaction"
 ---
 
-{{< drg/requirement number="2c" >}}
-Perform an experiment to demonstrate how rubbing alcohol affects microbial growth using baker's yeast. Discuss the results with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 In Requirement 2a, you formed a hypothesis about how alcohol kills germs. Now it is time to put that hypothesis to the test with a real experiment. You will use **baker's yeast** as a stand-in for harmful microbes because yeast is safe to handle, easy to grow, and responds to alcohol in a visible way.
 

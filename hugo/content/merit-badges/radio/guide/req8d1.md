@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8d1" >}}
-Describe amateur radio direction finding and explain why direction finding is important as both an activity and in competition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8d1" />}}
 
 ## What Is ARDF?
 

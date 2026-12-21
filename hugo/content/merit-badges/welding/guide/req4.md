@@ -10,9 +10,7 @@ next: "/merit-badges/welding/guide/req5/"
 next_title: "Process Selection and Setup"
 ---
 
-{{< drg/requirement number="4" >}}
-Name the different mechanical and thermal cutting methods. Choose one method and describe how to use the process. Discuss one advantage and one limitation of this process.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Cutting is part of fabrication, not just prep work. Before metal can be fit, clamped, and welded, it usually has to be sized and shaped accurately. This requirement asks you to compare two big families of cutting methods and then describe one process well enough to show that you understand how it works in a real shop.
 

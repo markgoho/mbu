@@ -10,9 +10,7 @@ next: "/merit-badges/veterinary-medicine/guide/req2/"
 next_title: "Public Service and Specialized Careers"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss with your counselor the roles a veterinarian plays in the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement is an umbrella page. The main job is to compare how the same profession changes from one setting to another. A veterinarian always uses science, observation, communication, and problem-solving, but the daily work looks different depending on the species, the place, and the people involved. This page covers six major practice areas:
 

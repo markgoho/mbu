@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req4b/"
 next_title: "National Scouting Museum Visit"
 ---
 
-{{< drg/requirement number="4a" >}}
-Attend either a Scouting America National Jamboree, OR World Scout Jamboree, OR a national Scouting America high-adventure base. While there, keep a journal documenting your day-to-day experiences. Upon your return, report to your counselor what you did, saw, and learned. You may include photos, brochures, and other documents in your report.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4a" />}}
 
 This option lets you experience Scouting history firsthand at one of the movement's most significant gatherings or sites.
 

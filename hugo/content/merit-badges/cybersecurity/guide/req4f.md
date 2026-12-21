@@ -9,9 +9,7 @@ next: "/merit-badges/cybersecurity/guide/req5a/"
 next_title: "Defense Technologies"
 ---
 
-{{< drg/requirement number="4f" >}}
-Create a list of what is part of your cyber attack surface including all the ways someone could try to access your personal information or devices—such as online accounts, apps, or home networks.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 Your **attack surface** is every possible point where an attacker could try to get into your digital life. Think of it as all the doors, windows, and vents in a building — the more entry points, the harder the building is to secure. Most people have a much larger attack surface than they realize.
 

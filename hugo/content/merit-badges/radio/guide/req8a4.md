@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8a4" >}}
-Explain how you would make an emergency call on voice or Morse code.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a4" />}}
 
 In a genuine emergency, amateur radio operators are authorized to use any frequency and any mode necessary to call for help — normal rules about band privileges are suspended when life or property is in immediate danger.
 

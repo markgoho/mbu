@@ -10,9 +10,7 @@ next: "/merit-badges/space-exploration/guide/req8/"
 next_title: "Your Future in Space"
 ---
 
-{{< drg/requirement number="7" >}}
-Design an inhabited base located within our solar system, such as Titan, asteroids, or other locations that humans might want to explore in person. Make drawings or a model of your base. In your design, consider and plan for the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 This is a hybrid requirement because the main task is already substantial before you ever reach the lettered parts. You are designing a real habitat concept, and the four subrequirements are the four systems every successful base needs: energy, construction, life support, and a clear purpose.
 

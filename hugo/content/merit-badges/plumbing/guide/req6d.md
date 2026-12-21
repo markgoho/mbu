@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6e/"
 next_title: "Replacing a Faucet"
 ---
 
-{{< drg/requirement number="6d" >}}
-Solder a copper connection using a gas torch.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6d" />}}
 
 This is one of the most recognizable plumbing skills. A good soldered joint depends on preparation even more than on the flame itself. Clean metal, correct flux, even heating, and patience all matter.
 

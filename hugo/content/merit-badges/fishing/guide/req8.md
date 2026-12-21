@@ -9,9 +9,7 @@ next: "/merit-badges/fishing/guide/req9/"
 next_title: "Catching and Identifying a Fish"
 ---
 
-{{< drg/requirement number="8" >}}
-Explain what good outdoor sportsmanlike behavior is and how it relates to anglers. Tell how the Leave No Trace Seven Principles and the Outdoor Code relate to a fishing sports enthusiast, including the aspects of littering, trespassing, courteous behavior, and obeying fishing regulations.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A skilled angler can cast accurately, tie strong knots, and catch fish. A **sportsmanlike** angler does all that while also showing respect — for the fish, the place, the rules, and the people around them. This requirement is really about character on the water.
 

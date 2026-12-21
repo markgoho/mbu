@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req9b/"
 next_title: "Turn Insect Study into a Hobby"
 ---
 
-{{< drg/requirement number="9a" >}}
-Identify three career opportunities that would use skills and knowledge in Insect Study. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Not every insect-study career looks like a scientist with a butterfly net. Some careers happen in labs, some in crop fields, some in forests, and some in public-health work. This requirement is really about connecting the badge to real-world jobs.
 

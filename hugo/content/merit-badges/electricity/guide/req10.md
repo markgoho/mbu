@@ -9,9 +9,7 @@ next: "/merit-badges/electricity/guide/req10a/"
 next_title: "Battery, Switch, and Load"
 ---
 
-{{< drg/requirement number="10" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 You must choose exactly **two** project options for this requirement. This page helps you compare them before you start buying materials or building anything. Some options focus on basic circuits, some focus on control devices, and some help you visualize how current behaves in real systems.
 

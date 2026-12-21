@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req5c/"
 next_title: "Evaluating Your Work"
 ---
 
-{{< drg/requirement number="5b" >}}
-With your counselor's assistance, find an appropriate site where the projects can be safely completed under your counselor's supervision and/or the supervision of an adult approved by your counselor who is knowledgeable about composites.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 You would not spray-paint in a closet or weld in a living room. Composites work has similar space requirements — the chemicals, fibers, and tools demand a workspace that is safe, ventilated, and set up for the job.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d5/"
 next_title: "One-Day Hike Gear"
 ---
 
-{{< drg/requirement number="7d4" >}}
-Explain how to properly care for and maintain snowshoes.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d4" />}}
 
 Snowshoes are durable but not indestructible. Proper care keeps them functional, safe, and extends their lifespan through many winters.
 

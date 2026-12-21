@@ -10,9 +10,7 @@ next: "/merit-badges/plumbing/guide/req6g/"
 next_title: "Applying Thread Tape"
 ---
 
-{{< drg/requirement number="6f" >}}
-Remove, clean or replace, and reinstall a sink or lavatory drain trap.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 A drain trap is one of the simplest plumbing parts to see and understand, which makes it a great learning project. It is also one of the first places where hair, soap scum, or debris can cause trouble.
 

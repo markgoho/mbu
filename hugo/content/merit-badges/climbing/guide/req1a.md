@@ -9,9 +9,7 @@ next: "/merit-badges/climbing/guide/req1b/"
 next_title: "Injury Prevention & First Aid"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in climbing and rappelling activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A loose rock the size of a baseball breaks free forty feet above you. You hear someone shout "ROCK!" and press yourself flat against the wall. The stone bounces off the cliff and lands where you were standing three seconds ago. That is not a movie scene — it happens on real climbs. Understanding the hazards before you leave the ground is the first step toward keeping yourself and your climbing partners safe.
 

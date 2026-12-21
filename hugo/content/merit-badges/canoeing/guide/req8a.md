@@ -9,9 +9,7 @@ next: "/merit-badges/canoeing/guide/req8b/"
 next_title: "Controlled Capsize"
 ---
 
-{{< drg/requirement number="8a" >}}
-Safely exit the canoe in deep water without losing contact with the canoe. Reenter the canoe with the assistance of the other paddler without capsizing the boat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
 There are situations where you may need to get out of a canoe in deep water — to help another paddler, to retrieve something, or during a rescue operation. The key is doing it without flipping the boat and without losing contact with the canoe.
 

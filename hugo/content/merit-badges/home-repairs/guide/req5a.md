@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req5b/"
 next_title: "Fixing a Leaky Faucet"
 ---
 
-{{< drg/requirement number="5a" >}}
-Clear a clogged drain or trap.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 A sink that drains slowly is giving you an early warning. Somewhere in the path below the fixture, hair, grease, soap residue, or debris is narrowing the flow. Clearing a drain or trap teaches you to think about plumbing as a path water has to travel, not just as a hole in the sink.
 

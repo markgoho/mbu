@@ -9,9 +9,7 @@ next: "/merit-badges/lifesaving/guide/req11/"
 next_title: "Contact Tows"
 ---
 
-{{< drg/requirement number="10" >}}
-Discuss with your counselor the importance of avoiding contact with an active subject and demonstrate lead-and-wait techniques.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 Every lifesaving instructor will tell you the same thing: **the most dangerous moment in a water rescue is when you make contact with a panicking victim.** The lead-and-wait technique is your strategy for handling an active, panicking victim without putting yourself in a potentially fatal grip.
 

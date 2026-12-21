@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7b" >}}
-Explore how you could use knowledge and skills from this merit badge to pursue a hobby or healthy lifestyle. Research any training needed, expenses, and organizations that promote or support it. Discuss with your counselor what short-term and long-term goals you might have if you pursued this.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Not every badge has to become a career. Sometimes the best outcome is a hobby that gets you outdoors, keeps you active, and gives you a lifelong reason to pay attention to the natural world. Mammal Study can lead naturally into wildlife photography, tracking, nature journaling, trail walking, habitat volunteering, citizen science, and wildlife rehabilitation support.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/law/guide/req10/"
 next_title: "Access to Legal Help"
 ---
 
-{{< drg/requirement number="9" >}}
-Make a list of 15 jobs that deal with some aspects of law or legal processes. Tell which you prefer. Why?
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 ## The Legal World Is Bigger Than You Think
 

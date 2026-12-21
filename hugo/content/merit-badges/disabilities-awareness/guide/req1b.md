@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req2/"
 next_title: "Visiting an Agency"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain why proper disability etiquette is important, and how it may differ depending on the specific disability. Give three examples.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Imagine you are at a crosswalk, and a person with a white cane is waiting beside you. The light changes. Do you grab their arm and guide them across? It feels like the right thing to do — but it is actually one of the worst things you could do. You have just taken control of someone's body without their permission. You have assumed they need help when they may cross this street every day without assistance. And you may have startled them, throwing off the mental map they use to navigate.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/robotics/guide/req4c/"
 next_title: "Build Your Prototype"
 ---
 
-{{< drg/requirement number="4b" >}}
-Design your robot. The robot design should use sensors and programming and have at least 2 degrees of freedom. Document the design in your robot engineering notebook using drawings and a written description.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This is the point where your robot stops being an idea and becomes a plan. A strong design shows how the parts connect, what the robot needs to sense, and how it will move in more than one way. That last part matters because **degrees of freedom** means the robot can move through at least two independent motions, not just roll straight ahead.
 

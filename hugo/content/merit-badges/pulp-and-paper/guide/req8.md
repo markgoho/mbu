@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Find out about three career opportunities in the papermaking industry that interest you. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 The pulp and paper industry is broad enough that two people can both work "in paper" and have completely different jobs. One person may manage forests. Another may tune a paper machine. Another may test coatings in a lab. This requirement is really about fit: which jobs match your interests, and what would it take to prepare for one of them?
 

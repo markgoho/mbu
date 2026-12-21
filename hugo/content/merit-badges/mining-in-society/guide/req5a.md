@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req5b/"
 next_title: "Museum Mining History"
 ---
 
-{{< drg/requirement number="5a" >}}
-With your parent or guardian's approval and your counselor's assistance, use the internet to find and take a virtual tour of two types of mines. Determine the similarities and differences between them regarding resource exploration, mine planning and permitting, types of equipment used, and the minerals produced. Discuss with your counselor what you learned from your internet-based mine tours.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 This option works well because it lets you compare mines you could never visit in a single day. The goal is not just to watch two videos. It is to compare two different mine types in an organized way so you can explain what stays the same in mining and what changes from one operation to another.
 

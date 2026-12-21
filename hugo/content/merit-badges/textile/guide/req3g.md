@@ -10,9 +10,7 @@ next: "/merit-badges/textile/guide/req4/"
 next_title: "Talk Like a Textile Maker"
 ---
 
-{{< drg/requirement number="3g" >}}
-Demonstrate how to identify fibers, using microscope identification or the breaking test.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3g" />}}
 
 This option asks you to act like a textile investigator. Instead of trusting a label, you look for physical evidence in the fiber itself. That skill matters because fibers that seem similar on the surface can behave very differently in use.
 

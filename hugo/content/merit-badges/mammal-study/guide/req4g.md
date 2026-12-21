@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req5/"
 next_title: "Project for Mammal Numbers"
 ---
 
-{{< drg/requirement number="4g" >}}
-Trace two possible food chains of carnivorous mammals from the soil through four stages to the mammal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4g" />}}
 
 A carnivorous mammal does not begin with meat alone. Its food chain starts much lower, with soil, nutrients, plants, and the animals those plants support. This requirement asks you to trace energy step by step until it reaches a mammal predator.
 

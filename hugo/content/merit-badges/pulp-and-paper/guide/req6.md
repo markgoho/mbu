@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7/"
 next_title: "Choose Your Industry Experience"
 ---
 
-{{< drg/requirement number="6" >}}
-Make a list of 15 pulp or paper products found in your home. Share examples of 10 such products with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement sounds easy until you try to build a thoughtful list. "Paper products" includes much more than notebook paper. The best lists show range: writing papers, packaging, tissues, food-service items, and specialty products. If you bring 10 examples that all do the same job, you will miss the real lesson — how many different ways fiber can be engineered.
 

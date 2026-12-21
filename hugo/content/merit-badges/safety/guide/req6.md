@@ -10,9 +10,7 @@ next: "/merit-badges/safety/guide/req7/"
 next_title: "Smart Online Safety"
 ---
 
-{{< drg/requirement number="6" >}}
-Safety from Assault. Explain how to avoid or prevent:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement uses an inherited-action pattern. The main verbs are **avoid** and **prevent**, so each section below is organized around choices that lower risk before a situation turns dangerous. None of this shifts blame to a victim. Responsibility always belongs to the person who chooses to harm someone. Your job is to learn the habits that make you harder to target and quicker to act.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/fish-and-wildlife-management/guide/req5a/"
 next_title: "Nest Boxes"
 ---
 
-{{< drg/requirement number="5" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Requirement 5 asks you to complete one of four hands-on field projects. These aren't just activities — they're real wildlife management and observation techniques used by professionals. Choose the option that fits your situation, interests, and the wildlife in your area:
 

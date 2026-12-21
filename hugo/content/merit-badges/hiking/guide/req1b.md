@@ -9,9 +9,7 @@ next: "/merit-badges/hiking/guide/req2a/"
 next_title: "Hiking Practices"
 ---
 
-{{< drg/requirement number="1b" >}}
-Show that you know first aid for injuries or illnesses that could occur while hiking, including hypothermia, frostbite, dehydration, heat exhaustion, heatstroke, sunburn, hyperventilation, altitude sickness, sprained ankle, blisters, insect stings, tick bites, and snakebite.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 {{< drg/safety-first >}}
 First aid knowledge is one of the most important skills a hiker can possess. However, reading this guide is not a substitute for hands-on training. To truly "Be Prepared," you should take a formal first aid course through the Red Cross, Scouts America, or a similar organization. Always hike with a buddy and ensure someone knows your itinerary before you head out.

@@ -9,9 +9,7 @@ next: "/merit-badges/gardening/guide/req9/"
 next_title: "Careers or Healthy Living"
 ---
 
-{{< drg/requirement number="8f" >}}
-Grow a garden of your own using soil from seed or plantings to harvest or for 90 days, whichever is earlier. This can be an outdoor garden or indoors using appropriate containers, and should include at least three types of plants approved by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8f" />}}
 
 This option is the classic gardening project. You choose a site, choose plants, work with real soil, and keep the garden going long enough to harvest or complete a full 90-day stretch. It is flexible, practical, and one of the best ways to show broad gardening skill.
 

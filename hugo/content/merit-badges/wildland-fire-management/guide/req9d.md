@@ -10,9 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req9e/"
 next_title: "Talk Fire Weather"
 ---
 
-{{< drg/requirement number="9d" >}}
-Meet with a Fire Prevention Specialist or a local fire official to learn about fire prevention efforts in your community. From what you learned, prepare a fire prevention message (skit, video, or billboard concept) and share with your counselor and troop (or other group approved by your counselor).
-{{< /drg/requirement >}}
+{{< drg/requirement number="9d" />}}
 
 Smokey Bear has been running since 1944 and is recognized by the overwhelming majority of American adults. That is what a prevention message can do when it works — and it is worth remembering that it started as a poster, not a budget.
 

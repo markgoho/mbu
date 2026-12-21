@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5/"
 next_title: "Athletic Options Overview"
 ---
 
-{{< drg/requirement number="4d" >}}
-Discuss the traits and importance of good sportsmanship. Tell what role sportsmanship plays in both individual and group athletic activities.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 You can be the fastest runner, the strongest lifter, or the most accurate shooter on the field — but none of that matters if you cannot win with grace and lose with dignity. Sportsmanship is the quality that separates an athlete from a *good* athlete.
 

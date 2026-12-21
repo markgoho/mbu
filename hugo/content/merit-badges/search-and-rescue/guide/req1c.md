@@ -10,9 +10,7 @@ next: "/merit-badges/search-and-rescue/guide/req2/"
 next_title: "Staying Found and Getting Found"
 ---
 
-{{< drg/requirement number="1c" >}}
-Discuss how the safety gear carried by SAR team members in their field packs address SAR hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 A searcher walks into uncertainty on purpose. That means SAR field packs are built for longer hours, rougher terrain, changing weather, communication needs, patient care, and the chance that the team may need to stay out longer than expected. The pack is really a collection of answers to field hazards.
 

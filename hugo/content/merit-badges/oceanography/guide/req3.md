@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req4/"
 next_title: "The Shape of the Seafloor"
 ---
 
-{{< drg/requirement number="3" >}}
-Describe the characteristics of ocean waves and do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 Waves are moving energy, not giant lumps of water traveling unchanged across the sea. This requirement covers four important ideas: dangerous surge events, the difference between sea and swell, how breakers form, and how to stay safe around rip currents.
 
@@ -62,9 +60,7 @@ If someone says "tidal wave," ask what caused it. If the cause is an earthquake,
 
 ## Requirement 3b: Sea, Swell & Surf
 
-{{< drg/requirement number="3b" >}}
-Explain the difference between sea, swell, and surf.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 **Sea** usually means choppy waves created by local winds blowing over nearby water. They are often irregular and messy.
 
@@ -88,9 +84,7 @@ Explain the difference between sea, swell, and surf.
 
 ## Requirement 3c: How Breakers Form
 
-{{< drg/requirement number="3c" >}}
-Explain how breakers are formed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Out in deeper water, a wave can travel forward without breaking because the base of the wave is not dragging on the bottom. As the wave moves into shallow water, the lower part begins to slow down because of friction with the seafloor. The top keeps moving faster for a moment, the wave gets steeper, and eventually the crest spills or crashes forward. That is a **breaker**.
 
@@ -104,9 +98,7 @@ The slope of the beach matters too. Gentle slopes often produce spilling breaker
 
 ## Requirement 3d: Rip Currents
 
-{{< drg/requirement number="3d" >}}
-Explain what a rip current is, how to avoid them, and what to do if you are caught in one.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 A **rip current** is a narrow, fast-moving channel of water flowing away from shore. Waves pile water onto the beach, and that water has to return seaward somehow. Sometimes it escapes in a concentrated stream between sandbars or beside structures like piers.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req2d/"
 next_title: "Choose Your Production"
 ---
 
-{{< drg/requirement number="2c" >}}
-Demonstrate the following motion picture shooting techniques:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This requirement is about control. Each technique below affects what the audience notices and how professional your footage feels. Practice them in short bursts before your real shoot so you can focus on storytelling instead of wrestling with the camera.
 
@@ -26,9 +24,7 @@ This requirement is about control. Each technique below affects what the audienc
 
 ## Requirement 2c1
 
-{{< drg/requirement number="2c1" >}}
-Using a tripod
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c1" />}}
 
 A tripod gives you stability. Stable shots feel intentional, especially for interviews, ceremonies, and demonstrations. Start by leveling the tripod, tightening each leg, and checking that the camera is locked in place before you walk away.
 

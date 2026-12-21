@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req7c/"
 next_title: "Aquathlon Simulation"
 ---
 
-{{< drg/requirement number="7b" >}}
-Duathlon (run 1.5 km, bike 3 km, and run 0.75 km)
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Duathlon starts with a run, which means it is easy to go out too fast. Your goal is to control the first run well enough to keep the bike strong and the final run steady.
 

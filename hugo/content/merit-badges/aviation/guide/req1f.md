@@ -9,9 +9,7 @@ next: "/merit-badges/aviation/guide/req1g/"
 next_title: "Control Surfaces"
 ---
 
-{{< drg/requirement number="1f" >}}
-Explain how an airfoil generates lift, specifically noting Bernoulli's principle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1f" />}}
 
 You know that lift is the force that holds an airplane in the sky. But how does a wing actually create lift? The answer starts with the shape of the wing — a shape called an **airfoil**.
 

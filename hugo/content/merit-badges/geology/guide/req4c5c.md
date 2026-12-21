@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d/"
 next_title: "Deep Time and Ancient Worlds"
 ---
 
-{{< drg/requirement number="4c5c" >}}
-With your parent or guardian's and counselor's approval, visit the office of a civil engineer and learn how geology is used in construction. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c5c" />}}
 
 Before a road, bridge, school, or retaining wall gets built, someone has to ask what the ground underneath is like. That is where geology enters construction. Civil engineers and engineering geologists need to know whether the site is stable, how water moves through the ground, and what materials will support the structure safely.
 

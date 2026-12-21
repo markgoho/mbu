@@ -10,9 +10,7 @@ next: "/merit-badges/photography/guide/req6/"
 next_title: "Edit for Impact"
 ---
 
-{{< drg/requirement number="5f" >}}
-Picture of a person - candid, posed, or camera aware
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" />}}
 
 This requirement gives you choices, but each choice says something different about the person in the frame.
 

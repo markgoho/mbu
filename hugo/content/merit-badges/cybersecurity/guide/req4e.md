@@ -9,17 +9,13 @@ next: "/merit-badges/cybersecurity/guide/req4f/"
 next_title: "Attack Surface"
 ---
 
-{{< drg/requirement number="4e" >}}
-Current Events. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 This requirement connects everything you have learned to real events happening in the world right now. You have two options — pick the one that interests you most.
 
 ## Option 1: Read About a Cybersecurity Incident
 
-{{< drg/requirement number="4e1" >}}
-Read an article or a news report about a recent cybersecurity incident, such as a data breach or malware infection. Explain how the incident happened (to the best of your ability based on the information available) and what the consequences are or might be to the victim.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e1" />}}
 
 Cybersecurity incidents happen almost daily. Finding one to read about is not hard — the challenge is understanding it deeply enough to explain it to your counselor.
 
@@ -58,9 +54,7 @@ Choose a recent incident — something from the past year or two. Cybersecurity 
 
 ## Option 2: Watch a Movie or Read a Book
 
-{{< drg/requirement number="4e2" >}}
-With your parent or guardian's permission, watch a movie or read a book in which cybersecurity plays a significant role. Discuss how cybersecurity topics were depicted and how realistic you think it was.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e2" />}}
 
 Movies and books love cybersecurity — but they often get the details hilariously wrong. This option asks you to be a critical viewer: separate the realistic depictions from the Hollywood fiction.
 

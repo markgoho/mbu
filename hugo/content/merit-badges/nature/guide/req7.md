@@ -10,9 +10,7 @@ next: "/merit-badges/nature/guide/req7a/"
 next_title: "Nature Careers"
 ---
 
-{{< drg/requirement number="7" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 You choose exactly one final path for this badge. One option looks at careers that use nature knowledge professionally. The other looks at hobbies you might pursue for personal growth and enjoyment.
 

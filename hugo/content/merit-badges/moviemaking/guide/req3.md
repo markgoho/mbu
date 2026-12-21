@@ -10,9 +10,7 @@ next: "/merit-badges/moviemaking/guide/req3a/"
 next_title: "Visit a Working Set"
 ---
 
-{{< drg/requirement number="3" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
 You must choose exactly one option from this requirement. One path lets you observe moviemaking in the real world. The other helps you understand a major camera tool that changes how shots look and feel.
 

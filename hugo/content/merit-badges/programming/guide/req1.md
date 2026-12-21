@@ -10,9 +10,7 @@ next: "/merit-badges/programming/guide/req2/"
 next_title: "From Punch Cards to Python"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Programming looks safe because most of the work happens at a desk, but coders still need real safety habits. This requirement covers two big areas:
 
@@ -21,9 +19,7 @@ Programming looks safe because most of the work happens at a desk, but coders st
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-View the Personal Safety Awareness "Digital Safety" video (with your parent or guardian's permission.)
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A strong programmer is not just someone who can write code. It is also someone who knows how to behave wisely in digital spaces. When you learn online, share code, join forums, or collaborate on projects, you leave a digital trail. That trail can help you build trust — or create problems if you move too fast.
 
@@ -70,9 +66,7 @@ After watching the video, be ready to discuss questions like these:
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Discuss first aid and prevention for the types of injuries that could occur during programming activities, including repetitive stress injuries and eyestrain.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The most common programming injuries do not come from explosions or sparks. They come from repetition, posture, and long stretches of intense focus. A sore wrist, tight shoulders, dry eyes, or a headache can turn a fun project into a miserable one.
 

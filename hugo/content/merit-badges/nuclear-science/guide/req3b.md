@@ -10,9 +10,7 @@ next: "/merit-badges/nuclear-science/guide/req3b1/"
 next_title: "Visit a Lab or University"
 ---
 
-{{< drg/requirement number="3b" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 For this requirement, you choose exactly one option. Both paths teach you how accelerator science is used in the real world, but they fit different kinds of Scouts.
 

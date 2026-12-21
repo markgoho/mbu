@@ -10,17 +10,13 @@ next: "/merit-badges/snow-sports/guide/req2/"
 next_title: "Rendering & Reporting Aid"
 ---
 
-{{< drg/requirement number="1" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 Requirements 1a and 1b together build your safety foundation for all snow sports. Before you ever clip into a binding or strap on a snowshoe, you need to know what can go wrong on the mountain and how to handle it. Read through both sections carefully — your counselor will ask you to explain these topics in your own words.
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the hazards you are most likely to encounter while participating in snow sport activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Snow sports are exciting, but the mountain environment creates real hazards that can hurt or kill unprepared participants. Being a prepared Scout means thinking through each hazard *before* you head out.
 
@@ -71,9 +67,7 @@ Binding malfunctions, broken poles, or improperly fitted boots can cause falls o
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Discuss first aid and prevention for the types of injuries or illnesses that could occur while participating in snow sports, including hypothermia, frostbite, shock, dehydration, sunburn, concussion, fractures, bruises, sprains, and strains. Tell how to apply splints.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Cold temperatures, altitude, sun reflection off snow, and high-speed falls create a specific set of medical risks on the mountain. Know these conditions so you can recognize and respond to them.
 

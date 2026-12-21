@@ -9,9 +9,7 @@ next: "/merit-badges/dentistry/guide/req2c/"
 next_title: "Saving a Knocked-Out Tooth"
 ---
 
-{{< drg/requirement number="2b" >}}
-Tell the possible causes for traumatic tooth loss, describe the types of mouth guards used to help prevent tooth trauma, and list the athletic activities during which a person should wear a mouth guard.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 A cavity takes months or years to form. A broken tooth takes a fraction of a second. Traumatic dental injuries are sudden, painful, and often preventable — if you know the risks and take one simple precaution.
 

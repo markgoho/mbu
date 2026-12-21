@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req6/"
 next_title: "Chess Tournaments"
 ---
 
-{{< drg/requirement number="5e" >}}
-Set up and solve five direct-mate problems provided by your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 A direct-mate problem gives you a position and says: "White to move and checkmate in X moves." Your job is to find the exact sequence of moves that forces checkmate, no matter how the opponent responds. This is one of the best ways to develop calculation skills and tactical vision.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b4/"
 next_title: "Landscape Design Principles"
 ---
 
-{{< drg/requirement number="8b3d" >}}
-After obtaining permission, plant a tree or shrub properly in an appropriate site.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b3d" />}}
 
 Planting a tree or shrub is one of the most impactful horticultural acts a Scout can take—a well-placed plant can serve a site for decades. The requirement emphasizes doing it *properly* and in an *appropriate site*, both of which require preparation.
 

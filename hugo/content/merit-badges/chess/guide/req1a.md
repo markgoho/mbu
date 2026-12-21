@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req1b/"
 next_title: "Famous Chess Players"
 ---
 
-{{< drg/requirement number="1a" >}}
-Discuss with your counselor the history of the game of chess.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 The story of chess is the story of human civilization itself — a game born in one empire that traveled along trade routes, adapted to new cultures, and evolved into the universal contest of minds we know today.
 

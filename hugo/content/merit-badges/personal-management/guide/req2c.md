@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req2d/"
 next_title: "Budget Review"
 ---
 
-{{< drg/requirement number="2c" >}}
-Track and record your actual income, expenses, and savings for 13 consecutive weeks (the same 13-week period for which you budgeted). (You may use the forms provided in the Personal Management merit badge pamphlet, devise your own, or use a computer-generated version.) When complete, present the records showing the results to your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 ### The Real Test Begins
 

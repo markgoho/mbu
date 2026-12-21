@@ -10,9 +10,7 @@ next: "/merit-badges/first-aid/guide/req11/"
 next_title: "Temperature Emergencies"
 ---
 
-{{< drg/requirement number="10" >}}
-Moving a Patient. Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 The cardinal rule in first aid is: **don't move a patient unless you must.** Moving an injured person poorly can cause pain, worsen injuries, and — in cases of spinal injury — cause paralysis. But sometimes, not moving is more dangerous than moving. This requirement covers the complete decision-making process and five transport scenarios:
 

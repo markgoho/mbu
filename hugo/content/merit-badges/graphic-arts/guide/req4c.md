@@ -9,9 +9,7 @@ next: "/merit-badges/graphic-arts/guide/req4d/"
 next_title: "Relief Printing Run"
 ---
 
-{{< drg/requirement number="4c" >}}
-Electronic/digital printing Create a layout in electronic form, download it to the press or printer, and run 50 copies. If no electronic interface to the press or printer is available, you may print and scan a paper copy of the layout.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 Digital printing is probably the option most people use without even realizing it. School handouts, church bulletins, event programs, and short-run flyers often come straight from a computer file to a printer or digital press. This process is fast, flexible, and practical, which makes it a strong choice for many Scouts completing this badge.
 

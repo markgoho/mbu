@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req1b/"
 next_title: "First Aid for the Kitchen"
 ---
 
-{{< drg/requirement number="1a" >}}
-Explain to your counselor the most likely hazards you may encounter while participating in cooking activities and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 Before you pick up a knife or turn on a burner, you need to understand the risks that come with cooking — and how to handle them. The kitchen (and the campsite) can be one of the safest places in the world if you know what to watch for. The key is thinking ahead.
 

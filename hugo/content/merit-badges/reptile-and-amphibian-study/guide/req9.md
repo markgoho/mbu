@@ -10,9 +10,7 @@ next: "/merit-badges/reptile-and-amphibian-study/guide/req9a/"
 next_title: "Listen for Frogs and Toads"
 ---
 
-{{< drg/requirement number="9" >}}
-Do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 You must choose exactly **two** of these three challenges. Each one builds a different field skill: listening, visual identification, or teaching.
 

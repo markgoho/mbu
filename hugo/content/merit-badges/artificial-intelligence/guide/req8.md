@@ -9,17 +9,11 @@ next: "/merit-badges/artificial-intelligence/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="8" >}}
-Career Exploration. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
-{{< drg/requirement number="8a" >}}
-Identify three career opportunities that would use skills and knowledge in artificial intelligence or automation. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities, and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" />}}
 
-{{< drg/requirement number="8b" >}}
-Interview an artificial intelligence or automation professional. Learn about their day-to-day work, the challenges they face, and their vision for the future of artificial intelligence or automation. Inquire about training, education, certification requirements, experience, and expenses associated with entering the field. Share what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8b" />}}
 
 The final requirement asks you to explore what a career in AI or automation looks like. Whether you research a career on your own (8A) or interview a professional (8B), you will discover that AI careers are some of the fastest-growing, most in-demand, and highest-paying fields in the world today. And many of them did not even exist ten years ago.
 

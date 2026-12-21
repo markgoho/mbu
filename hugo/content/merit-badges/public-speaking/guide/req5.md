@@ -9,9 +9,7 @@ next: "/merit-badges/public-speaking/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Show you know parliamentary procedure by leading a discussion or meeting according to accepted rules of order; or by answering questions on the rules of order.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Public speaking is not only about standing in front of a crowd and giving a speech. It is also about leading productive conversations, keeping meetings on track, and making sure every voice in the room gets heard. That is what parliamentary procedure is all about — and it is a skill that will serve you in Scouting, school, and far beyond.
 

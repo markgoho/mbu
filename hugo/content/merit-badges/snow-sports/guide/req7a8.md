@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a9/"
 next_title: "Varied Conditions"
 ---
 
-{{< drg/requirement number="7a8" >}}
-Make a controlled run down an intermediate slope.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a8" />}}
 
 A controlled run means skiing an intermediate slope from top to bottom while managing your speed, choosing your line, and staying in full control throughout. This is not a race — it is a demonstration that you can ski sustained terrain confidently and safely.
 

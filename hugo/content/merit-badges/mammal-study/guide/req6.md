@@ -10,9 +10,7 @@ next: "/merit-badges/mammal-study/guide/req7/"
 next_title: "Choose Your Future Path"
 ---
 
-{{< drg/requirement number="6" >}}
-Discuss the importance of the Leave No Trace Seven Principles and the Outdoor Code as they relate to Mammal Study. Explain how you have followed the Leave No Trace Seven Principles and the Outdoor Code while in natural areas during field observation, specimen collection, and identification.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Mammal Study depends on good outdoor ethics. If your search for mammals damages habitat, stresses animals, or leaves a mess behind, you are working against the very thing you are trying to understand. This requirement asks you to connect ethical outdoor behavior to real field situations.
 

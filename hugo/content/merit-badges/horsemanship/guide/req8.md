@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req9/"
 next_title: "Saddles, Bridles, and Mounting"
 ---
 
-{{< drg/requirement number="8" >}}
-Explain how to determine what and how much to feed a horse and why the amount and kind of feed are changed according to the activity level and the breed of horse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 A horse that spends its day giving quiet beginner lessons does not eat the same way as a racehorse, a draft horse pulling heavy loads, or an easy-keeping pony that gains weight quickly. Feeding is not guesswork. It depends on the horse's size, age, workload, body condition, health, and how efficiently that breed or individual uses calories.
 

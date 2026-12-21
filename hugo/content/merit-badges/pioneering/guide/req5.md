@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req6/"
 next_title: "Twist, Lay, and Whip"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain the uses for the back splice, eye splice, and short splice. View a demonstration on forming each splice.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 Splices matter because sometimes a knot is not the best solution. A splice can make a rope end neater, create a permanent loop, or join rope sections with less bulk than many knots.
 

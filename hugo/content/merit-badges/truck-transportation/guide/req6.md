@@ -10,9 +10,7 @@ next: "/merit-badges/truck-transportation/guide/req7/"
 next_title: "Trucks and the Work They Do"
 ---
 
-{{< drg/requirement number="6" >}}
-Name five government agencies that work closely with the trucking industry. Describe their role.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 Trucking is a private industry, but it operates on public roads and affects public safety every day. That is why government agencies help set rules, inspect equipment, improve highways, and enforce the law. The truck transportation pamphlet points to several agencies under or connected to the U.S. Department of Transportation that directly affect trucking.
 

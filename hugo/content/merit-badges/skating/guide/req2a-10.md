@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a-11/"
 next_title: "180° Turn Around Cone"
 ---
 
-{{< drg/requirement number="2a10" >}}
-Skate backward for at least 20 feet on two skates.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a10" />}}
 
 Requirement 2a9 asked you to glide backward (coasting). This requirement goes further: you need to actively **skate** backward — generating your own propulsion — for at least 20 feet on two skates. The key technique is the backward swizzle (also called a "C-cut" or "scull").
 

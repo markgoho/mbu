@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="7d10" >}}
-Demonstrate the proper use of a topographic map and compass.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d10" />}}
 
 Snowshoeing regularly takes you off marked trails and into backcountry terrain where trail signs, blazes, and landmarks can all disappear under snow. A topographic map and compass are your primary tools for knowing where you are and where you are going — and they work without cell service or batteries.
 

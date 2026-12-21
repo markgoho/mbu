@@ -9,9 +9,7 @@ next: "/merit-badges/astronomy/guide/req3a/"
 next_title: "Binoculars & Telescopes"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain what light pollution is and how it and air pollution affect astronomy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 Have you ever looked up at the night sky from a city and wondered where all the stars went? On a truly dark night away from civilization, you can see thousands of stars, the Milky Way stretching across the sky, and faint fuzzy patches that are actually distant galaxies. But from most towns and cities, you might only see a few dozen bright stars. The culprit? Light pollution.
 

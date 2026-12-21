@@ -10,9 +10,7 @@ next: "/merit-badges/reading/guide/req5/"
 next_title: "Read the Wider World"
 ---
 
-{{< drg/requirement number="4" >}}
-Read a nonfiction book or magazine that teaches you how to do something like cooking, wood-building projects, video game design, science experiments, knot-tying, etc. With your counselor's and parent or guardian's permission, complete a project from the book. Share your experience with your counselor. Reading a merit badge pamphlet will not count toward completing this requirement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement proves that reading can lead directly to action. A good how-to book does more than give information. It gives directions, explains order, warns about mistakes, and helps you build or do something real. Your job is to choose a project you can actually complete, then use the reading as your guide.
 

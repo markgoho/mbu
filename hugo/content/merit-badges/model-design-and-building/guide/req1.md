@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req2/"
 next_title: "Models, Tools, and Materials"
 ---
 
-{{< drg/requirement number="1" >}}
-Safety. Discuss all safety procedures with your counselor before beginning your modelmaking project, and explain why each is important—both in traditional and computer-assisted design and construction:
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 This requirement covers three safety areas you will use again and again in this badge: protecting your body while using hand tools, protecting your work and files while using digital tools, and protecting everyone nearby when heat, fumes, flammable liquids, or dust are involved. If you learn one habit from this badge, let it be this: do not begin a step until you understand the hazard.
 
@@ -24,9 +22,7 @@ This requirement covers three safety areas you will use again and again in this 
 
 ## Requirement 1a
 
-{{< drg/requirement number="1a" >}}
-Explain the requirements for personal safety when using modelmaking hand tools, and when to use proper protective equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 A hobby knife can slip. A razor saw can jump out of a cut. Sanding can send tiny particles into your eyes. That is why modelmaking safety begins with body position, tool control, and the right protective equipment.
 
@@ -48,9 +44,7 @@ Never carve toward your hand, leg, or lap. Always work on a solid surface with g
 
 ## Requirement 1b
 
-{{< drg/requirement number="1b" >}}
-Explain digital safety best practices when using computer design software, and digital fabrication tools.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 Digital work can feel safer because you are using a mouse and keyboard, but digital design still has real risks. Some of those risks are to your files, some are to the machine, and some become physical the moment a design goes to a printer, cutter, or other fabrication tool.
 
@@ -74,9 +68,7 @@ When you are about to run a digital fabrication tool, pause and check these item
 
 ## Requirement 1c
 
-{{< drg/requirement number="1c" >}}
-Explain what precautions to take when using flammable or hazardous materials.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 Many modelmaking materials are useful because they dry fast, bond strongly, melt easily, or cut cleanly. Those same qualities can create hazards. Spray paint, solvent-based cement, resin, some cleaners, and certain plastics can be flammable, irritating, or unsafe to breathe.
 

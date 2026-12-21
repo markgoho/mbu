@@ -10,9 +10,7 @@ next: "/merit-badges/oceanography/guide/req7e/"
 next_title: "Build a Wave Tank"
 ---
 
-{{< drg/requirement number="7d" >}}
-Make a model showing the inshore sediment movement by littoral currents, tidal movement, and wave action. Include such formations as high and low waterlines, low-tide terrace, berm, and coastal cliffs. Show how offshore bars are built up and torn down.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 Coastlines are always moving, even when they look still. This option helps you model how sand and sediment shift because of waves, tides, and currents.
 

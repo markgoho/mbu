@@ -9,9 +9,7 @@ next: "/merit-badges/fire-safety/guide/req10b/"
 next_title: "Research a Fire Safety Career"
 ---
 
- {{< drg/requirement number="10a" >}}
-Visit a fire station in-person. Identify the various types of fire service vehicles. From the firefighters you meet during your visit, learn about the fire prevention activities in your community and about their careers. Discuss with your counselor what you learned during your tour and interviews.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="10a" />}}
 
 A fire station visit is a window into what firefighters actually do. You'll see equipment, learn about the job, and get a sense of whether this career appeals to you.
 

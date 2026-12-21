@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req10/"
 next_title: "Approach, Lead, and Tie"
 ---
 
-{{< drg/requirement number="9" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 This requirement brings together three closely related skills: knowing your tack, putting it on correctly, and getting on and off the horse safely. Tack that is dirty, poorly fitted, or used carelessly can make the horse uncomfortable and the rider unsafe.
 
@@ -21,9 +19,7 @@ This requirement brings together three closely related skills: knowing your tack
 
 ## Requirement 9a
 
-{{< drg/requirement number="9a" >}}
-Name 10 parts of the saddle and bridle that you will use, and explain how to care for this equipment.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9a" />}}
 
 Learning tack names helps you follow instructions and notice when something is wrong. Common saddle parts include the **seat, pommel, cantle, stirrup, stirrup leather or fender, girth or cinch, billet, saddle flap**, and **saddle pad**. Common bridle parts include the **headstall, browband, cheekpieces, throatlatch, reins, bit**, and **noseband** if present.
 
@@ -54,9 +50,7 @@ Clean tack after use according to stable routine. Wipe off sweat, dirt, and dust
 
 ## Requirement 9b
 
-{{< drg/requirement number="9b" >}}
-Show how to properly saddle and bridle a horse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9b" />}}
 
 Correct saddling and bridling should look quiet and organized, not rushed. Brush the horse first so dirt does not get trapped under tack. Place the pad and saddle in the right position, then adjust slightly backward into place instead of scraping hair the wrong way. Tighten the girth or cinch gradually.
 
@@ -76,9 +70,7 @@ Always check the girth or cinch again before mounting. A loose saddle can shift 
 
 ## Requirement 9c
 
-{{< drg/requirement number="9c" >}}
-Demonstrate how to safely mount and dismount a horse.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9c" />}}
 
 Mounting should be smooth and balanced so you do not jab the horse in the side, yank the saddle, or surprise the horse with uneven pressure. Many riders use a mounting block because it is easier on both horse and rider.
 

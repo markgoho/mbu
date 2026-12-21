@@ -10,9 +10,7 @@ next: "/merit-badges/mining-in-society/guide/req7/"
 next_title: "Choose a Future-Focused Topic"
 ---
 
-{{< drg/requirement number="6" >}}
-Do the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement connects three ideas that belong together: controlling impacts during mining, reclaiming the land afterward, and deciding what the land should become for wildlife and people. Mining is not only about extracting a resource. It is also about what the operator does while mining is active and what remains when the work is over.
 
@@ -22,9 +20,7 @@ This requirement connects three ideas that belong together: controlling impacts 
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Choose a modern mining site. Find out what is being done to help control environmental impacts. Share what you have learned about mining and sustainability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 A modern mine has to manage much more than ore production. It may need to control dust, noise, stormwater, runoff, erosion, waste rock placement, tailings handling, habitat disturbance, fuel storage, and traffic. Sustainability in mining does not mean “no impact.” It means reducing harm where possible, planning carefully, monitoring conditions, and thinking ahead to land use after mining.
 
@@ -44,9 +40,7 @@ For this discussion, sustainability means meeting today's need for materials whi
 
 ## Requirement 6b
 
-{{< drg/requirement number="6b" >}}
-Explain reclamation as it is used in mining and how mine reclamation pertains to the Leave No Trace Seven Principles and the Outdoor Code.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 Reclamation is the work of stabilizing, reshaping, revegetating, and otherwise improving land disturbed by mining after active extraction ends, and sometimes while mining is still continuing in another part of the site. It can include grading slopes, replacing topsoil, planting vegetation, managing water, removing hazards, and preparing the land for a new use.
 
@@ -67,9 +61,7 @@ When you explain this to your counselor, say clearly that reclamation is not the
 
 ## Requirement 6c
 
-{{< drg/requirement number="6c" >}}
-Discuss with your counselor what values society has about returning the land to the benefit of wildlife and people after mining has ended. Discuss the transformation of the Scouting America's Summit Bechtel Family National Scout Reserve from a mine site to its current role.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 This part asks a values question. Why should society care what happens after mining ends? One answer is safety. Unstable slopes, pits, polluted water, or abandoned facilities can remain hazardous. Another answer is long-term usefulness. Restored land can support wildlife habitat, recreation, forestry, grazing, renewable energy, or public space.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/pulp-and-paper/guide/req7d/"
 next_title: "Recycling Collection and Sorting"
 ---
 
-{{< drg/requirement number="7c" >}}
-Visit a container plant or box plant. Describe how the plant's products are made.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 A box plant is where paperboard becomes practical packaging. This option is a great reminder that the pulp and paper industry is not just about giant mills. Converting plants take rolls or sheets of containerboard and turn them into the boxes that protect products during shipping, storage, and display.
 

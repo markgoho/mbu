@@ -9,9 +9,7 @@ next: "/merit-badges/american-business/guide/req1e/"
 next_title: "Business & the Economy"
 ---
 
-{{< drg/requirement number="1d" >}}
-Explain the history of labor unions in the United States and the importance of labor unions and employers working together. Identify two major labor unions currently in existence.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1d" />}}
 
 ## What Is a Labor Union?
 

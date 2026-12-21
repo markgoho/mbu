@@ -9,9 +9,7 @@ next: "/merit-badges/horsemanship/guide/req3/"
 next_title: "Breeds and Special Traits"
 ---
 
-{{< drg/requirement number="2" >}}
-Name 15 parts of a horse and discuss the function of each with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 When a rider says a horse is sore in the withers, short-strided in the shoulder, or sensitive along the flank, those words matter. Horse anatomy is practical language. It helps you groom correctly, place tack properly, notice injuries, and understand how the horse's body produces balance and motion.
 

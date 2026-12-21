@@ -9,9 +9,7 @@ next: "/merit-badges/home-repairs/guide/req2f/"
 next_title: "Replacing a Window Pane"
 ---
 
-{{< drg/requirement number="2e" >}}
-Repair or replace the screen in a window or door.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2e" />}}
 
 A small tear in a screen may seem minor until insects start slipping through and the rip spreads across the frame. Screen repair is a great home repair skill because it rewards patience, neat trimming, and steady pressure more than strength.
 

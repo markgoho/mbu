@@ -10,9 +10,7 @@ next: "/merit-badges/scouting-heritage/guide/req7/"
 next_title: "Recreate an Old-Time Scout Game"
 ---
 
-{{< drg/requirement number="6" >}}
-Make a collection of some of your personal patches and other Scouting memorabilia. With their permission, you may include items borrowed from family members or friends who have been in Scouting in the past, or you may include photographs of these items. Show this collection to your counselor, and share what you have learned about items in the collection. Note: There is no requirement regarding how large or small this collection must be.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 This requirement asks you to gather items from your own Scouting experience — and optionally from family or friends — and tell the story behind them. It is a hands-on way to connect your personal history to the broader Scouting heritage you have been studying.
 

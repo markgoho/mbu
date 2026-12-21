@@ -10,9 +10,7 @@ next: "/merit-badges/music/guide/req5/"
 next_title: "Intellectual Property and Sharing Music"
 ---
 
-{{< drg/requirement number="4c" >}}
-Make a traditional instrument and learn to play it.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4c" />}}
 
 This option puts music back into the world of materials and craftsmanship. When you build an instrument yourself, you notice something easy to miss when you only buy or borrow one: shape, tension, length, and material all change the sound.
 

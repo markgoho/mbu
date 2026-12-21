@@ -9,9 +9,7 @@ next: "/merit-badges/dog-care/guide/req6d/"
 next_title: "Grooming and Nail Care"
 ---
 
-{{< drg/requirement number="6c" >}}
-Explain the importance of dental care and tooth brushing to your pet's health.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 Bad breath is not just annoying. In dogs, it can be a warning sign. Food debris, bacteria, and plaque collect on teeth every day, and if they are not removed, they can harden into tartar and irritate the gums. Over time that can lead to pain, infection, loose teeth, and trouble eating.
 

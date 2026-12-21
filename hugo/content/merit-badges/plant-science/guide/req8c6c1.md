@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c6c2/"
 next_title: "Mark Off Plots"
 ---
 
-{{< drg/requirement number="8c6c1" >}}
-Visit two sites, at least one of which is different from the one you visited for Field Botany requirement 1.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8c6c1" />}}
 
 Choose two sites where the plant communities are different enough to compare. You might compare a wetter site to a drier one, a shaded site to a sunny one, or a disturbed site to a more natural one.
 

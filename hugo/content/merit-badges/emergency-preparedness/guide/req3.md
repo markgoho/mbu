@@ -9,17 +9,11 @@ next: "/merit-badges/emergency-preparedness/guide/req4/"
 next_title: "Dangerous Situations"
 ---
 
-{{< drg/requirement number="3" >}}
-Preventing Accidents and Emergencies. Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" />}}
 
-{{< drg/requirement number="3a" >}}
-Using a home safety checklist included in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, inspect a home (or a similar building near where you live or at a camp) for safety hazards with the help of an adult. Present your completed checklist to and discuss your findings with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3a" />}}
 
-{{< drg/requirement number="3b" >}}
-Develop emergency prevention plans for five family activities outside the home, as approved by your counselor. (Examples are taking a picnic to a park, seeing a movie, attending a worship service, an outing at a beach, traveling to visit a relative, or attending a ball game or concert.) Each plan should include an analysis of possible hazards, proposals to prevent, protect from, mitigate, respond to, and recover from emergencies, and the reasons for the actions that you propose.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3b" />}}
 
 Prevention is the most powerful tool in emergency preparedness — it stops emergencies before they start. This requirement gives you two options. Choose the one that fits your situation best, and complete it thoroughly.
 

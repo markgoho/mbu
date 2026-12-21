@@ -9,9 +9,7 @@ next: "/merit-badges/geocaching/guide/req8a/"
 next_title: "Cache to Eagle Service Stops"
 ---
 
-{{< drg/requirement number="8" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
 
 You must choose exactly one of these four options. Each one teaches something different. One focuses on Scouting service history, one on trackables and long-term logging, one on the responsibility of owning a cache, and one on conservation leadership.
 
