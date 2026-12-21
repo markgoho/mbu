@@ -10,9 +10,9 @@ next: "/merit-badges/signs-signals-and-codes/guide/req8b/"
 next_title: "Heavy-Equipment Hand Signals"
 ---
 
-{{< drg/requirement number="8a" >}}
-For this activity, demonstrate five sports official's hand signs/signals. Tell what the signals mean and why they are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
+
+{{< drg/requirement number="8a" />}}
 
 ## Why Officials Use Hand Signals
 

@@ -9,12 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req5/"
 next_title: "Interview an Implement Dealer"
 ---
 
-{{< drg/requirement number="4" >}}
-Do ONE of the following:
-- On an engine-powered machine: Grease all fittings, change the oil and oil filter, clean the air filter, clean the radiator fins, and replace the fuel filters.
-- For any engine-powered machine, create a preoperational checklist; include checking the engine coolant, engine oil, hydraulic and/or transmission fluid, and battery voltage (using a voltmeter). Using your checklist, conduct a preoperational check of that machinery or equipment.
-- Prepare any farm machine for winter storage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" children="true" />}}
 
 This requirement asks you to perform ONE of three maintenance tasks on an engine-powered machine. Choose the task that matches your access to equipment and your comfort level.
 

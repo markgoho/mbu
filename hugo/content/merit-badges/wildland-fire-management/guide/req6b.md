@@ -24,7 +24,7 @@ Because the requirement asks you to *discuss* these documents, the actual text i
 
 ## Requirement 6b1: The 10 Standard Firefighting Orders
 
-{{< drg/inherited-requirement number="6b1" req_path="6.b.1" topic="10 Standard Firefighting Orders" />}}
+{{< drg/inherited-requirement number="6b1" req_path="6.b.1" />}}
 
 ### Where they came from
 
@@ -66,7 +66,7 @@ The Orders are written to be *followed*, not weighed. Investigations of fatality
 
 ## Requirement 6b2: The 18 Watch Out Situations
 
-{{< drg/inherited-requirement number="6b2" req_path="6.b.2" topic="18 Watch Out Situations" />}}
+{{< drg/inherited-requirement number="6b2" req_path="6.b.2" />}}
 
 ### What they are for
 
@@ -115,7 +115,7 @@ Watch Out #11, "unburned fuel between you and fire," is the one Scouts most ofte
 
 ## Requirement 6b3: LCES
 
-{{< drg/inherited-requirement number="6b3" req_path="6.b.3" topic="Lookouts, Communication, Escape Routes, and Safety Zones (LCES)" />}}
+{{< drg/inherited-requirement number="6b3" req_path="6.b.3" />}}
 
 ### Where LCES came from
 

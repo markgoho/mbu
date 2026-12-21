@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7e/"
 next_title: "Geothermal Power"
 ---
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" topic="Fuel cells" />}}
+{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
 
 Fuel cells make electricity through an electrochemical reaction instead of by burning fuel to make heat first. Hydrogen fuel cells are the best-known example. They combine hydrogen and oxygen to produce electricity, water, and heat.
 

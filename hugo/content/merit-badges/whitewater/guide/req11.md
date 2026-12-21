@@ -16,7 +16,7 @@ Rescue skills are what keep a bad moment from becoming a crisis. The Whitewater 
 
 ## Requirement 11a
 
-{{< drg/inherited-requirement number="11a" req_path="11.a" topic="Self-rescue and procedures when capsized in moving water, including a wet exit if necessary" />}}
+{{< drg/inherited-requirement number="11a" req_path="11.a" />}}
 
 ### Self-rescue after a capsize
 
@@ -32,7 +32,7 @@ If you are in a kayak or tightly connected solo canoe and must get out, a wet ex
 
 ## Requirement 11b
 
-{{< drg/inherited-requirement number="11b" req_path="11.b" topic="Proper use of a throw rope to rescue a swimmer in whitewater" />}}
+{{< drg/inherited-requirement number="11b" req_path="11.b" />}}
 
 ### Throw-rope rescue technique
 
@@ -48,7 +48,7 @@ The pamphlet specifically encourages practice. If your first accurate throw happ
 
 ## Requirement 11c
 
-{{< drg/inherited-requirement number="11c" req_path="11.c" topic="Proper technique for receiving a throw rope as a swimmer" />}}
+{{< drg/inherited-requirement number="11c" req_path="11.c" />}}
 
 ### Receiving a throw rope as a swimmer
 
@@ -64,7 +64,7 @@ The pamphlet is clear: do **not** wrap the rope around a hand or tie it to your 
 
 ## Requirement 11d
 
-{{< drg/inherited-requirement number="11d" req_path="11.d" topic="Portaging-where portaging would be appropriate, and when and how to do it" />}}
+{{< drg/inherited-requirement number="11d" req_path="11.d" />}}
 
 ### Where portaging is appropriate
 
@@ -80,7 +80,7 @@ Land in control above the hazard, organize gear, choose a safe walking route, an
 
 ## Requirement 11e
 
-{{< drg/inherited-requirement number="11e" req_path="11.e" topic="The whitewater buddy system using at least three persons and three craft" />}}
+{{< drg/inherited-requirement number="11e" req_path="11.e" />}}
 
 ### How the whitewater buddy system works
 

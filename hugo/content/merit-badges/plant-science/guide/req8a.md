@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8a1/"
 next_title: "Preparing a Seedbed"
 ---
 
-{{< drg/requirement number="8" option="Agronomy" >}}
-Option A—Agronomy. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.a" option="Agronomy" />}}
 
 Agronomy is the science of growing field crops and managing the land they depend on. This branch takes you from the basics of getting seeds started to the larger questions of pests, climate, harvest, and where major crops are grown.
 

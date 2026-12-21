@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7a1/"
 next_title: "Plan a Layout"
 ---
 
-{{< drg/requirement number="7" option="Model Railroading" >}}
-Option A—Model Railroading. With your parent or guardian's and counselor's approval, do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.a" option="Model Railroading" />}}
 
 You must complete **exactly 2** of the 8 activities listed below. Read the summaries, then choose the two that best match your interests, skills, and what you have access to.
 

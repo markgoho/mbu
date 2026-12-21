@@ -16,7 +16,7 @@ Online safety is real-world safety. A stolen password can drain money. A fake me
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="How to avoid being the victim of online crimes" />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 ### How online crimes usually start
 
@@ -44,7 +44,7 @@ Most online crimes do not begin with a movie-style hacker attack. They start wit
 
 ## Requirement 7b
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="Common online financial scams" />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 ### Scams usually target emotion first
 
@@ -74,7 +74,7 @@ Slow down. Check the sender, website address, reviews, and whether the payment m
 
 ## Requirement 7c
 
-{{< drg/inherited-requirement number="7c" req_path="7.c" topic="Effective online security" />}}
+{{< drg/inherited-requirement number="7c" req_path="7.c" />}}
 
 ### Build layers instead of trusting one tool
 
@@ -107,7 +107,7 @@ Your email account is especially important because it can reset many other accou
 
 ## Requirement 7d
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" topic="Identity theft and how to prevent it" />}}
+{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
 
 ### What identity theft is
 
@@ -128,7 +128,7 @@ Identity theft happens when someone uses your personal information to pretend to
 
 ## Requirement 7e
 
-{{< drg/inherited-requirement number="7e" req_path="7.e" topic="How criminals use social media to target victims" />}}
+{{< drg/inherited-requirement number="7e" req_path="7.e" />}}
 
 ### Why social media gives criminals an advantage
 
@@ -152,7 +152,7 @@ Social media reveals routines, interests, friend groups, schools, locations, and
 
 ## Requirement 7f
 
-{{< drg/inherited-requirement number="7f" req_path="7.f" topic="How bullying, texting, and sharing photos can become crimes" />}}
+{{< drg/inherited-requirement number="7f" req_path="7.f" />}}
 
 ### When online behavior crosses the line
 

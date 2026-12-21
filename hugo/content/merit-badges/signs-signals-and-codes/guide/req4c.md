@@ -18,7 +18,7 @@ This is the hands-on payoff for everything you learned in 4a and 4b. The two tas
 
 ## Requirement 4c1 — Semaphore Practice
 
-{{< drg/inherited-requirement number="4c1" req_path="4.c.1" topic="Spell your first name using semaphore. Send or receive a message of six to 10 words using semaphore." />}}
+{{< drg/inherited-requirement number="4c1" req_path="4.c.1" />}}
 
 You must complete both parts: spelling your name and sending or receiving a multi-word message.
 

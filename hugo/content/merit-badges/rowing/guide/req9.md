@@ -16,7 +16,7 @@ This requirement gathers the kind of rowing knowledge that helps you sound like 
 
 ## Requirement 9a
 
-{{< drg/inherited-requirement number="9a" req_path="9.a" topic="The advantage of feathering oars while rowing" />}}
+{{< drg/inherited-requirement number="9a" req_path="9.a" />}}
 
 Feathering means turning the blade flatter to the wind during recovery instead of leaving it vertical. The advantage is reduced air resistance and a cleaner recovery motion. In windy conditions especially, a feathered blade is less likely to catch the air and upset balance.
 
@@ -24,7 +24,7 @@ It also helps the rower develop smoother hand control. Feathering is one of thos
 
 ## Requirement 9b
 
-{{< drg/inherited-requirement number="9b" req_path="9.b" topic="Precautions regarding strong winds and heavy waves, and boat-handling procedures in rough water and windstorms" />}}
+{{< drg/inherited-requirement number="9b" req_path="9.b" />}}
 
 Strong winds and heavy waves change everything: speed, steering, balance, docking, and rescue difficulty. The best precaution is often not launching at all.
 
@@ -41,7 +41,7 @@ Windstorms are not a test of toughness. When conditions outrun your plan or your
 
 ## Requirement 9c
 
-{{< drg/inherited-requirement number="9c" req_path="9.c" topic="How to properly fit out and maintain a boat in season, and how to prepare and store a boat for winter" />}}
+{{< drg/inherited-requirement number="9c" req_path="9.c" />}}
 
 In season, boats need regular inspection and care. Check hull condition, seats, slides if present, riggers, oarlocks, lines, and any fittings that loosen over time. Clean dirt, sand, and plant matter out before they cause wear.
 
@@ -49,7 +49,7 @@ For winter or long storage, clean the boat thoroughly, dry it well, relieve unne
 
 ## Requirement 9d
 
-{{< drg/inherited-requirement number="9d" req_path="9.d" topic="How to determine the proper length of oars" />}}
+{{< drg/inherited-requirement number="9d" req_path="9.d" />}}
 
 Proper oar length depends on the kind of boat, the rowing setup, and the intended use. A good match helps the rower apply power comfortably without awkward handle overlap or poor blade work.
 
@@ -61,7 +61,7 @@ If a boat feels cramped, awkward, or hard to keep balanced, the issue may not be
 
 ## Requirement 9e
 
-{{< drg/inherited-requirement number="9e" req_path="9.e" topic="The differences between fixed-seat and sliding-seat rowing" />}}
+{{< drg/inherited-requirement number="9e" req_path="9.e" />}}
 
 In fixed-seat rowing, the seat stays put and power comes mostly from body swing, back, and arms. In sliding-seat rowing, the legs join the drive through the moving seat. That changes both the power potential and the rhythm of the stroke.
 
@@ -69,7 +69,7 @@ Sliding-seat rowing is usually faster and more efficient for racing. Fixed-seat 
 
 ## Requirement 9f
 
-{{< drg/inherited-requirement number="9f" req_path="9.f" topic="The different meanings of the term sculling in fixed- and sliding-seat rowing" />}}
+{{< drg/inherited-requirement number="9f" req_path="9.f" />}}
 
 In sliding-seat competitive rowing, **sculling** usually means one rower using **two oars**, one in each hand. In fixed-seat boat handling, **sculling** can mean propelling the boat with a **single oar** worked over the stern or side.
 
@@ -77,7 +77,7 @@ Same word, different context. A strong answer to your counselor makes that disti
 
 ## Requirement 9g
 
-{{< drg/inherited-requirement number="9g" req_path="9.g" topic="The health benefits from rowing for exercise" />}}
+{{< drg/inherited-requirement number="9g" req_path="9.g" />}}
 
 Rowing is a strong fitness activity because it combines aerobic endurance with muscular work from the legs, back, core, and arms. It can build stamina, coordination, and posture awareness while staying relatively low-impact compared with some land sports.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2b1/"
 next_title: "Rules, Courtesy & Scoring"
 ---
 
-{{< drg/requirement number="2" option="Disc Golf" >}}
-Option B—Disc Golf. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.b" option="Disc Golf" />}}
 
 Disc golf is easy to start, but playing it well still takes skill, course awareness, and discipline. This path moves from rules and history into fitness, shot types, real-round behavior, and careers connected to the sport.
 

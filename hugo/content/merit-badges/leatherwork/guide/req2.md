@@ -103,9 +103,7 @@ Suede is made from the underside of the hide or from split leather. It has a fuz
 
 ## Requirement 2d
 
-{{< drg/requirement number="2d" >}}
-Best uses for each type of leather.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 Matching the leather to the job is one of the most important decisions in the whole badge.
 

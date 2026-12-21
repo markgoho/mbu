@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2a1/"
 next_title: "Ice Safety & Courtesy"
 ---
 
-{{< drg/requirement number="2" option="Ice Skating" >}}
-Option A—Ice Skating. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.a" option="Ice Skating" />}}
 
 Option A covers everything you need to skate safely and competently on ice — from understanding your equipment and the rink environment to executing specific skills in front of your counselor. Work through each subrequirement in order; the skills build on one another.
 

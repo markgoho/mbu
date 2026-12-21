@@ -15,13 +15,9 @@ next_title: "Community Impact Interview"
 
 {{< drg/requirement number="6b" />}}
 
-{{< drg/requirement number="6bi" req_path="6.b.i" >}}
-Option 1: A time you felt excluded from a group. What was the situation? How did it make you feel? What did you do? Did anyone stand up for you? What did you learn? Would you do anything differently today?
-{{< /drg/requirement >}}
+{{< drg/requirement number="6bi" req_path="6.b.i" children="true" />}}
 
-{{< drg/requirement number="6bii" req_path="6.b.ii" >}}
-Option 2: This imaginary situation: You're attending a new school and don't know anyone there yet. You notice they dress very differently than you do. At lunchtime, you decide you'll try to sit with a group to get to know other students. People at two tables tell you there is someone sitting at the currently empty seat at their table, so you end up eating by yourself. How would that make you feel? What could the students have done? If that happened at your school, what would you do?
-{{< /drg/requirement >}}
+{{< drg/requirement number="6bii" req_path="6.b.ii" children="true" />}}
 
 {{< drg/requirement number="6c" />}}
 

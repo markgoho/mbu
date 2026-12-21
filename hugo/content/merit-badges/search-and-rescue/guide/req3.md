@@ -23,7 +23,7 @@ In the [Orienteering merit badge](/merit-badges/orienteering/), you build many o
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Point out and explain the 5 D's (Date, Description, Details, Direction or Declination, Distance) of the map" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 The 5 D's help you read the map before you start walking.
 
@@ -37,7 +37,7 @@ The 5 D's help you read the map before you start walking.
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Choose a location on the map and record the altitude, latitude, longitude, and US National Grid coordinates. Describe how these coordinate systems differ" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 Latitude and longitude describe a position on the earth using angular measurement. US National Grid uses letters and numbers in square grid form, which many responders find faster to communicate and plot during land operations.
 
@@ -47,7 +47,7 @@ A good explanation sounds something like this: latitude and longitude are a glob
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Orient the map and take a bearing to another map location. Estimate the distance between, and describe the terrain between, the two locations" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 Orienting the map means turning it so the map matches the real world around you. Once the map is aligned, bearings and terrain features make much more sense.
 

@@ -16,7 +16,7 @@ This requirement uses an inherited-action pattern. The main verbs are **avoid** 
 
 ## Requirement 6a
 
-{{< drg/inherited-requirement number="6a" req_path="6.a" topic="Assault on a street" />}}
+{{< drg/inherited-requirement number="6a" req_path="6.a" />}}
 
 ### How to lower the chance of being targeted
 
@@ -47,7 +47,7 @@ A slightly longer route with open businesses, lighting, and visible people is of
 
 ## Requirement 6b
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="Assault at a restaurant event" />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 ### How to stay aware in a busy social setting
 
@@ -76,7 +76,7 @@ Friends are a safety system. Check in with each other. If someone seems uncomfor
 
 ## Requirement 6c
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="Sexual assault at a party or on a date" />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 ### Prevention starts with boundaries and planning
 

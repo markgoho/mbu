@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7f/"
 next_title: "Nuclear Power"
 ---
 
-{{< drg/inherited-requirement number="7e" req_path="7.e" topic="Geothermal power plants" />}}
+{{< drg/inherited-requirement number="7e" req_path="7.e" />}}
 
 Geothermal plants use heat from inside the Earth. In places with strong geothermal resources, hot water or steam from underground can drive turbines and generate electricity.
 

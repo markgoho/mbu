@@ -27,7 +27,7 @@ When you talk with your counselor, do not just name the animals in each field. E
 
 ## Requirement 1a
 
-{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Companion or small animal medicine, and equine medicine" />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
 
 ### Clinical roles in companion and equine practice
 
@@ -48,7 +48,7 @@ In small-animal practice, the veterinarian often sees one patient at a time and 
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Food animal or large animal medicine" />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 ### Clinical roles in food-animal medicine
 
@@ -69,7 +69,7 @@ When a herd problem appears, a veterinarian usually wants to know:
 
 ## Requirement 1c
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="Exotic animal medicine" />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 ### Clinical roles in exotic practice
 
@@ -85,7 +85,7 @@ A bearded dragon with weak bones may not have a broken-bone problem first. It ma
 
 ## Requirement 1d
 
-{{< drg/inherited-requirement number="1d" req_path="1.d" topic="Marine animal medicine (mammal and fish)" />}}
+{{< drg/inherited-requirement number="1d" req_path="1.d" />}}
 
 ### Clinical roles in marine medicine
 
@@ -101,7 +101,7 @@ Marine-animal work can include slippery surfaces, heavy lifting equipment, deep 
 
 ## Requirement 1e
 
-{{< drg/inherited-requirement number="1e" req_path="1.e" topic="Poultry medicine" />}}
+{{< drg/inherited-requirement number="1e" req_path="1.e" />}}
 
 ### Clinical roles in poultry medicine
 
@@ -117,7 +117,7 @@ If you discuss poultry medicine with your counselor, mention the words **biosecu
 
 ## Requirement 1f
 
-{{< drg/inherited-requirement number="1f" req_path="1.f" topic="Wildlife medicine and aquaculture medicine" />}}
+{{< drg/inherited-requirement number="1f" req_path="1.f" />}}
 
 ### Clinical roles in wildlife medicine
 

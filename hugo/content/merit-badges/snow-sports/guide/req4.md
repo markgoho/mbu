@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req5/"
 next_title: "Clothing & Equipment"
 ---
 
-{{< drg/requirement number="4" option="Discuss the importance of strength, endurance, and flexibility in snow sports. Demonstrate exercises and activities you can do to get fit for the option you choose in requirement 7." >}}
-Discuss the importance of strength, endurance, and flexibility in snow sports. Demonstrate exercises and activities you can do to get fit for the option you choose in requirement 7.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Getting fit for snow sports is not just about performance — it is about injury prevention. Tired muscles make mistakes. Strong, flexible, well-conditioned muscles absorb impacts, hold proper body position, and respond quickly when something unexpected happens on the slope or trail.
 

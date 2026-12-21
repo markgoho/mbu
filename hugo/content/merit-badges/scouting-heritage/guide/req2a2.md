@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a3/"
 next_title: "Waite Phillips"
 ---
 
-{{< drg/requirement number="2a2" >}}
-Give a short biographical summary of William D. Boyce, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a2" />}}
 
 ## Who Was William D. Boyce?
 

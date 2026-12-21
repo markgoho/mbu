@@ -46,7 +46,7 @@ Prescribed fire never stopped in the southeastern United States. While western a
 
 ## Requirement 3a: Fuel Reduction
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Fuel reduction" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 Fire needs fuel, and the amount and arrangement of fuel is the one part of the fire environment that people can actually change. (You will meet the other two — weather and topography — in [Req 5a](/merit-badges/wildland-fire-management/guide/req5/).)
 
@@ -69,7 +69,7 @@ The one caution: fuel reduction is temporary. Grass and needles come back in a y
 
 ## Requirement 3b: Fish and Wildlife Habitat Enhancement
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Fish and wildlife habitat enhancement" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 In [Req 2b](/merit-badges/wildland-fire-management/guide/req2/) you looked at how severe fire damages habitat. Here is the other side of the same coin: fire of the right intensity is one of the most powerful habitat tools available.
 
@@ -89,7 +89,7 @@ In [Req 2b](/merit-badges/wildland-fire-management/guide/req2/) you looked at ho
 
 ## Requirement 3c: Ecosystem Restoration
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Ecosystem restoration" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 Restoration means returning an ecosystem toward the composition, structure, and processes it had when it was functioning well. In fire-adapted country, that is impossible without fire, because fire is not a disturbance visiting the system from outside — it is part of how the system works.
 
@@ -110,7 +110,7 @@ Restoration frequently requires two steps in sequence: **mechanical thinning fir
 
 ## Requirement 3d: Forest Regeneration
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="Forest regeneration" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 Regeneration is about the next generation of trees, and fire helps get seedlings established in several distinct ways.
 
@@ -132,7 +132,7 @@ Timing and intensity matter more here than anywhere else. Burn too hot and you c
 
 ## Requirement 3e: Insect and Disease Control
 
-{{< drg/inherited-requirement number="3e" req_path="3.e" topic="Insect and disease control" />}}
+{{< drg/inherited-requirement number="3e" req_path="3.e" />}}
 
 Forest pests and pathogens kill far more trees in a typical year than fire does, and prescribed burning works against them both directly and indirectly.
 

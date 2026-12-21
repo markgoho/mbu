@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2a1/"
 next_title: "Comparing Coverage"
 ---
 
-{{< drg/requirement number="2" option="Option A—Newspaper, Magazine, and Online Journalism" >}}
-Option A—Newspaper, Magazine, and Online Journalism. (Ask your parent or guardian's permission for online option). Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.a" option="Option A—Newspaper, Magazine, and Online Journalism" />}}
 
 This option asks you to do two connected things:
 

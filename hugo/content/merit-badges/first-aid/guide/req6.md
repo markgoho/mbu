@@ -26,7 +26,7 @@ When someone loses consciousness, it's immediately alarming — and a whole rang
 
 ## Requirement 6a: Fainting
 
-{{< drg/inherited-requirement number="6a" req_path="6.a" topic="Fainting" />}}
+{{< drg/inherited-requirement number="6a" req_path="6.a" />}}
 
 **What it is:** Fainting (syncope) is a brief loss of consciousness caused by temporarily reduced blood flow to the brain. It's usually harmless — but the fall can cause injury, and it sometimes signals something more serious.
 
@@ -53,7 +53,7 @@ When someone loses consciousness, it's immediately alarming — and a whole rang
 
 ## Requirement 6b: Hypoglycemia
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="Hypoglycemia" />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 **What it is:** Hypoglycemia (low blood sugar, below 70 mg/dL) occurs most commonly in people with diabetes who take insulin or certain diabetes medications. It can also occur in people who haven't eaten in a long time and have been exercising heavily.
 
@@ -91,7 +91,7 @@ Many Scouts with diabetes carry juice boxes or glucose tablets specifically for 
 
 ## Requirement 6c: Seizure
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="Seizure" />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 **What it is:** A seizure is caused by abnormal electrical activity in the brain. Most seizures in Scouts with epilepsy are familiar and expected. But seizures can also result from head injury, high fever, low blood sugar, poisoning, or cardiac arrest.
 
@@ -128,7 +128,7 @@ Many Scouts with diabetes carry juice boxes or glucose tablets specifically for 
 
 ## Requirement 6d: Drug Overdose and Alcohol Poisoning
 
-{{< drg/inherited-requirement number="6d" req_path="6.d" topic="Drug overdose and alcohol poisoning" />}}
+{{< drg/inherited-requirement number="6d" req_path="6.d" />}}
 
 ### Opioid Overdose
 
@@ -171,7 +171,7 @@ Never leave an unconscious person alone "to sleep it off." Alcohol levels can co
 
 ## Requirement 6e: Underwater Hypoxic Blackout
 
-{{< drg/inherited-requirement number="6e" req_path="6.e" topic="Underwater hypoxic blackout" />}}
+{{< drg/inherited-requirement number="6e" req_path="6.e" />}}
 
 **What it is:** Shallow water blackout (more accurately, underwater hypoxic blackout) kills swimmers — including fit, athletic, competitive swimmers — every year. It is completely preventable once you understand the mechanism.
 
@@ -196,7 +196,7 @@ Never hyperventilate before attempting an underwater distance swim, even in a su
 
 ## Requirement 6f: Cold Water Shock and Drowning
 
-{{< drg/inherited-requirement number="6f" req_path="6.f" topic="Cold water shock and drowning" />}}
+{{< drg/inherited-requirement number="6f" req_path="6.f" />}}
 
 ### Cold Water Shock
 
@@ -230,7 +230,7 @@ A drowning person is often silent — they don't have the breath to yell for hel
 
 ## Requirement 6g: Lightning Strike and Electric Shock
 
-{{< drg/inherited-requirement number="6g" req_path="6.g" topic="Lightning strike and electric shock" />}}
+{{< drg/inherited-requirement number="6g" req_path="6.g" />}}
 
 ### Lightning Strike
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Aa/"
 next_title: "Principal Parts and Action Types"
 ---
 
-{{< drg/requirement number="2" option="Shotgun Shooting (Modern Shotshell Type)" >}}
-Option A—Shotgun Shooting (Modern Shotshell Type). Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.A" option="Shotgun Shooting (Modern Shotshell Type)" />}}
 
 Option A covers the modern shotgun from the ground up—how it works, how to handle and store it safely, how shotshells function, how to maintain the gun, and finally how to shoot clay targets. You will work through ten sub-requirements that progress from knowledge to range skills to scored shooting.
 

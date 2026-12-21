@@ -16,7 +16,7 @@ This final requirement is where knowledge turns into visible skill. The common t
 
 ## Requirement 5a
 
-{{< drg/inherited-requirement number="5a" req_path="5.a" topic="Board and assist others in boarding. Confirm that all passengers on board are wearing properly fitted life jackets." />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
 ### Boarding safely
 
@@ -36,7 +36,7 @@ A calm, confident boarding briefing prevents most awkward starts. People do bett
 
 ## Requirement 5b
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Fuel the boat and complete a safety check." />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 ### Fueling the boat
 
@@ -56,7 +56,7 @@ Before launch, confirm fuel level, lines, gear, drain plug where applicable, lif
 
 ## Requirement 5c
 
-{{< drg/inherited-requirement number="5c" req_path="5.c" topic="If equipped, attach the engine cut-off switch link and safely start the motor. Get underway from dockside or from a beach launch." />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
 ### Using the engine cut-off switch link
 
@@ -80,7 +80,7 @@ The first thirty seconds after starting matter a lot. This is when people are st
 
 ## Requirement 5d
 
-{{< drg/inherited-requirement number="5d" req_path="5.d" topic="Run a course for at least a mile, showing procedures for overtaking and passing slower vessels, yielding right-of-way, passing oncoming traffic, making turns, reversing direction, and using navigation aids." />}}
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
 
 ### Running the course
 
@@ -105,7 +105,7 @@ Turns should match conditions and passenger stability. Reversing direction takes
 
 ## Requirement 5e
 
-{{< drg/inherited-requirement number="5e" req_path="5.e" topic="Stop and secure the boat in position on the open water using anchors. Raise and stow the anchor and get underway." />}}
+{{< drg/inherited-requirement number="5e" req_path="5.e" />}}
 
 ### Stopping and securing with anchors
 
@@ -121,7 +121,7 @@ Before applying power, make sure the anchor is fully clear, line is secure, and 
 
 ## Requirement 5f
 
-{{< drg/inherited-requirement number="5f" req_path="5.f" topic="Land or dock the boat, disembark, and assist others in doing the same." />}}
+{{< drg/inherited-requirement number="5f" req_path="5.f" />}}
 
 ### Landing or docking
 
@@ -137,7 +137,7 @@ If a docking approach is not working, go around and try again. Skilled operators
 
 ## Requirement 5g
 
-{{< drg/inherited-requirement number="5g" req_path="5.g" topic="Moor, dock, or beach the boat and secure all gear." />}}
+{{< drg/inherited-requirement number="5g" req_path="5.g" />}}
 
 ### Securing the boat
 

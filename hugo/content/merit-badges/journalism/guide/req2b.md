@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2b1/"
 next_title: "Comparing Broadcast Coverage"
 ---
 
-{{< drg/requirement number="2" option="Option B—Radio and Television Journalism" >}}
-Option B—Radio and Television Journalism. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.b" option="Option B—Radio and Television Journalism" />}}
 
 This option focuses on the parts of journalism that people hear and watch. Broadcast news still depends on strong reporting, but it adds timing, delivery, visuals, and production teamwork.
 

@@ -23,7 +23,7 @@ This option turns a store visit into a field study. Instead of walking past shel
 
 ## Requirement 6a1
 
-{{< drg/inherited-requirement number="6a1" req_path="6.a.1" topic="PVC pipe and fittings" />}}
+{{< drg/inherited-requirement number="6a1" req_path="6.a.1" />}}
 
 ### How to identify PVC
 
@@ -39,7 +39,7 @@ Look for pipe size markings, matching fittings, and the solvent cement area near
 
 ## Requirement 6a2
 
-{{< drg/inherited-requirement number="6a2" req_path="6.a.2" topic="CPVC pipe and fittings" />}}
+{{< drg/inherited-requirement number="6a2" req_path="6.a.2" />}}
 
 ### How to identify CPVC
 
@@ -55,7 +55,7 @@ Compare CPVC fittings with PVC fittings and look for labeling that makes the tem
 
 ## Requirement 6a3
 
-{{< drg/inherited-requirement number="6a3" req_path="6.a.3" topic="PEX pipe and fittings" />}}
+{{< drg/inherited-requirement number="6a3" req_path="6.a.3" />}}
 
 ### How to identify PEX
 
@@ -71,7 +71,7 @@ Look for the tubing, crimp rings, expansion fittings, quick-connect fittings, an
 
 ## Requirement 6a4
 
-{{< drg/inherited-requirement number="6a4" req_path="6.a.4" topic="Copper pipe and fittings" />}}
+{{< drg/inherited-requirement number="6a4" req_path="6.a.4" />}}
 
 ### How to identify copper
 
@@ -87,7 +87,7 @@ Compare the fitting selection with plastic systems and notice the separate mater
 
 ## Requirement 6a5
 
-{{< drg/inherited-requirement number="6a5" req_path="6.a.5" topic="Steel pipe and fittings" />}}
+{{< drg/inherited-requirement number="6a5" req_path="6.a.5" />}}
 
 ### How to identify steel
 
@@ -103,7 +103,7 @@ Look at the threaded ends, threaded fittings, and how different the system feels
 
 ## Requirement 6a6
 
-{{< drg/inherited-requirement number="6a6" req_path="6.a.6" topic="Specialty plumbing tools" />}}
+{{< drg/inherited-requirement number="6a6" req_path="6.a.6" />}}
 
 ### How to identify specialty plumbing tools
 

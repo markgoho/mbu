@@ -16,7 +16,7 @@ This option connects plant science to real conservation work. Instead of studyin
 
 ## Requirement 8c6e1
 
-{{< drg/inherited-requirement number="8c6e1" req_path="8.c.6.e.1" topic="Write ahead and arrange to visit a private conservation organization or government agency that is concerned with protecting rare plants and natural areas." />}}
+{{< drg/inherited-requirement number="8c6e1" req_path="8.c.6.e.1" />}}
 
 Start with state natural heritage programs, botanical gardens, land trusts, native plant societies, or park agencies. Write ahead, explain that you are working on Plant Science merit badge, and ask whether someone can talk with you about plant-protection work.
 
@@ -28,7 +28,7 @@ Activities may include field surveys, seed banking, restoration planting, land m
 
 ## Requirement 8c6e3
 
-{{< drg/inherited-requirement number="8c6e3" req_path="8.c.6.e.3" topic="If possible, visit a nature preserve managed by the organization. Tell about land management practices such as controlled burning, or measures to eradicate invasive (non-native) plants or other threats to the plants that are native to the area." />}}
+{{< drg/inherited-requirement number="8c6e3" req_path="8.c.6.e.3" />}}
 
 Plant protection often means active management, not just leaving land alone. Controlled burns can restore fire-adapted habitats. Invasive-plant removal can reopen space for native species. Trail design, erosion control, and visitor education also protect sensitive areas.
 

@@ -16,7 +16,7 @@ This track focuses on trees and shrubs grown for their landscape value—form, f
 
 ## Requirement 8b5c1
 
-{{< drg/inherited-requirement number="8b5c1" req_path="8.b.5.c.1" topic="Plant five or more trees or shrubs in a landscape setting. Take full care of the trees or shrubs you have planted for one growing season." />}}
+{{< drg/inherited-requirement number="8b5c1" req_path="8.b.5.c.1" />}}
 
 "Landscape setting" means in-ground in a yard, park, Scout camp, or other outdoor site—not containers. The five plants can be the same species or a mix.
 
@@ -31,7 +31,7 @@ Keep notes on each plant: what you planted, where, when, and how they progressed
 
 ## Requirement 8b5c2
 
-{{< drg/inherited-requirement number="8b5c2" req_path="8.b.5.c.2" topic="Prune a tree or shrub properly. Explain why pruning is necessary." />}}
+{{< drg/inherited-requirement number="8b5c2" req_path="8.b.5.c.2" />}}
 
 For woody ornamentals, pruning serves structural, health, and aesthetic goals:
 - Remove the **three Ds**: dead, damaged, and diseased wood first.

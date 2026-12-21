@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a6/"
 next_title: "Waste-Treatment Plant"
 ---
 
-{{< drg/requirement number="7a5" >}}
-Make a trip to a managed watershed. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a5" />}}
 
 A managed watershed is one of the best places to see how connected conservation really is. Instead of one site, you are looking at a system that may include forests, streams, reservoirs, neighborhoods, roads, and farms all draining together.
 

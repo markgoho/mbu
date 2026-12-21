@@ -180,7 +180,7 @@ Before you can understand how different radio systems work, you need a clear def
 
 ## Requirement 2b1: The Definition of Radio
 
-{{< drg/inherited-requirement number="2b1" req_path="2.b.1" topic="The definition of radio" />}}
+{{< drg/inherited-requirement number="2b1" req_path="2.b.1" />}}
 
 **Radio** is the transmission and reception of information using electromagnetic waves at frequencies below visible light — typically between about 3 kHz and 300 GHz. These waves travel at the speed of light, need no wires or physical medium, and can carry voice, music, data, images, and control signals.
 
@@ -201,7 +201,7 @@ Radio waves are the same kind of energy as visible light, infrared heat, and X-r
 
 ## Requirement 2b2: Broadcast Radio vs. Two-Way Radio
 
-{{< drg/inherited-requirement number="2b2" req_path="2.b.2" topic="The differences between broadcast radio and two-way radio" />}}
+{{< drg/inherited-requirement number="2b2" req_path="2.b.2" />}}
 
 | Feature | Broadcast Radio | Two-Way Radio |
 |---------|----------------|---------------|
@@ -217,7 +217,7 @@ Radio waves are the same kind of energy as visible light, infrared heat, and X-r
 
 ## Requirement 2b3: Commercial Broadcast vs. Hobby Radio
 
-{{< drg/inherited-requirement number="2b3" req_path="2.b.3" topic="The differences between commercial broadcast radio and hobby radio." />}}
+{{< drg/inherited-requirement number="2b3" req_path="2.b.3" />}}
 
 | Feature | Commercial Broadcast | Hobby Radio |
 |---------|---------------------|-------------|

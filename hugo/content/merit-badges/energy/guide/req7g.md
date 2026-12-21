@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7h/"
 next_title: "Ocean Energy Systems"
 ---
 
-{{< drg/inherited-requirement number="7g" req_path="7.g" topic="Solar power systems" />}}
+{{< drg/inherited-requirement number="7g" req_path="7.g" />}}
 
 Solar systems try to capture radiant energy from the Sun and turn more of it into useful electricity or heat. Engineers improve solar output by improving the panels themselves and by improving how the whole system is installed and operated.
 

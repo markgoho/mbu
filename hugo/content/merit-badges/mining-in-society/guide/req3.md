@@ -16,7 +16,7 @@ This requirement is about matching a hazard to the tool or habit that reduces it
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="The miner's personal protective equipment is worn and used, including a hard hat, safety glasses, earplugs, dust mask or respirator, self-rescue device, and high-visibility vest." />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 ### Why miners wear layers of protection
 
@@ -48,7 +48,7 @@ PPE only helps if it is fitted, maintained, and worn the right way. Glasses hang
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Miners protect their hands and feet from impact, pinch, vibration, slipping, and tripping/falling hazards." />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 ### Hand protection for impact, pinch, and vibration
 
@@ -68,7 +68,7 @@ When you discuss this part with your counselor, do not stop at “wear gloves an
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Monitoring equipment warns miners of imminent danger, and how robots, drones, and other technology may be used in mine rescues." />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 ### How monitoring equipment warns miners
 

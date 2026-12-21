@@ -30,7 +30,7 @@ A good warmup prepares you to run well from the first minutes instead of spendin
 
 ## Requirement 4b2b
 
-{{< drg/inherited-requirement number="4b2b" req_path="4.b.2.b" topic="Learn and state the basic rules of the road for runners." />}}
+{{< drg/inherited-requirement number="4b2b" req_path="4.b.2.b" />}}
 
 ### Position on the road
 

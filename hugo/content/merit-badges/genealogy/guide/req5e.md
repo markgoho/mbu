@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req6/"
 next_title: "Build a Pedigree Chart"
 ---
 
-{{< drg/requirement number="5e" >}}
-A genealogical record repository of any type (courthouse, genealogical library, state or national archive, state library, etc.).
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" />}}
 
 Every family-history search eventually depends on a place that preserves records. That place is called a **repository**. A genealogical record repository may be a courthouse, archive, library, records center, or historical society. Its job is to keep materials safe, organized, and available for research.
 

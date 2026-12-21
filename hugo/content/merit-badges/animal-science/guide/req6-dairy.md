@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-horse/"
 next_title: "Horse Option"
 ---
 
-{{< drg/requirement number="6" option="Dairy Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option B—Dairy" />}}
 
 This option covers milk production biology, milk components, Grade A standards, dairy equipment, terminology, and visiting a dairy operation. Complete all six sub-requirements (a–f) below.
 

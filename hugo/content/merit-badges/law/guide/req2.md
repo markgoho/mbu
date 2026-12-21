@@ -9,12 +9,7 @@ next: "/merit-badges/law/guide/req3/"
 next_title: "Civil vs. Criminal Law"
 ---
 
-{{< drg/requirement number="2" >}}
-Discuss TWO of the following:
-(a) Justinian's Code, the Code of Hammurabi, and the Magna Carta
-(b) The development of the jury system
-(c) Two famous trials in history.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" children="true" />}}
 
 {{< drg/tip >}}
 You need to choose **two** of the three options below. Read through all of them to decide which two interest you most, then prepare to discuss your choices with your counselor.

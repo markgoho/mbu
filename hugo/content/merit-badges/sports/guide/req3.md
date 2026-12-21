@@ -16,7 +16,7 @@ This requirement moves from physical preparation to character. A good athlete pr
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="The importance of warming up and cooling down" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 A warm-up gets your body ready to move well. A cooldown helps your body shift back toward rest. Both matter because sports ask you to change speed, direction, force, and focus quickly.
 
@@ -34,7 +34,7 @@ A real warm-up should match the sport. A swimmer, a wrestler, and a soccer playe
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="The importance of weight training" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 Weight training can make athletes stronger, more stable, and more resilient when it is done correctly. It is not just for bodybuilders, and it is not only about lifting the heaviest weight possible.
 
@@ -55,7 +55,7 @@ Never copy advanced lifts or heavy programs from social media without coaching. 
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="What an amateur athlete is and the differences between an amateur and a professional athlete" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 An **amateur athlete** competes mainly for personal growth, school, club, community, or love of the sport rather than as a full-time paid career. A **professional athlete** is paid to compete and often treats sport as a job.
 
@@ -72,7 +72,7 @@ The line is not always perfectly simple, but the main idea is. Professionals are
 
 ## Requirement 3d
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="The attributes (qualities) of a good sport, the importance of sportsmanship, and the traits of a good team leader and player who exhibits Scout spirit on and off the playing field" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 Some athletes are remembered for statistics. Others are remembered because everybody wanted them on the team. Sportsmanship and leadership do not guarantee a win, but they change what kind of team you become and what kind of person you are while competing.
 

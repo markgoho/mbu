@@ -9,14 +9,7 @@ next: "/merit-badges/fire-safety/guide/req2/"
 next_title: "Fire Extinguishers"
 ---
 
- {{< drg/requirement number="1" >}}
-Science of and Hazards of Fire. Do the following:
-
-a. Explain the concept of fire.
-b. Name the parts of the fire tetrahedron and the products of combustion.
-c. Describe the life cycle of a fire.
-d. Explain the three methods of heat transfer.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="1" children="true" />}}
 
 This requirement covers the fundamental chemistry and physics that explain how fire works. Understanding these concepts will help you predict how fires behave and, more importantly, how to stop them.
 

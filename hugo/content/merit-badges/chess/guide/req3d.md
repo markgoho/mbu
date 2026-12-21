@@ -9,9 +9,7 @@ next: "/merit-badges/chess/guide/req4a/"
 next_title: "Algebraic Notation"
 ---
 
-{{< drg/requirement number="3d" >}}
-The five ways a game can end in a draw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 Not every chess game produces a winner. Sometimes the game ends in a **draw** — a tie where neither player wins or loses. There are exactly five ways this can happen.
 

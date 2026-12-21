@@ -22,7 +22,7 @@ Req 1 focused on clinical settings where veterinarians care directly for animals
 
 ## Requirement 2a
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="Public health medicine and zoonotic disease surveillance and control" />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 ### Roles in public health medicine
 
@@ -43,7 +43,7 @@ The veterinary pamphlet describes public-health veterinarians as "silent sentine
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="The military" />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 ### Roles in the military
 
@@ -59,7 +59,7 @@ If you choose a military career for Req 7, be ready to discuss service, discipli
 
 ## Requirement 2c
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="Food safety and inspection" />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 ### Roles in food safety and inspection
 
@@ -78,7 +78,7 @@ This field protects both animals and people. A veterinarian may never meet the f
 
 ## Requirement 2d
 
-{{< drg/inherited-requirement number="2d" req_path="2.d" topic="Laboratory animal medicine and research" />}}
+{{< drg/inherited-requirement number="2d" req_path="2.d" />}}
 
 ### Roles in laboratory animal medicine
 
@@ -94,7 +94,7 @@ Research settings have strict rules because animals, medicines, chemicals, and d
 
 ## Requirement 2e
 
-{{< drg/inherited-requirement number="2e" req_path="2.e" topic="Teaching and government" />}}
+{{< drg/inherited-requirement number="2e" req_path="2.e" />}}
 
 ### Roles in teaching
 

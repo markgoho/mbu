@@ -34,7 +34,7 @@ Healthy habits matter because your body cannot keep improving if it is always un
 
 ## Requirement 4a3b
 
-{{< drg/inherited-requirement number="4a3b" req_path="4.a.3.b" topic="Learn and state the basic rules of the road for runners." />}}
+{{< drg/inherited-requirement number="4a3b" req_path="4.a.3.b" />}}
 
 ### Where runners should position themselves
 

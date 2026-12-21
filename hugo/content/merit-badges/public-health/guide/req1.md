@@ -64,7 +64,7 @@ If you can finish the sentence "This disease usually reaches people by..." you a
 
 ## Requirement 1c
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="Choose any four of the following diseases and explain how each one is contracted and possibly prevented: gonorrhea, West Nile virus, botulism, influenza, syphilis, hepatitis, emphysema, meningitis, herpes, or lead poisoning." />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 For this part, the key verbs are **contracted** and **possibly prevented**. The strongest way to prepare is to treat each disease as a two-part question:
 
@@ -100,7 +100,7 @@ If you choose **hepatitis** or **meningitis**, say out loud that the answer depe
 
 ## Requirement 1d
 
-{{< drg/inherited-requirement number="1d" req_path="1.d" topic="For all 10 diseases from 1(c), explain the type or form of the disease (viral, bacterial, environmental, toxin), any possible vectors for transmission, ways to help prevent exposure or the spread of infection, and available treatments." />}}
+{{< drg/inherited-requirement number="1d" req_path="1.d" />}}
 
 This part is broader than 1c. Now you are not picking four. You are comparing **all 10** using the same four lenses:
 

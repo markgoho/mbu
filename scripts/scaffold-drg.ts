@@ -686,7 +686,9 @@ function buildInheritedRequirementShortcodeBlock({
   const requirementNumber = compactRequirementNumber({
     path: requirement.path,
   });
-  return `{{< drg/inherited-requirement number="${requirementNumber}" req_path="${requirement.path}" topic="${escapeAttribute({ value: requirement.text })}" />}}`;
+  // No topic: the child's text, like its parent's, comes from the badge
+  // data through mbu's drg/requirement-source.html hook.
+  return `{{< drg/inherited-requirement number="${requirementNumber}" req_path="${requirement.path}" />}}`;
 }
 
 function shouldUseInheritedRequirementDisplay({

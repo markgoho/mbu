@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" option="Family Radio Service (FRS) & General Mobile Radio Service (GMRS) Walkie Talkies" >}}
-Option E—Family Radio Service (FRS) & General Mobile Radio Service (GMRS) Walkie Talkies. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" option="Family Radio Service (FRS) and General Mobile Radio Service (GMRS) Walkie Talkies" req_path="8.e" />}}
 
 Option E is the most accessible of the five options — you probably already own or have access to a pair of FRS/GMRS walkie-talkies. These are the radios you see at campouts, on ski slopes, at theme parks, and in warehouses. This option asks you to understand what they are, how they compare to other radio services, and then actually use them in a real-world activity.
 

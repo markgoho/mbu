@@ -16,7 +16,7 @@ Small grains such as wheat, oats, barley, and rye are major food and feed crops.
 
 ## Requirement 8a5d1
 
-{{< drg/inherited-requirement number="8a5d1" req_path="8.a.5.d.1" topic="Give production figures for small grain crops listed in the U.S. Statistical Report or Agricultural Statistics Handbook for the latest year available." />}}
+{{< drg/inherited-requirement number="8a5d1" req_path="8.a.5.d.1" />}}
 
 Use the latest available USDA data, not outdated numbers from random websites. Write down the crop name, the year, and the figure exactly as reported. Your counselor may also ask whether the number refers to acres, bushels, or tons, so pay attention to units.
 
@@ -29,7 +29,7 @@ Use the latest available USDA data, not outdated numbers from random websites. W
 
 ## Requirement 8a5d2
 
-{{< drg/inherited-requirement number="8a5d2" req_path="8.a.5.d.2" topic="Help in harvesting a crop of grain. Tell how to reduce harvesting losses and about modern methods of growing one small grain crop." />}}
+{{< drg/inherited-requirement number="8a5d2" req_path="8.a.5.d.2" />}}
 
 Harvesting losses happen when grain shatters before collection, falls from the combine, or is left in the field because equipment settings are wrong. Growers reduce losses by harvesting at the right moisture level, keeping equipment adjusted, and moving efficiently so storms or lodging do not ruin the stand.
 

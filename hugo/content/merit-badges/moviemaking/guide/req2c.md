@@ -49,7 +49,7 @@ Spread the tripod legs wide enough to feel stable, especially outdoors. A tall, 
 
 ## Requirement 2c2
 
-{{< drg/inherited-requirement number="2c2" req_path="2.c.2" topic="Panning a camera" />}}
+{{< drg/inherited-requirement number="2c2" req_path="2.c.2" />}}
 
 ### Purpose of a pan
 
@@ -65,7 +65,7 @@ Beginners often start moving before the shot begins or stop abruptly at the end.
 
 ## Requirement 2c3
 
-{{< drg/inherited-requirement number="2c3" req_path="2.c.3" topic="Framing a shot" />}}
+{{< drg/inherited-requirement number="2c3" req_path="2.c.3" />}}
 
 ### Purpose of framing
 
@@ -115,7 +115,7 @@ Busy backgrounds, cut-off body parts, and too much empty space can weaken the sh
 
 ## Requirement 2c4
 
-{{< drg/inherited-requirement number="2c4" req_path="2.c.4" topic="Selecting an angle" />}}
+{{< drg/inherited-requirement number="2c4" req_path="2.c.4" />}}
 
 ### Purpose of angle choice
 
@@ -131,7 +131,7 @@ Do not pick unusual angles just because they look fancy. If the angle hides impo
 
 ## Requirement 2c5
 
-{{< drg/inherited-requirement number="2c5" req_path="2.c.5" topic="Selecting proper lighting" />}}
+{{< drg/inherited-requirement number="2c5" req_path="2.c.5" />}}
 
 ### Purpose of lighting
 
@@ -151,7 +151,7 @@ Use lighting gear carefully. Keep hot lamps away from fabric, do not overload ou
 
 ## Requirement 2c6
 
-{{< drg/inherited-requirement number="2c6" req_path="2.c.6" topic="Handheld shooting." />}}
+{{< drg/inherited-requirement number="2c6" req_path="2.c.6" />}}
 
 ### Purpose of handheld shooting
 

@@ -28,7 +28,7 @@ Follow the National Association of Rocketry safety code and all local rules ever
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Body tube" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 ### Function of the body tube
 
@@ -40,7 +40,7 @@ If the body tube is bent, crushed, or poorly glued, the rocket may wobble or fly
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Engine mount" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 ### Function of the engine mount
 
@@ -52,7 +52,7 @@ The motor produces strong force in a very short time. If the engine mount is loo
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Fins" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 ### Function of the fins
 
@@ -66,7 +66,7 @@ Crooked fins can make a rocket spin, arc, or tumble. Matching fin shape and care
 
 ## Requirement 3d
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="Igniter" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 ### Function of the igniter
 
@@ -78,7 +78,7 @@ A rocket launch should begin from a safe distance using the electrical system. T
 
 ## Requirement 3e
 
-{{< drg/inherited-requirement number="3e" req_path="3.e" topic="Launch lug" />}}
+{{< drg/inherited-requirement number="3e" req_path="3.e" />}}
 
 ### Function of the launch lug
 
@@ -90,7 +90,7 @@ For the first moment of flight, the rocket is still moving too slowly for the fi
 
 ## Requirement 3f
 
-{{< drg/inherited-requirement number="3f" req_path="3.f" topic="Nose cone" />}}
+{{< drg/inherited-requirement number="3f" req_path="3.f" />}}
 
 ### Function of the nose cone
 
@@ -102,7 +102,7 @@ A smooth, properly fitted nose cone helps the rocket move through the air cleanl
 
 ## Requirement 3g
 
-{{< drg/inherited-requirement number="3g" req_path="3.g" topic="Payload" />}}
+{{< drg/inherited-requirement number="3g" req_path="3.g" />}}
 
 ### Function of the payload
 
@@ -114,7 +114,7 @@ Payload changes the rocket's mass and balance. Even a small extra load can affec
 
 ## Requirement 3h
 
-{{< drg/inherited-requirement number="3h" req_path="3.h" topic="Recovery system" />}}
+{{< drg/inherited-requirement number="3h" req_path="3.h" />}}
 
 ### Function of the recovery system
 
@@ -126,7 +126,7 @@ Without recovery, a successful launch turns into a broken rocket. Good packing, 
 
 ## Requirement 3i
 
-{{< drg/inherited-requirement number="3i" req_path="3.i" topic="Rocket engine" />}}
+{{< drg/inherited-requirement number="3i" req_path="3.i" />}}
 
 ### Function of the rocket engine
 

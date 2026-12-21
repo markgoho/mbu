@@ -17,9 +17,7 @@ next_title: "Signaling for Help"
 
 {{< drg/requirement number="4c" />}}
 
-{{< drg/requirement number="4d" >}}
-Drowning, using nonswimming rescues (including accidents on ice).
-{{< /drg/requirement >}}
+{{< drg/requirement number="4d" />}}
 
 Each of these four situations is life-threatening — and in every case, the most important rule is the same: **do not become a second victim.** A rescuer who gets hurt or killed cannot help anyone. Every technique in this requirement is designed to keep you safe while you help someone else.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5b1/"
 next_title: "Silversmith Tools"
 ---
 
-{{< drg/requirement number="5" option="Option 2—Silversmith" >}}
-After completing the first four requirements, complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option B—Silversmith" />}}
 
 Silversmithing is the precision branch of this badge. Instead of shaping heavier stock with big hammer blows, you work with thinner material, smaller tools, tighter cuts, and cleaner joints. This path rewards patience, accuracy, and a good eye for finish.
 

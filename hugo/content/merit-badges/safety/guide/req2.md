@@ -159,7 +159,7 @@ Bring examples to your counselor discussion. Saying "we found a loose rug at the
 
 ## Requirement 2e
 
-{{< drg/inherited-requirement number="2e" req_path="2.e" topic="Develop a fire-escape plan for your home or for a similar building. Include in your drawings exit routes from each room and a meeting place outside. Conduct a fire-escape drill. Review your plan and your drill with your counselor." />}}
+{{< drg/inherited-requirement number="2e" req_path="2.e" />}}
 
 ### Plan escape routes from every room
 
@@ -201,7 +201,7 @@ A plan is only useful if people can follow it quickly. Practice moving out witho
 
 ## Requirement 2f
 
-{{< drg/inherited-requirement number="2f" req_path="2.f" topic="Develop a family emergency action plan for evacuation because of weather or other natural disasters that occur in your area. Using a checklist in the Safety merit badge pamphlet or one approved by your counselor, assemble or inspect an emergency supplies kit. Explain to your counselor how a family would use the plan and the kit supplies in an emergency." />}}
+{{< drg/inherited-requirement number="2f" req_path="2.f" />}}
 
 ### Build the plan around your real local hazards
 

@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7g/"
 next_title: "Solar Power Systems"
 ---
 
-{{< drg/inherited-requirement number="7f" req_path="7.f" topic="Nuclear power plants" />}}
+{{< drg/inherited-requirement number="7f" req_path="7.f" />}}
 
 Nuclear plants generate electricity by using heat released from nuclear fission. That heat makes steam, which spins turbines. Engineers work to make nuclear systems produce large amounts of reliable power while maintaining very strong safety standards.
 

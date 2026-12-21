@@ -16,7 +16,7 @@ Cotton is both a field crop and an industrial crop. This track helps you connect
 
 ## Requirement 8a5b1
 
-{{< drg/inherited-requirement number="8b5b1" req_path="8.a.5.b.1" topic="Grow a plot of cotton and have your plot inspected by your counselor." />}}
+{{< drg/inherited-requirement number="8b5b1" req_path="8.a.5.b.1" />}}
 
 Cotton needs a long, warm growing season and plenty of sun. Seeds should go into warm soil, not cold spring ground. Keep your plot weeded and watch closely for insect damage on leaves, squares, and bolls.
 

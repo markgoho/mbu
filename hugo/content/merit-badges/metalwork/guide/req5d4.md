@@ -16,19 +16,19 @@ This final forge requirement is where practice becomes craftsmanship. Your two o
 
 ## Requirement 5d4a
 
-{{< drg/inherited-requirement number="5d4a" req_path="5.d.4.a" topic="Include a decorative twist on one object." />}}
+{{< drg/inherited-requirement number="5d4a" req_path="5.d.4.a" />}}
 
 A decorative twist proves you can isolate a heated section, control alignment, and stop at the right amount of rotation. It is decorative, but it also shows discipline.
 
 ## Requirement 5d4b
 
-{{< drg/inherited-requirement number="5d4b" req_path="5.d.4.b" topic="Include a hammer-riveted joint in one object." />}}
+{{< drg/inherited-requirement number="5d4b" req_path="5.d.4.b" />}}
 
 A hammer-riveted joint adds mechanical joining to your forging work. It shows that your project is not only shaped well, but assembled thoughtfully.
 
 ## Requirement 5d4c
 
-{{< drg/inherited-requirement number="5d4c" req_path="5.d.4.c" topic="Preserve your work from oxidation." />}}
+{{< drg/inherited-requirement number="5d4c" req_path="5.d.4.c" />}}
 
 Forged steel can rust quickly if it is left unfinished. Depending on your counselor's method, preserving the work may involve cleaning, brushing, oiling, waxing, or another protective finish. The point is to make the forged object last.
 

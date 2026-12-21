@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4a1/"
 next_title: "Sediment Settling"
 ---
 
-{{< drg/requirement number="4" option="Surface and Sedimentary Processes" >}}
-Option A—Surface and Sedimentary Processes. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.a" option="Surface and Sedimentary Processes" />}}
 
 This option follows moving water from jar-sized experiments all the way to real stream channels. You will test how sediment settles, measure gradients, identify stream features, notice very fine suspended material, and then apply all of that to an outdoor observation.
 

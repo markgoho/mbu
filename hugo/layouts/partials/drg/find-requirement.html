@@ -1,0 +1,15 @@
+{{- /* drg/find-requirement.html -- depth-first search of mbu requirement
+  data for the requirement at `path`; returns its node (path, text,
+  subrequirements) or nil. Params (dict): requirements, path. */ -}}
+{{- $found := false -}}
+{{- $path := .path -}}
+{{- range .requirements -}}
+  {{- if not $found -}}
+    {{- if eq .path $path -}}
+      {{- $found = . -}}
+    {{- else if .subrequirements -}}
+      {{- $found = partial "drg/find-requirement.html" (dict "requirements" .subrequirements "path" $path) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $found -}}

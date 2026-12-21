@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a9/"
 next_title: "Desalination Plant"
 ---
 
-{{< drg/requirement number="7a8" >}}
-Make a trip to an industry water use installation. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a8" />}}
 
 This option helps you see that conservation is not only about farms and streams. Many industries rely on water for cooling, cleaning, processing, and product quality. The interesting part of the visit is how the facility reduces waste and protects nearby water.
 

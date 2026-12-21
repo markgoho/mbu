@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a4/"
 next_title: "Ernest Thompson Seton"
 ---
 
-{{< drg/requirement number="2a3" >}}
-Give a short biographical summary of Waite Phillips, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a3" />}}
 
 ## Who Was Waite Phillips?
 

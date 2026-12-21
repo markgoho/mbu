@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-pull-ups-push-ups/"
 next_title: "Pull-Ups & Push-Ups"
 ---
 
-{{< drg/requirement number="5" option="Option D—Swimming" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option D—Swimming" />}}
 
 **Activities:** 100-meter swim and 200-meter swim.
 

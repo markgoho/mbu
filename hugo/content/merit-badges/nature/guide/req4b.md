@@ -16,7 +16,7 @@ Mammals are often harder to spot than birds, so this section teaches a different
 
 ## Requirement 4b1
 
-{{< drg/inherited-requirement number="4b1" req_path="4.b.1" topic="In the field, identify three species of wild mammals." />}}
+{{< drg/inherited-requirement number="4b1" req_path="4.b.1" />}}
 
 ### Signs and clues of wild mammals
 
@@ -41,7 +41,7 @@ Ask yourself: how big was the animal, how did it move, and what habitat was it u
 
 ## Requirement 4b2
 
-{{< drg/inherited-requirement number="4b2" req_path="4.b.2" topic="Make plaster casts of the tracks of a wild mammal." />}}
+{{< drg/inherited-requirement number="4b2" req_path="4.b.2" />}}
 
 ### Finding a good track to cast
 

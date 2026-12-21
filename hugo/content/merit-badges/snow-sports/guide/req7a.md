@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7a1/"
 next_title: "Wax, Bindings & DIN"
 ---
 
-{{< drg/requirement number="7" option="Downhill (Alpine) Skiing" >}}
-Option A—Downhill (Alpine) Skiing. Do ALL of the following: Note: Generally, a gentle slope will be a trail designated by a green circle, a slightly steeper slope will be a green circle or blue square trail, and an intermediate slope will be a blue square trail. However, your counselor should determine what type of hill is most suited to your skill level and allows you to demonstrate each of the required skills.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.a" option="Downhill (Alpine) Skiing" />}}
 
 You have chosen Alpine (downhill) skiing. Work through all ten requirements below in order. The first few are knowledge and demonstration requirements you can prepare for at home or at the ski shop; the rest are on-snow skills you will demonstrate with your counselor.
 

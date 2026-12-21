@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req1b/"
 next_title: "Scout Essentials & Survival Kits"
 ---
 
-{{< drg/requirement number="1a" >}}
-Show or explain first aid for, and prevention of, injuries and conditions that could occur in backcountry settings, including: Dehydration, Heatstroke, Hypothermia, Shock, Blisters, Eye injuries, Ankle and knee sprains, Bug bites of chiggers, ticks, mosquitoes, and biting gnats, Bee stings, Bites of spiders, Sting of a scorpion, Bite of a wild mammal, Bite of a venomous snake.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" children="true" />}}
 
 Backcountry first aid is different from first aid at home. You're miles from a hospital, cell service may not work, and you can't just call 911. Your job as a first responder in the wilderness is to stabilize the patient, keep them comfortable, and get help to them—or get them to help. Prevention is even more important: many backcountry injuries are completely avoidable with the right preparation and awareness.
 

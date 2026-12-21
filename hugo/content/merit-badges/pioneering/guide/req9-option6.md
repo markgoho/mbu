@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req9-option7/"
 next_title: "Double Tripod Chippewa Kitchen"
 ---
 
-{{< drg/requirement number="9" option="Four Flag Gateway Tower" >}}
-Working in a group, (or individually with the help of your counselor) build a full size pioneering structure, using one of the following designs in the Pioneering merit badge pamphlet:Carefully plan the project, assembling and organizing all the materials, referring to the points under Safe Pioneering, and complying with the height restrictions in the Guide to Safe Scouting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" option="Four Flag Gateway Tower" />}}
 
 A gateway tower is part structure and part camp statement. It has to look good, but it also has to stand straight, carry flag lines safely, and survive wind and repeated camp traffic around the site.
 

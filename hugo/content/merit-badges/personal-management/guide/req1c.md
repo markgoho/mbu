@@ -9,12 +9,7 @@ next: "/merit-badges/personal-management/guide/req2a/"
 next_title: "Building a Budget"
 ---
 
-{{< drg/requirement number="1c" >}}
-Develop a written shopping strategy for the purchase identified in requirement 1(a).
-
-1. Determine the quality of the item or service (using consumer publications or rating systems.)
-2. Comparison shop for the item. Find out where you can buy the item for the best price. (Provide prices from at least two different price sources.) Call around; study ads. Look for a sale or discount coupon. Consider alternatives. Can you buy the item used? Should you wait for a sale?
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" children="true" />}}
 
 ### Becoming a Smart Shopper
 

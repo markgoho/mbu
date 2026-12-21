@@ -9,9 +9,7 @@ next: "/merit-badges/cycling/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" option="Trail Biking Option" >}}
-Using the Scouting America buddy system, complete all of the requirements for ONE of the following options: Road Biking OR Trail or Mixed Surface Biking.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option B—Trail or Mixed Surface Biking" />}}
 
 If you prefer road riding, see [Req 6a — Road Biking Option](/merit-badges/cycling/guide/req6a/). You only need to complete **one** of the two options.
 
@@ -33,9 +31,7 @@ Trail riding demands a different set of skills than road riding. Your counselor 
 
 #### 6b.1.a — Body Positioning
 
-{{< drg/requirement number="6b.1.a" req_path="6.b.1.a" >}}
-Neutral position, ready position, bike body separation (side to side, and forward and back), and body positioning for cornering.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.1.a" req_path="6.b.1.a" />}}
 
 **Neutral position** is your default riding posture on flat, easy terrain:
 - Seated on the saddle
@@ -149,9 +145,7 @@ Never attempt to ride over an obstacle you have not assessed first. If you canno
 
 #### 6b.2.c — Rocks, Gravel, and Roots
 
-{{< drg/requirement number="6b.2.c" req_path="6.b.2.c" >}}
-Cross rocks, gravel, and roots properly.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b.2.c" req_path="6.b.2.c" />}}
 
 **Rocks:** Stay in the ready position. Let the bike move beneath you while your body stays stable. Choose a line (path) through the rocks before you enter — don't look down at individual rocks; look ahead to where you want to go. Maintain momentum; stopping in a rock garden usually means falling over.
 

@@ -24,7 +24,7 @@ The airway is a short, narrow tube between the outside world and the lungs. It d
 
 ## Requirement 5a: Choking
 
-{{< drg/inherited-requirement number="5a" req_path="5.a" topic="Choking" />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
 **What it is:** Choking occurs when a foreign object (usually food) partially or completely blocks the upper airway, preventing adequate airflow.
 
@@ -65,7 +65,7 @@ Do not perform abdominal thrusts on a conscious choking victim who can still cou
 
 ## Requirement 5b: Asthmatic Attack
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Asthmatic attack" />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 **What it is:** Asthma is a chronic condition in which the airways become inflamed and hypersensitive. During an attack, the airways narrow (bronchoconstriction) and produce excess mucus, making breathing difficult. Triggers include allergens, cold air, exercise, respiratory infections, and smoke.
 
@@ -103,7 +103,7 @@ Do not perform abdominal thrusts on a conscious choking victim who can still cou
 
 ## Requirement 5c: Anaphylaxis
 
-{{< drg/inherited-requirement number="5c" req_path="5.c" topic="Anaphylaxis from an insect bite or sting or from food or product allergy" />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
 **What it is:** Anaphylaxis is a severe, whole-body allergic reaction that can kill within minutes. It occurs when the immune system overreacts catastrophically to an allergen — most commonly bee stings, peanuts, tree nuts, shellfish, fish, milk, eggs, or certain medications. The airway swells, blood pressure drops, and multiple body systems fail simultaneously.
 
@@ -143,7 +143,7 @@ A person can have severe anaphylaxis to a food they've eaten dozens of times bef
 
 ## Requirement 5d: Inhalation Injuries
 
-{{< drg/inherited-requirement number="5d" req_path="5.d" topic="Inhalation injuries" />}}
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
 
 **What it is:** Inhalation injuries occur when the lungs and airway are damaged by inhaling hot gases, smoke, or toxic chemicals. They are a leading cause of death in structure fires — not the flames themselves, but what's in the smoke.
 
@@ -191,7 +191,7 @@ Never use a camp stove, charcoal grill, or gas generator inside a tent, cabin, o
 
 ## Requirement 5e: Altitude Sickness
 
-{{< drg/inherited-requirement number="5e" req_path="5.e" topic="Altitude sickness" />}}
+{{< drg/inherited-requirement number="5e" req_path="5.e" />}}
 
 **What it is:** At higher altitudes, the air has less oxygen per breath. Most people begin to feel effects above 8,000 feet (2,400 m) — especially if they ascend rapidly. Altitude sickness is the body struggling to adjust to less available oxygen.
 

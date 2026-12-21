@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7b/"
 next_title: "Plant for a Purpose"
 ---
 
-{{< drg/requirement number="7a9" >}}
-Make a trip to a desalinization plant. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a9" />}}
 
 A desalination plant is a good choice if you live near the coast or can access a tour online or in person. These facilities remove salt from seawater or brackish water to create fresh water for communities with limited natural supply.
 

@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2b3/"
 next_title: "Scouts BSA Handbook"
 ---
 
-{{< drg/requirement number="2b2" >}}
-Discuss the significance to Scouting of the First World Scout Jamboree.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
+
+{{< drg/requirement number="2b2" />}}
 
 ## What Was the First World Scout Jamboree?
 

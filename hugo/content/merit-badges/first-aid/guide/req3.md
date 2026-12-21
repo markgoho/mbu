@@ -16,7 +16,7 @@ This page is a quick field guide. For each injury, know what it looks like, the 
 
 ## Requirement 3a: Bruises and Hematomas
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Closed wounds, such as a bruise (contusion) or a hematoma" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 - **Signs:** pain, swelling, discoloration, tenderness.
 - **First aid:** rest, cold pack wrapped in cloth, elevate if possible.
@@ -24,7 +24,7 @@ This page is a quick field guide. For each injury, know what it looks like, the 
 
 ## Requirement 3b: Thermal Burns and Scalds
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Superficial, partial thickness, and full thickness thermal (heat) burns or scalds" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 - **Signs:** red or blistered skin; severe burns may look white, brown, black, or waxy.
 - **First aid:** stop the burning, cool with cool water, cover loosely, do not pop blisters.
@@ -32,7 +32,7 @@ This page is a quick field guide. For each injury, know what it looks like, the 
 
 ## Requirement 3c: Chemical Burns
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Chemical burns" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 - **Signs:** pain, redness, blistering, burning after chemical contact.
 - **First aid:** protect yourself, remove contaminated clothing, flush with water for at least 20 minutes.
@@ -40,7 +40,7 @@ This page is a quick field guide. For each injury, know what it looks like, the 
 
 ## Requirement 3d: Electrical Burns
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="Electrical burns" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 - **Signs:** small entrance wound, deeper internal injury, trouble breathing, irregular pulse.
 - **First aid:** do not touch the person until the power source is off; call 911.
@@ -52,7 +52,7 @@ For electrical injuries, scene safety comes first. A rescuer who touches a live 
 
 ## Requirement 3e: Sunburn
 
-{{< drg/inherited-requirement number="3e" req_path="3.e" topic="Sunburn" />}}
+{{< drg/inherited-requirement number="3e" req_path="3.e" />}}
 
 - **Signs:** red, warm, painful skin; severe cases may blister.
 - **First aid:** get out of the sun, cool the skin, drink water.
@@ -60,7 +60,7 @@ For electrical injuries, scene safety comes first. A rescuer who touches a live 
 
 ## Requirement 3f: Snow Blindness
 
-{{< drg/inherited-requirement number="3f" req_path="3.f" topic="Snow blindness" />}}
+{{< drg/inherited-requirement number="3f" req_path="3.f" />}}
 
 - **Signs:** painful, red, watery eyes and light sensitivity after snow or glare exposure.
 - **First aid:** move to shade, cover closed eyes with cool cloths, do not rub.
@@ -68,7 +68,7 @@ For electrical injuries, scene safety comes first. A rescuer who touches a live 
 
 ## Requirement 3g: Cold Weather Injuries
 
-{{< drg/inherited-requirement number="3g" req_path="3.g" topic="Immersion foot, frostnip, frostbite, and ice burns" />}}
+{{< drg/inherited-requirement number="3g" req_path="3.g" />}}
 
 - **Signs:** numbness, pale or waxy skin, swelling, pain, or hard tissue.
 - **First aid:** get out of the cold, remove wet clothing, warm gradually.
@@ -80,7 +80,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3h: Abrasions and Rope Burns
 
-{{< drg/inherited-requirement number="3h" req_path="3.h" topic="Abrasions, such as chafing and rope burns" />}}
+{{< drg/inherited-requirement number="3h" req_path="3.h" />}}
 
 - **Signs:** scraped or raw skin, burning pain, redness.
 - **First aid:** clean gently, cover if needed, reduce friction.
@@ -88,7 +88,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3i: Blister Care
 
-{{< drg/inherited-requirement number="3i" req_path="3.i" topic="Blisters on the hands, feet, buttocks, and shoulders" />}}
+{{< drg/inherited-requirement number="3i" req_path="3.i" />}}
 
 - **Signs:** hot spot, tenderness, fluid-filled pocket.
 - **First aid:** protect the area, pad around the blister, keep it clean.
@@ -96,7 +96,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3j: Puncture Wounds
 
-{{< drg/inherited-requirement number="3j" req_path="3.j" topic="Puncture wounds from splinters, rope splinters, nails, and fish hooks" />}}
+{{< drg/inherited-requirement number="3j" req_path="3.j" />}}
 
 - **Signs:** small entry wound with pain and infection risk.
 - **First aid:** clean the wound, remove small splinters if easy, seek help for deep wounds or fish hooks.
@@ -104,7 +104,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3k: Poisonous Plant Rash
 
-{{< drg/inherited-requirement number="3k" req_path="3.k" topic="Rash from poisonous plants" />}}
+{{< drg/inherited-requirement number="3k" req_path="3.k" />}}
 
 - **Signs:** itchy red rash and blisters after plant contact.
 - **First aid:** wash skin and clothing, use anti-itch treatment, avoid scratching.
@@ -112,7 +112,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3l: Common Bug Bites
 
-{{< drg/inherited-requirement number="3l" req_path="3.l" topic="Bug bites of chiggers, ticks, mosquitoes, and biting gnats" />}}
+{{< drg/inherited-requirement number="3l" req_path="3.l" />}}
 
 - **Signs:** itchy bumps; ticks may stay attached and can spread disease.
 - **First aid:** wash the area; remove ticks with tweezers pulled straight out.
@@ -122,7 +122,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3m: Bee Stings
 
-{{< drg/inherited-requirement number="3m" req_path="3.m" topic="Bee stings" />}}
+{{< drg/inherited-requirement number="3m" req_path="3.m" />}}
 
 - **Signs:** sharp pain, redness, swelling.
 - **First aid:** scrape out the stinger, wash, and use a cold pack.
@@ -130,7 +130,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3n: Spider Bites
 
-{{< drg/inherited-requirement number="3n" req_path="3.n" topic="Bites of spiders" />}}
+{{< drg/inherited-requirement number="3n" req_path="3.n" />}}
 
 - **Signs:** pain, redness, swelling; serious bites may cause muscle pain or worsening skin damage.
 - **First aid:** wash, cool, and get medical help if serious symptoms appear.
@@ -138,7 +138,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3o: Scorpion Stings
 
-{{< drg/inherited-requirement number="3o" req_path="3.o" topic="Sting of a scorpion" />}}
+{{< drg/inherited-requirement number="3o" req_path="3.o" />}}
 
 - **Signs:** intense pain, numbness, tingling.
 - **First aid:** wash, use a cold pack, and seek medical advice.
@@ -146,7 +146,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3p: Animal Bites
 
-{{< drg/inherited-requirement number="3p" req_path="3.p" topic="Bite of a pet or wild mammal or human" />}}
+{{< drg/inherited-requirement number="3p" req_path="3.p" />}}
 
 - **Signs:** broken skin, bleeding, swelling, infection risk.
 - **First aid:** wash well, control bleeding, cover, and get medical care.
@@ -154,7 +154,7 @@ Do not rub frostbitten skin or use direct heat. Gentle warming is safer.
 
 ## Requirement 3q: Venomous Snake Bites
 
-{{< drg/inherited-requirement number="3q" req_path="3.q" topic="Bite of a venomous snake" />}}
+{{< drg/inherited-requirement number="3q" req_path="3.q" />}}
 
 - **Signs:** puncture marks, severe pain, swelling, nausea, trouble breathing.
 - **First aid:** move away, keep the person calm, and call 911.

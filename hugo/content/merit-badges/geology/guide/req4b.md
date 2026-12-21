@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4b1/"
 next_title: "Power Sources in the United States"
 ---
 
-{{< drg/requirement number="4" option="Energy Resources" >}}
-Option B—Energy Resources. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.b" option="Energy Resources" />}}
 
 This option is about geology beneath the surface. You will connect energy use in the United States to the rocks and structures that hold fuels underground. You will also practice one of the most important exploration ideas in geology: using limited data to map what you cannot directly see.
 

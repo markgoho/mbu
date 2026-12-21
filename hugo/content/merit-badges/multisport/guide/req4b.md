@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req4b1/"
 next_title: "Duathlon Bike Skills"
 ---
 
-{{< drg/requirement number="4" option="Duathlon" >}}
-Option B—Duathlon.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.b" option="Duathlon" />}}
 
 Duathlon removes the swim and puts extra focus on how you move between running and biking. It is a strong option for Scouts who are more comfortable on land and want to concentrate on pacing plus transition control.
 

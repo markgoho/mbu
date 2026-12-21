@@ -13,9 +13,7 @@ next_title: "Ethical Decisions"
 
 {{< drg/requirement number="2a" />}}
 
-{{< drg/requirement number="2b" >}}
-Explain what decision and/or options that leader had, why you believe they chose their final course of action, and the outcome of that action.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
 
 Leadership is a word that gets used a lot, but what does it actually mean to *you*? This requirement asks you to think carefully about that question — and then to find a real example of someone who led with integrity when it really counted.
 

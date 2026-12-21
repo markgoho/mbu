@@ -9,11 +9,7 @@ next: "/merit-badges/law/guide/req7/"
 next_title: "Visit with a Lawyer"
 ---
 
-{{< drg/requirement number="6" >}}
-Do ONE of the following:
-(a) Attend a session of a civil or criminal court. Write 250 words or more on what you saw.
-(b) Plan and conduct a mock trial with your troop or school class or other group. After the trial is over, discuss it with the group.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" children="true" />}}
 
 {{< drg/tip >}}
 Choose **one** of the two options below. Both give you a hands-on look at how the courtroom works — Option A takes you to a real court, and Option B lets you build one yourself.

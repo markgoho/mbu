@@ -13,9 +13,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="11a" />}}
 
-{{< drg/requirement number="11b" >}}
-Explain how including diverse thoughts and opinions from others with different identities can: make your interactions more positive, and help everyone benefit by considering different opinions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11b" children="true" />}}
 
 {{< drg/requirement number="11c" />}}
 

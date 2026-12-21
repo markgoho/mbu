@@ -9,17 +9,7 @@ next: "/merit-badges/personal-management/guide/req9/"
 next_title: "Project Planning"
 ---
 
-{{< drg/requirement number="8" >}}
-Demonstrate to your counselor your understanding of time management by doing the following:
-
-a. Write a "to do" list of tasks or activities, such as homework assignments, chores, and personal projects, that must be done in the coming week. List these in order of importance to you.
-
-b. Make a seven-day calendar or schedule. Put in your set activities, such as school classes, sports practices or games, jobs or chores, and/or Scout or place of worship or club meetings, then plan when you will do all the tasks from your "to do" list between your set activities.
-
-c. Follow the one-week schedule you planned. Keep a daily diary or journal during each of the seven days of this week's activities, writing down when you completed each of the tasks on your "to do" list compared to when you scheduled them.
-
-d. With your counselor, review your "to do" list, one-week schedule, and diary/journal to understand when your schedule worked and when it did not work. Discuss what you might do differently the next time.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" children="true" />}}
 
 ### Time: Your Most Valuable Resource
 

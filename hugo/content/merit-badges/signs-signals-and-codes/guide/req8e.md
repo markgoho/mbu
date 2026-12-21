@@ -10,9 +10,9 @@ next: "/merit-badges/signs-signals-and-codes/guide/req9/"
 next_title: "Symbols in Daily Life"
 ---
 
-{{< drg/requirement number="8e" >}}
-For this activity, demonstrate five signals from an activity selected by you and your counselor. Tell what the signals mean and why they are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
+
+{{< drg/requirement number="8e" />}}
 
 ## Choose Something You Know
 

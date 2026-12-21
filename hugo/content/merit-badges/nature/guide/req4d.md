@@ -16,7 +16,7 @@ This option asks you to notice tiny details. It is one of the best parts of the 
 
 ## Requirement 4d1
 
-{{< drg/inherited-requirement number="4d1" req_path="4.d.1" topic="Collect and identify either in the field or through photographs 10 species of insects or spiders. Photos may be taken with your own equipment or gathered from other sources." />}}
+{{< drg/inherited-requirement number="4d1" req_path="4.d.1" />}}
 
 ### Finding species to identify
 
@@ -36,7 +36,7 @@ Pay attention to wing shape, number of legs, antennae, body segments, and behavi
 
 ## Requirement 4d2
 
-{{< drg/inherited-requirement number="4d2" req_path="4.d.2" topic="Hatch an insect from the pupa or cocoon; OR hatch adults from nymphs; OR keep larvae until they form pupae or cocoons; OR keep a colony of ants or bees through one season." />}}
+{{< drg/inherited-requirement number="4d2" req_path="4.d.2" />}}
 
 ### Choosing a life-cycle project
 

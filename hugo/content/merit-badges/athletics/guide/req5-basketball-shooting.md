@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-football-soccer-kick/"
 next_title: "Football or Soccer Kick"
 ---
 
-{{< drg/requirement number="5" option="Option G—Basketball Shooting" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option G—Basketball Shooting" />}}
 
 **Activities:**
 - 10 free-throw shots for accuracy

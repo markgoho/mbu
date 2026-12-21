@@ -16,7 +16,7 @@ Edging means tipping the boat while keeping your upper body balanced over the hu
 
 ## Requirement 2c1
 
-{{< drg/inherited-requirement number="2c1" req_path="2.c.1" topic="When entering and exiting an eddy." />}}
+{{< drg/inherited-requirement number="2c1" req_path="2.c.1" />}}
 
 ### Boat edge when entering and exiting an eddy
 
@@ -36,7 +36,7 @@ A good self-check is whether your nose stays roughly over the centerline of the 
 
 ## Requirement 2c2
 
-{{< drg/inherited-requirement number="2c2" req_path="2.c.2" topic="When ferrying in downstream and upstream directions." />}}
+{{< drg/inherited-requirement number="2c2" req_path="2.c.2" />}}
 
 ### Boat edge when ferrying downstream and upstream
 

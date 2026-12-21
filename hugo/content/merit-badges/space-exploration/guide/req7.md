@@ -22,7 +22,7 @@ Choose your location first. A base on the Moon, Mars, Titan, or an asteroid shou
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Source of energy" />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 ### Source of energy
 
@@ -35,7 +35,7 @@ Every base needs dependable power for lights, computers, heating, cooling, commu
 
 ## Requirement 7b
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="How it will be constructed" />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 ### How it will be constructed
 
@@ -47,7 +47,7 @@ Construction in space rarely begins with humans carrying boards and tools out of
 
 ## Requirement 7c
 
-{{< drg/inherited-requirement number="7c" req_path="7.c" topic="Life-support system" />}}
+{{< drg/inherited-requirement number="7c" req_path="7.c" />}}
 
 ### Life-support system
 
@@ -63,7 +63,7 @@ On another world, life support is not a comfort system. It is survival equipment
 
 ## Requirement 7d
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" topic="Purpose and function" />}}
+{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
 
 ### Purpose and function
 

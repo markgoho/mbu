@@ -21,9 +21,7 @@ This requirement covers three groups of crops that gardeners commonly grow and e
 
 {{< drg/requirement number="3b" />}}
 
-{{< drg/requirement number="3c" >}}
-Three fruits.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 When gardeners talk about a crop being "worth growing," they often mean more than taste or appearance. They also mean nutrition. This requirement is asking you to connect gardening to health by understanding what different crops contribute to the human diet.
 

@@ -16,7 +16,7 @@ This requirement gives you the industry tour. You will look at where robots are 
 
 ## Requirement 2a:
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="The kinds of things robots can do and how robots are best used today." />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 Robots are best at jobs that are **dull, dirty, dangerous, or demand high precision**. A robot does not get bored welding the same seam 2,000 times. It does not mind inspecting shelves all night in a warehouse. It can hold a camera steadier than a human hand during surgery or repeat a pick-and-place motion with tiny differences each time.
 
@@ -40,7 +40,7 @@ Industrial robots can repeat the same movement with accuracy measured in fractio
 
 ## Requirement 2b:
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="The similarities and differences between remote-control vehicles, telerobots, and autonomous robots." />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 These three systems can look similar from the outside, but they think and act in different ways.
 
@@ -79,7 +79,7 @@ If you need an easy example for your counselor, compare a toy RC car, a bomb squ
 
 ## Requirement 2c:
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="Three different methods robots can use to move themselves other than wheels or tracks. Describe when it would be appropriate to use each method." />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 Wheels and tracks are common because they are simple and efficient. But some jobs need a different style of motion.
 

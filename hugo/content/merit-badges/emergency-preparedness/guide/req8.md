@@ -19,9 +19,7 @@ next_title: "First Aid Merit Badge"
 
 {{< drg/requirement number="8a3" />}}
 
-{{< drg/requirement number="8a4" >}}
-Group feeding, shelter, and sanitation.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a4" />}}
 
 {{< drg/requirement number="8b" />}}
 

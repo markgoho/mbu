@@ -16,7 +16,7 @@ This is an inherited-action requirement: the real task is to **show** each cut c
 
 ## Requirement 4a
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="Paring cut" />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 ### What the paring cut does
 
@@ -32,7 +32,7 @@ Do not take a long pull stroke. Do not carve with the wood floating in the air. 
 
 ## Requirement 4b
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="Basic cut and push cut" />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 ### What the basic cut does
 
@@ -52,7 +52,7 @@ Practice these cuts on scrap wood first and pay attention to the surface left be
 
 ## Requirement 4c
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="\"V\" cut" />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 ### What the V-cut does
 
@@ -70,7 +70,7 @@ This cut becomes especially valuable in relief carving and in decorative detail 
 
 ## Requirement 4d
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="Stop cut or score line" />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 ### What the stop cut does
 

@@ -15,9 +15,7 @@ next_title: "Elements of Art"
 
 {{< drg/requirement number="1b" />}}
 
-{{< drg/requirement number="1c" >}}
-What art means to you and how art can make you feel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1c" />}}
 
 This requirement asks you to think deeply about three big questions. Your counselor is not looking for textbook answers — they want to hear your own thoughts, backed by what you have learned. Let's explore each one.
 

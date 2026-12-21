@@ -10,9 +10,7 @@ next: "/merit-badges/competitive-gaming/guide/req7/"
 next_title: "Exploring Professions in the Competitive Gaming Industry"
 ---
 
-{{< drg/requirement number="6c" option="Attend an Esports Event" >}}
-Attend an esports tournament, convention, or community event that includes a competitive gaming activity or demonstration. Attend with another Scout, troop member, or family member. Afterward, share with your counselor what you learned about the atmosphere of live esports events and how the experience changed your understanding of playing games competitively in front of an audience.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6c" />}}
 
 A screen can show you the gameplay, but it can't show you what it feels like to stand in a crowd that erupts the instant a match-winning play happens. This option asks you to experience that atmosphere directly, alongside someone else.
 

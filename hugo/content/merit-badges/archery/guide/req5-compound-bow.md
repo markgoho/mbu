@@ -9,9 +9,7 @@ next: "/merit-badges/archery/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" option="Option B—Compound Bow" >}}
-Working under the supervision of a certified USA Archery Level 1 Instructor or a certified long-term camp staff member (i.e., a National Camping School [NCS] Range Activities Director; or a Rangemaster over age 18 who is trained by a NCS Range Activities Director or by a USA Archery Level 1 Instructor), do ONE of the following Options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option B—Compound Bow" />}}
 
 ## Req 5a — Parts of the Compound Bow
 

@@ -616,10 +616,11 @@ async function main(): Promise<void> {
 
   const mismatches: RequirementUsage[] = [];
   let totalChecks = 0;
-  // drg/requirement quotes (#392): "differs" (own text drifted from the
-  // data) and "missing" (self-closed, nothing at its path, renders
-  // nothing) fail; "no-path"/"unmapped" own text cannot be checked and
-  // is a review note; "option" and "extends" text is a curated override.
+  // drg/requirement and drg/inherited-requirement quotes (#392):
+  // "differs"/"extends" (own text that is not the data's), "option-label"
+  // (an option= label not in the data) and "missing" (self-closed,
+  // nothing at its path, renders nothing) fail; "no-path"/"unmapped" own
+  // text cannot be checked and is a review note.
   const quoteDrift: string[] = [];
   const quoteNotes: string[] = [];
 
@@ -641,7 +642,11 @@ async function main(): Promise<void> {
     for (const [filePath, content] of fileCache) {
       for (const quote of classifyQuotes(content, badgeData.requirements)) {
         const line = `- ${slug} ${quote.number}${quote.path ? ` (${quote.path})` : ""}: ${filePath}`;
-        if (quote.status === "differs" || quote.status === "missing") {
+        if (
+          ["differs", "extends", "option-label", "missing"].includes(
+            quote.status,
+          )
+        ) {
           quoteDrift.push(`${line} [${quote.status}]`);
         } else if (quote.status === "no-path" || quote.status === "unmapped") {
           quoteNotes.push(`${line} [${quote.status}]`);

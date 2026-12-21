@@ -79,7 +79,7 @@ A simple neck strap or wrist strap prevents many dropped-camera accidents. Use i
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="View the Personal Safety Awareness \"Digital Safety\" video (with your parent or guardian's permission)." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 Digital safety matters because photographs can reveal more than the subject. A posted image might show your school name on a shirt, your home address on a package, your location in real time, or the faces of people who did not agree to be shared online.
 

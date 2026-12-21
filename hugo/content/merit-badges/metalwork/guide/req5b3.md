@@ -16,19 +16,19 @@ This requirement brings the whole silversmith path together. You will shape, joi
 
 ## Requirement 5b3a: Add a Sawed Component
 
-{{< drg/inherited-requirement number="5b3a" req_path="5.b.3.a" topic="At least one object must include a sawed component you have made yourself." />}}
+{{< drg/inherited-requirement number="5b3a" req_path="5.b.3.a" />}}
 
 Sawing is one of the skills that separates fine hand work from simple cutting. A sawed component might be a decorative shape, an interior cutout, or a precise outline. The important part is that it shows control.
 
 ## Requirement 5b3b: Add a Sunken Part
 
-{{< drg/inherited-requirement number="5b3b" req_path="5.b.3.b" topic="At least one object must include a sunken part you have made yourself." />}}
+{{< drg/inherited-requirement number="5b3b" req_path="5.b.3.b" />}}
 
 A sunken part means you deliberately form the metal inward to create a shallow recessed shape. This teaches you how support tools and controlled hammering can move metal without tearing it.
 
 ## Requirement 5b3c: Clean and Polish
 
-{{< drg/inherited-requirement number="5b3c" req_path="5.b.3.c" topic="Clean and polish your objects." />}}
+{{< drg/inherited-requirement number="5b3c" req_path="5.b.3.c" />}}
 
 Finishing is not an afterthought. Cleaning removes flux residue, oxidation, fingerprints, and scratches. Polishing helps the final shape and workmanship show clearly. A strong project may begin with accurate cutting and joining, but it looks complete only after proper cleanup.
 

@@ -24,7 +24,7 @@ The cardinal rule in first aid is: **don't move a patient unless you must.** Mov
 
 ## Requirement 10a: When to Move an Injured Person
 
-{{< drg/inherited-requirement number="10a" req_path="10.a" topic="Describe the conditions under which an injured person should and should not be moved." />}}
+{{< drg/inherited-requirement number="10a" req_path="10.a" />}}
 
 ### When NOT to Move
 
@@ -52,7 +52,7 @@ Move a patient when the scene itself is dangerous and cannot be made safe:
 
 ## Requirement 10b: Choosing and Demonstrating a Transport Method
 
-{{< drg/inherited-requirement number="10b" req_path="10.b" topic="If a sick or an injured person must be moved, tell how you would decide the best method. Demonstrate these methods." />}}
+{{< drg/inherited-requirement number="10b" req_path="10.b" />}}
 
 **Factors to consider when choosing a transport method:**
 - **Level of consciousness:** Is the patient awake and cooperative, or unconscious?
@@ -86,7 +86,7 @@ Move a patient when the scene itself is dangerous and cannot be made safe:
 
 ## Requirement 10c: Transport from a Smoke-Filled Room
 
-{{< drg/inherited-requirement number="10c" req_path="10.c" topic="By yourself and with a partner, demonstrate how to transport a person from a smoke-filled room." />}}
+{{< drg/inherited-requirement number="10c" req_path="10.c" />}}
 
 ### Solo Rescue from Smoke
 
@@ -120,7 +120,7 @@ Never enter a smoke-filled room without knowing your exit route. Smoke can disor
 
 ## Requirement 10d: Transport with a Sprained Ankle
 
-{{< drg/inherited-requirement number="10d" req_path="10.d" topic="By yourself and with a partner, demonstrate how to transport a person with a sprained ankle for at least 25 yards." />}}
+{{< drg/inherited-requirement number="10d" req_path="10.d" />}}
 
 ### Human Crutch (Solo)
 
@@ -143,7 +143,7 @@ Two helpers flank the injured person — one on each side — each supporting on
 
 ## Requirement 10e: Improvising a Stretcher
 
-{{< drg/inherited-requirement number="10e" req_path="10.e" topic="With helpers under your supervision, improvise a stretcher and move a presumably unconscious person for at least 25 yards." />}}
+{{< drg/inherited-requirement number="10e" req_path="10.e" />}}
 
 ### Building an Improvised Stretcher
 

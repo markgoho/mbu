@@ -118,7 +118,12 @@
         <aside class="req-rail" aria-hidden="true" tabindex="-1">
           <div class="req-rail__inner">
             <span class="req-rail__number">{{ .number }}.</span>
-            <div class="req-rail__text">{{ partial "text/emphasize-verbs.html" (dict "html" (partial "text/render.html" (dict "text" .text "text_format" (.text_format | default "markdown")))) }}{{ with .option }}<strong>{{ . }}</strong>{{ end }}</div>
+            {{/* Lists are extra the rail does not hold (a children="true"
+              quote's subrequirements), as req-rail.ts drops them on scroll. */}}
+            {{ $railHTML := partial "text/emphasize-verbs.html" (dict "html" (partial "text/render.html" (dict "text" .text "text_format" (.text_format | default "markdown")))) }}
+            {{ $railHTML = replaceRE `(?s)<ul[^>]*>.*?</ul>` "" $railHTML }}
+            {{ $railHTML = replaceRE `(?s)<ol[^>]*>.*?</ol>` "" $railHTML }}
+            <div class="req-rail__text">{{ $railHTML | safeHTML }}{{ with .option }}<strong>{{ . }}</strong>{{ end }}</div>
           </div>
         </aside>
       {{ end }}

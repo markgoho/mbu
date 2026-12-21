@@ -16,7 +16,7 @@ This requirement covers four big ideas: where the drive to explore came from, wh
 
 ## Requirement 1a
 
-{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Historical reasons" />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
 
 ### Historical reasons for space exploration
 
@@ -45,7 +45,7 @@ Sputnik 1 was about the size of a beach ball, but its 1957 launch changed world 
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Immediate goals in terms of specific knowledge" />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 ### Immediate goals in terms of specific knowledge
 
@@ -67,7 +67,7 @@ Words like *measure*, *map*, *detect*, *test*, *observe*, and *sample* often poi
 
 ## Requirement 1c
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="Benefits related to Earth resources, technology, and new products" />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 ### Benefits related to Earth resources, technology, and new products
 
@@ -93,7 +93,7 @@ The key idea is that space exploration is not separate from life on Earth. It of
 
 ## Requirement 1d
 
-{{< drg/inherited-requirement number="1d" req_path="1.d" topic="International relations and cooperation" />}}
+{{< drg/inherited-requirement number="1d" req_path="1.d" />}}
 
 ### International relations and cooperation
 

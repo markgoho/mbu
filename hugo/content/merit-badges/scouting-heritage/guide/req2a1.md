@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a2/"
 next_title: "William D. Boyce"
 ---
 
-{{< drg/requirement number="2a1" >}}
-Give a short biographical summary of Daniel Carter Beard, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a1" />}}
 
 ## Who Was Daniel Carter Beard?
 

@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4b1/"
 next_title: "Solo Canoe Precision Strokes"
 ---
 
-{{< drg/requirement number="4" option="Solo Canoest" >}}
-Option B—Solo Canoest. Do ALL of the following strokes and techniques on calm water:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" option="Solo Canoeist" req_path="4.b" />}}
 
 Work through each child requirement below in order. Solo canoeing demands efficiency because there is no partner to fix a late stroke or add extra power.
 

@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7c/"
 next_title: "Modern Fossil Fuel Plants"
 ---
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="Cogeneration plants" />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 Cogeneration is often called **combined heat and power (CHP)**. The big idea is simple: instead of making electricity and throwing away a lot of waste heat, use that heat for something useful like warming buildings, industrial processes, or hot water.
 

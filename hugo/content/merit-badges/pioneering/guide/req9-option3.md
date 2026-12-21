@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req9-option4/"
 next_title: "Single Lock Bridge"
 ---
 
-{{< drg/requirement number="9" option="Single Trestle Bridge" >}}
-Working in a group, (or individually with the help of your counselor) build a full size pioneering structure, using one of the following designs in the Pioneering merit badge pamphlet:Carefully plan the project, assembling and organizing all the materials, referring to the points under Safe Pioneering, and complying with the height restrictions in the Guide to Safe Scouting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" option="Single Trestle Bridge" />}}
 
 This option is a natural extension of [Req 8](/merit-badges/pioneering/guide/req8/) because the trestle is the star of the project. If you liked tracing load paths and talking about braces, this is one of the best capstone builds in the badge.
 

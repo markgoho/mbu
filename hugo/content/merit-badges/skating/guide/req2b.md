@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2b1/"
 next_title: "Roller Safety & Etiquette"
 ---
 
-{{< drg/requirement number="2" option="Roller Skating" >}}
-Option B—Roller Skating. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.b" option="Roller Skating" />}}
 
 Option B covers quad roller skating — the classic four-wheeled skate used in roller rinks worldwide. Work through all 13 subrequirements in order with your counselor. Skills build progressively, so complete them as a sequence.
 

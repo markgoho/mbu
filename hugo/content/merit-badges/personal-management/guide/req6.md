@@ -9,17 +9,7 @@ next: "/merit-badges/personal-management/guide/req7a/"
 next_title: "Loans & Interest"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain to your counselor why people might purchase the following types of insurance and how they work:
-
-a. Automobile
-
-b. Health
-
-c. Homeowner's/renter's
-
-d. Whole life and term life.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" children="true" />}}
 
 ### What Is Insurance?
 

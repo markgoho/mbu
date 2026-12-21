@@ -9,12 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req8b/"
 next_title: "Firing Order & Spark Gap"
 ---
 
-{{< drg/requirement number="8a" >}}
-Diagram and explain the parts of one of the following electrical systems:
-1. Starting/charging system
-2. Hybrid or electric vehicle inverter
-3. Lighting system.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" children="true" />}}
 
 For this requirement, you will choose **one** of the three electrical systems listed, diagram its components, and explain how they work together. Below is an overview of all three options to help you decide which one interests you most — and to prepare you for your counselor discussion.
 

@@ -16,7 +16,7 @@ These exercises are the forge equivalent of scales in music. They teach the basi
 
 ## Requirement 5d3a
 
-{{< drg/inherited-requirement number="5d3a" req_path="5.d.3.a" topic="Draw out by forging a taper." />}}
+{{< drg/inherited-requirement number="5d3a" req_path="5.d.3.a" />}}
 
 Drawing out means making the metal longer and narrower by concentrating blows where you want the material to spread. A taper teaches you how repeated hammering can move thickness into length.
 
@@ -28,7 +28,7 @@ The horn supports curved shaping. A U-bend teaches you how to wrap hot metal aro
 
 ## Requirement 5d3c
 
-{{< drg/inherited-requirement number="5d3c" req_path="5.d.3.c" topic="Form a decorative twist in a piece of square steel." />}}
+{{< drg/inherited-requirement number="5d3c" req_path="5.d.3.c" />}}
 
 A twist teaches heat control and alignment. If the heated section is not even, the twist may distort or wander. If the bar is not held squarely, the pattern may look uneven.
 

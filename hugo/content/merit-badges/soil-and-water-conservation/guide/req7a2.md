@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a3/"
 next_title: "Wildlife Refuge or Game Area"
 ---
 
-{{< drg/requirement number="7a2" >}}
-Make a trip to a managed forest or woodlot, range, or pasture. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a2" />}}
 
 This option shows how conservation works across larger areas where vegetation, slope, drainage, wildlife, and production all interact.
 

@@ -15,9 +15,7 @@ next_title: "Stove Types"
 
 {{< drg/requirement number="8a2" />}}
 
-{{< drg/requirement number="8a3" >}}
-Proper storage of extra fuel.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a3" />}}
 
 Camp stoves are essential tools for outdoor cooking, but they produce open flames, intense heat, and flammable fuel vapor. Using them safely requires knowledge, attention, and respect for the hazards involved.
 

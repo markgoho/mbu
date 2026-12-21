@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4a1/"
 next_title: "Bow Strokes for Tandem Canoes"
 ---
 
-{{< drg/requirement number="4" option="Tandem Canoest" >}}
-Option A—Tandem Canoest. Do ALL of the following strokes and techniques on calm water:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" option="Tandem Canoeist" req_path="4.a" />}}
 
 Work through each child requirement below in order. A tandem canoe only feels smooth when bow and stern paddlers understand their separate jobs and communicate well.
 

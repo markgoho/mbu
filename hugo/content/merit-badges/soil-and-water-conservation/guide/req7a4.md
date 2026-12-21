@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a5/"
 next_title: "Managed Watershed"
 ---
 
-{{< drg/requirement number="7a4" >}}
-Make a trip to a conservation-managed farm or ranch. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a4" />}}
 
 This option is about practical tradeoffs. A conservation-managed farm or ranch still has to produce crops or livestock, but it does so with practices that protect the land over the long term.
 

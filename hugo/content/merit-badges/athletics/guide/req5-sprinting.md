@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-long-distance-running/"
 next_title: "Long-Distance Running"
 ---
 
-{{< drg/requirement number="5" option="Option A—Sprinting" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option A—Sprinting" />}}
 
 **Activities:** 100-meter dash and 200-meter dash.
 

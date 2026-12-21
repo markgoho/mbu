@@ -24,7 +24,7 @@ This requirement gives you the basic moves every library user needs. You will to
 
 ## Requirement 1a
 
-{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Take a tour of a library. Discuss with your counselor how the library is organized and what resources and/or services are offered in the library." />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
 
 A library is more than rows of books. It is a system designed to help people find information, borrow materials, and get help from trained staff. On your tour, pay attention to the layout. Many libraries separate picture books, chapter books, teen books, adult fiction, nonfiction, reference materials, computers, meeting rooms, and special collections so visitors can quickly head to the right area.
 
@@ -44,7 +44,7 @@ Bring a notebook or phone note and write down three things that surprised you on
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Learn how to search for material using a library's card catalog or computerized catalog by author, title, and subject." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 This is where libraries become powerful. A catalog is an index of what the library owns and where to find it. Old-school card catalogs used drawers of cards. Modern catalogs do the same job on a screen. The search types matter because each one answers a different question.
 
@@ -68,7 +68,7 @@ A good Scout practices all three. If one search gives weak results, try another 
 
 ## Requirement 1c
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="In a library, search the card catalog or computerized catalog for six books of four different types, such as poetry, fiction, nonfiction, and biographies." />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 This step turns searching into decision-making. Try to choose books that are genuinely different from one another. For example, you might pick a biography, a science nonfiction book, a novel, and a poetry collection. Then add two more books from any of those categories or from other types such as history, graphic novels, essays, or field guides.
 

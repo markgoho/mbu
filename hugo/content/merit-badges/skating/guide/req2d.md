@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2d1/"
 next_title: "History of Skateboarding"
 ---
 
-{{< drg/requirement number="2" option="Skateboarding" >}}
-Option D—Skateboarding. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.d" option="Skateboarding" />}}
 
 Option D is the Skating merit badge's most knowledge-intensive and skill-diverse option. It covers history, benefits, safety, equipment anatomy, board assembly, maintenance, riding fundamentals, and trick demonstrations across five trick categories. Work through all 14 subrequirements in order with your counselor.
 

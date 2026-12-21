@@ -16,7 +16,7 @@ This requirement is the heart of whitewater boat handling. Every move here shows
 
 ## Requirement 10a
 
-{{< drg/inherited-requirement number="10a" req_path="10.a" topic="Launch and land." />}}
+{{< drg/inherited-requirement number="10a" req_path="10.a" />}}
 
 ### Launching and landing in moving water
 
@@ -32,7 +32,7 @@ Choose a calm launch or landing spot when possible, communicate with partners, k
 
 ## Requirement 10b
 
-{{< drg/inherited-requirement number="10b" req_path="10.b" topic="Paddle forward in a straight line at least 10 boat lengths." />}}
+{{< drg/inherited-requirement number="10b" req_path="10.b" />}}
 
 ### Forward control in moving water
 
@@ -48,7 +48,7 @@ Use clean forward strokes, early corrections, and enough attention to boat angle
 
 ## Requirement 10c
 
-{{< drg/inherited-requirement number="10c" req_path="10.c" topic="Backpaddle in a straight line at least five boat lengths." />}}
+{{< drg/inherited-requirement number="10c" req_path="10.c" />}}
 
 ### Backpaddling in control
 
@@ -64,7 +64,7 @@ Keep the boat balanced, eyes up, and corrections small so the hull does not snak
 
 ## Requirement 10d
 
-{{< drg/inherited-requirement number="10d" req_path="10.d" topic="Ferry upstream from both sides of the river." />}}
+{{< drg/inherited-requirement number="10d" req_path="10.d" />}}
 
 ### Ferrying upstream
 
@@ -80,7 +80,7 @@ Set your angle, edge appropriately, keep paddling, and let the hull slice across
 
 ## Requirement 10e
 
-{{< drg/inherited-requirement number="10e" req_path="10.e" topic="Ferry downstream from both sides of the river." />}}
+{{< drg/inherited-requirement number="10e" req_path="10.e" />}}
 
 ### Ferrying downstream
 
@@ -96,7 +96,7 @@ Choose the angle early, stay balanced over the hull, and avoid flattening the bo
 
 ## Requirement 10f
 
-{{< drg/inherited-requirement number="10f" req_path="10.f" topic="Eddy turn from both sides of an eddy." />}}
+{{< drg/inherited-requirement number="10f" req_path="10.f" />}}
 
 ### Eddy turns
 
@@ -112,7 +112,7 @@ Approach with angle, edge correctly as you cross the eddy line, and let the boat
 
 ## Requirement 10g
 
-{{< drg/inherited-requirement number="10g" req_path="10.g" topic="Peel out from both sides of an eddy." />}}
+{{< drg/inherited-requirement number="10g" req_path="10.g" />}}
 
 ### Peel-outs
 

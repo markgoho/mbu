@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4c1/"
 next_title: "The Three Rock Classes"
 ---
 
-{{< drg/requirement number="4" option="Mineral Resources" >}}
-Option C—Mineral Resources. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.c" option="Mineral Resources" />}}
 
 This option moves from basic definitions to real-world use. You will study the three rock classes, learn how minerals are identified, choose a collection or identification path, connect geology to roads and construction, and finish with a visit or investigation that shows how society depends on Earth materials.
 

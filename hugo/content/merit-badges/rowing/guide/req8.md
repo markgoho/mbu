@@ -22,7 +22,7 @@ A rower who understands equipment makes better decisions about safety, storage, 
 
 ## Requirement 8a
 
-{{< drg/inherited-requirement number="8a" req_path="8.a" topic="Types of craft used in commercial, competitive, and recreational rowing" />}}
+{{< drg/inherited-requirement number="8a" req_path="8.a" />}}
 
 ### Commercial rowing craft
 
@@ -42,7 +42,7 @@ When describing craft to your counselor, focus on what the boat is built to do. 
 
 ## Requirement 8b
 
-{{< drg/inherited-requirement number="8b" req_path="8.b" topic="Four common boatbuilding materials. Give some positive and negative points of each" />}}
+{{< drg/inherited-requirement number="8b" req_path="8.b" />}}
 
 ### Wood
 
@@ -69,7 +69,7 @@ High-performance shells often use carbon fiber or related composites because the
 
 ## Requirement 8c
 
-{{< drg/inherited-requirement number="8c" req_path="8.c" topic="Types of oarlocks used in competitive and recreational rowing" />}}
+{{< drg/inherited-requirement number="8c" req_path="8.c" />}}
 
 ### Recreational oarlocks
 

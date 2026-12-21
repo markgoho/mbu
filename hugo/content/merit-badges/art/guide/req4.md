@@ -27,9 +27,7 @@ next_title: "Applied Art Projects"
 
 {{< drg/requirement number="4h" />}}
 
-{{< drg/requirement number="4i" >}}
-Computer drawing or painting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4i" />}}
 
 This is where you roll up your sleeves and create. You will pick **one subject** — a still life, a landscape, a portrait, an animal, a building, or anything else that inspires you — and render it in **four different media**. The same subject, four different tools. This is an incredible exercise because you will see firsthand how each medium changes the look, feel, and process of your artwork.
 

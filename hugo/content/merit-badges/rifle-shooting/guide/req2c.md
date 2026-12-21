@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ca/"
 next_title: "History of Muzzleloading Rifles"
 ---
 
-{{< drg/requirement number="2" option="Muzzleloading Rifle Shooting" >}}
-Option C—Muzzleloading Rifle Shooting. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.c" option="Muzzleloading Rifle Shooting" />}}
 
 Option C introduces you to one of the oldest forms of rifle shooting—the muzzleloading rifle. Unlike cartridges that contain all components in a single unit, a muzzleloader is loaded from the front of the barrel with separate charges of black powder, wad, and projectile. This is the technology that shaped American history, and it remains an active sport and hunting tradition today.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b1/"
 next_title: "Equipment Selection"
 ---
 
-{{< drg/requirement number="7" option="Cross-Country (Nordic) Skiing" >}}
-Option B—Cross-Country (Nordic) Skiing. DO ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.b" option="Cross-Country (Nordic) Skiing" />}}
 
 You have chosen cross-country (Nordic) skiing. This option covers equipment, trail rules, waxing, navigation, skiing technique, and a 4-mile tour. There are 11 sub-requirements and you must complete at least 10 of them.
 

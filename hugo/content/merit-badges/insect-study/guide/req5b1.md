@@ -9,9 +9,7 @@ next: "/merit-badges/insect-study/guide/req5b2/"
 next_title: "Reading a Bee Hive"
 ---
 
-{{< drg/requirement number="5b1" >}}
-1. Observe an ant colony in a formicarium (ant farm). Find the queen and worker ants. Explain to your counselor the different chambers found within an ant colony.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b1" />}}
 
 An ant formicarium lets you see something most people miss: the inside life of a colony. Instead of watching ants only as tiny dots on the ground, you can study how they divide space, care for young, and move food through the nest.
 

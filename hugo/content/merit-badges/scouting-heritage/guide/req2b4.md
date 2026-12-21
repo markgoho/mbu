@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req3/"
 next_title: "How Scouting Grew for Every Age"
 ---
 
-{{< drg/requirement number="2b4" >}}
-Discuss the significance to Scouting of Scout Life magazine (formerly Boys' Life).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
+
+{{< drg/requirement number="2b4" />}}
 
 ## What Is Scout Life Magazine?
 

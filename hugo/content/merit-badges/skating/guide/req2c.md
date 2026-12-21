@@ -10,9 +10,7 @@ next: "/merit-badges/skating/guide/req2c1/"
 next_title: "In-Line Safety & Courtesy"
 ---
 
-{{< drg/requirement number="2" option="In-Line Skating" >}}
-Option C—In-Line Skating. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.c" option="In-Line Skating" />}}
 
 Option C covers in-line skating — three to five wheels arranged in a single row, creating a profile similar to an ice blade. Work through all 16 subrequirements with your counselor. The skills build progressively, so complete them in sequence.
 

@@ -9,13 +9,7 @@ next: "/merit-badges/fire-safety/guide/req8/"
 next_title: "Fire Safety at Camp"
 ---
 
- {{< drg/requirement number="7" >}}
-Fire Safety in Public Buildings. Do the following:
-
-a. Explain how public buildings are designed for fire safety.
-b. Explain what fire safety systems and equipment can be found in public buildings.
-c. Explain what fire safety precautions you should take when you are in a public building.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="7" children="true" />}}
 
 Public buildings—schools, theaters, offices, malls, hospitals—are required by law to meet strict fire codes. Architects and engineers design them to resist fire and allow rapid evacuation.
 

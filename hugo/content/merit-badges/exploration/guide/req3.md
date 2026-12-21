@@ -20,7 +20,7 @@ This requirement asks you to move from definitions and history to meaning. Explo
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Why it is important for exploration to have a scientific basis" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 Without a scientific basis, exploration can become guesswork, rumor, or storytelling without proof. A scientific basis means explorers ask clear questions, gather evidence carefully, and check whether their conclusions match the data. That does not remove wonder. It makes the wonder trustworthy.
 
@@ -46,7 +46,7 @@ An exploration that produces reliable data can help other people. It can guide f
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="How explorers have aided in our understanding of our world" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 Explorers have changed the way people understand geography, weather, oceans, disease, ecosystems, geology, and space. Maps became more accurate because explorers measured coastlines and routes. Species were described because naturalists documented what they found. Climate scientists understand ancient weather better because teams drilled ice cores and studied sediments.
 
@@ -69,7 +69,7 @@ Many discoveries that seem sudden are really the result of years of exploration 
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="What you think it takes to be an explorer." />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 You do not have to be fearless, famous, or rich to be an explorer. You do need a certain set of habits. The strongest explorers usually combine curiosity with discipline.
 

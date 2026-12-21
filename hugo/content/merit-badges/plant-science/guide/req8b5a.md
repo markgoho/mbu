@@ -16,7 +16,7 @@ This track follows bedding plants from propagation through end-of-season care. A
 
 ## Requirement 8b5a1
 
-{{< drg/inherited-requirement number="8b5a1" req_path="8.b.5.a.1" topic="Grow bedding plants appropriate for your area in pots or flats from seed or cuttings in a manufactured soil mix. Explain why you chose the mix and tell what is in it." />}}
+{{< drg/inherited-requirement number="8b5a1" req_path="8.b.5.a.1" />}}
 
 Choose plants that will perform well in your hardiness zone and the site where you'll transplant them. Common choices: marigolds, zinnias, petunias, impatiens, or snapdragons from seed; geraniums or coleus from cuttings.
 
@@ -30,7 +30,7 @@ When your counselor asks why you chose the mix, connect it to the needs of your 
 
 ## Requirement 8b5a2
 
-{{< drg/inherited-requirement number="8b5a2" req_path="8.b.5.a.2" topic="Transplant plants to a bed in the landscape and maintain the bed until the end of the growing season. Record your activities, observations, materials used, and costs." />}}
+{{< drg/inherited-requirement number="8b5a2" req_path="8.b.5.a.2" />}}
 
 Transplant after the last frost date for your area and after hardening off seedlings (gradually acclimating them to outdoor conditions over 7–10 days before permanent planting).
 

@@ -9,13 +9,7 @@ next: "/merit-badges/personal-management/guide/req1c/"
 next_title: "Shopping Strategy"
 ---
 
-{{< drg/requirement number="1b" >}}
-Write a plan that tells how your family would save money for the purchase identified in requirement 1(a).
-
-1. Discuss the plan with your counselor.
-2. Discuss the plan with your family.
-3. Discuss how other family needs must be considered in this plan.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" children="true" />}}
 
 ### Building Your Savings Plan
 

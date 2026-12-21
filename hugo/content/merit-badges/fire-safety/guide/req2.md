@@ -9,13 +9,7 @@ next: "/merit-badges/fire-safety/guide/req3a/"
 next_title: "Stop, Drop, Roll, Cool, Call"
 ---
 
- {{< drg/requirement number="2" >}}
-Fire Extinguishers. Do the following:
-
-a. Explain the different classes of fires.
-b. Identify the different classes of fire extinguishers and which should be used for each class of fire.
-c. Demonstrate how to use a fire extinguisher and a fire blanket.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="2" children="true" />}}
 
 Not all fires are the same, and not all extinguishers work on all fires. Using the wrong extinguisher can make a fire worse—sometimes dangerously worse. This requirement teaches you to match the right tool to the right fire.
 

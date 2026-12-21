@@ -76,9 +76,7 @@ A clever cache is fun. A clever cache that damages a site or becomes impossible 
 
 ## Requirement 2c: Leave No Trace and the Outdoor Code in Geocaching
 
-{{< drg/requirement number="2c" >}}
-The Leave No Trace Seven Principles and the Outdoor Code as they apply to geocaching.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2c" />}}
 
 This is where geocaching becomes very Scout-like. Finding hidden containers outdoors is exciting, but your search should never leave obvious damage behind. Leave No Trace and the Outdoor Code give you a clear way to think about what good geocaching looks like.
 

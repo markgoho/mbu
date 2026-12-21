@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2aa/"
 next_title: "Three Main Parts of a Rifle"
 ---
 
-{{< drg/requirement number="2" option="Rifle Shooting (Modern Cartridge Type)" >}}
-Option A—Rifle Shooting (Modern Cartridge Type). Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.a" option="Rifle Shooting (Modern Cartridge Type)" />}}
 
 Option A is built around a bolt-action .22 LR rifle—one of the most widely used teaching platforms in the world. It is accurate, mild-recoiling, and mechanically clear enough to see all the fundamentals in action. You will work through eleven sub-requirements that progress logically from knowledge to range skills to scored shooting performance.
 

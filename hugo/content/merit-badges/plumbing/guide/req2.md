@@ -25,7 +25,7 @@ When you make your drawings for this requirement, the goal is not art. The goal 
 
 ## Requirement 2a
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="Make a drawing and explain how a home hot- and cold-water supply system works. Tell how you would make it safe from freezing." />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 Start your drawing where water enters the building. In many homes, it comes in through a service line from a municipal water main. In others, it may come from a well system. Soon after entry, you will usually find a **main shutoff valve** and a **water meter** if the house uses city water.
 
@@ -66,7 +66,7 @@ When drawing the supply system, use one color for cold water and another for hot
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="Make a drawing and explain the drainage system of the plumbing in a house. Show and explain the use of drains and vents." />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 The drainage system is different from the supply system because it does not usually run under pressure. Most home drains work by **gravity**. Wastewater flows downhill through drainpipes to a building drain and then out to a sewer or septic system.
 

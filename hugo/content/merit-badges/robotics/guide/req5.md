@@ -40,7 +40,7 @@ If the robot is noisy or the demo space is crowded, narrate while it runs: “Th
 
 ## Requirement 5b:
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Share your robot engineering notebook with your counselor. Talk about how well your robot accomplished the task, the improvements you would make in your next design, and what you learned about the design process." />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 Your notebook tells the story of the project. It should show the mission, design sketches, build notes, code or flowchart, tests, and improvement ideas. When you share it, do not just hand it over. Walk your counselor through the highlights.
 

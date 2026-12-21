@@ -46,7 +46,7 @@ Bring three things to your counselor: the acres burned for each of the last thre
 
 ## Requirement 2a: Commercial Forest Products
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="Commercial forest products" />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 American forests are a working industry. They supply lumber for construction, pulp for paper and cardboard, plywood, utility poles, fence posts, firewood, and chips for energy. A severe wildfire hits that industry in several ways at once.
 
@@ -60,7 +60,7 @@ American forests are a working industry. They supply lumber for construction, pu
 
 ## Requirement 2b: Fish and Wildlife Habitat
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="Fish and wildlife habitat" />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 Most wildlife survives the passage of fire itself — birds fly, large mammals walk away, small mammals and reptiles go underground, and mortality during low- and moderate-intensity fire is usually low. The bigger story is what happens to **habitat** afterward.
 
@@ -78,7 +78,7 @@ Keep this section in mind when you get to [Req 3b](/merit-badges/wildland-fire-m
 
 ## Requirement 2c: Soil and Water
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="Soil and water" />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 This is the impact Scouts most often underestimate, and it may be the most consequential of all.
 
@@ -106,7 +106,7 @@ Scouts hike and camp in recently burned areas more often than they realize, and 
 
 ## Requirement 2d: Recreation and Public Use
 
-{{< drg/inherited-requirement number="2d" req_path="2.d" topic="Recreation and public use" />}}
+{{< drg/inherited-requirement number="2d" req_path="2.d" />}}
 
 Public lands exist in large part so people can use them, and fire shuts that down.
 
@@ -122,7 +122,7 @@ Public lands exist in large part so people can use them, and fire shuts that dow
 
 ## Requirement 2e: Homes, Communities, and Human Resources
 
-{{< drg/inherited-requirement number="2e" req_path="2.e" topic="Homes, communities, and human resources" />}}
+{{< drg/inherited-requirement number="2e" req_path="2.e" />}}
 
 **Structures burn, mostly from embers.** Post-fire investigations consistently find that the majority of homes lost in wildfires are ignited not by a wall of flame but by **firebrands** — burning embers lofted ahead of the fire, sometimes more than a mile — that land in gutters, on decks, in vent openings, or in mulch beds against a wall. That is a hopeful finding, because it means the details of a house and its first five feet matter enormously. [Req 4b](/merit-badges/wildland-fire-management/guide/req4b/) covers what to do about it.
 
@@ -138,7 +138,7 @@ Public lands exist in large part so people can use them, and fire shuts that dow
 
 ## Requirement 2f: Air Quality and Public Health
 
-{{< drg/inherited-requirement number="2f" req_path="2.f" topic="Air quality and public health" />}}
+{{< drg/inherited-requirement number="2f" req_path="2.f" />}}
 
 Wildfire smoke is now the reason many Americans encounter fire at all, and it travels far beyond the burn.
 

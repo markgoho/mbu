@@ -180,7 +180,7 @@ Understanding propagation — how radio waves get from point A to point B — is
 
 ## Requirement 3a: Propagation Diagram
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Sketch a diagram showing how different radio wavelengths can travel locally or around the world." />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 Your diagram should show three distinct propagation modes:
 
