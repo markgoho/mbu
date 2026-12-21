@@ -71,8 +71,11 @@
 .mbc-terms{margin-block:1rem 1.5rem}
 .mbc-terms dt{font-weight:700}
 .mbc-terms dd{margin:0 0 .75rem}
-.mbc-req-children{list-style:none;padding:0;margin:.5rem 0 0}
-.mbc-req-children li+li{margin-block-start:.25rem}
+/* Sub-requirements: the marker hangs beside the text, as on the Requirements tab. */
+.theme-v2 .req-page--guide .req-content .mbc-req-children,.mbc-req-children{list-style:none;padding:0;margin:.75rem 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.75rem .625rem}
+.mbc-req-children>li{display:grid;grid-column:1/-1;grid-template-columns:subgrid}
+.theme-v2 .req-page--guide .req-content .mbc-req-children>li,.mbc-req-children>li{margin:0}
+.mbc-req-children__num{color:var(--on-accent-container);font-weight:700}
 /* The theme sets paragraph and list margins with .theme-v2 .req-page--guide .req-content; match it so boxes and rows end evenly. */
 .theme-v2 .req-page--guide .req-content :is(.mbc-timeline__when,.mbc-timeline__stage p:last-child){margin:0}
 .theme-v2 .req-page--guide .req-content .mbc-glance p{margin:.125rem 0 0}

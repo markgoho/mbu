@@ -11,9 +11,7 @@
     <span class="mbc-pair__num">{{ $r.label }}.</span>
     <div class="mbc-pair__text">
       {{ partial "mbc/req-text.html" $r.text }}
-      {{- if ne (.Get "children") "false" }}{{ with $r.children }}
-      <ol class="mbc-req-children">{{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ partial "mbc/req-text.html" .text }}</li>{{ end }}</ol>
-      {{- end }}{{ end }}
+      {{- if not $stem }}{{ partial "mbc/req-children.html" $r.children }}{{ end }}
     </div>
   </div>
   <div class="mbc-pair__expect">

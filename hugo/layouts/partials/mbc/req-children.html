@@ -1,0 +1,13 @@
+{{- /* Sub-requirements under an official requirement text, numbered the way
+  the Requirements tab numbers them: only the item's own marker ("1."),
+  hanging beside its text, since the parent's number is already above.
+  Recurses to any depth. Not uni-theme's req-children.html: that one is the
+  interactive list (anchors, selection, guide links, view-transition names).
+  Used by mbc/req and mbc/expect. Param: the subrequirements (slice). */ -}}
+{{- with . -}}
+<ol class="mbc-req-children">
+  {{- range . }}
+  <li><span class="mbc-req-children__num">{{ .req_id }}.</span><div>{{ partial "mbc/req-text.html" .text }}{{ partial "mbc/req-children.html" .subrequirements }}</div></li>
+  {{- end }}
+</ol>
+{{- end -}}
