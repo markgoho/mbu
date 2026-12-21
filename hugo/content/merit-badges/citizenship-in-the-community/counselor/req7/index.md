@@ -1,6 +1,6 @@
 ---
 title: "Charities and eight hours of service"
-group_title: "Giving back"
+group_title: "Serving and sharing"
 req_number: "7"
 description: "Three charitable organizations, a closer look at one, and at least eight hours volunteering for it."
 glance: "Three charities, a closer look at one, eight hours volunteering for it, then a discussion."
@@ -15,7 +15,7 @@ Three organizations, named. They're charitable, outside of Scouting, and of inte
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.b" >}}
-One of the three, looked into with more than one kind of source. The list in the requirement gives examples: a website and a talk with a volunteer would do.
+One of the three, looked into with more than one kind of source. The list in the requirement gives examples: a website and a talk with a volunteer would do. There's nothing to hand in. Ask which sources they used; their word is enough.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.c" >}}
@@ -29,18 +29,29 @@ One of the three, looked into with more than one kind of source. The list in the
 
 ## Situations
 
+### 7a and 7b: The organization
+
 {{< mbc/qa >}}
+7a: The Scout doesn't know any charities | Ask what they've noticed in town: a food pantry, a shelter, an animal rescue. Start from there.
 7a: A church, temple or mosque | It counts if its work brings people together for the good of the community, such as a food pantry or a shelter night.
 7a: The group that charters the Scout's unit | The organization itself, such as a Lions club, is outside of Scouting, so it counts. Volunteering for the troop it charters doesn't.
 7a: The public library or the parks department | These are government services (requirement 6), not charities. A "Friends of the Library" group is usually a charity.
+7a: A political campaign or party | Not a charity, so it doesn't count.
 7b: Everything came from the organization's website | Not met yet: 7b asks for a variety of resources. The contact in 7c can supply another.
+{{< /mbc/qa >}}
+
+### 7c: The eight hours
+
+{{< mbc/qa >}}
 7c: Eight hours in total, over several days | Fine. No single day or minimum shift is required.
 7c: Four hours at one charity, four at another | Not met yet. The hours are for the organization chosen in 7b.
+7c: The organization can't take the Scout any more | They can choose another one, look into it for 7b, get the approvals, and do eight hours there. The hours don't carry over: the eight are for one organization.
 7c: Seven and a half hours | Not met yet. It says at least eight.
 7c: Hours from before the Scout started this badge | They don't count. The text says "while working on this merit badge." If they had started the badge but hadn't met you yet, accepting the hours is your call (7.0.0.3).
+7c: They contacted the charity, or did the hours, before you approved it | Your call. 7c asks for approval but, unlike 3a, doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
 7c: The hours also count for school | Fine. Counting hours for school and for advancement isn't double counting (4.2.3.6).
 7c: The hours already counted for a rank or another badge | They can't count again here. Service hours count only once for advancement (4.2.3.6).
-7c: Travel, training and meals | Training the organization requires is time given to it. The trip there and back isn't.
+7c: Travel and training | Training the organization requires is time given to it. The trip there and back isn't.
 7c: Work done from home, such as sewing or making calls | It counts if it's volunteer work for the organization.
 7c: No log of the hours | You can't require one. Ask when they went and what they did. If you have questions, you may check with an adult who was there (7.0.3.1).
 7c: No charity nearby takes 11-year-olds | Many do when a parent volunteers too. Ask the Scout to call and find out. That call is part of 7c.

@@ -1,6 +1,6 @@
 ---
 title: "A presentation about the community"
-group_title: "Giving back"
+group_title: "Serving and sharing"
 req_number: "8"
 description: "A public presentation on the community's history, people, best features and challenges, given to you or a group."
 glance: "A presentation covering history, cultures, best features and challenges, given to you or a group."

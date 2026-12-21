@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present. Copy an adult on every message (7.0.3.1, 7.0.4.12).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present, and registering only as a merit badge counselor doesn't make you one of the two. Copy an adult on every message (7.0.3.1, 7.0.4.12).
 - **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
 - **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
 

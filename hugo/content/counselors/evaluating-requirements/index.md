@@ -76,7 +76,7 @@ Correct but short? | Yes. Short isn't the same as incomplete.
 Rough, in their own words? | Yes. Requirements ask for understanding, not polish.
 Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, showing or demonstrating, and you can't require one (7.0.4.8).
 Did it before starting the badge? | Your call (7.0.0.3). Work done before joining Scouts BSA, or as a Cub Scout, doesn't count (7.0.0.0).
-One activity covers two requirements? | Only if they match exactly and have the same purpose (4.2.3.6).
+One activity covers two requirements? | Yes, if they match exactly and have the same purpose. If they only look alike, the Scout can use the same event but has to do everything each one asks (4.2.3.6).
 Can't bring the project? | Yes. Photos or an adult's confirmation are fine (7.0.3.1).
 Partial from another counselor? | Accept it. Declining "should be rare," and partials last until age 18 (7.0.3.3).
 Sat through a group class? | No. Each Scout has to do the requirement personally (7.0.3.2).

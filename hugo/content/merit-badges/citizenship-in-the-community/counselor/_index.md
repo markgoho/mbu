@@ -29,15 +29,16 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present. Copy an adult on every message (7.0.3.1, 7.0.4.12).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present, and registering only as a merit badge counselor doesn't make you one of the two. Copy an adult on every message (7.0.3.1, 7.0.4.12).
 - **Out in the community, too.** When you approve an interview or a place to volunteer, ask which adult will be with the Scout.
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
 - **Keep your politics out.** You're judging whether the Scout can explain an opinion, not whether you share it. Don't say which side you'd take, or steer a Scout toward an issue, a movie or a cause.
 - **Privacy.** Requirement 2 measures from the Scout's home. You need the distances, not the address, and you don't need to keep the map. Never ask about anyone's citizenship or immigration status. This badge is about taking part in a community.
 
 ## What needs your approval
 
 {{< mbc/qa compact="true" >}}
-3a | Only for a meeting that isn't on the list. Approve it **before** the Scout goes.
+3a | The meeting, unless it's a city, town or county council, a school board or a local court session. Approve it **before** the Scout goes.
 4b | The interview. A parent or guardian approves too.
 5 | The movie. A parent or guardian approves too.
 7c | Contacting the organization. A parent or guardian approves too.
@@ -46,13 +47,13 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## A plan that works
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and plan | Discuss 1. Go over which meeting, issue, movie and organization the Scout has in mind, and settle the approvals. Look up meeting dates together.
+First session | Talk and plan | Discuss 1. Go over which meeting, issue, movie and organization the Scout has in mind, and settle the approvals. Look up meeting dates together, and suggest checking the agenda a few days ahead for something people will disagree about.
 Weeks between | Out in the community | The meeting (3a), the interview (4b), the movie (5) and the eight hours (7c), in any order. The map and chart (2) and the list of services (6) fit anywhere.
 Later sessions | Look and listen | The map and chart, then the conversations for 3b, 4c, 5, 6 and 7c, as each is ready.
 Last session | The presentation | Requirement 8, to you or to a group the Scout picks. What they learned in 2–7 gives them material.
 {{< /mbc/timeline >}}
 
-This is a suggestion, not a rule. The requirements can be done in any order, except that 3b follows the meeting and 7c's discussion follows the hours.
+This is a suggestion, not a rule. The eight requirements can be done in any order. Inside 3, 4 and 7, each step builds on the one before it.
 
 ## Requirements at a glance
 
@@ -61,15 +62,15 @@ This is a suggestion, not a rule. The requirements can be done in any order, exc
 ## Judgment calls
 
 {{< mbc/qa >}}
-A one-day merit badge university | The meeting (3a), the interview (4b) and the eight hours (7c) happen outside a classroom. If the event lists them as prerequisites, ask for some evidence they were done (7.0.3.2), and still hold 3b, 4c and 7c's discussion with each Scout. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3).
+A one-day merit badge university | The meeting (3a), the interview (4b) and the eight hours (7c) happen outside a classroom, and 4b, 5 and 7c need your approval, so send families your answers before the event if you can. If the event lists prerequisites, the Guide says not to assume they were done without some evidence (7.0.3.2). A photo, a note from a leader or a signed partial works, but don't insist on any one kind. Still hold 3b, 4c and 7c's discussion with each Scout. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3).
 Group instruction | Teaching the group is fine: compare what Scouts saw at different meetings, or let them argue both sides of a local issue. But each Scout does the work and has each discussion with you personally (7.0.3.2). Sitting through the class doesn't meet it.
 Work done before the Scout met you | A Scout may start a badge before contacting a counselor, and accepting prior work is your call (7.0.0.3). Two things the text settles: a 3a meeting that isn't on the list needed your approval in advance, and 7c's hours have to come from while the Scout was working on this badge.
-One activity for two badges | The same public meeting can count here and for Communication, if the Scout does what each badge asks (4.2.3.6). For service hours, see [requirement 7](req7/).
+A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3). If that counselor approved the interview, the movie or the organization, the Scout doesn't need to ask again.
+One activity for two badges | The same public meeting can count here and for Communication, if the Scout does what each badge asks. The Guide uses these two badges as its example (4.2.3.6). For service hours, see [requirement 7](req7/).
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3). Ask when they started and which version they have.
 What counts as "your community" | The badge doesn't define it. A town, a neighborhood, a rural county or a military base all work. A Scout with two homes can pick either one.
 A filled-in worksheet | Fine for what's recorded or listed (2a, and the list in 6). It doesn't replace a discussion, and you can't require one (7.0.4.8).
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Look up meeting dates and volunteer openings first. Some councils and boards meet once a month.
-A conversation turns to a worry at home | Don't probe; it isn't part of the badge. If what the Scout says suggests abuse or that they aren't safe, don't promise to keep it secret, and follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
 {{< /mbc/qa >}}
 
 ## Different Scouts
