@@ -3,7 +3,7 @@ title: "Citizenship in the Community counselor guide"
 linkTitle: "Counselor guide"
 description: "How to plan around the public meeting, the interview and the eight volunteer hours, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting Started"
+group_title: "Getting started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "a public meeting, an interview and eight hours"
@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present, and registering only as a merit badge counselor doesn't make you one of the two. Copy an adult on every message (7.0.3.1, 7.0.4.12).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Out in the community, too.** When you approve an interview or a place to volunteer, ask which adult will be with the Scout.
 - **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
 - **Keep your politics out.** You're judging whether the Scout can explain an opinion, not whether you share it. Don't say which side you'd take, or steer a Scout toward an issue, a movie or a cause.
@@ -38,7 +38,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## What needs your approval
 
 {{< mbc/qa compact="true" >}}
-3a | The meeting, unless it's a city, town or county council, a school board or a local court session. Approve it **before** the Scout goes.
+3a | The meeting, unless it's a city, town or county council (or the local equivalent), a school board or a local court session. Approve it **before** the Scout goes.
 4b | The interview. A parent or guardian approves too.
 5 | The movie. A parent or guardian approves too.
 7c | Contacting the organization. A parent or guardian approves too.
@@ -62,9 +62,10 @@ This is a suggestion, not a rule. The eight requirements can be done in any orde
 ## Judgment calls
 
 {{< mbc/qa >}}
-A one-day merit badge university | The meeting (3a), the interview (4b) and the eight hours (7c) happen outside a classroom, and 4b, 5 and 7c need your approval, so send families your answers before the event if you can. If the event lists prerequisites, the Guide says not to assume they were done without some evidence (7.0.3.2). A photo, a note from a leader or a signed partial works, but don't insist on any one kind. Still hold 3b, 4c and 7c's discussion with each Scout. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3).
+A one-day merit badge university | Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). The meeting (3a), the interview (4b) and the eight hours (7c) happen outside a classroom. 4b, 5 and 7c need your approval, so send families your answers before the event if you can. Hold each Scout's own conversation with you for 1, 3b, 4c, 5, 6 and 7c.
+Prerequisites done before an event | Don't assume they were done: the Guide asks for some evidence (7.0.3.2). A photo, a note from a leader or a signed partial is best, but don't insist on one. If a Scout has only their word, ask what they did and when. The talks for 3b, 4c and 7c usually settle it.
 Group instruction | Teaching the group is fine: compare what Scouts saw at different meetings, or let them argue both sides of a local issue. But each Scout does the work and has each discussion with you personally (7.0.3.2). Sitting through the class doesn't meet it.
-Work done before the Scout met you | A Scout may start a badge before contacting a counselor, and accepting prior work is your call (7.0.0.3). Two things the text settles: a 3a meeting that isn't on the list needed your approval in advance, and 7c's hours have to come from while the Scout was working on this badge.
+Work done before the Scout met you | A Scout may start a badge before contacting a counselor, and accepting prior work is your call (7.0.0.3). Two things the text settles: a 3a meeting other than a council, a school board or a local court session needed your approval in advance, and 7c's hours have to come from while the Scout was working on this badge.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3). If that counselor approved the interview, the movie or the organization, the Scout doesn't need to ask again.
 One activity for two badges | The same public meeting can count here and for Communication, if the Scout does what each badge asks. The Guide uses these two badges as its example (4.2.3.6). For service hours, see [requirement 7](req7/).
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3). Ask when they started and which version they have.

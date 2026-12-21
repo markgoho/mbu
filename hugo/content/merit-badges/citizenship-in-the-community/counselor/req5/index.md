@@ -20,7 +20,7 @@ weight: 5
 {{< mbc/qa >}}
 The Scout brings you a movie to approve | Check only that it fits the requirement. Whether it suits the Scout is the parent's or guardian's call. A drama, a cartoon or a documentary can all work, and so can fiction.
 The Scout asks what to watch | Offer several and let them choose. *Remember the Titans* is in the official resources. Others that fit: *A Bug's Life*, *Hidden Figures*, *The Boy Who Harnessed the Wind*. None is required.
-They saw it last year | Your call. If you and a parent or guardian would have approved it, you can approve it now, as long as they remember it well enough to discuss it. Suggest watching it again if they don't.
+They saw it last year | Your call. Requirement 5 asks for approval but, unlike 3a, doesn't say "in advance". If you and a parent or guardian would have approved it, you can approve it now, as long as they remember it well enough to discuss it. Suggest watching it again if they don't.
 Only a trailer or clips | Not met. The requirement says watch a movie.
 An episode of a TV series | Not a movie. A feature-length documentary shown on TV is.
 The Scout tells you the plot | Ask "Who was better off at the end? What did it take?" The discussion is about the lesson, not the story.

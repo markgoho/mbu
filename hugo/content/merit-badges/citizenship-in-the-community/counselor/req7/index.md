@@ -32,7 +32,7 @@ One of the three, looked into with more than one kind of source. The list in the
 ### 7a and 7b: The organization
 
 {{< mbc/qa >}}
-7a: The Scout doesn't know any charities | Ask what they've noticed in town: a food pantry, a shelter, an animal rescue. Start from there.
+7a: The Scout doesn't know where to start | Ask "What do you wish were different here? Who's working on it?" A food pantry, a shelter or an animal rescue they've noticed is a good first name.
 7a: A church, temple or mosque | It counts if its work brings people together for the good of the community, such as a food pantry or a shelter night.
 7a: The group that charters the Scout's unit | The organization itself, such as a Lions club, is outside of Scouting, so it counts. Volunteering for the troop it charters doesn't.
 7a: The public library or the parks department | These are government services (requirement 6), not charities. A "Friends of the Library" group is usually a charity.
@@ -40,19 +40,24 @@ One of the three, looked into with more than one kind of source. The list in the
 7b: Everything came from the organization's website | Not met yet: 7b asks for a variety of resources. The contact in 7c can supply another.
 {{< /mbc/qa >}}
 
-### 7c: The eight hours
+### 7c: Finding a place
 
 {{< mbc/qa >}}
-7c: Eight hours in total, over several days | Fine. No single day or minimum shift is required.
-7c: Four hours at one charity, four at another | Not met yet. The hours are for the organization chosen in 7b.
-7c: The organization can't take the Scout any more | They can choose another one, look into it for 7b, get the approvals, and do eight hours there. The hours don't carry over: the eight are for one organization.
-7c: Seven and a half hours | Not met yet. It says at least eight.
-7c: Hours from before the Scout started this badge | They don't count. The text says "while working on this merit badge." If they had started the badge but hadn't met you yet, accepting the hours is your call (7.0.0.3).
-7c: They contacted the charity, or did the hours, before you approved it | Your call. 7c asks for approval but, unlike 3a, doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
-7c: The hours also count for school | Fine. Counting hours for school and for advancement isn't double counting (4.2.3.6).
-7c: The hours already counted for a rank or another badge | They can't count again here. Service hours count only once for advancement (4.2.3.6).
-7c: Travel and training | Training the organization requires is time given to it. The trip there and back isn't.
-7c: Work done from home, such as sewing or making calls | It counts if it's volunteer work for the organization.
-7c: No log of the hours | You can't require one. Ask when they went and what they did. If you have questions, you may check with an adult who was there (7.0.3.1).
-7c: No charity nearby takes 11-year-olds | Many do when a parent volunteers too. Ask the Scout to call and find out. That call is part of 7c.
+No charity nearby takes 11-year-olds | Many do when a parent volunteers too. Ask the Scout to call and find out. That call is part of 7c.
+They contacted the charity, or did the hours, before you approved it | Your call. 7c asks for approval but, unlike 3a, doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
+The organization can't take the Scout any more | They can pick another of their three, or add a new one to the list. Then they look into it for 7b, get the approvals, and do eight hours there. The hours don't carry over: the eight are for one organization.
+{{< /mbc/qa >}}
+
+### 7c: Which hours count
+
+{{< mbc/qa >}}
+Eight hours in total, over several days | Fine. No single day or minimum shift is required.
+Four hours at one charity, four at another | Not met yet. The hours are for the organization chosen in 7b.
+Seven and a half hours | Not met yet. It says at least eight.
+Hours from before the Scout started this badge | They don't count. The text says "while working on this merit badge." If they had started the badge but hadn't met you yet, accepting the hours is your call (7.0.0.3).
+The hours also count for school | Fine. Counting hours for school and for advancement isn't double counting (4.2.3.6).
+The hours already counted for a rank or another badge | They can't count again here. Service hours count only once for advancement (4.2.3.6).
+Travel and training | Training the organization requires is time given to it. The trip there and back isn't.
+Work done from home, such as sewing or making calls | It counts if it's volunteer work for the organization.
+No log of the hours | You can't require one. For a prerequisite at an event, see the [overview](../#judgment-calls). Ask when they went and what they did. If you have questions, you may check with an adult who was there (7.0.3.1).
 {{< /mbc/qa >}}

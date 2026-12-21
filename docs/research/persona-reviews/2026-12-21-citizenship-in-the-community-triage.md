@@ -46,3 +46,29 @@ Guide to Advancement topics marked "verified" were read in the official section 
 | T10 | Extra space at the bottom of boxes | Fixed | Theme rule was overriding the zero margins, in every counselor guide |
 
 **Found while checking sources, not by a persona:** the Personal Management and Cybersecurity guides said a buddy was enough company for a session. 7.0.3.1 (verified) needs a parent or guardian for one Scout and two registered leaders for two or more. Fixed in both · **Ruling**.
+
+## Recheck (commit 57fb183c)
+
+Resolved except as below. New and surviving findings:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H1 | 3a and 7c rows don't mention the event rule | Fixed · **Ruling** | Both point to a new overview row. A Scout with only their word: ask what they did and when; the 3b, 4c and 7c talks usually settle it |
+| H11 | Counselor-doesn't-count rule cites the wrong topics | Fixed; owner to confirm | Now linked to the Youth Protection FAQ. The page blocks automated reading, so the wording is known only from search results |
+| H12 | "Another adult" survives in the other two guides | Fixed · **Ruling** | Cybersecurity virtual row, Personal Management check-ins row |
+| H13 | Replacement charity not on the 7a list | Fixed · **Ruling** | Another of the three, or add one to the list |
+| H14 | Left-early row judges 3a by 3b | Fixed | |
+| H15 | Movie row gives no reason | Fixed | |
+| H16, T12 | Event row too long, answer last | Fixed | Two rows, partial first |
+| D10 | Cameras on missing from the overview | Fixed | All three guides |
+| D11 | Council equivalents missing from the approvals list | Fixed | |
+| I6 | Start from what the Scout cares about | Fixed | The question is in the first 7a row, not an Ask |
+| I7 | A question after the presentation | Changed | One line, marked as outside the sign-off |
+| I9 | Event row leaves out talks for 1, 5 and 6 | Fixed | |
+| T2 | Sub-heading size, repeated ids, 12-row run | Fixed | Smaller h3; ids dropped under headings that carry them; 7c split in two |
+| T9 | "Getting Started" in title case | Fixed | All three counselor guides |
+| T10 | Glance rows uneven | Fixed | Theme list margin |
+| T11 | "The list" undefined in the prior-work row | Fixed | |
+| T (open) | When do Situations get sub-headings? | Fixed | Past ten rows; in the authoring doc |
+
+The Scout's guide said old minutes could stand in for a disagreement at the meeting (3b) and that a counselor will want documentation of the hours (7c). Both now match the rulings here.

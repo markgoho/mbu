@@ -116,7 +116,7 @@ Always volunteer with adult supervision. Follow the organization's safety guidel
 
 ### Tracking Your Hours
 
-Use the volunteer service log to record your hours, tasks, and reflections. Your counselor will want to see documentation of your eight hours.
+Use the volunteer service log to record your hours, tasks, and reflections. A log isn't required, but it makes the discussion with your counselor easier.
 
 {{< drg/download
     title="Volunteer Service Log"

@@ -16,7 +16,7 @@ The step is done when the owner has said where the guide lives.
 
 - The official requirements: `hugo/data/merit-badges/<badge>.json`. Read every path and its exact text. The verbs (*discuss*, *explain*, *show*, *prepare*, *do*) set the bar; `hugo/content/counselors/evaluating-requirements/` says what each one asks for.
 - The Scout's guide, `hugo/content/merit-badges/<badge>/guide/`, if it exists. It tells you what the Scout has been told.
-- The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. Otherwise leave it out and say it's unverified in the PR.
+- The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. scouting.org blocks automated reading, but the section PDFs open: `https://filestore.scouting.org/filestore/pdf/gta-section-7.pdf` (merit badges) and `gta-section-4.pdf`. Otherwise leave it out and say it's unverified in the PR.
 
 The step is done when you can name, for every requirement, its verb, any clock (a span of days or weeks), and anything the Scout makes or keeps.
 
@@ -81,7 +81,7 @@ Then, in order:
 - When the stem's text is only "Do the following:", leave the stem block out (req2, req10).
 - Use `children="false"` on a stem whose sub-items get their own blocks.
 
-In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `**Ask:** "…"`, open-ended, never yes/no. An Ask goes only on a requirement whose verb asks for a conversation or an explanation (*discuss*, *explain*, *describe*, *tell*), so it never implies more than the text asks. Situations rows about one sub-requirement start with its id (`4e2: …`) and run in requirement order.
+In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `**Ask:** "…"`, open-ended, never yes/no. An Ask goes only on a requirement whose verb asks for a conversation or an explanation (*discuss*, *explain*, *describe*, *tell*), so it never implies more than the text asks. Situations rows about one sub-requirement start with its id (`4e2: …`) and run in requirement order. Past ten rows, split them under `###` headings that carry the id (`### 7c: Which hours count`) and drop it from the rows. Facts to look up go in `mbc/terms`, not `mbc/qa`, so they don't read as rulings.
 
 ## Rules for what you write
 
@@ -89,7 +89,7 @@ In a block, the expectation says what a reasonable Scout shows, in a sentence or
 - **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk. *View*, *watch*, *read* or *attend* on its own asks only that it happened: the Scout's word meets it. Its block gets no Ask line and no "if they can say…". Ask for an explanation only where the requirement's own verb asks for one.
 - **The family's privacy.** Ask for the Scout's work, not the family's income, records or accounts.
 - **No advice** on products, investments or providers. You're judging the Scout's explanation.
-- **Youth Protection.** Never one adult alone with one Scout, in the text or in images. Where a page can surface something personal, include the reporting row from Personal Management's overview.
+- **Youth Protection.** Never one adult alone with one Scout, in the text or in images. A session with one Scout needs a parent or guardian present; with two or more, two registered leaders (7.0.3.1). A buddy or "another adult" isn't enough. Where a page can surface something personal, include the reporting row from Personal Management's overview.
 - **Accuracy.** Subject facts must hold up to Dana, a professional in the field. Name the specific thing ("the named beneficiary", not "the family").
 - **Images** only when they help a counselor decide, placed after Situations. Use `mbc/image` with `images.json`, feature Maya, and keep image files out of git (ADR 0001).
 - **Style.** Short sentences, plain words, no icons in the article. Cite Guide to Advancement topics in parentheses, `(7.0.3.3)`.

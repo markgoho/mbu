@@ -3,7 +3,7 @@ title: "Personal Management counselor guide"
 linkTitle: "Counselor guide"
 description: "How to plan around the 13-week budget, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting Started"
+group_title: "Getting started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "a 13-week budget and a 7-day diary"
@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present, and registering only as a merit badge counselor doesn't make you one of the two. Copy an adult on every message (7.0.3.1, 7.0.4.12).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Privacy.** Never ask for bank statements, account numbers or family income. The Scout's own records for requirement 2 are all you need.
 - **No advice.** For 4–7, you're judging an explanation. Don't recommend investments, insurers or products.
 
@@ -48,7 +48,7 @@ A to-do list, a seven-day schedule, then a diary of that week. It fits anywhere 
 
 {{< mbc/timeline label="Suggested session plan" >}}
 Week 0 | First session | Ask the Scout to bring a draft 2a budget, or start it in the session. You can show the layout, but the numbers are the Scout's. Look over the 2b comparison, agree on how the Scout will track, and start any of 3–7 they're ready for.
-Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work, with a parent or another adult in the room or on the call. No one-on-one contact, and copy an adult on every message (7.0.3.1).
+Weeks 1–13 | Check-ins | Discussions for 3–7, 9 and 10, and the week for 8, in any order. Short calls work, with a parent or guardian in the room or on the call. No one-on-one contact, and copy an adult on every message (7.0.3.1).
 After week 13 | Final session | The 2c records, the 2d comparison and anything still open.
 {{< /mbc/timeline >}}
 

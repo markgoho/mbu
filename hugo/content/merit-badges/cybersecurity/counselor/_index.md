@@ -3,7 +3,7 @@ title: "Cybersecurity counselor guide"
 linkTitle: "Counselor guide"
 description: "How to run the demonstrations safely, what to look for in each requirement, and the judgment calls that come up."
 layout: guide
-group_title: "Getting Started"
+group_title: "Getting started"
 crumb: "Counselor guide"
 nav_title: "Overview"
 tile_note: "much of it shown on a device"
@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present, and registering only as a merit badge counselor doesn't make you one of the two. Copy an adult on every message (7.0.3.1, 7.0.4.12).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Their passwords stay theirs.** Never ask for a password, a recovery code or a login, and never sign in to a Scout's account or take control of their device. For 5c2 and 5c3, the Scout shows you with codes, passwords and the vault hidden.
 - **Their information stays theirs.** The 4f list and the 1b privacy settings show where a Scout's information lives. Look; don't keep a copy.
 - **Permission first.** 1a, 4e2 and 5c need a parent's or guardian's permission, and 5c9 needs the system owner's. Anything a Scout runs against a network or device they don't own needs the owner's permission, every time.
@@ -64,7 +64,7 @@ This is a suggestion, not a rule. A Scout who already knows the material can sho
 {{< mbc/qa >}}
 A one-day merit badge university | In a day you can teach most of 1–7, and you can sign off only what each Scout explains and shows you personally. 4b, 6a and 5c8 need research done beforehand; 1a, 4e2 and 5c need a parent's permission; 8b and 8c need a group. Record the rest as a partial, on the blue card or in Scoutbook (7.0.3.3).
 Group instruction | Teaching the group is fine: start from the group's own devices and stories, and let Scouts show each other a setting. But each Scout explains and shows to you personally (7.0.3.2). Sitting through the class doesn't meet it. Don't take a show of hands.
-Virtual counseling | Fine with Youth Protection in place: a parent or another adult on the call, and an adult copied on every message (7.0.3.1). Screen sharing works for the demonstrations.
+Virtual counseling | Fine with Youth Protection in place: a parent or guardian on the call with one Scout, two registered leaders with two or more, cameras on (7.0.4.12), and an adult copied on every message (7.0.3.1). Screen sharing works for the demonstrations.
 A filled-in worksheet | Fine as the Scout's notes, but it doesn't replace discussing or showing, and you can't require one (7.0.4.8).
 Competition or class work from before the badge | Accepting prior work is your call (7.0.0.3). 8b still needs a group, and anything the requirement says to show or demonstrate to you happens in front of you.
 The Scout knows more than you | Common, and fine. You judge whether the Scout explained and showed what the requirement asks, not whether you could. Ask them to teach you.

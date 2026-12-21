@@ -18,6 +18,8 @@ A presentation the Scout developed about what's important and unique in their co
 Any format works. The ones in the requirement are examples.
 {{< /mbc/expect >}}
 
+A good question for afterward is "What surprised you about this place?" It isn't part of the requirement, so don't make the sign-off depend on it.
+
 ## Situations
 
 {{< mbc/qa >}}
