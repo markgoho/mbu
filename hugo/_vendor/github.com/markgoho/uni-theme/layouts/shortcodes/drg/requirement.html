@@ -37,7 +37,9 @@
 {{ $textFormat := .Get "text_format" | default "markdown" }}
 {{ $isSub := findRE `[a-zA-Z]` $number }}
 {{ $class := cond (gt (len $isSub) 0) "req-requirement req-requirement--sub" "req-requirement" }}
-{{ $resolved := partial "drg/requirement-text.html" (dict "page" $.Page "number" $number "req_path" ($.Get "req_path") "children" (eq (printf "%v" ($.Get "children")) "true") "text" ($.Inner | strings.TrimSpace)) }}
+{{ $children := eq (printf "%v" ($.Get "children")) "true" }}
+{{ if $children }}{{ $class = printf "%s req-requirement--children" $class }}{{ end }}
+{{ $resolved := partial "drg/requirement-text.html" (dict "page" $.Page "number" $number "req_path" ($.Get "req_path") "children" $children "text" ($.Inner | strings.TrimSpace)) }}
 {{ $isLead := $resolved.is_lead }}
 {{ $text := $resolved.text }}
 {{ if $text }}
