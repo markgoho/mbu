@@ -53,7 +53,7 @@ The single most common mistake in this demonstration is jumping straight to the 
 
 ## Requirement 7a1: Direct Attack
 
-{{< drg/inherited-requirement number="7a1" req_path="7.a.1" topic="Direct attack" />}}
+{{< drg/inherited-requirement number="7a1" req_path="7.a.1" />}}
 
 **Direct attack** means working right at the fire's burning edge — putting water on flames, throwing dirt on them, and scraping line immediately adjacent to the black so that the control line and the fire edge are essentially the same thing.
 
@@ -79,7 +79,7 @@ The single most common mistake in this demonstration is jumping straight to the 
 
 ## Requirement 7a2: Indirect Attack
 
-{{< drg/inherited-requirement number="7a2" req_path="7.a.2" topic="Indirect attack" />}}
+{{< drg/inherited-requirement number="7a2" req_path="7.a.2" />}}
 
 **Indirect attack** means building the control line at a distance from the fire — along a ridgetop, a road, a stream, a dozer line, or an old burn — and then, usually, **burning out** the fuel between that line and the oncoming fire so there is nothing left to carry it when it arrives.
 
@@ -103,7 +103,7 @@ The single most common mistake in this demonstration is jumping straight to the 
 
 ## Requirement 7a3: Minimum Impact Suppression Tactics
 
-{{< drg/inherited-requirement number="7a3" req_path="7.a.3" topic="Minimum impact suppression tactics" />}}
+{{< drg/inherited-requirement number="7a3" req_path="7.a.3" />}}
 
 **Minimum Impact Suppression Tactics (MIST)** is the practice of choosing the suppression method that accomplishes the objective with the least lasting damage to land, water, cultural resources, and scenery. The guiding question is not "what is the fastest way to stop this fire?" but "what is the *lightest* way to stop this fire that still works?"
 
@@ -133,7 +133,7 @@ MIST matters because suppression itself causes damage. Dozer lines can scar a hi
 
 ## Requirement 7a4: Hand Crews, Machinery, and Aircraft
 
-{{< drg/inherited-requirement number="7a4" req_path="7.a.4" topic="Use of hand crews, machinery, and aircraft" />}}
+{{< drg/inherited-requirement number="7a4" req_path="7.a.4" />}}
 
 Every resource has a job it does better than anything else, and matching resource to terrain, fuel, and objective is most of what a division supervisor does all day.
 
@@ -172,7 +172,7 @@ Aviation limits are real: aircraft cannot fly in high wind, heavy smoke, or dark
 
 ## Requirement 7a5: Mop-Up
 
-{{< drg/inherited-requirement number="7a5" req_path="7.a.5" topic="Mop-up" />}}
+{{< drg/inherited-requirement number="7a5" req_path="7.a.5" />}}
 
 **Mop-up** is the work of extinguishing or removing burning material near the control line so the fire cannot escape after it is contained. It is the least photogenic and most time-consuming phase of wildland firefighting — crews routinely spend far longer mopping up than they spent building line.
 
@@ -198,7 +198,7 @@ Aviation limits are real: aircraft cannot fly in high wind, heavy smoke, or dark
 
 ## Requirement 7a6: Repair and Restoration
 
-{{< drg/inherited-requirement number="7a6" req_path="7.a.6" topic="Repair and restoration" />}}
+{{< drg/inherited-requirement number="7a6" req_path="7.a.6" />}}
 
 **Suppression repair** is the crew's obligation to fix the damage that *firefighting* caused, and it is now a standard part of demobilization rather than an afterthought. It is distinct from post-fire ecological recovery, which is a longer, separately funded effort.
 

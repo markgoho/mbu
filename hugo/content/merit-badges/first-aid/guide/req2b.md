@@ -16,7 +16,7 @@ This requirement has two parts: building your own personal first aid kit for hik
 
 ## Requirement 2b1: Build a Personal Hiking First Aid Kit
 
-{{< drg/inherited-requirement number="2b1" req_path="2.b.1" topic="Assemble a personal first-aid kit for hiking and backpacking. Demonstrate the proper use of each item in your first-aid kit to your counselor." />}}
+{{< drg/inherited-requirement number="2b1" req_path="2.b.1" />}}
 
 A personal hiking first aid kit is small, light, and built for the specific hazards of outdoor activity: blisters, cuts, sprains, insect stings, and the occasional more serious injury. Think of it as the kit that's always with you, even when you're far from the troop's gear bag.
 
@@ -74,7 +74,7 @@ Your counselor will ask you to show them each item and explain when and how you'
 
 ## Requirement 2b2: Inspect a Shared First Aid Kit
 
-{{< drg/inherited-requirement number="2b2" req_path="2.b.2" topic="With your counselor, inspect a unit, home, vehicle, or camp first-aid kit and discuss your findings." />}}
+{{< drg/inherited-requirement number="2b2" req_path="2.b.2" />}}
 
 Larger shared first aid kits — the kind kept in a patrol box, the family medicine cabinet, or the glove compartment — are only useful if they're well-stocked, organized, and current. This part of the requirement teaches you to evaluate a kit critically.
 

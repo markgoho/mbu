@@ -92,10 +92,60 @@ Explain to your counselor the most likely hazards.
     ]);
   });
 
-  test("a quote with option= that keeps its own text is an option override", () => {
-    const page = `{{< drg/requirement number="1a" option="Hazards" >}}Explain to your counselor the most likely hazards.{{< /drg/requirement >}}`;
+  test("a quote with option= is compared with the data like any other", () => {
+    const page = `{{< drg/requirement number="1a" option="hazards" >}}Explain to your counselor the most likely hazards.{{< /drg/requirement >}}
+{{< drg/requirement number="1a" option="hazards" >}}Explain the hazards.{{< /drg/requirement >}}`;
     expect(classifyQuotes(page, requirements)).toEqual([
-      { number: "1a", path: "1.a", status: "option" },
+      { number: "1a", path: "1.a", status: "match" },
+      { number: "1a", path: "1.a", status: "differs" },
+    ]);
+  });
+
+  test("an option label that is not in the badge's data is option-label", () => {
+    const options = [
+      {
+        req_id: "4",
+        path: "4",
+        text: "Do ONE of the following:",
+        subrequirements: [
+          {
+            req_id: "a",
+            path: "4.a",
+            text: "Option A—Tandem Canoeist. Do ALL of the following:",
+          },
+        ],
+      },
+    ];
+    const page = `{{< drg/requirement number="4" option="Option A—Tandem Canoeist" />}}
+{{< drg/requirement number="4" option="Tandem Canoest" />}}
+{{< drg/requirement number="4" option="tandem canoeist" >}}Do ONE of the following:{{< /drg/requirement >}}`;
+    expect(classifyQuotes(page, options)).toEqual([
+      { number: "4", path: "4", status: "from-data" },
+      { number: "4", path: "4", status: "option-label" },
+      { number: "4", path: "4", status: "option-label" },
+    ]);
+  });
+
+  test("an inherited-requirement's topic is checked against the data at its path", () => {
+    const page = `{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Explain to your counselor the most likely hazards." />}}
+{{< drg/inherited-requirement number="1a" topic="Explain the \\"likely\\" hazards." />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
+{{< drg/inherited-requirement number="9b" />}}`;
+    expect(classifyQuotes(page, requirements)).toEqual([
+      { number: "1a", path: "1.a", status: "match" },
+      { number: "1a", path: "1.a", status: "differs" },
+      { number: "1a", path: "1.a", status: "from-data" },
+      { number: "9b", path: "9.b", status: "missing" },
+    ]);
+  });
+
+  test("an inherited-requirement topic is compared with its entities decoded", () => {
+    const quoted = [
+      { req_id: "4", path: "4", text: 'The saying "Be Prepared®"' },
+    ];
+    const page = `{{< drg/inherited-requirement number="4" topic="The saying &quot;Be Prepared&#174;&quot;" />}}`;
+    expect(classifyQuotes(page, quoted)).toEqual([
+      { number: "4", path: "4", status: "match" },
     ]);
   });
 
@@ -132,7 +182,7 @@ describe("emptyMatchingQuotes", () => {
 Explain to your counselor the most likely hazards.
 {{< /drg/requirement >}}
 
-{{< drg/requirement number="1a" option="Hazards" >}}Explain to your counselor the most likely hazards.{{< /drg/requirement >}}
+{{< drg/requirement number="1a" option="hazards" >}}Explain to your counselor the most likely hazards.{{< /drg/requirement >}}
 
 {{< drg/requirement number="1aii" >}}Kept.{{< /drg/requirement >}}
 `;
@@ -140,10 +190,18 @@ Explain to your counselor the most likely hazards.
 
 {{< drg/requirement number="1a" />}}
 
-{{< drg/requirement number="1a" option="Hazards" >}}Explain to your counselor the most likely hazards.{{< /drg/requirement >}}
+{{< drg/requirement number="1a" option="hazards" />}}
 
 {{< drg/requirement number="1aii" >}}Kept.{{< /drg/requirement >}}
 `);
+  });
+
+  test("drops a matching inherited-requirement topic so it reads from the data", () => {
+    const page = `{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Explain to your counselor the most likely hazards." />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Explain the hazards." />}}`;
+    expect(emptyMatchingQuotes(page, requirements))
+      .toBe(`{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Explain the hazards." />}}`);
   });
 
   test("adds req_path and self-closes a quote whose text matches exactly one requirement elsewhere", () => {

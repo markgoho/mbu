@@ -16,7 +16,7 @@ Soybeans are the main oil crop in this requirement, and they matter because they
 
 ## Requirement 8a5e1
 
-{{< drg/inherited-requirement number="8a5e1" req_path="8.a.5.e.1" topic="Grow a plot of soybeans and have your plot inspected by your counselor." />}}
+{{< drg/inherited-requirement number="8a5e1" req_path="8.a.5.e.1" />}}
 
 Soybeans need warm soil, full sun, and good weed control early in life. Keep notes on planting date, seed variety if known, stand establishment, weed pressure, and any signs of stress.
 

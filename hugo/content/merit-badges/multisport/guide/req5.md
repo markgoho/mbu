@@ -72,7 +72,7 @@ A good chart can include:
 
 ## Requirement 5c
 
-{{< drg/inherited-requirement number="5c" req_path="5.c" topic="Set a personal goal for improvement based on one or more of the following criteria: time, technique, or distance." />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
 ### Goal based on time
 
@@ -92,7 +92,7 @@ Choose a goal you can influence directly. “Improve my swim sighting on every o
 
 ## Requirement 5d
 
-{{< drg/inherited-requirement number="5d" req_path="5.d" topic="At the end of four weeks, discuss your progress with your counselor and tell how your development has affected you mentally and physically." />}}
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
 
 ### Physical effects to notice
 

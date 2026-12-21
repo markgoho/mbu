@@ -10,9 +10,7 @@ next: "/merit-badges/railroading/guide/req7b1/"
 next_title: "Museum or Public Event Visit"
 ---
 
-{{< drg/requirement number="7" option="Railfanning" >}}
-Option B—Railfanning. With your parent or guardian's and counselor's approval, do TWO of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.b" option="Railfanning" />}}
 
 You must complete **exactly 2** of the 4 activities listed below. Railfanning is the hobby of observing, photographing, and exploring real railroads — past and present. Each activity takes you somewhere, connects you with history, or builds genuine knowledge of the railroad world.
 

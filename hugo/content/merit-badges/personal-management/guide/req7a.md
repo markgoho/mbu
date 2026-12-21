@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req7b/"
 next_title: "Ways to Borrow"
 ---
 
-{{< drg/requirement number="7a" >}}
-What a loan is, what interest is, and how the annual percentage rate (APR) measures the true cost of a loan.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 ### What Is a Loan?
 

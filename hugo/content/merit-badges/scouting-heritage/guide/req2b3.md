@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2b4/"
 next_title: "Scout Life Magazine"
 ---
 
-{{< drg/requirement number="2b3" >}}
-Discuss the significance to Scouting of the Scouts BSA Handbook.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
+
+{{< drg/requirement number="2b3" />}}
 
 ## What Is the Scouts BSA Handbook?
 

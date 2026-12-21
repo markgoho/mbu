@@ -29,7 +29,7 @@ Try to learn not only the names, but also where each species fits in the ecosyst
 
 ## Requirement 4e2
 
-{{< drg/inherited-requirement number="4e2" req_path="4.e.2" topic="Collect four kinds of animal food eaten by fish in the wild." />}}
+{{< drg/inherited-requirement number="4e2" req_path="4.e.2" />}}
 
 ### Common animal foods for fish
 

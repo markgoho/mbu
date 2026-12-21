@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req7/"
 next_title: "Careers in Animal Science"
 ---
 
-{{< drg/requirement number="6" option="Avian Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option F—Avian" />}}
 
 This option covers poultry housing design, overcrowding dangers, egg grading, chicken meat classes, hands-on flock experience, and poultry terminology. Complete all five sub-requirements (a–e) below.
 

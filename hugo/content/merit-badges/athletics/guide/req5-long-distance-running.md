@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-jumping/"
 next_title: "Long Jump or High Jump"
 ---
 
-{{< drg/requirement number="5" option="Option B—Long-Distance Running" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option B—Long-Distance Running" />}}
 
 **Activities:** 3K run (3,000 meters / 1.86 miles) and 5K run (5,000 meters / 3.1 miles).
 

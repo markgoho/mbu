@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req2c/"
 next_title: "Transmissions & Power"
 ---
 
-{{< drg/requirement number="2b" >}}
-Explain how power is produced or transferred in a hydraulic system.
-{{< /drg/requirement >}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 Hydraulic systems are the muscle of farm equipment. While the diesel engine provides the raw power, hydraulic systems transfer and control that power — lifting a loader bucket, raising a grain auger, extending a spray boom. Understanding hydraulics is understanding how modern farm equipment works.
 

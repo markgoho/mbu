@@ -275,7 +275,7 @@ On the child section or page, organize the teaching content under `###` headings
 Use this pattern:
 
 ```markdown
-{{</* drg/inherited-requirement number="3a" req_path="3.a" topic="Closed wounds, such as a bruise (contusion) or a hematoma" */>}}
+{{</* drg/inherited-requirement number="3a" req_path="3.a" / */>}}
 
 ### Signs and symptoms of closed wounds
 
@@ -392,10 +392,10 @@ Structure:
 On each option overview page, use the `option` parameter on the `drg/requirement` shortcode. Named-option numbers do not convert to a data path, so add `req_path`:
 
 ```markdown
-{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Dairy Option" / */>}}
+{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Option B—Dairy" / */>}}
 ```
 
-This renders as "6. Complete ONE of the following options: **Dairy Option**" so the reader immediately knows which option they are viewing. The overview page (`req6.md`) should NOT use the `option` parameter.
+This renders as "6. Complete ONE of the following options: **Option B—Dairy**" so the reader immediately knows which option they are viewing. Copy the label word for word from the option's own text in the badge data; `bun run check:drg-quotes` fails on a label the data does not contain. The overview page (`req6.md`) should NOT use the `option` parameter.
 
 When one option contains many numbered child requirements and deeper nested letters, prefer the scaffolded overview-plus-children structure:
 
@@ -615,7 +615,7 @@ Use these Hugo shortcodes throughout the guide:
 ```markdown
 {{</* drg/requirement number="1a" / */>}}
 
-{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Dairy Option" / */>}}
+{{</* drg/requirement number="6dairy" req_path="6.dairy" option="Option B—Dairy" / */>}}
 
 {{</* drg/safety-first */>}}
 Safety content here. Direct, authoritative, 2–5 sentences.
@@ -897,7 +897,7 @@ Before considering a requirement page done, ask:
 Requirements for writing:
 
 - Keep all prose specific to the badge.
-- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Write text inside the shortcode only as a deliberate override, such as a merged parent-and-child label.
+- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Never write text inside it: `bun run check:drg-quotes` (CI) fails on any quote that does not read from the data. To show a parent with its list in one quote, add `children="true"`. For a child whose own text is a bare topic ("A managed watershed"), use a self-closed `drg/inherited-requirement` when the merged sentence reads correctly; when it does not (the parent's limit, such as "TWO of", gets lost), quote the parent and then the child.
 - Match the page structure to the parent-requirement pattern you identified in Phase 1B:
   - **umbrella parent** → brief orienting intro, then child sections or child pages
   - **hybrid parent** → teach the parent's standalone content first, then move into child sections, then add a short synthesis or bridge
@@ -978,7 +978,7 @@ Work page-by-page and turn scaffold placeholders into complete Scout-friendly co
 Requirements for writing:
 
 - Keep all prose specific to the badge.
-- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Write text inside the shortcode only as a deliberate override, such as a merged parent-and-child label.
+- Self-close `drg/requirement` (`{{</* drg/requirement number="1a" / */>}}`): the shortcode reads the text from `hugo/data/merit-badges/<badge>.json` by path, so it never drifts. The path comes from `number` when it is digit runs each followed by at most one letter (`1a2` → `1.a.2`); otherwise add `req_path="…"`. Never write text inside it: `bun run check:drg-quotes` (CI) fails on any quote that does not read from the data. To show a parent with its list in one quote, add `children="true"`. For a child whose own text is a bare topic ("A managed watershed"), use a self-closed `drg/inherited-requirement` when the merged sentence reads correctly; when it does not (the parent's limit, such as "TWO of", gets lost), quote the parent and then the child.
 - Match the page structure to the parent-requirement pattern you identified in Phase 1B:
   - **umbrella parent** → brief orienting intro, then child sections or child pages
   - **hybrid parent** → teach the parent's standalone content first, then move into child sections, then add a short synthesis or bridge

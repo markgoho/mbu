@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a5/"
 next_title: "James E. West"
 ---
 
-{{< drg/requirement number="2a4" >}}
-Give a short biographical summary of Ernest Thompson Seton, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a4" />}}
 
 ## Who Was Ernest Thompson Seton?
 

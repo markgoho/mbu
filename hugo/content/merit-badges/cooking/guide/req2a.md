@@ -9,9 +9,7 @@ next: "/merit-badges/cooking/guide/req2b/"
 next_title: "Oils & Sugars"
 ---
 
-{{< drg/requirement number="2a" >}}
-Using the MyPlate food guide or the current USDA nutrition model, give five examples for EACH of the following food groups, the recommended number of daily servings, and the recommended serving size: (1) Fruits (2) Vegetables (3) Grains (4) Proteins (5) Dairy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 Nutrition is the foundation of everything you cook. If you are going to prepare meals for yourself, your family, and your patrol, you need to understand what a balanced plate looks like. The USDA's **MyPlate** model makes this straightforward.
 

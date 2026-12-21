@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" option="Radio Broadcasting" >}}
-Option B—Radio Broadcasting. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.b" option="Radio Broadcasting" />}}
 
 Option B puts you in the producer's chair. You'll study how broadcast radio is regulated, create your own radio program, listen critically to real stations, learn industry terminology, and explore modern alternatives to traditional broadcasting.
 

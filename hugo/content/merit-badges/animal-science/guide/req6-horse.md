@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-sheep-or-goat/"
 next_title: "Sheep or Goat Option"
 ---
 
-{{< drg/requirement number="6" option="Horse Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option C—Horse" />}}
 
 This option covers barn design, equine history, horse terminology and color patterns, visiting a horse farm, and equine nutrition. Complete all five sub-requirements (a–e) below.
 

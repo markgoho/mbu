@@ -9,19 +9,7 @@ next: "/merit-badges/personal-management/guide/req5/"
 next_title: "Types of Investments"
 ---
 
-{{< drg/requirement number="4" >}}
-Explain the following to your counselor:
-
-a. The differences between saving and investing, including reasons for using one over the other.
-
-b. The concepts of return on investment and risk and how they are related.
-
-c. The concepts of simple interest and compound interest.
-
-d. The concept of diversification in investing.
-
-e. Why it is important to save and invest for retirement.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" children="true" />}}
 
 ### Requirement 4a: Saving vs. Investing
 

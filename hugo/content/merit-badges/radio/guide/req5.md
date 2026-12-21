@@ -200,7 +200,7 @@ This requirement moves from theory to hardware. You'll learn the difference betw
 
 ## Requirement 5b: Radio Station Block Diagram
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Draw a block diagram for a radio station that shows a microphone, speaker, transceiver, transmitter, receiver, amplifier, feedline, and antenna and discuss the function of these components." />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 Here's what each component does:
 

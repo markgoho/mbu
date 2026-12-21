@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req5b/"
 next_title: "Outdoor Clothing"
 ---
 
-{{< drg/requirement number="5a" >}}
-Shelter. Describe the steps you would take to survive in the following exposure conditions: Cold and snowy, Wet, Hot and dry, Windy, At or on the water.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" children="true" />}}
 
 Survival in different exposure conditions requires understanding what kills you fastest in each environment and planning accordingly. The principles are the same (shelter, water, fire), but the strategies differ dramatically.
 

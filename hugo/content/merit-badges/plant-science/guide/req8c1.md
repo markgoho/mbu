@@ -16,7 +16,7 @@ All three sub-requirements (a, b, c) are completed on the same visit—or a seri
 
 ## Requirement 8c1a
 
-{{< drg/inherited-requirement number="8c1a" req_path="8.c.1.a" topic="Determine which species of plants are the largest and which are the most abundant. Note whether they cast shade on other plants." />}}
+{{< drg/inherited-requirement number="8c1a" req_path="8.c.1.a" />}}
 
 **Largest** means greatest physical size—height, canopy spread, or trunk diameter for trees; overall mass for shrubs and ground cover. The largest plant on your site is usually a single dominant individual. The **most abundant** is the species whose individuals you see most often—it may be far smaller than the biggest tree.
 

@@ -16,7 +16,7 @@ This requirement is an **inherited-action** pattern. The main action word is "ex
 
 ## Requirement 4a
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="How a person would safely exit from public buildings, a hotel, and a stadium in an emergency" />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 ### How to prepare before anything goes wrong
 
@@ -52,7 +52,7 @@ In a fire or smoke emergency, elevators can fail, open on the wrong floor, or ex
 
 ## Requirement 4b
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="How and why Scouts would take shelter at camp" />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 ### Why Scouts sometimes shelter instead of evacuate
 
@@ -83,7 +83,7 @@ Ask on the first day of camp: "Where is the shelter for lightning, severe weathe
 
 ## Requirement 4c
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="How should Scouts respond to an active shooter" />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 ### The basic response priorities
 
@@ -111,7 +111,7 @@ This is one of the most serious topics in the badge. The goal is not to sound br
 
 ## Requirement 4d
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="The meaning of this saying: &quot;If You See Something, Say Something&#174;&quot;" />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 ### What the phrase means
 

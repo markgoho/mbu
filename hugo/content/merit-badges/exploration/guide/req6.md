@@ -37,7 +37,7 @@ Good objectives are specific. "Explore the creek" is weak. "Document three signs
 
 ## Requirement 6b
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="Plan the mission. Create an expedition agenda or schedule. List potential documents or permits needed." />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 ### Mission schedule and agenda
 
@@ -65,7 +65,7 @@ A written plan keeps the team organized and reduces confusion in the field. It a
 
 ## Requirement 6c
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="Budget and plan for adequate financial resources. Estimate costs for travel, equipment, accommodations, meals, permits or licenses, and other expedition expenses." />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 ### Budgeting the mission
 
@@ -81,7 +81,7 @@ Budgeting is not just about saving money. It helps you see whether the mission i
 
 ## Requirement 6d
 
-{{< drg/inherited-requirement number="6d" req_path="6.d" topic="Determine equipment and supplies required for personal and mission needs for the length of the expedition." />}}
+{{< drg/inherited-requirement number="6d" req_path="6.d" />}}
 
 ### Personal gear
 
@@ -101,7 +101,7 @@ Split equipment into two lists: "personal safety and comfort" and "mission objec
 
 ## Requirement 6e
 
-{{< drg/inherited-requirement number="6e" req_path="6.e" topic="Determine communication and transportation needs. Plan how to keep in contact with your base or the outside world, and determine how you will communicate with each other on-site." />}}
+{{< drg/inherited-requirement number="6e" req_path="6.e" />}}
 
 ### Transportation
 
@@ -117,7 +117,7 @@ A team can be well supplied and still fail if it cannot coordinate or call for h
 
 ## Requirement 6f
 
-{{< drg/inherited-requirement number="6f" req_path="6.f" topic="Establish safety and first aid procedures (including planning for medical evacuation). Identify the hazards that explorers could encounter on the expedition, and establish procedures to prevent or avoid those hazards." />}}
+{{< drg/inherited-requirement number="6f" req_path="6.f" />}}
 
 ### Hazards and prevention
 
@@ -141,7 +141,7 @@ Never treat safety as the final item you think about after the fun parts are fin
 
 ## Requirement 6g
 
-{{< drg/inherited-requirement number="6g" req_path="6.g" topic="Determine team selection. Identify who is essential for the expedition to be successful and what skills are required by the expedition leader." />}}
+{{< drg/inherited-requirement number="6g" req_path="6.g" />}}
 
 ### Team roles
 
@@ -161,7 +161,7 @@ The right people can solve problems before they grow. The wrong team mix can tur
 
 ## Requirement 6h
 
-{{< drg/inherited-requirement number="6h" req_path="6.h" topic="Establish detailed recordkeeping (documentation) procedures. Plan the interpretation and sharing of information at the conclusion of the expedition." />}}
+{{< drg/inherited-requirement number="6h" req_path="6.h" />}}
 
 ### Recordkeeping
 

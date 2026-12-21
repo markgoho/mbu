@@ -16,7 +16,7 @@ This track creates a designed mixed garden that serves both human enjoyment and 
 
 ## Requirement 8b5d1
 
-{{< drg/inherited-requirement number="8b5d1" req_path="8.b.5.d.1" topic="Design and plant a garden or landscape that is at least 10 by 10 feet." />}}
+{{< drg/inherited-requirement number="8b5d1" req_path="8.b.5.d.1" />}}
 
 The design phase is as important as the planting. Before putting a single plant in the ground:
 
@@ -40,7 +40,7 @@ Keep your design sketch—your counselor will want to see that you planned befor
 
 ## Requirement 8b5d2
 
-{{< drg/inherited-requirement number="8b5d2" req_path="8.b.5.d.2" topic="Plant 10 or more different types of plants in your garden. Tell why you selected particular varieties of vegetables and flowers. Take care of the plants in your garden for one season." />}}
+{{< drg/inherited-requirement number="8b5d2" req_path="8.b.5.d.2" />}}
 
 Ten *different types*—not just 10 individual plants. Aim for variety in function, form, and season of interest.
 

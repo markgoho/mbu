@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a7/"
 next_title: "Frederick Russell Burnham"
 ---
 
-{{< drg/requirement number="2a6" >}}
-Give a short biographical summary of "Green Bar Bill" Hillcourt, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a6" />}}
 
 ## Who Was "Green Bar Bill" Hillcourt?
 

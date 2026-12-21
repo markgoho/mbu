@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-weight-training/"
 next_title: "Weight Training"
 ---
 
-{{< drg/requirement number="5" option="Option H—Football Kick OR Soccer Kick" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option H—Football Kick OR Soccer Kick" />}}
 
 **Activities:**
 - Goals from the 10-yard line: 8 kicks

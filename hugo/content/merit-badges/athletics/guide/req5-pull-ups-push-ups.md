@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-baseball-throw/"
 next_title: "Baseball Throw"
 ---
 
-{{< drg/requirement number="5" option="Option E—Pull-Ups AND Push-Ups" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option E—Pull-Ups AND Push-Ups" />}}
 
 **Activities:** Pull-ups in two minutes and push-ups in two minutes.
 

@@ -18,7 +18,7 @@ Use a reliable source, record where the data came from, and make sure your categ
 
 ## Requirement 6a: Main U.S. energy resources
 
-{{< drg/inherited-requirement number="6a" req_path="6.a" topic="The energy resources that supply the United States with most of its energy" />}}
+{{< drg/inherited-requirement number="6a" req_path="6.a" />}}
 
 This chart shows the big mix: petroleum, natural gas, coal, nuclear, renewables, and other categories depending on the source. Your key job is to notice which sources dominate and which ones are growing or shrinking.
 
@@ -26,7 +26,7 @@ A strong explanation points out that the United States uses a mixed energy syste
 
 ## Requirement 6b: Energy from other countries
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="The share of energy resources used by the United States that comes from other countries" />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 This chart helps you talk about dependence, supply chains, and energy security. If a significant share comes from outside the country, world events, transportation routes, and prices can affect what Americans pay and use.
 
@@ -34,7 +34,7 @@ This does not mean imported energy is automatically bad. It means energy systems
 
 ## Requirement 6c: Where energy is used
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="The proportion of energy resources used by homes, businesses, industry, and transportation" />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 This chart is useful because it shows that energy use is spread across sectors. Homes matter, but so do factories, stores, offices, trucks, cars, trains, and many other systems. That keeps you from thinking all energy problems can be solved in just one place.
 
@@ -42,7 +42,7 @@ When you explain this chart, connect it to your own experience. Home habits matt
 
 ## Requirement 6d: Fuels used to generate electricity
 
-{{< drg/inherited-requirement number="6d" req_path="6.d" topic="The fuels used to generate America's electricity" />}}
+{{< drg/inherited-requirement number="6d" req_path="6.d" />}}
 
 This chart is not exactly the same as total energy use. It focuses only on electricity generation. That is important because people often confuse the entire energy system with the electric grid.
 
@@ -50,7 +50,7 @@ For example, transportation may use a large share of total energy, but much of i
 
 ## Requirement 6e: World energy reserves
 
-{{< drg/inherited-requirement number="6e" req_path="6.e" topic="The world's known and estimated primary energy resource reserves." />}}
+{{< drg/inherited-requirement number="6e" req_path="6.e" />}}
 
 This chart helps you think long-term. Reserves tell part of the story about how much of a resource is known or estimated to exist, but they do not guarantee it will all be cheap, easy, or wise to use. Access, extraction difficulty, environmental impacts, and technology all matter.
 

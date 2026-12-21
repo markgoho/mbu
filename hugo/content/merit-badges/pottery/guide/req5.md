@@ -18,7 +18,7 @@ The parent instruction matters here: every piece needs your own decorative choic
 
 ## Requirement 5a
 
-{{< drg/inherited-requirement number="5a" req_path="5.a" topic="Make a slab pot, a coil pot, and a pinch pot." />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
 These three forms teach the core hand-building methods. Each one helps you understand clay structure a little differently.
 
@@ -58,7 +58,7 @@ A pinch pot starts as a ball of clay with your thumb pressed into the center. Yo
 
 ## Requirement 5b
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Make a human or animal figurine or decorative sculpture." />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 Sculpture asks you to think less like a vessel-maker and more like a builder. The goal is shape, gesture, balance, and character.
 
@@ -93,7 +93,7 @@ When a figurine looks wrong, step back and check the silhouette. If the outline 
 
 ## Requirement 5c
 
-{{< drg/inherited-requirement number="5c" req_path="5.c" topic="Throw a functional form on a potter's wheel." />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
 A functional form is something meant to be used: a cup, bowl, cylinder, or small vase. For most beginners, a straight cylinder is the best starting point because it teaches centering, opening, and pulling walls.
 
@@ -124,7 +124,7 @@ Do not assume you have failed. Most wheel problems come from a few repeat causes
 
 ## Requirement 5d
 
-{{< drg/inherited-requirement number="5d" req_path="5.d" topic="Help an experienced adult to load and fire a kiln OR describe in detail how to load and fire a kiln." />}}
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
 
 This part is about process and safety. Even if you do not operate the kiln yourself, you should understand the sequence clearly enough to describe it.
 

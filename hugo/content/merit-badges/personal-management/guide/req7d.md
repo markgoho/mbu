@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req7e/"
 next_title: "Reducing Debt"
 ---
 
-{{< drg/requirement number="7d" >}}
-Credit reports and how personal responsibility can affect your credit report.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7d" />}}
 
 ### Your Financial Reputation
 

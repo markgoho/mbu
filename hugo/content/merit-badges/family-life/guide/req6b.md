@@ -178,9 +178,7 @@ Rather than criticizing anyone's screen habits, frame the conversation around wh
 
 ### Topic 7: Etiquette and Manners
 
-{{< drg/requirement number="6b7" >}}
-Good etiquette and manners.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b7" />}}
 
 Etiquette might sound old-fashioned, but it's really just about showing respect for the people around you. Good manners make your home more pleasant, your relationships stronger, and your life outside the home more successful.
 

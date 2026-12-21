@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req4-option-b/"
 next_title: "Req 4 Option B — Invisible Disability Accommodations"
 ---
 
-{{< drg/requirement number="4" option="Option A" >}}
-Option A. Visit TWO of the following locations and take notes about the accessibility to people with disabilities. In your notes, give examples of five things that could be done to improve upon the site and five things about the site that make it friendly to people with disabilities. Discuss your observations with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.option-a-visit-two-of-the-following-locations-and-take-notes-about-the-accessibility-to-people-with" option="Option A" />}}
 
 You choose two locations from this list:
 

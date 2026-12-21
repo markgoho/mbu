@@ -32,7 +32,7 @@ Look at habitat too. A freshwater mussel tells a different story than a beach sn
 
 ## Requirement 4f2
 
-{{< drg/inherited-requirement number="4f2" req_path="4.f.2" topic="Collect, mount, and label six shells." />}}
+{{< drg/inherited-requirement number="4f2" req_path="4.f.2" />}}
 
 ### Collecting shells ethically
 

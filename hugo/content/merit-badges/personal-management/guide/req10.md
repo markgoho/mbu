@@ -9,13 +9,7 @@ next: "/merit-badges/personal-management/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="10" >}}
-Do the following:
-
-a. Choose a career you might want to enter after high school or college graduation. Discuss with your counselor the needed qualifications, education, skills, and experience.
-
-b. Explain to your counselor what the associated costs might be to pursue this career, such as tuition, school or training supplies, and room and board. Explain how you could prepare for these costs and how you might make up for any shortfall.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" children="true" />}}
 
 ### Your Future Starts Now
 

@@ -9,13 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req4/"
 next_title: "Equipment Maintenance Tasks"
 ---
 
-{{< drg/requirement number="3" >}}
-Do TWO of the following:
-- Replace the handle of any tool found on the farm
-- Organize a tool rack or a storage system for nails, bolts, nuts, and washers
-- Using a hand file, properly dress the mushroomed head of a chisel or punch
-- Using a hand file, correctly dress a screwdriver tip
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" children="true" />}}
 
 This requirement is about hands-on tool maintenance. You will complete TWO of the four options listed. Choose tasks that match your skills and the equipment you have access to.
 

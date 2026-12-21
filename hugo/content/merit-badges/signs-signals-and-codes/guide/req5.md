@@ -53,7 +53,7 @@ Today braille appears everywhere from elevator floors to braille-printed playing
 
 ## Requirement 5a — Read Braille
 
-{{< drg/inherited-requirement number="5a" req_path="5.a" topic="Either by sight or by touch, identify the letters of the braille alphabet that spell your name. By sight or touch, decode a braille message at least six words long." />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
 ### Learning the Braille Alphabet
 

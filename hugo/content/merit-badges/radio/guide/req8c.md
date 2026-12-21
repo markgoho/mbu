@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" option="Shortwave and Medium-Wave Listening" >}}
-Option C—Shortwave and Medium-Wave Listening. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.c" option="Shortwave and Medium-Wave Listening" />}}
 
 Option C is about the magic of hearing voices from the other side of the world using nothing more than a receiver and an antenna. You'll spend at least six hours listening to shortwave and medium-wave stations at different times of day, log what you hear, map the stations geographically, and discover how propagation changes between day and night.
 

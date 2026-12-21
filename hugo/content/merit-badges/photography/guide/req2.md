@@ -16,7 +16,7 @@ This requirement is the heart of photography. If you understand how light, expos
 
 ## Requirement 2a
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="Light—natural light (ambient/existing), low light (such as at night), and artificial light (such as from a flash)" />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 ### How natural light affects a photo
 
@@ -50,7 +50,7 @@ When a photo looks boring, first ask whether the problem is really the subject o
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="Exposure—aperture (f-stops), shutter speed, ISO" />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 ### Aperture affects brightness and background blur
 
@@ -78,7 +78,7 @@ Together, aperture, shutter speed, and ISO form the **exposure triangle**. Chang
 
 ## Requirement 2c
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="Depth of field" />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 ### What depth of field means
 
@@ -96,7 +96,7 @@ Aperture, distance, and lens choice all affect depth of field. If you move close
 
 ## Requirement 2d
 
-{{< drg/inherited-requirement number="2d" req_path="2.d" topic="Composition—rule of thirds, leading lines, framing, depth" />}}
+{{< drg/inherited-requirement number="2d" req_path="2.d" />}}
 
 ### Rule of thirds
 
@@ -130,7 +130,7 @@ A photo feels stronger when it has layers. A foreground object, a main subject i
 
 ## Requirement 2e
 
-{{< drg/inherited-requirement number="2e" req_path="2.e" topic="Angle of view" />}}
+{{< drg/inherited-requirement number="2e" req_path="2.e" />}}
 
 Angle of view describes how much of a scene the lens includes. A wide angle of view fits more into the frame, which is useful for landscapes, buildings, and cramped spaces. A narrow angle of view shows less of the scene and makes distant subjects appear larger.
 
@@ -144,7 +144,7 @@ Your physical shooting angle matters too. Kneeling down, climbing safely to a hi
 
 ## Requirement 2f
 
-{{< drg/inherited-requirement number="2f" req_path="2.f" topic="Stop action and blur motion" />}}
+{{< drg/inherited-requirement number="2f" req_path="2.f" />}}
 
 To **stop action**, use a fast shutter speed so the moving subject looks crisp. This works well for sports, pets, bikes, and splashing water. If the shutter is too slow, the subject will smear across the frame.
 
@@ -170,7 +170,7 @@ To **blur motion**, slow the shutter on purpose. A blurred waterfall can look sm
 
 ## Requirement 2g
 
-{{< drg/inherited-requirement number="2g" req_path="2.g" topic="Decisive moment (action or expression captured by the photographer)" />}}
+{{< drg/inherited-requirement number="2g" req_path="2.g" />}}
 
 The decisive moment is the split second when everything comes together: the peak of a jump, the instant a flag unfurls, the laugh before someone looks away, or the exact moment a hand reaches a finish line. This idea reminds photographers that timing is part of composition.
 

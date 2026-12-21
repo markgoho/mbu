@@ -34,6 +34,8 @@ jobs:
         run: bun run build
       - name: Check LLM text outputs
         run: bun run check:llm-text
+      - name: Check guide requirement quotes read from the data
+        run: bun run check:drg-quotes
       - uses: FirebaseExtended/action-hosting-deploy@v0.11.0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}

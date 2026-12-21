@@ -16,7 +16,7 @@ Corn is one of the most important crops in the United States. This track combine
 
 ## Requirement 8a5a1
 
-{{< drg/inherited-requirement number="8a5a1" req_path="8.a.5.a.1" topic="Grow a plot of corn and have your plot inspected by your counselor. Record seed variety or experimental code number." />}}
+{{< drg/inherited-requirement number="8a5a1" req_path="8.a.5.a.1" />}}
 
 Corn needs full sun, warm soil, and enough room for multiple plants. Even a small plot works better when planted in short rows or blocks instead of one long single row, because corn is wind pollinated and nearby plants help one another set kernels.
 

@@ -10,7 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req4b/"
 next_title: "Wildfire Mitigation"
 ---
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="Wildfire Prevention" />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 Requirement 4 splits the "keep it from being a disaster" half of fire management into two jobs that sound similar and are not. **Prevention** stops ignitions — it works on the match, the spark, the chain saw, the tailpipe. **Mitigation**, which you will study on the [next page](/merit-badges/wildland-fire-management/guide/req4b/), assumes a fire will happen anyway and reduces what it can destroy.
 
@@ -28,7 +28,7 @@ Prevention is the least glamorous part of wildland fire management and by far th
 
 ## Requirement 4a1: The Main Causes of Wildfire in the United States
 
-{{< drg/inherited-requirement number="4a1" req_path="4.a.1" topic="The main causes of wildfire in the United States" />}}
+{{< drg/inherited-requirement number="4a1" req_path="4.a.1" />}}
 
 Start with the single most important fact in this entire requirement: **the large majority of wildfires in the United States are started by people.** Depending on the year and how the count is done, humans cause roughly 85 to 90 percent of ignitions. Lightning causes the rest — but because lightning fires often start in remote, rugged, unroaded country and arrive in clusters during dry thunderstorm outbreaks, they account for a disproportionate share of total acres burned.
 
@@ -67,7 +67,7 @@ National percentages are a starting point, but cause patterns are regional. Debr
 
 ## Requirement 4a2: Preventing Human-Caused Wildfires at Home and on Outings
 
-{{< drg/inherited-requirement number="4a2" req_path="4.a.2" topic="How you can prevent human caused wildfires in your community and on outings with your unit." />}}
+{{< drg/inherited-requirement number="4a2" req_path="4.a.2" />}}
 
 Here is the part of the badge where you have actual authority. You will build fires, cook on stoves, use tools, and camp in dry country for the rest of your Scouting career, and the habits you set now decide whether one of those becomes an ignition.
 

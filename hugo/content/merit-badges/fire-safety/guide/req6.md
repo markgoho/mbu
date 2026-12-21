@@ -9,13 +9,7 @@ next: "/merit-badges/fire-safety/guide/req7/"
 next_title: "Fire Safety in Public Buildings"
 ---
 
- {{< drg/requirement number="6" >}}
-Safety with Flammable and Combustible Liquids. Do the following:
-
-a. Explain what flammable and combustible liquids are commonly used in homes and how to safely store them.
-b. Describe the safe way to refuel a liquid-fueled engine, such as a lawn mower, outboard motor, farm machine, or automobile with fuel from an approved container.
-c. Describe the options available for safely disposing of unwanted flammable, combustible, and hazardous substances in your community.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="6" children="true" />}}
 
 Liquids like gasoline, paint thinner, and kerosene are essential for many tasks, but they're far more dangerous than most people realize. A gallon of gasoline contains the explosive energy of several sticks of dynamite.
 

@@ -27,7 +27,7 @@ Waves are moving energy, not giant lumps of water traveling unchanged across the
 
 ## Requirement 3a: Storm Surge, Tsunami, Tidal Wave & Tidal Bore
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Point out the differences among the storm surge, tsunami, tidal wave, and tidal bore." />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 ### What each one is
 

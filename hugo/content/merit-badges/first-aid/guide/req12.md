@@ -23,7 +23,7 @@ First aid has always been about responding to physical injury. But requirement 1
 
 ## Requirement 12a: Stress Reactions in Scouting Situations
 
-{{< drg/inherited-requirement number="12a" req_path="12.a" topic="Reactions associated with at least three stressful situations, such as mountain backpacking, rappelling, a ropes course, speaking before an audience, making a phone call to an adult, taking a swim test, missing home, lighting a match, trying out for a sports team, meeting someone for the first time, or other stressful circumstances." />}}
+{{< drg/inherited-requirement number="12a" req_path="12.a" />}}
 
 Stress is the body's response to a perceived challenge or threat. The stress response is hardwired — it exists to keep you alive in genuinely dangerous situations. The problem is that the brain can't always tell the difference between a tiger and a swim test.
 
@@ -77,7 +77,7 @@ Choose three scenarios you've actually experienced (or could plausibly face) and
 
 ## Requirement 12b: Managing Stress Reactions
 
-{{< drg/inherited-requirement number="12b" req_path="12.b" topic="The actions that you and others should take to prepare for and manage these situations." />}}
+{{< drg/inherited-requirement number="12b" req_path="12.b" />}}
 
 ### Before the Stressful Event (Preparation)
 
@@ -129,7 +129,7 @@ When a fellow Scout is overwhelmed:
 
 ## Requirement 12c: Warning Signs of Danger to Self or Others
 
-{{< drg/inherited-requirement number="12c" req_path="12.c" topic="The indications that someone might be a danger to themselves or others." />}}
+{{< drg/inherited-requirement number="12c" req_path="12.c" />}}
 
 This is sensitive but important content. Being able to recognize when someone has crossed from ordinary stress into genuine crisis — where they might hurt themselves or someone else — is a real first aid skill.
 
@@ -160,7 +160,7 @@ Normal expressions of anger, frustration, or distress — even dramatic ones —
 
 ## Requirement 12d: What to Do When You Suspect Danger
 
-{{< drg/inherited-requirement number="12d" req_path="12.d" topic="The actions that you should take if you suspect that someone might be a danger to themselves or others." />}}
+{{< drg/inherited-requirement number="12d" req_path="12.d" />}}
 
 ### If You're Concerned About a Friend or Troop Member
 

@@ -22,7 +22,7 @@ Work steadily down the full transect and look 10 feet to each side. Use the same
 
 ## Requirement 8c6b3b
 
-{{< drg/inherited-requirement number="8c6b3b" req_path="8.c.6.b.3.b" topic="Measure the diameter of each tree at 4&frac12; feet above the ground, and map and list each tree." />}}
+{{< drg/inherited-requirement number="8c6b3b" req_path="8.c.6.b.3.b" />}}
 
 Measure diameter at breast height the same way for every tree. Then map each tree along the transect so you can compare spacing, species mix, and size patterns between the two sites. Your map does not need to be artistic. It needs to be clear and consistent.
 

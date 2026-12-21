@@ -54,9 +54,7 @@ The draw stroke moves the kayak sideways. You place the blade out from the boat 
 
 ## Requirement 7f
 
-{{< drg/requirement number="7f" >}}
-Stern draw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7f" />}}
 
 The stern draw is a steering stroke used near the rear of the kayak while the boat is moving. It helps the kayak keep tracking where you want or make small heading changes without a full sweep stroke.
 

@@ -9,13 +9,7 @@ next: "/merit-badges/animation/guide/req4a/"
 next_title: "Studio Tour"
 ---
 
-{{< drg/requirement number="3" >}}
-Projects. With your counselor's approval, choose two animation techniques and do the following for each:
-
-1. Plan your animation using thumbnail sketches and/or layout drawings either on paper or using an animation software program.
-2. Create the animation.
-3. Share your animations with your counselor. Explain how you created each one, and discuss any improvements that could be made.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3" children="true" />}}
 
 ## Choosing Your Two Techniques
 

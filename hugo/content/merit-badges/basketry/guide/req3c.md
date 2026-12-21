@@ -9,9 +9,7 @@ next: "/merit-badges/basketry/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="3c" >}}
-Campstool seat.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3c" />}}
 
 Your third and final project takes basketry beyond containers and into furniture. A campstool seat is a woven surface stretched across a wooden frame, and it must be strong enough to support the weight of a person sitting on it. This project brings together everything you have learned — planning, material selection, weaving technique, and attention to quality.
 

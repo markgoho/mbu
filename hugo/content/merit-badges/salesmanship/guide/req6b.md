@@ -16,7 +16,7 @@ This option flips the viewpoint. Instead of hearing from the person doing the se
 
 ## Requirement 6b1
 
-{{< drg/inherited-requirement number="6b1" req_path="6.b.1" topic="How often is the owner approached by a sales representative?" />}}
+{{< drg/inherited-requirement number="6b1" req_path="6.b.1" />}}
 
 ### Why frequency matters
 
@@ -28,7 +28,7 @@ If the owner says they get approached often, ask what makes one representative s
 
 ## Requirement 6b2
 
-{{< drg/inherited-requirement number="6b2" req_path="6.b.2" topic="What good traits should a sales representative have? What habits should the sales representative avoid?" />}}
+{{< drg/inherited-requirement number="6b2" req_path="6.b.2" />}}
 
 ### Good traits sales representatives should have
 
@@ -63,7 +63,7 @@ This question can give you one of the clearest real-world definitions of profess
 
 ## Requirement 6b3
 
-{{< drg/inherited-requirement number="6b3" req_path="6.b.3" topic="What does the owner consider when deciding whether to establish an account with a sales representative?" />}}
+{{< drg/inherited-requirement number="6b3" req_path="6.b.3" />}}
 
 ### What "establish an account" means
 
@@ -84,7 +84,7 @@ This question helps you see that sales is not just personality. It also involves
 
 ## Requirement 6b4
 
-{{< drg/inherited-requirement number="6b4" req_path="6.b.4" topic="Include at least two of your own questions." />}}
+{{< drg/inherited-requirement number="6b4" req_path="6.b.4" />}}
 
 ### Ask buyer-side questions that go deeper
 

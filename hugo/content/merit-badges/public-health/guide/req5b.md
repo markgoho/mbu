@@ -16,7 +16,7 @@ This option shows how public health works minute by minute. In a kitchen, safety
 
 ## Requirement 5b1
 
-{{< drg/inherited-requirement number="5b1" req_path="5.b.1" topic="Observe food preparation, handling, and storage. Learn how the facility keeps food from becoming contaminated." />}}
+{{< drg/inherited-requirement number="5b1" req_path="5.b.1" />}}
 
 ### Preparation and workflow
 
@@ -41,7 +41,7 @@ Cold foods should stay cold, hot foods should stay hot, and storage should keep 
 
 ## Requirement 5b2
 
-{{< drg/inherited-requirement number="5b2" req_path="5.b.2" topic="Find out what conditions allow microorganisms to multiply in food, what can be done to help prevent them from growing and spreading, and how to kill them." />}}
+{{< drg/inherited-requirement number="5b2" req_path="5.b.2" />}}
 
 ### Conditions that help microorganisms grow
 

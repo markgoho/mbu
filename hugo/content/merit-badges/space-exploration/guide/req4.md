@@ -16,7 +16,7 @@ This requirement turns model rocketry into real space science. You need to conne
 
 ## Requirement 4a
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="The law of action-reaction" />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 Action-reaction is Newton's third law of motion. If one object pushes on another, the second object pushes back with an equal and opposite force. In rocketry, hot gas shoots out the back of the engine, and the rocket is pushed forward.
 
@@ -29,7 +29,7 @@ A great demonstration is an inflated balloon released without tying it closed. A
 
 ## Requirement 4b
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="How rocket engines work" />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 Rocket engines carry both fuel and oxidizer, which is one reason rockets can work in space where there is no air to support burning. In a chemical rocket, the propellants react and create very hot gas. That gas expands rapidly and escapes through a nozzle, producing thrust.
 
@@ -55,7 +55,7 @@ If your counselor asks for a simple answer, say: "A rocket engine works by creat
 
 ## Requirement 4c
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="How satellites stay in orbit" />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 Satellites do not stay up because there is no gravity. They stay in orbit because gravity is constantly pulling them downward while they are moving sideways fast enough to keep missing Earth.
 
@@ -75,7 +75,7 @@ Astronauts aboard the International Space Station feel weightless not because gr
 
 ## Requirement 4d
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="How satellite pictures of Earth and pictures of other planets are made and transmitted" />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 Space images begin with sensors. Some cameras collect visible light like your eyes do. Others detect infrared heat, ultraviolet light, radar reflections, or other wavelengths humans cannot see directly. The spacecraft stores those measurements as digital data.
 

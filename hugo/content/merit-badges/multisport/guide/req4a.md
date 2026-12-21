@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req4a1/"
 next_title: "Triathlon Swim Skills"
 ---
 
-{{< drg/requirement number="4" option="Triathlon" >}}
-Option A—Triathlon.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.a" option="Triathlon" />}}
 
 Triathlon asks you to connect all three disciplines in sequence. This overview page helps you see the whole branch before you dive into the details.
 

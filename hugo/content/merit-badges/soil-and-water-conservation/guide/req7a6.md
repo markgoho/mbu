@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a7/"
 next_title: "Drinking Water Treatment Plant"
 ---
 
-{{< drg/requirement number="7a6" >}}
-Make a trip to a waste-treatment plant. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a6" />}}
 
 If you liked Req 6, this option brings it to life. A waste-treatment plant shows how a community removes solids, breaks down organic waste, and protects rivers or lakes from untreated sewage.
 

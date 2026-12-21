@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-dairy/"
 next_title: "Dairy Option"
 ---
 
-{{< drg/requirement number="6" option="Beef Cattle Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option A—Beef Cattle" />}}
 
 This option covers beef production systems, facility design, meat cuts and grading, and industry terminology. Complete all four sub-requirements (a–d) below.
 

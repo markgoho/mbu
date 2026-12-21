@@ -180,7 +180,7 @@ Radio waves don't stop at borders or property lines. Without regulation, every t
 
 ## Requirement 6a: FCC vs. ITU
 
-{{< drg/inherited-requirement number="6a" req_path="6.a" topic="What the Federal Communications Commission (FCC) does and how it is different from the International Telecommunication Union (ITU)." />}}
+{{< drg/inherited-requirement number="6a" req_path="6.a" />}}
 
 ### The FCC (Federal Communications Commission)
 
@@ -210,7 +210,7 @@ The **ITU** sets the international framework — which frequencies are used for 
 
 ## Requirement 6b: Call Signs
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="How radio station call signs are used in broadcast radio and amateur radio." />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 A **call sign** is a unique identifier assigned to every licensed radio station. It serves the same purpose as a license plate on a car — it tells anyone listening exactly who is transmitting.
 
@@ -238,7 +238,7 @@ If you pursue an amateur radio license, your call sign becomes your on-air ident
 
 ## Requirement 6c: The Phonetic Alphabet
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="How the phonetic alphabet is used to communicate clearly." />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 Over a noisy radio channel, letters can sound alike. "B" and "D" sound similar. "M" and "N" are nearly identical. The **NATO/ICAO phonetic alphabet** solves this by assigning a unique, multi-syllable word to each letter:
 

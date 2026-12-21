@@ -16,7 +16,7 @@ This requirement is where metal stops being an idea and starts becoming a physic
 
 ## Requirement 3a: Work-Harden a Bend Line
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Work-harden a piece of 26- or 28-gauge sheet brass or sheet copper. Put a 45-degree bend in the metal, then heavily peen the area along the bend line to work-harden it. Note the amount of effort that is required to overcome the yield point in this unworked piece of metal." />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 Brass and copper are excellent teaching metals because they respond clearly to hammering and bending. When you peen along the bend line, you compress and deform the metal repeatedly. That extra work makes the bend area stiffer and less willing to move.
 
@@ -30,7 +30,7 @@ When your counselor asks what changed, do not just say "it got harder." Say wher
 
 ## Requirement 3b: Anneal and Compare
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Soften the work-hardened piece from requirement 3(a) by annealing it, and then try to remove the 45-degree bend. Note the amount of effort that is required to overcome the yield point." />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 This step gives you the comparison that makes the lesson stick. After annealing, the same metal should become easier to move again. If 3a taught you that working metal can increase resistance, 3b shows that controlled heating can reduce that resistance.
 
@@ -42,7 +42,7 @@ Do not guess at annealing temperature or cooling method. Follow the exact proced
 
 ## Requirement 3c: Temper Colors and a Center Punch
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Make a temper color index from a flat piece of steel. Using hand tools, make and temper a center punch of medium-carbon or high-carbon steel." />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 This part of the requirement moves from nonferrous sheet metal into steel heat treatment. When steel is heated carefully, thin oxide colors can appear on the surface. These **temper colors** help metalworkers judge temperature ranges during heat treatment.
 

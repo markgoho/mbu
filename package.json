@@ -26,6 +26,7 @@
     "verify:drg-resources": "bun scripts/verify-drg-resources.ts",
     "verify:drg-requirements": "bun scripts/verify-drg-requirements.ts",
     "dedupe:drg-requirements": "bun scripts/dedupe-drg-requirement-text.ts",
+    "check:drg-quotes": "bun scripts/dedupe-drg-requirement-text.ts --check",
     "scaffold:drg": "bun scripts/scaffold-drg.ts",
     "drg:coverage": "bun scripts/drg-coverage.ts",
     "search:pdf": "python3 scripts/search-pdf.py",

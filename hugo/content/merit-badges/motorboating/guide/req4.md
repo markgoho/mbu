@@ -16,7 +16,7 @@ This is the most seamanship-heavy requirement in the badge. It pulls together po
 
 ## Requirement 4a
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="Review how each item of the Scouting America Safety Afloat policy applies, including checking the weather prior to and during time on the water, confirming all required equipment is present and functional, and following a float plan." />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 Requirement 1c introduced Safety Afloat. Here, you are applying it like an operator. That means connecting the policy to actions you actually take before leaving the dock.
 
@@ -115,7 +115,7 @@ If lightning is possible, or if heavy weather is building faster than expected, 
 
 ## Requirement 4d
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="Promise that you will follow Scouting America Safety Afloat guidelines. Explain the meaning of each point." />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 This requirement asks for more than repeating the words. “Promise” matters because boating safety depends on habits you follow even when no one is checking.
 

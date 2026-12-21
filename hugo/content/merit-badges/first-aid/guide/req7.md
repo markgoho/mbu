@@ -26,7 +26,7 @@ Cardiac arrest is the single most common cause of adult death in the United Stat
 
 ## Requirement 7a: What Is a Heart Attack?
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Explain what a heart attack is." />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 **The heart is a muscle.** Like all muscles, it needs a constant blood supply to stay alive. The arteries that supply the heart muscle itself (coronary arteries) can become narrowed or blocked by plaque — a buildup of cholesterol and other materials inside the artery wall. When a clot forms at a plaque site and completely blocks a coronary artery, part of the heart muscle is deprived of oxygen and begins to die. This is a **myocardial infarction** — a heart attack.
 
@@ -53,7 +53,7 @@ A heart attack can trigger cardiac arrest — the damaged muscle causes electric
 
 ## Requirement 7b: Heart Attack Symptoms and First Aid
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="Describe the symptoms and signs of a heart attack and first aid for this condition." />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 ### Classic Symptoms
 
@@ -90,7 +90,7 @@ The single most important thing you can do for someone having a heart attack is 
 
 ## Requirement 7c: When to Perform CPR
 
-{{< drg/inherited-requirement number="7c" req_path="7.c" topic="Describe the conditions that must exist before performing CPR on a person." />}}
+{{< drg/inherited-requirement number="7c" req_path="7.c" />}}
 
 CPR is performed when a person is in **cardiac arrest** — meaning their heart is not pumping blood effectively. The three conditions that indicate CPR should be started:
 
@@ -108,7 +108,7 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 
 ## Requirement 7d: Performing CPR
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" topic="Demonstrate proper CPR technique using a training device approved by your counselor." />}}
+{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
 
 **Hands-Only CPR** (recommended for untrained or newly trained bystanders, and effective for adult cardiac arrest):
 
@@ -144,7 +144,7 @@ Bystander CPR doubles or triples survival rates for cardiac arrest. Despite this
 
 ## Requirement 7e: Automated External Defibrillators (AEDs)
 
-{{< drg/inherited-requirement number="7e" req_path="7.e" topic="Explain the use of an automated external defibrillator (AED)." />}}
+{{< drg/inherited-requirement number="7e" req_path="7.e" />}}
 
 **What an AED does:** The most common cause of sudden cardiac arrest is ventricular fibrillation (VF) — the heart's ventricles are quivering chaotically instead of pumping. A defibrillator delivers a brief, controlled electrical shock that momentarily stops all electrical activity in the heart, giving the heart's natural pacemaker a chance to restart a normal rhythm.
 
@@ -170,7 +170,7 @@ Bystander CPR doubles or triples survival rates for cardiac arrest. Despite this
 
 ## Requirement 7f: Demonstrating AED Use
 
-{{< drg/inherited-requirement number="7f" req_path="7.f" topic="Demonstrate or simulate the proper use of an AED, using an AED training device if available." />}}
+{{< drg/inherited-requirement number="7f" req_path="7.f" />}}
 
 Your counselor will have you walk through the AED process — ideally using an AED trainer (a device that simulates the real AED experience without delivering any actual electricity). The key skills to demonstrate:
 
@@ -190,7 +190,7 @@ Many schools, community centers, gyms, and businesses have AEDs. Knowing where t
 
 ## Requirement 7g: Finding AEDs in Your Community
 
-{{< drg/inherited-requirement number="7g" req_path="7.g" topic="Identify the typical location(s) of one or more AED(s) at public facilities in your community, such as, your school, place of worship, unit meeting place, sports facilities, and/or camp or by using a smart phone app. Discuss the reasons for choosing locations like these." />}}
+{{< drg/inherited-requirement number="7g" req_path="7.g" />}}
 
 **Why location matters:** An AED is only useful if someone can find it and bring it to the victim within minutes. Most cardiac arrests occur in homes or public places, not hospitals. Strategic placement of AEDs in high-traffic areas maximizes the chance that one will be available quickly.
 

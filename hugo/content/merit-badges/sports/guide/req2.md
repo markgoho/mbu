@@ -16,7 +16,7 @@ This requirement is about the habits that make athletic effort sustainable. Tale
 
 ## Requirement 2a
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="The importance of the physical exam" />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 A physical exam is not just paperwork for a coach. It is a chance to catch problems early, talk honestly about past injuries, and make sure you are safe to participate in the sport you chose.
 
@@ -38,7 +38,7 @@ Be honest during a physical exam. Hiding symptoms to avoid missing a season can 
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="The importance of maintaining good health habits for life (such as exercising regularly), and how the use of tobacco products, alcohol, and other harmful substances can negatively affect your health and your performance in sports activities" />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 Good athletes do not build performance only during games. They build it every day through sleep, movement, hydration, recovery, and smart decisions. These habits support sports now, but they also support your health long after one season ends.
 
@@ -69,7 +69,7 @@ One poor night of sleep can affect reaction time enough to change how you catch,
 
 ## Requirement 2c
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="The importance of maintaining a healthy diet" />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 Food is fuel, building material, and recovery support all at once. A healthy diet gives your body the energy to train, the protein to repair tissue, and the nutrients to keep bones, muscles, nerves, and the immune system working properly.
 

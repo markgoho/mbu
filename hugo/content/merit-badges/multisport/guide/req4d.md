@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req4d1/"
 next_title: "Aquabike Swim Skills"
 ---
 
-{{< drg/requirement number="4" option="Aquabike" >}}
-Option D—Aquabike.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.d" option="Aquabike" />}}
 
 Aquabike combines the technical demands of swimming with the equipment and handling skills of cycling. It removes the run, but it still rewards careful pacing and an organized transition.
 

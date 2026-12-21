@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a4/"
 next_title: "Conservation-Managed Farm or Ranch"
 ---
 
-{{< drg/requirement number="7a3" >}}
-Make a trip to a wildlife refuge or a fish or game management area. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a3" />}}
 
 A refuge or game area lets you see conservation from the habitat side. Soil and water management here is often aimed at supporting birds, fish, pollinators, wetlands, and other wildlife instead of maximizing crop production.
 

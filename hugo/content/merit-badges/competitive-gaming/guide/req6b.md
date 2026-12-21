@@ -10,9 +10,7 @@ next: "/merit-badges/competitive-gaming/guide/req6c/"
 next_title: "Attend an Esports Event"
 ---
 
-{{< drg/requirement number="6b" option="Watch a Live Esports Event" >}}
-Attend or view a live-streamed esports event online, such as a professional tournament, collegiate match, or school-level competition. Take notes on how the broadcast team presents the event, how players communicate, and how the audience interacts digitally. Share with your counselor what you learned about the structure and presentation of online esports competition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6b" />}}
 
 This option is about watching like an analyst, not just a fan. Major tournaments for games like *League of Legends*, *Valorant*, and *Counter-Strike* stream live and free on platforms like Twitch and YouTube, and collegiate or scholastic leagues (including some run through PlayVS, which you may have seen back in Req 1c) often stream smaller events too.
 

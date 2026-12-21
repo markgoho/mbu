@@ -9,12 +9,7 @@ next: "/merit-badges/fire-safety/guide/req5ab/"
 next_title: "Common Home Fire Hazards"
 ---
 
- {{< drg/requirement number="4" >}}
-Origins of Fires. Do the following:
-
-a. Explain the four classifications of fire origin (natural, accidental, incendiary, or undetermined) and give an example of each.
-b. Describe how a fire classified as incendiary might lead to criminal prosecution of a person charged with arson.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="4" children="true" />}}
 
 Fire investigators are detectives. They examine burn patterns, interview witnesses, and analyze physical evidence to determine *how* a fire started. This helps prevent future fires, hold people accountable, and understand risks.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/whitewater/guide/req4c1/"
 next_title: "Kayak Directional Control"
 ---
 
-{{< drg/requirement number="4" option="Solo Kayaker" >}}
-Option C—Solo Kayaker. Do ALL of the following strokes and techniques on calm water:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.c" option="Solo Kayaker" />}}
 
 Work through each child requirement below in order. Kayaks reward subtle edging, torso rotation, and quick support strokes, so this branch is about building clean control before the river adds noise and pressure.
 

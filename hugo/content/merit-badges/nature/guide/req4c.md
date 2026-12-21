@@ -37,7 +37,7 @@ Never try to catch, pin, move, or pose a snake for a photo. Recognition means id
 
 ## Requirement 4c2
 
-{{< drg/inherited-requirement number="4c2" req_path="4.c.2" topic="In the field, identify three species of reptiles or amphibians." />}}
+{{< drg/inherited-requirement number="4c2" req_path="4.c.2" />}}
 
 ### Where to look for reptiles and amphibians
 
@@ -59,7 +59,7 @@ Look at body shape, skin texture, color pattern, tail shape, toes, and where the
 
 ## Requirement 4c3
 
-{{< drg/inherited-requirement number="4c3" req_path="4.c.3" topic="Recognize one species of toad or frog by voice; OR identify one reptile or amphibian by eggs, den, burrow, or other signs." />}}
+{{< drg/inherited-requirement number="4c3" req_path="4.c.3" />}}
 
 ### Recognizing frogs and toads by voice
 

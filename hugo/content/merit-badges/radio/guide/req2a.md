@@ -180,7 +180,7 @@ This requirement asks you to create a visual map of the radio spectrum — the r
 
 ## Requirement 2a1: Draw the Spectrum Chart
 
-{{< drg/inherited-requirement number="2a1" req_path="2.a.1" topic="Draw a chart of the electromagnetic spectrum covering 300 kilohertz (kHz) to 3,000 Megahertz (MHz)." />}}
+{{< drg/inherited-requirement number="2a1" req_path="2.a.1" />}}
 
 Your chart should show frequencies from **300 kHz** (the low end of the medium-frequency band) to **3,000 MHz** (the upper edge of the UHF band, which is also the start of microwaves). That's a factor of 10,000 in frequency — so you'll want to use a **logarithmic scale** rather than a linear one.
 
@@ -199,7 +199,7 @@ A logarithmic scale means each equal-length section represents multiplication by
 
 ## Requirement 2a2: Label the Frequency Bands
 
-{{< drg/inherited-requirement number="2a2" req_path="2.a.2" topic="Label the MF, HF, VHF, UHF, and microwave portions of the spectrum on your diagram." />}}
+{{< drg/inherited-requirement number="2a2" req_path="2.a.2" />}}
 
 The International Telecommunication Union (ITU) divides the radio spectrum into named bands. Here are the five you need to label on your chart:
 
@@ -217,7 +217,7 @@ Color-code or shade each band on your chart so the boundaries are visually clear
 
 ## Requirement 2a3: Locate Eight Radio Services
 
-{{< drg/inherited-requirement number="2a3" req_path="2.a.3" topic="Locate on your chart at least eight radio services, such as AM and FM commercial broadcast, citizens band (CB), television, amateur radio (at least four amateur radio bands), public service (police and fire), cellular, Wi-Fi, and Bluetooth." />}}
+{{< drg/inherited-requirement number="2a3" req_path="2.a.3" />}}
 
 Place at least **eight** of these services on your chart at their correct frequency ranges. You must include at least **four amateur radio bands**. Here's a reference table:
 

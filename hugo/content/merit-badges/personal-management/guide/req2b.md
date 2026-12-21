@@ -9,12 +9,7 @@ next: "/merit-badges/personal-management/guide/req2c/"
 next_title: "Tracking Your Money"
 ---
 
-{{< drg/requirement number="2b" >}}
-Compare expected income with expected expenses.
-
-1. If expenses exceed budget income, determine steps to balance your budget.
-2. If income exceeds budget expenses, state how you would use the excess money (new goal, savings).
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" children="true" />}}
 
 ### The Balancing Act
 

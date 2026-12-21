@@ -89,7 +89,7 @@ If you fall in a high-traffic area, think about visibility first.
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that could occur while participating in water sports: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, strains, minor cuts and bruises, spinal injury, and concussions and head trauma." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 This requirement is about pattern recognition. You do not need to become a doctor. You do need to notice early signs, give appropriate first aid, and know when a situation is serious enough to stop the activity and get help.
 

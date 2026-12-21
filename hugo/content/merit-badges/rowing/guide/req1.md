@@ -69,7 +69,7 @@ If you hear thunder or see lightning, get off the water immediately. Do not wait
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that can occur while rowing: blisters, hypothermia, heat-related illnesses, dehydration, sunburn, sprains, and strains." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 Rowing injuries often start as small warnings. A hot spot becomes a blister. Fatigue becomes sloppy posture. A dry mouth becomes poor judgment. This requirement is really about catching trouble while it is still fixable.
 
@@ -107,7 +107,7 @@ Cold water can take control of your breathing in seconds. The first danger after
 
 ## Requirement 1c
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="Review the Scouting America Safety Afloat policy. Explain to your counselor how this applies to rowing activities." />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 Safety Afloat is the framework behind every safe Scout boating activity. In rowing, it turns vague ideas like “be careful” into real choices about supervision, swimming ability, planning, equipment, and discipline.
 

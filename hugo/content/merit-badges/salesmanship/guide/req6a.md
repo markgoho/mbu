@@ -22,7 +22,7 @@ Send your request politely. Say who you are, which merit badge you are working o
 
 ## Requirement 6a1
 
-{{< drg/inherited-requirement number="6a1" req_path="6.a.1" topic="What made the person choose sales as a profession?" />}}
+{{< drg/inherited-requirement number="6a1" req_path="6.a.1" />}}
 
 ### Why ask about motivation?
 
@@ -34,7 +34,7 @@ Listen for turning points. Did they discover they liked talking with people? Did
 
 ## Requirement 6a2
 
-{{< drg/inherited-requirement number="6a2" req_path="6.a.2" topic="What are the most important things to remember when talking to customers?" />}}
+{{< drg/inherited-requirement number="6a2" req_path="6.a.2" />}}
 
 ### What this question reveals
 
@@ -50,7 +50,7 @@ You might ask:
 
 ## Requirement 6a3
 
-{{< drg/inherited-requirement number="6a3" req_path="6.a.3" topic="How is the product sold?" />}}
+{{< drg/inherited-requirement number="6a3" req_path="6.a.3" />}}
 
 ### Why process matters
 
@@ -60,7 +60,7 @@ Understanding the process helps you see the difference between simple and comple
 
 ## Requirement 6a4
 
-{{< drg/inherited-requirement number="6a4" req_path="6.a.4" topic="Include your own questions." />}}
+{{< drg/inherited-requirement number="6a4" req_path="6.a.4" />}}
 
 ### Ask questions that show curiosity
 

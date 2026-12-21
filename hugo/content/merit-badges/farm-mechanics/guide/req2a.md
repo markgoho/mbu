@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req2b/"
 next_title: "Hydraulic Systems"
 ---
 
-{{< drg/requirement number="2a" >}}
-Explain how power is produced or transferred in a diesel engine.
-{{< /drg/requirement >}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 The diesel engine is the workhorse of agriculture. Nearly every tractor, combine, grain auger, and skid steer on a modern farm runs on diesel fuel. Understanding how a diesel engine produces power gives you a foundation for everything else in farm mechanics — maintenance, troubleshooting, and safe operation.
 

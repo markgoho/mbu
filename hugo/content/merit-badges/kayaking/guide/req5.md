@@ -19,9 +19,7 @@ This requirement focuses on the paddle itself and the habits that make it work w
 
 ## Requirement 5a
 
-{{< drg/requirement number="5a" >}}
-Correct methods for the use of a kayak paddle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" />}}
 
 Many beginners try to move a kayak with their arms alone. That works for a few minutes, then the shoulders get tired and the strokes get sloppy. Good paddling uses your torso, posture, and rhythm. The paddle is not just something you pull with. It is a tool you plant in the water so your body can move the boat past it.
 
@@ -56,9 +54,7 @@ If your shoulders are doing all the work, you are probably overpulling with your
 
 ## Requirement 5b
 
-{{< drg/requirement number="5b" >}}
-Parts of a paddle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Most kayak paddles have two **blades** connected by a **shaft**. The outer ends of the blades are the **tips**. The area where the blade meets the shaft is often called the **shoulder** or throat area, depending on design. Some paddles have adjustable ferrules that let you separate the paddle into sections and sometimes change feather angle.
 
@@ -84,9 +80,7 @@ Feathered paddles were partly developed to reduce wind resistance on the blade t
 
 ## Requirement 5c
 
-{{< drg/requirement number="5c" >}}
-The care and maintenance of a paddle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 A paddle looks simple, but it deserves the same attention as the kayak. Small cracks, loose ferrules, or damaged blade edges can get worse under stress. A paddle also gets dropped on parking lots, trapped under gear, and scraped on rocky launches.
 

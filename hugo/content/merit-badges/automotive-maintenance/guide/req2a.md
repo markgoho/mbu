@@ -9,16 +9,7 @@ next: "/merit-badges/automotive-maintenance/guide/req2b/"
 next_title: "Fuses, Belts & Hoses"
 ---
 
-{{< drg/requirement number="2a" >}}
-Demonstrate how to check the following:
-1. Brake fluid
-2. Engine oil
-3. Coolant
-4. Power steering fluid
-5. Windshield washer fluid
-6. Transmission fluid
-7. Battery fluid (if possible) and condition of the battery terminals.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" children="true" />}}
 
 A vehicle depends on several different fluids to operate safely and efficiently. Each fluid serves a specific purpose, and checking them regularly is one of the easiest and most important maintenance tasks you can learn. Think of it as a health checkup for your car — catching a low fluid level early can prevent expensive damage.
 

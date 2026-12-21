@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-swimming/"
 next_title: "Swimming"
 ---
 
-{{< drg/requirement number="5" option="Option C—Long Jump OR High Jump" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option C—Long Jump OR High Jump" />}}
 
 **Activities:**
 - Running long jump OR running high jump (best of three tries)

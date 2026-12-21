@@ -29,7 +29,7 @@ Before a good sailing session, the boat is inspected on land. Check the hull for
 
 ## Requirement 6b
 
-{{< drg/inherited-requirement number="6b" req_path="6.b" topic="Get underway from a dock, mooring, or beach." />}}
+{{< drg/inherited-requirement number="6b" req_path="6.b" />}}
 
 ### Getting underway from a dock
 
@@ -49,7 +49,7 @@ A messy launch usually leads to a messy first minute under sail. Talk through wh
 
 ## Requirement 6c
 
-{{< drg/inherited-requirement number="6c" req_path="6.c" topic="Properly set sails for a round-trip course approved by your counselor that will include running, beating, and reaching-the basic points of sail. While sailing, demonstrate good helmsmanship skills." />}}
+{{< drg/inherited-requirement number="6c" req_path="6.c" />}}
 
 ### Sail setting for the points of sail
 
@@ -74,7 +74,7 @@ Good helmsmanship means steering smoothly, watching wind and traffic, keeping th
 
 ## Requirement 6d
 
-{{< drg/inherited-requirement number="6d" req_path="6.d" topic="Change direction by tacking; change direction by jibing." />}}
+{{< drg/inherited-requirement number="6d" req_path="6.d" />}}
 
 ### Change direction by tacking
 
@@ -128,7 +128,7 @@ If the boat runs aground, stop making the problem worse. Reduce power in the sai
 
 ## Requirement 6i
 
-{{< drg/inherited-requirement number="6i" req_path="6.i" topic="Accept a single line or side tow and maneuver the craft being towed safely for 20 boat lengths." />}}
+{{< drg/inherited-requirement number="6i" req_path="6.i" />}}
 
 ### Accepting the tow safely
 
@@ -140,7 +140,7 @@ The boat being towed still needs attention. Steer as instructed, avoid sudden mo
 
 ## Requirement 6j
 
-{{< drg/inherited-requirement number="6j" req_path="6.j" topic="Upon returning to the dock, mooring, or beach, properly secure all equipment, furl or stow sails, and prepare the craft for unattended docking or beaching overnight or longer." />}}
+{{< drg/inherited-requirement number="6j" req_path="6.j" />}}
 
 ### Secure all equipment
 

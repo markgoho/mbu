@@ -30,7 +30,7 @@ If you jump ahead, you can trap yourself. For example, a seam made too early may
 
 ## Requirement 5a3a: Add a Riveted Component
 
-{{< drg/inherited-requirement number="5a3a" req_path="5.a.3.a" topic="One object also must include at least one riveted component." />}}
+{{< drg/inherited-requirement number="5a3a" req_path="5.a.3.a" />}}
 
 A rivet is more than a fastener. It teaches alignment, hole placement, and tight mechanical joining. For a riveted part to work well, the pieces must fit before you set the rivet. Sloppy holes or shifting parts usually lead to weak or ugly results.
 
@@ -40,7 +40,7 @@ Drill or punch rivet holes only after checking that the pieces line up exactly a
 
 ## Requirement 5a3b: Protect Against Oxidation
 
-{{< drg/inherited-requirement number="5a3b" req_path="5.a.3.b" topic="If you do not make your objects from zinc-plated sheet steel or tin-plated sheet steel, preserve your work from oxidation." />}}
+{{< drg/inherited-requirement number="5a3b" req_path="5.a.3.b" />}}
 
 Some sheet metals need extra protection after fabrication. If your metal is not already protected by plating, your counselor may have you clean it, coat it, wax it, paint it, or otherwise finish it so moisture and air do not attack the surface quickly.
 

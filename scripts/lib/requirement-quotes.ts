@@ -1,3 +1,5 @@
+import { decodeEntities } from "./requirement-html-text.ts";
+
 /**
  * Scout-guide requirement quotes (`drg/requirement`) against the synced
  * badge data (#392): which copies match the data, and which drift.
@@ -13,12 +15,13 @@ export interface DataRequirement {
 /**
  * from-data: self-closed, so the text comes from the data at its path.
  * missing: self-closed, but no data at its path: renders nothing.
- * option: keeps its own text and has option=: a curated option label,
- * an explicit override that is never compared or emptied.
- * extends: keeps its own text, which contains the data's text: a
- * curated override (a child list inlined after an umbrella parent, or
- * a parent's verb merged into a child label). Drift in the data's
- * wording breaks the containment and turns it into differs.
+ * extends: keeps its own text, which contains the data's text plus
+ * words of its own (an inlined child list, a parent's verb merged into
+ * a child label): not the official text. A children="true" quote shows
+ * a child list from the data; a parent quote and a child quote show a
+ * merged label literally.
+ * option-label: its option= label is not in the badge's data, word for
+ * word (the label is a copy too, shown after the text).
  * match / differs: the quote keeps its own text, equal to / unlike the
  * data. no-path / unmapped: the quote keeps its own text and has no data
  * to compare (path not in the data / number does not convert).
@@ -26,7 +29,7 @@ export interface DataRequirement {
 export type QuoteStatus =
   | "from-data"
   | "missing"
-  | "option"
+  | "option-label"
   | "extends"
   | "match"
   | "differs"
@@ -44,8 +47,24 @@ export interface QuoteClassification {
 const QUOTE_PATTERN =
   /\{\{< drg\/requirement ([^>]*?)(?:\/>\}\}|>\}\}([\s\S]*?)\{\{< \/drg\/requirement >\}\})/g;
 
+// A drg/inherited-requirement, always self-closed; its own copy of the
+// child's text, if any, is the topic attribute.
+const INHERITED_PATTERN =
+  /\{\{< drg\/inherited-requirement ([^>]*?)\s*\/>\}\}/g;
+
+// A quoted attribute value may hold backslash-escaped quotes.
+function attributePattern(name: string): RegExp {
+  return new RegExp(`\\s*\\b${name}="((?:[^"\\\\]|\\\\.)*)"`);
+}
+
 function attribute(attributes: string, name: string): string | undefined {
-  return new RegExp(`\\b${name}="([^"]*)"`).exec(attributes)?.[1];
+  return attributePattern(name).exec(attributes)?.[1];
+}
+
+/** An inherited-requirement's topic, entities decoded, as its own text. */
+function topicOf(attributes: string): string | undefined {
+  const topic = attribute(attributes, "topic");
+  return topic === undefined ? undefined : decodeEntities(topic);
 }
 
 /**
@@ -80,6 +99,18 @@ function findText(
   return undefined;
 }
 
+/** Some requirement's text contains `label`, case and all. */
+function anyTextContains(
+  requirements: DataRequirement[],
+  label: string,
+): boolean {
+  return requirements.some(
+    requirement =>
+      normalize(requirement.text).includes(label) ||
+      anyTextContains(requirement.subrequirements ?? [], label),
+  );
+}
+
 /** The copy has text of its own beyond the data's, which it contains. */
 function extendsData(inner: string, dataText: string): boolean {
   const copy = normalize(inner).toLowerCase();
@@ -95,16 +126,22 @@ function classify(
   const number = attribute(attributes, "number") ?? "";
   const path = attribute(attributes, "req_path") || numberToPath(number);
   const dataText = path ? findText(requirements, path) : undefined;
+  const option = attribute(attributes, "option");
+  const optionInData =
+    option === undefined || anyTextContains(requirements, normalize(option));
   if (inner === undefined) {
     return {
       number,
       path,
-      status: dataText === undefined ? "missing" : "from-data",
+      status:
+        dataText === undefined
+          ? "missing"
+          : optionInData
+            ? "from-data"
+            : "option-label",
     };
   }
-  if (attribute(attributes, "option") !== undefined) {
-    return { number, path, status: "option" };
-  }
+  if (!optionInData) return { number, path, status: "option-label" };
   const status: QuoteStatus =
     path === ""
       ? "unmapped"
@@ -123,9 +160,17 @@ export function classifyQuotes(
   pageText: string,
   requirements: DataRequirement[],
 ): QuoteClassification[] {
-  return [...pageText.matchAll(QUOTE_PATTERN)].map(match =>
-    classify(match[1] ?? "", match[2], requirements),
-  );
+  const quotes = [...pageText.matchAll(QUOTE_PATTERN)].map(match => ({
+    index: match.index,
+    quote: classify(match[1] ?? "", match[2], requirements),
+  }));
+  const inherited = [...pageText.matchAll(INHERITED_PATTERN)].map(match => ({
+    index: match.index,
+    quote: classify(match[1] ?? "", topicOf(match[1] ?? ""), requirements),
+  }));
+  return [...quotes, ...inherited]
+    .sort((a, b) => a.index - b.index)
+    .map(({ quote }) => quote);
 }
 
 /** Paths of every requirement whose text reads the same as `text`. */
@@ -149,6 +194,19 @@ function pathsWithText(
  * too. Other quotes are left as written.
  */
 export function emptyMatchingQuotes(
+  pageText: string,
+  requirements: DataRequirement[],
+): string {
+  return emptyMatchingRequirementQuotes(pageText, requirements).replace(
+    INHERITED_PATTERN,
+    (whole: string, attributes: string) =>
+      classify(attributes, topicOf(attributes), requirements).status === "match"
+        ? `{{< drg/inherited-requirement ${attributes.replace(attributePattern("topic"), "").trim()} />}}`
+        : whole,
+  );
+}
+
+function emptyMatchingRequirementQuotes(
   pageText: string,
   requirements: DataRequirement[],
 ): string {

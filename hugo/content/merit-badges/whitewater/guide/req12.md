@@ -16,7 +16,7 @@ This final requirement is the real-world test of the badge. You are no longer pr
 
 ## Requirement 12a
 
-{{< drg/inherited-requirement number="12a" req_path="12.a" topic="Help to prepare a written plan, specifying the route (put-ins and takeouts), schedule, equipment, safety precautions, and emergency procedures." />}}
+{{< drg/inherited-requirement number="12a" req_path="12.a" />}}
 
 ### Building the written trip plan
 
@@ -32,7 +32,7 @@ Be specific. "Meet in the morning and paddle downstream" is not a plan. Name tim
 
 ## Requirement 12b
 
-{{< drg/inherited-requirement number="12b" req_path="12.b" topic="Determine local rules and obtain permission from landowners and land managers in advance." />}}
+{{< drg/inherited-requirement number="12b" req_path="12.b" />}}
 
 ### Checking rules and permissions
 

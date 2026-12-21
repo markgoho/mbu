@@ -15,9 +15,7 @@ next_title: "Planning Family Meetings"
 
 {{< drg/requirement number="5b" />}}
 
-{{< drg/requirement number="5c" >}}
-The results of the project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" />}}
 
 Requirement 4 was about what *you* could do for your family. This requirement flips the script — it's about what your family can do *together*. You're the planner and organizer, but everyone participates. Think of yourself as the project leader for a team that happens to share your last name.
 

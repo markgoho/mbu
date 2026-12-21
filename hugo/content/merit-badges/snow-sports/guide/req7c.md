@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7c1/"
 next_title: "Forward-Fall Injuries"
 ---
 
-{{< drg/requirement number="7" option="Snowboarding" >}}
-Option C—Snowboarding. Do ALL of the following: Note: Generally, a gentle slope will be a trail designated by a green circle, a slightly steeper slope will be a green circle or blue square trail, and an intermediate slope will be a blue square trail. However, your counselor should determine what type of hill is most suited to your skill level and allows you to demonstrate the required skills.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.c" option="Snowboarding" />}}
 
 You have chosen snowboarding. Like the Nordic option, this section has 11 sub-requirements of which you must complete at least 10.
 

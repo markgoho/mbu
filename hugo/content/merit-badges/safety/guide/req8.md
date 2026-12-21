@@ -16,7 +16,7 @@ Travel safety changes with the vehicle and the setting, but the pattern stays fa
 
 ## Requirement 8a
 
-{{< drg/inherited-requirement number="8a" req_path="8.a" topic="As a pedestrian in a city" />}}
+{{< drg/inherited-requirement number="8a" req_path="8.a" />}}
 
 ### Guidelines that keep pedestrians safer
 
@@ -38,7 +38,7 @@ Safer habits include:
 
 ## Requirement 8b
 
-{{< drg/inherited-requirement number="8b" req_path="8.b" topic="In a friend's car or truck" />}}
+{{< drg/inherited-requirement number="8b" req_path="8.b" />}}
 
 ### Your safety job as a passenger
 
@@ -61,7 +61,7 @@ Being a passenger does not mean safety becomes someone else's problem. You still
 
 ## Requirement 8c
 
-{{< drg/inherited-requirement number="8c" req_path="8.c" topic="In a rideshare vehicle" />}}
+{{< drg/inherited-requirement number="8c" req_path="8.c" />}}
 
 ### Verify the car before you get in
 
@@ -88,7 +88,7 @@ Rideshare safety starts before the door opens. Check the app, the license plate,
 
 ## Requirement 8d
 
-{{< drg/inherited-requirement number="8d" req_path="8.d" topic="On a bus" />}}
+{{< drg/inherited-requirement number="8d" req_path="8.d" />}}
 
 ### Bus safety starts before boarding
 
@@ -113,7 +113,7 @@ Stand back from the curb, let riders exit first, and watch traffic around the bu
 
 ## Requirement 8e
 
-{{< drg/inherited-requirement number="8e" req_path="8.e" topic="On a subway or train" />}}
+{{< drg/inherited-requirement number="8e" req_path="8.e" />}}
 
 ### Key rail and platform habits
 
@@ -135,7 +135,7 @@ Safer habits include:
 
 ## Requirement 8f
 
-{{< drg/inherited-requirement number="8f" req_path="8.f" topic="On a commercial airplane" />}}
+{{< drg/inherited-requirement number="8f" req_path="8.f" />}}
 
 ### Safety habits that matter in air travel
 

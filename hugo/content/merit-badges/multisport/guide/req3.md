@@ -86,7 +86,7 @@ You need shoes that fit well, comfortable clothing for the weather, and a simple
 
 ## Requirement 3d
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="Based on your interests, experience, and discussion with your counselor, select ONE of the following multisport formats to concentrate on for the remaining requirements: triathlon (swimming, biking, and running), duathlon (biking and running), aquathlon (swimming and running), or aquabike (swimming and biking)." />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 This choice should match your current skills and your goal for the badge.
 

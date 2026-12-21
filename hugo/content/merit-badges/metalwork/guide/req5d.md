@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5d1/"
 next_title: "Blacksmith Tools"
 ---
 
-{{< drg/requirement number="5" option="Option 4—Blacksmith" >}}
-After completing the first four requirements, complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option D—Blacksmith" />}}
 
 Blacksmithing is the most heat-and-force driven option in this badge. You will watch steel change color, move under the hammer, and respond differently depending on where and how you strike it. It is physical work, but it is also thoughtful work. Good blacksmithing depends on timing, aim, and attention.
 

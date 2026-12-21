@@ -30,7 +30,7 @@ Warmups prepare you to move well. Cooldowns help you recover. Hydration, nutriti
 
 ## Requirement 4c2b
 
-{{< drg/inherited-requirement number="4c2b" req_path="4.c.2.b" topic="Learn and state the basic rules of the road for runners." />}}
+{{< drg/inherited-requirement number="4c2b" req_path="4.c.2.b" />}}
 
 ### Safe positioning
 

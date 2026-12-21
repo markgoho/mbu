@@ -24,7 +24,7 @@ A strong counselor conversation goes beyond reciting definitions. Be ready to de
 
 ## Requirement 5a — Passive Signs and Active Signs
 
-{{< drg/inherited-requirement number="5a" req_path="5.a" topic="Passive signs and active signs" />}}
+{{< drg/inherited-requirement number="5a" req_path="5.a" />}}
 
 The distinction between passive and active is foundational to understanding all the other signs and devices in this requirement.
 
@@ -52,7 +52,7 @@ Active devices fail occasionally. If a gate or light appears to be malfunctionin
 
 ## Requirement 5b — Devices at the Crossing
 
-{{< drg/inherited-requirement number="5b" req_path="5.b" topic="Devices at the crossing (flashing red lights—with or without bells, flashing red lights and gates, and cantilever flashing lights)" />}}
+{{< drg/inherited-requirement number="5b" req_path="5.b" />}}
 
 These are the active devices installed at the crossing itself. They are triggered by the train detection system.
 
@@ -83,7 +83,7 @@ These are the active devices installed at the crossing itself. They are triggere
 
 ## Requirement 5c — Markings on the Road
 
-{{< drg/inherited-requirement number="5c" req_path="5.c" topic="Markings on the road (pavement markings and stop bars)" />}}
+{{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
 Road-surface markings give drivers guidance even before they reach the active device zone.
 
@@ -107,7 +107,7 @@ Road-surface markings give drivers guidance even before they reach the active de
 
 ## Requirement 5d — Signs Before the Crossing
 
-{{< drg/inherited-requirement number="5d" req_path="5.d" topic="Signs before the crossing (advance warning sign, advance warning sign for side streets, no train horn sign, and low ground clearance grade crossing sign)" />}}
+{{< drg/inherited-requirement number="5d" req_path="5.d" />}}
 
 These signs appear on the road before you reach the crossing itself. They are all passive signs.
 
@@ -150,7 +150,7 @@ A vehicle high-centered on railroad tracks is one of the most common causes of n
 
 ## Requirement 5e — Signs Along the Railroad Property
 
-{{< drg/inherited-requirement number="5e" req_path="5.e" topic="Signs along the railroad property (no trespassing sign)" />}}
+{{< drg/inherited-requirement number="5e" req_path="5.e" />}}
 
 ### No Trespassing Sign
 
@@ -167,7 +167,7 @@ Railroading scouts sometimes ask whether recreational trail corridors that follo
 
 ## Requirement 5f — Signs at the Crossing
 
-{{< drg/inherited-requirement number="5f" req_path="5.f" topic="Signs at the crossing (crossbuck sign, emergency notification system sign, multiple track sign, stop sign, and yield sign)" />}}
+{{< drg/inherited-requirement number="5f" req_path="5.f" />}}
 
 These signs are mounted at or immediately adjacent to the crossing itself.
 

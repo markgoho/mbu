@@ -25,7 +25,7 @@ The outdoors is full of thermal hazards. Scouts have died from heat stroke in su
 
 ## Requirement 11a: Dehydration and Over-Hydration
 
-{{< drg/inherited-requirement number="11a" req_path="11.a" topic="Dehydration and over-hydration" />}}
+{{< drg/inherited-requirement number="11a" req_path="11.a" />}}
 
 ### Dehydration
 
@@ -72,7 +72,7 @@ Drinking too much plain water dilutes the blood's sodium concentration — a con
 
 ## Requirement 11b: Heat Cramps and Muscle Pain After Exertion
 
-{{< drg/inherited-requirement number="11b" req_path="11.b" topic="Heat cramps and muscle pain after exertion" />}}
+{{< drg/inherited-requirement number="11b" req_path="11.b" />}}
 
 ### Heat Cramps
 
@@ -108,7 +108,7 @@ Delayed onset muscle soreness (DOMS) isn't a heat condition, but this requiremen
 
 ## Requirement 11c: Heat Exhaustion
 
-{{< drg/inherited-requirement number="11c" req_path="11.c" topic="Heat exhaustion" />}}
+{{< drg/inherited-requirement number="11c" req_path="11.c" />}}
 
 **What it is:** Heat exhaustion occurs when the body's cooling system is overwhelmed — the core temperature is elevated but not yet at the critical threshold. It's a warning that heat stroke may follow.
 
@@ -142,7 +142,7 @@ Delayed onset muscle soreness (DOMS) isn't a heat condition, but this requiremen
 
 ## Requirement 11d: Heat Stroke
 
-{{< drg/inherited-requirement number="11d" req_path="11.d" topic="Heat stroke" />}}
+{{< drg/inherited-requirement number="11d" req_path="11.d" />}}
 
 **What it is:** Heat stroke is a life-threatening emergency. The body's thermoregulation has failed completely. Core temperature exceeds 104°F (40°C), and the brain and other organs are being damaged by the heat.
 
@@ -176,7 +176,7 @@ Heat stroke has a mortality rate exceeding 50% when cooling is delayed. Do not w
 
 ## Requirement 11e: Chest Pains Associated with Cold Exposure
 
-{{< drg/inherited-requirement number="11e" req_path="11.e" topic="Chest pains associated with cold exposure" />}}
+{{< drg/inherited-requirement number="11e" req_path="11.e" />}}
 
 **What it is:** Cold air and cold temperatures increase the workload on the heart. Coronary arteries can constrict in cold, reducing blood flow to the heart muscle. For people with underlying heart disease (including undiagnosed heart disease), this can trigger a heart attack. Even shoveling snow — a familiar winter activity — kills thousands of Americans each year.
 
@@ -197,7 +197,7 @@ Heat stroke has a mortality rate exceeding 50% when cooling is delayed. Do not w
 
 ## Requirement 11f: Hypothermia
 
-{{< drg/inherited-requirement number="11f" req_path="11.f" topic="Hypothermia" />}}
+{{< drg/inherited-requirement number="11f" req_path="11.f" />}}
 
 **What it is:** Hypothermia occurs when core body temperature drops below 95°F (35°C). The body's heat-generating mechanisms — shivering, vasoconstriction, increased metabolic rate — are overwhelmed by heat loss. Mild hypothermia is uncomfortable; severe hypothermia is fatal.
 

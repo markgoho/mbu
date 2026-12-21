@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a8/"
 next_title: "Dr. Charles Eastman"
 ---
 
-{{< drg/requirement number="2a7" >}}
-Give a short biographical summary of Frederick Russell Burnham, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a7" />}}
 
 ## Who Was Frederick Russell Burnham?
 

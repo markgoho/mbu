@@ -9,20 +9,7 @@ next: "/merit-badges/law/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Discuss with your counselor the importance in our society of TWO of the following areas of the law or process:
-(a) Administrative
-(b) Alternative Dispute Resolution
-(c) Bankruptcy
-(d) Biotechnology
-(e) Environmental
-(f) Family
-(g) Immigration
-(h) Information Technology
-(i) Intellectual Property, (Copyright, Patents and Trademarks)
-(j) International
-(k) Privacy.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" children="true" />}}
 
 {{< drg/tip >}}
 Choose **two** of the eleven areas listed below. Read through all of them to find the two that interest you most. Each section gives you enough background to have a meaningful discussion with your counselor.

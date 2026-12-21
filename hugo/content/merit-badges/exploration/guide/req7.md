@@ -16,7 +16,7 @@ This requirement is where planning becomes real. You are no longer talking about
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Make your preparations under the supervision of a trained expedition leader, expedition planner, or other qualified adult experienced in exploration (such as a school science teacher, museum representative, or qualified instructor)." />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 ### Choose a qualified adult
 

@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a8/"
 next_title: "Industry Water Use Installation"
 ---
 
-{{< drg/requirement number="7a7" >}}
-Make a trip to a public drinking water treatment plant. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a7" />}}
 
 A drinking water plant lets you see how source water from a river, reservoir, lake, or well becomes safe enough to reach homes and schools. This visit connects especially well with Req 4 and Req 6 because it shows why watershed protection and pollution control matter.
 

@@ -9,19 +9,7 @@ next: "/merit-badges/personal-management/guide/req10/"
 next_title: "Career Planning"
 ---
 
-{{< drg/requirement number="9" >}}
-Prepare a written project plan demonstrating the steps below, including the desired outcome. This is a project on paper, not a real-life project. Examples could include planning a camping trip, developing a community service project or a school or religious event, or creating an annual patrol plan with additional activities not already included in the troop annual plan. Discuss your completed project plan with your counselor.
-
-a. Define the project. What is your goal?
-
-b. Develop a timeline for your project that shows the steps you must take from beginning to completion.
-
-c. Describe your project.
-
-d. Develop a list of resources. Identify how these resources will help you achieve your goal.
-
-e. Develop a budget for your project.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" children="true" />}}
 
 ### From Idea to Plan
 

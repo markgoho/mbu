@@ -9,9 +9,7 @@ next: "/merit-badges/leatherwork/guide/req4/"
 next_title: "Braiding and Plaiting"
 ---
 
-{{< drg/requirement number="3h" >}}
-Dressing edges.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3h" />}}
 
 Edges are where many projects reveal their true quality. A leather item with smooth, even edges feels finished in your hand. A project with fuzzy, uneven edges can look unfinished even if the rest of the work is solid.
 

@@ -9,12 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req7/"
 next_title: "Careers in Farm Mechanics"
 ---
 
-{{< drg/requirement number="6" >}}
-Explain each step in ONE of the following maintenance procedures:
-- Tightening hydraulic fittings
-- Checking the air filter
-- Cleaning a work piece with a wire-brush wheel
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" children="true" />}}
 
 This requirement asks you to master ONE specific maintenance procedure. Pick the task that matches your equipment access and your interests. You will perform the task, then explain each step to your counselor.
 

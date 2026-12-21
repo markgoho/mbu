@@ -36,7 +36,7 @@ If PSM is abnormal before splinting, document it and transport urgently. If PSM 
 
 ## Requirement 8e1: Finger and Toe
 
-{{< drg/inherited-requirement number="8e1" req_path="8.e.1" topic="Finger and toe" />}}
+{{< drg/inherited-requirement number="8e1" req_path="8.e.1" />}}
 
 ### Buddy Taping (Toes)
 
@@ -65,7 +65,7 @@ For suspected finger fractures or dislocations:
 
 ## Requirement 8e2: Forearm or Wrist
 
-{{< drg/inherited-requirement number="8e2" req_path="8.e.2" topic="Forearm or wrist" />}}
+{{< drg/inherited-requirement number="8e2" req_path="8.e.2" />}}
 
 A forearm fracture (radius, ulna, or both) is common after falling on an outstretched hand. It is often called a "FOOSH" injury — Fall On OutStretched Hand.
 
@@ -85,7 +85,7 @@ A forearm fracture (radius, ulna, or both) is common after falling on an outstre
 
 ## Requirement 8e3: Upper Leg (Femur)
 
-{{< drg/inherited-requirement number="8e3" req_path="8.e.3" topic="Upper leg" />}}
+{{< drg/inherited-requirement number="8e3" req_path="8.e.3" />}}
 
 A femur fracture is one of the most serious orthopedic injuries. As discussed in Req 8c, it can bleed 1–2 liters internally, causing shock. It is extremely painful. Traction splints are the definitive field device for mid-shaft femur fractures, but improvised rigid splinting is the Scout-level skill.
 
@@ -111,7 +111,7 @@ A femur fracture patient may be in or developing shock. Monitor for pale, cool s
 
 ## Requirement 8e4: Lower Leg or Ankle
 
-{{< drg/inherited-requirement number="8e4" req_path="8.e.4" topic="Lower leg or ankle" />}}
+{{< drg/inherited-requirement number="8e4" req_path="8.e.4" />}}
 
 Lower leg fractures (tibia and fibula) range from hairline fibula fractures (the patient can often walk with pain) to severe tibial fractures (non-weight-bearing). When in doubt in the field, splint and do not allow weight-bearing.
 

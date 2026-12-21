@@ -28,7 +28,7 @@ Choose one area and stay consistent. Walk it carefully and make provisional iden
 
 ## Requirement 8c6a2
 
-{{< drg/inherited-requirement number="8c6a2" req_path="8.c.6.a.2" topic="Collect, press, and label leaves, flowers, or fruits to document your inventory." />}}
+{{< drg/inherited-requirement number="8c6a2" req_path="8.c.6.a.2" />}}
 
 Collect only what you are allowed to take, and only enough to document the tree. A labeled sample helps support your inventory later when you explain how you made your identifications.
 

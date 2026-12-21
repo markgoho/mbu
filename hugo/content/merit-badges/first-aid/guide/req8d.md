@@ -22,7 +22,7 @@ Bandaging is a hands-on skill. Reading about it helps you understand the techniq
 
 ## Requirement 8d1: Arm Slings
 
-{{< drg/inherited-requirement number="8d1" req_path="8.d.1" topic="Arm slings for forearm or upper arm or collarbone fractures" />}}
+{{< drg/inherited-requirement number="8d1" req_path="8.d.1" />}}
 
 An arm sling immobilizes the arm, supports the weight of the forearm and hand, and prevents further injury during transport. A triangular bandage (cravat) is the traditional material; a triangular piece of cloth or a large shirt can be improvised.
 
@@ -61,7 +61,7 @@ If circulation is impaired, loosen the sling immediately.
 
 ## Requirement 8d2: Elastic Wrap and Cravat for Ankle Sprain
 
-{{< drg/inherited-requirement number="8d2" req_path="8.d.2" topic="Elastic wrap and cravat bandages for ankle sprain" />}}
+{{< drg/inherited-requirement number="8d2" req_path="8.d.2" />}}
 
 Ankle wrapping supports the joint, limits excessive movement, and reduces swelling — it's one of the most practically useful bandaging skills for any Scouting trip.
 
@@ -95,7 +95,7 @@ After wrapping an ankle sprain, recheck toes every 15–30 minutes. Swelling aft
 
 ## Requirement 8d3: Wrist Sprain and Hand Injury Bandaging
 
-{{< drg/inherited-requirement number="8d3" req_path="8.d.3" topic="Elastic wrap and cravat bandages for wrist sprain or hand injury." />}}
+{{< drg/inherited-requirement number="8d3" req_path="8.d.3" />}}
 
 ### Elastic Wrap for Wrist Sprain
 

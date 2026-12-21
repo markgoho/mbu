@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7d/"
 next_title: "Fuel Cells"
 ---
 
-{{< drg/inherited-requirement number="7c" req_path="7.c" topic="Fossil fuel power plants" />}}
+{{< drg/inherited-requirement number="7c" req_path="7.c" />}}
 
 Fossil fuel plants use coal, natural gas, or oil to produce electricity. Engineers have spent decades trying to make these plants produce more usable energy from each unit of fuel while also reducing pollution.
 

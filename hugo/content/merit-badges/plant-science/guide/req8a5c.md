@@ -16,7 +16,7 @@ Forage crops connect plant science directly to animal agriculture. This track as
 
 ## Requirement 8a5c1
 
-{{< drg/inherited-requirement number="8.a.5.c.1" req_path="8.a.5.c.1" topic="Collect, count, and label samples of each for display: perennial grasses, annual grasses, legumes, and broadleaf weeds. Indicate how each grass and legume is used. Keep a log of the site where you found each sample and share it with your counselor." />}}
+{{< drg/inherited-requirement number="8.a.5.c.1" req_path="8.a.5.c.1" />}}
 
 Make a display that shows you understand the difference between the four groups, not just their names. A perennial grass comes back year after year. An annual grass completes its life cycle in one season. Legumes are especially important because many work with nitrogen-fixing bacteria. Broadleaf weeds are not grasses and often compete with desired forage plants.
 

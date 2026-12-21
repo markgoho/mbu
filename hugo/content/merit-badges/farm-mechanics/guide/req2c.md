@@ -9,9 +9,7 @@ next: "/merit-badges/farm-mechanics/guide/req3/"
 next_title: "Tool Maintenance Skills"
 ---
 
-{{< drg/requirement number="2c" >}}
-Explain how power is produced or transferred in a transmission or any other power system.
-{{< /drg/requirement >}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 A transmission is the connection between the engine and the wheels. It takes the rotational power produced by the engine and transfers it to the ground, while allowing the operator to adjust speed and torque. Without a transmission, a tractor would either crawl at a snail's pace or stall when trying to pull a heavy load.
 

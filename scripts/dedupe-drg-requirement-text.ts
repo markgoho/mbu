@@ -3,11 +3,16 @@
  * a self-closed `{{< drg/requirement number="1a" />}}` renders the text at
  * that path through mbu's drg/requirement-source.html hook.
  *
- * Reports every self-closed quote with no data at its path (missing), and
- * every quote that still carries its own text and does not match the
- * data (differs), whose path is not in the data (no-path), or whose
- * number does not convert to a path (unmapped; add req_path). With
- * --apply, self-closes every quote that matches the data.
+ * Covers drg/requirement and drg/inherited-requirement (whose own copy
+ * is its topic). Reports every quote that does not read from the data:
+ * self-closed with no data at its path (missing), an option= label not
+ * in the data (option-label), and own text that matches the data
+ * (match), differs from it (differs), adds to it (extends), has no data
+ * path (no-path) or a number that does not convert (unmapped; add
+ * req_path). With --apply, self-closes every quote that matches the
+ * data (an inherited-requirement drops its topic). With --check, exits
+ * 1 when any quote outside KNOWN_DRIFT does not read from the data
+ * (CI: bun run check:drg-quotes).
  *
  *   bun run dedupe:drg-requirements [--apply]
  *   BADGE_SLUGS="camping,hiking" bun run dedupe:drg-requirements
@@ -21,6 +26,14 @@ import {
 } from "./lib/requirement-quotes.ts";
 
 const apply = process.argv.includes("--apply");
+const check = process.argv.includes("--check");
+
+// Quotes known not to match the data, each with its issue: `slug number`.
+const KNOWN_DRIFT = new Set([
+  // #398: the guide's req9 and req10 quote requirements that don't exist.
+  "wilderness-survival 9",
+  "wilderness-survival 10",
+]);
 const onlySlugs = (process.env["BADGE_SLUGS"] ?? "")
   .split(",")
   .map(slug => slug.trim())
@@ -29,7 +42,7 @@ const onlySlugs = (process.env["BADGE_SLUGS"] ?? "")
 const totals: Record<QuoteStatus, number> = {
   "from-data": 0,
   missing: 0,
-  option: 0,
+  "option-label": 0,
   extends: 0,
   match: 0,
   differs: 0,
@@ -38,6 +51,7 @@ const totals: Record<QuoteStatus, number> = {
 };
 const review = new Map<string, string[]>();
 let filesChanged = 0;
+let unreadQuotes = 0;
 
 for await (const filePath of new Glob(
   "hugo/content/merit-badges/*/guide/**/*.md",
@@ -55,8 +69,9 @@ for await (const filePath of new Glob(
   const pageText = await Bun.file(filePath).text();
   for (const quote of classifyQuotes(pageText, requirements)) {
     totals[quote.status] += 1;
-    if (["from-data", "option", "extends", "match"].includes(quote.status))
-      continue;
+    if (quote.status === "from-data") continue;
+    if (KNOWN_DRIFT.has(`${slug} ${quote.number}`)) continue;
+    unreadQuotes += 1;
     const lines = review.get(slug) ?? [];
     lines.push(
       `  ${quote.status.padEnd(8)} ${quote.number.padEnd(10)} ${quote.path.padEnd(10)} ${filePath}`,
@@ -79,8 +94,16 @@ for (const slug of [...review.keys()].sort()) {
 }
 console.log();
 console.log(
-  `from-data ${totals["from-data"]}, missing ${totals.missing}, option ${totals.option}, extends ${totals.extends}, match ${totals.match}, differs ${totals.differs}, no-path ${totals["no-path"]}, unmapped ${totals.unmapped}`,
+  Object.entries(totals)
+    .map(([status, count]) => `${status} ${count}`)
+    .join(", "),
 );
+if (check && unreadQuotes > 0) {
+  console.error(
+    `${unreadQuotes} quote(s) do not read from the data. Self-close them (bun run dedupe:drg-requirements --apply for those that match), or add a known issue to KNOWN_DRIFT.`,
+  );
+  process.exitCode = 1;
+}
 if (apply)
   console.log(`Self-closed matching quotes in ${filesChanged} file(s).`);
 else if (totals.match > 0)

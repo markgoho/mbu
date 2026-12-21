@@ -38,9 +38,7 @@ If the Black king attacks one of your rooks, simply move that rook to the other 
 
 ## Position 2: Queen vs. King
 
-{{< drg/requirement number="5c2" >}}
-White King on e1, White queen on d1, Black king on e5.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c2" />}}
 
 **Setup**: White King e1, White Queen d1, Black King e5.
 
@@ -60,9 +58,7 @@ Be careful not to stalemate! A queen is so powerful that she can accidentally ta
 
 ## Position 3: Rook vs. King
 
-{{< drg/requirement number="5c3" >}}
-White king on e1, White rook on a1, Black king on e5.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c3" />}}
 
 **Setup**: White King e1, White Rook a1, Black King e5.
 

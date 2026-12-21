@@ -16,7 +16,7 @@ An herbarium is a library of preserved plants. Instead of books, it stores label
 
 ## Requirement 8c6d1
 
-{{< drg/inherited-requirement number="8c6d1" req_path="8.c.6.d.1" topic="Write ahead and arrange to visit an herbarium at a university, park, or botanical garden; OR, visit an herbarium website (with your parent or guardian's permission)." />}}
+{{< drg/inherited-requirement number="8c6d1" req_path="8.c.6.d.1" />}}
 
 If you visit in person, contact the herbarium ahead of time. These are research collections, not always open-drop-in museums. If you use an online herbarium, take careful notes on what the collection includes and how the specimens are presented.
 

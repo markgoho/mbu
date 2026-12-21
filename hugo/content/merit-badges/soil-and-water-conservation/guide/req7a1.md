@@ -10,9 +10,9 @@ next: "/merit-badges/soil-and-water-conservation/guide/req7a2/"
 next_title: "Managed Forest, Range, or Pasture"
 ---
 
-{{< drg/requirement number="7a1" >}}
-Make a trip to an agricultural experiment. Write a report of more than 500 words about the soil and water and energy conservation practices you saw.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
+
+{{< drg/requirement number="7a1" />}}
 
 An agricultural experiment site is where people test ideas instead of just guessing. That makes it a great visit if you want to see how conservation recommendations are developed.
 

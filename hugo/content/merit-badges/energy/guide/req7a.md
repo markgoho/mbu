@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7b/"
 next_title: "Combined Heat and Power"
 ---
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Biomass digesters or waste-to-energy plants" />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 Biomass systems try to get useful energy out of material that was recently living or out of waste streams people already produce. That can include food scraps, manure, crop waste, wood waste, landfill gas, and municipal trash. Engineers improve these systems by increasing how much usable fuel they recover and by reducing pollution.
 

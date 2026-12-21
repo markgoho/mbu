@@ -9,13 +9,7 @@ next: "/merit-badges/fire-safety/guide/req10a/"
 next_title: "Visit a Fire Station"
 ---
 
- {{< drg/requirement number="10" >}}
-Careers. Do ONE of the following:
-
-a. Visit a fire station in-person. Identify the various types of fire service vehicles. From the firefighters you meet during your visit, learn about the fire prevention activities in your community and about their careers. Discuss with your counselor what you learned during your tour and interviews.
-
-b. Identify three career opportunities that would use skills and knowledge in the field of fire safety. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="10" children="true" />}}
 
 Fire safety creates careers across many fields. You'll choose one of two paths: visit a fire station to learn firsthand, or research a fire-related career in depth.
 

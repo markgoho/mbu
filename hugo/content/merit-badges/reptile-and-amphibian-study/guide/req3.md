@@ -23,7 +23,7 @@ This requirement covers four pairs that people often confuse. The goal is not ju
 
 ## Requirement 3a
 
-{{< drg/inherited-requirement number="3a" req_path="3.a" topic="Amphibians and reptiles" />}}
+{{< drg/inherited-requirement number="3a" req_path="3.a" />}}
 
 ### Skin and water balance
 
@@ -49,7 +49,7 @@ Both groups are ectothermic, which means they depend on outside heat sources. Bu
 
 ## Requirement 3b
 
-{{< drg/inherited-requirement number="3b" req_path="3.b" topic="Alligators and crocodiles" />}}
+{{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
 ### Snout and teeth
 
@@ -69,7 +69,7 @@ In the United States, the American alligator is widespread in the Southeast. The
 
 ## Requirement 3c
 
-{{< drg/inherited-requirement number="3c" req_path="3.c" topic="Toads and frogs" />}}
+{{< drg/inherited-requirement number="3c" req_path="3.c" />}}
 
 ### Skin and build
 
@@ -101,7 +101,7 @@ If you are not sure whether you found a frog or a toad, look at the skin, leg le
 
 ## Requirement 3d
 
-{{< drg/inherited-requirement number="3d" req_path="3.d" topic="Snakes and lizards" />}}
+{{< drg/inherited-requirement number="3d" req_path="3.d" />}}
 
 ### Eyes, ears, and legs
 

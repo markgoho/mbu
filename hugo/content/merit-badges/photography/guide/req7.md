@@ -26,7 +26,7 @@ If you only start shooting without a plan, you may end up with twelve versions o
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Plan the images you need to photograph for your photo story." />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 Start by deciding what your story is about. An event could be a campfire program, service project, troop meeting, hike, or family celebration. A topic could be something like "how a bike gets repaired" or "one day at camp."
 
@@ -51,7 +51,7 @@ Make a shot list before you begin. Try to include:
 
 ## Requirement 7b
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="Share your plan with your counselor, and get your counselor's input and approval before you proceed." />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 Your counselor may notice gaps in the plan that you do not see yet. Maybe you forgot to include an establishing shot, or maybe you chose a topic that is too broad for eight to 12 images. This step helps you improve the plan before you invest time in shooting.
 
@@ -59,7 +59,7 @@ Bring your shot list, explain the event or topic, and ask where your counselor t
 
 ## Requirement 7c
 
-{{< drg/inherited-requirement number="7c" req_path="7.c" topic="Select eight to 12 images that best tell your story. Arrange your images in order and mount the prints on a poster board, OR create an electronic presentation. Share your visual story with your counselor." />}}
+{{< drg/inherited-requirement number="7c" req_path="7.c" />}}
 
 When you review your images, do not just pick the twelve prettiest ones. Pick the ones that work together. A strong sequence usually has:
 

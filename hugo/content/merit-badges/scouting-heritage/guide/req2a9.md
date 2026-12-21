@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2b/"
 next_title: "Choose Two Scouting Milestones"
 ---
 
-{{< drg/requirement number="2a9" >}}
-Give a short biographical summary of Edgar Robinson, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a9" />}}
 
 ## Who Was Edgar Robinson?
 

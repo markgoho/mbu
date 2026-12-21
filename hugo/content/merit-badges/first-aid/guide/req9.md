@@ -25,7 +25,7 @@ This requirement covers four sub-requirements:
 
 ## Requirement 9a: Head, Neck, and Back Injuries
 
-{{< drg/inherited-requirement number="9a" req_path="9.a" topic="Describe the symptoms and signs of, relationships between, possible complications of, and prevention of head, neck, and back injuries." />}}
+{{< drg/inherited-requirement number="9a" req_path="9.a" />}}
 
 ### Why These Injuries Are Linked
 
@@ -82,7 +82,7 @@ A head injury and a spinal injury often occur together. The same force that caus
 
 ## Requirement 9b: Concussion
 
-{{< drg/inherited-requirement number="9b" req_path="9.b" topic="Describe the symptoms and signs of and first aid for a concussion." />}}
+{{< drg/inherited-requirement number="9b" req_path="9.b" />}}
 
 **What it is:** A concussion is a traumatic brain injury caused by a blow or jolt to the head. Despite the name, you don't have to be "knocked out" to have a concussion — most concussions do not involve loss of consciousness.
 
@@ -119,7 +119,7 @@ A head injury and a spinal injury often occur together. The same force that caus
 
 ## Requirement 9c: Bandaging an Open Head Wound
 
-{{< drg/inherited-requirement number="9c" req_path="9.c" topic="Demonstrate first aid for an open head wound with a triangular or other bandage." />}}
+{{< drg/inherited-requirement number="9c" req_path="9.c" />}}
 
 The scalp is highly vascular — it bleeds a lot, even from relatively minor wounds. Don't be misled by the bleeding volume into thinking the injury is more severe than it is. However, never apply direct pressure to a head wound where you feel a depression or deformity in the skull, because you could push bone into the brain.
 
@@ -144,7 +144,7 @@ The scalp is highly vascular — it bleeds a lot, even from relatively minor wou
 
 ## Requirement 9d: Suspected Neck or Back Injury
 
-{{< drg/inherited-requirement number="9d" req_path="9.d" topic="Demonstrate first aid for someone with a suspected neck or back injury." />}}
+{{< drg/inherited-requirement number="9d" req_path="9.d" />}}
 
 A suspected spinal injury is one of the most important situations to recognize in first aid — and one of the few where the primary instruction is **do less, not more.**
 

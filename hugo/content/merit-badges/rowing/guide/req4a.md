@@ -18,7 +18,7 @@ Treat the whole requirement as one connected skill set. A smart launch leads to 
 
 ## Requirement 4a1
 
-{{< drg/inherited-requirement number="4a1" req_path="4.a.1" topic="Launch." />}}
+{{< drg/inherited-requirement number="4a1" req_path="4.a.1" />}}
 
 ### Prepare before launch
 
@@ -38,7 +38,7 @@ The best launches look almost boring. If a launch feels dramatic, it was probabl
 
 ## Requirement 4a2
 
-{{< drg/inherited-requirement number="4a2" req_path="4.a.2" topic="Row in a straight line for 100 yards. Stop, pivot, and return to the starting point." />}}
+{{< drg/inherited-requirement number="4a2" req_path="4.a.2" />}}
 
 ### Row in a straight line
 
@@ -66,7 +66,7 @@ A pivot turns the boat around efficiently. Use a combination of stroke length, p
 
 ## Requirement 4a3
 
-{{< drg/inherited-requirement number="4a3" req_path="4.a.3" topic="Backwater in a straight line for 25 yards. Make a turn underway and return to the starting point." />}}
+{{< drg/inherited-requirement number="4a3" req_path="4.a.3" />}}
 
 ### Backwater in control
 
@@ -87,7 +87,7 @@ A good underway turn is smooth. The boat should feel guided, not yanked around.
 
 ## Requirement 4a4
 
-{{< drg/inherited-requirement number="4a4" req_path="4.a.4" topic="Land and moor or rack your craft." />}}
+{{< drg/inherited-requirement number="4a4" req_path="4.a.4" />}}
 
 ### Approach the landing under control
 
@@ -103,7 +103,7 @@ Hands, fingers, and feet get hurt most often at docks and landings. Move slowly 
 
 ## Requirement 4a5
 
-{{< drg/inherited-requirement number="4a5" req_path="4.a.5" topic="Tie the following mooring knots—clove hitch, roundturn with two half-hitches, bowline, Wellman's knot, and mooring hitch." />}}
+{{< drg/inherited-requirement number="4a5" req_path="4.a.5" />}}
 
 ### Know what each knot does
 

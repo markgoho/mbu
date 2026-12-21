@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" option="Amateur Radio Direction Finding" >}}
-Option D—Amateur Radio Direction Finding. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.d" option="Amateur Radio Direction Finding" />}}
 
 Option D is the most physically active radio option. Amateur Radio Direction Finding (ARDF), commonly called "fox hunting," combines radio skills with orienteering — you use a directional antenna and receiver to locate hidden transmitters in the field. It's part scavenger hunt, part radio science, part cross-country running.
 

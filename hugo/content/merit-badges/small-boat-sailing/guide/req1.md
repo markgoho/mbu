@@ -60,7 +60,7 @@ A strong answer to your counselor connects each hazard to a response. For exampl
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Review prevention, symptoms, and first-aid treatment for the following injuries or illnesses that can occur while sailing: blisters, cold-water shock and hypothermia, dehydration, heat-related illnesses, sunburn, sprains, and strains." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 This requirement is about recognizing trouble early and responding before a smaller problem becomes a bigger emergency.
 

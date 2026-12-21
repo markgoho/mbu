@@ -9,7 +9,13 @@
   at most one letter ("1a2" -> "1.a.2"). Other numbers ("6bii", "6b.2")
   need req_path.
 
-  Params (dict): page, number, req_path. Returns: the text, or "".
+  With children (the shortcode's children="true"), the requirement's
+  subrequirements follow its text as a nested list
+  (drg/requirement-children.html), so one quote shows a parent and its
+  list with no copy of either.
+
+  Params (dict): page, number, req_path, children. Returns: the text,
+  or "".
 */ -}}
 {{- $path := .req_path -}}
 {{- if and (not $path) (findRE `^([0-9]+[a-z]?)+$` (lower .number)) -}}
@@ -18,7 +24,12 @@
 {{- $text := "" -}}
 {{- with $path -}}
   {{- with partial "drg/badge-requirements.html" $.page -}}
-    {{- $text = partial "drg/find-requirement-text.html" (dict "requirements" . "path" $path) -}}
+    {{- with partial "drg/find-requirement.html" (dict "requirements" . "path" $path) -}}
+      {{- $text = .text -}}
+      {{- if and $.children .subrequirements -}}
+        {{- $text = printf "%s\n\n%s" $text (partial "drg/requirement-children.html" (dict "requirements" .subrequirements)) -}}
+      {{- end -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- return $text -}}

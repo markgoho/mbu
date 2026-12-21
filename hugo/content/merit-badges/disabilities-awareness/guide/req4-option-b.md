@@ -9,9 +9,7 @@ next: "/merit-badges/disabilities-awareness/guide/req5/"
 next_title: "Advocacy"
 ---
 
-{{< drg/requirement number="4" option="Option B" >}}
-Option B. Visit TWO of the following locations and take notes while observing features and methods that are used to accommodate people with invisible disabilities. While there, ask staff members to explain any accommodation features that may not be obvious. Note anything you think could be done to better accommodate people who have invisible disabilities. Discuss your observations with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.option-b-visit-two-of-the-following-locations-and-take-notes-while-observing-features-and-methods-t" option="Option B" />}}
 
 You choose two locations from this list:
 

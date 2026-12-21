@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8b1/"
 next_title: "Visit a Horticultural Site"
 ---
 
-{{< drg/requirement number="8" option="Horticulture" >}}
-Option B—Horticulture. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.b" option="Horticulture" />}}
 
 Horticulture is the science and art of growing plants for food, beauty, and the environment. This branch takes you from a real-world field visit through vocabulary, a hands-on skill, landscape thinking, and a multi-week project—all five requirements must be completed.
 

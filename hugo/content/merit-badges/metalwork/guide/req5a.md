@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5a1/"
 next_title: "Tinsmith Tools"
 ---
 
-{{< drg/requirement number="5" option="Option 1—Sheet Metal Mechanic/Tinsmith" >}}
-After completing the first four requirements, complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option A—Sheet Metal Mechanic/Tinsmith" />}}
 
 This path starts with flat sheet metal and ends with finished objects that hold their shape because you measured, cut, bent, and joined them accurately. Tinsmithing teaches planning and precision. A good result depends less on brute force and more on layout, clean edges, and the right sequence of operations.
 

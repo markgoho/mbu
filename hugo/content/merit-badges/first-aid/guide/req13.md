@@ -24,7 +24,7 @@ This final medical conditions requirement covers five situations that don't fit 
 
 ## Requirement 13a: Object in the Eye
 
-{{< drg/inherited-requirement number="13a" req_path="13.a" topic="Object in the eye" />}}
+{{< drg/inherited-requirement number="13a" req_path="13.a" />}}
 
 **What it is:** Foreign objects — dust, dirt, sawdust, sand, metal chips, or insects — commonly get into the eye. A small, superficial object often comes out with the eye's own tearing response. An embedded or penetrating object is a serious eye emergency.
 
@@ -57,7 +57,7 @@ This final medical conditions requirement covers five situations that don't fit 
 
 ## Requirement 13b: Dental Injuries
 
-{{< drg/inherited-requirement number="13b" req_path="13.b" topic="Broken, chipped, loosened, or knocked out tooth" />}}
+{{< drg/inherited-requirement number="13b" req_path="13.b" />}}
 
 ### Chipped or Broken Tooth
 
@@ -109,7 +109,7 @@ Milk is a surprisingly effective emergency tooth storage medium — it has the r
 
 ## Requirement 13c: Vomiting and Diarrhea from Food Poisoning
 
-{{< drg/inherited-requirement number="13c" req_path="13.c" topic="Vomiting and diarrhea associated with food poisoning" />}}
+{{< drg/inherited-requirement number="13c" req_path="13.c" />}}
 
 **What it is:** Food poisoning results from consuming food or water contaminated with bacteria, viruses, or their toxins. Common culprits: Salmonella, E. coli, Norovirus, and Staphylococcus aureus (the "hours later" type from food left out too long).
 
@@ -135,7 +135,7 @@ Milk is a surprisingly effective emergency tooth storage medium — it has the r
 
 ## Requirement 13d: Abdominal Pain
 
-{{< drg/inherited-requirement number="13d" req_path="13.d" topic="Abdominal pain" />}}
+{{< drg/inherited-requirement number="13d" req_path="13.d" />}}
 
 **What it is:** Abdominal pain has dozens of causes, ranging from gas and muscle strain to appendicitis and bowel obstruction. Your job as a first aider is not to diagnose — it's to assess severity, manage comfort, and recognize when the situation requires professional care.
 
@@ -181,7 +181,7 @@ Appendicitis is the most critical cause a Scout should know. It begins with pain
 
 ## Requirement 13e: Stroke
 
-{{< drg/inherited-requirement number="13e" req_path="13.e" topic="Stroke" />}}
+{{< drg/inherited-requirement number="13e" req_path="13.e" />}}
 
 **What it is:** A stroke occurs when blood supply to part of the brain is cut off — either by a clot (ischemic stroke, 87% of cases) or by a burst blood vessel (hemorrhagic stroke). Every minute without treatment, approximately 1.9 million brain cells die. "Time is brain."
 

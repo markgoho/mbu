@@ -16,7 +16,7 @@ Requirement 7c7 has two parts: basic maneuvers on a gentle slope (7c7a), then tr
 
 ## Requirement 7c7a
 
-{{< drg/inherited-requirement number="7c7a" req_path="7.c.7.a" topic="On a gentle slope, demonstrate beginning snowboarding maneuvers. Show basic ways to control speed and direction. Include the sideslipping maneuver." />}}
+{{< drg/inherited-requirement number="7c7a" req_path="7.c.7.a" />}}
 
 Snowboarding on a gentle slope introduces you to the fundamental sensations of edge control: the board grips when you apply pressure to an edge, and slides when you flatten it.
 
@@ -50,7 +50,7 @@ On a gentle slope with both feet strapped in:
 
 ## Requirement 7c7b
 
-{{< drg/inherited-requirement number="7c7b" req_path="7.c.7.b" topic="On slightly steeper terrain, show traversing." />}}
+{{< drg/inherited-requirement number="7c7b" req_path="7.c.7.b" />}}
 
 A traverse is riding across the slope at an angle — not straight downhill. It is one of the most useful tools for managing speed on steeper terrain.
 

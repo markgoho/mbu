@@ -9,21 +9,7 @@ next: "/merit-badges/personal-management/guide/req6/"
 next_title: "Understanding Insurance"
 ---
 
-{{< drg/requirement number="5" >}}
-Explain to your counselor what the following investments are and how each works:
-
-a. Common stocks
-
-b. Mutual funds
-
-c. Life insurance
-
-d. A certificate of deposit (CD)
-
-e. A savings account
-
-f. A U.S. savings bond.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" children="true" />}}
 
 ### The Investment Lineup
 

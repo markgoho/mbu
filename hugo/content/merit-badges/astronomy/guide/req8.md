@@ -19,9 +19,7 @@ This is your chance to go beyond learning about astronomy and actually do astron
 
 ### Option A: Visit a Planetarium or Observatory
 
-{{< drg/requirement number="8a" >}}
-Visit a planetarium or astronomical observatory. Submit a written report, a scrapbook, OR a video presentation afterward to your counselor that includes the following information: (1) Activities occurring there, (2) Exhibits and displays you saw, (3) Telescopes and other instruments being used, (4) Celestial objects you observed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8a" children="true" />}}
 
 A planetarium projects a realistic night sky onto a domed ceiling, letting you learn constellations and celestial events in a comfortable setting. An observatory houses real telescopes used for observation and research. Many observatories have public viewing nights.
 

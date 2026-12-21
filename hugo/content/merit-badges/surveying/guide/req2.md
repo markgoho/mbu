@@ -19,7 +19,7 @@ This requirement covers two connected jobs. First, you collect distances and ang
 
 ## Requirement 2a
 
-{{< drg/inherited-requirement number="2a" req_path="2.a" topic="Set an instrument over one of the corners of a five-sided lot laid out by your counselor and sighting one of the other corners for reference and, using radial measurement methods, record the angle turned and the distance measured to each of the remaining corners, as directed by your counselor. Record the angle and distance to five topographic features (trees, shrubs, rocks, etc.) near your work area." />}}
+{{< drg/inherited-requirement number="2a" req_path="2.a" />}}
 
 Requirement 2a is about building a map from a single known position. You stand over one corner, aim toward a reference corner, and then turn to each new point while recording the angle and distance. That method is called a radial survey because every measured line spreads out like spokes from one center.
 
@@ -62,7 +62,7 @@ Surveying is not only about property boundaries. Real survey crews also pay atte
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="Measure to three of the same points with GPS measurement and compare the distances between the points measured." />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 Now you compare two ways of measuring. Use GPS to locate three of the same points you already measured in 2a, then compare those distances with your earlier instrument-based work. Do not expect the numbers to match perfectly. The value of the comparison is understanding why.
 

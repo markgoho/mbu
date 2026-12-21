@@ -16,7 +16,7 @@ Nature study is not only about living things. Soil and rock shape which plants c
 
 ## Requirement 4h1
 
-{{< drg/inherited-requirement number="4h1" req_path="4.h.1" topic="Collect and identify three different types of soil that represent soils high in sand, clay and humus." />}}
+{{< drg/inherited-requirement number="4h1" req_path="4.h.1" />}}
 
 ### Recognizing sandy soil
 
@@ -44,7 +44,7 @@ Humus-rich soil is dark, crumbly, and full of decomposed organic matter. It ofte
 
 ## Requirement 4h2
 
-{{< drg/inherited-requirement number="4h2" req_path="4.h.2" topic="Collect and identify five different types of rocks from your area." />}}
+{{< drg/inherited-requirement number="4h2" req_path="4.h.2" />}}
 
 ### Look at texture and grain
 

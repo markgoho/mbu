@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req7i/"
 next_title: "Wind Turbines"
 ---
 
-{{< drg/inherited-requirement number="7h" req_path="7.h" topic="Tidal energy, wave energy, or ocean thermal energy conversion devices" />}}
+{{< drg/inherited-requirement number="7h" req_path="7.h" />}}
 
 Ocean energy systems try to capture useful energy from tides, waves, or temperature differences in ocean water. The ocean holds a lot of energy, but it is also one of the harshest engineering environments on Earth.
 

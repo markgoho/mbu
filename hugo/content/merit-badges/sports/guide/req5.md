@@ -102,7 +102,7 @@ Golf and tennis often talk openly about etiquette, but every sport has it. In wr
 
 ## Requirement 5f
 
-{{< drg/inherited-requirement number="5f" req_path="5.f" topic="Draw and explain a diagram of the playing area for each sport." />}}
+{{< drg/inherited-requirement number="5f" req_path="5.f" />}}
 
 A good diagram shows that you understand where the sport happens and how the space shapes strategy. You do not need to produce fancy artwork. You do need to label the main areas clearly.
 
@@ -118,7 +118,7 @@ A good diagram shows that you understand where the sport happens and how the spa
 
 ## Requirement 5g
 
-{{< drg/inherited-requirement number="5g" req_path="5.g" topic="Participate in each sport as a competitive individual or as a member of an organized team for one season (or for three months)." />}}
+{{< drg/inherited-requirement number="5g" req_path="5.g" />}}
 
 This requirement is where the badge becomes real. You must stay involved long enough to experience the rhythm of practices, competition days, setbacks, adjustments, and improvement.
 
@@ -137,7 +137,7 @@ That happens to almost every athlete.
 
 ## Requirement 5h
 
-{{< drg/inherited-requirement number="5h" req_path="5.h" topic="At the end of the season, share your completed chart with your counselor and discuss how your participation in the sports you chose has affected you mentally and physically." />}}
+{{< drg/inherited-requirement number="5h" req_path="5.h" />}}
 
 Reflection is one of the most valuable parts of the badge because it helps you learn from the whole experience instead of just surviving it.
 

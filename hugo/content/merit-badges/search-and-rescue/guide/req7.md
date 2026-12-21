@@ -22,7 +22,7 @@ This requirement is where the badge becomes real. You are no longer just talking
 
 ## Requirement 7a
 
-{{< drg/inherited-requirement number="7a" req_path="7.a" topic="Choose a hypothetical SAR scenario, either one presented in the Search and Rescue merit badge pamphlet or one approved by your counselor." />}}
+{{< drg/inherited-requirement number="7a" req_path="7.a" />}}
 
 Pick a scenario that is realistic for your group, terrain, and supervision. Good practice scenarios are simple enough to manage but rich enough to test map reading, communication, clue awareness, and team coordination.
 
@@ -38,7 +38,7 @@ The best practice scenario is specific. Give the subject an age, experience leve
 
 ## Requirement 7b
 
-{{< drg/inherited-requirement number="7b" req_path="7.b" topic="Develop an Incident Action Plan (IAP) for a hasty search using the scenario information." />}}
+{{< drg/inherited-requirement number="7b" req_path="7.b" />}}
 
 The pamphlet explains that an IAP collects the objectives and supporting information needed for the next operational period. For a Scout practice exercise, your IAP can stay simple, but it should still answer the core questions.
 
@@ -75,7 +75,7 @@ A practice mission should stay within the skills and supervision level of your g
 
 ## Requirement 7d
 
-{{< drg/inherited-requirement number="7d" req_path="7.d" topic="Execute the search." />}}
+{{< drg/inherited-requirement number="7d" req_path="7.d" />}}
 
 During the search, stay disciplined. Follow the assignment, move at the planned pace, notice clues, and communicate clearly. A good exercise is not about speed alone. It is about staying organized while the situation changes.
 

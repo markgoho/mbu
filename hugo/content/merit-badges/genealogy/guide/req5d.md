@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req5e/"
 next_title: "Record Repository"
 ---
 
-{{< drg/requirement number="5d" >}}
-A genealogical educational facility or institution.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" />}}
 
 Learning genealogy is easier when you have a place that teaches it well. A genealogical educational facility or institution focuses on helping people build research skills, understand records, and use tools more effectively.
 

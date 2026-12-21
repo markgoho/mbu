@@ -10,9 +10,7 @@ next: "/merit-badges/metalwork/guide/req5c1/"
 next_title: "Molds & Their Parts"
 ---
 
-{{< drg/requirement number="5" option="Option 3—Founder" >}}
-After completing the first four requirements, complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option C—Founder" />}}
 
 Founding is one of the oldest ways humans learned to shape metal. Instead of hammering a bar or bending a sheet, you create a mold cavity, then let molten metal flow into that space and harden. This option teaches you to think ahead: every gate, vent, and parting line affects the finished result.
 

@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2b2/"
 next_title: "First World Scout Jamboree"
 ---
 
-{{< drg/requirement number="2b1" >}}
-Discuss the significance to Scouting of Brownsea Island.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2b" />}}
+
+{{< drg/requirement number="2b1" />}}
 
 ## What Happened on Brownsea Island?
 

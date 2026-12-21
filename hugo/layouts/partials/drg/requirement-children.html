@@ -1,0 +1,28 @@
+{{- /* drg/requirement-children.html -- a requirement's subrequirements as a
+  nested Markdown list, for a drg/requirement children="true" quote.
+  Each item is labeled from the last segment of its path ("a.", "1.",
+  "ii."; a named-option slug gets no label). A digit label is escaped
+  ("1\.") so Markdown keeps it as text, not an ordered list.
+
+  Params (dict): requirements (the subrequirements), indent (string).
+  Returns: the list lines, or "". */ -}}
+{{- $lines := slice -}}
+{{- $indent := .indent | default "" -}}
+{{- range .requirements -}}
+  {{- $segments := split .path "." -}}
+  {{- $last := index $segments (sub (len $segments) 1) -}}
+  {{- $label := "" -}}
+  {{- if findRE `^[0-9]+$` $last -}}
+    {{- $label = printf "%s\\. " $last -}}
+  {{- else if findRE `^[a-zA-Z]{1,4}$` $last -}}
+    {{- $label = printf "%s. " $last -}}
+  {{- end -}}
+  {{- $text := replaceRE `\s+` " " .text | strings.TrimSpace -}}
+  {{- $lines = $lines | append (printf "%s- %s%s" $indent $label $text) -}}
+  {{- with .subrequirements -}}
+    {{- with partial "drg/requirement-children.html" (dict "requirements" . "indent" (printf "%s  " $indent)) -}}
+      {{- $lines = $lines | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (delimit $lines "\n") -}}

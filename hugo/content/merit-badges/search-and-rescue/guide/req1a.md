@@ -22,7 +22,7 @@ In the [First Aid merit badge](/merit-badges/first-aid/), you learn these skills
 
 ## Requirement 1a1
 
-{{< drg/inherited-requirement number="1a1" req_path="1.a.1" topic="Dehydration" />}}
+{{< drg/inherited-requirement number="1a1" req_path="1.a.1" />}}
 
 ### Signs and symptoms of dehydration
 Thirst, dark urine, headache, tiredness, dizziness, and poor decision-making are early clues. A dehydrated person may become cranky, slow, or clumsy before they admit anything is wrong.
@@ -35,7 +35,7 @@ Drink before you feel thirsty, especially in heat, wind, or dry air. Carry more 
 
 ## Requirement 1a2
 
-{{< drg/inherited-requirement number="1a2" req_path="1.a.2" topic="Heatstroke" />}}
+{{< drg/inherited-requirement number="1a2" req_path="1.a.2" />}}
 
 ### Signs and symptoms of heatstroke
 This is a life-threatening emergency. Warning signs include hot skin, confusion, vomiting, collapse, strange behavior, a rapid pulse, or loss of consciousness.
@@ -48,7 +48,7 @@ Plan harder travel for cooler parts of the day, drink often, wear light clothing
 
 ## Requirement 1a3
 
-{{< drg/inherited-requirement number="1a3" req_path="1.a.3" topic="Hypothermia" />}}
+{{< drg/inherited-requirement number="1a3" req_path="1.a.3" />}}
 
 ### Signs and symptoms of hypothermia
 Shivering, fumbling hands, slurred speech, confusion, and stumbling are common early signs. Later, the person may stop shivering and become sleepy or hard to wake.
@@ -61,7 +61,7 @@ Stay dry, add layers early, eat and drink regularly, and protect yourself from w
 
 ## Requirement 1a4
 
-{{< drg/inherited-requirement number="1a4" req_path="1.a.4" topic="Shock" />}}
+{{< drg/inherited-requirement number="1a4" req_path="1.a.4" />}}
 
 ### Signs and symptoms of shock
 Shock means the body is not moving enough blood to vital organs. Look for pale or cool skin, weakness, restlessness, fast breathing, confusion, and a weak pulse.
@@ -74,7 +74,7 @@ Prevent severe injuries from getting worse, control bleeding quickly, and respon
 
 ## Requirement 1a5
 
-{{< drg/inherited-requirement number="1a5" req_path="1.a.5" topic="Blisters" />}}
+{{< drg/inherited-requirement number="1a5" req_path="1.a.5" />}}
 
 ### Signs and symptoms of blisters
 A hot spot, tenderness, redness, or a fluid-filled bubble on the foot or hand can change how a person walks and quickly slow a team.
@@ -87,7 +87,7 @@ Wear broken-in footwear, dry socks, and shoes that fit. Fix hot spots as soon as
 
 ## Requirement 1a6
 
-{{< drg/inherited-requirement number="1a6" req_path="1.a.6" topic="Eye injuries" />}}
+{{< drg/inherited-requirement number="1a6" req_path="1.a.6" />}}
 
 ### Signs and symptoms of eye injuries
 Pain, tearing, blurred vision, redness, light sensitivity, or the feeling that something is stuck in the eye all matter. Any change in vision is serious.
@@ -100,7 +100,7 @@ Wear eye protection when needed, avoid snapping branches back into people behind
 
 ## Requirement 1a7
 
-{{< drg/inherited-requirement number="1a7" req_path="1.a.7" topic="Ankle and knee sprains" />}}
+{{< drg/inherited-requirement number="1a7" req_path="1.a.7" />}}
 
 ### Signs and symptoms of ankle and knee sprains
 Pain, swelling, bruising, and trouble bearing weight are common. A person may also feel the joint is unstable.
@@ -113,7 +113,7 @@ Watch foot placement, slow down on loose rock or roots, keep packs balanced, and
 
 ## Requirement 1a8
 
-{{< drg/inherited-requirement number="1a8" req_path="1.a.8" topic="Bug bites of chiggers, ticks, mosquitoes, and biting gnats" />}}
+{{< drg/inherited-requirement number="1a8" req_path="1.a.8" />}}
 
 ### Signs and symptoms of bug bites
 Most bites cause itching, swelling, and irritation. Ticks add a bigger concern because they can stay attached and spread disease.
@@ -128,7 +128,7 @@ Use insect repellent, wear long sleeves and pants in buggy areas, tuck pants int
 
 ## Requirement 1a9
 
-{{< drg/inherited-requirement number="1a9" req_path="1.a.9" topic="Bee stings" />}}
+{{< drg/inherited-requirement number="1a9" req_path="1.a.9" />}}
 
 ### Signs and symptoms of bee stings
 A normal sting causes pain, redness, and swelling. Trouble breathing, swelling of the face or throat, or widespread hives may mean a severe allergic reaction.
@@ -141,7 +141,7 @@ Do not swat wildly at bees. Watch where you place hands and feet, avoid scented 
 
 ## Requirement 1a10
 
-{{< drg/inherited-requirement number="1a10" req_path="1.a.10" topic="Bites of spiders" />}}
+{{< drg/inherited-requirement number="1a10" req_path="1.a.10" />}}
 
 ### Signs and symptoms of spider bites
 Many bites are minor and look like other insect bites. Serious bites may cause stronger pain, cramping, sweating, or a worsening wound.
@@ -154,7 +154,7 @@ Shake out boots, gloves, and sleeping gear before use. Avoid reaching blindly in
 
 ## Requirement 1a11
 
-{{< drg/inherited-requirement number="1a11" req_path="1.a.11" topic="Sting of a scorpion" />}}
+{{< drg/inherited-requirement number="1a11" req_path="1.a.11" />}}
 
 ### Signs and symptoms of a scorpion sting
 Expect immediate pain, tingling, or numbness. In more serious cases, muscle twitching, trouble swallowing, or breathing problems may appear.
@@ -167,7 +167,7 @@ Check shoes, sleeping bags, and clothing before use in scorpion country. Keep te
 
 ## Requirement 1a12
 
-{{< drg/inherited-requirement number="1a12" req_path="1.a.12" topic="Bite of a wild mammal" />}}
+{{< drg/inherited-requirement number="1a12" req_path="1.a.12" />}}
 
 ### Signs and symptoms of a wild mammal bite
 Puncture wounds, tearing, bleeding, and crushing injury are common. Rabies exposure is the big follow-up concern even when the wound looks small.
@@ -180,7 +180,7 @@ Never approach, corner, feed, or try to rescue wild animals yourself. Animals th
 
 ## Requirement 1a13
 
-{{< drg/inherited-requirement number="1a13" req_path="1.a.13" topic="Bite of a venomous snake" />}}
+{{< drg/inherited-requirement number="1a13" req_path="1.a.13" />}}
 
 ### Signs and symptoms of a venomous snakebite
 Pain, swelling, fang marks, nausea, weakness, and worsening tissue damage may appear. Some bites start mildly and worsen later.

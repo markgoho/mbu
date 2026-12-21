@@ -10,7 +10,7 @@ next: "/merit-badges/energy/guide/req8/"
 next_title: "Energy Careers"
 ---
 
-{{< drg/inherited-requirement number="7i" req_path="7.i" topic="Wind turbines." />}}
+{{< drg/inherited-requirement number="7i" req_path="7.i" />}}
 
 Wind turbines capture kinetic energy from moving air and turn it into electricity. To make more usable energy, engineers focus on blade design, turbine height, controls, siting, and maintenance.
 

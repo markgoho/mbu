@@ -55,7 +55,7 @@ If your troop plans to sell tickets to a spaghetti dinner but most families in t
 
 ## Requirement 2b
 
-{{< drg/inherited-requirement number="2b" req_path="2.b" topic="Learn all about the product to be sold." />}}
+{{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
 ### Why product knowledge matters
 
@@ -86,7 +86,7 @@ Try explaining the product in one sentence to a friend who knows nothing about i
 
 ## Requirement 2c
 
-{{< drg/inherited-requirement number="2c" req_path="2.c" topic="If possible, visit the location where the product is built and learn how it is constructed. If a service is being sold, learn about the benefits of the service to the customer." />}}
+{{< drg/inherited-requirement number="2c" req_path="2.c" />}}
 
 ### Why seeing the process matters
 
@@ -113,7 +113,7 @@ A salesperson who understands the behind-the-scenes work can explain why the pri
 
 ## Requirement 2d
 
-{{< drg/inherited-requirement number="2d" req_path="2.d" topic="Follow up with customers after their purchase to confirm their satisfaction and discuss their concerns about the product." />}}
+{{< drg/inherited-requirement number="2d" req_path="2.d" />}}
 
 ### Why follow-up matters
 

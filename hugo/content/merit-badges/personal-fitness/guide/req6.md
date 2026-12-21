@@ -113,9 +113,7 @@ Stopping intense exercise abruptly can cause blood to pool in your legs, leading
 
 #### Requirement 6f: Nutrition Plan
 
-{{< drg/requirement number="6f" >}}
-A plan for achieving your two improvement goals related to diet and nutrition.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6f" />}}
 
 Take the two nutrition goals you set in [Requirement 5d](/merit-badges/personal-fitness/guide/req5/) and turn them into a week-by-week plan. Your nutrition plan should be specific enough that you know exactly what to do each week.
 

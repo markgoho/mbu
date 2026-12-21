@@ -10,9 +10,9 @@ next: "/merit-badges/scouting-heritage/guide/req2a9/"
 next_title: "Edgar Robinson"
 ---
 
-{{< drg/requirement number="2a8" >}}
-Give a short biographical summary of Dr. Charles Eastman, and tell of his role in how Scouting developed and grew in the United States.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
+
+{{< drg/requirement number="2a8" />}}
 
 ## Who Was Dr. Charles Eastman?
 

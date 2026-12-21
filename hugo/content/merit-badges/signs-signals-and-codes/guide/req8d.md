@@ -10,9 +10,9 @@ next: "/merit-badges/signs-signals-and-codes/guide/req8e/"
 next_title: "Your Custom Signal Set"
 ---
 
-{{< drg/requirement number="8d" >}}
-For this activity, demonstrate five cyclist's hand signals. Tell what the signals mean and why they are used.
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" />}}
+
+{{< drg/requirement number="8d" />}}
 
 ## Why Cyclists Use Hand Signals
 

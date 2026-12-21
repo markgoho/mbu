@@ -45,7 +45,7 @@ A **seamount** is an underwater mountain. A **guyot** is a flat-topped seamount,
 
 ## Requirement 4a: Continental Shelf
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="Continental shelf" />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 The **continental shelf** is the shallow, gently sloping submerged edge of a continent. Even though it is underwater, it is still part of the continent itself. Shelves are often rich fishing areas because sunlight reaches the water, nutrients can mix in, and life is abundant.
 
@@ -55,7 +55,7 @@ Draw the continental shelf as the broad, shallow platform just offshore before t
 
 ## Requirement 4b: Continental Slope
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="Continental slope" />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 The **continental slope** is the steeper region beyond the shelf. It marks the transition from shallow continental edge to deep ocean basin. On your drawing, it should look like the part where the seafloor angles downward much more sharply.
 
@@ -65,7 +65,7 @@ Make the slope noticeably steeper than the shelf so the difference is easy to se
 
 ## Requirement 4c: Abyssal Plain
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="Abyssal plain" />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 The **abyssal plain** is a broad, deep, relatively flat part of the ocean floor. "Flat" is relative — it is still deep, dark, and huge — but compared with mountains, ridges, and trenches, it is one of the smoothest large regions on Earth.
 

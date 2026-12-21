@@ -23,7 +23,7 @@ Uncontrolled bleeding is one of the most preventable causes of death in traumati
 
 ## Requirement 4a: Nosebleed
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="A nosebleed." />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 **What it is:** Nosebleeds (epistaxis) are usually caused by dry air, allergies, trauma (a bump on the nose or nose-picking), or fragile blood vessels near the front of the nasal septum.
 
@@ -59,7 +59,7 @@ The most common mistake with nosebleeds is releasing pressure too early to check
 
 ## Requirement 4b: Minor Open Wounds
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="An open wound with mild or moderate bleeding, such as a scratch or a scrape (abrasions), or a shallow cut (laceration)." />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 **What it is:** Minor bleeding wounds include abrasions (scrapes), shallow lacerations (cuts), and small punctures where the bleeding is controllable.
 
@@ -88,7 +88,7 @@ The most common mistake with nosebleeds is releasing pressure too early to check
 
 ## Requirement 4c: Severe Bleeding — Deep Cut on an Arm or Leg
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="An open wound with severe bleeding such as a deep cut on an arm or leg." />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 A deep cut on an extremity — especially one that severs a major vein or artery — can cause life-threatening blood loss in minutes. This is when first aid becomes critical.
 
@@ -119,7 +119,7 @@ Do not remove a dressing once placed on a severe wound — removing it disrupts 
 
 ## Requirement 4d: Tourniquets
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="Explain when it is appropriate and is not appropriate to use one or more tourniquets. List some of the benefits and dangers of using a tourniquet. Demonstrate the application of a tourniquet without tightening it." />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 For decades, tourniquets were taught as a last resort, feared as limb-threatening devices that should be avoided at all costs. Military trauma experience in Iraq and Afghanistan completely changed this view. Properly applied, early tourniquets save lives. The fear of using them has killed people who could have been saved.
 

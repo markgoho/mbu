@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ba/"
 next_title: "Three Main Parts of an Air Rifle"
 ---
 
-{{< drg/requirement number="2" option="Air Rifle Shooting (BB or Pellet)" >}}
-Option B—Air Rifle Shooting (BB or Pellet). Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.b" option="Air Rifle Shooting (BB or Pellet)" />}}
 
 Option B uses either a BB gun or a pellet rifle. Air rifles propel projectiles with compressed air or CO₂ rather than burning powder, making them well-suited for indoor ranges and Scout camp facilities. The shooting fundamentals are identical to Option A—the target is smaller and the distance shorter, but precision and discipline matter just as much.
 

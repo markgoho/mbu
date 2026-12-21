@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="9" option="Another type of structure approved in advance by your counselor" >}}
-Working in a group, (or individually with the help of your counselor) build a full size pioneering structure, using one of the following designs in the Pioneering merit badge pamphlet:Carefully plan the project, assembling and organizing all the materials, referring to the points under Safe Pioneering, and complying with the height restrictions in the Guide to Safe Scouting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" option="Another type of structure approved in advance by your counselor" />}}
 
 This option gives you the most freedom, but it also removes the safety of a pre-selected design. That means your planning has to be even better. You and your counselor need to agree on the purpose, materials, expected loads, anchor plan, and supervision before the first spar moves.
 

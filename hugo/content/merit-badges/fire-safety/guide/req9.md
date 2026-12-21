@@ -9,12 +9,7 @@ next: "/merit-badges/fire-safety/guide/req10/"
 next_title: "Fire Service Careers"
 ---
 
- {{< drg/requirement number="9" >}}
-Wildland Fires. Do the following:
-
-a. List causes of wildland fires and ways to prevent them.
-b. Explain the social, economic, and environmental consequences of wildland fires.
- {{< /drg/requirement >}}
+ {{< drg/requirement number="9" children="true" />}}
 
 Wildland fires (also called wildfires or forest fires) are some of nature's most powerful forces. They burn across millions of acres, destroy homes, displace families, and change entire landscapes. Understanding them is essential for any Scout who spends time in wilderness.
 

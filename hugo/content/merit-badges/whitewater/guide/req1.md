@@ -70,7 +70,7 @@ At the first sign of thunder or lightning, get off the river as soon as it is sa
 
 ## Requirement 1b
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Review with your counselor the prevention, symptoms, and first aid treatment for the following injuries or illnesses that could occur while participating in whitewater activities including cold-water shock; hypothermia; head, neck, and back injuries; heat-related illnesses; sunburn; dehydration; blisters; bruises; cuts; sprains and strains; shoulder dislocation; and submersion injuries." />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 Whitewater first aid starts with prevention. Most river injuries happen because someone was cold, tired, sunburned, dehydrated, underdressed, or moving carelessly around slippery rocks and heavy gear. Review each condition below with your counselor so you can recognize trouble early on the river.
 

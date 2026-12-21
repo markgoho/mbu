@@ -11,9 +11,7 @@ next_title: "A Positive Turning Point"
 
 {{< drg/requirement number="7" />}}
 
-{{< drg/requirement number="7a" >}}
-Discover what inspired the individual, learn about the challenges they faced, and share what you feel attributed to their success.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 {{< drg/requirement number="7b" />}}
 

@@ -21,7 +21,7 @@ A clay body is the recipe for your clay. Different recipes change how sticky, st
 
 ## Requirement 2a1
 
-{{< drg/inherited-requirement number="2a1" req_path="2.a.1" topic="Making sculpture using the hand-building method" />}}
+{{< drg/inherited-requirement number="2a1" req_path="2.a.1" />}}
 
 Hand-building clay needs to hold shape without slumping. When you stack coils, join slabs, or add a neck to a sculpture, the walls must support themselves before the piece dries.
 
@@ -53,7 +53,7 @@ If a sculpture keeps sagging, the problem is often not your idea. The clay may s
 
 ## Requirement 2a2
 
-{{< drg/inherited-requirement number="2a2" req_path="2.a.2" topic="Throwing on the wheel" />}}
+{{< drg/inherited-requirement number="2a2" req_path="2.a.2" />}}
 
 Wheel throwing is different because the clay is being stretched and lifted while spinning fast. A wheel clay body needs to be smooth, even, and plastic enough to move under your hands without tearing apart.
 

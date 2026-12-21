@@ -180,7 +180,7 @@ Radio equipment runs on electricity, connects to outdoor antennas, and increasin
 
 ## Requirement 1a: Grounding
 
-{{< drg/inherited-requirement number="1a" req_path="1.a" topic="Grounding for direct and alternating current circuits, power outlets, antennas, and lightning." />}}
+{{< drg/inherited-requirement number="1a" req_path="1.a" />}}
 
 **Grounding** means providing a safe path for unwanted electrical current to flow harmlessly into the earth instead of through equipment — or through you.
 
@@ -212,7 +212,7 @@ Lightning kills about 20 people per year in the United States. An outdoor antenn
 
 ## Requirement 1b: Electrical Burns
 
-{{< drg/inherited-requirement number="1b" req_path="1.b" topic="Preventing and treating electrical burns" />}}
+{{< drg/inherited-requirement number="1b" req_path="1.b" />}}
 
 Electrical burns happen when current passes through body tissue. They can occur from household AC power, high-voltage DC supplies, or even relatively low voltages if the skin is wet or broken.
 
@@ -242,7 +242,7 @@ It takes very little current to be dangerous. As little as 100 milliamps (0.1 am
 
 ## Requirement 1c: Lithium-Ion Battery Safety
 
-{{< drg/inherited-requirement number="1c" req_path="1.c" topic="Preventing lithium-ion battery fires in cell phones and other devices." />}}
+{{< drg/inherited-requirement number="1c" req_path="1.c" />}}
 
 Lithium-ion (Li-ion) batteries power nearly every portable electronic device: phones, tablets, laptops, handheld radios, and portable power banks. They store a tremendous amount of energy in a small package — and that's both their greatest strength and their biggest hazard.
 

@@ -16,7 +16,7 @@ This track focuses on woody and semi-woody food plants—fruit trees, berry bush
 
 ## Requirement 8b5b1
 
-{{< drg/inherited-requirement number="8b5b1" req_path="8.b.5.b.1" topic="Plant five fruit or nut trees, grapevines, or berry plants that are suited to your area. Take full care of fruit or nut trees, grapevines, or berry plants through one season." />}}
+{{< drg/inherited-requirement number="8b5b1" req_path="8.b.5.b.1" />}}
 
 "Suited to your area" means appropriate for your hardiness zone and adapted to your soil and climate. Check with a local nursery or your state extension service for recommended cultivars in your region.
 
@@ -33,7 +33,7 @@ Keep a simple log of care activities and observations—your counselor will ask 
 
 ## Requirement 8b5b2
 
-{{< drg/inherited-requirement number="8b5b2" req_path="8.b.5.b.2" topic="Prune a tree, vine, or shrub properly. Explain why pruning is necessary." />}}
+{{< drg/inherited-requirement number="8b5b2" req_path="8.b.5.b.2" />}}
 
 Pruning fruit plants serves distinct purposes from ornamental pruning:
 - **Fruit trees**: Prune to create an open canopy structure that allows light to reach all fruiting wood. Removes crossing branches, water sprouts (upright vigorous shoots), and suckers.

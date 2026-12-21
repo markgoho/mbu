@@ -10,7 +10,7 @@ next: "/merit-badges/wildland-fire-management/guide/req5/"
 next_title: "Fire Behavior"
 ---
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="Wildfire Mitigation" />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 Drive through a neighborhood after a wind-driven wildfire and you will see something that seems impossible: an untouched house standing between two foundations swept clean. Same fire, same wind, same fuels around them. The difference is almost never luck. It is roof material, gutter debris, deck construction, vent screening, and what was planted within five feet of the wall.
 
@@ -21,7 +21,7 @@ That is the whole idea behind mitigation. Prevention works on the ignition; miti
 
 ## Requirement 4b1: The Wildland-Urban Interface
 
-{{< drg/inherited-requirement number="4b1" req_path="4.b.1" topic="Wildland-Urban Interface" />}}
+{{< drg/inherited-requirement number="4b1" req_path="4.b.1" />}}
 
 The **wildland-urban interface**, almost always shortened to **WUI** (say "woo-ee"), is the zone where houses and other human development meet or intermingle with undeveloped wildland vegetation. It is not a legal boundary drawn on one map; it is a condition, and researchers map it by combining housing density with vegetation cover.
 
@@ -60,7 +60,7 @@ Figure out whether *you* live in the WUI, and whether your Scout camp does. Then
 
 ## Requirement 4b2: Defensible Space and Protecting Homes and Communities
 
-{{< drg/inherited-requirement number="4b2" req_path="4.b.2" topic="Defensible space and how homes and communities in the wildland-urban interface can be protected from wildfire" />}}
+{{< drg/inherited-requirement number="4b2" req_path="4.b.2" />}}
 
 **Defensible space** is the treated area around a structure where vegetation and other fuels have been modified so that fire intensity drops, the structure is less likely to ignite, and firefighters have a survivable place to work. Two things make it powerful: it works even if no firefighter ever arrives, and most of it can be done by the people who live there.
 

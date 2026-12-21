@@ -9,9 +9,7 @@ next: "/merit-badges/geology/guide/req4d1/"
 next_title: "Geologic Time in Your Region"
 ---
 
-{{< drg/requirement number="4" option="Earth History" >}}
-Option D—Earth History. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.d" option="Earth History" />}}
 
 This option is the best fit for Scouts who want the biggest story geology can tell. You will move through geologic time, plate tectonics, fossilization, ancient environments, fossils as clues, and a final visit-or-presentation path tied to real fossil evidence.
 

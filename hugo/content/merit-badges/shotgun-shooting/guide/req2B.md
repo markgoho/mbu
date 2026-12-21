@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ba/"
 next_title: "History of the Muzzleloading Shotgun"
 ---
 
-{{< drg/requirement number="2" option="Muzzleloading Shotgun Shooting" >}}
-Option B—Muzzleloading Shotgun Shooting. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.B" option="Muzzleloading Shotgun Shooting" />}}
 
 Option B takes you back to the roots of shotgun shooting. You will learn to load, fire, and clean a percussion-cap muzzleloading shotgun using black powder, wads, and loose shot—the same basic process used for centuries before modern shotshells were invented. This option has thirteen sub-requirements that cover history, safety, loading, shooting, maintenance, and scored target work.
 

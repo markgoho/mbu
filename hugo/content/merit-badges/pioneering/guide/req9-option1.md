@@ -10,9 +10,7 @@ next: "/merit-badges/pioneering/guide/req9-option2/"
 next_title: "Single A-Frame Bridge"
 ---
 
-{{< drg/requirement number="9" option="Double A-Frame Monkey Bridge" >}}
-Working in a group, (or individually with the help of your counselor) build a full size pioneering structure, using one of the following designs in the Pioneering merit badge pamphlet:Carefully plan the project, assembling and organizing all the materials, referring to the points under Safe Pioneering, and complying with the height restrictions in the Guide to Safe Scouting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" option="Double A-Frame Monkey Bridge" />}}
 
 A monkey bridge is one of the classic pioneering projects because it looks exciting and teaches a lot at once. It combines elevated supports, strong anchoring, hand lines, foot lines, and real moving loads as people cross.
 

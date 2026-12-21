@@ -9,9 +9,7 @@ next: "/merit-badges/golf/guide/req2a1/"
 next_title: "Rules, Terms & Amateur Status"
 ---
 
-{{< drg/requirement number="2" option="Traditional Golf" >}}
-Option A—Traditional Golf. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" req_path="2.a" option="Traditional Golf" />}}
 
 This path takes you from understanding the game's rules and history to actually playing a round with another golfer your age. Think of this page as your map. Each child page covers a different part of becoming a responsible beginner golfer.
 

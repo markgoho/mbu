@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-avian/"
 next_title: "Avian Option"
 ---
 
-{{< drg/requirement number="6" option="Hog Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option E—Hog" />}}
 
 This option covers pork cuts and USDA grading, feeding programs, hands-on experience, and swine terminology. Complete all four sub-requirements (a–d) below.
 

@@ -17,9 +17,7 @@ next_title: "Declaration of Independence"
 
 {{< drg/requirement number="3c" />}}
 
-{{< drg/requirement number="3d" >}}
-How citizens can be involved in each branch of government.
-{{< /drg/requirement >}}
+{{< drg/requirement number="3d" />}}
 
 The three branches of the United States government are the **Legislative Branch**, the **Executive Branch**, and the **Judicial Branch**. The founders deliberately split the government into three parts so that no single person or group could hold all the power. This idea — called **separation of powers** — is one of the most important concepts in American government.
 

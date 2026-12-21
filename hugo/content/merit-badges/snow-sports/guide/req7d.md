@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7d1/"
 next_title: "Parts of a Snowshoe"
 ---
 
-{{< drg/requirement number="7" option="Snowshoeing" >}}
-Option D—Snowshoeing. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" req_path="7.d" option="Snowshoeing" />}}
 
 You have chosen snowshoeing. This is the most accessible option — snowshoeing requires no special technique, no lifts, and no groomed trails. If there is snow on the ground and you can walk, you can snowshoe.
 

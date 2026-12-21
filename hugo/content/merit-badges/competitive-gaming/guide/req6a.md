@@ -10,9 +10,7 @@ next: "/merit-badges/competitive-gaming/guide/req6b/"
 next_title: "Watch a Live Esports Event"
 ---
 
-{{< drg/requirement number="6a" option="Teach Digital Citizenship" >}}
-Teach your troop, patrol, or a group of younger Scouts or family members about online gaming safety or digital citizenship.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 Teaching something is one of the fastest ways to discover how well you actually understand it. You already have plenty of material to draw from — Req 2's work on toxicity and the Scout Oath and Law, and Req 4's list of ten online safety strategies, both make excellent foundations for a lesson.
 

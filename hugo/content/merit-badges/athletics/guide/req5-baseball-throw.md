@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req5-basketball-shooting/"
 next_title: "Basketball Shooting"
 ---
 
-{{< drg/requirement number="5" option="Option F—Baseball Throw" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option F—Baseball Throw" />}}
 
 **Activities:**
 - Baseball throw for accuracy: 10 throws at a target (distance by age: 11–12 years = 20 feet; 13–15 years = 30 feet; 16–17 years = 40 feet)

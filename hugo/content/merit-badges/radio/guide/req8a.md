@@ -172,9 +172,7 @@ guide_nav:
         is_sub: false
 ---
 
-{{< drg/requirement number="8" option="Amateur Radio" >}}
-Option A—Amateur Radio. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.a" option="Amateur Radio" />}}
 
 Amateur radio ("ham radio") is the oldest and most versatile radio hobby. Hams communicate by voice, Morse code, and digital modes; they provide emergency communications when all other systems fail; they bounce signals off the moon, through satellites, and around the world via the ionosphere. This option walks you through the purpose, licensing, vocabulary, and practice of amateur radio.
 

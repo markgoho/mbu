@@ -9,9 +9,7 @@ next: "/merit-badges/athletics/guide/req6/"
 next_title: "Planning a Sports Meet"
 ---
 
-{{< drg/requirement number="5" option="Option I—Weight Training" >}}
-Complete the activities in FOUR of the following options and show improvement over a three-month period:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" option="Option I—Weight Training" />}}
 
 **Activities:**
 - Chest/bench press: 2 sets of 15 repetitions each

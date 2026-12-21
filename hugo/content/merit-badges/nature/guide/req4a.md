@@ -16,7 +16,7 @@ This field starts with looking up and listening carefully. Then it asks you to m
 
 ## Requirement 4a1
 
-{{< drg/inherited-requirement number="4a1" req_path="4.a.1" topic="In the field, identify eight species of birds." />}}
+{{< drg/inherited-requirement number="4a1" req_path="4.a.1" />}}
 
 ### How to identify birds in the field
 
@@ -45,7 +45,7 @@ Do not chase numbers first. Learn three or four common species really well, then
 
 ## Requirement 4a2
 
-{{< drg/inherited-requirement number="4a2" req_path="4.a.2" topic="Make and set out a birdhouse OR a feeding station OR a birdbath. List what birds used it during a period of one month." />}}
+{{< drg/inherited-requirement number="4a2" req_path="4.a.2" />}}
 
 ### Choosing what to build or place
 

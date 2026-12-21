@@ -10,9 +10,7 @@ next: "/merit-badges/multisport/guide/req4c1/"
 next_title: "Aquathlon Swim Skills"
 ---
 
-{{< drg/requirement number="4" option="Aquathlon" >}}
-Option C—Aquathlon.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" req_path="4.c" option="Aquathlon" />}}
 
 Aquathlon combines swimming and running without the bike leg. That makes the gear simpler, but it still asks for strong safety awareness and a smooth shift from water to land.
 

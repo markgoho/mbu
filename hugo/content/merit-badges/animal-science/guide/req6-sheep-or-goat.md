@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req6-hog/"
 next_title: "Hog Option"
 ---
 
-{{< drg/requirement number="6" option="Sheep or Goat Option" >}}
-Complete ONE of the following options:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" option="Option D—Sheep or Goat" />}}
 
 First, choose whether you want to focus on sheep or goats — then complete all five sub-requirements (a–e) below using your chosen animal.
 

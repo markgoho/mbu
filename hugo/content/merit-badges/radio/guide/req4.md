@@ -180,7 +180,7 @@ A raw radio wave by itself carries no information — it's just a steady oscilla
 
 ## Requirement 4a: Modulation Methods
 
-{{< drg/inherited-requirement number="4a" req_path="4.a" topic="How radio waves carry information using continuous wave (CW) Morse Code transmission, amplitude modulation (AM), frequency modulation (FM), single sideband (SSB) transmission, and frequency hopping." />}}
+{{< drg/inherited-requirement number="4a" req_path="4.a" />}}
 
 ### Continuous Wave (CW) — Morse Code
 
@@ -214,7 +214,7 @@ Hedy Lamarr — the 1940s Hollywood star — co-patented frequency-hopping sprea
 
 ## Requirement 4b: Digital vs. Analog
 
-{{< drg/inherited-requirement number="4b" req_path="4.b" topic="How digitized radio standards including Bluetooth, Wi-Fi, and 5G can offer more reliable data transmission and reception than analog standards." />}}
+{{< drg/inherited-requirement number="4b" req_path="4.b" />}}
 
 Analog systems (AM, FM) transmit a continuous signal that degrades gradually with distance and interference — the farther you are, the noisier the signal gets. Digital systems convert information into binary data (1s and 0s) before transmission and add **error correction** — extra data bits that let the receiver detect and fix errors caused by noise and interference.
 
@@ -231,7 +231,7 @@ Analog systems (AM, FM) transmit a continuous signal that degrades gradually wit
 
 ## Requirement 4c: Encoding and Range
 
-{{< drg/inherited-requirement number="4c" req_path="4.c" topic="How the effective range varies for different methods of information encoding." />}}
+{{< drg/inherited-requirement number="4c" req_path="4.c" />}}
 
 There's a fundamental trade-off in radio: **data rate vs. range**. The more information you try to push through a signal, the shorter the effective range — because higher data rates require wider bandwidth and are more sensitive to noise.
 
@@ -250,7 +250,7 @@ The pattern: simpler, narrower signals travel farther; faster, wider signals are
 
 ## Requirement 4d: Wi-Fi vs. Wired/Fiber
 
-{{< drg/inherited-requirement number="4d" req_path="4.d" topic="How the maximum data rate from a Wi-Fi radio system compares to a hard-wired or fiber-optic system." />}}
+{{< drg/inherited-requirement number="4d" req_path="4.d" />}}
 
 | Connection Type | Typical Max Data Rate | Latency | Reliability |
 |----------------|----------------------|---------|-------------|

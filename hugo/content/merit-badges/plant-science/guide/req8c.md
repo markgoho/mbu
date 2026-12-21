@@ -10,9 +10,7 @@ next: "/merit-badges/plant-science/guide/req8c1/"
 next_title: "Visit a Natural Area"
 ---
 
-{{< drg/requirement number="8" option="Field Botany" >}}
-Option C—Field Botany. Do ALL of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="8" req_path="8.c" option="Field Botany" />}}
 
 Field Botany takes you out of the garden and into the natural world. You will visit natural areas, identify native and exotic plants, use dichotomous keys, press voucher specimens, research rare plants, and conduct a structured field study. Every sub-requirement must be completed—this is not a pick-one option like Req 8 itself.
 
