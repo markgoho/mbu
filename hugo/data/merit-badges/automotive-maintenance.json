@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Automotive%20Maintenance.pdf",
-  "last_updated": "2026-07-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -329,7 +329,7 @@
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Explain the messages and alerts that may be displayed on the dashboard/ driver information center including maintenance-related reminders.",
+          "text": "Explain the messages and alerts that may be displayed on the dashboard/driver information center including maintenance-related reminders.",
           "resources": [
             {
               "title": "How to Inspect Belts (video)",
@@ -583,7 +583,7 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Explain how a how a fuel injection system works and how an onboard computer works with the fuel injection system.",
+          "text": "Explain how a fuel injection system works and how an onboard computer works with the fuel injection system.",
           "resources": [
             {
               "title": "How a Car Fuel Injection System Works Explained Step-by-Step! (video)",
@@ -592,6 +592,10 @@
             {
               "title": "Flushing and Filling Your Coolant System (video)",
               "url": "https://youtu.be/XdyZDw7jOP0?si=erJ4Yd2RGSk2-DGB"
+            },
+            {
+              "title": "How a Car Fuel Injection System Works Explained Step-by-Step! (video)",
+              "url": "https://youtu.be/DI4Oci7U2lA"
             }
           ]
         }
@@ -803,7 +807,7 @@
         {
           "req_id": "e",
           "path": "9.e",
-          "text": "Explain the difference between front-wheel, rear- wheel, and four-wheel drive.",
+          "text": "Explain the difference between front-wheel, rear-wheel, and four-wheel drive.",
           "resources": [
             {
               "title": "Ultimate Drive Train Guide (video)",
@@ -812,6 +816,10 @@
             {
               "title": "Factors Affecting Range (video)",
               "url": "https://youtu.be/FlaskUlzdmU?si=CIjEtDAEGsjmaiP6"
+            },
+            {
+              "title": "Ultimate Drive Train Guide (video)",
+              "url": "https://youtu.be/-cTJqNWwmf0"
             }
           ]
         }

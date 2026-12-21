@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Nuclear%20Science.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -144,7 +144,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Modern Particle Physics.",
+      "text": "Modern Particle Physics. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
@@ -207,7 +207,7 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Build an electroscope. Show how it works. Place a radiation source near the electroscope ball and explain the effect it causes.",
+          "text": "Build an electroscope. Show how it works. Place a radiation source near the electroscope ball and explain the effect it causes. Adults must handle radioactive materials.",
           "resources": [
             {
               "title": "DIY Electroscope (video)",
@@ -218,7 +218,7 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Make a cloud chamber. Show how it can be used to see the tracks caused by radiation. Explain what is happening.",
+          "text": "Make a cloud chamber. Show how it can be used to see the tracks caused by radiation. Adults must handle radioactive materials and dry ice. Explain what is happening.",
           "resources": [
             {
               "title": "How to Build a Cloud Chamber! (video)",
@@ -235,13 +235,25 @@
             {
               "title": "Visualize Radioactive Decay in a Cloud Chamber (PDF)",
               "url": "https://www.ans.org/file/17977/1/Visualizing%20Radiation%20Poster%202024.pdf "
+            },
+            {
+              "title": "How To Build a Cloud Chamber! (video)",
+              "url": "https://youtu.be/pewTySxfTQk"
+            },
+            {
+              "title": "Working Cloud Chamber | Exploratorium (video)",
+              "url": "https://youtu.be/jh7SzrNWGhI"
+            },
+            {
+              "title": "Visualize Radioactive Decay in a Cloud Chamber (PDF)",
+              "url": "https://www.ans.org/file/17977/1/Visualizing%20Radiation%20Poster%202024.pdf"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Perform an experiment demonstrating half-life. Discuss decay chains.",
+          "text": "Perform an experiment demonstrating half-life using nonradioactive materials such as candy, coins, or other small items. Discuss decay chains.",
           "resources": [
             {
               "title": "How Radioactive Decay Works | Decay Chains (video)",
@@ -267,7 +279,7 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Using a radiation survey meter and a radioactive source, show how the counts per minute change as the source gets closer to or farther from the radiation detector. Place three different materials between the source and the detector, then explain any differences in the measurements per minute. Explain how time, distance, and shielding can reduce an individual's radiation dose.",
+          "text": "Using a radiation survey meter and a radioactive source, show how the counts per minute change as the source gets closer to or farther from the radiation detector. Adults must handle radioactive materials. Place three different materials between the source and the detector, then explain any differences in the measurements per minute. Explain how time, distance, and shielding can reduce an individual's radiation dose.",
           "resources": [
             {
               "title": "How Materials Shield Radiation (PDF)",
@@ -327,6 +339,10 @@
         {
           "title": "Nuclear Energy (website)",
           "url": "https://www.ans.org/nuclear/energy/"
+        },
+        {
+          "title": "Nuclear Energy (website)",
+          "url": "https://www.ans.org/nuclear/energy/ "
         }
       ],
       "subrequirements": [
@@ -346,13 +362,25 @@
             {
               "title": "Mousetrap Fission (video)",
               "url": "https://youtu.be/vjqIJW_Qr3c?si=VFFlUgoPcuDMwqWh"
+            },
+            {
+              "title": "What Really Happened the First Time We Split a Heavy Atom in Half (video)",
+              "url": "https://youtu.be/O2pyRDQgVjk"
+            },
+            {
+              "title": "Chain Reaction in Nuclear Fission (video)",
+              "url": "https://youtu.be/THWYETEogog"
+            },
+            {
+              "title": "Mousetrap Fission (video)",
+              "url": "https://youtu.be/vjqIJW_Qr3c"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Visit a local nuclear power plant or nuclear reactor either in person or online (with your parent or guardian's permission). Learn how a reactor works and how the plant generates electricity. Find out what percentage of electricity in the United States and in your state is generated by nuclear power plants, and by other methods. Make a graph of the information you find.",
+          "text": "Visit a local nuclear power plant or nuclear reactor either in person or online (with your parent or guardian's permission). Learn how a reactor works and how the plant generates electricity. Find out what percentage of electricity in the United States and in your state is generated by nuclear power plants and by other methods. Make a graph of the information you find.",
           "resources": [
             {
               "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",
@@ -361,6 +389,10 @@
             {
               "title": "Energy Consumption & Efficiency Data | Energy Information Agency (website)",
               "url": "https://www.eia.gov/consumption/"
+            },
+            {
+              "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",
+              "url": "https://youtu.be/6K5gy3RLcKc"
             }
           ]
         }

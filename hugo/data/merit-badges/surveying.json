@@ -6,12 +6,12 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Surveying.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Show that you know first aid for the types of injuries that could occur while surveying, including cuts, scratches, snakebite, insect stings, tick bites, heat and cold reactions, dehydration. Explain to your counselor why a surveyor should be able to identify the poisonous plants and poisonous animals that are found in your area.",
+      "text": "Show that you know first aid for the types of injuries that could occur while surveying, including cuts, scratches, snake bite, insect stings, tick bites, heat- and cold-related reactions, and dehydration. Explain to your counselor why a surveyor should be able to identify the poisonous plants and animals found in your area.",
       "resources": [
         {
           "title": "How to Treat Cuts & Scrapes | First Aid Training (video)",
@@ -32,6 +32,22 @@
         {
           "title": "First Aid Training - St John Ambulance (video)",
           "url": "https://youtu.be/DXo5hmiFQmQ?si=pAKne0eAc6FdMZOo"
+        },
+        {
+          "title": "How To Treat Cuts & Scrapes (video)",
+          "url": "https://youtu.be/L77rERL64zc"
+        },
+        {
+          "title": "Bites or Stings of Insects and Arachnids (video)",
+          "url": "https://youtu.be/qP2ETKAOPWo"
+        },
+        {
+          "title": "Heat and Cold Emergencies—How To Treat Dehydration (video)",
+          "url": "https://youtu.be/3q0s8uKfE8I"
+        },
+        {
+          "title": "First Aid Training (video)",
+          "url": "https://youtu.be/DXo5hmiFQmQ"
         }
       ]
     },
@@ -70,7 +86,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "From the field notes gathered for requirement 2, and using a protractor and scale, plot the points you measured and draw to scale a map of your survey which includes a north arrow, scale bar, title, date and a diagram of the lot you measured. Submit a neatly drawn copy.",
+      "text": "From the field notes gathered for requirement 2, and using a protractor and scale, plot the points you measured and draw to scale a map of your survey which includes a north arrow, scale bar, title, date, and a diagram of the lot you measured. Submit a neatly drawn copy.",
       "resources": [
         {
           "title": "Drawing Diagrams of Legal Descriptions (Basic Example) (video)",
@@ -128,6 +144,10 @@
         {
           "title": "Careers in Surveying and Mapping (Video)",
           "url": "https://youtu.be/4V14pXYyIuo?si=-R9CyC9I8ZVvi9-D"
+        },
+        {
+          "title": "Careers in Surveying and Mapping (video)",
+          "url": "https://youtu.be/4V14pXYyIuo"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Scholarship.pdf",
-  "last_updated": "2025-12-25",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,7 +16,7 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Show that you have had an average grade of B or higher (80 percent or higher) for one term or semester.",
+          "text": "Show that you have had an average grade of B or higher (80% or higher) for one term or semester.",
           "resources": [
             {
               "title": "How to Do Better in School (video)",
@@ -95,6 +95,14 @@
             {
               "title": "How to Use AI in School Without Cheating (Video)",
               "url": "https://youtu.be/1iVcFKAFu2E?si=3ZZUS2aXuxu3s_A9"
+            },
+            {
+              "title": "The Internet vs the Library (video)",
+              "url": "https://youtu.be/RH3Z9BZryd8"
+            },
+            {
+              "title": "How To Use AI in School Without Cheating (video)",
+              "url": "https://youtu.be/1iVcFKAFu2E"
             }
           ]
         }

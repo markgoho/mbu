@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Model%20Design.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,17 +16,59 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain the requirements for personal safety when using modelmaking hand tools, and when to use proper protective equipment."
+          "text": "Explain the requirements for personal safety when using modelmaking hand tools, and when to use proper protective equipment.",
+          "resources": [
+            {
+              "title": "Toolbox Talk on Hand Safety | This Is Why You Should Be Wearing Gloves (video)",
+              "url": "https://youtu.be/d4zQENWPohw"
+            },
+            {
+              "title": "X-Acto Knife: Basic Safe Use in Under 4 Minutes (video)",
+              "url": "https://youtu.be/_O3PJBA5fiA"
+            },
+            {
+              "title": "3-D Printing Safety (website)",
+              "url": "https://ehs.vt.edu/programs/occupational-safety/3dprinting.html"
+            },
+            {
+              "title": "5-Minute 3D-Printing Training—Safety & Basics (video)",
+              "url": "https://youtu.be/_Kv_b_9s3H4"
+            },
+            {
+              "title": "3D Printer Resin: Proper Precautions You Must Take (video)",
+              "url": "https://youtu.be/7v2iXpw7vVc"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain digital safety best practices when using computer design software, and digital fabrication tools."
+          "text": "Explain digital safety best practices when using computer design software, and digital fabrication tools.",
+          "resources": [
+            {
+              "title": "Digital Safety (video)",
+              "url": "https://filestore.scouting.org/filestore/YPSAT/YT Mod1 Final Master Small.mp4?_gl=1*1npxm9d*_ga*MTk1Mzg0NzM1OS4xNzU1NjM1NDc0*_ga_20G0JHESG4*czE3NTc2MjAyMjAkbzIxJGcxJHQxNzU3NjIwMjU2JGoyNCRsMCRoMA..*_gcl_au*MTU0OTgwNjcyLjE3NTU2MzU0NzQ.&_ga=2.243209291.839854577.1757346029-1953847359.1755635474"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Explain what precautions to take when using flammable or hazardous materials."
+          "text": "Explain what precautions to take when using flammable or hazardous materials.",
+          "resources": [
+            {
+              "title": "Flammable Liquids—Safe Handling: Essential Tips for Workplace Safety (video)",
+              "url": "https://youtu.be/cPPUZKWzPWQ"
+            },
+            {
+              "title": "Is Super Glue Non-Toxic? The Real Dangers Explained (website)",
+              "url": "https://biologyinsights.com/is-super-glue-non-toxic-the-real-dangers-explained/"
+            },
+            {
+              "title": "6 Health and Safety Tips Every Painter Should Know (video)",
+              "url": "https://youtu.be/KZ27mz6Yc-4"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -41,17 +83,47 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Explain the uses for each of the following types of models: architectural, structural, process, mechanical, and industrial."
+          "text": "Explain the uses for each of the following types of models: architectural, structural, process, mechanical, and industrial.",
+          "resources": [
+            {
+              "title": "10 Types of Architecture Models and How To Make Them (website)",
+              "url": "https://www.re-thinkingthefuture.com/architectural-community/a3093-10-types-of-architecture-models-and-how-to-make-them/"
+            },
+            {
+              "title": "12 Building Models That Architects Deliver (website)",
+              "url": "https://www.architecturelab.net/software/models/"
+            },
+            {
+              "title": "Model Types and Uses (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Model%20Design%20%26%20Building/Model%20Types.pdf"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Explain to your counselor how either traditional and/or computer design tools can be used to create plans, simulate function, visualize models, and assist in constructing or fabricating parts."
+          "text": "Explain to your counselor how either traditional and/or computer design tools can be used to create plans, simulate function, visualize models, and assist in constructing or fabricating parts.",
+          "resources": [
+            {
+              "title": "What Is CAD?—Computer-Aided Design Explained (video)",
+              "url": "https://youtu.be/vID5gpALgxk"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Describe to your counselor traditional and modern materials and fabrication methods that can be used for making these models. Include physical and digital materials and methods."
+          "text": "Describe to your counselor traditional and modern materials and fabrication methods that can be used for making these models. Include physical and digital materials and methods.",
+          "resources": [
+            {
+              "title": "Architectural Model Making — Material Selection—An Architect's Guide (Part 2) (video)",
+              "url": "https://youtu.be/X8u3zhDUDzE"
+            },
+            {
+              "title": "3D Printing 101: The Ultimate Beginner's Guide (video)",
+              "url": "https://youtu.be/2vFdwz4U1VQ"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -71,12 +143,28 @@
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Make a list of materials."
+          "text": "Make a list of materials.",
+          "resources": [
+            {
+              "title": "Glues for Plastic Models and How To Use Them (video)",
+              "url": "https://youtu.be/pif0tkshv64"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Create a list of the required tools."
+          "text": "Create a list of the required tools.",
+          "resources": [
+            {
+              "title": "Best Scale Modeling Supplies for Beginners | 10 Essential Tools To Get Started (video)",
+              "url": "https://youtu.be/8pzIu5SHdi8"
+            },
+            {
+              "title": "Building Your First Scale Model Car: Basic Hand Tools (video)",
+              "url": "https://youtu.be/Zx37zrGLMUI"
+            }
+          ]
         },
         {
           "req_id": "d",
@@ -101,27 +189,85 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Architectural Model. Design and build a model of a house to a scale of 1&#8260;4\" = 1'0\" (1:48 scale). Begin by creating floor plans and elevations. Include windows, doors, and structural elements. Discuss with your counselor the materials you intend to use, the amount of detail required, outside treatment (finish, shrubbery, walks, etc.), and color selections. You may choose to 3D print elements or use laser-cut parts based on using computer design. Present both your design and final model to your counselor for evaluation."
+          "text": "Architectural Model. Design and build a model of a house to a scale of 1⁄4\" = 1'0\" (1:48 scale). Begin by creating floor plans and elevations. Include windows, doors, and structural elements. Discuss with your counselor the materials you intend to use, the amount of detail required, outside treatment (finish, shrubbery, walks, etc.), and color selections. You may choose to 3D print elements or use laser-cut parts based on using computer design. Present both your design and final model to your counselor for evaluation.",
+          "resources": [
+            {
+              "title": "How To Read an Architectural Scale Where 1/4\"=1' (video)",
+              "url": "https://youtu.be/Zn2vkbtdSPA"
+            },
+            {
+              "title": "Architectural Model Making Tips + Tricks—An Architect's Guide (video)",
+              "url": "https://youtu.be/SxCYtRfCm8o"
+            },
+            {
+              "title": "30 Minute Study Model—Here's How (video)",
+              "url": "https://youtu.be/t7GpYvyQoEs"
+            },
+            {
+              "title": "How To Make Trees and People for Architecture Scale Models (video)",
+              "url": "https://youtu.be/aqxjN_IFSRs"
+            },
+            {
+              "title": "Adam Savage's One Day Builds: Wood Architectural Model! (video)",
+              "url": "https://youtu.be/qjNphb6mroM"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Structural Model. Construct a scale model showing corner construction of a wood-frame building to a scale of 1 1&#8260;2\"=1'0\" (1:8 scale). Begin with a structural layout showing the parts of the floor and wall frames, such as intermediate girder, joist, bridging, subfloor, sill, sole plate, stud, and rafter. Use your plans to assist in building a physical model with cardboard, foam board, or wood. Review with your counselor the parts of the structure and discuss challenges in both your design and build process, gathering the materials and supporting the structure."
+          "text": "Structural Model. Construct a scale model showing corner construction of a wood-frame building to a scale of 1 1⁄2\" = 1'0\" (1:8 scale). Begin with a structural layout showing the parts of the floor and wall frames, such as intermediate girder, joist, bridging, subfloor, sill, sole plate, stud, and rafter. Use your plans to assist in building a physical model with cardboard, foam board, or wood. Review with your counselor the parts of the structure and discuss challenges in both your design and build process, gathering the materials and supporting the structure.",
+          "resources": [
+            {
+              "title": "How To Read an Architectural Scale Where 1-1/2\"=1' (video)",
+              "url": "https://youtu.be/ewKbfYNaVHg"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Process Model. Design and build a model showing the plumbing system of your house to a scale of 3 &#8260;4\" =1'0\" (1:16 scale) or an agreed upon scale. Show hot and cold-water supply, all waste returns, and venting. After creating your plan, talk to your counselor about how to begin this model, and present the scale and the materials you will use. Build the model using appropriate materials such as tubing, straws, or printed parts. After completion, present your model to your counselor, and be prepared to discuss any problems you had building this model."
+          "text": "Process Model. Design and build a model showing the plumbing system of your house to a scale of 3⁄4\" = 1'0\" (1:16 scale) or an agreed-upon scale. Show hot and cold-water supply, all waste returns, and venting. After creating your plan, talk to your counselor about how to begin this model, and present the scale and the materials you will use. Build the model using appropriate materials such as tubing, straws, or printed parts. After completion, present your model to your counselor, and be prepared to discuss any problems you had building this model.",
+          "resources": [
+            {
+              "title": "How To Read and Use an Architect's Scale for Beginners (video)",
+              "url": "https://youtu.be/CyvA0UyOjsA"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Mechanical Model. Build a model of a mechanical device that incorporates at least two of the six simple machines. You can use digital tools to design and simulate the device before constructing it. Once your design is approved by your counselor, build a working physical model using materials such as wood, plastic, or 3D printed parts. Present your models to your counselor and be prepared to discuss materials used, the machine's function, and challenges you encountered during the construction process."
+          "text": "Mechanical Model. Build a model of a mechanical device that incorporates at least two of the six simple machines. You can use digital tools to design and simulate the device before constructing it. Once your design is approved by your counselor, build a working physical model using materials such as wood, plastic, or 3D printed parts. Present your models to your counselor and be prepared to discuss materials used, the machine's function, and challenges you encountered during the construction process.",
+          "resources": [
+            {
+              "title": "Simple Machines (video)",
+              "url": "https://youtu.be/A6XWZTp6iMg"
+            },
+            {
+              "title": "Examples of Simple Machines Used in Everyday Life (video)",
+              "url": "https://youtu.be/_fOA4nCWYms"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "4.e",
-          "text": "Industrial Model. Build a model of an actual passenger-carrying vehicle to a scale of 1\" = 1'0\" or 1 &#8260;2\" = 1'0\" (1:12 or 1:24 scale). Begin by measuring a real vehicle and modeling it from multiple views (top, front, rear, sides). You can draw it or use computer design software. From your plans, build a physical model or use digital rendering or 3D printing to produce the final version. Discuss with your counselor which parts were most challenging."
+          "text": "Industrial Model. Build a model of an actual passenger-carrying vehicle to a scale of 1\" = 1'0\" or 1⁄2\" = 1'0\" (1:12 or 1:24 scale). Begin by measuring a real vehicle and modeling it from multiple views (top, front, rear, sides). You can draw it or use computer design software. From your plans, build a physical model or use digital rendering or 3D printing to produce the final version. Discuss with your counselor which parts were most challenging.",
+          "resources": [
+            {
+              "title": "How To Read an Architectural Scale Where 1\"=1' (video)",
+              "url": "https://youtu.be/01ZFKZoPkjg"
+            },
+            {
+              "title": "Orthographic Drawing—Simplified (video)",
+              "url": "https://youtu.be/SdLegfoMXNA"
+            },
+            {
+              "title": "5 Ways To Sketch a Car With Accurate Proportions (website)",
+              "url": "https://luukminkman.com/en/blog/how-to-sketch-a-car-with-accurate-proportions/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -133,11 +279,31 @@
       "req_id": "5",
       "path": "5",
       "text": "Special-Effects Fantasy Model. Design and build a fantasy spacecraft model suitable for a science-fiction film, using traditional modeling and/or computer design techniques. Determine an appropriate scale for your design—one that makes practical sense. Do the following:",
+      "resources": [
+        {
+          "title": "Easy Spaceship Modeling Techniques! (video)",
+          "url": "https://youtu.be/LOdcwBhEUcs"
+        },
+        {
+          "title": "Adam Savage's One Day Builds: Kit-Bashing and Scratch-Building! (video)",
+          "url": "https://youtu.be/ZfvtGrhYk0I"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Research real-world aircraft, submarines, and naval ships for design inspiration."
+          "text": "Research real-world aircraft, submarines, and naval ships for design inspiration.",
+          "resources": [
+            {
+              "title": "5 Most Influential Submarine Designs Ever (website)",
+              "url": "https://www.hisutton.com/5-most-influential-submarine-designs-ever.html"
+            },
+            {
+              "title": "15 Future Aircraft Designs That Will Blow Your Mind (video)",
+              "url": "https://youtu.be/MRn47LCGtco"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -162,7 +328,21 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career."
+      "text": "Careers. Explore careers related to this merit badge. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and career advancement. Your research methods may include—with your parent or guardian's permission—an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work. Discuss with your counselor both your findings and what about this profession might make it an interesting career.",
+      "resources": [
+        {
+          "title": "How To Be a Professional Model Maker—My Journey (video)",
+          "url": "https://youtu.be/xRMVKOgxo0s"
+        },
+        {
+          "title": "How To Get a Job in 3D Printing (video)",
+          "url": "https://youtu.be/gKczfa3tXBo"
+        },
+        {
+          "title": "30 Jobs for Model Makers (Precision Pioneers) (website)",
+          "url": "https://interviewguy.com/jobs-for-model-makers/"
+        }
+      ]
     }
   ]
 }

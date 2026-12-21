@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Public Service",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Public%20Health.pdf",
-  "last_updated": "2026-01-10",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,22 +16,110 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain what public health is."
+          "text": "Explain what public health is.",
+          "resources": [
+            {
+              "title": "What Is Public Health?? (video)",
+              "url": "https://youtu.be/t_eWESXTnic"
+            },
+            {
+              "title": "What Is Public Health? Crash Course Public Health #1 (video)",
+              "url": "https://youtu.be/5aww-Bpgkf4"
+            },
+            {
+              "title": "Why Public Health Matters (video)",
+              "url": "https://youtu.be/uKe1KNi3YgI"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Explain how Escherichia coli (E. coli), tetanus, AIDS, encephalitis, salmonellosis, Lyme disease, and coronavirus (COVID-19) are contracted."
+          "text": "Explain how Escherichia coli (E. coli), tetanus, AIDS, encephalitis, salmonellosis, Lyme disease, and coronavirus (COVID-19) are contracted.",
+          "resources": [
+            {
+              "title": "Food Safety: Avoiding E. coli (video)",
+              "url": "https://youtu.be/Zw7oWOvOjiQ"
+            },
+            {
+              "title": "What Is Tetanus and How Do You Get It? (video)",
+              "url": "https://youtu.be/g0cd6iVfNbw"
+            },
+            {
+              "title": "Salmonella (video)",
+              "url": "https://youtu.be/7XT8dBmJdMo"
+            },
+            {
+              "title": "5 Tips to Prevent Tick Bites and Getting Lyme Disease (video)",
+              "url": "https://youtu.be/ENmVXtwsKE8"
+            },
+            {
+              "title": "How the COVID-19 Virus Is Transmitted (video)",
+              "url": "https://youtu.be/oqFn6AHoJZQ"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Choose any four of the following diseases and explain how each one is contracted and possibly prevented: gonorrhea, West Nile virus, botulism, influenza, syphilis, hepatitis, emphysema, meningitis, herpes, or lead poisoning."
+          "text": "Choose any four of the following diseases and explain how each one is contracted and possibly prevented: gonorrhea, West Nile virus, botulism, influenza, syphilis, hepatitis, emphysema, meningitis, herpes, or lead poisoning.",
+          "resources": [
+            {
+              "title": "West Nile Story (West Nile Virus Prevention Rap) (video)",
+              "url": "https://youtu.be/AL6V4eB-mbI"
+            },
+            {
+              "title": "6 Types of Botulism: Food, Infant, Wound & More Explained! (video)",
+              "url": "https://youtu.be/2v3dgup6n7c"
+            },
+            {
+              "title": "How Does the Flu Spread? (video)",
+              "url": "https://youtu.be/qq8tq4AEpxU"
+            },
+            {
+              "title": "Emphysema, Explained in 90 Seconds (video)",
+              "url": "https://youtu.be/Zc6MSB622SE"
+            },
+            {
+              "title": "The Signs and Symptoms of Meningitis (video)",
+              "url": "https://youtu.be/FHLWnlrmKNg"
+            },
+            {
+              "title": "Why Lead Poisoning Is a Danger to Your Child's Health | UNICEF (video)",
+              "url": "https://youtu.be/L-crRQLn_p0"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "For all 10 diseases from 1(c), explain the type or form of the disease (viral, bacterial, environmental, toxin), any possible vectors for transmission, ways to help prevent exposure or the spread of infection, and available treatments."
+          "text": "For all 10 diseases from 1(c), explain the type or form of the disease (viral, bacterial, environmental, toxin), any possible vectors for transmission, ways to help prevent exposure or the spread of infection, and available treatments.",
+          "resources": [
+            {
+              "title": "How West Nile Virus Is Transmitted (video)",
+              "url": "https://youtu.be/uNc99BEaJLs"
+            },
+            {
+              "title": "What Is Botulism? (video)",
+              "url": "https://youtu.be/rI9ysEaJzVs"
+            },
+            {
+              "title": "Flu Virus 101 (video)",
+              "url": "https://youtu.be/WSZEcpti2i0"
+            },
+            {
+              "title": "About COPD or Emphysema (website)",
+              "url": "https://www.cdc.gov/copd/about/index.html"
+            },
+            {
+              "title": "Meningitis (website)",
+              "url": "https://www.cdc.gov/meningitis/about/index.html"
+            },
+            {
+              "title": "Lead Poisoning (website)",
+              "url": "https://www.cdc.gov/lead-prevention/about/index.html"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,17 +134,37 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Explain the meaning of immunization."
+          "text": "Explain the meaning of immunization.",
+          "resources": [
+            {
+              "title": "Vaccines 101: How Vaccines Work (video)",
+              "url": "https://youtu.be/4SKmAlQtAj8"
+            },
+            {
+              "title": "How mRNA Vaccines Actually Work | Inside the Vaccine (video)",
+              "url": "https://youtu.be/z0kfdZ8o_j4"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Name eight diseases against which a young child should be immunized, two diseases against which everyone should be reimmunized periodically, and one immunization everyone should receive annually."
+          "text": "Name eight diseases against which a young child should be immunized, two diseases against which everyone should be reimmunized periodically, and one immunization everyone should receive annually.",
+          "resources": [
+            {
+              "title": "What You Need To Know About Childhood Immunizations (podcast)",
+              "url": "https://youtu.be/zaXVO4hHld8"
+            },
+            {
+              "title": "Vaccines for Children Program: 30 Years of Protecting Children (video)",
+              "url": "https://youtu.be/1yf7uEnEU6o"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Using the list of diseases and conditions in requirement 1, discuss with your counselor those which currently have no immunization available."
+          "text": "Using the list of diseases and conditions in requirement 1(b), discuss with your counselor those which currently have no immunization available."
         }
       ],
       "subrequirement_mode": {
@@ -66,12 +174,32 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Discuss the importance of safe drinking water in terms of the spread of disease. Then, demonstrate two ways for making water safe to drink that can be used while at camp. In your demonstration, explain how dishes and utensils should be washed, dried, and kept sanitary at home and in camp."
+      "text": "Discuss the importance of safe drinking water in terms of the spread of disease. Then, demonstrate two ways for making water safe to drink that can be used while at camp. In your demonstration, explain how dishes and utensils should be washed, dried, and kept sanitary at home and in camp.",
+      "resources": [
+        {
+          "title": "Waterborne Diseases | Waterborne Pathogens | Public Health and Water Safety | Prevention & Control (video)",
+          "url": "https://youtu.be/GlTdIRxpxAQ"
+        },
+        {
+          "title": "The Best Way to Filter Water While Backpacking (video)",
+          "url": "https://youtu.be/DIZz3iiZ2TY"
+        },
+        {
+          "title": "How to Wash Dishes at Camp (video)",
+          "url": "https://youtu.be/4tNLdcjBlQc"
+        }
+      ]
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Explain what a vector is and how insects and rodents can be controlled in your home, in your community, and at camp. Tell why this is important. In your discussion, explain which vectors can be easily controlled by individuals and which ones require long-term, collective action."
+      "text": "Explain what a vector is and how insects and rodents can be controlled in your home, in your community, and at camp. Tell why this is important. In your discussion, explain which vectors can be easily controlled by individuals and which ones require long-term, collective action.",
+      "resources": [
+        {
+          "title": "WHO Vector Borne Disease Animation (video)",
+          "url": "https://youtu.be/0xSUITkRvbA"
+        }
+      ]
     },
     {
       "req_id": "5",
@@ -116,12 +244,24 @@
             {
               "req_id": "2",
               "path": "5.b.2",
-              "text": "Find out what conditions allow microorganisms to multiply in food, what can be done to help prevent them from growing and spreading, and how to kill them."
+              "text": "Find out what conditions allow microorganisms to multiply in food, what can be done to help prevent them from growing and spreading, and how to kill them.",
+              "resources": [
+                {
+                  "title": "Food Safety: Meet Bacteria (video)",
+                  "url": "https://youtu.be/_8s2FsT9VYY"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "5.b.3",
-              "text": "Discuss the importance of using a thermometer to check food temperatures."
+              "text": "Discuss the importance of using a thermometer to check food temperatures.",
+              "resources": [
+                {
+                  "title": "The Importance of Cooking to a Safe Internal Temperature and How To Use a Food Thermometer (video)",
+                  "url": "https://youtu.be/-2KkV2yFiN0"
+                }
+              ]
             },
             {
               "req_id": "4",
@@ -147,17 +287,47 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Describe the health dangers from air, water, and noise pollution."
+          "text": "Describe the health dangers from air, water, and noise pollution.",
+          "resources": [
+            {
+              "title": "Breathe Life—How Air Pollution Impacts Your Body (video)",
+              "url": "https://youtu.be/GVBeY1jSG9Y"
+            },
+            {
+              "title": "8 Effects of Water Pollution on Our Health (video)",
+              "url": "https://youtu.be/FH3Vi5-UzlM"
+            },
+            {
+              "title": "Noise Pollution Is Much Worse for You Than You Think (video)",
+              "url": "https://youtu.be/5jfmzufa8qo"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Describe health dangers from tobacco use and alcohol and drug abuse."
+          "text": "Describe health dangers from tobacco use and alcohol and drug abuse.",
+          "resources": [
+            {
+              "title": "Teen Substance Use & Abuse (Alcohol, Tobacco, Vaping, Marijuana, and More) (video)",
+              "url": "https://youtu.be/wQl_4kcE5nw"
+            },
+            {
+              "title": "Electronic Cigarettes and Vaping (video)",
+              "url": "https://youtu.be/9dZS_Rniak0"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Describe the health dangers from abusing illegal and prescription drugs."
+          "text": "Describe the health dangers from abusing illegal and prescription drugs.",
+          "resources": [
+            {
+              "title": "Drug Abuse, Causes, Signs and Symptoms, Diagnosis and Treatment (video)",
+              "url": "https://youtu.be/b6Dte96WdqM"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -172,12 +342,18 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Do ONE of the following",
+          "text": "Do ONE of the following:",
           "subrequirements": [
             {
               "req_id": "1",
               "path": "7.a.1",
-              "text": "Visit your city, county, state or federal public health agency."
+              "text": "Visit your city, county, state, or federal public health agency.",
+              "resources": [
+                {
+                  "title": "Find Your Health Department (website)",
+                  "url": "https://www.cdc.gov/public-health-gateway/php/communications-resources/health-department-directories.html"
+                }
+              ]
             },
             {
               "req_id": "2",
@@ -193,22 +369,40 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "After completing either 7(a) do the following:",
+          "text": "After completing either 7(a)(1) or 7(a)(2), do ALL of the following:",
           "subrequirements": [
             {
               "req_id": "1",
               "path": "7.b.1",
-              "text": "Compare the four leading causes of mortality (death) in your community for any of the past five years with the four leading causes of disease in your community. Explain how the public health agency you visited is trying to reduce the mortality and morbidity rates of these leading causes of illness and death."
+              "text": "Compare the four leading causes of mortality (death) in your community for any of the past five years with the four leading causes of disease in your community. Explain how the public health agency you visited is trying to reduce the mortality and morbidity rates of these leading causes of illness and death.",
+              "resources": [
+                {
+                  "title": "National Vital Statistics System (website)",
+                  "url": "https://www.cdc.gov/nchs/products/nvsr.htm"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "7.b.2",
-              "text": "Explain the role of your health agency as it relates to the outbreak of diseases."
+              "text": "Explain the role of your health agency as it relates to the outbreak of diseases.",
+              "resources": [
+                {
+                  "title": "How Does Public Health Tackle Outbreaks? (video)",
+                  "url": "https://youtu.be/zN58Uj1pxg4"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "7.b.3",
-              "text": "Discuss the kinds of public assistance the agency is able to provide in case of disasters such as floods, storms, tornadoes, earthquakes, and other acts of destruction. Your discussion can include the cleanup necessary after the disaster."
+              "text": "Discuss the kinds of public assistance the agency is able to provide in case of disasters such as floods, storms, tornadoes, earthquakes, and other acts of destruction. Your discussion can include the cleanup necessary after the disaster.",
+              "resources": [
+                {
+                  "title": "FEMA's Role in Disaster Relief (video)",
+                  "url": "https://youtu.be/Ml-bLyLE-_A"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -223,7 +417,21 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Pick a profession in the public health sector that interests you. Find out the education, training, and experience required to work in this profession. Discuss what you learn with your counselor."
+      "text": "Pick a profession in the public health sector that interests you. Find out the education, training, and experience required to work in this profession. Discuss what you learn with your counselor.",
+      "resources": [
+        {
+          "title": "Career in Public Health| Everything You Need to Know Public Health Careers| Healthcare Management (video)",
+          "url": "https://youtu.be/FvN1rfxYKIo"
+        },
+        {
+          "title": "Public Health Careers at the CDC (video)",
+          "url": "https://youtu.be/QpaOGYDMe38"
+        },
+        {
+          "title": "Why Study Public Health? | College Majors | College Degrees (video)",
+          "url": "https://youtu.be/l-wciIH4FcQ"
+        }
+      ]
     }
   ]
 }

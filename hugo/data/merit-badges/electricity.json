@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Electricity.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,7 +16,17 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain how to turn off power for a particular circuit and the whole house in the event of an emergency."
+          "text": "Explain how to turn off power for a particular circuit and the whole house in the event of an emergency.",
+          "resources": [
+            {
+              "title": "How To Turn Off Your Home's Electrical Power Supply (video)",
+              "url": "https://youtu.be/YJ3ky3VSGgQ"
+            },
+            {
+              "title": "Turning Off Electricity at the Circuit Box (video)",
+              "url": "https://youtu.be/bvw6D76xfyE"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -26,12 +36,24 @@
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Describe how to safely get out of a car in an accident if you suspect a utility wire is on the car."
+          "text": "Describe how to safely get out of a car in an accident if you suspect a utility wire is on the car.",
+          "resources": [
+            {
+              "title": "Electric Safety: What To Do if a Downed Wire Falls on Your Car (video)",
+              "url": "https://youtu.be/jpZUaM6kbVg"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "Show how to render first aid to a person who is unconscious from an apparent electrical shock."
+          "text": "Show how to render first aid to a person who is unconscious from an apparent electrical shock.",
+          "resources": [
+            {
+              "title": "Electrical Hazards and Emergency Situations (video)",
+              "url": "https://youtu.be/OEtsLDZTDcA"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -41,12 +63,28 @@
         {
           "req_id": "f",
           "path": "1.f",
-          "text": "Explain what to do in the event of an electrical fire."
+          "text": "Explain what to do in the event of an electrical fire.",
+          "resources": [
+            {
+              "title": "5 Steps To Put Out an Electrical Fire (video)",
+              "url": "https://youtu.be/b-kYm1Yiazw"
+            }
+          ]
         },
         {
           "req_id": "g",
           "path": "1.g",
-          "text": "Explain what to do if caught out in the open during an electrical storm."
+          "text": "Explain what to do if caught out in the open during an electrical storm.",
+          "resources": [
+            {
+              "title": "Lightning Safety: How To Protect Yourself, What To Avoid (video)",
+              "url": "https://youtu.be/11jsqsGeQiY"
+            },
+            {
+              "title": "Frankenweenie Clip (video)",
+              "url": "https://youtu.be/E-A478dbTh8"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -67,7 +105,13 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Make a simple electromagnet and use it to show magnetic attraction and repulsion."
+      "text": "Make a simple electromagnet and use it to show magnetic attraction and repulsion.",
+      "resources": [
+        {
+          "title": "How To Make an Electromagnet! (video)",
+          "url": "https://youtu.be/v8mPY1Ee32s"
+        }
+      ]
     },
     {
       "req_id": "4",
@@ -77,12 +121,24 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Explain the difference between direct current and alternating current, the advantages and disadvantages of each, and give a practical example of the use of each type."
+          "text": "Explain the difference between direct current and alternating current, the advantages and disadvantages of each, and give a practical example of the use of each type.",
+          "resources": [
+            {
+              "title": "AC and DC Current Explained (video)",
+              "url": "https://youtu.be/J8qVLb3a35s"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Explain three ways that electricity is produced."
+          "text": "Explain three ways that electricity is produced.",
+          "resources": [
+            {
+              "title": "Generating Electricity (video)",
+              "url": "https://youtu.be/ZtTFe4rxw48"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -92,7 +148,17 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Make a simple drawing to show how a battery and an electric bell work. Describe the purpose of each of the components."
+      "text": "Make a simple drawing to show how a battery and an electric bell work. Describe the purpose of each of the components.",
+      "resources": [
+        {
+          "title": "How an Electric Bell Works / 3D Animation (video)",
+          "url": "https://youtu.be/QSWvekUUV3w"
+        },
+        {
+          "title": "How Do Electric Bells Work? (3D Animation | Electromagnets) (video)",
+          "url": "https://youtu.be/8S-PHo156U4"
+        }
+      ]
     },
     {
       "req_id": "6",
@@ -102,7 +168,13 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Define what overloading an electric circuit means. Tell what you have done to make sure your home circuits are not overloaded."
+          "text": "Define what overloading an electric circuit means. Tell what you have done to make sure your home circuits are not overloaded.",
+          "resources": [
+            {
+              "title": "Overloaded Circuit (video)",
+              "url": "https://youtu.be/T3Ngrw6MYTg"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -112,12 +184,24 @@
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Explain why a fuse blows and a circuit breaker trips."
+          "text": "Explain why a fuse blows and a circuit breaker trips.",
+          "resources": [
+            {
+              "title": "Circuit Breaker Keeps Tripping - 3 Common Reasons (video)",
+              "url": "https://youtu.be/9q31SzeVjP0"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "6.d",
-          "text": "Tell how to find a blown fuse and a tripped circuit breaker in your home. Show how to safely reset the circuit breaker."
+          "text": "Tell how to find a blown fuse and a tripped circuit breaker in your home. Show how to safely reset the circuit breaker.",
+          "resources": [
+            {
+              "title": "How To Identify and Reset a Tripped Circuit Breaker (video)",
+              "url": "https://youtu.be/Lb2UhcnK7n8"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -127,7 +211,13 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Make a floor plan wiring diagram of the lights, switches, and outlets for a room in your home. Show which fuse or circuit breaker protects each one."
+      "text": "Make a floor plan wiring diagram of the lights, switches, and outlets for a room in your home. Show which fuse or circuit breaker protects each one.",
+      "resources": [
+        {
+          "title": "How To Wire a Bedroom Diagram (video)",
+          "url": "https://youtu.be/WJPMY201R-c"
+        }
+      ]
     },
     {
       "req_id": "8",
@@ -137,17 +227,35 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Read a meter associated with an electric bill. Determine the total power used since the bill, and the cost of that power."
+          "text": "Read a meter associated with an electric bill. Determine the total power used since the bill, and the cost of that power.",
+          "resources": [
+            {
+              "title": "Reading a Digital Electric Meter & Calculate Usage and Cost (video)",
+              "url": "https://youtu.be/3G9I1unyOqY"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Explain other charges on the bill that were taxes or fees."
+          "text": "Explain other charges on the bill that were taxes or fees.",
+          "resources": [
+            {
+              "title": "Here Are the Costs That Affect Your Electricity Bill (video)",
+              "url": "https://youtu.be/2StD-2ERCM0"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Discuss with your counselor five ways your family can conserve energy."
+          "text": "Discuss with your counselor five ways your family can conserve energy.",
+          "resources": [
+            {
+              "title": "Saving Energy at Home - Energy Efficiency Tips (video)",
+              "url": "https://youtu.be/pY6fAYkscTY"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -162,22 +270,54 @@
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Electrical terms - Current, energy, power, resistance, and voltage"
+          "text": "Electrical terms: current, energy, power, resistance, and voltage",
+          "resources": [
+            {
+              "title": "Electrical Terms Explained (website)",
+              "url": "https://electricityforum.com/electrical-terms"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Units of measure - Ampere (amps), ohms, volts, watts, and watt-hours"
+          "text": "Units of measure: ampere (amps), ohms, volts, watts, and watt-hours",
+          "resources": [
+            {
+              "title": "The Difference Between Volts, Watts, and Amps - Explained Like You're Five (video)",
+              "url": "https://youtu.be/lsef_Vlx83M"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "Electrical conditions - Generating source with example, ground, open circuit, overvoltage, potential difference, and short circuit"
+          "text": "Electrical conditions: generating source with example, ground, open circuit, overvoltage, potential difference, and short circuit",
+          "resources": [
+            {
+              "title": "Open Circuits, Closed Circuits & Short Circuits - Basic Introduction (video)",
+              "url": "https://youtu.be/v5RJf_V0LYA"
+            },
+            {
+              "title": "What Is Electric Potential Difference? (video)",
+              "url": "https://youtu.be/0Ckmt2QyeqQ"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "9.d",
-          "text": "Equipment and their use - circuit, conductor, Ground Fault Circuit Interrupter (GFCI), insulator, inverter, rectifier, rheostat, substation, surge protection, solar panel, transformer, transmission and distribution systems, and wind turbine."
+          "text": "Equipment and their use: circuit, conductor, Ground Fault Circuit Interrupter (GFCI), insulator, inverter, rectifier, rheostat, substation, surge protection, solar panel, transformer, transmission and distribution systems, and wind turbine.",
+          "resources": [
+            {
+              "title": "Types of Circuit Breakers (website w/ video)",
+              "url": "https://www.homedepot.com/c/ab/types-of-circuit-breakers/9ba683603be9fa5395fab900f0d22b4"
+            },
+            {
+              "title": "Surge Protectors (website w/ video)",
+              "url": "https://www.homedepot.com/c/ab/best-surge-protectors-for-your-home/9ba683603be9fa5395fab90a9c684df"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -192,32 +332,68 @@
         {
           "req_id": "a",
           "path": "10.a",
-          "text": "Connect a buzzer, bell, or light with a battery. Have a key or switch in the line."
+          "text": "Connect a buzzer, bell, or light with a battery. Have a key or switch in the line.",
+          "resources": [
+            {
+              "title": "Adding Batteries in Series - Buzzer (video)",
+              "url": "https://youtu.be/UWPrhafIUC8"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "10.b",
-          "text": "Make and run a simple electric motor (from a kit is acceptable, if approved by your counselor ahead of time)."
+          "text": "Make and run a simple electric motor (from a kit is acceptable, if approved by your counselor ahead of time).",
+          "resources": [
+            {
+              "title": "Make the Simplest Electric Motor (video)",
+              "url": "https://youtu.be/iE01AbIhQhE"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "10.c",
-          "text": "Build a simple rheostat. Show that it works."
+          "text": "Build a simple rheostat. Show that it works.",
+          "resources": [
+            {
+              "title": "The Rheostat (video)",
+              "url": "https://youtu.be/iR3HQR3zu3k"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "10.d",
-          "text": "Build a single-pole, double-throw switch. Show that it works."
+          "text": "Build a single-pole, double-throw switch. Show that it works.",
+          "resources": [
+            {
+              "title": "How To Replace Switches and Outlets (video)",
+              "url": "https://youtu.be/hludzoUjXl0"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "10.e",
-          "text": "Explain how 3-way switch wiring works in a lighting circuit."
+          "text": "Explain how 3-way switch wiring works in a lighting circuit.",
+          "resources": [
+            {
+              "title": "Best Explanation of 3WAY Switching - in Under 3 Minutes! (video)",
+              "url": "https://youtu.be/RKZrg6XKjak"
+            }
+          ]
         },
         {
           "req_id": "f",
           "path": "10.f",
-          "text": "Connect two lights together in a series circuit along with a battery and a switch. Then connect the same circuit in parallel. Discuss the differences in the two circuits."
+          "text": "Connect two lights together in a series circuit along with a battery and a switch. Then connect the same circuit in parallel. Discuss the differences in the two circuits.",
+          "resources": [
+            {
+              "title": "What Is the Difference Between Series and Parallel Circuits (video)",
+              "url": "https://www.youtube.com/shorts/QKcoDSJSkn0"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -228,7 +404,17 @@
     {
       "req_id": "11",
       "path": "11",
-      "text": "Identify three career opportunities that would use skills and knowledge in electricity. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career."
+      "text": "Identify three career opportunities that would use skills and knowledge in electricity. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+      "resources": [
+        {
+          "title": "Electricians: The Many Career Paths (video)",
+          "url": "https://youtu.be/Ya9KIN1GzbA"
+        },
+        {
+          "title": "Power Plant Operators, Distributors, and Dispatchers Careers (video)",
+          "url": "https://youtu.be/Ug9QtgaRplo"
+        }
+      ]
     }
   ]
 }

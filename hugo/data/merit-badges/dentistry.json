@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Dentistry.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,7 +16,13 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Study the tooth structure and look for decay."
+          "text": "Study the tooth structure and look for decay.",
+          "resources": [
+            {
+              "title": "X-Rays for Cavities (video)",
+              "url": "https://youtu.be/09dBTs5ObSU"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -46,22 +52,62 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Tell or write about what causes dental decay and gum disease.Tell how each of the following contributes to dental decay and gum disease: bacterial plaque, sugars, and acid."
+          "text": "Tell or write about what causes dental decay and gum disease. Tell how each of the following contributes to dental decay and gum disease: bacterial plaque, sugars, and acid.",
+          "resources": [
+            {
+              "title": "What Causes Cavities? (video)",
+              "url": "https://youtu.be/zGoBFU1q4g0"
+            },
+            {
+              "title": "What Causes Tooth Decay? (video)",
+              "url": "https://youtu.be/BE_h4bTdcdQ"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Tell the possible causes for traumatic tooth loss, describe the types of mouth guards used to help prevent tooth trauma, and list the athletic activities during which a person should wear a mouth guard."
+          "text": "Tell the possible causes for traumatic tooth loss, describe the types of mouth guards used to help prevent tooth trauma, and list the athletic activities during which a person should wear a mouth guard.",
+          "resources": [
+            {
+              "title": "The Three Most Common Dental Injuries in Sports and How To Prevent Them (website)",
+              "url": "https://www.colgate.com/en-us/oral-health/dental-emergencies-and-sports-safety/three-kinds-of-tooth-injury-that-occur-in-sports"
+            },
+            {
+              "title": "Why Is Having a Mouthguard Important? (video)",
+              "url": "https://youtu.be/d0ktAyLnGTE"
+            },
+            {
+              "title": "Which Sports Require Mouth Guards? (website)",
+              "url": "https://alignerco.com/blogs/blog/which-sports-require-mouthguards"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Explain the first-aid procedure for saving a tooth that has been knocked out."
+          "text": "Explain the first-aid procedure for saving a tooth that has been knocked out.",
+          "resources": [
+            {
+              "title": "Knocked Out Teeth | First Aid (video)",
+              "url": "https://youtu.be/KhHyIeionv8"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "2.d",
-          "text": "Discuss how the use of tobacco products can negatively affect your oral health."
+          "text": "Discuss how the use of tobacco products can negatively affect your oral health.",
+          "resources": [
+            {
+              "title": "What Does Smoking Do To Your Teeth? (video)",
+              "url": "https://youtu.be/It6DgyGNa48"
+            },
+            {
+              "title": "Vaping & Your Teeth—The Hidden Damage You Need to Know! (video)",
+              "url": "https://youtu.be/CAgoECkR354"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -81,17 +127,39 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Name at least five instruments and five pieces of equipment a dentist uses."
+          "text": "Name at least five instruments and five pieces of equipment a dentist uses.",
+          "resources": [
+            {
+              "title": "12 Essential Dental Instruments Every Dentist Needs (video)",
+              "url": "https://youtu.be/l8v6H9WAcGY"
+            },
+            {
+              "title": "Dental Tools Used During a Teeth Cleaning—EXPLAINED! (video)",
+              "url": "https://youtu.be/YTNwRc-Rr2M"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "With the help of a dentist, prepare a dental stone cast using a vibrator, a mixing bowl, a water measure, a plastic measure, model stone, and a spatula."
+          "text": "With the help of a dentist, prepare a dental stone cast using a dental vibrator, a mixing bowl, a water measure, a plastic measure, model stone, and a spatula.",
+          "resources": [
+            {
+              "title": "Mixing and Pouring Dental Stone (video)",
+              "url": "https://youtu.be/HN1vdeA4TGs"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Keep a record of everything you eat for three days. Circle those items that may provide the sugars that bacterial plaque needs to make acid. List snacks that you should avoid to help maintain the best oral health."
+          "text": "Keep a record of everything you eat for three days. Circle those items that may provide the sugars that bacterial plaque needs to make acid. List snacks that you should avoid to help maintain the best oral health.",
+          "resources": [
+            {
+              "title": "Diet Diary (PDF)",
+              "url": "https://www.bristol.ac.uk/media-library/sites/dental/patient-leaflets/diet-diary.pdf"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -107,12 +175,32 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "How fluorides help prevent tooth decay and the ways fluorides can be provided to the teeth."
+          "text": "How fluorides help prevent tooth decay and the ways fluorides can be provided to the teeth.",
+          "resources": [
+            {
+              "title": "Fluoride: The Superhero of Cavity Fighting (video)",
+              "url": "https://youtu.be/o9UuXmQH1fo"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "How the mouth is related to the rest of the body. Topics might include chewing, saliva, enzymes, nutrition, and speech."
+          "text": "How the mouth is related to the rest of the body. Topics might include chewing, saliva, enzymes, nutrition, and speech.",
+          "resources": [
+            {
+              "title": "Digestion in the Mouth (video)",
+              "url": "https://youtu.be/mTPuAul1Ts4"
+            },
+            {
+              "title": "Oral Health Is Not Just About the Mouth (video)",
+              "url": "https://youtu.be/DKW5h17TmMg"
+            },
+            {
+              "title": "Your Mouth and Your Heart Are More Connected Than You Think (video)",
+              "url": "https://www.youtube.com/shorts/K2IJY2N5_sY?feature=share"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -127,12 +215,32 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Make a model tooth out of soap, clay, paper-mache, or wax. Using a string and a large hand brush, show your troop or a school class proper tooth-brushing and flossing procedures."
+          "text": "Make a model tooth out of soap, clay, paper-mâché, or wax. Using a string and a large hand brush, show your troop or a school class proper tooth-brushing and flossing procedures.",
+          "resources": [
+            {
+              "title": "Very Easy Teeth Model Making Using Clay(Play-Doh™) (video)",
+              "url": "https://youtu.be/dh2El0Ehy0w"
+            },
+            {
+              "title": "How To Brush Your Teeth (video)",
+              "url": "https://youtu.be/xm9c5HAUBpY"
+            },
+            {
+              "title": "How To Floss Your Teeth (video)",
+              "url": "https://youtu.be/HhdoPXNKNm4"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Make a poster on the prevention of dental disease. Show the importance of good oral health."
+          "text": "Make a poster on the prevention of dental disease. Show the importance of good oral health.",
+          "resources": [
+            {
+              "title": "The Perfect Oral Health Care Routine (3 Easy Steps in Order) (video)",
+              "url": "https://youtu.be/5J89gCDt_rk&t=30"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -142,12 +250,18 @@
         {
           "req_id": "d",
           "path": "6.d",
-          "text": "Write a feature story for your school newspaper on the proper care of teeth and gums.Include in your story how the use of tobacco products can negatively affect a person's oral health."
+          "text": "Write a feature story for your school newspaper on the proper care of teeth and gums. Include in your story how the use of tobacco products can negatively affect a person's oral health."
         },
         {
           "req_id": "e",
           "path": "6.e",
-          "text": "Make drawings and write about the progress of dental decay. Describe the types of dental filling and treatments a dentist can use to repair dental decay problems."
+          "text": "Make drawings and write about the progress of dental decay. Describe the types of dental filling and treatments a dentist can use to repair dental decay problems.",
+          "resources": [
+            {
+              "title": "Tooth Decay Progression | 3D Animation (video)",
+              "url": "https://youtu.be/BwKlQuofmA4"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -158,7 +272,33 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Identify three career opportunities that would use skills and knowledge in dentistry. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career."
+      "text": "Identify three career opportunities that would use skills and knowledge in dentistry. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
+      "resources": [
+        {
+          "title": "Dental Hygienist Spotlight | Exploring Dental Careers (video)",
+          "url": "https://youtu.be/9dI8FdZruRc"
+        },
+        {
+          "title": "Dental Assistant Spotlight | Exploring Dental Careers (video)",
+          "url": "https://youtu.be/qnsrkWAUchw"
+        },
+        {
+          "title": "Join the Dental Workforce: Becoming a Dental Technician (video)",
+          "url": "https://youtu.be/CNx0tw4RLn4"
+        },
+        {
+          "title": "Career as a Dentist (video)",
+          "url": "https://youtu.be/xjSg0OIigI0"
+        },
+        {
+          "title": "Careers in Dentistry—Dental Receptionist (video)",
+          "url": "https://youtu.be/qC1VjKRAl_8"
+        },
+        {
+          "title": "Master of Science in Dental Materials (video)",
+          "url": "https://youtu.be/rB7VRAaxxPQ"
+        }
+      ]
     }
   ]
 }

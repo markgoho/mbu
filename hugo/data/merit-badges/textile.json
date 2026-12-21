@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Business and Industry",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Textile.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -27,7 +27,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Get swatches of two natural fiber fabrics (100 percent cotton, linen, wool or silk; no blends). Get swatches of two synthetic fiber fabrics (nylon, polyester, acrylic, olefin, or spandex). Get a sample of one cellulosic fabric (rayon, acetate or lyocell)."
+          "text": "Get swatches of two natural fiber fabrics (100% cotton, linen, wool, or silk; no blends). Get swatches of two synthetic fiber fabrics (nylon, polyester, acrylic, olefin, or spandex). Get a sample of one cellulosic fabric (rayon, acetate, or lyocell)."
         },
         {
           "req_id": "b",
@@ -81,15 +81,15 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Visit a textile plant, textile products manufacturer or textile school or college. Report on what you saw and learned."
+          "text": "Visit a textile plant, textile products manufacturer, or textile school or college. Report on what you saw and learned."
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Weave a belt, headband, place mat or wall hanging. Use a simple loom that you have made yourself.",
+          "text": "Weave a belt, headband, placemat, or wall hanging using a simple loom that you have made yourself.",
           "resources": [
             {
-              "title": "How to Make a Cardboard Loom (website)",
+              "title": "How To Make a Cardboard Loom (website)",
               "url": "https://www.theweavingloom.com/how-to-make-a-cardboard-loom/"
             }
           ]
@@ -147,6 +147,10 @@
             {
               "title": "DIY Seam Seal (video)",
               "url": "https://youtu.be/UlHfbltn6hI"
+            },
+            {
+              "title": "How to Waterproof a Tent (video)",
+              "url": "https://youtu.be/XiLeIv7y0KE"
             }
           ]
         },
@@ -192,14 +196,14 @@
     {
       "req_id": "6",
       "path": "6",
-      "text": "Explain to your counselor, either verbally or in a written report, five career possibilities in the textile industry. Tell about two positions that interest you the most and the education, cost of training and specific duties those positions require.",
+      "text": "Explain to your counselor, either verbally or in a written report, five career possibilities in the textile industry. Tell your counselor about two positions that interest you the most and the education, cost of training, and specific duties those positions require.",
       "resources": [
         {
           "title": "Careers in the Fashion & Textiles Industry (video)",
           "url": "https://youtu.be/uumtJp43Kfg?si=lOoILqksN5TWYQjK"
         },
         {
-          "title": "Want to Work in the Textiles Industry? (video)",
+          "title": "Want To Work in the Textiles Industry? (video)",
           "url": "https://youtu.be/Z-WValUr6z8"
         },
         {
@@ -209,6 +213,14 @@
         {
           "title": "Day in the Life of a Textile Engineer (video)",
           "url": "https://youtu.be/Ify9Fo2IhB4"
+        },
+        {
+          "title": "Careers in the Fashion & Textiles Industry (video)",
+          "url": "https://youtu.be/uumtJp43Kfg"
+        },
+        {
+          "title": "Textile Engineering Careers (video)",
+          "url": "https://www.youtube.com/shorts/rClr3NSF-CM"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Reptile%20Amphibian.pdf",
-  "last_updated": "2026-03-30",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -173,6 +173,22 @@
         {
           "title": "Feeding Our Amphibians (video)",
           "url": "https://www.youtube.com/watch?v=baY4dzLSWlY"
+        },
+        {
+          "title": "Reptile vs Amphibian (video)",
+          "url": "https://youtu.be/GKM_mDDPJh0"
+        },
+        {
+          "title": "Lifecycle of an Amphibian (Frog) (video)",
+          "url": "https://youtu.be/sZnvgGmvuVs"
+        },
+        {
+          "title": "How Lizards Reproduce (video)",
+          "url": "https://youtu.be/ACEpFX2Dnmk"
+        },
+        {
+          "title": "What Are Oviparous and Viviparous Snakes? (video)",
+          "url": "https://youtu.be/KFCfL99rHpw"
         }
       ]
     },
@@ -238,7 +254,7 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Take custody of one or more reptiles or amphibians in a manner approved by your counselor. Maintain one or more reptiles or amphibians for at least a month. Record food accepted, eating methods, changes in coloration, shedding of skins, and general habits; or keep the eggs of a reptile from the time of laying until hatching; or keep the eggs of an amphibian from the time of laying until their transformation into tadpoles (frogs) or larvae (salamanders). Whichever you chose, keep records of and report to your counselor how you cared for your animal/eggs/larvae to include lighting, habitat, temperature and humidity maintenance and any veterinary care requirements. Unless you are the long-term owner, at the conclusion of this study, turn the animal(s) over to another responsible party approved by your counselor.",
+          "text": "Take custody of one or more reptiles or amphibians in a manner approved by your counselor. Maintain one or more reptiles or amphibians for at least a month. Record food accepted, eating methods, changes in coloration, shedding of skins, and general habits; or keep the eggs of a reptile from the time of laying until hatching; or keep the eggs of an amphibian from the time of laying until their transformation into tadpoles (frogs) or larvae (salamanders). Whichever you choose, keep records of and report to your counselor how you cared for your animal, eggs, or larvae, including lighting, habitat, temperature and humidity maintenance, and any veterinary care requirements. Unless you are the long-term owner, at the conclusion of this study, turn the animal(s) over to another responsible party approved by your counselor.",
           "resources": [
             {
               "title": "Pet Journaling: Track Your Pet's Needs and Your Time Efficiently (website)",

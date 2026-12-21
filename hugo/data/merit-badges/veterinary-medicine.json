@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Veterinary%20Medicine.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,32 +16,84 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Companion or small animal medicine, and equine medicine"
+          "text": "Companion or small animal medicine, and equine medicine",
+          "resources": [
+            {
+              "title": "Equine Veterinarian | Future Jobs L Explore a Career as a Horse Doctor (video)",
+              "url": "https://youtu.be/BCnueH9iemg"
+            },
+            {
+              "title": "A Day in the Life of a Vet | If You See It, You Can Be It (video)",
+              "url": "https://youtu.be/5XrzUiCLw3A"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Food animal or large animal medicine"
+          "text": "Food animal or large animal medicine",
+          "resources": [
+            {
+              "title": "Working the Land: Large Animal Veterinarian (video)",
+              "url": "https://youtu.be/bUCUCgVStB8"
+            },
+            {
+              "title": "Cattle Caretakers: Large Animal Veterinarian (video)",
+              "url": "https://youtu.be/QGGDyQj8rx0"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Exotic animal medicine"
+          "text": "Exotic animal medicine",
+          "resources": [
+            {
+              "title": "Caring for Exotic Animals (website/video)",
+              "url": "https://www.dvm360.com/view/caring-for-exotic-animals"
+            },
+            {
+              "title": "A Day in the Life of an Exotic Bird Veterinarian (video)",
+              "url": "https://youtu.be/H9Q7ItFXH3c"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "Marine animal medicine (mammal and fish)"
+          "text": "Marine animal medicine (mammal and fish)",
+          "resources": [
+            {
+              "title": "Why Science? Marine Animal Veterinarian (video)",
+              "url": "https://youtu.be/SK6DcOaxaz0"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "1.e",
-          "text": "Poultry medicine"
+          "text": "Poultry medicine",
+          "resources": [
+            {
+              "title": "VetsOnCall - Us Chicken Farms Are Humane + Family-Run, Vets Show (video)",
+              "url": "https://youtu.be/GdQgnsoZf-U"
+            }
+          ]
         },
         {
           "req_id": "f",
           "path": "1.f",
-          "text": "Wildlife medicine and aquaculture medicine"
+          "text": "Wildlife medicine and aquaculture medicine",
+          "resources": [
+            {
+              "title": "A Career in Aquatic Animal Medicine (video)",
+              "url": "https://youtu.be/UzxMrfHOEE0"
+            },
+            {
+              "title": "How Does a Wildlife Veterinarian Do It?! (video)",
+              "url": "https://youtu.be/C4g2v08D2gY"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -56,27 +108,61 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Public health medicine and zoonotic disease surveillance and control"
+          "text": "Public health medicine and zoonotic disease surveillance and control",
+          "resources": [
+            {
+              "title": "Career Connections: Public Health Veterinarian (video)",
+              "url": "https://youtu.be/OeZDZofWjl4"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "The military"
+          "text": "The military",
+          "resources": [
+            {
+              "title": "Cool Jobs: Army Veterinarian (video)",
+              "url": "https://youtu.be/NsGMXjfnHXQ"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Food safety and inspection"
+          "text": "Food safety and inspection",
+          "resources": [
+            {
+              "title": "USFDA Public Health Veterinarian (video)",
+              "url": "https://youtu.be/PUq9PjfmCJw"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "2.d",
-          "text": "Laboratory animal medicine and research"
+          "text": "Laboratory animal medicine and research",
+          "resources": [
+            {
+              "title": "Laboratory Animal Veterinarian (video)",
+              "url": "https://youtu.be/iqZ_JhXAFnQ"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "2.e",
-          "text": "Teaching and government"
+          "text": "Teaching and government",
+          "resources": [
+            {
+              "title": "Veterinary Medicine Teacher Overview (website)",
+              "url": "https://jobs.wsma.org/career/veterinary-medicine-teacher"
+            },
+            {
+              "title": "Veterinarian for Working Dogs - Government (video)",
+              "url": "https://youtu.be/cwohn5eJsnU"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -86,17 +172,47 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Describe the training required to become a veterinarian. Where is the veterinary medical college in your state or nearest to you? Describe the prerequisites for applying to veterinary school."
+      "text": "Describe the training required to become a veterinarian. Where is the veterinary medical college in your state or nearest to you? Describe the prerequisites for applying to veterinary school.",
+      "resources": [
+        {
+          "title": "How Long Does It Take to Become a Veterinarian and Board Certified? (video)",
+          "url": "https://youtu.be/nzIUfwonJlk"
+        },
+        {
+          "title": "Accredited Veterinary Colleges (website)",
+          "url": "https://www.avma.org/education/center-for-veterinary-accreditation/accredited-veterinary-colleges"
+        }
+      ]
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Tell your counselor what a registered veterinary technician (R.V.T.) or animal health technician (A.H.T.) is. Describe the training required to become an R.V.T. or A.H.T. Where is the school or facility for R.V.T. or A.H.T training in your state or nearest to you? Describe the role an R.V.T. or A.H.T. would play in assisting a veterinarian working in three of the practice types listed in requirement 1."
+      "text": "Tell your counselor what a registered veterinary technician (R.V.T.) or animal health technician (A.H.T.) is. Describe the training required to become an R.V.T. or A.H.T. Where is the school or training facility for R.V.T. or A.H.T. in your state or nearest to you? Describe the role an R.V.T. or A.H.T. would play in assisting a veterinarian working in three of the practice types listed in requirement 1.",
+      "resources": [
+        {
+          "title": "What Is an RVT? (video)",
+          "url": "https://youtu.be/7dNnOGMxiLs"
+        },
+        {
+          "title": "How To Become a Registered Veterinary Technician (RVT) (video)",
+          "url": "https://youtu.be/UFkLQmM3Aew"
+        },
+        {
+          "title": "Registered Animal Health Technician (video)",
+          "url": "https://youtu.be/qu-lmIlWJfE"
+        }
+      ]
     },
     {
       "req_id": "5",
       "path": "5",
-      "text": "Discuss with your counselor the role a veterinarian plays in the human-animal bond."
+      "text": "Discuss with your counselor the role a veterinarian plays in the human-animal bond.",
+      "resources": [
+        {
+          "title": "The Center for the Human-Animal Bond (video)",
+          "url": "https://youtu.be/7tVGEzh-JHs"
+        }
+      ]
     },
     {
       "req_id": "6",
@@ -123,6 +239,16 @@
       "req_id": "7",
       "path": "7",
       "text": "Select one career from any of the lists in requirements 1 or 2. Discuss the following with your counselor:",
+      "resources": [
+        {
+          "title": "How To Become a Veterinarian (video)",
+          "url": "https://youtu.be/DHdVl3OV_YY"
+        },
+        {
+          "title": "The Many Career Paths in Veterinary Medicine (video)",
+          "url": "https://youtu.be/dAISdyqNHlo"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",

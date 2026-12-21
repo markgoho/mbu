@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Weather.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -20,6 +20,10 @@
         {
           "title": "Weather vs Climate (video)",
           "url": "https://youtu.be/6Aigcv7UnTU?si=CUj8ne3OVaoeZB_W"
+        },
+        {
+          "title": "What Is Meteorology? (video)",
+          "url": "https://youtu.be/UKOu9OKvvb4"
         }
       ]
     },
@@ -43,6 +47,18 @@
         {
           "title": "Hurricane Preparation and Safety (video)",
           "url": "https://youtu.be/SsTPG8Occv4?si=gNVnhnMLDcnG9sEL"
+        },
+        {
+          "title": "Severe Weather Safety (video)",
+          "url": "https://youtu.be/H6icWfyMBNk"
+        },
+        {
+          "title": "Winter's Hidden Hazard—Cold Weather Health & Safety (video)",
+          "url": "https://youtu.be/g3vEkqotiE8"
+        },
+        {
+          "title": "Hurricane Preparation and Safety (video)",
+          "url": "https://youtu.be/SsTPG8Occv4"
         }
       ]
     },
@@ -96,6 +112,18 @@
         {
           "title": "What is Hail? (video)",
           "url": "https://youtu.be/6M-ycZLSF1w?si=eMavnw4Y-B1ma5QY"
+        },
+        {
+          "title": "What Creates Weather? (video)",
+          "url": "https://youtu.be/OtHc497jn_U"
+        },
+        {
+          "title": "What Causes Lightning? (video)",
+          "url": "https://youtu.be/VqXnN_FQfrc"
+        },
+        {
+          "title": "What Is Hail? (video)",
+          "url": "https://youtu.be/6M-ycZLSF1w"
         }
       ]
     },
@@ -122,6 +150,14 @@
         {
           "title": "How Does Rain Form and What is the Water Cycle? (video)",
           "url": "https://youtu.be/zBnKgwnn7i4?si=VZrtRmGFKtiaNJCV"
+        },
+        {
+          "title": "Easy Water Cycle Drawing (video)",
+          "url": "https://youtu.be/l4h_z1Hy-lE"
+        },
+        {
+          "title": "How Does Rain Form and What Is the Water Cycle? (video)",
+          "url": "https://youtu.be/zBnKgwnn7i4"
         }
       ]
     },
@@ -163,7 +199,7 @@
         {
           "req_id": "a",
           "path": "10.a",
-          "text": "Make one of the following instruments: wind vane, anemometer, rain gauge, hygrometer. Keep a daily weather log for one week using information from this instrument as well as from other sources such as local radio and television stations, NOAA Weather Radio All Hazards, and internet sources (with your parent or guardian's permission). Record the following information at the same time every day: wind direction and speed, temperature, precipitation, and types of clouds. Be sure to make a note of any morning dew or frost. In the log, also list the weather forecasts from radio or television at the same time each day and show how the weather really turned out.",
+          "text": "Make one of the following instruments: wind vane, anemometer, rain gauge, or hygrometer. Keep a daily weather log for one week using information from this instrument as well as from other sources such as local radio and television stations, NOAA Weather Radio All Hazards, and internet sources (with your parent or guardian's permission). Record the following information at the same time every day: wind direction and speed, temperature, precipitation, and types of clouds. Be sure to make a note of any morning dew or frost. In the log, also list the weather forecasts from radio or television at the same time each day and show how the weather really turned out.",
           "resources": [
             {
               "title": "Weather 101: Build Your Own Wind Vane! (video)",
@@ -180,6 +216,18 @@
             {
               "title": "How to Make Your Own Hygrometer (video)",
               "url": "https://youtu.be/lNPSzifZ-Y0?si=4_dPuJHkkLw5hp75"
+            },
+            {
+              "title": "DIY Anemometer (Measure Wind Speed) (video)",
+              "url": "https://youtu.be/Gab07UaoeZI"
+            },
+            {
+              "title": "How To Make a Rain Gauge (video)",
+              "url": "https://youtu.be/MLmVaiSEF9w"
+            },
+            {
+              "title": "How To Make Your Own Hygrometer (video)",
+              "url": "https://youtu.be/lNPSzifZ-Y0"
             }
           ]
         },
@@ -225,6 +273,18 @@
         {
           "title": "Careers in Meteorology - Digital Meteorology (video)",
           "url": "https://youtu.be/jzmwzbhIhJQ?si=RfiZhEq-gtxMp-g6"
+        },
+        {
+          "title": "Careers in Meteorology—National Weather Service Hurricanne Meteorologist (video)",
+          "url": "https://youtu.be/Jmzry0djEQA"
+        },
+        {
+          "title": "Careers in Meteorology—Broadcast Meteorology (video)",
+          "url": "https://youtu.be/CkmLI5VsdbY"
+        },
+        {
+          "title": "Careers in Meteorology—Digital Meteorology (video)",
+          "url": "https://youtu.be/jzmwzbhIhJQ"
         }
       ]
     }

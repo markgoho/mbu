@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Communications",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Photography.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -29,6 +29,10 @@
             {
               "title": "9 Safety Tips for Landscape and Nature Photographers (website)",
               "url": "https://loadedlandscapes.com/safety-tips-nature-photography/"
+            },
+            {
+              "title": "Is Photography a Dangerous Career? (website)",
+              "url": "https://www.coverhound.com/insurance-learning-center/is-photography-a-dangerous-career"
             }
           ]
         },
@@ -98,6 +102,14 @@
             {
               "title": "Photography Basics in 10 Minutes (video)",
               "url": "https://youtu.be/V7z7BAZdt2M?si=0XATnG-lMciqFgr0"
+            },
+            {
+              "title": "ISO, Shutter Speed, and Aperture Explained | Exposure Basics for Beginners (video)",
+              "url": "https://youtu.be/Edvpu_939l4"
+            },
+            {
+              "title": "Photography Basics in 10 Minutes (video)",
+              "url": "https://youtu.be/V7z7BAZdt2M"
             }
           ]
         },
@@ -211,7 +223,7 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Photograph one subject from two different light sources - artificial and natural."
+          "text": "Photograph one subject from two different light sources—artificial and natural."
         },
         {
           "req_id": "c",
@@ -262,7 +274,7 @@
         {
           "req_id": "f",
           "path": "5.f",
-          "text": "Picture of a person - candid, posed, or camera aware"
+          "text": "Picture of a person—candid, posed, or camera-aware"
         }
       ],
       "subrequirement_mode": {

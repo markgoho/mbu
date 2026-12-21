@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Woodwork.pdf",
-  "last_updated": "2026-02-26",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -32,6 +32,10 @@
             {
               "title": "The Emergency First Aid Kit for Woodworkers Need! (video)",
               "url": "https://youtu.be/A0EmfREhgRw?si=fh9F6uKkRvb4ogza"
+            },
+            {
+              "title": "Safety in Woodworking | Woodworking (video)",
+              "url": "https://youtu.be/GQkUbdE3VS8?si=EpcwqUnpU9BDS6Cz"
             }
           ]
         },
@@ -64,7 +68,17 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Collect and label blocks of six kinds of wood useful in woodworking. Describe the chief qualities of each. Give the best uses of each."
+          "text": "Collect and label blocks of six kinds of wood useful in woodworking. Describe the chief qualities of each. Give the best uses of each.",
+          "resources": [
+            {
+              "title": "Types of Plywood (website w/ video)",
+              "url": "https://www.homedepot.com/c/ab/types-of-plywood/9ba683603be9fa5395fab909d37f448"
+            },
+            {
+              "title": "Types of Lumber (website w/ video)",
+              "url": "https://www.homedepot.com/c/ab/types-of-lumber/9ba683603be9fa5395fab90567851db"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -115,6 +129,14 @@
         {
           "title": "How to Make a Bench Hook (video)",
           "url": "https://youtu.be/3WIjpz9Ut1c?si=ngE7zV5uIDXLN10w"
+        },
+        {
+          "title": "Build This Simple Wooden Tool Box - Hand Saw And A Hammer (video)",
+          "url": "https://youtu.be/xV6ql13lfjw"
+        },
+        {
+          "title": "Learn How to Mark, Measure and Cut Wood (video)",
+          "url": "https://youtube.com/shorts/F202Whnx27M"
         }
       ]
     },
@@ -183,11 +205,15 @@
         {
           "req_id": "e",
           "path": "6.e",
-          "text": "Help make wooden toys for underprivileged children; OR help carry out a woodworking service project approved by your counselor for a charitable organization.",
+          "text": "Help make wooden toys for children OR help carry out a woodworking service project approved by your counselor for a charitable organization.",
           "resources": [
             {
               "title": "How to Make Wooden Toys for Kids | DIY | Great Home Ideas (video)",
               "url": "https://youtu.be/IwLwNGAxSfg?si=upaHucGcY9scLFYB"
+            },
+            {
+              "title": "How To Make Wooden Toys for Kids | DIY | Great Home Ideas (video)",
+              "url": "https://youtu.be/IwLwNGAxSfg"
             }
           ]
         }
@@ -213,6 +239,14 @@
         {
           "title": "A Total Beginner's Guide to Woodworking (video)",
           "url": "https://youtu.be/zCNgrOR8FEU?si=U9HEuwvA3fi3iqOn"
+        },
+        {
+          "title": "A Day at AWC: Careers in the Wood Industry (video)",
+          "url": "https://youtu.be/lPTR2xdIz9M"
+        },
+        {
+          "title": "Kayleen McCabe—Her Career in Woodworking (video)",
+          "url": "https://youtu.be/NBHhOMEs9Sk"
         }
       ]
     }

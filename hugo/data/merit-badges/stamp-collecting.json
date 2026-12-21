@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Stamp%20Collecting.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -60,7 +60,7 @@
       "text": "Define topical stamp collecting. Name and describe three other types of stamp collections.",
       "resources": [
         {
-          "title": "What to Collect? (website)",
+          "title": "What To Collect? (website)",
           "url": "https://stamps.org/learn/getting-started/what-to-collect"
         },
         {
@@ -70,6 +70,10 @@
         {
           "title": "Topical Stamp Collecting (website)",
           "url": "https://www.linns.com/content/collector-resources/collecting-basics/topical-stamp-collecting "
+        },
+        {
+          "title": "Topical Stamp Collecting (video)",
+          "url": "https://youtu.be/1i4Y9pT0px8"
         }
       ]
     },
@@ -284,6 +288,10 @@
             {
               "title": "Stamp Collecting Tools - Talking Tongs - Best Practices & Features of Tongs for Philatelic Use (video)",
               "url": "https://youtu.be/NWD7JyRKXj0?si=mACiqtjaYKMdNC5C"
+            },
+            {
+              "title": "Stamp Collecting Tools Ep3 - Top 3 Everyday Use Tools for the Philatelist (video)",
+              "url": "https://www.youtube.com/watch?v=d-Id1hb4F3I."
             }
           ]
         },
@@ -306,6 +314,10 @@
             {
               "title": "Stamp Collecting Tools Ep3 - Top 3 Everyday Use Tools for the Philatelist (video)",
               "url": "https://www.youtube.com/watch?v=d-Id1hb4F3I"
+            },
+            {
+              "title": "Stamp Collecting Tools Ep3 - Top 3 Everyday Use Tools for the Philatelist (video)",
+              "url": "https://www.youtube.com/watch?v=d-Id1hb4F3I."
             }
           ]
         },
@@ -418,6 +430,14 @@
             {
               "title": "What Makes a Good Stamp Design (PDF)",
               "url": "https://fws.gov/sites/default/files/documents/duck-stamp-what-makes-a-good-stamp-design.pdf"
+            },
+            {
+              "title": "What Makes a Good Stamp Design (video)",
+              "url": "https://www.fws.gov/sites/default/files/documents/duck-stamp-what-makes-a-good-stamp-design.pdf"
+            },
+            {
+              "title": "Designing Your Own Stamp, Cancellation or Cachet (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Stamp%20Collecting/Stamp%20Collecting_2024%20Fun%20Project.pdf"
             }
           ]
         },
@@ -476,7 +496,7 @@
         {
           "req_id": "f",
           "path": "7.f",
-          "text": "Prepare a two- to three-page display involving stamps. Using ingenuity, as well as clippings, drawings, etc., tell a story about the stamps , and how they relate to history, geography, or a favorite topic of yours.",
+          "text": "Prepare a two- to three-page display involving stamps. Using ingenuity, as well as clippings, drawings, etc., tell a story about the stamps and how they relate to history, geography, or a favorite topic of yours.",
           "resources": [
             {
               "title": "Have Lasting Fun: How to Create an Exhibit and Enter It Into a Show (website)",
@@ -519,7 +539,7 @@
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "A collection of 75 or more different stamps on a single topic. (Some interesting topics are Scouting, birds, insects, the Olympics, sports, flowers, animals, ships, holidays, trains, famous people, space, and medicine). Stamps may be from different countries."
+          "text": "A collection of 75 or more different stamps on a single topic. (Some interesting topics include Scouting, birds, insects, the Olympics, sports, flowers, animals, ships, holidays, trains, famous people, space, and medicine.) Stamps may be from different countries."
         },
         {
           "req_id": "e",

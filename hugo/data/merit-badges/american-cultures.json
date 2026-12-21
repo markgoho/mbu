@@ -6,12 +6,26 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/American%20Cultures.pdf",
-  "last_updated": "2026-03-30",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
       "text": "Do TWO of the following, choosing a different group for each:",
+      "resources": [
+        {
+          "title": "Race, Ethnicity, and Culture (video)",
+          "url": "https://youtu.be/N8Yb_4dFTEg"
+        },
+        {
+          "title": "Jellybean—Defining Race, Ethnicity, and Nationality (video)",
+          "url": "https://youtu.be/cKsqfn8aH8k"
+        },
+        {
+          "title": "Learn a New Culture (video)",
+          "url": "https://youtu.be/GhA9eypocE0"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -36,7 +50,13 @@
         {
           "req_id": "e",
           "path": "1.e",
-          "text": "Go to a library or museum to see a program or exhibit featuring one group's traditions. Report on what you see and learn."
+          "text": "Go to a library or museum to see a program or exhibit featuring one group's traditions. Report on what you see and learn.",
+          "resources": [
+            {
+              "title": "Find a Museum (website)",
+              "url": "https://whichmuseum.com/place/united-states-2682"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -52,12 +72,36 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Tell about some differences between the religious and social customs of the three groups. Tell about some ideas or ways of doing things that are similar in the three groups."
+      "text": "Tell about some differences between the religious and social customs of the three groups. Tell about some ideas or ways of doing things that are similar in the three groups.",
+      "resources": [
+        {
+          "title": "Cultural Diversity in Communication (video)",
+          "url": "https://youtu.be/TyqSdmJeCro"
+        },
+        {
+          "title": "What Is Cross-Cultural Communication? (video)",
+          "url": "https://youtu.be/45BRrYjsBfc"
+        },
+        {
+          "title": "How To Master Cross-Cultural Communication? (video)",
+          "url": "https://youtu.be/APVZn8u0S-0"
+        }
+      ]
     },
     {
       "req_id": "4",
       "path": "4",
-      "text": "Tell about a contribution made to our country by three different people, each from a different racial, ethnic, or religious background."
+      "text": "Tell about a contribution made to our country by three different people, each from a different racial, ethnic, or religious background.",
+      "resources": [
+        {
+          "title": "Black History Heroes (video)",
+          "url": "https://youtu.be/Hgu67o9AOAE"
+        },
+        {
+          "title": "Famous Americans for Kids | Pioneers, Artists, Authors, and Inventors (video)",
+          "url": "https://youtu.be/vvm7nFwuCHA"
+        }
+      ]
     },
     {
       "req_id": "5",

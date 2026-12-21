@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Astronomy.pdf",
-  "last_updated": "2025-12-25",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -133,6 +133,14 @@
             {
               "title": "10 Types of Space Telescopes (video)",
               "url": "https://youtu.be/PA15nmA4zbI"
+            },
+            {
+              "title": "The Basic Telescope Types (video)",
+              "url": "https://youtu.be/_v1RWyzQAng"
+            },
+            {
+              "title": "Exploring the Invisible Universe (video)",
+              "url": "https://youtu.be/6XW7SUSdOIc"
             }
           ]
         },
@@ -156,6 +164,10 @@
             {
               "title": "What Astronomers Use to Explore the Universe (video)",
               "url": "https://youtube.com/shorts/Y5lAHoiWGBc?si=o5t6cgN-LmUHOKEr"
+            },
+            {
+              "title": "What Astronomers Use To Explore the Universe. (video)",
+              "url": "https://youtube.com/shorts/Y5lAHoiWGBc"
             }
           ]
         },
@@ -165,11 +177,11 @@
           "text": "Describe the proper care and storage of telescopes and binoculars both at home and in the field.",
           "resources": [
             {
-              "title": "How to Care for Your Telescope (website)",
+              "title": "How To Care for Your Telescope (website)",
               "url": "https://www.astronomy.com/observing/how-to-care-for-your-telescope/"
             },
             {
-              "title": "How to Care for Your Telescope Optics the Right Way. (website)",
+              "title": "How To Care for Your Telescope Optics the Right Way. (website)",
               "url": "https://skyandtelescope.org/astronomy-resources/caring-for-your-optics/"
             },
             {
@@ -179,6 +191,14 @@
             {
               "title": "Caring for Your Celestron Telescope: How to Maintain, Store, and Ship Your Telescope (website)",
               "url": "https://www.celestron.com/blogs/knowledgebase/caring-for-your-celestron-telescope-how-to-maintain-store-and-ship-your-telescope?srsltid=AfmBOopGO5xdG8YN2b93_gRGY1SlvJtNBCyKEo9Y6fDXu9u54MLNLwZ4"
+            },
+            {
+              "title": "Telescope Maintenance (video)",
+              "url": "https://youtu.be/izxMI30YROQ"
+            },
+            {
+              "title": "Caring for Your Celestron Telescope: How To Maintain, Store, and Ship Your Telescope (website)",
+              "url": "https://www.celestron.com/blogs/knowledgebase/caring-for-your-celestron-telescope-how-to-maintain-store-and-ship-your-telescope"
             }
           ]
         }
@@ -290,6 +310,14 @@
             {
               "title": "Which Planets Appear in Phases Similar to Lunar Phases? (video)",
               "url": "https://youtu.be/S9d4SBxB9e0?si=7aEIzJpzpXq6XchL"
+            },
+            {
+              "title": "Visible Planets Tonite (website)",
+              "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+            },
+            {
+              "title": "Skywatching (website)",
+              "url": "https://science.nasa.gov/skywatching/"
             }
           ]
         },
@@ -355,7 +383,7 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Sketch the face of the Moon and indicate five seas and five craters. Label these landmarks.",
+          "text": "Sketch the face of the moon and indicate five seas and five craters. Label these landmarks.",
           "resources": [
             {
               "title": "Moon Craters Explained (video)",
@@ -372,6 +400,22 @@
             {
               "title": "Why Does the Moon Have Craters? (website)",
               "url": "https://spaceplace.nasa.gov/craters/en/"
+            },
+            {
+              "title": "Moon Craters Explained (video)",
+              "url": "https://www.youtube.com/shorts/3TvnmKBPyow"
+            },
+            {
+              "title": "Easy Moon Sketching Step-by-Step (video)",
+              "url": "https://youtube.com/shorts/CEmHs_s9CwE"
+            },
+            {
+              "title": "Why the Moon Has Craters (video)",
+              "url": "https://youtube.com/shorts/W9mDfwNHTLk"
+            },
+            {
+              "title": "The Phases of the Moon Explained (video)",
+              "url": "https://youtu.be/mQwvHn_qkBA"
             }
           ]
         },

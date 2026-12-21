@@ -6,17 +6,33 @@
   "eagle_required": false,
   "category": "Communications",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Signs%20Signals%20Codes.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Discuss with your counselor the importance of signs, signals, and codes, and why people need these different methods of communication. Briefly discuss the history and development of signs, signals, and codes."
+      "text": "Discuss with your counselor the importance of signs, signals, and codes, and why people need these different methods of communication. Briefly discuss the history and development of signs, signals, and codes.",
+      "resources": [
+        {
+          "title": "History of Communication: From Cave Paintings to TikTok (video)",
+          "url": "https://youtu.be/rTGShWIryMQ"
+        }
+      ]
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "Explain the importance of signaling in emergency communications. Discuss with your counselor the types of emergency or distress signals one might use to attract airborne search-and-rescue personnel if lost in the outdoors or trying to summon assistance during a disaster. Illustrate these signaling examples by the use of photos or drawings."
+      "text": "Explain the importance of signaling in emergency communications. Discuss with your counselor the types of emergency or distress signals one might use to attract airborne search-and-rescue personnel if lost in the outdoors or trying to summon assistance during a disaster. Illustrate these signaling examples by the use of photos or drawings.",
+      "resources": [
+        {
+          "title": "Signaling in Emergencies—A Beginners Guide to Getting Noticed (video)",
+          "url": "https://youtu.be/Gtp-wVJR348"
+        },
+        {
+          "title": "How To Send a Rescue Signal by Semaphore (video)",
+          "url": "https://youtu.be/VGxWPZ36kFc"
+        }
+      ]
     },
     {
       "req_id": "3",
@@ -26,12 +42,32 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Describe what Morse code is and the various means by which it can be sent. Spell your first name using Morse code. Send or receive a message of six to 10 words using Morse code."
+          "text": "Describe what Morse code is and the various means by which it can be sent. Spell your first name using Morse code. Send or receive a message of six to 10 words using Morse code.",
+          "resources": [
+            {
+              "title": "How Does Morse Code Work? (video)",
+              "url": "https://youtu.be/iy8BaMs_JuI"
+            },
+            {
+              "title": "International Morse Code (website)",
+              "url": "https://morsecode.world/international/morse2.html"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Describe what American Sign Language (ASL) is and how it is used today. Spell your first name using American Sign Language. Send or receive a message of six to 10 words using ASL."
+          "text": "Describe what American Sign Language (ASL) is and how it is used today. Spell your first name using American Sign Language. Send or receive a message of six to 10 words using ASL.",
+          "resources": [
+            {
+              "title": "Learn ASL Alphabet (video)",
+              "url": "https://youtu.be/6_gXiBe9y9A"
+            },
+            {
+              "title": "A Few Things To Know About American Sign Language (video)",
+              "url": "https://youtu.be/wa0nxppMJ-Q"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,12 +82,40 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Give your counselor a brief explanation about semaphore, why it is used, how it is used, and where it is used."
+          "text": "Give your counselor a brief explanation about semaphore, why it is used, how it is used, and where it is used.",
+          "resources": [
+            {
+              "title": "Semaphore (video)",
+              "url": "https://youtu.be/FrgQV59LEHk"
+            },
+            {
+              "title": "Semaphore Chart (photo)",
+              "url": "https://s28681.pcdn.co/wp-content/uploads/2022/04/Semaphore_Chart_BlueJacketsManual_24821763802.jpg"
+            },
+            {
+              "title": "How To Use Semaphore Flags in a Treasure Hunt (video)",
+              "url": "https://youtu.be/JVBLDDpIFCA"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Explain to your counselor the difference between semaphore flags and nautical flags."
+          "text": "Explain to your counselor the difference between semaphore flags and nautical flags.",
+          "resources": [
+            {
+              "title": "How To Read Signal Flags! (video)",
+              "url": "https://youtu.be/7i1tyWoKIb8"
+            },
+            {
+              "title": "Nautical Flag Word Search Activity (video)",
+              "url": "https://youtu.be/1zwUsznJMds"
+            },
+            {
+              "title": "Crack the Code of NATO's Flag Signals (video)",
+              "url": "https://youtu.be/DH8hyZUnPPs"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -82,11 +146,23 @@
       "req_id": "5",
       "path": "5",
       "text": "Explain the braille reading technique and how it helps individuals with sight impairment to communicate. Then do the following:",
+      "resources": [
+        {
+          "title": "The Story of Reading Braille (video)",
+          "url": "https://youtu.be/eRFGNwKACY0"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Either by sight or by touch, identify the letters of the braille alphabet that spell your name. By sight or touch, decode a braille message at least six words long."
+          "text": "Either by sight or by touch, identify the letters of the braille alphabet that spell your name. By sight or touch, decode a braille message at least six words long.",
+          "resources": [
+            {
+              "title": "Write and Read Braille (video)",
+              "url": "https://youtu.be/IFJGr29oWso"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -106,12 +182,36 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Describe to your counselor six sound-only signals that are in use today. Discuss the pros and cons of using sound signals versus other types of signals."
+          "text": "Describe to your counselor six sound-only signals that are in use today. Discuss the pros and cons of using sound signals versus other types of signals.",
+          "resources": [
+            {
+              "title": "How To Use Sound Signaling Devices on a Boat (video)",
+              "url": "https://youtu.be/tnP9NwT_Vgk"
+            },
+            {
+              "title": "Ship Whistle Signals Explained—Fog, Anchor, Warnings (video)",
+              "url": "https://youtube.com/shorts/_1jJYPRwYxg"
+            },
+            {
+              "title": "Musical Communication in the Navy (video)",
+              "url": "https://youtu.be/jKJ0vpGRlVs"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Demonstrate to your counselor six different silent Scout signals. Use these Scout signals to direct the movements and actions of your patrol or troop."
+          "text": "Demonstrate to your counselor six different silent Scout signals. Use these Scout signals to direct the movements and actions of your patrol or troop.",
+          "resources": [
+            {
+              "title": "Silent Scout Signals (website)",
+              "url": "https://troopleader.scouting.org/ceremonies/silent-scout-signals/"
+            },
+            {
+              "title": "Scout Silent Hand Signals (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Signs%2C%20Signals%2C%20and%20Codes/scout_silent_hand_signals_chart.pdf"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -121,7 +221,17 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "On a Scout outing, lay out a trail for your patrol or troop to follow. Cover at least one mile in distance and use at least six different trail signs and markers. After the Scouts have completed the trail, follow the Leave No Trace Seven Principles and the Outdoor Code by replacing or returning trail markers to their original locations."
+      "text": "On a Scout outing, lay out a trail for your patrol or troop to follow. Cover at least one mile in distance and use at least six different trail signs and markers. After the Scouts have completed the trail, follow the Leave No Trace Seven Principles and the Outdoor Code by replacing or returning trail markers to their original locations.",
+      "resources": [
+        {
+          "title": "Tracking Signs (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Signs%2C%20Signals%2C%20and%20Codes/generic-resources-tracking-signs.pdf"
+        },
+        {
+          "title": "Understanding the Debate on Rock Cairns: Environmental Impact and Folklore Explained (video)",
+          "url": "https://www.tiktok.com/@evangoesoutside/video/7128048670083353902?is_from_webapp=1&sender_device=pc"
+        }
+      ]
     },
     {
       "req_id": "8",
@@ -131,22 +241,58 @@
         {
           "req_id": "a",
           "path": "8.a",
-          "text": "Sports official's hand signs/signals"
+          "text": "Sports official's hand signs/signals",
+          "resources": [
+            {
+              "title": "Soccer Referee Hand Signals (video)",
+              "url": "https://youtu.be/NMcp3rSQXs8"
+            },
+            {
+              "title": "Basketball Referee Penalties and Signals (video)",
+              "url": "https://youtu.be/RaeJ8BzOdJQ"
+            },
+            {
+              "title": "How To Know What the Referee Is Signaling While Watching Football (video)",
+              "url": "https://youtu.be/x039Ia39ZYU"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Heavy-equipment operator's hand signals"
+          "text": "Heavy-equipment operator's hand signals",
+          "resources": [
+            {
+              "title": "Basic Hand Signals for Heavy Equipment Operators (video)",
+              "url": "https://youtu.be/t4dl5zAE9oc"
+            },
+            {
+              "title": "Cascadia Tech Excavator Hand Signal (video)",
+              "url": "https://youtu.be/trBPvOC8Jts"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "8.c",
-          "text": "Aircraft carrier catapult crew signals"
+          "text": "Aircraft carrier catapult crew signals",
+          "resources": [
+            {
+              "title": "Aircraft Carrier's Crew Hand Signals Explained—Preflight and Launch (video)",
+              "url": "https://youtu.be/As7zQPkkv8c"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "8.d",
-          "text": "Cyclist's hand signals"
+          "text": "Cyclist's hand signals",
+          "resources": [
+            {
+              "title": "How To Use Hand Signals While Cycling | Essential Group Ride Communication for Bike Riders (video)",
+              "url": "https://youtu.be/prYMM7D2qF8&t=41"
+            }
+          ]
         },
         {
           "req_id": "e",
@@ -167,17 +313,39 @@
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Show examples of 10 traffic signs and explain their meaning."
+          "text": "Show examples of 10 traffic signs and explain their meaning.",
+          "resources": [
+            {
+              "title": "Understanding Road Signs || Traffic Signs (video)",
+              "url": "https://youtu.be/JU0PXiLPw3U"
+            },
+            {
+              "title": "Learning Traffic Signs/Road Signs With Their Meanings (video)",
+              "url": "https://youtu.be/fMIGRMVY4nQ"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Using a topographical map, explain what a map legend is and discuss its importance. Point out 10 map symbols and explain the meaning of each."
+          "text": "Using a topographical map, explain what a map legend is and discuss its importance. Point out 10 map symbols and explain the meaning of each.",
+          "resources": [
+            {
+              "title": "How To Read a Topo Map (video)",
+              "url": "https://youtu.be/CoVcRxza8nI"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "9.c",
-          "text": "Discuss text-message symbols and why they are commonly used. Give examples of your favorite 10 text symbols or emoticons. Then see if your parent, guardian, or counselor can identify the meaning or usage of each symbol."
+          "text": "Discuss text-message symbols and why they are commonly used. Give examples of your favorite 10 text symbols or emoticons. Then see if your parent, guardian, or counselor can identify the meaning or usage of each symbol.",
+          "resources": [
+            {
+              "title": "What Do Emojis Mean? | Understanding Emoji Meanings and Usage (video)",
+              "url": "https://youtu.be/TKzw4Y_7f_At"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -187,7 +355,21 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Briefly discuss the history of secret code writing (cryptography). Make up your own secret code and write a message of up to 25 words using this code. Share the message with a friend or fellow Scout. Then share the message and code key with your counselor and discuss the effectiveness of your code."
+      "text": "Briefly discuss the history of secret code writing (cryptography). Make up your own secret code and write a message of up to 25 words using this code. Share the message with a friend or fellow Scout. Then share the message and code key with your counselor and discuss the effectiveness of your code.",
+      "resources": [
+        {
+          "title": "A Short History of Codes (video)",
+          "url": "https://youtu.be/xNevRfldNZ0"
+        },
+        {
+          "title": "Cryptography: The Vigenere Cipher (video)",
+          "url": "https://youtu.be/J1o2zo6HleY"
+        },
+        {
+          "title": "The History of Crypto Goes Further Back Than You Think (video)",
+          "url": "https://youtu.be/vjGhiac85h4"
+        }
+      ]
     }
   ]
 }

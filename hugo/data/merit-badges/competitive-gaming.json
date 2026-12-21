@@ -5,7 +5,7 @@
   "url": "https://www.scouting.org/merit-badges/competitive-gaming/",
   "eagle_required": false,
   "category": "Hobbies",
-  "last_updated": "2026-07-28",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -231,6 +231,10 @@
             {
               "title": "Teen Sleep Diary (PDF)",
               "url": "https://thesleepcharity.org.uk/wp-content/uploads/The-Sleep-Charity-Teens-Sleep-Diary.pdf"
+            },
+            {
+              "title": "Sleep Calculator (website)",
+              "url": "https://www.calculator.net/sleep-calculator.html"
             }
           ]
         },
@@ -267,6 +271,10 @@
             {
               "title": "Negative Effects of Video Games (website)",
               "url": "https://www.smartsocial.com/post/negative-effects-video-games"
+            },
+            {
+              "title": "Are Video Games, Screens Another Addiction? (website)",
+              "url": "https://www.mayoclinichealthsystem.org/hometown-health/speaking-of-health/are-video-games-and-screens-another-addiction"
             }
           ]
         },

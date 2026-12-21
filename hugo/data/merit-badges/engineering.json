@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Engineering.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -87,7 +87,7 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Use the systems engineering approach to design an original piece of patrol equipment, a toy or a useful device for the home, office or garage.",
+      "text": "Use the systems engineering approach to design an original piece of patrol equipment, a toy, or a useful device for the home, office, or garage.",
       "resources": [
         {
           "title": "The Engineering Process (video)",
@@ -158,7 +158,7 @@
               "url": "https://youtu.be/Z_DXxUbOkSk?si=r7ZuOV99AW1jzPdB"
             },
             {
-              "title": "1st place Mousetrap Car Ideas (video)",
+              "title": "1st Place Mousetrap Car Ideas (video)",
               "url": "https://youtu.be/b7zWwo9dbiU"
             },
             {
@@ -168,6 +168,10 @@
             {
               "title": "2018 Official Chem-E-Car Competition® Video (video)",
               "url": "https://youtu.be/uQCmr1DlUqk?list=PLQAdAOMAl_nHN-CJ2rqO-HhGxVZMF6VcI"
+            },
+            {
+              "title": "2018 Official Chem-E-Car Competition® (video)",
+              "url": "https://youtu.be/uQCmr1DlUqk"
             }
           ]
         },
@@ -205,6 +209,10 @@
         {
           "title": "How to Become an Engineer & Types of Engineering Careers (video)",
           "url": "https://youtu.be/PUBAxUkMcr8?si=gbNgbsuYrLQo0fzr"
+        },
+        {
+          "title": "How To Become an Engineer & Types of Engineering Careers (video)",
+          "url": "https://youtu.be/PUBAxUkMcr8"
         }
       ]
     },
@@ -235,6 +243,10 @@
         {
           "title": "How to Become an Engineer (video)",
           "url": "https://youtu.be/77xMVKOEZ5g?si=0S6EGyT8giw78chg"
+        },
+        {
+          "title": "How To Become an Engineer (video)",
+          "url": "https://youtu.be/77xMVKOEZ5g"
         }
       ]
     }

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Orienteering.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -98,7 +98,7 @@
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Explain the meaning of declination . Tell why you must consider declination when using map and compass together.",
+          "text": "Explain the meaning of declination. Tell why you must consider declination when using map and compass together.",
           "resources": [
             {
               "title": "Magnetic Declination (video)",
@@ -161,6 +161,10 @@
             {
               "title": "Key Terms (website)",
               "url": "https://orienteering-sport.com/control-descriptions"
+            },
+            {
+              "title": "Control Descriptions (website)",
+              "url": "https://backwoodsok.org/control-descriptions-and-map-symbols-explained"
             }
           ]
         },
@@ -193,7 +197,7 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "After each event, write a report with (1) a copy of the master map and control description sheet, (2) a copy of the route you took on the course, (3) a discussion of how you could improve your time between control points, and (4) a list of your major weaknesses on this course . Describe what you could do to improve."
+          "text": "After each event, write a report with (1) a copy of the master map and control description sheet, (2) a copy of the route you took on the course, (3) a discussion of how you could improve your time between control points, and (4) a list of your major weaknesses on this course. Describe what you could do to improve."
         }
       ],
       "subrequirement_mode": {
@@ -213,7 +217,13 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Set up a score orienteering course with at least 12 control points and a time limit of at least 60 minutes. Set point values for each control. Prepare the master map and control description sheet."
+          "text": "Set up a score orienteering course with at least 12 control points and a time limit of at least 60 minutes. Set point values for each control. Prepare the master map and control description sheet.",
+          "resources": [
+            {
+              "title": "How To Setup a Compass Course (video)",
+              "url": "https://youtu.be/IfSaBKaau4k"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -235,7 +245,7 @@
     {
       "req_id": "10",
       "path": "10",
-      "text": "Teach orienteering techniques to your patrol, troop or crew."
+      "text": "Teach orienteering techniques to your patrol, troop, or crew."
     }
   ]
 }

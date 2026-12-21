@@ -7,7 +7,7 @@
   "category": "Sports",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf",
-  "last_updated": "2026-07-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -81,7 +81,7 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Explain the importance of wearing the right clothing and gear while cycling, including a properly sized and fitted helmet. Know the Scouting America Bike Safety Guidelines .",
+      "text": "Explain the importance of wearing the right clothing and gear while cycling, including a properly sized and fitted helmet. Know the Scouting America Bike Safety Guidelines.",
       "resources": [
         {
           "title": "Fitting a Bike Helmet (video)",
@@ -397,7 +397,7 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Option B—Trail or Mixed Surface Biking Do ALL of the following: Note: These requirements may be completed using a mountain bike or other properly equipped, manually-powered cycle such as a gravel bike, tandem bike, hand-powered bike, recumbent bike, adult tricycle, or adaptive cycle. If a tandem bike is used, the Scout must actively power the cycle in concert with the other rider.",
+          "text": "Option B—Trail or Mixed Surface Biking. Do ALL of the following: Note: These requirements may be completed using a mountain bike or other properly equipped, manually-powered cycle such as a gravel bike, tandem bike, hand-powered bike, recumbent bike, adult tricycle, or adaptive cycle. If a tandem bike is used, the Scout must actively power the cycle in concert with the other rider.",
           "is_option": true,
           "subrequirements": [
             {
@@ -486,7 +486,7 @@
                 {
                   "req_id": "b",
                   "path": "6.b.2.b",
-                  "text": "Demonstrate how to correctly cross an obstacle by either going over the obstacle on your bike or dismounting your bike and crossing over or around the obstacle",
+                  "text": "Demonstrate how to correctly cross an obstacle by either going over the obstacle on your bike or dismounting your bike and crossing over or around the obstacle.",
                   "resources": [
                     {
                       "title": "How to Jump a Log on a Mountain Bike (video)",
@@ -551,7 +551,7 @@
               "text": "On mountain biking or multi-use trails approved by your counselor, take two rides of 2 miles each, two rides of 5 miles each, and two rides of 8 miles each. You must make a report of the rides taken. List dates for the routes traveled, and interesting things seen.",
               "resources": [
                 {
-                  "title": "MapMyRide (website)",
+                  "title": "MapMyRide (app)",
                   "url": "https://www.mapmyride.com/"
                 }
               ]
@@ -562,7 +562,7 @@
               "text": "After fulfilling the previous requirement, lay out on a trail map a 22-mile trip. You may include multiple trail systems, if needed. Stay away from main highways. Using your map, complete this ride in one day.",
               "resources": [
                 {
-                  "title": "MapMyRide (website)",
+                  "title": "MapMyRide (app)",
                   "url": "https://www.mapmyride.com/"
                 }
               ]

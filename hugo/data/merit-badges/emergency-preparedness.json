@@ -7,7 +7,7 @@
   "category": "Public Service",
   "eagle_group": "emergency",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Emergency%20Preparedness.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -81,8 +81,12 @@
                   "url": "https://www.youtube.com/watch?v=nf4R6XHCU4Q"
                 },
                 {
-                  "title": "How to Know If You Have Food Poisoning (video)",
+                  "title": "How To Know if You Have Food Poisoning (video)",
                   "url": "https://youtu.be/U7yq-GwbcgE"
+                },
+                {
+                  "title": "Food Safety in Seconds (video)",
+                  "url": "https://youtu.be/iguM_pqetzo"
                 }
               ]
             },
@@ -116,6 +120,10 @@
                 {
                   "title": "How to Survive A Car Stranding in Winter (video)",
                   "url": "https://youtu.be/QU-VXl7eqcg"
+                },
+                {
+                  "title": "6 Critical Tips You Need To Know in Order To Survive Being Stranded in Your Car in Freezing Temperatures (website w/ video)",
+                  "url": "https://readynutrition.com/resources/6-critical-tips-you-need-to-know-in-order-to-survive-being-stranded-in-your-car-in-freezing-temperatures_06012018/"
                 }
               ]
             },
@@ -187,6 +195,10 @@
                 {
                   "title": "How to Survive a Burning High-Rise (video)",
                   "url": "https://youtu.be/P8Naa4pzDdo?si=PAoTGFJgturiTeSm"
+                },
+                {
+                  "title": "How To Survive a Burning High-Rise (video)",
+                  "url": "https://youtu.be/P8Naa4pzDdo"
                 }
               ]
             },
@@ -198,6 +210,10 @@
                 {
                   "title": "A Navy SEAL Reveals How to Survive an Active Shooter (video)",
                   "url": "https://youtu.be/5pgxzPoxv4w?si=jqbo9MdHYyjz6bLP"
+                },
+                {
+                  "title": "How To Respond to an Active Shooter (video)",
+                  "url": "https://www.youtube.com/watch?v=sshDd_AgRAA&t=6s"
                 }
               ]
             },
@@ -209,6 +225,10 @@
                 {
                   "title": "If You Are Trapped by a Wildfire (video)",
                   "url": "https://youtu.be/fhiaP01lfhk"
+                },
+                {
+                  "title": "How To Prepare for Wildfires (website)",
+                  "url": "https://www.homedepot.com/c/ai/how-to-prepare-for-wildfires/9ba683603be9fa5395fab90e9b6eb4f"
                 }
               ]
             },
@@ -235,6 +255,14 @@
                 {
                   "title": "10 Ways to Survive an Earthquake (video)",
                   "url": "https://youtu.be/hWSu4l1RxLg?si=jO2xOSPR0uj-ZtE6"
+                },
+                {
+                  "title": "10 Ways To Survive an Earthquake (video)",
+                  "url": "https://youtu.be/hWSu4l1RxLg"
+                },
+                {
+                  "title": "How To Prepare for an Earthquake (website)",
+                  "url": "https://www.homedepot.com/c/ah/how-to-prepare-for-an-earthquake-/9ba683603be9fa5395fab90137077c1a"
                 }
               ]
             },
@@ -255,8 +283,12 @@
               "text": "Major flooding or a flash flood with water outage",
               "resources": [
                 {
-                  "title": "How to Survive a Flood (video)",
+                  "title": "How To Survive a Flood (video)",
                   "url": "https://youtu.be/rV1iqRD9EKY"
+                },
+                {
+                  "title": "How To Prepare for a Flood (website w/ video)",
+                  "url": "https://www.homedepot.com/c/ah/how-to-prepare-for-a-flood/9ba683603be9fa5395fab90e40527b3"
                 }
               ]
             },
@@ -266,8 +298,12 @@
               "text": "Hurricane with power outage",
               "resources": [
                 {
-                  "title": "How to Survive a Hurricane (video)",
+                  "title": "How To Survive a Hurricane (video)",
                   "url": "https://youtu.be/TqZ3M7xh8jM"
+                },
+                {
+                  "title": "How To Prepare for a Hurricane (website w/ video)",
+                  "url": "https://www.homedepot.com/c/ab/how-to-prepare-for-a-hurricane/9ba683603be9fa5395fab90b70dffd2"
                 }
               ]
             },
@@ -279,6 +315,14 @@
                 {
                   "title": "How to Survive a Tornado (video)",
                   "url": "https://youtu.be/donE6SxyHXw?si=cHfxJ0HuR3lLgw9S"
+                },
+                {
+                  "title": "How To Prepare for a Tornado (website)",
+                  "url": "https://www.homedepot.com/c/ab/how-to-prepare-for-a-tornado/9ba683603be9fa5395fab901359a067b"
+                },
+                {
+                  "title": "TERRIFYING Tornado Scenarios: What You Should Do (video)",
+                  "url": "https://youtu.be/CAjkJ2kSMmE"
                 }
               ]
             },
@@ -331,7 +375,21 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Develop and practice a plan of escape for your family in case of fire in your home. Draw a floor plan with escape routes and a map with a safe meeting place. Discuss your family's home escape plan with your counselor."
+          "text": "Develop and practice a plan of escape for your family in case of fire in your home. Draw a floor plan with escape routes and a map with a safe meeting place. Discuss your family's home escape plan with your counselor.",
+          "resources": [
+            {
+              "title": "Home Fire Safety Checklist (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Fire%20Safety%20Checklist.pdf"
+            },
+            {
+              "title": "Home Fire Escape Plan (PDF)",
+              "url": "https://www.redcross.org/content/dam/redcross/get-help/fire-safety/Home-Fire-Escape-Plan-English-Spanish.pdf"
+            },
+            {
+              "title": "Plan Your Escape: High-Rise Apartment Fire (video)",
+              "url": "https://www.youtube.com/watch?v=iOCx5ZQeLLU&t=2s"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -353,6 +411,10 @@
             {
               "title": "Checklist for Sheltering in Place (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Sheltering%20in%20Place%20Checklist%2001%202026.pdf"
+            },
+            {
+              "title": "Shelter in Place Drill Checklist (website)",
+              "url": "https://www.homedepot.com/c/ab/shelter-in-place-drill-checklist/9ba683603be9fa5395fab901b57e20ec"
             }
           ]
         }
@@ -503,6 +565,10 @@
             {
               "title": "PLB and EPIRB Emergency Beacons (video)",
               "url": "https://youtu.be/CGLDG7n7g5U?si=AEWhOs7SVf-2zWCR"
+            },
+            {
+              "title": "Water Rescue Signaling (video)",
+              "url": "https://youtu.be/mQUXLU4bQkE"
             }
           ]
         }

@@ -6,12 +6,18 @@
   "eagle_required": false,
   "category": "Professions",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Law.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "Define law. Tell some of its sources. Describe the functions it serves."
+      "text": "Define law. Tell some of its sources. Describe the functions it serves.",
+      "resources": [
+        {
+          "title": "Sources of Law (website)",
+          "url": "https://guides.law.sc.edu/c.php?g=315539&p=10379907"
+        }
+      ]
     },
     {
       "req_id": "2",
@@ -21,17 +27,51 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Justinian's Code, the Code of Hammurabi, and the Magna Carta"
+          "text": "Justinian's Code, the Code of Hammurabi, and the Magna Carta",
+          "resources": [
+            {
+              "title": "Code of Justinian (website)",
+              "url": "https://www.britannica.com/topic/Code-of-Justinian"
+            },
+            {
+              "title": "Code of Justinian (video)",
+              "url": "https://youtube.com/shorts/AeQV7RcHku0"
+            },
+            {
+              "title": "Code of Hammurabi (website)",
+              "url": "https://www.history.com/articles/hammurabi"
+            },
+            {
+              "title": "Code of Hammurabi (video)",
+              "url": "https://youtube.com/shorts/b0STcHOptgM"
+            },
+            {
+              "title": "Magna Carta (video)",
+              "url": "https://youtu.be/7xo4tUMdAMw"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "The development of the jury system"
+          "text": "The development of the jury system",
+          "resources": [
+            {
+              "title": "Origins of Modern Jury System (website)",
+              "url": "https://www.history.com/articles/trial-by-jury-origins-founding-fathers"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Two famous trials in history"
+          "text": "Two famous trials in history",
+          "resources": [
+            {
+              "title": "Famous Trials That Shaped Legal History (video)",
+              "url": "https://www.youtube.com/shorts/RK7B-m6ZKyw"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -42,7 +82,17 @@
     {
       "req_id": "3",
       "path": "3",
-      "text": "Tell what civil law is; tell what criminal law is. Tell the main differences between them. Give examples of each."
+      "text": "Tell what civil law is; tell what criminal law is. Tell the main differences between them. Give examples of each.",
+      "resources": [
+        {
+          "title": "Differences Between Criminal Court and Civil Court (website)",
+          "url": "https://www.lawhelp.org/resource/the-differences-between-criminal-court-and-ci"
+        },
+        {
+          "title": "What Is the Difference Between Civil Cases and Criminal Cases? (video)",
+          "url": "https://youtu.be/Zg5ex8WZUao"
+        }
+      ]
     },
     {
       "req_id": "4",
@@ -52,7 +102,13 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Discuss with your counselor several laws that were passed to protect the consumer and the seller. Describe several organizations that provide help to consumers and sellers."
+      "text": "Discuss with your counselor several laws that were passed to protect the consumer and the seller. Describe several organizations that provide help to consumers and sellers.",
+      "resources": [
+        {
+          "title": "Consumer Protection Law Explained (video)",
+          "url": "https://youtu.be/e5vmBmyZbqY"
+        }
+      ]
     },
     {
       "req_id": "6",
@@ -67,7 +123,17 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Plan and conduct a mock trial with your troop or school class or other group. After the trial is over, discuss it with the group."
+          "text": "Plan and conduct a mock trial with your troop, school class, or other group. After the trial is over, discuss it with the group.",
+          "resources": [
+            {
+              "title": "Law Merit Badge Mock Trial (video)",
+              "url": "https://youtu.be/jzGBkWpAEQ8"
+            },
+            {
+              "title": "How Does a Mock Trial Work? (video)",
+              "url": "https://youtu.be/qwS1suoSimc"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -83,17 +149,43 @@
     {
       "req_id": "8",
       "path": "8",
-      "text": "Explain the requirements for becoming a lawyer in your state. Describe how judges are selected in your state."
+      "text": "Explain the requirements for becoming a lawyer in your state. Describe how judges are selected in your state.",
+      "resources": [
+        {
+          "title": "How To Become a Lawyer (video)",
+          "url": "https://youtu.be/NvlnLPZaSnk"
+        }
+      ]
     },
     {
       "req_id": "9",
       "path": "9",
-      "text": "Make a list of 15 jobs that deal with some aspects of law or legal processes. Tell which you prefer. Why?"
+      "text": "Make a list of 15 jobs that deal with some aspects of law or legal processes. Tell which you prefer. Why?",
+      "resources": [
+        {
+          "title": "List of Legal Careers (website)",
+          "url": "https://legalcareerpath.com/"
+        }
+      ]
     },
     {
       "req_id": "10",
       "path": "10",
-      "text": "Tell where people can go to obtain the help of a lawyer if they are unable to pay for one. Tell what you can do if you can afford a lawyer but do not know of any in your area."
+      "text": "Tell where people can go to obtain the help of a lawyer if they are unable to pay for one. Tell what you can do if you can afford a lawyer but do not know of any in your area.",
+      "resources": [
+        {
+          "title": "Legal Help Program If You Cannot Afford an Attorney (website)",
+          "url": "https://www.lsc.gov/"
+        },
+        {
+          "title": "How To Find An Attorney (website)",
+          "url": "https://www.americanbar.org/groups/public_education/resources/public-information/how-do-i-find-a-lawyer/"
+        },
+        {
+          "title": "How Do I Find a Lawyer (video)",
+          "url": "https://youtu.be/8V35XuRqr-c"
+        }
+      ]
     },
     {
       "req_id": "11",
@@ -103,57 +195,163 @@
         {
           "req_id": "a",
           "path": "11.a",
-          "text": "Administrative"
+          "text": "Administrative",
+          "resources": [
+            {
+              "title": "Understanding Administrative Law (website)",
+              "url": "https://law.pepperdine.edu/blog/posts/understanding-administrative-law.htm"
+            },
+            {
+              "title": "Who Regulates Daily Life? | Administrative Law Explained (video)",
+              "url": "https://youtu.be/qzgtxM4hsCQ"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "11.b",
-          "text": "Alternative Dispute Resolution"
+          "text": "Alternative Dispute Resolution",
+          "resources": [
+            {
+              "title": "Alternative Dispute Resolution (website)",
+              "url": "https://www.law.cornell.edu/wex/alternative_dispute_resolution"
+            },
+            {
+              "title": "Alternative Dispute Resolution - An Explanation & Overview (video)",
+              "url": "https://youtu.be/bUmWRqlL6oM"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "11.c",
-          "text": "Bankruptcy"
+          "text": "Bankruptcy",
+          "resources": [
+            {
+              "title": "Bankruptcy Basics (website)",
+              "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics"
+            },
+            {
+              "title": "Bankruptcy Basic (video)",
+              "url": "https://youtu.be/jobpaNCY-LU"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "11.d",
-          "text": "Biotechnology"
+          "text": "Biotechnology",
+          "resources": [
+            {
+              "title": "What Is Biotechnology Law? (website)",
+              "url": "https://testmaxprep.com/blog/bar-exam/biotechnology-law"
+            },
+            {
+              "title": "Biotech Regulation (video)",
+              "url": "https://youtu.be/ytzwXOaIvqQ"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "11.e",
-          "text": "Environmental"
+          "text": "Environmental",
+          "resources": [
+            {
+              "title": "Environmental Law: A Short Introduction (video)",
+              "url": "https://youtu.be/nq3racsBxg0"
+            }
+          ]
         },
         {
           "req_id": "f",
           "path": "11.f",
-          "text": "Family"
+          "text": "Family",
+          "resources": [
+            {
+              "title": "Family Law (website)",
+              "url": "https://www.metlife.com/stories/legal/what-is-family-law/"
+            },
+            {
+              "title": "Family Law Explained (video)",
+              "url": "https://youtu.be/7gGHZ6OHIXI"
+            }
+          ]
         },
         {
           "req_id": "g",
           "path": "11.g",
-          "text": "Immigration"
+          "text": "Immigration",
+          "resources": [
+            {
+              "title": "Immigration Law (website)",
+              "url": "https://www.law.georgetown.edu/your-life-career/career-exploration-professional-development/for-jd-students/explore-legal-careers/practice-areas/immigration-law/"
+            },
+            {
+              "title": "Immigration Law Explained (video)",
+              "url": "https://youtu.be/f790amgB6fo"
+            }
+          ]
         },
         {
           "req_id": "h",
           "path": "11.h",
-          "text": "Information Technology"
+          "text": "Information Technology",
+          "resources": [
+            {
+              "title": "Information Technology Law (website)",
+              "url": "https://www.ebsco.com/research-starters/computer-science/information-technology-law-cyberlaw"
+            },
+            {
+              "title": "Cyber Law Explained (video)",
+              "url": "https://youtu.be/asByYA3rSCo"
+            }
+          ]
         },
         {
           "req_id": "i",
           "path": "11.i",
-          "text": "Intellectual Property, (Copyright, Patents and Trademarks)"
+          "text": "Intellectual Property (Copyright, Patents, and Trademarks)",
+          "resources": [
+            {
+              "title": "Intellectual Property Law (website)",
+              "url": "https://www.law.georgetown.edu/your-life-career/career-exploration-professional-development/for-jd-students/explore-legal-careers/practice-areas/intellectual-property-law/"
+            },
+            {
+              "title": "Intellectual Property Law Explained (video)",
+              "url": "https://youtu.be/JyafmkfQDiY"
+            }
+          ]
         },
         {
           "req_id": "j",
           "path": "11.j",
-          "text": "International"
+          "text": "International",
+          "resources": [
+            {
+              "title": "International Law (website)",
+              "url": "https://www.law.cornell.edu/wex/international_law"
+            },
+            {
+              "title": "What Is International Law (video)",
+              "url": "https://youtu.be/jTzKgI68VLc"
+            }
+          ]
         },
         {
           "req_id": "k",
           "path": "11.k",
-          "text": "Privacy"
+          "text": "Privacy",
+          "resources": [
+            {
+              "title": "Tech Law & Privacy Law (website)",
+              "url": "https://www.law.georgetown.edu/your-life-career/career-exploration-professional-development/for-jd-students/explore-legal-careers/practice-areas/tech-and-privacy-law/"
+            },
+            {
+              "title": "Understanding the Basics of US Privacy Laws (video)",
+              "url": "https://youtu.be/_Wh8iNhNgpc"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

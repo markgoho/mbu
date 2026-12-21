@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Athletics.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -44,6 +44,18 @@
             {
               "title": "How to Treat Cuts & Scrapes (video)",
               "url": "https://youtu.be/L77rERL64zc?si=VZiIB3O9QKOg_diX"
+            },
+            {
+              "title": "Using the RICE Method for Injuries - Rest, Ice, Compress, Elevate (video)",
+              "url": "https://youtu.be/TZqDBgiEfL8"
+            },
+            {
+              "title": "How To Treat Cuts & Scrapes (video)",
+              "url": "https://youtu.be/L77rERL64zc"
+            },
+            {
+              "title": "Top 10 Most Common Sports Injuries (and How To Prevent Them!) (video)",
+              "url": "https://youtu.be/OcGeUdfL-s4"
             }
           ]
         }
@@ -133,6 +145,10 @@
             {
               "title": "7 Powerful Journaling Ideas for Youth Sports Athletes (website)",
               "url": "https://isport360.com/7-powerful-journaling-ideas-for-youth-sports-athletes/ "
+            },
+            {
+              "title": "7 Powerful Journaling Ideas for Youth Sports Athletes (website)",
+              "url": "https://isport360.com/7-powerful-journaling-ideas-for-youth-sports-athletes/"
             }
           ]
         },
@@ -184,6 +200,10 @@
             {
               "title": "Rules of Sports (website)",
               "url": "https://www.rulesofsport.com/ "
+            },
+            {
+              "title": "Rules of Sports (website)",
+              "url": "https://www.rulesofsport.com/"
             }
           ]
         },
@@ -225,6 +245,18 @@
             {
               "title": "What Does Sportsmanship Mean to You (video)",
               "url": "https://youtu.be/BvheyBiD6Qs?si=ZzEwe2jDYlgrIBaU"
+            },
+            {
+              "title": "What Is Good Sportsmanship? (video)",
+              "url": "https://youtu.be/KoDu2FpU57c"
+            },
+            {
+              "title": "Olympians' Display of Sportsmanship Fosters Positive Attitudes (video)",
+              "url": "https://youtu.be/rNcfqOqDbsU"
+            },
+            {
+              "title": "What Does Sportsmanship Mean to You (video)",
+              "url": "https://youtu.be/BvheyBiD6Qs"
             }
           ]
         }
@@ -247,6 +279,10 @@
             {
               "title": "How to Sprint (video)",
               "url": "https://youtu.be/2twa8CAFPls?si=TFVD802jIvX0kmMW"
+            },
+            {
+              "title": "How To Sprint (video)",
+              "url": "https://youtu.be/2twa8CAFPls"
             }
           ],
           "subrequirements": [
@@ -347,6 +383,10 @@
                 {
                   "title": "How to Swim Laps (video)",
                   "url": "https://youtu.be/G-Gy76-tGLE?si=ZApjnanynnuBlUWJ"
+                },
+                {
+                  "title": "How To Swim Laps (video)",
+                  "url": "https://youtu.be/G-Gy76-tGLE"
                 }
               ]
             },
@@ -358,6 +398,10 @@
                 {
                   "title": "Best Way to Swim a 200m (video)",
                   "url": "https://youtu.be/libZMpLYfEM?si=_nSxrUPF1rA317sr"
+                },
+                {
+                  "title": "Best Way To Swim a 200m (video)",
+                  "url": "https://youtu.be/libZMpLYfEM"
                 }
               ]
             }
@@ -380,6 +424,10 @@
                 {
                   "title": "How to Do a Pull-Up (video)",
                   "url": "https://youtu.be/eSPO3E7Qoy4?si=1gK0noTZ_uAteC2P"
+                },
+                {
+                  "title": "How To Do a Pull-Up (video)",
+                  "url": "https://youtu.be/eSPO3E7Qoy4"
                 }
               ]
             },
@@ -391,6 +439,10 @@
                 {
                   "title": "How to Do a Push-Up (video)",
                   "url": "https://youtu.be/x-bWOeFFQvk?si=uR2OS3C6KUvyjuSJ"
+                },
+                {
+                  "title": "How To Do a Push-Up (video)",
+                  "url": "https://youtu.be/x-bWOeFFQvk"
                 }
               ]
             }
@@ -429,7 +481,7 @@
         {
           "req_id": "g",
           "path": "5.g",
-          "text": "Option G—Basketball Shooting. Do ALL the following:",
+          "text": "Option G—Basketball Shooting. Do ALL of the following:",
           "is_option": true,
           "resources": [
             {
@@ -443,6 +495,18 @@
             {
               "title": "How to Shoot a Basketball (video)",
               "url": "https://youtu.be/UcnB9e5O5NY?si=dlC30TAj-AyuKca9"
+            },
+            {
+              "title": "How To Shoot a Free Throw (video)",
+              "url": "https://youtu.be/iW2VFzBiaQo"
+            },
+            {
+              "title": "How To Shoot a Layup (video)",
+              "url": "https://youtu.be/q4IqeXob_qg"
+            },
+            {
+              "title": "How To Shoot a Basketball (video)",
+              "url": "https://youtu.be/UcnB9e5O5NY"
             }
           ],
           "subrequirements": [
@@ -553,6 +617,10 @@
                 {
                   "title": "How to Bench Press (video)",
                   "url": "https://youtu.be/bt-yRU4HEZ4?si=Jw0QKVOvUsgcIKGa"
+                },
+                {
+                  "title": "How To Bench Press (video)",
+                  "url": "https://youtu.be/bt-yRU4HEZ4"
                 }
               ]
             },
@@ -564,6 +632,10 @@
                 {
                   "title": "How to Do Leg Curls (video)",
                   "url": "https://youtu.be/UAod62tMmhk?si=zXLVoKYT_8HPRbgp"
+                },
+                {
+                  "title": "How To Do Leg Curls (video)",
+                  "url": "https://youtu.be/UAod62tMmhk"
                 }
               ]
             }
@@ -606,6 +678,14 @@
             {
               "title": "Rules of a Swim Meet (video)",
               "url": "https://youtu.be/BGW1IZPLuGk?si=A7H469w658jlC_y7"
+            },
+            {
+              "title": "How To Serve as a Swim Meet Timer (video)",
+              "url": "https://youtu.be/ZVFce0ZtaSk"
+            },
+            {
+              "title": "Rules of a Swim Meet (video)",
+              "url": "https://youtu.be/BGW1IZPLuGk"
             }
           ]
         }

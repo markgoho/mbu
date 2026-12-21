@@ -6,17 +6,45 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Citizenship%20in%20the%20Nation.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
-      "text": "What is the Constitution of the United States? What does the Constitution do? What principles does it reflect? Why is it important to have a Constitution?"
+      "text": "What is the Constitution of the United States? What does the Constitution do? What principles does it reflect? Why is it important to have a Constitution?",
+      "resources": [
+        {
+          "title": "Creating the Constitution (video)",
+          "url": "https://vimeo.com/1157341979/58d0d206c3?fl=pl&fe=vl"
+        },
+        {
+          "title": "What Is Federalism? | Things Explained (video)",
+          "url": "https://youtu.be/vHm_b7QOc7U"
+        },
+        {
+          "title": "Walkthrough of the Constitution | Constitution 101 (video)",
+          "url": "https://youtu.be/XfS-bZ69p0E"
+        },
+        {
+          "title": "The Bill of Rights (video)",
+          "url": "https://youtu.be/R2h8CrX84Eo"
+        }
+      ]
     },
     {
       "req_id": "2",
       "path": "2",
-      "text": "List the six purposes for creating the United States Constitution set forth in the Preamble to the Constitution. How do these purposes affect your family and community?"
+      "text": "List the six purposes for creating the United States Constitution set forth in the Preamble to the Constitution. How do these purposes affect your family and community?",
+      "resources": [
+        {
+          "title": "What Does the Preamble Actually Mean? (video)",
+          "url": "https://youtu.be/eLQ3ZEnchB4"
+        },
+        {
+          "title": "What Is Ratification? (video)",
+          "url": "https://youtu.be/nXh2lEk2XNs"
+        }
+      ]
     },
     {
       "req_id": "3",
@@ -26,22 +54,90 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "The function of each branch of government"
+          "text": "The function of each branch of government",
+          "resources": [
+            {
+              "title": "What Is the Legislative Branch of the U.S. Government? (video)",
+              "url": "https://youtu.be/hltv8-nzcUc"
+            },
+            {
+              "title": "US Senate (website)",
+              "url": "https://www.senate.gov/"
+            },
+            {
+              "title": "US House of Representatives (website)",
+              "url": "https://www.house.gov/"
+            },
+            {
+              "title": "What Is the Executive Branch of the U.S. Government? (video)",
+              "url": "https://youtu.be/BWR2p9j9hWo"
+            },
+            {
+              "title": "What Is Veto Power? (video)",
+              "url": "https://youtu.be/n_3cBWrC5n8"
+            },
+            {
+              "title": "What Is the Judicial Branch of the U.S. Government? (video)",
+              "url": "https://youtu.be/9giPmCWnepU"
+            },
+            {
+              "title": "Supreme Court of the United States (website)",
+              "url": "https://www.supremecourt.gov/"
+            },
+            {
+              "title": "The US Court System Explained (video)",
+              "url": "https://youtu.be/8Zpe046BxQw"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Why it is important to divide powers among different branches"
+          "text": "Why it is important to divide powers among different branches",
+          "resources": [
+            {
+              "title": "The Separation of Powers (video)",
+              "url": "https://youtu.be/TAqAvKnheSk"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "How each branch checks and balances the others"
+          "text": "How each branch checks and balances the others",
+          "resources": [
+            {
+              "title": "Checks and Balances/Separation of Powers Explained (video)",
+              "url": "https://youtu.be/JaYA3cLPMc4"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "3.d",
-          "text": "How citizens can be involved in each branch of government"
+          "text": "How citizens can be involved in each branch of government",
+          "resources": [
+            {
+              "title": "Political Participation and Elections (video)",
+              "url": "https://youtu.be/R8yrjKj4cP0"
+            },
+            {
+              "title": "The Duties and Responsibilities of Citizens (video)",
+              "url": "https://youtu.be/a2-QL59pVRo"
+            },
+            {
+              "title": "YMCA Youth Conference on National Affairs (website)",
+              "url": "https://ymcacona.org/"
+            },
+            {
+              "title": "NextGen America (website)",
+              "url": "https://nextgenamerica.org/who-we-are/"
+            },
+            {
+              "title": "National Youth Rights Association (website)",
+              "url": "https://www.youthrights.org/about/our-movement/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -56,17 +152,39 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Declaration of Independence"
+          "text": "Declaration of Independence",
+          "resources": [
+            {
+              "title": "The Declaration of Independence (video)",
+              "url": "https://youtu.be/faa5YMquv_8"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Bill of Rights (the first 10 Amendments to the Constitution) and the 14th Amendment"
+          "text": "Bill of Rights (the first 10 Amendments to the Constitution) and the 14th Amendment",
+          "resources": [
+            {
+              "title": "A 3-Minute Guide to the Bill of Rights (video)",
+              "url": "https://youtu.be/yYEfLm5dLMQ"
+            },
+            {
+              "title": "The 14th Amendment (video)",
+              "url": "https://youtu.be/ftoroDlR4Ss"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "E Pluribus Unum, the traditional United States motto"
+          "text": "E Pluribus Unum, the traditional United States motto",
+          "resources": [
+            {
+              "title": "What Does E Pluribus Unum Actually Mean? (video)",
+              "url": "https://youtu.be/ki23hxGovao"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -76,12 +194,60 @@
     {
       "req_id": "5",
       "path": "5",
-      "text": "Watch the national evening news for five days in a row or read the main stories in a national media organization (e.g., a newspaper or news website) for five days in a row. Discuss the national issues that you learned about with your counselor. Choose one issue and explain how it affects you, your family, and community."
+      "text": "Watch the national evening news for five days in a row or read the main stories in a national media organization (e.g., a newspaper or news website) for five days in a row. Discuss the national issues that you learned about with your counselor. Choose one issue and explain how it affects you, your family, and community.",
+      "resources": [
+        {
+          "title": "Tracking Planner (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Citizenship%20in%20the%20Nation/Media%20Tracking%20Planner.docx"
+        },
+        {
+          "title": "Factbot (website)",
+          "url": "https://www.snopes.com/factbot/"
+        },
+        {
+          "title": "FactCheck (website)",
+          "url": "https://www.factcheck.org/"
+        },
+        {
+          "title": "AP News (website)",
+          "url": "https://apnews.com/"
+        },
+        {
+          "title": "Politifact (website)",
+          "url": "https://www.politifact.com/"
+        }
+      ]
     },
     {
       "req_id": "6",
       "path": "6",
       "text": "With your counselor's approval, choose a speech of national historical importance. Explain:",
+      "resources": [
+        {
+          "title": "I Have a Dream Speech by Martin Luther King Jr. (video)",
+          "url": "https://youtu.be/vP4iY1TtS3s"
+        },
+        {
+          "title": "President Franklin D. Roosevelt Declares War on Japan Speech (video)",
+          "url": "https://youtu.be/lK8gYGg0dkE"
+        },
+        {
+          "title": "\"Tear Down This Wall\" Reagan Speech June 12 1987 (video)",
+          "url": "https://youtu.be/uSHGXVBA17A"
+        },
+        {
+          "title": "Explore the World's Knowledge, Cultures, and Ideas (video)",
+          "url": "https://www.jstor.org/"
+        },
+        {
+          "title": "American Rhetoric (website)",
+          "url": "https://www.americanrhetoric.com/"
+        },
+        {
+          "title": "Top 100 Speeches (website)",
+          "url": "https://www.americanrhetoric.com/top100speechesall.html"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -126,12 +292,44 @@
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Visit a place that is listed as a National Historic Landmark or that is on the National Register of Historic Places. Tell your counselor what you learned about the landmark or site and what you found interesting about it."
+          "text": "Visit a place that is listed as a National Historic Landmark or that is on the National Register of Historic Places. Tell your counselor what you learned about the landmark or site and what you found interesting about it.",
+          "resources": [
+            {
+              "title": "America's National Parks National Passport Program (website)",
+              "url": "https://americasnationalparks.org/passport-to-your-national-parks/"
+            },
+            {
+              "title": "National Park Service (website)",
+              "url": "https://www.nps.gov/index.htm"
+            },
+            {
+              "title": "National Archives (website)",
+              "url": "https://www.archives.gov/"
+            },
+            {
+              "title": "Does Historical Preservation Even Matter? (video)",
+              "url": "https://youtu.be/POC5G1gWBC0"
+            },
+            {
+              "title": "Museum of the American Revolution - Virtual Museum Tour (website)",
+              "url": "https://www.amrevmuseum.org/virtual-museum-tour?utm_source=chatgpt.com"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Tour your state capitol building or the U.S. Capitol. Tell your counselor what you learned about the capitol, its function, and the history."
+          "text": "Tour your state capitol building or the U.S. Capitol. Tell your counselor what you learned about the capitol, its function, and the history.",
+          "resources": [
+            {
+              "title": "Capital Curiosities: Exploring Why State Capitals Aren't Always the Biggest Cities (video)",
+              "url": "https://youtu.be/iqz0RoNoRhE"
+            },
+            {
+              "title": "Live, Virtual US Capital Tour (website)",
+              "url": "https://www.visitthecapitol.gov/live-virtual-capitol-tour"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -141,7 +339,29 @@
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Choose a United States national monument that interests you. Using books, brochures, the internet (with your parent or guardian's permission), and other resources, find out more about the monument. Tell your counselor what you learned, and explain why the monument is important to this country's citizens."
+          "text": "Choose a United States national monument that interests you. Using books, brochures, the internet (with your parent or guardian's permission), and other resources, find out more about the monument. Tell your counselor what you learned, and explain why the monument is important to this country's citizens.",
+          "resources": [
+            {
+              "title": "US Senate (website)",
+              "url": "https://www.senate.gov/senators/senators-contact.htm"
+            },
+            {
+              "title": "GovTrack (website)",
+              "url": "https://www.govtrack.us/"
+            },
+            {
+              "title": "USA.gov (website)",
+              "url": "https://www.usa.gov/elected-officials"
+            },
+            {
+              "title": "Common Cause (website)",
+              "url": "https://www.commoncause.org/find-your-representative/"
+            },
+            {
+              "title": "US House of Representatives (website)",
+              "url": "https://www.house.gov/representatives/find-your-representative"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

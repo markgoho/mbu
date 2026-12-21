@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Trades",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Plumbing.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -49,12 +49,6 @@
       "req_id": "2",
       "path": "2",
       "text": "Do the following:",
-      "resources": [
-        {
-          "title": "How Your Home Plumbing Works (From Start to Finish) (video)",
-          "url": "https://youtu.be/8jxRn-T_LCs?si=pwjNJvf0MCXM5gdY"
-        }
-      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -69,7 +63,13 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      }
+      },
+      "resources": [
+        {
+          "title": "How Your Home Plumbing Works (From Start to Finish) (video)",
+          "url": "https://youtu.be/8jxRn-T_LCs?si=pwjNJvf0MCXM5gdY"
+        }
+      ]
     },
     {
       "req_id": "3",
@@ -79,6 +79,10 @@
         {
           "title": "6 Essential Plumbing Hand Tools...and Others to Keep Around! (video)",
           "url": "https://youtu.be/uppuvS8BShU?si=a2SBD-wzgASkoSy2"
+        },
+        {
+          "title": "Plumbing Tools List for a Better Toolbox (website w/ video)",
+          "url": "https://www.homedepot.com/c/ab/best-plumbing-tools/9ba683603be9fa5395fab901a62098bd"
         }
       ]
     },
@@ -102,6 +106,12 @@
       "req_id": "6",
       "path": "6",
       "text": "Do FOUR of the following, each under the supervision of a knowledgeable adult:",
+      "resources": [
+        {
+          "title": "Types of Plumbing Pipes (website w/ video)",
+          "url": "https://www.homedepot.com/c/ab/types-of-plumbing-pipes/9ba683603be9fa5395fab90cf2ccbfa"
+        }
+      ],
       "subrequirements": [
         {
           "req_id": "a",
@@ -146,7 +156,7 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Cut, clean (debur), PVC or CPVC pipe; solvent weld at least three connections to include a coupling, tee, and elbow.",
+          "text": "Cut, clean (deburr), PVC or CPVC pipe; solvent weld at least three connections to include a coupling, tee, and elbow.",
           "resources": [
             {
               "title": "How To Cut, Prime & Cement PVC Pipe & Fittings Like A PRO (How To Bond PVC) Solvent Weld PVC (video)",
@@ -173,6 +183,10 @@
             {
               "title": "Copper Pipe Soldering-How to Solder for Beginners Video (video)",
               "url": "https://youtu.be/TOtOpixWTXE?si=Jl_jeHOlvComjB_k"
+            },
+            {
+              "title": "How To Solder Copper Pipes (video)",
+              "url": "https://youtu.be/uZMLl-mffmo"
             }
           ]
         },
@@ -184,6 +198,14 @@
             {
               "title": "Women's DIY Bathroom Remodel (video)",
               "url": "https://youtu.be/hyTeVMYgRM0?si=Vjs95F0m6dK-Ae11"
+            },
+            {
+              "title": "How To Replace a Bathroom Faucet (video)",
+              "url": "https://youtube.com/shorts/ebPcojMsL5I"
+            },
+            {
+              "title": "How to Fix a Leaky Faucet (website w/ video)",
+              "url": "https://www.homedepot.com/c/ah/how-to-fix-a-leaky-faucet/9ba683603be9fa5395fab90ee6659fb"
             }
           ]
         },
@@ -195,6 +217,10 @@
             {
               "title": "How To Install P-Trap And Bathroom Sink Drain Piping | Easy Installation For Beginners! (video)",
               "url": "https://youtu.be/OFui97xhln0?si=0j-wNeNigMTLVJHt"
+            },
+            {
+              "title": "How To Replace a Sink Trap (video)",
+              "url": "https://youtu.be/2befOMjA3ho"
             }
           ]
         },
@@ -227,6 +253,14 @@
         {
           "title": "Plumbing Jobs Explained: From Odd Jobs to Owning a Small Business (video)",
           "url": "https://youtu.be/vIr4tUV9YNk?si=Gq8NZD-MQVrOokGr"
+        },
+        {
+          "title": "Plumbing Jobs Explained: From Odd Jobs to Owning a Small Business (video)",
+          "url": "https://youtu.be/vIr4tUV9YNk"
+        },
+        {
+          "title": "Plumbers, Pipefitters, and Steamfitters (website)",
+          "url": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
         }
       ]
     }

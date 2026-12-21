@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Home%20Repairs.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,7 +16,7 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely hazards you may encounter while working on home repairs and what you should do to anticipate, mitigate and prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working on home repairs.",
+          "text": "Explain to your counselor the most likely hazards you may encounter while working on home repairs and what you should do to anticipate, mitigate, prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working on home repairs.",
           "resources": [
             {
               "title": "Avoid These 9 Worst DIY Injuries/Accidents From Common Tools! (video)",
@@ -25,6 +25,14 @@
             {
               "title": "DIY Home Maintenance | Ladder Safety (video)",
               "url": "https://youtu.be/JL0hj-VAeBg?si=k6vPGJ6xmjspfCrr"
+            },
+            {
+              "title": "What Is PPE and Why Is It Important (website w/ video)",
+              "url": "https://www.homedepot.com/c/ab/what-is-ppe-and-why-is-it-important"
+            },
+            {
+              "title": "Ladder Safety Tips (website)",
+              "url": "https://www.homedepot.com/c/ab/ladder-safety-tips/9ba683603be9fa5395fab9017d77401c"
             }
           ]
         },
@@ -57,17 +65,25 @@
             {
               "title": "How to Clean & Sharpen Your Garden Tools (video)",
               "url": "https://www.youtube.com/watch?v=YzpKDkIOkJM"
+            },
+            {
+              "title": "How To Remove Rust From Tools (video)",
+              "url": "https://youtu.be/6EMseAAMpRY"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Weather strip a window or door.",
+          "text": "Weatherstrip a window or door.",
           "resources": [
             {
               "title": "How to Install Weatherstripping (video)",
               "url": "https://www.youtube.com/watch?v=E3JK2zMR53c"
+            },
+            {
+              "title": "Front Door Weather Stripping (video)",
+              "url": "https://youtu.be/OWjBi-QF10w"
             }
           ]
         },
@@ -79,6 +95,14 @@
             {
               "title": "The Secrets to Great Exterior Caulking (Windows, Doors, Trims)! (video)",
               "url": "https://www.youtube.com/watch?v=lS0wiWLFzMw"
+            },
+            {
+              "title": "What Most People Forget to Caulk Before Painting Their House (video)",
+              "url": "https://www.stesso.com/watch/what-most-people-forget-to-caulk-before-painting-their-house-v40873806"
+            },
+            {
+              "title": "How To Use a Caulk Gun (website)",
+              "url": "https://www.homedepot.com/c/ah/how-to-use-a-caulk-gun/9ba683603be9fa5395fab9014749e39b"
             }
           ]
         },
@@ -94,6 +118,10 @@
             {
               "title": "Repairing a Neglected Driveway Crack (video)",
               "url": "https://youtu.be/xk2lT9D_0wY?si=iclrw2XUIzZ0b5Di"
+            },
+            {
+              "title": "How To Fix Cracks in Concrete (website w/ video)",
+              "url": "https://www.homedepot.com/c/ah/how-to-fix-cracks-in-concrete/9ba683603be9fa5395fab90147c3431e"
             }
           ]
         },
@@ -105,6 +133,14 @@
             {
               "title": "How to Repair a Window Screen (video)",
               "url": "https://youtu.be/t7emMleueHg"
+            },
+            {
+              "title": "How to Replace a Screen in a Frame (website)",
+              "url": "https://www.homedepot.com/c/ah/how-to-replace-a-screen-in-a-wooden-frame/9ba683603be9fa5395fab90130d654a"
+            },
+            {
+              "title": "How To Make a Window Screen (video)",
+              "url": "https://youtu.be/Co8G2PAymR4"
             }
           ]
         },
@@ -142,6 +178,10 @@
             {
               "title": "Easy Scrap Wood Yard Tool Organizer (video)",
               "url": "https://www.youtube.com/shorts/L0CgzmPzOeI"
+            },
+            {
+              "title": "Tool Storage Shelf (video)",
+              "url": "https://youtu.be/qyXSvCz3nbY"
             }
           ]
         },
@@ -168,6 +208,14 @@
             {
               "title": "Fix Split Furniture with Wood Glue (video)",
               "url": "https://www.youtube.com/watch?v=66rQe_aB1v0"
+            },
+            {
+              "title": "Fix Split Furniture with Wood Glue (video)",
+              "url": "https://youtu.be/66rQe_aB1v0"
+            },
+            {
+              "title": "How To Fix a Wobbly Chair Leg (video)",
+              "url": "https://youtu.be/M-5mx-u1ee8"
             }
           ]
         },
@@ -183,6 +231,18 @@
             {
               "title": "3 BIG Door Painting Mistakes DIYers Don't Know They're Making (video)",
               "url": "https://youtu.be/cKOgJmwtigA?si=boGzDnTPu5HUT2KE"
+            },
+            {
+              "title": "How To Paint Interior Doors (video)",
+              "url": "https://youtu.be/2hry1JemFoc"
+            },
+            {
+              "title": "How To Paint an Exterior Door (video)",
+              "url": "https://youtu.be/w2ZR7hDqGcc"
+            },
+            {
+              "title": "Refurbishing a Table (video)",
+              "url": "https://youtube.com/shorts/bIis1JZHoKI"
             }
           ]
         },
@@ -209,6 +269,14 @@
             {
               "title": "How to Repair a Loose Newel Post (video)",
               "url": "https://youtu.be/u6_TNkcGL5I?si=IZ3WIUKz3Ldi2VXw"
+            },
+            {
+              "title": "How To Repair a Broken Stair Tread (video)",
+              "url": "https://youtu.be/b4ixXEoCMRw"
+            },
+            {
+              "title": "How To Repair a Loose Newel Post (video)",
+              "url": "https://youtu.be/u6_TNkcGL5I"
             }
           ]
         },
@@ -257,6 +325,10 @@
             {
               "title": "How to Replace a Lamp Cord (video)",
               "url": "https://youtu.be/SsvPe1bo2Qs?si=I7LQZlgGuur8XkG3"
+            },
+            {
+              "title": "How To Replace a Lamp Cord (video)",
+              "url": "https://youtu.be/SsvPe1bo2Qs"
             }
           ]
         },
@@ -283,6 +355,14 @@
             {
               "title": "How To Change an Outlet (video)",
               "url": "https://www.youtube.com/watch?v=OC-b-00d-R0"
+            },
+            {
+              "title": "How To Replace an Electrical Outlet (website w/ video)",
+              "url": "https://www.homedepot.com/c/ah/how-to-replace-an-electrical-outlet/9ba683603be9fa5395fab908943e20a"
+            },
+            {
+              "title": "How To Change an Outlet (video)",
+              "url": "https://youtu.be/OC-b-00d-R0?si=uLx_WNclhiSbWhrx"
             }
           ]
         }
@@ -308,6 +388,18 @@
         {
           "title": "How to Shut Off the Water Main to Your Home (video)",
           "url": "https://youtu.be/4RhYOAygA7I?si=FQPSokR-DPv43nQz"
+        },
+        {
+          "title": "How To Turn Off the Water to Your House (website)",
+          "url": "https://www.homedepot.com/c/ah/how-to-turn-off-the-water-to-your-house/9ba683603be9fa5395fab9017ab28c8a"
+        },
+        {
+          "title": "Two Methods to Turn Off Your Homes Water Supply (video)",
+          "url": "https://youtu.be/aDkaq8RKFAc"
+        },
+        {
+          "title": "How To Shut Off the Water Main to Your Home (video)",
+          "url": "https://youtu.be/4RhYOAygA7I"
         }
       ],
       "subrequirements": [
@@ -345,6 +437,14 @@
             {
               "title": "Fix a Running Toilet...Fill Valve Replacement (video)",
               "url": "https://www.youtube.com/watch?v=7K6pcLYrJJs"
+            },
+            {
+              "title": "How To Fix Common Toilet Issues (video)",
+              "url": "https://youtu.be/j6GZbC09VXw"
+            },
+            {
+              "title": "How To Fix a Running Toilet (website)",
+              "url": "https://www.homedepot.com/c/ah/how-to-fix-a-running-toilet/9ba683603be9fa5395fab90138bd8691"
             }
           ]
         },
@@ -371,6 +471,10 @@
             {
               "title": "How to Clean a Sprinkler Head (video)",
               "url": "https://www.youtube.com/watch?v=K6qXBbpL8VE"
+            },
+            {
+              "title": "How To Clean a Sprinkler Head (video)",
+              "url": "https://youtu.be/K6qXBbpL8VE"
             }
           ]
         }
@@ -393,6 +497,14 @@
             {
               "title": "How to Paint a Wall (video)",
               "url": "https://www.youtube.com/watch?v=ftDSnccAx_Q"
+            },
+            {
+              "title": "How To Paint a Room (video)",
+              "url": "https://youtu.be/8JCoJvYPKBE"
+            },
+            {
+              "title": "How To Paint a Ceiling (video)",
+              "url": "https://youtu.be/SQa9rInS1u4"
             }
           ]
         },

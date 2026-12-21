@@ -7,7 +7,7 @@
   "category": "Hobbies",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -17,11 +17,15 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Explain to your counselor the most likely hazards you may encounter while hiking, and what you should do to anticipate, help prevent, mitigate and respond to these hazards.",
+          "text": "Explain to your counselor the most likely hazards you may encounter while hiking, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
           "resources": [
             {
               "title": "Surviving the Wild - Essential Hiking Safety Tips (video)",
               "url": "https://youtu.be/YGQG0C0HBGw?si=aOL6J4mdZXt51LDC"
+            },
+            {
+              "title": "Surviving the Wild - Essential Hiking Safety Tips (video)",
+              "url": "https://youtu.be/YGQG0C0HBGw"
             }
           ]
         },
@@ -115,6 +119,14 @@
         {
           "title": "Maps and Ideas for Hikes (website)",
           "url": "https://www.hikingproject.com/"
+        },
+        {
+          "title": "Find Your Next Adventure (app)",
+          "url": "https://www.alltrails.com/"
+        },
+        {
+          "title": "Pre-Hike Plan Template (PDF)",
+          "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Hiking/Pre%20Hike%20Plan%20Template.pdf"
         }
       ],
       "subrequirements": [

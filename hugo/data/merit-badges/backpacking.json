@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Backpacking.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -24,6 +24,18 @@
         {
           "title": "Preventing and Treating Frostbite (video)",
           "url": "https://youtu.be/GHN8008brQw?si=MVUMbLRpSWLSkOZP"
+        },
+        {
+          "title": "Outdoor Emergency Plan (website)",
+          "url": "https://www.nps.gov/articles/gtgemergencyplan.htm"
+        },
+        {
+          "title": "Preventing and Treating Blisters (video)",
+          "url": "https://youtu.be/lIvLRG31MZI"
+        },
+        {
+          "title": "Preventing and Treating Frostbite (video)",
+          "url": "https://youtu.be/GHN8008brQw"
         }
       ]
     },
@@ -87,6 +99,14 @@
             {
               "title": "Crew Positions (website)",
               "url": "https://www.philmontscoutranch.org/treks/trek-resources/crew-positions/"
+            },
+            {
+              "title": "Philmont Crew Positions (website)",
+              "url": "https://www.philmontscoutranch.org/resources/crew-positions-dynamics-leadership/"
+            },
+            {
+              "title": "Ideal Hiking Group Size (website)",
+              "url": "https://www.trailhiking.com.au/preparation/hiking-group-size/"
             }
           ]
         },
@@ -259,7 +279,17 @@
         {
           "req_id": "b",
           "path": "8.b",
-          "text": "Demonstrate that you know how to operate a backpacking stove safely and to handle liquid fuel safely."
+          "text": "Demonstrate that you know how to operate a backpacking stove safely and to handle liquid fuel safely.",
+          "resources": [
+            {
+              "title": "Trying Every Type of Backpacking Stove! (video)",
+              "url": "https://youtu.be/DQdhvnXX8PM?si=-H_SQQdh77r70fb1"
+            },
+            {
+              "title": "How To LIGHT a CAMP STOVE! Both Canister and Liquid Fuel Stoves (video)",
+              "url": "https://youtu.be/80KdQ6_ZGyY"
+            }
+          ]
         },
         {
           "req_id": "c",
@@ -295,6 +325,14 @@
             {
               "title": "How to Plan Your First Backpacking Trip (video)",
               "url": "https://youtu.be/O1vtZSKr0pE?si=Uq1SBhiCqqT3OT_M"
+            },
+            {
+              "title": "How To Plan Your First Backpacking Trip (video)",
+              "url": "https://youtu.be/O1vtZSKr0pE"
+            },
+            {
+              "title": "Backpacking Trip Schedule (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Backpacking/Backpacking%20Trip%20Schedule.pdf"
             }
           ]
         },

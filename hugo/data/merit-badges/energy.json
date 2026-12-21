@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Physical Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Energy.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -155,7 +155,7 @@
     {
       "req_id": "4",
       "path": "4",
-      "text": "Conduct an energy audit of your home. Keep a 14 day log that records what you and your family did to reduce energy use. Include the following in your report and, after the 14-day period, discuss what you have learned with your counselor.",
+      "text": "Conduct an energy audit of your home. Keep a 14-day log that records what you and your family did to reduce energy use. Include the following in your report and, after the 14-day period, discuss what you have learned with your counselor.",
       "resources": [
         {
           "title": "Energy 101: Home Energy Assessment (video)",
@@ -267,6 +267,10 @@
             {
               "title": "Monthly Energy Review (website)",
               "url": "https://www.eia.gov/totalenergy/data/monthly/"
+            },
+            {
+              "title": "U.S. Energy Consumption by Source and Sector (website)",
+              "url": "https://www.eia.gov/energyexplained/us-energy-facts/"
             }
           ]
         },

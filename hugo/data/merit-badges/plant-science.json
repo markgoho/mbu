@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Agribusiness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Plant%20Science.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -384,7 +384,7 @@
                           "url": "https://youtu.be/RYn_yUUpwSQ"
                         },
                         {
-                          "title": "Reducing Soybean Harvest Losses | Michigan Soybean | Harvest Demonstration Video (video)",
+                          "title": "Reducing Soybean Harvest Losses | Michigan Soybean | Harvest Demonstration (video)",
                           "url": "https://youtu.be/PEgONTJko6s"
                         }
                       ]
@@ -982,7 +982,7 @@
                     {
                       "req_id": "3",
                       "path": "8.c.6.a.3",
-                      "text": "List the types of trees by scientific name and give common names. Note the number and size (diameter at 4&frac12; feet above ground) of trees observed and determine the largest of each species in your study area."
+                      "text": "List the types of trees by scientific name and give common names. Note the number and size (diameter at 4½ feet above ground) of trees observed and determine the largest of each species in your study area."
                     },
                     {
                       "req_id": "4",
@@ -1028,7 +1028,7 @@
                         {
                           "req_id": "b",
                           "path": "8.c.6.b.3.b",
-                          "text": "Measure the diameter of each tree at 4&frac12; feet above the ground, and map and list each tree."
+                          "text": "Measure the diameter of each tree at 4½ feet above the ground, and map and list each tree."
                         }
                       ],
                       "subrequirement_mode": {
@@ -1063,7 +1063,7 @@
                         {
                           "req_id": "a",
                           "path": "8.c.6.c.3.a",
-                          "text": "Identify, measure, and map each tree in a 100-by-100-foot plot. (Measure the diameter of each tree larger than 3 inches in diameter at 4&frac12; feet above the ground.)"
+                          "text": "Identify, measure, and map each tree in a 100-by-100-foot plot. (Measure the diameter of each tree larger than 3 inches in diameter at 4½ feet above the ground.)"
                         },
                         {
                           "req_id": "b",
@@ -1079,7 +1079,7 @@
                         {
                           "req_id": "c",
                           "path": "8.c.6.c.3.c",
-                          "text": "Identify and count all broad-leaved plants (trees, shrubs, vines, and herbaceous plants) all plants (wildflowers, ferns, grasses, mosses, etc.) of a 4-by-4-foot plot within the 10-by-10-foot plot. Note: If individual plants like ferns, grasses and mosses cannot be clearly distinguished, make a reasonable estimate of area (square inches of cover) for each species and record that as an estimate within the 4 x 4 subplot."
+                          "text": "Identify and count all broad-leaved plants (trees, shrubs, vines, and herbaceous plants) and all plants (wildflowers, ferns, grasses, mosses, etc.) of a 4-by-4-foot plot within the 10-by-10-foot plot. Note: If individual plants like ferns, grasses, and mosses cannot be clearly distinguished, make a reasonable estimate of area (square inches of cover) for each species and record that as an estimate within the 4 x 4 subplot."
                         }
                       ],
                       "subrequirement_mode": {

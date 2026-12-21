@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Radio.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,17 +16,43 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Grounding for direct and alternating current circuits, power outlets, antennas, and lightning."
+          "text": "Grounding for direct and alternating current circuits, power outlets, antennas, and lightning",
+          "resources": [
+            {
+              "title": "Grounding Explained (video)",
+              "url": "https://youtu.be/JBpQ9Fodz_Q"
+            },
+            {
+              "title": "What Is Ground? (video)",
+              "url": "https://youtu.be/zLW_7TPf310"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Preventing and treating electrical burns"
+          "text": "Preventing and treating electrical burns",
+          "resources": [
+            {
+              "title": "First Aid for Electrical Burns (website)",
+              "url": "https://burncenters.com/burns/burn-services/electrical-burns/"
+            },
+            {
+              "title": "Rescue and First Aid for Electric Shock (video)",
+              "url": "https://youtu.be/O2VpgB8Xrzs"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Preventing lithium-ion battery fires in cell phones and other devices."
+          "text": "Preventing lithium-ion battery fires in cell phones and other devices",
+          "resources": [
+            {
+              "title": "Preventing Lithium Ion Battery Fires (video)",
+              "url": "https://youtu.be/7OiHAPmv75A"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,17 +72,35 @@
             {
               "req_id": "1",
               "path": "2.a.1",
-              "text": "Draw a chart of the electromagnetic spectrum covering 300 kilohertz (kHz) to 3,000 Megahertz (MHz)."
+              "text": "Draw a chart of the electromagnetic spectrum covering 300 kilohertz (kHz) to 3,000 megahertz (MHz).",
+              "resources": [
+                {
+                  "title": "Frequency Bands (video)",
+                  "url": "https://youtu.be/JatvwodZZRY"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "2.a.2",
-              "text": "Label the MF, HF, VHF, UHF, and microwave portions of the spectrum on your diagram."
+              "text": "Label the MF, HF, VHF, UHF, and microwave portions of the spectrum on your diagram.",
+              "resources": [
+                {
+                  "title": "Radio Frequency Bands (video)",
+                  "url": "https://terasense.com/terahertz-technology/radio-frequency-bands/"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "2.a.3",
-              "text": "Locate on your chart at least eight radio services, such as AM and FM commercial broadcast, citizens band (CB), television, amateur radio (at least four amateur radio bands), public service (police and fire), cellular, Wi-Fi, and Bluetooth."
+              "text": "Locate on your chart at least eight radio services, such as AM and FM commercial broadcast, citizens band (CB), television, amateur radio (at least four amateur radio bands), public service (police and fire), cellular, Wi-Fi, and Bluetooth.",
+              "resources": [
+                {
+                  "title": "Common Uses of Ham Radio Frequencies (video)",
+                  "url": "https://strykerradios.com/ham-radios/ham-radio-frequencies-common-uses-you-should-know/"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -71,17 +115,43 @@
             {
               "req_id": "1",
               "path": "2.b.1",
-              "text": "The definition of radio"
+              "text": "The definition of radio",
+              "resources": [
+                {
+                  "title": "Communication and Radio (video)",
+                  "url": "https://youtu.be/bdAxVp5HWis"
+                },
+                {
+                  "title": "What Is a Radio Wave? (video)",
+                  "url": "https://youtu.be/mp6St2hgv8A"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "2.b.2",
-              "text": "The differences between broadcast radio and two-way radio"
+              "text": "The differences between broadcast radio and two-way radio",
+              "resources": [
+                {
+                  "title": "How Broadcast Radio Works (video)",
+                  "url": "https://youtu.be/CU8cVH8YYuo"
+                },
+                {
+                  "title": "Two-Way Radios Explained: VHF vs UHF, FCC Licenses, and More FAQs (video)",
+                  "url": "https://youtu.be/iEKrp8at6i8"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "2.b.3",
-              "text": "The differences between commercial broadcast radio and hobby radio"
+              "text": "The differences between commercial broadcast radio and hobby radio",
+              "resources": [
+                {
+                  "title": "What Is Ham Radio? How Amateur Radio Works (No Internet Required) (video)",
+                  "url": "https://youtu.be/Xt3RVtfnbPA"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -101,17 +171,43 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Sketch a diagram showing how different radio wavelengths can travel locally or around the world."
+          "text": "Sketch a diagram showing how different radio wavelengths can travel locally or around the world.",
+          "resources": [
+            {
+              "title": "What Is Propagation? (video)",
+              "url": "https://youtu.be/tVAVPpxdg9k"
+            },
+            {
+              "title": "Why Some AM Radio Stations Don't Work at Night (video)",
+              "url": "https://youtu.be/61UqLXVJM7s"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Explain how the radio stations WWV and WWVH can be used to help determine what you can expect to hear when you listen to a shortwave radio."
+          "text": "Explain how the radio stations WWV and WWVH can be used to help determine what you can expect to hear when you listen to a shortwave radio.",
+          "resources": [
+            {
+              "title": "WWV WWVH Time Signals (video)",
+              "url": "https://youtu.be/yB2A_ANhH_k"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Explain the difference between a distant (DX) and a local station."
+          "text": "Explain the difference between a distant (DX) and a local station.",
+          "resources": [
+            {
+              "title": "DXing: D for Distance, X for Unknown (video)",
+              "url": "https://youtu.be/VKb9eMZKcSE"
+            },
+            {
+              "title": "Ham Radio DX Fun (video)",
+              "url": "https://youtu.be/KZrhjfKY-9g"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -126,22 +222,70 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "How radio waves carry information using continuous wave (CW) Morse Code transmission, amplitude modulation (AM), frequency modulation (FM), single sideband (SSB) transmission, and frequency hopping."
+          "text": "How radio waves carry information using continuous wave (CW) Morse Code transmission, amplitude modulation (AM), frequency modulation (FM), single sideband (SSB) transmission, and frequency hopping.",
+          "resources": [
+            {
+              "title": "Radio Wave Modulation (video)",
+              "url": "https://youtu.be/drLxfjqZHVo"
+            },
+            {
+              "title": "Frequency Hopping (video)",
+              "url": "https://www.youtube.com/shorts/Dr5Sai2IVuE"
+            },
+            {
+              "title": "Frequency Hopping and WiFi (video)",
+              "url": "https://www.youtube.com/shorts/GA3vr55ZwmU"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "How digitized radio standards including Bluetooth, Wi-Fi, and 5G can offer more reliable data transmission and reception than analog standards."
+          "text": "How digitized radio standards including Bluetooth, Wi-Fi, and 5G can offer more reliable data transmission and reception than analog standards.",
+          "resources": [
+            {
+              "title": "Analog vs Digital Data (video)",
+              "url": "https://youtu.be/btgAUdbj85E"
+            },
+            {
+              "title": "Digital vs Analog. What's the Difference? Why Does It Matter? (video)",
+              "url": "https://youtu.be/ZWdT-6Ld71Q"
+            },
+            {
+              "title": "Analog vs Digital Radio: A Beginner's Guide to Radio Modes (video)",
+              "url": "https://youtu.be/Yl5ezrw7T1c"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "How the effective range varies for different methods of information encoding."
+          "text": "How the effective range varies for different methods of information encoding.",
+          "resources": [
+            {
+              "title": "Relationship Between Frequency, Data Rate, and Distance (video)",
+              "url": "https://youtu.be/8XC2hv1Tfpc"
+            },
+            {
+              "title": "How Radio Waves Transmit Information (video)",
+              "url": "https://youtu.be/whEqaxlCVSs"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "How the maximum data rate from a Wi-Fi radio system compares to a hard-wired or fiber-optic system."
+          "text": "How the maximum data rate from a Wi-Fi radio system compares to a hard-wired or fiber-optic system.",
+          "resources": [
+            {
+              "title": "Ethernet vs WiFi, Which One Is Faster？ (video)",
+              "url": "https://youtu.be/mLS9XXiPNcE"
+            },
+            {
+              "title": "Shattering Limits: 402 Terabits per Second (video)",
+              "url": "https://youtube.com/shorts/hlLYg2FUFq8"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -156,7 +300,13 @@
         {
           "req_id": "a",
           "path": "5.a",
-          "text": "Explain the differences between a block diagram and a schematic diagram."
+          "text": "Explain the differences between a block diagram and a schematic diagram.",
+          "resources": [
+            {
+              "title": "How To Read a Schematic (video)",
+              "url": "https://youtu.be/_HZ-EQ8Hc8E"
+            }
+          ]
         },
         {
           "req_id": "b",
@@ -166,17 +316,43 @@
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "List consumer devices and services that use analog or digital radio communications."
+          "text": "List consumer devices and services that use analog or digital radio communications.",
+          "resources": [
+            {
+              "title": "Analog vs Digital Radio: A Beginner's Guide to Radio Modes (video)",
+              "url": "https://youtu.be/Yl5ezrw7T1c"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "Explain how NOAA Weather Radio (NWR) can alert you to danger."
+          "text": "Explain how NOAA Weather Radio (NWR) can alert you to danger.",
+          "resources": [
+            {
+              "title": "National Weather Service: Weather Warning Process (video)",
+              "url": "https://youtu.be/bWcU_IPnXgY"
+            },
+            {
+              "title": "Ways To Get Warnings (video)",
+              "url": "https://youtu.be/ZqmguEWojYw"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "5.e",
-          "text": "Explain how RFID works and what are some of its uses in everyday life."
+          "text": "Explain how RFID works and what are some of its uses in everyday life.",
+          "resources": [
+            {
+              "title": "What Is RFID Technology? And How It Works? (video)",
+              "url": "https://youtu.be/qRimFDF7FR0"
+            },
+            {
+              "title": "What is RFID (Radio Frequency Identification)? (video)",
+              "url": "https://youtu.be/ziDlycAZb9I"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -191,17 +367,47 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "What the Federal Communications Commission (FCC) does and how it is different from the International Telecommunication Union (ITU)."
+          "text": "What the Federal Communications Commission (FCC) does and how it is different from the International Telecommunication Union (ITU).",
+          "resources": [
+            {
+              "title": "What Is the FCC? (video)",
+              "url": "https://youtu.be/KiSLp7h5Qeo"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "How radio station call signs are used in broadcast radio and amateur radio."
+          "text": "How radio station call signs are used in broadcast radio and amateur radio.",
+          "resources": [
+            {
+              "title": "Ham Radio Call Signs (video)",
+              "url": "https://youtu.be/1ES-I3q-odY"
+            },
+            {
+              "title": "Ham 101 Episode 7: Your Call Sign (video)",
+              "url": "https://youtu.be/R_GvgmeRADo"
+            },
+            {
+              "title": "Broadcast Call Signs Explained (video)",
+              "url": "https://youtu.be/kcAROYxzJ4U"
+            },
+            {
+              "title": "When To ID With Your Call Sign (video)",
+              "url": "https://youtu.be/vZgWdZImg9Q"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "How the phonetic alphabet is used to communicate clearly."
+          "text": "How the phonetic alphabet is used to communicate clearly.",
+          "resources": [
+            {
+              "title": "Learn the Phonetic Alphabet (video)",
+              "url": "https://youtu.be/cFhZLaLDILQ"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -211,32 +417,86 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Cell Phones Do the following:",
+      "text": "Cell Phones. Do the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "7.a",
-          "text": "Explain how cellular systems differ from broadcast and hobby radio."
+          "text": "Explain how cellular systems differ from broadcast and hobby radio.",
+          "resources": [
+            {
+              "title": "How Your Mobile Phone Works (video)",
+              "url": "https://youtu.be/1JZG9x_VOwA"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Explain what Airplane Mode is and why it is important."
+          "text": "Explain what Airplane Mode is and why it is important.",
+          "resources": [
+            {
+              "title": "What Really Happens When You Turn On Airplane Mode (video)",
+              "url": "https://youtu.be/841MdLwynXg"
+            },
+            {
+              "title": "What Happens if You Don't Put Your Phone in Airplane Mode? (video)",
+              "url": "https://youtu.be/iKYHf22qVdM"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "7.c",
-          "text": "Explain how cell phones keep the correct time and show locations and elevations."
+          "text": "Explain how cell phones keep the correct time and show locations and elevations.",
+          "resources": [
+            {
+              "title": "How GPS Works Today (video)",
+              "url": "https://youtu.be/wCcARVbL_Dk"
+            },
+            {
+              "title": "GPS, How Does It Work? (video)",
+              "url": "https://youtu.be/8eTlI19_57g"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "7.d",
-          "text": "Explain the benefits and limitations of cell phones in emergencies."
+          "text": "Explain the benefits and limitations of cell phones in emergencies.",
+          "resources": [
+            {
+              "title": "How Reliable Are Cell Phones in an Emergency? (video)",
+              "url": "https://youtu.be/RAa5GHcIki4"
+            },
+            {
+              "title": "When Cell Phones Fail: Staying Connected When It Matters Most (video)",
+              "url": "https://youtu.be/6-9HUBO2HeY"
+            },
+            {
+              "title": "We Tested the iPhone 14's Emergency SOS via Satellite (video)",
+              "url": "https://youtu.be/Dx1Wn7JpObM"
+            },
+            {
+              "title": "Does Your Phone Have a Crash Detection Feature? (website)",
+              "url": "https://www.abc10.com/article/news/local/crash-detection-feature-heres-where-you-can-find-it/103-525d6812-ce6b-4dad-b888-1f5fd490493d"
+            }
+          ]
         },
         {
           "req_id": "e",
           "path": "7.e",
-          "text": "Explain wireless charging for cell phones and other devices."
+          "text": "Explain wireless charging for cell phones and other devices.",
+          "resources": [
+            {
+              "title": "How Do Wireless Phone Chargers Work? (video)",
+              "url": "https://youtu.be/CvXJes3BREM"
+            },
+            {
+              "title": "How Your Phone Charges Through Thin Air (video)",
+              "url": "https://youtu.be/NjeUxwGblm8"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -257,27 +517,73 @@
             {
               "req_id": "1",
               "path": "8.a.1",
-              "text": "Tell why the FCC has an amateur radio service. Describe activities that amateur radio operators can do on the air, once they have earned an amateur radio license."
+              "text": "Tell why the FCC has an amateur radio service. Describe activities that amateur radio operators can do on the air, once they have earned an amateur radio license.",
+              "resources": [
+                {
+                  "title": "Why Do They Call It Ham Radio? (video)",
+                  "url": "https://youtu.be/zWoZ_mqjInA"
+                },
+                {
+                  "title": "Episode 3: How To Get a Ham Radio License | Bcu Freshman Class (video)",
+                  "url": "https://youtu.be/BCSZH7UzOxg"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "8.a.2",
-              "text": "Explain differences between the Technician, General, and Extra Class license requirements and privileges. Explain who administers amateur radio exams."
+              "text": "Explain differences between the Technician, General, and Extra Class license requirements and privileges. Explain who administers amateur radio exams.",
+              "resources": [
+                {
+                  "title": "Ham Radio License Levels (video)",
+                  "url": "https://www.arrl.org/getting-licensed"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "8.a.3",
-              "text": "Explain at least five Q signals or amateur radio terms."
+              "text": "Explain at least five Q signals or amateur radio terms.",
+              "resources": [
+                {
+                  "title": "Q-Codes, Logs, and QRZ.com (video)",
+                  "url": "https://youtu.be/JFdfPSPrwE4"
+                },
+                {
+                  "title": "Q-Codes and Calling CQ (video)",
+                  "url": "https://youtu.be/580VdJlXZ_A"
+                }
+              ]
             },
             {
               "req_id": "4",
               "path": "8.a.4",
-              "text": "Explain how you would make an emergency call on voice or Morse code."
+              "text": "Explain how you would make an emergency call on voice or Morse code.",
+              "resources": [
+                {
+                  "title": "How To Use Your VHF Marine Radio To Call for Help in a Boat Emergency (video)",
+                  "url": "https://youtu.be/9pHZR_aiTPU"
+                },
+                {
+                  "title": "Ham Radio Disaster Messaging Demo (video)",
+                  "url": "https://youtu.be/33JSFzFB8U8"
+                },
+                {
+                  "title": "Using Ham Radio To Call for Help in an Emergency—What You Should Do! (video)",
+                  "url": "https://youtu.be/MaRLuoJRwFg"
+                }
+              ]
             },
             {
               "req_id": "5",
               "path": "8.a.5",
-              "text": "Explain the differences between handheld, mobile, and base station transceivers and their uses. Explain the use of amateur radio repeaters."
+              "text": "Explain the differences between handheld, mobile, and base station transceivers and their uses. Explain the use of amateur radio repeaters.",
+              "resources": [
+                {
+                  "title": "How Do Repeaters Work? (video)",
+                  "url": "https://youtu.be/BH19eKBuKwY"
+                }
+              ]
             },
             {
               "req_id": "6",
@@ -298,27 +604,61 @@
             {
               "req_id": "1",
               "path": "8.b.1",
-              "text": "Discuss with your counselor FCC broadcast regulations. Include power levels, frequencies, and the regulations for low-power stations."
+              "text": "Discuss with your counselor FCC broadcast regulations. Include power levels, frequencies, and the regulations for low-power stations.",
+              "resources": [
+                {
+                  "title": "How To Start a FM Radio Station! (video)",
+                  "url": "https://youtu.be/DioqjwYzJiA"
+                },
+                {
+                  "title": "In Historic Victory for Community Radio, FCC Puts 1,000 Low-Power FM Frequencies Up for Grabs (video)",
+                  "url": "https://youtu.be/9_gFYKGMO5Y"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "8.b.2",
-              "text": "Prepare a program schedule for radio station \"KBSA\" of exactly one-half hour, including music, news, commercials, and proper station identification. Record your program on audiotape or in a digital audio format, using proper techniques."
+              "text": "Prepare a program schedule for radio station \"KBSA\" of exactly one-half hour, including music, news, commercials, and proper station identification. Record your program on audiotape or in a digital audio format, using proper techniques.",
+              "resources": [
+                {
+                  "title": "Build the Best Programming for Your Radio Station! (video)",
+                  "url": "https://youtu.be/oOFdg9roook"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "8.b.3",
-              "text": "Listen to and properly log 15 broadcast stations. Determine the program format and target audience for five of these stations."
+              "text": "Listen to and properly log 15 broadcast stations. Determine the program format and target audience for five of these stations.",
+              "resources": [
+                {
+                  "title": "Radio Stations Over The World (video)",
+                  "url": "https://youtube.com/shorts/SoCL56dEy_k"
+                }
+              ]
             },
             {
               "req_id": "4",
               "path": "8.b.4",
-              "text": "Explain to your counselor at least eight terms used in commercial broadcasting, such as segue, cut, fade, continuity, remote, Emergency Alert System, network, cue, dead air, PSA, and playlist."
+              "text": "Explain to your counselor at least eight terms used in commercial broadcasting, such as segue, cut, fade, continuity, remote, Emergency Alert System, network, cue, dead air, PSA, and playlist.",
+              "resources": [
+                {
+                  "title": "Radio Broadcasting Glossary (website)",
+                  "url": "https://www.radioconnection.com/glossary/"
+                }
+              ]
             },
             {
               "req_id": "5",
               "path": "8.b.5",
-              "text": "Discuss with your counselor alternative radio platforms such as internet streaming, satellite radio, and podcasts."
+              "text": "Discuss with your counselor alternative radio platforms such as internet streaming, satellite radio, and podcasts.",
+              "resources": [
+                {
+                  "title": "Shortwave Radio Top Ten Tips for Beginners Listen to Online Receivers (video)",
+                  "url": "https://youtu.be/HzYX0LQgt-k"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -334,27 +674,77 @@
             {
               "req_id": "1",
               "path": "8.c.1",
-              "text": "Listen across several shortwave bands for four one-hour periods-at least one period during daylight hours and at least one period at night. Log the stations properly and locate them geographically on a map, globe, or web-based mapping service."
+              "text": "Listen across several shortwave bands for four one-hour periods-at least one period during daylight hours and at least one period at night. Log the stations properly and locate them geographically on a map, globe, or web-based mapping service.",
+              "resources": [
+                {
+                  "title": "Unlock Shortwave Listening: Fun With HF Ham Radios (video)",
+                  "url": "https://youtube.com/shorts/GuGMFXdco_4"
+                },
+                {
+                  "title": "Incredible Shortwave Radio Stations Listing (video)",
+                  "url": "https://youtu.be/dIeK-3PlL9U"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "8.c.2",
-              "text": "Listen to several medium-wave stations for two one-hour periods, one period during daylight hours and one period at night. Log the stations properly and locate them on a map, globe, or web-based mapping service."
+              "text": "Listen to several medium-wave stations for two one-hour periods, one period during daylight hours and one period at night. Log the stations properly and locate them on a map, globe, or web-based mapping service.",
+              "resources": [
+                {
+                  "title": "Great Mediumwave AM radio DXers resource for Finding Stations MWLIST (video)",
+                  "url": "https://youtu.be/KIBRDcNnIk4"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "8.c.3",
-              "text": "Compare your daytime and nighttime logs; note the frequencies on which your selected stations were loudest during each session. Explain differences in the signal strength from one period to the next."
+              "text": "Compare your daytime and nighttime logs; note the frequencies on which your selected stations were loudest during each session. Explain differences in the signal strength from one period to the next.",
+              "resources": [
+                {
+                  "title": "Shortwave for Beginners Day and Night Differences in Radio Propagation of Signals (video)",
+                  "url": "https://youtu.be/UL4ZrttSNv4"
+                },
+                {
+                  "title": "Understanding Daytime and Night Time Patterns To Increase Shortwave Listening Pleasure (video)",
+                  "url": "https://youtu.be/X-Vnpsi46XE"
+                },
+                {
+                  "title": "Shortwave Propagation 101 Part 1 Daytime and Nighttime Propagation (video)",
+                  "url": "https://youtu.be/byvMpUt7k58"
+                }
+              ]
             },
             {
               "req_id": "4",
               "path": "8.c.4",
-              "text": "Compare your medium-wave broadcast station logs and explain why some distant stations are heard at your location only during the night."
+              "text": "Compare your medium-wave broadcast station logs and explain why some distant stations are heard at your location only during the night.",
+              "resources": [
+                {
+                  "title": "Why AM Radio Signals Propogate Farther At Night Than During the Day (video)",
+                  "url": "https://youtu.be/_VDUGiJhK78"
+                },
+                {
+                  "title": "Ground Wave Propagation / Types of Radio Waves (video)",
+                  "url": "https://youtu.be/jpbkcakEvWs"
+                }
+              ]
             },
             {
               "req_id": "5",
               "path": "8.c.5",
-              "text": "Demonstrate listening to a radio broadcast using a smartphone/cell phone. Include international broadcasts in your demonstration."
+              "text": "Demonstrate listening to a radio broadcast using a smartphone/cell phone. Include international broadcasts in your demonstration.",
+              "resources": [
+                {
+                  "title": "How To Listen to FM Radio on Android or iPhone! (video)",
+                  "url": "https://youtu.be/EUXYo9vS30w"
+                },
+                {
+                  "title": "Unlock the Hidden FM Radio in Your Android Smart Phone (video)",
+                  "url": "https://youtu.be/K9LbIu4p1fc"
+                }
+              ]
             }
           ],
           "subrequirement_mode": {
@@ -370,22 +760,50 @@
             {
               "req_id": "1",
               "path": "8.d.1",
-              "text": "Describe amateur radio direction finding and explain why direction finding is important as both an activity and in competition."
+              "text": "Describe amateur radio direction finding and explain why direction finding is important as both an activity and in competition.",
+              "resources": [
+                {
+                  "title": "Amateur Radio Foxhunting: Equipment, Techniques, & Getting Started—Ham Radio Transmitter Hunting (video)",
+                  "url": "https://youtu.be/1Qseg0mWpcI"
+                },
+                {
+                  "title": "Radio Direction Finding: AKA How \"They\" Can Find You (video)",
+                  "url": "https://youtu.be/bWs6shlc9m0"
+                }
+              ]
             },
             {
               "req_id": "2",
               "path": "8.d.2",
-              "text": "Describe what frequencies and equipment are used for ARDF or fox hunting."
+              "text": "Describe what frequencies and equipment are used for ARDF or fox hunting.",
+              "resources": [
+                {
+                  "title": "Ham Radio Fox Hunting 101 (video)",
+                  "url": "https://youtu.be/HQxGJDvRnPU"
+                }
+              ]
             },
             {
               "req_id": "3",
               "path": "8.d.3",
-              "text": "Build a simple directional antenna for either of the two frequencies used in ARDF."
+              "text": "Build a simple directional antenna for either of the two frequencies used in ARDF.",
+              "resources": [
+                {
+                  "title": "Two Simple Ham Radio Antennas You Can Use for Fox Hunting (video)",
+                  "url": "https://youtu.be/KihdX-8XKIE"
+                }
+              ]
             },
             {
               "req_id": "4",
               "path": "8.d.4",
-              "text": "Participate in a simple fox hunt using your antenna along with a provided receiver."
+              "text": "Participate in a simple fox hunt using your antenna along with a provided receiver.",
+              "resources": [
+                {
+                  "title": "Ham Radio Fox Hunt? (video)",
+                  "url": "https://youtube.com/shorts/i2x_t08KUw8"
+                }
+              ]
             },
             {
               "req_id": "5",
@@ -400,13 +818,19 @@
         {
           "req_id": "e",
           "path": "8.e",
-          "text": "Option E—Family Radio Service (FRS) & General Mobile Radio Service (GMRS) Walkie Talkies. Do ALL of the following:",
+          "text": "Option E—Family Radio Service (FRS) and General Mobile Radio Service (GMRS) Walkie Talkies. Do ALL of the following:",
           "is_option": true,
           "subrequirements": [
             {
               "req_id": "1",
               "path": "8.e.1",
-              "text": "Explain what the Family Radio Service (FRS) and General Mobile Radio Service (GMRS) are and how they are different from each other, from other commercial two-way radios, and from Citizens Band (CB) & Amateur Radio (HAM)."
+              "text": "Explain what the Family Radio Service (FRS) and General Mobile Radio Service (GMRS) are and how they are different from each other, from other commercial two-way radios, and from Citizens Band (CB) and amateur radio (ham).",
+              "resources": [
+                {
+                  "title": "FRS VS GMRS: A Radio Service Comparison Guide (video)",
+                  "url": "https://youtu.be/cuqPawftFhQ"
+                }
+              ]
             },
             {
               "req_id": "2",
@@ -416,22 +840,46 @@
                 {
                   "req_id": "a",
                   "path": "8.e.2.a",
-                  "text": "Is any type of license needed to use these radios? If so: what kind?"
+                  "text": "Is any type of license needed to use these radios? If so: what kind?",
+                  "resources": [
+                    {
+                      "title": "Walkie Talkies—FRS vs GMRS vs Ham (video)",
+                      "url": "https://youtube.com/shorts/8HUTrWX_A_k"
+                    }
+                  ]
                 },
                 {
                   "req_id": "b",
                   "path": "8.e.2.b",
-                  "text": "What radio frequencies are used and how is information encoded?"
+                  "text": "What radio frequencies are used and how is information encoded?",
+                  "resources": [
+                    {
+                      "title": "Troubleshooting Radio Connections (video)",
+                      "url": "https://www.tiktok.com/@onthetrailradio/video/7319691451955154222"
+                    }
+                  ]
                 },
                 {
                   "req_id": "c",
                   "path": "8.e.2.c",
-                  "text": "How much power can be used when transmitting?"
+                  "text": "How much power can be used when transmitting?",
+                  "resources": [
+                    {
+                      "title": "FRS vs. GMRS (video)",
+                      "url": "https://www.tiktok.com/@onthetrailradio/video/7490642330546916638"
+                    }
+                  ]
                 },
                 {
                   "req_id": "d",
                   "path": "8.e.2.d",
-                  "text": "What type of antenna can be used?"
+                  "text": "What type of antenna can be used?",
+                  "resources": [
+                    {
+                      "title": "Differences between GMRS and FRS (video)",
+                      "url": "https://youtube.com/shorts/wHJCA43UK8Y"
+                    }
+                  ]
                 },
                 {
                   "req_id": "e",
@@ -446,7 +894,21 @@
                 {
                   "req_id": "g",
                   "path": "8.e.2.g",
-                  "text": "How can these radios be useful in an emergency?"
+                  "text": "How can these radios be useful in an emergency?",
+                  "resources": [
+                    {
+                      "title": "HAM and GMRS Radios for Emergencies (video)",
+                      "url": "https://www.youtube.com/watch?v=zy5lNBGoORw"
+                    },
+                    {
+                      "title": "FRS and GMRS Radio for Emergency Communications (video)",
+                      "url": "https://www.youtube.com/watch?v=xT-2IVItSZY"
+                    },
+                    {
+                      "title": "The Vital Role of Ham Radio in Disaster Preparedness (video)",
+                      "url": "https://www.radiodesigngroup.com/blog/the-vital-role-of-ham-radio-in-disaster-preparedness"
+                    }
+                  ]
                 }
               ],
               "subrequirement_mode": {
@@ -472,17 +934,37 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Careers. Do ONE of the following.",
+      "text": "Careers. Do ONE of the following:",
       "subrequirements": [
         {
           "req_id": "a",
           "path": "9.a",
-          "text": "Explore careers related to radio. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work or train. Discuss your findings and career interest with your counselor."
+          "text": "Explore careers related to radio. Research one career to learn about the training and education needed, costs, job prospects, salary, job duties, and advancement. With permission of your parent or guardian, your research methods may include an internet or library search, an interview with a professional in the field, or a visit to a location where people in this career work or train. Discuss your findings and career interest with your counselor.",
+          "resources": [
+            {
+              "title": "How I Got That Job: Public Radio (video)",
+              "url": "https://youtu.be/0M-WdfQlk3Q"
+            },
+            {
+              "title": "Broadcast Announcers and Radio Disc Jockeys Careers (video)",
+              "url": "https://youtu.be/ftGPn35lNhw"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Explore how you could use radio knowledge and skills to develop a hobby or to serve as a volunteer. If possible, with permission of your parent or guardian, interview a radio hobbyist or volunteer. Research training and licensing needed, expenses, and organizations that promote or support your objectives. Discuss with your counselor what short-term and long-term goals you might have if you pursue this."
+          "text": "Explore how you could use radio knowledge and skills to develop a hobby or to serve as a volunteer. If possible, with permission of your parent or guardian, interview a radio hobbyist or volunteer. Research training and licensing needed, expenses, and organizations that promote or support your objectives. Discuss with your counselor what short-term and long-term goals you might have if you pursue this.",
+          "resources": [
+            {
+              "title": "(Hobbies) Ham Radio (video)",
+              "url": "https://youtu.be/sULPHxTkDnk"
+            },
+            {
+              "title": "5 MOST POPULAR Ham Radio Hobbies (video)",
+              "url": "https://youtu.be/sEDg7HycNU0"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {

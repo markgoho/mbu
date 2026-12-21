@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Multisport.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -30,7 +30,7 @@
           "text": "Show that you know first aid for injuries or illnesses that could occur while participating in multisport events, including abrasions, blisters, concussions, contusions, dehydration, hypothermia, overheating, sprains, and strains.",
           "resources": [
             {
-              "title": "R.I.C.E. Treatment for Sprains and Strains (video)",
+              "title": "RICE Treatment for Sprains and Strains (video)",
               "url": "https://youtu.be/TZqDBgiEfL8"
             },
             {
@@ -127,6 +127,10 @@
             {
               "title": "Multisport Disciplines (website)",
               "url": "https://www.usatriathlon.org/multisport/disciplines "
+            },
+            {
+              "title": "Multisport Disciplines (website)",
+              "url": "https://www.usatriathlon.org/multisport/disciplines"
             }
           ]
         },
@@ -148,7 +152,13 @@
         {
           "req_id": "d",
           "path": "3.d",
-          "text": "Based on your interests, experience, and discussion with your counselor, select ONE of the following multisport formats to concentrate on for the remaining requirements: triathlon (swimming, biking, and running), duathlon (biking and running), aquathlon (swimming and running), or aquabike (swimming and biking)."
+          "text": "Based on your interests, experience, and discussion with your counselor, select ONE of the following multisport formats to concentrate on for the remaining requirements: triathlon (swimming, biking, and running), duathlon (biking and running), aquathlon (swimming and running), or aquabike (swimming and biking).",
+          "resources": [
+            {
+              "title": "Multisport Race Options (PDF)",
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/multisport_race_options.jpg"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -184,13 +194,23 @@
                     {
                       "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/ "
+                    },
+                    {
+                      "title": "Swimming Merit Badge (website)",
+                      "url": "https://www.scouting.org/merit-badges/swimming/"
                     }
                   ]
                 },
                 {
                   "req_id": "b",
                   "path": "4.a.1.b",
-                  "text": "Explain the components of the Scouting America Safe Swim Defense program and how you will ensure they are in place when you swim."
+                  "text": "..Explain the components of the Scouting America Safe Swim Defense guidelines and how you will ensure they are in place when you swim.",
+                  "resources": [
+                    {
+                      "title": "Safe Swim Defense (PDF)",
+                      "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Multisport/safe_swim_defense.pdf"
+                    }
+                  ]
                 },
                 {
                   "req_id": "c",
@@ -459,6 +479,10 @@
                     {
                       "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/ "
+                    },
+                    {
+                      "title": "Swimming Merit Badge (website)",
+                      "url": "https://www.scouting.org/merit-badges/swimming/"
                     }
                   ]
                 },
@@ -578,6 +602,10 @@
                     {
                       "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/ "
+                    },
+                    {
+                      "title": "Swimming Merit Badge (website)",
+                      "url": "https://www.scouting.org/merit-badges/swimming/"
                     }
                   ]
                 },
@@ -679,7 +707,7 @@
               "url": "https://youtu.be/PxVw1eZp7d4"
             },
             {
-              "title": "How to Start Swim Training (video)",
+              "title": "How To Start Swim Training (video)",
               "url": "https://youtu.be/Zh9bhXe5lug"
             },
             {
@@ -808,6 +836,14 @@
             {
               "title": "Olympic Triathlon (video)",
               "url": "https://www.youtube.com/watch?v=r_8jcSU6kNc "
+            },
+            {
+              "title": "Paralympic Triathlon (video)",
+              "url": "https://www.youtube.com/watch?v=DtVyOewaX3Y"
+            },
+            {
+              "title": "Olympic Triathlon (video)",
+              "url": "https://www.youtube.com/watch?v=r_8jcSU6kNc"
             }
           ]
         },

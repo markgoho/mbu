@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Agribusiness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Farm%20Mechanics.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -16,22 +16,78 @@
         {
           "req_id": "a",
           "path": "1.a",
-          "text": "Discuss with your counselor the safety equipment, tools, and clothing used while checking or repairing farm equipment. Use this equipment, tools, and/or clothing (when needed or called for) in meeting the requirements for this merit badge."
+          "text": "Discuss with your counselor the safety equipment, tools, and clothing used while checking or repairing farm equipment. Use this equipment, tools, and/or clothing (when needed or called for) in meeting the requirements for this merit badge.",
+          "resources": [
+            {
+              "title": "Farm Equipment Dangers —Staying Safe Around Farm Machinery (video)",
+              "url": "https://youtu.be/cT0xTWFjDsY"
+            },
+            {
+              "title": "The Comprehensive Guide to PPE for Farmers: Safety From Head to Toe (website)",
+              "url": "https://www.growerexperts.com/ppe-in-agriculture/"
+            },
+            {
+              "title": "Safety on the Farm: General Safety (video)",
+              "url": "https://youtu.be/9rjaXpUKPqI"
+            },
+            {
+              "title": "Working Safely With Hand Tools Around the Farm (video)",
+              "url": "https://youtu.be/lRYxf9giLQI"
+            },
+            {
+              "title": "Personal Protective Equipment in the Farm (PPE) (video)",
+              "url": "https://youtu.be/Yjl1rqqjosU"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "1.b",
-          "text": "Draw a plan showing a well-equipped farm shop. Point out the shop's mandatory safety devices and features."
+          "text": "Draw a plan showing a well-equipped farm shop. Point out the shop's mandatory safety devices and features.",
+          "resources": [
+            {
+              "title": "Playlist of Top Shops (playlist)",
+              "url": "https://www.youtube.com/playlist?list=PLfmcXlkwVLVWPdGbiJMiCM3jdJF304pTq"
+            },
+            {
+              "title": "Farmer's Dream Shop Features Rolling Carts, In-Floor Tie Downs | Top Shops® | Successful Farming (video)",
+              "url": "https://youtu.be/turaJrzpgcg"
+            },
+            {
+              "title": "The Largest Farm Shop We've Ever Seen | Top Shops® | Successful Farming (video)",
+              "url": "https://youtu.be/Bss30MpMqLA"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "1.c",
-          "text": "Find all the universal warning and safety symbols on a piece of equipment and explain what they mean."
+          "text": "Find all the universal warning and safety symbols on a piece of equipment and explain what they mean.",
+          "resources": [
+            {
+              "title": "Caterpillar Warning Symbols/Icons Detailed Guide (video)",
+              "url": "https://youtu.be/x50qcaHzNy8"
+            },
+            {
+              "title": "Agricultural Equipment Symbol Standards (website)",
+              "url": "https://www.scribd.com/document/889441066/Graphical-Symbols-for-Operator-Controls-and-Displays-on-Agricultural-Equipment"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "1.d",
-          "text": "Describe what a safety data sheet (SDS) is and tell why it is used. Obtain the SDS for any engine coolant, oil, grease, fuel, hydraulic or transmission fluid, or other flammable or hazardous materials you use in meeting the requirements for this merit badge."
+          "text": "Describe what a safety data sheet (SDS) is and tell why it is used. Obtain the SDS for any engine coolant, oil, grease, fuel, hydraulic or transmission fluid, or other flammable or hazardous materials you use in meeting the requirements for this merit badge.",
+          "resources": [
+            {
+              "title": "Safety Data Sheets (video)",
+              "url": "https://youtu.be/_yWF-w3CwmU"
+            },
+            {
+              "title": "Where to Find Safety Data Sheets (SDS): A Complete Guide (website)",
+              "url": "https://www.hseblog.com/where-find-sds/"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -46,17 +102,39 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Diesel engine"
+          "text": "Diesel engine",
+          "resources": [
+            {
+              "title": "How a Diesel Engine Works (video)",
+              "url": "https://youtu.be/qeGQgPQsJJI"
+            },
+            {
+              "title": "How Diesel Engine Actually Works? (Animation) (video)",
+              "url": "https://youtu.be/8ruuieWiXT4"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Hydraulic system"
+          "text": "Hydraulic system",
+          "resources": [
+            {
+              "title": "How Does a Hydraulic Cylinder Work? (video)",
+              "url": "https://youtu.be/52IMMQSB9Hs"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Transmission or any other power system"
+          "text": "Transmission or any other power system",
+          "resources": [
+            {
+              "title": "Tractor Transmission System: Common Methods (video)",
+              "url": "https://youtu.be/zJuhem5LuAg"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -71,22 +149,66 @@
         {
           "req_id": "a",
           "path": "3.a",
-          "text": "Replace the handle of any tool found on the farm."
+          "text": "Replace the handle of any tool found on the farm.",
+          "resources": [
+            {
+              "title": "How To Replace a Garden Tool Handle (video)",
+              "url": "https://youtu.be/CPmkVm9CYkw"
+            },
+            {
+              "title": "Axe & Hammer Handle Replacement—How To Do It Old School (video)",
+              "url": "https://youtu.be/g0aC6xOppio"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Organize a tool rack or a storage system for nails, bolts, nuts, and washers."
+          "text": "Organize a tool rack or a storage system for nails, bolts, nuts, and washers.",
+          "resources": [
+            {
+              "title": "Adam Savage's Hardware Logjam Sorting Challenge! (video)",
+              "url": "https://youtu.be/twlFjHccSfE"
+            },
+            {
+              "title": "Easy Bolt Sorter (video)",
+              "url": "https://youtu.be/ja3olvly0Ic"
+            },
+            {
+              "title": "How To Organise Screws, Nails, Bolts & Nuts (video)",
+              "url": "https://youtu.be/7OSkChtwlJA"
+            },
+            {
+              "title": "How To Organize Your Loose Screws and Nails (video)",
+              "url": "https://youtu.be/pAP2m90RLhA"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "3.c",
-          "text": "Using a hand file, properly dress the mushroomed head of a chisel or punch."
+          "text": "Using a hand file, properly dress the mushroomed head of a chisel or punch.",
+          "resources": [
+            {
+              "title": "4 Tools You Can Use To Dress a Chisel (video)",
+              "url": "https://youtu.be/1xiIuBbH1SQ"
+            },
+            {
+              "title": "Dressing Hammers and Punches—Basic Blacksmithing (video)",
+              "url": "https://youtu.be/Q5wyhqKtnqo"
+            }
+          ]
         },
         {
           "req_id": "d",
           "path": "3.d",
-          "text": "Using a hand file, correctly dress a screwdriver tip."
+          "text": "Using a hand file, correctly dress a screwdriver tip.",
+          "resources": [
+            {
+              "title": "Sharpening and Reshaping Your Screwdriver With a File (video)",
+              "url": "https://www.tiktok.com/@paul.a.j.sellers/video/6854554012323171590"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -102,17 +224,39 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "On an engine-powered machine: Grease all fittings, change the oil and oil filter, clean the air filter, clean the radiator fins, and replace the fuel filters."
+          "text": "On an engine-powered machine: Grease all fittings, change the oil and oil filter, clean the air filter, clean the radiator fins, and replace the fuel filters.",
+          "resources": [
+            {
+              "title": "Do This Every Two Weeks and Your Tractor Will Never Break Down (video)",
+              "url": "https://youtu.be/2HhdyfFzjWI"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "For any engine-powered machine, create a preoperational checklist; include checking the engine coolant, engine oil, hydraulic and/or transmission fluid, and battery voltage (using a voltmeter). Using your checklist, conduct a preoperational check of that machinery or equipment."
+          "text": "For any engine-powered machine, create a preoperational checklist; include checking the engine coolant, engine oil, hydraulic and/or transmission fluid, and battery voltage (using a voltmeter). Using your checklist, conduct a preoperational check of that machinery or equipment.",
+          "resources": [
+            {
+              "title": "Download Equipment and Machine Safety Checklist (PDF)",
+              "url": "https://www.worksafebc.com/en/resources/health-safety/checklist/equipment-and-machine-safety-checklist"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Prepare any farm machine for winter storage."
+          "text": "Prepare any farm machine for winter storage.",
+          "resources": [
+            {
+              "title": "Winterizing Your Tractor and Equipment: 10 Essential Steps (video)",
+              "url": "https://youtu.be/rjwAwPDBrqk"
+            },
+            {
+              "title": "Preparing the Combine for Winter Storage (video)",
+              "url": "https://www.tiktok.com/@michiganmarinefarmer/video/7596082158477921566"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -133,17 +277,35 @@
         {
           "req_id": "a",
           "path": "6.a",
-          "text": "Tightening hydraulic fittings."
+          "text": "Tightening hydraulic fittings",
+          "resources": [
+            {
+              "title": "Avoid Leaks! How To Tighten Hydraulic Fittings the Right Way (website)",
+              "url": "https://cntopa.com/avoid-leaks-how-to-tighten-hydraulic-fittings-the-right-way.html"
+            }
+          ]
         },
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Checking the air filter."
+          "text": "Checking the air filter",
+          "resources": [
+            {
+              "title": "Maintaining Your Tractor—Changing the Air Filter (video)",
+              "url": "https://youtu.be/571Oz9LrBwk"
+            }
+          ]
         },
         {
           "req_id": "c",
           "path": "6.c",
-          "text": "Cleaning a work piece with a wire-brush wheel."
+          "text": "Cleaning a work piece with a wire-brush wheel",
+          "resources": [
+            {
+              "title": "Cleaning Up Rusted Metal Finds (video)",
+              "url": "https://youtu.be/wPR2Lbmn7wM"
+            }
+          ]
         }
       ],
       "subrequirement_mode": {
@@ -154,7 +316,29 @@
     {
       "req_id": "7",
       "path": "7",
-      "text": "Find out about three career opportunities in farm mechanics. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you."
+      "text": "Find out about three career opportunities in farm mechanics. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
+      "resources": [
+        {
+          "title": "Agricultural Engineering (video)",
+          "url": "https://youtu.be/J7s3lBNr6VI"
+        },
+        {
+          "title": "Agriculture Careers: Agriculture Equipment Technician (video)",
+          "url": "https://youtu.be/lYkXBAc6Elk"
+        },
+        {
+          "title": "Careers in Agriculture—Management (video)",
+          "url": "https://youtu.be/KEuPYD1gcXw"
+        },
+        {
+          "title": "Careers in Agriculture—Technology (video)",
+          "url": "https://youtu.be/o3mov6oKoUI"
+        },
+        {
+          "title": "Agricultural Equipment Technician (video)",
+          "url": "https://youtu.be/7B9V96I5Rxs"
+        }
+      ]
     }
   ]
 }

@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Insect%20Study.pdf",
-  "last_updated": "2026-03-29",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -199,6 +199,22 @@
             {
               "title": "Insect Collecting - Tools & Tips ( video)",
               "url": "https://www.youtube.com/watch?v=hB9lyBkWaEE"
+            },
+            {
+              "title": "How To Start a Bug Collection (video)",
+              "url": "https://youtu.be/_Ep2ronR_io"
+            },
+            {
+              "title": "How To Make an Insect Collection: Spreading (video)",
+              "url": "https://youtu.be/KFacqZ9CM4w"
+            },
+            {
+              "title": "Collecting Insects: Tools and Supplies (video)",
+              "url": "https://youtu.be/CcBOm6DQ20g"
+            },
+            {
+              "title": "Insect Collecting—Tools & Tips (video)",
+              "url": "https://youtu.be/hB9lyBkWaEE"
             }
           ]
         },
@@ -349,6 +365,14 @@
             {
               "title": "4 Ways Nuclear Techniques Help Feed the World ( video)",
               "url": "https://youtu.be/2ef83qy2R6I?si=_MDuPzsxkk6a0Z8v"
+            },
+            {
+              "title": "Ultimate Pest Control Guide for Farmers (video)",
+              "url": "https://youtu.be/AVSs-EkYTCo"
+            },
+            {
+              "title": "4 Ways Nuclear Techniques Help Feed the World (video)",
+              "url": "https://youtu.be/2ef83qy2R6I"
             }
           ]
         }
@@ -406,17 +430,29 @@
             {
               "title": "Occupational Video - Entomologist ( video)",
               "url": "https://www.youtube.com/watch?v=bQ0yAZQF0mE"
+            },
+            {
+              "title": "Meet an Entomologist (video)",
+              "url": "https://youtu.be/bz1QM5Y9aqk"
+            },
+            {
+              "title": "Entomologist (video)",
+              "url": "https://youtu.be/bQ0yAZQF0mE"
             }
           ]
         },
         {
           "req_id": "b",
           "path": "9.b",
-          "text": "Identify how you might use the skills and knowledge in Insect Study to pursue a personal hobby. Research the additional training required, expenses, and affiliation with organizations that would help you maximize the enjoyment and benefit you might gain from it. Discuss what you learned with your counselor and share what short-term and long-term goals you might have if you pursued this.",
+          "text": "Identify three career opportunities that would use skills and knowledge in Insect Study. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
           "resources": [
             {
               "title": "Beekeeping 101 - Quick Guide for Beginners (video)",
               "url": "https://youtube.com/shorts/WagGi28NJzY?si=Qkhv6Bu_X6WEeff1"
+            },
+            {
+              "title": "Beekeeping 101—Quick Guide for Beginners (video)",
+              "url": "https://youtube.com/shorts/WagGi28NJzY"
             }
           ]
         }

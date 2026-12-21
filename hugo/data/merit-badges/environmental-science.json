@@ -7,7 +7,7 @@
   "category": "Conservation",
   "eagle_group": "environment",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Environmental_Science.pdf",
-  "last_updated": "2025-12-26",
+  "last_updated": "2026-12-21",
   "requirements": [
     {
       "req_id": "1",
@@ -36,6 +36,18 @@
         {
           "title": "Observing Nature Through SMELL (video)",
           "url": "https://www.youtube.com/watch?v=4drgulU4kb8"
+        },
+        {
+          "title": "Merlin Bird App Description (app)",
+          "url": "https://youtu.be/xmSUOLxyatY"
+        },
+        {
+          "title": "INaturalist App Description (app)",
+          "url": "https://youtu.be/Mb_i-WoUKt0"
+        },
+        {
+          "title": "Observing Nature Through SMELL (video)",
+          "url": "https://youtu.be/4drgulU4kb8"
         }
       ],
       "subrequirements": [
@@ -61,7 +73,7 @@
         {
           "req_id": "b",
           "path": "2.b",
-          "text": "Make notes about the living, nonliving (e.g. rocks) and formerly living components. Include information about interactions among the components, including the food chain, predators, native species, and invasive species) and identify how human activities have affected the ecosystem."
+          "text": "Make notes about the living, nonliving (e.g., rocks), and formerly living components. Include information about interactions among the components, including the food chain, predators, native species, and invasive species, and identify how human activities have affected the ecosystem."
         }
       ],
       "subrequirement_mode": {
@@ -93,7 +105,7 @@
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Discuss how air pollution and transportation affect each other by giving at least three examples. Then, compare two modes of transportation (e.g., gasoline-powered v. electric vehicles, gasoline-powered car v. bicycle, etc.).",
+          "text": "Discuss how air pollution and transportation affect each other by giving at least three examples. Then, compare two modes of transportation (e.g., gasoline-powered vs. electric vehicles, gasoline-powered car vs. bicycle, etc.).",
           "resources": [
             {
               "title": "Your Car's Exhaust (video)",
@@ -102,6 +114,14 @@
             {
               "title": "Air Quality and Transportation (video)",
               "url": "https://www.youtube.com/watch?v=TF1hxpcy4so"
+            },
+            {
+              "title": "Your Car's Exhaust (video)",
+              "url": "https://youtu.be/WTg4i-5N62U"
+            },
+            {
+              "title": "Air Quality and Transportation (video)",
+              "url": "https://youtu.be/TF1hxpcy4so"
             }
           ]
         },
@@ -288,6 +308,22 @@
             {
               "title": "Whooping Cranes Saved! (video)",
               "url": "https://www.youtube.com/watch?v=vy773WFHpL8"
+            },
+            {
+              "title": "10 Success Stories (video)",
+              "url": "https://youtu.be/ZrrdDYmzoME"
+            },
+            {
+              "title": "Condor Saved! (video)",
+              "url": "https://youtu.be/prU4UdQv9P4"
+            },
+            {
+              "title": "Whooping Cranes Saved! (video)",
+              "url": "https://youtu.be/vy773WFHpL8"
+            },
+            {
+              "title": "World Wildlife Fund (website)",
+              "url": "https://www.worldwildlife.org"
             }
           ]
         },
@@ -347,7 +383,7 @@
         {
           "req_id": "b",
           "path": "7.b",
-          "text": "Explain Resource Recovery and why it is important to reduce pollution. Collect samples or take photos of ten items that can demonstrate the principle of Reduce, Reuse, Recycle. Explain your collection, how these materials are currently handled, and potential improvements.",
+          "text": "Explain Resource Recovery and why it is important to reduce pollution. Collect samples or take photos of 10 items that can demonstrate the principle of Reduce, Reuse, Recycle. Explain your collection, how these materials are currently handled, and potential improvements.",
           "resources": [
             {
               "title": "Reduce, Reuse, Recycle (video)",
@@ -360,6 +396,18 @@
             {
               "title": "The 3Rs (video)",
               "url": "https://www.youtube.com/watch?v=TPG6E4nxtSw"
+            },
+            {
+              "title": "Reduce, Reuse, Recycle (video)",
+              "url": "https://youtu.be/u8MQwOR2og8"
+            },
+            {
+              "title": "Upcycling Hacks (video)",
+              "url": "https://youtu.be/YGzv0IsJFYU"
+            },
+            {
+              "title": "The 3Rs (video)",
+              "url": "https://youtu.be/TPG6E4nxtSw"
             }
           ]
         },
