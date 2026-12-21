@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req3/"
 next_title: "Pathways, Training, and Goals"
 ---
 
-{{< drg/requirement number="2cn" >}}
-Adjust the sights to center the group on the target and fire three groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed muzzleloading rifle—you may explain (rather than doing) how to adjust the sights, and then fire three groups (five shots per group) in which all shots can be covered by the base of a standard-size soft drink can. According to the target used, each shot in the group must meet the following minimum score: at 25 yards using NRA A-23 or NMLRA 50-yard targets: 7; at 50 yards using NRA A-25 or NMLRA 100-yard targets: 7. Note: Other suitable NRA targets may be used based on availability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cn" req_path="2.c.n" />}}
 
 This is the final shooting performance exercise for Option C. Fire three groups of five shots each, with each shot scoring 7 or better on the specified NRA or NMLRA targets.
 

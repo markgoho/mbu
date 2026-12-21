@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Af/"
 next_title: "Range Procedures and Commands"
 ---
 
-{{< drg/requirement number="2A-e" >}}
-Identify the causes of a shotgun's failure to fire, and explain what a misfire, hangfire, and squib fire are. Explain and demonstrate proper preventive measures, and the procedures to follow in response to each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-e" req_path="2.A.e" />}}
 
 A failure to fire is any situation where you pull the trigger and the expected discharge does not happen—or does not happen correctly. There are three types, and the correct response is different for each. Getting this wrong can cause serious injury or death.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bg/"
 next_title: "Loading Procedures and Accessories"
 ---
 
-{{< drg/requirement number="2B-f" >}}
-Discuss proper components of a load.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-f" req_path="2.B.f" />}}
 
 A muzzleloading shotgun charge is assembled by the shooter, one component at a time, directly into the barrel. Every component matters—getting the sequence wrong or using the wrong amount can cause a dangerous failure.
 

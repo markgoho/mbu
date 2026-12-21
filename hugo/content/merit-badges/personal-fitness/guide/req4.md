@@ -9,9 +9,7 @@ next: "/merit-badges/personal-fitness/guide/req5/"
 next_title: "Baseline Testing"
 ---
 
-{{< drg/requirement number="4" >}}
-Determine with your counselor the assessments of physical fitness and nutrition you will do before, during, and after completing the 12-week program in requirement 7.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 Before you can improve, you need to know where you stand. This requirement asks you to choose the specific tests you will use to measure your fitness — and you will take these same tests three more times throughout your 12-week program to track your progress.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ac/"
 next_title: "Parts of a Shotgun Shell"
 ---
 
-{{< drg/requirement number="2A-b" >}}
-Identify and demonstrate the rules for safely storing and handling a shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-b" req_path="2.A.b" />}}
 
 Safe storage and proper handling are two sides of the same coin. Storage prevents unauthorized access when you are away from the gun. Handling rules protect everyone when the gun is in your hands.
 

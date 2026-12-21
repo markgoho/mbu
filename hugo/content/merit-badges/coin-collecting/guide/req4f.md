@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req5/"
 next_title: "Bicentennial Coins"
 ---
 
-{{< drg/requirement number="4f" >}}
-Collect a dollar coin from the following design groups: Susan B. Anthony 1979-1981, 1999, Sacagawea 2000-2008, U. S. Presidents 2007-2016, 2020.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4f" />}}
 
 The dollar coin has had a rocky history with the American public. Despite repeated attempts to get people to use dollar coins instead of dollar bills, most Americans have stubbornly preferred paper. But for collectors, each attempt at a new dollar coin created a fascinating design — and for this requirement, you need one from each of the three modern series.
 

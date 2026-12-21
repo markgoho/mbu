@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ci/"
 next_title: "Range Procedures and Commands"
 ---
 
-{{< drg/requirement number="2ch" >}}
-Identify the causes of a muzzleloading rifle's failure to fire, and explain what a misfire, hangfire, and squib fire are. Explain and demonstrate proper preventive measures, and the procedures to follow in response to each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ch" req_path="2.c.h" />}}
 
 Muzzleloaders experience the same three firing failures as cartridge rifles—misfire, hangfire, and squib fire—but the causes are somewhat different because of how muzzleloaders are loaded and ignited. You must know both the causes and the responses.
 

@@ -15,9 +15,7 @@ Working under the supervision of a certified USA Archery Level 1 Instructor or a
 
 ## Req 5a — Parts of the Recurve or Longbow
 
-{{< drg/requirement number="5a" >}}
-Name and point to the parts of the recurve or longbow you are shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" req_path="5.recurve-bow-or-longbow.a" />}}
 
 A recurve bow has these main parts:
 
@@ -38,9 +36,7 @@ Practice naming the parts with a real bow in your hands. Your counselor will wan
 
 ## Req 5b — Care and Storage
 
-{{< drg/requirement number="5b" >}}
-Explain how to properly care for and store recurve bows and longbows.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" req_path="5.recurve-bow-or-longbow.b" />}}
 
 ### Care
 
@@ -64,9 +60,7 @@ Never try to string or unstring a bow without being shown the proper technique f
 
 ## Req 5c — The 11 Steps of Shooting
 
-{{< drg/requirement number="5c" >}}
-Demonstrate and explain USA Archery's eleven "Steps of Shooting" for the bow you are shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" req_path="5.recurve-bow-or-longbow.c" />}}
 
 USA Archery's 11 Steps of Shooting break down the entire shot process into a repeatable sequence. Consistency is the key to accuracy — by following the same steps in the same order every time, you build muscle memory that leads to tight groups on the target.
 
@@ -102,9 +96,7 @@ Olympic archers practice these 11 steps thousands of times until the sequence be
 
 ## Req 5d — Stringing the Bow
 
-{{< drg/requirement number="5d" >}}
-Demonstrate the proper way to string a recurve bow or longbow.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" req_path="5.recurve-bow-or-longbow.d" />}}
 
 There are two common methods for stringing a recurve or longbow:
 
@@ -129,9 +121,7 @@ Always use a bow stringer. The step-through method can twist limbs out of alignm
 
 ## Req 5e — Marking the Nocking Point
 
-{{< drg/requirement number="5e" >}}
-Using a bow square, locate and mark with dental floss, crimp-on, or other method, the nocking point on the bowstring of the bow you are using.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" req_path="5.recurve-bow-or-longbow.e" />}}
 
 The **nocking point** is the exact spot on the bowstring where the arrow's nock clips on. Setting it precisely ensures that the arrow leaves the bow at a consistent angle every time.
 
@@ -150,9 +140,7 @@ A consistent nocking point is one of the simplest ways to improve your accuracy.
 
 ## Req 5f — Shooting a Scored Round
 
-{{< drg/requirement number="5f" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" req_path="5.recurve-bow-or-longbow.f" />}}
 
 For the final part of this option, you must shoot a scored round and meet a minimum score. You choose **one** of these paths:
 

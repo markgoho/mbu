@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ah/"
 next_title: "Clean a Rifle Properly"
 ---
 
-{{< drg/requirement number="2ag" >}}
-Explain the basic safety rules for cleaning a rifle, and identify the materials needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ag" req_path="2.a.g" />}}
 
 Cleaning a rifle is a separate activity from firing it, but the safety rules are just as strict. More accidents involving firearms happen during cleaning and maintenance than many shooters realize—usually because someone assumed the gun was unloaded.
 

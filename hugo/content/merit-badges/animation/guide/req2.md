@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/req3/"
 next_title: "Create Your Animations"
 ---
 
-{{< drg/requirement number="2" >}}
-Choose five of the following 12 principles of animation, and discuss how each one makes an animation appear more believable: squash and stretch, anticipation, staging, straight ahead action and pose to pose, follow through and overlapping action, slow in and slow out, arcs, secondary action, timing, exaggeration, solid drawing, appeal.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 ## Where the Principles Came From
 

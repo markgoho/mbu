@@ -17,9 +17,7 @@ This option covers milk production biology, milk components, Grade A standards, 
 
 ## Requirement 6a — How Cows Convert Feed to Milk
 
-{{< drg/requirement number="6.dairy.a" >}}
-Tell how a cow or a goat converts forage and grain into milk. Explain the differences in feeds typically used for dairy cows versus those fed to beef cows.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.a" req_path="6.dairy.a" />}}
 
 Milk production is an incredible biological process. A dairy cow's body takes raw materials — grass, hay, grain, and water — and transforms them into a nutrient-rich liquid that contains protein, fat, sugar, vitamins, and minerals.
 
@@ -43,9 +41,7 @@ It takes about 400 pounds of blood flowing through a cow's udder to produce just
 
 ## Requirement 6b — Milk Components Chart
 
-{{< drg/requirement number="6.dairy.b" >}}
-Make a chart showing the components in cow's milk or goat's milk. Chart the amount of each component.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.b" req_path="6.dairy.b" />}}
 
 Here are the approximate components of whole cow's milk and goat's milk:
 
@@ -75,9 +71,7 @@ For your chart, consider using a pie chart or bar graph to make the comparisons 
 
 ## Requirement 6c — Grade A Milk and Pasteurization
 
-{{< drg/requirement number="6.dairy.c" >}}
-Explain the requirements for producing grade A milk. Tell how and why milk is pasteurized.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.c" req_path="6.dairy.c" />}}
 
 ### Grade A Milk Standards
 
@@ -106,9 +100,7 @@ The FDA and CDC strongly advise against drinking raw (unpasteurized) milk. Raw m
 
 ## Requirement 6d — Milking Equipment and Sanitation
 
-{{< drg/requirement number="6.dairy.d" >}}
-Tell about the kinds of equipment used for milking and the sanitation standards that must be met on dairy farms.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.d" req_path="6.dairy.d" />}}
 
 ### Milking Equipment
 
@@ -135,9 +127,7 @@ Key equipment in any system includes:
 
 ## Requirement 6e — Dairy Terminology
 
-{{< drg/requirement number="6.dairy.e" >}}
-Define the following terms: bull, cow, steer, heifer, springer, buck, doe, and kid.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.e" req_path="6.dairy.e" />}}
 
 **Cattle terms:**
 - **Bull** — An intact male bovine used for breeding.
@@ -153,9 +143,7 @@ Define the following terms: bull, cow, steer, heifer, springer, buck, doe, and k
 
 ## Requirement 6f — Visit a Dairy Operation
 
-{{< drg/requirement number="6.dairy.f" >}}
-Visit a dairy farm or a milk processing plant. Describe what you saw and explain what you learned. If you cannot visit a dairy farm or processing plant, view a video from a breed or dairy association, or research the internet (with your parent or guardian's permission) for information on dairying. Tell about your findings.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6.dairy.f" req_path="6.dairy.f" />}}
 
 {{< drg/checklist title="Questions to Ask During Your Visit" subtitle="Or research these topics if visiting online" >}}
 - How many cows are milked and how often?

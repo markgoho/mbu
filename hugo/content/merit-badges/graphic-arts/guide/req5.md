@@ -48,9 +48,7 @@ When you discuss finishing with your counselor, do not just define each operatio
 
 ## Requirement 5b: Binding Types
 
-{{< drg/requirement number="5b" >}}
-Collect, describe, or identify examples of the following types of binding: perfect, spiral, plastic comb, saddle stitch, case.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" />}}
 
 Binding is how multiple pages are held together. The right method depends on page count, cost, durability, and how the finished piece will be used.
 

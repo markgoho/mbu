@@ -13,9 +13,7 @@ next_title: "AI Careers"
 
 {{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-With your counselor's approval, design a short lesson plan on AI and teach it to your patrol or a group of Scouts. The lesson should include an AI-generated age-appropriate explanation of AI, examples of how AI is used in both everyday life as well as in the workplace, and an interactive demonstration of how Scouts could utilize AI to assist them with a school assignment, Scouting activity, or rank advancement. Share information on the development process and teaching experience with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 This is the capstone of your merit badge experience — the place where you take everything you have learned and create something real. You will choose **one** of two options: build an AI project (7A) or teach a lesson about AI (7B). Both are equally valid, and both require planning, execution, and reflection. Pick the one that excites you most.
 

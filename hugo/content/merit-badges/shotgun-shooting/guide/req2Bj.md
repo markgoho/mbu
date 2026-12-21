@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bk/"
 next_title: "Clean a Muzzleloader Properly"
 ---
 
-{{< drg/requirement number="2B-j" >}}
-Explain the basic safety rules for cleaning a muzzleloading shotgun, and identify the materials needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-j" req_path="2.B.j" />}}
 
 Cleaning a muzzleloader is not optional—it is urgent. Black powder residue is highly corrosive and will pit the bore if left even overnight. A muzzleloading shotgun must be cleaned the same day it is fired, and ideally within a few hours.
 

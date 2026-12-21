@@ -9,9 +9,7 @@ next: "/merit-badges/engineering/guide/req8/"
 next_title: "The Engineer"
 ---
 
-{{< drg/requirement number="7" >}}
-Explain what it means to be a registered Professional Engineer (P. E.). Name the types of engineering work for which registration is most important.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7" />}}
 
 Anyone can call themselves a "software developer" or a "data scientist." But you cannot legally call yourself a **Professional Engineer** without earning the title. The P.E. designation is a state-issued license — like a medical license for doctors or a bar admission for lawyers — that proves an engineer has met rigorous education, experience, and examination requirements. It is the engineering profession's guarantee to the public that this person is qualified to do work that affects public safety.
 

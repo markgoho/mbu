@@ -15,9 +15,7 @@ This requirement tests three essential endgame checkmates. Each position has Whi
 
 ## Position 1: Two Rooks vs. King
 
-{{< drg/requirement number="5c1" >}}
-White on e1, the White rooks on a1 and h1, and the Black king on e5.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c1" />}}
 
 **Setup**: White King e1, White Rooks a1 and h1, Black King e5.
 

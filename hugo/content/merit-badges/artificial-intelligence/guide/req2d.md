@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req2e/"
 next_title: "AI Timeline"
 ---
 
-{{< drg/requirement number="2d" >}}
-Meet with your counselor and play 10 rounds of the "AI or Not?" game to determine if the presented scenario utilizes AI. Discuss your answers.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2d" />}}
 
 This is one of the most fun parts of the merit badge — and also one of the most educational. The "AI or Not?" game tests your ability to distinguish between technology that truly uses artificial intelligence and technology that simply follows fixed rules.
 

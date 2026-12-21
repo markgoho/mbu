@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="11" >}}
-Identify three career opportunities that would use skills and knowledge in the field of crime prevention. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="11" />}}
 
 Crime prevention careers go far beyond "police officer." There is a wide range of fields where the skills and knowledge from this badge directly apply — from technology to law, social work to environmental science.
 

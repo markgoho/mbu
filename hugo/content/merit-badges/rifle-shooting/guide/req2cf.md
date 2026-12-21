@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cg/"
 next_title: "Loading Procedures and Accessories"
 ---
 
-{{< drg/requirement number="2cf" >}}
-Discuss proper components of a load.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cf" req_path="2.c.f" />}}
 
 A muzzleloading rifle load consists of three main components: the **powder charge**, the **patch** (for round ball loads), and the **projectile**. Each must be the correct type and size for the rifle being used.
 

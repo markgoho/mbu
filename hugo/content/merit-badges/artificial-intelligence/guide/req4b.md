@@ -9,9 +9,7 @@ next: "/merit-badges/artificial-intelligence/guide/req4c/"
 next_title: "Your Ethical Guidelines"
 ---
 
-{{< drg/requirement number="4b" >}}
-Meet with your counselor, play, and discuss 5 rounds of the "What Would You Do?" ethical decision-making scenarios.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This requirement puts you in the hot seat. Your counselor will present you with five scenarios where AI creates an ethical dilemma, and you need to decide: What is the right thing to do? There is often no single "correct" answer — what matters is how you reason through the problem.
 

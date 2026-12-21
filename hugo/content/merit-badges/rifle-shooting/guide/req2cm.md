@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cn/"
 next_title: "Scored Grouping Exercise"
 ---
 
-{{< drg/requirement number="2cm" >}}
-Using a muzzleloading rifle of .45 or .50 caliber and shooting from a benchrest or supported prone position, fire three groups (three shots per group) at 50 feet that can be covered by the base of a standard-size soft drink can.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cm" req_path="2.c.m" />}}
 
 This is your first live-fire grouping exercise for Option C. The standard is more generous than Option A or B—a standard soft drink can base is approximately 2.5 inches in diameter—reflecting the larger caliber and the inherent variation in the muzzleloading process.
 

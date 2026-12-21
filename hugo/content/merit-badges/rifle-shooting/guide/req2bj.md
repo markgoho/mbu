@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2c/"
 next_title: "Option C Overview"
 ---
 
-{{< drg/requirement number="2bj" >}}
-Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed air rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: BB rifle at 15 feet (or 5 meters) using TQ-5 targets: 8; Pellet rifle at 25 feet using TQ-5 targets: 8; Pellet rifle at 33 feet (or 10 meters) using AR-1 targets: 6. Note: Other suitable NRA targets may be used based on availability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bj" req_path="2.b.j" />}}
 
 This is the final shooting performance exercise for Option B. Fire five groups of five shots each. Each shot must score at or above the minimum for your target and distance.
 

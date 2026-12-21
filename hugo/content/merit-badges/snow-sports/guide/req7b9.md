@@ -10,9 +10,7 @@ next: "/merit-badges/snow-sports/guide/req7b-10/"
 next_title: "4-Mile Tour"
 ---
 
-{{< drg/requirement number="7b9" >}}
-On a cross-country trail, demonstrate effective propulsion by showing proper weight transfer from ski to ski, pole timing, rhythm, flow, and glide.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b9" />}}
 
 Efficient Nordic skiing is all about technique. Unlike Alpine skiing where gravity does most of the work on descent, cross-country touring requires you to generate forward momentum on flat and uphill terrain. Good technique means you can cover distance without exhausting yourself.
 

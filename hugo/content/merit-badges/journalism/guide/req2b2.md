@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req3/"
 next_title: "Choose a Storytelling Challenge"
 ---
 
-{{< drg/requirement number="2.b.2" >}}
-Visit a radio or television station. Ask for a tour of the various departments, concentrating on those related to news broadcasts. During your tour, talk to the station manager or other station management executive about station operations, particularly how management and the news staff work together, and what makes a "good" station. If possible, go with a reporter to cover a news event.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2.b.2" req_path="2.b.2" />}}
 
 A station tour shows how many moving parts stand behind a two-minute report. News staff may include anchors, reporters, producers, assignment editors, camera operators, audio engineers, editors, and control-room staff. Each person handles one piece of the puzzle, but the final result has to feel smooth and accurate to the audience.
 

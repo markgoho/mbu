@@ -80,9 +80,7 @@ Differential and transfer case fluid changes are often overlooked because they a
 
 ---
 
-{{< drg/requirement number="9e" >}}
-Explain the difference between front-wheel, rear-wheel, and four-wheel drive.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9e" />}}
 
 ## Requirement 9e: Front, Rear & Four-Wheel Drive
 

@@ -13,9 +13,7 @@ next_title: "Contacting Congress"
 
 {{< drg/requirement number="7a" />}}
 
-{{< drg/requirement number="7b" >}}
-Tour your state capitol building or the U. S. Capitol. Tell your counselor what you learned about the capitol, its function, and the history.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 {{< drg/requirement number="7c" />}}
 

@@ -15,9 +15,7 @@ Working under the supervision of a certified USA Archery Level 1 Instructor or a
 
 ## Req 5a — Parts of the Compound Bow
 
-{{< drg/requirement number="5a" >}}
-Name and point to the parts of the compound bow you are shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5a" req_path="5.compound-bow.a" />}}
 
 A compound bow looks more mechanical than a recurve, and that is because it is. Here are its main parts:
 
@@ -39,9 +37,7 @@ The compound bow was invented in 1966 by Holless Wilbur Allen of Billings, Misso
 
 ## Req 5b — Care and Storage
 
-{{< drg/requirement number="5b" >}}
-Explain how to properly care for and store compound bows.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5b" req_path="5.compound-bow.b" />}}
 
 ### Care
 
@@ -64,9 +60,7 @@ Explain how to properly care for and store compound bows.
 
 ## Req 5c — The 11 Steps of Shooting
 
-{{< drg/requirement number="5c" >}}
-Demonstrate and explain USA Archery's eleven "Steps of Shooting" for the bow you are shooting.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5c" req_path="5.compound-bow.c" />}}
 
 The 11 Steps of Shooting are the same sequence used for both recurve and compound bows. The core principles are identical, but a few steps have compound-specific details:
 
@@ -88,9 +82,7 @@ The "wall" on a compound bow is the point at full draw where the cams have fully
 
 ## Req 5d — String and Cable Replacement
 
-{{< drg/requirement number="5d" >}}
-Explain why it is necessary to have the string or cable on a compound bow replaced at an archery shop.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d" req_path="5.compound-bow.d" />}}
 
 Unlike a recurve or longbow, you **cannot** change the string on a compound bow by hand. Here is why:
 
@@ -105,9 +97,7 @@ Never attempt to disassemble, press, or re-string a compound bow yourself unless
 
 ## Req 5e — Marking the Nocking Point
 
-{{< drg/requirement number="5e" >}}
-Locate and mark with dental floss, crimp-on, or other method, the nocking point on the bowstring of the bow you are using.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5e" req_path="5.compound-bow.e" />}}
 
 Setting the nocking point on a compound bow follows the same principle as on a recurve — the arrow must leave the string at a consistent angle every time.
 
@@ -123,9 +113,7 @@ Your instructor will help you determine whether a traditional nock set or a D-lo
 
 ## Req 5f — Shooting a Scored Round
 
-{{< drg/requirement number="5f" >}}
-Do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="5f" req_path="5.compound-bow.f" />}}
 
 For the final part of Option B, you shoot a scored round with a minimum score. Choose **one** of these paths:
 

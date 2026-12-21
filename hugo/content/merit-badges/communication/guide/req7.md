@@ -50,9 +50,7 @@ Before you send your letter, look up the publication's submission guidelines. Mo
 
 ## Option B: Website or Blog
 
-{{< drg/requirement number="7b" >}}
-Create a web page or blog of special interest to you (for instance, your troop or crew, a hobby, or a sport). Include at least three articles or entries and one photograph or illustration, and one link to some other web page or blog that would be helpful to someone who visits the web page or blog you have created. Note: It is not necessary to post your web page or blog to the internet, but if you decide to do so, you must first share it with your parent or guardian and counselor and get their permission.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7b" />}}
 
 Creating a website or blog lets you build something from scratch and share it with the world — or just with your counselor.
 

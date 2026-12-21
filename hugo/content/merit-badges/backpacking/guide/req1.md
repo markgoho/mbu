@@ -9,9 +9,7 @@ next: "/merit-badges/backpacking/guide/req2a/"
 next_title: "Essential Gear"
 ---
 
-{{< drg/requirement number="1" >}}
-Discuss the prevention of and treatment for the health concerns that could occur while backpacking, including hypothermia, heat reactions, frostbite, dehydration, insect stings, tick bites, snakebite, blisters.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1" />}}
 
 When you are miles from the nearest road, your body is your most important piece of gear. Knowing how to prevent common health problems — and how to treat them when they happen — can make the difference between a great trek and a dangerous situation. Let's walk through each health concern you need to understand.
 

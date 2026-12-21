@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2b/"
 next_title: "Option B Overview"
 ---
 
-{{< drg/requirement number="2ak" >}}
-Adjust sights to center the group on the target and fire five groups (five shots per group). In the event that your instructor determines it is not practical to adjust the sights—for instance, on a borrowed rifle—you may explain (rather than doing) how to adjust the sights, and then fire five groups (five shots per group) in which all shots can be touched by a quarter. According to the target used, each shot in the group must meet the following minimum score: A-32 targets: 9; A-17 or TQ-1 targets: 7; A-36 targets: 5. Note: Other suitable NRA targets may be used based on availability.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ak" req_path="2.a.k" />}}
 
 This is the final shooting performance exercise for Option A. You fire five groups of five shots each and each shot must score at or above the minimum for the target type being used.
 

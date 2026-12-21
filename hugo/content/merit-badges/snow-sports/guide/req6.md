@@ -16,9 +16,7 @@ Requirement 6 covers the three safety codes that every snow sport participant â€
 
 ## Requirement 6a
 
-{{< drg/requirement number="6a" >}}
-Explain the elements of the Your Responsibility Code that is in effect at the location where you will ski, snowboard, or snowshoe. Explain why each person must follow this code.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a" />}}
 
 The **Your Responsibility Code** is the foundational code of conduct at ski areas across North America. It sets the rules of the mountain â€” the same way traffic laws set the rules of the road. Every skier, snowboarder, and snowshoer is expected to know it and follow it.
 

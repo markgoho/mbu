@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bc/"
 next_title: "Two Types of Air Rifle Ammunition"
 ---
 
-{{< drg/requirement number="2bb" >}}
-Identify and demonstrate the rules for safely storing and handling an air rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bb" req_path="2.b.b" />}}
 
 Air rifles are sometimes treated casually because they are "not real guns." This is a dangerous attitude. An air rifle fires a projectile at significant velocity and can cause serious injury, including eye injury from a ricochet or direct hit. The same four safety rules from Req 1b apply fully.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ae/"
 next_title: "The Five Fundamentals of Shooting"
 ---
 
-{{< drg/requirement number="2ad" >}}
-Explain to your counselor what a misfire, hangfire, and squib fire are, and explain the procedures to follow in response to each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ad" req_path="2.a.d" />}}
 
 Three abnormal firing events can occur with any cartridge-firing rifle. Knowing what each one is and responding correctly prevents serious injury. These are not common, but when they happen, you have seconds to make the right decision.
 

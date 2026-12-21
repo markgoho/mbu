@@ -15,9 +15,7 @@ This requirement looks at two big connections between insects and human life. Fi
 
 ## Requirement 7a
 
-{{< drg/requirement number="7a" >}}
-Explain the symbiotic relationship between bees and humankin(d) Explain what colony collapse disorder (CCD) is and some of the possible causes. Discuss how CCD affects our food supply.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7a" />}}
 
 A **symbiotic relationship** is a close connection between living things. In this case, bees benefit from flowering plants and human-managed landscapes, while people benefit from pollination. Honey bees gather nectar and pollen for food. As they do that, they pollinate crops and wild plants that humans depend on.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ce/"
 next_title: "Black Powder Storage Safety"
 ---
 
-{{< drg/requirement number="2cd" >}}
-Identify the various grades of black powder and explain their proper and safe use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cd" req_path="2.c.d" />}}
 
 Black powder is graded by granule size, which controls how quickly it burns. Finer granules have more surface area and burn faster (generating higher pressure more quickly). Coarser granules burn slower and build pressure more gradually. Matching the correct grade to the firearm and application is essential for both safety and performance.
 

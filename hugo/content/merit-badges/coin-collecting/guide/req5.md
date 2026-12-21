@@ -9,9 +9,7 @@ next: "/merit-badges/coin-collecting/guide/req6/"
 next_title: "U.S. Currency"
 ---
 
-{{< drg/requirement number="5" >}}
-Describe and discuss with your counselor the special reverse designs of the quarters, half dollar and dollar coin struck in 1975-1976 to honor the U. S. Bicentennial.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 In 1976, the United States celebrated its 200th birthday. The Mint marked the occasion by doing something it had never done before and has never done since: temporarily replacing the reverse designs on three circulating denominations at the same time. These Bicentennial coins are among the most distinctive in American numismatic history.
 

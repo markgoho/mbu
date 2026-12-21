@@ -9,9 +9,7 @@ next: "/merit-badges/animation/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="5" >}}
-Learn about three career opportunities in animation. Pick one and find out about the education, training, and experience required for this profession. Discuss your findings with your counselor. Explain why this profession might interest you.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5" />}}
 
 ## Career Paths in Animation
 

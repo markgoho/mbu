@@ -9,9 +9,7 @@ next: "/merit-badges/animal-science/guide/req5a/"
 next_title: "Breeding Improvements"
 ---
 
-{{< drg/requirement number="4" >}}
-Select one type of animal: beef, cow, dairy cow, horse, sheep, goat, or hog, or a poultry flock, and tell how you would properly manage it. Include in your discussion nutritional (feeding) concerns, housing, disease prevention, waste control/removal, breeding programs, and biosecurity as appropriate.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement brings everything together. You pick one type of animal and explain how to manage it properly — covering six key areas. Think of yourself as the manager of a small operation. What decisions would you need to make every day?
 

@@ -9,9 +9,7 @@ next: "/merit-badges/personal-management/guide/req7d/"
 next_title: "Credit Reports"
 ---
 
-{{< drg/requirement number="7c" >}}
-The differences between a charge card, debit card, and credit card. What are the costs and pitfalls of using these financial tools? Explain why it is unwise to make only the minimum payment on your credit card.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 ### Three Cards, Three Different Rules
 

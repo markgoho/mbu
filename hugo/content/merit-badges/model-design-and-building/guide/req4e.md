@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req5/"
 next_title: "Designing for the Big Screen"
 ---
 
-{{< drg/requirement number="4e" >}}
-Industrial Model. Build a model of an actual passenger-carrying vehicle to a scale of 1" = 1'0" or 1 ⁄2" = 1'0" (1:12 or 1:24 scale). Begin by measuring a real vehicle and modeling it from multiple views (top, front, rear, sides). You can draw it or use computer design software. From your plans, build a physical model or use digital rendering or 3D printing to produce the final version. Discuss with your counselor which parts were most challenging.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4e" />}}
 
 This option trains your eye. Vehicles are full of curves, proportions, and repeated shapes that look simple until you try to draw them accurately. The challenge is not just building a miniature car, van, or bus. It is learning to observe the real vehicle closely enough that your scaled version still feels like the same machine.
 

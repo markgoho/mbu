@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req1c/"
 next_title: "Trip Planning & Prevention"
 ---
 
-{{< drg/requirement number="1b" >}}
-Explain how the Scout Essentials address hazards of survival situations and are basic to a survival kit.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1b" />}}
 
 The Scout Essentials are 10 pieces of gear that every Scout should carry on every outing, from day hikes to multi-day camps. They're not fancy or expensive—they're the foundation of outdoor safety. Each one addresses a real hazard you might face, and together they dramatically improve your chances of surviving a bad situation.
 

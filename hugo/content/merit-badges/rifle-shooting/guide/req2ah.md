@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ai/"
 next_title: "Selecting a Rifle"
 ---
 
-{{< drg/requirement number="2ah" >}}
-Demonstrate how to clean a rifle properly and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ah" req_path="2.a.h" />}}
 
 Cleaning a rifle preserves its accuracy, prevents corrosion, and ensures reliable function. For a .22 LR bolt-action used in Option A, cleaning after each range session (or at least every few sessions for rimfire) keeps it running well. Your counselor will watch you perform the full process.
 

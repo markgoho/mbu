@@ -9,9 +9,7 @@ next: "/merit-badges/crime-prevention/guide/req11/"
 next_title: "Crime Prevention Careers"
 ---
 
-{{< drg/requirement number="10" >}}
-Interview a law enforcement officer or a civil servant about their work in crime prevention. Learn about how they chose this career and about their duties. Discuss what you learned with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="10" />}}
 
 Talking to someone who works in crime prevention every day is one of the most valuable parts of this badge. You'll hear real stories, learn about careers you may not have known existed, and get a perspective that no book or website can provide.
 

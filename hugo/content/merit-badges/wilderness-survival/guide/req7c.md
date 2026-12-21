@@ -9,9 +9,7 @@ next: "/merit-badges/wilderness-survival/guide/req8/"
 next_title: "Water Treatment"
 ---
 
-{{< drg/requirement number="7c" >}}
-Describe from memory five ground-to-air signals and tell what they mean.
-{{< /drg/requirement >}}
+{{< drg/requirement number="7c" />}}
 
 Pilots and aerial rescue teams are trained to recognize specific ground signals. If you're stranded and aircraft is searching, the symbols and patterns you create on the ground communicate your status. These signals are standardized—the same signals work worldwide for rescue.
 

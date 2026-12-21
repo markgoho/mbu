@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bi/"
 next_title: "Range Procedures and Commands"
 ---
 
-{{< drg/requirement number="2B-h" >}}
-Identify the causes of a muzzleloading shotgun's failure to fire, and explain what a misfire, hangfire, and squib fire are. Explain and demonstrate proper preventive measures, and the procedures to follow in response to each.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-h" req_path="2.B.h" />}}
 
 Muzzleloaders are more prone to firing failures than modern firearms because the ignition chain has more points of failure: the cap, the flash channel, and the powder charge are all separate components loaded by the shooter. Understanding the three types of failure—and responding correctly—can prevent serious injury.
 

@@ -9,9 +9,7 @@ next: "/merit-badges/emergency-preparedness/guide/req10/"
 next_title: "Careers"
 ---
 
-{{< drg/requirement number="9" >}}
-Earn the First Aid merit badge.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
 The First Aid merit badge is a prerequisite for Emergency Preparedness. You must earn it before (or at the same time as) you complete this badge. The two badges are deeply connected — emergency preparedness gives you the framework for thinking about emergencies, and first aid gives you the hands-on skills to help people when they are hurt.
 

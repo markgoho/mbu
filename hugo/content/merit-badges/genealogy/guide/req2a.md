@@ -9,9 +9,7 @@ next: "/merit-badges/genealogy/guide/req2b/"
 next_title: "Six-Week Journal"
 ---
 
-{{< drg/requirement number="2a" >}}
-Create a time line for yourself or for a relative. Then write a short biography based on that time line.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2a" />}}
 
 A timeline can turn a pile of scattered facts into a story you can actually follow. One date alone is just a fact. A birth date, a school move, a first job, military service, marriage, and a cross-country move lined up in order start to show a life.
 

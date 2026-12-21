@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2aj/"
 next_title: "First Grouping Exercise: Zeroing"
 ---
 
-{{< drg/requirement number="2ai" >}}
-Discuss what points you would consider in selecting a rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ai" req_path="2.a.i" />}}
 
 The best rifle is the one that fits the shooter, the purpose, and the budget. This requirement is a discussion—your counselor wants to hear your reasoning, not just a list of specifications.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bf/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
-{{< drg/requirement number="2be" >}}
-Demonstrate the knowledge, skills, and attitude necessary to safely shoot on a range, including understanding and following range procedures and commands.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2be" req_path="2.b.e" />}}
 
 Range procedures for air rifles follow the same framework as for cartridge rifles. The commands and the discipline are identical—only the equipment changes. Review the same range commands covered in Req 2af (if you've read that section): cease fire, cold range, hot range, commence firing.
 

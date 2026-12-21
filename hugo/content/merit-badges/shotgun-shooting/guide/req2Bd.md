@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Be/"
 next_title: "Black Powder Storage Safety"
 ---
 
-{{< drg/requirement number="2B-d" >}}
-Identify the various grades of black powder and explain their proper and safe use.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-d" req_path="2.B.d" />}}
 
 Black powder is the propellant used in muzzleloading firearms. Unlike modern smokeless powder (used in shotshells and cartridges), black powder is an explosive—it can be ignited by spark, flame, static electricity, or friction. Understanding its grades and proper handling is essential for safety.
 

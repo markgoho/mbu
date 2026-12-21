@@ -9,9 +9,7 @@ next: "/merit-badges/art/guide/req7/"
 next_title: "Careers in Art"
 ---
 
-{{< drg/requirement number="6" >}}
-With your parent or guardian's permission and your counselor's approval, visit a museum, art exhibit, art gallery, artists' co-op, or artist's workshop. Find out about the art displayed or created there. Discuss what you learn with your counselor.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 There is something that happens when you stand in front of a real piece of art that no screen, book, or poster can replicate. You see the actual size — a painting might be as tall as a wall or as small as your hand. You see the brushstrokes, the texture, the layers. You feel the space the artist created for you to stand in. This requirement gets you out of your sketchbook and into the world where art lives.
 

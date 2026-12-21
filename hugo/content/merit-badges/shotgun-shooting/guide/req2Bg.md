@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bh/"
 next_title: "Misfires, Hangfires, and Squib Fires"
 ---
 
-{{< drg/requirement number="2B-g" >}}
-Identify proper procedures and accessories used for safely loading a muzzleloading shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-g" req_path="2.B.g" />}}
 
 Loading a muzzleloader is a multi-step process that must be performed in the correct order, with the right tools, every time. Rushing or skipping a step creates serious risk.
 

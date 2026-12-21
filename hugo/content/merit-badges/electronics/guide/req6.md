@@ -9,9 +9,7 @@ next: "/merit-badges/electronics/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
 
-{{< drg/requirement number="6" >}}
-Identify three career opportunities that would use skills and knowledge in Electronics. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6" />}}
 
 The skills you have built in this badge — reading schematics, soldering, understanding circuits, and troubleshooting — are the same foundational skills used by professionals in some of the fastest-growing and highest-paying career fields in the world. Electronics knowledge opens doors in industries as diverse as aerospace, medicine, entertainment, and renewable energy.
 

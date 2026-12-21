@@ -9,9 +9,7 @@ next: "/merit-badges/architecture/guide/req1b/"
 next_title: "Historical Achievement"
 ---
 
-{{< drg/requirement number="1a" >}}
-Tour your community and list the types of buildings you see. Try to identify buildings that can be associated with a specific period of history or style of architecture. Make a sketch of the building you most admire.
-{{< /drg/requirement >}}
+{{< drg/requirement number="1a" />}}
 
 ## Getting Started on Your Tour
 

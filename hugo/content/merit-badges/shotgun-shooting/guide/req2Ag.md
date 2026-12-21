@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ah/"
 next_title: "Clean a Shotgun Properly"
 ---
 
-{{< drg/requirement number="2A-g" >}}
-Explain the basic safety rules for cleaning a shotgun, and identify the materials needed.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-g" req_path="2.A.g" />}}
 
 Cleaning a shotgun is maintenance, not recreation. It removes fouling (residue from burning powder and shot) that can degrade accuracy, damage the bore, and cause malfunctions. But cleaning involves chemicals, lead residue, and a firearm—so the process has its own safety rules.
 

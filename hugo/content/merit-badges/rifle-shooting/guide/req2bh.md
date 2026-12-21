@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2bi/"
 next_title: "First Grouping Exercise"
 ---
 
-{{< drg/requirement number="2bh" >}}
-Discuss what points you would consider in selecting an air rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bh" req_path="2.b.h" />}}
 
 Choosing an air rifle starts with the same question as any firearm: what is it for? Answer that first, then let purpose drive the other decisions.
 

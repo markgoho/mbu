@@ -9,9 +9,7 @@ next: "/merit-badges/composite-materials/guide/req5a/"
 next_title: "Hands-On Projects"
 ---
 
-{{< drg/requirement number="4" >}}
-With your parent or guardian's permission and your counselor's approval do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="4" />}}
 
 This requirement gives you two paths to explore the composites industry beyond your workbench. You only need to complete **one** — choose the option that works best for your location and interests.
 

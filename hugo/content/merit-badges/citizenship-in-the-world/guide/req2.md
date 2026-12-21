@@ -9,9 +9,7 @@ next: "/merit-badges/citizenship-in-the-world/guide/req3a/"
 next_title: "Current Events & National Interests"
 ---
 
-{{< drg/requirement number="2" >}}
-Explain how one becomes a citizen in the United States, and explain the rights, duties, and obligations of U. S. citizenship. Discuss the similarities and differences between the rights, duties, and obligations of U. S. citizens and the citizens of two other countries.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2" />}}
 
 This requirement has two big parts: understanding U.S. citizenship from the inside, and then comparing it with how citizenship works elsewhere. Let's break it down.
 

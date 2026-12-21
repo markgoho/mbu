@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ak/"
 next_title: "Scored Grouping Exercise"
 ---
 
-{{< drg/requirement number="2aj" >}}
-Using a bolt-action .22 caliber rimfire rifle, and shooting from a benchrest or supported prone position at 50 feet, fire five groups (three shots per group) that can be touched by a quarter. Using these targets, explain how to adjust sights to zero a rifle.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2aj" req_path="2.a.j" />}}
 
 This is your first live-fire performance exercise. You must fire five separate three-shot groups, and each group must be tight enough that a standard quarter (diameter approximately 0.955 inches) can touch all three bullet holes.
 

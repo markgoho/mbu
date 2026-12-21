@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Bb/"
 next_title: "Principal Parts and How They Work"
 ---
 
-{{< drg/requirement number="2B-a" >}}
-Discuss with your counselor a brief history of the development of the muzzleloading shotgun.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2B-a" req_path="2.B.a" />}}
 
 The muzzleloading shotgun evolved over roughly four centuries, driven by one goal: a reliable way to launch a spread of shot at moving game.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cf/"
 next_title: "Components of a Load"
 ---
 
-{{< drg/requirement number="2ce" >}}
-Discuss proper safety procedures pertaining to black powder storage.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ce" req_path="2.c.e" />}}
 
 Black powder is a Class A explosive—it burns very rapidly and can ignite from a spark, friction, or heat. Unlike smokeless powder, it does not require containment to explode; it can ignite and burn violently in the open air. Proper storage is not optional.
 

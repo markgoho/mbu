@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ae/"
 next_title: "Misfires, Hangfires, and Squib Fires"
 ---
 
-{{< drg/requirement number="2A-d" >}}
-Identify the various gauges of shotguns. Explain which you would choose for a particular use and why.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-d" req_path="2.A.d" />}}
 
 "Gauge" is how shotgun bore diameter is measured. The system dates back centuries: the gauge number equals the number of lead balls of that bore diameter it takes to make one pound. A 12-gauge bore fits a lead ball weighing 1/12 of a pound. A 20-gauge bore is smaller—it fits a ball weighing 1/20 of a pound. **Lower gauge number = larger bore.**
 

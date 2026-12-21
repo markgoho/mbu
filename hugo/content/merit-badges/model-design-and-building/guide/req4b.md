@@ -10,9 +10,7 @@ next: "/merit-badges/model-design-and-building/guide/req4c/"
 next_title: "Mapping Water In and Waste Out"
 ---
 
-{{< drg/requirement number="4b" >}}
-Structural Model. Construct a scale model showing corner construction of a wood-frame building to a scale of 1 1⁄2"=1'0" (1:8 scale). Begin with a structural layout showing the parts of the floor and wall frames, such as intermediate girder, joist, bridging, subfloor, sill, sole plate, stud, and rafter. Use your plans to assist in building a physical model with cardboard, foam board, or wood. Review with your counselor the parts of the structure and discuss challenges in both your design and build process, gathering the materials and supporting the structure.
-{{< /drg/requirement >}}
+{{< drg/requirement number="4b" />}}
 
 This option is less about decoration and more about understanding the hidden skeleton of a building. A structural corner model lets you show how floor framing, wall framing, and roof framing connect to make a building strong. At 1:8 scale, the parts are large enough to label clearly and build with care.
 

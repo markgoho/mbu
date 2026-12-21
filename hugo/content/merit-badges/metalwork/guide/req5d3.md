@@ -22,9 +22,7 @@ Drawing out means making the metal longer and narrower by concentrating blows wh
 
 ## Requirement 5d3b
 
-{{< drg/requirement number="5d3b" >}}
-Use the horn of the anvil by forging a U-shaped bend.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d3b" />}}
 
 The horn supports curved shaping. A U-bend teaches you how to wrap hot metal around a rounded surface without collapsing the shape or kinking the stock.
 
@@ -36,9 +34,7 @@ A twist teaches heat control and alignment. If the heated section is not even, t
 
 ## Requirement 5d3d
 
-{{< drg/requirement number="5d3d" >}}
-Use the edge of the anvil to bend metal by forging an L-shaped bend.
-{{< /drg/requirement >}}
+{{< drg/requirement number="5d3d" />}}
 
 The edge of the anvil gives you a more defined corner than the horn. That makes it useful when you want a sharper bend instead of a smooth curve.
 

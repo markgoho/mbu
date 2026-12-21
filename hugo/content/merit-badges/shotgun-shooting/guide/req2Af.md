@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ag/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
-{{< drg/requirement number="2A-f" >}}
-Demonstrate the knowledge, skills, and attitude necessary to safely shoot a shotgun on a range, including understanding and following range procedures and commands.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-f" req_path="2.A.f" />}}
 
 This requirement is not a written test—it is a performance evaluation. Your counselor and the range safety officer will observe your behavior from the moment you arrive at the range through your last shot and beyond. Every action you take demonstrates whether you have internalized safe habits.
 

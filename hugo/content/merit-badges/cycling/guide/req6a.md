@@ -23,17 +23,13 @@ All rides for Requirement 6 must be done using the Scouting America buddy system
 
 ### Requirement 6a.1 — Road Safety Test
 
-{{< drg/requirement number="6a.1" >}}
-Take a road safety test with your counselor and demonstrate the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1" req_path="6.a.1" />}}
 
 Your counselor will ride with you (or observe you) on public streets to evaluate your road-riding skills. This is a practical test — you will need to demonstrate each skill listed below in real traffic conditions.
 
 #### 6a.1.a — Left Turns
 
-{{< drg/requirement number="6a.1.a" >}}
-On an urban street with light traffic, properly execute a left turn from the center of the street; also demonstrate an alternate left-turn technique used during periods of heavy traffic.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1.a" req_path="6.a.1.a" />}}
 
 **Standard vehicular left turn:**
 1. Scan behind you for traffic.
@@ -54,9 +50,7 @@ The box turn is your safest option on busy multi-lane roads. You never have to m
 
 #### 6a.1.b — Right Turns
 
-{{< drg/requirement number="6a.1.b" >}}
-Properly execute a right turn.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1.b" req_path="6.a.1.b" />}}
 
 1. Scan behind you.
 2. Signal right with your right arm.
@@ -65,9 +59,7 @@ Properly execute a right turn.
 
 #### 6a.1.c — Right-Turn-Only Lanes
 
-{{< drg/requirement number="6a.1.c" >}}
-Demonstrate appropriate actions at a right-turn-only lane when you are continuing straight.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1.c" req_path="6.a.1.c" />}}
 
 When a right-turn-only lane appears and you need to go straight:
 
@@ -82,9 +74,7 @@ This maneuver requires you to merge into traffic. Scan, signal, and make eye con
 
 #### 6a.1.d — Curbside and Road-Edge Riding
 
-{{< drg/requirement number="6a.1.d" >}}
-Show proper curbside and road-edge riding. Show how to ride safely along a row of parked cars.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1.d" req_path="6.a.1.d" />}}
 
 - Ride at least 4 feet from parked cars to stay outside the "door zone."
 - Maintain a straight, predictable line — don't weave in and out of gaps between parked cars.
@@ -92,9 +82,7 @@ Show proper curbside and road-edge riding. Show how to ride safely along a row o
 
 #### 6a.1.e — Railroad Tracks
 
-{{< drg/requirement number="6a.1.e" >}}
-Cross railroad tracks properly.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.1.e" req_path="6.a.1.e" />}}
 
 - Approach railroad tracks at a right angle (perpendicular). If the tracks cross the road diagonally, adjust your line so you cross them straight-on.
 - Rise slightly off the saddle to absorb the bump.
@@ -110,9 +98,7 @@ Railroad tracks are one of the most common causes of cycling crashes. A tire tha
 
 ### Requirement 6a.2 — Building Your Miles
 
-{{< drg/requirement number="6a.2" >}}
-Avoiding main highways, take two rides of 10 miles each, two rides of 15 miles each, and two rides of 25 miles each. You must make a report of the rides taken. List dates for the routes traveled, and interesting things seen on the ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.2" req_path="6.a.2" />}}
 
 This is where the real adventure begins. Six rides totaling 100 miles will build your endurance, confidence, and love of cycling. The rides get progressively longer, giving your body time to adapt.
 
@@ -158,17 +144,13 @@ Your report for each ride should include:
 
 ### Requirement 6a.3 — The Capstone Ride
 
-{{< drg/requirement number="6a.3" >}}
-After completing requirement (2) for the road biking option, do ONE of the following:
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.3" req_path="6.a.3" />}}
 
 This is the final challenge of the road biking option. Choose **one** of these two sub-options:
 
 #### Option 6a.3.a — Plan and Ride a 50-Mile Route
 
-{{< drg/requirement number="6a.3.a" >}}
-Lay out on a road map a 50-mile trip. Stay away from main highways. Using your map, make this ride in eight hours or less.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.3.a" req_path="6.a.3.a" />}}
 
 A 50-mile ride (often called a "half-century") is a major accomplishment. Planning is everything.
 
@@ -182,9 +164,7 @@ A 50-mile ride (often called a "half-century") is a major accomplishment. Planni
 
 #### Option 6a.3.b — Organized Bike Tour
 
-{{< drg/requirement number="6a.3.b" >}}
-Participate in an organized bike tour of at least 50 miles. Make this ride in eight hours or less. Afterward, use the tour's cue sheet to make a map of the ride.
-{{< /drg/requirement >}}
+{{< drg/requirement number="6a.3.b" req_path="6.a.3.b" />}}
 
 Organized rides provide rest stops, route markings, and safety support, making them an excellent way to complete your first 50-mile ride. After the ride, you will use the event's cue sheet (turn-by-turn directions) to create a map showing the route you followed.
 

@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2be/"
 next_title: "Range Procedures and Commands"
 ---
 
-{{< drg/requirement number="2bd" >}}
-Explain and demonstrate the five fundamentals of shooting an air rifle: aiming, breath control, hold control, trigger control, and follow-through.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2bd" req_path="2.b.d" />}}
 
 The five fundamentals for air rifle shooting are the same as for cartridge rifle shooting. The concepts in Req 2ae apply here without modification. What changes is the context: shorter distances, a lighter trigger, and for spring-piston rifles, a unique handling characteristic called "hold sensitivity."
 

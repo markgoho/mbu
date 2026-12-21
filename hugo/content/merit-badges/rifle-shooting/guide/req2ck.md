@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cl/"
 next_title: "Selecting a Muzzleloading Rifle"
 ---
 
-{{< drg/requirement number="2ck" >}}
-Demonstrate how to clean a muzzleloading rifle properly and safely.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2ck" req_path="2.c.k" />}}
 
 Muzzleloaders must be cleaned promptly—ideally the same day they are fired. Black powder fouling is chemically aggressive. If left overnight or longer, it absorbs atmospheric moisture and produces an acid that corrodes the bore and metal surfaces.
 

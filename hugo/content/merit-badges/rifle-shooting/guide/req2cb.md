@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2cc/"
 next_title: "Safe Storage and Handling"
 ---
 
-{{< drg/requirement number="2cb" >}}
-Identify principal parts of muzzleloading rifles and discuss how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2cb" req_path="2.c.b" />}}
 
 A percussion-cap muzzleloading rifle (the type most commonly used in Scout programs) shares some parts with a modern rifle but has several components that are unique to its ignition and loading system.
 

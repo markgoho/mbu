@@ -9,9 +9,7 @@ next: "/merit-badges/journalism/guide/req2b/"
 next_title: "Broadcast Newsroom Skills"
 ---
 
-{{< drg/requirement number="2.a.2" >}}
-Visit the office of a newspaper, magazine, or internet news site. Ask for a tour of the various divisions (editorial, business, and printing). During your tour, talk to an executive from the business side about management's relations with reporters, editors, and photographers and what makes a "good" newspaper, magazine, or internet news site. Note: If there are no opportunities for in-person visits in your community, a virtual visit is acceptable with the news site of your choice, provided your counselor approves this option in advance. (You can request a virtual visit with Scout Life magazine)
-{{< /drg/requirement >}}
+{{< drg/requirement number="2.a.2" req_path="2.a.2" />}}
 
 This requirement helps you see that journalism is both a public service and an organization that has to operate every day. Reporters gather information, but editors shape coverage, business teams keep the operation running, and production staff make sure the final product reaches readers.
 

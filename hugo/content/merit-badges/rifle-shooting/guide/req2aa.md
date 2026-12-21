@@ -10,9 +10,7 @@ next: "/merit-badges/rifle-shooting/guide/req2ab/"
 next_title: "Safe Storage and Handling"
 ---
 
-{{< drg/requirement number="2aa" >}}
-Identify the three main parts of a rifle, and tell how they function.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2aa" req_path="2.a.a" />}}
 
 Every rifle, from a simple single-shot .22 to a precision bolt gun, is built from three main assemblies: the **stock**, the **action**, and the **barrel**. Understanding what each part does tells you how the whole system works.
 

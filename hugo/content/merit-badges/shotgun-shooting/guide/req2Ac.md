@@ -10,9 +10,7 @@ next: "/merit-badges/shotgun-shooting/guide/req2Ad/"
 next_title: "Shotgun Gauges"
 ---
 
-{{< drg/requirement number="2A-c" >}}
-Identify the parts of a shotgun shell and their functions.
-{{< /drg/requirement >}}
+{{< drg/requirement number="2A-c" req_path="2.A.c" />}}
 
 A shotgun shell (also called a shotshell) is a self-contained unit of ammunition. Unlike a rifle cartridge that fires a single bullet, a shotshell fires a charge of many small pellets. Understanding each part helps you select the right ammunition and recognize problems.
 
