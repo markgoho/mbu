@@ -34,6 +34,7 @@
 .mbc-flow__branch p{margin:0;font-size:1rem;line-height:1.5rem}
 .mbc-rows{margin-block:1.5rem;border-block-end:1px solid var(--outline-variant);container-type:inline-size}
 .mbc-rows--compact .mbc-row dt{flex-basis:4rem}
+.mbc-rows--compact .mbc-row dd{flex-basis:12rem}
 .mbc-row{display:flex;flex-wrap:wrap;column-gap:1.5rem;row-gap:.25rem;padding-block:.875rem;border-block-start:1px solid var(--outline-variant)}
 .mbc-row dt{flex:0 1 16rem;font-weight:700}
 .mbc-row dd{flex:1 1 20rem;margin:0;max-inline-size:var(--measure)}
@@ -70,8 +71,18 @@
 .mbc-terms{margin-block:1rem 1.5rem}
 .mbc-terms dt{font-weight:700}
 .mbc-terms dd{margin:0 0 .75rem}
-.mbc-req-children{list-style:none;padding:0;margin:.5rem 0 0}
-.mbc-req-children li+li{margin-block-start:.25rem}
+/* Sub-requirements: the marker hangs beside the text, as on the Requirements tab. */
+.theme-v2 .req-page--guide .req-content .mbc-req-children,.mbc-req-children{list-style:none;padding:0;margin:.75rem 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.75rem .625rem}
+.mbc-req-children>li{display:grid;grid-column:1/-1;grid-template-columns:subgrid}
+.theme-v2 .req-page--guide .req-content .mbc-req-children>li,.mbc-req-children>li{margin:0}
+.mbc-req-children__num{color:var(--on-accent-container);font-weight:700}
+/* The theme sets paragraph and list margins with .theme-v2 .req-page--guide .req-content; match it so boxes and rows end evenly. */
+.theme-v2 .req-page--guide .req-content :is(.mbc-timeline__when,.mbc-timeline__stage p:last-child){margin:0}
+.theme-v2 .req-page--guide .req-content .mbc-glance p{margin:.125rem 0 0}
+.theme-v2 .req-page--guide .req-content .mbc-glance>li+li{margin:0}
+/* Sub-headings inside Situations sit a step below the h2. */
+.theme-v2 .req-page--guide.req-page--counselor .req-content>h3:not([class]){font-size:1.125rem;line-height:1.5rem}
+.theme-v2 .req-page--guide .req-content :is(.mbc-block,.mbc-pair__text,.mbc-pair__expect)>:last-child{margin-block-end:0}
 .mbc-count{margin:0;color:var(--on-surface-muted)}
 /* A badge's counselor guide (guide.html, req-page--counselor) has no
    requirement rail, so the tile takes the rail's column too. Running

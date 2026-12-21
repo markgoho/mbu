@@ -1,5 +1,5 @@
 {{- /* Quotes a requirement from the badge's synced data. Params: path
-  ("2.c"), badge (optional; see partials/mbc/req-lookup.html). Direct
+  ("2.c"), badge (optional; see partials/mbc/req-lookup.html). All
   sub-requirements are listed under it. Renders the same markup as
   uni-theme's drg/requirement. */ -}}
 {{- $r := partial "mbc/req-lookup.html" (dict "page" .Page "path" (.Get "path") "badge" (.Get "badge")) -}}
@@ -7,10 +7,6 @@
   <span class="req-requirement__number">{{ $r.label }}.</span>
   <div class="req-requirement__text">
     {{ partial "mbc/req-text.html" $r.text }}
-    {{- with $r.children }}
-    <ol class="mbc-req-children">
-      {{- range . }}<li><strong>{{ replace .path "." "" }}.</strong> {{ partial "mbc/req-text.html" .text }}</li>{{ end }}
-    </ol>
-    {{- end }}
+    {{- partial "mbc/req-children.html" $r.children }}
   </div>
 </div>

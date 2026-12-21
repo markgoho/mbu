@@ -97,8 +97,8 @@ This is not about having the "right" answer. It is about showing that you can:
 {{< drg/be-prepared title="What If No One Disagreed?" >}}
 Sometimes meetings are quiet and everything passes unanimously. If that happens:
 - **Step 1**: Look for topics where the discussion revealed different perspectives, even if the vote was unanimous.
-- **Step 2**: If the meeting was truly uneventful, talk to your counselor about attending a different meeting or discussing an issue from the agenda that could have generated debate.
-- **Step 3**: Check if the minutes from a recent past meeting show a more lively discussion you can research.
+- **Step 2**: If nobody disagreed about anything, plan to attend another meeting. Requirement 3b needs an issue from a meeting you attended.
+- **Step 3**: Check the agenda first this time. Look for a public hearing or a topic people in town are already arguing about.
 {{< /drg/be-prepared >}}
 
 {{< drg/tip >}}
