@@ -40,7 +40,7 @@ What the Scout learned: about the issue, what's being done, and how young people
 4b: The Scout is nervous about calling | Practice the opening and the two questions together first. The Scout still does the asking.
 4b: Nobody replies | Suggest a phone call, another person in the same office, or the council member for that area. A website or a news story doesn't replace the interview.
 4b: A guest speaker came to the troop meeting | Listening to a talk isn't an interview. A Scout who asked the speaker both questions about their own issue, with the approvals, has met 4b.
-4b: The interview happened before you approved it | Your call. 4b asks for approval but, unlike 3a, doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
+4b: The interview happened before you approved it | Your call. 4b asks for approval but doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
 4b: They interviewed someone from the wrong office | Not met yet: the person has to be from the branch in 4a. If that person's office shares responsibility for the issue, it counts.
 4b: The person had no answer on how young people can help | The Scout asked, and that's what 4b requires.
 {{< /mbc/qa >}}

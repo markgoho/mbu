@@ -89,6 +89,6 @@ Two Scouts, one report | Each prepares and presents their own (7.0.3.2). They ca
 Who counts as a natural resource professional? | Someone whose work it is: a state or federal biologist, a refuge or park manager, a county conservation officer, a land trust's ecologist. An email or a call is working with them, with an adult copied or on the line.
 The project isn't finished | Not met. The text says "completed". Weeding and upkeep afterward are normal.
 A nice park with no species in mind | Ask the professional which threatened or endangered species it was built for. If there isn't one, it doesn't fit.
-They went before asking you | Not met by that trip, with one exception. If a parent approved it beforehand and the Scout had no counselor yet, this guide reads it as earlier work, which is your call to accept (7.0.0.3), as long as a professional was part of it. Otherwise, approve the project now and they go again, or they pick 6a or 6b. The text puts approval first: "With your parent or guardian and counselor's approval, work with…"
+They went before asking you | Your call. The text expects approval first: "With your parent or guardian and counselor's approval, work with…" If a parent agreed to it, a professional was part of it and you'd have approved the project, you can approve it now (7.0.0.3). If not, approve a project now and they go again, or they pick 6a or 6b.
 Who goes along? | A parent or guardian, or two registered leaders. The Scout is never alone with the professional.
 {{< /mbc/qa >}}
