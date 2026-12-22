@@ -156,7 +156,7 @@ This ties back to what you learned in Requirement 2. Most local laws require:
 
 - A working front brake and rear brake
 - A white front light visible from 500 feet (for night riding)
-- A red rear reflector or red rear light visible from 500 feet
+- A red rear reflector or red rear light visible from 300 feet
 - A bell or horn (in some cities)
 - Reflectors on pedals and wheels (in some states)
 

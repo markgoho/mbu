@@ -41,7 +41,7 @@ Reliable workhorses that burn white gas or multiple fuel types. Used by serious 
 
 | Aspect | Detail |
 |---|---|
-| **Fuel** | White gas, unleaded gasoline, kerosene, or diesel (multi-fuel models) |
+| **Fuel** | White gas or kerosene (Scouting America does not recommend unleaded gasoline) |
 | **Weight** | Moderate (10–20 oz) |
 | **Boil time** | Fast (3–5 minutes for 1 liter) |
 

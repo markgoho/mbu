@@ -30,7 +30,7 @@ Before making contact with a victim who appears unconscious, you must verify the
 **Approach the victim, stop 6–10 feet away, and shout:** "Can you hear me? Are you okay?" Splash water toward their face. Watch for any reaction. If none — proceed with the rescue.
 
 {{< drg/safety-first >}}
-Always treat an unconscious victim as a potential spinal injury. Support the head and neck during the rescue. Do not bend, twist, or jerk the victim's head and spine. This is especially important if the victim may have hit their head on a diving board, pool bottom, dock, or rock.
+Suspect a spinal injury if the victim dove in, hit something, or was slammed down by a wave. Then avoid bending or twisting the head and neck, and use the support methods in [Req 15](/merit-badges/lifesaving/guide/req15/). But breathing comes first: if the victim isn't breathing, don't wait. Get them out and start CPR.
 {{< /drg/safety-first >}}
 
 ### Requirement 13a: Equipment Assist

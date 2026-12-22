@@ -110,11 +110,6 @@ Your equipment list will look different from your home cooking list. Think about
 - Fire-starting supplies (if using a campfire)
 {{< /drg/checklist >}}
 
-{{< drg/external-link
-    title="MyPlate Resources & Tools"
-    url="https://www.myplate.gov/resources/tools"
-    description="USDA tools for planning meals that meet nutritional guidelines — useful for scaling camp menus to your group size." >}}
-
 {{< drg/next-page
     text="Your camp menu is planned and your equipment list is ready."
     teaser="Find recipes, create a shopping list, and calculate the per-person cost for your camping trip."

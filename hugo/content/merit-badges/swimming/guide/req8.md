@@ -41,7 +41,7 @@ This is a basic standing dive — sometimes called a "front dive" — from the e
 ### Common Mistakes
 
 - **Belly flop:** Caused by not bending at the waist enough or pushing out instead of up and over. Focus on your hands entering first.
-- **Going too deep:** Caused by aiming straight down. Aim at a 30 to 45-degree angle and steer up after entry.
+- **Going too deep:** Caused by aiming straight down. Aim for a spot out in front of you, not at your feet, and point your hands up after entry.
 - **Falling in instead of diving:** Caused by not pushing off with your legs. Use your legs to generate forward momentum.
 
 {{< drg/tip >}}
@@ -64,15 +64,15 @@ Same as the standing dive: toes at the edge, arms overhead, hands together.
 4. **Enter fingertips first** and immediately angle your hands and head upward to stay near the surface.
 5. **Glide near the surface** after entry, then begin swimming.
 
-The goal is to cover distance, not depth. A good long shallow dive should carry you 8 to 12 feet from the edge while keeping you within 2 to 3 feet of the surface.
+The goal is to cover distance, not depth. A good long shallow dive carries you well out from the edge while keeping you close to the surface.
 
 ### Differences from the Standing Dive
 
 | | Standing Dive | Long Shallow Dive |
 |-|---------------|-------------------|
-| **Angle** | Steeper (30–45°) | Flat (10–20°) |
+| **Angle** | Steeper | Flat |
 | **Depth** | Moderate | Minimal |
-| **Distance** | Short (3–5 ft) | Long (8–12 ft) |
+| **Distance** | Short | Long |
 | **Push direction** | Forward and slightly down | Forward and slightly up |
 | **Use case** | General entry | Racing starts, rescue entries |
 

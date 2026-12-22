@@ -81,9 +81,9 @@ Stand up paddleboard (SUP) rescues are one of the newest additions to lifeguard 
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="BSA Aquatics Supervision — Safety Afloat"
-    url="https://www.scouting.org/health-and-safety/gss/gss03/"
-    description="BSA's Safety Afloat guidelines for all boating activities, including the eight safety points for watercraft use." >}}
+    title="Safety Afloat — Scouting America"
+    url="https://www.scouting.org/health-and-safety/gss/aquatics-safety/"
+    description="Scouting America's Safety Afloat guidelines for all boating activities, including the eight safety points for watercraft use." >}}
 
 {{< drg/next-page
     text="You have seen how watercraft can be used for rescue."

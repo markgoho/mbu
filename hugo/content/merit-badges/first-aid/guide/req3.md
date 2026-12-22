@@ -4,10 +4,10 @@ layout: guide
 group_title: "3. Wounds Without External Bleeding"
 req_number: "3"
 req_path: "3"
-prev: "/merit-badges/first-aid/guide/req2/"
-prev_title: "Preparing for First Aid Emergencies"
-next: "/merit-badges/first-aid/guide/req4a/"
-next_title: "Nosebleeds & Mild Bleeding"
+prev: "/merit-badges/first-aid/guide/req2b/"
+prev_title: "First Aid Kits"
+next: "/merit-badges/first-aid/guide/req4/"
+next_title: "Bleeding Control"
 ---
 
 {{< drg/requirement number="3" />}}
@@ -167,4 +167,4 @@ Do not cut the wound, suck out venom, apply ice, or use a tourniquet for a venom
 {{< drg/next-page
     text="You now have a quick guide to wounds and injuries without external bleeding."
     teaser="Next, move on to wounds that do bleed, starting with nosebleeds and mild bleeding."
-    url="/merit-badges/first-aid/guide/req4a/" >}}
+    url="/merit-badges/first-aid/guide/req4/" >}}

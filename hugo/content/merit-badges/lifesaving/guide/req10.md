@@ -25,21 +25,21 @@ More than one rescuer has drowned because they swam directly to an active victim
 
 ### What Is Lead-and-Wait?
 
-Lead-and-wait is a positioning strategy. Instead of swimming directly to the victim, you **lead** them toward safety by positioning yourself between the victim and shore, staying just out of reach. You wait for the right moment — when the victim is calmer, more exhausted, or focused on the aid you are presenting — before making any contact.
+Lead-and-wait is what you do when you reach a tired swimmer or panicked victim and have **no rescue equipment**. First you **lead**: stay just out of reach, talk to them, and back up toward shore so they follow you. If they won't follow, you back off and **wait** until they tire and become more cooperative. (If you do have a buoyant aid, use it instead: push it to them, and if they grab for you, let go and back off.)
 
 ### How It Works
 
 **Step by step:**
-1. **Approach with a buoyant aid.** Swim toward the victim but stop about 10 feet away.
+1. **Approach, but stay out of reach.** Swim toward the victim and stop about 10 feet away.
 2. **Assess the victim's state.** Are they actively panicking? Grabbing at the water? Lunging toward you?
-3. **Position yourself between the victim and shore.** You want them to have to swim through your position to get to safety.
-4. **Present the aid.** Push the buoyant device toward the victim from a safe distance. "Here — grab this!"
+3. **Position yourself between the victim and shore.** You want them moving toward you and toward safety.
+4. **Lead.** Tell them what to do: "Level off and kick toward me!" Keep encouraging them as you back up toward shore. You may be able to lead them into shallow water without ever touching them.
 5. **If they lunge at you:** Back away. Submerge if necessary. Maintain distance.
-6. **Wait.** An active drowning victim will exhaust themselves within 20–60 seconds. As they tire, they become easier to help.
-7. **Re-present the aid** when the victim is calmer. Speak constantly: "I'm here to help. Grab the float. I'm not going to leave you."
-8. **Once they grab the aid**, begin towing — but stay at arm's length through the aid.
+6. **Wait.** If they won't follow, back off. As they tire, they may become more cooperative. As long as they can keep their head above water, the water is warm, and no current is carrying you toward danger, you don't have to act.
+7. **Keep talking.** "I'm here to help. Kick toward me. I'm not going to leave you."
+8. **Stay close enough to act.** If a tow becomes necessary, you need to be able to reach them.
 
-{{< drg/image src="images/lead-and-wait.avif" alt="Overhead view of a rescue scenario showing the rescuer positioned between the victim and shore, about 10 feet from the victim, with a rescue tube extended toward the victim" >}}
+{{< drg/image src="images/lead-and-wait.avif" alt="Overhead view of a rescue scenario showing the rescuer positioned between the victim and shore, about 10 feet from the victim. This rescuer has a rescue tube; lead-and-wait itself uses no equipment" >}}
 
 ### The Psychology of Lead-and-Wait
 
@@ -47,25 +47,26 @@ This technique works because of how panic behaves in water:
 
 - **Panic is exhausting.** The instinctive drowning response burns enormous energy. A person cannot maintain it for more than about a minute.
 - **A voice calms.** Hearing a confident, steady voice — "I'm here, you're going to be okay" — triggers a shift from panic to cooperation.
-- **Visible rescue aids attract.** A panicking person will instinctively grab at anything buoyant. By presenting the aid from a safe distance, you redirect their grabbing instinct away from you and toward the device.
+- **Clear instructions help.** If they can keep their head above water, they can swim; they just aren't making the right motions. "Level off and kick" gives them something that works.
 - **Proximity to shore helps.** By positioning yourself between the victim and shore, you create a natural path. As the victim tires and the panic subsides, they will move toward you — and toward safety.
 
 {{< drg/tip >}}
-Practice the lead-and-wait technique even when your practice partner is cooperating. The physical positioning — staying 10 feet away, presenting the aid, backing up when approached — needs to become automatic. In a real emergency, you will not have time to think through each step.
+Practice the lead-and-wait technique even when your practice partner is cooperating. The physical positioning — staying 10 feet away, talking, backing up when approached — needs to become automatic. In a real emergency, you will not have time to think through each step.
 {{< /drg/tip >}}
 
 ### When to Use Lead-and-Wait
 
 | Situation | Use Lead-and-Wait? |
 |---|---|
-| Conscious, calm victim | No — present the aid directly |
+| Victim you can reach with a buoyant aid | No — give them the aid |
+| Tired swimmer who can follow directions | Yes — talk them in as you back toward shore |
 | Conscious, distressed but responsive | Maybe — assess their ability to follow instructions |
 | Active drowning, lunging and grabbing | Yes — this is exactly what the technique is designed for |
 | Unconscious victim | No — they need immediate contact and support |
 
 ### What If Lead-and-Wait Is Not Working?
 
-Sometimes a victim will not calm down, will not grab the aid, and continues to thrash. In these situations:
+Sometimes a victim will not calm down, will not follow you, and continues to thrash. In these situations:
 
 - **Keep talking.** Your voice is your most powerful tool.
 - **Stay patient.** They will tire. It feels like an eternity, but it is usually less than a minute.

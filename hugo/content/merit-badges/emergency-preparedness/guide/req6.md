@@ -71,12 +71,12 @@ Once the stretcher is built, the carrying technique matters just as much as the 
 {{< drg/checklist title="Stretcher Carrying Tips" subtitle="Keep the patient safe and conserve your energy" >}}
 
 - Use at least two carriers (four is better for longer carries)
-- Carriers should be on the same side of the stretcher and walk in step
+- Put a carrier at each end, or one at each corner with four people, and move together
 - Carry the patient feet-first so the lead carrier can watch for obstacles
 - Keep the stretcher as level as possible — especially on slopes
 - Switch carriers frequently to prevent exhaustion (every 5-10 minutes)
 - Communicate clearly: "Step up," "Rock ahead," "Turning left"
-- If going uphill, carry the patient head-first so blood flows to the head
+- If going uphill, carry the patient head-first so the head stays higher than the feet
 - If going downhill, carry the patient feet-first
 {{< /drg/checklist >}}
 
@@ -94,7 +94,7 @@ While transporting, your priority is the patient's well-being:
 - **Immobilize the spine** if you suspect a spinal injury — pad around the head and neck to prevent movement.
 - **Keep the patient warm** — cover them with a blanket or extra clothing. Injured people lose body heat quickly.
 - **Talk to the patient.** Reassure them, explain what you are doing, and monitor their condition during the carry.
-- **Monitor for shock.** Signs include pale skin, rapid breathing, confusion, and cold clammy skin. Keep the patient lying down with legs elevated (unless a spinal injury is suspected).
+- **Monitor for shock.** Signs include pale skin, rapid breathing, confusion, and cold clammy skin. Keep the patient lying down with legs elevated (unless you suspect a head, neck, or back injury or a broken hip or leg).
 
 {{< drg/video title="Improvised Stretchers" url="https://youtu.be/EYfgxODBlwY" >}}
 

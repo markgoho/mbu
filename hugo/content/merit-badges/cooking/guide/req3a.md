@@ -25,7 +25,7 @@ Baking uses dry heat in an enclosed space — typically an oven — to cook food
 
 #### 2. Boiling
 
-Boiling means cooking food in water or liquid heated to 212°F (100°F at sea level) — the point where the liquid bubbles rapidly.
+Boiling means cooking food in water or liquid heated to 212°F (100°C) at sea level — the point where the liquid bubbles rapidly.
 
 - **Equipment:** Pot, lid, stove or camp stove, colander for draining
 - **Temperature control:** Once water reaches a rolling boil, you can lower the heat slightly to maintain it. Adding a lid helps water boil faster and maintains temperature.
@@ -65,7 +65,7 @@ Simmering is gentler than boiling. The liquid is heated to just below boiling �
 
 #### 6. Microwaving
 
-Microwaving uses electromagnetic waves to vibrate water molecules inside food, generating heat from the inside out. It is fast and convenient for reheating and cooking certain foods.
+Microwaving uses electromagnetic waves to vibrate water molecules in food. They heat only the outer 1 to 1½ inches; the center of thicker food cooks as that heat moves inward. It is fast and convenient for reheating and cooking certain foods.
 
 - **Equipment:** Microwave oven, microwave-safe containers (no metal!), microwave-safe cover or paper towel
 - **Temperature control:** Adjust power level (most microwaves have settings from 1–10) and cooking time. Stirring or rotating food halfway through helps ensure even heating.

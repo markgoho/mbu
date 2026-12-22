@@ -82,8 +82,13 @@ When you meet with your counselor, be ready to list five specific examples from 
 
 {{< drg/external-link
     title="MyPlate — What Is MyPlate?"
-    url="https://www.myplate.gov/eat-healthy/what-is-myplate"
-    description="The official USDA MyPlate website with detailed information about each food group, serving sizes, and daily recommendations by age." >}}
+    url="https://web.archive.org/web/20251215010014/https://www.myplate.gov/eat-healthy/what-is-myplate"
+    description="An archived copy of USDA's MyPlate page on the five food groups. The live MyPlate site is no longer online." >}}
+
+{{< drg/external-link
+    title="USDA — Daily Servings by Calorie Level (PDF)"
+    url="https://www.realfood.gov/documents/Daily%20Serving%20Sizes.pdf"
+    description="Serving sizes and daily servings from the 2025–2030 Dietary Guidelines, if you use the current USDA model instead of MyPlate." >}}
 
 {{< drg/next-page
     text="You now know the five food groups and what a balanced plate looks like."

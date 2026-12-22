@@ -154,11 +154,6 @@ A typical week in your 12-week program might look like this:
     title="Sample Short Workout — Variety"
     url="https://youtu.be/bhsu24pEgVY?si=_4LBRA_N3sWjx777" >}}
 
-{{< drg/external-link
-    title="The MyPlate Quiz"
-    url="https://www.myplate.gov/form/myplate-quiz"
-    description="Take the MyPlate quiz to see how your current diet compares to the recommended guidelines." >}}
-
 {{< drg/next-page
     text="Your 12-week program is designed and ready"
     teaser="now it is time to execute the plan, track your progress, and see real results."

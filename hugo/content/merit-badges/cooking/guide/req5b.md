@@ -76,11 +76,6 @@ Planning meals and cooking as a patrol is almost always cheaper than eating out 
 
 {{< drg/image src="images/camp-budget-planning.avif" alt="Scouts sitting around a picnic table with grocery receipts, a calculator, and a notebook, working out the per-person cost for their camp cooking trip" >}}
 
-{{< drg/external-link
-    title="MyPlate Tools"
-    url="https://www.myplate.gov/resources/tools"
-    description="USDA tools for recipe scaling and meal planning to help you adjust quantities for your patrol size." >}}
-
 {{< drg/next-page
     text="Your recipes are scaled and your budget is calculated."
     teaser="Share your camp menu plan and shopping list with your counselor for approval."

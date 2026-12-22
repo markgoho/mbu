@@ -76,7 +76,7 @@ Your tent is just one part of your campsite. Think about the overall camp layout
 
 - **Cooking area** — Downwind from your sleeping area, at least 200 feet from tents in bear country.
 - **Latrine** — At least 200 feet from water sources, cooking areas, and tents. Downhill from camp if possible.
-- **Bear bag / food storage** — At least 200 feet from sleeping area, hung 12 feet high and 6 feet from the trunk.
+- **Bear bag / food storage** — At least 200 feet from sleeping area, hung at least 12 feet high and 8 feet from the trunk.
 - **Fire ring** — Use existing fire rings when available. Never build a new fire ring if one already exists nearby.
 
 {{< drg/did-you-know >}}
