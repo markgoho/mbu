@@ -87,16 +87,15 @@ If you ride at dawn, dusk, or after dark, you need lights — it's the law in mo
 
 ### Scouting America Bike Safety Guidelines
 
-Scouting America has specific safety guidelines for all cycling activities. Your counselor will expect you to know these.
+Scouting America has six bike safety guidelines. You can read them in full in the *Cycling* pamphlet and in the [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss08/). Your counselor will expect you to know what each one asks you to do.
 
-{{< drg/checklist title="Key BSA Bike Safety Guidelines" subtitle="Rules for all Scout cycling activities" >}}
-- All riders must wear a properly fitted, CPSC-certified bicycle helmet at all times while riding.
-- The buddy system is required — never ride alone.
-- Riders must obey all traffic laws and ride with the flow of traffic.
-- Bicycles must be in good mechanical condition and appropriate for the type of riding.
-- Routes should be planned in advance and shared with a responsible adult.
-- Night riding requires proper lighting (white front, red rear) and reflective gear.
-- Riders should carry water and first-aid supplies.
+{{< drg/checklist title="Scouting America Bike Safety Guidelines" subtitle="The six, in short" >}}
+- **Wear a properly fitted helmet.** Protect your brain.
+- **Adjust your bicycle to fit.** Make sure you can stand over the top tube.
+- **Make sure your bicycle is ready.** All parts secure and working well, tires fully inflated, brakes working.
+- **See and be seen.** Wear bright, fluorescent or reflective clothing. Avoid riding at night.
+- **Watch for and avoid road hazards.** Stay alert. If you're riding in the lead, call out and point to hazards for the riders behind you.
+- **Follow the rules of the road.** Obey local traffic laws. Ride on the right, in the same direction as other vehicles. Yield to traffic and watch for parked cars.
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}

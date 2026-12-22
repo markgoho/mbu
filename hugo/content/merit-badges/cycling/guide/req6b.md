@@ -18,7 +18,7 @@ This option can be completed using a mountain bike, gravel bike, tandem bike, ha
 {{< /drg/did-you-know >}}
 
 {{< drg/safety-first >}}
-All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. Get counselor approval for all trails before riding them.
+All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. A buddy pair can't be one boy and one girl: add a third youth, or ride with your own parent or guardian. Get counselor approval for all trails before riding them.
 {{< /drg/safety-first >}}
 
 ---
@@ -34,9 +34,9 @@ Trail riding demands a different set of skills than road riding. Your counselor 
 {{< drg/requirement number="6b.1.a" req_path="6.b.1.a" />}}
 
 **Neutral position** is your default riding posture on flat, easy terrain:
-- Seated on the saddle
+- Standing tall and relaxed on the pedals
 - Pedals level (3 o'clock and 9 o'clock)
-- Elbows slightly bent, relaxed grip
+- Knees and elbows slightly bent, one finger on each brake lever
 - Eyes looking ahead, not at the front wheel
 
 **Ready position** (also called "attack position") is for technical terrain:
@@ -202,7 +202,7 @@ Six rides totaling 30 miles of trail riding will build your off-road skills and 
 | 5 miles (x2) | Build endurance. Practice shifting on climbs and navigating obstacles. |
 | 8 miles (x2) | Push your limits. Manage nutrition, hydration, and fatigue over longer rides. |
 
-Keep a ride report for each outing that includes the date, trail name and location, distance, conditions, and things you observed. Note what went well and what you want to improve.
+Keep a report of each ride. It needs the date, the route, and interesting things you saw. You can add the distance, the conditions, and what you want to improve.
 
 ---
 
@@ -218,7 +218,7 @@ A 22-mile trail ride is a serious achievement. You may combine multiple trail sy
 - Carry extra food, water, and a complete repair kit — you will be out for several hours.
 - Start early to give yourself plenty of daylight.
 - Share your detailed route and estimated return time with an adult.
-- Get your counselor's approval for the route before riding.
+- Show your counselor the route before you ride. You don't need approval for this one, but a second look helps.
 {{< /drg/checklist >}}
 
 {{< drg/be-prepared title="What If You Can't Finish?" >}}
