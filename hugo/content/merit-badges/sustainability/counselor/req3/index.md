@@ -15,7 +15,7 @@ Only 3c has a clock. If the Scout picks it, talk about the baseline before they 
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="3.a" >}}
-- **How sustainable** different foods are, with something to say about each of the three kinds: plants, animals, and fish or shellfish that are farmed (aquaculture)
+- **How sustainable** different foods are, with something to say about each of the three kinds: plants, animals, and fish or shellfish that are farmed (aquaculture). The text names all three, so this guide reads it as all three.
 - **Four foods,** and for each: where it comes from, how it's processed, and how it gets to them
 
 The four can be any foods. They needn't cover the three kinds.

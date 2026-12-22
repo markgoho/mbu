@@ -42,7 +42,7 @@ weight: 6
 {{< mbc/terms >}}
 The trash vortex | Also called the Great Pacific Garbage Patch. Turning ocean currents, called a gyre, pull debris together between Hawaii and California. It isn't an island: much of it is tiny pieces, spread from the surface down ([NOAA](https://marinedebris.noaa.gov/discover-marine-debris/garbage-patches)).
 The numbers, 1 to 7 | They name the kind of plastic. They don't promise that it can be recycled where the Scout lives ([EPA](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables)).
-More often recycled | 1 (PET, drink bottles) and 2 (HDPE, milk jugs). Many programs now take 5 (PP, yogurt cups) too.
+More often recycled | 1 (PET, drink bottles) and 2 (HDPE, milk jugs). Some programs take 5 (PP, yogurt cups) too.
 Less often recycled | 3, 4, 6 and 7. Bags and film (often 2 or 4) usually go to a store drop-off, not the bin.
 Electronics | Metals such as copper and gold can be recovered. A battery that comes out easily is recycled on its own. A device with a sealed battery, such as a phone, goes whole to an electronics recycler. Nobody pries a battery out, and it never goes in the trash or the recycling bin: it can catch fire ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries)).
 {{< /mbc/terms >}}
