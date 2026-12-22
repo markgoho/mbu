@@ -47,3 +47,25 @@ Guide to Advancement topics were read in the official section PDFs (sections 4, 
 | T7 | Six checks not stated | Fixed | |
 | T9 | Speeches in sentences | Fixed | |
 | T10 | Glance line for 6 | Fixed | |
+
+## Recheck (commit feffba3d)
+
+All four personas, same harness and model as the first round. Everything resolved except as below, and every new finding was minor or polish, so there was no second recheck.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| D11, H10, I7 | A worksheet never replaces *tell*, but Evaluating Requirements says *tell* can be written | Kept, wording now cites the Guide · **Ruling** | 7.0.4.8 (verified) names *tell* with *discuss*. The general page groups *tell* with *explain*; a change there is suggested, outside this PR |
+| D12, I8 | "Have them draw" against "a drawn chart" | Fixed | Offer to sketch it together |
+| D13 | "Smallest states" | Fixed | Fewest people |
+| H11 | Who the replacement letter goes to | Fixed | |
+| H (open) | Can a cutoff apply to old requirements? | Fixed | Verified: 7.0.4.4 allows an announcement to say otherwise |
+| I9 | How long to wait; a row for a quiet Scout | Fixed; row declined | Several seconds. The advice isn't about one requirement |
+| I1 | Ask before the expectations | Declined again | Same order in every guide |
+| I (open) | Scout stands by a fact you doubt | Declined | The row says to let them check; the letter is theirs |
+| T13 (T6) | Labels rendered as one-item lists | Fixed | "5: The news" |
+| T14 (T4) | "Two places" on the tile and overview | Fixed | |
+| T15 | Links land above the row they name | Fixed | Prerequisites row moved first; row anchors are a shared change |
+| T16, T17, T18 | Territories label, glance line, speech order | Fixed | |
+| T2 | Examples look like rulings | Declined here | The authoring doc's two lines pull apart; suggested to the owner |
+
+These last one-line fixes weren't re-reviewed.

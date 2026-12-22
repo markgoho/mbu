@@ -63,7 +63,7 @@ Judicial | Serve on a jury, watch a trial, be a witness, bring a case to court.
 3: "The House, the Senate and the president" | Not yet. The House and Senate are one branch. Ask "Who settles it when people disagree about what a law means?"
 3a: "The president makes the laws" | Ask what Congress does. An executive order can come up here: it directs the executive branch and has to rest on the Constitution or a law.
 3b and 3c blend together | Fine, if both get answered: why power is divided, and how each branch limits the others.
-3c: The Scout knows only the veto | A good start, and one of six. Have them draw a triangle with a branch at each corner, and take one side at a time: "What can Congress do back?"
+3c: The Scout knows only the veto | A good start, and one of six. Offer to sketch a triangle together, a branch at each corner, and take one side at a time: "What can Congress do back?"
 3c: "The branches aren't really checking each other now" | An opinion you don't need to settle. Ask what each one **could** do.
 3d: Voting is the only answer | It covers Congress and the president. Federal judges are appointed, not elected, so the courts still need an answer.
 3d: "Vote for judges" | True in some states, but this requirement is about the United States government. Ask what else a citizen might do in a federal court.

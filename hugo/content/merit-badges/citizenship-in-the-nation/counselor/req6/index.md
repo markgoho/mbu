@@ -3,7 +3,7 @@ title: "A speech that mattered"
 group_title: "News and speeches"
 req_number: "6"
 description: "A speech of national historical importance, approved by you, and six things the Scout explains about it."
-glance: "Choose a speech you approve. Explain its author, times, message and importance, and pick a line that means something."
+glance: "Choose a speech you approve. Explain its author, times, message and importance, and pick a line that means something to them."
 weight: 6
 ---
 Settle the speech early, so nobody prepares one that doesn't fit.
@@ -27,8 +27,8 @@ Check two things: that it's a speech, and that the Scout can say in a sentence w
 
 If the Scout asks for ideas, offer several and let them choose. None is required.
 
-- Abraham Lincoln, Gettysburg Address (1863), about 270 words
 - Frederick Douglass, "What to the Slave Is the Fourth of July?" (1852)
+- Abraham Lincoln, Gettysburg Address (1863), about 270 words
 - Franklin D. Roosevelt, asking Congress to declare war on Japan (1941)*
 - John F. Kennedy, inaugural address (1961)
 - Martin Luther King Jr., "I Have a Dream" (1963)*

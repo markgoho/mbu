@@ -19,8 +19,8 @@ Encourage the Scout to send it early. A reply can take weeks, and it's fun to op
 ## Who represents the Scout
 
 {{< mbc/terms >}}
-In a state | Two senators, elected by the whole state, and one representative, elected by their district. The smallest states have one representative for the whole state.
-Washington, D.C., Guam, American Samoa, the U.S. Virgin Islands, the Northern Mariana Islands | One delegate in the House, and no senators.
+In a state | Two senators, elected by the whole state, and one representative, elected by their district. The states with the fewest people have one representative for the whole state.
+Washington, D.C., and most territories | One delegate in the House, and no senators. The territories are Guam, American Samoa, the U.S. Virgin Islands and the Northern Mariana Islands.
 Puerto Rico | One resident commissioner in the House, and no senators.
 A family living overseas | The members for their home state and district in the United States.
 Where to look | [house.gov](https://www.house.gov/representatives/find-your-representative) finds a representative by ZIP code. [senate.gov](https://www.senate.gov/senators/senators-contact.htm) lists senators by state.
@@ -55,6 +55,6 @@ A class or another badge had them write one | It can count if it meets this requ
 
 {{< mbc/qa >}}
 No reply yet | Sign it off. The requirement asks for **any** response they receive.
-The website form left no copy | A screenshot, a confirmation email, or the text saved before pasting all work. If none exists, there's nothing to show yet: the Scout sends a new message and saves a copy first.
+The website form left no copy | A screenshot, a confirmation email, or the text saved before pasting all work. If none exists, there's nothing to show yet: the Scout sends a new message, to the same member of Congress or another of theirs, and saves a copy first.
 Their home address is on it | Offices ask for it to confirm where the writer lives. The Scout can cover it before showing you.
 {{< /mbc/qa >}}
