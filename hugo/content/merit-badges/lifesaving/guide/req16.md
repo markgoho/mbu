@@ -87,7 +87,7 @@ This requirement must be completed with a certified CPR/AED instructor using a m
 - You are too exhausted to continue (switch with another trained rescuer)
 
 {{< drg/tip >}}
-Chest compressions are the most critical part of CPR. If you are uncomfortable giving rescue breaths, hands-only CPR (compressions without breaths) is still highly effective and far better than doing nothing. Push hard, push fast, and do not stop.
+A drowning victim has run out of oxygen, so rescue breaths matter as much as compressions. This requirement asks you to show both. In a real emergency, if you cannot give breaths, compressions alone are still far better than doing nothing.
 {{< /drg/tip >}}
 
 ### Using an AED

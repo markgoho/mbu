@@ -81,12 +81,12 @@ Cold-water shock is different from hypothermia. When a person suddenly enters co
 
 **Heat stroke (medical emergency):**
 - Body temperature above 104°F
-- Hot, red, dry skin (sweating has stopped)
+- Hot skin, which may be dry or still sweaty
 - Confusion, seizures, loss of consciousness
 - **Treatment:** Call 911 immediately. Cool the person aggressively — ice packs on neck, armpits, and groin. Immerse in cold water if possible.
 
 {{< drg/tip >}}
-The difference between heat exhaustion and heat stroke is critical. Heat exhaustion is uncomfortable but manageable. Heat stroke is a life-threatening emergency. The key indicator: if the person stops sweating and their skin becomes hot and dry, it is heat stroke — call 911.
+The difference between heat exhaustion and heat stroke is critical. Heat exhaustion is uncomfortable but manageable. Heat stroke is a life-threatening emergency. The key indicator: if a person in the heat is confused, acts strangely, or collapses, treat it as heat stroke, even if they are still sweating — call 911 and cool them fast.
 {{< /drg/tip >}}
 
 ### Muscle Cramps
