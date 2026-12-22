@@ -16,7 +16,7 @@ The Scout picks one option and does all of it. The test is with you. The rides a
 
 {{< mbc/expect path="6" children="false" >}}
 - **One option,** the Scout's choice, start to finish
-- **A buddy on every ride.** Usually that's another youth of the same sex, or a group of three. Their parent or guardian can be the buddy too ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A solo ride doesn't count.
+- **A buddy on every ride.** Another youth of the same sex, a group of three, or their own parent or guardian ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A solo ride or a mixed pair doesn't count: see [the buddy](#the-buddy).
 - **No e-bikes.** See [the official note, quoted in the overview](/merit-badges/cycling/counselor/#no-electric-bikes).
 {{< /mbc/expect >}}
 
@@ -66,7 +66,7 @@ Every skill named, shown on the bike. A grassy field and a short hill will do. F
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b.2" >}}
-You're there, on a trail, with a parent or two leaders. All three parts. For 6b2b, riding over **or** getting off and going over or around both meet it. For 6b2c, all three surfaces: rocks, gravel and roots.
+You're there, on a trail, with a parent or two leaders. All three parts. For 6b2b, riding over **or** getting off and going over or around both meet it. For 6b2c, all three surfaces: rocks, gravel and roots. See [what to look for](#6b1-and-6b2-what-to-look-for).
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b.3" >}}
@@ -82,7 +82,7 @@ The main rules in their own words: ride only open trails, stay on them, keep con
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b.5" >}}
-After all six rides, 22 miles marked on a trail map by the Scout, then ridden in one day from that map. They can link trail systems by road, but not on a main highway. The time limit is the day, not eight hours.
+After all six rides, 22 miles marked on a trail map by the Scout, then ridden in one day from that map. They can link trail systems by road, but not on a [main highway](#main-highways). The time limit is the day, not eight hours.
 {{< /mbc/expect >}}
 
 ### 6b1 and 6b2: What to look for
@@ -97,7 +97,7 @@ After all six rides, 22 miles marked on a trail map by the Scout, then ridden in
 6b1c. Going down | Off the saddle, pedals level, weight back as it gets steeper, both brakes used lightly.
 6b2a. Etiquette | Slows, calls out or rings a bell, and passes at walking speed. Bikes yield to walkers and horses. Going downhill, they yield to riders coming up.
 6b2b. Obstacle | Looks at it first and picks a safe choice. If riding, they lift the front wheel and stay off the brakes. If walking, they stop before it.
-6b2c. Rocks, gravel, roots | Ready position, loose arms, a line picked ahead, and no hard braking or sharp turns. Roots get crossed as square as they can.
+6b2c. Rocks, gravel, roots | Ready position, loose arms, a line picked ahead, and no hard braking or sharp turns. Roots get crossed as square as they can. Walking a patch that's too hard for them is fine too.
 {{< /mbc/qa >}}
 
 ## Which rides count
@@ -128,7 +128,7 @@ A brother and sister, or a boy and a girl, as the pair | That isn't the buddy sy
 The buddy is a friend who isn't a Scout | Our reading: fine. The rule says "two youth".
 The buddy turned back halfway | Then the Scout should have too, or joined another rider. Miles ridden alone don't count.
 A big organized tour | They still need a buddy. A crowd isn't one.
-Does an adult have to go along? | The requirement asks for a buddy, not an adult. A unit ride is a Scouting activity, so two registered leaders go. We found no rule about two Scouts riding on their own outside a unit activity, so they ask their parents and the unit leader first. The simplest answer is the Scout's own parent as the buddy.
+Does an adult have to go along? | The requirement asks for a buddy, not an adult. A unit ride is a Scouting activity, so two registered leaders go. We found no rule about two Scouts riding on their own outside a unit activity, so they ask their parents and the unit leader first. If they've already ridden, the ride counts if the pair fits the buddy rule and the ride meets the text. The simplest answer is the Scout's own parent as the buddy.
 {{< /mbc/qa >}}
 
 ### Every test with you
@@ -175,6 +175,7 @@ No dates | They can rebuild them from photos, messages or an app. The text asks 
 Weather, average speed and hours slept are missing | Not required. Some log forms have boxes for them.
 6b4: They rode before you approved the trail | Your call. The text doesn't say "in advance". If you'd have approved it, you can approve it now.
 6b4: You don't know the trail | Ask to see the map, who runs it, and whether bikes are allowed. Look for a match with their skill.
+They switch from road to trail, or back | Allowed, but they finish everything in the new option. A finished ride counts only if it meets that option's text. A 10-mile road ride on a rail trail can count as one of the 8s if you approve the trail. One on a street can't.
 Did they really ride it? | Ask about the hardest hill or the best stop. If you still wonder, ask the buddy's parent or a leader. You're a counselor, not an auditor.
 {{< /mbc/qa >}}
 
@@ -202,5 +203,4 @@ An e-bike with the motor off | Not met. The note says no electric or hybrid-elec
 A tricycle, handcycle or recumbent on the road option | Fine. It's powered by the rider, and option A doesn't name a kind of bike.
 A tandem | Option B allows it, if the Scout pedals along with the other rider. Option A doesn't mention one. Our reading: the same rule works for the road rides. In a safety test the Scout has to steer, so they sit in front, if it fits them and they can hold, steer and stop it. If not, use another bike. If a disability rules that out, ask the council advancement committee first.
 A gravel or hybrid bike | Fine for either option.
-They switch from road to trail, or back | Allowed, but they finish everything in the new option. A finished ride counts only if it meets that option's text. A 10-mile road ride on a rail trail can count as one of the 8s if you approve the trail. One on a street can't.
 {{< /mbc/qa >}}

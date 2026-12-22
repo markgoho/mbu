@@ -14,6 +14,12 @@ Twenty minutes in an empty parking lot is enough. Do it before the safety test i
 Every skill named, done in front of you and under control. They can be done one at a time or strung together in one ride. They can try as often as they like.
 {{< /mbc/expect >}}
 
+## Setting it up
+
+- Check the tires, brakes and helmet before anyone rolls.
+- Pick a dry, flat, empty lot. Use its painted lines, and mark a stopping point with something soft.
+- Build up to the emergency stop: slow first, then a little faster. Nobody rides close behind.
+
 ## What to look for
 
 {{< mbc/qa >}}
@@ -27,12 +33,6 @@ Shifting gears | Easier and harder, while pedaling, with a lighter push as the c
 Scanning | A look back over the shoulder without drifting off the line. Hold up some fingers behind them and ask how many.
 Signaling | Left, right and stopping, clear enough for a driver to read. Then both hands back on the bars.
 {{< /mbc/qa >}}
-
-## Setting it up
-
-- Check the tires, brakes and helmet before anyone rolls.
-- Pick a dry, flat, empty lot. Use its painted lines, and mark a stopping point with something soft.
-- Build up to the emergency stop: slow first, then a little faster. Nobody rides close behind.
 
 ## Situations
 

@@ -50,7 +50,7 @@ They match the bike to the laws from requirement 2: what the law asks for, and w
 {{< mbc/qa >}}
 Saddle | About level, and pointing straight ahead. The seatpost isn't raised past its limit mark.
 Handlebars, all bikes | Square to the front wheel, and tight.
-Handlebars, older stem that slides up and down | Loosen the bolt on top, move the stem, tighten it again. Never raise it past its limit mark.
+Handlebars, older stem that slides up and down | Loosen the bolt on top a few turns. If the stem is stuck, tap the bolt down gently with a soft mallet to free the wedge inside. Move the stem, then tighten the bolt again. Never raise it past its limit mark.
 Handlebars, newer stem clamped to the fork | The height only changes with spacers or a different stem. They can say so, and show how to straighten and tighten the bars with the bolts on the side. On this kind, the bolt on top sets the steering bearings, so leave it alone.
 Rim brakes | Pads meet the metal rim squarely, not the tire. The lever stops well short of the handlebar.
 Disc brakes | The disc spins without rubbing. Cable-pulled ones adjust at the cable, and many also have an adjuster for the inner pad. Hydraulic ones mostly adjust themselves; the Scout can show how the caliper is centered. **Never squeeze a hydraulic brake lever with the wheel out:** the pads can close up.

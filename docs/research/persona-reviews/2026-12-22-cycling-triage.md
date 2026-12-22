@@ -43,3 +43,35 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 | T11 | Source conflicts in a section on 1 only | Declined | Camping and First Aid use the same section |
 | T12 | "Two things" is one thing | Fixed | |
 | T (structure) | A timeline with three columns; separate road and trail pages | Reported | Shared component, and the one-page-per-requirement pattern |
+
+# First recheck
+
+At commit f2221ca5: [Dana](2026-12-22-cycling-new-subject-expert-agy-default-recheck.md), [Hank](2026-12-22-cycling-veteran-counselor-claude-opus-recheck.md), [Ines](2026-12-22-cycling-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214-recheck.md). Theo's screenshots hung, so his recheck ran at commit 1aaa92a9, after the fixes below: [Theo](2026-12-22-cycling-information-designer-claude-opus-recheck.md).
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H13 | Walking the tracks is fine, but walking the rocks isn't | Fixed · **Ruling** | Both say "cross". Walking a patch that's too hard for them meets 6b2c |
+| H14, D8 | The stem bolt advice is wrong for older stems | Fixed | Two rows, one for each kind of stem |
+| H15 | The mixed-pair rule is hard to find | Fixed | In the block, the plan, and both option pages of the Scout's guide |
+| H16 | "A parent riding along settles it" has no source | Fixed · **Ruling** | We say we found no rule for two Scouts riding on their own, and send them to the parents and unit leader. The parent as the buddy is in gss01 |
+| H17, D9 | The switching example fits no real ride | Fixed · **Ruling** | A 10-mile rail trail ride can count as one of the 8s if the trail is approved. The overview says they can switch, not mix |
+| H18 | The Scout's flat steps skip putting the first side back | Fixed | |
+| H (open) | Is there room for judgment on miles already ridden by a mixed pair | Declined | The rule has no exception that we found |
+| D10 | "Partial" is used before it's explained | Fixed | |
+| I2, I7 | Adaptive cycles on 4c and 6b1b | Fixed on 6b1b; declined on 4c | In 4c they work on the bike and don't ride it |
+| I3 | A Scout who reads slowly or loses focus | Fixed | One bullet |
+| I4 | No self-check after the road test | Declined | The openers and the "missed something" row are enough. More would lengthen the longest page |
+| I8 | "Not every requirement needs one" | Fixed | |
+| T13 to T19 | Switching row in the wrong group; three missing links; setup order on 5; where the coaching questions are; a crowded plan card | Fixed | All as Theo suggested. The buddy bullet now says a mixed pair doesn't count |
+
+# Second recheck
+
+At commit 1aaa92a9, Hank only: [Hank](2026-12-22-cycling-veteran-counselor-claude-opus-recheck2.md). Minor findings only. These last fixes weren't reviewed again.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H19 | The rocks checklist describes riding only | Fixed | |
+| H20 | Two Scouts already rode with no adult | Fixed · **Ruling** | It counts if the pair fits the buddy rule and the ride meets the text |
+| H21 | An older stem stays stuck when the bolt is loose | Fixed | |
+| H22 | A patched tube never goes back in the tire (Scout's guide) | Fixed | |
+| H (open) | A Scout who walks every surface in 6b2c, even easy gravel | Open | The row covers a patch that's too hard for them |

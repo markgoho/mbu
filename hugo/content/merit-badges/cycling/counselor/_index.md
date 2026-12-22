@@ -47,7 +47,7 @@ Tell every Scout at the first session. Someone who finds out after 100 miles on 
 
 ## Road or trail
 
-The Scout chooses **one** option in requirement 6 and does all of it. You can't choose for them. They can switch, but they can't finish with some of each.
+The Scout chooses **one** option in requirement 6 and does all of it. You can't choose for them. They [can switch](/merit-badges/cycling/counselor/req6/#6a2-and-6b4-the-six-rides-and-the-report), but they can't finish with some of each.
 
 {{< mbc/split >}}
 {{< mbc/card title="Option A: Road" >}}
@@ -65,13 +65,20 @@ Fewer miles doesn't make B the easy one: trail miles are slower and harder. Ask 
 Before anything else, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and choose | Hazards (1a), and clothing and gear (3). Road or trail? What bike, and who's the buddy? Check that the pair [fits the rule](/merit-badges/cycling/counselor/req6/#the-buddy). Ask them to look up the bike laws (2) before bike day, because 4f needs them. For trails, agree on which ones (6b4). Explain what the ride report needs.
+First session | Talk and choose | Hazards (1a), and clothing and gear (3). Choose road or trail, a bike and a buddy.
 Second session | Bike day | Everyone brings a bike and a checklist. Inspect, adjust and fix a flat (4). Then the riding skills in an empty lot (5).
 Third session | The safety test | Go over the laws and how to ride in traffic (2), then ride it (6a1). For the trail option, 2 is still a talk; then the trail skills, the test and the trail rules (6b1 to 6b3).
 Over the next weeks | Six rides | Shortest first is wise, not required. The Scout notes the date, the route and what they saw after each one. Fit in first aid (1b).
 When the six are done | The long ride | They lay out the route on a map, then ride it.
 Final session | Look back | The report, the map and anything still open.
 {{< /mbc/timeline >}}
+
+**Before they leave the first session,** check that:
+
+- the buddy [fits the rule](/merit-badges/cycling/counselor/req6/#the-buddy)
+- they'll look up the bike laws (2) before bike day, because 4f needs them
+- you've agreed on the trails, if they chose trails (6b4)
+- they know what the ride report needs (6)
 
 This is a suggestion, not a rule. Only one order is fixed: **the long ride comes after the six rides,** on road or trail. Doing 4, 5 and the safety test before any rides is for safety. A Scout who took some of the six first still gets credit for them.
 
@@ -88,7 +95,7 @@ You take it on evidence | That the rides happened. The Scout's report is usually
 
 ## Requirements at a glance
 
-On these pages, an **Ask** line gives you a question to open the conversation. Where the Scout shows you something instead, any coaching question is in the opening lines.
+On these pages, an **Ask** line gives you a question to open the conversation. Where the Scout shows you something instead, any coaching question is in the opening lines or under "Setting it up".
 
 {{< mbc/glance >}}
 
