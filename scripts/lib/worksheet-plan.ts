@@ -64,6 +64,17 @@ export interface PlanEntry {
    * each when the Scout chooses among them. They need no entries.
    */
   list?: boolean;
+  /**
+   * Questions that help a Scout get started, printed as optional. They must
+   * not give the answer away or ask for more than the requirement does.
+   */
+  prompt?: string;
+  /**
+   * Make one worksheet per option as well: the whole badge, with only that
+   * option here. In the full worksheet each option gets its own pages at the
+   * end, with an index here. For a requirement where a Scout picks one option.
+   */
+  optionPages?: boolean;
 }
 
 export type WorksheetPlan = Record<string, PlanEntry>;
@@ -152,4 +163,54 @@ export function planProblems(
     }
   }
   return problems;
+}
+
+/** How many sub-requirements a Scout picks, or 0 when all of them are due. */
+export function pickCount(req: Requirement): number {
+  const mode = req.subrequirement_mode;
+  const total = req.subrequirements?.length ?? 0;
+  return mode?.type === "select" && mode.count && mode.count < total
+    ? mode.count
+    : 0;
+}
+
+/** "6.hog.c.1" as a Scout would say it: "6 (Hog) c1". */
+export function planLabel(path: string): string {
+  return path
+    .split(".")
+    .map(part => {
+      if (!/^[a-z-]{3,}$/.test(part)) return part;
+      const words = part.replace(/-/g, " ");
+      return ` (${words[0]!.toUpperCase()}${words.slice(1)}) `;
+    })
+    .join("")
+    .trim();
+}
+
+export interface OptionVariant {
+  /** The requirement the option belongs to: "6". */
+  requirement: string;
+  /** The option's own ID, used in the file name: "beef-cattle". */
+  id: string;
+  /** "Beef Cattle", from "Option A—Beef Cattle. Do ALL of the following:". */
+  label: string;
+  requirements: Requirement[];
+}
+
+/** The badge once per option, for a plan with `optionPages`. */
+export function optionVariants(
+  plan: WorksheetPlan | undefined,
+  reqs: Requirement[],
+): OptionVariant[] {
+  const split = reqs.find(r => plan?.[r.path]?.optionPages);
+  return (split?.subrequirements ?? []).map(option => ({
+    requirement: split!.path,
+    id: option.path.split(".").at(-1)!,
+    label: option.text
+      .split(/\.\s/)[0]!
+      .replace(/^Option [A-Z]\s*[—–-]\s*/, ""),
+    requirements: reqs.map(r =>
+      r === split ? { ...r, subrequirements: [option] } : r,
+    ),
+  }));
 }
