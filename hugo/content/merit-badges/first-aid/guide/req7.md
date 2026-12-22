@@ -130,7 +130,7 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 
 **For children (1 year through puberty):** Use one or two hands depending on the child's size; compress about 2 inches; 30:2 ratio.
 
-**Your counselor will have you practice CPR on a training mannequin.** The physical practice is essential — knowing the steps intellectually is very different from doing effective chest compressions with proper depth and rate.
+**Learn CPR from a currently certified CPR instructor, then demonstrate it for your counselor on a training mannequin.** Pick a class that teaches breaths as well as compressions, because you'll need them for the drowning parts of requirement 6. The physical practice is essential — knowing the steps intellectually is very different from doing effective chest compressions with proper depth and rate.
 
 {{< drg/did-you-know >}}
 Bystander CPR doubles or triples survival rates for cardiac arrest. Despite this, fewer than 40% of cardiac arrest victims receive bystander CPR before professional help arrives. Your willingness to act — even imperfectly — matters enormously.
@@ -205,7 +205,7 @@ Many schools, community centers, gyms, and businesses have AEDs. Knowing where t
 
 **AED Finder apps and maps:** Several smartphone apps (AED Finder, PulsePoint AED, and others) allow users to locate registered AEDs in their area. Some communities maintain public registries.
 
-**For this requirement:** Physically locate at least one AED at your school, meeting place, or another regular gathering spot. Know exactly where it is so you could retrieve it in under 2 minutes.
+**For this requirement:** Find where at least one AED is kept at a public place in your community, in person or with a smartphone app, and be ready to discuss why it was put there. If you can, go and see it, so you'd know where to run.
 
 **Why these locations are chosen:** The logic is simple — large crowds, people under stress (sporting events, hot environments), and people with known cardiac risk (older populations at some venues) all increase the likelihood of someone experiencing cardiac arrest nearby.
 

@@ -53,7 +53,7 @@ Use the BSA's official checklist as your starting point. Here are the categories
 
 ### What "Demonstrate Proper Use" Means
 
-Your counselor will ask you to show them each item and explain when and how you'd use it. This isn't memorization — it's practical. For example:
+Your counselor will ask you to show them how to use each item. This isn't memorization — it's practical. For example:
 
 - *Moleskin:* Show how to cut a donut shape around a hot spot before it fully blisters, and how to apply it so it relieves pressure.
 - *Tweezers:* Explain the correct angle for removing a tick (straight out, no twisting).
@@ -98,7 +98,7 @@ After the inspection, your counselor will want to talk through:
 - Who is responsible for maintaining this kit and checking it regularly?
 
 {{< drg/tip >}}
-Bring a pencil and paper to your kit inspection. Write down everything that needs to be restocked, replaced, or added. Then actually help restock it — that's the Scout approach.
+Bring a pencil and paper to your kit inspection. Write down everything that needs to be restocked, replaced, or added. Helping restock it afterward isn't required, but it's the Scout approach.
 {{< /drg/tip >}}
 
 ---

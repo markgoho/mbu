@@ -20,11 +20,13 @@ The Scout Annual Health and Medical Record (often called the AHMR) is Scouting's
 
 The AHMR is divided into three parts:
 
-**Part A — Annual Health and Medical Record:** Completed by every participant for all Scouting events. Covers emergency contacts, allergies, current medications, immunization dates, and health history. Parents/guardians complete this for Scouts under 18.
+**Part A — Informed Consent, Release Agreement, and Authorization:** Permission to take part and to be treated in an emergency. A parent or guardian signs it for Scouts under 18.
 
-**Part B — Pre-Participation Physical:** A physician signature is required for events with an overnight stay or higher physical demands. The doctor reviews the Scout's health history and confirms they're fit to participate.
+**Part B — General Information and Health History:** Emergency contacts, health conditions, allergies, current medications, and immunizations. This is the part someone giving first aid needs most. A parent or guardian helps fill it in.
 
-**Part C — Extended Trip Examination:** Required for high-adventure activities and camps longer than 72 hours. It's a more thorough physical examination with additional sections for activities like swimming, climbing, and altitude trekking.
+**Part C — Pre-Participation Physical:** The medical exam, completed and signed by a doctor, nurse practitioner, or physician assistant. It's needed for longer events such as summer camp.
+
+You only need a copy of the form for this requirement, and it can be blank. Your own health information is private, so you don't have to share it with your counselor.
 
 ## Why It Matters for First Aid
 

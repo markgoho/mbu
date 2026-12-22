@@ -158,12 +158,12 @@ When applying a tourniquet, write the time of application on the patient's skin 
 
 ### Demonstrating Application (Without Tightening)
 
-Your counselor will have you demonstrate placing a commercial tourniquet (like a CAT tourniquet) on an extremity without actually tightening it to the point of stopping blood flow. Know the steps:
+Your counselor will have you demonstrate placing a commercial tourniquet (like a CAT tourniquet) on an arm or leg without tightening it. Know the steps:
 
 1. Position 2–3 inches above the wound (proximal to the injury).
 2. Route the strap through the buckle and back through again.
-3. Pull the strap as tight as possible through the friction adapter.
-4. Twist the windlass rod until tightened enough (in a real scenario) to stop bleeding.
+3. Leave the strap loose. In a real emergency, you'd pull it as tight as possible. **Don't tighten it for this demonstration.**
+4. Point to the windlass rod and explain that you'd twist it until the bleeding stops. **Don't twist it on a person.**
 5. Lock the rod in the clip.
 6. Note the time.
 
