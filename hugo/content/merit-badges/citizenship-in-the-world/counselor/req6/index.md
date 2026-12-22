@@ -8,26 +8,26 @@ weight: 6
 ---
 The names sound harder than the ideas. Each one can be answered in a sentence or two.
 
-**You can't ask for:** the names of ambassadors or cities, the parts of the State Department, how to apply for a passport, or to see anyone's passport or visa.
+**You can't ask for:** the names of ambassadors or cities, State Department offices the requirement doesn't name, how to apply for a passport, or to see anyone's passport or visa.
 
 {{< mbc/expect path="6.a" >}}
 - **How a government is represented abroad:** it sends diplomats, who work from embassies and consulates in other countries
 - **How the United States is accredited to international organizations:** it sends an official representative with a formal letter, called *credentials*, and the organization accepts them. That person and their staff work from a U.S. *mission*, such as the ones to the United Nations and NATO.
 
-**Ask:** "The U.S. wants a say at the United Nations. How does the UN know who really speaks for us?"
+**Ask:** "How does the United Nations know who really speaks for the United States?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b" >}}
 What **each** of the four does for the United States in dealing with other countries. A sentence apiece can be enough.
 
-**Ask:** "Which of these would you call if you lost your passport in Rome? If your company wanted to sell tractors in Kenya?"
+**Ask:** "You lost your passport in Rome, and your friend wants to sell tractors in Kenya. Who do you each call?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.c" >}}
 - **Passport:** issued by your own country, to show who you are and what country you belong to, so you can travel and come home
-- **Visa:** permission from the country you're going to, for a purpose such as a visit, school or work
+- **Visa:** permission from the country you're going to, to travel there and ask to come in, for a purpose such as a visit, school or work
 
-**Ask:** "Who gives you each one? Why would a country want both?"
+**Ask:** "You're flying to another country. What does each one tell the officer at the border?"
 {{< /mbc/expect >}}
 
 ## 6b: The four roles
@@ -47,7 +47,7 @@ United States and Foreign Commercial Service | Part of the Department of Commerc
 Embassies, but nothing about international organizations | Not met yet. Ask "What about a group like the United Nations? It isn't a country, so who does the U.S. send there?"
 "Accredited" is a mystery word | Tell them: officially recognized as the one who speaks for a country. Then ask them to explain how it happens.
 "An embassy is American soil" | A common belief, but it isn't. It's the host country's land, and that country's officials can't enter without permission.
-"The U.S. belongs to it" | That's membership. Ask who goes, and how the organization knows they're official.
+"The U.S. belongs to it" | Not met yet. That's membership. Ask who goes, and how the organization knows they're official.
 {{< /mbc/qa >}}
 
 ### 6b: Four roles
@@ -66,6 +66,6 @@ Three of the four | Not met yet. Name the missing one, and let them look it up n
 "They both let you into a country" | Ask "Which one comes from your own country?"
 "You always need a visa" | Often you don't. Many countries let U.S. citizens make short visits without one, and rules change. The purpose is what's asked.
 "A visa means they have to let you in" | Not quite. Officers at the border still decide. It's extra, so don't hold it against them.
-A credit card joke | Enjoy it, and move on.
+They explain how to get a green card or become a citizen | Not what 6c asks, though two of its official videos cover it. It belongs with 2. Ask "What is a passport for? What is a visa for?"
 The talk turns to the Scout's own papers | Change the subject. You don't need to know.
 {{< /mbc/qa >}}

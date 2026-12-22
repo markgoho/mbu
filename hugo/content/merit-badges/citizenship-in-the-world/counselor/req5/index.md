@@ -8,10 +8,10 @@ weight: 5
 ---
 Three different verbs: **discuss**, **name**, **show**. Doing them together with a map on the table works well.
 
-**You can't ask for:** definitions of the five types, a colored map or a legend, a set list of types, capitals, or leaders' names.
+**You can't ask for:** a definition of each type, a colored map or a legend, a set list of types, capitals, or leaders' names.
 
 {{< mbc/expect path="5.a" >}}
-A conversation that gets past "one has a constitution and one doesn't". In a **constitutional** government, the people in power have to obey a higher law. In a **nonconstitutional** one, nothing really holds them to it, even if there's a constitution on paper. The Scout can say what that changes for the people who live there.
+A conversation that gets past "one has a constitution and one doesn't". In a **constitutional** government, the people in power have to obey a higher law. In a **nonconstitutional** one, nothing really holds them to it, even if there's a constitution on paper.
 
 **Ask:** "Suppose a president breaks the law. What happens next in each kind of country?"
 {{< /mbc/expect >}}
@@ -24,7 +24,7 @@ Five types, each in use somewhere today. Naming them is enough, from memory or f
 For **each** of the five, at least one country that uses it, pointed out or marked on a world map. Paper, a globe or a screen all work. On video, the Scout shares the screen or holds the map up.
 {{< /mbc/expect >}}
 
-## Types and where to find them
+## 5b and 5c: Types and where to find them
 
 The requirement gives no list, and sources divide governments differently. These are common names, not an answer key. A Scout may use others.
 
@@ -44,9 +44,10 @@ Military government (junta) | Officers who took power rule. These change often, 
 ### 5a: The difference
 
 {{< mbc/qa >}}
-"One has a constitution, the other doesn't" | A start. Tell them North Korea has a written constitution, then ask "So what makes the difference?"
+"One has a constitution, the other doesn't" | Not met yet, but a start. Tell them North Korea has a written constitution, then ask "So what makes the difference?"
 "The United Kingdom doesn't have one" | It has no single written document. Its laws, court decisions and customs still limit the government, so it's constitutional.
 "Constitutional means democracy" | They often go together. Ask what the constitution does that an election alone doesn't.
+They want to talk about daily life there | Good, and extra. Don't hold the sign-off for it.
 The Scout calls the U.S. or an ally nonconstitutional | Don't debate it. Ask "What would you look for to decide?"
 {{< /mbc/qa >}}
 
@@ -54,9 +55,10 @@ The Scout calls the U.S. or an ally nonconstitutional | Don't debate it. Ask "Wh
 
 {{< mbc/qa >}}
 Four types | Not met yet. Look at the map together: "What about this one?"
-Two that overlap, such as "democracy" and "republic" | Fine: they're different names for different ideas, and one country can fit several. If they really mean the same thing to the Scout, ask for another.
-Capitalism or socialism | Those describe an economy first. Ask who holds power there, and let the Scout name that.
-Types no longer in power, such as the Soviet Union or the Roman Empire | The text says "currently in power". Ask who runs that place now.
+Two that overlap, such as "democracy" and "republic" | Fine. They're different ideas, even if one country can fit both. If two names sound like the same thing, ask "How are those two different?"
+Five labels that all describe one country | Not met yet. That's one government described five ways, and the text asks for five **different** types. Ask "Who runs things in a very different way?"
+Capitalism or socialism | Not by themselves: they describe an economy. Ask who holds power there, and let the Scout name that.
+Types no longer in power, such as the Soviet Union or the Roman Empire | Not met. The text says "currently in power". Ask who runs that place now.
 "Federal" and "unitary" | They describe how power is shared inside a country, and the merit badge pamphlet covers them as kinds of government. Count them.
 {{< /mbc/qa >}}
 
@@ -67,7 +69,7 @@ One country for each type | Enough. Together that's countries for all five, and 
 The same country for two types | Fine if it uses both. The United Kingdom is a constitutional monarchy and a unitary government.
 You'd label a country differently | Ask where they looked. If a reasonable source agrees, accept it: experts differ, and governments change.
 The label is plainly wrong, or out of date | Look it up together and let the Scout move it.
-They can name the country but not find it | Give them time, and a map with names. Finding it on the map is the point of 5c.
+They can name the country but not find it | Not met yet. Give them time, and a map with names. Finding it on the map is the point of 5c.
 A list of countries and no map | Not met. The text says show on a world map. Pull one up now.
 A map they printed already colored in | It can be the map. Have the Scout show you the five on it.
 {{< /mbc/qa >}}

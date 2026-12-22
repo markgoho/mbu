@@ -6,9 +6,11 @@ description: "Two of three: international law, a current trade issue, or the rol
 glance: "Do **two** of three: explain international law, explain a trade issue, describe two world organizations."
 weight: 4
 ---
-**4b** asks the most. If a younger Scout picks it, make sure they've read the whole paragraph.
+**4b** asks the most. If a younger Scout picks it, follow one product, such as a pair of shoes, through the five terms together first.
 
 **You can't ask for:** one option instead of another, treaty names or dates, exchange rates or trade figures, or an opinion on tariffs.
+
+**Jump to situations:** [4a: Law](#4a-international-law) · [4b: Trade](#4b-a-trade-issue) · [4c: Organizations](#4c-two-organizations)
 
 {{< mbc/expect path="4" children="false" >}}
 **Two** of the three. The Scout picks which. 4c counts as one of the two, even though it covers two organizations.
@@ -25,10 +27,10 @@ weight: 4
 
 {{< mbc/expect path="4.b" >}}
 - **One current issue** they followed. Newspapers, the internet and magazines are suggested sources; any one is enough. Using the internet needs a parent's or guardian's permission.
-- **What they learned**, touching all five: international trade, foreign exchange, balance of payments, tariffs and free trade. A sentence can be enough for each. The news story doesn't have to mention all five.
+- **What they learned**, touching all five: international trade, foreign exchange, balance of payments, tariffs and free trade. A sentence can be enough for each. The text says the issue *involves* all five, but few news stories name them all, so look for them in the Scout's explanation.
 - **Why countries must cooperate** for world trade and competition to do well. This part is a discussion with you.
 
-**Ask:** "Follow one thing from this story from the country that makes it to the person who buys it. Who gets paid, in what money, and who adds a tax?"
+**Ask:** "Follow one product in this story from the factory to the person who buys it. What happens to the money along the way?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
@@ -57,7 +59,7 @@ World Organization of the Scout Movement | Links national Scout organizations, i
 World Health Organization | The UN's health agency: tracks outbreaks, sets health guidance, helps countries fight disease.
 Amnesty International | A private group that investigates human rights abuses and campaigns to stop them.
 IFRC | Links the national Red Cross and Red Crescent societies, and coordinates their help after disasters and in health emergencies.
-CARE | A private aid group that fights poverty and brings emergency relief, with a focus on women and girls.
+CARE | A private aid group that fights poverty and brings emergency relief, with a focus on women and girls. The requirement prints its older full name.
 European Union | European countries that share a single market and make some laws together. Many use one currency, the euro.
 {{< /mbc/terms >}}
 
@@ -87,12 +89,11 @@ A written summary | It can cover what they learned. The part on cooperation belo
 ### 4c: Two organizations
 
 {{< mbc/qa >}}
-Only the United Nations, not UNICEF | Not finished. They're one item on the list. Ask "What does the UN do for children?"
-UN and UNICEF counted as their two | That's one choice. They need one more from the list.
+The UN without UNICEF, or the two counted as both choices | Not met yet. They're one item on the list. The Scout describes both, then picks one more.
 An organization that isn't on the list, such as NATO or Doctors Without Borders | Not met. It has to be one of the nine.
 The American Red Cross | It's a member of the IFRC. Ask what the IFRC does that one country's Red Cross couldn't.
 Red Cross work in war zones | Mostly the International Committee of the Red Cross, a separate body in the same movement. Ask what the IFRC does.
-"It helps people" | Ask "Which people? What does it actually send or do?"
+"It helps people" | Not met yet. Ask "Which people? What does it actually send or do?"
 The Scout thinks the group does more harm than good | Fine. They still describe its role.
 "The U.S. isn't in the WHO" | True since January 2026. It's still on the list, and its role in the world is what's asked.
 {{< /mbc/qa >}}

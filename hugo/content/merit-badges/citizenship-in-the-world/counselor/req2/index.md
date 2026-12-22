@@ -15,7 +15,7 @@ Three jobs in one paragraph: becoming a citizen, what citizenship brings, and th
 - **Rights, duties and obligations:** a few rights, and a few things citizens must do or should do. The text doesn't say which are *duties* and which are *obligations*, so don't test the difference.
 - **Two other countries, discussed with you:** for each one, something that's similar to the United States and something that's different. Both rights **and** duties or obligations come up.
 
-**Ask:** "If you moved there and became a citizen, what would you have to do that you don't here? What would you gain or give up?"
+**Ask:** "If you became a citizen there, what would be the same as here, and what would be different?"
 {{< /mbc/expect >}}
 
 ## Facts to check against
@@ -26,15 +26,16 @@ By naturalization | The legal process for someone who wasn't a citizen at birth.
 Through a parent, after birth | Many children under 18 with a green card become citizens automatically when a parent they live with is a citizen.
 Rights only citizens have | Voting in federal elections, running for Congress, holding most federal jobs.
 Rights nearly everyone here has | Speech, religion, a fair trial. Citizens have them too, so they count.
-Required by law | Obeying the law, paying taxes, serving on a jury when called, testifying when ordered to. Most men aged 18 to 25 must also be registered with Selective Service.
+Required by law | Serving on a jury when called, which only citizens do. Obeying the law, paying taxes and testifying when ordered to apply to others who live here too. So does Selective Service registration, for most men aged 18 to 25. All of them count.
 Expected, not required | Voting, staying informed, respecting other people's rights, helping the community.
 {{< /mbc/terms >}}
 
-## Differences Scouts often find
+## Comparisons Scouts often make
 
 Examples to help a stuck Scout. Any two countries will do.
 
 {{< mbc/terms >}}
+Canada | Similar: citizens vote, serve on juries and pay taxes, and a charter of rights protects speech and religion. Different: Canada has no military draft registration.
 Australia | Adult citizens must vote, and can be fined if they don't.
 South Korea | Most young men must serve in the military.
 India | The constitution itself has a list of citizens' duties.
@@ -46,8 +47,8 @@ Germany | Free speech is protected, but denying the Holocaust is a crime.
 ### Becoming a citizen
 
 {{< mbc/qa >}}
-Only "you're born here" | Ask "What about someone who moves here as an adult?"
-Only naturalization | Ask "How did most people in this country become citizens?"
+Only "you're born here" | Not met yet. Ask "What about someone who moves here as an adult?"
+Only naturalization | Not met yet. Ask "How did most people in this country become citizens?"
 "You marry an American" | Not by itself. It can shorten the wait, but the person still has to naturalize.
 "You get a green card" | That's permanent residence, not citizenship. Ask what comes next.
 The Scout brings up the fight over birthright citizenship | In June 2026 the Supreme Court ruled that the 14th Amendment protects it. Keep to what the rule is. Leave what it should be to the Scout.
@@ -66,8 +67,8 @@ Rights, and nothing owed | Not met yet. Ask "What does the country get to expect
 
 {{< mbc/qa >}}
 Only one other country | Not met yet. The text says two.
-Only differences, or only similarities | Ask for the other: "What would feel the same?"
-It's all about how people become citizens there | Interesting, but the text compares rights, duties and obligations. Ask "What can citizens do there? What must they do?"
+Only differences, or only similarities | Not met yet. Ask for the other: "What would feel the same?"
+It's all about how people become citizens there | Not met yet. The text compares rights, duties and obligations. Ask "What can citizens do there? What must they do?"
 "They have no rights" | Ask "Which one is missing? How do you know?" A right can be written in the law and still be denied.
 A written comparison | Good notes. *Discuss* is a conversation, so talk it through.
 {{< /mbc/qa >}}

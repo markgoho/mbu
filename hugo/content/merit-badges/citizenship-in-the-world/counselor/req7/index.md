@@ -10,9 +10,11 @@ weight: 7
 
 **You can't ask for:** one option instead of another, any one kind of proof (such as a ticket or a photo), a written report, or a set number of hours.
 
+**Jump to situations:** [7a: Website](#7a-the-state-departments-website) · [7b: News story](#7b-a-right-not-recognized-elsewhere) · [7c: Visit](#7c-a-student-or-scout-from-another-country) · [7d: Scouting event](#7d-world-scouting-events) · [7e: Local event](#7e-an-event-nearby)
+
 {{< mbc/expect path="7" children="false" >}}
 - **Two** of the five. The Scout picks which.
-- **A parent's or guardian's permission** for both. Ask; a yes is enough.
+- **A parent's or guardian's permission** for both. Ask the Scout, or the parent if they're there. A yes is enough, with no form to sign.
 - **What they learned** from each. *Share* sets no form: they can tell you, show you or write it.
 {{< /mbc/expect >}}
 
@@ -39,7 +41,7 @@ Time on the State Department's website (state.gov), and one issue discussed ther
 {{< mbc/expect path="7.d" >}}
 They went to, or took part in, a World Scouting event **or** a national or regional jamboree run by a national Scout organization. Jamboree on the Air and Jamboree on the Internet count from home.
 
-**Ask:** "Who did you meet or hear from? How is Scouting different where they live?"
+**Ask:** "What did you find out about Scouts from somewhere else?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.e" >}}
@@ -75,10 +77,11 @@ They disagree with what the site says | Fine. Ask what the government's view is,
 
 {{< mbc/qa >}}
 Is it an international news organization? | One that covers news around the world, such as Reuters, the Associated Press or the BBC. The official resources also link *The New York Times* world section, so accept it.
-Their local TV station, or a post on social media | Not met. It can lead them to the full story on an international site.
-A report from a human rights group | A good way to find a country and a right. The text asks for a news story, so have them look for one on the same subject.
+Their local TV station, or a post on social media | Not met. It can lead them to the full story on an international site. If a local site ran a Reuters or Associated Press story, have them open it, or one like it, on that agency's own site.
+A human rights page on state.gov | It can serve 7a. For 7b they still need a news story, and the U.S. government isn't a foreign one.
+A report from a human rights group | Not met yet, but a good way to find a country and a right. The text asks for a news story, so have them look for one on the same subject.
 The country's law promises the right | It can still count. If the story shows the government denies it in practice, it isn't recognized there.
-A right other countries have and the U.S. doesn't | A good talk, but it's the reverse of what 7b asks. Find a story that goes the other way.
+A right other countries have and the U.S. doesn't | Not met. A good talk, but it's the reverse of what 7b asks. Find a story that goes the other way.
 "We don't fully have that right here, either" | Let them make the point. If they can't say people here have the right, pick a different one.
 The story is graphic or upsetting | Don't press for details. Another right, such as a free press or voting, works as well.
 {{< /mbc/qa >}}
@@ -88,11 +91,12 @@ The story is graphic or upsetting | Don't press for details. Another right, such
 {{< mbc/qa >}}
 An adult neighbor from another country | Not met unless they're a student or a Scout. A college or night-school student counts. Otherwise, look for an exchange student, a newcomer at school, or a visiting Scout.
 A cousin or a friend | Fine, if they're a student or Scout from another country.
-Someone born here to parents from another country | Not from another country, as the text says. Ask whether a student in the family grew up there.
+Someone born here to parents from another country | Not met. The text says "from another country". Ask whether a student in the family grew up there.
 By phone or video | Fine. *Visit with* means spend time talking. A parent or guardian should know who it is and be nearby.
-They emailed a list of questions | Not a visit, and not much of a discussion. A call to talk over the answers would do it.
+They don't know what to ask | Suggest they bring a question on each of the four, and something to share about their own life.
+They emailed a list of questions | Not met yet. It isn't a visit, or much of a discussion. A call to talk over the answers would do it.
 One of the four is missing | Not met yet. A quick follow-up with the same person fixes it.
-The other student is over 18 | A parent or guardian stays with the Scout for the whole visit. Never one adult alone with one Scout.
+The other student is 18 or older | A parent or guardian stays with the Scout for the whole visit. Never one adult alone with one Scout.
 The Scout is from another country | They still visit with someone else. It's up to them whether to share their own story.
 {{< /mbc/qa >}}
 
@@ -103,20 +107,20 @@ Scouting America's National Jamboree | Counts. Scouting America is the U.S. memb
 A council camporee or summer camp | Not met. It isn't a national or regional jamboree. If it had a Jamboree on the Air station and the Scout took part, that counts.
 They only listened at the radio station | Counts. The text says "attend or participate".
 Jamboree on the Air or Internet for an hour | Fine. No length is set. They tell you what they learned.
-They watched videos of a World Scout Jamboree | Not met. Watching a recording isn't attending. Jamboree on the Internet is the way to take part from home.
+They watched videos of a World Scout Jamboree | Not met, live or recorded, even though the official resources link the live shows. Watching a broadcast isn't attending or taking part. Jamboree on the Internet is the way to take part from home.
 October is months away | Pick another option, or leave this one open on the partial.
 {{< /mbc/qa >}}
 
 ### 7e: An event nearby
 
 {{< mbc/qa >}}
-A meal at a restaurant | Not an event. A food festival is.
+A meal at a restaurant | Not met. It isn't an event. A food festival is.
 A school's international night, or a festival at a place of worship | Counts.
 A museum exhibit about another culture | Counts if they went to see it. The merit badge pamphlet suggests museum exhibits too.
 A concert by a band from another country | Counts. They still share something they learned.
 A festival of the Scout's own culture | Counts. Ask what they learned that they didn't know.
-A family dinner for a holiday | A family meal isn't an event in the area. The community's celebration of the same holiday would be.
+A family dinner for a holiday | Not met. A family meal isn't an event in the area. The community's celebration of the same holiday would count.
 An online concert | Not met. The text says "in your area".
-A festival on a family trip far from home | Not as written: "in your area" is a limit, though no distance is set. A day trip is fine.
+A festival on a family trip far from home | Not met as written: the text says "in your area". It sets no distance, so a day trip fits, and where the edge falls is your call.
 They helped run it | Counts, as participating.
 {{< /mbc/qa >}}
