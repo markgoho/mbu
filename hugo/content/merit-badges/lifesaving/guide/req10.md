@@ -39,7 +39,7 @@ Lead-and-wait is what you do when you reach a tired swimmer or panicked victim a
 7. **Keep talking.** "I'm here to help. Kick toward me. I'm not going to leave you."
 8. **Stay close enough to act.** If a tow becomes necessary, you need to be able to reach them.
 
-{{< drg/image src="images/lead-and-wait.avif" alt="Overhead view of a rescue scenario showing the rescuer positioned between the victim and shore, about 10 feet from the victim, holding out a rescue tube" >}}
+{{< drg/image src="images/lead-and-wait.avif" alt="A Scout in shoulder-deep lake water, between the shore and a tired swimmer, raises one empty hand to call the swimmer in across a wide gap of open water; two adults and two other Scouts watch from the beach" >}}
 
 ### The Psychology of Lead-and-Wait
 
