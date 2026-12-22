@@ -11,13 +11,13 @@ next_title: "Swimming Prerequisites"
 
 {{< drg/requirement number="1" />}}
 
-Before you learn a single rescue technique, you need to understand the system that keeps everyone safe in the water. The BSA's **Safe Swim Defense** is a set of eight principles that apply to every aquatic activity in Scouting — from swimming at summer camp to canoeing on a lake. Think of it as the rulebook that prevents emergencies from happening in the first place.
+Before you learn a single rescue technique, you need to understand the system that keeps everyone safe in the water. The BSA's **Safe Swim Defense** is a set of eight principles that apply to every swim in Scouting — from swimming at summer camp to a swim on a campout. Think of it as the rulebook that prevents emergencies from happening in the first place.
 
 ### The Eight Points of Safe Swim Defense
 
 Here is a breakdown of each principle and why it matters for lifesaving:
 
-**1. Qualified Supervision** — Every swimming activity must be supervised by a mature, conscientious adult who understands the activity and the risks. For swimming, this means someone trained in water rescue and first aid. You would not start a campfire without an experienced adult nearby, and swimming is no different.
+**1. Qualified Supervision** — Every swimming activity must be supervised by a mature, conscientious adult who understands the activity and the risks. For swimming, this means an adult at least 21 years old who has taken Safe Swim Defense training within the last two years. You would not start a campfire without an experienced adult nearby, and swimming is no different.
 
 **2. Personal Health Review** — Before anyone enters the water, a health review confirms that each swimmer is physically able to participate. Some medical conditions — such as epilepsy, heart conditions, or recent injuries — can create serious danger in the water. This is not about excluding anyone; it is about making sure every swimmer has the support they need.
 
@@ -42,7 +42,7 @@ Behind all eight is an emergency plan: rescue equipment ready, a first-aid kit n
 {{< drg/image src="images/safe-swim-defense-pool.avif" alt="A supervised swimming area at a Scout camp with clearly marked lanes, buddy boards visible, and a lifeguard on an elevated chair" >}}
 
 {{< drg/safety-first >}}
-Safe Swim Defense is not optional. It is required for every BSA aquatic activity. These eight principles have been refined over decades and have prevented countless emergencies. Know them, follow them, and hold others accountable to them.
+Safe Swim Defense is not optional. It is required for every Scouting swim. These eight principles have been refined over decades and have prevented countless emergencies. Know them, follow them, and hold others accountable to them.
 {{< /drg/safety-first >}}
 
 ### Why This Comes First

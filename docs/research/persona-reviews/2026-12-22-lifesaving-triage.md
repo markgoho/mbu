@@ -73,8 +73,8 @@ All four reviewed the fixed pages. All four would use the guide and hand it on; 
 | Finding | Result |
 | --- | --- |
 | Dana 2: blue cards still unexplained | Added a "What's a blue card?" row (7.0.0.2). A fuller page belongs with the shared counselor pages |
-| Dana: which parts of the health form | Fixed: Parts A and B (*Aquatics Supervision*) |
-| Dana: urchins had no treatment | Fixed, from the pamphlet |
+| Dana: which parts of the health form | Fixed: Parts A and B are the history (*Aquatics Supervision*). Safe Swim Defense also calls for an exam for a significant condition, so the page says that |
+| Dana: urchins had no treatment | Fixed on Dana's word. The pamphlet names urchins and a hot soak, but does not clearly pair them |
 | Hank and Theo: requirement 3 still said "dry land" | Fixed |
 | Hank: a lone Scout still needs rescuers and a lookout | Fixed. The parent as buddy is now sourced to the Guide to Safe Scouting, not a reading |
 | Hank: two wrist escapes listed | Fixed: either counts |
