@@ -23,7 +23,7 @@ How to **prevent** and how to **treat** each of the ten named. "Including" means
 
 Plain words and the main steps are enough. The text says *discuss*, so the Scout doesn't have to act out the first aid.
 
-**Ask:** "Which of these have you seen happen at a pool or a beach?" Then: "Your buddy climbs out shivering and can't work the zipper on a jacket. What's going on, and what do you do?"
+**Ask:** "Which of these have you seen happen at a pool or a beach? What happened?" Then: "Your buddy climbs out shivering and can't work the zipper on a jacket. What's going on, and what do you do?"
 {{< /mbc/expect >}}
 
 ## What to listen for in 1a
@@ -32,10 +32,10 @@ For your own use, the eight points are: qualified supervision, personal health r
 
 {{< mbc/qa >}}
 Unfenced home pools | Nobody gets in until an adult is in charge and watching. Safe Swim Defense covers organized swims, so a small child wandering in needs more: a fence, a gate that latches, and someone watching.
-Nonswimmers in deep water | Everyone is tested and put in an ability group. Nonswimmers stay waist to chest deep, behind a line or barrier.
-Risky behaviors | Discipline: rules are explained at the water's edge and apply to everyone. The lookout stops trouble early.
-A medical problem in the water | The health history, and asking on the day. Buddies and the lookout notice fast.
-Drop-offs | The area is checked first. No sudden changes in depth where nonswimmers are.
+Nonswimmers in deep water | **Ability groups.** Everyone is tested and put in one. Nonswimmers stay waist to chest deep, behind a line or barrier.
+Risky behaviors | **Discipline.** Rules are explained at the water's edge and apply to everyone. The lookout stops trouble early.
+A medical problem in the water | **Personal health review,** and asking on the day. Buddies and the lookout notice fast.
+Drop-offs | **Safe area.** It's checked first. No sudden changes in depth where nonswimmers are.
 Cold water | The temperature is checked. At 70 degrees or less, swims are short and closely watched.
 Murky water | If a swimmer treading water can't see their feet, there's no diving or underwater swimming.
 River currents | Swimmers have to be able to get and keep their footing. Strong currents are avoided.

@@ -29,7 +29,7 @@ A headfirst surface dive to at least 5 feet, three strokes underwater, up, and a
 ## Before the first dive
 
 - **One diver at a time,** with someone watching from above who can reach the bottom.
-- **Calm breathing.** One or two breaths before going under, never a run of fast, deep ones. Stop a Scout who does that at once, then make sure they know why: it can cause a blackout. Breath-holding contests are [banned in Scouting](https://filestore.scouting.org/filestore/Outdoor%20Program/Aquatics/pdf/Aquatics_34346.pdf).
+- **Calm breathing.** One or two breaths before going under, never a run of fast, deep ones. Stop a Scout who does that at once, then ask what those breaths do. The answer: they can cause a blackout, with no warning. Breath-holding contests are [banned in Scouting](https://filestore.scouting.org/filestore/Outdoor%20Program/Aquatics/pdf/Aquatics_34346.pdf).
 - **Ears.** Pinch the nose and blow gently on the way down. If it hurts, come up. With a cold or a sore ear, leave this for another day.
 - **Clear water only.** If a swimmer treading water can't see their feet, there's no underwater swimming.
 
@@ -39,12 +39,12 @@ A headfirst surface dive to at least 5 feet, three strokes underwater, up, and a
 7a: They tip over and go down headfirst from the start | That's 7b. Have them start upright and drop.
 7a or 7b: They can't get to the bottom | For 7b, it's usually the legs: "Get your feet up in the air and let their weight push you down." For 7a, press up with the hands under the water.
 7a or 7b: They reach the bottom but miss the object | Try again after a rest. One good dive of each kind is enough.
+7a or 7b: What to use as the object | Anything that sinks and is safe to grab, such as a dive ring or a rubber brick. The text sets no weight.
 7b: The digital guide's steps for a pike | The [digital guide](https://www.scouting.org/skills/merit-badges/digital-resource-guides/swimming/req7b/) repeats the feetfirst steps there. Use pages 54 and 55 of the pamphlet.
 7b: They push off the wall to start | Not a surface dive. Start from swimming or floating.
 7c: They stop after two dives | One more. It's one dive and two repeats.
 7c: They want more than one breath between dives | Fine, and safer. The text sets no limit on the rest, so let them breathe calmly until they're ready. The dives already done still count.
 7c: Which stroke underwater | The text doesn't say. Most use a breaststroke pull and kick.
 7c: How do I know it was 5 feet? | Do it where you know the depth. If the bottom is at 8 feet, they need to get within 3 feet of it.
-The object | Anything that sinks and is safe to grab, such as a dive ring or a rubber brick. The text sets no weight.
 Goggles | Fine. The text doesn't mention them.
 {{< /mbc/qa >}}

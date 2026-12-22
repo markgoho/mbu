@@ -63,3 +63,26 @@ A Scout who freezes when watched now has a line under Different Scouts.
 | T9 | "Listen for" covers actions | Fixed. |
 | T10 | A section for one row | Fixed: now a Situations row. |
 | T11 | The hub's last box | Shared; reported. |
+
+## Recheck on c97b4ee1
+
+All four would use the guide and hand it on. Dana had no new findings.
+
+| Id | Finding | Decision |
+|---|---|---|
+| H10 | The one-Scout buddy may be a second Scout, which needs two registered leaders | Fixed. |
+| H11 | "The text expects" softens the word "before" | Fixed: quoted. The owner's ruling stands. |
+| H12 | An old partial for 2 | Fixed: it stays signed. |
+| H13 | The "why" questions in 5b aren't marked as coaching | Fixed. |
+| H14 | Repeating 5b isn't quick | Fixed. |
+| Hank's question | Can another adult be a youth's buddy? | He was right to ask, and the page was wrong. The Guide to Safe Scouting has youth paired with youth of the same sex, or with their own parent or guardian. Fixed. **Ruling:** an adult who isn't their parent can't be the Scout's buddy. |
+| I2 | No link to Different Scouts on 5, 6, 7 and 8 | Declined: the overview is one tap away on every page, and the note is general. |
+| I6 | The counselor still supplies the blackout reason | Fixed: stop, then ask. |
+| I7 | 1b's opening needs "What happened?" | Fixed. |
+| T12 | The one-Scout crew is a paragraph | Fixed: a short list. |
+| T13 | The eight points don't connect to the rows | Fixed on the rows where one point clearly applies. |
+| T14 | Two row labels | Fixed. |
+| T15 | The stop rule ends a coaching paragraph | Fixed. |
+| T16 | The "can't skip it" link lands far away | Fixed: the answer is in the row. |
+
+These fixes were not sent for a second recheck: apart from the buddy rule, which was read in the source, they are small wording and layout changes.

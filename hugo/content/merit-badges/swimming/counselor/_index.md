@@ -55,7 +55,14 @@ Health history | The person in charge needs one for each swimmer, **signed by a 
 Swimmers only | Everyone in deep water, helpers and practice victims too, has passed the swimmer test **in the last year**.
 {{< /mbc/qa >}}
 
-**With only one Scout,** book a pool with lifeguards on duty, which takes care of the rescuers. A parent can be the lookout if they know the Safe Swim Defense rules. Then you need a buddy in the water, such as a brother or sister, a friend or another adult who has passed the swimmer test. For 5b the buddy can be the practice victim, and you need one more swimmer to be the helper. It's often easier to pair up two Scouts, with two registered leaders.
+### With only one Scout
+
+- **Rescuers:** book a pool with lifeguards on duty.
+- **Lookout:** a parent can do it, if they know the Safe Swim Defense rules and stay out of the water.
+- **Buddy:** their own parent or guardian, or another young person of the same sex. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/) doesn't allow for any other adult. In deep water, the buddy has passed the swimmer test too.
+- **For 5b:** the buddy can be the practice victim. You need one more swimmer as the helper.
+
+If the buddy is a Scout, you have two Scouts, so you need two registered leaders. That's often the easier way to do it.
 
 The official [note to counselors](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Swimming%20Merit%20Badge%20Page%20-%20Note%20to%20Counselor.pdf) also recommends a separate lookout, and a lifeguard or instructor supervising. That's good advice when you can manage it.
 

@@ -37,8 +37,8 @@ The float | Long enough for you to believe they could keep going. Treading water
 ### Before, after and earlier tests
 
 {{< mbc/qa >}}
-They passed it at camp, or for First Class rank | Accepting earlier work is your call if they did it as a registered Scout (7.0.0.3), and this guide suggests you do. But Safe Swim Defense renews swimmer status every year. If the last test is more than a year old, give it again before they go deep. The unit leader, a camp swim card or Scoutbook can tell you the date. If nobody's sure, test again.
-They did some of 3 to 9 before the test | Your call. The text expects the test first. If you'd have been happy with the work in the other order, you can accept it now, once they've passed.
+They passed it at camp, or for First Class rank | Accepting earlier work is your call if they did it as a registered Scout (7.0.0.3), and this guide suggests you do. But Safe Swim Defense renews swimmer status every year. If the last test is more than a year old, give it again before they go deep. If 2 is already signed on a partial, it stays signed. The unit leader, a camp swim card or Scoutbook can tell you the date. If nobody's sure, test again.
+They did some of 3 to 9 before the test | Your call. The text says "before", so plan on the test first. If it didn't happen that way, you can accept the work once they've passed.
 They want to go in deep water and take the test later | No. That part is a safety rule: Safe Swim Defense keeps a Scout who hasn't passed out of the swimmers' area.
 A swimmer test with changed conditions, for a rank | A council can allow that for a rank. It doesn't clear the Scout for deep water, so it isn't enough here.
 {{< /mbc/qa >}}

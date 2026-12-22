@@ -54,12 +54,14 @@ The pamphlet doesn't describe it. These steps come from the official [digital gu
 4. The rescuer calls "Pull!" The tender pulls hand over hand, without jerking, fast enough to keep the victim's face up.
 5. If the victim grabs the rescuer, the rescuer stays calm, holds on, and the tender pulls them both in.
 
-Walk through it on the deck first, and ask why it's done this way: "What if the loop were around your neck? What if you jerked the line?" If the line tangles or the tender starts to slide, stop and set it up again.
+Walk through it on the deck first, and ask why it's done this way: "What if the loop were around your neck? What if you jerked the line?" That's coaching, not part of the sign-off.
+
+**Stop and set it up again** if the line tangles or the tender starts to slide.
 
 ## Situations
 
 {{< mbc/qa >}}
-5a and 5b: They did these for a rank | Second Class has the same reaches, throws and explanations as 5a, and First Class has the same line rescue as 5b. You can accept them once you're satisfied the Scout remembers (4.2.3.6). Doing them again is the quickest way to know.
+5a and 5b: They did these for a rank | Second Class has the same reaches, throws and explanations as 5a, and First Class has the same line rescue as 5b. You can accept them once you're satisfied the Scout remembers (4.2.3.6). For 5a, a quick repeat will tell you. For 5b, talking you through both jobs may be enough.
 5a: They throw one ring buoy on a rope | That's an object. This guide reads "lines and objects" as both, so have them throw a line or a throw bag as well.
 5a: Nobody is in the water | Fine. 5a doesn't ask for a victim. A floating target works, and a buddy makes it more real.
 5a: The throw falls short, or hits the "victim" | Try again. They're showing the method, so a throw that ends up within reach is enough. It doesn't have to be the first one.
