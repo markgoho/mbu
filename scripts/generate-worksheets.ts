@@ -324,12 +324,12 @@ function addText(
   const doneW = done
     ? CHECKBOX + 6 + font.widthOfTextAtSize(done.label, SIZE_LABEL) + 14
     : 0;
-  const lines = wrapText(
-    stripMarkdown(text),
-    font,
-    size,
-    PAGE_W - MARGIN_X - textX - doneW,
-  );
+  // The badge data has no paragraph breaks. These two labels start a new one.
+  const lines = stripMarkdown(text)
+    .split(/ (?=(?:Safety Note|Alternative Requirement): )/)
+    .flatMap(paragraph =>
+      wrapText(paragraph, font, size, PAGE_W - MARGIN_X - textX - doneW),
+    );
   const lineH = size * LEADING;
   sheet.blocks.push({
     height: lines.length * lineH,

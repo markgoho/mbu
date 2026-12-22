@@ -20,9 +20,11 @@ export const line = (...labels: string[]): PlanField => ({
   labels,
 });
 export const tick = (label: string): PlanField => ({ kind: "tick", label });
-export const talk = (about: string, lines = 4): PlanField => ({
+export const talk = (about: string, lines = 4, option?: string): PlanField => ({
   kind: "talk",
-  label: about ? `Notes for your talk: ${about}` : undefined,
+  label: about
+    ? `Notes for your talk${option ? ` (${option})` : ""}: ${about}`
+    : undefined,
   lines,
 });
 export const draw = (labels: string[], height: number): PlanField => ({
@@ -51,12 +53,15 @@ export const log = (
 ): PlanField => ({ kind: "log", id: title, label: title, rows, cols, lines });
 
 /** "Explore careers related to this merit badge …" */
-export const careers = (advancement = "Career advancement"): PlanEntry => ({
+export const careers = (
+  advancement = "Career advancement",
+  option?: string,
+): PlanEntry => ({
   prompt: "What would a normal Tuesday look like in this job?",
   fields: [
     line("Career you researched"),
     grid(
-      "What you found",
+      option ? `What you found (${option})` : "What you found",
       [
         "Training and education",
         "Costs",
@@ -68,7 +73,7 @@ export const careers = (advancement = "Career advancement"): PlanEntry => ({
       [["Findings", 1]],
       2,
     ),
-    talk("what might make it interesting", 3),
+    talk("what might make it interesting", 3, option),
   ],
 });
 
@@ -94,7 +99,11 @@ export const threeCareers = (talkLines = 3, option?: string): PlanEntry => ({
       [["Findings", 1]],
       1.7,
     ),
-    talk("what you learned, and whether you might be interested", talkLines),
+    talk(
+      "what you learned, and whether you might be interested",
+      talkLines,
+      option,
+    ),
   ],
 });
 
