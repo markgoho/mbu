@@ -100,6 +100,8 @@ const SUBREQUIREMENT_MODE_OVERRIDES: Record<
   Requirement["subrequirement_mode"]
 > = {
   "shotgun-shooting:1": { type: "all" },
+  // "Choose one and do ALL": the choice is sheep or goat, not one of the parts.
+  "animal-science:6.sheep-or-goat": { type: "all" },
 };
 
 const REQUIREMENT_ID_OVERRIDES: Record<string, string> = {

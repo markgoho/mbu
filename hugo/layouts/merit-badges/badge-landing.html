@@ -100,7 +100,7 @@
         {{ if and $worksheets (in $worksheets.slugs $slug) }}
           {{ $resourceRows = $resourceRows | append (dict
             "icon" "download-simple"
-            "label" "Fillable worksheet"
+            "label" (cond (isset ($worksheets.options | default dict) $slug) "Fillable worksheet (all options)" "Fillable worksheet")
             "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
             "external" true) }}
         {{ end }}
@@ -127,6 +127,7 @@
           "label" (printf "More %s badges" $categoryName)
           "url" $categoryURL) }}
         {{ partial "resources-card.html" (dict "rows" $resourceRows "heading" "Downloads and links") }}
+        {{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}
     </aside>
   </div>
 {{ end }}

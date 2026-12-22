@@ -74,13 +74,15 @@ Practice presenting your report to a family member before you present to your pa
 
 ### Recovery Stories Worth Knowing
 
-Some of conservation's greatest achievements are species that were brought back from the edge of extinction. Here are a few to consider:
+Some of conservation's greatest achievements are species that were brought back from the edge of extinction. The requirement asks for one that **has now recovered**, so look for a species that is no longer endangered or threatened. Here are a few to consider:
 
 - **Bald Eagle** — Nearly wiped out by DDT and hunting. After DDT was banned and protections were put in place, the population rebounded from 417 nesting pairs in 1963 to over 71,000 pairs today. Removed from the endangered list in 2007.
-- **California Condor** — Dropped to just 22 birds in 1987. A captive breeding program has brought the population to over 500, with more than 300 flying free.
-- **Gray Wolf** — Once nearly eliminated from the lower 48 states. Reintroduction to Yellowstone in 1995 sparked one of the most famous ecological recovery stories in history.
-- **Whooping Crane** — Declined to just 21 birds in 1941. Through careful breeding and habitat protection, the population has grown to over 800.
-- **American Alligator** — Listed as endangered in 1967 due to overhunting and habitat loss. Recovery was so successful it was delisted in 1987 and now numbers in the millions.
+- **Brown Pelican** — DDT thinned its eggshells. After the pesticide was banned, the population bounced back, and the pelican came off the endangered list in 2009.
+- **American Peregrine Falcon** — Another bird hit hard by DDT. Captive breeding and the DDT ban brought it back, and it came off the list in 1999.
+- **American Alligator** — Listed as endangered in 1967 due to overhunting and habitat loss. By 1987 it had recovered. It still appears on the federal list, but only because it looks like crocodilians that are in danger.
+- **Gray Wolf (Northern Rocky Mountains)** — Reintroduction to Yellowstone in 1995 helped this population recover and come off the list. Most other gray wolves in the lower 48 states are a different story, so name the population and check its status today.
+
+**Better, but not recovered yet:** the **California condor** and the **whooping crane** have grown from about 20 birds each to hundreds, but both are still listed as endangered. If one of them lives in your state, it can work for Option A instead. Check your choice with your counselor before you write.
 
 ### What Made Recovery Possible?
 

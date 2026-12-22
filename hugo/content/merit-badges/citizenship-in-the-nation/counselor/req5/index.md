@@ -29,8 +29,8 @@ They streamed the evening news later that night | Fine. It's still that day's ne
 Five episodes on one Saturday | Not met. That's one day.
 The local news, or the town paper | Not met. It has to be national news. Some local stations run the national broadcast right after the local one.
 Clips on social media | Not met on their own: they're neither the evening news nor a news organization's main stories. A clip can lead them to the full story.
-A news podcast or the radio | Not met as written, which says watch or read. If the Scout uses audio because of a disability, see [A Scout with special needs](../#different-scouts).
-No log or notes | You can't require any. Ask what they followed and what they remember. At an event, see [Prerequisites done before an event](../#judgment-calls).
+A news podcast or the radio | Not met as written, which says watch or read. If the Scout uses audio because of a disability, see [A Scout with special needs](/merit-badges/citizenship-in-the-nation/counselor/#different-scouts).
+No log or notes | You can't require any. Ask what they followed and what they remember. At an event, see [Prerequisites done before an event](/merit-badges/citizenship-in-the-nation/counselor/#judgment-calls).
 {{< /mbc/qa >}}
 
 ### The discussion

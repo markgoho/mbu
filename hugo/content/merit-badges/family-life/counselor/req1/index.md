@@ -37,5 +37,5 @@ Their definition isn't yours | It isn't your definition to grade. Ask "Why did y
 The outline is copied from a website | Ask them to put one point in their own words and give an example. If they can't, have them outline what **they** think a family is.
 Only individuals, nothing about society | Not met yet, and easy to fix. Ask "What would a town be like if nobody had anyone to look after them?"
 "It just affects them" | Ask "Say one person stops talking to everyone for a week. What happens at dinner?"
-The Scout describes something painful at home | Thank them, and don't dig. A made-up family works for the rest. If you're worried about their safety, see [If a Scout may not be safe](../#if-a-scout-may-not-be-safe).
+The Scout describes something painful at home | Thank them, and don't dig. A made-up family works for the rest. If you're worried about their safety, see [If a Scout may not be safe](/merit-badges/family-life/counselor/#if-a-scout-may-not-be-safe).
 {{< /mbc/qa >}}

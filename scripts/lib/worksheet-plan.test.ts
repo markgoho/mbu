@@ -2,6 +2,8 @@ import { describe, expect, test } from "bun:test";
 import type { Requirement } from "./requirement-field-type.ts";
 import {
   hashRequirements,
+  optionVariants,
+  planLabel,
   planProblems,
   type PlanField,
 } from "./worksheet-plan.ts";
@@ -81,4 +83,40 @@ describe("planProblems", () => {
       'see "Log": no such log',
     ]);
   });
+});
+
+test("planLabel names an option in words", () => {
+  expect(planLabel("6.sheep-or-goat.d.1")).toBe("6 (Sheep or goat) d1");
+  expect(planLabel("2.a")).toBe("2a");
+});
+
+test("optionVariants gives the whole badge once per option", () => {
+  const option = (id: string, text: string): Requirement => ({
+    req_id: id,
+    path: `2.${id}`,
+    text,
+    is_option: true,
+  });
+  const badge: Requirement[] = [
+    ...reqs,
+    {
+      req_id: "2",
+      path: "2",
+      text: "Complete ONE of the following options:",
+      subrequirements: [
+        option("beef-cattle", "Option A—Beef Cattle. Do ALL of the following:"),
+        option("hog", "Option E—Hog. Do ALL of the following:"),
+      ],
+    },
+  ];
+  const variants = optionVariants({ "2": { optionPages: true } }, badge);
+  expect(variants.map(v => [v.id, v.label, v.requirement])).toEqual([
+    ["beef-cattle", "Beef Cattle", "2"],
+    ["hog", "Hog", "2"],
+  ]);
+  expect(variants[1]!.requirements[0]).toBe(reqs[0]!);
+  expect(
+    variants[1]!.requirements[1]!.subrequirements!.map(r => r.path),
+  ).toEqual(["2.hog"]);
+  expect(optionVariants({}, badge)).toEqual([]);
 });

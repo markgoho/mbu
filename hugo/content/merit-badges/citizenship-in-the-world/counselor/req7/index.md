@@ -56,7 +56,7 @@ They went to, or took part in, an event near home that shares the culture of ano
 
 {{< mbc/qa >}}
 They did it before starting the badge | Your call (7.0.0.3), if they had already joined Scouts BSA (7.0.0.0) and can tell you what they learned.
-They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](../#events-and-groups).
+They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](/merit-badges/citizenship-in-the-world/counselor/#events-and-groups).
 Permission comes only afterward | Check with the parent now. If they're fine with it, move on.
 One activity for two options | It can count for both if the Scout does everything each one asks (4.2.3.6).
 "It was fun", and nothing learned | Not met yet. Ask "Tell me one thing you know now that you didn't before."

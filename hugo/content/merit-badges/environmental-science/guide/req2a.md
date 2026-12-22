@@ -31,7 +31,7 @@ Your counselor needs to approve your site before you begin. Here are some good o
 - **A school campus or community green space** — convenient and often underappreciated
 - **A section of forest or meadow** — excellent biodiversity
 
-The best site is one you can visit comfortably on two different days and spend at least 30 minutes observing each time. Pick a spot with a mix of features — some plants, some open ground, maybe a water source nearby.
+The best site is one you can visit comfortably on two days in a row, because the requirement asks for a two-day period. It doesn't set a time for each visit; 30 minutes is a good goal. Pick a spot with a mix of features — some plants, some open ground, maybe a water source nearby.
 
 {{< drg/tip >}}
 Visit the same spot at different times of day if you can. A field at dawn sounds completely different from the same field at noon. Morning brings birdsong and dew; midday brings insect buzz and heat.

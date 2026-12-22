@@ -80,7 +80,7 @@ The Outdoor Code | Be clean in my outdoor manners, careful with fire, considerat
 Charcoal instead of wood | Count it as campfire coals. The pamphlet treats charcoal as another way to make a cooking fire.
 A Dutch oven on a propane stove | That's one of the stove meals, not the coals meal.
 Foil or skewers over something other than coals | Fine. The fourth meal has to be in foil or on a skewer. The text doesn't name the heat.
-A fire ban, or a park that doesn't allow fires | The [note above requirement 1](../#the-note-above-requirement-1) lets you adjust the requirement to meet the law. Check first whether charcoal is allowed. If it isn't, the closest swap is the same skillet or Dutch oven meal over a stove. Email the Scout what you agreed and why, with a parent and the unit leader copied. The Scout keeps it with their partial, to show another counselor if they change.
+A fire ban, or a park that doesn't allow fires | The [note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1) lets you adjust the requirement to meet the law. Check first whether charcoal is allowed. If it isn't, the closest swap is the same skillet or Dutch oven meal over a stove. Email the Scout what you agreed and why, with a parent and the unit leader copied. The Scout keeps it with their partial, to show another counselor if they change.
 A camp or a family that would just rather not | The note covers the law, not a preference. Cook that meal somewhere else, or on another date.
 The same stove for both stove meals | Fine, and so is one of each kind.
 A homemade alcohol stove | Not allowed by Scouting America's fuel policy. Use a store-bought stove with the fuel it was made for.
@@ -98,7 +98,7 @@ Lighter fluid to start the charcoal | The same policy bars liquid fuel for start
 5d: Everyone made their own foil pack | Not enough by itself. The Scout plans it, prepares the ingredients, runs the coals and serves. Others can fill and mark their own.
 5d: Patrol members helped | Fine for hauling water and chopping an onion. The Scout does the cooking and is in charge.
 5d: All four meals in one day | Not all four. Two breakfasts means two mornings, on one trip or two. Pancakes at 3 p.m. aren't a second breakfast.
-5d: Two of the meals on one trip, two on another | Fine. The [note above requirement 1](../#the-note-above-requirement-1) says meals can be on different trips.
+5d: Two of the meals on one trip, two on another | Fine. The [note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1) says meals can be on different trips.
 5e: S'mores for dessert | Fine, if the Scout sets them up and serves them.
 5f: Nobody was asked at the time | The text says after each meal, not how soon. The Scout goes back and asks the people who ate, about each meal that was missed, then judges it too.
 5g: "The cook doesn't do dishes" | In this requirement, the cook leads it. A leader who was there can tell you.

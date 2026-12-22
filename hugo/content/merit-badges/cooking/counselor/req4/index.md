@@ -59,7 +59,7 @@ The Scout walks you through the menus and the list, and you talk about them. Bef
 
 {{< mbc/qa >}}
 4a: Cereal and milk for breakfast | Fine as a planned meal. If it's the breakfast they cook in 4d, they still have to prepare it, and it adds no cooking method.
-4a: The same lunch twice | Change one. The [note above requirement 1](../#the-note-above-requirement-1) says menus for these meals must not be repeated. The same bread or fruit can turn up again.
+4a: The same lunch twice | Change one. The [note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1) says menus for these meals must not be repeated. The same bread or fruit can turn up again.
 4a: Three days with no vegetables | Not met yet. Point to the model they chose and ask what's missing.
 4b: No recipe or cost for the dessert | Suggest both. 4b asks for them for "each meal", so don't hold the badge for it.
 4b: One cost for everything | Not met yet. It says each meal. A bag of rice used in three dinners can be split roughly.

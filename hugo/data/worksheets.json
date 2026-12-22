@@ -143,5 +143,36 @@
     "wildland-fire-management",
     "wood-carving",
     "woodwork"
-  ]
+  ],
+  "options": {
+    "animal-science": {
+      "requirement": "6",
+      "worksheets": [
+        {
+          "label": "Beef Cattle",
+          "file": "animal-science-beef-cattle-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Dairy",
+          "file": "animal-science-dairy-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Horse",
+          "file": "animal-science-horse-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Sheep or Goat",
+          "file": "animal-science-sheep-or-goat-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Hog",
+          "file": "animal-science-hog-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Avian",
+          "file": "animal-science-avian-merit-badge-worksheet.pdf"
+        }
+      ]
+    }
+  }
 }
