@@ -117,7 +117,7 @@ Many experienced backpackers use a kitchen scale to weigh every item in their pa
 
 ### Show Your Work
 
-When demonstrating your pack to your counselor or Scoutmaster, be ready to explain:
+When demonstrating your pack to your counselor, be ready to explain:
 
 - Why you placed each item where you did
 - What you would reach for first if it started raining
