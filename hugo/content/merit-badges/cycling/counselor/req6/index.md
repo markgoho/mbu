@@ -33,7 +33,7 @@ You're there, riding with them or watching from the side. A parent or two leader
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.a.3" >}}
-One of the two, in eight hours or less. The text expects all six rides first. We read that as start to finish, stops included. Tell the Scout before they ride.
+One of the two, in eight hours or less. We read that as start to finish, stops included. Tell the Scout before they ride. The text expects all six rides first.
 
 - **6a3a:** they choose the roads themselves, mark 50 miles on a map, and follow it
 - **6a3b:** a tour's own route of 50 miles or more, then a map they make from its cue sheet, the list of turns
