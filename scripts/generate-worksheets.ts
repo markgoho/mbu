@@ -1558,6 +1558,36 @@ function renderPlanned(
   }
 }
 
+/** The page 1 name field again: an option's pages may be printed alone. */
+function addOptionHeader(sheet: Sheet, label: string): void {
+  sheet.blocks.push({
+    height: LINE_H,
+    space: 4,
+    keepWithNext: true,
+    draw(page, top) {
+      const x = PAGE_W - MARGIN_X - 200;
+      const text = {
+        y: top - 13,
+        size: SIZE_LABEL,
+        font: sheet.font,
+        color: OLIVE,
+      };
+      page.drawText(label, { x: MARGIN_X, ...text });
+      page.drawText("Scout name", { x: x - 56, ...text });
+      drawBox(page, x, top, 200, LINE_H, FIELD_LINE);
+      sheet.form.getTextField("scout_name").addToPage(page, {
+        x: x + FIELD_INSET,
+        y: top - LINE_H + FIELD_INSET,
+        width: 200 - FIELD_INSET * 2,
+        height: LINE_H - FIELD_INSET * 2,
+        borderWidth: 0,
+        borderColor: undefined,
+        backgroundColor: undefined,
+      });
+    },
+  });
+}
+
 /**
  * One line per option, with a tick box and the pages it is on. The options'
  * own blocks are set aside for those pages.
@@ -1604,7 +1634,7 @@ function addOptionIndex(
     });
     const shared = sheet.blocks;
     sheet.blocks = option.blocks;
-    addLabel(sheet, `Requirement ${kid.path.split(".")[0]}`, 0);
+    addOptionHeader(sheet, `Requirement ${kid.path.split(".")[0]}`);
     renderPlanned(sheet, kid, plan, 0);
     sheet.blocks = shared;
     sheet.options.push(option);

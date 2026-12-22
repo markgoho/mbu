@@ -31,7 +31,7 @@ const records = (id: string, first: Column[]): PlanEntry => ({
       kind: "log",
       id,
       label: id,
-      rows: 14,
+      rows: 28,
       cols: [
         { name: "Date", w: 0.7, short: true },
         ...first,
@@ -85,7 +85,7 @@ const plan: WorksheetPlan = {
   },
   "2": {
     prompt:
-      "What would you notice first in a sick animal? Does it catch the disease from another animal, from feed, or from where it lives?",
+      "How would you know an animal was sick? What could have brought the disease to it?",
     fields: [
       {
         kind: "log",
@@ -142,7 +142,8 @@ const plan: WorksheetPlan = {
       { kind: "line", labels: ["Animal"] },
       {
         kind: "grid",
-        label: "How you would manage it (use the rows that apply)",
+        label:
+          "How you would manage it: notes (optional; use the rows that apply)",
         rows: [
           "Nutritional (feeding) concerns",
           "Housing",
@@ -167,7 +168,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "5.c": {
-    prompt: "What job did people do by hand before this technology?",
+    prompt: "What was slower, harder or impossible before this technology?",
     fields: [
       {
         kind: "grid",
@@ -220,7 +221,7 @@ const plan: WorksheetPlan = {
   },
   "6.beef-cattle.b": {
     prompt:
-      "Follow the animals and the feed truck. Where does each come in, and do their paths cross?",
+      "Follow the cattle from arriving to leaving. Where might they stop, turn or bunch up?",
     fields: [
       { kind: "draw", labels: ["Feedlot plan, or corral plan"], height: 380 },
     ],
@@ -237,12 +238,20 @@ const plan: WorksheetPlan = {
       {
         kind: "grid",
         label: "USDA dual grading system",
-        rows: ["What it grades", "Grades, and the basis of each"],
+        rows: ["What it grades"],
         cols: [
           { name: "First system", w: 1 },
           { name: "Second system", w: 1 },
         ],
-        lines: 5,
+        lines: 1.5,
+      },
+      {
+        kind: "split",
+        labels: [
+          "First system: grades, and the basis of each",
+          "Second system: grades, and the basis of each",
+        ],
+        lines: 9,
       },
     ],
   },
@@ -275,16 +284,18 @@ const plan: WorksheetPlan = {
         labels: ["Feeds typical for dairy cows", "Feeds fed to beef cows"],
         lines: 4,
       },
+      { kind: "box", label: "How they differ", lines: 2 },
     ],
   },
   "6.dairy.b": {
-    prompt: "Compare your chart with the label on a milk carton.",
+    prompt:
+      "What do you think milk is mostly made of? What does a carton label list, and what does it leave out?",
     fields: [
       { kind: "pick", items: ["Cow's milk", "Goat's milk"] },
       {
         kind: "grid",
         label: "Components of milk",
-        rows: 8,
+        rows: 7,
         cols: [
           { name: "Component", w: 2 },
           { name: "Amount", w: 1, short: true },
@@ -336,7 +347,7 @@ const plan: WorksheetPlan = {
   "6.horse.a": {
     prompt:
       "Where would you keep feed, tack and water? How would you lead a horse out safely?",
-    fields: [{ kind: "draw", labels: ["Barn and exercise yard"], height: 240 }],
+    fields: [{ kind: "draw", labels: ["Barn and exercise yard"], height: 200 }],
   },
   "6.horse.b": {
     prompt: "What did people have to do another way before they had horses?",
@@ -344,17 +355,18 @@ const plan: WorksheetPlan = {
       {
         kind: "split",
         labels: ["History of the horse", "Benefits to people"],
-        lines: 6,
+        lines: 4,
       },
       {
         kind: "grid",
-        label: "Notes for your talk (optional)",
+        label:
+          "Notes for your talk (optional): your two breeds from requirement 1, and two more",
         rows: ["1", "2", "3", "4"],
         cols: [
           { name: "Breed", w: 1 },
           { name: "Special uses", w: 2 },
         ],
-        lines: 2,
+        lines: 1.5,
       },
       { kind: "tick", label: "Discussed with counselor" },
     ],
@@ -417,7 +429,7 @@ const plan: WorksheetPlan = {
       {
         kind: "draw",
         labels: ["Live lamb or goat, with the wholesale and retail cuts"],
-        height: 280,
+        height: 215,
       },
     ],
   },
@@ -426,7 +438,7 @@ const plan: WorksheetPlan = {
     fields: [{ kind: "talk", lines: 4 }],
   },
   "6.sheep-or-goat.c": {
-    prompt: "Look in a grocery store, not only at the food.",
+    prompt: "Look for goat or sheep milk on store labels, not only on food.",
     fields: [{ kind: "box", label: "Products", lines: 4 }],
   },
   "6.sheep-or-goat.d.1": records("Lamb or goat records", intakeAndGain),
@@ -470,7 +482,7 @@ const plan: WorksheetPlan = {
   },
   "6.hog.b": {
     prompt:
-      "When does the sow eat only for herself, and when is she also feeding a litter?",
+      "Put the stages from breeding to weaning in order. What is the sow's body doing in each one?",
     fields: [
       {
         kind: "box",
@@ -485,16 +497,14 @@ const plan: WorksheetPlan = {
     ],
   },
   "6.hog.c.1": records("Feeder pig records", intakeAndGain),
-  "6.hog.c.2": visit(
-    "What rules did visitors have to follow, and what were they protecting?",
-  ),
+  "6.hog.c.2": visit("How are the pigs, or the meat, protected from germs?"),
   "6.hog.d": { fields: [terms(["Gilt", "Sow", "Barrow", "Boar"])] },
 
   "6.avian.a": {
     prompt:
-      "Walk through the house as a hen: where do you eat, drink, rest and lay?",
+      "Walk through the house as a bird. What do you need in a day, and how does fresh air reach you?",
     fields: [
-      { kind: "draw", labels: ["Layer house or broiler house"], height: 280 },
+      { kind: "draw", labels: ["Layer house or broiler house"], height: 215 },
       {
         kind: "grid",
         label: "Protecting birds from heat, cold and bad weather",

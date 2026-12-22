@@ -164,15 +164,10 @@ export function planProblems(
   return problems;
 }
 
-/**
- * How many sub-requirements a Scout picks, or 0 when all of them are due. The
- * synced mode reads "Choose one and do ALL of the following based upon the
- * choice" as "choose 1 of these"; the choice there is named in the text.
- */
+/** How many sub-requirements a Scout picks, or 0 when all of them are due. */
 export function pickCount(req: Requirement): number {
   const mode = req.subrequirement_mode;
   const total = req.subrequirements?.length ?? 0;
-  if (/\bchoose\s+one\s+and\s+do\s+all\b/i.test(req.text)) return 0;
   return mode?.type === "select" && mode.count && mode.count < total
     ? mode.count
     : 0;
