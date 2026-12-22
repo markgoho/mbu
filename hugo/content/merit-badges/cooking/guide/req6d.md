@@ -23,7 +23,7 @@ When you stop to cook, choose your location carefully:
 - In bear country, cook at least 200 feet from where you will sleep.
 
 {{< drg/safety-first >}}
-Before using your trail stove, check the fire regulations for the area you are hiking. Some wilderness areas ban all fires and stoves above certain elevations or during dry seasons. An approved trail stove means a stove that meets the regulations for your specific area — check before you go.
+Before using your trail stove, check the fire regulations for the area you are hiking. Some wilderness areas ban all fires and stoves above certain elevations or during dry seasons. An approved trail stove means a store-bought stove, used with the fuel it was made for, that the area allows. Homemade alcohol stoves are against Scouting America policy. Check before you go.
 {{< /drg/safety-first >}}
 
 ### Cooking the Hot Meal

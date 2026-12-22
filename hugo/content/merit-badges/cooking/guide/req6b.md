@@ -15,7 +15,7 @@ Trail food shopping is different from grocery shopping for home cooking. You are
 
 ### Building Your Trail Shopping List
 
-Go through each of your four meals and one snack. For every ingredient, write down:
+Go through each of your three meals and one snack. For every ingredient, write down:
 
 - The exact amount needed (per person × number of people)
 - The weight of that amount
