@@ -1,0 +1,48 @@
+# Worksheet plans
+
+A plan (`scripts/worksheet-plans/<slug>.ts`) says which answer space each requirement of a badge gets on its fillable PDF. The types are in `scripts/lib/worksheet-plan.ts`; use the short forms in `scripts/lib/worksheet-plan-fields.ts`. Read `geology.ts` and `personal-management.ts` before you write one. The repeated career and hobby requirements have shared entries: `careers()`, `threeCareers()` and `hobby()`.
+
+## Labels
+
+- The PDF prints the official text above your fields. Never copy requirement text into a plan.
+- Every label traces to the requirement's own words. Anything more says "(optional)".
+- "Explain", "describe", "tell", "list", "compare": space with no optional mark. A Scout may still answer aloud.
+- "Learn", "research", "find out", "identify": space for the findings, with no optional mark.
+- "Discuss": `talk`, or fields marked "(optional)" and a "Discussed with counselor" tick.
+- "Show", "demonstrate", "do", "make", "visit": a tick. A record of it is optional.
+- "Write", "record", "keep a log", "make a chart": the space is the product. Make it big enough to use.
+- Give each action the requirement asks for its own tick or space. A tick names the whole action, with its number: "Planted five or more".
+- Row counts match the text: "at least five" gets five or a few more. Where the text sets no number, leave the rows unnumbered (`rows: 6`) so they don't read as a quota.
+- A table column asks one question. Split what the text tells apart: sent and received, day and night.
+- Don't fill in answers. "The three classes of rocks" gets three blank rows, not their names, unless the text names them.
+
+## Starter prompts
+
+`prompt` prints as "To get started (optional)". Most requirements that need thinking get one; simple ticks don't.
+
+- It is a question that gives a Scout a way in: something to look at, remember, compare or guess first.
+- It does not give the answer, or a list with the answer in it.
+- It asks for no extra work: no "write three questions", no "mark on a map".
+- It is true in every case the requirement allows (a video in place of a visit, the other choice), and it never suggests anything unsafe.
+- Check the facts it implies. "Did it arrive on its own?" implied that self-sown plants are native.
+
+Good: "Follow one mouthful of feed from start to finish. Where does it spend the most time?" Useless: "Think about what you learned."
+
+## Layout
+
+- Wide or long tables go in a `log`: landscape pages at the end. 14 or 15 short rows fill a page; 28 fill two. The rows are at least 1.6 lines high.
+- Portrait cells narrower than about a quarter of the page hold only a few words.
+- `lines`: 2 for a definition, 3 to 5 for an explanation, 6 or more for a plan, report or paragraph. Do not pad.
+- `list: true` prints sub-requirements as a list above one shared set of fields. Use it when they are items of one table or one talk.
+- `optionPages: true` makes one PDF per option. Use it only where a Scout picks one option and each fills several pages.
+- `short: true` columns are for dates and amounts.
+
+## Check a draft
+
+```bash
+OUT_DIR=/tmp/ws BADGE_SLUGS="<slug>" bun run worksheets --accept   # draft: writes only to OUT_DIR
+```
+
+It fails with a list when a requirement has no space. Render the pages (`pdftoppm -r 80 -png`) and look at every one for cramped cells, stranded fragments, half-empty pages and labels that read oddly under the official text.
+
+To finish, run `BADGE_SLUGS="<slug>" bun run worksheets --accept`, then `bun run worksheets`, and commit the plan, `reviewed-text.json` and the PDFs. Have a fresh reviewer read the pages against the official text and this file before merging.
