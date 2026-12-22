@@ -1083,7 +1083,11 @@ function correctTyposInRequirements({
   requirements: Requirement[];
 }): void {
   for (const requirement of requirements) {
-    requirement["text"] = correctTypos({ text: requirement["text"] });
+    // Multisport 4(a)(1)(b) starts with "..Explain" in the official data.
+    requirement["text"] = correctTypos({ text: requirement["text"] }).replace(
+      /^\.\.(?=[A-Z])/,
+      "",
+    );
     if (requirement["resources"] !== undefined) {
       requirement["resources"] = requirement["resources"].map(resource => ({
         ...resource,

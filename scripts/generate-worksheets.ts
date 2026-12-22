@@ -82,6 +82,9 @@ interface BadgeData {
   slug: string;
   /** The official note above requirement 1, as paragraphs. */
   notes?: string[];
+  discontinued?: boolean;
+  /** YYYY-MM-DD */
+  discontinued_date?: string;
   requirements: Requirement[];
 }
 
@@ -1521,7 +1524,7 @@ function renderPlanned(
   const firstBlock = sheet.blocks.length;
   const indent = depth * GUTTER;
   const kids = req.subrequirements ?? [];
-  const pick = pickCount(req);
+  const pick = entry?.list === "plain" ? 0 : pickCount(req);
   const choiceFor = (r: Requirement): ChoiceBox => ({
     name: `req_${r.path.replace(/\./g, "_")}_choice`,
     tooltip: `Requirement ${planLabel(r.path)}: picked this option`,
@@ -1872,8 +1875,8 @@ function addHeader(sheet: Sheet, data: BadgeData, option?: string): void {
   });
 }
 
-/** The official note binds every requirement, so it prints above the first. */
-function addNotes(sheet: Sheet, notes: string[]): void {
+/** A shaded box above requirement 1, for what applies to the whole badge. */
+function addNotice(sheet: Sheet, title: string, notes: string[]): void {
   const { font } = sheet;
   const pad = 10;
   const size = SIZE_LABEL + 0.5;
@@ -1898,7 +1901,7 @@ function addNotes(sheet: Sheet, notes: string[]): void {
       });
       const x = MARGIN_X + pad;
       let y = top - pad - size;
-      page.drawText("Official note for this badge", {
+      page.drawText(title, {
         x,
         y,
         size,
@@ -2159,7 +2162,19 @@ async function generateWorksheet(
     options: [],
   };
   addHeader(sheet, data, option);
-  if (data.notes?.length) addNotes(sheet, data.notes);
+  if (data.discontinued && data.discontinued_date) {
+    const date = new Date(data.discontinued_date).toLocaleDateString("en-US", {
+      dateStyle: "long",
+      timeZone: "UTC",
+    });
+    // The same words as hugo/layouts/partials/discontinued-notice.html.
+    addNotice(sheet, "This merit badge has been discontinued", [
+      `Effective ${date}. Scouts who began working on this badge before the discontinuation date have until December 31, 2026 to complete it.`,
+    ]);
+  }
+  if (data.notes?.length) {
+    addNotice(sheet, "Official note for this badge", data.notes);
+  }
   const split = option ? undefined : optionVariants(plan, data.requirements)[0];
   if (split) addOptionCallout(sheet, data.slug, split.requirement);
   if (plan) collectLogs(sheet, data.requirements, plan);

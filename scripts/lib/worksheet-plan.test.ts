@@ -106,7 +106,7 @@ test("optionVariants gives the whole badge once per option", () => {
       text: "Complete ONE of the following options:",
       subrequirements: [
         option("beef-cattle", "Option A—Beef Cattle. Do ALL of the following:"),
-        option("hog", "Option E—Hog. Do ALL of the following:"),
+        option("hog", "Option E—Hog."),
       ],
     },
   ];

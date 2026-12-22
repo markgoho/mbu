@@ -61,9 +61,10 @@ export interface PlanEntry {
   each?: PlanField[];
   /**
    * Print the sub-requirements as a plain list above `fields`, with a tick box
-   * each when the Scout chooses among them. They need no entries.
+   * each when the Scout chooses among them. They need no entries. "plain"
+   * leaves out the boxes, for a number in the text that counts something else.
    */
-  list?: boolean;
+  list?: boolean | "plain";
   /**
    * Questions that help a Scout get started, printed as optional. They must
    * not give the answer away or ask for more than the requirement does.
@@ -216,7 +217,7 @@ export function optionLabel(
   const names = parent?.optionPages;
   return (
     (typeof names === "object" && names[option.path]) ||
-    option.text.split(/\.\s/)[0]!.replace(/^Option [A-Z]\s*[—–-]\s*/, "")
+    option.text.split(/\.(?:\s|$)/)[0]!.replace(/^Option [A-Z]\s*[—–-]\s*/, "")
   );
 }
 

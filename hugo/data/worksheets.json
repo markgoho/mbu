@@ -195,6 +195,27 @@
         }
       ]
     },
+    "multisport": {
+      "requirement": "4",
+      "worksheets": [
+        {
+          "label": "Triathlon",
+          "file": "multisport-triathlon-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Duathlon",
+          "file": "multisport-duathlon-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Aquathlon",
+          "file": "multisport-aquathlon-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Aquabike",
+          "file": "multisport-aquabike-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
     "plant-science": {
       "requirement": "8",
       "worksheets": [

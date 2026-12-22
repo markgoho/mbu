@@ -42,7 +42,7 @@ Good: "Follow one mouthful of feed from start to finish. Where does it spend the
 - Wide or long tables go in a `log`: landscape pages at the end. 14 or 15 short rows fill a page; 28 fill two. The rows are at least 1.6 lines high.
 - Portrait cells narrower than about a quarter of the page hold only a few words.
 - `lines`: 2 for a definition, 3 to 5 for an explanation, 6 or more for a plan, report or paragraph. Do not pad.
-- `list: true` prints sub-requirements as a list above one shared set of fields. Use it when they are items of one table or one talk.
+- `list: true` prints sub-requirements as a list above one shared set of fields. Use it when they are items of one table or one talk. `list: "plain"` leaves out the choice boxes, for a number in the text that counts something else (Citizenship in Society 9).
 - `optionPages: true` makes one PDF per option. Use it only where a Scout picks one option and each fills several pages.
 - `short: true` columns are for dates and amounts.
 
