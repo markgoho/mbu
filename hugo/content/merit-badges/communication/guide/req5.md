@@ -21,10 +21,10 @@ You need your counselor's approval before attending, so start by identifying a f
 - **School board meetings** — Topics might include school policies, budgets, new programs, or facility changes.
 - **County commission meetings** — Similar to city council but covering a larger area.
 - **Public debates** — Candidates running for office or community groups debating a local issue.
-- **Homeowners association meetings** — Often feature spirited discussion about neighborhood rules and improvements.
+- **Homeowners association meetings** — Only if anyone may attend, because many are for members. They often feature spirited discussion about neighborhood rules and improvements.
 
 {{< drg/tip >}}
-Most government meetings are listed on your city or county website with the date, time, location, and agenda. Check the agenda before you go so you know which issues will be discussed. Many meetings are also live-streamed or recorded if in-person attendance is difficult.
+Most government meetings are listed on your city or county website with the date, time, location, and agenda. Check the agenda before you go so you know which issues will be discussed. If you can't get there in person, ask your counselor about watching the meeting live online. Watching a recording later isn't attending.
 {{< /drg/tip >}}
 
 ## Preparing for the Meeting
