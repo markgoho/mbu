@@ -94,7 +94,7 @@ A cousin or a friend | Fine, if they're a student or Scout from another country.
 Someone born here to parents from another country | Not met. The text says "from another country". Ask whether a student in the family grew up there.
 By phone or video | Fine. *Visit with* means spend time talking. A parent or guardian should know who it is and be nearby.
 They don't know what to ask | Suggest they bring a question on each of the four, and something to share about their own life.
-They emailed a list of questions | Not met yet. It isn't a visit, or much of a discussion. A call to talk over the answers would do it.
+They emailed a list of questions | Not met yet. One list and one reply isn't a discussion. A call to talk over the answers would do it. A live talk is this guide's reading of "visit with", so if they wrote back and forth and really discussed all four subjects, you can reasonably accept it.
 One of the four is missing | Not met yet. A quick follow-up with the same person fixes it.
 The other student is 18 or older | A parent or guardian stays with the Scout for the whole visit. Never one adult alone with one Scout.
 The Scout is from another country | They still visit with someone else. It's up to them whether to share their own story.

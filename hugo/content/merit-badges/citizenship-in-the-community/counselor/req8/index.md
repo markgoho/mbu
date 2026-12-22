@@ -29,6 +29,6 @@ One topic is missing | Not met yet. Name the missing part. The Scout can add it 
 A culture is described with a stereotype | Say so kindly, and ask where it came from. Suggest asking someone from that community.
 A video | It meets the format. The Scout still stages it: they play it for you or for the group.
 On a video call | Fine: you're watching it live. A parent or guardian is present and cameras are on (7.0.4.12).
-Two Scouts present together | Each Scout has to meet the requirement personally (7.0.3.2). Splitting the topics between them leaves each with half.
+Two Scouts present together | Each Scout has to meet the requirement personally (7.0.3.2), and this guide's reading is that each one covers every topic. Splitting them leaves each with half. If they developed it together and each can tell you about all the topics, you can reasonably accept it.
 A school project on the same town | It can count if it covers everything on the list and was given to a group, such as the class. Accepting prior work is your call (7.0.0.3).
 {{< /mbc/qa >}}
