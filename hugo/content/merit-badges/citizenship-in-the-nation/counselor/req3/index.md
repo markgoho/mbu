@@ -36,12 +36,12 @@ At least one way for **each** branch. It's about what citizens can do, so it can
 **Ask:** "What could you do now? What will you be able to do at 18?"
 {{< /mbc/expect >}}
 
-## Checks to listen for
+## Checks, one direction at a time
 
-Examples, not an answer key. One in each row is enough.
+Examples, not an answer key. There are six directions, and one example of each is enough.
 
 {{< mbc/terms >}}
-Congress on the president | Override a veto with two-thirds of both houses. Control the money. Impeach, and remove from office. The Senate confirms top officials and approves treaties.
+Congress on the president | Override a veto with two-thirds of both houses. Control the money. Impeach, and remove from office. The Senate confirms top officials, and approves treaties by a two-thirds vote.
 Congress on the courts | The Senate confirms judges. Congress can impeach judges, sets up the lower federal courts, and can rewrite a law or propose an amendment after a ruling.
 The president on Congress | Veto a bill.
 The president on the courts | Nominate federal judges. Grant pardons for federal crimes.
@@ -63,9 +63,9 @@ Judicial | Serve on a jury, watch a trial, be a witness, bring a case to court.
 3: "The House, the Senate and the president" | Not yet. The House and Senate are one branch. Ask "Who settles it when people disagree about what a law means?"
 3a: "The president makes the laws" | Ask what Congress does. An executive order can come up here: it directs the executive branch and has to rest on the Constitution or a law.
 3b and 3c blend together | Fine, if both get answered: why power is divided, and how each branch limits the others.
-3c: The Scout knows only the veto | A good start, and one of six. Go around the triangle: "And what can Congress do back? What about the courts?"
+3c: The Scout knows only the veto | A good start, and one of six. Have them draw a triangle with a branch at each corner, and take one side at a time: "What can Congress do back?"
 3c: "The branches aren't really checking each other now" | An opinion you don't need to settle. Ask what each one **could** do.
 3d: Voting is the only answer | It covers Congress and the president. Federal judges are appointed, not elected, so the courts still need an answer.
 3d: "Vote for judges" | True in some states, but this requirement is about the United States government. Ask what else a citizen might do in a federal court.
-A chart or worksheet with everything on it | Fine as notes. The Scout still explains it. Point to an arrow and ask what it means.
+A chart or worksheet with everything on it | Full explanations in the Scout's own words count. Boxes and arrows alone don't explain anything: point to an arrow and ask what it means.
 {{< /mbc/qa >}}

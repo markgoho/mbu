@@ -12,14 +12,14 @@ Encourage the Scout to send it early. A reply can take weeks, and it's fun to op
 
 {{< mbc/expect path="8" >}}
 - **The names:** both U.S. senators and the U.S. representative for where the Scout lives. Looking them up is fine.
-- **The writing:** a letter, an email or a message through the member's website, **sent** to one of the three. It says what the Scout thinks about a national issue, and why.
+- **The writing:** a letter, an email or a message through the member's website, **sent** to one of those members of Congress. It says what the Scout thinks about a national issue, and why.
 - **The showing:** a copy of what they sent, and any reply they've received so far
 {{< /mbc/expect >}}
 
 ## Who represents the Scout
 
 {{< mbc/terms >}}
-In a state | Two senators, elected by the whole state, and one representative, elected by their district.
+In a state | Two senators, elected by the whole state, and one representative, elected by their district. The smallest states have one representative for the whole state.
 Washington, D.C., Guam, American Samoa, the U.S. Virgin Islands, the Northern Mariana Islands | One delegate in the House, and no senators.
 Puerto Rico | One resident commissioner in the House, and no senators.
 A family living overseas | The members for their home state and district in the United States.
@@ -47,6 +47,7 @@ It reads as if a parent or an AI wrote it | Ask "Which part of this matters most
 The issue is a local one | A pothole or a school rule isn't a national issue. Look for the national side of it, such as highway money, or pick something from requirement 5.
 A thank-you note, or a request for a flag | Not met: there's no view on a national issue in it.
 Their view is one you can't stand | It doesn't matter to the requirement. Don't edit the opinion.
+A fact in it looks wrong | Before it goes, ask "Where did you find that?" and let the Scout check. The requirement asks for their views, so a mistake doesn't undo a letter already sent.
 A class or another badge had them write one | It can count if it meets this requirement as written, and accepting prior work is your call (7.0.0.3).
 {{< /mbc/qa >}}
 
@@ -54,6 +55,6 @@ A class or another badge had them write one | It can count if it meets this requ
 
 {{< mbc/qa >}}
 No reply yet | Sign it off. The requirement asks for **any** response they receive.
-The website form left no copy | A screenshot, a confirmation email, or the text saved before pasting all work. If none exists, the Scout can tell you what it said, and a parent who saw it sent can confirm it (7.0.3.1).
+The website form left no copy | A screenshot, a confirmation email, or the text saved before pasting all work. If none exists, there's nothing to show yet: the Scout sends a new message and saves a copy first.
 Their home address is on it | Offices ask for it to confirm where the writer lives. The Scout can cover it before showing you.
 {{< /mbc/qa >}}

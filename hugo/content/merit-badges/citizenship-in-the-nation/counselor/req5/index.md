@@ -9,7 +9,7 @@ weight: 5
 **You can't ask for:** a log or a worksheet, a particular channel or website, a minimum number of minutes or stories, or a position on the issue.
 
 {{< mbc/expect path="5" >}}
-- **Five days in a row,** weekends included, of **one** of these: watching the national evening news, or reading the main stories in a national newspaper or news site. The Scout's word is enough.
+- **Five calendar days in a row** (a Saturday or Sunday counts, and can't be skipped) of **one** of these: watching the national evening news, or reading the main stories in a national newspaper or news site. The Scout's word is enough.
 - **A discussion with you** of the national issues they learned about, more than one
 - **One issue, explained:** how it affects the Scout, their family **and** their community. A small effect counts.
 
@@ -24,13 +24,13 @@ weight: 5
 They missed a day | Not met yet. "In a row" means five new days, starting over. They don't lose what they learned.
 Monday to Friday, or Thursday to Monday | Either one. Any five calendar days in a row work.
 Three days of TV, then two of reading | Not met as written. The text gives each choice its own five days in a row. If they kept reading for three more days, the five reading days would count.
-Different channels, or different news sites | Fine. The requirement doesn't say to stay with one.
+Different channels, or different news sites | Fine. The text says "a national media organization", but not that it has to be the same one all five days. Each one has to be national.
 They streamed the evening news later that night | Fine. It's still that day's news.
 Five episodes on one Saturday | Not met. That's one day.
 The local news, or the town paper | Not met. It has to be national news. Some local stations run the national broadcast right after the local one.
 Clips on social media | Not met on their own: they're neither the evening news nor a news organization's main stories. A clip can lead them to the full story.
-A news podcast or the radio | Not met as written, which says watch or read. If the Scout uses audio because of a disability, see the [overview](../#different-scouts).
-No log or notes | You can't require any. Ask what they followed and what they remember. For a prerequisite at an event, see the [overview](../#judgment-calls).
+A news podcast or the radio | Not met as written, which says watch or read. If the Scout uses audio because of a disability, see [A Scout with special needs](../#different-scouts).
+No log or notes | You can't require any. Ask what they followed and what they remember. At an event, see [Prerequisites done before an event](../#judgment-calls).
 {{< /mbc/qa >}}
 
 ### The discussion

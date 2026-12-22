@@ -33,7 +33,7 @@ A conversation that gets to why each one is important. **4b** has two parts, the
 4b: The Scout lists all ten amendments, and stops | Listing isn't discussing. Ask "Which one matters most to you?"
 4b: Nothing about the 14th | Not met yet. Ask "The Bill of Rights first limited only the national government. What about the states?"
 4b: The Scout brings up guns, or who should be a citizen | Fine to talk about. Ask what the amendment says and why it's important. Keep your own view out of it.
-4c: The Scout says the motto is "In God We Trust" | That is the official motto, by law. *E Pluribus Unum* is the traditional one, and the one this requirement asks about.
+4c: The Scout says the motto is "In God We Trust" | That is the official motto, by law. *E Pluribus Unum* is the traditional one, and the one this requirement asks about. Ask "What does 'out of many, one' say about this country?"
 4c: Only the translation | Ask "Who are the many? What makes them one?" Their own troop is a good comparison.
 They'd rather hand you an essay | *Discuss* is a conversation. Let them use the essay as notes, and ask about it.
 {{< /mbc/qa >}}

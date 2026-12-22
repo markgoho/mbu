@@ -35,6 +35,6 @@ Five of the six | Not met yet. Hand them the Preamble and let them find the miss
 "Tranquility" or "posterity" is a mystery word | Tell them what it means, then ask for an example. It isn't a vocabulary test.
 The list is there, but no effects | Not met yet. Take one: "Defense. Who around here does that touch?"
 The examples are all national | Bring it closer: "What does that look like on your street?"
-The Scout uses a local example, such as the police or a public school | Fine. The purposes are broad, and state and local government help carry them out.
+The Scout uses a local example, such as the police or a public school | Fine. The purposes are broad, and the requirement asks about the Scout's own community. State or local government often does the day-to-day work.
 The Scout says a purpose isn't working for their family | That's an effect, too. Hear it out, and don't argue or probe.
 {{< /mbc/qa >}}

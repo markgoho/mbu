@@ -3,7 +3,7 @@ title: "A speech that mattered"
 group_title: "News and speeches"
 req_number: "6"
 description: "A speech of national historical importance, approved by you, and six things the Scout explains about it."
-glance: "Choose a speech you approve, then explain who, when, why, what and what it means to the Scout."
+glance: "Choose a speech you approve. Explain its author, times, message and importance, and pick a line that means something."
 weight: 6
 ---
 Settle the speech early, so nobody prepares one that doesn't fit.
@@ -27,11 +27,14 @@ Check two things: that it's a speech, and that the Scout can say in a sentence w
 
 If the Scout asks for ideas, offer several and let them choose. None is required.
 
-{{< mbc/terms >}}
-In the official resources | Martin Luther King Jr., "I Have a Dream" (1963). Franklin D. Roosevelt, asking Congress to declare war on Japan (1941). Ronald Reagan, "Tear Down This Wall" (1987).
-Short ones | Abraham Lincoln, Gettysburg Address (1863), about 270 words. Lou Gehrig's farewell to baseball (1939), if the Scout can make the case for its importance.
-Others that fit | Frederick Douglass, "What to the Slave Is the Fourth of July?" (1852). Sojourner Truth at the Ohio Women's Rights Convention (1851). John F. Kennedy's inaugural address (1961).
-{{< /mbc/terms >}}
+- Abraham Lincoln, Gettysburg Address (1863), about 270 words
+- Frederick Douglass, "What to the Slave Is the Fourth of July?" (1852)
+- Franklin D. Roosevelt, asking Congress to declare war on Japan (1941)*
+- John F. Kennedy, inaugural address (1961)
+- Martin Luther King Jr., "I Have a Dream" (1963)*
+- Ronald Reagan, "Tear Down This Wall" (1987)*
+
+\* In the official resources.
 
 ## Situations
 
@@ -40,7 +43,7 @@ Others that fit | Frederick Douglass, "What to the Slave Is the Fourth of July?"
 {{< mbc/qa >}}
 They studied a speech before you approved it | Your call. The requirement asks for approval but doesn't say "in advance". If you would have approved it, you can approve it now.
 The Declaration, or "Letter from Birmingham Jail" | Important, but neither is a speech. Ask what drew them to it, and look for a speech on the same idea.
-Washington's Farewell Address | It was printed in a newspaper, not spoken aloud. It was written as an address to the people, and the Scout's guide suggests it, so approve it.
+Washington's Farewell Address | Your call. It was printed in a newspaper, not spoken aloud. But it was written as an address to the American people, which the Birmingham letter wasn't, so it's reasonable to approve it. The Scout's guide suggests it.
 A speech from the last few years | Fine, if the Scout can say why it's already important to the nation's history. That's 6e, so test it before they start.
 A speech by someone from another country | It can fit if it mattered to **this** nation's history, such as Winston Churchill's to Congress in December 1941.
 A speech from a movie, or a coach's pep talk | Fiction and local speeches don't fit "national historical importance".
