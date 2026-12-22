@@ -29,7 +29,7 @@ Guide to Advancement topics were read in the official section PDFs (sections 4, 
 | H10 | Credit card row | Fixed | Deleted |
 | H (open) | Five labels for one country | Fixed · **Ruling** | Not five different types |
 | H (open) | Partials for a Scout registered past 18 | Declined | Not about this badge |
-| H (open) | Is the Bureau of Global Public Affairs still named that? | Verified 2026-12-22 | Foreign Affairs Manual and an assistant secretary appointed in January 2026, both from search results |
+| H (open) | Is the Bureau of Global Public Affairs still named that? | Partly checked | Search results only (Foreign Affairs Manual; an assistant secretary appointed in January 2026). The pages themselves wouldn't open |
 | I1 | Telling understanding from recitation | Declined here | Would belong in Evaluating Requirements. The proposed test (use the idea in a new case) is more than *explain* asks |
 | I3 | Asks stack questions | Fixed on most | One question each on 1, 2, 4b, 6 and 7d |
 | I4 | Preparing for the 7c visit | Changed | One row |
@@ -68,3 +68,5 @@ All four personas, same harness and model as the first round. Every new finding 
 | T20 | 4's jump line skips the facts | Fixed | |
 | T22 | Three rows bury the verdict | Fixed | |
 | T23 | Prerequisites link | Fixed | |
+
+After the recheck, the line saying Selective Service registration is now automatic was cut from 2, because no final rule could be found; the row points to sss.gov. The Scout's guide's comparison list for 2 starts with how people become citizens, but it also covers rights and duties, so it isn't wrong and stays as it is.

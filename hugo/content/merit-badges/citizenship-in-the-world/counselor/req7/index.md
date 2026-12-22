@@ -76,7 +76,7 @@ They disagree with what the site says | Fine. Ask what the government's view is,
 ### 7b: A right not recognized elsewhere
 
 {{< mbc/qa >}}
-Is it an international news organization? | One that covers news around the world, such as Reuters, the Associated Press or the BBC. The official resources also link *The New York Times* world section, so accept it.
+Is it an international news organization? | One that covers news around the world, such as Reuters, the Associated Press or the BBC. *The New York Times* world section, which the official resources link, does the same, so accept it.
 Their local TV station, or a post on social media | Not met. It can lead them to the full story on an international site. If a local site ran a Reuters or Associated Press story, have them open it, or one like it, on that agency's own site.
 A human rights page on state.gov | Not met for 7b, which needs a news story, and the U.S. government isn't a foreign one. It can serve 7a.
 A report from a human rights group | Not met yet, but a good way to find a country and a right. The text asks for a news story, so have them look for one on the same subject.

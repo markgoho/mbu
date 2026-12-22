@@ -60,7 +60,7 @@ They know a different number of test questions than you do | The test changed in
 {{< mbc/qa >}}
 Rights, and nothing owed | Not met yet. Ask "What does the country get to expect from you?"
 "Voting is a duty" and you'd call it a right | It's often called both. The Scout's sorting is fine if the explanation makes sense.
-"You have to sign up for the draft" | Registering isn't being drafted, and there's no draft now. A 2025 law makes registration automatic, so men may no longer need to sign up themselves.
+"You have to sign up for the draft" | Registering isn't being drafted, and there's no draft now. How registration works has been changing, so check [sss.gov](https://www.sss.gov/) together for the current rule.
 {{< /mbc/qa >}}
 
 ### The comparison
