@@ -26,7 +26,7 @@ This is what a rescuer does with a struggling person and nothing to give them. I
 {{< mbc/qa >}}
 How does the subject act? | Upright, splashing and a little frantic, moving slowly toward the rescuer. They don't chase or lunge.
 The Scout grabs the person as soon as they calm down | Stop and talk. Often they can be led all the way in with no contact.
-They hold out a float | That's better than lead-and-wait, and it's 8a. Ask "And if you had nothing?" Our Scout's guide teaches this with a float, so a Scout may arrive that way.
+They hold out a float | That's better than lead-and-wait, and it's 8a. Ask "And if you had nothing?"
 They show the lead, but not the wait | Half done. Have the subject stop following.
 "How long do I wait?" | Until the person calms, tires, or starts to go under. The pamphlet says waiting is all right only while they can keep their head up, the water is warm, and no current is carrying you toward danger.
 "Wait for them to pass out" | Not quite. Be close enough to act before they go under.

@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Their passwords stay theirs.** Never ask for a password, a recovery code or a login, and never sign in to a Scout's account or take control of their device. For 5c2 and 5c3, the Scout shows you with codes, passwords and the vault hidden.
 - **Their information stays theirs.** The 4f list and the 1b privacy settings show where a Scout's information lives. Look; don't keep a copy.
 - **Permission first.** 1a, 4e2 and 5c need a parent's or guardian's permission, and 5c9 needs the system owner's. Anything a Scout runs against a network or device they don't own needs the owner's permission, every time.

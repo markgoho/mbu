@@ -79,7 +79,7 @@ Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy an
 1a: Only the kitchen | Ask "What changes with a camp stove or a campfire?" The badge has them cook on both.
 1b: They tell you what they'd do | Not met yet for the first aid. It says **show**. Hand them a towel: "My hand's been splashed. Show me."
 1b: Five minutes of cooling, or twenty | Sources differ. Accept a clear answer that uses cool running water for several minutes. Ask "Why might longer be better?"
-1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it, and the Scout's guide on this site shows it. Ask "What have you heard about back blows?" Then show them five and five.
+1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it. The Scout's guide on this site now teaches five back blows, then five thrusts. Ask "What have you heard about back blows?" Then show them.
 1b: Butter, ice or toothpaste on a burn | Not met yet. Correct it, and let them show it again.
 1b: They earned First Aid already | The badge doesn't cover this by itself. If you're satisfied they remember it, a quick run through all four is enough.
 1c: They'd wash the chicken | Don't hold 1c for the rinse itself, because the pamphlet rinses a roast in one example. Ask "Where does the splash go?" They still have to explain how they'd keep it off other food. Then tell them the USDA says to skip the rinse.

@@ -54,7 +54,7 @@ Where the frame is, and at least a couple of good and bad points for each.
 
 {{< mbc/terms >}}
 Tents in the pamphlet | Tarp, A-frame, dome, hybrid, breathable single-wall, and wall tent. Backpacking, tunnel and four-season tents are other fair answers.
-Boiling | A rolling boil for at least one minute. The [EPA](https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water) says three minutes above 5,000 feet.
+Boiling | A rolling boil for at least one minute. High up, boil for three minutes: above 6,500 feet says the [CDC](https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html), which our Scout's guide follows, or above 5,000 feet says the [EPA](https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water). Accept either.
 Tablets | Follow the label. Many need about 30 minutes or longer. Check the date.
 Filter | Strains out bacteria and parasites. Most don't remove viruses.
 Ultraviolet light | Works in clear water, not cloudy. Needs a charged battery.

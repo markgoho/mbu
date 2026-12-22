@@ -123,7 +123,7 @@ The Scout can't ride yet | That's a fine place to start. Teach it with the paren
 The distances look out of reach | Start small and build up. If it's still too much, remind them that Hiking and Swimming also fill this spot for Eagle. It's their choice.
 A parent wants the 50 miles waived | You can't. If there's a disability, see "A Scout with a disability" under [Different Scouts](#different-scouts).
 The Scout is close to 18 | Count back from the birthday: seven rides, plus rest days and rain. Partials end at 18 (7.0.3.3), and extensions for Eagle are very rare (9.0.4.0).
-A filled-in worksheet | Fine for the ride report. It can't replace explaining, discussing, showing or demonstrating, and you can't require one (7.0.4.8).
+A filled-in worksheet | Fine for the ride report, and for an explanation written in the Scout's own words. It can't replace discussing, showing or demonstrating, and you can't require one (7.0.4.8).
 {{< /mbc/qa >}}
 
 ## Different Scouts

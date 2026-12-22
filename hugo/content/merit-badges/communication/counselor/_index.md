@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
 - **Video and messages.** On a video call, cameras are on and a parent or guardian is there (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Interviews and lessons.** If the Scout interviews (4) or teaches (6) an adult outside the family, plan for a parent to come along or listen in. It's a safety step, not part of the requirement.
 - **Personal stories.** Requirements 1c and 2a invite them. Let the Scout decide how much to share. You don't need anyone's name in 1c, and you never need to see a Scout's phone or messages for 1a.

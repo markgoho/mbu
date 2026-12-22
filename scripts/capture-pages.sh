@@ -13,7 +13,9 @@
 # "390px" phone shot from it is a 500px layout cut off at 390. Writes
 #   docs/research/persona-reviews/raw/shots/<badge>/<page>-<desktop|phone>-NN.png
 # Headless Chrome can't scroll, so each page is captured in one tall window
-# and cut into tiles; blank tiles past the end of the page are dropped.
+# and cut into tiles; blank tiles past the end of the page are dropped. A page
+# taller than the window is captured again in a window twice as tall. A page
+# that can't be captured is named at the end, and the script exits 1.
 set -euo pipefail
 
 chrome=${CHROME:-$(ls -d "$HOME"/.cache/ms-playwright/chromium_headless_shell-*/*/chrome-headless-shell 2>/dev/null | sort -V | tail -1)}
@@ -38,37 +40,67 @@ for dir in "$root"/hugo/content/merit-badges/"$badge"/counselor/req*/; do
   pages+=("$name|/merit-badges/$badge/counselor/$name/")
 done
 
+# Screenshot one page into $tmp/full.png, with one retry. A page that hangs
+# is killed after PAGE_TIMEOUT seconds (default 60).
+snap() {
+  local url=$1 width=$2 height=$3 try
+  for try in 1 2; do
+    # Never tile the page before as this one.
+    rm -f "$tmp/full.png"
+    if timeout -k 5 "${PAGE_TIMEOUT:-60}" "$chrome" --disable-gpu --hide-scrollbars \
+      --window-size="$width,$height" --virtual-time-budget=4000 \
+      --screenshot="$tmp/full.png" "$url" >/dev/null 2>&1 && [[ -s $tmp/full.png ]]; then
+      return 0
+    fi
+    echo "no screenshot (try $try): $url at ${width}x$height" >&2
+  done
+  return 1
+}
+
 # width, tall window height, tile height
 shoot() {
-  local name=$1 url=$2 label=$3 width=$4 height=$5 tile=$6 y=0 n=1 file
-  "$chrome" --disable-gpu --hide-scrollbars \
-    --window-size="$width,$height" --virtual-time-budget=4000 \
-    --screenshot="$tmp/full.png" "$url" >/dev/null 2>&1
-  # The window is taller than any page, and the gap between the page and
-  # its footer is plain background. Compare each tile with a solid tile of
-  # that background (sampled at the left edge, halfway down): a tile that
-  # compresses no better is past the end of the content.
-  local rgb blank
-  rgb=$(ffmpeg -loglevel error -i "$tmp/full.png" -vf "crop=1:1:2:$((height / 2))" -f rawvideo -pix_fmt rgb24 - | od -An -tx1 | tr -d ' \n')
-  ffmpeg -loglevel error -y -f lavfi -i "color=c=0x$rgb:s=${width}x$tile" -frames:v 1 "$tmp/blank.png"
-  blank=$(stat -c %s "$tmp/blank.png")
-  while ((y < height)); do
-    file=$(printf '%s/%s-%s-%02d.png' "$out" "$name" "$label" "$n")
-    ffmpeg -loglevel error -y -i "$tmp/full.png" -vf "crop=$width:$tile:0:$y" "$file"
-    if (($(stat -c %s "$file") <= blank * 3)); then
-      rm "$file"
-      break
+  local name=$1 url=$2 label=$3 width=$4 height=$5 tile=$6 y n file rgb blank ended
+  while true; do
+    if ! snap "$url" "$width" "$height"; then
+      failed+=("$name-$label")
+      return 0
     fi
-    y=$((y + tile))
-    n=$((n + 1))
+    # The window should be taller than the page, and the gap between the
+    # page and its footer is plain background. Compare each tile with a
+    # solid tile of that background (sampled at the left edge, halfway
+    # down): a tile that compresses no better is past the end of the content.
+    rgb=$(ffmpeg -loglevel error -i "$tmp/full.png" -vf "crop=1:1:2:$((height / 2))" -f rawvideo -pix_fmt rgb24 - | od -An -tx1 | tr -d ' \n')
+    ffmpeg -loglevel error -y -f lavfi -i "color=c=0x$rgb:s=${width}x$tile" -frames:v 1 "$tmp/blank.png"
+    blank=$(stat -c %s "$tmp/blank.png")
+    y=0 n=1 ended=
+    while ((y + tile <= height)); do
+      file=$(printf '%s/%s-%s-%02d.png' "$out" "$name" "$label" "$n")
+      ffmpeg -loglevel error -y -i "$tmp/full.png" -vf "crop=$width:$tile:0:$y" "$file"
+      if (($(stat -c %s "$file") <= blank * 3)); then
+        rm "$file"
+        ended=1
+        break
+      fi
+      y=$((y + tile))
+      n=$((n + 1))
+    done
+    [[ -n $ended ]] && return 0
+    # No blank tile: the page may run past the window. Try a taller one.
+    if ((height >= 80000)); then
+      echo "still no end of page at ${height}px: $url" >&2
+      failed+=("$name-$label")
+      return 0
+    fi
+    height=$((height * 2))
   done
 }
 
+failed=()
 for entry in "${pages[@]}"; do
   name=${entry%%|*}
   url="$base${entry#*|}"
   shoot "$name" "$url" desktop 1440 9000 1000
-  shoot "$name" "$url" phone 390 14000 844
+  shoot "$name" "$url" phone 390 20000 844
 done
 
 # The design rules Theo checks against live in uni-theme, not in this repo.
@@ -77,3 +109,7 @@ gh api repos/markgoho/uni-theme/contents/DESIGN.md -H "Accept: application/vnd.g
 
 ls "$out" | wc -l | xargs echo "tiles:"
 echo "$out"
+if ((${#failed[@]})); then
+  echo "not captured in full: ${failed[*]}" >&2
+  exit 1
+fi
