@@ -74,7 +74,7 @@ This is the heart of the assessment. For your chosen project, consider the impac
 
 ## Putting It All Together
 
-Your discussion with your counselor should follow a logical flow:
+Your discussion with your counselor can follow this order. The last two steps go beyond what the requirement asks, but they make a good ending:
 
 1. **Describe the project** and its purpose
 2. **Walk through the alternatives** you considered
