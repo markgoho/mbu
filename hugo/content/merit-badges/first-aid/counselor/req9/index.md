@@ -22,8 +22,8 @@ Four things about head, neck and back injuries:
 {{< mbc/expect path="9.b" >}}
 A concussion is a brain injury, and most people who have one were never knocked out.
 
-- **Signs:** headache, confusion, dizziness, nausea, trouble with light or noise, acting "not right". They can start hours later.
-- **First aid:** stop the activity, don't go back in, keep watching them, see a doctor. 911 if they get worse, keep vomiting, have a seizure or can't be woken.
+- *Signs:* headache, confusion, dizziness, nausea, trouble with light or noise, acting "not right". They can start hours later.
+- *First aid:* stop the activity, don't go back in, keep watching them, see a doctor. 911 if they get worse, keep vomiting, have a seizure or can't be woken.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="9.c" >}}

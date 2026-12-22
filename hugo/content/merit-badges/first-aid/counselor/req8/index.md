@@ -46,13 +46,13 @@ Five splints: a finger **and** a toe for 8e1, then one each for 8e2, 8e3 and 8e4
 ## What to listen for in 8a to 8c
 
 {{< mbc/qa >}}
-Strain | A muscle, or its tendon, stretched too far. Sore, stiff, weaker, but it still works.
-Muscle tear | Muscle fibers torn. Sudden sharp pain, bruising, weakness, maybe a dent.
-Tendon rupture | The cord from muscle to bone snaps. A pop, then the joint won't do its job: they can't push off the foot, or straighten the knee.
-Sprain | Ligaments, which join bone to bone, stretched or torn at a joint. Swelling, bruising, a wobbly joint. It can hide a fracture, or leave the joint loose for good.
-Dislocation | Bones out of place at a joint. Looks wrong, won't move, very painful. It can pinch nerves or blood vessels.
-Simple (closed) fracture | A broken bone, skin unbroken. Pain at one spot, swelling, maybe a bend. Nerve or blood vessel damage; a broken thigh can bleed enough inside to cause shock.
-Compound (open) fracture | A broken bone with a wound at the break. The same dangers, plus outside bleeding and infection.
+Strain | *What's hurt:* a muscle or its tendon, stretched too far.<br>*Signs:* sore, stiff, weaker, but it still works.
+Muscle tear | *What's hurt:* muscle fibers, torn.<br>*Signs:* sudden sharp pain, bruising, weakness, maybe a dent.
+Tendon rupture | *What's hurt:* the cord from muscle to bone, snapped.<br>*Signs:* a pop, then the joint won't do its job. They can't push off the foot, or straighten the knee.
+Sprain | *What's hurt:* ligaments, which join bone to bone, stretched or torn at a joint.<br>*Signs:* swelling, bruising, a wobbly joint.<br>*Can go wrong:* it hides a fracture, or leaves the joint loose for good.
+Dislocation | *What's hurt:* a joint, with its bones out of place.<br>*Signs:* looks wrong, won't move, very painful.<br>*Can go wrong:* pinched nerves or blood vessels.
+Simple (closed) fracture | *What's hurt:* a bone, broken, with the skin unbroken.<br>*Signs:* pain at one spot, swelling, maybe a bend.<br>*Can go wrong:* nerve or blood vessel damage. A broken thigh can bleed enough inside to cause shock.
+Compound (open) fracture | *What's hurt:* a bone, broken, with a wound at the break.<br>*Signs:* the same, plus the wound. Bone may show.<br>*Can go wrong:* the same, plus outside bleeding and infection.
 {{< /mbc/qa >}}
 
 ## What to look for in 8e
@@ -62,7 +62,7 @@ Compound (open) fracture | A broken bone with a wound at the break. The same dan
 8e1. Toe | Taped to the next toe, with padding between.
 8e2. Forearm or wrist | Splinted from the hand to the elbow, then a sling so the elbow can't move.
 8e3. Upper leg | Outside: heel to armpit. Inside: heel to groin. Call 911 and treat for shock.
-8e4. Lower leg or ankle | Both sides, from mid-thigh to past the heel. For an ankle, a pillow or rolled blanket works. A shoe can stay on: loosen the laces, and check feeling by asking them to wiggle their toes.
+8e4. Lower leg or ankle | Both sides, from mid-thigh to past the heel. For an ankle, a pillow or rolled blanket works. A shoe can stay on: loosen the laces, then ask if the toes feel numb and whether they can wiggle them.
 Any dislocation | Held just as it was found. The bones above and below the joint are kept still.
 {{< /mbc/qa >}}
 

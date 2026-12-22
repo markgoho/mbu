@@ -47,6 +47,8 @@ Not for a hurt spine | One-person lifts, the pack-strap carry and the firefighte
 
 ## Situations
 
+### Choosing and moving
+
 {{< mbc/qa >}}
 The Scout did these for First Class | 10c and 10d match First Class 7b. They can count if you're satisfied the Scout remembers (4.2.3.6). 10e isn't in that rank requirement, so it's done here.
 10b: The Scout tells you five methods and shows none | Not met yet. It says demonstrate these methods.
@@ -55,8 +57,13 @@ The Scout did these for First Class | 10c and 10d match First Class 7b. They can
 10c, 10d: Only done with a partner | Not met yet. It says by yourself **and** with a partner.
 10d: 15 yards alone, then they tire | Rest and start again, or try a lighter patient. It says at least 25 yards.
 10d: A piggyback or two-handed seat | Fine. The text doesn't name a method.
-10e: A folding stretcher from the camp health lodge | Good for practice, but the requirement says improvise.
-10e: Two poles and two buttoned shirts, or a blanket | Both are in the pamphlet. Use strong poles longer than the patient.
-10e: Six Scouts need to supervise | Take turns. Each one improvises the stretcher and leads a full carry. Reuse the same poles and blanket, but take it apart between Scouts.
-10e: No Scout is light enough | A younger brother or sister can be the patient, with a parent there and their permission.
+{{< /mbc/qa >}}
+
+### 10e. The stretcher
+
+{{< mbc/qa >}}
+A folding stretcher from the camp health lodge | Good for practice, but the requirement says improvise.
+Two poles and two buttoned shirts, or a blanket | Both are in the pamphlet. Use strong poles longer than the patient.
+Six Scouts need to supervise | Take turns. Each one improvises the stretcher and leads a full carry. Reuse the same poles and blanket, but take it apart between Scouts.
+No Scout is light enough | A younger brother or sister can be the patient, with a parent there and their permission.
 {{< /mbc/qa >}}

@@ -31,14 +31,6 @@ Water bottles, damp towels and a sleeping bag are all the props they need.
 11f. Hypothermia | *Signs:* shivering, clumsiness, slurred speech, poor choices. Shivering that stops without warming is worse.<br>*First aid:* out of the wind and wet, into dry layers, with insulation underneath. Warm sweet drinks if they're alert. Handle gently. 911 if they're confused or drowsy.<br>*Prevent:* dry layers, food and rain gear.
 {{< /mbc/qa >}}
 
-## Where the pamphlet and current training differ
-
-Accept either.
-
-{{< mbc/terms >}}
-Warming someone with body heat | An old teaching. The 2024 guidelines don't find it better than other ways of warming.
-{{< /mbc/terms >}}
-
 ## Situations
 
 {{< mbc/qa >}}
@@ -49,5 +41,5 @@ Warming someone with body heat | An old teaching. The 2024 guidelines don't find
 11e: "Shouldn't this be under heart attack?" | The first aid is much the same, but 7b only asks the Scout to describe it. Here they show it: stop, sit the person down, warm them, act out the 911 call. If they acted it out for 7b, that can serve.
 11f: A hot bath or rubbing the arms and legs | Neither. Both can do harm to someone very cold. Ask what they'd do with a sleeping bag and dry clothes.
 11f: Hot chocolate or coffee | The pamphlet says no caffeine or alcohol. A warm sweet drink is the idea. Don't hold the badge over hot chocolate.
-11f: Two people in a sleeping bag | Accept it as an answer, but don't act it out.
+11f: Two people in one sleeping bag | An old teaching. The 2024 guidelines don't find it better than other ways of warming. Accept it as an answer, but don't act it out.
 {{< /mbc/qa >}}

@@ -48,3 +48,27 @@ Guide to Advancement topics marked "verified" were read in the official section 
 | T9, T10, T12 | Choices, supplies and "any time" in the wrong place | Fixed | |
 | T11 | 8e list in a different format | Fixed | |
 | T (h3 size) | Larger counselor h3 | Not here | Shared style; reported as a suggestion |
+
+## Recheck (commit 36733bd8)
+
+All four rechecked. Resolved except as below. New and surviving findings:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H12, D11 | Breaths needed in 6e and 6f, but a hands-only class doesn't teach them | Fixed · **Ruling** | The overview says to choose a class with breaths. If theirs left breaths out, a CPR instructor teaches that part; no second full class. The pamphlet says a submersion victim "must receive rescue breathing" |
+| H13 | Plan runs 6 before the CPR class | Fixed | CPR with breaths for 6e and 6f moved after the class |
+| H14, D12 | Instructor check reads as proof needed | Fixed · **Ruling** | The Scout's answer is enough |
+| H15, I8 | "Why not ice?" could become a test, and fits only burns | Fixed | Second example; "don't hold the badge on the answer" |
+| H16 | Nurse video called an interview | Fixed | |
+| H17 | Where finished letters are written | Fixed | With the partial |
+| D1 | Sign-off steps | Still #363 | |
+| D13 | Wiggling toes checks movement, not feeling | Fixed | Asks both |
+| I7 | Pointer to Different Scouts on each page | Declined | Fifteen copies of one line; the menu has the overview |
+| T13 | Link for "being hurt" lands on a row that doesn't name it | Fixed | Split into two rows |
+| T14 | Two conditions share a row on 6 | Fixed | 6f and 6g split; 6d kept, as Theo suggests |
+| T15 | Lead-ins bold on 7b and 9b | Fixed | |
+| T16 | Larger counselor h3 | Not here | `hugo/layouts/partials/mbc/style.html` affects every guide; reported as a suggestion |
+| T17 | 8a to 8c rows | Fixed | |
+| T18 | "Differ" entries on 11 and 13 | Fixed | The pamphlet doesn't teach shared body heat, so that moved to Situations and 11 has no "differ" section |
+| T19 | Eleven 7d rows | Fixed | Sub-headings on 7, and on 2, 3, 10 and 15, which were also past ten rows |
+| T20 | Doubled openings on 12 and 15 | Fixed | |

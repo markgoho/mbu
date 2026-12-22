@@ -6,7 +6,7 @@ description: "One of four: visit a station, interview a professional, research a
 glance: "**One** of four: a visit, an interview, career research, or a hobby or healthy lifestyle. Then discuss it with you."
 weight: 15
 ---
-The Scout picks one. Stations and crews are busy, so for 15a or 15b, start asking a few weeks ahead.
+Stations and crews are busy, so for 15a or 15b, start asking a few weeks ahead.
 
 **You can't ask for:** more than one option, a written report or slides, or an interest in the career.
 
@@ -47,17 +47,34 @@ A hobby or a healthy lifestyle where these skills would help, such as backpackin
 
 ## Situations
 
+### Any option
+
 {{< mbc/qa >}}
 The Scout isn't interested in the career | An honest "no", with a reason, is a full answer.
 Notes or a slideshow, and no talk | Not met yet. Every option ends with a discussion. Use the notes to start it.
-15a: A virtual tour or a video | Not met. It says in person. The Scout can switch to 15b or 15c.
-15a: The troop visited a fire station last year | Accepting earlier work is your call (7.0.0.3). It counts if they met medical first responders and can discuss what they learned from them.
-15a: The crew was called out halfway through | It happens. If the Scout had talked with them, it can be enough. If not, they arrange another time or send questions.
-15b: You're the EMT or paramedic | They can interview you. Nothing in the text rules it out.
-15b: A volunteer EMT | Counts. Volunteers do the same work with the same certification.
-15b: An emergency room nurse | Counts. The official resources for 15b include an interview with one.
-15b: A 911 dispatcher or a family doctor | A dispatcher is your call: many are trained to coach callers through first aid. A family doctor doesn't work in emergency medical services.
-15b: Who's with the Scout | A parent or guardian on the call or at the visit. No one-on-one contact, in person or online.
+{{< /mbc/qa >}}
+
+### 15a. The visit
+
+{{< mbc/qa >}}
+A virtual tour or a video | Not met. It says in person. The Scout can switch to 15b or 15c.
+The troop visited a fire station last year | Accepting earlier work is your call (7.0.0.3). It counts if they met medical first responders and can discuss what they learned from them.
+The crew was called out halfway through | It happens. If the Scout had talked with them, it can be enough. If not, they arrange another time or send questions.
+{{< /mbc/qa >}}
+
+### 15b. The interview
+
+{{< mbc/qa >}}
+You're the EMT or paramedic | They can interview you. Nothing in the text rules it out.
+A volunteer EMT | Counts. Volunteers do the same work with the same certification.
+An emergency room nurse | Counts. The official resources for 15b include a video about one.
+A 911 dispatcher or a family doctor | A dispatcher is your call: many are trained to coach callers through first aid. A family doctor doesn't work in emergency medical services.
+Who's with the Scout | A parent or guardian on the call or at the visit. No one-on-one contact, in person or online.
+{{< /mbc/qa >}}
+
+### 15c and 15d. The research
+
+{{< mbc/qa >}}
 15c: Three careers with nothing else | Not met yet. One of them needs the full research.
 15c: Salary figures don't match yours | They vary by place and year. Ask where they looked.
 15d: "I'd use first aid when I go camping" | A good start. Ask what training would come next, what it costs and who offers it.

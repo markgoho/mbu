@@ -26,8 +26,10 @@ One good demonstration of rolling someone onto their side can serve several line
 6c. Seizure | *Signs:* stiffening and jerking, or staring and not answering.<br>*First aid:* move hard things away, cushion the head, time it, roll them onto their side. **Don't hold them down, and nothing in the mouth.** 911 for a first seizure, one over five minutes, one in water, or an injury.<br>*Prevent:* take prescribed medicine, and avoid known triggers.
 6d. Overdose and alcohol poisoning | *Signs:* can't be woken, slow or no breathing, blue or gray lips, clammy skin, vomiting. Tiny pupils suggest opioids.<br>*First aid:* call 911, roll them onto their side, stay with them. Naloxone for a possible opioid overdose; CPR if they aren't breathing normally. **Never "let them sleep it off."**<br>*Prevent:* lock up medicines, and say no.
 6e. Underwater blackout | *Signs:* a swimmer holding their breath goes still, with no struggle.<br>*First aid:* get them out, call 911, start CPR with breaths if they aren't breathing.<br>*Prevent:* no hyperventilating, no breath-holding contests, never swim alone.
-6f. Cold water shock and drowning | *Signs:* cold shock: gasping and fast breathing on hitting cold water. Drowning: often silent, head low, not calling out.<br>*First aid:* reach or throw; don't go in without training. Once they're out, check breathing, call 911, give CPR with breaths if needed, then warm them.<br>*Prevent:* life jackets, buddies and lifeguards.
-6g. Lightning and electric shock | *Signs:* not breathing, confused, burned.<br>*First aid:* someone hit by lightning is safe to touch. Someone touching a live wire **isn't** until the power is off. Call 911, start CPR if needed.<br>*Prevent:* go indoors or into a hard-topped vehicle at the first thunder, and keep electricity away from water.
+6f. Cold water shock | *Signs:* gasping and fast breathing on hitting cold water.<br>*First aid:* reach or throw something that floats, and tell them to float and get their breath back. Once they're out, call 911 if they're struggling, take off wet clothes, warm them, and watch their breathing.<br>*Prevent:* life jackets, and dressing for the water, not the air.
+6f. Drowning | *Signs:* often silent, head low, not calling out.<br>*First aid:* reach or throw; don't go in without training. Once they're out, check breathing, call 911, and give CPR with breaths if needed.<br>*Prevent:* life jackets, buddies and lifeguards.
+6g. Lightning strike | *Signs:* not breathing, confused, burned.<br>*First aid:* **they're safe to touch.** Watch for more lightning, call 911, start CPR if needed.<br>*Prevent:* go indoors or into a hard-topped vehicle at the first thunder.
+6g. Electric shock | *Signs:* not breathing, confused, burned, maybe still touching the source.<br>*First aid:* **don't touch them until the power is off.** Call 911, start CPR if needed.<br>*Prevent:* keep electricity away from water, and stay clear of downed lines.
 {{< /mbc/qa >}}
 
 ## Where the pamphlet and current training differ
@@ -41,7 +43,7 @@ Rolling someone onto their side in a seizure | Pamphlet: when the seizure is ove
 ## Situations
 
 {{< mbc/qa >}}
-CPR comes up in several lines | One demonstration on a manikin, here or for 7d, covers them if it includes breaths. Hands-only CPR meets 7d, but a drowned person needs air, so for 6e and 6f the Scout shows breaths on the manikin too.
+CPR comes up in several lines | One demonstration on a manikin, here or for 7d, covers them if it includes breaths. Hands-only CPR meets 7d, but a drowned person needs air, so for 6e and 6f the Scout shows breaths on the manikin too. If their class left breaths out, a CPR instructor can teach that part. It doesn't take a whole second class.
 6b: "Give them insulin" | Not yet. That lowers blood sugar further. Ask what the body has run out of.
 6b: They can't tell high from low | Neither can most people without a meter. If the person can swallow, sugar is the safe choice.
 6c: "Hold their tongue" | Not yet. Nothing goes in the mouth. Correct it, and have them show it again.

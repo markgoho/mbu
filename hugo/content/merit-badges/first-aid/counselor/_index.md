@@ -39,7 +39,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 {{< mbc/split >}}
 {{< mbc/card title="A CPR class: requirement 7" >}}
-CPR has to be taught by someone currently trained as a CPR instructor by a nationally certified provider, such as the American Red Cross or the American Heart Association (7.0.1.1). If that isn't you, help the Scout find a class or bring in an instructor. The Scout can still demonstrate to you.
+CPR has to be taught by someone currently trained as a CPR instructor by a nationally certified provider, such as the American Red Cross or the American Heart Association (7.0.1.1). If that isn't you, help the Scout find a class or bring in an instructor. Choose one that teaches breaths as well as compressions, because the drowning lines in 6 need them. The Scout can still demonstrate to you.
 {{< /mbc/card >}}
 {{< mbc/card title="People: requirements 8 to 10" >}}
 Bandages and splints need a patient. Requirement 10 needs a partner, a patient and helpers for a stretcher, plus 25 yards of flat ground. A troop meeting is a good place for it.
@@ -52,7 +52,7 @@ Bandages and splints need a patient. Requirement 10 needs a partner, a patient a
 First session | Plan and prepare | Do 1, with gloves and a volunteer or manikin for 1c, 1d and 1e. Discuss 2a. Agree on the kit checklist (2b), find the CPR class, and talk about what the Scout might teach (14) and which option they want for 15.
 Next sessions | Kit and practice stations | The Scout shows you their kit (2b1), and you inspect another together (2b2). Then group what goes together: wounds and bleeding (3, 4), breathing and unconsciousness (5, 6), heat, cold and the rest (11, 13). Have the Scout describe, show and explain at each station.
 With a group | Bandage, splint, carry | 8, 9 and 10, when there are enough people to be patients and helpers.
-After the CPR class | CPR and AED | 7, on a manikin, soon after the class while it's fresh.
+After the CPR class | CPR and AED | 7, on a manikin, soon after the class while it's fresh. Do CPR with breaths for 6e and 6f at the same time.
 {{< /mbc/timeline >}}
 
 Fit these in at any time: 12, the teaching for 14, and 15.
@@ -91,7 +91,7 @@ These apply across the badge.
 What "show" means | The Scout does the first aid on a volunteer, a manikin or themselves, with real or stand-in supplies, saying what they're doing. Telling you isn't enough (10.1.2.0). Where the first aid is mostly "call 911 and keep them still", acting that out is the first aid.
 Seventeen wounds in requirement 3 alone | One demonstration can cover items treated the same way, such as mosquito and chigger bites. The Scout still describes the signs and the prevention for each one.
 "And", "or" and "such as" in a list | "And" means all of them: all three burn depths in 3b. With "or" or "such as", one is enough to sign off: a bruise **or** a hematoma in 3a. Teach the others too, but don't hold the badge for them.
-The answer matches the pamphlet but not your training, or the other way round | Accept either. First aid guidance changes, and the *First Aid* pamphlet, the Red Cross and the American Heart Association don't match on every point. Teach the difference. The pages for [3](req3/), [4](req4/), [6](req6/), [7](req7/), [11](req11/) and [13](req13/) list the ones most likely to come up.
+The answer matches the pamphlet but not your training, or the other way round | Accept either. First aid guidance changes, and the *First Aid* pamphlet, the Red Cross and the American Heart Association don't match on every point. Teach the difference. The pages for [3](req3/), [4](req4/), [6](req6/), [7](req7/) and [13](req13/) list the ones most likely to come up.
 The answer is out of date but wouldn't hurt anyone | Teach the current way, and don't hold the badge for it. "Keep someone with a concussion awake all night" is one.
 The answer is dangerous by any of them | Not yet. Cutting a snakebite, or putting something in the mouth of a person having a seizure, isn't first aid. Correct it, and let the Scout show it again.
 Medical words or plain ones | Plain words are fine. "The blood isn't getting around" is an explanation of shock. You're looking for a Scout who would do the right thing, not a paramedic.

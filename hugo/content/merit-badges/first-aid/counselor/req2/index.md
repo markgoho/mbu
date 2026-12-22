@@ -41,16 +41,28 @@ Part C | The physical exam, completed by a doctor, nurse practitioner or physici
 
 ## Situations
 
+### 2a. The health form
+
 {{< mbc/qa >}}
-2a: The Scout brings their own completed form | Ask them to put it away and use a blank one. It's private, and you don't need to see it or keep it.
-2a: The Scout talks about their own allergy or medicine | Fine if they choose to. Don't ask follow-up questions about it. Go back to the form.
-2b1: A store-bought kit | It says **assemble**. A bought kit is a fine start: the Scout checks it against the list, adds what's missing and takes out what they can't use.
-2b1: The kit they built for Tenderfoot | Fine, if it suits hiking and backpacking and follows the checklist. They still show you how each item is used.
-2b1: Something is missing from the checklist | Ask what they'd use instead. A clean bandana for a triangular bandage works. If nothing in the kit does the job, they add it.
-2b1: The family can't afford every item | Household items count: a food bag, a bandana, soap in a small bottle. The unit may have supplies to share.
-2b1: Pain relievers or antihistamines in the kit | They're optional, and need a parent's or guardian's approval.
-2b1: Six adhesive bandages | Each kind of item is shown once, not each piece.
-2b2: Ten Scouts and one troop kit | One kit is fine. Each Scout has a hand in the inspection and discusses what they found.
-2b2: The kit is at home and you aren't | Live video works. A list or photos sent ahead can't replace inspecting it **with** you.
-2b2: The kit is perfect | Then that's the finding. Ask how they know, and who keeps it that way.
+The Scout brings their own completed form | Ask them to put it away and use a blank one. It's private, and you don't need to see it or keep it.
+The Scout talks about their own allergy or medicine | Fine if they choose to. Don't ask follow-up questions about it. Go back to the form.
+{{< /mbc/qa >}}
+
+### 2b1. The Scout's own kit
+
+{{< mbc/qa >}}
+A store-bought kit | It says **assemble**. A bought kit is a fine start: the Scout checks it against the list, adds what's missing and takes out what they can't use.
+The kit they built for Tenderfoot | Fine, if it suits hiking and backpacking and follows the checklist. They still show you how each item is used.
+Something is missing from the checklist | Ask what they'd use instead. A clean bandana for a triangular bandage works. If nothing in the kit does the job, they add it.
+The family can't afford every item | Household items count: a food bag, a bandana, soap in a small bottle. The unit may have supplies to share.
+Pain relievers or antihistamines in the kit | They're optional, and need a parent's or guardian's approval.
+Six adhesive bandages | Each kind of item is shown once, not each piece.
+{{< /mbc/qa >}}
+
+### 2b2. The kit you inspect
+
+{{< mbc/qa >}}
+Ten Scouts and one troop kit | One kit is fine. Each Scout has a hand in the inspection and discusses what they found.
+The kit is at home and you aren't | Live video works. A list or photos sent ahead can't replace inspecting it **with** you.
+The kit is perfect | Then that's the finding. Ask how they know, and who keeps it that way.
 {{< /mbc/qa >}}

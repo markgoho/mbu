@@ -28,8 +28,10 @@ Props help: a cup of water, a paper cup for an eye shield, a piece of chalk for 
 
 ## Where the pamphlet and current training differ
 
+Accept either.
+
 {{< mbc/terms >}}
-Storing a knocked-out tooth | Pamphlet: milk or cool water. 2024 guidelines: a tooth-saving solution, plastic wrap, milk or the person's own saliva, but **not tap water**. A Scout who says cool water has the pamphlet's answer, so accept it, and teach the newer one.
+Storing a knocked-out tooth | Pamphlet: milk or cool water. 2024 guidelines: a tooth-saving solution, plastic wrap, milk or the person's own saliva, but **not tap water**. Teach the newer one.
 {{< /mbc/terms >}}
 
 ## Situations

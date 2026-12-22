@@ -6,9 +6,9 @@ description: "How people react to stressful situations, how to prepare and help,
 glance: "Describe reactions to three stressful situations, how to handle them, and what to do if someone may be in danger."
 weight: 12
 ---
-If a Scout talks about hurting themselves or someone else, or about being hurt, stop the badge work and go to the first row of [Situations](#situations).
+If a Scout talks about hurting themselves or someone else, or about being hurt, stop the badge work and go to the first two rows of [Situations](#situations).
 
-Otherwise it's all talking. Let the parent or guardian know the topic before the session. Where Scouts are in a group, give each one a way to answer you apart from the others, still in view of the other adults.
+Let the parent or guardian know the topic before the session. Where Scouts are in a group, give each one a way to answer you apart from the others, still in view of the other adults.
 
 **You can't ask for:** the Scout's own fears or history, a diagnosis, or anything about their friends or family by name.
 
@@ -47,7 +47,8 @@ Several signs that someone might be a danger to themselves **or** others. Teach 
 ## Situations
 
 {{< mbc/qa >}}
-The Scout talks about hurting themselves or others, or you're worried about them | Stop the badge work. Stay with them, with the parent or another leader there, and tell the parent. Call or text 988 together, or call 911 if the danger is now. If telling the parent might put the Scout at risk, or what you hear suggests abuse, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+The Scout talks about hurting themselves or others, or you're worried about them | Stop the badge work. Stay with them, with the parent or another leader there, and tell the parent. Call or text 988 together, or call 911 if the danger is now. If telling the parent might put the Scout at risk, use the next row.
+The Scout says someone is hurting them, or you suspect abuse | Stop the badge work. Don't probe, and don't promise to keep it secret. Follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive. Call 911 if the danger is now.
 The Scout tells you about a friend in danger | Take it seriously. Help them tell the friend's parent, a school counselor or another adult today. Call 911 if it can't wait.
 12a: The Scout uses their own experience | Fine if they choose to. Thank them, and don't dig. A made-up Scout works just as well.
 12a: The Scout says "I don't get stressed" | They can describe someone else: a new camper, a teammate at tryouts.

@@ -24,7 +24,7 @@ A sentence or two each is plenty. One demonstration can cover wounds that are tr
 
 ## What to listen for
 
-These are the main points, not a script. A Scout who has most of the signs, the right first aid and a way to prevent it has it. If an answer sounds memorized, ask why: "Why not ice?"
+These are the main points, not a script. A Scout who has most of the signs, the right first aid and a way to prevent it has it. If an answer sounds memorized, ask why: "Why not ice?" for a burn, or "Why keep them still?" for a snakebite. That's for teaching; don't hold the badge on the answer.
 
 ### Bruises and burns (3a to 3e)
 
@@ -80,12 +80,19 @@ Water for frostbite | Pamphlet: 100 to 105°F. Guidelines: 99 to 104°F.
 
 ## Situations
 
+### Any of the wounds
+
 {{< mbc/qa >}}
-The Scout has done nine of the seventeen | Note the letters that are done and give the Scout a copy, so the next session, or the next counselor, can start there.
+The Scout has done nine of the seventeen | Note the letters that are done with the partial, and give the Scout a copy, so the next session, or the next counselor, can start there.
 The Scout describes the first aid but doesn't do it | Not met yet. Hand them the supplies: "Show me on your own arm."
 The same cold pack for bruise, bee sting and scorpion | Fine for the cold pack. Any step that's different is still shown, such as scraping out a pretend stinger. The Scout describes the signs and explains prevention for each.
 Signs and first aid are solid, prevention is missing | Ask "How would you keep that from happening?" It's a third part of the requirement, and it usually takes one sentence.
 The Scout doesn't know the bad spiders or plants where you live | The requirement doesn't ask for identification. Suggest looking up local ones before the next campout.
+{{< /mbc/qa >}}
+
+### One wound at a time
+
+{{< mbc/qa >}}
 3a, 3h: Only bruises, or only chafing | Enough. "Such as" gives examples.
 3b: One answer for "burns" | Ask how a sunburn, a blistered burn and a charred one look different. All three depths are named.
 3b: Butter, toothpaste or ice | Not first aid for a burn. Correct it, and have the Scout show it again with running water.
