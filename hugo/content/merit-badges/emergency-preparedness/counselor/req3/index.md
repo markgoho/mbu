@@ -40,7 +40,7 @@ Halfway through 3a, the Scout wants to switch to 3b | Fine. They finish one of t
 3a: A lot of "No" answers | That's what an inspection is for. A "No" doesn't count against the Scout or the family.
 3a: The family doesn't want you to see what's wrong at home | They can inspect a relative's house or a camp building instead. Or the Scout shows you the list and takes it home.
 3a: The Scout did it alone | Not met yet. It says with the help of an adult. They can go round again with one.
-3a: The school or the meeting place | It has to be similar to a home. A camp cabin or a church kitchen and hall is close enough. A gym isn't.
+3a: The school or the meeting place | The text says "a similar building", and this guide's reading is one that's used something like a home: a camp cabin, or a church kitchen and hall, but not a gym. If most of the home checklist applies to the building they inspected, you can reasonably accept it.
 3a: Twenty pages of checklist | The same PDF has a seven-page version with no explanations, for the walk-round. "NA" is an answer.
 3b: Plans made before you approved the activities | Your call. It asks for your approval, but doesn't say in advance. If you'd have approved them, you can now.
 3b: A troop campout | It says **family** activities. A campout with the family works.
