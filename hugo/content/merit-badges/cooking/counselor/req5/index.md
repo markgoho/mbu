@@ -90,7 +90,7 @@ Lighter fluid to start the charcoal | The same policy bars liquid fuel for start
 ### 5a to 5h: Plans, meals and clean-up
 
 {{< mbc/qa >}}
-5a: Only four Scouts are going | Fine. "Up to eight" is a limit, and the text gives no smallest number. This guide reads "a group of youth" as at least two besides the Scout.
+5a: Only four Scouts are going | Fine. "Up to eight" is a limit, and the text gives no smallest number. This guide's reading of "a group of youth" is at least two besides the Scout. If the Scout planned for a group and only one other youth could be there to eat, you can reasonably accept it.
 5b: The troop buys the food | The Scout still makes the list and works out the cost per person.
 5c: They cooked before showing you the plan | It counts if the plan came first and you now talk it through.
 5d: Cooked in the backyard or a park | It counts. The plan is for a camping trip, but the cooking only has to be "in the outdoors", and you can't add to that (10.1.2.0). They still serve the patrol or a group of youth. Friends and brothers and sisters count.

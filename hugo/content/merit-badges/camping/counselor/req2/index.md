@@ -40,5 +40,5 @@ The plan is copied from the official handout | It's an example, not their plan. 
 The plan leaves some principles out | Ask about the ones that are missing, and have them add a line.
 "We don't have an outing planned" | It has to be for the next outing, so find the date. The plan can be written well ahead.
 The outing already happened | A plan written before it is fine. If nothing was written, they write one for the next trip.
-The patrol wrote the group plan together | Fine as a source of ideas. This Scout still writes a plan of their own.
+The patrol wrote the group plan together | The text asks the Scout to write a personal and a group plan, and this guide's reading is that both are the Scout's own writing. If this Scout wrote a clear part of the shared group plan and can explain all of it, you can reasonably accept it. The personal plan is still theirs alone.
 {{< /mbc/qa >}}
