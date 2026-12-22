@@ -101,7 +101,7 @@ Before you teach, talk through your plan. Your counselor will likely ask:
 - What materials do you need?
 - How will you know if the learner successfully learned the skill?
 
-After you've taught it, come back to your counselor with a brief report on how it went — what worked, what didn't, and what you'd do differently next time.
+Have this discussion first, then teach. Once you've taught it, let your counselor know. You don't need to write a report.
 
 {{< drg/external-link
     title="The Teaching EDGE: The Best Way to Teach Someone a New Skill"

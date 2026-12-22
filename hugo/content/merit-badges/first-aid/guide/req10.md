@@ -133,7 +133,7 @@ Never enter a smoke-filled room without knowing your exit route. Smoke can disor
 
 Two helpers flank the injured person — one on each side — each supporting one arm over their shoulder while holding the patient's hand. All three move together.
 
-**Note for 25-yard demonstration:** Your counselor will ask you to demonstrate this on a real person (or yourself). Practice coordinating the movement — "left foot, right foot" together prevents stumbling.
+**Note for 25-yard demonstration:** Your counselor will ask you to demonstrate this with a real person as the patient, once by yourself and once with a partner. Practice coordinating the movement — "left foot, right foot" together prevents stumbling.
 
 {{< drg/video
     title="Human Crutch Techniques"
