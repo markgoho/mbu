@@ -95,9 +95,9 @@ Even if you choose the smartphone option, learn how to use a compass too. It tak
 
 ### Your Written Trip Plan
 
-This requirement asks you to create a written plan for an overnight trek. Here is what your plan should include:
+This requirement asks you to create a written plan for an overnight trek. The requirement does not list what goes in it. A good plan covers:
 
-{{< drg/checklist title="Overnight Trek Plan" subtitle="Essential elements for your written plan" >}}
+{{< drg/checklist title="Overnight Trek Plan" subtitle="What a good written plan covers" >}}
 - Trip destination and campsite location (with map coordinates or landmark description).
 - Route description — trailhead to campsite, including distance and elevation gain.
 - Key navigation checkpoints along the route (trail junctions, stream crossings, landmarks).

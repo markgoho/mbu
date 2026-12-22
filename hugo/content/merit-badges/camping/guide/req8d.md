@@ -35,7 +35,7 @@ Review the fundamentals before you fire up the stove:
 
 ### The Trail Meal
 
-At least one of your three meals must be a **trail meal** — a meal cooked using a lightweight stove, typically during a hike or at a rest stop rather than at a full camp setup. Trail meals are simpler and faster because you are cooking with minimal equipment.
+At least one of your three meals must be a **trail meal** — a meal you could carry on the trail, cooked using a lightweight stove. You can cook and eat it at your campsite. Trail meals are simpler and faster because you are cooking with minimal equipment.
 
 Great trail meal options:
 - **Ramen with added protein** — Boil water, add noodles and a foil packet of chicken or tuna
@@ -60,16 +60,16 @@ Cleaning up properly is just as important as cooking. Follow the three-bucket sy
 
 Strain all food particles from wash water and pack them out. Scatter gray water broadly at least 200 feet from water sources. Leave your cooking area cleaner than you found it.
 
-### What Your Counselor Wants to See
+### Habits of a Good Camp Cook
 
-When you cook for this requirement, your counselor is looking for:
+The requirement asks for the three meals, from your 8c menu, with at least one trail meal. These habits make them go well:
 
 - **Planning** — Did you follow the menu you created in [Requirement 8c](/merit-badges/camping/guide/req8c/)?
 - **Safety** — Did you follow stove safety procedures? Did you keep the cooking area clean and organized?
 - **Teamwork** — Did you work with your patrol and follow the duty roster?
 - **Skill** — Can you operate the stove confidently and cook a decent meal?
 - **Cleanup** — Did you wash dishes properly and dispose of waste correctly?
-- **Trail meal** — Did at least one meal use a lightweight stove in a trail-style setting?
+- **Trail meal** — Was at least one of them a trail meal cooked on a lightweight stove?
 
 {{< drg/did-you-know >}}
 Some of the best camp meals are the simplest. Experienced backpackers often say that hunger is the best seasoning. After a long day of hiking, even a basic one-pot pasta tastes incredible. Do not stress about making gourmet food — focus on hot, filling meals that fuel your patrol for the next adventure.

@@ -122,7 +122,8 @@ const ENUMERATOR_GATE =
   /^(?:first|then|next|finally|additionally|also|second|third|fourth|fifth)\b/i;
 
 export function stripLeadingContext(text: string): string {
-  let remaining = text.trim();
+  // Some synced text starts with stray dots ("..Explain the components …").
+  let remaining = text.trim().replace(/^\.+\s*/, "");
   while (true) {
     const next = remaining
       .replace(
@@ -496,6 +497,21 @@ export function parseCompletionClause(text: string): string | null {
   if (!COMPLETION_VERB.test(after)) return null;
   const [verb = "", ...rest] = after.split(/\s+/);
   return [toPastTense(verb), ...rest].join(" ");
+}
+
+/**
+ * What the bare topics listed under a parent need, when the parent's verb isn't
+ * its first or last word: "Laws and Society. Discuss the following with your
+ * counselor:", "Write a brief report describing the following:", or "Identify
+ * and explain the following rocket parts: Safety Note …". Null when the parent
+ * doesn't hand its topics a verb.
+ */
+export function topicFieldType(text: string): SegmentFieldType | null {
+  return /(?:[.;]\s+discuss|\bexplain|\bdescrib(?:e|ing))\s+the\s+following\b[^.:]*:/i.test(
+    stripMarkdown(text),
+  )
+    ? "write-long"
+    : null;
 }
 
 /** "Make a drawing and explain how …" asks for a written answer as well. */

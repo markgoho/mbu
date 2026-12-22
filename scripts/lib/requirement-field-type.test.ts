@@ -3,6 +3,7 @@ import {
   asksToExplainDrawing,
   classifySegment,
   parseCompletionClause,
+  topicFieldType,
 } from "./requirement-field-type.ts";
 
 describe("classifySegment", () => {
@@ -85,4 +86,29 @@ describe("parseCompletionClause", () => {
       ),
     ).toBe("Taught it to a group of your friends");
   });
+});
+
+describe("topicFieldType", () => {
+  test("topics get writing space when the parent's verb is mid-text", () => {
+    for (const parent of [
+      "Laws and Society. Discuss the following with your counselor:",
+      "Visit a logging operation. Write a brief report describing the following:",
+      "Identify and explain the following rocket parts: Safety Note: Launch safely.",
+    ]) {
+      expect(topicFieldType(parent)).toBe("write-long");
+    }
+  });
+
+  test("other parents hand their topics no verb", () => {
+    expect(topicFieldType("Do ONE of the following:")).toBeNull();
+    expect(
+      topicFieldType("Discuss the following with your counselor:"),
+    ).toBeNull();
+  });
+});
+
+test("stray leading dots don't hide the verb", () => {
+  expect(
+    classifySegment("..Explain the components of Safe Swim Defense."),
+  ).toBe("write-long");
 });
