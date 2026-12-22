@@ -21,7 +21,7 @@ The requirement mentions four key ideas: ride predictably, be conspicuous, think
 - Ride predictably: Travel in a straight line, obey traffic signals, use hand signals, and avoid sudden swerves. When drivers and other cyclists can predict what you will do next, everyone stays safer.
 - Be conspicuous: Make yourself visible. Wear bright colors during the day and reflective gear at dusk or night. Use front and rear lights. Ride where drivers expect to see you — not hidden behind parked cars.
 - Think ahead: Scan the road 100–200 feet in front of you. Look for potholes, debris, turning cars, opening doors, and pedestrians. The earlier you spot a hazard, the more time you have to react.
-- Ride ready: Keep your hands near the brakes, stay balanced and relaxed, and be prepared to stop or swerve at any moment. A ready rider can react in a fraction of a second.
+- Ride ready: Check your bike before you go: tires firm, brakes working, chain running smoothly, wheels held tight. Wear your helmet and carry the tools and supplies you need for this ride.
 {{< /drg/checklist >}}
 
 {{< drg/image src="images/cyclist-scanning-road.avif" alt="A Scout on a bicycle scanning the road ahead, hands near the brakes, wearing a bright jersey and helmet" >}}

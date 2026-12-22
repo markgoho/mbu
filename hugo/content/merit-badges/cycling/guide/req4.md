@@ -132,9 +132,11 @@ Flat tires happen to everyone. Being able to fix one on the side of the road is 
 - Deflate the tube completely by pressing the valve core.
 - Insert tire levers under the tire bead (the edge that hooks onto the rim) and pry one side of the tire off the rim. Work around the wheel with the levers until one side of the tire is free.
 - Pull the tube out of the tire.
+- For this requirement, slip the other side of the tire off the rim too, so the tire comes all the way off. On a ride, one side is usually enough.
 - Inspect the inside of the tire by running your fingers carefully along the interior. Feel for the object that caused the flat (a thorn, piece of glass, or wire). Remove it so it doesn't puncture your new tube.
 - If patching: Find the hole by inflating the tube slightly and listening or feeling for escaping air. Rough up the area around the hole with sandpaper, apply rubber cement, wait for it to get tacky, and press the patch firmly in place.
-- If replacing: Insert the new tube into the tire, starting at the valve. Tuck the tube neatly inside the tire all the way around.
+- If the tire is all the way off, put one side back on the rim before the tube goes in.
+- Put the patched or new tube into the tire, starting at the valve. Tuck it neatly inside the tire all the way around.
 - Push the tire bead back onto the rim using your hands. Avoid using tire levers for this step if possible — they can pinch and puncture the tube.
 - Inflate the tire to the pressure listed on the sidewall. Check that the tire is seated evenly on the rim.
 - Reinstall the wheel and confirm the brakes are working.
