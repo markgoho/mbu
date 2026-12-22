@@ -89,7 +89,7 @@ Only four methods | Not met yet. The dessert, or one more meal from the plan, ca
 4d: They want to change a meal | Let them update the menu, the list and the cost first. Then it's a meal they planned.
 4d: Mom did the frying | Not met yet for that meal, and the frying isn't one of the Scout's methods. They cook it again, or another meal from the plan. Draining a heavy pot, or stepping in for a moment of danger, doesn't undo a meal.
 4d: Served to a brother and a friend | Not met. One person has to be an adult.
-4d: Pancakes at suppertime | Then it's their dinner. The breakfast is served as breakfast; late on a Saturday is fine.
+4d: Pancakes at suppertime | The text doesn't give a time of day. This guide's reading is a breakfast served as breakfast; late on a Saturday is fine. If it's a breakfast from the plan and suppertime is when the family can eat together, you can reasonably accept it as the breakfast. It can't be the dinner too.
 4d: It was cooked at a grandparent's house, or on the patio grill | Fine. "At home" isn't a particular kitchen.
 4e: Dinner was 20 minutes late | Fine. Ask what they'd start earlier. If they never planned the time, they do that and try it with another meal.
 4e: No adult has told you | Not met yet. Ask for a quick text or a word from the parent at the session.

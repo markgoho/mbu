@@ -63,7 +63,7 @@ They can be spread over more than one campout. A photo or a leader's word is eno
 {{< mbc/qa >}}
 No campout has seven meals | The menu can be longer than any one trip. The Scout cooks at least three of them.
 Only backpacking, nothing about a float trip | Enough: the text says "or".
-A food list with no amounts | Ask "How many eggs for eight people?" A list for the patrol needs to say how much.
+A food list with no amounts | Ask "How many eggs for eight people?" The text doesn't mention amounts, and this guide's reading is that a list for the patrol says how much. If the Scout can work out the amounts with you when you ask, you can reasonably accept it.
 "Hot dogs" as the recipe | A simple meal is fine, and a recipe can be three lines. It still says what goes in and what to do.
 Someone in the patrol has an allergy | Worth asking who's eating. The requirement doesn't ask for it, but a good menu starts there.
 {{< /mbc/qa >}}
