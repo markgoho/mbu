@@ -6,7 +6,7 @@ description: "A plan to teach a skill or explain something, with your approval, 
 glance: "With your approval, plan a lesson, make teaching aids, teach it, then work out with you whether it was learned."
 weight: 6
 ---
-The Scout teaches someone one small thing, then works out with you whether they learned it. You approve the topic first. If the learner is an adult, a parent comes along or listens in.
+The Scout teaches someone one small thing, then works out with you whether they learned it. You approve the topic first. If the learner is an adult outside the family, plan for a parent to come along or listen in.
 
 **You can't ask for:** a topic you choose, the EDGE method, a written lesson plan, a class full of learners, or a learner who got everything right.
 
@@ -41,7 +41,7 @@ Not enough on its own | "They said they got it." Ask what the learner did next.
 
 {{< mbc/qa >}}
 They taught it before asking you | Your call. The approval goes with making the plan, but the text doesn't say "in advance". If you'd have approved it and there was a plan, you can approve it now.
-They taught it for a rank, or as a den chief (a Scout who helps lead Cub Scouts) | One lesson can serve both, if it does everything this requirement asks (4.2.3.6). Go through the list above with them.
+They taught it for a rank, or as a den chief | One lesson can serve both, if it does everything this requirement asks (4.2.3.6). Go through the list above with them. (A den chief is a Scout who helps lead Cub Scouts.)
 One learner, a little sister | Enough. The text says "someone" and "the person".
 The learner didn't learn it | Still met, if the lesson was real. The text says to determine **whether** they learned it, and "no" is an answer. Ask what they'd do differently.
 The learner isn't here to ask | They don't need to be. The Scout tells you what the learner could do afterward, and you decide together.

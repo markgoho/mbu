@@ -23,7 +23,7 @@ In this order:
 
 The script is part of the requirement, so ask to see it. These help too, but you can't require them:
 
-- the order of events
+- the order of events on paper (the Scout can also just tell you who did what, and when)
 - a word from the senior patrol leader or an adult that the PLC approved it
 - a photo, a short video or the printed program
 
@@ -38,9 +38,9 @@ Only an order of events, with nothing to say | Not met yet. The script is what t
 A small campfire with one patrol | It can work, if it's a planned program and the PLC approved it.
 A skit and two songs, made up on the spot | Not met. There was no plan, no approval and no script.
 An Eagle court of honor | It counts if the PLC approves it. The badge's official resources include one. The new Eagle Scout's family should be happy with it too.
-A campfire for a Cub Scout pack, a school assembly or the summer camp's closing campfire | Not as written, unless the troop or crew is the one putting it on and its PLC approved the plan.
+A campfire for a Cub Scout pack, a school assembly or the summer camp's closing campfire | Not met, unless the troop or crew is the one putting it on and its PLC approved the plan.
 A pretend court of honor at a merit badge event | Not met. It isn't a troop's program, and no PLC approved it. Record a partial.
-A service in one religion | Not met as written. It has to be **interfaith**: planned so that everyone there can take part. The pamphlet has good advice on songs and readings.
+A service in one religion | Not met. It has to be **interfaith**: planned so that everyone there can take part. The pamphlet has good advice on songs and readings.
 {{< /mbc/qa >}}
 
 ### The approval
@@ -48,7 +48,7 @@ A service in one religion | Not met as written. It has to be **interfaith**: pla
 {{< mbc/qa >}}
 The Scoutmaster approved it, not the PLC | Not met yet. Ask the Scout to take the plan to the next PLC meeting. A quick yes is enough.
 They wrote a draft of the script first | Fine, if the PLC said yes before the program and the Scout finished the script after that.
-The PLC never saw it, and it's over | Not met as written. The planning isn't wasted: they take it to the PLC for the next program.
+The PLC never saw it, and it's over | Not met. The planning isn't wasted: they take it to the PLC for the next program.
 The Scout is on the PLC, or is the senior patrol leader | Fine. The council approves it, not one person.
 A crew, or a troop too small for a PLC | The youth leaders who plan the unit's program do the same job. In a crew, that's its officers.
 A Lone Scout, with no troop at all | Ask the council advancement committee before the Scout plans anything.
@@ -58,7 +58,7 @@ A Lone Scout, with no troop at all | Ask the council advancement committee befor
 
 {{< mbc/qa >}}
 Adults handed out the awards | Normal. The master of ceremonies runs the program and doesn't have to do every part.
-Two Scouts shared the job | Not as written if each did half. Each Scout needs a program of their own to plan, script and lead. A campfire and a court of honor would give them one each.
+Two Scouts shared the job | Not met if each did half. Each Scout needs a program of their own to plan, script and lead. A campfire and a court of honor would give them one each.
 It went wrong: rain, a missing skit, lost notes | Still met if they led it through. Ask what they did, because recovering is the skill. If it was called off, they need another date.
 They left the script and spoke freely | Fine. They wrote it, and they led.
 You weren't there | You don't need to be. If you have questions, check with a leader who was (7.0.3.1).

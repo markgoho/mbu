@@ -46,7 +46,7 @@ It's written but not sent | Not met yet. Read it over if they'd like, then they 
 They want to write to *Scout Life* | A good choice. The magazine has [a page for this requirement](https://scoutlife.org/contact-us/communications-mb/) with a form. Scouts under 13 can't use the form: they mail the letter to the address on that page.
 The publication only takes a web form | Fine. It's the way that editor takes email now, and the badge's official resources link to one.
 A comment under an article, or a social media post | Not met. It isn't written to the editor.
-The school newspaper | Not met as written. The text says a magazine or "your local newspaper". They can send the same letter to one of those.
+The school newspaper | Not met. The text says a magazine or "your local newspaper". They can send the same letter to one of those.
 A local news site with no paper edition | Fine, if it has an editor who takes letters.
 You disagree with the letter | It doesn't matter. Don't edit the opinion.
 The editor wants a name and phone number | Editors often do, to check who wrote it. A parent or guardian should know before it's sent, and can give their own number.
@@ -72,6 +72,6 @@ They used a word processor or Canva | Fine. Any program that lays out words and 
 It's drawn by hand | Not met. The text says desktop publishing. A hand drawing can be the illustration.
 It was only emailed as a PDF | Not met yet. The text says **printed** material. Print one copy, in black and white if that's what they have.
 Other Scouts wrote some of the articles | Fine for a newsletter. The Scout produces it: gathers, edits and lays it out.
-A photo they found online | Fine for the requirement. The rules on whose work it is, above, apply here too.
+A photo they found online | Fine for the requirement. Teach them that it needs the owner's permission, or a license that allows it, and a credit.
 A flyer for the court of honor in 8 | Fine. Real pieces for real events are the best kind.
 {{< /mbc/qa >}}

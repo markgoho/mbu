@@ -42,3 +42,26 @@ Guide to Advancement topics cited were read in the official section PDFs (sectio
 | T8 | First watch-out holds several rules | Fixed | |
 | T9 | 6 opens with a prohibition | Fixed | |
 | T11, T12 | Bold verbs; width of term lists | Not here | Shared theme and styles; reported as suggestions |
+
+## Recheck (commit ef593304)
+
+All four rechecked. Resolved or accepted except as below. New and surviving findings:
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H9, I8 | 3: a three-word card could be written up afterward | Fixed · **Ruling** | The Scout writes it, then gives it again from that |
+| H10 | 3: the three-minute test doesn't fit cards | Fixed | |
+| H11 | 4: "typing every day" lets everyone in | Fixed · **Ruling** | Only because of a disability. 10.1.2.1 covers the Scout; extending it to the person interviewed is our reading |
+| H12 | A parent has to sit in with Grandma | Fixed | "An adult outside the family", as a safety step and not part of the requirement |
+| H13 | The last question could be taken for a test | Fixed | |
+| D1 | Sign-off steps | Still #363 | |
+| D10 | Public Speaking conditions missing on 3 | Fixed | |
+| I9 | No way back in on the listening question | Fixed | |
+| T10, T13 | The note about Ask is inaccurate and in the wrong place | Fixed | |
+| T12 | Width of term lists | Not here | The rule is in this repo, `hugo/layouts/partials/mbc/style.html`, but it affects every guide; reported as a suggestion |
+| T14 | Event rows leave out 7 and the 2b discussion | Fixed | |
+| T15 | Conditional rows don't say so | Fixed | "It depends on" opens them |
+| T16 | Order of events both expected and optional | Fixed | |
+| T17 | An argument in the first bullet on 3 | Fixed | Moved to the row about cards |
+| T18, T19 | "Above" points into 7b; definition in a label | Fixed | |
+| T (open) | "Not met", "Not met as written", "Not as written" | Fixed | One phrase: "Not met" |

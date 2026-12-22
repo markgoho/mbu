@@ -31,7 +31,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)).
 - **Video and messages.** On a video call, cameras are on and a parent or guardian is there (7.0.4.12). Copy an adult on every message (7.0.3.1).
-- **Interviews and lessons.** If the Scout interviews (4) or teaches (6) an adult, a parent comes along or listens in.
+- **Interviews and lessons.** If the Scout interviews (4) or teaches (6) an adult outside the family, plan for a parent to come along or listen in. It's a safety step, not part of the requirement.
 - **Personal stories.** Requirements 1c and 2a invite them. Let the Scout decide how much to share. You don't need anyone's name in 1c, and you never need to see a Scout's phone or messages for 1a.
 - **Keep your own views out.** The sales talk (2b), the public meeting (5), the letter to the editor (7a) and an interfaith service (8) can all touch on politics or religion. You're judging how well it was done, not whether you agree.
 - **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
@@ -55,14 +55,14 @@ If the Scout wants to put a webpage or blog on the internet (7b), you **and** a 
 First session | Choose and approve | Open with "When did you last get through to someone? When didn't you?" Let the Scout pick an option for 1, 2 and 7. Approve a meeting for 5 and a topic for 6. Ask which troop program is coming up for 8, and which group could hear the speech for 3.
 On their own | Log, write, go, teach | The work for 1 and 2, the speech (3), the interview (4), the meeting (5), the lesson (6), the writing (7) and three careers to talk about (9).
 Next two or three | Present and talk | First 1, 2 and 4, with the piece for 7. Then the written speech and how it went (3), the report (5), the lesson (6) and careers (9).
-Last session | The program | How 8 went, with the script, and anything still open. A good last question: "What can you do now that you couldn't when you started?"
+Last session | The program | How 8 went, with the script, and anything still open. A good way to finish, though no requirement asks it: "What can you do now that you couldn't when you started?"
 {{< /mbc/timeline >}}
 
 This is a suggestion, not a rule. The nine requirements can be done in any order.
 
-On the requirement pages, an **Ask** line appears only where the requirement calls for a conversation with you. Where there isn't one, the Scout's work is what counts.
-
 ## Requirements at a glance
+
+On these pages, an **Ask** line gives you a question to open a discussion. Where there isn't one, the Scout still presents, reports or shows you what the requirement says.
 
 {{< mbc/glance >}}
 
@@ -80,8 +80,8 @@ A partial from another counselor | Accept what's signed off. Declining should be
 ### Events and groups
 
 {{< mbc/qa >}}
-A one-day merit badge university | Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). The public meeting (5) and the troop program (8) happen elsewhere, on their own dates. The story group or the list in 1, and 2, 3, 6 and 9, can be done in a day if there's time for every Scout. For 4, the Scout brings the interview.
-Prerequisites done before an event | Look for some evidence (7.0.3.2): the log, the notes from the meeting, the script, a leader's note. Don't insist on any one kind. The parts done **with you** still have to happen: the talks for 1, 6 and 9, the presentation or sales talk for 2, the introduction **and** the phone call for 4, and the report for 5.
+A one-day merit badge university | Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). The public meeting (5) and the troop program (8) happen elsewhere, on their own dates. The story group or the list in 1, and 2, 3, 6 and 9, can be done in a day if there's time for every Scout. The Scout does the interview for 4 beforehand, and brings the finished piece for 7.
+Prerequisites done before an event | Look for some evidence (7.0.3.2): the log, the notes from the meeting, the script, a leader's note. Don't insist on any one kind. The parts done **with you** still have to happen: the talks for 1, 6 and 9, the presentation for 2a, or the sales talk **and** the discussion after it for 2b, the introduction **and** the phone call for 4, and the report for 5.
 Twelve Scouts, twelve presentations | Each Scout presents, discusses and reports personally (7.0.3.2). At five minutes each, that's an hour for one requirement. Spread them out, or record partials.
 Meeting on video | Much of it works well: everything the Scout presents to you or discusses with you can be done on a call with a parent or guardian there (7.0.4.12).
 {{< /mbc/qa >}}

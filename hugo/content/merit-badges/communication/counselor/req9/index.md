@@ -36,7 +36,7 @@ Interpreters, speech-language pathologists, technical writers and speechwriters 
 
 {{< mbc/qa >}}
 YouTuber, streamer or podcaster | Fine. Ask what they'd need to learn: filming, editing, building an audience, running a business. Many people do it alongside another job.
-Doctor, lawyer or police officer | Not as written. They all communicate, but it isn't the main work. Ask what the communication job next door is: a health reporter, a police spokesperson.
+Doctor, lawyer or police officer | Not met. They all communicate, but it isn't the main work. Ask what the communication job next door is: a health reporter, a police spokesperson.
 Three versions of one job | A TV reporter, a newspaper reporter and a radio reporter still count as three. Ask how the jobs differ, and mention one from further away.
 "You need a degree", and that's all | Not met yet. That's education. Ask about training and experience: an internship, a portfolio, a first job. The text names all three.
 The job doesn't need a degree | Fine. Then the training and experience are the longer part of the answer.

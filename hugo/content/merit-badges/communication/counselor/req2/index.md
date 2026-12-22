@@ -53,7 +53,7 @@ It takes ninety seconds | Fine. No length is given.
 {{< mbc/qa >}}
 You aren't persuaded | Still met. The text says **try**. Talk about why.
 They read an ad aloud | Not met yet. That's the company's pitch. Ask for their own reasons.
-No plan, just a good talker | Ask "What points did you plan to make, and why those?" If they can tell you, that's the plan, and it doesn't have to be on paper. If there wasn't one, not met yet: they make one and give the talk from it.
+No plan, just a good talker | It depends on whether there was one. Ask "What points did you plan to make, and why those?" If they can tell you, that's the plan, and it doesn't have to be on paper. If there wasn't one, not met yet: they make one and give the talk from it.
 They're selling troop popcorn | It works as a topic. You don't have to buy anything, and a real order isn't needed.
 You disagree with the idea | It doesn't matter. Judge the attempt to persuade.
 {{< /mbc/qa >}}

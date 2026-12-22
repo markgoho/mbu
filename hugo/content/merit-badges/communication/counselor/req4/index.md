@@ -6,7 +6,7 @@ description: "An interview with someone the Scout knows, likes or respects, an i
 glance: "Interview someone, introduce them to you as a guest speaker, and show how they'd phone to invite them."
 weight: 4
 ---
-The person doesn't really have to come and speak. The Scout does the interview for real, then performs the introduction and the phone call for you. If the person is an adult, a parent comes along to the interview or listens in.
+The person doesn't really have to come and speak. The Scout does the interview for real, then performs the introduction and the phone call for you. If the person is an adult outside the family, plan for a parent to come along or listen in.
 
 **You can't ask for:** a famous person, a recording or a transcript, a set number of questions, or a real invitation.
 
@@ -34,7 +34,8 @@ Letting pauses happen | People often say the best part after a silence.
 {{< mbc/qa >}}
 They interviewed a parent | Fine. They know, like or respect them.
 By phone or video | Fine. The pamphlet's own example is a phone interview.
-By email or text | Not met yet. The Scout has to **listen**. A short call to follow up on the answers would do. If typing is how the Scout or the other person talks every day, it's fine (10.1.2.1).
+By email or text | Not met yet. The Scout has to **listen**. A short call to follow up on the answers would do. If the Scout types because of a disability, such as being deaf or not speaking, that's how they talk, and it's fine (10.1.2.1). Allow the same if it's the other person who types for that reason.
+They can't think of a follow-up question they asked | Ask "When did you want to know more? What did you do while they talked?" Listening closely counts, too.
 They already knew it all and skipped the interview | Not met. Ten minutes and three questions they don't know the answer to would do.
 An interview for school or another badge | It can count if it fits this one (7.0.0.3). The introduction and the phone call are still needed.
 {{< /mbc/qa >}}
