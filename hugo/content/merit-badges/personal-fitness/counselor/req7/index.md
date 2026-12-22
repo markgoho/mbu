@@ -103,7 +103,7 @@ The week 4 or 8 test was missed | First check the count: added days may mean it'
 Faster mile, same push-ups | Met. Ask why one moved and the other didn't.
 One got better and others got worse | Met on this guide's reading. Save the "why" for 7d.
 Nothing got better | Not yet. They can retest inside the two weeks after the program: rested, on the same course, in cooler weather. Check that each test was done the same way. If there's still no gain, look at the plan with them and agree on what comes next. If they've kept going, those final tests can become week 4, with eight more weeks to go: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). This should be rare if you looked at weeks 4 and 8.
-Better in week 8, worse at the end | The final tests are the ones to compare. They can retest inside the two weeks, especially after a cold or a bad night.
+Better in week 8, worse at the end | On this guide's reading, the final tests are the ones to compare. They can retest inside the two weeks, especially after a cold or a bad night. The text doesn't name the round, so if week 8 clearly beat the first result and there's a good reason for the drop, you can reasonably accept it.
 They were very fit already | Flexibility and the plank usually have room. Any gain counts.
 They changed a test partway | "Repeat the same tests" is in the text. A replacement has no first result to compare. If they can still do the old one safely, go back to it.
 The final tests came three weeks after | Not yet: it's outside the two weeks. If they kept the program going, those tests can become week 4 of a new count: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed).

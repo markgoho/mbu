@@ -33,7 +33,7 @@ At least two goals about food or drink that come from what the log shows. They n
 5a: One test is missing | Finish it before week 1. Without a first result, there's nothing to compare in 7b.
 5a: They held back so they'd "improve" | Ask "Is that your best?" If not, let them try again before week 1. It's a good moment for *trustworthy*.
 5b: Everything looks weak, or strong | Ask which felt hardest and which felt easiest. The text asks for one of each, not for a chart.
-5c: The three days weren't in a row | Not yet, on this guide's reading: "a **period** of three days" is one stretch of time. 7c says only "for three days", so those logs don't have to be in a row. It costs three more days. Two school days and a weekend day in a row show the most.
+5c: The three days weren't in a row | Not yet, on this guide's reading: "a **period** of three days" is one stretch of time. 7c says only "for three days", so those logs don't have to be in a row. If they logged three full days close together, and those show how they usually eat, you can reasonably accept them. Two school days and a weekend day in a row show the most.
 5c: It was a birthday or a camp weekend | It still counts. Suggest ordinary days if they haven't started.
 5c: They wrote it from memory | A log is kept as it happens. Last night's dinner, written this morning, is fine. A week later isn't: do another three days.
 5c: Only meals | Ask about snacks and drinks. The text says eat and drink.
