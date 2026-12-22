@@ -6,7 +6,7 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Multisport.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "requirements": [
     {
       "req_id": "1",
@@ -122,14 +122,6 @@
           "resources": [
             {
               "title": "Multisport Disciplines (website)",
-              "url": "https://www.usatriathlon.org/multisport/disciplines%20"
-            },
-            {
-              "title": "Multisport Disciplines (website)",
-              "url": "https://www.usatriathlon.org/multisport/disciplines "
-            },
-            {
-              "title": "Multisport Disciplines (website)",
               "url": "https://www.usatriathlon.org/multisport/disciplines"
             }
           ]
@@ -189,14 +181,6 @@
                   "resources": [
                     {
                       "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/%20"
-                    },
-                    {
-                      "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/ "
-                    },
-                    {
-                      "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/"
                     }
                   ]
@@ -204,7 +188,7 @@
                 {
                   "req_id": "b",
                   "path": "4.a.1.b",
-                  "text": "..Explain the components of the Scouting America Safe Swim Defense guidelines and how you will ensure they are in place when you swim.",
+                  "text": "Explain the components of the Scouting America Safe Swim Defense guidelines and how you will ensure they are in place when you swim.",
                   "resources": [
                     {
                       "title": "Safe Swim Defense (PDF)",
@@ -474,14 +458,6 @@
                   "resources": [
                     {
                       "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/%20"
-                    },
-                    {
-                      "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/ "
-                    },
-                    {
-                      "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/"
                     }
                   ]
@@ -595,14 +571,6 @@
                   "path": "4.d.1.a",
                   "text": "Before doing requirements 5 through 8, earn the [Swimming merit badge](/merit-badges/swimming/).",
                   "resources": [
-                    {
-                      "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/%20"
-                    },
-                    {
-                      "title": "Swimming Merit Badge (website)",
-                      "url": "https://www.scouting.org/merit-badges/swimming/ "
-                    },
                     {
                       "title": "Swimming Merit Badge (website)",
                       "url": "https://www.scouting.org/merit-badges/swimming/"
@@ -748,10 +716,6 @@
         {
           "title": "Setting Up Your Transition Area (video)",
           "url": "https://www.youtube.com/watch?v=HvIq5NExAFU"
-        },
-        {
-          "title": "Setting Up Your Transition Area (video)",
-          "url": "https://www.youtube.com/watch?v=HvIq5NExAFU "
         }
       ]
     },
@@ -794,10 +758,6 @@
         {
           "title": "Example of a Multisport Event (video)",
           "url": "https://www.youtube.com/watch?v=4M7PdZ7wXW0"
-        },
-        {
-          "title": "Example of a Multisport Event (video)",
-          "url": "https://www.youtube.com/watch?v=4M7PdZ7wXW0 "
         }
       ],
       "subrequirements": [
@@ -808,11 +768,7 @@
           "resources": [
             {
               "title": "Participating in Multisport (video)",
-              "url": "https://www.youtube.com/watch?v=qt2a3m-yoy4%20"
-            },
-            {
-              "title": "Participating in Multisport (video)",
-              "url": "https://www.youtube.com/watch?v=qt2a3m-yoy4 "
+              "url": "https://www.youtube.com/watch?v=qt2a3m-yoy4"
             }
           ]
         },
@@ -821,22 +777,6 @@
           "path": "8.b",
           "text": "Research an Olympic, Paralympic, or professional triathlete (past or current). Share information on their background in the sport and what inspires you most about this individual.",
           "resources": [
-            {
-              "title": "Paralympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=DtVyOewaX3Y%20"
-            },
-            {
-              "title": "Olympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=r_8jcSU6kNc%20"
-            },
-            {
-              "title": "Paralympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=DtVyOewaX3Y "
-            },
-            {
-              "title": "Olympic Triathlon (video)",
-              "url": "https://www.youtube.com/watch?v=r_8jcSU6kNc "
-            },
             {
               "title": "Paralympic Triathlon (video)",
               "url": "https://www.youtube.com/watch?v=DtVyOewaX3Y"
@@ -854,11 +794,7 @@
           "resources": [
             {
               "title": "Training With a Club (video)",
-              "url": "https://www.youtube.com/watch?v=ogogU_qZok8%20"
-            },
-            {
-              "title": "Training With a Club (video)",
-              "url": "https://www.youtube.com/watch?v=ogogU_qZok8 "
+              "url": "https://www.youtube.com/watch?v=ogogU_qZok8"
             }
           ]
         },
