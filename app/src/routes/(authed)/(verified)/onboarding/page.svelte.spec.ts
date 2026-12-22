@@ -111,7 +111,7 @@ describe('onboarding page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not save your details. Please try again.');
+      .toMatchTextContent('Could not save your details. Please try again.');
     expect(goto).not.toHaveBeenCalled();
     await expect.element(submitButton).toBeEnabled();
   });

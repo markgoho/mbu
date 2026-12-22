@@ -88,7 +88,7 @@
     <p class="class-list__error" role="alert">{action.error}</p>
   {/if}
 
-  {#if classes.length === 0 && !isFormOpen}
+  {#if !isFormOpen && classes.length === 0}
     <p class="class-list__empty">No classes yet.</p>
   {:else}
     <ul class="class-list__items">

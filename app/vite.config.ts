@@ -42,6 +42,9 @@ export default defineConfig({
             enabled: true,
             provider: playwright({ contextOptions: { timezoneId: TEST_TIMEZONE } }),
             instances: [{ browser: 'chromium', headless: true }],
+            // Vitest 5 matches getByText() strings exactly by default; these specs
+            // use getByText() for substring matches unless they pass `exact: true`.
+            locators: { exact: false },
           },
           include: ['src/**/*.svelte.spec.ts'],
         },

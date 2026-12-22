@@ -135,7 +135,7 @@ describe('create university page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Registration must close before the event');
+      .toMatchTextContent('Registration must close before the event');
     expect(goto).not.toHaveBeenCalled();
   });
 });

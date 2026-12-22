@@ -40,10 +40,11 @@
 
   const filteredScouts = $derived.by(() => {
     const filter = scoutFilter.trim().toLowerCase();
-    if (!filter) return data.scouts;
-    return data.scouts.filter((scout) =>
-      `${scout.firstName} ${scout.lastName}`.toLowerCase().includes(filter),
-    );
+    return filter
+      ? data.scouts.filter((scout) =>
+          `${scout.firstName} ${scout.lastName}`.toLowerCase().includes(filter),
+        )
+      : data.scouts;
   });
 
   const selectedScoutRegistrations = $derived(

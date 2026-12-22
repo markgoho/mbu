@@ -222,7 +222,7 @@ describe('ClassForm', () => {
 
     await addButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Select at least one period.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Select at least one period.');
     expect(onCreate).not.toHaveBeenCalled();
   });
 
@@ -297,7 +297,7 @@ describe('ClassForm', () => {
 
     await addButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Check the class form.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Check the class form.');
     await expect
       .element(page.getByLabelText('Capacity'))
       .toHaveAccessibleDescription('Enter a capacity of 1 or more');
@@ -319,7 +319,7 @@ describe('ClassForm', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('You already teach in this period');
+      .toMatchTextContent('You already teach in this period');
     await expect.element(addButton).toBeEnabled();
     expect(onDismiss).not.toHaveBeenCalled();
   });
@@ -330,6 +330,6 @@ describe('ClassForm', () => {
 
     await addButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Could not save the class.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Could not save the class.');
   });
 });

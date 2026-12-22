@@ -97,12 +97,14 @@ async function fakeSessionRoutes(page: Page): Promise<void> {
       return;
     }
     const session = cookie ? sessions.get(cookie) : undefined;
-    await (session
-      ? route.fulfill({ json: session })
-      : route.fulfill({
-          status: 401,
-          json: { code: 'UNAUTHORIZED', message: 'Missing session cookie' },
-        }));
+    await route.fulfill(
+      session
+        ? { json: session }
+        : {
+            status: 401,
+            json: { code: 'UNAUTHORIZED', message: 'Missing session cookie' },
+          },
+    );
   });
 }
 

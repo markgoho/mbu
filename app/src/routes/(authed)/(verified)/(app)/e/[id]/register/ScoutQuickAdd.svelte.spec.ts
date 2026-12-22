@@ -84,7 +84,7 @@ describe('ScoutQuickAdd', () => {
     await addButton.click();
     finishAdd();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Check the Scout form.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Check the Scout form.');
     await expect
       .element(lastName)
       .toHaveAccessibleDescription('Enter a last name of 100 characters or fewer.');
@@ -103,7 +103,7 @@ describe('ScoutQuickAdd', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not add this scout. Please try again.');
+      .toMatchTextContent('Could not add this scout. Please try again.');
     await expect.element(addButton).toBeEnabled();
     await expect.element(firstName).toHaveValue('Alex');
     await expect.element(lastName).toHaveValue('Smith');

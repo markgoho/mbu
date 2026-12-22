@@ -207,7 +207,7 @@ describe('registration page', () => {
       .toBeVisible();
     await expect
       .element(classCard('Archery'))
-      .toHaveTextContent(/2 of 10 seats filled · 8 seats left/);
+      .toMatchTextContent(/2 of 10 seats filled · 8 seats left/);
   });
 
   it("blocks a class that shares a period with the scout's enrolled class", async () => {
@@ -282,7 +282,7 @@ describe('registration page', () => {
 
     await expect
       .element(classCard('Archery'))
-      .toHaveTextContent(/3 of 10 seats filled · 7 seats left/);
+      .toMatchTextContent(/3 of 10 seats filled · 7 seats left/);
     await expect.element(page.getByText('1/2 periods scheduled')).toBeVisible();
     // Camping is in the period of Archery, so it is blocked now.
     await expect.element(classCard('Camping').getByText(/Conflicts with Archery/)).toBeVisible();
@@ -358,7 +358,7 @@ describe('registration page', () => {
     await consent.click();
     await classButton('Archery', 'Register').click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Registration is closed');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Registration is closed');
     await expect.element(classButton('Archery', 'Register')).toBeEnabled();
   });
 
@@ -370,7 +370,7 @@ describe('registration page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not register for this class.');
+      .toMatchTextContent('Could not register for this class.');
   });
 
   it('does not show the answer for a scout to the scout that the user selects during the request', async () => {
@@ -545,7 +545,7 @@ describe('registration page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not drop this class. Please try again.');
+      .toMatchTextContent('Could not drop this class. Please try again.');
     await expect.element(classButton('Archery', 'Drop')).toBeEnabled();
   });
 
@@ -603,7 +603,7 @@ describe('registration page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not add this scout. Please try again.');
+      .toMatchTextContent('Could not add this scout. Please try again.');
     await expect.element(page.getByLabelText('First name')).toHaveValue('Casey');
   });
 });

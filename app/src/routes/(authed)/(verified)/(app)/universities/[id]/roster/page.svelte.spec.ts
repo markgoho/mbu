@@ -116,13 +116,13 @@ describe('roster page', () => {
     await expect.element(page.getByText('Counselors: Pat Counselor')).toBeVisible();
     await expect
       .element(enrolledTables.nth(0).getByRole('row').nth(1))
-      .toHaveTextContent('Smith Alex Troop 1 — Jamie Smith (jamie@example.com) Yes');
+      .toMatchTextContent('Smith Alex Troop 1 — Jamie Smith (jamie@example.com) Yes');
     // The first cell of a waitlisted scout is the position in the waitlist.
     const waitlistedRow = waitlistedTables.getByRole('row').nth(1);
-    await expect.element(waitlistedRow.getByRole('cell').nth(0)).toHaveTextContent(/^1$/);
+    await expect.element(waitlistedRow.getByRole('cell').nth(0)).toMatchTextContent(/^1$/);
     await expect
       .element(waitlistedRow)
-      .toHaveTextContent('Jones Sam — Wheelchair access Robin Jones (robin@example.com) No');
+      .toMatchTextContent('Jones Sam — Wheelchair access Robin Jones (robin@example.com) No');
     await expect
       .element(page.getByRole('link', { name: '← Back to dashboard' }))
       .toHaveAttribute('href', '/universities');
@@ -150,7 +150,7 @@ describe('roster page', () => {
 
     await expect
       .element(enrolledTables.getByRole('row').nth(1))
-      .toHaveTextContent('(purged) (purged) — — (purged) Yes');
+      .toMatchTextContent('(purged) (purged) — — (purged) Yes');
   });
 
   it('shows a message when the event has no classes', async () => {
@@ -167,7 +167,7 @@ describe('roster page', () => {
     await expect.element(warning).toBeVisible();
     await expect
       .element(warning)
-      .toHaveTextContent(
+      .toMatchTextContent(
         "You are responsible for safeguarding and deleting this data per Youth Protection guidelines once you're done with it.",
       );
     expect(printSpy).not.toHaveBeenCalled();

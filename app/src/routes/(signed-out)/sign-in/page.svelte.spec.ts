@@ -73,7 +73,7 @@ describe('sign-in page', () => {
 
     await signIn();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Invalid email or password.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Invalid email or password.');
   });
 
   it('shows a generic message when sign-in fails for an unexpected reason', async () => {
@@ -83,7 +83,7 @@ describe('sign-in page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('An error occurred during authentication. Please try again.');
+      .toMatchTextContent('An error occurred during authentication. Please try again.');
   });
 
   it('signs the user in with the email and the password of the form', async () => {
@@ -176,7 +176,7 @@ describe('sign-in page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Network error. Please check your connection and try again.');
+      .toMatchTextContent('Network error. Please check your connection and try again.');
     await expect.element(page.getByRole('button', { name: 'Continue with Google' })).toBeEnabled();
   });
 
@@ -192,6 +192,6 @@ describe('sign-in page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('This account has been disabled.');
+      .toMatchTextContent('This account has been disabled.');
   });
 });

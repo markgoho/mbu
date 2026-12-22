@@ -48,12 +48,12 @@ export function hasCode(error: unknown, code: ApiErrorCode): error is ApiError {
 export function apiErrorMessage(error: unknown, fallback: string): string {
   if (!(error instanceof ApiError) || !error.body) return fallback;
 
-  const { code, message, details } = error.body;
+  const { code, message, details = {} } = error.body;
   if (code === 'INTERNAL') return fallback;
   const appMessage = APP_MESSAGES.get(code);
   if (appMessage) return appMessage;
 
-  const titles = CLASS_DETAILS_CODES.has(code) ? Object.values(details ?? {}) : [];
+  const titles = CLASS_DETAILS_CODES.has(code) ? Object.values(details) : [];
   return titles.length > 0 ? `${message} (${titles.join(', ')})` : message;
 }
 

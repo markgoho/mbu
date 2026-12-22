@@ -27,6 +27,8 @@ export default defineConfig(
       ],
       // The API types use `null`, so the fixtures and the request bodies must use it too (#233).
       'unicorn/no-null': 'off',
+      // JSDoc comments in this repo use `*` prefixes; the rule would strip them from ~90 comments.
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off',
     },
   },
   {

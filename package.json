@@ -43,20 +43,20 @@
     "verify:imagekit": "bun scripts/verify-imagekit.ts"
   },
   "devDependencies": {
-    "@google/genai": "^2.10.0",
-    "@imagekit/nodejs": "^7.10.0",
-    "@mendable/firecrawl-js": "^4.29.0",
-    "@types/bun": "^1.3.14",
-    "firebase-tools": "^15.22.4",
-    "oxlint": "^1.72.0",
-    "oxlint-tsgolint": "^0.24.0",
-    "pagefind": "^1.5.2",
-    "prettier": "^3.9.4",
+    "@google/genai": "^3.12.0",
+    "@imagekit/nodejs": "^7.15.0",
+    "@mendable/firecrawl-js": "^4.61.0",
+    "@types/bun": "^1.4.5",
+    "firebase-tools": "^16.0.1",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "pagefind": "^1.6.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-go-template": "^0.0.15",
     "prettier-plugin-organize-imports": "^4.3.0",
-    "sharp": "^0.35.2",
-    "typescript": "^6.0.3",
-    "zod": "^4.4.3"
+    "sharp": "^0.35.6",
+    "typescript": "6.0.3",
+    "zod": "^4.6.7"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",

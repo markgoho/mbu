@@ -67,7 +67,7 @@ describe('verify-email page', () => {
 
     await expect
       .element(page.getByRole('status'))
-      .toHaveTextContent('Verification email sent. Check your inbox.');
+      .toMatchTextContent('Verification email sent. Check your inbox.');
     expect(sessionMock.resendEmailVerification).toHaveBeenCalledOnce();
   });
 
@@ -80,7 +80,7 @@ describe('verify-email page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Too many failed attempts. Please try again later.');
+      .toMatchTextContent('Too many failed attempts. Please try again later.');
     await expect.element(page.getByRole('status')).not.toBeInTheDocument();
   });
 
@@ -100,7 +100,7 @@ describe('verify-email page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Email is not verified yet. Please try again.');
+      .toMatchTextContent('Email is not verified yet. Please try again.');
     expect(sessionMock.isEmailVerifiedAfterReload).toHaveBeenCalledOnce();
     expect(goto).not.toHaveBeenCalled();
   });
@@ -112,7 +112,7 @@ describe('verify-email page', () => {
 
     await continueButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Failed to reload user data.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Failed to reload user data.');
     expect(goto).not.toHaveBeenCalled();
   });
 });
