@@ -60,7 +60,26 @@ Hank's open questions: camp staff who watched 6b now have a row; a cabin weekend
 | T6 | Two scheduling sections, orphaned fifth card | Fixed: one section, four stages. A single-column timeline is shared. |
 | T7 | Reference and rulings swap looks | Fixed on req 10. The "sources differ" list on req 1 follows the First Aid guide. |
 | T8 | Situations labeled three ways | Fixed: req 8's stove rows carry ids. |
-| T9 | "You can't ask for" against "Ask" | Declined: shared label. |
+| T9 | "You can't ask for" against "Ask" | Moved: a label shared by every guide, listed in the PR as a suggestion. |
 | T10 | Most serious watch-out last | Fixed. The 9b bullet is cut; req 9 has it. |
 | T11 | Two "Overview" labels, groups of one | Changed: fewer groups. The labels are shared. |
-| T12 | Hub has no search field | Declined here: shared page. |
+| T12 | Hub has no search field | Moved: shared page. |
+
+## Recheck, on commit 3878630e
+
+Same four harnesses. All four would use the guide and hand it on. Every new finding below was fixed, mostly in the reviewer's own words, so there was no second recheck.
+
+| Finding | Decision |
+|---|---|
+| Hank 1: the new cabin row contradicts the snow cave row | Fixed. **Ruling:** 9b needs a Scouting campout of the kind 9a describes, but not a night that counts toward the 20. |
+| Hank 2: can a Scout mix old and new requirements? | Fixed after rereading 7.0.4.3: it offers finishing under the old or switching to the new, and doesn't mention mixing. |
+| Hank 3: camp staff watching isn't signing | Fixed. **Ruling:** accept 6b if a Camping counselor signed it off; otherwise the Scout shows it. |
+| Hank 4: the cotton row adds a condition | Fixed. |
+| Hank 5: the one-day event row leaves out 9b and 9c | Fixed. |
+| Hank, open: the 4a roster for 4b | Answered on the page: it can be one of the five. |
+| Dana 1: "another group" on the overview and req 10 | Fixed. |
+| Ines 1, Theo 2: the "Ask" key doesn't match the pages | Fixed. 5d says explain, so it now has an Ask line. |
+| Ines 2: "wants more" sits under older Scouts | Fixed: its own bullet. |
+| Theo 1: the nights table breaks into boxes on a phone | Fixed: `mbc/qa` rows. |
+| Theo 3: heading over the Oath and Law | Fixed, with quotation marks around the official words. |
+| Theo 4: the first watch-out carries four rules | Fixed: split in two. |

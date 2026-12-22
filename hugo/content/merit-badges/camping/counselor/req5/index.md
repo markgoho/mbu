@@ -33,6 +33,8 @@ Footwear for more than one kind of weather, such as hot, wet, and snow. Then how
 
 {{< mbc/expect path="5.d" >}}
 The list below, and a reason for each. One sentence each is enough.
+
+**Ask:** "Which of these have you used on a campout? What would have gone wrong without it?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="5.e" >}}
@@ -60,7 +62,7 @@ Map and compass | To find the way when there's no sign or signal.
 
 {{< mbc/qa >}}
 5a: One list for both seasons | Fine if it's marked, so you can tell what's for warm weather and what's for cold.
-5a: Cotton on the cold-weather list | Ask what happens when it gets damp, from sweat or from rain. Wool or synthetic is the better answer in the cold. If they can say why, one shirt on the list doesn't sink it.
+5a: Cotton on the cold-weather list | Ask what happens when it gets damp, from sweat or from rain. Wool or synthetic is the better answer in the cold, so teach that. One cotton shirt on the list isn't a reason to refuse it.
 5b: "You need hiking boots" | Not always. Many people hike in trail shoes. Listen for the reason, not the brand.
 5c: Tents and stoves instead | Those come up in 6 and 8. This one names clothing, footwear and bedding.
 5d: The Scout misses two | Show them the list and ask why those two are on it.

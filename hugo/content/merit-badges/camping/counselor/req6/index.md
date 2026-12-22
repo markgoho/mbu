@@ -75,7 +75,7 @@ Pitched with a parent or a sibling | It says with another **Scout**. They can do
 ### 6b: Sanitation and water
 
 {{< mbc/qa >}}
-Camp staff watched it at summer camp | If that person counsels Camping, it's signed off already. If not, it's quick to show you again.
+Camp staff watched it at summer camp | If a registered Camping counselor signed off 6b, accept it (7.0.3.3). If it isn't signed off, have the Scout show you. It's quick.
 No stream nearby | Tap water is fine for showing the steps. Nobody has to drink it.
 A 30-minute wait for the tablets | They show each step and tell you how long to wait. You don't have to sit through it.
 Boiling is one of the two | An adult who knows the stove supervises. They bring it to a full rolling boil and say how long to keep it there.

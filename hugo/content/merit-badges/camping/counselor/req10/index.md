@@ -27,14 +27,14 @@ Personal health and safety | First aid and weather (1), layers and footwear (5),
 Survival | The essentials (5d), finding the way (3), staying warm and dry (6e), safe water (6b).
 Public health | Sanitation and dishes (6b), keeping food safe (8c). It's about keeping the **whole group** well.
 Conservation | The project (9c), Leave No Trace (2).
-Good citizenship | Helping another group (4b), asking permission (9c), sharing public land with other people.
+Good citizenship | Helping a group prepare to camp (4b), asking permission (9c), sharing public land with other people.
 {{< /mbc/terms >}}
 
-## The words to have in front of you
+## The Scout Oath, Scout Law and Scout spirit
 
 {{< mbc/terms >}}
-Scout Oath | On my honor I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
-Scout Law | A Scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.
+Scout Oath | "On my honor I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight."
+Scout Law | "A Scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent."
 Scout spirit | Living by the Oath and the Law every day, not only at meetings.
 {{< /mbc/terms >}}
 

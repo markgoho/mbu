@@ -32,7 +32,7 @@ They're helping, not doing it all. A leader of that group can tell you what the 
 4a: Only the cooks are listed | Every member needs an assignment. Ask who gets water, who cleans up and who stores the food.
 4a: A made-up campout | Not met. It says **actual**. The Scout makes one for the next campout.
 4a: The Scout isn't in a patrol, or only three are going | Use the group they'll camp with.
-4b: The Scout helped their own patrol | "A Scout patrol or a Webelos Scout unit in your area" sounds like another group, and that's the better choice to suggest at the start. But the text doesn't say "another", so don't refuse it if the Scout helped with all five. The roster from 4a covers only one of them.
+4b: The Scout helped their own patrol | "A Scout patrol or a Webelos Scout unit in your area" sounds like another group, and that's the better choice to suggest at the start. But the text doesn't say "another", so don't refuse it if the Scout helped with all five. The roster from 4a can be one of the five, not all of them.
 4b: Helped with the menu and the roster only | Not finished. Ask what's left: equipment, planning, setting up camp.
 4b: Setting up camp, when the Scout wasn't there | The requirement is to help them **prepare**. Teaching the group to pitch tents and lay out a camp beforehand meets it.
 4b: A Webelos den | Webelos Scouts are fourth graders. They can't camp with a troop, and their own overnights are for the den, its families and its leaders ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss03/)). So the Scout helps at a den meeting before the trip. The den leader knows what's allowed.
