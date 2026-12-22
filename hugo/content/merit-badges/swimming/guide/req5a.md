@@ -116,11 +116,13 @@ If you see someone drowning and there are no adults or lifeguards nearby:
     url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/water-safety.html"
     description="Learn more about water rescue methods and drowning prevention from the American Red Cross." >}}
 
+{{< drg/image src="images/line-rescue.avif" alt="Two Scouts on a dock practicing a throwing rescue — one throwing a coiled rope to a practice victim in the water while the other braces from behind" >}}
+
 {{< drg/image src="images/reaching-rescue.avif" alt="A Scout lying on a pool deck extending a shepherd's crook rescue pole to another person in the water, demonstrating a reaching rescue" >}}
 
 ---
 
 {{< drg/next-page
     text="Now that you know reaching and throwing rescue techniques"
-    teaser="Practice a line rescue with a partner — both as the person on shore and as the rescuer."
+    teaser="Practice a line rescue with a helper — both as the tender on shore and as the rescuer who swims out."
     url="/merit-badges/swimming/guide/req5b/" >}}

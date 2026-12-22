@@ -7,7 +7,7 @@ next: "/merit-badges/swimming/guide/req1a/"
 next_title: "Safe Swim Defense"
 ---
 
-Swimming is one of the most important life skills you can learn. It keeps you safe around water, builds strength and endurance, and opens the door to a lifetime of aquatic adventures — from lake days with friends to ocean snorkeling trips. The Swimming merit badge is an Eagle-required badge, and for good reason: water is everywhere, and knowing how to handle yourself in it could save your life or someone else's.
+Swimming is one of the most important life skills you can learn. It keeps you safe around water, builds strength and endurance, and opens the door to a lifetime of aquatic adventures — from lake days with friends to ocean snorkeling trips. The Swimming merit badge is one of three (with Cycling and Hiking) that can fill an Eagle requirement, and for good reason: water is everywhere, and knowing how to handle yourself in it could save your life or someone else's.
 
 This guide will help you understand water safety, master five essential swimming strokes, learn rescue techniques, and build the confidence to swim in any environment. Whether you are a beginner refining your form or an experienced swimmer pushing your limits, there is something here for you.
 
