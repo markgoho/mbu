@@ -67,6 +67,9 @@ import type {
 import {
   coversChildren,
   hashRequirements,
+  optionVariants,
+  pickCount,
+  planLabel,
   planProblems,
 } from "./lib/worksheet-plan.ts";
 import { MERIT_BADGES } from "./merit-badges.ts";
@@ -159,6 +162,15 @@ interface Sheet {
   fieldIndex: number;
   /** Landscape tables, printed after the requirements. */
   logs: Log[];
+  /** Options with pages of their own, laid out after the shared pages. */
+  options: OptionPages[];
+}
+
+interface OptionPages {
+  req: Requirement;
+  blocks: Block[];
+  /** Draws the page range in the index, once it is known. */
+  showPages: (first: number, last: number) => void;
 }
 
 type LogField = Extract<PlanField, { kind: "log" }>;
@@ -1049,11 +1061,7 @@ function renderChildren(
   inherited?: SegmentFieldType | "label-only",
 ): void {
   const children = req.subrequirements ?? [];
-  const mode = req.subrequirement_mode;
-  const pick =
-    mode?.type === "select" && mode.count && mode.count < children.length
-      ? mode.count
-      : 0;
+  const pick = pickCount(req);
   if (pick) addLabel(sheet, `Choose ${pick}`, (depth + 1) * GUTTER, 6);
   for (const child of children) {
     renderRequirement(sheet, child, depth + 1, inherited, pick > 0);
@@ -1244,7 +1252,7 @@ function gridSpec(
         ? Array.from({ length: field.rows }, () => "")
         : field.rows;
   return {
-    tip: `${reqLabel(req.path)}, ${field.label}`,
+    tip: `Requirement ${planLabel(req.path)}, ${field.label}`,
     name: `req_${req.path.replace(/\./g, "_")}`,
     rowHead: field.rowHead ?? "",
     rowNames,
@@ -1325,7 +1333,7 @@ function addPointer(
   log: Log,
   indent: number,
 ): void {
-  log.usedBy.push(req.path.replace(/\./g, ""));
+  log.usedBy.push(planLabel(req.path));
   const optional = log.field.label.includes("(optional") ? " (optional)" : "";
   sheet.blocks.push({
     height: SIZE_BODY * LEADING,
@@ -1333,7 +1341,7 @@ function addPointer(
     draw(page, top) {
       log.pointers.push(n =>
         page.drawText(
-          `${log.field.id}${optional}: there is a table for this on page ${n}, at the end.`,
+          `${log.field.id}${optional}: there is a table for this on page ${n}${sheet.options.length ? "" : ", at the end"}.`,
           {
             x: MARGIN_X + indent,
             y: top - SIZE_BODY,
@@ -1354,7 +1362,7 @@ function renderPlanField(
   indent: number,
 ): void {
   const name = `req_${req.path.replace(/\./g, "_")}`;
-  const tip = reqLabel(req.path);
+  const tip = `Requirement ${planLabel(req.path)}`;
   const tick = (label: string): void =>
     addCompletionCheckbox(sheet, fieldName(name, sheet), tip, label, indent);
   switch (field.kind) {
@@ -1469,14 +1477,10 @@ function renderPlanned(
   const firstBlock = sheet.blocks.length;
   const indent = depth * GUTTER;
   const kids = req.subrequirements ?? [];
-  const mode = req.subrequirement_mode;
-  const pick =
-    mode?.type === "select" && mode.count && mode.count < kids.length
-      ? mode.count
-      : 0;
+  const pick = pickCount(req);
   const choiceFor = (r: Requirement): ChoiceBox => ({
     name: `req_${r.path.replace(/\./g, "_")}_choice`,
-    tooltip: `${reqLabel(r.path)}: picked this option`,
+    tooltip: `Requirement ${planLabel(r.path)}: picked this option`,
   });
 
   // One tick and nothing else to do after it sits on the requirement's line.
@@ -1495,7 +1499,7 @@ function renderPlanned(
     choice: isChoice ? choiceFor(req) : undefined,
     done: inline && {
       name: `req_${req.path.replace(/\./g, "_")}_done`,
-      tooltip: `${reqLabel(req.path)}: ${inline.label}`,
+      tooltip: `Requirement ${planLabel(req.path)}: ${inline.label}`,
       label: inline.label,
     },
     ruleAbove: depth === 0,
@@ -1513,6 +1517,18 @@ function renderPlanned(
     }
   }
 
+  if (entry?.prompt) {
+    addText(
+      sheet,
+      `To get started (optional): ${entry.prompt}`,
+      indent + GUTTER,
+      {
+        color: MUTED,
+        size: SIZE_LABEL + 0.5,
+        space: 5,
+      },
+    );
+  }
   fields.forEach((field, i) => {
     renderPlanField(sheet, req, field, indent + GUTTER);
     // A tick stays with the space it signs off.
@@ -1527,7 +1543,13 @@ function renderPlanned(
       for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
   }
-  if (!coversChildren(entry)) {
+  // A choice made here ("Sheep or Goat") stays with the work that depends on it.
+  if (kids.length && fields.at(-1)?.kind === "pick") {
+    sheet.blocks.at(-1)!.keepWithNext = true;
+  }
+  if (entry?.optionPages && kids.length > 1) {
+    addOptionIndex(sheet, kids, plan, depth, choiceFor);
+  } else if (!coversChildren(entry)) {
     kids.forEach((kid, i) => {
       renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
       // The last line of a tick list doesn't start a page by itself.
@@ -1541,13 +1563,101 @@ function renderPlanned(
   }
 }
 
-/** The landscape tables, one page each, after the portrait pages. */
-function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
+/** The page 1 name field again: an option's pages may be printed alone. */
+function addOptionHeader(sheet: Sheet, label: string): void {
+  sheet.blocks.push({
+    height: LINE_H,
+    space: 4,
+    keepWithNext: true,
+    draw(page, top) {
+      const x = PAGE_W - MARGIN_X - 200;
+      const text = {
+        y: top - 13,
+        size: SIZE_LABEL,
+        font: sheet.font,
+        color: OLIVE,
+      };
+      page.drawText(label, { x: MARGIN_X, ...text });
+      page.drawText("Scout name", { x: x - 56, ...text });
+      drawBox(page, x, top, 200, LINE_H, FIELD_LINE);
+      sheet.form.getTextField("scout_name").addToPage(page, {
+        x: x + FIELD_INSET,
+        y: top - LINE_H + FIELD_INSET,
+        width: 200 - FIELD_INSET * 2,
+        height: LINE_H - FIELD_INSET * 2,
+        borderWidth: 0,
+        borderColor: undefined,
+        backgroundColor: undefined,
+      });
+    },
+  });
+}
+
+/**
+ * One line per option, with a tick box and the pages it is on. The options'
+ * own blocks are set aside for those pages.
+ */
+function addOptionIndex(
+  sheet: Sheet,
+  kids: Requirement[],
+  plan: WorksheetPlan,
+  depth: number,
+  choiceFor: (r: Requirement) => ChoiceBox,
+): void {
+  const x = MARGIN_X + (depth + 1) * GUTTER;
+  addLabel(
+    sheet,
+    "Print or fill in only the pages for your option",
+    x - MARGIN_X,
+  );
+  for (const kid of kids) {
+    const option: OptionPages = { req: kid, blocks: [], showPages: () => {} };
+    const { name, tooltip } = choiceFor(kid);
+    const title = stripMarkdown(kid.text).split(/\.\s/)[0]!;
+    sheet.blocks.push({
+      height: 17,
+      space: 2,
+      keepWithNext: kid !== kids.at(-1),
+      draw(page, top) {
+        const text = (t: string, tx: number, color: RGB): void =>
+          page.drawText(t, {
+            x: tx,
+            y: top - 12,
+            size: SIZE_BODY,
+            font: sheet.font,
+            color,
+          });
+        addCheckbox(page, sheet, name, tooltip, x, top - 2);
+        text(title, x + CHECKBOX + 8, INK);
+        option.showPages = (first, last) =>
+          text(
+            first === last ? `Page ${first}` : `Pages ${first} to ${last}`,
+            x + 230,
+            OLIVE,
+          );
+      },
+    });
+    const shared = sheet.blocks;
+    sheet.blocks = option.blocks;
+    addOptionHeader(sheet, `Requirement ${kid.path.split(".")[0]}`);
+    renderPlanned(sheet, kid, plan, 0);
+    sheet.blocks = shared;
+    sheet.options.push(option);
+  }
+}
+
+/** The landscape tables, after the portrait pages they belong to. */
+function addLogPages(
+  doc: PDFDocument,
+  sheet: Sheet,
+  title: string,
+  logs: Log[],
+): void {
   const { font } = sheet;
   // A log with tall rows takes as many pages as it needs.
   const headMax = 50;
   const usable = PAGE_W - LANDSCAPE_MARGIN - 38 - (FOOTER_Y + 16) - headMax;
-  const pages = sheet.logs.flatMap(log => {
+  const pages = logs.flatMap(log => {
     const spec = gridSpec(log.field, log.req, PAGE_H - LANDSCAPE_MARGIN * 2);
     const total = spec.rowNames.length;
     const perPage = Math.min(total, Math.floor(usable / spec.rowH));
@@ -1616,7 +1726,7 @@ function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
 
 // --- Page furniture ---
 
-function addHeader(sheet: Sheet, data: BadgeData): void {
+function addHeader(sheet: Sheet, data: BadgeData, option?: string): void {
   const { font } = sheet;
   const requirementsUrl = `${SITE}/merit-badges/${data.slug}/requirements/`;
   // Wordmark over one gold line: the site's masthead, without the ink-heavy fill.
@@ -1651,6 +1761,9 @@ function addHeader(sheet: Sheet, data: BadgeData): void {
     size: SIZE_TITLE,
     space: 12,
   });
+  if (option) {
+    addText(sheet, `${option} option`, 0, { color: OLIVE, size: 14, space: 4 });
+  }
   addText(
     sheet,
     "Type in the boxes on a computer, or print this and write by hand. " +
@@ -1690,6 +1803,63 @@ function addHeader(sheet: Sheet, data: BadgeData): void {
         });
         x += w + gap;
       }
+    },
+  });
+}
+
+/**
+ * Points to the shorter worksheets on page 1, before a Scout types answers
+ * here that they would have to type again there.
+ */
+function addOptionCallout(sheet: Sheet, slug: string, req: string): void {
+  const { font } = sheet;
+  const url = `${SITE}/merit-badges/${slug}/`;
+  const height = 42;
+  sheet.blocks.push({
+    height,
+    space: 10,
+    draw(page, top) {
+      page.drawRectangle({
+        x: MARGIN_X,
+        y: top - height,
+        width: CONTENT_W,
+        height,
+        color: HEAD_FILL,
+      });
+      const x = MARGIN_X + 10;
+      page.drawText(`Already picked your option for requirement ${req}?`, {
+        x,
+        y: top - 17,
+        size: SIZE_BODY,
+        font,
+        color: INK,
+      });
+      const lead = "Get the shorter worksheet with only that option: ";
+      const y = top - 32;
+      page.drawText(lead, { x, y, size: SIZE_BODY, font, color: INK });
+      const linkX = x + font.widthOfTextAtSize(lead, SIZE_BODY);
+      page.drawText(url, { x: linkX, y, size: SIZE_BODY, font, color: OLIVE });
+      const { context } = page.doc;
+      page.node.addAnnot(
+        context.register(
+          context.obj({
+            Type: "Annot",
+            Subtype: "Link",
+            Rect: [
+              linkX,
+              y - 3,
+              linkX + font.widthOfTextAtSize(url, SIZE_BODY),
+              y + SIZE_BODY,
+            ],
+            Border: [0, 0, 0],
+            A: {
+              Type: "Action",
+              S: "URI",
+              URI: PDFString.of(`https://${url}#worksheet-options`),
+            },
+          }),
+        ),
+      );
     },
   });
 }
@@ -1739,7 +1909,7 @@ function layOut(doc: PDFDocument, blocks: Block[]): void {
 /** Badge name, the independence line and "Page X of Y" at the foot of every page. */
 function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
   const pages = doc.getPages();
-  const left = `${title} Merit Badge Worksheet · ${SITE} is an independent site, not part of Scouting America.`;
+  const left = `${title} · ${SITE} is an independent site, not part of Scouting America.`;
   pages.forEach((page, i) => {
     const opts = {
       y: FOOTER_Y,
@@ -1848,6 +2018,7 @@ const FONT_DIR = path.join(import.meta.dir, "fonts");
 async function generateWorksheet(
   data: BadgeData,
   plan?: WorksheetPlan,
+  option?: string,
 ): Promise<Uint8Array> {
   // No creation date or producer stamp: the same input must give the same bytes,
   // so --check can compare the committed PDFs with a fresh build.
@@ -1859,7 +2030,7 @@ async function generateWorksheet(
     readFileSync(path.join(FONT_DIR, "Figtree-Regular.ttf")),
     { subset: true },
   );
-  const title = `${data.title} Merit Badge Worksheet`;
+  const title = `${data.title} Merit Badge Worksheet${option ? `: ${option}` : ""}`;
   doc.setTitle(title, { showInWindowTitleBar: true });
   doc.setLanguage("en-US");
   doc.setAuthor("Merit Badge University");
@@ -1874,16 +2045,38 @@ async function generateWorksheet(
     font,
     fieldIndex: 0,
     logs: [],
+    options: [],
   };
-  addHeader(sheet, data);
+  addHeader(sheet, data, option);
+  const split = option ? undefined : optionVariants(plan, data.requirements)[0];
+  if (split) addOptionCallout(sheet, data.slug, split.requirement);
   if (plan) collectLogs(sheet, data.requirements, plan);
   for (const req of data.requirements) {
     if (plan) renderPlanned(sheet, req, plan, 0);
     else renderRequirement(sheet, req, 0);
   }
   layOut(doc, sheet.blocks);
-  addLogPages(doc, sheet, `${data.title} Merit Badge`);
-  addFooters(doc, font, data.title);
+  const badge = `${data.title} Merit Badge`;
+  const inOption = (log: Log, option: OptionPages): boolean =>
+    log.req.path.startsWith(`${option.req.path}.`);
+  addLogPages(
+    doc,
+    sheet,
+    badge,
+    sheet.logs.filter(log => !sheet.options.some(o => inOption(log, o))),
+  );
+  for (const option of sheet.options) {
+    const first = doc.getPageCount() + 1;
+    layOut(doc, option.blocks);
+    addLogPages(
+      doc,
+      sheet,
+      badge,
+      sheet.logs.filter(log => inOption(log, option)),
+    );
+    option.showPages(first, doc.getPageCount());
+  }
+  addFooters(doc, font, title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
 }
@@ -1908,6 +2101,11 @@ async function main(): Promise<void> {
   const baseDir = process.env.OUT_DIR ?? siteDir;
 
   const generated: string[] = [];
+  // Badges with a worksheet per option, for the site's download links.
+  const options: Record<
+    string,
+    { requirement: string; worksheets: { label: string; file: string }[] }
+  > = {};
   const stale: string[] = [];
   const accept = process.argv.includes("--accept");
   const reviewed: Record<string, PlanHashes> = existsSync(HASH_FILE)
@@ -1927,7 +2125,6 @@ async function main(): Promise<void> {
     const data: BadgeData = JSON.parse(readFileSync(dataPath, "utf8"));
     if (!check) console.log(`[gen] ${data.title}...`);
     const outDir = path.join(baseDir, slug);
-    const outPath = path.join(outDir, `${slug}-merit-badge-worksheet.pdf`);
     const plan = await loadPlan(slug);
     if (plan) {
       if (accept) reviewed[slug] = hashRequirements(data.requirements);
@@ -1939,17 +2136,45 @@ async function main(): Promise<void> {
       planErrors.push(...problems.map(p => `${slug} ${p}`));
       if (problems.length) continue;
     }
-    const pdf = await generateWorksheet(data, plan);
     generated.push(slug);
-    if (check) {
-      if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
-        stale.push(slug);
-      }
-      continue;
+    const variants = optionVariants(plan, data.requirements);
+    if (variants.length) {
+      options[slug] = {
+        requirement: variants[0]!.requirement,
+        worksheets: variants.map(v => ({
+          label: v.label,
+          file: `${slug}-${v.id}-merit-badge-worksheet.pdf`,
+        })),
+      };
     }
-    mkdirSync(outDir, { recursive: true });
-    writeFileSync(outPath, pdf);
-    console.log(`  -> ${outPath}`);
+    const files = [
+      {
+        file: `${slug}-merit-badge-worksheet.pdf`,
+        pdf: await generateWorksheet(data, plan),
+      },
+    ];
+    for (const [i, v] of variants.entries()) {
+      files.push({
+        file: options[slug]!.worksheets[i]!.file,
+        pdf: await generateWorksheet(
+          { ...data, requirements: v.requirements },
+          plan,
+          v.label,
+        ),
+      });
+    }
+    for (const { file, pdf } of files) {
+      const outPath = path.join(outDir, file);
+      if (check) {
+        if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
+          stale.push(file);
+        }
+        continue;
+      }
+      mkdirSync(outDir, { recursive: true });
+      writeFileSync(outPath, pdf);
+      console.log(`  -> ${outPath}`);
+    }
   }
 
   if (accept) {
@@ -1963,7 +2188,17 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
+  const manifestPath = path.join(
+    import.meta.dir,
+    "../hugo/data/worksheets.json",
+  );
+  const manifest = JSON.stringify({ slugs: generated, options }, null, 2);
+  const fullRun = baseDir === siteDir && !badgeSlugsEnv && !testMode;
+
   if (check) {
+    if (fullRun && readFileSync(manifestPath, "utf8") !== manifest) {
+      stale.push("hugo/data/worksheets.json");
+    }
     if (stale.length) {
       console.error(
         `Out of date: ${stale.join(", ")}\nRun \`bun run worksheets\` and commit the PDFs.`,
@@ -1976,12 +2211,8 @@ async function main(): Promise<void> {
 
   // The manifest drives the site's worksheet links, so only a full run into the
   // site's own folder may rewrite it.
-  if (baseDir === siteDir && !badgeSlugsEnv && !testMode) {
-    const manifestPath = path.join(
-      import.meta.dir,
-      "../hugo/data/worksheets.json",
-    );
-    writeFileSync(manifestPath, JSON.stringify({ slugs: generated }, null, 2));
+  if (fullRun) {
+    writeFileSync(manifestPath, manifest);
     console.log(
       `\nManifest: hugo/data/worksheets.json (${generated.length} badges)`,
     );
