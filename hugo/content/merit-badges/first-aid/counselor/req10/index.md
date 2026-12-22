@@ -47,7 +47,7 @@ Not for a hurt spine | One-person lifts, the pack-strap carry and the firefighte
 
 ## Situations
 
-### Choosing and moving
+### 10a to 10d. Choosing and moving
 
 {{< mbc/qa >}}
 The Scout did these for First Class | 10c and 10d match First Class 7b. They can count if you're satisfied the Scout remembers (4.2.3.6). 10e isn't in that rank requirement, so it's done here.

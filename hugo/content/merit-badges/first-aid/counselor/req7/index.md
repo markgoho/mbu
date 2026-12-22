@@ -73,7 +73,7 @@ Checking for a pulse | Pamphlet: check for one. Red Cross class for the public: 
 
 ## Situations
 
-### Who taught the CPR (7d)
+### 7d. Who taught the CPR
 
 {{< mbc/qa >}}
 You aren't a CPR instructor | You can watch and sign off the demonstration. You can't teach the CPR. Send the Scout to a class first.
@@ -83,10 +83,10 @@ How do you check the instructor? | Ask the Scout who taught the class and for wh
 The Scout has a current CPR card | The teaching is done. They still demonstrate for you.
 They were taught by an instructor at camp or school | That counts as the teaching. It doesn't have to be a certification class.
 They learned it from a video or from a parent | Not enough by itself. CPR instruction has to come from a currently trained instructor (7.0.1.1). They demonstrate after that.
-The class taught hands-only CPR | That meets 7d, which doesn't name breaths. For the drowning lines in 6e and 6f, breaths are part of the first aid (see [requirement 6](../req6/)).
+The class taught hands-only CPR | That meets 7d, which doesn't name breaths. For the drowning lines in 6e and 6f, breaths are part of the first aid. A CPR instructor can teach them without a whole second class (see [requirement 6](../req6/#situations)).
 {{< /mbc/qa >}}
 
-### The CPR demonstration (7d)
+### 7d. The demonstration
 
 {{< mbc/qa >}}
 No manikin | Ask the council, a fire station, a school or a CPR instructor to lend one. A pillow won't show you depth or let the chest come back up, so don't approve it as a training device.
@@ -94,7 +94,7 @@ A small Scout can't push 2 inches down | Have them kneel close, lock their arms 
 They tire after a minute | Fine. No length is given.
 {{< /mbc/qa >}}
 
-### The rest of 7
+### 7a, 7f and 7g. Heart attack and AED
 
 {{< mbc/qa >}}
 7a: "Their heart stopped" | That's cardiac arrest, which a heart attack can lead to. Ask whether the person could still be talking to you.

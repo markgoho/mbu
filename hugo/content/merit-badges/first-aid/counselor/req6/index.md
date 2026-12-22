@@ -43,7 +43,8 @@ Rolling someone onto their side in a seizure | Pamphlet: when the seizure is ove
 ## Situations
 
 {{< mbc/qa >}}
-CPR comes up in several lines | One demonstration on a manikin, here or for 7d, covers them if it includes breaths. Hands-only CPR meets 7d, but a drowned person needs air, so for 6e and 6f the Scout shows breaths on the manikin too. If their class left breaths out, a CPR instructor can teach that part. It doesn't take a whole second class.
+CPR comes up in several lines | One demonstration on a manikin, here or for 7d, covers them if it includes breaths.
+Their class taught hands-only CPR | That meets 7d. A drowned person needs air, so for 6e and 6f the Scout shows breaths on the manikin too. A CPR instructor can teach that part. It doesn't take a whole second class.
 6b: "Give them insulin" | Not yet. That lowers blood sugar further. Ask what the body has run out of.
 6b: They can't tell high from low | Neither can most people without a meter. If the person can swallow, sugar is the safe choice.
 6c: "Hold their tongue" | Not yet. Nothing goes in the mouth. Correct it, and have them show it again.

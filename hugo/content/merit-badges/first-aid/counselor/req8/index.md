@@ -46,13 +46,13 @@ Five splints: a finger **and** a toe for 8e1, then one each for 8e2, 8e3 and 8e4
 ## What to listen for in 8a to 8c
 
 {{< mbc/qa >}}
-Strain | *What's hurt:* a muscle or its tendon, stretched too far.<br>*Signs:* sore, stiff, weaker, but it still works.
-Muscle tear | *What's hurt:* muscle fibers, torn.<br>*Signs:* sudden sharp pain, bruising, weakness, maybe a dent.
-Tendon rupture | *What's hurt:* the cord from muscle to bone, snapped.<br>*Signs:* a pop, then the joint won't do its job. They can't push off the foot, or straighten the knee.
-Sprain | *What's hurt:* ligaments, which join bone to bone, stretched or torn at a joint.<br>*Signs:* swelling, bruising, a wobbly joint.<br>*Can go wrong:* it hides a fracture, or leaves the joint loose for good.
-Dislocation | *What's hurt:* a joint, with its bones out of place.<br>*Signs:* looks wrong, won't move, very painful.<br>*Can go wrong:* pinched nerves or blood vessels.
-Simple (closed) fracture | *What's hurt:* a bone, broken, with the skin unbroken.<br>*Signs:* pain at one spot, swelling, maybe a bend.<br>*Can go wrong:* nerve or blood vessel damage. A broken thigh can bleed enough inside to cause shock.
-Compound (open) fracture | *What's hurt:* a bone, broken, with a wound at the break.<br>*Signs:* the same, plus the wound. Bone may show.<br>*Can go wrong:* the same, plus outside bleeding and infection.
+Strain (8b) | *What's hurt:* a muscle or its tendon, stretched too far.<br>*Signs:* sore, stiff, weaker, but it still works.<br>*First aid:* rest, a wrapped cold pack, compression, and raise it.
+Muscle tear (8b) | *What's hurt:* muscle fibers, torn.<br>*Signs:* sudden sharp pain, bruising, weakness, maybe a dent.<br>*First aid:* the same, plus keep it still and get medical care.
+Tendon rupture (8b) | *What's hurt:* the cord from muscle to bone, snapped.<br>*Signs:* a pop, then the joint won't do its job. They can't push off the foot, or straighten the knee.<br>*First aid:* the same, plus keep it still and get medical care.
+Sprain (8c) | *What's hurt:* ligaments, which join bone to bone, stretched or torn at a joint.<br>*Signs:* swelling, bruising, a wobbly joint.<br>*Can go wrong:* it hides a fracture, or leaves the joint loose for good.
+Dislocation (8c) | *What's hurt:* a joint, with its bones out of place.<br>*Signs:* looks wrong, won't move, very painful.<br>*Can go wrong:* pinched nerves or blood vessels.
+Simple (closed) fracture (8c) | *What's hurt:* a bone, broken, with the skin unbroken.<br>*Signs:* pain at one spot, swelling, maybe a bend.<br>*Can go wrong:* nerve or blood vessel damage. A broken thigh can bleed enough inside to cause shock.
+Compound (open) fracture (8c) | *What's hurt:* a bone, broken, with a wound at the break.<br>*Signs:* the same, plus the wound. Bone may show.<br>*Can go wrong:* the same, plus outside bleeding and infection.
 {{< /mbc/qa >}}
 
 ## What to look for in 8e

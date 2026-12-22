@@ -50,9 +50,9 @@ Bandages and splints need a patient. Requirement 10 needs a partner, a patient a
 
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Plan and prepare | Do 1, with gloves and a volunteer or manikin for 1c, 1d and 1e. Discuss 2a. Agree on the kit checklist (2b), find the CPR class, and talk about what the Scout might teach (14) and which option they want for 15.
-Next sessions | Kit and practice stations | The Scout shows you their kit (2b1), and you inspect another together (2b2). Then group what goes together: wounds and bleeding (3, 4), breathing and unconsciousness (5, 6), heat, cold and the rest (11, 13). Have the Scout describe, show and explain at each station.
+Next sessions | Kit and practice stations | The Scout shows you their kit (2b1), and you inspect another together (2b2). Then group what goes together: wounds and bleeding (3, 4), breathing and unconsciousness (5, and 6 except the CPR), heat, cold and the rest (11, 13). Have the Scout describe, show and explain at each station.
 With a group | Bandage, splint, carry | 8, 9 and 10, when there are enough people to be patients and helpers.
-After the CPR class | CPR and AED | 7, on a manikin, soon after the class while it's fresh. Do CPR with breaths for 6e and 6f at the same time.
+After the CPR class | CPR and AED | 7, on a manikin, soon after the class while it's fresh. Leave any CPR in 5 and 6 for this session: one demonstration with breaths covers it all.
 {{< /mbc/timeline >}}
 
 Fit these in at any time: 12, the teaching for 14, and 15.

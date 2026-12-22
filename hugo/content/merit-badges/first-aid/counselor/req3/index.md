@@ -83,7 +83,7 @@ Water for frostbite | Pamphlet: 100 to 105°F. Guidelines: 99 to 104°F.
 ### Any of the wounds
 
 {{< mbc/qa >}}
-The Scout has done nine of the seventeen | Note the letters that are done with the partial, and give the Scout a copy, so the next session, or the next counselor, can start there.
+The Scout has done nine of the seventeen | When you record the partial, note which letters are done, and give the Scout a copy, so the next session, or the next counselor, can start there.
 The Scout describes the first aid but doesn't do it | Not met yet. Hand them the supplies: "Show me on your own arm."
 The same cold pack for bruise, bee sting and scorpion | Fine for the cold pack. Any step that's different is still shown, such as scraping out a pretend stinger. The Scout describes the signs and explains prevention for each.
 Signs and first aid are solid, prevention is missing | Ask "How would you keep that from happening?" It's a third part of the requirement, and it usually takes one sentence.

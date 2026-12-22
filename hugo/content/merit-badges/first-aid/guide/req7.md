@@ -130,7 +130,7 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 
 **For children (1 year through puberty):** Use one or two hands depending on the child's size; compress about 2 inches; 30:2 ratio.
 
-**Your counselor will have you practice CPR on a training mannequin.** The physical practice is essential — knowing the steps intellectually is very different from doing effective chest compressions with proper depth and rate.
+**Learn CPR from a currently certified CPR instructor, then demonstrate it for your counselor on a training mannequin.** Pick a class that teaches breaths as well as compressions, because you'll need them for the drowning parts of requirement 6. The physical practice is essential — knowing the steps intellectually is very different from doing effective chest compressions with proper depth and rate.
 
 {{< drg/did-you-know >}}
 Bystander CPR doubles or triples survival rates for cardiac arrest. Despite this, fewer than 40% of cardiac arrest victims receive bystander CPR before professional help arrives. Your willingness to act — even imperfectly — matters enormously.

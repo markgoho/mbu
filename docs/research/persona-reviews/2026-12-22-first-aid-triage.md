@@ -72,3 +72,19 @@ All four rechecked. Resolved except as below. New and surviving findings:
 | T18 | "Differ" entries on 11 and 13 | Fixed | The pamphlet doesn't teach shared body heat, so that moved to Situations and 11 has no "differ" section |
 | T19 | Eleven 7d rows | Fixed | Sub-headings on 7, and on 2, 3, 10 and 15, which were also past ten rows |
 | T20 | Doubled openings on 12 and 15 | Fixed | |
+
+## Second recheck (commit b794dc99)
+
+Hank and Theo only, the last recheck the procedure allows. Both would hand the guide on as it stands. The fixes below weren't re-reviewed.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H18, T21 | The plan moves only some of the CPR to after the class | Fixed | All CPR in 5 and 6 waits for it |
+| H19 | "Done with the partial" | Fixed | Reworded |
+| H20, T22 | Hands-only answer is a page away | Fixed | Said on 7, own row on 6 |
+| T23 | "Use the next row" drops 988 | Fixed | The next row adds to it |
+| T24 | 8b rows leave out first aid | Fixed | |
+| T25 | Group headings follow three patterns | Fixed | Number first |
+| T16 | Larger counselor h3 | Not here | Shared style, outside this PR |
+
+Also fixed in the Scout's guide: 7d now says CPR is learned from an instructor (7.0.1.1), and the Annual Health and Medical Record parts, 2b, 4d, 7g, 10d and 14 match what the requirements ask.
