@@ -52,7 +52,7 @@ Dinner is usually when you set up camp and cook your one big meal of the day.
 
 **Snack — Sustained Energy**
 - Trail mix (nuts, seeds, dried fruit, chocolate)
-- Energy bars or granola bars
+- Homemade energy or granola bars
 - Dried fruit (apricots, mango, banana chips)
 - Jerky
 
