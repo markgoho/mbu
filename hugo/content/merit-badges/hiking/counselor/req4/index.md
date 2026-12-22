@@ -35,7 +35,7 @@ The three parts above are what the text asks for. Your approval says two more th
 **Start with:** "Walk me through the day. Why this route?" Let the Scout talk, then ask about anything below that hasn't come up. With a younger Scout, take one part at a time. They can answer out loud, and don't have to write it in. If the plan came by email and already covers these, you can approve it without a call.
 
 {{< mbc/qa >}}
-Distance | Does the route add up to 10 or 20? Suggest a little extra. An app and a trail sign often disagree by half a mile.
+Distance | Does the route add up to 10 or 20? Suggest a little extra. An app and a trail sign can disagree.
 Time and daylight | At two miles an hour, 10 miles is five hours of walking and 20 is ten, before any stops. Climbing adds about half an hour for every 1,000 feet, more on rough ground. Short winter days may not have room for 20.
 Meals | One meal stop. On the 20-mile day, plan the rest as snacks at short rests.
 Who's going | Don't approve a plan that sends a Scout out alone. The text doesn't give a group size, but the approval is yours, and Scouting's buddy system exists for days like this.
