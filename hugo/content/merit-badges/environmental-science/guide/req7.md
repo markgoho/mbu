@@ -131,6 +131,7 @@ Most communities offer hazardous waste disposal options:
 
 - **Household hazardous waste collection events** — many cities hold periodic collection days
 - **Permanent drop-off facilities** — some counties have year-round HHW drop-off sites
+- **Drug take-back locations** — the best option for most unused or expired medicines. Ask an adult to handle them. If there's no take-back option nearby, follow the [FDA's disposal steps](https://www.fda.gov/drugs/safe-disposal-medicines/disposal-unused-medicines-what-you-should-know)
 - **Retailer take-back programs** — many stores accept batteries, electronics, and paint for recycling
 - **Earth911.org** — search by material type and zip code to find drop-off locations near you
 

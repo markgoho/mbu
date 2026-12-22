@@ -44,7 +44,7 @@ After your day is done, review your log and look for patterns:
 - Were there moments when a different communication method would have worked better?
 
 {{< drg/did-you-know >}}
-The average American teenager spends over seven hours per day on screens — not counting time spent on schoolwork. That is more time than most people spend sleeping!
+About half of American teenagers have four or more hours of screen time a day, according to the CDC. As you fill in your log, notice how much of your own screen time is really communication.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/scout-communication-log.avif" alt="A Scout sitting at a desk writing in a notebook, with a phone, headphones, and an open book nearby, tracking communication activities" >}}

@@ -11,6 +11,10 @@ Few inventions have changed the world quite like the bicycle. With two wheels, a
 
 Cycling is also one of the merit badges that can count toward your Eagle Scout rank, so the skills you build here will serve you well on your entire Scouting journey.
 
+{{< drg/tip >}}
+Use a bike you power yourself. The official note above requirement 1 says electric and hybrid-electric bikes aren't permitted for this badge.
+{{< /drg/tip >}}
+
 ## Then and Now
 
 ### Then — The Bicycle Revolution
@@ -88,7 +92,7 @@ Urban cyclists face unique hazards: car doors opening suddenly, pedestrians step
 Touring cyclists carry everything they need — tent, sleeping bag, cooking gear, clothes — on their bikes and ride from town to town or campsite to campsite. Bikepacking is a lighter-weight version that uses frame bags instead of traditional panniers. Both styles let you see the world at your own pace, under your own power.
 
 {{< drg/did-you-know >}}
-The longest bicycle trip ever recorded covered over 402,000 miles. British cyclist Tommy Godwin set a record in the 1930s by riding an average of 205 miles per day for an entire year — and he did it on steel roads bikes with no modern gear!
+In 1939, British cyclist Tommy Godwin rode 75,065 miles in one year, an average of more than 200 miles every day. His record stood until 2016.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/bike-types-lineup.avif" alt="Several types of bicycles side by side: road bike, mountain bike, gravel bike, BMX, and commuter bike" >}}

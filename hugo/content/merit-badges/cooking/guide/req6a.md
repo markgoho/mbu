@@ -96,9 +96,9 @@ On the trail, water purification is a food safety issue. You need clean water fo
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="MyPlate Kitchen — Recipe Ideas"
-    url="https://www.myplate.gov/myplate-kitchen"
-    description="Search for simple, adaptable recipes that can be modified for trail cooking with shelf-stable ingredients." >}}
+    title="Nutrition.gov — Recipe Ideas"
+    url="https://www.nutrition.gov/recipes"
+    description="Look for simple recipes you can adapt for trail cooking with shelf-stable ingredients." >}}
 
 {{< drg/next-page
     text="Your trail menu is planned and your cook kit is packed."

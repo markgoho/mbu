@@ -33,12 +33,12 @@ Your caloric needs depend on your age, sex, and activity level. Here are general
 | **Moderately active** | 30–60 minutes of moderate exercise daily | 2,000–2,600 |
 | **Active** | 60+ minutes of vigorous exercise daily | 2,400–3,200 |
 
-These are estimates. The MyPlate Plan tool can give you a more personalized recommendation based on your specific age, height, weight, and activity level.
+These are estimates. Your own number depends on your age, height, weight, and activity level. Once you have it, the USDA chart below shows how many servings of each food group fit.
 
 {{< drg/external-link
-    title="MyPlate Plan"
-    url="https://www.myplate.gov/myplate-plan"
-    description="Enter your age, sex, height, weight, and activity level to get a personalized daily food plan with recommended amounts from each food group." >}}
+    title="USDA — Daily Servings by Calorie Level (PDF)"
+    url="https://www.realfood.gov/documents/Daily%20Serving%20Sizes.pdf"
+    description="Find your calorie level across the top to see daily servings and serving sizes for each food group." >}}
 
 ### How to Track Your Activity
 
@@ -57,7 +57,7 @@ Track a mix of weekdays and weekend days. Most people are more active on some da
 
 ### Planning a One-Day Meal Plan
 
-After you have tracked your activity for five days, use the MyPlate Plan tool to determine your recommended daily caloric intake. Then plan one full day of meals (breakfast, lunch, dinner, and snacks) that meets your needs.
+After you have tracked your activity for five days, use the table above to estimate your daily caloric need. Then plan one full day of meals (breakfast, lunch, dinner, and snacks) that meets your needs.
 
 **A good meal plan includes:**
 

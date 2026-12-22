@@ -113,8 +113,8 @@ Print a draft and look at it from arm's length before finalizing. If you cannot 
 
 Your publication must include:
 
-- At least **one article** — A written piece with a headline, byline, and body text.
-- At least **one photograph or illustration** — Include a caption that explains what the image shows.
+- At least **one article** — A headline and a byline help it look finished, but the requirement doesn't ask for them.
+- At least **one photograph or illustration** — A caption is a nice touch, not a must.
 
 {{< drg/external-link title="Canva — Free Design Tool" url="https://www.canva.com/" description="A free online design tool with templates for newsletters, brochures, flyers, and more. Great for beginners." >}}
 

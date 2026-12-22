@@ -35,7 +35,7 @@ Every item you own falls somewhere on a spectrum between "absolutely necessary f
 The line is not always clear. A phone is a want if you are thinking about the newest model — but a basic phone might be a need for safety and communication. A winter coat is a need — but a designer winter coat is a want.
 
 {{< drg/did-you-know >}}
-The average American home contains about 300,000 items. That includes everything from paper clips to furniture. Studies show that we regularly use less than 20% of what we own — the rest just takes up space.
+Most homes hold far more things than anyone could guess, from paper clips to furniture. Pick one drawer and count what's in it. How many of those items have you used in the past month?
 {{< /drg/did-you-know >}}
 
 ## Creating Your List

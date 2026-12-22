@@ -95,7 +95,7 @@ Learning to plan, prep, and cook a week's worth of meals in advance is a practic
 - What organizations could support your growth?
 
 {{< drg/did-you-know >}}
-Studies from Harvard Medical School show that people who cook at home at least five times a week are 47% more likely to be alive ten years later than those who rely mostly on prepared and restaurant food. Cooking is not just a hobby — it is a health strategy.
+People who often cook dinner at home eat healthier and take in fewer calories than people who cook less, according to a study described by Harvard Health. Cooking is not just a hobby — it is a health strategy.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
@@ -105,7 +105,7 @@ Studies from Harvard Medical School show that people who cook at home at least f
 
 {{< drg/external-link
     title="Harvard Health — Cooking Skills and Healthy Eating"
-    url="https://www.health.harvard.edu/blog/sharpen-cooking-skills-improve-diet-even-social-life-2017030311204"
+    url="https://www.harvardhealth.org/blog/sharpen-cooking-skills-improve-diet-even-social-life-2017030311204"
     description="Research-backed insights on how learning to cook improves your diet, social life, and overall well-being." >}}
 
 {{< drg/next-page

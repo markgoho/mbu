@@ -29,8 +29,8 @@ The feetfirst surface dive is the safest way to go underwater from the surface. 
 
 1. **Start in a vertical treading position.** Keep your head above water.
 2. **Press your arms down forcefully** from the surface to your sides. This drives your body upward out of the water.
-3. **As your body rises,** bring your arms overhead quickly. Your weight and gravity will push you downward, feetfirst.
-4. **As you descend,** use your hands to press upward (toward the surface) to drive yourself deeper.
+3. **Let yourself sink.** Keep your feet together and toes pointed. Your weight will carry you down, feetfirst.
+4. **As your face goes under,** turn your palms out and press upward with your arms and hands to drive yourself deeper. Keep your hands in the water while you push.
 5. **When you reach the bottom,** grab the object.
 6. **Push off the bottom** and kick to the surface.
 

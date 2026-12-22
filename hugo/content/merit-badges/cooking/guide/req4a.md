@@ -101,9 +101,9 @@ When planning meals that use raw chicken, beef, or fish, schedule your prep so y
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="MyPlate Kitchen — Recipes"
-    url="https://www.myplate.gov/myplate-kitchen"
-    description="The USDA's recipe database lets you search for healthy recipes by food group, cooking method, and dietary need — perfect for planning your three-day menu." >}}
+    title="Nutrition.gov — Recipes"
+    url="https://www.nutrition.gov/recipes"
+    description="Search USDA's recipes by meal type and food group — perfect for planning your three-day menu." >}}
 
 {{< drg/next-page
     text="Your menu plan is taking shape."

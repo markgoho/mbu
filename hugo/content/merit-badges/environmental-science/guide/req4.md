@@ -122,7 +122,7 @@ The Clean Water Act (CWA) is the primary federal law governing water pollution i
 
 Before the CWA, many rivers and lakes were essentially open sewers. Since its passage:
 
-- Two-thirds of the nation's waters now meet clean water goals (up from about one-third in 1972)
+- Many rivers and lakes that were once badly polluted are cleaner
 - Billions of pounds of pollutants have been prevented from entering waterways each year
 - Wetland loss has slowed dramatically
 - Iconic recoveries have occurred — the Chesapeake Bay, the Great Lakes, and the Potomac River are far healthier than they were in the 1970s

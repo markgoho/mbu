@@ -11,7 +11,7 @@ next_title: "Swimming Prerequisites"
 
 {{< drg/requirement number="1" />}}
 
-Before you learn a single rescue technique, you need to understand the system that keeps everyone safe in the water. The BSA's **Safe Swim Defense** is a set of eight principles that apply to every swim in Scouting — from swimming at summer camp to a swim on a campout. Think of it as the rulebook that prevents emergencies from happening in the first place.
+Before you learn a single rescue technique, you need to understand the system that keeps everyone safe in the water. Scouting America's **Safe Swim Defense** is a set of eight principles that apply to every swim in Scouting — from swimming at summer camp to a swim on a campout. Think of it as the rulebook that prevents emergencies from happening in the first place.
 
 ### The Eight Points of Safe Swim Defense
 
@@ -52,13 +52,13 @@ You might wonder why you need to learn a prevention system before you learn how 
 As you work through the rest of this merit badge, you will see Safe Swim Defense principles woven into every rescue scenario. A qualified supervisor ensures your practice sessions are safe. A buddy system means someone is watching when you perform drills. Ability groups ensure the right people are in the right part of the water.
 
 {{< drg/did-you-know >}}
-The BSA introduced its first water safety program in 1910, making it one of the oldest organized youth aquatic safety programs in the world. Safe Swim Defense in its current eight-point form has been the standard since 1990.
+Scouting America introduced its first water safety program in 1910, making it one of the oldest organized youth aquatic safety programs in the world. Safe Swim Defense in its current eight-point form has been the standard since 1990.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Safe Swim Defense — BSA"
-    url="https://www.scouting.org/health-and-safety/gss/gss02/"
-    description="The official BSA guide to Safe Swim Defense, including all eight principles and their application." >}}
+    title="Safe Swim Defense — Scouting America"
+    url="https://www.scouting.org/health-and-safety/gss/aquatics-safety/"
+    description="The official Scouting America guide to Safe Swim Defense, including all eight principles and their application." >}}
 
 {{< drg/next-page
     text="You now understand the safety system that protects every aquatic activity in Scouting."

@@ -42,7 +42,7 @@ Here is how:
 
 1. **Identify the land manager** — Is it a national forest? A state park? A private landowner? A Scout camp? Each has a contact person who can authorize conservation work.
 2. **Contact them** — Call, email, or visit. Explain that you are a Scout working on the Camping merit badge and that you would like to perform a conservation project. Ask what needs to be done — most land managers have a ready list of tasks.
-3. **Get written approval** — A simple email confirmation is fine. Document who approved the project, what you will do, and when.
+3. **Get their approval** — The requirement doesn't say it has to be in writing, but an email is easy to show your counselor. Note who approved the project, what you will do, and when.
 4. **Follow their instructions** — The land manager knows what the area needs. Do exactly what they ask, and nothing more.
 
 {{< drg/tip >}}

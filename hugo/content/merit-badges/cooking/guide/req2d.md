@@ -70,11 +70,6 @@ Changing eating habits is hard. Here are strategies that work:
 - **Cook more.** The more you cook, the more control you have over what you eat. This entire merit badge is building that skill.
 - **Involve your family.** Healthy eating is easier when the people you eat with are on board.
 
-{{< drg/external-link
-    title="MyPlate Tip Sheets"
-    url="https://www.myplate.gov/myplate-tip-sheets"
-    description="Printable tip sheets from USDA covering healthy eating strategies for every food group, including tips for eating healthy on a budget." >}}
-
 {{< drg/next-page
     text="You have reflected on your eating habits and set goals for improvement."
     teaser="Dive into food label nutrition terms and learn how to calculate values for multiple servings."

@@ -45,7 +45,7 @@ All camp stove cooking must be done outdoors in a well-ventilated area. Never co
 
 ### Liquid Fuel Stoves
 
-Liquid fuel stoves burn white gas (naphtha), unleaded gasoline, kerosene, or other liquid fuels. They are more powerful and work better in cold weather than canister stoves, but they require more skill to operate safely.
+Liquid fuel stoves burn white gas (naphtha) or kerosene. Some models can also burn unleaded gasoline, but Scouting America's fuel policy lists it as not recommended, so stick with white gas or kerosene. These stoves are more powerful and work better in cold weather than canister stoves, but they require more skill to operate safely.
 
 **Safety procedures for liquid fuel stoves:**
 

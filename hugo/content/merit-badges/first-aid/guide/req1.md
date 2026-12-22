@@ -240,7 +240,7 @@ Work systematically from head to toe, looking, feeling, and comparing left to ri
 5. **Neck** — feel for tenderness along the spine; look for medical alert jewelry.
 6. **Chest** — look for equal rise on both sides; feel for crepitus (crunching sensation indicating possible rib fracture); listen if possible.
 7. **Abdomen** — gently palpate all four quadrants for tenderness, rigidity, or guarding.
-8. **Pelvis** — gentle compression to check stability.
+8. **Pelvis** — look for deformity, wounds, or swelling, and ask about pain. Don't squeeze, push, or rock the hips; moving a broken pelvis can make bleeding worse.
 9. **Legs** — compare both for deformity, swelling, or tenderness.
 10. **Arms** — same as legs; check grip strength if the patient can squeeze.
 11. **Back** — log-roll if spinal injury is not suspected; palpate the spine.
@@ -253,7 +253,7 @@ Work systematically from head to toe, looking, feeling, and comparing left to ri
 - **Neck:** Midline tenderness, medical alert jewelry
 - **Chest:** Symmetric rise, tenderness, crepitus
 - **Abdomen:** Tenderness, guarding, rigidity
-- **Pelvis:** Stability
+- **Pelvis:** Deformity, wounds, pain (do not squeeze or rock)
 - **Extremities:** Deformity, pulse, sensation, movement
 - **Back:** Spinal tenderness (if no suspected spinal injury)
 {{< /drg/checklist >}}

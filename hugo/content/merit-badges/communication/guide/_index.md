@@ -61,7 +61,7 @@ From handwritten letters to emails, text messages, and social media posts, writt
 You are always communicating, even when you are not saying a word. Your facial expressions, posture, eye contact, and gestures send powerful signals. Crossing your arms might tell someone you are closed off. Making eye contact shows that you are engaged and listening. Learning to read and control nonverbal cues makes you a much more effective communicator.
 
 {{< drg/did-you-know >}}
-Studies suggest that as much as 55% of communication is nonverbal — your body language, facial expressions, and gestures often speak louder than your words.
+When your words and your body language don't match, people notice. Watch someone say "I'm fine" with crossed arms and a frown, and ask yourself which message you believe.
 {{< /drg/did-you-know >}}
 
 ### Visual Communication

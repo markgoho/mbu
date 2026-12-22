@@ -22,7 +22,7 @@ Not every non-native species is invasive. A species is considered **invasive** w
 Many non-native species exist peacefully alongside native ones. But invasive species spread aggressively, outcompete native organisms, and disrupt the balance of the ecosystem.
 
 {{< drg/did-you-know >}}
-Invasive species are the second-largest cause of species extinction worldwide, right behind habitat loss. In the United States alone, invasive species cause an estimated $120 billion in damage and control costs every year.
+The U.S. Department of the Interior says invasive species are, in large proportion, responsible for the endangerment and extinction of a wide range of native species. They are also expensive to control once they spread.
 {{< /drg/did-you-know >}}
 
 ## How Do Invasive Species Arrive?

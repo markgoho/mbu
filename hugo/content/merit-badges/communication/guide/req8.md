@@ -129,7 +129,7 @@ The tradition of the Scouting campfire program goes back to the very first Scout
 - **Reflect** — What went well? What would you change? Write down your observations while they are fresh.
 - **Discuss with your counselor** — Share what you learned about planning, leading, and communicating under pressure.
 
-{{< drg/external-link title="Scouting — Ceremonies and Campfire Programs" url="https://www.scouting.org/resources/guide-to-awards-and-insignia/" description="Official Scouting resources for planning ceremonies, courts of honor, and campfire programs." >}}
+{{< drg/external-link title="Troop Leader Resources — Ceremonies and Campfires" url="https://troopleader.scouting.org/ceremonies/" description="Official Scouting resources for planning ceremonies, courts of honor, and campfire programs." >}}
 
 {{< drg/image src="images/court-of-honor-ceremony.avif" alt="A Scout in uniform standing at a podium during a court of honor ceremony, with award recipients lined up and families watching from chairs" >}}
 

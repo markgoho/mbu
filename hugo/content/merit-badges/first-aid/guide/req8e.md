@@ -51,7 +51,7 @@ Toes are almost always managed with buddy taping — the injured toe is taped to
 
 For suspected finger fractures or dislocations:
 1. Gently place the finger in a slightly flexed ("functional") position — as if loosely holding a cylinder.
-2. Apply a padded rigid splint (a stick, a tongue depressor, a folded card) under the finger.
+2. Support it with a padded splint shaped to that bend (a curved aluminum finger splint, or a cut piece of SAM splint). Don't use a tongue depressor or anything else that holds the finger out straight.
 3. Secure with tape above and below the fracture, not over it.
 4. Check circulation (capillary refill of fingernail) and sensation.
 
@@ -90,7 +90,7 @@ A forearm fracture (radius, ulna, or both) is common after falling on an outstre
 A femur fracture is one of the most serious orthopedic injuries. As discussed in Req 8c, it can bleed 1–2 liters internally, causing shock. It is extremely painful. Traction splints are the definitive field device for mid-shaft femur fractures, but improvised rigid splinting is the Scout-level skill.
 
 **Improvised rigid splinting:**
-1. Check for shock and begin treating it (lay flat, elevate legs if no spinal injury, keep warm).
+1. Check for shock and begin treating it (lay flat and keep warm, but do not raise the legs with a hip or leg fracture).
 2. Gently but firmly support the leg — do not move it unnecessarily.
 3. Place padded splints on the outside of the leg (from armpit to foot) and inside of the leg (from groin to foot). You need two long, rigid objects (trekking poles, straight branches).
 4. Secure with cravats above the fracture, at the fracture, and below it (ankle, knee, hip level). Tie on the outer splint side.
@@ -117,7 +117,7 @@ Lower leg fractures (tibia and fibula) range from hairline fibula fractures (the
 
 **Splinting:**
 1. Assess the injury and check PSM.
-2. For a lower leg fracture: place padded splints on each side of the leg (lateral and medial), extending from below the knee to well past the heel.
+2. For a lower leg fracture: place padded splints on each side of the leg (lateral and medial), extending from the middle of the thigh to past the heel.
 3. For an ankle fracture: use a "sugar-tong" or "posterior slab" configuration — a padded splint along the bottom of the foot, around the heel, and up the back of the calf.
 4. Secure with bandages or cravats.
 5. Recheck PSM — ankle swelling can compress blood vessels quickly.

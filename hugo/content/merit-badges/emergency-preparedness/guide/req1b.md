@@ -61,7 +61,7 @@ Flammable liquids — gasoline, paint thinner, lighter fluid — can ignite quic
 
 Fires in public buildings — malls, schools, theaters — create unique dangers because of crowds and unfamiliar layouts. Knowing where exits are before an emergency begins is critical.
 
-**Think about:** Why should you always locate exits when entering a public building? What does "run, hide, fight" mean in this context? How do stampedes happen, and how can they be avoided?
+**Think about:** Why should you always locate exits when entering a public building? If your nearest exit is blocked by smoke or flames, what is your second way out? How do stampedes happen, and how can they be avoided?
 
 {{< drg/video title="How to Survive a Building Explosion" url="https://youtu.be/uXG31J68dcY" >}}
 

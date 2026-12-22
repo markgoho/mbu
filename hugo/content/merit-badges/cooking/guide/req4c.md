@@ -52,9 +52,9 @@ Remember: this requirement is about **planning**, not perfection. Your counselor
 {{< drg/image src="images/counselor-review-plan.avif" alt="A Scout sitting across from a merit badge counselor at a table, showing a meal plan notebook while the counselor reviews it and points to a section" >}}
 
 {{< drg/external-link
-    title="MyPlate Kitchen"
-    url="https://www.myplate.gov/myplate-kitchen"
-    description="Reference this USDA recipe database during your counselor discussion to verify nutritional balance of your meals." >}}
+    title="Nutrition.gov — Recipes"
+    url="https://www.nutrition.gov/recipes"
+    description="USDA's recipe collection, sorted by meal type and food group." >}}
 
 {{< drg/next-page
     text="Your counselor has approved your meal plan."
