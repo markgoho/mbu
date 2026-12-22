@@ -58,7 +58,7 @@ The sooner you spot a miss, the less it costs. Check in around weeks 4 and 8, an
 
 {{< mbc/expect path="7.c" >}}
 - Three days in week 8 and three in week 12. The text doesn't say in a row.
-- **Improvement toward the goals.** This guide's reading: compared with the first log, the later ones show some movement toward each of the two goals. *Toward* means they don't have to have reached them.
+- **Improvement toward the goals.** As with the tests, the text doesn't say "each". This guide's reading: compared with the first log, a later one shows some movement toward at least one of their goals. *Toward* means they don't have to have reached it.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.d" >}}
@@ -113,9 +113,9 @@ The pamphlet says all three areas must improve | That's from the older requireme
 ### 7c: Food logs
 
 {{< mbc/qa >}}
-One goal moved and the other didn't | Look for any movement in week 8 or week 12: one more vegetable than before counts. If there's none, ask what got in the way, plan a few days, and log three more before week 12 is over.
-Week 12 is over and a goal hasn't moved in either log | Not yet, on this guide's reading. If they've kept going, use the count in [When a test or food log was missed](#when-a-test-or-food-log-was-missed): the logs come due again in the new weeks 8 and 12.
-They set three goals in 5d | 6f plans for two, so movement on two is enough on this guide's reading.
+One goal moved and the other didn't | Met on this guide's reading. Ask what got in the way of the other one.
+Neither goal has moved by week 12 | Look closely first: one more vegetable than before counts. If there's nothing, ask what got in the way, plan a few days, and log three more before week 12 is over.
+Week 12 is over and neither goal moved in either log | Not yet, on this guide's reading. If they've kept going, use the count in [When a test or food log was missed](#when-a-test-or-food-log-was-missed): the logs come due again in the new weeks 8 and 12.
 Better in week 8, worse in week 12 | Met, if week 8 shows movement toward the goals. Talk about what changed.
 The week 12 log was missed | Not yet, and one more week doesn't fix it, because the tests would then fall in the wrong weeks. They take the tests now, or use the final tests if they're done, and you count from there: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). A reminder from you in week 11 is much cheaper.
 They reached the goal by week 3 | Great. The logs show it.

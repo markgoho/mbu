@@ -39,11 +39,13 @@ Many Scouts will run it at home, away from you. Ask the parent: "Is there anythi
 
 ## How to run each test
 
+The text sets no rules for form beyond "safely and correctly". These are common ones. Agree on yours and keep them for all four rounds.
+
 {{< mbc/terms >}}
 Mile | A standard outdoor track is 400 meters; four laps plus about 10 yards is a mile. A measured path or a treadmill works too. Warm up, and keep an even pace. Avoid the hottest part of the day.
 Sit-ups | Knees bent, feet flat. Agree on where the arms go and what counts as up and down. Count only full ones.
 Plank | On the forearms, body straight from head to heels. The clock stops when the hips sag or rise.
-Push-ups | Body straight, lower until the elbows bend to about a right angle, then press up.
+Push-ups | Body straight, all the way down and all the way up. Agree on how low counts, such as elbows at a right angle or chest near the floor, and keep to it.
 Pull-ups | Palms facing away, arms straight at the bottom, chin over the bar at the top.
 Back-saver sit-and-reach | One leg straight, the other knee bent. Reach slowly along the straight leg and hold. Without a test box, measure inches short of or past the toes, the same way every time. Do both sides.
 Back scratch | One hand over the shoulder, the other up the back. Measure the gap or overlap between the fingertips on each side.
@@ -52,7 +54,7 @@ Back scratch | One hand over the shoulder, the other up the back. Measure the ga
 ## Situations
 
 {{< mbc/qa >}}
-4: They tested before talking to you | If the tests are ones you'd both choose, agree on them now and use the results in 5a. Nothing says the mile has to be rerun.
+4: They tested before talking to you | If the tests are ones you'd both choose, you can agree on them now and use the results in 5a. That's this guide's reading: a result already on paper is earlier work, and accepting it is your call (7.0.0.3). A 12-week program is different, because 6 asks for one they **will** complete.
 4: They want a fifth test | Fine if it's their idea. Keep the required ones simple so all four rounds get done.
 4: How do they compare with other Scouts? | They don't have to. The official [comparison charts](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/1-Mile%20Walk-Run%20-%20Compare%20Results.pdf) can help find a strong or weak area for 5b, but no percentile is a pass mark. They come from older studies, and a few figures in the boys' mile chart are out of order.
 4a: A sprained ankle | Not a reason for a different test: the exception is for more than two years. Walk it when they're cleared, or start later.

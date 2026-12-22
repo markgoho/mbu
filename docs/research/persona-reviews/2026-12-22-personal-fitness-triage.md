@@ -85,3 +85,11 @@ At commit a20ed17a: [Hank](2026-12-22-personal-fitness-veteran-counselor-claude-
 | T21, T22, T23 | Scanning: the repair section, the hungry Scout, the check-in card | Fixed | |
 | H (open) | What a family brings to the council committee | Left open | A general question, for the shared pages (#363) |
 | T (open) | One place to keep the dates | Left open | A printable calendar would be a new resource |
+
+# Final check, after the rechecks
+
+| Finding | Decision | Why / how |
+| --- | --- | --- |
+| 7c asked for movement on each goal, while 7b accepts one improved test on the same kind of wording | Changed · **Ruling** | Neither text says "each". Movement toward one goal meets 7c. This replaces the standard in D9, H2 and H (open, three goals) |
+| Earlier tests can stand, but earlier program weeks can't | Labeled · **Ruling** | 6 asks for a program they *will* complete. A test result is earlier work, the counselor's call (7.0.0.3) |
+| Push-up depth differs from the Scout's guide | Fixed | Agree on one standard and keep it |
