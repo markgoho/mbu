@@ -1,0 +1,21 @@
+{{/* merit-badges/badge-notes.html
+
+  The official note that scouting.org prints above requirement 1. It binds
+  every requirement, so it sits between the heading and the first tile.
+  Most badges have none and render nothing.
+
+  Params: notes - the badge data's `notes`: plain-text paragraphs, or nil
+*/}}
+{{ with .notes }}
+  {{ with resources.Get "css/components/badge-notes.css" | minify }}
+    <style>{{ .Content | safeCSS }}</style>
+  {{ end }}
+  <div class="badge-notes" role="note" aria-labelledby="badge-notes-title">
+    <p class="badge-notes__title" id="badge-notes-title">
+      Official note for this badge
+    </p>
+    {{ range . }}
+      <p>{{ . }}</p>
+    {{ end }}
+  </div>
+{{ end }}

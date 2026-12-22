@@ -1,0 +1,27 @@
+/* Pairs with layouts/partials/merit-badges/badge-notes.html, which loads it. */
+
+.badge-notes {
+  margin-block: 0 1rem;
+  padding: 1rem 1.25rem;
+  border-inline-start: 4px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--accent-container);
+  color: var(--on-surface);
+
+  p {
+    margin: 0.5rem 0 0;
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .badge-notes__title {
+    margin: 0;
+    font-weight: 700;
+  }
+}
+
+@media print {
+  .badge-notes {
+    break-inside: avoid;
+  }
+}

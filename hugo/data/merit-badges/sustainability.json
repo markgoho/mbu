@@ -7,7 +7,7 @@
   "category": "Conservation",
   "eagle_group": "environment",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Sustainability.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "requirements": [
     {
       "req_id": "1",
@@ -95,14 +95,6 @@
       "path": "3",
       "text": "Food. Do ONE of the following and discuss with your counselor:",
       "resources": [
-        {
-          "title": "Matter and Energy in Food Webs (video)",
-          "url": "https://youtu.be/qIgL05zOx5U?si=T5n5awJMxxmXV0Hw"
-        },
-        {
-          "title": "Food and Energy in Organisms (video)",
-          "url": "https://youtu.be/wPhjCn9kq5M?si=Bo_JNmkBG0G63dyi"
-        },
         {
           "title": "Matter and Energy in Food Webs (video)",
           "url": "https://youtu.be/qIgL05zOx5U"
@@ -407,7 +399,7 @@
             },
             {
               "title": "How Population Growth Impacts the Planet (video)",
-              "url": "https://www.youtube.com/watch?v=mRcxGJcBDVo"
+              "url": "https://youtu.be/mRcxGJcBDVo"
             },
             {
               "title": "Population affects Sustainability (video)",
@@ -416,10 +408,6 @@
             {
               "title": "Population Affects Resources (video)",
               "url": "https://youtu.be/V2_LxCLwO2E"
-            },
-            {
-              "title": "How Population Growth Impacts the Planet (video)",
-              "url": "https://youtu.be/mRcxGJcBDVo"
             }
           ]
         },
@@ -494,23 +482,11 @@
           "resources": [
             {
               "title": "Camping Tricks: The Scout Turn Around Rule LNT (video)",
-              "url": "https://www.youtube.com/watch?v=kc59VSGN-dg"
-            },
-            {
-              "title": "Leave No Trace - and There's a Song! (video)",
-              "url": "https://www.youtube.com/watch?v=6_jz421duVg%20"
-            },
-            {
-              "title": "Leave No Trace - and There's a Song! (video)",
-              "url": "https://www.youtube.com/watch?v=6_jz421duVg "
-            },
-            {
-              "title": "Camping Tricks: The Scout Turn Around Rule LNT (video)",
               "url": "https://youtu.be/kc59VSGN-dg"
             },
             {
               "title": "Leave No Trace—And There's a Song! (video)",
-              "url": "https://youtu.be/6_jz421duVgd"
+              "url": "https://youtu.be/6_jz421duVg"
             }
           ]
         },

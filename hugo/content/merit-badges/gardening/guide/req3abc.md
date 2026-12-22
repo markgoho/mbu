@@ -140,14 +140,14 @@ A gardener who understands nutrition makes better planting choices. If your fami
 This requirement also connects back to [Req 2a](/merit-badges/gardening/guide/req2a/). When you grow vegetables yourself, the nutritional discussion becomes personal. You are not just talking about potatoes or tomatoes in theory. You may be eating something you raised.
 
 {{< drg/external-link
-    title="USDA MyPlate — Vegetables"
-    url="https://www.myplate.gov/eat-healthy/vegetables"
-    description="A simple guide to vegetable groups, nutrients, and why variety matters in a healthy eating pattern." >}}
+    title="USDA MyPlate — Vegetables (archived)"
+    url="https://web.archive.org/web/20251216090525/https://www.myplate.gov/eat-healthy/vegetables"
+    description="A simple guide to vegetable groups, nutrients, and why variety matters in a healthy eating pattern. The live MyPlate site is no longer online." >}}
 
 {{< drg/external-link
-    title="USDA MyPlate — Fruits"
-    url="https://www.myplate.gov/eat-healthy/fruits"
-    description="An easy-to-understand overview of the nutritional benefits of fruits and how they fit into balanced meals." >}}
+    title="USDA MyPlate — Fruits (archived)"
+    url="https://web.archive.org/web/20251215010015/https://www.myplate.gov/eat-healthy/fruits"
+    description="An easy-to-understand overview of the nutritional benefits of fruits and how they fit into balanced meals. The live MyPlate site is no longer online." >}}
 
 You have now connected gardening to nutrition. Next, move into a more scientific gardening skill: testing seeds to see how well they germinate and thinking about why some fail.
 

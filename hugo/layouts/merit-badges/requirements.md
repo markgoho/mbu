@@ -12,4 +12,6 @@
 {{ end }}
 ## Requirements
 
-{{ partial "text/requirements.md" (dict "nodes" (partial "merit-badges/requirement-nodes.html" (dict "json" $json "guide" ($badge.GetPage "guide")))) }}
+{{ with $json.notes }}{{ partial "merit-badges/badge-notes.md" (dict "notes" .) }}
+
+{{ end }}{{ partial "text/requirements.md" (dict "nodes" (partial "merit-badges/requirement-nodes.html" (dict "json" $json "guide" ($badge.GetPage "guide")))) }}

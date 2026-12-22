@@ -55,6 +55,15 @@
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
     },
+    "notes": {
+      "description": "The official note above requirement 1, one plain-text string per paragraph.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "requirements": {
       "type": "array",
       "items": {

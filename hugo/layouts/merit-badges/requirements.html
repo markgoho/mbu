@@ -79,6 +79,8 @@
         {{ end }}
         <h2 class="req-main__heading">Requirements</h2>
 
+        {{ partial "merit-badges/badge-notes.html" (dict "notes" $json.notes) }}
+
         <ol class="req-timeline">
           {{/* Only the first 4 requirements appear in the overview page's
             "What you'll do" preview, so only those carry a

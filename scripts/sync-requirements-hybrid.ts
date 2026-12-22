@@ -9,6 +9,7 @@
 import Firecrawl from "@mendable/firecrawl-js";
 import * as cheerio from "cheerio";
 import { z } from "zod";
+import { cleanResources, type Resource } from "./lib/resource-links";
 import { findBadgeBySlug } from "./merit-badges";
 
 const apiKey = process.env.FIRECRAWL_API_KEY;
@@ -35,11 +36,6 @@ console.log("---");
 // TYPES
 // =============================================================================
 
-interface Resource {
-  title: string;
-  url: string;
-}
-
 interface Requirement {
   req_id: string;
   path: string;
@@ -64,6 +60,7 @@ interface BadgeData {
   discontinued_date?: string;
   pamphlet_url?: string;
   last_updated?: string;
+  notes?: string[];
   requirements: Requirement[];
 }
 
@@ -290,8 +287,7 @@ function extractSubrequirements(
 
       // Detect subrequirement mode from text
       let subrequirementMode:
-        | { type: "all" | "select"; count?: number }
-        | undefined;
+        { type: "all" | "select"; count?: number } | undefined;
       if (nested.length > 0) {
         const selectMatch = cleanText.match(
           /\b(ONE|TWO|THREE|FOUR|FIVE)\s+of\s+the\s+following/i,
@@ -491,8 +487,7 @@ function parseStructureFromHtml(html: string): {
     });
 
     let subrequirementMode:
-      | { type: "all" | "select"; count?: number }
-      | undefined;
+      { type: "all" | "select"; count?: number } | undefined;
     if (subrequirements.length > 0) {
       const selectMatch = parentText.match(
         /\b(ONE|TWO|THREE|FOUR|FIVE)\s+of\s+the\s+following/i,
@@ -724,7 +719,7 @@ function correctTyposInRequirements(requirements: Requirement[]): void {
   for (const req of requirements) {
     req.text = correctTypos(req.text);
     if (req.resources) {
-      req.resources = req.resources.map(r => ({
+      req.resources = cleanResources(req.resources).map(r => ({
         ...r,
         title: correctTypos(r.title),
       }));
@@ -809,8 +804,7 @@ try {
   // Step 3: Get content from LLM
   console.log("\n🤖 Step 3: Getting clean text/resources from LLM...\n");
   const llmContent = result.json as
-    | z.infer<typeof ContentExtractionSchema>
-    | undefined;
+    z.infer<typeof ContentExtractionSchema> | undefined;
 
   if (!llmContent || !llmContent.requirements) {
     console.error("❌ No LLM content extracted");
@@ -838,11 +832,14 @@ try {
   // Determine last_updated by comparing requirements against existing data
   const outputPath = `hugo/data/merit-badges/${badge.slug}.json`;
   let lastUpdated: string;
+  // Only the API sync reads the official notes; keep the ones it wrote.
+  let notes: string[] | undefined;
   const today = new Date().toISOString().split("T")[0] as string;
 
   const existingFile = Bun.file(outputPath);
   if (await existingFile.exists()) {
     const existingData = (await existingFile.json()) as BadgeData;
+    notes = existingData.notes;
     const existingRequirements = JSON.stringify(existingData.requirements);
     const newRequirements = JSON.stringify(structure);
 
@@ -877,6 +874,7 @@ try {
     }),
     pamphlet_url: llmContent?.pamphlet_url || htmlPamphletUrl,
     last_updated: lastUpdated,
+    ...(notes !== undefined && { notes }),
     requirements: structure,
   };
 

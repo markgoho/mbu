@@ -6,7 +6,7 @@
   "eagle_required": true,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Personal%20Fitness.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "requirements": [
     {
       "req_id": "1",
@@ -31,11 +31,7 @@
           "resources": [
             {
               "title": "Being Mentally, Emotionally, and Socially Fit (video)",
-              "url": "https://www.pbs.org/video/wellness-mind-frame-7um7lc/%20"
-            },
-            {
-              "title": "Being Mentally, Emotionally, and Socially Fit (video)",
-              "url": "https://www.pbs.org/video/wellness-mind-frame-7um7lc/ "
+              "url": "https://www.pbs.org/video/wellness-mind-frame-7um7lc/"
             },
             {
               "title": "Being Mentally, Emotionally, and Socially Fit (video)",
@@ -171,18 +167,6 @@
           "path": "3.e",
           "text": "Discuss what a healthy weight is for you, and what you do to maintain a healthy weight.",
           "resources": [
-            {
-              "title": "Body Mass Index (BMI) Calculator (website)",
-              "url": "https://www.cdc.gov/bmi/child-teen-calculator/index.html%20"
-            },
-            {
-              "title": "Your Body Composition (video)",
-              "url": "https://youtu.be/Yk3UkkJk474?si=MIO8KBdqsszMGPRo"
-            },
-            {
-              "title": "Body Mass Index (BMI) Calculator (website)",
-              "url": "https://www.cdc.gov/bmi/child-teen-calculator/index.html "
-            },
             {
               "title": "Body Mass Index (BMI) Calculator (website)",
               "url": "https://www.cdc.gov/bmi/child-teen-calculator/index.html"
@@ -391,15 +375,11 @@
             },
             {
               "title": "Muscular Strength ( video)",
-              "url": "https://youtu.be/ounpwfpOTSM?si=9Bav1jhDR00-VQ9W"
+              "url": "https://youtu.be/ounpwfpOTSM"
             },
             {
               "title": "Farmer's Carry (video)",
               "url": "https://youtu.be/BeNv9nkhTg4"
-            },
-            {
-              "title": "Muscular Strength ( video)",
-              "url": "https://youtu.be/ounpwfpOTSM"
             }
           ]
         },
@@ -426,11 +406,7 @@
           "resources": [
             {
               "title": "The MyPlate Quiz (website)",
-              "url": "https://www.myplate.gov/form/myplate-quiz#question_1%20"
-            },
-            {
-              "title": "The MyPlate Quiz (website)",
-              "url": "https://www.myplate.gov/form/myplate-quiz#question_1 "
+              "url": "https://www.myplate.gov/form/myplate-quiz#question_1"
             },
             {
               "title": "Pick Your Plate Game (website)",
