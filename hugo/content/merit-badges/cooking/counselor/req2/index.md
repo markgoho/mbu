@@ -51,7 +51,7 @@ All ten terms, in plain words. Then, with a real label, how to work out two serv
 
 ### MyPlate
 
-The amounts are in the pamphlet's chapter "Choosing What to Eat". If myplate.gov doesn't load, use that.
+The amounts are in the pamphlet's chapter "Choosing What to Eat". The MyPlate website, myplate.gov, is no longer online. The Scout's guide links [an archived copy](https://web.archive.org/web/20251215010014/https://www.myplate.gov/eat-healthy/what-is-myplate) of its page on the five food groups.
 
 {{< mbc/terms >}}
 Fruits | About 2 cups. One cup is a cup of fruit or 100% juice, or ½ cup dried.

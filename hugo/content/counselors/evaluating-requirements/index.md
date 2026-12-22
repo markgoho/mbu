@@ -37,7 +37,8 @@ The verb decides what you need to see. "Just 'telling' isn't enough" when it say
 
 {{< mbc/verbs >}}
 chat-circle-text | Discuss | A real back-and-forth with you. | A written product. A worksheet alone doesn't meet it. | 7.0.4.8
-lightbulb | Explain · Describe · Tell | Their own words, spoken or written. | Textbook wording or a set length. |
+microphone | Tell | They say it to you, in their own words. A worksheet alone doesn't meet it. | Textbook wording or a set length. | 7.0.4.8
+lightbulb | Explain · Describe | Their own words, spoken or written. | Textbook wording or a set length. |
 hand-pointing | Show · Demonstrate | They do it while you watch, in person or on live video. | Telling you how they would do it isn't enough. | 10.1.2.0
 list-checks | List · Report · Present | The list, report or presentation itself. | Any particular format: typed, handwritten, spoken and photographed all count. | 10.1.2.0
 hammer | Make · Build · Collect | The thing itself, or photos or an adult's word if it can't travel. | Your idea of how good it should be. | 7.0.3.1
@@ -74,7 +75,7 @@ Nothing about how many warning signs, and nothing about vocabulary.
 {{< mbc/qa >}}
 Correct but short? | Yes. Short isn't the same as incomplete.
 Rough, in their own words? | Yes. Requirements ask for understanding, not polish.
-Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, showing or demonstrating, and you can't require one (7.0.4.8).
+Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, telling, showing or demonstrating, and you can't require one (7.0.4.8).
 Did it before starting the badge? | Your call (7.0.0.3). Work done before joining Scouts BSA, or as a Cub Scout, doesn't count (7.0.0.0).
 One activity covers two requirements? | Yes, if they match exactly and have the same purpose. If they only look alike, the Scout can use the same event but has to do everything each one asks (4.2.3.6).
 Can't bring the project? | Yes. Photos or an adult's confirmation are fine (7.0.3.1).

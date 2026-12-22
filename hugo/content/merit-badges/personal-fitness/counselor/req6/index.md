@@ -60,7 +60,7 @@ This is an example to talk about, not a model to copy. If a Scout is just starti
 ## Situations
 
 {{< mbc/qa >}}
-6: They already started | The weeks before you outlined it together don't count toward the 12: the text asks for a program they **will** complete, outlined with their counselor. Keep what works and set week 1 for now.
+6: They already started | Your call. The text expects them to outline the program with you first. Go through it together now. If it's one you'd have agreed to, you can count from their own week 1, as long as the work was there from the start: a program with all six parts, the first tests and three-day food log done before it began, and a log kept since. If any of that is missing, keep what works and count from the week it's all in place.
 6: A coach or gym class sets their workouts | A good base. The Scout adds what's missing, often flexibility, a cool-down and the nutrition plan. If the season ends in week 6, plan what comes next.
 6: Every day, two hours, from nothing | Ask what week 5 looks like. Suggest starting smaller. Overdoing it is how people get hurt and quit.
 6: One part is missing | Each of the six is required. Point to the gap and let the Scout fill it.
