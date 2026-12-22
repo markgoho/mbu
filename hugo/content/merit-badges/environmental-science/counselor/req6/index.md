@@ -65,7 +65,7 @@ Nobody knows how many are left | "Fewer than 200, in three rivers" or "not known
 
 {{< mbc/qa >}}
 The California condor or the whooping crane | Not recovered yet. The Fish and Wildlife Service still calls both endangered, and the text says "has now recovered". Catch it early, because the videos on the official requirements page are called "Condor Saved!" and "Whooping Cranes Saved!"
-The condor or crane report is already done | See whether it fits 6a. If the bird is found in their state, go through all four 6a items: habitat, why it's endangered, what's being done, and how many are left in the wild. They add what's missing, and it's 6a.
+The condor or crane report is already done | See whether it fits 6a. If the bird is found in their state, go through all four 6a items: habitat, why it's endangered, what's being done, and how many are left in the wild. They learn what's missing and tell you about it, and it's 6a. If the patrol has already heard the report, this guide doesn't ask them to present again: the text says to *learn* those things, not that each is in the report. If the bird isn't found in their state, they need another species and a new report.
 Doing better, but still "threatened" | Not recovered yet. The text counts *threatened* as part of the trouble. Suggest one that's off the list.
 The American alligator | It fits. It recovered in the 1980s. It still appears on the federal list, but only because it looks like crocodilians that are in danger.
 The gray wolf | It depends which wolves. The Northern Rocky Mountain population came off the list as recovered. A court put protection back for most of the others in 2022. Have the Scout name the population and look up its status today.
@@ -89,6 +89,6 @@ Two Scouts, one report | Each prepares and presents their own (7.0.3.2). They ca
 Who counts as a natural resource professional? | Someone whose work it is: a state or federal biologist, a refuge or park manager, a county conservation officer, a land trust's ecologist. An email or a call is working with them, with an adult copied or on the line.
 The project isn't finished | Not met. The text says "completed". Weeding and upkeep afterward are normal.
 A nice park with no species in mind | Ask the professional which threatened or endangered species it was built for. If there isn't one, it doesn't fit.
-They went before asking you | The text puts approval first: "With your parent or guardian and counselor's approval, work with…" Ask the parent. If they approved it beforehand and the Scout had no counselor yet, accepting it as earlier work is your call (7.0.0.3), as long as a professional was part of it. Otherwise it isn't met by that trip. Approve the project now and they go again, or they pick 6a or 6b.
+They went before asking you | Not met by that trip, with one exception. If a parent approved it beforehand and the Scout had no counselor yet, this guide reads it as earlier work, which is your call to accept (7.0.0.3), as long as a professional was part of it. Otherwise, approve the project now and they go again, or they pick 6a or 6b. The text puts approval first: "With your parent or guardian and counselor's approval, work with…"
 Who goes along? | A parent or guardian, or two registered leaders. The Scout is never alone with the professional.
 {{< /mbc/qa >}}

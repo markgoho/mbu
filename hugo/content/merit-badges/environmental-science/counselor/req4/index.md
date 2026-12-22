@@ -65,15 +65,27 @@ Making it work | EPA and the states set standards, issue permits, inspect and te
 
 ## Situations
 
+### 4a: Local water
+
 {{< mbc/qa >}}
-4a: The family has its own well | The question is about the community. They find out where the town's or a nearby system's water comes from, and read its report. Their own well's test can come along too.
-4a: No report came in the mail | It's usually on the water system's website, or a phone call away. Renters often don't get one.
-4a: A report on a local lake or river | It fits. The text says "a water quality report from your area".
-4a: The report is full of numbers | One or two lines are plenty. Ask what the limit is and whether the water passed.
-4a: Nothing on where water goes | Not met yet. Ask "Where does it go when you flush?"
-4b: A flood that happened once | The text says "periodic". Ask whether it's flooded before. A river town or a low road usually has.
-4b: A famous flood far away | The place is local or regional. Help them look nearer: a creek, a lake that drops, a year with no lawn watering.
-4b: Only the damage to homes | Ask "What about the creek itself?" The text asks for environmental impacts.
-4c: They mix up drinking water and this law | Common. Tap water is covered by a different law, the Safe Drinking Water Act. This one is about rivers, lakes and coasts.
-4c: "The rivers are clean now" | Ask "What still gets in when it rains?"
+The family has its own well | The question is about the community. They find out where the town's or a nearby system's water comes from, and read its report. Their own well's test can come along too.
+No report came in the mail | It's usually on the water system's website, or a phone call away. Renters often don't get one.
+A report on a local lake or river | It fits. The text says "a water quality report from your area".
+The report is full of numbers | One or two lines are plenty. Ask what the limit is and whether the water passed.
+Nothing on where water goes | Not met yet. Ask "Where does it go when you flush?"
+{{< /mbc/qa >}}
+
+### 4b: Floods and droughts
+
+{{< mbc/qa >}}
+A flood that happened once | The text says "periodic". Ask whether it's flooded before. A river town or a low road usually has.
+A famous flood far away | The place is local or regional. Help them look nearer: a creek, a lake that drops, a year with no lawn watering.
+Only the damage to homes | Ask "What about the creek itself?" The text asks for environmental impacts.
+{{< /mbc/qa >}}
+
+### 4c: The Clean Water Act
+
+{{< mbc/qa >}}
+They mix up drinking water and this law | Common. Tap water is covered by a different law, the Safe Drinking Water Act. This one is about rivers, lakes and coasts.
+"The rivers are clean now" | Ask "What still gets in when it rains?"
 {{< /mbc/qa >}}

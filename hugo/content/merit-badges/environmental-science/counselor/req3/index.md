@@ -73,7 +73,7 @@ Only one card, or nothing on it | It's still a test. Ask "What does an empty car
 They looked up the Air Quality Index | Useful, but not an experiment. A low-cost sensor carried to two places is one.
 "The card caught PM2.5" | Fine particles are too small to see with a magnifying glass. The card mostly shows dust, pollen and soot. Ask what they could see, and let them work out what they couldn't.
 A card by the road | On private property or well back from traffic, put up with an adult's help.
-The troop ran it together | Sharing the setup is fine. Each Scout still performs the test, not just watches it: they put out or read a card, record what they found, and say what it shows (7.0.3.2).
+The troop ran it together | Sharing the setup is fine. Each Scout still performs the test, not just watches it: they put out or read a card, look at what it caught, and say what it shows (7.0.3.2).
 {{< /mbc/qa >}}
 
 ### 3b: Transportation

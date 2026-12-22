@@ -84,7 +84,7 @@ Sharp or dirty items | Use photos.
 {{< mbc/qa >}}
 They bring the items | Ask them not to. A list or photos of the labels does it.
 Water-based latex paint | It depends on where they live. Many places have people dry it out and throw it away. If that's what the local program says, suggest a different fifth item.
-Ordinary AA batteries | In most places they can go in the trash, though EPA suggests recycling them. Ask what their local program says. If it isn't hazardous there, a phone or car battery is a better pick.
+Ordinary AA batteries | In most places they can go in the trash, though EPA suggests recycling them. Ask what their local program says. If it's hazardous waste there, it counts. If it isn't, it's not one of the five. A phone or car battery would be.
 Old medicine is on the list | It counts. Don't ask whose it is or what it's for.
 Five kinds of the same battery | One item, as this guide reads it. A car battery and a phone battery are two, because they're handled differently.
 "Take it to the dump" | Ask what the local site takes, and when. The text asks for the options in their area.

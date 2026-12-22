@@ -38,7 +38,7 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 
 ## Facts to check against
 
-### Pollination and pollinators
+### 8a and 8b: Pollination and pollinators
 
 {{< mbc/terms >}}
 Pollination | Pollen moves from the male part of a flower to the female part, on the same flower or another. Then the plant can make seeds and fruit.

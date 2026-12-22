@@ -45,3 +45,25 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 | T10 | "Your card" before cards are introduced | Fixed | |
 | T11 | "Before you build", "The big picture" | Fixed | "A building project's impact", "Start here" |
 | T12 | Fact lines run past the reading width | Left open | Shared CSS, outside this PR: reported |
+
+## Recheck
+
+All four personas rechecked commit 03b63a77. Dana: 6 of 7 resolved, D1 waits on #363. Hank: the blocker and three majors resolved, H11 not. Ines: 5 of 6 resolved. Theo: all resolved or agreed, except his own "Start here". Everything new was minor or polish, so there was no second recheck. The one-line fixes below weren't re-reviewed.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| D8 | Videos lead back to the condor | Fixed | |
+| H13 | "May finish" became "must" | Fixed · **Ruling** | 7.0.4.3 says *may* |
+| H14 (H11) | The Scout's own account as evidence | Fixed | Same wording idea as Citizenship in the Nation |
+| H15, T14 | 6c exception: label it, and lead with the call | Fixed | |
+| H16 | Present again after the condor report? | Fixed · **Ruling** | No. 6a says *learn*, and doesn't put each item in the report |
+| H17 | "Record" adds to 3a | Fixed · **Ruling** | |
+| H18 | "It's theirs" against "they write their own" | Fixed | |
+| H19 | AA batteries: yes or no | Fixed · **Ruling** | It follows the local program |
+| H20 | Requirement 1's second look is optional | Fixed | |
+| I6, I7 | A parent's suggestion; pairs before options are chosen | Fixed | |
+| T13 | "Start here" under "Getting Started" | Fixed | "Science and observation" |
+| T15 | Requirement 4 without sub-headings | Fixed | |
+| T16 | Codes stranded at line ends | Fixed | |
+| T17, T18 | 8a and 8b heading; curly apostrophe | Fixed | |
+| T5, T12 | Fact-list weight and width | Left open | Shared styling: reported |

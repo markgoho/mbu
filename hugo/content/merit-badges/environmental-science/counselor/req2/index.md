@@ -1,6 +1,6 @@
 ---
 title: "Two days in one place"
-group_title: "Start here"
+group_title: "Science and observation"
 req_number: "2"
 description: "An approved area watched, listened to and smelled over two days, with notes on what's there, how it connects and what people have changed."
 glance: "Watch one approved area over two days, take notes on what's there and how it connects, and talk about it."

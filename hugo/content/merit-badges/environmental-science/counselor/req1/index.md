@@ -1,12 +1,12 @@
 ---
 title: "What environmental science is"
-group_title: "Start here"
+group_title: "Science and observation"
 req_number: "1"
 description: "The Scout's own description of environmental science, and how they think science can help understand, conserve and improve the environment."
 glance: "What it is, in their own words, and how science can help understand, conserve and improve the environment."
 weight: 1
 ---
-A good way to open the badge, and worth returning to at the end. The answer often gets better.
+A good way to open the badge. Sign it off when it's met. Coming back to it at the end is for the Scout, not for the sign-off.
 
 **You can't ask for:** a textbook definition, a set number of examples, or the scientific method.
 

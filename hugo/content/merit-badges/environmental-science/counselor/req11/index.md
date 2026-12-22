@@ -32,5 +32,5 @@ Costs are "a lot" | Ask for something to compare: a year at a nearby college, or
 "Career goals"? | The text doesn't say whose. This guide accepts either: what people in the job work toward, such as a license or running a park, or what the Scout would hope for.
 "Yes, it pays well" | A real answer. Ask "Which part of the work would you like? Which part would be hard?"
 They aren't interested | An honest "no" is a full answer. Ask why, to keep the talk going.
-The counselor or a parent told them all about it | A good source. The Scout still covers every item on the list.
+A parent or counselor told them all about it | A good source. The Scout still covers every item on the list. Ask "What would you want to find out for yourself?"
 {{< /mbc/qa >}}
