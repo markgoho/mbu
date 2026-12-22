@@ -29,7 +29,7 @@ weight: 4
 
 {{< mbc/expect path="4.b" >}}
 - **One current issue** they followed. Newspapers, the internet and magazines are suggested sources; any one is enough. Using the internet needs a parent's or guardian's permission.
-- **What they learned**, touching all five: international trade, foreign exchange, balance of payments, tariffs and free trade. A sentence can be enough for each. The text says the issue *involves* all five, but few news stories name them all, so look for them in the Scout's explanation.
+- **What they learned**, touching all five: international trade, foreign exchange, balance of payments, tariffs and free trade. A sentence can be enough for each. The text says the *issue* involves all five, and few news stories name them all, so looking for each one in the Scout's explanation is this guide's reading. If they explain the issue well and one term doesn't come up, you can reasonably accept it.
 - **Why countries must cooperate** for world trade and competition to do well. This part is a discussion with you.
 
 **Ask:** "Follow one product in this story from the factory to the person who buys it. What happens to the money along the way?"

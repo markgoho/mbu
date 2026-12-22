@@ -48,7 +48,7 @@ Germany | Free speech is protected, but denying the Holocaust is a crime.
 
 {{< mbc/qa >}}
 Only "you're born here" | Not met yet. Ask "What about someone who moves here as an adult?"
-Only naturalization | Not met yet. Most Americans are citizens by birth, so an answer to "how one becomes a citizen" needs both. A sentence closes it. Ask "How did most people in this country become citizens?"
+Only naturalization | Ask "How did most people in this country become citizens?" The text says "how one becomes a citizen", and this guide's reading is that it takes in birth too. A sentence closes it. If they explained naturalization well, you can reasonably accept it.
 "You marry an American" | Not by itself. It can shorten the wait, but the person still has to naturalize.
 "You get a green card" | That's permanent residence, not citizenship. Ask what comes next.
 The Scout brings up the fight over birthright citizenship | In June 2026 the Supreme Court ruled that the 14th Amendment protects it. Keep to what the rule is. Leave what it should be to the Scout.
