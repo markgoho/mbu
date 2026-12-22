@@ -141,7 +141,7 @@ The final part of Requirement 8 is participation. You need to take part in an ac
 - **Red Cross shelter exercise** at a local school or community center
 - **Search and rescue practice** with a community SAR team
 - **Scout camp emergency drill** during a campout or summer camp
-- **School safety exercise** such as a fire drill, lockdown drill, or evacuation practice
+- **School safety exercise** that you help to run, such as guiding younger students in an evacuation drill. Just walking out with your class is not a service project.
 
 After the exercise, reflect on what you learned:
 
