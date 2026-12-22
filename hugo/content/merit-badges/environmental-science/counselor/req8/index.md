@@ -71,7 +71,7 @@ Bats, in a state where bats eat only insects | Not in their region. Swap it for 
 ### 8b: The hour of watching
 
 {{< mbc/qa >}}
-20 minutes, three times | Not met yet. This guide reads it as one visit of an hour. Two Scouts taking turns don't each have an hour, either. The notes so far can stay in the record.
+20 minutes, three times | The text says "for an hour", and this guide's reading is one visit. The notes so far can stay in the record. If the visits add up to a full hour of the Scout's own watching, and the record shows which pollinators came to which plant, you can reasonably accept it. Two Scouts taking turns don't each have an hour.
 It's winter | Wait, or choose 8a or 8c.
 Nothing came | Cold, wind and rain keep pollinators home. There has to be something to record, so they go again on a warm, calm day.
 "Small black bee, yellow flower" | Good enough. A photo app can help with the names if they want them.

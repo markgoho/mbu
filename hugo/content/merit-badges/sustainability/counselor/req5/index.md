@@ -71,7 +71,7 @@ Only the using half | Not met yet. Ask "What did it take to get it out of the gr
 Lights, TV and phone chargers listed separately | They count. The list in the text is only examples.
 The family has no car | A bus, a train, a ride with a friend or a delivery is transportation too.
 "Drive less" three times | Ask for different ways: combine errands, carpool, slow down, check the tires, walk the short trips.
-Three ways in all, not six | This guide's reading is three for each. Usually a minute's talk finds the rest.
+Three ways in all, not six | This guide's reading is three for each. Usually a minute's talk finds the rest. If the three they have cover both the home use and the transportation use, you can reasonably accept them.
 They've never heard of a carbon footprint | Ask what they think it could mean. If they're stuck, tell them: the greenhouse gases that come from what a person does. Then ask which of their eight adds most.
 {{< /mbc/qa >}}
 
