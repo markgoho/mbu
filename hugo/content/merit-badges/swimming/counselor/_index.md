@@ -23,12 +23,17 @@ cascade:
   badge: swimming
 ---
 
-For Eagle, a Scout needs **one** of Swimming, Cycling or Hiking. If they earn more than one, the others count as optional badges (7.0.4.5). Most of this badge happens in the water while you watch. There's no waiting period: how soon it's done depends on pool time and practice. Settle two things before anyone gets wet: **who keeps the swim safe**, and **whether the pool is deep enough**.
+Most of this badge happens in the water while you watch. Settle two things before anyone gets wet: [who keeps the swim safe](#before-anyone-gets-in), and [whether the pool is deep enough](#what-to-book-and-bring).
+
+For Eagle, a Scout needs **one** of Swimming, Cycling or Hiking. If they earn more than one, the others count as optional badges (7.0.4.5). There's no waiting period: how soon it's done depends on pool time and practice.
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Swimming guide](/merit-badges/swimming/guide/) and the official [*Swimming* pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Swimming.pdf). Where these pages say "the pamphlet", they mean that one.
 
+**Jump to:** [a plan that works](#a-plan-that-works), [each requirement](#requirements-at-a-glance), [judgment calls](#judgment-calls), [different Scouts](#different-scouts).
+
 ## Watch-outs
 
+- **Check that you qualify.** The Guide asks Swimming counselors for current or past certification as an aquatics instructor from Scouting America, or as an instructor from the American Red Cross or YMCA. Your council can approve similar experience (7.0.1.1).
 - **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). Copy an adult on every message (7.0.3.1).
 - **No swim without Safe Swim Defense.** It applies in a backyard pool as much as at a lake. See [Before anyone gets in](#before-anyone-gets-in).
 - **Changing rooms.** Stay out unless there's a safety reason to go in, and change separately. Scouts go with a buddy. No phones or cameras there ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
@@ -42,15 +47,17 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 These come from [Safe Swim Defense](https://www.scouting.org/health-and-safety/gss/gss02/), Scouting America's eight rules for any swim. They're safety rules, so none of them is yours to waive.
 
 {{< mbc/qa >}}
-Someone in charge | An adult 21 or older who took Safe Swim Defense training in the last two years and accepts responsibility for the swim. It can be you, or a helper who meets the rule (7.0.1.1).
-Rescuers | A public pool's own lifeguards count. With no lifeguards, the person in charge names at least two rescuers, and one for every 10 people swimming.
-A lookout | Someone who watches the whole swim and the weather. The person in charge can do it, but not while teaching a stroke or judging a dive.
-A buddy for everyone | That includes a Scout who comes alone with a parent. Plan who the buddy is before the day.
-Health history | The person in charge needs one for each swimmer, signed by a parent for anyone under 18, and asks about any recent illness or injury on the day. Use it to plan, keep it private, and don't ask for more.
-Swimmers only | Everyone in deep water, helpers and practice victims too, has passed the swimmer test in the last year.
+Someone in charge | An adult **21 or older** who took Safe Swim Defense training **in the last two years** and accepts responsibility for the swim. The training is online at [my.scouting.org](https://my.scouting.org/). It can be you, or a helper who meets the rule (7.0.1.1).
+Rescuers | A public pool's own lifeguards count. With no lifeguards, the person in charge names **at least two rescuers**, and one for every 10 people swimming.
+A lookout | Someone who watches the whole swim and the weather. They have to understand Safe Swim Defense, but don't have to make rescues. The person in charge can do it, but **not while teaching** a stroke or judging a dive.
+A buddy for everyone | Nobody swims without one, even with a lifeguard there.
+Health history | The person in charge needs one for each swimmer, **signed by a parent** for anyone under 18. Scouting's Annual Health and Medical Record has it. On the day, they ask about any recent illness or injury. Use it to plan, keep it private, and don't ask for more.
+Swimmers only | Everyone in deep water, helpers and practice victims too, has passed the swimmer test **in the last year**.
 {{< /mbc/qa >}}
 
-Your own background matters too. The Guide asks Swimming counselors for current or past certification as an aquatics instructor from Scouting America, or as an instructor from the American Red Cross or YMCA. Your council can approve similar experience (7.0.1.1). The official [note to counselors](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Swimming%20Merit%20Badge%20Page%20-%20Note%20to%20Counselor.pdf) also recommends a separate lookout, and a lifeguard or instructor supervising. That's good advice when you can manage it.
+**With only one Scout,** book a pool with lifeguards on duty, which takes care of the rescuers. A parent can be the lookout if they know the Safe Swim Defense rules. Then you need a buddy in the water, such as a brother or sister, a friend or another adult who has passed the swimmer test. For 5b the buddy can be the practice victim, and you need one more swimmer to be the helper. It's often easier to pair up two Scouts, with two registered leaders.
+
+The official [note to counselors](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Swimming%20Merit%20Badge%20Page%20-%20Note%20to%20Counselor.pdf) also recommends a separate lookout, and a lifeguard or instructor supervising. That's good advice when you can manage it.
 
 ## What to book and bring
 
@@ -88,7 +95,6 @@ On these pages, an **Ask** line gives you a question to open the conversation. R
 A partial from camp or another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
 A Scout on a swim team | The bar is the same. They'll have the distance in 4 easily, but may need to learn the sidestroke, the elementary backstroke, and a breaststroke with a long glide.
 A swim-lesson card, a lifeguard card or a coach's word | A good sign, but it doesn't sign off a stroke or a dive. The Scout still shows you, which takes a few minutes if they have the skill.
-A line rescue done for First Class | It uses the same rescue as 5b. If they did both jobs, you can accept it once you're satisfied they remember it (4.2.3.6). Doing it again is the quickest way to know.
 {{< /mbc/qa >}}
 
 ### Events and video
@@ -112,10 +118,11 @@ The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle require
 ## Different Scouts
 
 - **A Scout who's afraid of the water, or of diving.** Go in small steps, and let them say when. The pamphlet starts dives from sitting, then kneeling, then standing. Stop while it's still going well.
+- **A Scout who freezes when people watch.** Pick a quiet hour, send the others to another station, and let them warm up before you look.
 - **A Scout who sinks.** Many people float with their legs hanging down, and that still counts as floating. See [requirement 6](/merit-badges/swimming/counselor/req6/#situations).
 - **A Scout who's just learning.** Not passing the swimmer test yet isn't failing. Point them to lessons, and do requirement 1 with them now.
 - **A younger or smaller Scout.** The distances don't change, and no swim is timed. Teach one part of a stroke at a time.
 - **A quiet Scout.** Ask on the pool deck, right after they've done something: "What did you notice when you stopped kicking?"
 - **An older or experienced Scout.** The bar to sign off is the same. You could ask them how they'd teach a stroke to a beginner. Don't make the sign-off depend on it.
-- **A Scout with special needs.** How a Scout does everyday tasks is how they complete a badge (10.1.2.2), so a stroke can look different on a different body. More time, a quieter pool and visual signals are fine. The requirements themselves can't be changed. If the Scout can't meet one, Cycling or Hiking may fit better. If a disability rules out all three, the family can ask the council advancement committee about an alternative badge (10.1.2.6).
+- **A Scout with special needs.** How a Scout does everyday tasks is how they complete a badge (10.1.2.2), so a stroke, a rescue or a dive can look different on a different body. More time, a quieter pool and visual signals are fine. The requirements themselves can't be changed. If the Scout can't meet one, Cycling or Hiking may fit better. If a disability rules out all three, the family can ask the council advancement committee about an alternative badge (10.1.2.6).
 - **A Scout who wants more.** This badge is the way in to [Lifesaving](/merit-badges/lifesaving/) and Scuba Diving, which both require it.

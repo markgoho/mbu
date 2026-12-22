@@ -43,10 +43,10 @@ Why **both** make you colder sooner. Two ideas are enough:
 ### 6a and 6b: The floats
 
 {{< mbc/qa >}}
-Legs hang straight down | It counts. The pamphlet says that's the natural position for many people. In 6a, what matters is a face-up rest.
+6a or 6b: Legs hang straight down | It counts. The pamphlet says that's the natural position for many people. In 6a, what matters is a face-up rest.
 6a: Hands sculling hard the whole time | Not yet. That's staying up by working. Suggest full lungs, arms out past the shoulders, and bent knees.
-They touched the bottom or the side | Start the time again after a rest.
-A wetsuit, a float or a life jacket | Not for these two. The point is to float without help. A swim shirt is fine.
+6a or 6b: They touched the bottom or the side | Start the time again after a rest.
+6a or 6b: A wetsuit, a float or a life jacket | Not for these two. The point is to float without help. A swim shirt is fine.
 6b: They float on their back for five minutes | That's 6a. Survival floating is the face-down one, for when waves would wash over your face.
 6b: They tread water with their head up | Not yet. Ask them to let everything hang between breaths. Breathing out underwater, before the head comes up, makes the breath quick.
 6b: They sink a little between breaths | Normal, especially after breathing out. A slow, gentle kick brings them up.
@@ -62,5 +62,5 @@ A wetsuit, a float or a life jacket | Not for these two. The point is to float w
 6c: Only one Scout | A huddle needs someone else. A parent or sibling in a life jacket is enough.
 6d: "Because you get tired" | True, but it isn't the reason. "Where does the heat go?"
 6d: They explain swimming but not survival floating | Half done. "And if you're floating face down?"
-"So should I never swim in cold water?" | A good question. Get out if you're very close to shore, a boat or something that floats. Otherwise keep still, stay with the boat, and wait.
+6d: "So should I never swim in cold water?" | A good question, so give it back first: "When do you think swimming would be worth it?" Then: get out if you're very close to shore, a boat or something that floats. Otherwise keep still, stay with the boat, and wait.
 {{< /mbc/qa >}}

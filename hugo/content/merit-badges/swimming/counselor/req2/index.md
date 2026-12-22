@@ -25,7 +25,7 @@ The Scout passes the test in the pamphlet (pages 33 and 34):
 ## What to watch for
 
 {{< mbc/qa >}}
-The jump | They go right in, come up, and swim. No ladder, no dive, and no pushing off the wall or the bottom.
+The jump | They go right in, come up, and swim. No ladder, no dive, and no pushing off the wall or the bottom. Toes brushing the bottom on the way down is fine.
 "Strong manner" | Steady, with something left at the end. Dog paddle isn't one of the strokes, and neither is swimming underwater. The pamphlet accepts any strong overarm stroke, including the back crawl.
 The sharp turn | They turn around in deep water without pushing off the side or the bottom. One is enough.
 The resting backstroke | They get their breath back while they swim it. Any kind of elementary backstroke counts. A back crawl counts if it's clearly restful.
@@ -37,7 +37,7 @@ The float | Long enough for you to believe they could keep going. Treading water
 ### Before, after and earlier tests
 
 {{< mbc/qa >}}
-They passed it at camp, or for First Class | Accepting earlier work is your call if they did it as a registered Scout (7.0.0.3), and this guide suggests you do. But Safe Swim Defense renews swimmer status every year. If the last test is more than a year old, give it again before they go deep.
+They passed it at camp, or for First Class rank | Accepting earlier work is your call if they did it as a registered Scout (7.0.0.3), and this guide suggests you do. But Safe Swim Defense renews swimmer status every year. If the last test is more than a year old, give it again before they go deep. The unit leader, a camp swim card or Scoutbook can tell you the date. If nobody's sure, test again.
 They did some of 3 to 9 before the test | Your call. The text expects the test first. If you'd have been happy with the work in the other order, you can accept it now, once they've passed.
 They want to go in deep water and take the test later | No. That part is a safety rule: Safe Swim Defense keeps a Scout who hasn't passed out of the swimmers' area.
 A swimmer test with changed conditions, for a rank | A council can allow that for a rank. It doesn't clear the Scout for deep water, so it isn't enough here.

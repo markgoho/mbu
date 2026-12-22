@@ -21,13 +21,11 @@ The 7 feet is a minimum. If your state, your town or the pool says deeper, go by
 
 ## Before the first dive
 
-{{< mbc/qa >}}
-Depth | At least 7 feet where they'll go in **and** along the whole path of the dive, including the long one.
-Clear and empty | You can see the bottom. No swimmers, ropes, steps or ledges in the way. Nobody stands or floats where the Scout will land.
-Height | No more than 40 inches above the water ([Safe Swim Defense](https://www.scouting.org/health-and-safety/gss/gss02/)). Most pool decks and low docks are well under that.
-The way out | Straight out from the edge, with nothing to clear. No running start.
-One at a time | The next Scout waits until the water is clear again.
-{{< /mbc/qa >}}
+- **Depth.** At least 7 feet where they'll go in **and** along the whole path of the dive, including the long one.
+- **Clear and empty.** You can see the bottom. No swimmers, ropes, steps or ledges in the way. Nobody stands or floats where the Scout will land.
+- **Height.** No more than 40 inches above the water ([Safe Swim Defense](https://www.scouting.org/health-and-safety/gss/gss02/)). Most pool decks and low docks are well under that.
+- **The way out.** Straight out from the edge, with nothing to clear. No running start.
+- **One at a time.** The next Scout waits until the water is clear again.
 
 ## Situations
 

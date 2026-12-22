@@ -29,12 +29,12 @@ The habit to build here: **reach first, then throw, and swim only when nothing e
 The Scout does it twice, once in each job, with a practice victim about 30 feet out in deep water.
 
 - **As rescuer:** swims out with the line, stays out of the victim's grasp, gets the line into their hands, and calls to be pulled in
-- **As tender:** puts the loop on the rescuer, feeds out the line without tangles, stands braced, and pulls both in steadily
+- **As tender:** puts the loop on the rescuer, feeds out the line without tangles, braces, and pulls both in steadily
 
 The side of a pool counts as the shore.
 {{< /mbc/expect >}}
 
-## What to listen for in 5a
+## What to look and listen for in 5a
 
 {{< mbc/qa >}}
 Bracing | They lie down, or hold on to something solid, **before** they reach. A person who grabs hold gets heavy fast.
@@ -50,20 +50,21 @@ The pamphlet doesn't describe it. These steps come from the official [digital gu
 
 1. The loop goes over the rescuer's head and **one shoulder, and under the other arm.** Never around the neck.
 2. The tender keeps the line in a loose coil and lets it run out.
-3. The rescuer swims out, watching the victim, goes around and behind them, and gets the line into their hands. "Grab the rope!"
+3. The rescuer swims out, watching the victim, and goes past and around them **out of arm's reach,** so the line comes to the victim's hands. "Grab the rope!"
 4. The rescuer calls "Pull!" The tender pulls hand over hand, without jerking, fast enough to keep the victim's face up.
 5. If the victim grabs the rescuer, the rescuer stays calm, holds on, and the tender pulls them both in.
 
-Walk through it on the deck first. If the line tangles or the tender starts to slide, stop and set it up again.
+Walk through it on the deck first, and ask why it's done this way: "What if the loop were around your neck? What if you jerked the line?" If the line tangles or the tender starts to slide, stop and set it up again.
 
 ## Situations
 
 {{< mbc/qa >}}
+5a and 5b: They did these for a rank | Second Class has the same reaches, throws and explanations as 5a, and First Class has the same line rescue as 5b. You can accept them once you're satisfied the Scout remembers (4.2.3.6). Doing them again is the quickest way to know.
 5a: They throw one ring buoy on a rope | That's an object. This guide reads "lines and objects" as both, so have them throw a line or a throw bag as well.
 5a: Nobody is in the water | Fine. 5a doesn't ask for a victim. A floating target works, and a buddy makes it more real.
 5a: The throw falls short, or hits the "victim" | Try again. They're showing the method, so a throw that ends up within reach is enough. It doesn't have to be the first one.
 5a: "Because it's dangerous" | A start. "Dangerous how? What does the other person do?"
-5b: They throw the line from the deck | That's 5a. A line rescue has a rescuer who swims out with the line and a tender who pulls. An older version of our Scout's guide described it as a throw, so a Scout may arrive with that idea.
+5b: They throw the line from the deck | That's 5a. A line rescue has a rescuer who swims out with the line and a tender who pulls.
 5b: They did only one job | Not finished. The text says "both as tender and as rescuer". The helper takes the other job each time, so the helper has to be able to swim it.
 5b: The rescuer carries a float on the line | Fine, and safer. The rescuer pushes it to the victim.
 5b: The pool isn't 30 feet wide | "Approximately" gives a little room. Try a diagonal or the length of the deep end.

@@ -23,10 +23,12 @@ How to **prevent** and how to **treat** each of the ten named. "Including" means
 
 Plain words and the main steps are enough. The text says *discuss*, so the Scout doesn't have to act out the first aid.
 
-**Ask:** "Your buddy climbs out shivering and can't work the zipper on a jacket. What's going on, and what do you do?"
+**Ask:** "Which of these have you seen happen at a pool or a beach?" Then: "Your buddy climbs out shivering and can't work the zipper on a jacket. What's going on, and what do you do?"
 {{< /mbc/expect >}}
 
 ## What to listen for in 1a
+
+For your own use, the eight points are: qualified supervision, personal health review, safe area, response personnel, lookout, ability groups, buddy system and discipline.
 
 {{< mbc/qa >}}
 Unfenced home pools | Nobody gets in until an adult is in charge and watching. Safe Swim Defense covers organized swims, so a small child wandering in needs more: a fence, a gate that latches, and someone watching.
@@ -65,14 +67,6 @@ Stings and bites | **Prevent:** find out what lives there, and obey the signs.<b
 Cuts and scrapes | **Prevent:** check the bottom, wear water shoes in a lake, and take care on rough edges.<br>**Treat:** press to stop the bleeding, clean it, cover it. Get help if it won't stop.
 {{< /mbc/qa >}}
 
-## Where the sources differ
-
-Accept either answer.
-
-{{< mbc/qa >}}
-What goes on a jellyfish sting | The pamphlet: vinegar, alcohol, or a baking soda paste. The [Red Cross](https://www.redcross.org/take-a-class/resources/learn-first-aid/jellyfish-stings): water as hot as they can stand without scalding, for 20 minutes or more.
-{{< /mbc/qa >}}
-
 ## Situations
 
 {{< mbc/qa >}}
@@ -80,8 +74,10 @@ What goes on a jellyfish sting | The pamphlet: vinegar, alcohol, or a baking sod
 1a: They know the dangers but not the rule names | Fine. "Someone checks the bottom first" is the safe-area rule in plain words. Tell them the name.
 1a: They only swim in pools | Start there: home pools, nonswimmers, risky behavior, medical problems. Then bring in one from open water, because they'll meet it one day.
 1b: They have the treatment but not the prevention | Not finished. "How would you have stopped that from happening?" usually gets it.
+1b: The answers sound copied | Ask for it another way: "What would you tell a younger Scout to do?"
 1b: Breathing into cupped hands or a paper bag for hyperventilation | The Scout's guide mentions cupped hands, so don't hold that against them. A paper bag is an old remedy that can be unsafe. Slow, calm breathing is the answer to teach.
-1b: "Urine on a jellyfish sting" | A myth. Ask what else they could use, and give them one of the answers above.
+1b: What goes on a jellyfish sting | Sources differ, so accept any of these. The pamphlet says vinegar, alcohol, or a baking soda paste. [MedlinePlus](https://medlineplus.gov/ency/article/002845.htm) says vinegar, then a hot soak. The [Red Cross](https://www.redcross.org/take-a-class/resources/learn-first-aid/jellyfish-stings) says a hot soak. Teach vinegar and hot water, not hot enough to scald.
+1b: "Urine on a jellyfish sting" | A myth. Ask what else they could use.
 1b: They just did this for First Aid | It should go quickly. Be satisfied that they remember it (4.2.3.6), and spend the time on what's different in the water: cramps, hyperventilation and spinal injury.
-A group discussion | Good for both parts. Go around so every Scout speaks (7.0.3.2), and give one health concern to each pair to explain to the rest. Then ask each Scout about a few that weren't theirs.
+A group discussion | Good for both parts. For 1b, a pair can start off each health concern, and then everyone adds to it. All ten count for every Scout (7.0.3.2), so keep a list by name, and pick up what someone missed before you sign.
 {{< /mbc/qa >}}
