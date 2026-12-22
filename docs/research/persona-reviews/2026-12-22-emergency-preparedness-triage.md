@@ -90,3 +90,14 @@ Every round 1 finding is resolved, accepted as declined, or tracked as shared, a
 | T17 | 5a doesn't point to its table | Fixed. |
 
 Hank had two major findings, so he rechecks once more. The rest were minor or polish.
+
+# Second recheck (Hank), on commit ba6f7d6c
+
+H1 to H13 are resolved. Two new findings, minor and polish:
+
+| Id | Finding | Decision |
+|---|---|---|
+| H14 | The chart gets its first look at the end | Fixed: look it over at the hands-on session if it's ready. |
+| H15 | The drill row doesn't answer for a lockdown | Fixed. |
+
+Also fixed, found while checking links: two links on 2 and 6 went to the badge page instead of the guide overview.

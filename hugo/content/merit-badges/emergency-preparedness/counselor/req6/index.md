@@ -48,5 +48,5 @@ A model made with pencils and a handkerchief | Good for planning. The Scout stil
 A stretcher made for First Aid 10e | They can build the same kind again, but they show it again here. The two requirements look alike and don't match exactly (4.2.3.6).
 Only the Scout and a parent are there | That works. The parent takes the other end, and a loaded pack is the patient. The Scout treats it as a person: padded, secured, kept level and checked on along the way.
 Six Scouts to get through | Take turns as builder and leader. Each Scout shows two kinds. The others can carry.
-The Scout can't lift, because of an injury or a disability | Talk with the unit leader and the parents. See [A Scout with special needs](../#different-scouts).
+The Scout can't lift, because of an injury or a disability | Talk with the unit leader and the parents. See [A Scout with special needs](/merit-badges/emergency-preparedness/counselor/#different-scouts).
 {{< /mbc/qa >}}

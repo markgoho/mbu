@@ -55,7 +55,7 @@ Someone was away | Fine. Ask how they'll hear about the plan.
 It was a talk over dinner | That's a family meeting, if they got through the chart and made both plans.
 Only one plan, usually for leaving | Not met yet. It says sheltering in place **and** evacuation.
 The family won't sit down for it | Suggest ten minutes at a meal. Let the Scout lead with one question: "If we had to leave right now, where would we meet?"
-Something hard comes out about home | Don't probe. If the Scout may not be safe, follow [If a Scout may not be safe](../#watch-outs).
+Something hard comes out about home | Don't probe. If the Scout may not be safe, follow [If a Scout may not be safe](/merit-badges/emergency-preparedness/counselor/#watch-outs).
 {{< /mbc/qa >}}
 
 ### 2b: The fire escape plan

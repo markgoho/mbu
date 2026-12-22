@@ -73,7 +73,7 @@ A page is enough. Names can be jobs ("patrol leader calls two Scouts"), so no ph
 ### 8d: What counts as a project
 
 {{< mbc/qa >}}
-A school fire drill or lockdown drill | Filing out with the class is following a drill, not taking part in a **service** project. Helping to run one is, such as guiding younger students in a fire drill or checking names with a teacher at the meeting spot.
+A school fire drill or lockdown drill | Filing out with the class, or sitting through a lockdown, is following a drill, not taking part in a **service** project. Helping to run one is, such as guiding younger students in a fire drill or checking names with a teacher at the meeting spot.
 Only the phone calls for a troop mobilization | Not met yet. Calls alone test the plan in 8b. 8d asks for a service project, so there has to be some service, real or practiced. The pamphlet reads it the same way. Add something to do on arrival.
 A mock accident, a lost-person search, a shelter set-up or a messenger run | All fine, and all in the pamphlet. A troop can run one in an evening.
 A role as a victim in a county disaster drill | Fine. The exercise needs one, and they see it from the inside.

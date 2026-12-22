@@ -48,7 +48,7 @@ At the first session, settle what needs your OK, so nobody redoes work:
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Talk and choose | Discuss 1a and give the OKs. Ask about First Aid (9). Then start what depends on other people: a project or drill to join (8d), how the community prepares (7b) and, for 10a, someone to interview.
 At home | Chart, then family | The Scout does the chart (1b) first, because the family meeting (2a) works from it. Then the fire escape plan (2b), the family kit (2c) and either 3a or 3b.
-Hands-on session | Outdoors, with helpers | 4, 5 and 6, at a troop meeting or a campout. You need someone to play the victim for 4, and at least one more pair of hands for 6.
+Hands-on session | Outdoors, with helpers | 4, 5 and 6, at a troop meeting or a campout. You need someone to play the victim for 4, and at least one more pair of hands for 6. Look over the chart too if it's ready, so a mistake doesn't wait until the end.
 Last sessions | Serve and look back | Go over the chart and the family's work (1b, 2, 3). Talk over 7 and 8a, go through the plan and pack (8b, 8c), review the project (8d) and finish with 10.
 {{< /mbc/timeline >}}
 
