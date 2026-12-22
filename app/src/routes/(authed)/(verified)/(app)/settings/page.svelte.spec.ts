@@ -141,7 +141,7 @@ describe('settings page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not delete this scout. Please try again.');
+      .toMatchTextContent('Could not delete this scout. Please try again.');
     await expect.element(page.getByText('Alex Smith')).toBeVisible();
   });
 
@@ -179,7 +179,7 @@ describe('settings page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Close your events first before deleting your account.');
+      .toMatchTextContent('Close your events first before deleting your account.');
     await expect.element(deleteAccountButton).toBeEnabled();
   });
 
@@ -192,6 +192,6 @@ describe('settings page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not delete your account. Please try again.');
+      .toMatchTextContent('Could not delete your account. Please try again.');
   });
 });

@@ -80,7 +80,7 @@ describe('review detail page', () => {
 
     await expect.element(page.getByRole('heading', { name: 'Spring MBU' })).toBeVisible();
     await expect.element(page.getByText('submitted', { exact: true })).toBeVisible();
-    await expect.element(page.getByRole('listitem')).toHaveTextContent('Camping · cap 20');
+    await expect.element(page.getByRole('listitem')).toMatchTextContent('Camping · cap 20');
     await expect.element(approveButton).toBeVisible();
     await expect.element(rejectButton).toBeVisible();
   });
@@ -90,7 +90,7 @@ describe('review detail page', () => {
 
     await expect.element(page.getByText('Scout Hall, Anytown, NY')).toBeVisible();
     await expect.element(page.getByText('America/New_York')).toBeVisible();
-    await expect.element(page.getByRole('definition').nth(2)).toHaveTextContent('1');
+    await expect.element(page.getByRole('definition').nth(2)).toMatchTextContent('1');
   });
 
   it('links back to the queue', async () => {
@@ -122,7 +122,7 @@ describe('review detail page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not approve this event.');
+      .toMatchTextContent('Could not approve this event.');
     await expect.element(approveButton).toBeEnabled();
     expect(goto).not.toHaveBeenCalled();
   });
@@ -139,7 +139,7 @@ describe('review detail page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent(
+      .toMatchTextContent(
         'The university cannot make that change in its current status. Reload the page to see its status.',
       );
   });
@@ -203,7 +203,9 @@ describe('review detail page', () => {
     await noteField.fill('Missing counselor disclaimers');
     await submitRejectionButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Could not reject this event.');
+    await expect
+      .element(page.getByRole('alert'))
+      .toMatchTextContent('Could not reject this event.');
     await expect.element(noteField).toHaveValue('Missing counselor disclaimers');
     expect(goto).not.toHaveBeenCalled();
   });

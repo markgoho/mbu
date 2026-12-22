@@ -61,8 +61,8 @@ describe('universities dashboard', () => {
 
     await expect.element(page.getByRole('heading', { name: 'Your Universities' })).toBeVisible();
     await expect.element(card).toHaveAttribute('href', '/universities/uni1');
-    await expect.element(card).toHaveTextContent('Spring MBU');
-    await expect.element(card).toHaveTextContent('draft · Jun 1, 2026 · 2 classes');
+    await expect.element(card).toMatchTextContent('Spring MBU');
+    await expect.element(card).toMatchTextContent('draft · Jun 1, 2026 · 2 classes');
   });
 
   it('shows the end date of an event of more than one day', async () => {
@@ -70,14 +70,14 @@ describe('universities dashboard', () => {
       universities: [{ ...springMbu, endDate: '2026-06-02T21:00:00.000Z' }],
     });
 
-    await expect.element(card).toHaveTextContent('Jun 1, 2026 – Jun 2, 2026 · 2 classes');
+    await expect.element(card).toMatchTextContent('Jun 1, 2026 – Jun 2, 2026 · 2 classes');
   });
 
   it('uses the singular for one class', async () => {
     const { card } = await setup({ universities: [{ ...springMbu, classCount: 1 }] });
 
-    await expect.element(card).toHaveTextContent('· 1 class');
-    await expect.element(card).not.toHaveTextContent('1 classes');
+    await expect.element(card).toMatchTextContent('· 1 class');
+    await expect.element(card).not.toMatchTextContent('1 classes');
   });
 
   it('links to the create page', async () => {
@@ -109,7 +109,7 @@ describe('universities dashboard', () => {
 
     await expect
       .element(page.getByRole('status'))
-      .toHaveTextContent('You do not have access to that university.');
+      .toMatchTextContent('You do not have access to that university.');
   });
 
   it('removes the denied message and its query parameter when the user dismisses it', async () => {

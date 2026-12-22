@@ -9,10 +9,7 @@ import type {
  * line break, doubling any embedded quotes.
  */
 function csvField(value: string): string {
-  if (/[",\r\n]/.test(value)) {
-    return `"${value.replaceAll('"', '""')}"`;
-  }
-  return value;
+  return /[",\r\n]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value;
 }
 
 function csvRow(fields: string[]): string {

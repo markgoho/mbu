@@ -17,6 +17,7 @@
   "plugins": ["typescript", "unicorn", "import"],
   "ignorePatterns": [
     "node_modules/**",
+    "app/**",
     "hugo/public/**",
     "public/**",
     "reports/**",

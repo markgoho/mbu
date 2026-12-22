@@ -49,7 +49,7 @@ describe('review queue page', () => {
     // 00:00 UTC on July 1 is 20:00 on June 30 in America/New_York (the timezone of the specs).
     await expect
       .element(card)
-      .toHaveTextContent(
+      .toMatchTextContent(
         'Alex Chancellor (alex@example.com) · Jun 1, 2026 · 2 classes · submitted Jun 30, 2026, 8:00:00 PM',
       );
   });
@@ -57,15 +57,15 @@ describe('review queue page', () => {
   it('uses the singular for one class', async () => {
     const { card } = await setup({ rows: [{ ...sampleRow, classCount: 1 }] });
 
-    await expect.element(card).toHaveTextContent('· 1 class ·');
-    await expect.element(card).not.toHaveTextContent('1 classes');
+    await expect.element(card).toMatchTextContent('· 1 class ·');
+    await expect.element(card).not.toMatchTextContent('1 classes');
   });
 
   it('shows no submit time for a row that has none', async () => {
     const { card } = await setup({ rows: [{ ...sampleRow, submittedAt: null }] });
 
-    await expect.element(card).toHaveTextContent('· 2 classes');
-    await expect.element(card).not.toHaveTextContent('submitted');
+    await expect.element(card).toMatchTextContent('· 2 classes');
+    await expect.element(card).not.toMatchTextContent('submitted');
   });
 
   it('shows an empty state when nothing is queued', async () => {

@@ -191,7 +191,7 @@ describe('UniversityForm', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Registration closes after the start');
+      .toMatchTextContent('Registration closes after the start');
   });
 
   it('shows the message of each field of the API beside its control, and the message for the form', async () => {
@@ -212,7 +212,7 @@ describe('UniversityForm', () => {
 
     await saveButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Check the University form.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Check the University form.');
     await expect
       .element(page.getByLabelText(/Event end/))
       .toHaveAccessibleDescription('End the event after it starts.');
@@ -259,6 +259,6 @@ describe('UniversityForm', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not save the university.');
+      .toMatchTextContent('Could not save the university.');
   });
 });

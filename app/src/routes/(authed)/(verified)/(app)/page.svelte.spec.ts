@@ -36,14 +36,14 @@ describe('home page', () => {
   it('displays ok when the health read resolves', async () => {
     const { status } = await setup();
 
-    await expect.element(status).toHaveTextContent('ok');
+    await expect.element(status).toMatchTextContent('ok');
     await expect.element(page.getByText('Could not reach the API.')).not.toBeInTheDocument();
   });
 
   it('displays unavailable when the health read fails', async () => {
     const { status } = await setup({ health: Promise.resolve('unavailable') });
 
-    await expect.element(status).toHaveTextContent('unavailable');
+    await expect.element(status).toMatchTextContent('unavailable');
     await expect.element(page.getByText('Could not reach the API.')).toBeVisible();
   });
 
@@ -51,11 +51,11 @@ describe('home page', () => {
     const pending = Promise.withResolvers<HealthStatus>();
     const { status } = await setup({ health: pending.promise });
 
-    await expect.element(status).toHaveTextContent('loading…');
+    await expect.element(status).toMatchTextContent('loading…');
 
     pending.resolve('ok');
 
-    await expect.element(status).toHaveTextContent('ok');
+    await expect.element(status).toMatchTextContent('ok');
   });
 
   it('shows the app name and the link to the universities', async () => {

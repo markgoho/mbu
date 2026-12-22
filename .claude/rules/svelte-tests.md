@@ -44,7 +44,7 @@ it('shows the message of the API when the approve request fails', async () => {
     approveError: new ApiError(409, { code: 'CONFLICT', message: 'Add a class first.' }),
   });
   await approveButton.click();
-  await expect.element(page.getByRole('alert')).toHaveTextContent('Add a class first.');
+  await expect.element(page.getByRole('alert')).toMatchTextContent('Add a class first.');
 });
 ```
 
@@ -70,7 +70,7 @@ Do not add `@testing-library/user-event`, `@testing-library/svelte` or `jsdom`. 
 
 ## Assertions: accessible queries first; DOM access is an exception with a comment
 
-Assert what a user perceives, with `page.getByRole`, `getByText` or `getByLabelText`, and `expect.element(...)` with `toBeVisible()`, `toHaveTextContent()` and the related matchers. Correct semantic HTML puts almost all facts in the accessible role tree. If a test must use a class name or the DOM structure, examine the markup of the component first: the markup is frequently the problem.
+Assert what a user perceives, with `page.getByRole`, `getByText` or `getByLabelText`, and `expect.element(...)` with `toBeVisible()`, `toMatchTextContent()` and the related matchers. Correct semantic HTML puts almost all facts in the accessible role tree. If a test must use a class name or the DOM structure, examine the markup of the component first: the markup is frequently the problem.
 
 Direct DOM access (`container.querySelector(...)`, `locator.element()`) is permitted only for a fact that has no accessible query:
 

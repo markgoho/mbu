@@ -105,7 +105,9 @@ describe('PeriodBoard', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('This period is assigned to a class. Remove or reassign the class first.');
+      .toMatchTextContent(
+        'This period is assigned to a class. Remove or reassign the class first.',
+      );
     await expect.element(rows).toHaveLength(2);
 
     // A removal that is permitted clears the message.
@@ -162,7 +164,7 @@ describe('PeriodBoard', () => {
 
     await expect
       .element(page.getByRole('status'))
-      .toHaveTextContent('Periods "Morning" and "Afternoon" overlap in time.');
+      .toMatchTextContent('Periods "Morning" and "Afternoon" overlap in time.');
     expect(onSave).toHaveBeenCalledOnce();
   });
 
@@ -176,7 +178,7 @@ describe('PeriodBoard', () => {
 
     await expect.element(labels.nth(0)).toHaveValue('Early');
     await expect.element(starts.nth(1)).toHaveValue('2026-06-01T13:00');
-    await expect.element(page.getByRole('status')).toHaveTextContent('overlap in time.');
+    await expect.element(page.getByRole('status')).toMatchTextContent('overlap in time.');
   });
 
   it('disables the fields and hides the actions when it is read-only', async () => {
@@ -220,7 +222,7 @@ describe('PeriodBoard', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Period is in use (Camping, Cooking)');
+      .toMatchTextContent('Period is in use (Camping, Cooking)');
   });
 
   it('shows the message of a field of the API beside the control of its row', async () => {
@@ -237,7 +239,7 @@ describe('PeriodBoard', () => {
 
     await saveButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Check the periods.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Check the periods.');
     await expect
       .element(ends.nth(1))
       .toHaveAccessibleDescription('End the period after it starts.');
@@ -250,6 +252,6 @@ describe('PeriodBoard', () => {
 
     await saveButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Could not save periods.');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Could not save periods.');
   });
 });

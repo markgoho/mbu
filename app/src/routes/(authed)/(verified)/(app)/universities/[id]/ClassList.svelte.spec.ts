@@ -108,9 +108,11 @@ describe('ClassList', () => {
 
     await expect.element(page.getByRole('heading', { name: 'Classes' })).toBeVisible();
     await expect.element(items).toHaveLength(2);
-    await expect.element(items.nth(0)).toHaveTextContent('Camping · cap 12 · 1 period(s) · Room A');
-    await expect.element(items.nth(1)).toHaveTextContent('Archery · cap 8 · 1 period(s)');
-    await expect.element(items.nth(1)).not.toHaveTextContent('1 period(s) ·');
+    await expect
+      .element(items.nth(0))
+      .toMatchTextContent('Camping · cap 12 · 1 period(s) · Room A');
+    await expect.element(items.nth(1)).toMatchTextContent('Archery · cap 8 · 1 period(s)');
+    await expect.element(items.nth(1)).not.toMatchTextContent('1 period(s) ·');
     await expect.element(badgeField).not.toBeInTheDocument();
   });
 
@@ -205,7 +207,7 @@ describe('ClassList', () => {
 
     await deleteButtons.nth(0).click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Class has registrations');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Class has registrations');
     await expect.element(deleteButtons.nth(0)).toBeEnabled();
   });
 
@@ -214,7 +216,9 @@ describe('ClassList', () => {
 
     await deleteButtons.nth(0).click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Could not delete this class.');
+    await expect
+      .element(page.getByRole('alert'))
+      .toMatchTextContent('Could not delete this class.');
   });
 
   it('hides all actions when it is read-only', async () => {

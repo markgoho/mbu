@@ -273,7 +273,7 @@ describe('university editor page', () => {
 
     await expect
       .element(page.getByRole('status'))
-      .toHaveTextContent('Rejected: Missing counselor disclaimers');
+      .toMatchTextContent('Rejected: Missing counselor disclaimers');
     await expect.element(submitButton).toBeVisible();
   });
 
@@ -320,7 +320,7 @@ describe('university editor page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('At least one class is required to submit for review');
+      .toMatchTextContent('At least one class is required to submit for review');
     await expect.element(statusBadge('draft')).toBeVisible();
     await expect.element(submitButton).toBeEnabled();
   });
@@ -330,7 +330,9 @@ describe('university editor page', () => {
 
     await submitButton.click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Could not submit for review.');
+    await expect
+      .element(page.getByRole('alert'))
+      .toMatchTextContent('Could not submit for review.');
   });
 
   it('closes a published event after the user confirms', async () => {
@@ -388,7 +390,7 @@ describe('university editor page', () => {
 
     await expect
       .element(page.getByRole('alert'))
-      .toHaveTextContent('Could not delete this university.');
+      .toMatchTextContent('Could not delete this university.');
     expect(goto).not.toHaveBeenCalled();
   });
 
@@ -430,7 +432,7 @@ describe('university editor page', () => {
 
     await page.getByRole('button', { name: 'Save university' }).click();
 
-    await expect.element(page.getByRole('alert')).toHaveTextContent('Title is already in use');
+    await expect.element(page.getByRole('alert')).toMatchTextContent('Title is already in use');
     expect(refreshAll).not.toHaveBeenCalled();
   });
 
@@ -466,7 +468,7 @@ describe('university editor page', () => {
     await page.getByRole('button', { name: 'Add class' }).click();
 
     await expect.element(classItems).toHaveLength(1);
-    await expect.element(classItems).toHaveTextContent('Archery · cap 20 · 1 period(s)');
+    await expect.element(classItems).toMatchTextContent('Archery · cap 20 · 1 period(s)');
     await expect.element(badgeField).not.toBeInTheDocument();
     expect(universities.createClass).toHaveBeenCalledExactlyOnceWith(
       expect.any(Function),
@@ -490,7 +492,7 @@ describe('university editor page', () => {
 
     await page.getByRole('button', { name: 'Update class' }).click();
 
-    await expect.element(classItems).toHaveTextContent('Camping · cap 30 · 1 period(s)');
+    await expect.element(classItems).toMatchTextContent('Camping · cap 30 · 1 period(s)');
     expect(universities.patchClass).toHaveBeenCalledExactlyOnceWith(
       expect.any(Function),
       'uni1',
