@@ -62,7 +62,7 @@ A brother or sister who's a Scout uses the same project | Fine, if each helped p
 
 {{< mbc/qa >}}
 5a: "We just wanted to do something fun" | A fine goal. Ask "What did you hope it would be like for everyone?"
-5b: "Everyone helped" | Ask "Who did what?" Listen for a part for each person who joined in.
+5b: "Everyone helped" | Ask "Pick one person. What did they do?" Then ask about the next. Listen for a part for each person who joined in.
 5b: Someone didn't want to be there | A fair answer. Ask how the Scout handled it. Don't ask what's behind it.
 5c: It went badly | The result is the result. A rained-out picnic that moved to the garage meets it. Ask "What would you change next time?"
 {{< /mbc/qa >}}

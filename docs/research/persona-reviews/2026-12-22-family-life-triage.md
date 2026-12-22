@@ -63,3 +63,7 @@ All four personas, same harness and model as the first round. One major finding 
 | T18, T19 | Days 1–90 heading; the fifth check's wording | Fixed | |
 | T5, T20 | Sub-heading size; "Use" in bold in the note | Declined here | Shared styles, listed as suggestions in the PR |
 | T (open) | 6b5: "the part to be sure of" can't be checked | Fixed | The row now says you don't need to hear the answer |
+
+## Recheck 2 (commit 31109a19)
+
+Hank only, because the one major finding was Hank's. Every earlier finding is resolved. [Three polish findings](2026-12-22-family-life-veteran-counselor-claude-opus-recheck2.md), all fixed: the 5b follow-up, which parts of 6b name a parent, and a repeated question on 6a. These last one-line fixes weren't re-reviewed.

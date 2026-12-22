@@ -98,7 +98,7 @@ The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle require
 
 Some Scouts will find this badge painful: a death, a divorce, a placement in foster care, a parent who's away or ill. The question in your first reply ("anything I should be careful with?") lets the parent or guardian tell you as much as they want to.
 
-- **The Scout says who counts.** A grandparent, a foster parent or the staff of a youth home can be the family here. Requirements 2, 4 and 6b name a parent or guardian: a caregiver who acts as guardian can do those.
+- **The Scout says who counts.** A grandparent, a foster parent or the staff of a youth home can be the family here. Requirements 2 and 4, and the agenda review and 6b3 in requirement 6, name a parent or guardian: a caregiver who acts as guardian can do those.
 - **General answers work.** Requirements 1 and 7 can be discussed without a word about the Scout's own home.
 - **If the family can't or won't take part.** Requirement 5 still needs a family project and 6b still needs a meeting. Ask who else the Scout counts as family, and give it time. If it can't happen yet, record the rest as a partial, and let the unit leader know the Scout may need support.
 - **They can stop.** Change the subject, take a break, or finish another day. Listen, but don't try to be the Scout's therapist.

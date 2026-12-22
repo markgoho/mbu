@@ -39,7 +39,7 @@ For the review and the meetings, the Scout's word is enough.
 
 {{< mbc/qa >}}
 They already held the meeting | Fine. The text sets no order between 6a and 6b. Ask how they planned it and what they'd do differently.
-"You just sit down and talk" | Ask "Who would lead?" and "How would you know when to finish?" Or ask "What if your little brother talks over everyone?" or "How will you know you've covered everything?"
+"You just sit down and talk" | Ask "Who would lead?" and "How would you know when to finish?"
 The family has never held a meeting | Common. Suggest starting with something easy, such as manners or technology, and food on the table.
 {{< /mbc/qa >}}
 
