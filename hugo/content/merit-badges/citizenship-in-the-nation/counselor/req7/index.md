@@ -51,7 +51,7 @@ The four options don't ask for the same thing. **7a** is a visit, **7b** and **7
 One place fits two options | It can count for both if the Scout does everything each one asks (4.2.3.6). Many state capitols are on the National Register, so one trip in person can serve 7a and 7b.
 No car, or nothing nearby | Pair 7d with a post office (7c), or an online capitol tour (7b). Or search the National Register: with more than 90,000 listings, there may be one in walking distance.
 They went last summer, before starting the badge | Your call (7.0.0.3), if they had already joined Scouts BSA (7.0.0.0) and remember enough to tell you about it.
-They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](../#judgment-calls).
+They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](/merit-badges/citizenship-in-the-nation/counselor/#judgment-calls).
 A school field trip or a family vacation | Fine. The requirement doesn't say who they go with.
 You'd like to take the group yourself | Good idea. Two registered leaders are present, as for any session with two or more Scouts (7.0.3.1).
 {{< /mbc/qa >}}

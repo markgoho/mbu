@@ -52,7 +52,7 @@ The family meeting from requirement 6 | Not a project for this requirement. A pr
 {{< mbc/qa >}}
 A parent paid for it or drove | Fine. That's taking part.
 Not everyone joined in | Fine. The text sets no number, so you can't either. Ask who was invited.
-The family can't or won't take part | Still open: this one needs the family. See [When home is hard](../#when-home-is-hard).
+The family can't or won't take part | Still open: this one needs the family. See [When home is hard](/merit-badges/family-life/counselor/#when-home-is-hard).
 The Scout and one parent, and that's the whole family | Fine. Two people can do a project together.
 Family far away or in another home | They count. Interviewing older relatives about their memories is on the pamphlet's list.
 A brother or sister who's a Scout uses the same project | Fine, if each helped plan it and carry it out. Each has their own conversation with you.

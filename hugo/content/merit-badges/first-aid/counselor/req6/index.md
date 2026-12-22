@@ -50,7 +50,7 @@ Their class taught hands-only CPR | That meets 7d. A drowned person needs air, s
 6c: "Hold their tongue" | Not yet. Nothing goes in the mouth. Correct it, and have them show it again.
 6d: Is this suitable for an 11-year-old? | It's in the requirement. Keep to signs and first aid, use a made-up person, and let the parent know the topic is coming.
 6d: The Scout has no naloxone to practice with | A trainer or an empty spray bottle does. They may say where it's kept, at school or in the unit's kit.
-6d: What the Scout says suggests someone at home is in danger | Don't probe. Follow Youth Protection, as in the [overview](../#watch-outs).
+6d: What the Scout says suggests someone at home is in danger | Don't probe. Follow Youth Protection, as in the [overview](/merit-badges/first-aid/counselor/#watch-outs).
 6e: "Shallow water blackout" | Another name for the same thing.
 6f: Reaching and throwing | On dry land, with a pole, a towel or a rope. That shows it.
 {{< /mbc/qa >}}

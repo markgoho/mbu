@@ -11,7 +11,7 @@ A day hike is enough. It's the only requirement where the food has to be carried
 **You can't ask for:** an overnight trip, a set distance, written recipes, freeze-dried food, or two hot meals.
 
 {{< mbc/expect path="6.a" >}}
-- **One breakfast, one lunch, one dinner, one snack.** None repeats a menu from 4 or 5 ([note above requirement 1](../#the-note-above-requirement-1)).
+- **One breakfast, one lunch, one dinner, one snack.** None repeats a menu from 4 or 5 ([note above requirement 1](/merit-badges/cooking/counselor/#the-note-above-requirement-1)).
 - For **three to five people**, counting the Scout. They can be any age.
 - **Light** enough to carry, and **nothing that needs a fridge**
 - Built from **MyPlate or the current USDA model**

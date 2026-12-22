@@ -59,5 +59,5 @@ The hours also count for school | Fine. Counting hours for school and for advanc
 The hours already counted for a rank or another badge | They can't count again here. Service hours count only once for advancement (4.2.3.6).
 Travel and training | Training the organization requires is time given to it. The trip there and back isn't.
 Work done from home, such as sewing or making calls | It counts if it's volunteer work for the organization.
-No log of the hours | You can't require one. For a prerequisite at an event, see the [overview](../#judgment-calls). Ask when they went and what they did. If you have questions, you may check with an adult who was there (7.0.3.1).
+No log of the hours | You can't require one. For a prerequisite at an event, see the [overview](/merit-badges/citizenship-in-the-community/counselor/#judgment-calls). Ask when they went and what they did. If you have questions, you may check with an adult who was there (7.0.3.1).
 {{< /mbc/qa >}}
