@@ -6,9 +6,9 @@ description: "Three rescues of an unconscious person at the surface, out of the 
 glance: "Three rescues of an unconscious person: with a float, by the wrist, and by the armpit. Each one ends out of the water, ready for CPR."
 weight: 13
 ---
-Here speed matters most, because this person may not be breathing. In a real rescue, someone calls 911 right away. Remind the Scout, but the text doesn't ask for it, so don't hold the sign-off for it.
-
 **The subject is holding their breath,** so keep each try short, and have help ready for the lift. More in [Keep it safe](#keep-it-safe).
+
+Here speed matters most, because this person may not be breathing. In a real rescue, someone calls 911 right away. Remind the Scout, but the text doesn't ask for it, so don't hold the sign-off for it.
 
 **You can't ask for:** a time, lifting the person out alone, a backboard, or any compressions or breaths on the subject.
 

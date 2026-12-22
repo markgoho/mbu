@@ -33,14 +33,14 @@ Gives the person the other float, **keeps hold of it,** and tows them all the wa
 
 Any of these is a proper entry in the right place. The pamphlet says you don't have to test each one.
 
+**Before anyone jumps:** no jumping from a height taller than the Scout. Save jumps for deep water: chest deep is Safe Swim Defense's minimum.
+
 {{< mbc/qa >}}
 Walk or slide in | A beach, a slope, or water they can't see into.
 Compact jump | Feet first, float held to the chest. For a higher edge.
 Stride jump | One big step out, leaning forward, with the legs snapping together so the head stays up. The float is held to the chest or under the arms. For deep water from a low edge.
 A headfirst dive | Seldom a good choice, because they lose sight of the person. If a Scout does one in practice, Safe Swim Defense asks for clear water at least 7 feet deep, from no more than 40 inches up.
 {{< /mbc/qa >}}
-
-No jumping from a height taller than the Scout. Save jumps for deep water: chest deep is Safe Swim Defense's minimum.
 
 ## Situations
 

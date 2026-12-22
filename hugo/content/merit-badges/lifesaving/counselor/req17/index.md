@@ -33,7 +33,7 @@ Sunburn | **Cause:** ultraviolet light. Water reflects it, and clouds don't stop
 
 {{< mbc/qa >}}
 Muscle cramps | **Cause:** tired muscles or too little water.<br>**Prevent:** warm up, drink, and don't stay in when you're worn out.<br>**Treat:** float on your back, call your buddy, then stretch and rub the muscle.
-Stings | **Cause:** jellyfish, rays, sea urchins, and bees or wasps on shore.<br>**Prevent:** find out what lives there, obey the signs, and shuffle your feet where there are rays.<br>**Treat:** out of the water. In the sea: vinegar for most jellyfish, hot water for rays. On shore: get a bee's stinger out fast, wash, use a cold pack. Call 911 for trouble breathing or a swollen face.
+Stings | **Cause:** jellyfish, rays, sea urchins, and bees or wasps on shore.<br>**Prevent:** find out what lives there, obey the signs, and shuffle your feet where there are rays.<br>**Treat:** out of the water. In the sea: vinegar for most jellyfish, hot water for rays and sea urchins. On shore: get a bee's stinger out fast, wash, use a cold pack. Call 911 for trouble breathing or a swollen face.
 Hyperventilation | **Cause:** fast, deep breathing, from panic or on purpose before a dive.<br>**Prevent:** never do it to stay under longer. It can make a swimmer black out with no warning.<br>**Treat:** get a panicky swimmer out, calm them, and slow their breathing. If someone goes still underwater, get them out, call 911, and start CPR with breaths if they aren't breathing.
 {{< /mbc/qa >}}
 

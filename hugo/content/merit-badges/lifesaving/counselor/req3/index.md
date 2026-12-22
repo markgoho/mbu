@@ -6,7 +6,7 @@ description: "Common drowning situations, how to spot someone in trouble, reach-
 glance: "Explain how drownings happen, how to spot one, the order of rescues, how rescues change, and when not to go in."
 weight: 3
 ---
-This is the judgment half of the badge. Start it on dry land, then come back to it at the pool with what's really there.
+This is the judgment half of the badge. Talk it through on the pool deck while they rest, using what's really there.
 
 **You can't ask for:** the names of the victim types, drowning statistics, or a set number of answers.
 
@@ -24,6 +24,8 @@ What a person in trouble looks like. The key point: someone who's drowning often
 
 {{< mbc/expect path="3.c" >}}
 **Reach, throw, row, go,** in that order, and why it goes that way: the safest for the rescuer comes first. "Go" can also mean go for help.
+
+**Ask:** "Why is 'go' last?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="3.d" >}}
@@ -45,7 +47,7 @@ Worth talking about, but not required: what they'd do instead.
 
 ## What to listen for
 
-For 3c, everything is in the box above.
+3c has no list here. What to expect is next to its official text, above.
 
 ### 3a: Where people drown
 
@@ -94,7 +96,7 @@ On the bottom of deep, murky water | Mark the place and get trained divers.
 It's written down | Explaining can be done in writing, if it's their own words. Talking is quicker and tells you more.
 3a: They have the danger but not how to avoid it | Half done. "What would have stopped that?"
 3b: "They'd be waving and yelling" | Sometimes. "And if they can't get a breath?" If the Scout never gets past splashing and shouting, it's not yet. This is the one that costs lives.
-3c: "Reach, throw, row, go", and nothing else | The right order, but the text says *explain*. Ask "Why is go last?" One sentence does it.
+3c: "Reach, throw, row, go", and nothing else | The right order, but the text says *explain*. One sentence on why is enough.
 3c: "Reach, throw, row, go, tow" | An older or longer version. The first four are what matter.
 3d: They talk about places but not people | Ask "Same lake, but the person is unconscious. What changes?"
 3e: "I'd always go in. A Scout helps people" | Good heart, wrong answer. "Rule No. 1" in the pamphlet is "Don't become victim No. 2." Ask how they'd help from the bank.

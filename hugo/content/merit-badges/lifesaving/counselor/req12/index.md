@@ -12,9 +12,13 @@ weight: 12
 
 {{< mbc/expect path="12" >}}
 **Three escapes, in deep water:** wrist, front hold, rear hold. In each one the Scout gets free of the hold, calmly.
+
+For the wrist, a one-handed or a two-handed grip counts. They don't owe you both.
 {{< /mbc/expect >}}
 
 ## Keep it safe
+
+Build up each escape in three steps:
 
 1. On the deck, slowly, so both know where the hands go.
 2. Standing in chest-deep water, with a loose hold.

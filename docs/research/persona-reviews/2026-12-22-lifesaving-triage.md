@@ -65,3 +65,27 @@ Four persona reviews of the first draft. "Fixed" means the page changed. Checks 
 | 12 | Two labels | Fixed "You aren't". "Clothes off, shirt tow" stays: it is short and plain |
 
 The tools cut off the phone capture of the overview near "Judgment calls". It uses the same components as the captured part.
+
+## Recheck
+
+All four reviewed the fixed pages. All four would use the guide and hand it on; Dana would add a phone call about blue cards, which now have a row. Every finding was marked resolved except the ones below.
+
+| Finding | Result |
+| --- | --- |
+| Dana 2: blue cards still unexplained | Added a "What's a blue card?" row (7.0.0.2). A fuller page belongs with the shared counselor pages |
+| Dana: which parts of the health form | Fixed: Parts A and B (*Aquatics Supervision*) |
+| Dana: urchins had no treatment | Fixed, from the pamphlet |
+| Hank and Theo: requirement 3 still said "dry land" | Fixed |
+| Hank: a lone Scout still needs rescuers and a lookout | Fixed. The parent as buddy is now sourced to the Guide to Safe Scouting, not a reading |
+| Hank: two wrist escapes listed | Fixed: either counts |
+| Hank: 3c had no Ask line | Fixed |
+| Hank: signed partial, forgotten skill | Fixed: accept it and offer a practice turn |
+| Hank: must it be a parent with one Scout | Checked: yes, the Guide to Advancement says "a parent or guardian" |
+| Hank: partial signed by staff who weren't registered counselors | Open. The council decides; not specific to this badge |
+| Ines 1: model a question on every shown-only page | Not added. The overview gives one example; more would read as required |
+| Ines: "asks for no talk" | Fixed: "no discussion with you" |
+| Ines: model the observer's next step | Fixed |
+| Theo: "First swims" card too dense | Fixed: split into first and next |
+| Theo: jump rules below the jumps; swimmer test label; small lead-ins | Fixed |
+
+No second recheck: the changes after this round are single sentences. The end of the overview at phone width, which the capture cut off, was checked by hand.
