@@ -6,7 +6,9 @@ description: "Two of six: a UN goal, Earth's life-support systems, a product's l
 glance: "Two of six topics about the planet, each researched and then talked over with you."
 weight: 7
 ---
-The hardest reading in the badge. Suggest that the Scout look at all six before choosing. Then go straight to the situations for the two they picked: [7a UN goal](#7a-a-un-goal), [7b life-support systems](#7b-life-support-systems), [7c product life](#7c-a-products-life), [7d population](#7d-population), [7e species decline](#7e-species-decline), [7f temperature](#7f-a-century-of-temperature).
+The hardest reading in the badge. Suggest that the Scout look at all six before choosing.
+
+**Situations for the two they picked:** [7a UN goal](#7a-a-un-goal), [7b life-support systems](#7b-life-support-systems), [7c product life](#7c-a-products-life), [7d population](#7d-population), [7e species decline](#7e-species-decline), [7f temperature](#7f-a-century-of-temperature).
 
 **You can't ask for:** one option instead of another, a report or slides, or agreement with you on climate, population or policy.
 
@@ -63,11 +65,11 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 
 ## What to listen for
 
-These are examples. Other answers are fine.
+For 7b, all eight systems are required. What's under each one, and the lists for 7d–7f, are only examples.
 
 {{< mbc/terms >}}
 7b: Soil | Grows food, filters water, stores carbon.
-7b: Climate | Keeps places warm, cool, wet or dry enough for the life that's there.
+7b: Climate | The usual weather in a place over many years. It decides what can live and grow there.
 7b: Freshwater | Drinking water, crops, rivers and wetlands.
 7b: Atmospheric | Air to breathe, a shield from harmful rays, a blanket that holds heat.
 7b: Nutrient | Carbon, nitrogen and phosphorus cycle among air, water, soil and living things. Plants take carbon from the air, and most of their nitrogen and phosphorus from the soil.
@@ -112,6 +114,7 @@ They worked on the same thing for 6c | Fine. A phone can serve both if they do a
 
 {{< mbc/qa >}}
 "There are too many people" | Ask what those people use. Keep it away from who should have children, or which countries are to blame, and keep your own view out of it.
+"It's how we live" | Ask "Which part of it? Would that still matter if there were half as many of us?"
 "Overpopulation" as one of the three | It's the subject, not an activity. Ask what people **do** that adds to the risk.
 They think technology will fix it | A fair view. They still discuss three activities, now and in the future.
 {{< /mbc/qa >}}

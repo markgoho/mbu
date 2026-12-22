@@ -3,7 +3,7 @@ title: "Scouting and daily life"
 group_title: "Living it"
 req_number: "8"
 description: "Notes from an outdoor Scouting activity, a talk about Scouting's ideals, and five changes the family can make."
-glance: "Notes on eight things at an outdoor activity, a talk about Scouting's ideals in daily life, and five changes the family can make."
+glance: "Notes from an outdoor activity and eight things observed there, a talk about Scouting's ideals in daily life, and five changes the family can make."
 weight: 8
 ---
 All three parts are required. 8a needs a date on the calendar, so ask about it at the first session.
@@ -33,7 +33,7 @@ How **each of the four** helps them live sustainably in **daily life,** not only
 
 ## What to look for in 8a
 
-All eight have to be looked at. What's listed beside each is only an idea for a Scout who's stuck.
+All eight have to be looked at. What's listed under each is only an idea for a Scout who's stuck.
 
 {{< mbc/terms >}}
 Transportation | Carpools, how far they drove, whether they walked in
@@ -54,7 +54,7 @@ Sanitation | Latrines or catholes, trash packed out, recycling
 A day hike, or a park clean-up | Fine. The text says "a campout or other outdoor Scouting activity".
 A family camping trip, or a school one | Not met. It has to be a Scouting activity.
 A lock-in at a museum | Not outdoors, so no.
-There were no buildings, or no forest | They write that, and how the group managed without. Seven observed and one "none here" is complete.
+There were no buildings, or no forest | That's an observation, and they can just tell you. Seven observed and one "none here" is complete.
 The notes cover three things | Ask what they saw of the other five. This guide's reading: the notes are on the practices, and all eight things are observed and shared, so they can just tell you about the rest. If they never looked, they watch for those at the next activity.
 No notes at all | Not met yet. This guide's reading: written in the car home or the next day is fine. Weeks later, from memory, isn't. They take notes at the next one.
 Notes on a phone, or photos with captions | Both count.

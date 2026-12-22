@@ -64,3 +64,25 @@ Her open question about borrowed answers has a new row on 7b.
 | T10 | Memory in 8a | Fixed with H4. |
 | T11 | "Two big questions" | Fixed: "Two topics about the planet". |
 | T12 | The hub tile sells | Fixed. |
+
+## Recheck 1, commit 8ba0ee58
+
+All four on the same models. Hank called 11 of 12 resolved, Theo 11 of 12, Dana 7 of 8 (D3 is shared) and Ines 3 of 5.
+
+| Id | Finding | Decision |
+|---|---|---|
+| H4, T10 | The glance line and the "no buildings" row still put all eight things in the notes | Fixed. **Ruling:** as H4. "None here" can be told. |
+| H13 | Two Scouts, one trash can | Fixed. **Ruling:** one household plan and log can serve both, if each helps plan and tracks. |
+| T13 | "Other answers are fine" sits over eight required systems | Fixed. |
+| T14 | Home deadlines buried in the longest card | Fixed: named in the first session. |
+| T15 | Jump links read like advice | Fixed: their own line. |
+| T16 | Sealed batteries missing from 6a | Fixed: new row. |
+| T17, D9 | "The official list" of videos has no link | Fixed. |
+| T18 | "Beside each" is under each | Fixed. |
+| I4 | Wants "Go further" prompts | Declined again. An older Scout is covered in the overview. |
+| I5 | 7d has no row for "how we live" | Fixed: new row. The Ask stays. |
+| I6 | "Reading for 7 and 9" | Fixed: reading or videos. |
+| I7 | Climate sounds like atmosphere | Fixed. |
+| I8 | The household row leaves out logs and sketches | Changed: sketch added; the log is in H13. |
+
+Hank and Theo each had a major finding here (the same one), so they get a second recheck. Dana and Ines had only minor ones, now fixed.
