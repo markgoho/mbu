@@ -8,7 +8,7 @@ weight: 5
 ---
 Do this outdoors in the sun if you can: a mirror and a big X on the grass make the point better than a table.
 
-**You can't ask for:** a lit fire, a fired flare, a real beacon, Morse code beyond SOS, or a boat.
+**You can't ask for:** a lit fire, a fired flare, a real beacon, Morse code, or a boat.
 
 {{< mbc/expect path="5" children="false" >}}
 All three parts, **shown**. Real gear, homemade gear or a mock-up all work. The Scout uses it the way they would in an emergency.
@@ -30,18 +30,29 @@ Aircraft **or** drones: either is enough. The pamphlet doesn't mention drones. T
 {{< mbc/expect path="5.c" >}}
 **Two or more** ways that work from a boat in trouble, such as:
 
-- a horn or a whistle, sounded again and again
+- a horn or a whistle, sounded without stopping or again and again
 - an orange distress flag (a black square and circle), or any bright cloth
 - a mirror by day, or a light flashing SOS at night
 - a flare, shown but **not fired**
 - a "Mayday" call on a radio that's switched off
-- a beacon, pointed out but **not switched on**
+- an emergency beacon (an EPIRB or a PLB), pointed out but **not switched on**
 {{< /mbc/expect >}}
 
-## Facts to have at hand
+## Ground symbols
+
+{{< mbc/qa compact="true" >}}
+V | Need help
+X | Need medical help
+N | No
+Y | Yes
+Arrow | Going this way
+{{< /mbc/qa >}}
+
+These come from the [Federal Aviation Administration](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html). Make them at least 10 feet long, in a color that stands out. If in doubt, use SOS.
+
+## Other facts to have at hand
 
 {{< mbc/terms >}}
-Ground symbols | **V** need help. **X** need medical help. **N** no. **Y** yes. An arrow: going this way. **SOS** if in doubt. At least 10 feet long, in a color that stands out ([FAA](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html)).
 Body signals | The pamphlet has all 11 on page 47. Both arms up: pick us up.
 The pilot's answer | Rocking the wings side to side means "understood".
 Aiming a mirror | Hold out the other hand with two fingers in a V around the target. Put the flash on the fingers, then tilt it through the V.
@@ -69,5 +80,5 @@ Fires | Lay three small piles of sticks and leave them unlit.
 5b: Only shouting | That's one way, and it wears out fast. What else?
 5c: "I'd swim for shore and get help" | That isn't signaling, and it's how people drown. Hold on to the boat; it's easier to see.
 5c: The Scout has never been in a boat | Sit them on a bench with a whistle and an orange cloth.
-The Scout describes them all and shows none | Not met yet. It says show. Hand them a whistle and a mirror.
+5a, 5b, 5c: The Scout describes them all and shows none | Not met yet. It says show. Hand them a whistle and a mirror.
 {{< /mbc/qa >}}

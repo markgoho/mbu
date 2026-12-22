@@ -30,7 +30,7 @@ Five activities the family does away from home, approved by you. The list in the
 - what they'd do to prevent, protect from, mitigate, respond to and recover from an emergency
 - **the reasons** for what they propose
 
-Half a page of notes for each is plenty. Nothing says the plans have to be typed or in a certain form.
+Half a page of notes for each is plenty, in any form. The family doesn't have to do the activities; the plans are the requirement.
 {{< /mbc/expect >}}
 
 ## Situations
@@ -42,7 +42,7 @@ Halfway through 3a, the Scout wants to switch to 3b | Fine. They finish one of t
 3a: The Scout did it alone | Not met yet. It says with the help of an adult. They can go round again with one.
 3a: The school or the meeting place | It has to be similar to a home. A camp cabin or a church kitchen and hall is close enough. A gym isn't.
 3a: Twenty pages of checklist | The same PDF has a seven-page version with no explanations, for the walk-round. "NA" is an answer.
-3b: Activities done before you approved them | Your call. It asks for your approval, but doesn't say in advance. If you'd have approved them, you can now.
+3b: Plans made before you approved the activities | Your call. It asks for your approval, but doesn't say in advance. If you'd have approved them, you can now.
 3b: A troop campout | It says **family** activities. A campout with the family works.
 3b: The same plan five times with the name changed | Not met yet. Ask what's different about a beach and a movie theater.
 3b: No reasons given | Not met yet. They can tell you the reasons, and add a few words to each plan.

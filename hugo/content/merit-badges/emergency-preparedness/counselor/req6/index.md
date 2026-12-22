@@ -20,13 +20,13 @@ Two things are being judged: the rescuers don't wear themselves out, and the inj
 ## Stretchers that work
 
 {{< mbc/terms >}}
-Blanket and two poles | Lay one pole on the blanket and fold about two-fifths of it over. Put the second pole on the double layer, 6 inches from the edge, and fold the rest across. The patient's weight holds it.
+Blanket and two poles | Lay one pole on the blanket and fold about two-fifths of it over. Put the second pole on the double layer, 6 inches from the edge, and fold the rest across. The patient's weight holds it. The pamphlet has a drawing on page 77.
 Shirts or jackets and two poles | Button them, turn them inside out onto the poles, and overlap the bottoms.
 Sleeping bag and two poles | Slip the poles inside the bag. Poles about a foot longer than the bag.
 Others | A tarp, or a rope litter. Fine if it holds and it's comfortable.
 {{< /mbc/terms >}}
 
-## Doing it safely
+## Keeping practice safe
 
 {{< mbc/terms >}}
 Test it | Load it with packs and lift it a few inches before a person gets on.
@@ -45,7 +45,8 @@ A four-handed seat or a piggyback | Good carries, but not stretchers. The pamphl
 A folding stretcher, or a camp cot | Not improvised. It can be used to practice lifting.
 Built, but never lifted | Not met yet. It says show ways to **transport**. A few steps with a load is enough.
 A model made with pencils and a handkerchief | Good for planning. The Scout still builds and carries the real thing.
-A stretcher made for First Aid 10e | It can be one of the two if you're satisfied the Scout remembers how (4.2.3.6). The second kind, and the talk about sparing the rescuers, are new here.
+A stretcher made for First Aid 10e | They can build the same kind again, but they show it again here. The two requirements look alike and don't match exactly (4.2.3.6).
+Only the Scout and a parent are there | That works. The parent takes the other end, and a loaded pack is the patient.
 Six Scouts to get through | Take turns as builder and leader. Each Scout shows two kinds. The others can carry.
-The Scout can't lift, because of an injury or a disability | See the last line of [Different Scouts](../#different-scouts).
+The Scout can't lift, because of an injury or a disability | Talk with the unit leader and the parents. See [A Scout with special needs](../#different-scouts).
 {{< /mbc/qa >}}

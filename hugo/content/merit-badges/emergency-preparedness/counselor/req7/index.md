@@ -11,7 +11,7 @@ If the initials are new to you too, read [FEMA's short review](https://training.
 **You can't ask for:** an organization chart from memory, a FEMA course certificate, or a meeting with an official.
 
 {{< mbc/expect path="7.a" >}}
-- **NIMS:** a national system that lets every agency, from a town to the federal government, work the same way in an emergency, with the same words and methods
+- **NIMS:** a national system that lets governments, and groups like the Red Cross, work the same way in an emergency, with the same words and methods
 - **ICS:** the part used at the scene. One person or team in command, a clear chain below them, and a structure that grows or shrinks with the emergency
 - How it's used **locally:** who would be in command at a house fire near them, and who'd join for something bigger
 
@@ -56,5 +56,5 @@ Finance and administration | Tracks the costs and the hours.
 7b: Managing covered, training not | Not met yet. Ask "How do they practice?" A search for the county's name and "CERT" often finds it.
 7b: You work in emergency management | You can be a source. Let the Scout do the asking.
 7c: "We'd go and start helping" | Turning up uninvited gets in the way. FEMA's rule is that people deploy only when asked. Ask who would ask for them.
-7c: The Scout is in a crew, a ship or a troop that's never done this | It says how a troop **can** help. An imagined one is fine.
+7c: The Scout's troop has never done this, or the Scout is in a Venturing crew or a Sea Scout ship | It says how a troop **can** help. An imagined one is fine.
 {{< /mbc/qa >}}

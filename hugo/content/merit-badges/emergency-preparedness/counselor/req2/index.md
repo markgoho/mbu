@@ -6,9 +6,9 @@ description: "A family meeting, a fire escape plan that's drawn and practiced, a
 glance: "A family meeting and two plans, a fire escape plan drawn and practiced, and a disaster kit prepared or inspected."
 weight: 2
 ---
-All of this happens at home without you. The Scout brings back the drawing and the checklist, and tells you about the rest.
+All of this happens at home without you. The Scout brings back the floor plan and the map, and tells you about the rest.
 
-**You can't ask for:** a parent's note, a bought kit, a kit carried in for you to see, the home address, or a home that scores well.
+**You can't ask for:** a parent's note, a bought kit, the kit or its checklist handed in, the home address, or a home that scores well.
 
 {{< mbc/expect path="2.a" >}}
 - A meeting with the people they live with, after the 1b chart is done
@@ -55,7 +55,7 @@ Someone was away | Fine. Ask how they'll hear about the plan.
 It was a talk over dinner | That's a family meeting, if they got through the chart and made both plans.
 Only one plan, usually for leaving | Not met yet. It says sheltering in place **and** evacuation.
 The family won't sit down for it | Suggest ten minutes at a meal. Let the Scout lead with one question: "If we had to leave right now, where would we meet?"
-Something hard comes out about home | Don't probe. See the last [watch-out](../#watch-outs) if the Scout may not be safe.
+Something hard comes out about home | Don't probe. If the Scout may not be safe, follow [If a Scout may not be safe](../#watch-outs).
 {{< /mbc/qa >}}
 
 ### 2b: The fire escape plan
@@ -78,6 +78,6 @@ The family has no kit | The Scout can prepare one from what's in the house. Wate
 The kit is missing items | An inspection that finds gaps is still an inspection. Ask which gap they'd fix first.
 Only for leaving, or only for staying in | Not met yet. It covers both.
 The Scout used a list from Ready.gov or the Red Cross | Approve it. Both are good.
-They inspected a grandparent's kit | It says "a family disaster kit". A close relative's is reasonable to accept.
+They inspected a grandparent's kit | Not met yet, unless the Scout lives there too. It's for "evacuation of your home". They can use what they learned to put one together at home.
 Medicines or family papers in the kit | "Medicines" and "papers" is all you need to hear. Don't ask which ones.
 {{< /mbc/qa >}}

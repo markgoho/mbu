@@ -11,16 +11,14 @@ The last words of the requirement matter most: **without putting yourself in dan
 **You can't ask for:** a real wire, flame, smoke, water or ice, a swimming rescue, or CPR on a person.
 
 {{< mbc/expect path="4" children="false" >}}
-All four, **shown**. The Scout acts each one out with props and someone playing the victim, and says why it keeps them safe. Telling you isn't enough (10.1.2.0), but where the rescue is mostly a phone call, acting out the call is the rescue.
+All four, **shown**. The Scout acts each one out with props and someone playing the victim, and stays out of danger the whole time. If you can't tell whether a step was safe, ask. Telling you isn't enough (10.1.2.0), but where the rescue is mostly a phone call, acting out the call is the rescue.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.a" >}}
-In this order:
-
-1. Don't touch the person or the wire.
-2. Cut the power: pull the plug by its insulated part, or shut it off at the main switch or breaker.
-3. If they can't, stand somewhere dry and push the wire away with something dry that doesn't conduct, such as a wooden broom handle.
-4. Call 911, or have someone else call. Then first aid.
+- **Don't touch** the person or the wire. Get 911 called right away: send someone, or call on speaker.
+- **Cut the power** at the breaker or main switch, or pull the plug by its insulated part.
+- **If they can't,** stand somewhere dry and push the wire away with something long and dry that doesn't conduct, such as a wooden broom handle.
+- **Then** first aid, once the person is clear.
 
 **Prop:** a cut-off cord, or an extension cord that's plugged into nothing.
 {{< /mbc/expect >}}
@@ -40,13 +38,13 @@ In this order:
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.d" >}}
-More than one nonswimming rescue, with **at least one for someone who's fallen through ice**:
+More than one nonswimming rescue, with **at least one for someone who's fallen through ice**. All of these are done from the shore, the dock or the boat:
 
 - **Reach:** lie down or hold on to something, and hold out a pole, branch, paddle or towel.
 - **Throw:** a rope, a ring buoy, or anything that floats.
 - **Row:** a boat, with a life jacket on. A chair or a bench can be the boat.
 
-They stay on the shore, the dock or the boat.
+**On ice:** the Scout stays off it. Call 911 at once, because cold water takes a person's strength fast. Then push out a ladder or a branch, or slide a rope with a loop tied in the end.
 
 **Prop:** grass. The victim sits on it, and a rope or jug gets thrown past them.
 {{< /mbc/expect >}}
@@ -54,7 +52,7 @@ They stay on the shore, the dock or the boat.
 ## Keeping practice safe
 
 {{< mbc/terms >}}
-Water | Practice on dry land. If anyone goes in or on the water, Safe Swim Defense or Safety Afloat applies, with a trained adult 21 or older (7.0.1.1).
+Water | Practice on dry land. If anyone goes in or on the water, Scouting's water safety rules apply (Safe Swim Defense for swimming, Safety Afloat for boats), with a trained adult 21 or older (7.0.1.1).
 Throwing | Underhand, with a rope or an empty jug. Aim past the person, not at them.
 Fire | No matches or candles. Red or orange paper can stand in for flames.
 {{< /mbc/terms >}}
@@ -65,7 +63,7 @@ Fire | No matches or candles. Red or orange paper can stand in for flames.
 
 {{< mbc/qa >}}
 4a: Straight to the broom handle | Ask "Is there a way to make the wire dead first?" Cutting the power is safer.
-4a: A dry towel or a rolled-up newspaper | The pamphlet lists both. Accept them **after** cutting the power has been tried. The Scout never touches the wire or the person.
+4a: A dry towel or a rolled-up newspaper | The pamphlet lists both. Don't refuse them **if** cutting the power came first. Teach why a long wooden handle is better: it keeps hands away from the wire. If they aren't sure, waiting for help is right.
 4a: The same rescue for a fallen power line | Dangerous. A broom handle doesn't protect anyone from a power line. They stay well back, keep others away and call 911. The requirement asks only about a household wire.
 4b: "I'd hold my breath and run in" | Not yet. They can't see or smell the gas, or know how long the person will take to move. Firefighters bring their own air.
 4b: The person is lying just inside the open door | If the Scout can reach them from the doorstep without going in, pulling them out is fine.

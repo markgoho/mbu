@@ -10,6 +10,8 @@ Look for the project (8d) at the first session. It depends on someone else's cal
 
 **You can't ask for:** a real emergency, a project the Scout leads, a plan the troop has adopted, a new pack, or a minimum number of hours.
 
+**Find it on this page:** [what to listen for in 8a](#what-to-listen-for-in-8a), [duties, plan and pack](#8a-to-8c-duties-plan-and-pack), [what counts as a project](#8d-what-counts-as-a-project).
+
 {{< mbc/expect path="8.a" >}}
 All four services, and three things for each: the **duties**, the **training** and the **safety precautions**. A few points for each is enough.
 
@@ -34,7 +36,7 @@ A page is enough. Names can be jobs ("patrol leader calls two Scouts"), so no ph
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="8.d" >}}
-- The Scout takes part, with a job to do, in an emergency service project. A practice exercise counts the same as a real one.
+- The Scout takes part in an emergency service project. A practice exercise counts the same as a real one.
 - It's with a troop or a community agency, at Scout camp, or at a school.
 - Afterward, a talk with you about what they learned **and** what they practiced
 
@@ -61,17 +63,18 @@ A page is enough. Names can be jobs ("patrol leader calls two Scouts"), so no ph
 8b: A template with the blanks filled in | Fine. You can't require a form, or refuse one. Ask how the first ten minutes would go.
 8b: The troop has a plan, and the Scout would rather write a new one | Presenting the troop's plan is what the text asks when there is one. Improving it is a good extra.
 8b: Nobody knows if there's a plan | The Scout asks the Scoutmaster. If there isn't one, they write it.
+8b: The Scout is in a Venturing crew or a Sea Scout ship | Their own unit stands in for the troop.
 8c: It's the Scout's camping pack | A good base. Ask what they'd add to serve others: work gloves, a vest, a mask, a notebook.
 8c: The same pack as the evacuation kit in 2c | Some gear can be in both. The pack here is for going out to help, so they go through it with that in mind.
 8c: An ax or a saw is on the pamphlet's list | It isn't needed for every call. Leaving it out, with a reason, is fine.
-8c: The pack stayed at home | A photo or a list is fine. They still explain what's in it.
+8c: The pack stayed at home | Fine. They can explain the contents without it. A photo or a list helps, but you can't require one.
 {{< /mbc/qa >}}
 
 ### 8d: What counts as a project
 
 {{< mbc/qa >}}
-A school fire drill or lockdown drill | Filing out with the class isn't a service project. It counts if the Scout had a job: guiding younger students, checking rooms off with a teacher, helping to run it.
-Only the phone calls for a troop mobilization | Not met yet. The pamphlet says a practice mobilization can be part of the project but doesn't qualify by itself. Add something to do on arrival.
+A school fire drill or lockdown drill | Filing out with the class is following a drill, not taking part in a **service** project. Helping to run it is: guiding younger students, checking rooms off with a teacher, or watching the clock.
+Only the phone calls for a troop mobilization | Not met yet. Calls alone test the plan in 8b. 8d asks for a service project, so there has to be some service, real or practiced. The pamphlet reads it the same way. Add something to do on arrival.
 A mock accident, a lost-person search, a shelter set-up or a messenger run | All fine, and all in the pamphlet. A troop can run one in an evening.
 A role as a victim in a county disaster drill | Fine. The exercise needs one, and they see it from the inside.
 An ordinary food drive or park clean-up | Good service, but nothing about it is an emergency. It counts if it's for people hit by a disaster, or it's run as practice for one.
