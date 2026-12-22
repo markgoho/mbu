@@ -1,6 +1,6 @@
 ---
 title: "Stoves, menus and camp cooking"
-group_title: "Food"
+group_title: "Gear and food"
 req_number: "8"
 description: "Stove and fuel safety, types of lightweight stoves, a seven-meal menu, and three meals cooked for the patrol."
 glance: "Explain stove safety, plan seven meals, and cook three of them for the patrol, one on a lightweight stove."
@@ -15,7 +15,7 @@ Safety for all three, even if the troop uses only one kind of stove:
 
 - **Any stove:** outdoors and away from tents, on level ground, never left alone, cool before it's packed
 - **8a1** Gas canister: check that it's screwed on straight and not leaking before lighting
-- **8a2** Liquid fuel: fill it away from flames, never open or refill it hot, and expect a flare when it's lit
+- **8a2** Liquid fuel: fill it away from flames, leave some air space, wipe up spills and move away before lighting. Never open or refill it hot. It may flare when it's lit, so keep faces and sleeves back.
 - **8a3** Extra fuel: in its own marked container, upright, away from heat, tents and the house
 
 **Ask:** "The stove runs out halfway through supper. What do you do?"
@@ -34,7 +34,7 @@ At least two types of lightweight stove, with good and bad points for each.
 - A **camp menu** of seven meals: two breakfasts, three lunches, two suppers
 - How it would change for a backpacking **or** a float trip: lighter and nothing that spoils, or packed to stay dry
 - **Recipes,** and a **food list** with amounts for the patrol
-- A talk about protecting food from all three: weather, animals and contamination
+- A talk about protecting food from all three: **weather** (sealed bags or bins), **animals** (hung up, in a canister or in a locked car, never in a tent) and **contamination** (clean hands, cold food kept cold, raw meat kept apart)
 
 **Ask:** "Which of these meals wouldn't work if you had to carry it for two days?"
 {{< /mbc/expect >}}
@@ -52,10 +52,10 @@ They can be spread over more than one campout. A photo or a leader's word is eno
 ### 8a and 8b: Stoves
 
 {{< mbc/qa >}}
-The troop has no liquid fuel stove | They still explain the safety steps. Nothing says they have to use one.
-Cooking under the tent flap in the rain | Not safe, and not allowed in Scouting: no flames in or near a tent. Ask what gas builds up in there. It's carbon monoxide.
-A homemade alcohol stove | A clever idea, but homemade stoves are prohibited in Scouting ([Chemical Fuels and Equipment](https://www.scouting.org/health-and-safety/gss/gss06/)). Ask about ones you can buy.
-A big two-burner propane stove for 8b | Not a lightweight stove. It's fine to talk about in 8a, and to cook on in 8d for the meals that aren't the trail meal.
+8a: The troop has no liquid fuel stove | They still explain the safety steps. Nothing says they have to use one.
+8a: Cooking under the tent flap in the rain | Not safe, and not allowed in Scouting: no flames in or near a tent. Ask what gas builds up in there. It's carbon monoxide.
+8b: A homemade alcohol stove | A clever idea, but homemade stoves are prohibited in Scouting ([Chemical Fuels and Equipment](https://www.scouting.org/health-and-safety/gss/gss06/)). Ask about ones you can buy.
+8b: A big two-burner propane stove | Not a lightweight stove. It's fine to talk about in 8a, and to cook on in 8d for the meals that aren't the trail meal.
 {{< /mbc/qa >}}
 
 ### 8c: The menu

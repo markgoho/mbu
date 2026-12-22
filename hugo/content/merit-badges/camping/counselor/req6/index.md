@@ -1,6 +1,6 @@
 ---
 title: "Tents, water, campsites, packs and sleeping bags"
-group_title: "Gear"
+group_title: "Gear and food"
 req_number: "6"
 description: "Four types of tents, camp sanitation and water treatment, choosing a site, two kinds of pack, sleeping bags and a ground bed."
 glance: "Five talks about gear and campsites, plus three things done: a tent pitched, water treated two ways, a ground bed made."
@@ -75,6 +75,7 @@ Pitched with a parent or a sibling | It says with another **Scout**. They can do
 ### 6b: Sanitation and water
 
 {{< mbc/qa >}}
+Camp staff watched it at summer camp | If that person counsels Camping, it's signed off already. If not, it's quick to show you again.
 No stream nearby | Tap water is fine for showing the steps. Nobody has to drink it.
 A 30-minute wait for the tablets | They show each step and tell you how long to wait. You don't have to sit through it.
 Boiling is one of the two | An adult who knows the stove supervises. They bring it to a full rolling boil and say how long to keep it there.
@@ -88,5 +89,5 @@ The Scout describes two ways | Not met yet. It says demonstrate.
 6d: Nobody has an external-frame pack | They're less common now. A picture is enough for telling the difference.
 6d: "Internal is just better" | Ask when someone might choose the other.
 6e: A ground bed with no sleeping pad | Blankets, spare clothes or a foam sheet can insulate. A pad is easier.
-6e: The bed is on your living room floor | The text says a ground bed. Outside on the grass is easy, or take a photo from the next campout.
+6e: The bed is on your living room floor | Not yet. It's a **ground** bed. Outside on the grass is fine, or a photo from the next campout.
 {{< /mbc/qa >}}

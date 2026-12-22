@@ -1,6 +1,6 @@
 ---
 title: "Looking back"
-group_title: "Looking back"
+group_title: "Camping and looking back"
 req_number: "10"
 description: "What the badge taught the Scout about five subjects, and how Scout spirit, the Oath and the Law apply to camping."
 glance: "Talk about what the badge taught them, and how the Scout Oath and Scout Law apply outdoors."
@@ -22,13 +22,21 @@ Then how **Scout spirit, the Oath and the Law** apply to camping and to outdoor 
 
 If the Scout gets stuck, point back to what they did.
 
-{{< mbc/qa >}}
+{{< mbc/terms >}}
 Personal health and safety | First aid and weather (1), layers and footwear (5), stove safety (8a).
 Survival | The essentials (5d), finding the way (3), staying warm and dry (6e), safe water (6b).
 Public health | Sanitation and dishes (6b), keeping food safe (8c). It's about keeping the **whole group** well.
 Conservation | The project (9c), Leave No Trace (2).
 Good citizenship | Helping another group (4b), asking permission (9c), sharing public land with other people.
-{{< /mbc/qa >}}
+{{< /mbc/terms >}}
+
+## The words to have in front of you
+
+{{< mbc/terms >}}
+Scout Oath | On my honor I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
+Scout Law | A Scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.
+Scout spirit | Living by the Oath and the Law every day, not only at meetings.
+{{< /mbc/terms >}}
 
 ## Situations
 

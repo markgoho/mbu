@@ -1,6 +1,6 @@
 ---
 title: "Packing for a patrol campout"
-group_title: "Gear"
+group_title: "Gear and food"
 req_number: "7"
 description: "A checklist of personal and patrol gear, and a packed pack that's easy to reach into and comfortable to carry."
 glance: "A gear checklist for a patrol campout, and a pack the Scout shows is packed well."
@@ -35,7 +35,7 @@ It can be at a meeting before the trip, or on live video.
 7b: Everything's in there, but the rain gear is at the bottom | Ask "It starts to rain. What do you do?" Let them repack and show you again.
 7b: No patrol gear or food in the pack | Not finished. The requirement names both. A pot and a bag of food is a share.
 7b: The trip is the day after tomorrow, and you can't meet | A live video call works, with a parent or guardian there.
-7b: The campout is over | If the Scoutmaster saw the pack, their word or a photo is evidence (7.0.3.1), and the Scout talks you through it. Otherwise the Scout packs for the next one.
+7b: The campout is over | It says **show**, and a pack is easy to bring. The Scout packs the same gear again, with a share of patrol equipment and food, and shows you. They don't have to wait for another campout.
 7b: The Scout uses a duffel for car camping | Everything here is about carrying a pack: comfort, balance and what's needed first. Have them pack a backpack.
 7b: Can one pack do for 5e as well? | Yes. The Scoutmaster inspects it for 5e, and the Scout shows it to you for 7b.
 {{< /mbc/qa >}}

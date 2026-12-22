@@ -1,0 +1,66 @@
+# Camping counselor guide: triage, 2026-12-22
+
+Round 1 on commit dc807c77: Dana (`agy`), Hank and Theo (`claude`/opus), Ines (`claude-or`/deepseek). The site owner waived ruling sign-off for this batch, so decisions are recorded here and in the PR.
+
+"Shared" means the finding affects every counselor guide, so it isn't changed in this PR.
+
+## Dana
+
+| Id | Finding | Decision |
+|---|---|---|
+| D1 | No explanation of blue cards, Scoutbook, partials | Moved: shared, tracked in #363. |
+| D2 | Two-deep wording confuses a counselor-only adult | Fixed. The Guide to Safe Scouting (read) says counselor-only registration doesn't satisfy two-deep leadership anywhere, not only on outings. The bullet now says "you need two others". |
+| D3 | Cotton sleep shirt in the cold | Changed. The line that excused it is gone; wool or synthetic is named as the better answer. One shirt on a list still isn't grounds to refuse 5a. |
+| D4 | Liquid fuel hazards missing | Fixed: air space, spills, moving away, flare. |
+| D5 | Is declination required? | Fixed. **Ruling:** the text doesn't name it, so it can't hold up the badge. |
+| D6 | What to bring to the first session | Fixed, in the plan's opening. |
+| D7 | Unexplained jargon | Fixed: Webelos, camporee, Order of the Arrow. |
+| D8 | Oath, Law and Scout spirit not printed on req 10 | Fixed. |
+| D9 | No cues for food protection (8c) | Fixed. |
+| D10 | Requirements 3, 4, 7 and 9 have no Ask line | Declined. An Ask goes only where the verb calls for a conversation (`docs/agents/counselor-guide.md`). The overview now says so. |
+
+## Hank
+
+| Id | Finding | Decision |
+|---|---|---|
+| H1 | 4b leaves out "in your area" | Changed. The full phrase is quoted, another group is named as the better choice, and the lede no longer argues with the row. **Ruling** kept: the text doesn't say "another", so help for the Scout's own patrol isn't refused if all five parts are there. |
+| H2 | 7b says show, then takes a leader's word | Fixed. **Ruling:** the Scout shows the counselor the pack; after the campout they pack the same gear again. |
+| H3 | Trek plan gained required contents | Fixed. **Ruling:** the text lists no contents; where, when and the route are what's reasonable. |
+| H4 | One-day event list too generous | Fixed with Hank's wording, shortened. |
+| H5 | Leaving camp after four nights ruled flatly | Fixed: the reason and source are given. |
+| H6 | "They count" and "your call" mixed | Fixed. |
+| H7 | Snow cave needs its reasoning | Fixed. |
+| H8 | One hike for two adventures has no citation | Fixed (4.2.3.6). |
+| H9 | Old 9a has no date | Changed: linked to a 2015 post that quotes the old wording. The date of the change wasn't found, so it's open in the PR. |
+| H10 | Living room ground bed gets no ruling | Fixed. **Ruling:** not yet. |
+| H11 | "Any order" against "save this for last" | Fixed. |
+
+Hank's open questions: camp staff who watched 6b now have a row; a cabin weekend for 9b now has a ruling (not met, because "these camping experiences" are the ones in 9a); the two plans in 2 cover the principles between them, which the page already says.
+
+## Ines
+
+| Id | Finding | Decision |
+|---|---|---|
+| I1 | Four pages have no Ask line | Declined, as D10. |
+| I2 | Different Scouts lives only on the overview | Declined. It's the shared page anatomy, and the rows would repeat. |
+| I3 | Expect blocks hand over the answer list | Declined. A counselor who doesn't know packs needs the points to judge by. |
+| I4 | Let the Scout reach "mitigate" | Fixed. |
+| I5 | A follow-up after each Ask | Declined. Pressing a right but short answer drifts past the requirement. |
+| I6 | Nothing for the Scout who wants more | Fixed: one line with three badges. |
+
+## Theo
+
+| Id | Finding | Decision |
+|---|---|---|
+| T1 | Evidence table is codes, two mismatches | Fixed. |
+| T2 | Nights count laid out as a glossary | Fixed: a table, with the numbers bold. |
+| T3 | No way to jump to a situation on req 9 | Fixed on req 9. Req 8 is short enough without. |
+| T4 | "Long-term" defined too late | Fixed. |
+| T5 | Plan drops 4a, 4b, 7a | Fixed. |
+| T6 | Two scheduling sections, orphaned fifth card | Fixed: one section, four stages. A single-column timeline is shared. |
+| T7 | Reference and rulings swap looks | Fixed on req 10. The "sources differ" list on req 1 follows the First Aid guide. |
+| T8 | Situations labeled three ways | Fixed: req 8's stove rows carry ids. |
+| T9 | "You can't ask for" against "Ask" | Declined: shared label. |
+| T10 | Most serious watch-out last | Fixed. The 9b bullet is cut; req 9 has it. |
+| T11 | Two "Overview" labels, groups of one | Changed: fewer groups. The labels are shared. |
+| T12 | Hub has no search field | Declined here: shared page. |

@@ -65,7 +65,7 @@ Getting a stinger out | Scrape or pluck. Speed matters more than the tool.
 
 {{< mbc/qa >}}
 1a: Only "bears" | Take it, then ask what's more likely. Burns, cuts and cold hurt far more campers.
-1a: "Mitigate" means nothing to the Scout | Explain the word: making it less serious if it does happen. A helmet doesn't stop a fall. Then let them try again.
+1a: "Mitigate" means nothing to the Scout | Ask for something that makes a hazard less serious when it does happen, like a helmet in a fall. That's mitigating. Then let them try again.
 1b: Only what to do once it rains | Ask what they'd check the day before.
 1b: "We'd stay in the tent" for lightning | Not a safe answer. Ask what a tent does in a lightning storm, and where the cars are.
 1c: Quick answers with no detail | Hand over a first aid kit: "Show me on your own heel." Naming the treatment isn't showing it.

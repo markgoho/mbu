@@ -6,7 +6,7 @@ description: "A roster for the Scout's own patrol, and helping a patrol or Webel
 glance: "A duty roster for a real campout, then help with five kinds of preparation for a patrol or Webelos unit."
 weight: 4
 ---
-These are two separate jobs. In 4a the Scout organizes; in 4b they help someone else get ready.
+These are two separate jobs: 4a is one roster for the Scout's own patrol, and 4b is help with everything a group needs before a campout.
 
 **You can't ask for:** the Scout to be patrol leader, to run the campout, or to stay overnight with the group they helped.
 
@@ -32,7 +32,7 @@ They're helping, not doing it all. A leader of that group can tell you what the 
 4a: Only the cooks are listed | Every member needs an assignment. Ask who gets water, who cleans up and who stores the food.
 4a: A made-up campout | Not met. It says **actual**. The Scout makes one for the next campout.
 4a: The Scout isn't in a patrol, or only three are going | Use the group they'll camp with.
-4b: The Scout helped their own patrol | The text says "a Scout patrol", not "another patrol", so you can't rule it out. The roster from 4a covers only one of the five. Newer Scouts are often the ones who need the help.
+4b: The Scout helped their own patrol | "A Scout patrol or a Webelos Scout unit in your area" sounds like another group, and that's the better choice to suggest at the start. But the text doesn't say "another", so don't refuse it if the Scout helped with all five. The roster from 4a covers only one of them.
 4b: Helped with the menu and the roster only | Not finished. Ask what's left: equipment, planning, setting up camp.
 4b: Setting up camp, when the Scout wasn't there | The requirement is to help them **prepare**. Teaching the group to pitch tents and lay out a camp beforehand meets it.
 4b: A Webelos den | Webelos Scouts are fourth graders. They can't camp with a troop, and their own overnights are for the den, its families and its leaders ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss03/)). So the Scout helps at a den meeting before the trip. The den leader knows what's allowed.
