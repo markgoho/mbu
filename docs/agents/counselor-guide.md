@@ -34,9 +34,9 @@ The step is done when four reviews are in `docs/research/persona-reviews/raw/`.
 
 ### 5. Triage, fix, recheck
 
-Follow "Responding to a round" in `docs/agents/persona-review.md`. Write the triage file, fix, and rerun each persona with `PREVIOUS` and `TRIAGE` set. Repeat until a recheck brings only minor findings that you've fixed.
+Follow "Responding to a round" in `docs/agents/persona-review.md`. Write the triage file, fix, and rerun each persona with `PREVIOUS` and `TRIAGE` set. Stop when a recheck brings only minor findings that you've fixed, or after two rechecks, whichever comes first. List any finding still open in the PR body, beside the rulings.
 
-The step is done when the last recheck's findings are fixed or decided in the triage.
+The step is done when the last recheck's findings are fixed, decided in the triage, or listed as open in the PR body.
 
 ### 6. Get rulings signed off, then merge
 
