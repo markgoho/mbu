@@ -219,12 +219,15 @@
   {{ end }}
 {{ end }}
 
+{{/* The badge data has no paragraph breaks. These two labels start a new one. */}}
+{{ $text := replaceRE ` (Safety Note|Alternative Requirement): ` "<br><br>**$1:** " $req.text }}
+
 {{ return (dict
   "path" $req.path
   "marker" $marker
   "content_name" $badgeName
   "title" $title
-  "text" $req.text
+  "text" $text
   "pill" $req.subrequirement_mode
   "guide_href" $guideHref
   "resources" (cond $hideResources (slice) $req.resources)
