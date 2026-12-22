@@ -65,9 +65,9 @@ Extreme dieting, skipping meals to lose weight, or obsessing over calories can l
     url="https://youtu.be/xyQY8a-ng6g" >}}
 
 {{< drg/external-link
-    title="MyPlate.gov"
-    url="https://www.myplate.gov/"
-    description="The USDA's official guide to balanced eating, with interactive tools, recipes, and resources for all ages." >}}
+    title="What Is MyPlate? (archived)"
+    url="https://web.archive.org/web/20251215010014/https://www.myplate.gov/eat-healthy/what-is-myplate"
+    description="An archived copy of USDA's MyPlate page on the five food groups. The live MyPlate site is no longer online." >}}
 
 {{< drg/next-page
     text="You understand how nutrition powers every dimension of fitness"

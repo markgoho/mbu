@@ -39,9 +39,11 @@ Use rocks, logs, clothing, or any contrasting material to create large symbols o
 |---|---|
 | **V** | Need assistance |
 | **X** | Need medical help |
-| **I** | Need supplies |
+| **N** | No |
+| **Y** | Yes |
 | **→** (arrow) | Traveling this direction |
-| **LL** | All is well |
+
+If you can't remember the code, spell out **SOS**.
 
 Make symbols at least **10 feet long** using materials that contrast with the ground — dark rocks on light sand, bright fabric on dark earth.
 

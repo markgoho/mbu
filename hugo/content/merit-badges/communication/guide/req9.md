@@ -86,7 +86,7 @@ One of the best ways to research a career is to interview someone who does it â€
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-According to the Bureau of Labor Statistics, media and communication occupations are projected to grow faster than the average for all occupations. The rise of digital content, social media, and streaming platforms continues to create new job opportunities that did not exist a decade ago.
+According to the Bureau of Labor Statistics, the total number of media and communication jobs is expected to stay about the same from 2025 to 2035. There is still room to get in: about 88,500 openings are projected each year, mostly to replace people who leave the field.
 {{< /drg/did-you-know >}}
 
 ## Having the Discussion

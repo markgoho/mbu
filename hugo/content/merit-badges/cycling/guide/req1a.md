@@ -84,7 +84,7 @@ Your counselor wants you to think about hazards using four steps. Here is how th
 | **Respond** | Handle the situation after it occurs | Pulling off the road to treat a wound and calling for help if needed |
 
 {{< drg/did-you-know >}}
-Studies show that wearing a properly fitted bicycle helmet reduces the risk of serious head injury by up to 70%. That one piece of gear is the single most effective thing you can do to protect yourself while riding.
+Studies show that wearing a properly fitted bicycle helmet reduces the risk of serious head injury by about 70%. That one piece of gear is the single most effective thing you can do to protect yourself while riding.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/intersection-awareness.avif" alt="Bird's-eye view illustration of a cyclist approaching an intersection, showing sight lines and potential hazard zones with turning cars" >}}

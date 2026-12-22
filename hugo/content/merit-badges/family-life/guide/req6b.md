@@ -55,7 +55,7 @@ This is one of the most important conversations you can have with your family. T
 **Financial pitfalls** — spending beyond your means, accumulating debt, or falling for online scams — can start in the teen years. Learning to manage money now protects you later.
 
 {{< drg/safety-first >}}
-If you or someone you know is in crisis, help is available 24/7. The 988 Suicide & Crisis Lifeline can be reached by calling or texting **988**. The Crisis Text Line is available by texting **HELLO** to 741741. You are never alone.
+If you or someone you know is in crisis, help is available 24/7. The 988 Suicide & Crisis Lifeline can be reached by calling or texting **988**. The Crisis Text Line is available by texting **HOME** to 741741. You are never alone.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="A Friend Asks You to Try Something You Know Is Wrong" >}}
@@ -111,7 +111,7 @@ Every family has a budget, even if it's informal. Understanding that your family
 - What financial goals does our family have?
 
 {{< drg/did-you-know >}}
-According to the National Endowment for Financial Education, 69% of parents report some reluctance to discuss money with their children. But families who talk openly about finances raise kids who are significantly better at managing money as adults.
+Plenty of parents find it hard to talk about money with their children. Asking a respectful question about how your family budgets can be a good way to start.
 {{< /drg/did-you-know >}}
 
 ---

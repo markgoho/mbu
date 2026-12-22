@@ -13,6 +13,10 @@ Cooking is also one of the Eagle-required merit badges, and for good reason. It 
 
 {{< related-guide rank="first-class" req="2a" title="First Class Camp Kitchen & Meal Planning Guide" description="Learn patrol meal planning, budgeting, Dutch oven cooking, and camp kitchen sanitation for First Class rank." />}}
 
+{{< drg/tip >}}
+Meals can't count twice. The official note above requirement 1 says the meals you cook for requirements 4, 5, and 6 count only toward this badge, and meals you cook for a rank (like First Class) or another badge don't count here. Don't repeat a menu within requirements 4, 5, and 6 either.
+{{< /drg/tip >}}
+
 ## Then and Now
 
 ### Then — Cooking for Survival

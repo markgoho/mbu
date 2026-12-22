@@ -20,7 +20,7 @@ This requirement goes beyond just identifying energy use — it asks you to prop
 **What to do:** Lower the thermostat 2–3°F in winter and raise it 2–3°F in summer. Use a programmable thermostat to reduce heating/cooling when nobody is home or everyone is asleep.
 
 **Benefits:**
-- Saves 5–10% on heating and cooling costs per degree adjusted
+- Can save as much as 10% a year on heating and cooling if you turn the thermostat back 7–10°F for 8 hours a day, according to the U.S. Department of Energy
 - Reduces greenhouse gas emissions from energy generation
 - No cost to implement
 

@@ -19,7 +19,7 @@ A helmet is non-negotiable. It is the single most effective piece of safety equi
 
 #### How a Helmet Protects You
 
-A cycling helmet has two layers: a hard outer shell that spreads the force of an impact across a wide area, and a foam inner liner (usually expanded polystyrene, or EPS) that crushes on impact to absorb energy before it reaches your skull. Together, they reduce the risk of serious head injury by up to 70%.
+A cycling helmet has two layers: a hard outer shell that spreads the force of an impact across a wide area, and a foam inner liner (usually expanded polystyrene, or EPS) that crushes on impact to absorb energy before it reaches your skull. Together, they reduce the risk of serious head injury by about 70%.
 
 #### Fitting Your Helmet
 

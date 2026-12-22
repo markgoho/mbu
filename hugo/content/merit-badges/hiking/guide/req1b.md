@@ -12,7 +12,7 @@ next_title: "Hiking Practices"
 {{< drg/requirement number="1b" />}}
 
 {{< drg/safety-first >}}
-First aid knowledge is one of the most important skills a hiker can possess. However, reading this guide is not a substitute for hands-on training. To truly "Be Prepared," you should take a formal first aid course through the Red Cross, Scouts America, or a similar organization. Always hike with a buddy and ensure someone knows your itinerary before you head out.
+First aid knowledge is one of the most important skills a hiker can possess. However, reading this guide is not a substitute for hands-on training. To truly "Be Prepared," you should take a formal first aid course through the Red Cross, Scouting America, or a similar organization. Always hike with a buddy and ensure someone knows your itinerary before you head out.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/first-aid-kit-trail.avif" alt="An open first-aid kit on a rock with bandages, moleskin, and antiseptic wipes visible" >}}

@@ -79,18 +79,18 @@ Choking happens when food or another object blocks the airway. It can happen to 
 **First Aid for Choking (Conscious Person):**
 
 1. Ask, "Are you choking? Can I help?" If they nod yes but cannot speak, act immediately.
-2. Stand behind the person and wrap your arms around their waist.
-3. Make a fist with one hand and place it just above their belly button, below the ribcage.
+2. Stand behind the person, put one arm across their chest, and lean them forward. Give five firm back blows between the shoulder blades with the heel of your hand.
+3. If they still can't breathe, wrap your arms around their waist. Make a fist with one hand and place it just above their belly button, below the ribcage.
 4. Grasp your fist with your other hand.
-5. Deliver quick, upward thrusts (abdominal thrusts / Heimlich maneuver) until the object is dislodged or the person can breathe.
+5. Give up to five quick, inward and upward thrusts (abdominal thrusts / Heimlich maneuver). Repeat five back blows and five thrusts until the object is dislodged or the person can breathe.
 6. If the person becomes unconscious, lower them to the ground and call 911. Begin CPR if you are trained.
 
 {{< drg/be-prepared title="Someone Is Choking at the Table" safety="true" >}}
 You are eating dinner and the person across from you suddenly grabs their throat and cannot speak.
 
 - **Step 1:** Stay calm. Ask, "Are you choking?" If they nod, tell someone to call 911.
-- **Step 2:** Stand behind them. Place your fist above their navel.
-- **Step 3:** Deliver firm upward thrusts until the object comes out.
+- **Step 2:** Stand behind them, lean them forward, and give five firm back blows between the shoulder blades.
+- **Step 3:** Place your fist above their navel and give five firm inward and upward thrusts. Repeat back blows and thrusts until the object comes out.
 - **Step 4:** If they lose consciousness, lower them to the floor and begin CPR. Continue until help arrives.
 {{< /drg/be-prepared >}}
 

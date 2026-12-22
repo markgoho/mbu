@@ -72,9 +72,9 @@ Pick a country you would actually like to visit or learn more about. If you alre
 {{< drg/image src="images/geography-economy-map.avif" alt="An illustrated map showing a country's key geographic features with labels showing how each feature connects to the economy" >}}
 
 {{< drg/external-link
-    title="CIA World Factbook — Country Profiles"
-    url="https://www.cia.gov/the-world-factbook/countries/"
-    description="Detailed profiles of every country, including geography, resources, economy, and trade partners — your best starting point for research." >}}
+    title="CIA World Factbook — Country Profiles (archived January 2026)"
+    url="https://web.archive.org/web/20260119042144/https://www.cia.gov/the-world-factbook/countries/"
+    description="Profiles of every country, including geography, resources, economy, and trade partners. The CIA ended the Factbook in February 2026, so check a newer source for current figures." >}}
 
 {{< drg/external-link
     title="National Geographic — Countries"

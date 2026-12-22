@@ -19,7 +19,7 @@ Not all recipes are created equal. As a beginning cook, look for recipes that ar
 
 - **Clear and detailed** — step-by-step instructions with specific measurements
 - **Appropriate for your skill level** — start with recipes labeled "easy" or "beginner"
-- **Tested and reviewed** — recipes from reputable sources (USDA MyPlate Kitchen, cooking magazines, established food websites) are more reliable than random social media posts
+- **Tested and reviewed** — recipes from reputable sources (Nutrition.gov, cooking magazines, established food websites) are more reliable than random social media posts
 - **Complete** — a good recipe lists prep time, cook time, serving size, and all ingredients
 
 {{< drg/tip >}}
@@ -88,9 +88,9 @@ The average American family spends about $270 per week on food. Learning to plan
 - **Minimize waste.** Plan meals that use overlapping ingredients. If you buy a bunch of celery for one recipe, find another recipe that uses celery too.
 
 {{< drg/external-link
-    title="MyPlate Kitchen — Recipe Search"
-    url="https://www.myplate.gov/myplate-kitchen"
-    description="Search for healthy, budget-friendly recipes by food group, meal type, and cooking time." >}}
+    title="Nutrition.gov — Recipe Search"
+    url="https://www.nutrition.gov/recipes"
+    description="Search USDA's recipes by food group and meal type, or pick ones that take 30 minutes or less." >}}
 
 {{< drg/next-page
     text="You have your recipes, shopping list, and budget ready."

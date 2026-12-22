@@ -54,7 +54,7 @@ If you are looking for an Eagle Scout project, drowning prevention offers many o
 
 {{< drg/experience-card title="Junior Lifeguard Programs" details="Location: Community pools and beaches nationwide | Ages: 11–15 | Highlights: Build swimming fitness, learn rescue skills, prepare for lifeguard certification" >}}
 
-{{< drg/experience-card title="BSA Aquatics Camp Programs" details="Location: BSA Council camps nationwide | Highlights: Mile Swim BSA, Snorkeling BSA, BSA Lifeguard certification, and aquatics-focused merit badges at summer camp" >}}
+{{< drg/experience-card title="Scouting America Aquatics Camp Programs" details="Location: Scouting America council camps nationwide | Highlights: Mile Swim Award, Snorkeling Award, lifeguard certification, and aquatics-focused merit badges at summer camp" >}}
 
 {{< drg/experience-card title="USLA Junior Lifeguard Program" details="Location: Ocean beaches in participating communities | Highlights: Ocean swimming, rescue board training, first aid, surf awareness, physical fitness" >}}
 

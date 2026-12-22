@@ -64,7 +64,7 @@ This pledge is about your relationship with other people and the wildlife. The t
 - **Respect Wildlife:** You are in their home. Observe animals from a distance and never feed them. Feeding wildlife changes their natural behavior and can make them dangerous to humans or unable to survive on their own.
 
 {{< drg/did-you-know >}}
-The "Rule of Thumb" is a great way to check your distance from wildlife. If you can cover the animal with your thumb held at arm's length, you are likely at a safe distance. If the animal can be seen around your thumb, you are too close!
+Many national parks require you to stay at least 25 yards from most wildlife and 100 yards from predators like bears and wolves. Check the rule for your park. Wherever you are, if an animal reacts to you, you are too close. Back away.
 {{< /drg/did-you-know >}}
 
 ---

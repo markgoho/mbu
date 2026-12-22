@@ -37,7 +37,7 @@ For each of the four emergency services below, think about three things: What wo
 
 #### 1. Crowd and Traffic Control
 
-**Duties:** Directing pedestrian traffic away from hazard areas, keeping onlookers from interfering with emergency operations, guiding vehicles through detours, and maintaining order at shelters or distribution points.
+**Duties:** Keeping people on foot out of closed areas, moving a crowd back with caution tape, and pointing people where they need to go. The pamphlet says Scouts should do crowd and traffic control only at official Scouting America functions, and always under the officials in charge. Leave directing vehicles to them.
 
 **Training needed:** Clear hand signals, verbal communication techniques, understanding of traffic safety, conflict de-escalation.
 

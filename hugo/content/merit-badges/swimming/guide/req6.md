@@ -69,7 +69,7 @@ HELP stands for **Heat Escape Lessening Posture**. It is used when you are alone
 3. **Keep your head above water** (the life jacket does this for you).
 4. **Stay as still as possible.**
 
-This position protects the areas of your body that lose heat fastest: your head, neck, sides of the chest, and groin. In cold water, the HELP position can increase your survival time by up to 50% compared to treading water.
+This position protects the areas of your body that lose heat fastest: your head, neck, sides of the chest, and groin. Treading water loses heat almost as fast as swimming, so staying still buys you time.
 
 ### The Huddle Position
 
@@ -98,9 +98,9 @@ When you swim or move in cold water, you do three things that accelerate heat lo
 2. **You expose more surface area.** Spreading your arms and legs to swim exposes the high-heat-loss areas of your body — your armpits, sides of the chest, and inner thighs.
 3. **You push away the thin layer of warmed water** next to your skin. Your body naturally warms a thin boundary layer of water against your skin. Swimming constantly replaces this with fresh cold water.
 
-### The Numbers
+### What That Means for You
 
-Studies by the U.S. Coast Guard show that a person swimming in cold water loses body heat approximately 35% faster than a person holding still in the HELP position. In 50°F water, a swimmer might survive 1 to 2 hours, while a person in the HELP position might survive 2 to 4 hours.
+Vigorous swimming chills you fastest, and treading water is nearly as bad. Survival floating also costs you heat, because it puts your face and head in the water. Floating still in a life jacket, with your head out and your knees drawn up, saves the most.
 
 {{< drg/be-prepared title="Unexpected Cold Water Immersion" safety="true" >}}
 If you fall into cold water unexpectedly:
@@ -112,9 +112,9 @@ If you fall into cold water unexpectedly:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="U.S. Coast Guard — Cold Water Safety"
-    url="https://www.uscgboating.org/recreational-boaters/cold-water-survival.php"
-    description="Official Coast Guard guidance on cold water survival, including the HELP position and hypothermia prevention." >}}
+    title="National Weather Service — Cold Water Safety"
+    url="https://www.weather.gov/safety/coldwater"
+    description="What cold water does to your body, and how to stay afloat and warm until help arrives." >}}
 
 {{< drg/image src="images/help-position.avif" alt="A Scout wearing a life jacket in the water demonstrating the HELP position — knees drawn to chest, arms crossed over chest, head above water" >}}
 

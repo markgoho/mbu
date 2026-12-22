@@ -21,11 +21,11 @@ You have spent 12 weeks building your fitness and learning about your body. Now 
 
 The fitness and health industry is one of the fastest-growing sectors in the economy. If you enjoy helping people get healthier and stronger, there are many career paths to explore. Here are some to consider:
 
-**Personal trainer / Fitness coach.** Personal trainers design exercise programs for clients and guide them through workouts. They work in gyms, studios, homes, or online. Certification programs (like ACE, NASM, or ACSM) are required, and many trainers have a degree in exercise science or kinesiology.
+**Personal trainer / Fitness coach.** Personal trainers design exercise programs for clients and guide them through workouts. They work in gyms, studios, homes, or online. Personal trainers usually must be certified (by a group like ACE, NASM, or ACSM) before they work with clients, and many trainers have a degree in exercise science or kinesiology.
 
 **Physical therapist.** Physical therapists help people recover from injuries, surgeries, and chronic conditions through targeted exercise and movement. This career requires a Doctor of Physical Therapy (DPT) degree — typically 7 years of college. It is a highly respected and well-compensated field.
 
-**Registered dietitian / Nutritionist.** Dietitians help people make informed food choices to improve their health, manage diseases, and optimize performance. A bachelor's degree in nutrition or dietetics plus supervised practice is required.
+**Registered dietitian / Nutritionist.** Dietitians help people make informed food choices to improve their health, manage diseases, and optimize performance. To become a registered dietitian, you need a graduate degree plus supervised practice before you can take the registration exam. (A bachelor's was enough until 2024.)
 
 **Athletic trainer.** Athletic trainers work with athletes to prevent, diagnose, and treat injuries. They are found in schools, colleges, professional sports, clinics, and military settings. A master's degree in athletic training is typically required.
 
@@ -66,7 +66,7 @@ Think about what you enjoyed most during your 12-week program and explore how to
 **Adaptive sports and fitness.** For Scouts with physical disabilities, there is a growing world of adaptive sports — wheelchair basketball, sit-skiing, handcycling, adaptive yoga, and more. Organizations like the Adaptive Sports Center and Move United connect people with resources and opportunities.
 
 {{< drg/did-you-know >}}
-The average American adult will spend approximately $155,000 on healthcare over their lifetime. Regular physical activity can reduce that number significantly by preventing chronic diseases. Investing in fitness now — through a hobby you love — is one of the smartest financial decisions you can make.
+Regular physical activity helps prevent chronic diseases, which can be expensive to treat. Investing in fitness now — through a hobby you love — pays off for your health and can pay off for your wallet too.
 {{< /drg/did-you-know >}}
 
 {{< drg/be-prepared title="Finding Your Activity" >}}

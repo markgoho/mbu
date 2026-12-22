@@ -24,8 +24,8 @@ If you are swimming toward a victim and they go under before you arrive, here is
 1. **Mark the spot.** Pick a landmark on shore — a tree, a sign, a dock post — and line it up with the spot where the victim was last seen. If possible, pick two landmarks (one on each side) to create a cross-reference.
 2. **Swim to the last-seen location as fast as possible.** Use a strong crawl stroke.
 3. **Upon arrival, perform a surface dive** to search the bottom.
-4. **Search systematically.** Start at the last-known position and expand outward in a circle.
-5. **If you do not find them on the first dive, surface, breathe, and dive again.** Repeat.
+4. **Search the immediate area.** Start at the last-known position and work outward.
+5. **If you do not find them on the first dive, surface, breathe, and dive again.** Stop after a reasonable search of the immediate area, before you are exhausted. Save enough energy to get back to shore.
 6. **Call for help.** Make sure 911 has been called. Professional divers and equipment may be needed.
 
 {{< drg/safety-first >}}
@@ -101,7 +101,7 @@ Free divers — people who dive to extreme depths on a single breath — use a t
 You dive to the spot where you last saw the victim, but they are not there. The water is murky and you cannot see more than a few feet.
 
 - **Surface and breathe.** Do not stay down until you are out of air — you need reserves.
-- **Expand your search pattern.** On the next dive, search 5 feet in each direction from the original spot.
+- **Stay in the immediate area, and know when to stop.** If you hit trees, weeds, or other obstacles in murky water, break off the search. Take bearings so you can find the spot again, save your strength for the swim back, and get trained help.
 - **Use the current.** If there is any water movement, search downstream of the last-seen spot — the victim may have drifted.
 - **Have someone on shore continue directing you** by lining up the landmarks.
 - **Call for professional rescue.** Dive teams have equipment (sonar, underwater cameras, tethered divers) that you do not.

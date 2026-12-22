@@ -19,11 +19,11 @@ This requirement asks you to **prepare or inspect** a kit that covers two needs:
 
 ### Shelter-in-Place Kit
 
-Your shelter-in-place kit is designed to sustain your family at home for at least **72 hours** (three days) without power, running water, or access to stores. This kit stays in your home in an accessible location.
+Your shelter-in-place kit is designed to sustain your family at home for at least **five days** without power, running water, or access to stores. This kit stays in your home in an accessible location.
 
-{{< drg/checklist title="Shelter-in-Place Kit Essentials" subtitle="Enough supplies for your family for 72 hours" >}}
+{{< drg/checklist title="Shelter-in-Place Kit Essentials" subtitle="Enough supplies for your family for five days" >}}
 
-- Water: One gallon per person per day (3 gallons per person minimum)
+- Water: One gallon per person per day (5 gallons per person minimum)
 - Food: Non-perishable items that do not require cooking (canned goods, granola bars, peanut butter, dried fruit)
 - Manual can opener
 - Flashlights and extra batteries (at least two flashlights)
@@ -84,7 +84,7 @@ Your evacuation kit — often called a "go bag" — is a portable kit you can gr
 |---|---|---|
 | **Location** | Stored at home | Stored near the door or in the car |
 | **Weight** | Can be heavy — not meant to carry | Lightweight and portable |
-| **Duration** | 72+ hours of supplies | 24-72 hours of supplies |
+| **Duration** | At least five days of supplies | 24-72 hours of supplies |
 | **Water supply** | 1 gallon per person per day | Minimum 1 liter per person |
 | **Food** | Canned goods, bulk items | Compact, lightweight items |
 

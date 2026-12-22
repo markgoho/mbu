@@ -122,7 +122,7 @@ Food is vulnerable to three threats in the outdoors: bad weather, animals, and c
 Animals are attracted to food by smell — not just food itself, but anything with a scent. This includes toothpaste, sunscreen, lip balm, and scented soap. All scented items should be stored with your food, away from your sleeping area.
 {{< /drg/safety-first >}}
 
-- **Bear country:** Use a bear canister (required in many areas) or hang a bear bag at least 12 feet off the ground and 6 feet from the trunk, 200 feet from your sleeping area.
+- **Bear country:** Use a bear canister (required in many areas) or hang a bear bag at least 12 feet off the ground and 8 feet from the trunk, 200 feet from your sleeping area.
 - **Raccoons and rodents:** These clever animals can open zippers and chew through bags. Hard-sided containers are your best defense.
 - **Birds and insects:** Keep food covered at all times. Clean up spills immediately. Use mesh food covers if available.
 
@@ -138,7 +138,7 @@ Animals are attracted to food by smell — not just food itself, but anything wi
 
 {{< drg/external-link title="USDA Food Safety for Camping" url="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/camping-food-safety" description="Government guidelines for keeping food safe during outdoor cooking and camping." >}}
 
-{{< drg/image src="images/bear-bag-hanging.avif" alt="A properly hung bear bag suspended between two trees, with a rope over a high branch, showing the bag at least 12 feet high and 6 feet from the trunk" >}}
+{{< drg/image src="images/bear-bag-hanging.avif" alt="A properly hung bear bag suspended between two trees, with a rope over a high branch, showing the bag at least 12 feet high and well away from the trunks" >}}
 
 {{< drg/next-page
     text="Your menu is planned and you know how to protect your food."

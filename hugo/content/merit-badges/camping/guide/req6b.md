@@ -103,7 +103,7 @@ Carry a backup water treatment method. If your filter breaks or your batteries d
 
 {{< drg/video title="Types of Water Purification" url="https://youtu.be/tD-Ya2SQk3k?si=S3WLcqg72LIVK85k" >}}
 
-{{< drg/external-link title="CDC — Making Water Safe in the Outdoors" url="https://www.cdc.gov/drinking-water/about/making-water-safe-outdoors.html" description="The Centers for Disease Control guide to water treatment methods for outdoor recreation." >}}
+{{< drg/external-link title="CDC — Water Treatment When Hiking, Camping, or Traveling" url="https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html" description="The Centers for Disease Control guide to water treatment methods for outdoor recreation." >}}
 
 {{< drg/image src="images/water-treatment-methods.avif" alt="A camp table showing four water treatment methods side by side: a pot of boiling water on a stove, a pump filter, chemical tablets, and a UV light pen" >}}
 

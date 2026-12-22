@@ -97,7 +97,7 @@ Eroded soil and sediment follow gravity and water downhill. The material often e
 - **Avoid disturbing soil unnecessarily** — construction, trail building, and plowing all expose soil to erosion.
 
 {{< drg/did-you-know >}}
-It takes nature about 500 years to form one inch of topsoil. Erosion can strip away that inch in a single heavy rainstorm if the ground is bare. Topsoil is essentially a nonrenewable resource on any human timescale.
+It may take nature 500 to 1,000 years to form one inch of topsoil. Erosion can strip away that inch in a single heavy rainstorm if the ground is bare. Topsoil is essentially a nonrenewable resource on any human timescale.
 {{< /drg/did-you-know >}}
 
 {{< drg/video

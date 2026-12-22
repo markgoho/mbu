@@ -29,7 +29,7 @@ By the late 1800s, surf lifesaving clubs were forming in Australia and the Unite
 
 Modern lifesaving is built on science, training, and a clear order of rescue methods. Today's lifeguards and rescuers follow standardized protocols developed by the American Red Cross, the YMCA, and the United States Lifesaving Association. Equipment like rescue tubes, rescue boards, and automated external defibrillators (AEDs) are standard at pools and beaches across the country.
 
-The biggest shift? The emphasis on **prevention**. Programs like the BSA's Safe Swim Defense and the CDC's drowning-prevention campaigns have dramatically reduced drowning rates. Modern lifesaving starts before anyone gets in the water.
+The biggest shift? The emphasis on **prevention**. Programs like Scouting America's Safe Swim Defense and the CDC's drowning-prevention campaigns have dramatically reduced drowning rates. Modern lifesaving starts before anyone gets in the water.
 
 - **Purpose:** Prevent drowning through education, supervision, and rapid response
 - **Mindset:** Reach-Throw-Row-Go — always choose the safest rescue method first

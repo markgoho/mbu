@@ -20,7 +20,7 @@ Chores aren't punishment. They're practice for adulthood. Every time you do a lo
 Chores also help your family run smoothly. A household is like a troop — when everyone does their part, things work. When someone slacks off, others have to pick up the extra weight, and that builds resentment.
 
 {{< drg/did-you-know >}}
-A 75-year Harvard study found that the single best predictor of success and happiness in adulthood was whether a person did chores as a child. Not grades, not sports — chores. The researchers concluded that contributing to the household teaches a work ethic and sense of responsibility that lasts a lifetime.
+A Harvard study that has followed people for nearly 80 years found that close relationships, more than money or fame, keep people happy throughout their lives. Pitching in at home is one everyday way to take care of yours.
 {{< /drg/did-you-know >}}
 
 ### Choosing Your Chores
