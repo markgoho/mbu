@@ -28,7 +28,7 @@ const plan: WorksheetPlan = {
   },
   "2": {
     prompt:
-      "Pick up something nearby that was never alive. What was it made from?",
+      "Pick up something that wasn't grown. What from the Earth is it made of?",
     fields: [
       grid(
         "Three resources: notes for your talk (optional)",
@@ -38,14 +38,14 @@ const plan: WorksheetPlan = {
           ["How it is discovered", 1.5],
           ["How it is processed", 1.5],
         ],
-        3.4,
+        2.6,
       ),
       discussed,
     ],
   },
   "3": {
     prompt:
-      "Find where you live on the map and read its color in the key. What is next to it?",
+      "Find a place you know on the map and read its color in the key. What is next to it?",
     fields: [
       line("Map you reviewed"),
       grid(
@@ -56,9 +56,9 @@ const plan: WorksheetPlan = {
           ["Estimated age (optional)", 1],
           ["Sedimentary, metamorphic or igneous", 1.3],
         ],
-        1.8,
+        1.4,
       ),
-      box("Horizontal, folded, faulted or intrusive, and how you know", 5),
+      box("Horizontal, folded, faulted or intrusive, and how you know", 4),
       discussed,
     ],
   },
@@ -97,7 +97,7 @@ const plan: WorksheetPlan = {
         [
           ["Difference in elevation", 1],
           ["Distance", 1],
-          ["Gradient (elevation ÷ distance)", 1.2],
+          ["Gradient (difference in elevation ÷ distance)", 1.2],
         ],
         1.6,
       ),
@@ -115,7 +115,7 @@ const plan: WorksheetPlan = {
     prompt:
       "Where would you wade, and where would you not? What is different there?",
     fields: [
-      draw(["Stream diagram, with the five features"], 165),
+      draw(["Stream diagram, if you don't use another sheet"], 165),
       grid(
         "Sediment in each feature",
         [
@@ -139,8 +139,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.a.5": {
-    prompt:
-      "If the stream were dry, what would still tell you which way it ran?",
+    prompt: "Pick one rock or log in the stream. How do its two sides differ?",
     fields: [
       line("Stream you visited"),
       box("Observations for your notebook", 4),
@@ -178,7 +177,7 @@ const plan: WorksheetPlan = {
   },
   "4.b.3": {
     prompt:
-      "Sort them first: which measure, which are drawings, and which are real rock?",
+      "Which of these could you use before drilling, and which need a well?",
     fields: [
       grid(
         "How each is used to locate oil or gas",
@@ -199,7 +198,7 @@ const plan: WorksheetPlan = {
   },
   "4.b.4": {
     prompt:
-      "Mark the highest and lowest points first. What shape is between them?",
+      "Are your numbers depths or elevations? Which point is really the highest?",
     fields: [
       draw(["Subsurface structure map, if you don't use another sheet"], 300),
       tick("Used at least 20 data points"),
@@ -220,12 +219,13 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.b.5.b": {
-    prompt: "Write down three questions for the geologist before you go.",
+    prompt: "What would you most like to ask a geologist at the rig?",
     fields: [
       line("Drilling rig you visited"),
       box("What the geologist does, and the samples you saw (optional)", 6),
       tick("Got permission"),
       tick("Talked with a geologist"),
+      tick("Asked to see what the geologist does"),
       tick("Asked to see cutting samples"),
     ],
   },
@@ -324,16 +324,10 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.c.5.a": {
-    prompt: "Follow one truck out of the gate. Where is its load going?",
+    prompt: "Pick one load leaving the site. Where might it end up?",
     fields: [
       line("Site you visited"),
-      split(
-        [
-          "Resources extracted there (optional)",
-          "How society uses them (optional)",
-        ],
-        5,
-      ),
+      split(["Resources extracted there", "How society uses them"], 5),
       tick("Got approval"),
       toldCounselor,
     ],
@@ -382,10 +376,13 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.d.2": {
-    prompt: "Mark recent earthquakes on a world map. What pattern do you see?",
+    prompt: "Look at a map of recent earthquakes. What pattern do you see?",
     fields: [
       box("The theory of plate tectonics", 5),
-      draw(["Chart of how the processes work (or discuss them)"], 170),
+      draw(
+        ["Chart of how the processes work, if you don't discuss them instead"],
+        170,
+      ),
       split(
         [
           "Where most volcanoes are, and why (optional)",
@@ -432,7 +429,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.d.5": {
-    prompt: "Look at its shape. Did it swim, crawl, stay put, or grow?",
+    prompt: "Look at its shape. What clues does it give about how it lived?",
     fields: [
       log(
         "Fossil record",
@@ -450,7 +447,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "4.d.6.a": {
-    prompt: "What would you ask about the oldest thing in the room?",
+    prompt: "How did one fossil get from the ground to its display case?",
     fields: [
       line("Museum or department"),
       box("How fossils are preserved and prepared (optional)", 5),
@@ -462,14 +459,14 @@ const plan: WorksheetPlan = {
   "4.d.6.b": {
     fields: [
       line("Structure you visited", "Kind of rock"),
-      box("Fossil evidence you found (optional)", 4),
+      box("Fossil evidence you found", 4),
       toldCounselor,
     ],
   },
   "4.d.6.c": {
     fields: [
       line("Outcrop you visited", "Kind of rock with the fossils"),
-      box("Fossil evidence you found (optional)", 4),
+      box("Fossil evidence you found", 4),
       toldCounselor,
     ],
   },
@@ -477,6 +474,7 @@ const plan: WorksheetPlan = {
     prompt: "Why do you think your state picked this one?",
     fields: [
       line("State fossil", "Age", "Classification"),
+      tick("Prepared the display or presentation"),
       tick("Included an image"),
       tick("Shared the display"),
     ],

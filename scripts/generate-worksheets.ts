@@ -1234,6 +1234,10 @@ function buildGrid(sheet: Sheet, spec: GridSpec, x: number): Block[] {
   });
   // At least two rows on each side of a page break.
   if (rows.length > 1) {
+    // A small table stays on one page.
+    if (rows.length <= 5) {
+      for (const row of rows.slice(0, -1)) row.keepWithNext = true;
+    }
     rows[0]!.keepWithNext = true;
     rows.at(-2)!.keepWithNext = true;
   }
@@ -1953,10 +1957,12 @@ function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
       page.getWidth() > page.getHeight() ? LANDSCAPE_MARGIN : MARGIN_X;
     page.drawText(left, { ...opts, x: margin });
     const num = `Page ${i + 1} of ${pages.length}`;
-    page.drawText(num, {
-      ...opts,
-      x: page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER),
-    });
+    const x =
+      page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER);
+    if (margin + font.widthOfTextAtSize(left, SIZE_FOOTER) + 8 > x) {
+      throw new Error(`"${title}" is too long for the footer`);
+    }
+    page.drawText(num, { ...opts, x });
   });
 }
 
@@ -2108,7 +2114,8 @@ async function generateWorksheet(
     );
     option.showPages(first, doc.getPageCount());
   }
-  addFooters(doc, font, title);
+  // An option's name takes the place of "Merit Badge Worksheet", to fit the line.
+  addFooters(doc, font, option ? `${data.title}: ${option}` : title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
 }

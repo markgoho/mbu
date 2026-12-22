@@ -82,7 +82,7 @@ const plan: WorksheetPlan = {
   },
   "3.a": {
     prompt:
-      "What is above you that a radio wave could bounce off or pass through?",
+      "How could a signal reach the next town? How could it reach another continent?",
     fields: [draw(["How different wavelengths travel"], 210)],
   },
   "3.b": {
@@ -97,7 +97,7 @@ const plan: WorksheetPlan = {
       grid(
         "How each one carries information: notes for your talk (optional)",
         ["CW (Morse code)", "AM", "FM", "SSB", "Frequency hopping"],
-        [["What changes in the wave", 1]],
+        [["How it works", 1]],
         2,
       ),
       discussed,
@@ -120,7 +120,7 @@ const plan: WorksheetPlan = {
     fields: [
       draw(["Block diagram of a radio station"], 200),
       grid(
-        "What each part does: notes for your talk (optional)",
+        "What each part of the station does: notes for your talk (optional)",
         [
           "Microphone",
           "Speaker",
@@ -141,7 +141,7 @@ const plan: WorksheetPlan = {
     prompt: "Walk through your home. What works without a wire?",
     fields: [
       grid(
-        "Devices and services that use radio",
+        "Devices and services that use radio (as many as you can list)",
         n(8),
         [
           ["Device or service", 1.6],
@@ -273,19 +273,19 @@ const plan: WorksheetPlan = {
   "8.a.6": {
     prompt: "Practice your opening and your sign-off out loud first.",
     fields: [
-      grid(
-        "Contact log",
-        n(5),
-        [
-          ["Date and time", 1],
-          ["Station (call sign)", 1.1],
-          ["Frequency", 0.9],
-          ["Mode", 0.7],
-          ["Signal report", 0.9],
-        ],
-        1.6,
-      ),
+      log("Contact log", 5, [
+        { name: "Date", w: 0.8, short: true },
+        { name: "Start (UTC)", w: 0.7, short: true },
+        { name: "End (UTC)", w: 0.7, short: true },
+        { name: "Station (call sign)", w: 1.2, short: true },
+        { name: "Frequency", w: 0.9, short: true },
+        { name: "Mode", w: 0.7, short: true },
+        { name: "Report sent", w: 0.7, short: true },
+        { name: "Report received", w: 0.8, short: true },
+        { name: "Notes (optional)", w: 1.6 },
+      ]),
       tick("Carried on a 10-minute real or simulated contact"),
+      tick("Used call signs, Q signals and abbreviations"),
       tick("Or, if licensed: showed five QSL cards"),
     ],
   },
@@ -369,8 +369,9 @@ const plan: WorksheetPlan = {
       log(
         "Shortwave log",
         28,
-        listening({ name: "Hour (1 to 4)", w: 0.7, short: true }),
+        listening({ name: "Hour (1 to 4), day or night", w: 1, short: true }),
       ),
+      tick("Listened for four one-hour periods"),
       tick("Listened for at least one hour in daylight"),
       tick("Listened for at least one hour at night"),
       tick("Located the stations on a map or globe"),
@@ -389,7 +390,7 @@ const plan: WorksheetPlan = {
   },
   "8.c.3": {
     prompt:
-      "Circle the strongest signal in each hour of your log. Do they move?",
+      "Find a station you logged by day and by night. Was it as strong both times?",
     fields: [
       split(
         [
@@ -425,7 +426,10 @@ const plan: WorksheetPlan = {
   },
   "8.d.3": {
     prompt: "Turn an antenna slowly while you listen. What do you notice?",
-    fields: [line("Frequency it is built for"), tick("Built the antenna")],
+    fields: [
+      line("Frequency it is built for (optional)"),
+      tick("Built the antenna"),
+    ],
   },
   "8.d.4": {
     fields: [tick("Took part, using your antenna")],
@@ -452,14 +456,15 @@ const plan: WorksheetPlan = {
           "Citizens Band (CB)",
           "Amateur radio (ham)",
         ],
-        [["What it is, or how it is different", 1]],
+        [["What it is, and how it is different", 1]],
         2.4,
       ),
     ],
   },
   "8.e.2": { each: [split(["FRS", "GMRS"], 2.5)] },
   "8.e.2.e": {
-    prompt: "Walk away from a friend and keep talking. Where does it fade?",
+    prompt:
+      "With FRS radios, walk away from a friend and keep talking. Where does it fade?",
     fields: [split(["Effective range", "What limits it"], 3)],
   },
   "8.e.2.f": { fields: [{ kind: "box", lines: 3 }] },
