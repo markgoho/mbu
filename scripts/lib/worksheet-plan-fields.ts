@@ -73,13 +73,13 @@ export const careers = (advancement = "Career advancement"): PlanEntry => ({
 });
 
 /** "Identify three career opportunities … Pick one and research …" */
-export const threeCareers = (talkLines = 3): PlanEntry => ({
+export const threeCareers = (talkLines = 3, option?: string): PlanEntry => ({
   prompt: "What would a normal Tuesday look like in this job?",
   fields: [
     line("First career", "Second career", "Third career"),
     line("The one you picked"),
     grid(
-      "What you found",
+      option ? `What you found (${option})` : "What you found",
       [
         "Training",
         "Education",

@@ -1354,21 +1354,24 @@ function addPointer(
     log.field.label.includes("(optional") && !log.field.id.includes("(optional")
       ? " (optional)"
       : "";
+  const text = (page: number): string =>
+    `${log.field.id}${optional}: there is a table for this on page ${page}${sheet.options.length ? "" : ", at the end"}.`;
+  // The line does not wrap.
+  if (sheet.font.widthOfTextAtSize(text(99), SIZE_BODY) > CONTENT_W - indent) {
+    throw new Error(`"${log.field.id}" is too long for its pointer line`);
+  }
   sheet.blocks.push({
     height: SIZE_BODY * LEADING,
     space: 6,
     draw(page, top) {
       log.pointers.push(n =>
-        page.drawText(
-          `${log.field.id}${optional}: there is a table for this on page ${n}${sheet.options.length ? "" : ", at the end"}.`,
-          {
-            x: MARGIN_X + indent,
-            y: top - SIZE_BODY,
-            size: SIZE_BODY,
-            font: sheet.font,
-            color: OLIVE,
-          },
-        ),
+        page.drawText(text(n), {
+          x: MARGIN_X + indent,
+          y: top - SIZE_BODY,
+          size: SIZE_BODY,
+          font: sheet.font,
+          color: OLIVE,
+        }),
       );
     },
   });
