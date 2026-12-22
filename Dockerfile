@@ -5,9 +5,9 @@ FROM ubuntu:22.04
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Set versions for our tools as arguments
-ARG HUGO_VERSION=0.167.0
-ARG BUN_VERSION=1.3.14
-ARG PLAYWRIGHT_VERSION=1.61.0
+ARG HUGO_VERSION=0.172.4
+ARG BUN_VERSION=1.4.5
+ARG PLAYWRIGHT_VERSION=1.66.1
 
 # 1. Install base dependencies and Java 21 (required for Firebase emulators - firebase-tools requires Java 21+)
 RUN apt-get update && apt-get install -y --no-install-recommends \
