@@ -24,7 +24,7 @@ The order matters: the plan and the discussion come **before** the teaching. Bri
 {{< mbc/terms >}}
 Explain | Say what the skill is and why it matters.
 Demonstrate | Do it, step by step, while they watch.
-Guide | They try it, and the Scout helps.
+Guide | They try it. The Scout gives hints and lets them do the work.
 Enable | They do it on their own.
 {{< /mbc/terms >}}
 

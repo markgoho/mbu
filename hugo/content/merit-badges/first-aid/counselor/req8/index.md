@@ -35,7 +35,7 @@ Each bandage put on a person, snug but not tight, with fingers or toes left show
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="8.e" >}}
-Four splints: one for each line, and **both** a finger and a toe in 8e1. The injury can be a fracture or a dislocation, open or closed. For each, the Scout:
+Five splints: a finger **and** a toe for 8e1, then one each for 8e2, 8e3 and 8e4. The injury can be a fracture or a dislocation, open or closed. For each, the Scout:
 
 - supports it above and below, and doesn't straighten it
 - checks feeling, warmth and color before and after
@@ -57,14 +57,14 @@ Compound (open) fracture | A broken bone with a wound at the break. The same dan
 
 ## What to look for in 8e
 
-{{< mbc/terms >}}
-Finger | Slightly bent, never forced straight. A small splint, or taped to the next finger.
-Toe | Taped to the next toe, with padding between.
-Forearm or wrist | Splinted from the hand to the elbow, then a sling so the elbow can't move.
-Upper leg | Outside: heel to armpit. Inside: heel to groin. Call 911 and treat for shock.
-Lower leg or ankle | Both sides, from mid-thigh to past the heel. For an ankle, a pillow or rolled blanket works. Leave the shoe on.
-Dislocation | Held just as it was found. The bones above and below the joint are kept still.
-{{< /mbc/terms >}}
+{{< mbc/qa >}}
+8e1. Finger | Slightly bent, never forced straight. A small splint, or taped to the next finger.
+8e1. Toe | Taped to the next toe, with padding between.
+8e2. Forearm or wrist | Splinted from the hand to the elbow, then a sling so the elbow can't move.
+8e3. Upper leg | Outside: heel to armpit. Inside: heel to groin. Call 911 and treat for shock.
+8e4. Lower leg or ankle | Both sides, from mid-thigh to past the heel. For an ankle, a pillow or rolled blanket works. A shoe can stay on: loosen the laces, and check feeling by asking them to wiggle their toes.
+Any dislocation | Held just as it was found. The bones above and below the joint are kept still.
+{{< /mbc/qa >}}
 
 ## Situations
 

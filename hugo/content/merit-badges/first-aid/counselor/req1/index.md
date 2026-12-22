@@ -42,7 +42,7 @@ Two answers, because the plans are different:
 {{< mbc/expect path="1.d" >}}
 On a volunteer or a manikin:
 
-- **Evaluate:** see if the person responds, open the airway, and look, listen and feel for breathing for no more than 10 seconds
+- **Evaluate:** see if the person responds, open the airway, and check for normal breathing for no more than 10 seconds. Watching the chest, or "look, listen and feel", are both fine.
 - **Manage:** keep the airway open. Roll someone who's breathing onto their side; start CPR for someone who isn't, or who's only gasping.
 
 Breaths and compressions are for a manikin only.

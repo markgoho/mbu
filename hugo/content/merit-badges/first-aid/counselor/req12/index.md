@@ -6,9 +6,15 @@ description: "How people react to stressful situations, how to prepare and help,
 glance: "Describe reactions to three stressful situations, how to handle them, and what to do if someone may be in danger."
 weight: 12
 ---
-Every part says **describe**, so it's all talking. Let the parent or guardian know the topic before the session. Where Scouts are in a group, give each one a way to answer you apart from the others, still in view of the other adults.
+If a Scout says they've felt this way themselves, stop the badge work and go to the first row of [Situations](#situations).
+
+Every part is described aloud. Let the parent or guardian know the topic before the session. Where Scouts are in a group, give each one a way to answer you apart from the others, still in view of the other adults.
 
 **You can't ask for:** the Scout's own fears or history, a diagnosis, or anything about their friends or family by name.
+
+{{< mbc/expect path="12" children="false" >}}
+Four parts, all described aloud. Nothing is demonstrated.
+{{< /mbc/expect >}}
 
 {{< mbc/expect path="12.a" >}}
 Reactions in **three or more** stressful situations the Scout picks, from the list or not. Reactions can be in the body (a racing heart, shaking, a sick stomach), in the mind (worry, going blank) or in what people do (snapping, going quiet, refusing).
@@ -21,7 +27,7 @@ For those situations, both **before** (practice, knowing what to expect, a buddy
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="12.c" >}}
-Several signs, covering danger to themselves **and** to others, such as:
+Several signs that someone might be a danger to themselves **or** others. Teach both, but don't hold the badge if the Scout covers only one. Such as:
 
 - talking or posting about dying, suicide or hurting someone
 - giving things away, or saying goodbye
@@ -41,6 +47,8 @@ Several signs, covering danger to themselves **and** to others, such as:
 ## Situations
 
 {{< mbc/qa >}}
+The Scout says they've felt this way themselves, or you're worried they do | Stop the badge work. Stay with them, with the parent or another leader there, and tell the parent. Call or text 988 together, or call 911 if the danger is now. If telling the parent might put the Scout at risk, or what you hear suggests abuse, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+The Scout tells you about a friend in danger | Take it seriously. Help them tell the friend's parent, a school counselor or another adult today. Call 911 if it can't wait.
 12a: The Scout uses their own experience | Fine if they choose to. Thank them, and don't dig. A made-up Scout works just as well.
 12a: The Scout says "I don't get stressed" | They can describe someone else: a new camper, a teammate at tryouts.
 12a: Two situations | Not met yet. It says at least three.
@@ -48,6 +56,4 @@ Several signs, covering danger to themselves **and** to others, such as:
 12c: Asking about suicide might give someone the idea | A common worry. The pamphlet says asking doesn't raise the risk.
 12c, 12d: The Scout is upset by the topic | Stop. Check that they're all right, with their parent or another leader there. Finish another day.
 12d: "I'd talk them out of it myself" | Listening is good. Then ask who else needs to know. It isn't theirs to carry alone.
-The Scout says they've felt this way themselves, or you're worried they do | Stop the badge work. Stay with them, with the parent or another leader there, and tell the parent. Call or text 988 together, or call 911 if the danger is now. If telling the parent might put the Scout at risk, or what you hear suggests abuse, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
-The Scout tells you about a friend in danger | Take it seriously. Help them tell the friend's parent, a school counselor or another adult today. Call 911 if it can't wait.
 {{< /mbc/qa >}}

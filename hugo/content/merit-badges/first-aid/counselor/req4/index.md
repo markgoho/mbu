@@ -13,18 +13,23 @@ For 4a, 4b and 4c, three things each: **describe** the signs, **show** the first
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.a" >}}
-Sitting up, leaning **forward**, pinching the soft part of the nose for at least 10 minutes without letting go to check. Medical help if it won't stop after about 15 minutes, or if it follows a hard blow. For prevention: not picking, and keeping the nose from drying out.
+- *Signs:* blood from one or both nostrils, or down the throat
+- *First aid:* sit up, lean **forward**, pinch the soft part of the nose for at least 10 minutes without letting go to check. Medical help if it won't stop after about 15 minutes, or if it follows a hard blow.
+- *Prevent:* don't pick, and keep the nose from drying out
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.b" >}}
-Gloves on, bleeding stopped with pressure, the wound washed with clean water, then covered. They know what infection looks like: more redness, swelling, warmth or pus.
+- *Signs:* a cut or scrape that oozes or bleeds slowly and stops with pressure
+- *First aid:* gloves on, stop the bleeding with pressure, wash the wound with clean water, cover it
+- *Prevent:* shoes, work gloves and careful knife handling
+
+Worth teaching: the signs of infection in the days after, such as more redness, swelling, warmth or pus.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
-- Signs: blood that spurts, flows without stopping or soaks through, and signs of shock
-- Someone calls 911
-- Hard, direct pressure right over the wound, held. If blood soaks through, the first dressing stays on.
-- Bandaged in place once it stops, with a check for feeling, warmth and color beyond it
+- *Signs:* blood that spurts, flows without stopping or soaks through, and signs of shock
+- *First aid:* someone calls 911. Hard, direct pressure right over the wound, held. If blood soaks through, the first dressing stays on. Once it stops, bandage it in place, and check feeling, warmth and color beyond it.
+- *Prevent:* a clear circle around anyone using a knife, axe or saw
 
 **Ask:** "How would you know this isn't an ordinary cut?"
 {{< /mbc/expect >}}
@@ -45,7 +50,14 @@ A second one | Placed next to the first, closer to the heart, if the first doesn
 Benefits | Stops bleeding that would kill, works quickly, frees the rescuer's hands.
 Dangers | Pain, and damage to nerves or loss of the limb if it's on too long. Too loose can make bleeding worse.
 After it's on | Write down the time. Leave it on until medical help takes over.
-Pamphlet and Red Cross differ | The pamphlet calls it a last resort, after pressure fails. The Red Cross now teaches pressure **and** a tourniquet, by someone trained, for life-threatening bleeding on a limb. Accept either.
+{{< /mbc/terms >}}
+
+## Where the pamphlet and current training differ
+
+Accept either.
+
+{{< mbc/terms >}}
+When to reach for a tourniquet | Pamphlet: a last resort, after pressure fails. Red Cross: pressure **and** a tourniquet, by someone trained, for life-threatening bleeding on a limb.
 {{< /mbc/terms >}}
 
 ## Situations

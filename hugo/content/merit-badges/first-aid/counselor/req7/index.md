@@ -60,8 +60,15 @@ Speed (adult) | 100 to 120 compressions a minute.
 Depth (adult) | At least 2 inches.
 With breaths | 30 compressions, then 2 breaths, and repeat.
 Without breaths | Steady compressions until help or an AED arrives.
-Aspirin | Pamphlet: two 81 mg tablets, if the 911 operator advises it. Red Cross: two to four 81 mg tablets or one 325 mg, if they're awake, can swallow and are allowed to take it. Accept either.
-Pulse | Pamphlet: check for one. Red Cross class for the public: no response, and no breathing or only gasping, is enough. Accept either.
+{{< /mbc/terms >}}
+
+## Where the pamphlet and current training differ
+
+Accept either.
+
+{{< mbc/terms >}}
+Aspirin | Pamphlet: two uncoated 81 mg tablets, if the 911 operator advises it. Red Cross: two to four 81 mg tablets or one 325 mg, if they're awake, can chew or swallow, and are allowed to have it. Either way, ask first about allergies, blood thinners and stomach problems.
+Checking for a pulse | Pamphlet: check for one. Red Cross class for the public: no response, and no breathing or only gasping, is enough.
 {{< /mbc/terms >}}
 
 ## Situations
@@ -69,10 +76,13 @@ Pulse | Pamphlet: check for one. Red Cross class for the public: no response, an
 {{< mbc/qa >}}
 7a: "Their heart stopped" | That's cardiac arrest, which a heart attack can lead to. Ask whether the person could still be talking to you.
 7d: You aren't a CPR instructor | You can watch and sign off the demonstration. You can't teach the CPR. Send the Scout to a class first.
+7d: You're a nurse or paramedic with a current provider card | A provider card isn't an instructor card. Someone with an instructor card does the teaching.
+7d: The class was a year or two ago | The teaching still counts; the requirement gives no time limit. If the technique has faded, they'll need a refresher from an instructor.
+7d: How do you check the instructor? | Ask who taught the class and for which organization. A card or a word from the instructor is plenty.
 7d: The Scout has a current CPR card | The teaching is done. They still demonstrate for you.
 7d: They were taught by an instructor at camp or school | That counts as the teaching. It doesn't have to be a certification class.
 7d: They learned it from a video or from a parent | Not enough by itself. CPR instruction has to come from a currently trained instructor (7.0.1.1). They demonstrate after that.
-7d: The class taught hands-only CPR | That meets it. The requirement doesn't name breaths.
+7d: The class taught hands-only CPR | That meets 7d, which doesn't name breaths. For the drowning lines in 6e and 6f, breaths are part of the first aid (see [requirement 6](../req6/)).
 7d: No manikin | Ask the council, a fire station, a school or a CPR instructor to lend one. A pillow won't show you depth or let the chest come back up, so don't approve it as a training device.
 7d: A small Scout can't push 2 inches down | Have them kneel close, lock their arms and use their weight. If the technique is right, that's what the requirement asks for. A manikin's click isn't the test.
 7d: They tire after a minute | Fine. No length is given.

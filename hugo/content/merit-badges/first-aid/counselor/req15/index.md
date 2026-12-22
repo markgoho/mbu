@@ -10,6 +10,10 @@ The Scout picks one. Stations and crews are busy, so for 15a or 15b, start askin
 
 **You can't ask for:** more than one option, a written report or slides, or an interest in the career.
 
+{{< mbc/expect path="15" children="false" >}}
+One option, start to finish. The Scout picks it.
+{{< /mbc/expect >}}
+
 {{< mbc/expect path="15.a" >}}
 - A visit **in person** to an emergency medical station house or training center. A fire station that sends out medical first responders counts.
 - What they learned from the medical first responders there about how they serve the community and about their careers
@@ -51,7 +55,8 @@ Notes or a slideshow, and no talk | Not met yet. Every option ends with a discus
 15a: The crew was called out halfway through | It happens. If the Scout had talked with them, it can be enough. If not, they arrange another time or send questions.
 15b: You're the EMT or paramedic | They can interview you. Nothing in the text rules it out.
 15b: A volunteer EMT | Counts. Volunteers do the same work with the same certification.
-15b: An emergency room nurse or a 911 dispatcher | Your call. Both work closely with ambulance crews. A family doctor doesn't work in emergency medical services.
+15b: An emergency room nurse | Counts. The official resources for 15b include an interview with one.
+15b: A 911 dispatcher or a family doctor | A dispatcher is your call: many are trained to coach callers through first aid. A family doctor doesn't work in emergency medical services.
 15b: Who's with the Scout | A parent or guardian on the call or at the visit. No one-on-one contact, in person or online.
 15c: Three careers with nothing else | Not met yet. One of them needs the full research.
 15c: Salary figures don't match yours | They vary by place and year. Ask where they looked.

@@ -13,10 +13,14 @@ Hold this one on grass or mats with a group. You need a partner, a willing patie
 {{< mbc/expect path="10.a" >}}
 - **Move** when staying is more dangerous: fire, smoke, water, traffic, a rockfall. Or when you can't give lifesaving care where they are.
 - **Don't move** when the place is safe and help is coming, above all with a possible head, neck or back injury.
+
+**Ask:** "Your friend fell off a boulder and their back hurts. Do you move them? What if a thunderstorm is coming in?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="10.b" >}}
 How they'd choose: the injury, whether the person is awake, their size, how far, the ground, and how many helpers. Then two or more of those methods, demonstrated. 10c, 10d and 10e can supply some of them.
+
+**Ask:** "Your patient is awake, has a hurt leg, and is bigger than you. How do you choose? What if there were two of you?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="10.c" >}}
@@ -53,6 +57,6 @@ The Scout did these for First Class | 10c and 10d match First Class 7b. They can
 10d: A piggyback or two-handed seat | Fine. The text doesn't name a method.
 10e: A folding stretcher from the camp health lodge | Good for practice, but the requirement says improvise.
 10e: Two poles and two buttoned shirts, or a blanket | Both are in the pamphlet. Use strong poles longer than the patient.
-10e: Six Scouts need to supervise | Take turns. Each one leads a full carry. The same stretcher can be taken apart and rebuilt.
+10e: Six Scouts need to supervise | Take turns. Each one improvises the stretcher and leads a full carry. Reuse the same poles and blanket, but take it apart between Scouts.
 10e: No Scout is light enough | A younger brother or sister can be the patient, with a parent there and their permission.
 {{< /mbc/qa >}}
