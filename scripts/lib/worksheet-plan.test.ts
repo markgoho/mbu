@@ -3,6 +3,7 @@ import type { Requirement } from "./requirement-field-type.ts";
 import {
   hashRequirements,
   optionVariants,
+  pickLabel,
   planLabel,
   planProblems,
   type PlanField,
@@ -119,4 +120,24 @@ test("optionVariants gives the whole badge once per option", () => {
     variants[1]!.requirements[1]!.subrequirements!.map(r => r.path),
   ).toEqual(["2.hog"]);
   expect(optionVariants({}, badge)).toEqual([]);
+});
+
+test("pickLabel keeps a minimum that the text sets", () => {
+  const label = (text: string, count: number): string =>
+    pickLabel({
+      req_id: "3",
+      path: "3",
+      text,
+      subrequirement_mode: { type: "select", count },
+      subrequirements: ["a", "b", "c", "d", "e", "f"].map(id => ({
+        req_id: id,
+        path: `3.${id}`,
+        text: "Part",
+      })),
+    });
+  expect(label("Use at least five of the following steps:", 5)).toBe(
+    "Choose at least 5",
+  );
+  expect(label("Discuss three or more areas:", 3)).toBe("Choose at least 3");
+  expect(label("Do ONE of these for at least four hours:", 1)).toBe("Choose 1");
 });

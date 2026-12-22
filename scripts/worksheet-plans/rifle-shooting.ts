@@ -436,7 +436,7 @@ const plan: WorksheetPlan = {
       tick(
         "Option A: fired five groups of three shots at 50 feet, each group touched by a quarter",
       ),
-      box("Option A: how to adjust the sights to zero a rifle", 4),
+      box("Option A: how to adjust the sights to zero a rifle", 3),
     ],
   },
   "2.a.k": scoredGroups(
