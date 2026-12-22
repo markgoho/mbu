@@ -61,7 +61,7 @@ Here are some rights guaranteed in the United States that are restricted or abse
 - **BBC World News** ([bbc.com/news/world](https://www.bbc.com/news/world))
 - **Al Jazeera English** ([aljazeera.com](https://www.aljazeera.com/))
 - **Deutsche Welle (DW)** ([dw.com](https://www.dw.com/en/)) — Germany's international broadcaster
-- **Reporters Without Borders** ([rsf.org](https://rsf.org/en)) — Tracks press freedom worldwide
+- **Reporters Without Borders** ([rsf.org](https://rsf.org/en)) — Tracks press freedom worldwide. It is an advocacy group, not a news organization, so use it to find a country, then look for a news story
 - Your local library may carry foreign newspapers or provide access to international news databases.
 
 {{< drg/did-you-know >}}
@@ -80,7 +80,7 @@ One of the best ways to learn about another culture is to talk to someone who gr
 
 - **Exchange students** at your school or a nearby school
 - **International Scouts** — your council may have connections with visiting Scouts or troops from other countries
-- **Community members** — neighbors, family friends, or members of your place of worship who came from another country
+- **Students in your community** — a neighbor, family friend, or member of your place of worship who is a student (college counts) or a Scout from another country. The requirement says "a student or Scout," so another adult does not meet it
 - **Cultural organizations** — many communities have cultural centers or heritage groups
 
 ### Conversation Starters
