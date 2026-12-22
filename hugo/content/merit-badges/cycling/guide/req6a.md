@@ -133,10 +133,9 @@ Your report for each ride should include:
 
 - Date of the ride
 - Route taken (description or map)
-- Total distance and approximate time
-- Weather conditions
-- Interesting things you saw or experienced
-- Any challenges or lessons learned
+- Interesting things you saw
+
+You can also note the distance, time, weather, and anything you learned. That's useful for you, but it isn't required.
 
 ---
 

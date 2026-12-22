@@ -36,7 +36,7 @@ Use the power pedal technique described above. Push off, get both feet on the pe
 #### Normal Stops
 
 1. Stop pedaling and coast briefly.
-2. Apply both brakes gradually and evenly. Use slightly more pressure on the rear brake than the front to avoid pitching forward.
+2. Apply both brakes gradually and evenly. The front brake does most of the stopping, so squeeze it smoothly and never grab it.
 3. As the bike slows, shift your weight slightly back.
 4. Just before you stop, lean the bike slightly to one side and place that foot on the ground.
 
