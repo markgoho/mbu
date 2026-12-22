@@ -48,6 +48,17 @@ BADGE_SLUGS="camping,hiking,swimming" bun run detect:links
 bun run build
 ```
 
+### Fillable worksheets
+
+```bash
+bun run worksheets                      # Rebuild every worksheet PDF (about 15 s); commit the PDFs
+BADGE_SLUGS="camping" bun run worksheets
+bun run check:worksheets                # What CI runs: the committed PDFs match the badge data
+bun run worksheets --accept             # Record that the plans fit the current requirement text
+```
+
+A badge with a plan in `scripts/worksheet-plans/<slug>.ts` gets the answer space the plan names; the others get a guess from the verbs. A plan holds our labels only, never requirement text. Every label must trace to the requirement's own words or say "(optional)". Put a wide table in a `log`: it prints landscape at the end. When synced text changes under a plan, the check fails: review the plan first, then run `--accept`.
+
 ### Local event platform
 
 Run these in the repo root. `api/docs/environment.md` has the ports and values.
