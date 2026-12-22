@@ -55,7 +55,7 @@ Carbon monoxide (CO) is called the "silent killer" because it is colorless and o
 
 1. **Do not enter the structure** without fresh air. If you walk into a CO-filled building without protection, you will be overcome within minutes.
 2. **Open doors and windows** from the outside if possible to ventilate the area.
-3. **If the person is near the door**, reach in and pull them out while holding your breath — but only if you can do it in seconds.
+3. **If the person is right at the door**, pull them out only if you can reach them from outside. Do not go in, even for a few seconds and even holding your breath.
 4. **Call 911** immediately. Firefighters have self-contained breathing apparatus (SCBA) to enter CO-filled structures safely.
 5. **Move the person to fresh air** once they are out of the structure.
 6. **Begin CPR** if the person is not breathing.

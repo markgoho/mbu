@@ -13,7 +13,7 @@ next_title: "Preventing Accidents"
 
 A disaster kit is your family's lifeline when normal systems fail. When the power is out, the water is off, and the stores are closed, your kit is what keeps your family safe, fed, and sheltered.
 
-This requirement asks you to prepare **two types of kits** — one for sheltering in place (staying home) and one for evacuation (leaving home). Each has a different purpose and different contents.
+This requirement asks you to **prepare or inspect** a kit that covers two needs: sheltering in place (staying home) and evacuation (leaving home). One kit can cover both, or you can keep two. The lists below treat them separately, because each need calls for different contents.
 
 ---
 
