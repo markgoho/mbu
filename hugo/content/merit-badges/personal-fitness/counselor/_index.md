@@ -50,7 +50,7 @@ The Scout's health comes before the badge. [Requirement 7](/merit-badges/persona
 
 ## A plan that works
 
-Most badges can be done in any order. This one can't: **4, then 5, then 6, then 7**, and all of 5 comes before week 1. Requirements 1, 2, 3 and 8 fit anywhere.
+The text expects an order here: **4, then 5, then 6, then 7**. The part that can't move is 5: all of it comes before week 1, because the later tests and food logs are compared with it. If the Scout started without talking to you, see [Earlier work and records](#earlier-work-and-records). Requirements 1, 2, 3 and 8 fit anywhere.
 
 Before anything else, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
 

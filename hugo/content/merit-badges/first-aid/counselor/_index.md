@@ -117,7 +117,7 @@ Meeting on video | Much of it can work: the Scout demonstrates on camera with a 
 
 {{< mbc/qa >}}
 You aren't a CPR instructor or a medical professional | You can still counsel the badge. Only the CPR **teaching** has to come from an instructor (7.0.1.1). Use the pamphlet as your reference, and bring in a nurse, an EMT or an instructor to help. A guest who isn't a registered First Aid counselor can teach but can't sign off (7.0.3.2).
-A filled-in worksheet | It can't replace showing, demonstrating, describing aloud or discussing, and you can't require one (7.0.4.8). It makes good notes.
+A filled-in worksheet | A description or explanation written in the Scout's own words counts. It can't replace showing, demonstrating, telling or discussing, and you can't require one (7.0.4.8).
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3). Ask which version they have. The numbers may not match this guide.
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Book the CPR class first.
 {{< /mbc/qa >}}

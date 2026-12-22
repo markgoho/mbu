@@ -20,7 +20,7 @@ The step is done when the owner has said where the guide lives.
 - The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. The section PDFs are at `https://filestore.scouting.org/filestore/pdf/gta-section-7.pdf` (merit badges) and `gta-section-4.pdf`; read them with plain `pdftotext`, because `-layout` mixes the columns. Otherwise leave it out and say it's unverified in the PR.
 - A source you have opened for every current fact: a law, a price, a safety rule, a count. Don't write one from memory. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/) backs the leadership, registration and buddy rules.
 
-scouting.org can be read with `curl`. If a page is refused or comes back empty, send a Safari User-Agent and browser `Accept` and `Accept-Language` headers.
+scouting.org can be read with `curl -L` (pages move, and the old address redirects). If a page is refused or comes back empty, send a Safari User-Agent and browser `Accept` and `Accept-Language` headers.
 
 The step is done when you can name, for every requirement, its verb, any clock (a span of days or weeks), and anything the Scout makes or keeps.
 
