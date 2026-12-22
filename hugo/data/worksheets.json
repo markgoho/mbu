@@ -173,6 +173,23 @@
           "file": "animal-science-avian-merit-badge-worksheet.pdf"
         }
       ]
+    },
+    "plant-science": {
+      "requirement": "8",
+      "worksheets": [
+        {
+          "label": "Agronomy",
+          "file": "plant-science-agronomy-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Horticulture",
+          "file": "plant-science-horticulture-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Field Botany",
+          "file": "plant-science-field-botany-merit-badge-worksheet.pdf"
+        }
+      ]
     }
   }
 }

@@ -190,7 +190,7 @@ export function planLabel(path: string): string {
 export interface OptionVariant {
   /** The requirement the option belongs to: "6". */
   requirement: string;
-  /** The option's own ID, used in the file name: "beef-cattle". */
+  /** The label as it appears in the file name: "beef-cattle". */
   id: string;
   /** "Beef Cattle", from "Option A—Beef Cattle. Do ALL of the following:". */
   label: string;
@@ -203,14 +203,17 @@ export function optionVariants(
   reqs: Requirement[],
 ): OptionVariant[] {
   const split = reqs.find(r => plan?.[r.path]?.optionPages);
-  return (split?.subrequirements ?? []).map(option => ({
-    requirement: split!.path,
-    id: option.path.split(".").at(-1)!,
-    label: option.text
+  return (split?.subrequirements ?? []).map(option => {
+    const label = option.text
       .split(/\.\s/)[0]!
-      .replace(/^Option [A-Z]\s*[—–-]\s*/, ""),
-    requirements: reqs.map(r =>
-      r === split ? { ...r, subrequirements: [option] } : r,
-    ),
-  }));
+      .replace(/^Option [A-Z]\s*[—–-]\s*/, "");
+    return {
+      requirement: split!.path,
+      id: label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+      label,
+      requirements: reqs.map(r =>
+        r === split ? { ...r, subrequirements: [option] } : r,
+      ),
+    };
+  });
 }
