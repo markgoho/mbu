@@ -22,8 +22,8 @@ A conversation that covers all five aspects, and for each one the **kinds of que
 **Ask:** "Pick something that could happen at your house. What would you ask yourself before, during and after it?"
 {{< /mbc/expect >}}
 
-{{< mbc/expect path="1.b" >}}
-- Ten emergencies from this list, picked by the Scout
+{{< mbc/expect path="1.b" children="false" >}}
+- Ten emergencies picked by the Scout from the official list of 21. All 21 are [below](#what-to-listen-for-in-1b), with their numbers.
 - All five aspects for each one, so 50 boxes on a chart. A few words in each is enough.
 - A chart, a spreadsheet, or another way you've agreed to
 - A discussion of what they found. Pick a few and go deeper; you don't need to go through every box.
@@ -36,7 +36,7 @@ A conversation that covers all five aspects, and for each one the **kinds of que
 The five overlap, and the sources disagree. The pamphlet calls a smoke alarm mitigation in one place, and lists "installing warning devices" under protection in another. **Accept any box the Scout can give a reason for.** What you're looking for is five different ways of thinking, not the right label.
 
 {{< mbc/qa >}}
-"You can't prevent an earthquake" | That's a real answer for a natural event. Ask what harm they *can* prevent, such as a bookcase falling. A box left empty with no reason isn't filled in yet.
+"You can't prevent an earthquake" | That's a real answer for a natural event. Ask what harm they *can* prevent, such as a bookcase falling. A box left empty with no reason isn't done yet.
 The same action in two boxes | Fine, if it does both jobs. Learning first aid can protect and be part of the response.
 The same words in every row | "Call 911" is a response for most of them. Ask what's different about this one.
 {{< /mbc/qa >}}
@@ -48,42 +48,42 @@ These are the points that keep someone alive, not a script. Correct the Scout if
 ### At home
 
 {{< mbc/qa >}}
-Stovetop or oven fire | Turn off the heat and cover the pan, or keep the oven door shut. **No water on grease.** If it's growing, get out and call 911.
-Flammable liquid fire | Get out and call 911. Fuel is stored in closed metal containers outside the home.
-Gas leak | Get everyone out, then call from outside. **Don't use a light switch or a phone indoors,** and don't look for the leak.
-Food poisoning | Clean hands, food kept hot or cold, nothing left out for more than two hours. Small sips of fluid, and medical help if it's bad.
+1b1. Stovetop or oven fire | Turn off the heat and cover the pan, or keep the oven door shut. **No water on grease.** If it's growing, get out and call 911.
+1b2. Flammable liquid fire | Get out and call 911. Fuel is stored in closed metal containers outside the home.
+1b3. Gas leak | Get everyone out, then call from outside. **Don't use a light switch or a phone indoors,** and don't look for the leak.
+1b4. Food poisoning | Clean hands, food kept hot or cold, nothing left out for more than two hours. Small sips of fluid, and medical help if it's bad.
 {{< /mbc/qa >}}
 
 ### On the road, in the backcountry and on the water
 
 {{< mbc/qa >}}
-Automobile crash | Protect yourself first, call 911, and don't move people unless they're in danger. Seat belts are mitigation.
-Stalled in the desert | Stay with the car, in its shade rather than inside it. Drink the water you have; don't ration it.
-Trapped in a blizzard | Stay in the car. Run the engine about ten minutes an hour, **with the exhaust pipe clear of snow** and a window open a little.
-Backcountry injury | Three or more go together, and someone at home knows the route. One stays with the injured person while another goes for help.
-Boating or water accident | Life jackets worn, not stowed. Hold on to a capsized boat, unless it's on fire, instead of swimming for shore.
-Avalanche or rockslide | Check the avalanche advisory and stay off risky slopes. Either kind is enough; the title gives both.
+1b5. Automobile crash | Protect yourself first, call 911, and don't move people unless they're in danger. Seat belts are mitigation.
+1b6. Stalled in the desert | Stay with the car, in its shade rather than inside it. Drink the water you have; don't ration it.
+1b7. Trapped in a blizzard | Stay in the car. Run the engine about ten minutes an hour, **with the exhaust pipe clear of snow** and a window open a little.
+1b8. Backcountry injury | Three or more go together, and someone at home knows the route. One stays with the injured person while another goes for help.
+1b9. Boating or water accident | Life jackets worn, not stowed. Hold on to a capsized boat, unless it's on fire, instead of swimming for shore.
+1b15. Avalanche or rockslide | Check the avalanche advisory and stay off risky slopes. Either kind is enough; the title gives both.
 {{< /mbc/qa >}}
 
 ### Weather and earth
 
 {{< mbc/qa >}}
-Wildland fire | Clear brush from around the house, and leave early, before it's close.
-Earthquake | Drop, cover and hold on. Stay inside and away from windows. Not a doorway.
-Tsunami | On the coast, a strong quake or the sea pulling back **is** the warning. Get to high ground at once.
-Flooding, with a water outage | Don't walk or drive through floodwater. Have stored water, and a way to treat more.
-Hurricane, with a power outage | Leave when told to. Generators and grills stay outdoors, well away from windows, because of carbon monoxide.
-Tornado | The lowest floor, an inside room, no windows. Get out of a mobile home. Know a watch from a warning.
-Lightning | A building or a hard-topped car, and wait 30 minutes after the last thunder. A tent isn't shelter.
+1b14. Wildland fire | Clear brush from around the house, and leave early, before it's close.
+1b16. Earthquake | Drop, cover and hold on. Stay inside and away from windows. Not a doorway.
+1b17. Tsunami | On the coast, a strong quake or the sea pulling back **is** the warning. Get to high ground at once.
+1b18. Flooding, with a water outage | Don't walk or drive through floodwater. Have stored water, and a way to treat more.
+1b19. Hurricane, with a power outage | Leave when told to. Generators and grills stay outdoors, well away from windows, because of carbon monoxide.
+1b20. Tornado | The lowest floor, an inside room, no windows. Get out of a mobile home. Know a watch from a warning.
+1b21. Lightning | A building or a hard-topped car, and wait 30 minutes after the last thunder. A tent isn't shelter.
 {{< /mbc/qa >}}
 
 ### Public and industrial
 
 {{< mbc/qa >}}
-Chemical spill or release | Follow the local alert: leave, or shelter with doors and windows shut and fans and air conditioning off.
-Nuclear plant emergency | Get inside, stay inside and stay tuned. Leave if officials say to.
-Fire or explosion in public | Look for two exits when you arrive. Use the stairs, not the elevator, and don't go back in.
-Violence in public | Run if you can, hide if you can't, and fight only as a last resort. Call 911 once you're safe.
+1b10. Chemical spill or release | Follow the local alert: leave, or shelter with doors and windows shut and fans and air conditioning off.
+1b11. Nuclear plant emergency | Get inside, stay inside and stay tuned. Leave if officials say to.
+1b12. Fire or explosion in public | Look for two exits when you arrive. Use the stairs, not the elevator, and don't go back in.
+1b13. Violence in public | Run if you can, hide if you can't, and fight only as a last resort. Call 911 once you're safe.
 {{< /mbc/qa >}}
 
 ## Where the pamphlet and newer advice differ

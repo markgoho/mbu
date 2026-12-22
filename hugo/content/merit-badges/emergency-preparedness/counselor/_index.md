@@ -61,10 +61,9 @@ Start these early:
 
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Talk and choose | Discuss 1a. Give the OKs above. Find out where the Scout is with First Aid (9), and look for a drill or exercise to join (8d).
-At home | Chart, then family | The Scout does the chart (1b) first, because the family meeting (2a) works from it. Then the fire escape plan (2b), the family kit (2c) and either 3a or 3b.
-Second session | Look and discuss | Go over 1b, 2 and 3. Start on 7.
+At home | Chart, then family | The Scout does the chart (1b) first, because the family meeting (2a) works from it. Then the fire escape plan (2b), the family kit (2c) and either 3a or 3b. You go over it all at the next session.
 Hands-on session | Outdoors, with helpers | 4, 5 and 6, at a troop meeting or a campout. You need helpers for 6.
-Last sessions | Serve and look back | The troop duties, plan and pack (8a, 8b, 8c), the project (8d) and careers (10).
+Last sessions | Serve and look back | The two systems and the community (7), the troop's duties, plan and pack (8a, 8b, 8c), the project (8d) and careers (10).
 {{< /mbc/timeline >}}
 
 This is a suggestion, not a rule. The requirements can be done in any order, except that 2a uses the chart from 1b.
