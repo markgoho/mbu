@@ -36,14 +36,14 @@ All six foods: meat, fish, chicken, eggs, dairy, vegetables. For each, how to **
 
 {{< mbc/expect path="1.d" >}}
 - How an allergy, an intolerance and an illness from food are different
-- An example or two of each, including a disease linked to food, such as celiac disease or diabetes
+- An example or two of each, including a disease that changes what a person can eat, such as celiac disease or diabetes
 - Why the cook needs to know
 
 **Ask:** "One Scout can't have peanuts and another gets a stomachache from milk. How is your menu different for each?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.e" >}}
-Why labels matter, and where on a package they'd find an allergen: in the ingredient list, or in a "Contains" line beside it. They know the seven foods in the text and that some hide under other names, such as whey for milk.
+Why labels matter, and where on a package they'd find an allergen: in the ingredient list, or in a "Contains" line beside it. They can do it for common allergens like the ones in the text, with the list in front of them if they like. Some hide under other names, such as whey for milk.
 
 **Ask:** "Here's a box of crackers. Could you serve these to someone who can't have milk? How do you know?"
 {{< /mbc/expect >}}
@@ -57,15 +57,17 @@ Choking | If they can cough, encourage it. If they can't cough, speak or breathe
 Allergic reaction | Trouble breathing, or swelling of the face or throat, means epinephrine right away if they have it, and 911.
 {{< /mbc/qa >}}
 
-## Facts to check against
+## Facts to check for 1c and 1e
 
 {{< mbc/terms >}}
 Cold | 40°F or below, in the fridge and in the cooler.
 Left out | No more than two hours, or one hour above 90°F.
 Raw meat, fish and chicken | Sealed, below or apart from food that's ready to eat. Don't rinse them: it spreads germs around the sink.
-Thawing | In the fridge, or in cold water or the microwave if it's cooked right away. Not on the counter.
+Thawing | In the fridge. Or, if it's cooked right away, in the microwave, or in a leak-proof bag in cold water changed every 30 minutes. Not on the counter.
+Eggs | In their carton, in the fridge. Throw out cracked ones.
+Dairy | Kept cold, on ice in a cooler. Check the date.
 Vegetables | Rinsed under running water, on a clean board.
-Safe temperatures | Chicken, turkey and leftovers 165°F. Ground meat 160°F. Steaks, chops and roasts 145°F, then a three-minute rest. Fish 145°F.
+Safe temperatures | For when they cook; 1c doesn't ask for them. All chicken and turkey, ground too, and leftovers 165°F. Other ground meat and egg dishes 160°F. Steaks, chops and roasts 145°F, then a three-minute rest. Fish 145°F.
 Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame. The requirement names seven; fish and sesame are worth teaching.
 "May contain" | A voluntary warning. A label without one isn't a promise.
 {{< /mbc/terms >}}
@@ -76,14 +78,14 @@ Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy an
 1a: Water on a grease fire | Not met yet. It spreads the fire. Turn off the heat and cover the pan with a lid or a cookie sheet.
 1a: Only the kitchen | Ask "What changes with a camp stove or a campfire?" The badge has them cook on both.
 1b: They tell you what they'd do | Not met yet for the first aid. It says **show**. Hand them a towel: "My hand's been splashed. Show me."
-1b: Five minutes of cooling, or twenty | Sources differ. Accept a clear answer that uses cool running water for several minutes, and teach the longer time.
+1b: Five minutes of cooling, or twenty | Sources differ. Accept a clear answer that uses cool running water for several minutes. Ask "Why might longer be better?"
 1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it, and the Scout's guide on this site shows it. Teach five and five.
 1b: Butter, ice or toothpaste on a burn | Not met yet. Correct it, and let them show it again.
 1b: They earned First Aid already | The badge doesn't cover this by itself. If you're satisfied they remember it, a quick run through all four is enough.
-1c: They'd wash the chicken | The pamphlet rinses a roast in one example, so don't hold it against them. Teach why not.
+1c: They'd wash the chicken | The pamphlet rinses a roast in one example, so don't hold it against them. Ask "Where does the splash go?"
 1c: "Cook it to 165" | True, but 1c is about before the food hits the pan. Ask "And how did it get home from the store?"
 1c: They don't eat meat or fish | They still describe how it's handled. They don't have to touch it.
 1d: They call lactose intolerance an allergy | Not met yet. Ask "Which one could stop someone breathing?"
 1d: They start to tell you about their own allergy | Let them share what they like. Don't ask for more.
-1e: They name only peanuts | Ask about the others in the text. "Such as" makes them examples, but a cook who knows one allergen can't read a label for the rest.
+1e: They can only do it for peanuts | Not met yet. The text says allergens. Hand them the list and a label: "Which of these are in here?"
 {{< /mbc/qa >}}

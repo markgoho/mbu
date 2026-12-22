@@ -1,6 +1,6 @@
 ---
 title: "Trail and backpacking meals"
-group_title: "Cooking"
+group_title: "Meals to cook"
 req_number: "6"
 description: "A day of light, unrefrigerated food planned for three to five people, and two meals and a snack served on the trail."
 glance: "Plan a day of trail food for three to five, serve two meals and a snack on a hike, and talk about load and storage."
@@ -31,7 +31,7 @@ The menu and the list, talked through with you, **and** a plan for repackaging: 
 {{< mbc/expect path="6.d" >}}
 On a real hike or backpacking trip, from the menu:
 
-- **two meals and the snack,** prepared and served by the Scout
+- **two meals and the snack,** prepared and served by the Scout, and eaten by three to five people counting the Scout
 - **at least one meal cooked** over a fire or an approved stove, with an adult supervising who knows the stove
 {{< /mbc/expect >}}
 
@@ -53,7 +53,7 @@ On a real hike or backpacking trip, from the menu:
 ## Situations
 
 {{< mbc/qa >}}
-6a: Hard cheese or summer sausage | Fine, if the label doesn't say to keep it cold. Many summer sausages don't need a fridge until they're opened, and some do. Have the Scout read it.
+6a: Cheese or summer sausage | Summer sausage sold off a plain shelf is fine until it's opened; some kinds need a fridge, so have the Scout read the label. Hikers often carry a hard, dry cheese such as Parmesan for a day. Ask "When will you eat it, and how hot will it be?" Soft cheese and fresh meat don't fit.
 6a: Fresh fruit | It needs no fridge. Ask about the weight.
 6a: Frozen meat that thaws by dinner | Not for this menu. It has to do without refrigeration.
 6b: No recipes | Not asked for in requirement 6. Directions on the bag help in camp.
@@ -63,7 +63,8 @@ On a real hike or backpacking trip, from the menu:
 6d: Just add boiling water | Count it as cooked, if the Scout boils the water over the stove or fire. The pamphlet suggests dried meals for the trail.
 6d: A self-heating meal pack | Fine as the second meal. It isn't a fire or a stove, so it can't be the cooked one.
 6d: Sandwiches for the other meal | Fine. Only one has to be cooked.
-6d: Someone dropped out, and only two people hiked | Count it. The plan was for three to five, and 6d doesn't repeat the number. If the plan was for two all along, it isn't met.
+6d: Someone dropped out, and only two people hiked | Not met yet. 6a says the meals are to be eaten by three to five people, counting the Scout. The plan still stands, so they cook from it on another hike. Suggest inviting a spare person.
+6d: Granola bars for the snack | Handing them out isn't preparing. Trail mix they made and bagged at home, then served on the trail, is.
 6d: What an "approved" stove is | A store-bought stove, used with the fuel it was made for, where the land manager allows it. Homemade alcohol stoves aren't allowed ([fuel policy](https://www.scouting.org/health-and-safety/gss/chemical-fuels-equipment/)).
 6d: No fires allowed | The stove meets it. If even stoves are banned, choose another trail or date.
 6d: Meals for 5 and 6 on one trip | Fine, but each meal counts once.

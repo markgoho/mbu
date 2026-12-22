@@ -43,16 +43,16 @@ An example for each: taste, texture and smell, and how it changes what we want t
 ## What to listen for in 3a
 
 {{< mbc/qa >}}
-Baking | Dry heat all around, in an oven. Set the oven and let it heat up. Biscuits, cookies, chicken.
-Boiling | A pot of water at a full, rolling bubble. Turn it down before it boils over. Pasta, corn.
-Broiling | High heat from above, in the oven. Move the rack closer or farther, and watch it. Fish, garlic bread.
-Pan frying | A skillet and a little oil. Adjust the burner; the oil shimmers but doesn't smoke. Eggs, burgers.
-Simmering | A pot just below boiling, with small, slow bubbles. Turn it down low. Soup, chili.
-Microwaving | A microwave-safe dish, never metal. Power level and time, with a stir halfway. Potatoes, oatmeal.
-Air frying | A small appliance that blows hot air around food. Set the temperature and time; shake the basket. Fries, chicken.
-Grilling | A grate over gas, charcoal or wood. Burner knobs, or how the coals are spread and how much air they get. Burgers, vegetables.
-Foil cooking | Food sealed in heavy foil, on coals, a grill or in an oven. How hot the coals are and how long; turn it. A foil dinner, apples.
-Dutch oven | A heavy iron pot with a lid. The number of coals under it and on top. Cobbler, stew.
+Baking | **Equipment:** an oven and a pan. **Temperature:** set it and let it heat up. **Foods:** biscuits, cookies, chicken.
+Boiling | **Equipment:** a pot and a burner. **Temperature:** a full, rolling bubble, turned down before it boils over. **Foods:** pasta, corn.
+Broiling | **Equipment:** an oven's broiler and a broiler-safe pan. **Temperature:** the heat comes from above, so move the rack closer or farther, and watch it. **Foods:** fish, garlic bread.
+Pan frying | **Equipment:** a skillet with enough oil to coat it. **Temperature:** adjust the burner; the oil shimmers but doesn't smoke. **Foods:** eggs, burgers, chicken cutlets.
+Simmering | **Equipment:** a pot, often with a lid. **Temperature:** just below boiling, with small, slow bubbles. **Foods:** soup, chili.
+Microwaving | **Equipment:** a microwave and a microwave-safe dish, never metal. **Temperature:** power level and time, with a stir halfway. **Foods:** potatoes, oatmeal.
+Air frying | **Equipment:** an air fryer, which blows hot air around the food. **Temperature:** set it, and shake the basket. **Foods:** fries, chicken.
+Grilling | **Equipment:** a grate over gas, charcoal or wood, and tongs. **Temperature:** the knobs, or how the coals are spread and how much air they get. **Foods:** burgers, vegetables.
+Foil cooking | **Equipment:** heavy foil, and coals, a grill or an oven. **Temperature:** how hot the coals are and how long it stays; turn it. **Foods:** a foil dinner, apples.
+Dutch oven | **Equipment:** a heavy pot with a lid, coals and a lid lifter. **Temperature:** the number of coals under it and on top. **Foods:** cobbler, stew.
 {{< /mbc/qa >}}
 
 ## Situations
@@ -60,6 +60,7 @@ Dutch oven | A heavy iron pot with a lid. The number of coals under it and on to
 {{< mbc/qa >}}
 3a: They know eight of the ten | Say which two are left, and come back to them. The text lists ten.
 3a: A group shares the ten methods out | A fine way to learn them. Each Scout still discusses all ten with you (7.0.3.2).
+3a: It sounds memorized | Ask "What happens to the food if it's too hot?"
 3a: Boiling and simmering sound the same | Ask "What would I see in the pot?"
 3a: Water boils at a lower temperature in the mountains | True, by about 2°F for every 1,000 feet, so food takes longer. Worth knowing before a high-country trip.
 3b: "Fires are better" | They can think so. The text asks for the benefits of the stove, so ask "When would you want one anyway?"

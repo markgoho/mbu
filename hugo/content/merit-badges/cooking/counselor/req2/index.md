@@ -21,7 +21,7 @@ From either model, and with a chart in front of them if they like. MyPlate measu
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="2.b" >}}
-A reason for oils and a reason for sugars. Oils pack a lot of calories into a small amount, and saturated fat is linked to heart disease. Added sugar brings calories with few nutrients, and is linked to tooth decay and type 2 diabetes. "Limit" isn't "never": the body needs some fat.
+A reason for oils and a reason for sugars. Oils pack a lot of calories into a small amount. Solid fats, and a few oils such as coconut and palm, are high in saturated fat, which is linked to heart disease. Added sugar brings calories with few nutrients, and is linked to tooth decay and type 2 diabetes. "Limit" isn't "never": the body needs some fat.
 
 **Ask:** "What do you drink on a hot day? What's in it?"
 {{< /mbc/expect >}}
@@ -45,7 +45,7 @@ All ten terms, in plain words. Then, with a real label, how to work out two serv
 **Ask:** "This says 8 servings. If you ate two, how much carbohydrate is that? What else doubles?"
 {{< /mbc/expect >}}
 
-## Two models, both fine
+## Amounts for 2a: two models, both fine
 
 2a, 4a, 5a and 6a accept "the MyPlate food guide or the current USDA nutrition model". 2c and 2d name only MyPlate. The amounts below are for someone who needs about 2,000 to 2,200 calories a day. A Scout's own numbers may differ.
 
@@ -73,7 +73,7 @@ Protein | 3 to 4½ servings. One is 3 ounces of meat or fish, an egg, ½ cup of 
 Dairy | 3 servings. One is a cup of milk, ¾ cup of yogurt, or an ounce of cheese.
 {{< /mbc/terms >}}
 
-## The ten label words
+## The ten label words in 2e
 
 {{< mbc/terms >}}
 Calorie | A measure of the energy in food.
@@ -104,4 +104,5 @@ Protein | Builds and repairs the body.
 2d: "I eat fine" | Ask "What did lunch look like on a school day?" One idea for doing better is all it takes.
 2d: The family decides what's for dinner | Ask about what the Scout controls: snacks, drinks, what they put on the plate.
 2e: They doubled the serving size only | Ask "And the carbs?" Every amount on the label doubles.
+2e: They add fiber and sugar to the carbohydrates | They're already in the total. Ask "Why are those two indented under it?"
 {{< /mbc/qa >}}
