@@ -18,7 +18,7 @@ This is your chance to step up and take ownership of something meaningful. Unlik
 A good project has three qualities:
 
 1. **It benefits your family.** The result should improve your home, save time, reduce stress, or solve a real problem that your family faces.
-2. **It requires planning.** This isn't a 15-minute task. You should need to think through materials, steps, and a timeline.
+2. **It requires planning.** It doesn't have to be big, but you should need to think through materials, steps, and a timeline.
 3. **You do it yourself.** Your family can advise and support you, but the work is yours. This is about initiative and follow-through.
 
 ### Project Ideas
