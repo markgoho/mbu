@@ -31,7 +31,7 @@ People who are not born as U.S. citizens can become citizens through a process c
 - Live in the United States continuously during that time.
 - Demonstrate good moral character.
 - Pass an English language test (reading, writing, and speaking).
-- Pass a civics test covering U.S. history and government (100 possible questions, you must answer 6 out of 10 correctly).
+- Pass a civics test covering U.S. history and government (for people who applied on or after October 20, 2025: up to 20 questions from a list of 128, and you must answer 12 correctly).
 - Take the Oath of Allegiance at a naturalization ceremony.
 {{< /drg/checklist >}}
 
@@ -63,7 +63,7 @@ The Bill of Rights and subsequent amendments guarantee many freedoms, including:
 - Obey federal, state, and local laws
 - Pay taxes
 - Serve on a jury when called
-- Register with the Selective Service (required for males ages 18–25)
+- Be registered with the Selective Service (males ages 18–25). Under a law that took effect in December 2026, the government registers them automatically; check [sss.gov](https://www.sss.gov/) for what you need to do
 - Attend school (for minors, as required by state law)
 
 ### Obligations (Civic Responsibilities)
@@ -114,9 +114,9 @@ Pick two countries that genuinely interest you. Maybe you have family ties to an
     description="Official study materials for the U.S. naturalization civics test — a great way to test your own knowledge." >}}
 
 {{< drg/external-link
-    title="CIA World Factbook"
-    url="https://www.cia.gov/the-world-factbook/"
-    description="Detailed profiles of every country in the world, including government type, legal system, and citizenship laws." >}}
+    title="CIA World Factbook (archived January 2026)"
+    url="https://web.archive.org/web/20260119042144/https://www.cia.gov/the-world-factbook/countries/"
+    description="Profiles of every country, including government type, legal system, and citizenship laws. The CIA ended the Factbook in February 2026, so check a newer source for anything that may have changed." >}}
 
 {{< drg/image src="images/world-citizenship-comparison.avif" alt="An illustrated side-by-side comparison showing three different passports with icons representing rights like voting, speech, and travel around them" >}}
 

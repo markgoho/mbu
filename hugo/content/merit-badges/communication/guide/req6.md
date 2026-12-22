@@ -85,7 +85,7 @@ Scouting uses a proven teaching method called **EDGE**. It stands for:
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-Research shows that people remember about 10% of what they hear, 30% of what they see, but 80% of what they do themselves. That is why the "Guide" and "Enable" steps of EDGE are so important — hands-on practice is where real learning happens.
+Listening to someone tie a knot is one thing. Tying it yourself is another. That is why the "Guide" and "Enable" steps of EDGE are so important — hands-on practice is where real learning happens.
 {{< /drg/did-you-know >}}
 
 ## Tips for Being a Great Teacher

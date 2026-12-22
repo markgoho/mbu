@@ -76,7 +76,7 @@ Practice presenting your report to a family member before you present to your pa
 
 Some of conservation's greatest achievements are species that were brought back from the edge of extinction. The requirement asks for one that **has now recovered**, so look for a species that is no longer endangered or threatened. Here are a few to consider:
 
-- **Bald Eagle** — Nearly wiped out by DDT and hunting. After DDT was banned and protections were put in place, the population rebounded from 417 nesting pairs in 1963 to over 71,000 pairs today. Removed from the endangered list in 2007.
+- **Bald Eagle** — Nearly wiped out by DDT and hunting. After DDT was banned and protections were put in place, the population rebounded from 417 nesting pairs in 1963 to over 71,000 pairs in the lower 48 states by 2019. Removed from the endangered list in 2007.
 - **Brown Pelican** — DDT thinned its eggshells. After the pesticide was banned, the population bounced back, and the pelican came off the endangered list in 2009.
 - **American Peregrine Falcon** — Another bird hit hard by DDT. Captive breeding and the DDT ban brought it back, and it came off the list in 1999.
 - **American Alligator** — Listed as endangered in 1967 due to overhunting and habitat loss. By 1987 it had recovered. It still appears on the federal list, but only because it looks like crocodilians that are in danger.

@@ -11,7 +11,7 @@ next_title: "Writing & Delivering a Speech"
 
 {{< drg/requirement number="2" />}}
 
-This requirement asks you to step into the spotlight. You will pick **one** of two options: presenting yourself creatively to your counselor, or building a persuasive sales pitch. Both options challenge you to organize your thoughts, create a visual aid, and deliver a confident presentation.
+This requirement asks you to step into the spotlight. You will pick **one** of two options: presenting yourself creatively to your counselor, or building a persuasive sales pitch. Both options challenge you to organize your thoughts and deliver a confident presentation.
 
 ---
 
@@ -36,14 +36,14 @@ Whatever format you choose, include at least three different aspects of your lif
 
 ### Making Your Presentation Memorable
 
-Creating the visual aid is only half the job. You also need to present it. Here are some tips:
+Creating your piece is only half the job. You also need to present it. Here are some tips:
 
 - **Practice** — Run through your presentation at least twice before meeting with your counselor.
 - **Explain your choices** — Do not just show the collage or read the story. Explain *why* you chose each element.
 - **Be genuine** — Your counselor is not looking for perfection. They want to see the real you.
-- **Make eye contact** — Look at your counselor, not at your visual aid.
+- **Make eye contact** — Look at your counselor, not at what you made.
 
-{{< drg/image src="images/scout-creative-presentation.avif" alt="A Scout showing a colorful collage on a poster board to a merit badge counselor seated at a table, both smiling" >}}
+{{< drg/image src="images/scout-creative-presentation.avif" alt="A smiling Scout presenting a colorful collage on a poster board" >}}
 
 ---
 

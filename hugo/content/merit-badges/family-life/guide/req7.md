@@ -45,7 +45,7 @@ As you grow, an effective parent gradually gives you more freedom and responsibi
 What works for a five-year-old doesn't work for a fifteen-year-old. Effective parents adjust their approach as their children grow and change. This is harder than it sounds.
 
 {{< drg/did-you-know >}}
-Developmental psychologist Diana Baumrind identified four parenting styles in the 1960s: authoritative, authoritarian, permissive, and uninvolved. Decades of research have consistently shown that "authoritative" parenting — high warmth combined with clear expectations — produces the best outcomes for children's well-being and success.
+In the 1960s, developmental psychologist Diana Baumrind described three parenting styles: authoritative, authoritarian, and permissive. In 1983, Eleanor Maccoby and John Martin expanded them to four, adding uninvolved. Decades of research have consistently shown that "authoritative" parenting — high warmth combined with clear expectations — produces the best outcomes for children's well-being and success.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/parent-teaching-moment.avif" alt="A parent and Scout sitting on a porch step together, having a calm conversation with body language showing mutual respect and attentiveness" >}}

@@ -113,9 +113,9 @@ For Requirement 5c, you need to show countries using each of your five governmen
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="CIA World Factbook — Government Type"
-    url="https://www.cia.gov/the-world-factbook/field/government-type/"
-    description="A complete list of every country's government type — the definitive reference for your map project." >}}
+    title="CIA World Factbook — Government Type (archived January 2026)"
+    url="https://web.archive.org/web/20260116165706/https://www.cia.gov/the-world-factbook/field/government-type"
+    description="A list of every country's government type for your map project. The CIA ended the Factbook in February 2026, so check the news for governments that have changed since." >}}
 
 {{< drg/image src="images/world-governments-map.avif" alt="An illustrated world map with different regions color-coded by government type, including a legend" >}}
 

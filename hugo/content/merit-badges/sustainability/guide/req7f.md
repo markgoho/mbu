@@ -19,7 +19,7 @@ World maps showing temperature change over time — called **temperature anomaly
 
 - **The Arctic has warmed faster than any other region** — about two to three times the global average
 - **Land areas have warmed faster than oceans** — because water absorbs heat more slowly
-- **Every continent shows warming** — there is no region that has cooled over the past century
+- **Warming is widespread, but not uniform** — more areas are warming than cooling, but a few have cooled
 - **The most recent decade was the warmest on record** — each of the last several years has ranked among the hottest ever measured
 
 {{< drg/tip >}}

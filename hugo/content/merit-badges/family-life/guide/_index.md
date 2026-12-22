@@ -73,7 +73,7 @@ Foster families provide temporary care for children who need a safe place to liv
 Military families face unique challenges: frequent moves, deployments, and long separations. These families develop remarkable resilience, adaptability, and a strong sense of service. If you are part of a military family, you already know a lot about flexibility and teamwork.
 
 {{< drg/did-you-know >}}
-According to the U.S. Census Bureau, about 4 million children in the United States are raised primarily by their grandparents. Multigenerational households are one of the fastest-growing family types in the country.
+Many children in the United States are raised by their grandparents, and many more share a home with them.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/diverse-family-types.avif" alt="A warm collage-style illustration showing different types of families — a large multigenerational family, a single parent with children, a blended family, and a military family — all depicted with warmth and joy" >}}
