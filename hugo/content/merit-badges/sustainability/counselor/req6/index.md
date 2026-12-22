@@ -57,7 +57,7 @@ Everything is a need | Ask "Which would you replace first if you lost them all? 
 All 15 are the same kind of thing | The text doesn't forbid it. Suggest looking in another drawer.
 They have nothing extra | It can be true, most of all for a Scout who doesn't have much. If they looked, there's nothing to pass on, and it's met. Don't push.
 They sold it | This guide's reading: that counts. Someone else is using it, and the pamphlet lists selling too.
-An old phone or other electronics | It goes whole to an electronics recycler, with an adult's help. Nobody pries out a sealed battery, and it never goes in the trash or the recycling bin.
+An old phone or other electronics | If it works, it can be donated or passed on. If not, it goes to an electronics recycler, with an adult's help. Nobody pries out a sealed battery, and no battery goes in the trash or the recycling bin.
 It's in a bag by the door | Nearly there. The text says donate, repurpose or recycle, not plan to. They can tell you when it's gone.
 Something private or painful is on the list | The Scout chooses what to list and what to talk about. Move on.
 {{< /mbc/qa >}}

@@ -85,7 +85,7 @@ You and the Scout disagree about climate change or energy | It isn't yours to se
 
 {{< mbc/qa >}}
 The same idea turns up in two requirements | Shorter showers could be in 2a, 5c and 8c. No requirement says the ideas have to be different, so it can be used again wherever it fits (4.2.3.6). The Scout still does everything each one asks.
-Two Scouts from one household | They can share the facts: the same water bills, the same bin on the scale. Each one makes their own list, sketch, plan or diagram, and each talks with you (7.0.3.2). This guide's reading for 3c: one household can have one plan and one log, if each Scout helps make the plan and does part of the tracking.
+Two Scouts from one household | They can share the facts: the same water bills, the same bin on the scale. Each one makes their own list, sketch, plan or diagram, and each talks with you (7.0.3.2). The exception is 3c. This guide's reading: one household can have one plan and one log, if each Scout helps make the plan and does part of the tracking.
 Work from before the Scout met you | Accepting it is your call (7.0.0.3). Notes from last summer's campout can count for 8a. The discussions with you still have to happen. Work from before joining Scouts BSA, Venturing or Sea Scouts doesn't count (7.0.0.0).
 A school project, or work for another badge such as Environmental Science | Good, if it does everything the requirement asks (4.2.3.6). They still talk it over with you.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
@@ -108,7 +108,7 @@ The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle require
 - **A younger Scout.** Start with what they can touch: a light switch, a banana, a full trash can. "What was this before you got it? Where does it go next?" is most of 7c.
 - **A Scout who finds this frightening.** Talk of climate and extinction can weigh on a young person. Keep the talk on what people are doing about it. For 7 they can choose options that worry them less, such as 7c.
 - **A quiet Scout.** Start with the thing they made: a sketch, a list, a photo. Ask one question at a time and wait. "I don't know yet" is an honest answer: come back to it.
-- **A Scout who reads slowly, or is still learning English.** Read the requirement aloud together, and let them answer in their own words. 7 has the most reading: the videos listed under it on the [requirements page](/merit-badges/sustainability/requirements/) are a good way in.
+- **A Scout who reads slowly, or is still learning English.** Read the requirement aloud together, and let them answer in their own words. 7 has the most reading. Each of its six topics has a video in the Scout's guide, [starting with 7a](/merit-badges/sustainability/guide/req7a/), and that's a good way in.
 - **A Scout who finds it hard to sit still.** Take one requirement at a time. Let them sketch, sort or hold something while they talk.
 - **A family with little money, or one that rents.** Nothing here needs a purchase, a garden, a car or a house. Using less often comes easily to a family that already has to be careful, and that's worth saying. If food is short at home, 3a or 3b may be easier than 3c.
 - **A Scout with two homes, or in a group home.** "Your home" is where they live. They can pick one.

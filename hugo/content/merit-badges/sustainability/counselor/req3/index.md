@@ -82,5 +82,6 @@ A day is missing | If they fill it in within a day or so, that's a record. Other
 The family went away for the weekend | They add those days at the end.
 It was all written at the end, from memory | Not met yet. That isn't tracking. They do a new two weeks.
 Waste went up | Still met. Ask what happened that week, and what they'd change.
+Two Scouts from one household, one log | This guide's reading: fine, if each one helped make the plan and did part of the tracking. Each still talks with you.
 Others in the house won't join in | It's "your" plan for the household's waste. The Scout does what they can, and tracks it. That can be part of the talk.
 {{< /mbc/qa >}}

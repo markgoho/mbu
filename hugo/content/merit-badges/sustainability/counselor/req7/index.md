@@ -132,7 +132,7 @@ Hunting comes up | Overhunting has driven species down. Regulated hunting is dif
 
 {{< mbc/qa >}}
 A line graph | Not met yet. It shows the change but not where. The text says a world map.
-A video of a map that changes over time | It counts, if it shows the world and at least 100 years. The official resources link one that runs from 1880 to 2022.
+A video of a map that changes over time | It counts, if it shows the world and at least 100 years. The Scout's guide has [one that runs from 1880 to 2022](/merit-badges/sustainability/guide/req7f/).
 They can't find a map | NASA's [map maker](https://data.giss.nasa.gov/gistemp/maps/) covers 1880 to now. Choose "Trends" and set the years.
 The map covers 50 years | Not met yet. They find a longer one.
 Three greenhouse gases as three factors | Three is three. Carbon dioxide, methane and nitrous oxide each trap heat. You can ask what else might change the temperature over many years, but not require it.

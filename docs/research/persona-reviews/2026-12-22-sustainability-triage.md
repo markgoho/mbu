@@ -86,3 +86,15 @@ All four on the same models. Hank called 11 of 12 resolved, Theo 11 of 12, Dana 
 | I8 | The household row leaves out logs and sketches | Changed: sketch added; the log is in H13. |
 
 Hank and Theo each had a major finding here (the same one), so they get a second recheck. Dana and Ines had only minor ones, now fixed.
+
+## Recheck 2, commit 0bb76975
+
+Hank and Theo only. Hank: all 13 resolved. Theo: all resolved but T17. No blocker or major finding is left. The fixes below weren't reviewed again.
+
+| Id | Finding | Decision |
+|---|---|---|
+| T17 | The videos link opens a page with no videos | Fixed: links to the Scout's guide pages for 7, which have them. |
+| H14, T19 | The new 6a row leaves out donating a working phone | Fixed. |
+| T20 | The shared 3c log is only on the overview | Fixed: also a row on 3. |
+
+Left open: Theo asks whether work carries over when a Scout changes options partway through. No option builds on another, so the Scout starts the new one.
