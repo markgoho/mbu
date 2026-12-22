@@ -1,5 +1,5 @@
 ---
-title: "The starting point"
+title: "First tests and food log"
 group_title: "Before week 1"
 req_number: "5"
 description: "First test results, a strong and a weak area, a three-day food log and two nutrition goals, all before week 1."
@@ -11,7 +11,7 @@ Everything here happens **before week 1**, because 7b and 7c compare against it.
 **You can't ask for:** calorie counts, a good result, a "healthy" three days, or to watch the tests yourself.
 
 {{< mbc/expect path="5.a" >}}
-A recorded result, with its date, for every test you agreed on in 4. The number is the starting line, not a grade.
+A recorded result for every test you agreed on in 4. A date helps, but the text doesn't ask for one. The number is the starting line, not a grade.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="5.b" >}}
@@ -37,7 +37,7 @@ At least two goals about food or drink that come from what the log shows. They n
 5c: It was a birthday or a camp weekend | It still counts. Suggest ordinary days if they haven't started.
 5c: They wrote it from memory | A log is kept as it happens. Last night's dinner, written this morning, is fine. A week later isn't: do another three days.
 5c: Only meals | Ask about snacks and drinks. The text says eat and drink.
-5c: The log is hard for this Scout | If food is a source of worry, stop and talk with the parent. See [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe).
+5c: The log is hard for this Scout | If food is a source of worry, stop and talk with the parent. [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe) covers what to do, and how they get back to the badge.
 5c: You see something you'd change | Ask what **they** notice. Don't label foods good or bad, or guess what the family can afford.
 5d: "Lose 10 pounds" | Not a nutrition goal, and not one to encourage. Ask what they'd like to eat or drink more or less often.
 5d: Two goals that have nothing to do with the log | Ask "Where do you see that in your three days?" The text says *based on your diet log*.

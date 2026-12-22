@@ -1,0 +1,48 @@
+# Triage: Personal Fitness, first round
+
+Reviews at commit effced74 (first draft): [Dana](2026-12-22-personal-fitness-new-subject-expert-agy-default.md), [Hank](2026-12-22-personal-fitness-veteran-counselor-claude-opus.md), [Ines](2026-12-22-personal-fitness-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214.md), [Theo](2026-12-22-personal-fitness-information-designer-claude-opus.md). Ines's first run was cut off at the start, so she was run again; the file here is the complete second run.
+
+Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10). The requirement text was checked against scouting.org/merit-badges/personal-fitness on 2026-12-22: no official note sits outside the numbered list. The older requirement text ("show improvement in each one") was read in this repo's history.
+
+**Ruling** marks a change to what a counselor may accept. The owner waived sign-off for this batch (2026-12-22); the rulings are listed in the PR.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| D1 | Blue card, Scoutbook and partials unexplained | Fixed in part, rest → #363 | "Partial" is now explained where it first appears; the rest isn't badge-specific |
+| D2 | The question to ask before the mile is only on the overview | Fixed | Its own section on 4 |
+| D3 | Who counts as the two leaders | Fixed | Checked in the Guide to Safe Scouting: a counselor-only registration doesn't count. A parent counts only if registered |
+| D4 | 5c read as three days in a row | Declined | "A **period** of three days" is read the same way as "a two-day period" in Environmental Science. 7c says "for three days", so it's read differently. Labeled as this guide's reading |
+| D5 | Cold stretching as a warm-up | Fixed | The text allows it; the row now suggests light movement first |
+| D6 | Injury with a changed program | Fixed · **Ruling** | A safe swap keeps the weeks running; a part stopped for two weeks doesn't |
+| D7 | No zero point for the sit-and-reach | Fixed | Inches past or short of the toes |
+| D8, I2, I3 | No conversation on 4 and 6 | Fixed another way | Questions in the running text, marked as coaching. An **Ask** line goes only on explain, describe, discuss and tell |
+| D9, H2 | Week 12 is over and a goal hasn't moved | Fixed · **Ruling** | Uses the recount |
+| D10 | What "explore" means for the other two careers | Fixed · **Ruling** | Enough to say what each one does |
+| D (open), H4 | The food log is paused for health: then what | Fixed · **Ruling** | Under two weeks is an illness under 7a; longer is a new 12 weeks; no log at all goes to the council committee |
+| H1 | A written list, a date and "gets harder" add to the text | Fixed · **Ruling** | All three are now advice |
+| H3, T2 | No worked example for a missed food log | Fixed · **Ruling** | Two rows added; the arithmetic was checked |
+| H5 | "No number" isn't labeled as a reading | Fixed | |
+| H6 | 7d lost the official four | Fixed | |
+| H7 | Do chin-ups count | Fixed · **Ruling** | Not as pull-ups; yes as the agreed replacement for a Scout who can't do them |
+| H8 | Test results that are months old | Fixed | Advice to retest, not a rule |
+| H9 | Several skipped workouts | Fixed · **Ruling** | A few days are made up; a week without illness or conflict breaks the count |
+| H10 | The home-life half of 3g | Fixed | One thing they do |
+| H (open) | Three goals in 5d | Fixed · **Ruling** | Movement on two is enough, because 6f plans for two |
+| I1 | Check-ins are only due dates | Fixed | The Scout reads their own log first |
+| I4 | No move for "I don't know" | Fixed | On the overview |
+| I5 | "What to listen for" reads as an answer key | Fixed | One line above it |
+| I6 | Scouts who find long talks hard | Fixed | One bullet. No pointer on each page |
+| I7 | A parent answers in 1 to 3 | Fixed | A row on the overview |
+| I (first run) | A fit Scout is steered; group moves | Fixed | |
+| I (open) | A hungry Scout | Fixed | Help first; report if it looks like neglect |
+| T1 | The repair rule is at the bottom | Fixed | Moved under the dates |
+| T3 | Two timelines tell one story | Fixed | The first is now one sentence |
+| T4 | The last stage falls to a second row | Fixed on 7 | On the overview the grid is a shared component |
+| T5 | Titles of 5, 6 and 7 look alike | Fixed | |
+| T6 | The delicate row sends you elsewhere | Fixed | |
+| T7 | "Do ONE" missing on 8 | Fixed | |
+| T8 | No requirement ids on 2 and 6 | Fixed | |
+| T9 | "What to listen for" styled as rulings | Declined | The authoring doc and earlier guides use these rows |
+| T10 | The example week doesn't name the parts | Fixed | |
+| T11 | Definitions run past the line length | Reported | Shared style, outside this PR |
+| T12 | 1c repeats the text | Fixed | |

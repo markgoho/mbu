@@ -1,19 +1,20 @@
 ---
-title: "The 12 weeks"
+title: "Doing the 12 weeks"
 group_title: "The program"
 req_number: "7"
 description: "What the log needs, what happens after a missed week or test, what counts as improvement, and the last conversation."
 glance: "12 consecutive weeks logged, tests in weeks 4 and 8 and after the end, two food logs, improvement, and a talk."
 weight: 7
 ---
-This sets the length of the badge. Check in around weeks 4, 8 and 12: most trouble here is a test or food log that nobody noticed was due.
+This sets the length of the badge. Check in around weeks 4, 8 and 12: most trouble here is a test or food log that nobody noticed was due. Let the Scout read their own log to you first: "What's been easiest to keep up? What got in the way? What will you change for the next four weeks?" That's coaching, not part of the sign-off.
 
 **You can't ask for:** a perfect log, improvement in every test, a certain amount of improvement, goals fully reached, or a change in weight or looks.
 
 ## What's due when
 
-{{< mbc/timeline label="What is due in each part of the program" >}}
-All 12 weeks | The program and its log | Exercise and nutrition.
+The program and its log run through all 12 weeks. On top of that:
+
+{{< mbc/timeline label="What is due and when" >}}
 Week 4 | Tests | All of them, the same way as before.
 Week 8 | Tests and a food log | Three days of food and drink.
 Week 12 | A food log | Three days again.
@@ -21,6 +22,25 @@ Within two weeks after | Final tests | Then the discussion with you.
 {{< /mbc/timeline >}}
 
 Weeks are counted in the **program**, not on the calendar. If a Scout is sick for a week and adds it at the end, week 4 moves too.
+
+## When a test or food log was missed
+
+It doesn't always mean 12 more weeks. The text needs 12 consecutive weeks, with the tests and food logs in the right ones. This guide's reading: if the Scout has kept the program and the log going, you can count from a later week 1.
+
+The simple way to do it: **the last tests they took become the week 4 tests, and they do eight more weeks from there.**
+
+{{< mbc/terms >}}
+Week 4 tests taken in week 5 | Week 5 becomes week 4. They finish at the end of week 13 of the original plan: **one week late.**
+Week 8 food log missed, tests done on time | Week 8 becomes week 4. They finish at the end of week 16: **four weeks late.**
+Week 8 tests taken in week 9 | Week 9 becomes week 4. They finish at the end of week 17: **five weeks late.**
+Week 12 food log missed, final tests taken in week 13 | Week 13 becomes week 4. They finish at the end of week 21: **nine weeks late.**
+{{< /mbc/terms >}}
+
+From the new week 4 on, everything is due again: tests in week 8, food logs in weeks 8 and 12, then the final tests. The first tests and the first food log still stand, because they came before the new week 1. All of this works only if the program and the log have kept going. If either stopped for more than the text allows, it's a new 12 weeks.
+
+The sooner you spot it, the less it costs. That's the reason to check in around weeks 4 and 8.
+
+## What each part asks for
 
 {{< mbc/expect path="7.a" >}}
 - 12 weeks in a row of doing the program they outlined
@@ -39,7 +59,7 @@ Weeks are counted in the **program**, not on the calendar. If a Scout is sick fo
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.d" >}}
-A real conversation after everything's done: what changed, what they learned, what it was like. It includes what didn't work.
+A real conversation after everything's done: their results, improvements, insights and experiences. What didn't work is worth asking about too.
 
 **Ask:** "Which week did you nearly quit? What got you to the next one? What will you keep doing?"
 {{< /mbc/expect >}}
@@ -52,11 +72,11 @@ A real conversation after everything's done: what changed, what they learned, wh
 Sick for five days, or exams, or a family trip | Under two weeks, so they pick up where they left off and add the missed days at the end. The text covers illness and "unavoidable conflicts". Take the Scout's word on what couldn't be avoided.
 Away or sick for two weeks or more | Two weeks isn't "less than two weeks", so the 12 weeks start again when they're back. The plan and goals can stay the same. Suggest new first tests: after a layoff, the old ones make improvement harder to show.
 Two or three short interruptions | This guide's reading: each one has to be under two weeks. They all get added at the end.
-They skipped a workout for no good reason | This guide's reading: they do it later that week, or add the missed day at the end. One skipped workout doesn't restart 12 weeks.
+They skipped a workout for no good reason | The text lets them add days only for illness and unavoidable conflicts. This guide's reading: they make it up later that week if they can, and a few skipped days added at the end don't restart the 12 weeks.
 They just stopped for a week or more | That isn't illness or an unavoidable conflict, so the weeks aren't consecutive. Count 12 from when they started again.
 They swapped running for swimming | Fine. The parts have to stay the same, not the exercises. If a whole part changes, talk it over first.
 Summer camp in week 6 | Usually no interruption at all. Swimming, hiking and a stretch at the campsite keep the program going. They log it.
-An injury | They stop, and a doctor or parent decides when to start again. If other parts of the program are still safe, they can keep those going and agree on changes with you.
+An injury | They stop, and a doctor or parent decides when to start again. If they can safely swap in something for the injured part, such as swimming for running, all six parts continue and the 12 weeks keep running. If a part has to stop for two weeks or more, the 12 weeks start again when they're cleared.
 {{< /mbc/qa >}}
 
 ### 7a: The log
@@ -87,6 +107,8 @@ The pamphlet says all three areas must improve | That's from the older requireme
 
 {{< mbc/qa >}}
 One goal moved and the other didn't | Look for any movement in week 8 or week 12: one more vegetable than before counts. If there's none, ask what got in the way, plan a few days, and log three more before week 12 is over.
+Week 12 is over and a goal hasn't moved in either log | Not yet, on this guide's reading. If they've kept going, use the count in [When a test or food log was missed](#when-a-test-or-food-log-was-missed): the logs come due again in the new weeks 8 and 12.
+They set three goals in 5d | 6f plans for two, so movement on two is enough on this guide's reading.
 Better in week 8, worse in week 12 | Met, if week 8 shows movement toward the goals. Talk about what changed.
 The week 12 log was missed | Not yet, and one more week doesn't fix it, because the tests would then fall in the wrong weeks. See [When a test or food log was missed](#when-a-test-or-food-log-was-missed). A reminder from you in week 11 is much cheaper.
 They reached the goal by week 3 | Great. The logs show it.
@@ -99,18 +121,3 @@ They reached the goal by week 3 | Great. The logs show it.
 It was boring, or they hated it | An honest insight. Ask what they'd change about the plan.
 The parent answers | Turn back to the Scout: "What did you notice?"
 {{< /mbc/qa >}}
-
-## When a test or food log was missed
-
-It doesn't always mean 12 more weeks. The text needs 12 consecutive weeks, with the tests and food logs in the right ones. This guide's reading: if the Scout has kept the program and the log going, you can count from a later week 1.
-
-The simple way to do it: **the last tests they took become the week 4 tests, and they do eight more weeks from there.**
-
-{{< mbc/terms >}}
-Week 4 tests taken in week 5 | Week 5 becomes week 4. They finish at the end of week 13 of the original plan: **one week late.**
-Week 8 tests taken in week 9 | Week 9 becomes week 4. They finish at the end of week 17: **five weeks late.**
-{{< /mbc/terms >}}
-
-From the new week 4 on, everything is due again: tests in week 8, food logs in weeks 8 and 12, then the final tests. The first tests and the first food log still stand, because they came before the new week 1. If the program or the log stopped for more than the text allows, it's a new 12 weeks.
-
-The sooner you spot it, the less it costs. That's the reason to check in around weeks 4 and 8.

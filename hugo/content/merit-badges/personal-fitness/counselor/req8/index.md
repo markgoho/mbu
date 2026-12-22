@@ -10,8 +10,12 @@ The Scout picks one. It fits well in the middle of the 12 weeks, when motivation
 
 **You can't ask for:** both options, an interview or visit, a written report or slides, or an interest in the career.
 
+{{< mbc/expect path="8" children="false" >}}
+One of the two. The Scout chooses which.
+{{< /mbc/expect >}}
+
 {{< mbc/expect path="8.a" >}}
-- **Three** careers explored
+- **Three** careers explored: enough to say what each one does
 - **One** of them researched, from any source: an interview, a visit, a website, a book
 - For that one: training, education, expenses, job outlook, salary and advancement
 - A discussion of what they found, and whether it interests them

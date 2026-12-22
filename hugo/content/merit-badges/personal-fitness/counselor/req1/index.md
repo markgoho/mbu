@@ -15,7 +15,7 @@ In the Scout's own words:
 
 - **1a** someone who's physically fit: what they can do, more than how they look
 - **1b** all three: mentally, emotionally **and** socially fit
-- **1c** someone who's spiritually fit
+- **1c** someone who lives by beliefs or values bigger than themselves. It doesn't have to be a religion.
 - **1d** why it matters to be fit in all of these ways, not just one
 - **1e** each kind of fitness tied to something in the Oath **and** something in the Law
 
@@ -23,6 +23,8 @@ In the Scout's own words:
 {{< /mbc/expect >}}
 
 ## What to listen for
+
+These are examples, not an answer key. A person they know or something they do tells you more than a definition.
 
 {{< mbc/qa >}}
 Physically | Energy for the day and some to spare. Can walk, climb, carry and play without wearing out, and recovers well.

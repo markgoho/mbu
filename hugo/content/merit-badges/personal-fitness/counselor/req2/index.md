@@ -43,11 +43,11 @@ Daily care | Brushing and flossing remove plaque, the sticky film of bacteria th
 ## Situations
 
 {{< mbc/qa >}}
-They've never had one, or it was years ago | Met, if they tell you and can discuss why it matters. The text asks **when**, not that it was recent. Don't ask why: cost, insurance and family choices are private.
-They don't know when | They can ask a parent. A rough date is fine.
-They start telling you their medical history | Stop them kindly: "You don't need to share yours. Just tell me why a doctor asks."
-They hand you a health form | Hand it back without reading it. You don't need it, and you shouldn't keep a copy.
-The pamphlet wants a dentist's statement | That's from an older version. The current text asks the Scout to tell you.
-"It's for camp" | True, and a start. Ask why a camp would want to know.
-They only name fillings | The text says preventive **or** corrective, so one kind can meet it. Ask what else the dentist does, to keep the talk going.
+2a or 2b: They've never had one, or it was years ago | Met, if they tell you and can discuss why it matters. The text asks **when**, not that it was recent. Don't ask why: cost, insurance and family choices are private.
+2a or 2b: They don't know when | They can ask a parent. A rough date is fine.
+2a: They start telling you their medical history | Stop them kindly: "You don't need to share yours. Just tell me why a doctor asks."
+2a: They hand you a health form | Hand it back without reading it. You don't need it, and you shouldn't keep a copy.
+2a: "It's for camp" | True, and a start. Ask why a camp would want to know.
+2b: The pamphlet wants a dentist's statement | That's from an older version. The current text asks the Scout to tell you.
+2b: They only name fillings | The text says preventive **or** corrective, so one kind can meet it. Ask what else the dentist does, to keep the talk going.
 {{< /mbc/qa >}}

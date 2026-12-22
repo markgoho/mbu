@@ -43,7 +43,7 @@ How food affects the other parts of fitness, and an honest look at whether their
 - What a healthy weight means for **them**: a range that depends on age, height, sex and build, and that changes as they grow. "My doctor says I'm on track" is a good start.
 - What they do to keep it: moving, eating well, sleeping
 
-No number is needed, and none should be said aloud unless the Scout brings it up.
+This guide's reading: they can discuss this without giving a number. The text doesn't ask for their weight or BMI. If they looked up a range and want to share it, that's fine.
 
 **Ask:** "Two healthy people your age can weigh very different amounts. Why? What do you do that keeps yours healthy?"
 {{< /mbc/expect >}}
@@ -85,8 +85,8 @@ BMI for children and teens | Read as a percentile for age and sex. The CDC calls
 3c: "We don't talk about that" | The text does ask **whether**. "Yes" or "no" is enough, and they can check with a parent first.
 3d: Which food model? | The text doesn't name one. MyPlate and other sound guidance both work.
 3e: They want to lose or gain weight | Don't coach it, and don't agree or disagree. "That's a good one for your doctor and your parents." Then go back to habits.
-3e: They dislike their body, or skip meals | Stop here for today. See [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe).
+3e: They dislike their body, or skip meals | Stop here for today. If they're skipping meals, making themselves sick or exercising to punish themselves, tell the parent or guardian so they can see a doctor. Come back to 3e another day, and start with what they do to feel well. For anything more, see [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe).
 3e: They look heavy or thin to you | Say nothing about it. You can't judge it by looking, and it isn't yours to judge.
 3f: "Six hours, but I'm fine" | Ask how they feel at 2 p.m. on a school day. An honest "no, I don't get enough" meets it.
-3g: Home is hard | Don't ask why. Friends, a relative, a team or the troop can be the family and friends in this answer. The Scout decides what to share.
+3g: Home is hard | Don't ask why. Friends, a relative, a team or the troop can be the family and friends in this answer. For home life, one thing they do is enough, such as a chore or looking after a younger brother or sister. The Scout decides what to share.
 {{< /mbc/qa >}}

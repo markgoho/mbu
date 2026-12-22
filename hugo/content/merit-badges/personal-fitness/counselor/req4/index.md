@@ -6,12 +6,12 @@ description: "The mile, two strength tests and a flexibility test: which are fix
 glance: "Agree with you on a timed mile, two strength tests, a flexibility test, and the food log."
 weight: 4
 ---
-This is a decision you make **together**, and it comes first. The Scout takes the same tests four times, so pick ones they can repeat the same way: same course, same surface, same rules.
+This is a decision you make **together**, and it comes first. The Scout takes the same tests four times, so pick ones they can repeat the same way: same course, same surface, same rules. Let the Scout say what each test measures and which one they'd want to retake.
 
 **You can't ask for:** a weigh-in, BMI or body measurements; a passing score; more tests than these; or running instead of walking.
 
 {{< mbc/expect path="4" children="false" >}}
-A short written list you've agreed on: one aerobic test, two strength tests and at least one flexibility test. For **nutrition**, the text names no other test, so the three-day food log in 5c and 7c is the assessment.
+You've agreed on: one aerobic test, two strength tests and at least one flexibility test. Writing it down helps, but the text doesn't ask for it. For **nutrition**, the text names no other test, so the three-day food log in 5c and 7c is the assessment.
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.a" >}}
@@ -33,6 +33,10 @@ If the Scout can't do one safely and correctly, you agree on another strength ex
 At least one. The two named are examples, so another flexibility test you can measure is fine.
 {{< /mbc/expect >}}
 
+## Before anyone runs the mile
+
+Many Scouts will run it at home, away from you. Ask the parent: "Is there anything about hard exercise we should plan around?" Tell both of them that chest pain, dizziness, faintness or unusual trouble breathing means stop and get medical help. If someone collapses, call 911.
+
 ## How to run each test
 
 {{< mbc/terms >}}
@@ -41,7 +45,7 @@ Sit-ups | Knees bent, feet flat. Agree on where the arms go and what counts as u
 Plank | On the forearms, body straight from head to heels. The clock stops when the hips sag or rise.
 Push-ups | Body straight, lower until the elbows bend to about a right angle, then press up.
 Pull-ups | Palms facing away, arms straight at the bottom, chin over the bar at the top.
-Back-saver sit-and-reach | One leg straight, the other knee bent. Reach slowly along the straight leg and hold. Measure each side.
+Back-saver sit-and-reach | One leg straight, the other knee bent. Reach slowly along the straight leg and hold. Without a test box, measure inches short of or past the toes, the same way every time. Do both sides.
 Back scratch | One hand over the shoulder, the other up the back. Measure the gap or overlap between the fingertips on each side.
 {{< /mbc/terms >}}
 
@@ -57,6 +61,6 @@ Back scratch | One hand over the shoulder, the other up the back. Measure the ga
 4b: They can't do one push-up | Try push-ups from the knees or with hands on a bench, as the replacement exercise. Write down which, and use the same one every time.
 4b: Zero pull-ups | Zero is a result, but it's hard to build on. Suggest push-ups instead.
 4b: A plank **and** sit-ups | Not yet. That's two from the same pair. They need a push-up or pull-up count too.
-4b: Chin-ups, palms facing in | The text says pull-ups. The official chart is for chin-ups, which most people find easier, so don't compare the two.
+4b: Chin-ups, palms facing in | Not as the pull-up test: the text says pull-ups. If they can't do a pull-up safely and correctly, you can agree on chin-ups as the replacement exercise. The official chart is for chin-ups, so don't use it for pull-ups.
 4c: Touching their toes | Fine, if it's measured the same way each time. "I touched them" isn't something you can track; inches past or short of the toes is.
 {{< /mbc/qa >}}
