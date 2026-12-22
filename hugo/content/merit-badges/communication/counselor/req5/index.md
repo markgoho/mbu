@@ -28,10 +28,10 @@ If it will also count for Citizenship in the Community 3, it has to be in person
 ## What a fair report sounds like
 
 {{< mbc/terms >}}
-Neutral | "The shop owners said parking would hurt their sales." It says who said what.
-Taking a side | "The shop owners only care about money." It judges them.
-Every view | The views they disliked, and any that only one person spoke up for, are in there too.
-Facts or opinions | "The plan costs $2 million" and "it's a waste" are different kinds of statement. A good report keeps them apart.
+Fair: says who said what | "The shop owners said parking would hurt their sales."
+Not fair: judges them | "The shop owners only care about money."
+Fair: includes every view | The views they disliked, and any that only one person spoke up for, are in there too.
+Fair: keeps facts and opinions apart | "The plan costs $2 million" and "it's a waste" are different kinds of statement.
 {{< /mbc/terms >}}
 
 ## Situations
@@ -54,8 +54,8 @@ They left early | Fine, if they heard the points of view on the issue.
 {{< mbc/qa >}}
 No notes | Not met yet. "Take careful notes" is an instruction. Notes on a phone count. If the Scout wrote nothing down at all, they go to another meeting.
 The notes are messy | Fine. They're for the Scout.
-You can tell which side they're on | Point to the sentence: "Would the other side say that's fair?" They fix it, and it's met.
-One side is missing | Ask "Who spoke against it?" If they have it in their notes, they add it. The text says **all** points of view.
+You can tell which side they're on | Not met yet. Point to the sentence: "Would the other side say that's fair?" Once they fix it, it's met.
+One side is missing | Not met yet. Ask "Who spoke against it?" If they have it in their notes, they add it. The text says **all** points of view.
 It's half a page | Fine. The pamphlet suggests one or two pages, and covering every agenda item. The requirement doesn't.
 They ask what you think | Save it. Ask "What was the strongest point on each side?"
 A Scout says active listening isn't possible in the audience | They can't ask follow-up questions, but they can face the speaker, put the phone away, and listen to understand instead of to argue.

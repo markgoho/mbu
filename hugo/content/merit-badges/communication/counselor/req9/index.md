@@ -20,13 +20,13 @@ You may know someone in one of these jobs. Offer an introduction, with a parent 
 
 ## What counts as a career in communication
 
-Jobs where getting a message across is the main work. The pamphlet's list is wide:
+Jobs where getting a message across is the main work. The field is wide, and so is the pamphlet's list:
 
 {{< mbc/terms >}}
 News and media | Reporter, editor, photographer, producer, broadcaster
-Public relations and advertising | Press agent, copywriter, media planner, fund-raiser
+Public relations and advertising | Public relations specialist, spokesperson, copywriter, social media manager
 Teaching and training | Speech teacher, debate coach, corporate trainer
-Web and design | Web designer, graphic designer, web producer
+Web and design | Web designer, graphic designer, content strategist
 Stage and screen | Scriptwriter, director, stage manager
 {{< /mbc/terms >}}
 
@@ -36,12 +36,12 @@ Interpreters, speech-language pathologists, technical writers and speechwriters 
 
 {{< mbc/qa >}}
 YouTuber, streamer or podcaster | Fine. Ask what they'd need to learn: filming, editing, building an audience, running a business. Many people do it alongside another job.
-Doctor, lawyer or police officer | They all communicate, but it isn't the main work. Ask what the communication job next door is: a health reporter, a police spokesperson.
+Doctor, lawyer or police officer | Not as written. They all communicate, but it isn't the main work. Ask what the communication job next door is: a health reporter, a police spokesperson.
 Three versions of one job | A TV reporter, a newspaper reporter and a radio reporter still count as three. Ask how the jobs differ, and mention one from further away.
-"You need a degree", and that's all | That's education. Ask about training and experience: an internship, a portfolio, a first job. The text names all three.
+"You need a degree", and that's all | Not met yet. That's education. Ask about training and experience: an internship, a portfolio, a first job. The text names all three.
 The job doesn't need a degree | Fine. Then the training and experience are the longer part of the answer.
 None of them interests the Scout | The text says why it **might**. Ask what someone who loves that job would say, and whether any of it fits them.
-They looked up all three and only name two | Ask for one more. It's quick: the federal [Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/) lists many.
+They can name only two | Not met yet. Ask for one more. It's quick: the federal [Occupational Outlook Handbook](https://www.bls.gov/ooh/media-and-communication/) lists many.
 They brought a printout | Fine as notes. The discussion is still with you (7.0.4.8).
 You work in the field, and they have it slightly wrong | Tell them what it's really like. That's why they have you. Don't hold the sign-off for it.
 {{< /mbc/qa >}}

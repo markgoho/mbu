@@ -1,5 +1,5 @@
 ---
-title: "Writing for readers"
+title: "A letter, a webpage or a printed piece"
 group_title: "Writing and leading"
 req_number: "7"
 description: "One of three: a letter to an editor, a webpage or blog, or a printed piece made with desktop publishing."
@@ -31,7 +31,7 @@ Look at the finished page with the Scout and a parent or guardian. The requireme
 
 - **Who can be found from it?** No full names of Scouts, address, phone number, school name, or place and time where kids will be.
 - **Who's in the photos?** Other Scouts' parents should be asked first.
-- **Whose work is it?** Photos and text from other sites need permission.
+- **Whose work is it?** Someone else's photos and text need the owner's permission, or a license that allows it, such as Creative Commons. Public domain work is free to use. Crediting the source is good practice for all of it.
 - **Can strangers write to the Scout?** Turn off comments, or have a parent run them.
 
 If you aren't comfortable, say no to posting. The page can still meet the requirement without going online.
@@ -46,7 +46,7 @@ It's written but not sent | Not met yet. Read it over if they'd like, then they 
 They want to write to *Scout Life* | A good choice. The magazine has [a page for this requirement](https://scoutlife.org/contact-us/communications-mb/) with a form. Scouts under 13 can't use the form: they mail the letter to the address on that page.
 The publication only takes a web form | Fine. It's the way that editor takes email now, and the badge's official resources link to one.
 A comment under an article, or a social media post | Not met. It isn't written to the editor.
-The school newspaper | The text says a magazine or "your local newspaper". The simple fix is to send the same letter to one of those as well.
+The school newspaper | Not met as written. The text says a magazine or "your local newspaper". They can send the same letter to one of those.
 A local news site with no paper edition | Fine, if it has an editor who takes letters.
 You disagree with the letter | It doesn't matter. Don't edit the opinion.
 The editor wants a name and phone number | Editors often do, to check who wrote it. A parent or guardian should know before it's sent, and can give their own number.
@@ -59,18 +59,19 @@ It isn't online | Fine. They show it to you on their own screen, as a file, or a
 It's already online, and nobody asked | They hide it, share it with you and a parent or guardian, and put it back only when both of you agree.
 Three very short entries | Fine, if each one says something. No length is given.
 A page built from a template | Fine.
-The entries are copied, or a tool wrote them | The Scout creates the page, so the entries need to be theirs. Ask for three in their own words.
-A social media profile | Not what the text says. The same three posts could become a simple blog.
-The link goes to a shopping page | Ask how it helps the visitor. A link to the maker's how-to page would.
+The entries are copied, or a tool wrote them | Not met yet. The Scout creates the page, so the entries need to be theirs. Ask for three in their own words.
+A social media profile | Not met. The text says a webpage or blog. The same three posts could become a simple blog.
+The link goes to a shopping page | It can count. Ask how it helps the visitor. If they can't say, they pick another.
 {{< /mbc/qa >}}
 
 ### 7c: The printed piece
 
 {{< mbc/qa >}}
-A flyer with only a date and a place | It needs an article: a few sentences that tell the reader something, such as what happens at the event and who should come.
+A flyer with only a date and a place | Not met yet. It needs an article: a few sentences that tell the reader something, such as what happens at the event and who should come.
 They used a word processor or Canva | Fine. Any program that lays out words and pictures works.
 It's drawn by hand | Not met. The text says desktop publishing. A hand drawing can be the illustration.
-It was only emailed as a PDF | The text says **printed** material. Print one copy, in black and white if that's what they have.
+It was only emailed as a PDF | Not met yet. The text says **printed** material. Print one copy, in black and white if that's what they have.
 Other Scouts wrote some of the articles | Fine for a newsletter. The Scout produces it: gathers, edits and lays it out.
+A photo they found online | Fine for the requirement. The rules on whose work it is, above, apply here too.
 A flyer for the court of honor in 8 | Fine. Real pieces for real events are the best kind.
 {{< /mbc/qa >}}

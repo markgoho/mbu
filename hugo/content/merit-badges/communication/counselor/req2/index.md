@@ -1,5 +1,5 @@
 ---
-title: "Themselves, or a sales talk"
+title: "A self-portrait or a sales talk"
 group_title: "Listening and presenting"
 req_number: "2"
 description: "One of two presentations to you: the Scout describing themselves creatively, or a sales talk for something they believe in."
@@ -17,7 +17,7 @@ The Scout picks one, and you are the audience. For a nervous Scout, this is a fr
 
 {{< mbc/expect path="2.b" >}}
 - **A concept, product or service** they believe in. An idea counts, such as a shorter school day or a later bedtime.
-- **A sales plan** built on its good points. Notes, an outline or slides will do.
+- **A sales plan** built on its good points. It can be notes, an outline, slides, or points they can tell you.
 - **A sales talk** that tries to persuade you
 - **A discussion with you** about how persuasive it was
 
@@ -44,7 +44,7 @@ These are things to talk about, not a scorecard. A talk that skips one still mee
 {{< mbc/qa >}}
 They made it for school last year | Using it is your call (7.0.0.3). The presentation still has to be to you. Ask "What would you add now?"
 They sent a video | A video can be the thing they made. They still present it to you, live, in person or on a call.
-It's a list of facts: age, school, pets | It has to be a creative way of describing themselves. Ask "If I met you without your name tag, how would I know it was you?" and let them build on that.
+It's a list of facts: age, school, pets | Not met yet. It has to be a creative way of describing themselves. Ask "If I met you without your name tag, how would I know it was you?" and let them build on that.
 It takes ninety seconds | Fine. No length is given.
 {{< /mbc/qa >}}
 
@@ -52,8 +52,8 @@ It takes ninety seconds | Fine. No length is given.
 
 {{< mbc/qa >}}
 You aren't persuaded | Still met. The text says **try**. Talk about why.
-They read an ad aloud | That's the company's pitch. Ask for their own reasons.
-No plan, just a good talker | The plan is part of the requirement. Ask them to jot down the good points in the order they used them, then use that plan for the talk.
+They read an ad aloud | Not met yet. That's the company's pitch. Ask for their own reasons.
+No plan, just a good talker | Ask "What points did you plan to make, and why those?" If they can tell you, that's the plan, and it doesn't have to be on paper. If there wasn't one, not met yet: they make one and give the talk from it.
 They're selling troop popcorn | It works as a topic. You don't have to buy anything, and a real order isn't needed.
 You disagree with the idea | It doesn't matter. Judge the attempt to persuade.
 {{< /mbc/qa >}}

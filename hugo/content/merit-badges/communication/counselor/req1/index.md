@@ -15,7 +15,7 @@ The Scout picks **one** of the four. A good first requirement: it needs no appro
 - **A discussion with you:** what the log says about the place of communication in their life
 - **Ways to improve:** at least two they've thought of, for themselves
 
-**Ask:** "What surprised you when you added it up?"
+**Ask:** "What surprised you when you added it up? What would you try differently tomorrow?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.b" >}}
@@ -45,7 +45,7 @@ The Scout picks **one** of the four. A good first requirement: it needs no appro
 They wrote it that night, from memory | Fine. It covers the day, and it was kept that day. A log made up a week later isn't one.
 The times are rough | Fine. "About half an hour" keeps track of the time.
 It's a tally sheet | Fine. The pamphlet's sample is a tally, and the official resources include a template. The Scout can describe the activities when you talk.
-"I need to talk less" and nothing else | The text says "ways". Ask "And when you're the one listening?"
+"I need to talk less" and nothing else | Not met yet. The text says "ways". Ask "And when you're the one listening?"
 {{< /mbc/qa >}}
 
 ### 1b: The listening journal
@@ -62,7 +62,7 @@ The feelings example is private | They can say how they listened without saying 
 How big is "a small group"? | The text gives no number. It needs enough people to compare, so two others is about the least.
 The Scout only watched, or only led | Both work. The pamphlet has the Scout lead. The requirement asks them to meet with the group, have people share, and notice how they do it.
 No written notes | Fine. "Take note" means notice. Written notes help, but the text doesn't ask for them.
-A retelling of everyone's stories | That isn't the report. Ask "Whose story held the group? What did they do?"
+A retelling of everyone's stories | Not met yet. The report is about how people told them. Ask "Whose story held the group? What did they do?"
 They name who did it badly | Steer toward what worked: "What would have helped that story?" Names aren't needed.
 The group met during your merit badge class | It works. Each Scout notices for themselves and reports to you (7.0.3.2).
 {{< /mbc/qa >}}
@@ -70,7 +70,7 @@ The group met during your merit badge class | It works. Each Scout notices for t
 ### 1d: The list
 
 {{< mbc/qa >}}
-Five things on the list | It's "as many as you can think of", so ask for a few more: "What about without words? Without a phone?" When they run out, the list is done.
+Five things on the list | Probably not done yet. It's "as many as you can think of", so ask for a few more: "What about without words? Without a phone?" When they run out, the list is done.
 They covered three of the twelve | Not met yet. The text says "for each type". One quick example for each will do.
-They explain when to use each one | That's the pamphlet's version. The requirement asks for a time it **wouldn't** be right or wouldn't work.
+They explain when to use each one | Not met yet. That's only half of the pamphlet's version. The requirement asks for a time it **wouldn't** be right or wouldn't work.
 {{< /mbc/qa >}}
