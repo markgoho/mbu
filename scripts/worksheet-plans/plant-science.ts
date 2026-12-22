@@ -1,36 +1,18 @@
+import {
+  box,
+  careers,
+  grid,
+  hobby,
+  n,
+  split,
+  tick,
+} from "../lib/worksheet-plan-fields.ts";
 import type {
   Column,
   PlanEntry,
   PlanField,
   WorksheetPlan,
 } from "../lib/worksheet-plan.ts";
-
-const n = (count: number): string[] =>
-  Array.from({ length: count }, (_, i) => String(i + 1));
-
-const box = (label: string, lines = 4): PlanField => ({
-  kind: "box",
-  label,
-  lines,
-});
-const split = (labels: string[], lines = 4): PlanField => ({
-  kind: "split",
-  labels,
-  lines,
-});
-const tick = (label: string): PlanField => ({ kind: "tick", label });
-const grid = (
-  label: string,
-  rows: string[],
-  cols: [name: string, w: number][],
-  lines: number,
-): PlanField => ({
-  kind: "grid",
-  label,
-  rows,
-  cols: cols.map(([name, w]) => ({ name, w })),
-  lines,
-});
 
 const names: [string, number][] = [
   ["Common name", 1],
@@ -186,42 +168,8 @@ const plan: WorksheetPlan = {
       box("How their spread may be avoided or controlled without damage", 4),
     ],
   },
-  "7.a": {
-    prompt: "What would a normal Tuesday look like in this job?",
-    fields: [
-      { kind: "line", labels: ["Career you researched"] },
-      grid(
-        "What you found",
-        [
-          "Training and education",
-          "Costs",
-          "Job prospects",
-          "Salary",
-          "Job duties",
-          "Career advancement",
-        ],
-        [["Findings", 1]],
-        2,
-      ),
-      {
-        kind: "talk",
-        label: "Notes for your talk: what might make it interesting",
-        lines: 3,
-      },
-    ],
-  },
-  "7.b": {
-    prompt: "What could you start this month with what you already have?",
-    fields: [
-      { kind: "line", labels: ["Hobby or healthy lifestyle"] },
-      split(["Training needed", "Expenses", "Organizations"], 5),
-      {
-        kind: "talk",
-        label: "Notes for your talk: short-term and long-term goals",
-        lines: 4,
-      },
-    ],
-  },
+  "7.a": careers(),
+  "7.b": hobby(),
   "8": { optionPages: true },
   "9": {
     prompt:

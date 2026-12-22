@@ -73,8 +73,9 @@ export interface PlanEntry {
    * Make one worksheet per option as well: the whole badge, with only that
    * option here. In the full worksheet each option gets its own pages at the
    * end, with an index here. For a requirement where a Scout picks one option.
+   * Pass short names by path for options whose own title is too long.
    */
-  optionPages?: boolean;
+  optionPages?: true | Record<string, string>;
 }
 
 export type WorksheetPlan = Record<string, PlanEntry>;
@@ -187,6 +188,18 @@ export function planLabel(path: string): string {
     .trim();
 }
 
+/** "Beef Cattle", from "Option A—Beef Cattle. Do ALL of the following:". */
+export function optionLabel(
+  parent: PlanEntry | undefined,
+  option: Requirement,
+): string {
+  const names = parent?.optionPages;
+  return (
+    (typeof names === "object" && names[option.path]) ||
+    option.text.split(/\.\s/)[0]!.replace(/^Option [A-Z]\s*[—–-]\s*/, "")
+  );
+}
+
 export interface OptionVariant {
   /** The requirement the option belongs to: "6". */
   requirement: string;
@@ -204,9 +217,7 @@ export function optionVariants(
 ): OptionVariant[] {
   const split = reqs.find(r => plan?.[r.path]?.optionPages);
   return (split?.subrequirements ?? []).map(option => {
-    const label = option.text
-      .split(/\.\s/)[0]!
-      .replace(/^Option [A-Z]\s*[—–-]\s*/, "");
+    const label = optionLabel(plan?.[split!.path], option);
     return {
       requirement: split!.path,
       id: label.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
