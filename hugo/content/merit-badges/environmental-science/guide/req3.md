@@ -77,6 +77,12 @@ Here are examples of how transportation and air pollution interact:
 4. **Shipping ports** concentrate emissions from cargo ships, which burn heavy fuel oil — one of the dirtiest fossil fuels available.
 5. **Electric vehicles** produce zero tailpipe emissions, but the electricity used to charge them may come from fossil fuel power plants, shifting the pollution source rather than eliminating it.
 
+The requirement says how they affect **each other**, so include at least one example that runs the other way:
+
+- **Smoke and haze** from wildfires can close roads and delay flights.
+- **Bad-air days** lead some cities to offer free bus rides so that people drive less.
+- **Pollution rules** change the vehicles themselves: catalytic converters, emissions tests, cleaner fuel.
+
 ### Comparing Two Modes
 
 When you compare two modes of transportation, consider:
