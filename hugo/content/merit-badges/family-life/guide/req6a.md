@@ -65,7 +65,7 @@ You don't have to be the "boss" of the meeting — think of yourself as the faci
 
 - **Open with something positive.** Start by sharing a highlight from the week or thanking a family member for something they did. This sets a warm, collaborative tone.
 - **Go through the agenda.** Cover each topic one at a time. Ask questions to get the conversation going: "What does everyone think about...?" or "How do you feel about...?"
-- **Take notes.** Jot down key points, decisions, or action items. This shows your family (and your counselor) that the meeting was productive.
+- **Take notes.** Jot down key points, decisions, or action items. This helps your family remember what you decided. The notes are for your family; you don't have to share them with your counselor.
 - **Close with a plan.** End by summarizing what was discussed and any decisions that were made. If a topic needs more time, schedule a follow-up.
 
 {{< drg/tip >}}
@@ -74,7 +74,7 @@ If your family has never held a meeting before, the first one might feel awkward
 
 ### What to Discuss with Your Counselor
 
-Your counselor will want to hear about your plan for the family meeting — not just what you discussed, but how you organized it. Be ready to talk about:
+Your counselor will want to hear how you plan and run a family meeting. What your family says in the meeting is private, and you don't have to share it. Be ready to talk about:
 
 - How you chose the time and place
 - How you prepared the agenda

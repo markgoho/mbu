@@ -105,8 +105,8 @@ At the end of your 90 days, your counselor will ask you how your chores affected
 {{< drg/be-prepared title="Falling Behind on Your Chore Log" >}}
 Life happens. Sports seasons, school exams, family trips — there will be times when keeping up feels hard.
 
-- **Don't start over.** If you miss a few days, just pick up where you left off and note the gap.
-- **Adjust if needed.** If a chore no longer makes sense (like raking leaves in summer), talk to your parent or guardian about swapping it for something else.
+- **Don't start over.** If you miss a few days, just pick up where you left off and note the gap. If your chores stop for weeks at a time, make up that time at the end.
+- **Plan for the seasons.** Name the duty broadly: "yard work" covers mowing and then raking. A sixth chore is a good backup, because a brand-new chore needs its own 90 days.
 - **Be honest with your counselor.** They know 90 days is a long time. They're looking for genuine effort, not a flawless record.
 {{< /drg/be-prepared >}}
 
