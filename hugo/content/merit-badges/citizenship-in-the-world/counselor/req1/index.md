@@ -20,7 +20,7 @@ The requirement says "to you" and "you think", so the answer is an opinion. Ther
 ## Situations
 
 {{< mbc/qa >}}
-"It means you care about the whole world" | That's the first half. Not met yet. Ask "What would a person who cares actually do?"
+"It means you care about the whole world" | Not met yet. That's the first half. Ask "What would a person who cares actually do?"
 A list of good qualities, and no meaning | Not met yet. Ask "So what are you a citizen *of*?"
 It sounds copied | Ask "Which part of that do you really believe?"
 "You can only be a citizen of a country" | A fair view, and legally true. Ask "Then why do you think people use the phrase?" They still say what it takes to be a good one.

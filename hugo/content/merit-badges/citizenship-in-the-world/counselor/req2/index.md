@@ -15,7 +15,7 @@ Three jobs in one paragraph: becoming a citizen, what citizenship brings, and th
 - **Rights, duties and obligations:** a few rights, and a few things citizens must do or should do. The text doesn't say which are *duties* and which are *obligations*, so don't test the difference.
 - **Two other countries, discussed with you:** for each one, something that's similar to the United States and something that's different. Both rights **and** duties or obligations come up.
 
-**Ask:** "If you became a citizen there, what would be the same as here, and what would be different?"
+**Ask:** "What can citizens do there that's the same as here? What do they have to do that we don't?"
 {{< /mbc/expect >}}
 
 ## Facts to check against
@@ -48,7 +48,7 @@ Germany | Free speech is protected, but denying the Holocaust is a crime.
 
 {{< mbc/qa >}}
 Only "you're born here" | Not met yet. Ask "What about someone who moves here as an adult?"
-Only naturalization | Not met yet. Ask "How did most people in this country become citizens?"
+Only naturalization | Not met yet. Most Americans are citizens by birth, so an answer to "how one becomes a citizen" needs both. A sentence closes it. Ask "How did most people in this country become citizens?"
 "You marry an American" | Not by itself. It can shorten the wait, but the person still has to naturalize.
 "You get a green card" | That's permanent residence, not citizenship. Ask what comes next.
 The Scout brings up the fight over birthright citizenship | In June 2026 the Supreme Court ruled that the 14th Amendment protects it. Keep to what the rule is. Leave what it should be to the Scout.

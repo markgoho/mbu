@@ -15,7 +15,7 @@ Both halves are discussions, and the Scout picks both subjects.
 - **One country**, the Scout's choice: what it wants out of this (its national interest), and how its ties with other countries come into it
 - **How that might affect the country** in at least two areas. Security, economy, values and health are examples ("such as"), so all four aren't required, and others can count.
 
-**Ask:** "Pick one country in this story. What does it want, and who else has a say in whether it gets it?"
+**Ask:** "Pick one country in this story. What does it want from the others?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="3.b" >}}

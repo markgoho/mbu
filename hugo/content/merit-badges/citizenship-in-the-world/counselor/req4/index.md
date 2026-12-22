@@ -12,6 +12,8 @@ weight: 4
 
 **Jump to situations:** [4a: Law](#4a-international-law) · [4b: Trade](#4b-a-trade-issue) · [4c: Organizations](#4c-two-organizations)
 
+**Jump to facts:** [4b: The five terms](#4b-the-five-terms) · [4c: What each organization does](#4c-what-each-organization-does)
+
 {{< mbc/expect path="4" children="false" >}}
 **Two** of the three. The Scout picks which. 4c counts as one of the two, even though it covers two organizations.
 {{< /mbc/expect >}}

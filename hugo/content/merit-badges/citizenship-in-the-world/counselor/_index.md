@@ -30,7 +30,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
-- **If a Scout may not be safe.** Talk about war, refugees or leaving a country can bring up something personal. Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+- **If a Scout may not be safe.** Talk about war, refugees or leaving a country can bring up something personal. Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
 - **Keep your politics out.** Wars, trade, immigration and human rights all come up. You're judging whether the Scout explained it, not whether you agree. Don't say which side you'd take, or run down a country: a Scout in the room may have family there.
 - **Privacy.** Never ask about anyone's citizenship or immigration status, where a family is from, or to see a passport or visa. A Scout may choose to tell you. Don't ask for more.
 
@@ -67,12 +67,12 @@ This is a suggestion, not a rule. The seven requirements can be done in any orde
 
 {{< mbc/qa >}}
 Prerequisites done before an event | Don't assume they were done: the Guide asks for some evidence (7.0.3.2). A photo from the festival, a note from a leader or a signed partial is best, but don't insist on any one kind. If a Scout has only their word, ask what they did and what they learned. That usually settles it. If you still can't tell, check with an adult who was there (7.0.3.1), or leave that requirement open on the partial.
-A one-day merit badge university | Expect to record some partials, on the blue card or in Scoutbook (7.0.3.3). Tell families beforehand to do 7 at home, and to come with countries, an event and options chosen. Each Scout has their own discussion with you for the two-country comparison in 2, for all of 3, for 5a, and for the cooperation part of 4b if they chose it. They can explain the rest aloud or in writing, each in their own words. With a big group, spread those talks out.
+A one-day merit badge university | Expect to record some partials, on the blue card or in Scoutbook (7.0.3.3). Tell families beforehand to do 7 at home, and to come with countries, an event and options chosen. Each Scout has their own discussion with you for the two-country comparison in 2, for all of 3, for 5a, and for the cooperation part of 4b if they chose it. They can explain or describe the rest aloud or in writing, in their own words, and each shows you the five countries on a map. With a big group, spread those talks out.
 Group instruction | Teaching the group is fine: a wall map for 5, or pairs acting as two countries settling a dispute for 4a. But each Scout explains, discusses and shows it to you personally (7.0.3.2). Sitting through the class doesn't meet it.
 Everyone picks the same country or event | Fine. The text lets each Scout pick, so don't assign one. Each explains it to you.
 {{< /mbc/qa >}}
 
-### Work done somewhere else
+### Credit from somewhere else
 
 {{< mbc/qa >}}
 Work done before the Scout met you | A Scout may start a badge before contacting a counselor, and accepting prior work is your call (7.0.0.3). It has to meet the requirement as written, and it can't come from before they joined Scouts BSA or from Cub Scouts (7.0.0.0).

@@ -56,7 +56,7 @@ They went to, or took part in, an event near home that shares the culture of ano
 
 {{< mbc/qa >}}
 They did it before starting the badge | Your call (7.0.0.3), if they had already joined Scouts BSA (7.0.0.0) and can tell you what they learned.
-They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](../#judgment-calls).
+They did it as a prerequisite for an event | Look for some evidence, of any kind. See [Prerequisites done before an event](../#events-and-groups).
 Permission comes only afterward | Check with the parent now. If they're fine with it, move on.
 One activity for two options | It can count for both if the Scout does everything each one asks (4.2.3.6).
 "It was fun", and nothing learned | Not met yet. Ask "Tell me one thing you know now that you didn't before."
@@ -67,7 +67,7 @@ They want to do three | Great. Two are enough to sign off.
 
 {{< mbc/qa >}}
 They used USA.gov | Not met. It's in the official resources for 7a, but the text says the State Department's website. Have them follow the same issue to state.gov.
-They read only the travel pages | Those are on a State Department website (travel.state.gov), so they count if there's an issue in them, such as why Americans are warned not to visit a place.
+They read only the travel pages | Counts if there's an issue in them, such as why Americans are warned not to visit a place. Those pages are on a State Department website, travel.state.gov.
 They read about the issue somewhere else afterward | Fine. "Learn more" doesn't say where. It starts on the State Department's site.
 The page they used is gone | Pages move when administrations change. The Scout tells you what they learned.
 They disagree with what the site says | Fine. Ask what the government's view is, and what theirs is.
@@ -78,7 +78,7 @@ They disagree with what the site says | Fine. Ask what the government's view is,
 {{< mbc/qa >}}
 Is it an international news organization? | One that covers news around the world, such as Reuters, the Associated Press or the BBC. The official resources also link *The New York Times* world section, so accept it.
 Their local TV station, or a post on social media | Not met. It can lead them to the full story on an international site. If a local site ran a Reuters or Associated Press story, have them open it, or one like it, on that agency's own site.
-A human rights page on state.gov | It can serve 7a. For 7b they still need a news story, and the U.S. government isn't a foreign one.
+A human rights page on state.gov | Not met for 7b, which needs a news story, and the U.S. government isn't a foreign one. It can serve 7a.
 A report from a human rights group | Not met yet, but a good way to find a country and a right. The text asks for a news story, so have them look for one on the same subject.
 The country's law promises the right | It can still count. If the story shows the government denies it in practice, it isn't recognized there.
 A right other countries have and the U.S. doesn't | Not met. A good talk, but it's the reverse of what 7b asks. Find a story that goes the other way.
@@ -107,7 +107,7 @@ Scouting America's National Jamboree | Counts. Scouting America is the U.S. memb
 A council camporee or summer camp | Not met. It isn't a national or regional jamboree. If it had a Jamboree on the Air station and the Scout took part, that counts.
 They only listened at the radio station | Counts. The text says "attend or participate".
 Jamboree on the Air or Internet for an hour | Fine. No length is set. They tell you what they learned.
-They watched videos of a World Scout Jamboree | Not met, live or recorded, even though the official resources link the live shows. Watching a broadcast isn't attending or taking part. Jamboree on the Internet is the way to take part from home.
+They watched videos of a World Scout Jamboree | Not met, live or recorded, even though the official resources link the live shows. Watching a broadcast isn't attending or taking part. Jamboree on the Air and Jamboree on the Internet are the ways to take part from home.
 October is months away | Pick another option, or leave this one open on the partial.
 {{< /mbc/qa >}}
 
@@ -121,6 +121,7 @@ A concert by a band from another country | Counts. They still share something th
 A festival of the Scout's own culture | Counts. Ask what they learned that they didn't know.
 A family dinner for a holiday | Not met. A family meal isn't an event in the area. The community's celebration of the same holiday would count.
 An online concert | Not met. The text says "in your area".
-A festival on a family trip far from home | Not met as written: the text says "in your area". It sets no distance, so a day trip fits, and where the edge falls is your call.
+A festival a day trip away | Counts. The text says "in your area" and sets no distance, so where the edge falls is your call.
+A festival on a vacation far from home | Not met. It isn't in their area.
 They helped run it | Counts, as participating.
 {{< /mbc/qa >}}

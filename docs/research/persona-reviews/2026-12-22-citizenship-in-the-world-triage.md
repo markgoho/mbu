@@ -47,3 +47,24 @@ Guide to Advancement topics were read in the official section PDFs (sections 4, 
 | T8 | Safety rules split up | Fixed | |
 | T9 | UN and UNICEF said three times | Fixed | |
 | T10, T11 | Opening doesn't add up; long tile note | Fixed | |
+
+## Recheck (commit 777ff936)
+
+All four personas, same harness and model as the first round. Every new finding was minor or polish, so there was no second recheck. The fixes below weren't re-reviewed.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| D10 | "The rest aloud or in writing" skips showing the map | Fixed | |
+| D11 | "Scout executive" unexplained | Fixed | |
+| H11 | Why birth is needed as well as naturalization | Fixed · **Ruling** | Reason shown |
+| H12 | Five labels on one country fails; four? | Fixed · **Ruling** | More than one country, and each label fits |
+| H13, T21 | The far-from-home row says no, then maybe | Fixed · **Ruling** | Split: a day trip counts, a vacation far away doesn't |
+| H14 | Jamboree on the Air is from home too | Fixed | |
+| H15 | No checked date for the Bureau's name | Fixed | December 2026 |
+| I1 | Telling recitation from understanding | Declined here again | Suggested for Evaluating Requirements, outside this PR |
+| I3 | 3a still asks two questions | Fixed | |
+| I10 | 2's new Ask steers toward naturalization there | Fixed | Asks what citizens can and must do |
+| T19 | Group heading looks like the row below it | Renamed; size declined here | Shared style |
+| T20 | 4's jump line skips the facts | Fixed | |
+| T22 | Three rows bury the verdict | Fixed | |
+| T23 | Prerequisites link | Fixed | |

@@ -56,7 +56,7 @@ The Scout calls the U.S. or an ally nonconstitutional | Don't debate it. Ask "Wh
 {{< mbc/qa >}}
 Four types | Not met yet. Look at the map together: "What about this one?"
 Two that overlap, such as "democracy" and "republic" | Fine. They're different ideas, even if one country can fit both. If two names sound like the same thing, ask "How are those two different?"
-Five labels that all describe one country | Not met yet. That's one government described five ways, and the text asks for five **different** types. Ask "Who runs things in a very different way?"
+Five labels that all describe one country | Not met yet. The text asks for five **different** types, and for *countries* on the map. Ask "Who runs things in a very different way?" Some overlap is fine: once more than one country is on the map and each label fits, don't count the overlaps.
 Capitalism or socialism | Not by themselves: they describe an economy. Ask who holds power there, and let the Scout name that.
 Types no longer in power, such as the Soviet Union or the Roman Empire | Not met. The text says "currently in power". Ask who runs that place now.
 "Federal" and "unitary" | They describe how power is shared inside a country, and the merit badge pamphlet covers them as kinds of government. Count them.
