@@ -20,7 +20,7 @@ You may know someone in one of these jobs. Offer an introduction, with a parent 
 
 ## What counts as a career in communication
 
-Jobs where getting a message across is the main work. The field is wide. These are examples, some of them from the pamphlet:
+This guide's reading: jobs where getting a message across is the main work. The field is wide. These are examples, some of them from the pamphlet:
 
 {{< mbc/terms >}}
 News and media | Reporter, editor, photographer, producer, broadcaster
@@ -36,7 +36,7 @@ Interpreters, speech-language pathologists, technical writers and speechwriters 
 
 {{< mbc/qa >}}
 YouTuber, streamer or podcaster | Fine. Ask what they'd need to learn: filming, editing, building an audience, running a business. Many people do it alongside another job.
-Doctor, lawyer or police officer | Not met. They all communicate, but it isn't the main work. Ask what the communication job next door is: a health reporter, a police spokesperson.
+Doctor, lawyer or police officer | They all communicate, but by this guide's reading it has to be the main work. Ask what the communication job next door is: a health reporter, a police spokesperson. If the Scout can explain how getting a message across is a central part of that job, you can reasonably accept it.
 Three versions of one job | A TV reporter, a newspaper reporter and a radio reporter still count as three. Ask how the jobs differ, and mention one from further away.
 "You need a degree", and that's all | Not met yet. That's education. Ask about training and experience: an internship, a portfolio, a first job. The text names all three.
 The job doesn't need a degree | Fine. Then the training and experience are the longer part of the answer.
