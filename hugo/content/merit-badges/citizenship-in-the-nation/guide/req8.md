@@ -103,9 +103,10 @@ Congressional offices track every piece of correspondence by issue. Your letter 
 {{< drg/be-prepared title="What If You Do Not Get a Response?" >}}
 Sometimes responses take a long time, and occasionally they do not come at all. Here is what to do:
 
-- **Wait at least 4–6 weeks** before assuming no response is coming.
+- **Don't wait to finish the requirement.** You need to show your counselor what you sent and any response you have received. A reply isn't required.
+- **Give it 4–6 weeks.** Many replies take that long, and your counselor will probably enjoy seeing one that comes later.
 - **Check your email spam folder** — automated responses sometimes end up there.
-- **Show your counselor your sent letter** (or a copy of the email you submitted). The requirement is to write and send the letter and to show any response you receive. If no response arrives in time, your sent correspondence is sufficient.
+- **Show your counselor your sent letter** (or a copy of the email you submitted). Save a copy or a screenshot before you press send, because website forms often don't keep one.
 {{< /drg/be-prepared >}}
 
 {{< drg/image src="images/congress-mail-room.avif" alt="An overhead view of a large desk in a congressional office with neatly stacked letters, an American flag pin on the desk, and a framed photo of the U.S. Capitol on the wall" >}}
