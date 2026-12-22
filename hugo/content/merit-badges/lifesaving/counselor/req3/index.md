@@ -11,7 +11,7 @@ This is the judgment half of the badge. Start it on dry land, then come back to 
 **You can't ask for:** the names of the victim types, drowning statistics, or a set number of answers.
 
 {{< mbc/expect path="3.a" >}}
-Several situations, and how to avoid each one. "Such as" makes the five examples, so the Scout doesn't owe you all of them. A mix of pools and open water makes the best talk.
+Several situations, and how to avoid each one. "Such as" means the five are examples, so the Scout doesn't owe you all of them. A mix of pools and open water makes the best talk.
 
 **Ask:** "Where near your home could someone drown? What would stop it?"
 {{< /mbc/expect >}}
@@ -36,12 +36,16 @@ How the rescue changes with **both:**
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="3.e" >}}
-More than one situation where they'd stay out, and why. Then what they'd do instead: call 911, reach or throw from shore, and keep watching the spot.
+More than one situation where they'd stay out, and why.
+
+Worth talking about, but not required: what they'd do instead.
 
 **Ask:** "What would make you, a good swimmer, stay on the bank?"
 {{< /mbc/expect >}}
 
 ## What to listen for
+
+For 3c, everything is in the box above.
 
 ### 3a: Where people drown
 
@@ -65,13 +69,13 @@ Not moving | Face down, or under the water.
 ### 3d: What changes the rescue
 
 {{< mbc/qa >}}
-Pool | The edge is close and there's usually a pole. Reach.
-Lake | It's farther and the water may be murky. Throw or use a boat, and mark where the person is.
-River | Work from the bank with a throw line. Don't swim after them.
-Tired or distressed | They can hold what you give them.
-Drowning | They can't reach for it. Put the float right against them.
-Unconscious | They can't hold anything. Someone has to get to them and bring them in.
-Hurt neck or back | Keep them still and face up. See [requirement 15](/merit-badges/lifesaving/counselor/req15/).
+Place: pool | The edge is close and there's usually a pole. Reach.
+Place: lake | It's farther and the water may be murky. Throw or use a boat, and mark where the person is.
+Place: river | Work from the bank with a throw line. Don't swim after them.
+Person: tired or distressed | They can hold what you give them.
+Person: drowning | They can't reach for it. Put the float right against them.
+Person: unconscious | They can't hold anything. Someone has to get to them and bring them in.
+Person: hurt neck or back | Keep them still and face up. See [requirement 15](/merit-badges/lifesaving/counselor/req15/).
 {{< /mbc/qa >}}
 
 ### 3e: When to stay out
@@ -87,11 +91,11 @@ On the bottom of deep, murky water | Mark the place and get trained divers.
 ## Situations
 
 {{< mbc/qa >}}
+It's written down | Explaining can be done in writing, if it's their own words. Talking is quicker and tells you more.
 3a: They have the danger but not how to avoid it | Half done. "What would have stopped that?"
 3b: "They'd be waving and yelling" | Sometimes. "And if they can't get a breath?" If the Scout never gets past splashing and shouting, it's not yet. This is the one that costs lives.
 3c: "Reach, throw, row, go", and nothing else | The right order, but the text says *explain*. Ask "Why is go last?" One sentence does it.
 3c: "Reach, throw, row, go, tow" | An older or longer version. The first four are what matter.
 3d: They talk about places but not people | Ask "Same lake, but the person is unconscious. What changes?"
 3e: "I'd always go in. A Scout helps people" | Good heart, wrong answer. "Rule No. 1" in the pamphlet is "Don't become victim No. 2." Ask how they'd help from the bank.
-It's written down | Explaining can be done in writing, if it's their own words. Talking is quicker and tells you more.
 {{< /mbc/qa >}}

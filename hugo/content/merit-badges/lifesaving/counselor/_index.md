@@ -27,6 +27,10 @@ For Eagle, a Scout needs **either** Lifesaving **or** Emergency Preparedness. If
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Lifesaving guide](/merit-badges/lifesaving/guide/) and the official [*Lifesaving* pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Lifesaving.pdf). Where these pages say "the pamphlet", they mean that one.
 
+## Can you counsel this badge?
+
+The pamphlet says a Lifesaving counselor must have current Safe Swim Defense training. You can take it online at [my.scouting.org](https://my.scouting.org/). The Guide suggests current or past certification as a Scouting America aquatics instructor. Instructors for *Aquatics Supervision: Swimming and Water Rescue*, and lifeguard instructors, qualify too if they study and practice what's in the pamphlet. Your council can approve similar experience (7.0.1.1).
+
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). A second Scout who comes to play the victim makes it two. If merit badge counselor is your only registration, you aren't one of those leaders: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). Copy an adult on every message (7.0.3.1).
@@ -40,18 +44,16 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Before anyone gets in
 
-These come from [Safe Swim Defense](https://www.scouting.org/health-and-safety/gss/gss02/), Scouting America's eight rules for any swim. They're safety rules, so none of them is yours to waive.
+These come from [Safe Swim Defense](https://www.scouting.org/health-and-safety/gss/gss02/), Scouting America's eight rules for any swim. They're safety rules, so none of them is yours to waive. The rows below are the ones that take arranging. All eight are in [requirement 1](/merit-badges/lifesaving/counselor/req1/).
 
 {{< mbc/qa >}}
 Someone in charge | An adult 21 or older who took Safe Swim Defense training in the last two years and accepts responsibility for the swim. It can be you, or a helper who meets the rule (7.0.1.1).
 Rescuers | A public pool's own lifeguards count. With no lifeguards, the person in charge names at least two rescuers, and one for every 10 people swimming. A Scout who's being tested isn't one of them.
 A lookout | Someone who watches the whole swim and the weather. The person in charge can do it, but not while teaching a hold or judging a rescue.
-A buddy for everyone | That includes a Scout who comes alone with a parent. A buddy pair can't be one boy and one girl; add a third Scout ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
-Health history | The person in charge needs one for each swimmer, signed by a parent for anyone under 18, and asks about any recent illness or injury on the day. Use it to plan, keep it private, and don't ask for more.
-Swimmers only | Everyone in deep water has passed the swimmer test in the last year. That includes the people playing victims, and a Scout who already has the Swimming merit badge.
+A buddy for everyone | That includes a Scout who comes alone with a parent. This guide's reading: the parent can be the buddy if they swim too, and have passed the swimmer test. A buddy pair can't be one boy and one girl; add a third Scout ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
+Health history | The person in charge needs one for each swimmer, signed by a parent for anyone under 18, and asks about any recent illness or injury on the day. Scouting's Annual Health and Medical Record does it, and many Scouts already have one on file with their unit. Use it to plan, keep it private, and don't ask for more.
+Swimmers only | Everyone in deep water has passed Scouting's own [swimmer test](https://www.scouting.org/health-and-safety/gss/gss02/) in the last year. That includes the people playing victims, and a Scout who already has the Swimming merit badge. It's 100 yards: jump in feetfirst over your head, swim 75 yards in a strong stroke and 25 of a resting backstroke, with a sharp turn and no stops, then rest by floating. The person in charge can run it at your pool.
 {{< /mbc/qa >}}
-
-**Your own background.** The pamphlet says a Lifesaving counselor must have current Safe Swim Defense training. The Guide suggests current or past certification as a Scouting America aquatics instructor. Instructors for *Aquatics Supervision: Swimming and Water Rescue*, and lifeguard instructors, qualify too if they study and practice what's in the pamphlet. Your council can approve similar experience (7.0.1.1).
 
 ## What to book and bring
 
@@ -72,23 +74,22 @@ People to rescue | Good swimmers about the Scout's size who want to do it: anoth
 
 ## A plan that works
 
-The pamphlet suggests about six sessions of 90 minutes. Several short ones work better than one long day, because towing people is tiring.
+The pamphlet suggests about six sessions of 90 minutes. Several short ones work better than one long day, because towing people is tiring. Each card here is a stage, not one session.
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First meeting | On dry land | Check the Swimming badge (2a) and review Safe Swim Defense (1). Then talk through 3 and 7. Find a CPR class (16b), and choose a boat rescue to watch (6).
-First swim | Swim, reach, throw | The swimmer test if it's due, then the 400 yards (2b). After a rest, the rescues from the edge (4, 5).
-Rescues with aids | Floats and shirts | Two rescues with a float (8), one with a shirt (9), then lead-and-wait (10).
+First meeting | On dry land | Check the Swimming badge (2a) and review Safe Swim Defense (1). Start 17. Find a CPR class (16b).
+First swims | From the edge, then with aids | The swimmer test if it's due, then the 400 yards (2b). While they rest, talk through 3 and 7. Then the reaches and throws (4, 5), two rescues with a float (8), one with a shirt (9), and lead-and-wait (10). Choose a boat rescue to watch (6).
 Rescues by hand | Tow, escape, lift out | Tows (11), escapes (12) and the unconscious rescues (13). Practice each hold standing in shallow water first. This is the tiring one, so split it if you can.
 Last swim | Dives and spine | The weight (14), the spinal skills (15), and anything still open.
 {{< /mbc/timeline >}}
 
-Fit these in at any time: 6 once they've finished 1 and 2, and 16 and 17 whenever you like.
+Do 16 and 17 whenever you like.
 
 This is a suggestion, not a rule. The only order the text sets is 1 and 2 before 3 to 15.
 
 ## Requirements at a glance
 
-On these pages, an **Ask** line gives you a question to open the conversation. Requirements that are only shown don't have one.
+On these pages, an **Ask** line gives you a question to open the conversation. Requirements that are only shown don't have one, because the text asks for no talk. A question after a try, such as "Why did you stop there?", is still good coaching.
 
 {{< mbc/glance >}}
 
@@ -100,7 +101,7 @@ On these pages, an **Ask** line gives you a question to open the conversation. R
 Does there have to be a final test? | No. The pamphlet says good work during practice is enough. Sign off each rescue the day you see it done right.
 How many tries? | As many as they need. Say what went well and the one thing to change.
 You coached them through it | Fine while they're learning. For the sign-off, they do it without being told each step.
-A small flaw in a rescue that works | Sign it off. Look for four things: the rescuer stays safe, keeps watching the person, keeps the person's face out of the water, and gets them in.
+A small flaw in a rescue that works | First check that they did everything the text names, such as speaking to the person. If the flaw is only in style, sign it off when the rescuer stays safe, keeps watching the person, keeps the person's face out of the water, and gets them in.
 A different technique from the pamphlet's | The pamphlet calls its own techniques the proper ones, but allows some choice where more than one meets a requirement. This guide's reading: accept another recognized technique if it does everything the text says and is safe for both people.
 "Strong", "proper" and "correctly" | They have no numbers. Ask yourself: would this have worked, and would the rescuer have been all right?
 {{< /mbc/qa >}}
@@ -109,8 +110,8 @@ A different technique from the pamphlet's | The pamphlet calls its own technique
 
 {{< mbc/qa >}}
 They did some of 3 to 15 before finishing 1 and 2 | Your call. The text expects 1 and 2 first. If the work was good, you can accept it now, once 1 and 2 are done.
-They want to start the rescues now and finish Swimming later | Start with what's on dry land. The text puts the badge and the 400 yards before the rescues for a reason: a tired rescuer is a second victim. This guide suggests holding the deep-water rescues until both are done. A Scout who hasn't passed the swimmer test this year can't go in deep water at all.
-A partial from camp or another counselor | A partial is a record of requirements already finished. Accept what's signed off. Declining should be rare (7.0.3.3).
+They want to start the rescues now and finish Swimming later | Start with 16 and 17, which don't have to wait. The text puts the badge and the 400 yards before the rescues for a reason: a tired rescuer is a second victim. This guide suggests holding 3 to 15 until both are done. A Scout who hasn't passed the swimmer test this year can't go in deep water at all.
+A partial from camp or another counselor | A partial is a record of requirements already finished. Accept what's signed off. Declining should be rare (7.0.3.3). If something plainly couldn't have happened, such as deep-water rescues at a camp with no deep water, ask the camp or the unit leader before you decide.
 Rescues learned for a rank, for Swimming or in a lifeguard class | A good start, but these look alike more than they match. The Scout shows you what this badge asks for. It goes quickly if they remember it (4.2.3.6).
 {{< /mbc/qa >}}
 
@@ -119,7 +120,7 @@ Rescues learned for a rank, for Swimming or in a lifeguard class | A good start,
 {{< mbc/qa >}}
 A one-day event | Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). There are a dozen separate swimming rescues and escapes, and each Scout does all of them personally (7.0.3.2).
 A week at camp | It can be enough for a strong swimmer who arrives with the Swimming badge. Ask the camp who teaches the CPR.
-A group of Scouts | Work in threes: one rescues, one plays the victim, one watches and says one thing that went well. Then change places. You watch each rescue yourself. A helper who isn't a Lifesaving counselor can teach but can't sign off (7.0.3.2).
+A group of Scouts | Work in threes: one rescues, one plays the victim, one watches and says one thing that went well and one thing to try next. Then change places. You watch each rescue yourself. A helper who isn't a Lifesaving counselor can teach but can't sign off (7.0.3.2).
 Playing the victim | It doesn't count as doing the rescue.
 Meeting on video | Fine for the talking parts, with cameras on and a parent present (7.0.4.12). See the water work in person. That's this guide's advice, not a rule: Safe Swim Defense has to be in place where the Scout is.
 {{< /mbc/qa >}}
@@ -136,10 +137,11 @@ The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle require
 
 ## Different Scouts
 
-- **A smaller or younger Scout.** Pair them with someone their size. Let them use the easiest way out of the water, with help lifting. The text allows it.
+- **A smaller or younger Scout.** Start each talk from a pool or lake they know. In the water, pair them with someone their size. Let them use the easiest way out of the water, with help lifting. The text allows it.
 - **A Scout who's afraid of being grabbed or held under.** Start in shallow water, standing, with a loose hold and the "let go" signal. Go deeper only when they say so.
 - **A Scout who doesn't want close contact.** Ask what would help: a parent or a friend as the partner, or a swim shirt. They don't have to tell you why.
 - **A Scout who has seen a drowning, or lost someone.** Tell them ahead of time what 3 and 13 are about. Let them pause or come back another day.
+- **An older Scout.** The bar is the same. The talk can go further: "Why does the order start with reach?" Don't make the sign-off depend on it.
 - **A quiet Scout.** They do have to speak to the victim out loud. Practice the words on the deck: "I'm here to help. Grab this."
 - **A strong swimmer or a trained junior guard.** The bar is the same. They often race out and forget to talk, or go in when a pole was right there. You could ask them to set up a surprise rescue for the group. Don't make the sign-off depend on it.
 - **A Scout with special needs.** How a Scout does everyday tasks is how they complete a badge (10.1.2.2). A Scout who doesn't use speech can signal to the victim. More time and more sessions are fine. The requirements themselves can't be changed at your level. If the Scout can't meet one, Emergency Preparedness fills the same spot for Eagle, or the family can go to the council advancement committee.

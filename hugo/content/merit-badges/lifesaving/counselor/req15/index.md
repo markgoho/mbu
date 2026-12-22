@@ -37,20 +37,20 @@ Traps the head so it can't move, **then** rolls the whole body as one piece unti
 Hip and shoulder support (15b) | From the side, one arm under the shoulders and one under the hips. For a faceup person in still water. It doesn't stop the head from moving in waves.
 Head splint (15b, 15c) | The person's own arms are moved up beside the ears and squeezed against the head. For 15c, the Scout glides them forward while rolling them over. This is the pamphlet's method for a facedown person.
 Hands on both sides of the head (15b) | Standing behind the head. Our Scout's guide shows it.
-Forearms along the chest and back (15c) | One hand steadies the chin and the other the back of the head. Our Scout's guide calls it a vice grip.
+Forearms along the chest and back (15c) | One hand steadies the chin and the other the back of the head. Our Scout's guide calls it a vice grip. Check that the front hand is on the jaw, never the throat. The head splint is easier to keep in line.
 {{< /mbc/qa >}}
 
 ## Situations
 
 {{< mbc/qa >}}
-15b: They lift the person up to see better | The water does the holding. Have the Scout get lower.
-15b: "Are you OK?" and the subject nods | A lesson for both. "Don't nod. Tell me with your voice."
-15c: The head turns before the body | Not yet. Squeeze first, then roll. Practice it standing beside them, slowly.
-15c: The person ends up with water over their face | Not met. Go lower in the water, and keep them moving forward through the roll.
-15c: A small Scout and a tall subject | Let the subject float with a deep breath. If it still doesn't work, find a closer match.
 "What if they aren't breathing?" | Breathing comes first. Get them out and start CPR, keeping the head as still as they can.
 "When do you take them out?" | If they're breathing and safe, hold them there until trained help comes. The text doesn't ask the Scout to take them out.
 The pool is chest deep for you but not for the Scout | "Standing depth" has to work for the Scout.
 They did head and neck injuries for First Aid | The talk will be quick. The water skills are new (4.2.3.6).
 They learned another hold in a lifeguard class | See whether the head, neck and back stay in line. If they do, accept it.
+15b: They lift the person up to see better | The water does the holding. Have the Scout get lower.
+15b: "Are you OK?" and the subject nods | A lesson for both. "Don't nod. Tell me with your voice."
+15c: The head turns before the body | Not yet. Squeeze first, then roll. Practice it standing beside them, slowly.
+15c: The person ends up with water over their face | Not met. Go lower in the water, and keep them moving forward through the roll.
+15c: A small Scout and a tall subject | Let the subject float with a deep breath. If it still doesn't work, find a closer match.
 {{< /mbc/qa >}}

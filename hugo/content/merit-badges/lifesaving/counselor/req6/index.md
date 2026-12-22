@@ -12,10 +12,12 @@ The Scout watches here. They don't have to row or paddle.
 
 {{< mbc/expect path="6" >}}
 - They watched a rescue by rowboat, canoe, kayak or stand up paddleboard that you approved. Their word is enough.
-- They discuss with you **how well** it worked and **how efficiently** it was done: what helped, and what wasted time or added risk.
+- They discuss with you, in their own words, **how well** it worked and **how efficiently** it was done: what helped, and what wasted time or added risk.
 
 **Ask:** "What did the rescuer do first? What would you have done differently?"
 {{< /mbc/expect >}}
+
+**Before they watch,** give them something to look for: "What does a rescuer in a small boat have to get right?"
 
 ## What to listen for
 

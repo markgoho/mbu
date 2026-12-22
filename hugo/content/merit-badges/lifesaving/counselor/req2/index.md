@@ -17,8 +17,8 @@ The badge is earned: signed off by a Swimming counselor, on a blue card or in Sc
 {{< mbc/expect path="2.b" >}}
 - **400 yards without a rest stop**
 - **50 yards or more in one piece** of each: front crawl, sidestroke, breaststroke, elementary backstroke
-- **Strong:** steady and in control, not gasping at the end
-- **Good form, breathing in rhythm:** the strokes they showed for Swimming
+- **Strong:** each of the four is steady and in control, and moves them along
+- **Good form, breathing in rhythm:** what they learned for Swimming
 
 That's 200 yards. This guide's reading: the other 200 can be any stroke they swim well, in any mix.
 {{< /mbc/expect >}}
@@ -33,8 +33,9 @@ That's 200 yards. This guide's reading: the other 200 can be any stroke they swi
 2b: They hold the wall for a few breaths | That's a rest stop, so it isn't continuous. Let them recover and swim it again, today or another day.
 2b: 25 yards of sidestroke, then 25 more later | Not as written. It says "50 continuous yards" of each stroke. If they still have yards to go, they can swim 50 in one piece before they finish.
 2b: Front crawl with the head up the whole way | That's a good way to approach a victim, but it isn't rhythmic breathing. They need 50 yards with the face in and a breath to the side.
-2b: Form slips near the end | It counts if each 50 looked right and they were still strong at the end.
-2b: They finish, but they're worn out | Ask why. If they raced it, have them rest and swim it slower. If that's as far as they can go, it's not yet. More practice now makes the tows much easier.
-2b: A pool that isn't 25 yards long | Measure it. In a 25-meter pool, 16 lengths and two for each stroke is a little over.
+2b: They swim the trudgen | It counted for Swimming. This text names the front crawl, so they need 50 yards of that. Trudgen is fine for the extra yards.
+2b: Form slips near the end | It counts if each of the four had 50 good yards, and they didn't stop.
+2b: They finish, but they're worn out | Being tired isn't a reason to refuse. If they didn't stop, and each 50 was strong and in good form, it's met. If the strokes fell apart, it's not yet. Either way, more practice now makes the tows easier.
+2b: A pool that isn't 25 yards long | Measure it. In a 25-meter pool, 15 lengths is about 410 yards, and two lengths is about 55.
 2b: They swam farther for a team or the Mile Swim | A good sign, but those don't need all four strokes. They still show you.
 {{< /mbc/qa >}}

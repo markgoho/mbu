@@ -36,25 +36,25 @@ Any of these is a proper entry in the right place. The pamphlet says you don't h
 {{< mbc/qa >}}
 Walk or slide in | A beach, a slope, or water they can't see into.
 Compact jump | Feet first, float held to the chest. For a higher edge.
-Stride jump | One big step out, arms wide, so the head stays up. For deep water from a low edge.
+Stride jump | One big step out, leaning forward, with the legs snapping together so the head stays up. The float is held to the chest or under the arms. For deep water from a low edge.
 A headfirst dive | Seldom a good choice, because they lose sight of the person. If a Scout does one in practice, Safe Swim Defense asks for clear water at least 7 feet deep, from no more than 40 inches up.
 {{< /mbc/qa >}}
 
-No jumping from a height taller than the Scout, or into water that's less than chest deep.
+No jumping from a height taller than the Scout. Save jumps for deep water: chest deep is Safe Swim Defense's minimum.
 
 ## Situations
 
 {{< mbc/qa >}}
 They swim right up to the person | Not yet. The person could grab them. "Stop where they can't touch you, then push the float."
 They don't say anything | Not met. The text asks for it, and it calms people.
-8a: They hand over the float and swim off | They stay close enough to help, and keep talking until the person is safe.
-8a: The subject can't move the float | The subject is meant to be able to. Have them kick.
-8b: The subject grabs the rescuer | Let go, back off, start again. That's requirement 10.
-8b: Which stroke for the tow | Sidestroke, or kicking on the back with both hands on the float. The text doesn't choose.
-8b: The person holds the float but sinks a little | It may be too small for them. Use a bigger one.
 The same float both times | Not as written. It says two types. Two ring buoys are one type.
 The Scout brings their own float | Your call. The text expects you to provide them. If it's safe and floats well, you can accept it.
 Head-up front crawl, or breaststroke | Both are good. Strong and watching is what matters.
 The pool isn't 30 feet wide at the deep end | Go at an angle or lengthwise. The text says 30 feet, so measure it.
 A subject who is a much stronger swimmer | Remind them they're tired. They kick, or hang on, and don't swim it for the rescuer.
+8a: They hand over the float and swim off | Not yet. They stay close enough to help, and keep talking until the person is safe.
+8a: The subject can't move the float | The subject is meant to be able to. Have them kick.
+8b: The subject grabs the rescuer | Let go, back off, start again. That's requirement 10.
+8b: Which stroke for the tow | Sidestroke, or kicking on the back with both hands on the float. The text doesn't choose.
+8b: The person holds the float but sinks a little | It may be too small for them. Use a bigger one.
 {{< /mbc/qa >}}

@@ -13,7 +13,9 @@ weight: 16
 {{< mbc/expect path="16.a" >}}
 - They tap and shout, and the person **doesn't respond**
 - They look for breathing, and there's **none, or only gasping**
-- That means call 911 and start. If they were taught to check for a pulse as well, that's fine.
+- That means call 911 and start **CPR with breaths**
+
+If they were taught to check for a pulse, this also meets it: breaths alone for someone with a pulse who isn't breathing, and CPR for someone with neither.
 
 A drowned person has run out of air, so **breaths matter.**
 
@@ -36,7 +38,7 @@ The First Aid badge lets a Scout learn from an instructor and then show you. Thi
 
 {{< mbc/qa >}}
 You're a current CPR/AED instructor | You can teach it, watch it and sign it.
-You aren't | Send the Scout to a class, or invite an instructor to a session. You still sign off, once you know it happened.
+You aren't an instructor | Send the Scout to a class, or invite an instructor to a session. You still sign off, once you know it happened.
 You're a nurse, a paramedic or a lifeguard | A provider card isn't an instructor card. An instructor has to guide it.
 What counts as an instructor? | Someone currently trained as one by a nationally certified provider, such as the American Red Cross, the Emergency Care and Safety Institute or the American Heart Association (7.0.1.1).
 {{< /mbc/qa >}}

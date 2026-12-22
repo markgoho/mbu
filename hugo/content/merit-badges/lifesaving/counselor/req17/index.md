@@ -33,7 +33,7 @@ Sunburn | **Cause:** ultraviolet light. Water reflects it, and clouds don't stop
 
 {{< mbc/qa >}}
 Muscle cramps | **Cause:** tired muscles or too little water.<br>**Prevent:** warm up, drink, and don't stay in when you're worn out.<br>**Treat:** float on your back, call your buddy, then stretch and rub the muscle.
-Stings | **Cause:** jellyfish, rays, sea urchins, and bees or wasps on shore.<br>**Prevent:** find out what lives there, obey the signs, and shuffle your feet where there are rays.<br>**Treat:** out of the water. Vinegar or hot water, depending on the animal. Call 911 for trouble breathing or a swollen face.
+Stings | **Cause:** jellyfish, rays, sea urchins, and bees or wasps on shore.<br>**Prevent:** find out what lives there, obey the signs, and shuffle your feet where there are rays.<br>**Treat:** out of the water. In the sea: vinegar for most jellyfish, hot water for rays. On shore: get a bee's stinger out fast, wash, use a cold pack. Call 911 for trouble breathing or a swollen face.
 Hyperventilation | **Cause:** fast, deep breathing, from panic or on purpose before a dive.<br>**Prevent:** never do it to stay under longer. It can make a swimmer black out with no warning.<br>**Treat:** get a panicky swimmer out, calm them, and slow their breathing. If someone goes still underwater, get them out, call 911, and start CPR with breaths if they aren't breathing.
 {{< /mbc/qa >}}
 
@@ -43,8 +43,8 @@ Hyperventilation | **Cause:** fast, deep breathing, from panic or on purpose bef
 They have the treatment but not the cause or prevention | Not finished. "What brought that on? How could you have stopped it?"
 Only a few of the seven | Name the ones that are left. All seven are in the text.
 Heat exhaustion but not heatstroke | "Illnesses" is plural. Ask "When does it become a 911 call?"
-"Heatstroke means they've stopped sweating" | Not always. Confusion or collapse is the sign to act on. Teach it, and don't hold the badge for it.
-"Put urine on a jellyfish sting" | A myth. Give them vinegar or hot water instead.
+"Heatstroke means they've stopped sweating" | Not always. Ask "What would make you call 911?" Confusion or collapse is the sign to act on. Teach it, and don't hold the badge for it.
+"Put urine on a jellyfish sting" | A myth. Ask what else they could try, then give them vinegar or hot water.
 "Breathe into a paper bag" | An old remedy that can be unsafe. Slow, calm breathing is the one to teach.
 They did most of this for Swimming or First Aid | It should go quickly, if you're satisfied that they remember it (4.2.3.6). Swimming asks for prevention and treatment. Here, add the **causes.**
 A worksheet with everything filled in | Useful notes, but the text says discuss with you (7.0.4.8). Pick a few and talk.

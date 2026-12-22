@@ -15,7 +15,7 @@ The two of you go through all eight points together. The Scout takes part, and c
 
 The text says *review*, so it isn't a quiz. You can bring the list.
 
-**Ask:** "Look around this pool. Which of the eight can you see happening right now?"
+**Ask:** "Think of the last place you swam. Which of the eight did you see happening?"
 {{< /mbc/expect >}}
 
 ## The eight points
