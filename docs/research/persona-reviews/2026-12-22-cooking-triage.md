@@ -71,5 +71,10 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 [Hank](2026-12-22-cooking-veteran-counselor-claude-opus-recheck2.md) and [Ines](2026-12-22-cooking-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214-recheck2.md), who had the two major findings. Both majors are resolved, and nothing above minor is left.
 
 - Hank's three (a Scout who rinses meat still explains how to keep the splash off other food; ask why they picked that answer; the overview's group size): fixed. These one-line fixes weren't re-reviewed.
-- Hank's open question, meals cooked before the talk with the unit leader: left to the counselor, like other prior work (7.0.0.3).
+- Hank's open question, meals cooked before the talk with the unit leader: fixed. **Ruling:** the counselor's call, like other prior work (7.0.0.3). The topic doesn't name this case.
 - Ines's two (an opener under 2a; a link to Different Scouts on every page): still declined, for the reasons above.
+
+Changed after the last review, from a check against sources and the Scout's guide:
+
+- "Throw out cracked eggs" (D6) was cut, because no source read says it.
+- Scout's guide 5a, 5e and 6a: the granola bars in the snack ideas are homemade, to match the ruling. 6b: the count of planned meals is three, not four. Ready-to-eat items such as jerky stay on the idea lists.

@@ -64,7 +64,7 @@ Cold | 40°F or below, in the fridge and in the cooler.
 Left out | No more than two hours, or one hour above 90°F.
 Raw meat, fish and chicken | Sealed, below or apart from food that's ready to eat. Don't rinse them: it spreads germs around the sink.
 Thawing | In the fridge. Or, if it's cooked right away, in the microwave, or in a leak-proof bag in cold water changed every 30 minutes. Not on the counter.
-Eggs | Kept cold, in the fridge or a cooler, in a carton or case that protects them. Throw out cracked ones.
+Eggs | Kept cold, in the fridge or a cooler, in a carton or case that protects them.
 Dairy | Kept cold, in the fridge or on ice in a cooler. Check the date.
 Vegetables | Rinsed under running water, on a clean board.
 Safe temperatures | For when they cook; 1c doesn't ask for them. All chicken and turkey, ground too, and leftovers 165°F. Other ground meat and egg dishes 160°F. Steaks, chops and roasts 145°F, then a three-minute rest. Fish 145°F.

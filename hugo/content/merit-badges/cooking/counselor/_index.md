@@ -115,7 +115,7 @@ The answer matches the pamphlet but not current advice | Accept either. Ask what
 ### Earlier and shared work
 
 {{< mbc/qa >}}
-Meals cooked before the Scout met you | A Scout may start before contacting a counselor, and accepting prior work is your call (7.0.0.3). It has to meet the requirement as written: planned first, served to the right people, evaluated after each meal. Nothing from Cub Scouts or from before joining counts (7.0.0.0).
+Meals cooked before the Scout met you | A Scout may start before contacting a counselor, and accepting prior work is your call (7.0.0.3), including meals cooked before the talk with the unit leader. It has to meet the requirement as written: planned first, served to the right people, evaluated after each meal. Nothing from Cub Scouts or from before joining counts (7.0.0.0).
 Two Scouts cooking on the same trip | Each plans and cooks their own meals; two Scouts can't both claim one breakfast. They can each cook a different breakfast the same morning, each for their own group (see [requirement 5](req5/) for how small a group can be). Otherwise it may take two trips.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
 {{< /mbc/qa >}}
