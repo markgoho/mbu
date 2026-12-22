@@ -60,7 +60,7 @@ All four personas, same harness and model as the first round. Every new finding 
 | H12 | Five labels on one country fails; four? | Fixed · **Ruling** | More than one country, and each label fits |
 | H13, T21 | The far-from-home row says no, then maybe | Fixed · **Ruling** | Split: a day trip counts, a vacation far away doesn't |
 | H14 | Jamboree on the Air is from home too | Fixed | |
-| H15 | No checked date for the Bureau's name | Fixed | December 2026 |
+| H15 | No checked date for the Bureau's name | Declined | The State Department pages wouldn't open, so the name was confirmed only from search results. No date goes on the page; listed as unverified in the PR |
 | I1 | Telling recitation from understanding | Declined here again | Suggested for Evaluating Requirements, outside this PR |
 | I3 | 3a still asks two questions | Fixed | |
 | I10 | 2's new Ask steers toward naturalization there | Fixed | Asks what citizens can and must do |

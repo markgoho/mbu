@@ -54,7 +54,7 @@ Embassies, but nothing about international organizations | Not met yet. Ask "Wha
 
 {{< mbc/qa >}}
 Ambassador and consul sound the same | Ask "Who talks to the other government? Who helps the tourist who got robbed?"
-They couldn't find the Bureau of Global Public Affairs | The merit badge pamphlet doesn't name it. The Scout's guide does. The State Department still used the name in December 2026.
+They couldn't find the Bureau of Global Public Affairs | The merit badge pamphlet doesn't name it. The Scout's guide does.
 "Public Affairs helps Americans abroad" | That's the consul. Ask who writes the news releases and answers reporters.
 They split the last one into two agencies | It's one. "United States and Foreign" is part of its name, and it often goes by "U.S. Commercial Service".
 Three of the four | Not met yet. Name the missing one, and let them look it up now.
