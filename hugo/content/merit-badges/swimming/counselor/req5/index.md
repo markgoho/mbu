@@ -61,7 +61,7 @@ Walk through it on the deck first, and ask why it's done this way: "What if the 
 ## Situations
 
 {{< mbc/qa >}}
-5a and 5b: They did these for a rank | Second Class has the same reaches, throws and explanations as 5a, and First Class has the same line rescue as 5b. You can accept them once you're satisfied the Scout remembers (4.2.3.6). For 5a, a quick repeat will tell you. For 5b, talking you through both jobs may be enough.
+5a and 5b: They did these for a rank | Second Class covers the reaches, throws and explanations in 5a, and First Class covers the line rescue in 5b. Where the text matches, you can accept them once you're satisfied the Scout remembers (4.2.3.6). For 5a, a quick repeat will tell you. For 5b, talking you through both jobs may be enough.
 5a: They throw one ring buoy on a rope | That's an object. This guide reads "lines and objects" as both, so have them throw a line or a throw bag as well.
 5a: Nobody is in the water | Fine. 5a doesn't ask for a victim. A floating target works, and a buddy makes it more real.
 5a: The throw falls short, or hits the "victim" | Try again. They're showing the method, so a throw that ends up within reach is enough. It doesn't have to be the first one.

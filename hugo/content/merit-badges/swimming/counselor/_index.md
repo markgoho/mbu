@@ -62,7 +62,7 @@ Swimmers only | Everyone in deep water, helpers and practice victims too, has pa
 - **Buddy:** their own parent or guardian, or another young person of the same sex. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/) doesn't allow for any other adult. In deep water, the buddy has passed the swimmer test too.
 - **For 5b:** the buddy can be the practice victim. You need one more swimmer as the helper.
 
-If the buddy is a Scout, you have two Scouts, so you need two registered leaders. That's often the easier way to do it.
+**One parent can't be both the lookout and the buddy,** so you need one more person. If the buddy is a Scout, you have two Scouts, so you need two registered leaders. That's often the easier way to do it.
 
 The official [note to counselors](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Swimming%20Merit%20Badge%20Page%20-%20Note%20to%20Counselor.pdf) also recommends a separate lookout, and a lifeguard or instructor supervising. That's good advice when you can manage it.
 
