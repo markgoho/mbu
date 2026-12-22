@@ -118,7 +118,7 @@ Have a parent or guardian adjust the water heater temperature. The water heater 
 
 ## Implementing Your Changes
 
-Pick at least two or three changes that you can actually implement in your home. Track the results if possible:
+The requirement says "implement if possible," so carry out each idea that you can, and be ready to tell your counselor what stood in the way of the others. Track the results if possible:
 
 - Compare your electric or gas bill before and after the changes
 - Note which changes your family adopted easily and which ones they resisted
