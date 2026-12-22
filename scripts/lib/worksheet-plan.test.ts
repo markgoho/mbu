@@ -140,4 +140,7 @@ test("pickLabel keeps a minimum that the text sets", () => {
   );
   expect(label("Discuss three or more areas:", 3)).toBe("Choose at least 3");
   expect(label("Do ONE of these for at least four hours:", 1)).toBe("Choose 1");
+  expect(label("Do one of the following for each book you have read:", 1)).toBe(
+    "Choose 1 for each book",
+  );
 });

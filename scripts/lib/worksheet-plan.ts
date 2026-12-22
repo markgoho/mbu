@@ -177,7 +177,10 @@ export function pickCount(req: Requirement): number {
 
 const COUNT_WORDS = ["", "one", "two", "three", "four", "five", "six"];
 
-/** "Choose 5", or "Choose at least 5" when the text sets a minimum. */
+/**
+ * "Choose 5", "Choose at least 5" when the text sets a minimum, or "Choose 1 for
+ * each book" when the text repeats the choice for each thing.
+ */
 export function pickLabel(req: Requirement): string {
   const count = pickCount(req);
   const number = `(?:${count}${COUNT_WORDS[count] ? `|${COUNT_WORDS[count]}` : ""})`;
@@ -185,7 +188,11 @@ export function pickLabel(req: Requirement): string {
     `\\bat least ${number}\\b|\\b${number} or more\\b`,
     "i",
   );
-  return `Choose ${minimum.test(req.text) ? "at least " : ""}${count}`;
+  const repeated = new RegExp(
+    `\\bdo ${number} of the following for each (\\w+)`,
+    "i",
+  ).exec(req.text)?.[1];
+  return `Choose ${minimum.test(req.text) ? "at least " : ""}${count}${repeated ? ` for each ${repeated}` : ""}`;
 }
 
 /** "6.hog.c.1" as a Scout would say it: "6 (Hog) c1". */

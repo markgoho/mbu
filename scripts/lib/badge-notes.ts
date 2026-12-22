@@ -14,10 +14,15 @@ const BOILERPLATE = [
 
 const PARAGRAPH_BREAK = /<\/?(?:br|p|div|li|ul|ol)\b[^>]*>/gi;
 
+/** An underlined heading on its own line, as in "<u>Prohibited Activities</u><br>". */
+const HEADING_LINE = /<u>\s*([^<>]*[^<>:\s])\s*<\/u>\s*<br\b[^>]*>/gi;
+
 /** `rowsHtml`: the API's unnumbered top-level rows, in page order. */
 export function extractBadgeNotes(rowsHtml: string[]): string[] {
   return rowsHtml
-    .flatMap(html => html.split(PARAGRAPH_BREAK))
+    .flatMap(html =>
+      html.replaceAll(HEADING_LINE, "$1: ").split(PARAGRAPH_BREAK),
+    )
     .map(html =>
       BOILERPLATE.reduce(
         (text, pattern) => text.replaceAll(pattern, " "),

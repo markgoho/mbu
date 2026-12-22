@@ -6,29 +6,16 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Mammal%20Study.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "If collecting is permitted, do so ethically and sustainably. Collect sparingly, only taking what you need, and ensure that your collection practices do not harm the surrounding environment. Be aware of and adhere to local laws regarding collection. Pictures or sketches may suffice for a collection and limit impacted disturbances."
+  ],
   "requirements": [
     {
       "req_id": "1",
       "path": "1",
       "text": "Explain the following terms: animal, invertebrate, vertebrate, and mammal. Name three characteristics that distinguish mammals from all other animals.",
       "resources": [
-        {
-          "title": "Characteristics and Categories of Mammals (Video)",
-          "url": "https://www.youtube.com/watch?v=jscSDZG1nFo"
-        },
-        {
-          "title": "10 Traits of Mammals (Video)",
-          "url": "https://www.youtube.com/watch?v=JOqVQ3m-bDQ"
-        },
-        {
-          "title": "Mammals - Traits and Groups of Warm-Blooded Animals (Video)",
-          "url": "https://www.youtube.com/watch?v=n9ud5ZPu2Po"
-        },
-        {
-          "title": "Vertebrate Diversity in Mammals (General Characteristics) (video)",
-          "url": "https://www.youtube.com/watch?v=mXs71vqrvqI"
-        },
         {
           "title": "Characteristics and Categories of Mammals (video)",
           "url": "https://youtu.be/jscSDZG1nFo"
@@ -116,14 +103,6 @@
           "path": "4.a",
           "text": "Under the guidance of a nature center or natural history museum, make two study skins of rats or mice. Tell the uses of study skins and mounted specimens respectively.",
           "resources": [
-            {
-              "title": "Skinning Your Rat (video)",
-              "url": "https://youtu.be/m93WO9praZE?si=DG3Wt7aD9EBE-Zma"
-            },
-            {
-              "title": "Preparing Mammal Specimens (video)",
-              "url": "https://www.youtube.com/watch?v=dBk9jwQBiuA"
-            },
             {
               "title": "Skinning Your Rat (video)",
               "url": "https://youtu.be/m93WO9praZE"

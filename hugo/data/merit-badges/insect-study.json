@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Natural Science",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Insect%20Study.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "If collecting is permitted, do so ethically and sustainably. Collect sparingly, only taking what you need, and ensure that your collection practices do not harm the surrounding environment. Be aware of and adhere to local laws regarding collection."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -185,22 +188,6 @@
           "text": "Make a scrapbook of the 20 insects you observe in 4(b). Include photographs, sketches, illustrations, and articles. Label each insect with its common and scientific names, where possible. Share your scrapbook with your counselor.",
           "resources": [
             {
-              "title": "How to Start a Bug Collection (video)",
-              "url": "https://youtu.be/_Ep2ronR_io?si=VWUcH8SZodx_njzz"
-            },
-            {
-              "title": "How to Make an Insect Collection: Spreading ( video)",
-              "url": "https://www.youtube.com/watch?v=KFacqZ9CM4w"
-            },
-            {
-              "title": "Collecting Insects: Tools and Supplies (Video)",
-              "url": "https://www.youtube.com/watch?v=CcBOm6DQ20g"
-            },
-            {
-              "title": "Insect Collecting - Tools & Tips ( video)",
-              "url": "https://www.youtube.com/watch?v=hB9lyBkWaEE"
-            },
-            {
               "title": "How To Start a Bug Collection (video)",
               "url": "https://youtu.be/_Ep2ronR_io"
             },
@@ -359,14 +346,6 @@
           "text": "Describe three alternatives to insecticides as a way of preventing crop injury and subsequent yield loss. Explain the advantages and disadvantages of these alternatives.",
           "resources": [
             {
-              "title": "Ultimate Pest Control Guide for Farmers (Video)",
-              "url": "https://www.youtube.com/watch?v=AVSs-EkYTCo"
-            },
-            {
-              "title": "4 Ways Nuclear Techniques Help Feed the World ( video)",
-              "url": "https://youtu.be/2ef83qy2R6I?si=_MDuPzsxkk6a0Z8v"
-            },
-            {
               "title": "Ultimate Pest Control Guide for Farmers (video)",
               "url": "https://youtu.be/AVSs-EkYTCo"
             },
@@ -424,14 +403,6 @@
           "text": "Identify three career opportunities that would use skills and knowledge in Insect Study. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
           "resources": [
             {
-              "title": "Meet an Entomologist ( video)",
-              "url": "https://www.youtube.com/watch?v=bz1QM5Y9aqk"
-            },
-            {
-              "title": "Occupational Video - Entomologist ( video)",
-              "url": "https://www.youtube.com/watch?v=bQ0yAZQF0mE"
-            },
-            {
               "title": "Meet an Entomologist (video)",
               "url": "https://youtu.be/bz1QM5Y9aqk"
             },
@@ -446,10 +417,6 @@
           "path": "9.b",
           "text": "Identify three career opportunities that would use skills and knowledge in Insect Study. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
           "resources": [
-            {
-              "title": "Beekeeping 101 - Quick Guide for Beginners (video)",
-              "url": "https://youtube.com/shorts/WagGi28NJzY?si=Qkhv6Bu_X6WEeff1"
-            },
             {
               "title": "Beekeeping 101—Quick Guide for Beginners (video)",
               "url": "https://youtube.com/shorts/WagGi28NJzY"

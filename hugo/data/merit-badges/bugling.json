@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Arts and Crafts",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Music%20Bugling.pdf",
-  "last_updated": "2026-03-30",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "A bugle, trumpet, or cornet may be used to meet these requirements."
+  ],
   "requirements": [
     {
       "req_id": "1",
