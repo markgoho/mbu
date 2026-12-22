@@ -10,7 +10,7 @@ Your part comes **before** each hike: read the plan, ask about anything that wor
 
 **You can't ask for:** a certain pace, a certain trail, hills, a loaded pack, a Scouting event, a phone track, or being there yourself.
 
-**Find a situation:** [plans and approval](#plans-and-approval), [which miles count](#which-miles-count), [stops and days](#stops-and-days).
+**Jump to:** [before you approve a plan](#before-you-approve-a-plan), [plans and approval](#plans-and-approval), [which miles count](#which-miles-count), [stops and days](#stops-and-days), [hikes that count for something else](#hikes-that-count-for-something-else).
 
 {{< mbc/expect path="4" >}}
 **The hikes**
@@ -30,11 +30,12 @@ Your part comes **before** each hike: read the plan, ask about anything that wor
 
 ## Before you approve a plan
 
-The three parts above are what the text asks for. Your approval says two more things: this route is long enough to count, and it's sensible to start. Ask about anything below that the plan doesn't show. The Scout can answer out loud, and doesn't have to write it in.
+The three parts above are what the text asks for. Your approval says two more things: this route is long enough to count, and it's sensible to start. Start with "Walk me through the day. Why this route?" and let the Scout talk. Then ask about anything below that hasn't come up. They can answer out loud, and don't have to write it in.
 
 {{< mbc/qa >}}
 Distance | Does the route add up to 10 or 20? Suggest a little extra. An app and a trail sign often disagree by half a mile.
-Time and daylight | At two miles an hour, 10 miles is five hours of walking and 20 is ten, before any stops. Short winter days may not have room for 20.
+Time and daylight | At two miles an hour, 10 miles is five hours of walking and 20 is ten, before any stops. Climbing adds about half an hour for every 1,000 feet, more on rough ground. Short winter days may not have room for 20.
+Meals | One meal stop. On the 20-mile day, plan the rest as snacks at short rests.
 Who's going | Don't approve a plan that sends a Scout out alone. The text doesn't give a group size, but the approval is yours, and Scouting's buddy system exists for days like this.
 Someone at home | Who has a copy of the plan, and when will they start to worry?
 Water | Where will they fill up? If it's a stream, how will they treat it?
@@ -43,7 +44,7 @@ Weather | What will make them put it off? Who decides on the day?
 Shoes and socks | Have they walked in these shoes before? Is there a spare pair of socks?
 {{< /mbc/qa >}}
 
-If something isn't safe, say what needs to change and approve it when it has. Don't hold a plan back over neatness, spelling, or a list that isn't the one you'd pack.
+If something isn't safe, say what needs to change and approve it when it has. Hold a plan for a specific problem like the ones above, never for a fitness test, neatness, spelling, or a list that isn't the one you'd pack.
 
 ## Situations
 
@@ -51,8 +52,9 @@ If something isn't safe, say what needs to change and approve it when it has. Do
 
 {{< mbc/qa >}}
 The hike happened, and the plan came afterward | That hike doesn't count. The text says "before starting the hike". Be kind about it, and approve the next one now.
-A parent or leader approved the plan because you couldn't be reached | If you had named them, it's approved. If you hadn't, it's your call. This guide would accept a written plan that an adult approved before the start. Then name them for next time.
-The Scout went after sending the plan, but before you answered | Not approved, so it doesn't count as written. If a leader or parent on the hike had looked over the plan and said yes, use the row above. This is why it helps to agree on a deadline and a backup person.
+A parent or leader approved the written plan because you couldn't be reached | It's approved, if they said yes before the start. This guide counts them as a designee even if you hadn't named them. Name them for next time.
+Hikes from before the Scout met you | The same rule. A written plan that a leader or parent approved before the start can count, and accepting earlier work is then your call. If there was no written plan, or nobody approved it, you can't accept the hike: "work that did not meet the requirement as written must not be accepted" (7.0.0.3). Hikes from before joining Scouts BSA, Venturing or Sea Scouts don't count either (7.0.0.0).
+The Scout went after sending the plan, but before you answered | Not approved, so it doesn't count as written. If a leader or parent looked over the plan and said yes before the start, it's approved. This is why it helps to agree on a deadline and a backup person.
 The same plan for all four 10-mile hikes | Fine if it's the same route. The Scout goes over it before each hike and changes what the date and weather change. You approve it each time.
 The whole patrol hands in one plan | They can work out the route together. Each Scout prepares a plan of their own, with their own clothing, equipment and lunch.
 The parent wrote it | Not met. Ask the Scout to redo it in their own words. A parent can check it.
@@ -67,7 +69,8 @@ They took a different route on the day | Fine if it was still 10 or 20 continuou
 {{< mbc/qa >}}
 9.5 miles | Not 10. If the map says 10 and an app says 9.7, that's a measuring difference: go by the planned route. If the route really was short, that hike doesn't count.
 Twelve miles | It counts as one 10-mile hike. Extra miles don't carry over.
-The 20-mile hike as two 10s | No. It's one hike on one day, so it counts once.
+One 20-mile hike, counted as two of the 10s | No. It's one hike on one day, so it counts once.
+Two separate 10-mile hikes, counted as the 20 | No. The 20 miles are continuous.
 Out and back, or two laps of a 5-mile loop | Fine. No rule says the miles have to be different ones.
 City sidewalks, a rail trail, or a park path | Fine. The text doesn't say what to walk on.
 A treadmill, or steps added up over a day | No. Those aren't a hike with a route on a map.
@@ -83,10 +86,22 @@ Stopped at 7 miles for a storm, an injury or tired legs | The right decision, an
 {{< mbc/qa >}}
 How long is a "short" rest? | The text gives no number. This guide's reading: a stop to rest, drink, fix a foot or look at a view is part of the hike. Going home, sleeping, or an afternoon at the pool ends it.
 Lunch took an hour | Fine. One meal stop is allowed, and no limit is given.
-Stopped for lunch and again for dinner | The text allows "one meal". Snacks at rest stops don't count as meals. If they sat down for two real meals, that isn't as written.
+Stopped for lunch and again for dinner | The text allows "one meal". Eating a snack or a sandwich at a short rest is fine. A second long meal stop isn't as written, so that hike doesn't count. Tell the Scout before the 20-mile day, when it's most likely.
 Two hikes in one day | One of them counts. Each hike is on a different day.
 A night hike that finishes after midnight | One hike, if they didn't stop to sleep. The next hike is on another day.
-Hikes on a trek, such as five days in a row | They can count. Requirement 5 plans for "one continuous trek". Each day needs its own 10 or 20 continuous miles, and camping overnight comes **between** hikes, not in the middle of one. The Scout can hand in one plan before the trek if it shows each day's route and lunch.
+Hikes on a trek, such as five days in a row | They can count. Requirement 5 plans for "one continuous trek". Each day needs its own 10 or 20 continuous miles, and camping overnight comes **between** hikes, not in the middle of one. The Scout can hand in one plan before the trek if it shows each day's route and lunch, and a clothing and equipment list that covers the trek.
 Two 10-mile days in one weekend | Allowed. Ask how they felt after the last one before you approve it.
-The 20-mile hike first | Allowed, but it's the hardest one. If the Scout isn't ready for it, say so, and don't approve it yet.
+The 20-mile hike first | Allowed, though it's the hardest one, so suggest a 10 first. You can't require it. Look for daylight, water, shoes they've walked in and a place to stop early, and hold your approval only if one of those is missing.
 {{< /mbc/qa >}}
+
+### Hikes that count for something else
+
+{{< mbc/qa >}}
+A hike that was also the hike for a rank | Fine. The person who signs the rank requirement checks everything that one asks (4.2.3.6).
+A hike also used for Camping, Backpacking or another merit badge | The current requirements don't rule it out, but an older official note did (below). Suggest separate hikes, and say so early. If the Scout has already done one hike for both, this guide wouldn't refuse it on the old note alone. It has to do everything each badge asks (4.2.3.6). Your council advancement committee can tell you if it goes by the note.
+Cooking the trail meals for the Cooking merit badge on one of these hikes | It doesn't fit well. Cooking asks for two meals and a snack on the trail, and here there's one meal stop. Use another hike, and a short one will do.
+{{< /mbc/qa >}}
+
+The older note is in the [2023 requirements book](https://scouting.org/wp-content/uploads/2025/02/final-SBSA_Requirements_2023.pdf), after requirement 5. It isn't on the [current page](https://www.scouting.org/merit-badges/hiking/), and this guide found no announcement either way:
+
+> The required hikes for this badge may be used in fulfilling hiking requirements for rank advancement. However, these hikes cannot be used to fulfill requirements of other merit badges.

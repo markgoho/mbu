@@ -25,7 +25,7 @@ The text says "develop a plan", not a written one. Writing it down helps, but a 
 {{< mbc/qa >}}
 "I'll just hike more" | Not a plan yet. Ask how far, how often, and what next week looks like.
 "Aerobic means exercise" | Ask what their breathing and heart do on a long hill, and how that's different from a sprint. Their own words are fine.
-The plan jumps from 2 miles to 10 in a week | It's their plan, but talk it through. A big jump is how people get blisters and sore knees. Ask what a step in between would be. Many trainers suggest adding about 10 percent a week. It's a guide, not a rule in the requirement.
+The plan jumps from 2 miles to 10 in a week | It's their plan, but talk it through. A big jump is how people get blisters and sore knees. Ask what goes in between. Scouting America's [sample plan](https://www.scouting.org/skills/merit-badges/digital-resource-guides/hiking/req3/) goes from 2 or 3 miles to 4 to 6, then 6 to 8, then an easy week. The requirement sets no speed, so any plan with real steps in it is enough.
 Nothing about longer hikes | Not finished. The text asks for it separately. "What will you add after the first 10-miler?"
 A Scout who already runs or plays a sport | The plan can be short: what they'll keep doing, plus time walking in the shoes they'll hike in.
 The plan is mostly swimming or cycling | Fine. Both are aerobic. Suggest some walking too, because feet need training as well.

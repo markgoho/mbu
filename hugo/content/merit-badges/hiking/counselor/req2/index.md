@@ -34,9 +34,18 @@ All five points, explained, and shown where that's possible:
 {{< mbc/expect path="2.c" >}}
 - **Reads aloud or recites** the Outdoor Code. The five-line version below is enough.
 - **Gives examples,** more than one, of how to follow it on a hike. They don't need one for every line.
+
+**Ask:** "Picture the place you'll stop for lunch on your next hike. What will you do there to follow the Code?"
 {{< /mbc/expect >}}
 
-## The principles and the code
+## Trail manners for 2a
+
+{{< mbc/terms >}}
+Who gives way | People coming down give way to people going up. For horses, stop and ask the lead rider; usually you step off on the downhill side and stand quietly. For bikes, posted rules often have the rider yield, and the pamphlet has hikers step aside. Accept either.
+On a road | On the sidewalk if there is one. If not, single file on the left, facing traffic.
+{{< /mbc/terms >}}
+
+## The Seven Principles for 2b
 
 {{< mbc/terms >}}
 1: Plan ahead and prepare | Know the rules and the weather, and there are fewer emergencies and shortcuts.
@@ -46,10 +55,17 @@ All five points, explained, and shown where that's possible:
 5: Minimize campfire impacts | A day hike rarely needs a fire. Not lighting one is a good answer.
 6: Respect wildlife | Watch from a distance. An animal that changes what it's doing is telling you you're too close.
 7: Be considerate of other visitors | Yield, keep voices down, leave the speaker at home.
-The Outdoor Code | "As an American, I will do my best to: Be clean in my outdoor manners. Be careful with fire. Be considerate in the outdoors. Be conservation minded." ([Scouting America](https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/))
-Who gives way | People coming down give way to people going up. For horses, stop and ask the lead rider; usually you step off on the downhill side and stand quietly. For bikes, posted rules often have the rider yield, and the pamphlet has hikers step aside. Accept either.
-On a road | On the sidewalk if there is one. If not, single file on the left, facing traffic.
 {{< /mbc/terms >}}
+
+## The Outdoor Code for 2c
+
+> As an American, I will do my best to:\
+> Be clean in my outdoor manners.\
+> Be careful with fire.\
+> Be considerate in the outdoors.\
+> Be conservation minded.
+>
+> — [Scouting America](https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/)
 
 ## Situations
 
@@ -61,7 +77,7 @@ On a road | On the sidewalk if there is one. If not, single file on the left, fa
 2b: Reasons that are all about campsites | The text says while hiking. Ask what it looks like on a day hike.
 2b: Principle 7 says "Be Considerate of Others" | Fine. The Leave No Trace site words it that way now. Either wording is good.
 2b, 2c: A group reads it out together | That's reading aloud, if this Scout was reading too. The reasons and the examples still come from each Scout (7.0.3.2).
-2b, 2c: The Scout reads slowly, or finds reading aloud hard | Read a line and let them say it back. That's reciting it.
+2b, 2c: The Scout reads slowly, or finds reading aloud hard | Read a line and let them say it back. This guide counts that as reciting: nothing says it has to be from memory.
 2c: The examples repeat what they said for 2b | Fine. The two overlap. They still have to be things to do on a hike.
 2c: They read the longer version from the *Handbook* | Fine too.
 {{< /mbc/qa >}}

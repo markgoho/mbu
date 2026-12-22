@@ -25,7 +25,7 @@ Then the Scout shares them with you: hands them over, sends them, or reads them 
 ## Situations
 
 {{< mbc/qa >}}
-"It was fun. We walked 10 miles." | Not finished. Go down the list together. The Scout can add the missing lines on the spot.
+"It was fun. We walked 10 miles." | Not finished. Ask for what's missing: "What did the trail look like? What was the hardest stretch, and how did you get through it?" They can add the lines on the spot.
 "No challenges" | The text says "any", so none is a fair answer. A question often finds one: "How were your feet at mile eight?"
 Nothing they learned | Fine. That part is optional.
 One report for all five hikes | Fine as one document, if each hike has its own entry with everything on the list.
@@ -36,6 +36,6 @@ Written during the hike, on a trek | Fine. The text allows it on one continuous 
 Several Scouts hand in the same report | Each Scout writes their own. They can share a map and photos.
 A bulleted list, a scrapbook or a slide show | Fine, if the five things are in it in writing.
 The pamphlet's list is longer | It suggests who went, what they took and what they'd do differently, with a copy of the trip plan. Those are good ideas, not requirements.
-The hike in the report comes out short | Ask about it. If it wasn't 10 or 20 miles, the report is fine but [requirement 4](/merit-badges/hiking/counselor/req4/#which-miles-count) isn't met by that hike.
+The hike in the report comes out short | Ask about it. If it wasn't 10 or 20 miles, that hike doesn't count for [requirement 4](/merit-badges/hiking/counselor/req4/#which-miles-count), and the one that replaces it needs its own report.
 Hard to read, or poorly spelled | Ask them to read it to you. Don't grade the writing.
 {{< /mbc/qa >}}
