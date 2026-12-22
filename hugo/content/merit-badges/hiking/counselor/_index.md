@@ -23,7 +23,7 @@ cascade:
   badge: hiking
 ---
 
-For Eagle, a Scout needs **one** of Hiking, Cycling or Swimming. If they earn more than one, the others count as optional badges (7.0.4.5). The five hikes in **requirement 4** decide how long this badge takes: four of 10 miles and one of 20. Each hike needs a written plan that you, or someone you name, approve **before** the Scout sets out. Settle how that will work at the first session, because a hike without it doesn't count.
+For Eagle, a Scout needs **one** of Hiking, Cycling or Swimming. If they earn more than one, the others count as optional badges (7.0.4.5). The five hikes in **requirement 4** decide how long this badge takes: four of 10 miles and one of 20. Each hike needs a written plan that you, or someone you name, approve **before** the Scout sets out. Settle how that will work at the first session, because a hike with no plan written first doesn't count.
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Hiking guide](/merit-badges/hiking/guide/) and the official [*Hiking* pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Hiking.pdf). Where these pages say "the pamphlet", they mean that one.
 
@@ -78,7 +78,7 @@ A week at summer camp | Expect one or two hikes, not five. If you're the camp's 
 
 {{< mbc/qa >}}
 Did the hike really happen? | The report usually settles it. If something doesn't add up, check with an adult who was there (7.0.3.1). A phone track or a photo is welcome if the Scout has one, but you can't require it.
-A filled-in worksheet | Fine for the hike plans and the reports, which are written. It can't replace explaining, showing or discussing, and you can't require one (7.0.4.8).
+A filled-in worksheet | Fine for the hike plans and the reports, which are written, and for an explanation in the Scout's own words. It can't replace showing or discussing, and you can't require one (7.0.4.8).
 The pamphlet doesn't match | Go by the requirements. The pamphlet calls the reports "requirement 6". There are five now, and the reports are 5.
 {{< /mbc/qa >}}
 

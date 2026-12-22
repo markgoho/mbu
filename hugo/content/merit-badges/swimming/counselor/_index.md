@@ -117,7 +117,7 @@ Meeting on video | Fine for 1, 6d and 9, with cameras on and a parent present (7
 
 {{< mbc/qa >}}
 The pamphlet doesn't match | Go by the requirements. The pamphlet uses old numbers: its "6b" is now 7b, and its "6 and 7" are 7 and 8. It has no section on the rescues in 5. The [digital guide](https://www.scouting.org/skills/merit-badges/digital-resource-guides/swimming/) covers those.
-A filled-in worksheet | Useful notes for 1 and 9. It can't replace showing, demonstrating, discussing or explaining, and you can't require one (7.0.4.8).
+A filled-in worksheet | Useful notes for 1 and 9, and an explanation written in the Scout's own words counts. It can't replace showing, demonstrating or discussing, and you can't require one (7.0.4.8).
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3). Ask which version they have, and go by its text.
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Try the strokes and the dives this week, so you know how much practice they need.
 {{< /mbc/qa >}}

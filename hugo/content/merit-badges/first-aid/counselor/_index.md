@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Youth Protection FAQ](https://www.scouting.org/health-and-safety/yp-faqs/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
 - **Practice is pretend.** On a real person: no chest compressions, no abdominal thrusts with force, no tightened tourniquet, no real medicine. Use a manikin or go through the motions.
 - **Ask before touching.** Patients are volunteers, stay dressed, and can stop at any time. For the chest, hips and groin, the Scout says what they'd check or uses a manikin. A parent, a sibling or another Scout makes a good patient.
 - **Health is private.** Don't ask about a Scout's own conditions, medicines or mental health, or their family's. A made-up patient works for every requirement.

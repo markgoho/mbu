@@ -47,7 +47,7 @@ A service in one religion | Not met. It has to be **interfaith**: planned so tha
 
 {{< mbc/qa >}}
 The Scoutmaster approved it, not the PLC | Not met yet. Ask the Scout to take the plan to the next PLC meeting. A quick yes is enough.
-They wrote a draft of the script first | Fine, if the PLC said yes before the program and the Scout finished the script after that.
+They wrote a draft of the script first | Fine. The text expects the PLC's approval first, then the script. If the PLC said yes before the program, a script finished early is your call, and you can accept it.
 The PLC never saw it, and it's over | Not met. The planning isn't wasted: they take it to the PLC for the next program.
 The Scout is on the PLC, or is the senior patrol leader | Fine. The council approves it, not one person.
 A crew, or a troop too small for a PLC | The youth leaders who plan the unit's program do the same job. In a crew, that's its officers.

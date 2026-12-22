@@ -54,7 +54,7 @@ Back scratch | One hand over the shoulder, the other up the back. Measure the ga
 ## Situations
 
 {{< mbc/qa >}}
-4: They tested before talking to you | If the tests are ones you'd both choose, you can agree on them now and use the results in 5a. That's this guide's reading: a result already on paper is earlier work, and accepting it is your call (7.0.0.3). A 12-week program is different, because 6 asks for one they **will** complete.
+4: They tested before talking to you | If the tests are ones you'd both choose, you can agree on them now and use the results in 5a. That's this guide's reading: a result already on paper is earlier work, and accepting it is your call (7.0.0.3). For weeks they've already trained, see [requirement 6](/merit-badges/personal-fitness/counselor/req6/#situations).
 4: They want a fifth test | Fine if it's their idea. Keep the required ones simple so all four rounds get done.
 4: How do they compare with other Scouts? | They don't have to. The official [comparison charts](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/1-Mile%20Walk-Run%20-%20Compare%20Results.pdf) can help find a strong or weak area for 5b, but no percentile is a pass mark. They come from older studies, and a few figures in the boys' mile chart are out of order.
 4a: A sprained ankle | Not a reason for a different test: the exception is for more than two years. Walk it when they're cleared, or start later.

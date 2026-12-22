@@ -6,7 +6,7 @@ description: "A teaching plan made with your guidance, discussed with you, then 
 glance: "Plan with your guidance using EDGE, discuss the plan, then teach it to family or to one or more Scouts."
 weight: 14
 ---
-The order matters: the plan and the discussion come **before** the teaching. Bring it up early, so it doesn't end up as the last thing left.
+The text puts the plan and the discussion **before** the teaching. Bring it up early, so there's time to help with the plan.
 
 **You can't ask for:** a written lesson plan, a topic you choose, a large audience, a report afterward, or being there to watch.
 
@@ -31,8 +31,8 @@ Enable | They do it on their own.
 ## Situations
 
 {{< mbc/qa >}}
-They taught it before talking to you | Not met as written: they plan with your guidance, discuss it, and **then** teach. Go over a plan together, and they teach it again or teach something else.
-They taught this for a rank | The same rule. What they did before is good practice, but this one is planned with you first.
+They taught it before talking to you | Your call. The text expects them to plan with your guidance and discuss it with you, and **then** teach. If they had a plan that used the EDGE steps, go over it now: if it's sound, you can accept it. If there was no plan, they make one with you and teach it again, or teach something else.
+They taught this for a rank | The same: your call, if they had a plan that used EDGE and they discuss it with you now.
 They choose CPR | Showing family what CPR looks like is fine. It doesn't replace a class: CPR that a requirement calls for has to be taught by an instructor (7.0.1.1). A topic like bandaging or choking is easier to finish.
 They choose a topic with nothing to do, such as signs of a stroke | A topic is allowed. Ask what the learner will **do** in the Guide and Enable steps. Practicing the FAST check works.
 One learner, a little brother or a parent | Enough.

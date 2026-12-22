@@ -54,7 +54,7 @@ It's half finished | Not yet. The conversations come after completion.
 ### Afterward
 
 {{< mbc/qa >}}
-They talked to you before the family | The text puts the family first. If the family is with you, they can talk now while you listen. Otherwise the Scout has that talk at home, then tells you what they'd add.
+They talked to you before the family | Your call. The text expects the family first. Both talks have to happen, so if the family is with you, they can talk now while you listen. Otherwise the Scout has that talk at home and tells you it's done. You don't have to repeat yours.
 The family talk was two minutes at dinner | That counts. The Scout's word is enough.
 "It went well" | Ask "How can you tell?" or "What would your family say?"
 {{< /mbc/qa >}}
