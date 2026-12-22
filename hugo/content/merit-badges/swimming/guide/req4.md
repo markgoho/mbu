@@ -13,7 +13,7 @@ next_title: "Rescue Methods"
 
 ## Understanding the Endurance Swim
 
-This requirement brings together everything you practiced in Requirement 3. You will swim 150 yards continuously — that is six lengths of a standard 25-yard pool — using all five strokes. The swim is not timed for speed. Your counselor is watching for continuous swimming with good form on each stroke.
+This requirement brings together everything you practiced in Requirement 3. You will swim 150 yards continuously — that is six lengths of a standard 25-yard pool — using all five strokes. The swim is not timed for speed. Your counselor is watching for strong, continuous swimming.
 
 Here is the breakdown:
 
@@ -56,7 +56,7 @@ Pick the order that works best for your strengths. Practice the full sequence at
 
 ### Transitions
 
-When you switch strokes at the wall, you do not need to stop — but you can take a moment to push off and settle into the new stroke. A smooth transition shows your counselor that you are in control.
+When you switch strokes at the wall, turn and push off without stopping. Holding the wall to rest means the swim is not continuous. A smooth transition shows your counselor that you are in control.
 
 ### Pacing
 
@@ -64,7 +64,7 @@ This is not a race. Swim at a pace you can maintain for the full 150 yards. If y
 
 ### Breathing
 
-Each stroke has its own breathing pattern. During transitions, take a couple of extra breaths at the wall if needed. Controlled breathing keeps your heart rate manageable and prevents the panicky feeling of being out of air.
+Each stroke has its own breathing pattern. Do not stop at the wall for extra breaths; slow your stroke down instead. Controlled breathing keeps your heart rate manageable and prevents the panicky feeling of being out of air.
 
 {{< drg/did-you-know >}}
 A 150-yard swim is roughly the distance from home plate to deep center field in a major league baseball stadium — about one and a half football fields. It sounds like a lot, but at a comfortable pace, most swimmers complete it in under five minutes.
