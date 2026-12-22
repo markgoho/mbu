@@ -16,11 +16,11 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 - **Four things about PM:** what it is, how it gets into the air, the harm it does, and what's being done to reduce it
 - **An experiment the Scout performed** to test for it. Describing one isn't enough.
 
-**Ask:** "What landed on your card, and what do you think got past it?"
+**Ask:** "What did your test pick up? What do you think it missed?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="3.b" >}}
-- **At least three examples** of how air pollution and transportation affect **each other**. Among them, both directions come up.
+- **At least three examples** of how air pollution and transportation affect **each other**. This guide reads that as both directions, so at least one example goes each way.
 - **Two modes compared,** such as a car and a bike, or a gas car and an electric one
 
 **Ask:** "How does getting to school change the air? When has bad air changed how people get around?"
@@ -33,7 +33,7 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 **Ask:** "Who has to do something because of this law? What happens if they don't?"
 {{< /mbc/expect >}}
 
-## What to listen for
+## Facts to check against
 
 ### 3a: Particulate matter
 
@@ -65,16 +65,28 @@ Making it work | EPA sets standards. States write and carry out plans. Factories
 
 ## Situations
 
+### 3a: The experiment
+
 {{< mbc/qa >}}
-3a: Sticky cards in two places | The usual experiment, and a good one. The pamphlet leaves them for a week and counts what lands. A day or two is fine if there's something to see.
-3a: Only one card, or nothing on it | It's still a test. Ask "What does an empty card tell you? What would you change?" The result doesn't have to be the expected one.
-3a: They looked up the Air Quality Index | Useful, but not an experiment. A low-cost sensor carried to two places is one.
-3a: "The card caught PM2.5" | Fine particles are too small to see with a magnifying glass. The card mostly shows dust, pollen and soot. Ask what they could see, and let them work out what they couldn't.
-3a: A card by the road | On private property or well back from traffic, put up with an adult's help.
-3a: The troop ran it together | Fine, if this Scout did part of it and can explain it.
-3b: Three examples, all of cars making pollution | Nearly there. Ask "Now turn it around. When does dirty air change how people travel?" One answer finishes it.
-3b: The comparison is "bikes are better" | Ask "Better how? When would the car win?" A comparison says something about each.
-3b: Electric cars "don't pollute" | Nothing comes from the tailpipe. Ask "Where does the electricity come from?" Tires and brakes still shed dust.
-3c: Notes copied from a website | Ask them to explain one line. The notes can be brief. The description is in their words.
-3c: They think the law costs too much, or does too little | Either is fine. Ask what they'd point to. Keep your own view out of it.
+Sticky cards in two places | The usual experiment, and a good one. The pamphlet leaves them for a week and counts what lands. A day or two is fine if there's something to see.
+Only one card, or nothing on it | It's still a test. Ask "What does an empty card tell you? What would you change?" The result doesn't have to be the expected one.
+They looked up the Air Quality Index | Useful, but not an experiment. A low-cost sensor carried to two places is one.
+"The card caught PM2.5" | Fine particles are too small to see with a magnifying glass. The card mostly shows dust, pollen and soot. Ask what they could see, and let them work out what they couldn't.
+A card by the road | On private property or well back from traffic, put up with an adult's help.
+The troop ran it together | Sharing the setup is fine. Each Scout still performs the test, not just watches it: they put out or read a card, record what they found, and say what it shows (7.0.3.2).
+{{< /mbc/qa >}}
+
+### 3b: Transportation
+
+{{< mbc/qa >}}
+Three examples, all of cars making pollution | Nearly there. Ask "Now turn it around. When does dirty air change how people travel?" One answer finishes it.
+The comparison is "bikes are better" | Ask "Better how? When would the car win?" A comparison says something about each.
+Electric cars "don't pollute" | Nothing comes from the tailpipe. Ask "Where does the electricity come from?" Tires and brakes still shed dust.
+{{< /mbc/qa >}}
+
+### 3c: The Clean Air Act
+
+{{< mbc/qa >}}
+Notes copied from a website | Ask them to explain one line. The notes can be brief. The description is in their words.
+They think the law costs too much, or does too little | Either is fine. Ask what they'd point to. Keep your own view out of it.
 {{< /mbc/qa >}}

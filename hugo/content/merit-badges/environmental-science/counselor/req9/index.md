@@ -39,7 +39,7 @@ Where to check | The state's list, the county extension office, or the [National
 A Burmese python, in Ohio | Not in their community or camp. The two have to be found there.
 One local species and one at camp | Fine. The text says "community or camp".
 Two plants, or two insects | Fine. It says "plant or animal". Insects are animals.
-A fungus, such as the one that killed the chestnuts | Accept it. The pamphlet counts fungi with plants for this badge.
+A fungus, such as the one that killed the chestnuts | Strictly, a fungus is neither a plant nor an animal. The pamphlet counts fungi with plants for this badge, so this guide accepts it.
 Life history is one line | Ask "How does it start its life? How many young or seeds does it make?" Then ask why that helps it spread.
 "It came on a ship" for both | It can be true. Ask "In what? The ballast water, a crate, somebody's garden plants?"
 How it arrived and how it spreads are the same answer | They're two items. One is the first trip here. The other is how it gets to the next yard or lake.

@@ -36,7 +36,7 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 **Ask:** "Why would a farmer pay to have bees trucked in?"
 {{< /mbc/expect >}}
 
-## What to listen for
+## Facts to check against
 
 ### Pollination and pollinators
 
@@ -60,16 +60,28 @@ Each needs the other | The crop gets pollinated and the bees get food. A field o
 
 ## Situations
 
+### 8a: Five pollinators
+
 {{< mbc/qa >}}
-8a: "Bees, butterflies, birds, bats, beetles" | Five, if each is named with a plant from their region. Where it's broad, ask "Which birds?" Hummingbirds are the ones that pollinate flowers in most of the country.
-8a: Two kinds of bee | Two pollinators. A bumble bee and a squash bee visit different plants.
-8a: Bats, in a state where bats eat only insects | Not in their region. Swap it for a moth or a fly.
-8b: 20 minutes, three times | The text says a visit for an hour. Two people taking turns isn't an hour each, either.
-8b: It's winter | Wait, or choose 8a or 8c.
-8b: Nothing came | Cold, wind and rain keep pollinators home. There has to be something to record, so they go again on a warm, calm day.
-8b: "Small black bee, yellow flower" | Good enough. A photo app can help with the names if they want them.
-8b: A Scout who's allergic to stings | Settle it with the parent before the visit. 8a and 8c need no flowers.
-8b: The record is there, but nothing on helping pollinators | Not met yet. Ask "Now that you've watched them, what would make this a better place for them?"
-8c: Honey bee, four times | Four crops make four pairs. Ask whether anything else visits one of them.
-8c: Only the benefits | Ask "What does it cost the farmer? What if the hives die over the winter?" Exact dollar amounts aren't needed.
+"Bees, butterflies, birds, bats, beetles" | Five, if each is named with a plant from their region. Where it's broad, ask "Which birds?" Hummingbirds are the ones that pollinate flowers in most of the country.
+Two kinds of bee | Two pollinators. A bumble bee and a squash bee visit different plants.
+Bats, in a state where bats eat only insects | Not in their region. Swap it for a moth or a fly.
+{{< /mbc/qa >}}
+
+### 8b: The hour of watching
+
+{{< mbc/qa >}}
+20 minutes, three times | Not met yet. This guide reads it as one visit of an hour. Two Scouts taking turns don't each have an hour, either. The notes so far can stay in the record.
+It's winter | Wait, or choose 8a or 8c.
+Nothing came | Cold, wind and rain keep pollinators home. There has to be something to record, so they go again on a warm, calm day.
+"Small black bee, yellow flower" | Good enough. A photo app can help with the names if they want them.
+A Scout who's allergic to stings | Settle it with the parent before the visit. 8a and 8c need no flowers.
+The record is there, but nothing on helping pollinators | Not met yet. Ask "Now that you've watched them, what would make this a better place for them?"
+{{< /mbc/qa >}}
+
+### 8c: Pollination on farms
+
+{{< mbc/qa >}}
+Honey bee, four times | Four crops make four pairs. Ask whether anything else visits one of them.
+Only the benefits | Ask "What does it cost the farmer? What if the hives die over the winter?" Exact dollar amounts aren't needed.
 {{< /mbc/qa >}}

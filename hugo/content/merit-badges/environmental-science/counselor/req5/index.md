@@ -36,10 +36,10 @@ One site that's **on EPA's National Priorities List,** or was. Four things about
 - what cleanup has been done
 - what the site is like now
 
-**Ask:** "Who found out something was wrong, and how? Would you play ball there today?"
+**Ask:** "What went wrong there, and what did it do to the land and water? Would you play ball there today?"
 {{< /mbc/expect >}}
 
-## What to listen for
+## Facts to check against
 
 ### 5a: Yard and farm chemicals
 
@@ -64,25 +64,37 @@ Ways to reduce it | Plants and roots, mulch, terraces, planting across a slope, 
 ### 5c: Superfund
 
 {{< mbc/terms >}}
-Superfund | The federal cleanup program for the worst hazardous waste sites, created by a 1980 law.
-National Priorities List | EPA's list of the sites that most need attention: more than 1,300 now, with over 460 others cleaned up and taken off. [EPA's search page](https://www.epa.gov/superfund/search-superfund-sites-where-you-live) finds them by place.
+The program | The federal cleanup program for the worst hazardous waste sites, created by a 1980 law.
+National Priorities List | EPA's list of the sites that most need attention: more than 1,300 now, with over 460 others cleaned up and taken off. [EPA's search page](https://www.epa.gov/superfund/search-superfund-sites-where-you-live) finds them by place. Its "NPL Status" column should say the site is on the list or deleted from it, not only proposed.
 Remediation | The cleanup: digging up soil, pumping and treating groundwater, or sealing waste under a cap.
 {{< /mbc/terms >}}
 
 ## Situations
 
+### 5a: Yard and farm chemicals
+
 {{< mbc/qa >}}
-5a: Their own yard | Fine. The person who looks after it can tell them, or read the labels to them. The Scout doesn't need to handle anything.
-5a: The place uses fertilizer and nothing else | An honest list. "No pesticides, no herbicides" is part of it. They cover the benefits and impact of what is used.
-5a: The place uses nothing at all | Then there's nothing to list. Approve a different area: a school field, a golf course, a farm.
-5a: The manager won't say | Try another place. Many parks and schools will answer an email, with an adult copied.
-5a: "Chemicals are bad" | Ask "Then why does the farmer pay for them?" The text asks for the benefits too. If they say "all good", ask about the bees.
-5b: The Grand Canyon | It fits. They still say where the rock went, and how erosion can be reduced, there or in general. A muddy trail near home is easier to talk about.
-5b: An example from a photo or video | Fine. The text says *identify*, not visit.
-5b: They did the soil-box experiment in the pamphlet | A nice extra. It isn't in the requirement, and a real place still is.
-5c: The site isn't on the list | Not met yet. Many polluted places never were. Check the name on EPA's search page before they do the research.
-5c: A site that's been cleaned up and taken off the list | It counts. The text asks for a site that was listed, and the ending is part of the story.
-5c: Pollution that built up over years, not one accident | Fine. Most sites are like that. Ask what was done there, and by whom.
-5c: "They're still cleaning it up" | That's a current condition. Ask what's finished and what isn't.
-5c: They want to go and see it | From a public road or park, with a parent. Never past a fence or a sign.
+Their own yard | Fine. The person who looks after it can tell them, or read the labels to them. The Scout doesn't need to handle anything.
+The place uses fertilizer and nothing else | An honest list. "No pesticides, no herbicides" is part of it. They cover the benefits and impact of what is used.
+The place uses nothing at all | Then there's nothing to list. Approve a different area: a school field, a golf course, a farm.
+The manager won't say | Try another place. Many parks and schools will answer an email, with an adult copied.
+"Chemicals are bad" | Ask "Then why does the farmer pay for them?" The text asks for the benefits too. If they say "all good", ask about the bees.
+{{< /mbc/qa >}}
+
+### 5b: Erosion
+
+{{< mbc/qa >}}
+The Grand Canyon | It fits. They still say where the rock went, and how erosion can be reduced, there or in general. A muddy trail near home is easier to talk about.
+An example from a photo or video | Fine. The text says *identify*, not visit.
+They did the soil-box experiment in the pamphlet | A nice extra. It isn't in the requirement, and a real place still is.
+{{< /mbc/qa >}}
+
+### 5c: The Superfund site
+
+{{< mbc/qa >}}
+The site isn't on the list | Not met yet. Many polluted places never were. Check the name on EPA's search page before they do the research.
+A site that's been cleaned up and taken off the list | It counts. The text asks for a site that was listed, and the ending is part of the story.
+Pollution that built up over years, not one accident | Fine. Most sites are like that. Ask what was done there, and by whom.
+"They're still cleaning it up" | That's a current condition. Ask what's finished and what isn't.
+They want to go and see it | From a public road or park, with a parent. Never past a fence or a sign.
 {{< /mbc/qa >}}

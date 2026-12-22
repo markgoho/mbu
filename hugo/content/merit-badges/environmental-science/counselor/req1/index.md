@@ -1,6 +1,6 @@
 ---
 title: "What environmental science is"
-group_title: "The big picture"
+group_title: "Start here"
 req_number: "1"
 description: "The Scout's own description of environmental science, and how they think science can help understand, conserve and improve the environment."
 glance: "What it is, in their own words, and how science can help understand, conserve and improve the environment."

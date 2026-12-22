@@ -6,7 +6,7 @@ layout: guide
 group_title: "Getting Started"
 crumb: "Counselor guide"
 nav_title: "Overview"
-tile_note: "two days outdoors, and six places to choose"
+tile_note: "two days outdoors, six pick-one choices and a troop report"
 counselor: true
 badge: environmental-science
 audience:
@@ -51,23 +51,23 @@ The Scout can't finish these without your approval, so settle them in the first 
 Requirements 3 to 8 each say "Do ONE of the following and discuss with your counselor". The Scout picks. Whatever they pick, it ends in a conversation with you.
 
 {{< mbc/qa >}}
-3: Air | Particulates and an experiment, transportation, or the Clean Air Act
-4: Water | Where local water comes from and goes, floods and droughts, or the Clean Water Act
-5: Land | Yard and farm chemicals, erosion, or a Superfund site
-6: Species | An endangered species, a recovered species, or a visit to a habitat project. **All three end with the patrol or troop.**
-7: Waste | A week of conserving, ten items for the three R's, or five hazardous items at home
-8: Pollination | Five pollinators, an hour of watching, or pollination on farms
+3: Air | **3a** particulates, with an experiment that may take a few days. **3b** transportation. **3c** the Clean Air Act.
+4: Water | **4a** local water and a report on it. **4b** floods and droughts. **4c** the Clean Water Act.
+5: Land | **5a** yard and farm chemicals. **5b** erosion. **5c** a Superfund site.
+6: Species | **6a** an endangered species. **6b** a recovered one. **6c** a visit to a habitat project. All three are reported to the patrol or troop.
+7: Waste | **7a** at least a week of conserving. **7b** ten items for the three R's. **7c** five hazardous items at home.
+8: Pollination | **8a** five pollinators. **8b** an hour of watching, while plants are in bloom. **8c** pollination on farms.
 {{< /mbc/qa >}}
 
 ## A plan that works
 
-First, check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
+First, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and choose | Start with a place outdoors they already know, and what's changed there. That leads into requirement 1. Go through the choices in 3 to 8, give the approvals, and ask when their next troop meeting is.
+First session | Talk and choose | Start with a place outdoors they already know, and what's changed there. That leads into requirement 1. Go through the choices in 3 to 8, give the approvals, and ask when their next troop meeting is. If they've picked a species (6a, 6b) or a Superfund site (5c), check that it fits before they start.
 Weeks between | Two days, then research | The two-day visit (2). If they chose them, the experiment (3a), the week of conserving (7a) and the hour with the flowers (8b). The report to the patrol or troop (6).
 Next sessions | Bring notes and talk | Two or three requirements at a time. Start with 2: what they saw there helps with 8, 9 and 10.
-Last session | Whatever is open | Often 10 and 11, and a report that was waiting for a troop meeting.
+Last session | Finish and look back | Often 10 and 11, and a report that was waiting for a troop meeting. Then go back to 1: "What would you add now?" That's for them, not for the sign-off.
 {{< /mbc/timeline >}}
 
 This is a suggestion, not a rule. The eleven requirements can be done in any order. In winter, 8b has to wait for flowers, but 8a and 8c don't.
@@ -83,7 +83,7 @@ This is a suggestion, not a rule. The eleven requirements can be done in any ord
 {{< mbc/qa >}}
 A filled-in worksheet | It can be the notes for 2b, 3c or 4c. It isn't enough where a Scout must *discuss*, and 2 to 11 all end in a discussion. You can't require one (7.0.4.8).
 Everything typed, and nothing to say | Put the paper face down and ask "What surprised you?" If they can talk about it, it's theirs. If they can't, it isn't met yet.
-It looks copied, or written by AI | Same test. Looking things up is what *research* means, and using a tool to find or tidy words isn't against any requirement. The report in 6a or 6b has to be the Scout's own (7.0.3.2), so if they can't explain it, ask them to write it again.
+It looks copied, or written by AI | Same test. Looking things up is what *research* means, and using a tool to find or tidy words isn't against any requirement. The report in 6a or 6b has to be the Scout's own (7.0.3.2), so ask "How did you put this together?" If someone or something else wrote it, they write their own.
 The activities at the back of the pamphlet | They're good ideas, and many were written for an older version of the badge. If one asks for more than the requirement does, such as four sources, a visit to the building site or 20 minutes per visit, the requirement wins.
 The Scout's numbers don't match yours | Counts of animals, sites and pollution change every year. Ask where the number came from and what year it is. A sensible source is enough.
 {{< /mbc/qa >}}
@@ -100,18 +100,19 @@ A partial from another counselor | Accept what's signed off. Declining should be
 ### Events and timing
 
 {{< mbc/qa >}}
-A one-day merit badge university | Requirement 2a takes two days, and the report in 6 goes to the Scout's own patrol or troop. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). For work done beforehand, look for some evidence, of any kind (7.0.3.2).
+A one-day merit badge university | Requirement 2a takes two days, and the report in 6 goes to the Scout's own patrol or troop. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). For work done beforehand, look for some evidence (7.0.3.2). Notes, a photo or a leader's word are all good, and a conversation usually settles the rest.
 Summer camp | A good place for 2, 8b, 9 and 10. The pamphlet suggests having the camp's water and air reports ready. Read the words, though: 4a asks about the Scout's **own community**, 6a about **their state**, 7c about **their household**. If camp is in another state, those wait or use home's information.
-A group class | Fine for teaching. Have Scouts teach each other the option they picked. Then each Scout discusses each requirement with you personally (7.0.3.2). Being in the room doesn't meet it.
-The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask which version they have. The older one is quite different, with other numbers.
-The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Do 2a this week and get a date for the troop report. Nothing else has to take long.
-They've also earned Sustainability | Both count. One fills the Eagle requirement and the other goes toward the 21 (7.0.4.5).
+A group class | Fine for teaching. Have each Scout jot down an answer before anyone speaks, then pair up Scouts who picked different options to teach each other. After that, each Scout discusses each requirement with you personally (7.0.3.2). Being in the room doesn't meet it.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask which version they have. The older one is quite different, and these pages cover only the current one. Work from the version they started with.
+The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Do 2a this week and get a date for the troop report. Then talk about time: 7a takes at least a week, 8b needs flowers, and 6c needs a professional and a visit. The other options can be done in days. The choice is still theirs.
+They've also earned Sustainability | Both count. One fills the Eagle requirement and the other counts toward the 21 badges Eagle takes in all (7.0.4.5).
 {{< /mbc/qa >}}
 
 ## Different Scouts
 
-- **A younger Scout.** Plain words are enough: "Plants feed the bugs and the bugs feed the birds." Steer them toward options they can see and touch: 3a, 5b, 7a, 8b. The choice is still theirs.
+- **A younger Scout.** Ask what they've noticed outdoors, and take it in their words: "Plants feed the bugs and the bugs feed the birds" is a food chain. 3a, 5b, 7a and 8b are easy to see and touch. The choice is still theirs.
 - **A quiet or nervous Scout.** Start with their photos or their notebook: "Show me this one." Ask one question, then wait several seconds. If the troop report worries them, a patrol counts too.
+- **A Scout who finds reading or long tasks hard.** The [official requirements page](https://www.scouting.org/merit-badges/environmental-science/) links short videos for most options. Take one piece at a time: one species in 9, then the second.
 - **A Scout who already knows this.** The bar to sign off is the same at any age. The conversation can go further: "What would you measure next?" Don't make the sign-off depend on it.
 - **A Scout who can't get outdoors easily.** A schoolyard, a window onto a tree, or a planted courtyard is still an area with an ecosystem, as long as they can see, hear and smell it.
 - **A Scout with special needs.** Requirements can't be changed, but how the work is done often isn't fixed: notes can be photos, drawings or a voice recording, and a report can be spoken (10.1.2.0). Equipment they use in daily life is fine here too (10.1.2.1). For a Scout who can't see, hear or smell, talk with the unit leader and parents before 2a. If a requirement can't be met as written, send the family to the council advancement committee.

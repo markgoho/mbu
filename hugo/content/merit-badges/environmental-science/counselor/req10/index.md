@@ -1,5 +1,5 @@
 ---
-title: "Before you build"
+title: "A building project's impact"
 group_title: "Looking ahead"
 req_number: "10"
 description: "A construction project thought through: the environmental topics, the purpose and benefit, the alternatives including doing nothing, and the consequences."

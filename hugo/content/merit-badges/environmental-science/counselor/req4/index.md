@@ -34,7 +34,7 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 **Ask:** "Pick a river near you. What does this law change about what can go into it?"
 {{< /mbc/expect >}}
 
-## What to listen for
+## Facts to check against
 
 ### 4a: Water in, water out
 
@@ -42,7 +42,7 @@ One option, start to finish, and a conversation with you about it. The Scout pic
 Source | A river, lake or reservoir, or wells into an aquifer. Some towns buy it from a neighbor.
 Treatment | Usually clumping and settling out the dirt, filtering, then disinfecting. Well water may need less.
 After use | A sewer to a wastewater plant, then usually back to a river, lake or ocean. Or a septic tank and drain field.
-The report | Water systems send customers one each year by July 1. EPA calls it a Consumer Confidence Report. It lists what was found, how much, and the legal limit, or MCL.
+The report | Water systems send customers one each year by July 1. EPA calls it a Consumer Confidence Report. It lists what was found, how much, and the legal limit, or MCL. A report on a lake or river is different: look for things like bacteria, oxygen, cloudiness or nutrients, compared with the state's standards.
 {{< /mbc/terms >}}
 
 ### 4b: What floods and droughts do
@@ -55,7 +55,7 @@ Droughts | Dry up streams and wetlands, warm and crowd the water that's left, ki
 ### 4c: The Clean Water Act
 
 {{< mbc/terms >}}
-When | 1972. It rebuilt a 1948 law, the Federal Water Pollution Control Act.
+When | Passed in 1972. It rebuilt a 1948 law, the Federal Water Pollution Control Act.
 Goals | Restore the nation's waters: stop pollution from being discharged into them, and make them fit for fish, wildlife and swimming.
 Progress | Factories and sewage plants need permits and must treat what they release. Federal money helped build treatment plants. Many rivers are far cleaner.
 Still to do | States say runoff from farms, streets and yards is the leading cause of the water problems that remain. It comes from everywhere, not from one pipe.

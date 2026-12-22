@@ -1,6 +1,6 @@
 ---
 title: "Two days in one place"
-group_title: "The big picture"
+group_title: "Start here"
 req_number: "2"
 description: "An approved area watched, listened to and smelled over two days, with notes on what's there, how it connects and what people have changed."
 glance: "Watch one approved area over two days, take notes on what's there and how it connects, and talk about it."
@@ -45,7 +45,7 @@ Human activity | Mowing, paths, litter, road noise, a storm drain, a bird feeder
 ### 2a: The area and the two days
 
 {{< mbc/qa >}}
-A backyard, a schoolyard or a city park | Yes. Ask "What lives there?" If they can name two or three things to look for, approve it.
+A backyard, a schoolyard or a city park | Yes, if something lives there. "What do you think you'll find?" gets them started. Your approval doesn't depend on the answer.
 A whole state park | It's too much to watch. Suggest one spot in it.
 Two Saturdays, a week apart | Not a two-day period, as this guide reads it. One more visit the day after either Saturday finishes it, and all the notes count.
 Saturday evening and Sunday morning on a campout | Fine. Two days, and different times of day show more.
