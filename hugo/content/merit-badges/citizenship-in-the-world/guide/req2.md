@@ -63,7 +63,7 @@ The Bill of Rights and subsequent amendments guarantee many freedoms, including:
 - Obey federal, state, and local laws
 - Pay taxes
 - Serve on a jury when called
-- Be registered with the Selective Service (males ages 18–25). Under a law that took effect in December 2026, the government registers them automatically; check [sss.gov](https://www.sss.gov/) for what you need to do
+- Register with the Selective Service (required for males ages 18–25). A 2025 law makes registration automatic starting December 18, 2026; check [sss.gov](https://www.sss.gov/) for what you still need to do
 - Attend school (for minors, as required by state law)
 
 ### Obligations (Civic Responsibilities)
