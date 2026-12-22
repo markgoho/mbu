@@ -2,6 +2,8 @@ import { describe, expect, test } from "bun:test";
 import type { Requirement } from "./requirement-field-type.ts";
 import {
   hashRequirements,
+  pickCount,
+  planLabel,
   planProblems,
   type PlanField,
 } from "./worksheet-plan.ts";
@@ -81,4 +83,29 @@ describe("planProblems", () => {
       'see "Log": no such log',
     ]);
   });
+});
+
+describe("pickCount", () => {
+  const pick = (text: string): number =>
+    pickCount({
+      req_id: "1",
+      path: "1",
+      text,
+      subrequirement_mode: { type: "select", count: 1 },
+      subrequirements: reqs[0]!.subrequirements,
+    } as Requirement);
+
+  test("a choice named in the text leaves every part due", () => {
+    expect(pick("Sheep or Goat. Choose one and do ALL of the following:")).toBe(
+      0,
+    );
+  });
+  test("ALL of the requirements in ONE alternative is still a choice", () => {
+    expect(pick("Do ALL of the requirements in ONE of the following:")).toBe(1);
+  });
+});
+
+test("planLabel names an option in words", () => {
+  expect(planLabel("6.sheep-or-goat.d.1")).toBe("6 (Sheep or goat) d1");
+  expect(planLabel("2.a")).toBe("2a");
 });

@@ -64,6 +64,16 @@ export interface PlanEntry {
    * each when the Scout chooses among them. They need no entries.
    */
   list?: boolean;
+  /**
+   * Questions that help a Scout get started, printed as optional. They must
+   * not give the answer away or ask for more than the requirement does.
+   */
+  prompt?: string;
+  /**
+   * Give each option its own pages at the end, with an index here, so a Scout
+   * prints only the pages for the option they picked.
+   */
+  optionPages?: boolean;
 }
 
 export type WorksheetPlan = Record<string, PlanEntry>;
@@ -152,4 +162,31 @@ export function planProblems(
     }
   }
   return problems;
+}
+
+/**
+ * How many sub-requirements a Scout picks, or 0 when all of them are due. The
+ * synced mode reads "Choose one and do ALL of the following based upon the
+ * choice" as "choose 1 of these"; the choice there is named in the text.
+ */
+export function pickCount(req: Requirement): number {
+  const mode = req.subrequirement_mode;
+  const total = req.subrequirements?.length ?? 0;
+  if (/\bchoose\s+one\s+and\s+do\s+all\b/i.test(req.text)) return 0;
+  return mode?.type === "select" && mode.count && mode.count < total
+    ? mode.count
+    : 0;
+}
+
+/** "6.hog.c.1" as a Scout would say it: "6 (Hog) c1". */
+export function planLabel(path: string): string {
+  return path
+    .split(".")
+    .map(part => {
+      if (!/^[a-z-]{3,}$/.test(part)) return part;
+      const words = part.replace(/-/g, " ");
+      return ` (${words[0]!.toUpperCase()}${words.slice(1)}) `;
+    })
+    .join("")
+    .trim();
 }

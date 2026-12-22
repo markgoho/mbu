@@ -67,6 +67,8 @@ import type {
 import {
   coversChildren,
   hashRequirements,
+  pickCount,
+  planLabel,
   planProblems,
 } from "./lib/worksheet-plan.ts";
 import { MERIT_BADGES } from "./merit-badges.ts";
@@ -159,6 +161,15 @@ interface Sheet {
   fieldIndex: number;
   /** Landscape tables, printed after the requirements. */
   logs: Log[];
+  /** Options with pages of their own, laid out after the shared pages. */
+  options: OptionPages[];
+}
+
+interface OptionPages {
+  req: Requirement;
+  blocks: Block[];
+  /** Draws the page range in the index, once it is known. */
+  showPages: (first: number, last: number) => void;
 }
 
 type LogField = Extract<PlanField, { kind: "log" }>;
@@ -1049,11 +1060,7 @@ function renderChildren(
   inherited?: SegmentFieldType | "label-only",
 ): void {
   const children = req.subrequirements ?? [];
-  const mode = req.subrequirement_mode;
-  const pick =
-    mode?.type === "select" && mode.count && mode.count < children.length
-      ? mode.count
-      : 0;
+  const pick = pickCount(req);
   if (pick) addLabel(sheet, `Choose ${pick}`, (depth + 1) * GUTTER, 6);
   for (const child of children) {
     renderRequirement(sheet, child, depth + 1, inherited, pick > 0);
@@ -1244,7 +1251,7 @@ function gridSpec(
         ? Array.from({ length: field.rows }, () => "")
         : field.rows;
   return {
-    tip: `${reqLabel(req.path)}, ${field.label}`,
+    tip: `Requirement ${planLabel(req.path)}, ${field.label}`,
     name: `req_${req.path.replace(/\./g, "_")}`,
     rowHead: field.rowHead ?? "",
     rowNames,
@@ -1325,7 +1332,7 @@ function addPointer(
   log: Log,
   indent: number,
 ): void {
-  log.usedBy.push(req.path.replace(/\./g, ""));
+  log.usedBy.push(planLabel(req.path));
   const optional = log.field.label.includes("(optional") ? " (optional)" : "";
   sheet.blocks.push({
     height: SIZE_BODY * LEADING,
@@ -1333,7 +1340,7 @@ function addPointer(
     draw(page, top) {
       log.pointers.push(n =>
         page.drawText(
-          `${log.field.id}${optional}: there is a table for this on page ${n}, at the end.`,
+          `${log.field.id}${optional}: there is a table for this on page ${n}${sheet.options.length ? "" : ", at the end"}.`,
           {
             x: MARGIN_X + indent,
             y: top - SIZE_BODY,
@@ -1354,7 +1361,7 @@ function renderPlanField(
   indent: number,
 ): void {
   const name = `req_${req.path.replace(/\./g, "_")}`;
-  const tip = reqLabel(req.path);
+  const tip = `Requirement ${planLabel(req.path)}`;
   const tick = (label: string): void =>
     addCompletionCheckbox(sheet, fieldName(name, sheet), tip, label, indent);
   switch (field.kind) {
@@ -1469,14 +1476,10 @@ function renderPlanned(
   const firstBlock = sheet.blocks.length;
   const indent = depth * GUTTER;
   const kids = req.subrequirements ?? [];
-  const mode = req.subrequirement_mode;
-  const pick =
-    mode?.type === "select" && mode.count && mode.count < kids.length
-      ? mode.count
-      : 0;
+  const pick = pickCount(req);
   const choiceFor = (r: Requirement): ChoiceBox => ({
     name: `req_${r.path.replace(/\./g, "_")}_choice`,
-    tooltip: `${reqLabel(r.path)}: picked this option`,
+    tooltip: `Requirement ${planLabel(r.path)}: picked this option`,
   });
 
   // One tick and nothing else to do after it sits on the requirement's line.
@@ -1495,7 +1498,7 @@ function renderPlanned(
     choice: isChoice ? choiceFor(req) : undefined,
     done: inline && {
       name: `req_${req.path.replace(/\./g, "_")}_done`,
-      tooltip: `${reqLabel(req.path)}: ${inline.label}`,
+      tooltip: `Requirement ${planLabel(req.path)}: ${inline.label}`,
       label: inline.label,
     },
     ruleAbove: depth === 0,
@@ -1513,6 +1516,18 @@ function renderPlanned(
     }
   }
 
+  if (entry?.prompt) {
+    addText(
+      sheet,
+      `To get started (optional): ${entry.prompt}`,
+      indent + GUTTER,
+      {
+        color: MUTED,
+        size: SIZE_LABEL + 0.5,
+        space: 5,
+      },
+    );
+  }
   fields.forEach((field, i) => {
     renderPlanField(sheet, req, field, indent + GUTTER);
     // A tick stays with the space it signs off.
@@ -1527,7 +1542,9 @@ function renderPlanned(
       for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
   }
-  if (!coversChildren(entry)) {
+  if (entry?.optionPages) {
+    addOptionIndex(sheet, kids, plan, depth, choiceFor);
+  } else if (!coversChildren(entry)) {
     kids.forEach((kid, i) => {
       renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
       // The last line of a tick list doesn't start a page by itself.
@@ -1541,13 +1558,71 @@ function renderPlanned(
   }
 }
 
-/** The landscape tables, one page each, after the portrait pages. */
-function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
+/**
+ * One line per option, with a tick box and the pages it is on. The options'
+ * own blocks are set aside for those pages.
+ */
+function addOptionIndex(
+  sheet: Sheet,
+  kids: Requirement[],
+  plan: WorksheetPlan,
+  depth: number,
+  choiceFor: (r: Requirement) => ChoiceBox,
+): void {
+  const x = MARGIN_X + (depth + 1) * GUTTER;
+  addLabel(
+    sheet,
+    "Print or fill in only the pages for your option",
+    x - MARGIN_X,
+  );
+  for (const kid of kids) {
+    const option: OptionPages = { req: kid, blocks: [], showPages: () => {} };
+    const { name, tooltip } = choiceFor(kid);
+    const title = stripMarkdown(kid.text).split(/\.\s/)[0]!;
+    sheet.blocks.push({
+      height: 17,
+      space: 2,
+      keepWithNext: kid !== kids.at(-1),
+      draw(page, top) {
+        const text = (t: string, tx: number, color: RGB): void =>
+          page.drawText(t, {
+            x: tx,
+            y: top - 12,
+            size: SIZE_BODY,
+            font: sheet.font,
+            color,
+          });
+        addCheckbox(page, sheet, name, tooltip, x, top - 2);
+        text(title, x + CHECKBOX + 8, INK);
+        option.showPages = (first, last) =>
+          text(
+            first === last ? `Page ${first}` : `Pages ${first} to ${last}`,
+            x + 230,
+            OLIVE,
+          );
+      },
+    });
+    const shared = sheet.blocks;
+    sheet.blocks = option.blocks;
+    addLabel(sheet, `Requirement ${kid.path.split(".")[0]}`, 0);
+    renderPlanned(sheet, kid, plan, 0);
+    sheet.blocks = shared;
+    sheet.options.push(option);
+  }
+}
+
+/** The landscape tables, after the portrait pages they belong to. */
+function addLogPages(
+  doc: PDFDocument,
+  sheet: Sheet,
+  title: string,
+  logs: Log[],
+): void {
   const { font } = sheet;
   // A log with tall rows takes as many pages as it needs.
   const headMax = 50;
   const usable = PAGE_W - LANDSCAPE_MARGIN - 38 - (FOOTER_Y + 16) - headMax;
-  const pages = sheet.logs.flatMap(log => {
+  const pages = logs.flatMap(log => {
     const spec = gridSpec(log.field, log.req, PAGE_H - LANDSCAPE_MARGIN * 2);
     const total = spec.rowNames.length;
     const perPage = Math.min(total, Math.floor(usable / spec.rowH));
@@ -1874,6 +1949,7 @@ async function generateWorksheet(
     font,
     fieldIndex: 0,
     logs: [],
+    options: [],
   };
   addHeader(sheet, data);
   if (plan) collectLogs(sheet, data.requirements, plan);
@@ -1882,7 +1958,26 @@ async function generateWorksheet(
     else renderRequirement(sheet, req, 0);
   }
   layOut(doc, sheet.blocks);
-  addLogPages(doc, sheet, `${data.title} Merit Badge`);
+  const badge = `${data.title} Merit Badge`;
+  const inOption = (log: Log, option: OptionPages): boolean =>
+    log.req.path.startsWith(`${option.req.path}.`);
+  addLogPages(
+    doc,
+    sheet,
+    badge,
+    sheet.logs.filter(log => !sheet.options.some(o => inOption(log, o))),
+  );
+  for (const option of sheet.options) {
+    const first = doc.getPageCount() + 1;
+    layOut(doc, option.blocks);
+    addLogPages(
+      doc,
+      sheet,
+      badge,
+      sheet.logs.filter(log => inOption(log, option)),
+    );
+    option.showPages(first, doc.getPageCount());
+  }
   addFooters(doc, font, data.title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
