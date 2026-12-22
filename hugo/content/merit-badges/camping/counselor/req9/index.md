@@ -59,7 +59,7 @@ Canvas tents and cots already set up at summer camp | They count. The requiremen
 A tent that Dad or a leader pitched | Doesn't count, unless it was provided and already set up. Two Scouts who share a tent and pitch it together both count.
 A tarp, or a sleeping bag under the stars | Both count. The pamphlet lists a tarp as a kind of tent, and the Scout pitches it.
 A cabin, a lodge, a lock-in, a museum or a car | Doesn't count.
-A snow cave or an igloo | It isn't on the list, so the night doesn't count toward the 20. It can still be the snow camping in 9b5, which asks for "an overnight snow camping experience" and doesn't name a shelter. It's still a Scouting campout.
+A snow cave or an igloo | It isn't on the list, so the night doesn't count toward the 20. It can still be the snow camping in 9b5: that asks for "an overnight snow camping experience", names no shelter, and a night in a snow shelter is camping in the snow. If another night of the trip is in a tent, there's nothing to argue about.
 A storm sent everyone into the lodge | That night doesn't count. The other nights on the trip do.
 No log, only memories | Rebuild it from the troop calendar, Scoutbook, photos or a leader's memory. You may check with a leader (7.0.3.1). You can't require a certain form.
 {{< /mbc/qa >}}
@@ -75,7 +75,7 @@ The Scout left summer camp after four nights | The text doesn't cover this. The 
 ### 9b: The two adventures
 
 {{< mbc/qa >}}
-A day trip from home, or a weekend in a cabin | Not met. "These camping experiences" are Scouting campouts of the kind 9a describes, and 9a rules out cabins. The adventure doesn't have to fall on a night that counts toward the 20: a hike late in a second week of summer camp is fine.
+A day trip from home, or a weekend in a cabin | Not met. "These camping experiences" means Scouting campouts, and a weekend indoors isn't one. The adventure doesn't have to fall on a night that counts toward the 20: a hike late in a second week of summer camp is fine.
 Two adventures on one trip | Fine. It says "on **any** of these camping experiences".
 One hike for both 9b1 and 9b2 | One hike can serve both if the Scout does everything each one asks (4.2.3.6): up a mountain with 1,000 feet of gain, and at least 4 miles of backpacking.
 9b1: Several small hills that add up to 1,000 feet | It says up **a** mountain. They don't have to reach the top, but the climb is on one mountain.

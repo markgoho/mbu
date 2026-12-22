@@ -11,7 +11,7 @@ Round 1 on commit dc807c77: Dana (`agy`), Hank and Theo (`claude`/opus), Ines (`
 | D1 | No explanation of blue cards, Scoutbook, partials | Moved: shared, tracked in #363. |
 | D2 | Two-deep wording confuses a counselor-only adult | Fixed. The Guide to Safe Scouting (read) says counselor-only registration doesn't satisfy two-deep leadership anywhere, not only on outings. The bullet now says "you need two others". |
 | D3 | Cotton sleep shirt in the cold | Changed. The line that excused it is gone; wool or synthetic is named as the better answer. One shirt on a list still isn't grounds to refuse 5a. |
-| D4 | Liquid fuel hazards missing | Fixed: air space, spills, moving away, flare. |
+| D4 | Liquid fuel hazards missing | Changed: filling, storing, flare, never hot. Dana's air-space and spill advice isn't in the pamphlet or the Guide to Safe Scouting, so the line points to the stove's own instructions. |
 | D5 | Is declination required? | Fixed. **Ruling:** the text doesn't name it, so it can't hold up the badge. |
 | D6 | What to bring to the first session | Fixed, in the plan's opening. |
 | D7 | Unexplained jargon | Fixed: Webelos, camporee, Order of the Arrow. |
@@ -71,15 +71,19 @@ Same four harnesses. All four would use the guide and hand it on. Every new find
 
 | Finding | Decision |
 |---|---|
-| Hank 1: the new cabin row contradicts the snow cave row | Fixed. **Ruling:** 9b needs a Scouting campout of the kind 9a describes, but not a night that counts toward the 20. |
-| Hank 2: can a Scout mix old and new requirements? | Fixed after rereading 7.0.4.3: it offers finishing under the old or switching to the new, and doesn't mention mixing. |
+| Hank 1: the new cabin row contradicts the snow cave row | Fixed. **Ruling:** 9b needs a Scouting campout, not a night that counts toward the 20. A weekend in a cabin isn't a campout. A night in a snow shelter is one, so it can serve 9b5 though it doesn't count for 9a. |
+| Hank 2: can a Scout mix old and new requirements? | Fixed (no ruling made) after rereading 7.0.4.3: it offers finishing under the old or switching to the new, and doesn't mention mixing. |
 | Hank 3: camp staff watching isn't signing | Fixed. **Ruling:** accept 6b if a Camping counselor signed it off; otherwise the Scout shows it. |
-| Hank 4: the cotton row adds a condition | Fixed. |
+| Hank 4: the cotton row adds a condition | Fixed. **Ruling:** one cotton shirt on the cold-weather list isn't a reason to refuse 5a. |
 | Hank 5: the one-day event row leaves out 9b and 9c | Fixed. |
-| Hank, open: the 4a roster for 4b | Answered on the page: it can be one of the five. |
+| Hank, open: the 4a roster for 4b | **Ruling:** it can be one of the five kinds of help. |
 | Dana 1: "another group" on the overview and req 10 | Fixed. |
 | Ines 1, Theo 2: the "Ask" key doesn't match the pages | Fixed. 5d says explain, so it now has an Ask line. |
 | Ines 2: "wants more" sits under older Scouts | Fixed: its own bullet. |
 | Theo 1: the nights table breaks into boxes on a phone | Fixed: `mbc/qa` rows. |
 | Theo 3: heading over the Oath and Law | Fixed, with quotation marks around the official words. |
 | Theo 4: the first watch-out carries four rules | Fixed: split in two. |
+
+## Scout's guide
+
+Edited where it contradicted a ruling: req 3 (listed "essential" plan contents), req 7 (offered the Scoutmaster in place of the counselor for the pack), req 8d (put the trail meal away from camp) and req 9a (capped every multi-night trip at two nights).

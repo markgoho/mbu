@@ -15,7 +15,7 @@ Safety for all three, even if the troop uses only one kind of stove:
 
 - **Any stove:** outdoors and away from tents, on level ground, never left alone, cool before it's packed
 - **8a1** Gas canister: check that it's screwed on straight and not leaking before lighting
-- **8a2** Liquid fuel: fill it away from flames, leave some air space, wipe up spills and move away before lighting. Never open or refill it hot. It may flare when it's lit, so keep faces and sleeves back.
+- **8a2** Liquid fuel: fill it away from flames, the way the stove's instructions say, and keep spare fuel in marked metal fuel bottles. Never open or refill it hot. It may flare when it's lit, so keep faces and sleeves back.
 - **8a3** Extra fuel: in its own marked container, upright, away from heat, tents and the house
 
 **Ask:** "The stove runs out halfway through supper. What do you do?"
