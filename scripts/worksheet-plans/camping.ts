@@ -171,8 +171,8 @@ const plan: WorksheetPlan = {
         rows: ["Internal frame", "External frame"],
         cols: [
           { name: "How it is different", w: 1.2 },
-          { name: "Advantages", w: 1 },
-          { name: "Disadvantages", w: 1 },
+          { name: "Advantages (optional)", w: 1 },
+          { name: "Disadvantages (optional)", w: 1 },
         ],
         lines: 4,
       },
@@ -229,7 +229,7 @@ const plan: WorksheetPlan = {
       {
         kind: "log",
         id: "Camp menu",
-        label: "Camp menu",
+        label: "Camp menu and recipes",
         rows: [
           "Breakfast 1",
           "Breakfast 2",
@@ -241,10 +241,21 @@ const plan: WorksheetPlan = {
         ],
         cols: [
           { name: "Menu", w: 1 },
-          { name: "Recipe", w: 1.6 },
-          { name: "Food list for the patrol", w: 1.3 },
+          { name: "Recipe", w: 2.4 },
         ],
-        lines: 3.2,
+        lines: 6,
+      },
+      {
+        kind: "grid",
+        label: "Food list for the patrol",
+        rows: 12,
+        cols: [
+          { name: "Food", w: 2.2 },
+          { name: "Amount", w: 1 },
+          { name: "Food", w: 2.2 },
+          { name: "Amount", w: 1 },
+        ],
+        lines: 1.3,
       },
       {
         kind: "box",

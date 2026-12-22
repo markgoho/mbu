@@ -10,7 +10,7 @@ const plan: WorksheetPlan = {
         label: "Weather and work",
         rows: ["Farmers", "Sailors", "Aviators", "Outdoor construction"],
         cols: [
-          { name: "How the weather affects them", w: 1 },
+          { name: "How the weather affects them (optional)", w: 1 },
           { name: "Why forecasts are important to them", w: 1 },
         ],
         lines: 3,
@@ -63,7 +63,7 @@ const plan: WorksheetPlan = {
         ],
         lines: 4,
       },
-      { kind: "draw", labels: ["Cold front", "Warm front"], height: 170 },
+      { kind: "draw", labels: ["Cold front", "Warm front"], height: 230 },
     ],
   },
   "5": {

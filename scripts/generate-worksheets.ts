@@ -168,6 +168,8 @@ interface Log {
   req: Requirement;
   /** Draws "page N" at each place that points here, once N is known. */
   pointers: ((pageNumber: number) => void)[];
+  /** Requirements that use it, as printed ("2a"). */
+  usedBy: string[];
 }
 
 // Field names carry a running index ("req_1_b_2"), so the order of
@@ -1068,6 +1070,8 @@ const HEAD_FILL = hex("#eef1ea"); // --surface-container
 const LANDSCAPE_MARGIN = 40;
 // A longer tick label would squeeze the requirement text beside it.
 const INLINE_TICK_MAX = 26;
+// About half a page.
+const KEEP_WHOLE_MAX = 340;
 
 interface GridSpec {
   tip: string;
@@ -1106,6 +1110,9 @@ function buildGrid(sheet: Sheet, spec: GridSpec, x: number): Block[] {
   const nameLine = SIZE_LABEL * 1.25;
   const rowHs = names.map(n => Math.max(spec.rowH, n.length * nameLine + 8));
 
+  const groupOf = (spec.groups ?? []).flatMap(([label, span]) =>
+    Array.from({ length: span }, () => (label ? `${label}, ` : "")),
+  );
   // Settled here, before drawing, so field order follows reading order.
   const cellNames = rowNames.map(() =>
     cols.map(() => fieldName(spec.name, sheet)),
@@ -1197,7 +1204,7 @@ function buildGrid(sheet: Sheet, spec: GridSpec, x: number): Block[] {
           const field = sheet.form.createTextField(cellNames[ri]![ci]!);
           describe(
             field,
-            `${spec.tip}, ${rowName || `row ${ri + 1}`}: ${c.name}`,
+            `${spec.tip}, ${rowName || `row ${ri + 1}`}: ${groupOf[ci] ?? ""}${c.name}`,
           );
           if (!c.short) field.enableMultiline();
           field.addToPage(page, {
@@ -1311,15 +1318,22 @@ function addBoxRow(
   });
 }
 
-/** "Daily weather log: page 7, at the end." */
-function addPointer(sheet: Sheet, log: Log, indent: number): void {
+/** "Daily weather log: there is a table for this on page 7, at the end." */
+function addPointer(
+  sheet: Sheet,
+  req: Requirement,
+  log: Log,
+  indent: number,
+): void {
+  log.usedBy.push(req.path.replace(/\./g, ""));
+  const optional = log.field.label.includes("(optional") ? " (optional)" : "";
   sheet.blocks.push({
     height: SIZE_BODY * LEADING,
     space: 6,
     draw(page, top) {
       log.pointers.push(n =>
         page.drawText(
-          `${log.field.id}: fill in the table on page ${n}, at the end.`,
+          `${log.field.id}${optional}: there is a table for this on page ${n}, at the end.`,
           {
             x: MARGIN_X + indent,
             y: top - SIZE_BODY,
@@ -1422,7 +1436,7 @@ function renderPlanField(
     case "see": {
       const log = sheet.logs.find(l => l.field.id === field.id);
       if (!log) throw new Error(`${tip}: no log "${field.id}"`);
-      return addPointer(sheet, log, indent);
+      return addPointer(sheet, req, log, indent);
     }
   }
 }
@@ -1435,7 +1449,8 @@ function collectLogs(
   for (const req of reqs) {
     const entry = plan[req.path];
     for (const field of [...(entry?.fields ?? []), ...(entry?.after ?? [])]) {
-      if (field.kind === "log") sheet.logs.push({ field, req, pointers: [] });
+      if (field.kind === "log")
+        sheet.logs.push({ field, req, pointers: [], usedBy: [] });
     }
     collectLogs(sheet, req.subrequirements ?? [], plan);
   }
@@ -1451,6 +1466,7 @@ function renderPlanned(
   isChoice = false,
 ): void {
   const entry = plan[req.path];
+  const firstBlock = sheet.blocks.length;
   const indent = depth * GUTTER;
   const kids = req.subrequirements ?? [];
   const mode = req.subrequirement_mode;
@@ -1504,10 +1520,21 @@ function renderPlanned(
       sheet.blocks.at(-1)!.keepWithNext = true;
     }
   });
-  if (!coversChildren(entry)) {
-    for (const kid of kids) {
-      renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
+  // A short requirement stays on one page with all of its space.
+  if (!kids.length) {
+    const own = sheet.blocks.slice(firstBlock);
+    if (own.reduce((h, b) => h + b.space + b.height, 0) < KEEP_WHOLE_MAX) {
+      for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
+  }
+  if (!coversChildren(entry)) {
+    kids.forEach((kid, i) => {
+      renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
+      // The last line of a tick list doesn't start a page by itself.
+      if (i === kids.length - 2 && entry?.each?.every(f => f.kind === "tick")) {
+        sheet.blocks.at(-1)!.keepWithNext = true;
+      }
+    });
   }
   for (const field of entry?.after ?? []) {
     renderPlanField(sheet, req, field, indent + GUTTER);
@@ -1517,19 +1544,37 @@ function renderPlanned(
 /** The landscape tables, one page each, after the portrait pages. */
 function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
   const { font } = sheet;
-  for (const log of sheet.logs) {
+  // A log with tall rows takes as many pages as it needs.
+  const headMax = 50;
+  const usable = PAGE_W - LANDSCAPE_MARGIN - 38 - (FOOTER_Y + 16) - headMax;
+  const pages = sheet.logs.flatMap(log => {
+    const spec = gridSpec(log.field, log.req, PAGE_H - LANDSCAPE_MARGIN * 2);
+    const total = spec.rowNames.length;
+    const perPage = Math.min(total, Math.floor(usable / spec.rowH));
+    return Array.from({ length: Math.ceil(total / perPage) }, (_, i) => ({
+      log,
+      first: i === 0,
+      spec: {
+        ...spec,
+        rowNames: spec.rowNames.slice(i * perPage, (i + 1) * perPage),
+        // Rows share the height left, so the space is as big as it can be.
+        rowH: usable / perPage,
+      },
+    }));
+  });
+  for (const { log, first, spec } of pages) {
     const page = doc.addPage([PAGE_H, PAGE_W]);
     const width = PAGE_H - LANDSCAPE_MARGIN * 2;
     const x = LANDSCAPE_MARGIN;
     const top = PAGE_W - LANDSCAPE_MARGIN;
-    page.drawText(log.field.label, {
+    page.drawText(first ? log.field.label : `${log.field.label}, continued`, {
       x,
       y: top - 14,
       size: 14,
       font,
       color: INK,
     });
-    page.drawText(`${title}, requirement ${log.req.path.replace(/\./g, "")}`, {
+    page.drawText(`${title}, requirement ${log.usedBy.join(" and ")}`, {
       x,
       y: top - 28,
       size: SIZE_LABEL,
@@ -1556,23 +1601,15 @@ function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
       backgroundColor: undefined,
     });
 
-    // Rows share the height left, so the writing space is as big as it can be.
-    const gridTop = top - 38;
-    const bottom = FOOTER_Y + 16;
-    const spec = gridSpec(log.field, log.req, width);
-    const HEAD_MAX = 50;
-    spec.rowH = Math.max(
-      spec.rowH,
-      (gridTop - bottom - HEAD_MAX) / spec.rowNames.length,
-    );
-    let y = gridTop;
+    let y = top - 38;
     for (const block of buildGrid(sheet, spec, x)) {
       block.draw(page, y);
       y -= block.height;
     }
-    if (y < bottom) {
+    if (y < FOOTER_Y + 12) {
       throw new Error(`${title}: "${log.field.id}" is too tall for its page`);
     }
+    if (!first) continue;
     for (const point of log.pointers) point(doc.getPageCount());
   }
 }
@@ -1710,11 +1747,13 @@ function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
       font,
       color: MUTED,
     };
-    page.drawText(left, { ...opts, x: MARGIN_X });
+    const margin =
+      page.getWidth() > page.getHeight() ? LANDSCAPE_MARGIN : MARGIN_X;
+    page.drawText(left, { ...opts, x: margin });
     const num = `Page ${i + 1} of ${pages.length}`;
     page.drawText(num, {
       ...opts,
-      x: page.getWidth() - MARGIN_X - font.widthOfTextAtSize(num, SIZE_FOOTER),
+      x: page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER),
     });
   });
 }

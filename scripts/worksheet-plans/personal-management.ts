@@ -190,9 +190,14 @@ const plan: WorksheetPlan = {
         kind: "log",
         id: "Seven-day schedule",
         label: "Seven-day schedule: set activities and to-do tasks",
-        rows: ["Morning", "Afternoon", "Evening"],
-        cols: [1, 2, 3, 4, 5, 6, 7].map(d => ({ name: `Day ${d}`, w: 1 })),
-        lines: 7.5,
+        rowHead: "Day",
+        rows: ["1", "2", "3", "4", "5", "6", "7"],
+        cols: [
+          { name: "Morning", w: 1 },
+          { name: "Afternoon", w: 1 },
+          { name: "Evening", w: 1 },
+        ],
+        lines: 3,
       },
     ],
   },
@@ -292,8 +297,16 @@ const plan: WorksheetPlan = {
   "10.a": {
     fields: [
       { kind: "line", labels: ["Career"] },
-      { kind: "split", labels: ["Qualifications", "Education"], lines: 3 },
-      { kind: "split", labels: ["Skills", "Experience"], lines: 3 },
+      {
+        kind: "split",
+        labels: ["Qualifications (optional)", "Education (optional)"],
+        lines: 3,
+      },
+      {
+        kind: "split",
+        labels: ["Skills (optional)", "Experience (optional)"],
+        lines: 3,
+      },
       { kind: "tick", label: "Discussed with counselor" },
     ],
   },

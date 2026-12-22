@@ -82,7 +82,8 @@ export function hashRequirements(reqs: Requirement[]): PlanHashes {
   const hashes: PlanHashes = {};
   walk(reqs, r => {
     hashes[r.path] = createHash("sha256")
-      .update(r.text)
+      // Links are ours, added by detect:links; the official text is the rest.
+      .update(r.text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"))
       .digest("hex")
       .slice(0, 12);
   });
@@ -127,7 +128,13 @@ export function planProblems(
     if (!kids.length && !has && !given) {
       problems.push(`${r.path}: no answer space`);
     }
+    if (entry?.each?.some(f => f.kind === "log")) {
+      problems.push(`${r.path}: a log can't repeat in "each"`);
+    }
     for (const k of kids) {
+      if (coversChildren(entry) && plan[k.path]) {
+        problems.push(`${k.path}: never printed; ${r.path} already covers it`);
+      }
       visit(k, coversChildren(entry) || !!entry?.each?.length);
     }
   };

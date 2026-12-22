@@ -1,17 +1,22 @@
-import type { PlanEntry, WorksheetPlan } from "../lib/worksheet-plan.ts";
+import type {
+  PlanEntry,
+  PlanField,
+  WorksheetPlan,
+} from "../lib/worksheet-plan.ts";
 
 // "Describe the symptoms and signs of, show first aid for, and explain
 // prevention of these …": the same three parts and one skill for each topic.
-const signsAidPrevention: PlanEntry = {
-  each: [
-    {
-      kind: "split",
-      labels: ["Symptoms and signs", "First aid", "Prevention"],
-      lines: 4,
-    },
-    { kind: "tick", label: "Showed first aid" },
-  ],
-};
+const signsAidPrevention = (lines = 4): PlanField[] => [
+  {
+    kind: "split",
+    labels: ["Symptoms and signs", "First aid notes (optional)", "Prevention"],
+    lines,
+  },
+  { kind: "tick", label: "Showed first aid" },
+];
+const topics: PlanEntry = { each: signsAidPrevention() };
+// A topic that names several conditions needs more room.
+const severalConditions: PlanEntry = { fields: signsAidPrevention(6) };
 
 const plan: WorksheetPlan = {
   "1.a": {
@@ -73,8 +78,11 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "3": signsAidPrevention,
-  "4": signsAidPrevention,
+  "3": topics,
+  "3.b": severalConditions,
+  "3.g": severalConditions,
+  "3.l": severalConditions,
+  "4": topics,
   "4.d": {
     fields: [
       {
@@ -89,8 +97,11 @@ const plan: WorksheetPlan = {
       },
     ],
   },
-  "5": signsAidPrevention,
-  "6": signsAidPrevention,
+  "5": topics,
+  "6": topics,
+  "6.d": severalConditions,
+  "6.f": severalConditions,
+  "6.g": severalConditions,
   "7.a": { fields: [{ kind: "box", lines: 3 }] },
   "7.b": {
     fields: [
@@ -129,10 +140,9 @@ const plan: WorksheetPlan = {
           "Compound fracture",
         ],
         cols: [
-          { name: "What it is", w: 1.2 },
-          { name: "Similar to, and different from, the others", w: 1.4 },
+          { name: "How it is like, and different from, the others", w: 1 },
         ],
-        lines: 2,
+        lines: 2.5,
       },
     ],
   },
@@ -217,7 +227,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "10.e": { fields: [{ kind: "tick", label: "Completed" }] },
-  "11": signsAidPrevention,
+  "11": topics,
   "12.a": {
     fields: [
       {
@@ -237,7 +247,7 @@ const plan: WorksheetPlan = {
   },
   "12.c": { fields: [{ kind: "box", lines: 4 }] },
   "12.d": { fields: [{ kind: "box", lines: 4 }] },
-  "13": signsAidPrevention,
+  "13": topics,
   "14": {
     fields: [
       { kind: "line", labels: ["Skill or topic"] },
@@ -257,14 +267,17 @@ const plan: WorksheetPlan = {
     fields: [
       {
         kind: "line",
-        labels: ["Options c and d: the career, or hobby or lifestyle"],
+        labels: [
+          "Option c: three careers",
+          "Option c: the one you picked",
+          "Option d: hobby or lifestyle",
+        ],
       },
       {
-        kind: "line",
-        labels: ["Option c: second career", "Option c: third career"],
+        kind: "talk",
+        label: "Notes for your talk: what you learned",
+        lines: 13,
       },
-      { kind: "box", label: "What you learned", lines: 11 },
-      { kind: "talk", lines: 3 },
     ],
   },
 };
