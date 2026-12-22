@@ -116,7 +116,7 @@ The answer matches the pamphlet but not current advice | Accept either. Ask what
 
 {{< mbc/qa >}}
 Meals cooked before the Scout met you | A Scout may start before contacting a counselor, and accepting prior work is your call (7.0.0.3). It has to meet the requirement as written: planned first, served to the right people, evaluated after each meal. Nothing from Cub Scouts or from before joining counts (7.0.0.0).
-Two Scouts cooking on the same trip | Each plans and cooks their own meals; two Scouts can't both claim one breakfast. They can each cook a different breakfast the same morning, each for their own group of at least two other youth. Otherwise it may take two trips.
+Two Scouts cooking on the same trip | Each plans and cooks their own meals; two Scouts can't both claim one breakfast. They can each cook a different breakfast the same morning, each for their own group (see [requirement 5](req5/) for how small a group can be). Otherwise it may take two trips.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
 {{< /mbc/qa >}}
 
@@ -142,7 +142,7 @@ A Scout says something worrying about food or home | Don't probe, and don't give
 ## Different Scouts
 
 - **A younger Scout.** Simple food is fine. Eggs and toast, a grilled cheese and spaghetti are a breakfast, a lunch and a dinner. An adult stays close to knives and heat, but the Scout does the cooking.
-- **A quiet or nervous Scout.** Start with the food: "Tell me about the best thing you made." Photos of the meals help. Give them the questions for 1 and 3 a few days ahead. After you ask, wait. If you get "I don't know", ask for just the first step, or offer two answers to choose between.
+- **A quiet or nervous Scout.** Start with the food: "Tell me about the best thing you made." Photos of the meals help. Give them the questions for 1 and 3 a few days ahead. After you ask, wait. If you get "I don't know", ask for just the first step, or offer two answers to choose between and ask why they picked that one.
 - **An older Scout.** The bar to sign off is the same. They can stretch with a new cuisine or a from-scratch Dutch oven dinner. Don't make the sign-off depend on it.
 - **A Scout with their own allergy or medical diet.** They plan around it, and they're the expert. They never have to taste or handle a food that isn't safe for them. If a doctor or dietitian has set how they eat, that plan comes first: in 2c and 2d, talk about how the MyPlate groups fit around it.
 - **A Scout with special needs.** Requirements can't be changed, but how the work is done often isn't fixed: a recipe can be pictures, a menu can be dictated, and a discussion can lean on notes (10.1.2.0). Equipment they use in daily life is fine here too. Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.

@@ -65,3 +65,11 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 | I (open) | A mixed-age group | Not here | Not badge-specific |
 | T-R1, T-R3 to T-R6 | "Cook" in the summary; headings; the plan's first card; "the note" | Fixed | |
 | T-R2 | The official note doesn't look official | Fixed in part | "Here it is, word for word". The gray box is shared styling |
+
+## Recheck 2 (commit 361ccc04)
+
+[Hank](2026-12-22-cooking-veteran-counselor-claude-opus-recheck2.md) and [Ines](2026-12-22-cooking-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214-recheck2.md), who had the two major findings. Both majors are resolved, and nothing above minor is left.
+
+- Hank's three (a Scout who rinses meat still explains how to keep the splash off other food; ask why they picked that answer; the overview's group size): fixed. These one-line fixes weren't re-reviewed.
+- Hank's open question, meals cooked before the talk with the unit leader: left to the counselor, like other prior work (7.0.0.3).
+- Ines's two (an opener under 2a; a link to Different Scouts on every page): still declined, for the reasons above.

@@ -82,7 +82,7 @@ Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy an
 1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it, and the Scout's guide on this site shows it. Ask "What have you heard about back blows?" Then show them five and five.
 1b: Butter, ice or toothpaste on a burn | Not met yet. Correct it, and let them show it again.
 1b: They earned First Aid already | The badge doesn't cover this by itself. If you're satisfied they remember it, a quick run through all four is enough.
-1c: They'd wash the chicken | Don't hold 1c for it, because the pamphlet rinses a roast in one example. Ask "Where does the splash go?" Then tell them the USDA says to skip the rinse.
+1c: They'd wash the chicken | Don't hold 1c for the rinse itself, because the pamphlet rinses a roast in one example. Ask "Where does the splash go?" They still have to explain how they'd keep it off other food. Then tell them the USDA says to skip the rinse.
 1c: "Cook it to 165" | True, but 1c is about before the food hits the pan. Ask "And how did it get home from the store?"
 1c: They don't eat meat or fish | They still describe how it's handled. They don't have to touch it.
 1d: They call lactose intolerance an allergy | Not met yet. Ask "Which one could stop someone breathing?"
