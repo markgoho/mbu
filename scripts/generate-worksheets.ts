@@ -1350,7 +1350,10 @@ function addPointer(
   indent: number,
 ): void {
   log.usedBy.push(planLabel(req.path));
-  const optional = log.field.label.includes("(optional") ? " (optional)" : "";
+  const optional =
+    log.field.label.includes("(optional") && !log.field.id.includes("(optional")
+      ? " (optional)"
+      : "";
   sheet.blocks.push({
     height: SIZE_BODY * LEADING,
     space: 6,
@@ -1541,8 +1544,10 @@ function renderPlanned(
     space: depth === 0 ? 14 : 9,
   });
   if (inline && !fields.length) sheet.blocks.at(-1)!.keepWithNext = false;
-  if (pick) addLabel(sheet, `Choose ${pick}`, indent + GUTTER, 6);
+  const addPick = () =>
+    pick && addLabel(sheet, `Choose ${pick}`, indent + GUTTER, 6);
   if (entry?.list) {
+    addPick();
     for (const kid of kids) {
       addText(sheet, kid.text, indent + GUTTER, {
         marker: markerFor(kid),
@@ -1571,6 +1576,8 @@ function renderPlanned(
       sheet.blocks.at(-1)!.keepWithNext = true;
     }
   });
+  // Below the requirement's own fields, so none of them looks like a choice.
+  if (!entry?.list) addPick();
   // A short requirement stays on one page with all of its space.
   if (!kids.length) {
     const own = sheet.blocks.slice(firstBlock);
@@ -1730,13 +1737,16 @@ function addLogPages(
       font,
       color: INK,
     });
-    page.drawText(`${title}, requirement ${log.usedBy.join(" and ")}`, {
-      x,
-      y: top - 28,
-      size: SIZE_LABEL,
-      font,
-      color: OLIVE,
-    });
+    page.drawText(
+      `${title}, requirement${log.usedBy.length > 1 ? "s" : ""} ${log.usedBy.join(" and ")}`,
+      {
+        x,
+        y: top - 28,
+        size: SIZE_LABEL,
+        font,
+        color: OLIVE,
+      },
+    );
     // The same field as on page 1: a loose log page still says whose it is.
     const nameW = 200;
     page.drawText("Scout name", {

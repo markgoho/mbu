@@ -13,6 +13,8 @@ A plan (`scripts/worksheet-plans/<slug>.ts`) says which answer space each requir
 - "Write", "record", "keep a log", "make a chart": the space is the product. Make it big enough to use.
 - Give each action the requirement asks for its own tick or space. A tick names the whole action with its limits, so that a Scout can't tick it after doing less: "Planted five or more", "Swam 150 yards continuously", "Cooked over a fire or an approved trail stove, with proper supervision".
 - Where the text says "or", one space or tick holds the choice. Two unmarked boxes, or a row for each, make both look required.
+- When a requirement names an outside code or list, check the current pamphlet for its items before you set the rows. Leave the rows unnamed if versions differ.
+- A parent's own condition ("under supervision, do ONE of these") is one tick on the parent. It prints above "Choose 1".
 - Don't let a tick depend on someone else: "If you received a response: showed it to counselor".
 - In a "do ONE of these" list, a field that lands on a new page must say which option it belongs to: "Drawing for your recovered species report".
 - For health, family and money, ask for the least: a date and not the result, "leave out anything private".
