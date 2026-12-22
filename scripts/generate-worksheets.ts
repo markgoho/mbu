@@ -9,6 +9,7 @@
  *   BADGE_SLUGS="camping,first-aid" bun scripts/generate-worksheets.ts
  *   TEST_MODE=1 bun scripts/generate-worksheets.ts
  *   OUT_DIR=/tmp/worksheets BADGE_SLUGS="camping" bun scripts/generate-worksheets.ts
+ *   bun scripts/generate-worksheets.ts --accept  # after reviewing scripts/worksheet-plans against changed requirement text
  *   bun scripts/generate-worksheets.ts --check   # write nothing; exit 1 if a committed PDF is out of date
  */
 
@@ -57,6 +58,17 @@ import {
   parsePrompts,
   topicFieldType,
 } from "./lib/requirement-field-type.ts";
+import type {
+  Column,
+  PlanField,
+  PlanHashes,
+  WorksheetPlan,
+} from "./lib/worksheet-plan.ts";
+import {
+  coversChildren,
+  hashRequirements,
+  planProblems,
+} from "./lib/worksheet-plan.ts";
 import { MERIT_BADGES } from "./merit-badges.ts";
 
 interface BadgeData {
@@ -125,6 +137,8 @@ interface Block {
   keepWithNext?: boolean;
   /** Hairline above the block, separating top-level requirements. */
   ruleAbove?: boolean;
+  /** Drawn again above this block when it starts a page (a table's header). */
+  repeat?: Block;
   draw: (page: PDFPage, top: number) => void;
 }
 
@@ -143,6 +157,19 @@ interface Sheet {
   form: PDFForm;
   font: PDFFont;
   fieldIndex: number;
+  /** Landscape tables, printed after the requirements. */
+  logs: Log[];
+}
+
+type LogField = Extract<PlanField, { kind: "log" }>;
+
+interface Log {
+  field: LogField;
+  req: Requirement;
+  /** Draws "page N" at each place that points here, once N is known. */
+  pointers: ((pageNumber: number) => void)[];
+  /** Requirements that use it, as printed ("2a"). */
+  usedBy: string[];
 }
 
 // Field names carry a running index ("req_1_b_2"), so the order of
@@ -271,16 +298,22 @@ function addText(
     ruleAbove?: boolean;
     /** A choice checkbox in the column left of the marker. */
     choice?: ChoiceBox;
+    /** A completion checkbox at the right end of the first line. */
+    done?: ChoiceBox & { label: string };
   } = {},
 ): void {
   const size = opts.size ?? SIZE_BODY;
   const { font } = sheet;
   const textX = MARGIN_X + indent + (opts.marker ? GUTTER : 0);
+  const { done } = opts;
+  const doneW = done
+    ? CHECKBOX + 6 + font.widthOfTextAtSize(done.label, SIZE_LABEL) + 14
+    : 0;
   const lines = wrapText(
     stripMarkdown(text),
     font,
     size,
-    PAGE_W - MARGIN_X - textX,
+    PAGE_W - MARGIN_X - textX - doneW,
   );
   const lineH = size * LEADING;
   sheet.blocks.push({
@@ -300,6 +333,24 @@ function addText(
           MARGIN_X + indent - CHECKBOX - 5,
           cbTop,
         );
+      }
+      if (done) {
+        const cbX = PAGE_W - MARGIN_X - doneW + 14;
+        addCheckbox(
+          page,
+          sheet,
+          done.name,
+          done.tooltip,
+          cbX,
+          baseline + size * 0.35 + CHECKBOX / 2,
+        );
+        page.drawText(done.label, {
+          x: cbX + CHECKBOX + 6,
+          y: baseline,
+          size: SIZE_LABEL,
+          font,
+          color: OLIVE,
+        });
       }
       if (opts.marker) {
         page.drawText(opts.marker, {
@@ -1009,6 +1060,560 @@ function renderChildren(
   }
 }
 
+// --- Planned worksheets (scripts/worksheet-plans) ---
+
+// A handwriting line inside a table or box: quarter-inch ruling.
+const PLAN_LINE = 18;
+const CELL_LABEL = 8;
+const CELL_PAD = 4;
+const HEAD_FILL = hex("#eef1ea"); // --surface-container
+const LANDSCAPE_MARGIN = 40;
+// A longer tick label would squeeze the requirement text beside it.
+const INLINE_TICK_MAX = 26;
+// About half a page.
+const KEEP_WHOLE_MAX = 340;
+
+interface GridSpec {
+  tip: string;
+  name: string;
+  rowHead: string;
+  /** Text printed at the start of each row; empty for unnamed rows. */
+  rowNames: string[];
+  cols: Column[];
+  groups?: [string, number][];
+  rowH: number;
+  width: number;
+}
+
+/** A table as blocks: the header, then one per row, so it can cross a page. */
+function buildGrid(sheet: Sheet, spec: GridSpec, x: number): Block[] {
+  const { font } = sheet;
+  const { cols, width, rowNames } = spec;
+  const longest = Math.max(
+    ...[spec.rowHead, ...rowNames].map(n =>
+      font.widthOfTextAtSize(n, SIZE_LABEL),
+    ),
+  );
+  const nameW = rowNames.some(Boolean)
+    ? Math.min(longest + CELL_PAD * 2 + 2, width * 0.24)
+    : 0;
+  const share = (width - nameW) / cols.reduce((sum, c) => sum + c.w, 0);
+  const widths = cols.map(c => c.w * share);
+  const cellText = (text: string, w: number, size: number): string[] =>
+    text ? wrapText(text, font, size, w - CELL_PAD * 2) : [];
+
+  const heads = cols.map((c, i) => cellText(c.name, widths[i]!, CELL_LABEL));
+  const headLine = CELL_LABEL * 1.25;
+  const headH = Math.max(1, ...heads.map(h => h.length)) * headLine + 7;
+  const groupH = spec.groups ? headLine + 5 : 0;
+  const names = rowNames.map(n => cellText(n, nameW, SIZE_LABEL));
+  const nameLine = SIZE_LABEL * 1.25;
+  const rowHs = names.map(n => Math.max(spec.rowH, n.length * nameLine + 8));
+
+  const groupOf = (spec.groups ?? []).flatMap(([label, span]) =>
+    Array.from({ length: span }, () => (label ? `${label}, ` : "")),
+  );
+  // Settled here, before drawing, so field order follows reading order.
+  const cellNames = rowNames.map(() =>
+    cols.map(() => fieldName(spec.name, sheet)),
+  );
+
+  const stroke = (
+    page: PDFPage,
+    x1: number,
+    y1: number,
+    x2: number,
+    y2: number,
+  ): void =>
+    page.drawLine({
+      start: { x: r2(x1), y: r2(y1) },
+      end: { x: r2(x2), y: r2(y2) },
+      thickness: 0.75,
+      color: FIELD_LINE,
+    });
+  /** Column rules and the outline of one header or row. */
+  const rules = (page: PDFPage, top: number, bottom: number): void => {
+    let vx = x + nameW;
+    if (nameW) stroke(page, vx, top, vx, bottom);
+    for (const w of widths.slice(0, -1)) {
+      vx += w;
+      stroke(page, vx, top, vx, bottom);
+    }
+    stroke(page, x, top, x, bottom);
+    stroke(page, x + width, top, x + width, bottom);
+    stroke(page, x, bottom, x + width, bottom);
+  };
+
+  const header: Block = {
+    height: groupH + headH,
+    space: 3,
+    keepWithNext: true,
+    draw(page, top) {
+      page.drawRectangle({
+        x,
+        y: top - groupH - headH,
+        width,
+        height: groupH + headH,
+        color: HEAD_FILL,
+      });
+      const text = (t: string, tx: number, y: number, c: RGB): void =>
+        page.drawText(t, { x: tx, y, size: CELL_LABEL, font, color: c });
+      let gx = x + nameW;
+      let col = 0;
+      for (const [label, span] of spec.groups ?? []) {
+        if (label) text(label, gx + CELL_PAD, top - 11, INK);
+        for (let i = 0; i < span; i++) gx += widths[col++]!;
+        if (gx < x + width - 1) stroke(page, gx, top, gx, top - groupH);
+      }
+      const headTop = top - groupH;
+      if (nameW && spec.rowHead) {
+        text(spec.rowHead, x + CELL_PAD, headTop - 11, MUTED);
+      }
+      let cx = x + nameW;
+      heads.forEach((h, i) => {
+        h.forEach((l, j) =>
+          text(l, cx + CELL_PAD, headTop - 11 - j * headLine, MUTED),
+        );
+        cx += widths[i]!;
+      });
+      stroke(page, x, top, x + width, top);
+      stroke(page, x, top, x, headTop);
+      stroke(page, x + width, top, x + width, headTop);
+      rules(page, headTop, headTop - headH);
+    },
+  };
+
+  const rows = rowNames.map((rowName, ri): Block => {
+    const h = rowHs[ri]!;
+    return {
+      height: h,
+      space: 0,
+      repeat: header,
+      draw(page, top) {
+        names[ri]!.forEach((l, j) =>
+          page.drawText(l, {
+            x: x + CELL_PAD,
+            y: top - 12 - j * nameLine,
+            size: SIZE_LABEL,
+            font,
+            color: INK,
+          }),
+        );
+        let fx = x + nameW;
+        cols.forEach((c, ci) => {
+          const field = sheet.form.createTextField(cellNames[ri]![ci]!);
+          describe(
+            field,
+            `${spec.tip}, ${rowName || `row ${ri + 1}`}: ${groupOf[ci] ?? ""}${c.name}`,
+          );
+          if (!c.short) field.enableMultiline();
+          field.addToPage(page, {
+            x: fx + FIELD_INSET,
+            y: top - h + FIELD_INSET,
+            width: widths[ci]! - FIELD_INSET * 2,
+            height: h - FIELD_INSET * 2,
+            borderWidth: 0,
+            borderColor: undefined,
+            backgroundColor: undefined,
+          });
+          fx += widths[ci]!;
+        });
+        rules(page, top, top - h);
+      },
+    };
+  });
+  // At least two rows on each side of a page break.
+  if (rows.length > 1) {
+    rows[0]!.keepWithNext = true;
+    rows.at(-2)!.keepWithNext = true;
+  }
+  return [header, ...rows];
+}
+
+function gridSpec(
+  field: Extract<PlanField, { kind: "grid" | "log" }>,
+  req: Requirement,
+  width: number,
+): GridSpec {
+  const rowNames =
+    field.rows === "children"
+      ? (req.subrequirements ?? []).map(
+          c => `${c.req_id}. ${stripMarkdown(c.text)}`,
+        )
+      : typeof field.rows === "number"
+        ? Array.from({ length: field.rows }, () => "")
+        : field.rows;
+  return {
+    tip: `${reqLabel(req.path)}, ${field.label}`,
+    name: `req_${req.path.replace(/\./g, "_")}`,
+    rowHead: field.rowHead ?? "",
+    rowNames,
+    cols: field.cols,
+    groups: field.groups,
+    rowH: (field.lines ?? 2) * PLAN_LINE,
+    width,
+  };
+}
+
+/** Boxes side by side, each with its label above. */
+function addBoxRow(
+  sheet: Sheet,
+  name: string,
+  tip: string,
+  indent: number,
+  labels: string[],
+  height: number,
+  drawing = false,
+): void {
+  const gap = 8;
+  const x = MARGIN_X + indent;
+  const w = (CONTENT_W - indent - gap * (labels.length - 1)) / labels.length;
+  const wrapped = labels.map(l =>
+    l ? wrapText(l, sheet.font, SIZE_LABEL, w) : [],
+  );
+  const lineH = SIZE_LABEL * 1.3;
+  const labelH = Math.max(...wrapped.map(l => l.length)) * lineH;
+  const names = labels.map(() => (drawing ? "" : fieldName(name, sheet)));
+  sheet.blocks.push({
+    height: labelH + 3 + height,
+    space: 7,
+    draw(page, top) {
+      labels.forEach((label, i) => {
+        const bx = x + i * (w + gap);
+        // Labels sit on the box, so a one-line label beside a two-line one
+        // stays next to its own box.
+        const first = top - labelH + (wrapped[i]!.length - 1) * lineH + 2;
+        wrapped[i]!.forEach((l, j) =>
+          page.drawText(l, {
+            x: bx,
+            y: first - j * lineH,
+            size: SIZE_LABEL,
+            font: sheet.font,
+            color: OLIVE,
+          }),
+        );
+        const box = { x: bx, top: top - labelH - 3, w, h: height };
+        if (drawing) {
+          page.drawRectangle({
+            x: bx,
+            y: box.top - height,
+            width: w,
+            height,
+            borderColor: FIELD_LINE,
+            borderWidth: 0.75,
+            borderDashArray: [3, 3],
+          });
+        } else {
+          placeTextField(
+            page,
+            sheet,
+            names[i]!,
+            label ? `${tip}: ${label}` : tip,
+            box,
+            true,
+          );
+        }
+      });
+    },
+  });
+}
+
+/** "Daily weather log: there is a table for this on page 7, at the end." */
+function addPointer(
+  sheet: Sheet,
+  req: Requirement,
+  log: Log,
+  indent: number,
+): void {
+  log.usedBy.push(req.path.replace(/\./g, ""));
+  const optional = log.field.label.includes("(optional") ? " (optional)" : "";
+  sheet.blocks.push({
+    height: SIZE_BODY * LEADING,
+    space: 6,
+    draw(page, top) {
+      log.pointers.push(n =>
+        page.drawText(
+          `${log.field.id}${optional}: there is a table for this on page ${n}, at the end.`,
+          {
+            x: MARGIN_X + indent,
+            y: top - SIZE_BODY,
+            size: SIZE_BODY,
+            font: sheet.font,
+            color: OLIVE,
+          },
+        ),
+      );
+    },
+  });
+}
+
+function renderPlanField(
+  sheet: Sheet,
+  req: Requirement,
+  field: PlanField,
+  indent: number,
+): void {
+  const name = `req_${req.path.replace(/\./g, "_")}`;
+  const tip = reqLabel(req.path);
+  const tick = (label: string): void =>
+    addCompletionCheckbox(sheet, fieldName(name, sheet), tip, label, indent);
+  switch (field.kind) {
+    case "tick":
+      return tick(field.label);
+    case "pick":
+      return addCheckboxGroup(sheet, name, tip, field.items, indent);
+    case "line": {
+      const labelWidth =
+        Math.max(
+          ...field.labels.map(l => sheet.font.widthOfTextAtSize(l, SIZE_LABEL)),
+        ) + 8;
+      for (const label of field.labels) {
+        addTextField(
+          sheet,
+          fieldName(name, sheet),
+          `${tip}: ${label}`,
+          indent,
+          {
+            label,
+            labelWidth,
+            keepWithNext: true,
+          },
+        );
+      }
+      return;
+    }
+    case "box":
+      return addBoxRow(
+        sheet,
+        name,
+        tip,
+        indent,
+        [field.label ?? ""],
+        field.lines * PLAN_LINE,
+      );
+    case "split":
+      return addBoxRow(
+        sheet,
+        name,
+        tip,
+        indent,
+        field.labels,
+        field.lines * PLAN_LINE,
+      );
+    case "draw":
+      return addBoxRow(
+        sheet,
+        name,
+        tip,
+        indent,
+        field.labels.map(l => `${l} (draw on a printed copy)`),
+        field.height,
+        true,
+      );
+    case "talk":
+      addBoxRow(
+        sheet,
+        name,
+        tip,
+        indent,
+        [`${field.label ?? "Notes for your talk"} (optional)`],
+        (field.lines ?? 2) * PLAN_LINE,
+      );
+      sheet.blocks.at(-1)!.keepWithNext = true;
+      return tick(field.done ?? "Discussed with counselor");
+    case "grid": {
+      addLabel(sheet, field.label, indent);
+      sheet.blocks.push(
+        ...buildGrid(
+          sheet,
+          gridSpec(field, req, CONTENT_W - indent),
+          MARGIN_X + indent,
+        ),
+      );
+      return;
+    }
+    case "log":
+    case "see": {
+      const log = sheet.logs.find(l => l.field.id === field.id);
+      if (!log) throw new Error(`${tip}: no log "${field.id}"`);
+      return addPointer(sheet, req, log, indent);
+    }
+  }
+}
+
+function collectLogs(
+  sheet: Sheet,
+  reqs: Requirement[],
+  plan: WorksheetPlan,
+): void {
+  for (const req of reqs) {
+    const entry = plan[req.path];
+    for (const field of [...(entry?.fields ?? []), ...(entry?.after ?? [])]) {
+      if (field.kind === "log")
+        sheet.logs.push({ field, req, pointers: [], usedBy: [] });
+    }
+    collectLogs(sheet, req.subrequirements ?? [], plan);
+  }
+}
+
+/** A requirement with the answer space its plan gives it. */
+function renderPlanned(
+  sheet: Sheet,
+  req: Requirement,
+  plan: WorksheetPlan,
+  depth: number,
+  inherited: PlanField[] = [],
+  isChoice = false,
+): void {
+  const entry = plan[req.path];
+  const firstBlock = sheet.blocks.length;
+  const indent = depth * GUTTER;
+  const kids = req.subrequirements ?? [];
+  const mode = req.subrequirement_mode;
+  const pick =
+    mode?.type === "select" && mode.count && mode.count < kids.length
+      ? mode.count
+      : 0;
+  const choiceFor = (r: Requirement): ChoiceBox => ({
+    name: `req_${r.path.replace(/\./g, "_")}_choice`,
+    tooltip: `${reqLabel(r.path)}: picked this option`,
+  });
+
+  // One tick and nothing else to do after it sits on the requirement's line.
+  const own = entry?.fields ?? inherited;
+  const ticks = own.filter(f => f.kind === "tick");
+  const inline =
+    ticks.length === 1 &&
+    ticks[0]!.label.length <= INLINE_TICK_MAX &&
+    own.every(f => f.kind === "tick" || f.kind === "split")
+      ? ticks[0]
+      : undefined;
+  const fields = own.filter(f => f !== inline);
+
+  addText(sheet, req.text, indent, {
+    marker: req.is_option ? undefined : `${req.req_id}.`,
+    choice: isChoice ? choiceFor(req) : undefined,
+    done: inline && {
+      name: `req_${req.path.replace(/\./g, "_")}_done`,
+      tooltip: `${reqLabel(req.path)}: ${inline.label}`,
+      label: inline.label,
+    },
+    ruleAbove: depth === 0,
+    space: depth === 0 ? 14 : 9,
+  });
+  if (inline && !fields.length) sheet.blocks.at(-1)!.keepWithNext = false;
+  if (pick) addLabel(sheet, `Choose ${pick}`, indent + GUTTER, 6);
+  if (entry?.list) {
+    for (const kid of kids) {
+      addText(sheet, kid.text, indent + GUTTER, {
+        marker: `${kid.req_id}.`,
+        choice: pick ? choiceFor(kid) : undefined,
+        space: 4,
+      });
+    }
+  }
+
+  fields.forEach((field, i) => {
+    renderPlanField(sheet, req, field, indent + GUTTER);
+    // A tick stays with the space it signs off.
+    if (fields[i + 1]?.kind === "tick") {
+      sheet.blocks.at(-1)!.keepWithNext = true;
+    }
+  });
+  // A short requirement stays on one page with all of its space.
+  if (!kids.length) {
+    const own = sheet.blocks.slice(firstBlock);
+    if (own.reduce((h, b) => h + b.space + b.height, 0) < KEEP_WHOLE_MAX) {
+      for (const block of own.slice(0, -1)) block.keepWithNext = true;
+    }
+  }
+  if (!coversChildren(entry)) {
+    kids.forEach((kid, i) => {
+      renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
+      // The last line of a tick list doesn't start a page by itself.
+      if (i === kids.length - 2 && entry?.each?.every(f => f.kind === "tick")) {
+        sheet.blocks.at(-1)!.keepWithNext = true;
+      }
+    });
+  }
+  for (const field of entry?.after ?? []) {
+    renderPlanField(sheet, req, field, indent + GUTTER);
+  }
+}
+
+/** The landscape tables, one page each, after the portrait pages. */
+function addLogPages(doc: PDFDocument, sheet: Sheet, title: string): void {
+  const { font } = sheet;
+  // A log with tall rows takes as many pages as it needs.
+  const headMax = 50;
+  const usable = PAGE_W - LANDSCAPE_MARGIN - 38 - (FOOTER_Y + 16) - headMax;
+  const pages = sheet.logs.flatMap(log => {
+    const spec = gridSpec(log.field, log.req, PAGE_H - LANDSCAPE_MARGIN * 2);
+    const total = spec.rowNames.length;
+    const perPage = Math.min(total, Math.floor(usable / spec.rowH));
+    return Array.from({ length: Math.ceil(total / perPage) }, (_, i) => ({
+      log,
+      first: i === 0,
+      spec: {
+        ...spec,
+        rowNames: spec.rowNames.slice(i * perPage, (i + 1) * perPage),
+        // Rows share the height left, so the space is as big as it can be.
+        rowH: usable / perPage,
+      },
+    }));
+  });
+  for (const { log, first, spec } of pages) {
+    const page = doc.addPage([PAGE_H, PAGE_W]);
+    const width = PAGE_H - LANDSCAPE_MARGIN * 2;
+    const x = LANDSCAPE_MARGIN;
+    const top = PAGE_W - LANDSCAPE_MARGIN;
+    page.drawText(first ? log.field.label : `${log.field.label}, continued`, {
+      x,
+      y: top - 14,
+      size: 14,
+      font,
+      color: INK,
+    });
+    page.drawText(`${title}, requirement ${log.usedBy.join(" and ")}`, {
+      x,
+      y: top - 28,
+      size: SIZE_LABEL,
+      font,
+      color: OLIVE,
+    });
+    // The same field as on page 1: a loose log page still says whose it is.
+    const nameW = 200;
+    page.drawText("Scout name", {
+      x: x + width - nameW - 56,
+      y: top - 18,
+      size: SIZE_LABEL,
+      font,
+      color: OLIVE,
+    });
+    drawBox(page, x + width - nameW, top - 4, nameW, LINE_H, FIELD_LINE);
+    sheet.form.getTextField("scout_name").addToPage(page, {
+      x: x + width - nameW + FIELD_INSET,
+      y: top - 4 - LINE_H + FIELD_INSET,
+      width: nameW - FIELD_INSET * 2,
+      height: LINE_H - FIELD_INSET * 2,
+      borderWidth: 0,
+      borderColor: undefined,
+      backgroundColor: undefined,
+    });
+
+    let y = top - 38;
+    for (const block of buildGrid(sheet, spec, x)) {
+      block.draw(page, y);
+      y -= block.height;
+    }
+    if (y < FOOTER_Y + 12) {
+      throw new Error(`${title}: "${log.field.id}" is too tall for its page`);
+    }
+    if (!first) continue;
+    for (const point of log.pointers) point(doc.getPageCount());
+  }
+}
+
 // --- Page furniture ---
 
 function addHeader(sheet: Sheet, data: BadgeData): void {
@@ -1108,6 +1713,11 @@ function layOut(doc: PDFDocument, blocks: Block[]): void {
       page = doc.addPage([PAGE_W, PAGE_H]);
       y = PAGE_H - MARGIN_TOP;
       atTop = true;
+      if (block.repeat) {
+        block.repeat.draw(page, y);
+        y -= block.repeat.height;
+        atTop = false;
+      }
     }
     if (!atTop) {
       y -= block.space;
@@ -1137,11 +1747,13 @@ function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
       font,
       color: MUTED,
     };
-    page.drawText(left, { ...opts, x: MARGIN_X });
+    const margin =
+      page.getWidth() > page.getHeight() ? LANDSCAPE_MARGIN : MARGIN_X;
+    page.drawText(left, { ...opts, x: margin });
     const num = `Page ${i + 1} of ${pages.length}`;
     page.drawText(num, {
       ...opts,
-      x: PAGE_W - MARGIN_X - font.widthOfTextAtSize(num, SIZE_FOOTER),
+      x: page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER),
     });
   });
 }
@@ -1222,9 +1834,21 @@ function deleteAppearanceStreams(widget: PDFDict): void {
   }
 }
 
+const PLAN_DIR = path.join(import.meta.dir, "worksheet-plans");
+const HASH_FILE = path.join(PLAN_DIR, "reviewed-text.json");
+
+async function loadPlan(slug: string): Promise<WorksheetPlan | undefined> {
+  const file = path.join(PLAN_DIR, `${slug}.ts`);
+  if (!existsSync(file)) return undefined;
+  return ((await import(file)) as { default: WorksheetPlan }).default;
+}
+
 const FONT_DIR = path.join(import.meta.dir, "fonts");
 
-async function generateWorksheet(data: BadgeData): Promise<Uint8Array> {
+async function generateWorksheet(
+  data: BadgeData,
+  plan?: WorksheetPlan,
+): Promise<Uint8Array> {
   // No creation date or producer stamp: the same input must give the same bytes,
   // so --check can compare the committed PDFs with a fresh build.
   const doc = await PDFDocument.create({ updateMetadata: false });
@@ -1249,12 +1873,16 @@ async function generateWorksheet(data: BadgeData): Promise<Uint8Array> {
     form: doc.getForm(),
     font,
     fieldIndex: 0,
+    logs: [],
   };
   addHeader(sheet, data);
+  if (plan) collectLogs(sheet, data.requirements, plan);
   for (const req of data.requirements) {
-    renderRequirement(sheet, req, 0);
+    if (plan) renderPlanned(sheet, req, plan, 0);
+    else renderRequirement(sheet, req, 0);
   }
   layOut(doc, sheet.blocks);
+  addLogPages(doc, sheet, `${data.title} Merit Badge`);
   addFooters(doc, font, data.title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
@@ -1281,6 +1909,11 @@ async function main(): Promise<void> {
 
   const generated: string[] = [];
   const stale: string[] = [];
+  const accept = process.argv.includes("--accept");
+  const reviewed: Record<string, PlanHashes> = existsSync(HASH_FILE)
+    ? JSON.parse(readFileSync(HASH_FILE, "utf8"))
+    : {};
+  const planErrors: string[] = [];
   for (const slug of slugs) {
     const dataPath = path.join(
       import.meta.dir,
@@ -1295,7 +1928,18 @@ async function main(): Promise<void> {
     if (!check) console.log(`[gen] ${data.title}...`);
     const outDir = path.join(baseDir, slug);
     const outPath = path.join(outDir, `${slug}-merit-badge-worksheet.pdf`);
-    const pdf = await generateWorksheet(data);
+    const plan = await loadPlan(slug);
+    if (plan) {
+      if (accept) reviewed[slug] = hashRequirements(data.requirements);
+      const problems = planProblems(
+        plan,
+        data.requirements,
+        reviewed[slug] ?? {},
+      );
+      planErrors.push(...problems.map(p => `${slug} ${p}`));
+      if (problems.length) continue;
+    }
+    const pdf = await generateWorksheet(data, plan);
     generated.push(slug);
     if (check) {
       if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
@@ -1306,6 +1950,17 @@ async function main(): Promise<void> {
     mkdirSync(outDir, { recursive: true });
     writeFileSync(outPath, pdf);
     console.log(`  -> ${outPath}`);
+  }
+
+  if (accept) {
+    writeFileSync(HASH_FILE, `${JSON.stringify(reviewed, null, 2)}\n`);
+  }
+  if (planErrors.length) {
+    console.error(
+      `Worksheet plans to review (scripts/worksheet-plans):\n${planErrors.join("\n")}\n` +
+        "Then run `bun run worksheets --accept` and commit.",
+    );
+    process.exit(1);
   }
 
   if (check) {
