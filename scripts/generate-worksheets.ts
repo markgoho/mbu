@@ -67,6 +67,7 @@ import type {
 import {
   coversChildren,
   hashRequirements,
+  optionVariants,
   pickCount,
   planLabel,
   planProblems,
@@ -1542,7 +1543,11 @@ function renderPlanned(
       for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
   }
-  if (entry?.optionPages) {
+  // A choice made here ("Sheep or Goat") stays with the work that depends on it.
+  if (kids.length && fields.at(-1)?.kind === "pick") {
+    sheet.blocks.at(-1)!.keepWithNext = true;
+  }
+  if (entry?.optionPages && kids.length > 1) {
     addOptionIndex(sheet, kids, plan, depth, choiceFor);
   } else if (!coversChildren(entry)) {
     kids.forEach((kid, i) => {
@@ -1721,7 +1726,7 @@ function addLogPages(
 
 // --- Page furniture ---
 
-function addHeader(sheet: Sheet, data: BadgeData): void {
+function addHeader(sheet: Sheet, data: BadgeData, option?: string): void {
   const { font } = sheet;
   const requirementsUrl = `${SITE}/merit-badges/${data.slug}/requirements/`;
   // Wordmark over one gold line: the site's masthead, without the ink-heavy fill.
@@ -1756,6 +1761,9 @@ function addHeader(sheet: Sheet, data: BadgeData): void {
     size: SIZE_TITLE,
     space: 12,
   });
+  if (option) {
+    addText(sheet, `${option} option`, 0, { color: OLIVE, size: 14, space: 4 });
+  }
   addText(
     sheet,
     "Type in the boxes on a computer, or print this and write by hand. " +
@@ -1844,7 +1852,7 @@ function layOut(doc: PDFDocument, blocks: Block[]): void {
 /** Badge name, the independence line and "Page X of Y" at the foot of every page. */
 function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
   const pages = doc.getPages();
-  const left = `${title} Merit Badge Worksheet · ${SITE} is an independent site, not part of Scouting America.`;
+  const left = `${title} · ${SITE} is an independent site, not part of Scouting America.`;
   pages.forEach((page, i) => {
     const opts = {
       y: FOOTER_Y,
@@ -1953,6 +1961,7 @@ const FONT_DIR = path.join(import.meta.dir, "fonts");
 async function generateWorksheet(
   data: BadgeData,
   plan?: WorksheetPlan,
+  option?: string,
 ): Promise<Uint8Array> {
   // No creation date or producer stamp: the same input must give the same bytes,
   // so --check can compare the committed PDFs with a fresh build.
@@ -1964,7 +1973,7 @@ async function generateWorksheet(
     readFileSync(path.join(FONT_DIR, "Figtree-Regular.ttf")),
     { subset: true },
   );
-  const title = `${data.title} Merit Badge Worksheet`;
+  const title = `${data.title} Merit Badge Worksheet${option ? `: ${option}` : ""}`;
   doc.setTitle(title, { showInWindowTitleBar: true });
   doc.setLanguage("en-US");
   doc.setAuthor("Merit Badge University");
@@ -1981,7 +1990,7 @@ async function generateWorksheet(
     logs: [],
     options: [],
   };
-  addHeader(sheet, data);
+  addHeader(sheet, data, option);
   if (plan) collectLogs(sheet, data.requirements, plan);
   for (const req of data.requirements) {
     if (plan) renderPlanned(sheet, req, plan, 0);
@@ -2008,7 +2017,7 @@ async function generateWorksheet(
     );
     option.showPages(first, doc.getPageCount());
   }
-  addFooters(doc, font, data.title);
+  addFooters(doc, font, title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
 }
@@ -2033,6 +2042,8 @@ async function main(): Promise<void> {
   const baseDir = process.env.OUT_DIR ?? siteDir;
 
   const generated: string[] = [];
+  // Badges with a worksheet per option, for the site's download links.
+  const options: Record<string, { label: string; file: string }[]> = {};
   const stale: string[] = [];
   const accept = process.argv.includes("--accept");
   const reviewed: Record<string, PlanHashes> = existsSync(HASH_FILE)
@@ -2052,7 +2063,6 @@ async function main(): Promise<void> {
     const data: BadgeData = JSON.parse(readFileSync(dataPath, "utf8"));
     if (!check) console.log(`[gen] ${data.title}...`);
     const outDir = path.join(baseDir, slug);
-    const outPath = path.join(outDir, `${slug}-merit-badge-worksheet.pdf`);
     const plan = await loadPlan(slug);
     if (plan) {
       if (accept) reviewed[slug] = hashRequirements(data.requirements);
@@ -2064,17 +2074,42 @@ async function main(): Promise<void> {
       planErrors.push(...problems.map(p => `${slug} ${p}`));
       if (problems.length) continue;
     }
-    const pdf = await generateWorksheet(data, plan);
     generated.push(slug);
-    if (check) {
-      if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
-        stale.push(slug);
-      }
-      continue;
+    const variants = optionVariants(plan, data.requirements);
+    if (variants.length) {
+      options[slug] = variants.map(v => ({
+        label: v.label,
+        file: `${slug}-${v.id}-merit-badge-worksheet.pdf`,
+      }));
     }
-    mkdirSync(outDir, { recursive: true });
-    writeFileSync(outPath, pdf);
-    console.log(`  -> ${outPath}`);
+    const files = [
+      {
+        file: `${slug}-merit-badge-worksheet.pdf`,
+        pdf: await generateWorksheet(data, plan),
+      },
+    ];
+    for (const [i, v] of variants.entries()) {
+      files.push({
+        file: options[slug]![i]!.file,
+        pdf: await generateWorksheet(
+          { ...data, requirements: v.requirements },
+          plan,
+          v.label,
+        ),
+      });
+    }
+    for (const { file, pdf } of files) {
+      const outPath = path.join(outDir, file);
+      if (check) {
+        if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
+          stale.push(file);
+        }
+        continue;
+      }
+      mkdirSync(outDir, { recursive: true });
+      writeFileSync(outPath, pdf);
+      console.log(`  -> ${outPath}`);
+    }
   }
 
   if (accept) {
@@ -2088,7 +2123,17 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
+  const manifestPath = path.join(
+    import.meta.dir,
+    "../hugo/data/worksheets.json",
+  );
+  const manifest = JSON.stringify({ slugs: generated, options }, null, 2);
+  const fullRun = baseDir === siteDir && !badgeSlugsEnv && !testMode;
+
   if (check) {
+    if (fullRun && readFileSync(manifestPath, "utf8") !== manifest) {
+      stale.push("hugo/data/worksheets.json");
+    }
     if (stale.length) {
       console.error(
         `Out of date: ${stale.join(", ")}\nRun \`bun run worksheets\` and commit the PDFs.`,
@@ -2101,12 +2146,8 @@ async function main(): Promise<void> {
 
   // The manifest drives the site's worksheet links, so only a full run into the
   // site's own folder may rewrite it.
-  if (baseDir === siteDir && !badgeSlugsEnv && !testMode) {
-    const manifestPath = path.join(
-      import.meta.dir,
-      "../hugo/data/worksheets.json",
-    );
-    writeFileSync(manifestPath, JSON.stringify({ slugs: generated }, null, 2));
+  if (fullRun) {
+    writeFileSync(manifestPath, manifest);
     console.log(
       `\nManifest: hugo/data/worksheets.json (${generated.length} badges)`,
     );

@@ -96,12 +96,11 @@
 
     <aside class="badge-aside">
         {{ $resourceRows := slice }}
-        {{ $worksheets := index hugo.Data "worksheets" }}
-        {{ if and $worksheets (in $worksheets.slugs $slug) }}
+        {{ range partial "merit-badges/worksheet-links.html" (dict "slug" $slug) }}
           {{ $resourceRows = $resourceRows | append (dict
             "icon" "download-simple"
-            "label" "Fillable worksheet"
-            "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
+            "label" .label
+            "url" .url
             "external" true) }}
         {{ end }}
         {{ if $json.pamphlet_url }}

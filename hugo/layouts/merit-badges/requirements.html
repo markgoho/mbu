@@ -31,11 +31,10 @@
   {{ with $json.pamphlet_url }}
     {{ $links = $links | append (dict "url" . "label" "Download Free Pamphlet" "icon" "download-simple" "external" true) }}
   {{ end }}
-  {{ $worksheets := index hugo.Data "worksheets" }}
-  {{ if and $worksheets (in $worksheets.slugs $slug) }}
+  {{ range partial "merit-badges/worksheet-links.html" (dict "slug" $slug) }}
     {{ $links = $links | append (dict
-      "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
-      "label" "Download Fillable Worksheet"
+      "url" .url
+      "label" (cond (eq .label "Fillable worksheet") "Download Fillable Worksheet" .label)
       "icon" "download-simple"
       "external" true
       "hide_on_mobile" true) }}

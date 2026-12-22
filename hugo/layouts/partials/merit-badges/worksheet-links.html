@@ -1,0 +1,26 @@
+{{/* merit-badges/worksheet-links.html
+
+  The fillable worksheet links for one badge, as {url, label} dicts. A badge
+  whose options fill many pages has one complete worksheet per option
+  (hugo/data/worksheets.json, written by scripts/generate-worksheets.ts), and
+  those replace the single link. No worksheet, no links.
+
+  Params: slug - the badge's slug
+*/}}
+{{ $links := slice }}
+{{ $slug := .slug }}
+{{ $worksheets := index hugo.Data "worksheets" }}
+{{ if and $worksheets (in $worksheets.slugs $slug) }}
+  {{ with index ($worksheets.options | default dict) $slug }}
+    {{ range . }}
+      {{ $links = $links | append (dict
+        "url" (printf "/merit-badges/%s/%s" $slug .file)
+        "label" (printf "%s worksheet" .label)) }}
+    {{ end }}
+  {{ else }}
+    {{ $links = $links | append (dict
+      "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
+      "label" "Fillable worksheet") }}
+  {{ end }}
+{{ end }}
+{{ return $links }}

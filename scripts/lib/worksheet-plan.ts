@@ -70,8 +70,9 @@ export interface PlanEntry {
    */
   prompt?: string;
   /**
-   * Give each option its own pages at the end, with an index here, so a Scout
-   * prints only the pages for the option they picked.
+   * Make one worksheet per option as well: the whole badge, with only that
+   * option here. In the full worksheet each option gets its own pages at the
+   * end, with an index here. For a requirement where a Scout picks one option.
    */
   optionPages?: boolean;
 }
@@ -184,4 +185,29 @@ export function planLabel(path: string): string {
     })
     .join("")
     .trim();
+}
+
+export interface OptionVariant {
+  /** The option's own ID, used in the file name: "beef-cattle". */
+  id: string;
+  /** "Beef Cattle", from "Option A—Beef Cattle. Do ALL of the following:". */
+  label: string;
+  requirements: Requirement[];
+}
+
+/** The badge once per option, for a plan with `optionPages`. */
+export function optionVariants(
+  plan: WorksheetPlan | undefined,
+  reqs: Requirement[],
+): OptionVariant[] {
+  const split = reqs.find(r => plan?.[r.path]?.optionPages);
+  return (split?.subrequirements ?? []).map(option => ({
+    id: option.path.split(".").at(-1)!,
+    label: option.text
+      .split(/\.\s/)[0]!
+      .replace(/^Option [A-Z]\s*[—–-]\s*/, ""),
+    requirements: reqs.map(r =>
+      r === split ? { ...r, subrequirements: [option] } : r,
+    ),
+  }));
 }
