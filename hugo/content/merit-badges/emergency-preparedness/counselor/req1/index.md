@@ -45,7 +45,7 @@ The same words in every row | "Call 911" is a response for most of them. Ask wha
 
 ## What to listen for in 1b
 
-These are the points that keep someone alive, not a script. If an answer goes against one, ask what could go wrong with it. If the Scout doesn't see the danger, tell them.
+These are the points that keep someone alive, not a script. If an answer goes against one, ask what could go wrong with it. If the Scout doesn't see the danger, tell them, and ask what they'd do instead.
 
 ### At home
 
@@ -105,7 +105,7 @@ In a car near a tornado | The pamphlet says never to try to drive away. [Ready.g
 1b: Eight emergencies | Not met yet. It says ten. Ask which two more are closest to home.
 1b: An emergency that isn't on the list, such as a pandemic | It's a good one to discuss, but the ten come from the list.
 1b: Slides, a poster or a video instead of a chart | Your approval makes it fine. It still has to show five aspects for each of ten.
-1b: The chart looks copied, or written by an AI tool | Don't accuse. Pick three rows from different parts of the list, and ask the Scout to talk you through them. If one isn't their own thinking, they rework the chart and go over it with you again.
+1b: The chart looks copied, or written by an AI tool | Don't accuse. Pick three rows from different parts of the list, and ask the Scout to talk you through them. If they can't explain one, that row isn't done yet. Check a few more. They rework the ones they can't explain, and go over those with you.
 1b: A chart from a family or patrol working together | Working together is fine. Each Scout brings their own ten and discusses them with you.
 1b: The Scout skips violence in a public place, or any other hard topic | That's their choice. Don't ask why.
 1b: The Scout has been through one of these | Follow their lead. Thank them if they share it, and don't dig.

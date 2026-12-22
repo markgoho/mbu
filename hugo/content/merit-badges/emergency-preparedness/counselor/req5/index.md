@@ -18,7 +18,7 @@ All three parts, **shown**. Real gear, homemade gear or a mock-up all work. The 
 **Three** ways. Between them they do both jobs: get noticed, and send a message.
 
 - **Get noticed:** a mirror flash, three fires in a triangle, smoke, bright cloth, waving
-- **Send a message:** symbols on the ground, or body signals
+- **Send a message:** [symbols on the ground](#ground-symbols), or body signals
 
 Aircraft **or** drones: either is enough. The pamphlet doesn't mention drones. The same signals work for one with a camera.
 {{< /mbc/expect >}}

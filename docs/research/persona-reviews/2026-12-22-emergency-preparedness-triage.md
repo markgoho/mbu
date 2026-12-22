@@ -68,3 +68,25 @@ His open questions: a crew or ship stands in for the troop in 8b (new row). The 
 | T12 | Terms run past the measure | Moved: shared style. |
 
 His open question: the pamphlet's drawing of the blanket stretcher (page 77) is now cited. The pamphlet has no table of the ground symbols, so the FAA page stays the source.
+
+# Recheck, on commit 42d05556
+
+Every round 1 finding is resolved, accepted as declined, or tracked as shared, apart from two of Ines's (below).
+
+| Id | Finding | Decision |
+|---|---|---|
+| D10 | Lockdown and fire drills share the same helper jobs | Fixed. |
+| H11 | One weak row sends back the whole chart (major) | Fixed. **Ruling:** only the rows the Scout can't explain aren't done. |
+| H12 | The towel row refuses what the pamphlet teaches (major) | Fixed. **Ruling:** not refused for that alone; ask about the power first. |
+| H13 | A pack as the patient needs patient care | Fixed. |
+| I5 | Wants a question on every "not met yet" row | Declined again. The missing number is the answer. |
+| I6 | Wants a way into 7b and 10b, and a depth question | Declined. The Ask lines on 7 and 10 already start from the Scout's own town and next year. |
+| I9 | "Tell them" should end with the Scout | Fixed. |
+| I10 | "Teach why" gives the reason away | Fixed: ask first. |
+| T13 | The plan never says when to go over 1b, 2, 3 | Fixed. |
+| T14 | "Accept either" points at ice | Fixed. |
+| T15 | Two links on 8 look alike | Fixed. |
+| T16 | 3b tucked inside 3a's bullet | Fixed. |
+| T17 | 5a doesn't point to its table | Fixed. |
+
+Hank had two major findings, so he rechecks once more. The rest were minor or polish.

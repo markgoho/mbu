@@ -46,7 +46,7 @@ A folding stretcher, or a camp cot | Not improvised. It can be used to practice 
 Built, but never lifted | Not met yet. It says show ways to **transport**. A few steps with a load is enough.
 A model made with pencils and a handkerchief | Good for planning. The Scout still builds and carries the real thing.
 A stretcher made for First Aid 10e | They can build the same kind again, but they show it again here. The two requirements look alike and don't match exactly (4.2.3.6).
-Only the Scout and a parent are there | That works. The parent takes the other end, and a loaded pack is the patient.
+Only the Scout and a parent are there | That works. The parent takes the other end, and a loaded pack is the patient. The Scout treats it as a person: padded, secured, kept level and checked on along the way.
 Six Scouts to get through | Take turns as builder and leader. Each Scout shows two kinds. The others can carry.
 The Scout can't lift, because of an injury or a disability | Talk with the unit leader and the parents. See [A Scout with special needs](../#different-scouts).
 {{< /mbc/qa >}}

@@ -63,7 +63,7 @@ Fire | No matches or candles. Red or orange paper can stand in for flames.
 
 {{< mbc/qa >}}
 4a: Straight to the broom handle | Ask "Is there a way to make the wire dead first?" Cutting the power is safer.
-4a: A dry towel or a rolled-up newspaper | The pamphlet lists both. Don't refuse them **if** cutting the power came first. Teach why a long wooden handle is better: it keeps hands away from the wire. If they aren't sure, waiting for help is right.
+4a: A dry towel or a rolled-up newspaper | The pamphlet lists both. Don't refuse them for that alone. Ask first whether they could cut the power. Then ask why a long wooden handle might be better: it keeps hands away from the wire. If they aren't sure it's safe, waiting for help is right.
 4a: The same rescue for a fallen power line | Dangerous. A broom handle doesn't protect anyone from a power line. They stay well back, keep others away and call 911. The requirement asks only about a household wire.
 4b: "I'd hold my breath and run in" | Not yet. They can't see or smell the gas, or know how long the person will take to move. Firefighters bring their own air.
 4b: The person is lying just inside the open door | If the Scout can reach them from the doorstep without going in, pulling them out is fine.

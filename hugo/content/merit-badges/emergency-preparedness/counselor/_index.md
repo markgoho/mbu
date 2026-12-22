@@ -42,13 +42,14 @@ At the first session, settle what needs your OK, so nobody redoes work:
 
 - **1b:** the method, if it isn't a chart or a spreadsheet
 - **2c and 8c:** the checklist, if it isn't the pamphlet's
-- **3a:** the checklist, always, because the current pamphlet doesn't have one. **3b:** the five family activities. The Scout does 3a **or** 3b.
+- **3a:** the checklist, always, because the current pamphlet doesn't have one
+- **3b,** if the Scout picks it instead of 3a: the five family activities
 
 {{< mbc/timeline label="Suggested session plan" >}}
 First session | Talk and choose | Discuss 1a and give the OKs. Ask about First Aid (9). Then start what depends on other people: a project or drill to join (8d), how the community prepares (7b) and, for 10a, someone to interview.
-At home | Chart, then family | The Scout does the chart (1b) first, because the family meeting (2a) works from it. Then the fire escape plan (2b), the family kit (2c) and either 3a or 3b. You go over it together afterward.
+At home | Chart, then family | The Scout does the chart (1b) first, because the family meeting (2a) works from it. Then the fire escape plan (2b), the family kit (2c) and either 3a or 3b.
 Hands-on session | Outdoors, with helpers | 4, 5 and 6, at a troop meeting or a campout. You need someone to play the victim for 4, and at least one more pair of hands for 6.
-Last sessions | Serve and look back | Talk over 7 and 8a, go through the plan and pack (8b, 8c), review the project (8d) and finish with 10.
+Last sessions | Serve and look back | Go over the chart and the family's work (1b, 2, 3). Talk over 7 and 8a, go through the plan and pack (8b, 8c), review the project (8d) and finish with 10.
 {{< /mbc/timeline >}}
 
 This is a suggestion, not a rule. The requirements can be done in any order, except that 2a uses the chart from 1b.
@@ -86,7 +87,7 @@ On these pages, an **Ask** line gives you a question to open the conversation. N
 
 {{< mbc/qa >}}
 The pamphlet doesn't match the requirements | Parts of it are older than the current list. It calls the chart "requirement 2", for example, and it doesn't have a home safety checklist for 3a. Go by the requirements. Use the pamphlet for the facts.
-The answer matches the pamphlet but not newer advice, or the other way round | Accept either if it wouldn't hurt anyone, and teach the difference. The likely ones are [lightning and tornadoes](req1/#where-the-pamphlet-and-newer-advice-differ), [how much water to store](req2/#checklists-for-2c), and [towels, ice and wading](req4/#situations).
+The answer matches the pamphlet but not newer advice, or the other way round | Accept either if it wouldn't hurt anyone, and teach the difference. The likely ones are [lightning and tornadoes](req1/#where-the-pamphlet-and-newer-advice-differ), [how much water to store](req2/#checklists-for-2c), [a towel on a live wire](req4/#4a-and-4b-wires-and-carbon-monoxide) and [wading in](req4/#4c-and-4d-fire-and-water). Crawling out on ice is the exception: the Scout shows a rescue from shore.
 The answer would put the Scout in danger | Not yet. Running into a smoky house, or water on a grease fire, isn't preparedness. Correct it, and let the Scout answer again.
 A filled-in worksheet | It can serve as the chart for 1b or the written plan for 8b. It can't replace discussing or showing, and you can't require one (7.0.4.8).
 {{< /mbc/qa >}}

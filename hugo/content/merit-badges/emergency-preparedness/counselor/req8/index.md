@@ -10,7 +10,7 @@ Look for the project (8d) at the first session. It depends on someone else's cal
 
 **You can't ask for:** a real emergency, a project the Scout leads, a plan the troop has adopted, a new pack, or a minimum number of hours.
 
-**Find it on this page:** [what to listen for in 8a](#what-to-listen-for-in-8a), [duties, plan and pack](#8a-to-8c-duties-plan-and-pack), [what counts as a project](#8d-what-counts-as-a-project).
+**Find it on this page:** [the four services in 8a](#what-to-listen-for-in-8a), [situations for 8a to 8c](#8a-to-8c-duties-plan-and-pack), [what counts as a project in 8d](#8d-what-counts-as-a-project).
 
 {{< mbc/expect path="8.a" >}}
 All four services, and three things for each: the **duties**, the **training** and the **safety precautions**. A few points for each is enough.
@@ -73,7 +73,7 @@ A page is enough. Names can be jobs ("patrol leader calls two Scouts"), so no ph
 ### 8d: What counts as a project
 
 {{< mbc/qa >}}
-A school fire drill or lockdown drill | Filing out with the class is following a drill, not taking part in a **service** project. Helping to run it is: guiding younger students, checking rooms off with a teacher, or watching the clock.
+A school fire drill or lockdown drill | Filing out with the class is following a drill, not taking part in a **service** project. Helping to run one is, such as guiding younger students in a fire drill or checking names with a teacher at the meeting spot.
 Only the phone calls for a troop mobilization | Not met yet. Calls alone test the plan in 8b. 8d asks for a service project, so there has to be some service, real or practiced. The pamphlet reads it the same way. Add something to do on arrival.
 A mock accident, a lost-person search, a shelter set-up or a messenger run | All fine, and all in the pamphlet. A troop can run one in an evening.
 A role as a victim in a county disaster drill | Fine. The exercise needs one, and they see it from the inside.
