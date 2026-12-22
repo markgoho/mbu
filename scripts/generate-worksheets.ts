@@ -1807,6 +1807,63 @@ function addHeader(sheet: Sheet, data: BadgeData, option?: string): void {
   });
 }
 
+/**
+ * Points to the shorter worksheets on page 1, before a Scout types answers
+ * here that they would have to type again there.
+ */
+function addOptionCallout(sheet: Sheet, slug: string, req: string): void {
+  const { font } = sheet;
+  const url = `${SITE}/merit-badges/${slug}/`;
+  const height = 42;
+  sheet.blocks.push({
+    height,
+    space: 10,
+    draw(page, top) {
+      page.drawRectangle({
+        x: MARGIN_X,
+        y: top - height,
+        width: CONTENT_W,
+        height,
+        color: HEAD_FILL,
+      });
+      const x = MARGIN_X + 10;
+      page.drawText(`Already picked your option for requirement ${req}?`, {
+        x,
+        y: top - 17,
+        size: SIZE_BODY,
+        font,
+        color: INK,
+      });
+      const lead = "Get the shorter worksheet with only that option: ";
+      const y = top - 32;
+      page.drawText(lead, { x, y, size: SIZE_BODY, font, color: INK });
+      const linkX = x + font.widthOfTextAtSize(lead, SIZE_BODY);
+      page.drawText(url, { x: linkX, y, size: SIZE_BODY, font, color: OLIVE });
+      const { context } = page.doc;
+      page.node.addAnnot(
+        context.register(
+          context.obj({
+            Type: "Annot",
+            Subtype: "Link",
+            Rect: [
+              linkX,
+              y - 3,
+              linkX + font.widthOfTextAtSize(url, SIZE_BODY),
+              y + SIZE_BODY,
+            ],
+            Border: [0, 0, 0],
+            A: {
+              Type: "Action",
+              S: "URI",
+              URI: PDFString.of(`https://${url}#worksheet-options`),
+            },
+          }),
+        ),
+      );
+    },
+  });
+}
+
 /** Place blocks onto pages, moving a block (and anything it keeps with) to a new page when it won't fit. */
 function layOut(doc: PDFDocument, blocks: Block[]): void {
   const usable = PAGE_H - MARGIN_TOP - CONTENT_BOTTOM;
@@ -1991,6 +2048,8 @@ async function generateWorksheet(
     options: [],
   };
   addHeader(sheet, data, option);
+  const split = option ? undefined : optionVariants(plan, data.requirements)[0];
+  if (split) addOptionCallout(sheet, data.slug, split.requirement);
   if (plan) collectLogs(sheet, data.requirements, plan);
   for (const req of data.requirements) {
     if (plan) renderPlanned(sheet, req, plan, 0);
@@ -2043,7 +2102,10 @@ async function main(): Promise<void> {
 
   const generated: string[] = [];
   // Badges with a worksheet per option, for the site's download links.
-  const options: Record<string, { label: string; file: string }[]> = {};
+  const options: Record<
+    string,
+    { requirement: string; worksheets: { label: string; file: string }[] }
+  > = {};
   const stale: string[] = [];
   const accept = process.argv.includes("--accept");
   const reviewed: Record<string, PlanHashes> = existsSync(HASH_FILE)
@@ -2077,10 +2139,13 @@ async function main(): Promise<void> {
     generated.push(slug);
     const variants = optionVariants(plan, data.requirements);
     if (variants.length) {
-      options[slug] = variants.map(v => ({
-        label: v.label,
-        file: `${slug}-${v.id}-merit-badge-worksheet.pdf`,
-      }));
+      options[slug] = {
+        requirement: variants[0]!.requirement,
+        worksheets: variants.map(v => ({
+          label: v.label,
+          file: `${slug}-${v.id}-merit-badge-worksheet.pdf`,
+        })),
+      };
     }
     const files = [
       {
@@ -2090,7 +2155,7 @@ async function main(): Promise<void> {
     ];
     for (const [i, v] of variants.entries()) {
       files.push({
-        file: options[slug]![i]!.file,
+        file: options[slug]!.worksheets[i]!.file,
         pdf: await generateWorksheet(
           { ...data, requirements: v.requirements },
           plan,

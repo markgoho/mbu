@@ -31,10 +31,11 @@
   {{ with $json.pamphlet_url }}
     {{ $links = $links | append (dict "url" . "label" "Download Free Pamphlet" "icon" "download-simple" "external" true) }}
   {{ end }}
-  {{ range partial "merit-badges/worksheet-links.html" (dict "slug" $slug) }}
+  {{ $worksheets := index hugo.Data "worksheets" }}
+  {{ if and $worksheets (in $worksheets.slugs $slug) }}
     {{ $links = $links | append (dict
-      "url" .url
-      "label" (cond (eq .label "Fillable worksheet") "Download Fillable Worksheet" .label)
+      "url" (printf "/merit-badges/%s/%s-merit-badge-worksheet.pdf" $slug $slug)
+      "label" (cond (isset ($worksheets.options | default dict) $slug) "Download Fillable Worksheet (all options)" "Download Fillable Worksheet")
       "icon" "download-simple"
       "external" true
       "hide_on_mobile" true) }}
@@ -61,6 +62,7 @@
     <div class="req-main">
       {{ partial "discontinued-notice.html" $json }}
       {{ partial "req-key.html" (dict "brief" true) }}
+      {{ partial "merit-badges/worksheet-options.html" (dict "slug" $slug) }}
 
       {{/* Search results name the award from this, not the page's h1
         ("Camping Requirements"); search.ts adds "Merit Badge". */}}

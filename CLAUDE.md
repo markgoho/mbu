@@ -57,7 +57,7 @@ bun run check:worksheets                # What CI runs: the committed PDFs match
 bun run worksheets --accept             # Record that the plans fit the current requirement text
 ```
 
-A badge with a plan in `scripts/worksheet-plans/<slug>.ts` gets the answer space the plan names; the others get a guess from the verbs. A plan holds our labels only, never requirement text. Every label must trace to the requirement's own words or say "(optional)". Put a wide table in a `log`: it prints landscape at the end. `optionPages` on a "do ONE of these" requirement also makes one complete PDF per option, and the site links those instead; use it only where each option fills several pages. When synced text changes under a plan, the check fails: review the plan first, then run `--accept`.
+A badge with a plan in `scripts/worksheet-plans/<slug>.ts` gets the answer space the plan names; the others get a guess from the verbs. A plan holds our labels only, never requirement text. Every label must trace to the requirement's own words or say "(optional)". Put a wide table in a `log`: it prints landscape at the end. `optionPages` on a "do ONE of these" requirement also makes one complete PDF per option, which the site and page 1 of the full PDF point to in a callout; use it only where each option fills several pages. When synced text changes under a plan, the check fails: review the plan first, then run `--accept`.
 
 ### Local event platform
 

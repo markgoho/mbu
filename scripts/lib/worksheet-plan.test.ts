@@ -110,9 +110,9 @@ test("optionVariants gives the whole badge once per option", () => {
     },
   ];
   const variants = optionVariants({ "2": { optionPages: true } }, badge);
-  expect(variants.map(v => [v.id, v.label])).toEqual([
-    ["beef-cattle", "Beef Cattle"],
-    ["hog", "Hog"],
+  expect(variants.map(v => [v.id, v.label, v.requirement])).toEqual([
+    ["beef-cattle", "Beef Cattle", "2"],
+    ["hog", "Hog", "2"],
   ]);
   expect(variants[1]!.requirements[0]).toBe(reqs[0]!);
   expect(

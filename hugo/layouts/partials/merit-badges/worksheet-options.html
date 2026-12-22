@@ -1,0 +1,26 @@
+{{/* merit-badges/worksheet-options.html
+
+  The callout to a badge's shorter worksheets, one per option. Only a badge
+  whose options fill many pages has them (hugo/data/worksheets.json, written
+  by scripts/generate-worksheets.ts); others render nothing. The full
+  worksheet links to #worksheet-options on the landing page.
+
+  Params: slug - the badge's slug
+*/}}
+{{ $slug := .slug }}
+{{ with index ((index hugo.Data "worksheets").options | default dict) $slug }}
+  {{ with resources.Get "css/components/worksheet-options.css" | minify }}
+    <style>{{ .Content | safeCSS }}</style>
+  {{ end }}
+  <section class="worksheet-options" id="worksheet-options" aria-labelledby="worksheet-options-title" data-pagefind-ignore>
+    <h2 class="worksheet-options__title" id="worksheet-options-title">Already picked your option?</h2>
+    <p>Get a shorter worksheet: every requirement, with only your option for requirement {{ .requirement }}.</p>
+    <ul>
+      {{ range .worksheets }}
+        <li>
+          <a href="/merit-badges/{{ $slug }}/{{ .file }}" target="_blank" rel="noopener" aria-label="{{ .label }} worksheet">{{ .label }}</a>
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+{{ end }}
