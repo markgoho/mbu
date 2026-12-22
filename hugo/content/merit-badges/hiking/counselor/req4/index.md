@@ -30,7 +30,9 @@ Your part comes **before** each hike: read the plan, ask about anything that wor
 
 ## Before you approve a plan
 
-The three parts above are what the text asks for. Your approval says two more things: this route is long enough to count, and it's sensible to start. Start with "Walk me through the day. Why this route?" and let the Scout talk. Then ask about anything below that hasn't come up. They can answer out loud, and don't have to write it in.
+The three parts above are what the text asks for. Your approval says two more things: this route is long enough to count, and it's sensible to start.
+
+**Start with:** "Walk me through the day. Why this route?" Let the Scout talk, then ask about anything below that hasn't come up. With a younger Scout, take one part at a time. They can answer out loud, and don't have to write it in. If the plan came by email and already covers these, you can approve it without a call.
 
 {{< mbc/qa >}}
 Distance | Does the route add up to 10 or 20? Suggest a little extra. An app and a trail sign often disagree by half a mile.
@@ -53,7 +55,7 @@ If something isn't safe, say what needs to change and approve it when it has. Ho
 {{< mbc/qa >}}
 The hike happened, and the plan came afterward | That hike doesn't count. The text says "before starting the hike". Be kind about it, and approve the next one now.
 A parent or leader approved the written plan because you couldn't be reached | It's approved, if they said yes before the start. This guide counts them as a designee even if you hadn't named them. Name them for next time.
-Hikes from before the Scout met you | The same rule. A written plan that a leader or parent approved before the start can count, and accepting earlier work is then your call. If there was no written plan, or nobody approved it, you can't accept the hike: "work that did not meet the requirement as written must not be accepted" (7.0.0.3). Hikes from before joining Scouts BSA, Venturing or Sea Scouts don't count either (7.0.0.0).
+Hikes from before the Scout met you | If a leader or parent approved a written plan before the start, this guide suggests accepting the hike, though earlier work is your call (7.0.0.3). If there was no written plan, or nobody approved it, you can't accept the hike: "work that did not meet the requirement as written must not be accepted" (7.0.0.3). Hikes from before joining Scouts BSA, Venturing or Sea Scouts don't count either (7.0.0.0).
 The Scout went after sending the plan, but before you answered | Not approved, so it doesn't count as written. If a leader or parent looked over the plan and said yes before the start, it's approved. This is why it helps to agree on a deadline and a backup person.
 The same plan for all four 10-mile hikes | Fine if it's the same route. The Scout goes over it before each hike and changes what the date and weather change. You approve it each time.
 The whole patrol hands in one plan | They can work out the route together. Each Scout prepares a plan of their own, with their own clothing, equipment and lunch.
@@ -91,17 +93,17 @@ Two hikes in one day | One of them counts. Each hike is on a different day.
 A night hike that finishes after midnight | One hike, if they didn't stop to sleep. The next hike is on another day.
 Hikes on a trek, such as five days in a row | They can count. Requirement 5 plans for "one continuous trek". Each day needs its own 10 or 20 continuous miles, and camping overnight comes **between** hikes, not in the middle of one. The Scout can hand in one plan before the trek if it shows each day's route and lunch, and a clothing and equipment list that covers the trek.
 Two 10-mile days in one weekend | Allowed. Ask how they felt after the last one before you approve it.
-The 20-mile hike first | Allowed, though it's the hardest one, so suggest a 10 first. You can't require it. Look for daylight, water, shoes they've walked in and a place to stop early, and hold your approval only if one of those is missing.
+The 20-mile hike first | Allowed, though it's the hardest one, so suggest a 10 first. You can't require it. Go through the checklist above, with extra care for daylight, water and a place to stop early. Hold your approval only for a specific safety problem, and say what would fix it.
 {{< /mbc/qa >}}
 
 ### Hikes that count for something else
 
 {{< mbc/qa >}}
 A hike that was also the hike for a rank | Fine. The person who signs the rank requirement checks everything that one asks (4.2.3.6).
-A hike also used for Camping, Backpacking or another merit badge | The current requirements don't rule it out, but an older official note did (below). Suggest separate hikes, and say so early. If the Scout has already done one hike for both, this guide wouldn't refuse it on the old note alone. It has to do everything each badge asks (4.2.3.6). Your council advancement committee can tell you if it goes by the note.
 Cooking the trail meals for the Cooking merit badge on one of these hikes | It doesn't fit well. Cooking asks for two meals and a snack on the trail, and here there's one meal stop. Use another hike, and a short one will do.
+A hike also used for Camping, Backpacking or another merit badge | The current requirements don't rule it out, but an older official note did (below). Suggest separate hikes, and say so early. If the Scout has already done one hike for both, this guide wouldn't refuse it on the old note alone. It has to do everything each badge asks (4.2.3.6). Your council advancement committee can tell you if it goes by the note.
 {{< /mbc/qa >}}
 
-The older note is in the [2023 requirements book](https://scouting.org/wp-content/uploads/2025/02/final-SBSA_Requirements_2023.pdf), after requirement 5. It isn't on the [current page](https://www.scouting.org/merit-badges/hiking/), and this guide found no announcement either way:
+**The older note, no longer in the requirements.** It was in the [2023 requirements book](https://scouting.org/wp-content/uploads/2025/02/final-SBSA_Requirements_2023.pdf), after requirement 5. It isn't on the [current page](https://www.scouting.org/merit-badges/hiking/), and this guide found no announcement either way:
 
 > The required hikes for this badge may be used in fulfilling hiking requirements for rank advancement. However, these hikes cannot be used to fulfill requirements of other merit badges.

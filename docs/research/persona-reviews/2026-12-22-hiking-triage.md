@@ -63,3 +63,22 @@ The Guide to Advancement topics he lists were all read in the section PDFs. Repe
 | T9 | Ten ungrouped judgment calls | Fixed: three groups. |
 | T10 | Undersold link | Fixed. |
 | T11, T12 | Hub icons and search | Shared; reported. |
+
+## Recheck, on commit 91884acc
+
+Same personas and models. Only minor and polish findings, so there was no second recheck.
+
+| Id | Finding | Decision |
+|---|---|---|
+| D1 | Still not explained here | Open, in #363. |
+| D11, H9 | "Only if one of those is missing" is narrower than the checklist | Fixed. |
+| H10 | "Your call" gives no help with earlier hikes | Fixed. **Ruling:** the guide suggests accepting them if a written plan was approved before the start. |
+| H11 | The opener doesn't fit a plan sent by email | Fixed: a plan that covers the checklist can be approved without a call. |
+| I6 | Age guidance on requirement pages | Changed: one line for a younger Scout in the requirement 4 checklist. |
+| T13 | The "does a hike count?" pointer lands too high | Fixed: three links. |
+| T14 | The page ends on the old rule | Fixed: labeled as no longer in the requirements. |
+| T15 | Opening question is buried | Fixed. |
+| T16 | An "accept either" ruling inside a glossary entry | Fixed. |
+| T17 | Two rows don't stand alone | Fixed. |
+| T18 | The Outdoor Code's lines blur on a phone | Fixed: a list. |
+| T5, T11, T12 | Shared heading size, hub icons, hub search | Open, reported to the coordinator. |

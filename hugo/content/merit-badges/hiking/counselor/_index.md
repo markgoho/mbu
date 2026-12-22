@@ -63,7 +63,7 @@ On these pages, an **Ask** line gives you a question to open the conversation. N
 
 ## Judgment calls
 
-**Does a hike count?** Hikes from before you met, hikes used for a rank or another badge, short ones and split ones are all on the [requirement 4 page](/merit-badges/hiking/counselor/req4/#situations).
+**Does a hike count?** Requirement 4 covers [hikes from before you met](/merit-badges/hiking/counselor/req4/#plans-and-approval), [short and split hikes](/merit-badges/hiking/counselor/req4/#which-miles-count), and [hikes used for a rank or another badge](/merit-badges/hiking/counselor/req4/#hikes-that-count-for-something-else).
 
 ### Work done elsewhere
 

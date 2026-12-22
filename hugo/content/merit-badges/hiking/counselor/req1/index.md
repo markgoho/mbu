@@ -66,7 +66,7 @@ Snakebite | Move away from the snake, call 911, take off rings, keep the person 
 Sources disagree on these. Accept either answer.
 
 {{< mbc/qa >}}
-Altitude sickness | The pamphlet says "Descend, descend, descend!" First aid courses often say to stop and rest first, and go down if it gets worse. Going down is never wrong.
+Altitude: rest first, or go down | The pamphlet says "Descend, descend, descend!" First aid courses often say to stop and rest first, and go down if it gets worse. Going down is never wrong.
 Getting a stinger out | Scrape or pluck. Speed matters more than the tool.
 The shoe on a sprained ankle | Off to wrap the ankle, then loosened and back on; or left on for support, laces loose, until help comes.
 Spreading out in lightning (1a) | The pamphlet: 100 feet apart. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss03/): at least 20 feet. Both say to wait 30 minutes after the last thunder. A building or a hard-topped car comes first.

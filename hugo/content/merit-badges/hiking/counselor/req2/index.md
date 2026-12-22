@@ -41,7 +41,7 @@ All five points, explained, and shown where that's possible:
 ## Trail manners for 2a
 
 {{< mbc/terms >}}
-Who gives way | People coming down give way to people going up. For horses, stop and ask the lead rider; usually you step off on the downhill side and stand quietly. For bikes, posted rules often have the rider yield, and the pamphlet has hikers step aside. Accept either.
+Who gives way | People coming down give way to people going up. For horses, stop and ask the lead rider; usually you step off on the downhill side and stand quietly.
 On a road | On the sidewalk if there is one. If not, single file on the left, facing traffic.
 {{< /mbc/terms >}}
 
@@ -59,11 +59,12 @@ On a road | On the sidewalk if there is one. If not, single file on the left, fa
 
 ## The Outdoor Code for 2c
 
-> As an American, I will do my best to:\
-> Be clean in my outdoor manners.\
-> Be careful with fire.\
-> Be considerate in the outdoors.\
-> Be conservation minded.
+> As an American, I will do my best to:
+>
+> - Be clean in my outdoor manners.
+> - Be careful with fire.
+> - Be considerate in the outdoors.
+> - Be conservation minded.
 >
 > — [Scouting America](https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/)
 
@@ -72,6 +73,7 @@ On a road | On the sidewalk if there is one. If not, single file on the left, fa
 {{< mbc/qa >}}
 2a: Only daytime safety | Ask "What changes if you're still two miles out when it gets dark?" The text names both.
 2a: "Boots, always" or "never boots" | Neither is wrong. Ask why it suits their route. Trail shoes are fine for most hikes, and the pamphlet says to avoid heavy boots.
+2a: Who yields, the hiker or the bike? | Accept either. Posted rules often have the rider yield, and the pamphlet has hikers step aside.
 2a: You're meeting indoors or on video | "Where possible" covers it. They can still show a shoe, a sock and a hot spot being covered.
 2b: Read the seven aloud, and stopped | Half done. The discussion covers all seven. Take them one at a time: "Why does that one matter on a hike?"
 2b: Reasons that are all about campsites | The text says while hiking. Ask what it looks like on a day hike.
