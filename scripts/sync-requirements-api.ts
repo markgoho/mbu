@@ -101,6 +101,15 @@ const SUBREQUIREMENT_MODE_OVERRIDES: Record<
   "shotgun-shooting:1": { type: "all" },
   // "Choose one and do ALL": the choice is sheep or goat, not one of the parts.
   "animal-science:6.sheep-or-goat": { type: "all" },
+  // The Scout picks professions or a career, then does every part.
+  "health-care-professions:1": { type: "all" },
+  "health-care-professions:2": { type: "all" },
+  "health-care-professions:3": { type: "all" },
+  "health-care-professions:4": { type: "all" },
+  "health-care-professions:5": { type: "all" },
+  "veterinary-medicine:7": { type: "all" },
+  // "Do the following": the source marks it as a choice.
+  "traffic-safety:5": { type: "all" },
 };
 
 const REQUIREMENT_ID_OVERRIDES: Record<string, string> = {
