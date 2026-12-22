@@ -43,7 +43,7 @@ These are things to talk about, not a scorecard. A talk that skips one still mee
 
 {{< mbc/qa >}}
 They made it for school last year | Using it is your call (7.0.0.3). The presentation still has to be to you. Ask "What would you add now?"
-They sent a video | A video can be the thing they made. They still present it to you, live, in person or on a call.
+They sent a video | It depends on what's in it. If the Scout is presenting to you, using what they made, it counts: "make a presentation" doesn't set a format (10.1.2.0). If the video **is** the thing they made, they still present it to you, in person or on a call.
 It's a list of facts: age, school, pets | Not met yet. It has to be a creative way of describing themselves. Ask "If I met you without your name tag, how would I know it was you?" and let them build on that.
 It takes ninety seconds | Fine. No length is given.
 {{< /mbc/qa >}}

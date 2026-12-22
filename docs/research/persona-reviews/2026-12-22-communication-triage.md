@@ -75,3 +75,5 @@ Hank only, the last recheck the procedure allows. He would hand the guide on as 
 | H14 | 4: the follow-up question row has no ruling | Fixed · **Ruling** | Still met if they listened; the text doesn't ask for follow-up questions |
 | H15 | The parent line reads like a condition on 4 and 6 | Fixed | |
 | H16 | 3: improvised speech has no way forward | Fixed | |
+
+Changed after the last recheck: on 2a, a recording of the Scout presenting to the counselor counts (**Ruling**), because 10.1.2.0 says "make a presentation" doesn't set a format. The list of careers on 9 no longer reads as the pamphlet's own.

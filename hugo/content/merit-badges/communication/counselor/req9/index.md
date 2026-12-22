@@ -20,7 +20,7 @@ You may know someone in one of these jobs. Offer an introduction, with a parent 
 
 ## What counts as a career in communication
 
-Jobs where getting a message across is the main work. The field is wide, and so is the pamphlet's list:
+Jobs where getting a message across is the main work. The field is wide. These are examples, some of them from the pamphlet:
 
 {{< mbc/terms >}}
 News and media | Reporter, editor, photographer, producer, broadcaster
