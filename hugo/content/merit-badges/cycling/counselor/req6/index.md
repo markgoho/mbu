@@ -10,12 +10,14 @@ The Scout picks one option and does all of it. The test is with you. The rides a
 
 **You can't ask for:** both options, a certain bike, a GPS track, a written essay, times or speeds for the six rides, or that you come along.
 
-**Jump to:** [Option A, road](#option-a-road-biking), [Option B, trail](#option-b-trail-or-mixed-surface), [which rides count](#which-rides-count), [situations](#situations).
+**Jump to:** [Option A, road](#option-a-road-biking), [Option B, trail](#option-b-trail-or-mixed-surface), [which rides count](#which-rides-count).
+
+**Find a situation:** [the buddy](#the-buddy), [tests with you](#every-test-with-you), [road test](#6a1-the-road-safety-test), [trail skills and test](#6b1-and-6b2-the-trail-skills-and-test), [the six rides and the report](#6a2-and-6b4-the-six-rides-and-the-report), [the long ride](#6a3-and-6b5-the-long-ride), [other bikes](#bikes-that-arent-standard).
 
 {{< mbc/expect path="6" children="false" >}}
 - **One option,** the Scout's choice, start to finish
 - **A buddy on every ride.** Usually that's another youth. Their parent or guardian can be the buddy too ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A solo ride doesn't count.
-- **No e-bikes,** by [the note on the official page](/merit-badges/cycling/counselor/#no-electric-bikes)
+- **No e-bikes.** See [the official note, quoted in the overview](/merit-badges/cycling/counselor/#no-electric-bikes).
 {{< /mbc/expect >}}
 
 ## Option A: Road biking
@@ -26,16 +28,20 @@ You're there, riding with them or watching from the side. A parent or two leader
 
 {{< mbc/expect path="6.a.2" >}}
 - **Six separate rides:** two of at least 10 miles, two of at least 15, two of at least 25
-- **Not on main highways**
+- **Not on main highways.** The text doesn't define them: see [our reading](#main-highways).
 - **A report** that gives, for each ride, the date, the route and something interesting they saw. It can be written, typed, photos with notes, or told to you (10.1.2.0).
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.a.3" >}}
-One of the two, after all six rides, in eight hours or less from start to finish.
+One of the two, after all six rides, in eight hours or less. We read that as start to finish, stops included. Tell the Scout before they ride.
 
 - **6a3a:** they choose the roads themselves, mark 50 miles on a map, and follow it
 - **6a3b:** a tour's own route of 50 miles or more, then a map they make from its cue sheet, the list of turns
 {{< /mbc/expect >}}
+
+### 6a1: Setting it up
+
+Ride or drive the route yourself first. Pick a quiet hour, daylight and dry roads. Agree on a signal that means "pull over and stop." Before you go, ask "Where on this street would you rather not be? What will you do there?" That's coaching, not part of the test.
 
 ### 6a1: What to look for
 
@@ -44,12 +50,10 @@ One of the two, after all six rides, in eight hours or less from start to finish
 6a1a. The other left turn | Rides straight across, stops at the far corner, then crosses with the light or walks the bike in the crosswalk. The light street is fine for this. It doesn't need heavy traffic.
 6a1b. Right turn | Looks back, signals, checks for people crossing, and stays close to the right without swinging wide.
 6a1c. Right-turn-only lane | Moves left into the lane that goes straight, early, with a look and a signal. Doesn't go straight from the turn lane.
-6a1d. Road edge | A steady line a few feet out from the edge, clear of the gutter.
+6a1d. Road edge | A steady line a few feet out from the edge, clear of the gutter. Where the lane is too narrow for a car to pass safely, the middle of the lane is right.
 6a1d. Parked cars | Far enough out that an opening door can't reach them, and no weaving into the gaps.
 6a1e. Railroad tracks | Checks for trains, slows before the tracks, crosses as close to square as traffic allows, and doesn't brake or turn on the rails. Walking across is right when the angle is bad or it's wet.
 {{< /mbc/qa >}}
-
-Before you start, ride or drive the route yourself. Pick a quiet hour, daylight and dry roads. Agree on a signal that means "pull over and stop."
 
 ## Option B: Trail or mixed surface
 
@@ -89,7 +93,7 @@ After all six rides, 22 miles marked on a trail map by the Scout, then ridden in
 6b1a. Bike-body separation | The bike moves under them while their body stays steady: leaning it side to side, and pushing it forward and back.
 6b1a. Cornering | Slows down first, looks through the turn, and leans the bike more than the body.
 6b1b. Shifting | Shifts to an easier gear **before** the climb or obstacle, not while straining on it.
-6b1c. Going up | Weight a little forward, so the front wheel stays down and the back one grips. Sits for a steady climb, crouches when it's steep or loose, stands for a short push where the grip is good.
+6b1c. Going up | Chest low and weight just far enough forward to keep the front wheel down. Too far, and the back wheel spins. Sits for a steady climb, crouches when it's steep or loose, stands for a short push where the grip is good.
 6b1c. Going down | Off the saddle, pedals level, weight back as it gets steeper, both brakes used lightly.
 6b2a. Etiquette | Slows, calls out or rings a bell, and passes at walking speed. Bikes yield to walkers and horses. Going downhill, they yield to riders coming up.
 6b2b. Obstacle | Looks at it first and picks a safe choice. If riding, they lift the front wheel and stay off the brakes. If walking, they stop before it.
@@ -100,7 +104,7 @@ After all six rides, 22 miles marked on a trail map by the Scout, then ridden in
 
 The text says rides "of 10 miles each". This guide reads every distance here as a minimum.
 
-{{< mbc/qa compact="true" >}}
+{{< mbc/qa >}}
 A 12-mile ride | Counts as one of the 10s.
 A 30-mile ride | One 25. It isn't two 15s, or a 10 and a 15.
 Out 5, lunch, back 5 | One 10. A break doesn't end a ride.
@@ -109,7 +113,9 @@ Out 5, lunch, back 5 | One 10. A break doesn't end a ride.
 Lots of short rides that add up | None of them count. Each ride has to go the distance.
 {{< /mbc/qa >}}
 
-"Main highway" isn't defined. Our reading: interstates, and other roads built to carry fast, heavy traffic between places. A crossing at an intersection is fine, and so is a bike path beside one.
+### Main highways
+
+The text doesn't define "main highway". Our reading: interstates, and other roads built to carry fast, heavy traffic between places. A crossing at an intersection is fine, and so is a bike path beside one.
 
 ## Situations
 
@@ -118,10 +124,19 @@ Lots of short rides that add up | None of them count. Each ride has to go the di
 {{< mbc/qa >}}
 They rode alone | Doesn't count. The buddy system covers every ride in 6. Tell Scouts this on day one.
 A parent was the only one along | Fine. A parent or guardian can be their own child's buddy.
-A brother and sister, or a boy and a girl, as the pair | The current rule says a pair can't be mixed. A third youth or a parent fixes it. Tell them before the next ride. For a ride already taken in good faith, it's your call. We'd accept it, because nobody rode alone.
+A brother and sister, or a boy and a girl, as the pair | That isn't the buddy system, so the ride doesn't count. The rule: "Buddy pairs may not be mixed sex" ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A third youth or the Scout's own parent fixes it. Tell them on day one.
 The buddy is a friend who isn't a Scout | Our reading: fine. The rule says "two youth".
 The buddy turned back halfway | Then the Scout should have too, or joined another rider. Miles ridden alone don't count.
 A big organized tour | They still need a buddy. A crowd isn't one.
+Does an adult have to go along? | The requirement asks for a buddy, not an adult. A unit ride is a Scouting activity, so two registered leaders go. If two Scouts want to ride on their own, the parents decide, and they should check with the unit leader first. A parent riding along settles it.
+{{< /mbc/qa >}}
+
+### Every test with you
+
+{{< mbc/qa >}}
+They tell you how they'd do it | Not yet. It says demonstrate.
+A parent or leader tested them, or they sent a video | Not met. It says "with your counselor". If another Cycling counselor signed it on a partial, accept that (7.0.3.3).
+They missed something once | Stop, ask what they'd change, and ride it again. There's no limit on tries. If they keep missing it, end the test for today.
 {{< /mbc/qa >}}
 
 ### 6a1: The road safety test
@@ -129,12 +144,20 @@ A big organized tour | They still need a buddy. A crowd isn't one.
 {{< mbc/qa >}}
 A small town with no "urban street" | Any town street with light traffic, lanes and intersections works.
 No right-turn-only lane, or no tracks, nearby | You can't skip one or replace it with chalk lines. Use another day and another town. Tracks set in a street or a quiet spur line count. Use only public crossings.
-They tell you how they'd do it | Not yet. It says demonstrate.
-Another adult tested them, or they sent a video | Not met. It says "with your counselor".
-They forgot one shoulder check | Stop, talk, and ride it again. There's no limit on tries. If they keep missing it, end the test for today.
 A busy road opens up ahead | Turn off. Nothing asks for heavy traffic.
 How far from parked cars? | The pamphlet says about 3 feet, and the Scout's guide on this site says 4. What matters is that a door can't reach them.
 The Scout only wants to turn left by walking | Both ways are required. If the lane turn scares them, find a quieter street.
+{{< /mbc/qa >}}
+
+### 6b1 and 6b2: The trail skills and test
+
+{{< mbc/qa >}}
+6b1b: The bike has one gear | They need one with gears to show shifting. Borrow one.
+6b1c: Nothing steep nearby | A short hill is enough to show going up and down. They can tell you when they'd sit, crouch or stand on a bigger one.
+6b2a: Nobody else is on the trail | Have the parent or a leader walk toward them as the hiker, or ride up as the other cyclist.
+6b2b: They get off and walk every obstacle | Met. The text allows it.
+6b2c: This trail has no rocks, or no roots | All three are named. Use another trail or another day. A small patch of each is enough.
+6b2c: They walk the rocks | Walking is the right choice when it's too hard for them. This test is about riding, though, so find an easier patch. This is our reading.
 {{< /mbc/qa >}}
 
 ### 6a2 and 6b4: The six rides and the report
@@ -158,6 +181,7 @@ Did they really ride it? | Ask about the hardest hill or the best stop. If you s
 ### 6a3 and 6b5: The long ride
 
 {{< mbc/qa >}}
+They did the long ride before all six were done | It doesn't count as the long ride. The text says it comes after. It can count as one of the six, if it meets that text.
 Their map is on a phone | Fine, for laying it out and for following it. The official page links a mapping website.
 They downloaded someone else's 50-mile route | Not yet. "Lay out" means they choose the roads. They can use an app to draw it, and get ideas from other routes.
 6a3: Eight hours, with or without stops? | Our reading: from start to finish, stops included. That's a little over 6 miles an hour, so there's time for a long lunch.
@@ -176,6 +200,7 @@ They quit at mile 40, worn out or sick | That was the right choice. They try aga
 {{< mbc/qa >}}
 An e-bike with the motor off | Not met. The note says no electric or hybrid-electric bikes, and doesn't make an exception.
 A tricycle, handcycle or recumbent on the road option | Fine. It's powered by the rider, and option A doesn't name a kind of bike.
-A tandem | Option B allows it, if the Scout pedals along with the other rider. Option A doesn't mention one. Our reading: the same rule works for the road rides. In a safety test the Scout has to steer, so they sit in front. If they can't, because they're blind for example, ask the council advancement committee first.
+A tandem | Option B allows it, if the Scout pedals along with the other rider. Option A doesn't mention one. Our reading: the same rule works for the road rides. In a safety test the Scout has to steer, so they sit in front, if it fits them and they can hold, steer and stop it. If not, use another bike. If a disability rules that out, ask the council advancement committee first.
 A gravel or hybrid bike | Fine for either option.
+They switch from road to trail, or back | Allowed. A finished ride counts only if it meets the new option's text. An 8-mile ride on a trail you approve does. One on a street doesn't.
 {{< /mbc/qa >}}

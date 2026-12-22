@@ -23,7 +23,7 @@ cascade:
   badge: cycling
 ---
 
-Cycling is one of three badges a Scout can choose from for Eagle: **Cycling, Hiking or Swimming** (7.0.4.5). The seven rides in **requirement 6** set how long it takes: 150 miles on the road, or 52 on trails. You don't have to go on those rides. You do have to be there for the bike inspection (4), the riding skills (5) and the safety test in 6.
+Cycling is one of three badges a Scout can choose from for Eagle: **Cycling, Hiking or Swimming** (7.0.4.5). The seven rides in **requirement 6** set how long it takes: 150 miles on the road, or 52 on trails. You don't have to go on those rides. You do have to see the hands-on first aid (1b), the bike work (4), the riding skills (5) and the safety test in 6, plus the handling skills if they choose trails. The [full list](#see-it-or-take-it-on-evidence) is below.
 
 For the general rules (passed as written, no more and no less) see [Evaluating Requirements](/counselors/evaluating-requirements/). Numbers like (7.0.3.3) are topics in the [Guide to Advancement](https://www.scouting.org/resources/guide-to-advancement/), Scouting America's rulebook for advancement. Scouts working on the badge use the [Cycling guide](/merit-badges/cycling/guide/) and the official [*Cycling* pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf). Where these pages say "the pamphlet", they mean that one.
 
@@ -37,7 +37,7 @@ Tell every Scout at the first session. Someone who finds out after 100 miles on 
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). This holds out on the road and trail too, so the parent comes along for the safety test.
+- **Never one-on-one.** With one Scout, a parent or guardian is present. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). This holds out on the road and trail too, so the parent comes along for the safety test: riding with you, or standing where they can see you both.
 - **Calls and messages.** Copy an adult on every message (7.0.3.1). On video, cameras are on (7.0.4.12).
 - **Helmets on, every time.** Yours too. No helmet, no riding, even across a parking lot.
 - **Check the bike before anyone rides it.** Tires, brakes, and wheels held tight. If the brakes are bad, nobody rides it that day.
@@ -62,8 +62,10 @@ Fewer miles doesn't make B the easy one: trail miles are slower and harder. Ask 
 
 ## A plan that works
 
+Before anything else, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
+
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and choose | Hazards (1a), and clothing and gear (3). Road or trail? What bike, and who's the buddy? For trails, agree on which ones (6b4). Explain what the ride report needs.
+First session | Talk and choose | Hazards (1a), and clothing and gear (3). Road or trail? What bike, and who's the buddy? Ask them to look up the bike laws (2) before bike day, because 4f needs them. For trails, agree on which ones (6b4). Explain what the ride report needs.
 Second session | Bike day | Everyone brings a bike and a checklist. Inspect, adjust and fix a flat (4). Then the riding skills in an empty lot (5).
 Third session | The safety test | Go over the laws and how to ride in traffic (2), then ride it (6a1). For the trail option, 2 is still a talk; then the trail skills, the test and the trail rules (6b1 to 6b3).
 Over the next weeks | Six rides | Shortest first is wise, not required. The Scout notes the date, the route and what they saw after each one. Fit in first aid (1b).
@@ -71,7 +73,7 @@ When the six are done | The long ride | They lay out the route on a map, then ri
 Final session | Look back | The report, the map and anything still open.
 {{< /mbc/timeline >}}
 
-This is a suggestion, not a rule. Only two things have a set order: in the road option the long ride comes after the six rides, and in the trail option it does too. Doing 4, 5 and the safety test before the rides is for safety. A Scout who did it the other way around still gets credit.
+This is a suggestion, not a rule. Only one order is fixed: **the long ride comes after the six rides,** on road or trail. Doing 4, 5 and the safety test before any rides is for safety. A Scout who took some of the six first still gets credit for them.
 
 ## See it, or take it on evidence
 
@@ -106,13 +108,13 @@ The pamphlet says something different | The requirement wins. The pamphlet still
 ### Events, gear and timing
 
 {{< mbc/qa >}}
-A one-day merit badge event | Expect a partial, on the blue card or in Scoutbook (7.0.3.3). 1 to 4 suit a classroom and a work stand, and 5 needs an empty lot. Every Scout does every part personally (7.0.3.2): with ten Scouts and one bike, most of them only watched. The rides don't fit in a day.
+A one-day merit badge event | Expect a partial: you sign what's done, on the blue card or in Scoutbook, and the rest is finished later (7.0.3.3). 1 to 4 suit a classroom and a work stand, and 5 needs an empty lot. Every Scout does every part personally (7.0.3.2): with ten Scouts and one bike, most of them only watched. The rides don't fit in a day.
 A week at summer camp | Good for 1 to 5. The trail option can fit in a week if the camp has the trails and time for seven rides.
-Teaching a group | Pair Scouts up: one works on the bike, the other reads the checklist, then they swap. On the street, take one rider at a time while the others wait with the other adults.
+Teaching a group | Pair Scouts up: one works on the bike, the other reads the checklist and says one thing they noticed, then they swap. On the street, take one rider at a time while the others wait with the other adults.
 No bike, or one that's too small | Borrow. Nothing asks the Scout to own one. Ask the unit, a relative or a community bike shop.
 The Scout can't ride yet | That's a fine place to start. Teach it with the parent there. Nothing sets a time limit.
 The distances look out of reach | Start small and build up. If it's still too much, remind them that Hiking and Swimming also fill this spot for Eagle. It's their choice.
-A parent wants the 50 miles waived | You can't. See [special needs](#different-scouts) if there's a disability.
+A parent wants the 50 miles waived | You can't. If there's a disability, see "A Scout with a disability" under [Different Scouts](#different-scouts).
 The Scout is close to 18 | Count back from the birthday: seven rides, plus rest days and rain. Partials end at 18 (7.0.3.3), and extensions for Eagle are very rare (9.0.4.0).
 A filled-in worksheet | Fine for the ride report. It can't replace explaining, discussing, showing or demonstrating, and you can't require one (7.0.4.8).
 {{< /mbc/qa >}}
@@ -122,5 +124,7 @@ A filled-in worksheet | Fine for the ride report. It can't replace explaining, d
 - **A younger Scout.** Short sessions, and short rides first. Small hands may struggle with a tight tire: coach as much as you like, but the Scout does it.
 - **A quiet Scout.** Start at the bike. Many will show you far more than they'll say. If you get "I don't know", point: "What would happen if this came loose?"
 - **A nervous rider.** Stay in the parking lot until stopping and scanning are easy. For the street, pick a quiet hour and ride the route together first, with the parent along.
+- **An older Scout who hardly rides.** The bar is the same. Let them set the pace and the routes, and find a buddy near their own level.
 - **A strong, experienced rider.** The bar is the same. Fast riders often skip the shoulder check, so watch for it. The talk can go further: "How would you lead a group of new riders on this road?" Don't make the sign-off depend on it.
-- **A Scout with a disability.** A handcycle, recumbent, adult tricycle or adaptive cycle is a manually powered cycle, so the note above allows it. Equipment a Scout uses in everyday life can be used here too, and rides can go at a slower pace (10.1.2.2). Talk with the Scout and parents about what works. If a requirement can't be met as written, send the family to the council advancement committee.
+- **A Scout who wants more.** Point them to a local club ride, a day helping at a community bike shop, or a trail work day. None of it is part of the badge.
+- **A Scout with a disability.** A handcycle, recumbent, adult tricycle or adaptive cycle is a manually powered cycle, so the note above allows it. Equipment a Scout uses in everyday life can be used here too, and rides can go at a slower pace (10.1.2.2). The time limits on the long rides don't change. Talk with the Scout and parents about what works. If a requirement can't be met as written, send the family to the council advancement committee.

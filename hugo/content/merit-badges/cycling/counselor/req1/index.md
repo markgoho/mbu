@@ -24,7 +24,7 @@ Start with a ride they've already been on: what nearly went wrong? Most of 1a wi
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="1.b" >}}
-**First aid** for all thirteen named. "Show that you know" is more than naming a treatment. Where it's done by hand, such as cleaning a scrape or pulling a tick, they do it or act it out. Where it's mostly rest, water or getting help, walking you through the steps shows it.
+**First aid** for all thirteen named. "Show that you know" is more than naming a treatment. Where it's done by hand, such as cleaning a scrape or pulling a tick, they do it or act it out. Where it's mostly rest, water or getting help, walking you through the steps shows it. The text doesn't say how to show it, so this is our reading.
 
 **Why** it helps to recognize the poisonous plants and animals in their area: to keep away from them, and to know what to do after contact. They don't have to identify any for you.
 

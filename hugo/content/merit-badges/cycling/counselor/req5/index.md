@@ -6,7 +6,7 @@ description: "Mounting, starting, stopping, an emergency stop, straight lines, t
 glance: "Ride for you: mount, start, stop, an emergency stop, a straight line, turns, shifting, scanning and signaling."
 weight: 5
 ---
-Twenty minutes in an empty parking lot is enough. Do it before the safety test in 6, which uses all of these in traffic.
+Twenty minutes in an empty parking lot is enough. Do it before the safety test in 6, which uses these skills in traffic. Open with "Which part of riding feels least steady to you?" Afterward, before you say how it went, ask "Which one would you do again differently?" Both are coaching, not part of the sign-off.
 
 **You can't ask for:** a speed, a stopping distance, no-hands riding, tricks, or a perfect run the first time.
 
@@ -39,7 +39,7 @@ Signaling | Left, right and stopping, clear enough for a driver to read. Then bo
 {{< mbc/qa >}}
 They swerve when they look back | The most common miss. Have them drop one hand to their leg as they turn their head, and try again. Not met until they can hold a line: in traffic it matters most.
 The back wheel skids in the emergency stop | Let them try again with more weight back and a little less back brake. A small skid that stays straight is still a stop.
-The bike is a single-speed | They need a bike with gears for the shifting part. Borrow one. The rest can be on their own.
+The bike is a single-speed | They need a bike with gears for the shifting part. Borrow one. The rest can be on their own. If a Scout with a disability can't ride one with gears, don't press it: ask the council advancement committee.
 The bike has only a pedal-back brake | Both brakes don't apply. They stop short and straight with what the bike has. They'll want hand brakes for hills and long rides.
 A tricycle, handcycle or recumbent | Same list, their own way of doing each. "Mounting" is however they get on safely.
 Left arm bent up for a right turn | A correct right-turn signal. So is the right arm straight out, where state law allows it.

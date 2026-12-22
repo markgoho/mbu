@@ -12,7 +12,7 @@ This goes well in the first session, before anyone rides.
 
 {{< mbc/expect path="3" >}}
 - **Why clothing and gear matter,** with examples: being seen, staying warm or cool, nothing loose to catch in the chain, gloves for a fall
-- **The helmet:** why they wear one, and how they know it's the right size and fits
+- **The helmet:** why they wear one, and why it has to be the right size and fit. Checking the fit on their own helmet is a good way to teach it. It isn't a condition.
 - **The guidelines:** "know" isn't defined, so this is our reading. They can tell you the main point of each of the six in their own words. A one-word hint to start one off is fine.
 
 **Ask:** "What would you wear and carry for two hours on a cool, cloudy day? Why each one?"

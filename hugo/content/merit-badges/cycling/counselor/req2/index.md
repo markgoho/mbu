@@ -46,8 +46,8 @@ Only state laws | Ask about the town. If the Scout checked and the town has no b
 "I ride facing traffic so I can see the cars" | Not yet. It's against the law, and drivers don't look that way. Ask what a driver turning out of a side street is looking for.
 "Bikes don't have to stop" | Look it up together. In most states they do. Your own state's law is the answer that counts.
 "Always hug the curb" | Ask what's in the gutter, and what a driver does when a lane looks wide enough to squeeze past.
-Left turns only by walking the bike | That's one good way, and this guide wants the other too only for the road test (6a1a). Here, ask how someone would turn from the lane; an explanation is enough.
+Left turns only by walking the bike | That's one good way. Ask how they'd turn from the lane too; an explanation is enough here. Only the road test (6a1a) has them ride both.
 They've only ever ridden trails | They still explain road riding. They don't have to do it for this requirement.
-A worksheet with all the laws filled in | Good notes. The comparison still has to be talked over: "Which of these surprised you?"
+A worksheet with all the laws filled in | Good notes. The comparison still has to be talked over: "Which of these is different for someone driving a car?"
 You disagree about a law | Look at the source together. If you were wrong, say so.
 {{< /mbc/qa >}}
