@@ -75,11 +75,11 @@ const siteFactors = split(
   ],
   5,
 );
-const resultsGraph: PlanField = {
+const resultsGraph = (study: string): PlanField => ({
   kind: "draw",
-  labels: ["Graph or chart of your results"],
+  labels: [`${study}: graph or chart of your results`],
   height: 200,
-};
+});
 const siteMaps: PlanField = {
   kind: "draw",
   labels: ["Map of site 1", "Map of site 2"],
@@ -149,7 +149,7 @@ const plan: WorksheetPlan = {
   },
   "5": {
     prompt:
-      "Which of these makes a copy of the parent plant, and which can make something new?",
+      "If you had one plant and wanted ten, which method would you try first?",
     fields: [
       grid(
         "How to propagate plants by",
@@ -163,7 +163,7 @@ const plan: WorksheetPlan = {
   },
   "6": {
     prompt:
-      "Start with what you can see from your door. Did someone plant it, or did it arrive on its own?",
+      "Pick a plant you can see from your door. How could you find out whether it is native here?",
     fields: [
       grid(
         "Plants that grow near your home, by common name",
@@ -225,7 +225,7 @@ const plan: WorksheetPlan = {
   "8": { optionPages: true },
   "9": {
     prompt:
-      "When did you have to choose between getting a better look and leaving a plant alone?",
+      "Think of your last visit to a natural area. What did you do to leave its plants unharmed?",
     fields: [
       {
         kind: "talk",
@@ -419,7 +419,8 @@ const plan: WorksheetPlan = {
     ],
   },
   "8.a.5.e.3": {
-    prompt: "Where is the growing point of the plant at that moment?",
+    prompt:
+      "Find a picture of a soybean just after it comes up. What do you notice?",
     fields: [box("Why a hard frost can be dangerous then", 3)],
   },
 
@@ -521,6 +522,7 @@ const plan: WorksheetPlan = {
         ],
         lines: 1.6,
       },
+      tick("Transplanted plants to the bed"),
       tick("Maintained the bed to the end of the season"),
     ],
   },
@@ -542,6 +544,7 @@ const plan: WorksheetPlan = {
   "8.b.5.b.1": {
     fields: [
       grid("What you planted (optional record)", n(5), [["Plant", 1]], 1.4),
+      tick("Planted five"),
       tick("Took full care of them for one season"),
     ],
   },
@@ -573,6 +576,7 @@ const plan: WorksheetPlan = {
         [["Tree or shrub", 1]],
         1.4,
       ),
+      tick("Planted five or more"),
       tick("Took full care of them for one season"),
     ],
   },
@@ -583,8 +587,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "8.b.5.c.3": {
-    prompt:
-      "Is each one there for shade, for screening, for looks, or for something else?",
+    prompt: "If this tree were gone, what would people there miss?",
     fields: [
       grid(
         "Ten more trees",
@@ -634,7 +637,7 @@ const plan: WorksheetPlan = {
       {
         kind: "draw",
         labels: ["Your design, at least 10 by 10 feet"],
-        height: 230,
+        height: 180,
       },
       tick("Planted it"),
     ],
@@ -646,10 +649,11 @@ const plan: WorksheetPlan = {
         n(10),
         [
           ["Plant and variety", 1],
-          ["Why you selected it", 1.6],
+          ["Why you selected it (vegetables and flowers)", 1.6],
         ],
         1.6,
       ),
+      tick("Planted 10 or more types"),
       tick("Took care of the plants for one season"),
     ],
   },
@@ -680,7 +684,7 @@ const plan: WorksheetPlan = {
       grid(
         "Four things you could provide",
         n(4),
-        [["What, and how it helps birds and wildlife", 1]],
+        [["What you could provide", 1]],
         1.6,
       ),
       grid(
@@ -717,7 +721,10 @@ const plan: WorksheetPlan = {
           "Hydrology",
           "Topography",
         ],
-        [["How it may influence the plants", 1]],
+        [
+          ["What it is like at your site", 1.3],
+          ["How it may influence plants (optional)", 1],
+        ],
         2,
       ),
     ],
@@ -785,10 +792,10 @@ const plan: WorksheetPlan = {
           ["Plant", 1.4],
           ["Where and when you collected it", 1.6],
         ],
-        1.4,
+        1.15,
       ),
       tick("Got permission to collect"),
-      tick("Pressed, mounted and labeled all 10"),
+      tick("Collected, identified, pressed, mounted and labeled all 10"),
     ],
   },
   "8.c.5": {
@@ -806,7 +813,8 @@ const plan: WorksheetPlan = {
     fields: [tick("Collected, pressed and labeled")],
   },
   "8.c.6.a.3": {
-    prompt: "Before you measure, guess which tree is the largest.",
+    prompt:
+      "Pick one species. Before you measure, guess which of its trees is the largest.",
     fields: [
       {
         kind: "log",
@@ -818,7 +826,7 @@ const plan: WorksheetPlan = {
           { name: "Common name", w: 1.4 },
           { name: "Number", w: 0.6, short: true },
           { name: "Diameters at 4½ feet", w: 1.8 },
-          { name: "Largest", w: 0.7, short: true },
+          { name: "Largest diameter", w: 0.9, short: true },
         ],
         lines: 1.6,
       },
@@ -837,20 +845,30 @@ const plan: WorksheetPlan = {
   },
   "8.c.6.b.1": twoSites,
   "8.c.6.b.2": {
-    fields: [tick("Studied both sites with 500-foot transects")],
+    fields: [tick("Studied both sites with transects at least 500 feet long")],
   },
-  "8.c.6.b.3": { fields: [siteFactors], after: [resultsGraph] },
+  "8.c.6.b.3": {
+    fields: [siteFactors],
+    after: [resultsGraph("Transect Study")],
+  },
   "8.c.6.b.3.a": {
     fields: [
-      treeLog("Transect trees", { name: "Distance along the line", w: 1.2 }),
+      treeLog("Transect trees", {
+        name: "Distance along the line (optional)",
+        w: 1.2,
+      }),
     ],
   },
   "8.c.6.b.3.b": {
-    fields: [{ kind: "see", id: "Transect trees" }, siteMaps],
+    fields: [
+      { kind: "see", id: "Transect trees" },
+      { kind: "draw", labels: ["Map of site 1"], height: 110 },
+      { kind: "draw", labels: ["Map of site 2"], height: 110 },
+    ],
   },
   "8.c.6.c.1": twoSites,
   "8.c.6.c.2": { fields: [tick("Marked off nested plots at both sites")] },
-  "8.c.6.c.3": { fields: [siteFactors], after: [resultsGraph] },
+  "8.c.6.c.3": { fields: [siteFactors], after: [resultsGraph("Nested Plot")] },
   "8.c.6.c.3.a": {
     fields: [
       treeLog("Nested plot trees", { name: "Notes (optional)", w: 1.2 }),
@@ -876,14 +894,14 @@ const plan: WorksheetPlan = {
     fields: [
       grid(
         "Plants in the 4-by-4-foot plots",
-        n(8),
+        n(12),
         [
           ["Site 1", 1.4],
-          ["Count or estimated area", 0.8],
+          ["Count, or estimate in square inches", 0.9],
           ["Site 2", 1.4],
-          ["Count or estimated area", 0.8],
+          ["Count, or estimate in square inches", 0.9],
         ],
-        1.4,
+        1.15,
       ),
     ],
   },

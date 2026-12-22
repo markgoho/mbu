@@ -1431,13 +1431,32 @@ function renderPlanField(
       return tick(field.done ?? "Discussed with counselor");
     case "grid": {
       addLabel(sheet, field.label, indent);
-      sheet.blocks.push(
-        ...buildGrid(
-          sheet,
-          gridSpec(field, req, CONTENT_W - indent),
-          MARGIN_X + indent,
-        ),
+      const rows = buildGrid(
+        sheet,
+        gridSpec(field, req, CONTENT_W - indent),
+        MARGIN_X + indent,
       );
+      // On a new page the table says what it is again, above its header.
+      const titleH = SIZE_LABEL + 5;
+      for (const row of rows) {
+        const header = row.repeat;
+        if (!header) continue;
+        row.repeat = {
+          height: titleH + header.height,
+          space: 0,
+          draw(page, top) {
+            page.drawText(`${field.label}, continued`, {
+              x: MARGIN_X + indent,
+              y: top - SIZE_LABEL,
+              size: SIZE_LABEL,
+              font: sheet.font,
+              color: OLIVE,
+            });
+            header.draw(page, top - titleH);
+          },
+        };
+      }
+      sheet.blocks.push(...rows);
       return;
     }
     case "log":
