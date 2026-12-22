@@ -72,7 +72,7 @@ Accept either. In each one, the second answer is from the 2024 Red Cross and Ame
 
 {{< mbc/terms >}}
 How long to cool a burn | Pamphlet: until the pain eases. Red Cross: 5 to 20 minutes.
-Ointment on a burn | Pamphlet: none. Guidelines: petroleum jelly, antibiotic ointment or aloe is reasonable on a **small** burn treated at home, after cooling.
+Ointment on a burn | Pamphlet: none on a blistered or severe burn. Guidelines: petroleum jelly, antibiotic ointment or aloe is reasonable on a **small** burn treated at home, after cooling.
 Getting a stinger out | Pamphlet: brush it out, don't squeeze. Guidelines: pluck or scrape, whichever is faster.
 A snakebitten limb | Pamphlet: lower than the heart. Guidelines: rest it and keep it still.
 Water for frostbite | Pamphlet: 100 to 105°F. Guidelines: 99 to 104°F.

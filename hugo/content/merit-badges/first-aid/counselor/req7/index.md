@@ -68,7 +68,7 @@ Accept either.
 
 {{< mbc/terms >}}
 Aspirin | Pamphlet: two uncoated 81 mg tablets, if the 911 operator advises it. Red Cross: two to four 81 mg tablets or one 325 mg, if they're awake, can chew or swallow, and are allowed to have it. Either way, ask first about allergies, blood thinners and stomach problems.
-Checking for a pulse | Pamphlet: check for one. Red Cross class for the public: no response, and no breathing or only gasping, is enough.
+Checking for a pulse | Pamphlet: some pages say to check for one; its breathing page says to start CPR on an adult with no breathing or movement. Red Cross class for the public: no response, and no breathing or only gasping, is enough.
 {{< /mbc/terms >}}
 
 ## Situations
