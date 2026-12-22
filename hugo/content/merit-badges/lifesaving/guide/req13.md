@@ -49,7 +49,7 @@ This technique uses a rescue tube or other buoyant aid to support the unconsciou
 
 ### Requirement 13b: Front Approach and Wrist Tow
 
-This technique is used when no equipment is available and the victim is faceup.
+This technique is used when no equipment is available and the victim is facedown. Turning the wrist rolls them faceup.
 
 **Step by step:**
 1. **Enter and swim** to the victim with a strong approach stroke.

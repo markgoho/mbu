@@ -23,19 +23,21 @@ Here is a breakdown of each principle and why it matters for lifesaving:
 
 **3. Safe Area** — The swimming area must be checked for hazards before anyone gets in. In a pool, that might mean checking water clarity and depth markers. In open water, it means scouting for drop-offs, underwater obstacles, currents, and cold spots. A safe area has clearly defined boundaries.
 
-**4. Lifeguards on Duty** — Trained lookouts must be stationed where they can see the entire swimming area. This is different from general supervision. Lifeguards have one job: watch the water. They do not participate in the activity — their eyes stay on the swimmers.
+**4. Response Personnel (Lifeguards)** — A trained rescue team watches every swim, ready to respond. At a public pool, that can be the pool's lifeguards. Otherwise the adult in charge names at least two rescuers, and at least one for every 10 people in the water.
+
+**5. Lookout** — One person watches the whole swim, the weather and the water, and alerts the rescuers if something is wrong. The adult in charge can be the lookout, but not while busy with something else, such as teaching.
 
 {{< drg/tip >}}
-When you are practicing lifesaving skills, your counselor is acting as both supervisor and instructor. But during open swim, lifeguards should be dedicated watchers — not swimmers, not conversationalists, not phone-checkers. Eyes on the water, always.
+When you practice rescues, your counselor may be busy teaching. Ask who the lookout and the rescuers are that day. Their eyes stay on the water, always.
 {{< /drg/tip >}}
 
-**5. Ability Groups** — Swimmers are classified by skill level: Swimmer, Beginner, and Learner. Each group swims in an area matched to their ability. This prevents a beginner from accidentally wandering into deep water. During your lifesaving training, you will be working in the Swimmer area.
+**6. Ability Groups** — Swimmers are classified by a swim test: nonswimmer, beginner, and swimmer. Each group swims in an area matched to their ability. This prevents a beginner from accidentally wandering into deep water. The test is renewed every year, even if you have the Swimming merit badge. For your lifesaving training in deep water, you need to be a current swimmer.
 
-**6. Buddy System** — Every swimmer has a buddy. Buddies enter and exit the water together, stay within arm's reach of each other, and check in regularly during buddy checks. If your buddy goes under, you are the first person to notice.
+**7. Buddy System** — Every swimmer has a buddy. Buddies enter and exit the water together, stay within arm's reach of each other, and check in regularly during buddy checks. If your buddy goes under, you are the first person to notice.
 
-**7. Discipline** — Everyone follows the rules. No running on the pool deck. No diving in shallow water. No horseplay that could push someone underwater. Discipline is not about being strict for the sake of it — it is about keeping the environment safe so everyone can have fun.
+**8. Discipline** — Everyone follows the rules. No running on the pool deck. No diving in shallow water. No horseplay that could push someone underwater. Discipline is not about being strict for the sake of it — it is about keeping the environment safe so everyone can have fun.
 
-**8. Emergency Preparedness** — Before any swimming activity begins, there must be a plan in place for what happens if something goes wrong. That includes having rescue equipment ready, a first-aid kit nearby, and knowing how to contact emergency medical services. This is where your lifesaving training fits in — you are becoming part of that emergency preparedness.
+Behind all eight is an emergency plan: rescue equipment ready, a first-aid kit nearby, and a way to call for help. This is where your lifesaving training fits in.
 
 {{< drg/image src="images/safe-swim-defense-pool.avif" alt="A supervised swimming area at a Scout camp with clearly marked lanes, buddy boards visible, and a lifeguard on an elevated chair" >}}
 
