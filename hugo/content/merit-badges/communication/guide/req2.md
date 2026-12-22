@@ -43,7 +43,7 @@ Creating your piece is only half the job. You also need to present it. Here are 
 - **Be genuine** — Your counselor is not looking for perfection. They want to see the real you.
 - **Make eye contact** — Look at your counselor, not at what you made.
 
-{{< drg/image src="images/scout-creative-presentation.avif" alt="A smiling Scout presenting a colorful collage on a poster board" >}}
+{{< drg/image src="images/scout-creative-presentation.avif" alt="A Scout gestures toward a photo on a colorful collage while looking at the audience: two adults and two other Scouts seated around a table" >}}
 
 ---
 
