@@ -98,6 +98,19 @@ export const threeCareers = (talkLines = 3): PlanEntry => ({
   ],
 });
 
+/** "Find out about three career opportunities … the education, training, and experience …" */
+export const pickedCareer = (): PlanEntry => ({
+  prompt:
+    "Which part of this badge did you like most? Who gets paid to do that?",
+  fields: [
+    line("Career 1", "Career 2", "Career 3"),
+    line("The one you picked"),
+    split(["Education", "Training", "Experience"], 5),
+    box("Why it might interest you", 3),
+    tick("Discussed with counselor"),
+  ],
+});
+
 /** "Explore how you could use knowledge and skills from this merit badge …" */
 export const hobby = (
   what = "Hobby or healthy lifestyle",

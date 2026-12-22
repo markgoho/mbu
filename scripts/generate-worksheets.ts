@@ -790,11 +790,12 @@ function renderSegmentFields(
 
 /**
  * "a." before a requirement. "Option A—Beef Cattle…" is its own label and gets
- * none. The data also flags some numbered requirements as options: those keep
- * their number.
+ * none, and nor does an id the data made up, such as "option1". The data also
+ * flags some numbered requirements as options: those keep their number.
  */
 function markerFor(req: Requirement): string | undefined {
-  return req.is_option && /^option\b/i.test(stripMarkdown(req.text).trim())
+  return /^option\d+$/.test(req.req_id) ||
+    (req.is_option && /^option\b/i.test(stripMarkdown(req.text).trim()))
     ? undefined
     : `${req.req_id}.`;
 }
@@ -1260,8 +1261,8 @@ function gridSpec(
 ): GridSpec {
   const rowNames =
     field.rows === "children"
-      ? (req.subrequirements ?? []).map(
-          c => `${c.req_id}. ${stripMarkdown(c.text)}`,
+      ? (req.subrequirements ?? []).map(c =>
+          [markerFor(c), stripMarkdown(c.text)].filter(Boolean).join(" "),
         )
       : typeof field.rows === "number"
         ? Array.from({ length: field.rows }, () => "")
@@ -1544,7 +1545,7 @@ function renderPlanned(
   if (entry?.list) {
     for (const kid of kids) {
       addText(sheet, kid.text, indent + GUTTER, {
-        marker: `${kid.req_id}.`,
+        marker: markerFor(kid),
         choice: pick ? choiceFor(kid) : undefined,
         space: 4,
       });
