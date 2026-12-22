@@ -60,9 +60,9 @@ Cleaning up properly is just as important as cooking. Follow the three-bucket sy
 
 Strain all food particles from wash water and pack them out. Scatter gray water broadly at least 200 feet from water sources. Leave your cooking area cleaner than you found it.
 
-### What Your Counselor Wants to See
+### Habits of a Good Camp Cook
 
-When you cook for this requirement, your counselor is looking for:
+The requirement asks for the three meals, from your 8c menu, with at least one trail meal. These habits make them go well:
 
 - **Planning** — Did you follow the menu you created in [Requirement 8c](/merit-badges/camping/guide/req8c/)?
 - **Safety** — Did you follow stove safety procedures? Did you keep the cooking area clean and organized?

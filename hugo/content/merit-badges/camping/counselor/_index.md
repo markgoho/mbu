@@ -87,7 +87,7 @@ Work that also counted for a rank | Camping nights can count for both. The *Guid
 Meals from the Cooking merit badge | They can't be used here, and these can't be used there. The [Cooking requirements](https://www.scouting.org/merit-badges/cooking/) say so.
 A First Aid merit badge | It doesn't sign off 1c by itself. Be satisfied that the Scout remembers the first aid (4.2.3.6), and cover how to prevent each one. It should go quickly.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
-The requirements changed partway through | A Scout who had already started may finish under the old requirements or switch to the new ones (7.0.4.3). Ask which version they have. An [older 9a](https://onscouting.org/2015/06/24/ask-expert-isnt-camping-night-camping-mb/) allowed nights from only one long-term camp. The current one is more generous, so switching may help. The *Guide* describes the two sets as a choice, and doesn't say a Scout can mix them.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements or switch to the new ones (7.0.4.3). Ask which version they have. An [older 9a](https://onscouting.org/2015/06/24/ask-expert-isnt-camping-night-camping-mb/) allowed nights from only one long-term camp. The current one is more generous, so switching may help. The *Guide* describes the two sets as a choice, and doesn't say a Scout can mix them. If one wants to, ask your council advancement committee first.
 {{< /mbc/qa >}}
 
 ### Events and evidence

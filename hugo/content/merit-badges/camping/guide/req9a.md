@@ -26,6 +26,7 @@ Let's be clear about what qualifies and what does not:
 
 **Does NOT count:**
 - Cabin camping
+- Snow caves and igloos (they can still be used for snow camping in 9b)
 - Hotel or lodge stays
 - Indoor lock-in events
 - Sleeping in a fully enclosed permanent structure
@@ -34,7 +35,7 @@ Let's be clear about what qualifies and what does not:
 
 The requirement has special rules for long-term camping:
 
-- **First long-term camp** (like summer camp): You may count up to **six consecutive nights** toward your 20.
+- **One long-term camp** (like summer camp), whichever you choose: You may count up to **six consecutive nights** toward your 20.
 - **Additional long-term camps**: Each additional long-term trip earns you **two nights** credit, regardless of how many actual nights you camp. Weekend campouts aren't long-term, so every night of those counts.
 
 This means most of your 20 nights will come from regular troop and patrol campouts — weekend trips, camporees, and other Scouting events.
@@ -72,7 +73,7 @@ The Camping merit badge is one of the most time-intensive Eagle-required badges 
 
 - **Troop campouts** — Your most frequent camping opportunities. Monthly campouts are the backbone of your 20 nights.
 - **Camporees** — District or council-wide camping events. Great for meeting Scouts from other troops.
-- **Summer camp** — A weeklong experience that counts for up to six nights on your first attendance.
+- **Summer camp** — A weeklong experience that can count for up to six nights if you use it as your one long-term camp.
 - **High adventure bases** — Philmont, Northern Tier, Sea Base, and the Summit. These are unforgettable experiences that also count toward your camping nights.
 - **Patrol campouts** — Smaller, more independent trips planned and run by your patrol.
 

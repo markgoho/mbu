@@ -36,11 +36,11 @@ Two of the six, each on a Scouting campout, whether that's one trip or two. The 
 The requirement doesn't define "long-term". A weekend isn't, even a three-night one. Five nights or more is. Four nights is your call: see [long-term camps](#9a-long-term-camps).
 
 {{< mbc/qa >}}
-A weekend, Friday to Sunday | **2 nights**
-First summer camp, six nights | **6 nights**
-Second summer camp, six nights | **2 nights**
-A ten-night trek, if nothing else has used the six | **6 nights**
-The same trek, if summer camp used the six | **2 nights**
+A weekend, Friday to Sunday | 2 nights
+First summer camp, six nights | 6 nights
+Second summer camp, six nights | 2 nights
+A ten-night trek, if nothing else has used the six | 6 nights
+The same trek, if summer camp used the six | 2 nights
 {{< /mbc/qa >}}
 
 The Scout can use the six on whichever long-term trip they like. Two ways to reach 20:
@@ -59,7 +59,7 @@ Canvas tents and cots already set up at summer camp | They count. The requiremen
 A tent that Dad or a leader pitched | Doesn't count, unless it was provided and already set up. Two Scouts who share a tent and pitch it together both count.
 A tarp, or a sleeping bag under the stars | Both count. The pamphlet lists a tarp as a kind of tent, and the Scout pitches it.
 A cabin, a lodge, a lock-in, a museum or a car | Doesn't count.
-A snow cave or an igloo | It isn't on the list, so the night doesn't count toward the 20. It can still be the snow camping in 9b5: that asks for "an overnight snow camping experience", names no shelter, and a night in a snow shelter is camping in the snow. If another night of the trip is in a tent, there's nothing to argue about.
+A snow cave or an igloo | Doesn't count toward the 20, because it isn't on the list. It can still serve 9b5.
 A storm sent everyone into the lodge | That night doesn't count. The other nights on the trip do.
 No log, only memories | Rebuild it from the troop calendar, Scoutbook, photos or a leader's memory. You may check with a leader (7.0.3.1). You can't require a certain form.
 {{< /mbc/qa >}}
@@ -83,6 +83,7 @@ One hike for both 9b1 and 9b2 | One hike can serve both if the Scout does everyt
 9b2: Four miles with a daypack | That's a hike, not backpacking.
 9b3, 9b4: Fifteen miles took two hours | Enough. It's the distance **or** the time.
 9b4: A sailboat, a raft or a kayak | All fine, if nothing is run by a motor.
+9b5: A night in a snow cave or an igloo | Fine. It asks for "an overnight snow camping experience" and names no shelter. The night just doesn't count toward the 20.
 9b5: Cold, but no snow | Not met. It says **snow** camping. The Scout also has a hand in planning it.
 9b6: A tower or a climbing wall | Fine, if the route is 30 feet or more. Two short ones don't add up.
 {{< /mbc/qa >}}
@@ -91,6 +92,7 @@ One hike for both 9b1 and 9b2 | One hike can serve both if the Scout does everyt
 
 {{< mbc/qa >}}
 Picked up litter around their own campsite | That's leaving no trace. It becomes a project when the land manager agrees to it as one, such as clearing a whole trail or shoreline.
+A project on a cabin weekend | Not met, for the same reason as in 9b: it isn't a campout.
 Nobody knows who approved it | Ask a leader. At a council camp it's usually the ranger or camp director. A leader's word is enough; you can't require a letter.
 Nobody asked the landowner | Not met. Well-meant work can do harm. The Scout does an approved one on the next campout.
 A service day at a local park, with no camping | Not met here. It has to be on one of the camping trips.

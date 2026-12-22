@@ -67,7 +67,7 @@ Hank's open questions: camp staff who watched 6b now have a row; a cabin weekend
 
 ## Recheck, on commit 3878630e
 
-Same four harnesses. All four would use the guide and hand it on. Every new finding below was fixed, mostly in the reviewer's own words, so there was no second recheck.
+Same four harnesses. All four would use the guide and hand it on. Hank and Theo each had one major finding, so those two did a second recheck after the fixes.
 
 | Finding | Decision |
 |---|---|
@@ -86,4 +86,19 @@ Same four harnesses. All four would use the guide and hand it on. Every new find
 
 ## Scout's guide
 
-Edited where it contradicted a ruling: req 3 (listed "essential" plan contents), req 7 (offered the Scoutmaster in place of the counselor for the pack), req 8d (put the trail meal away from camp) and req 9a (capped every multi-night trip at two nights).
+Edited where it contradicted a ruling: req 3 (listed "essential" plan contents), req 7 (offered the Scoutmaster in place of the counselor for the pack), req 8d (put the trail meal away from camp) and req 9a (capped every multi-night trip at two nights). After the second recheck: 9a and 9b on snow shelters, 9a on which camp gets the six, and the 8d list of what the counselor wants to see, which added to the requirement.
+
+## Second recheck, on commit 33e735e3 (Hank and Theo)
+
+No major findings. Both say nothing should hold up the merge.
+
+| Finding | Decision |
+|---|---|
+| Hank 1: the Scout isn't told a snow shelter night doesn't count | Fixed in the Scout's guide. |
+| Hank 2: the six nights are tied to the first camp | Fixed in the Scout's guide. |
+| Hank 3: the 8d list adds tests | Fixed: the section is now habits, and says what the requirement asks. |
+| Hank 4: a project on a cabin weekend | Fixed. **Ruling:** not met, as in 9b. |
+| Hank 5: mixing old and new has no next step | Fixed: ask the council advancement committee. |
+| Theo 1: the snow cave answer for 9b5 sits under 9a | Fixed: a row in each. |
+| Theo 2: trip and number have the same weight | Fixed: bold removed. |
+| Theo, open: shared items need tracking | Listed in the PR body for the site owner. |
