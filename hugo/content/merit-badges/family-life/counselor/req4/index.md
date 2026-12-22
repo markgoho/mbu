@@ -26,7 +26,7 @@ Check five things. If they're all there, say yes:
 2. It's around the home.
 3. The Scout can say how it would help the family.
 4. A parent or guardian has agreed.
-5. If there are ladders, power tools, chemicals or electricity, the Scout can say how they'll stay safe and which adult will be there. If they can't, hold your yes until they can.
+5. It can be done safely. With ladders, power tools, chemicals or electricity, the Scout can say how they'll stay safe and which adult will be there. If they can't, hold your yes until they can.
 
 ## Situations
 
@@ -34,11 +34,11 @@ Check five things. If they're all there, say yes:
 
 {{< mbc/qa >}}
 It looks too small | Ask what it will change at home. The text sets no size. Cooking one family meal alone is on the pamphlet's list.
-It's one of the chores from 3 | A regular chore isn't a project. Doing dishes is a chore. Reorganizing the kitchen cupboards is a project.
+It's one of the chores from requirement 3 | A regular chore isn't a project. Doing dishes is a chore. Reorganizing the kitchen cupboards is a project.
 It helps mostly the Scout, such as painting their own room | It can count. Ask how it benefits the family. The pamphlet lists "paint your room or another room in the house".
 It's for a neighbor or the troop | Not for this one: it has to be around the home and benefit the family.
 The Scout lives in an apartment or a youth home | Home is where they live. A shared closet, a meal or a set of family photos needs no yard.
-They finished it before you approved it | Your call. The text asks for approval but doesn't say "in advance", and the Guide leaves prior work to you (7.0.0.3). If a parent agreed to it and it passes the checks above, you can approve it now. If it doesn't, say why, and plan another.
+They finished it before you approved it | Your call. The text asks for approval but doesn't say "in advance", and the Guide leaves prior work to you (7.0.0.3). If a parent agreed to it and it passes checks 1 to 3, you can approve it now. If it doesn't, say why, and plan another. Check 5 is for work still to come: if something was done unsafely, talk about it, but it isn't a reason to refuse.
 {{< /mbc/qa >}}
 
 ### Doing it

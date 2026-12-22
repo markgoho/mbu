@@ -28,7 +28,9 @@ A conversation about both parts:
 - **Reviewed** with a parent or guardian before the meeting
 - **One or more meetings,** run by the Scout, until all seven have been talked about. **6b3** is a talk with a parent or guardian, so it can be private.
 
-For the review and the meetings, the Scout's word is enough. Three questions check it without prying: "Did you go over the agenda with a parent or guardian first?" "How many meetings did it take?" "Did you get to all seven topics?" If the Scout wants to tell you more, listen. If they don't, stop there.
+For the review and the meetings, the Scout's word is enough.
+
+**To check without prying:** "Did you go over the agenda with a parent or guardian first? How many meetings did it take? Did you get to all seven topics?" If the Scout wants to tell you more, listen. If they don't, stop there.
 {{< /mbc/expect >}}
 
 ## Situations
@@ -37,7 +39,7 @@ For the review and the meetings, the Scout's word is enough. Three questions che
 
 {{< mbc/qa >}}
 They already held the meeting | Fine. The text sets no order between 6a and 6b. Ask how they planned it and what they'd do differently.
-"You just sit down and talk" | Ask "What if your little brother talks over everyone?" or "How will you know you've covered everything?"
+"You just sit down and talk" | Ask "Who would lead?" and "How would you know when to finish?" Or ask "What if your little brother talks over everyone?" or "How will you know you've covered everything?"
 The family has never held a meeting | Common. Suggest starting with something easy, such as manners or technology, and food on the table.
 {{< /mbc/qa >}}
 
@@ -54,6 +56,7 @@ A parent objects to a topic | It can't be skipped, but the family decides how fa
 ### 6b: The meeting
 
 {{< mbc/qa >}}
+The family can't or won't meet | Still open: this one needs a family meeting. See [When home is hard](../#when-home-is-hard).
 Some family members weren't there | Fine. The text doesn't say who has to come. The pamphlet suggests including as many of the people at home as possible, and leaving some out of certain topics.
 The Scout and one parent | A family of two can hold a family meeting.
 By video, with a parent who is away | Fine. The pamphlet suggests it.
@@ -63,6 +66,6 @@ A parent led part of it | Fine, especially for the sensitive topics. If a parent
 The Scout has no idea what "dangers and addictions" means | Point them to the list in 6b2 and the official resources with it. They're examples, so the family can pick what matters to them.
 6b3: The Scout is embarrassed | Don't ask what was said, or explain it yourself. "Did you and your parent have that talk?" is enough.
 6b4: The parents won't share what they earn | They don't have to. Talking about how the family decides what to buy or save covers it.
-6b5: "We've never had a crisis" | It can be one that might happen, such as a storm, a job loss or an illness. Who they'd turn to is the part to be sure of.
+6b5: "We've never had a crisis" | It can be one that might happen, such as a storm, a job loss or an illness. The topic also covers who they'd turn to. You don't need to hear the answer.
 6b2, 6b5: The Scout tells you something that worries you | Listen, don't probe, and don't promise to keep it secret. Then follow [If a Scout may not be safe](../#if-a-scout-may-not-be-safe). It matters more than the badge.
 {{< /mbc/qa >}}

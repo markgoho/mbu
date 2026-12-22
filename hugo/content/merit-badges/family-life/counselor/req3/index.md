@@ -29,18 +29,18 @@ Making their own bed, or cleaning their own room | They count. The pamphlet list
 Homework, music practice, brushing teeth | Theirs to do, but not home duties. Ask "What do you do that helps the house run?"
 Paid chores or an allowance | Fine. Nothing says they can't be paid.
 Farm animals, or helping a grandparent next door | Fine, if it's a regular duty the family counts on.
-A yearly job, such as cleaning gutters | Not regular. It could be the project for 4.
+A yearly job, such as cleaning gutters | Not regular. It could be the project for requirement 4.
 Exactly five | Enough. Suggest a sixth in case one falls away.
 {{< /mbc/qa >}}
 
 ### The 90 days
 
 {{< mbc/qa >}}
-A missed day, or a week at camp | Fine. The text asks for 90 days and a record of how often, not 90 perfect days or 90 in a row. A short break shows in the record. It doesn't restart the clock or add to it.
+A missed day, or a week at camp | Fine. The text asks for 90 days and a record of how often, not 90 perfect days. A short break shows in the record, and the 90 days keep running through it.
 The chores were dropped for weeks at a time | Then they weren't done for 90 days yet. This guide's reading: the Scout makes up that time at the end, and doesn't start over.
 Two homes | Chores at either home count, or at both. If they happen only at one, every other week is their regular pace, not a break. The 90 days run on the calendar.
 A chore ended with the season | Name the duty broadly: "yard work" covers mowing and then raking. If a chore really ended and four are left, the list is one short: the text asks for at least five, done for 90 days. A new chore needs its own 90 days. The other four don't start over.
-One chore was hardly ever done | There's no percentage to pass. Compare the record with how often the chore comes up: four times in 90 days is right for something monthly, and not for taking out the trash. You're checking that they kept at it, not that they never missed.
+One chore was hardly ever done | There's no percentage to pass. Compare the record with how often the chore comes up: four times in 90 days is right for something monthly, and not for taking out the trash. You're checking that they kept at it, not that they never missed. If a chore wasn't kept up and that leaves fewer than five, the Scout makes up the time on that one, as in the row above on dropped chores. The others stand.
 "Three months" | Count the days. Three months can be 89.
 {{< /mbc/qa >}}
 

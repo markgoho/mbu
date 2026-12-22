@@ -15,7 +15,7 @@ A project the **Scout** planned and helped carry out, with the family taking par
 - **5b** what each person who joined in did
 - **5c** how it turned out
 
-**Ask:** "What was the project for? How did you decide who did what? How did it turn out?"
+**Ask:** "What was the project for? Who did what? How did it turn out?"
 {{< /mbc/expect >}}
 
 ## How it differs from requirement 4
@@ -44,7 +44,7 @@ The pamphlet says the Scout needs your approval | The requirement doesn't, so do
 They did it before meeting you | Prior work is your call (7.0.0.3), and there's no approval to have missed. If it fits the text, accept it.
 A trip, a party or a family dinner | It can count if the Scout planned it and people had parts to play. Turning up to something a parent arranged isn't planning a project.
 A parent planned it and the Scout joined in | Not met. The Scout plans this one. They can plan another, even a small one.
-The family meeting from 6 | Not a project for this requirement. A project the family chose at that meeting is a good one.
+The family meeting from requirement 6 | Not a project for this requirement. A project the family chose at that meeting is a good one.
 {{< /mbc/qa >}}
 
 ### Who took part
@@ -52,6 +52,7 @@ The family meeting from 6 | Not a project for this requirement. A project the fa
 {{< mbc/qa >}}
 A parent paid for it or drove | Fine. That's taking part.
 Not everyone joined in | Fine. The text sets no number, so you can't either. Ask who was invited.
+The family can't or won't take part | Still open: this one needs the family. See [When home is hard](../#when-home-is-hard).
 The Scout and one parent, and that's the whole family | Fine. Two people can do a project together.
 Family far away or in another home | They count. Interviewing older relatives about their memories is on the pamphlet's list.
 A brother or sister who's a Scout uses the same project | Fine, if each helped plan it and carry it out. Each has their own conversation with you.
@@ -63,5 +64,5 @@ A brother or sister who's a Scout uses the same project | Fine, if each helped p
 5a: "We just wanted to do something fun" | A fine goal. Ask "What did you hope it would be like for everyone?"
 5b: "Everyone helped" | Ask "Who did what?" Listen for a part for each person who joined in.
 5b: Someone didn't want to be there | A fair answer. Ask how the Scout handled it. Don't ask what's behind it.
-5c: It went badly | The result is the result. A rained-out picnic that moved to the garage meets it.
+5c: It went badly | The result is the result. A rained-out picnic that moved to the garage meets it. Ask "What would you change next time?"
 {{< /mbc/qa >}}
