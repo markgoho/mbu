@@ -788,6 +788,17 @@ function renderSegmentFields(
   }
 }
 
+/**
+ * "a." before a requirement. "Option A—Beef Cattle…" is its own label and gets
+ * none. The data also flags some numbered requirements as options: those keep
+ * their number.
+ */
+function markerFor(req: Requirement): string | undefined {
+  return req.is_option && /^option\b/i.test(stripMarkdown(req.text).trim())
+    ? undefined
+    : `${req.req_id}.`;
+}
+
 /** Render one requirement node recursively. */
 function renderRequirement(
   sheet: Sheet,
@@ -803,9 +814,7 @@ function renderRequirement(
   const tip = reqLabel(req.path);
   const plain = stripMarkdown(req.text).trim();
 
-  // Named options ("Option A—Beef Cattle…") already read as their own label,
-  // so they get no "a." marker and their text starts at the marker column.
-  const marker = req.is_option ? undefined : `${req.req_id}.`;
+  const marker = markerFor(req);
   // An option of a "choose N" list gets a checkbox beside its marker. It takes
   // the name of the "Completed" checkbox it replaces, or a name of its own.
   const choice: ChoiceBox | undefined = isChoice
@@ -1520,7 +1529,7 @@ function renderPlanned(
   const fields = own.filter(f => f !== inline);
 
   addText(sheet, req.text, indent, {
-    marker: req.is_option ? undefined : `${req.req_id}.`,
+    marker: markerFor(req),
     choice: isChoice ? choiceFor(req) : undefined,
     done: inline && {
       name: `req_${req.path.replace(/\./g, "_")}_done`,
@@ -2216,7 +2225,8 @@ async function main(): Promise<void> {
     }
   }
 
-  if (accept) {
+  // A draft into another folder does not count as a review.
+  if (accept && baseDir === siteDir) {
     writeFileSync(HASH_FILE, `${JSON.stringify(reviewed, null, 2)}\n`);
   }
   if (planErrors.length) {

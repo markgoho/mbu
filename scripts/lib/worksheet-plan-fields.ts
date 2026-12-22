@@ -72,6 +72,32 @@ export const careers = (advancement = "Career advancement"): PlanEntry => ({
   ],
 });
 
+/** "Identify three career opportunities … Pick one and research …" */
+export const threeCareers = (talkLines = 3): PlanEntry => ({
+  prompt: "What would a normal Tuesday look like in this job?",
+  fields: [
+    line("First career", "Second career", "Third career"),
+    line("The one you picked"),
+    grid(
+      "What you found",
+      [
+        "Training",
+        "Education",
+        "Certification requirements",
+        "Experience",
+        "Expenses",
+        "Prospects for employment",
+        "Starting salary",
+        "Advancement opportunities",
+        "Career goals",
+      ],
+      [["Findings", 1]],
+      1.7,
+    ),
+    talk("what you learned, and whether you might be interested", talkLines),
+  ],
+});
+
 /** "Explore how you could use knowledge and skills from this merit badge …" */
 export const hobby = (
   what = "Hobby or healthy lifestyle",
