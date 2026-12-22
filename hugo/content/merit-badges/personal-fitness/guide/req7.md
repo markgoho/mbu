@@ -17,7 +17,7 @@ This is it — the main event. You have learned the knowledge, chosen your asses
 
 {{< drg/requirement number="7a" />}}
 
-Your log is the proof of your commitment. Every workout, every meal, every rest day — write it down. A good log includes:
+Your log is the proof of your commitment. Write down every workout, every rest day, and how your nutrition goals went. (You only need a full food log for three days in week 8 and three days in week 12.) A good log includes:
 
 - **Date and day of the week**
 - **What you did:** The specific exercises, duration, and intensity
