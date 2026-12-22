@@ -100,6 +100,6 @@ After your sales talk, your counselor will discuss how persuasive you were. Be o
 Both of these options push you to organize your thoughts, create something meaningful, and present it with confidence. These are skills you will use over and over — in school, in your career, and in Scouting.
 
 {{< drg/next-page
-    text="You have practiced presenting your ideas one-on-one"
+    text="You have practiced presenting your ideas to your counselor"
     teaser="now it is time to step up to a bigger stage. Learn how to write and deliver a speech to a group."
     url="/merit-badges/communication/guide/req3/" >}}
