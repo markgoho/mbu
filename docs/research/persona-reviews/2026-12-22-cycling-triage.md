@@ -75,3 +75,7 @@ At commit 1aaa92a9, Hank only: [Hank](2026-12-22-cycling-veteran-counselor-claud
 | H21 | An older stem stays stuck when the bolt is loose | Fixed | |
 | H22 | A patched tube never goes back in the tire (Scout's guide) | Fixed | |
 | H (open) | A Scout who walks every surface in 6b2c, even easy gravel | Open | The row covers a patch that's too hard for them |
+
+# Owner's ruling, after the reviews
+
+On 2026-12-22 the owner ruled that a process step (approval beforehand, who approves, the order of steps) is the counselor's call, while the substance of the work and Scout safety aren't. This replaces the decision on H5: a long ride taken before the six is now the counselor's call. The late trail approval row (6b4) uses the same wording. Unchanged: the buddy rule, because it's a safety rule, and the safety test with a counselor, because demonstrating it is the work itself.

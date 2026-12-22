@@ -80,7 +80,7 @@ Final session | Look back | The report, the map and anything still open.
 - you've agreed on the trails, if they chose trails (6b4)
 - they know what the ride report needs (6)
 
-This is a suggestion, not a rule. Only one order is fixed: **the long ride comes after the six rides,** on road or trail. Doing 4, 5 and the safety test before any rides is for safety. A Scout who took some of the six first still gets credit for them.
+This is a suggestion, not a rule. The text sets one order: **the long ride comes after the six rides,** on road or trail. If a Scout did it early, [it's your call](/merit-badges/cycling/counselor/req6/#6a3-and-6b5-the-long-ride). Doing 4, 5 and the safety test before any rides is for safety. A Scout who took some of the six first still gets credit for them.
 
 ## See it, or take it on evidence
 
@@ -104,7 +104,7 @@ On these pages, an **Ask** line gives you a question to open the conversation. W
 ### Earlier work and other badges
 
 {{< mbc/qa >}}
-Rides from before the Scout met you | Your call (7.0.0.3). If a ride met the text (the distance, a buddy, no main highways, no e-bike) and the Scout can report on it, accept it. It has to be from after they joined Scouts BSA, Venturing or Sea Scouts (7.0.0.0). For the trail option, you also have to approve the trail.
+Rides from before the Scout met you | Your call (7.0.0.3). If a ride met the text (the distance, a buddy, no main highways, no e-bike) and the Scout can report on it, accept it. It has to be from after they joined Scouts BSA, Venturing or Sea Scouts (7.0.0.0). For the trail option, the text also expects you to approve the trail. You can do that now.
 One ride for two badges | Fine if it does everything each one asks (4.2.3.6). A 15-mile ride on a troop campout can also be the bike trip in the Camping merit badge.
 A First Aid merit badge | It doesn't sign off 1b by itself. Be satisfied that the Scout remembers it (4.2.3.6). It should go quickly.
 A partial from another counselor | A partial is a record of the requirements already finished, on a blue card or in Scoutbook. Accept what's signed off. Declining should be rare (7.0.3.3).

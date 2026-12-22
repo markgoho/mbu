@@ -33,7 +33,7 @@ You're there, riding with them or watching from the side. A parent or two leader
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.a.3" >}}
-One of the two, after all six rides, in eight hours or less. We read that as start to finish, stops included. Tell the Scout before they ride.
+One of the two, in eight hours or less. The text expects all six rides first. We read that as start to finish, stops included. Tell the Scout before they ride.
 
 - **6a3a:** they choose the roads themselves, mark 50 miles on a map, and follow it
 - **6a3b:** a tour's own route of 50 miles or more, then a map they make from its cue sheet, the list of turns
@@ -82,7 +82,7 @@ The main rules in their own words: ride only open trails, stay on them, keep con
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b.5" >}}
-After all six rides, 22 miles marked on a trail map by the Scout, then ridden in one day from that map. They can link trail systems by road, but not on a [main highway](#main-highways). The time limit is the day, not eight hours.
+22 miles marked on a trail map by the Scout, then ridden in one day from that map. The text expects all six rides first. They can link trail systems by road, but not on a [main highway](#main-highways). The time limit is the day, not eight hours.
 {{< /mbc/expect >}}
 
 ### 6b1 and 6b2: What to look for
@@ -173,7 +173,7 @@ Only a screenshot from an app | It covers the date and the route. Ask what they 
 Interesting things for only some rides | Ask about the others. A sentence each is enough.
 No dates | They can rebuild them from photos, messages or an app. The text asks for them.
 Weather, average speed and hours slept are missing | Not required. Some log forms have boxes for them.
-6b4: They rode before you approved the trail | Your call. The text doesn't say "in advance". If you'd have approved it, you can approve it now.
+6b4: They rode before you approved the trail | Your call. The text expects trails you've approved. If you'd have approved this one, you can accept it now.
 6b4: You don't know the trail | Ask to see the map, who runs it, and whether bikes are allowed. Look for a match with their skill.
 They switch from road to trail, or back | Allowed, but they finish everything in the new option. A finished ride counts only if it meets that option's text. A 10-mile road ride on a rail trail can count as one of the 8s if you approve the trail. One on a street can't.
 Did they really ride it? | Ask about the hardest hill or the best stop. If you still wonder, ask the buddy's parent or a leader. You're a counselor, not an auditor.
@@ -182,7 +182,7 @@ Did they really ride it? | Ask about the hardest hill or the best stop. If you s
 ### 6a3 and 6b5: The long ride
 
 {{< mbc/qa >}}
-They did the long ride before all six were done | It doesn't count as the long ride. The text says it comes after. It can count as one of the six, if it meets that text.
+They did the long ride before all six were done | Your call. The text expects the six rides first, to build up to it. If the long ride met everything else, you can accept it once the six are done. One ride can't be both the long ride and one of the six.
 Their map is on a phone | Fine, for laying it out and for following it. The official page links a mapping website.
 They downloaded someone else's 50-mile route | Not yet. "Lay out" means they choose the roads. They can use an app to draw it, and get ideas from other routes.
 6a3: Eight hours, with or without stops? | Our reading: from start to finish, stops included. That's a little over 6 miles an hour, so there's time for a long lunch.
