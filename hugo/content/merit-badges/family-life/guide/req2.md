@@ -37,7 +37,7 @@ Talking about why you matter can feel strange, so here's a framework to make it 
 
 **Before the conversation:**
 
-1. Write down at least five reasons you think you're important to your family. Be honest and specific. Think about everyday things, not just big accomplishments.
+1. Write down several reasons (three or more) you think you're important to your family. Be honest and specific. Think about everyday things, not just big accomplishments.
 2. Think about what your family members have told you. Have they ever thanked you for something? Told you they were proud of you? Those moments are clues.
 3. Consider what would change if you weren't there. This isn't meant to be sad — it's a thought experiment. Would chores pile up? Would someone miss having a dinner companion? Would a sibling lose their closest friend?
 

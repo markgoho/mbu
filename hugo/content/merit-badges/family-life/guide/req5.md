@@ -21,7 +21,7 @@ Requirement 4 was about what *you* could do for your family. This requirement fl
 
 ### What Makes This Different from Requirement 4?
 
-The key difference is **participation**. In Requirement 4, you did the work yourself. Here, every family member should have a meaningful role. The project should be something that brings your family together and requires teamwork.
+The key difference is **participation**. In Requirement 4, you did the work yourself. Here, your family takes part too. Not everyone has to join in, but each person who does should have a meaningful role. The project should be something that brings your family together and requires teamwork.
 
 ### Family Project Ideas
 
