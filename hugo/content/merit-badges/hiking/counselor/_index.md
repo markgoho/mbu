@@ -38,7 +38,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Settle these before the first hike
 
 {{< mbc/qa >}}
-Who approves the plans | You, or a designee. Name yours now: the Scoutmaster, the trip leader or a parent, for times when you can't be reached. The text doesn't say who picks the designee. This guide's reading: a leader or parent who approved the **written** plan before the start counts, even if you hadn't named them.
+Who approves the plans | You, or a designee. Name yours now: the Scoutmaster, the trip leader or a parent, for times when you can't be reached. The text doesn't say who picks the designee. This guide reads it as an adult the counselor names, so an OK from someone you haven't named doesn't count.
 How a plan reaches you | A photo or an email is fine, with an adult copied. Agree how many days ahead you need it, and send your answer in writing so nobody has to remember it.
 Who goes along | The hikes can be with the troop, the patrol, the family or friends. On a Scouting hike, two registered leaders 21 or older go too, even if it's only a patrol. Seeing to that is the trip leader's job ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). You don't have to go.
 What to do if a hike is cut short | Turning back is the right call when the weather or a body says so. Tell the Scout now: that hike doesn't count, nobody will think less of them, and the same plan can be used another day.

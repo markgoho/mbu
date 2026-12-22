@@ -121,7 +121,7 @@ The key is to avoid "extended periods" like staying overnight. Think of it as a 
 
 ### The 20-Mile Hike: Your Capstone
 
-The 20-mile hike is the "final boss" of the Hiking merit badge. It is a long day—usually 8 to 10 hours of walking. While it might sound scary, remember that you’ve already completed four 10-mile hikes and a conditioning program by the time you reach this step. You are ready!
+The 20-mile hike is the "final boss" of the Hiking merit badge. It is a long day—usually 8 to 10 hours of walking. While it might sound scary, you can do your 10-mile hikes in any order with this one. If you save it for last, you’ll have four long hikes and a conditioning plan behind you. You’ll be ready!
 
 **Strategies for the 20-Miler:**
 

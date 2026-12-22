@@ -26,7 +26,7 @@ Her question about who checks for two leaders is answered on the overview: the t
 | Id | Finding | Decision |
 |---|---|---|
 | H1 | Enforces a note that isn't in the current requirements | Fixed. **Ruling:** the note is quoted as older. Separate hikes are suggested, but a hike already done for both isn't refused on the note alone. |
-| H2 | Two definitions of designee | Fixed. **Ruling:** one rule everywhere. A leader or parent who approved the written plan before the start counts, named or not. |
+| H2 | Two definitions of designee | Fixed. Changed again before the merge, see the end. |
 | H3 | The two-meal row has no ruling | Fixed. **Ruling:** a second long meal stop means the hike doesn't count. Food at a short rest is fine. |
 | H4 | "The 20 as two 10s" reads two ways | Fixed: two rows. |
 | H5 | The trek plan leaves out the gear list | Fixed. |
@@ -72,7 +72,7 @@ Same personas and models. Only minor and polish findings, so there was no second
 |---|---|---|
 | D1 | Still not explained here | Open, in #363. |
 | D11, H9 | "Only if one of those is missing" is narrower than the checklist | Fixed. |
-| H10 | "Your call" gives no help with earlier hikes | Fixed. **Ruling:** the guide suggests accepting them if a written plan was approved before the start. |
+| H10 | "Your call" gives no help with earlier hikes | Fixed. **Ruling:** the guide suggests accepting them if a leader or parent approved a written plan before the start and the Scout had no counselor yet. |
 | H11 | The opener doesn't fit a plan sent by email | Fixed: a plan that covers the checklist can be approved without a call. |
 | I6 | Age guidance on requirement pages | Changed: one line for a younger Scout in the requirement 4 checklist. |
 | T13 | The "does a hike count?" pointer lands too high | Fixed: three links. |
@@ -82,3 +82,7 @@ Same personas and models. Only minor and polish findings, so there was no second
 | T17 | Two rows don't stand alone | Fixed. |
 | T18 | The Outdoor Code's lines blur on a phone | Fixed: a list. |
 | T5, T11, T12 | Shared heading size, hub icons, hub search | Open, reported to the coordinator. |
+
+## After the recheck
+
+H2 is decided more narrowly than Hank suggested. **Ruling:** a designee is an adult the counselor names. An OK from anyone else counts only for hikes from before the Scout had a counselor, as earlier work. Counting any parent's or leader's OK would let it replace a counselor who had been asked, and "designee" means someone designated. This also matches the Environmental Science guide (6c) and the Scout's Hiking guide.
