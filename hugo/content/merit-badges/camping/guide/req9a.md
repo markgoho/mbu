@@ -35,7 +35,7 @@ Let's be clear about what qualifies and what does not:
 The requirement has special rules for long-term camping:
 
 - **First long-term camp** (like summer camp): You may count up to **six consecutive nights** toward your 20.
-- **Additional long-term camps**: Each additional multi-night trip earns you **two nights** credit, regardless of how many actual nights you camp.
+- **Additional long-term camps**: Each additional long-term trip earns you **two nights** credit, regardless of how many actual nights you camp. Weekend campouts aren't long-term, so every night of those counts.
 
 This means most of your 20 nights will come from regular troop and patrol campouts — weekend trips, camporees, and other Scouting events.
 
