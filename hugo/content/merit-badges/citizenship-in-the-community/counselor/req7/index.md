@@ -44,7 +44,7 @@ One of the three, looked into with more than one kind of source. The list in the
 
 {{< mbc/qa >}}
 No charity nearby takes 11-year-olds | Many do when a parent volunteers too. Ask the Scout to call and find out. That call is part of 7c.
-They contacted the charity, or did the hours, before you approved it | Your call. 7c asks for approval but, unlike 3a, doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
+They contacted the charity, or did the hours, before you approved it | Your call. 7c asks for approval but doesn't say "in advance". If you and the parent would both have approved it, you can approve it now.
 The organization can't take the Scout any more | They can pick another of their three, or add a new one to the list. Then they look into it for 7b, get the approvals, and do eight hours there. The hours don't carry over: the eight are for one organization.
 {{< /mbc/qa >}}
 
