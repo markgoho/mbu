@@ -96,7 +96,7 @@ This is just an example. Your actual plan should be written down in your noteboo
 
 ### Increasing Fitness for Longer Hikes
 
-Once you have mastered the 10-mile hike, you will need to step up your conditioning for the 15-mile and 20-mile treks. To increase your fitness further, you should focus on three main areas:
+Once you have mastered the 10-mile hike, you will need to step up your conditioning for the 20-mile hike. To increase your fitness further, you should focus on three main areas:
 
 1.  **Increased Mileage:** Continue using the 10% rule to push your long Saturday hikes further.
 2.  **Increased Elevation:** Seek out trails with more hills. Climbing builds the power in your glutes and calves that you will need for long days in the mountains.

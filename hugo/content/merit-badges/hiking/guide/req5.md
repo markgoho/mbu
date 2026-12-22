@@ -21,7 +21,7 @@ Writing a hike report is your way of "freezing" those moments in time. It isn't 
 
 ## What to Include in Your Reports
 
-Requirement 5 asks for specific details for each of your five hikes from Requirement 4. To make sure your reports are complete, walk through these five essential elements for every entry:
+Requirement 5 asks for specific details for each of your five hikes from Requirement 4. To make sure your reports are complete, walk through the first four elements below for every entry. The fifth is optional:
 
 ### 1. The Date and the Route
 
@@ -41,9 +41,9 @@ This is the "color" of your report. Think about the wildlife you encountered, th
 
 Every hike has its hurdles. Maybe your boots started to rub, you ran out of water sooner than expected, or the trail was much steeper than the map suggested. The most important part of this section isn't the challenge itself, but how you handled it. Did you stop to apply moleskin? Did you adjust your pace? Reflecting on how you overcame difficulties is how you build "trail smarts" for future adventures.
 
-### 5. Personal Reflections
+### 5. Personal Reflections (Optional)
 
-This is often the most rewarding part of the report. Ask yourself: What did I learn today? You might have learned that you’re better at navigating with a compass than you thought. You might have noticed how your patrol worked together to keep everyone’s spirits up during a long climb. Or maybe you simply realized how much you enjoy the quiet of the woods.
+The requirement says your report "may include" something you learned, so this part is up to you. It is often the most rewarding part of the report. Ask yourself: What did I learn today? You might have learned that you’re better at navigating with a compass than you thought. You might have noticed how your patrol worked together to keep everyone’s spirits up during a long climb. Or maybe you simply realized how much you enjoy the quiet of the woods.
 
 {{< drg/did-you-know >}}
 Many of history’s greatest explorers were also great writers. Meriwether Lewis and William Clark kept incredibly detailed journals during their expedition across the American West. They didn't just draw maps; they described every new plant, animal, and weather pattern they encountered. Today, over 200 years later, scientists and historians still study their journals to understand what the continent looked like back then. Your hike reports are part of that same tradition!
@@ -67,7 +67,7 @@ There is no single "right" way to format your report. Some Scouts prefer to writ
 
 {{< drg/image src="images/scrapbook-hike-report.avif" alt="An open scrapbook-style hike report with photos, pressed leaves, and handwritten notes on a desk" >}}
 
-As long as you cover the required information—the date, route, weather, sights, challenges, and reflections—you can let your personality shine through. Remember, you need to produce a report for **each** of the hikes you completed. If you did a continuous trek, you can write your reports as daily entries in a trek journal.
+As long as you cover the required information—the date, route, weather, and any interesting sights and challenges—you can let your personality shine through. Remember, you need to produce a report for **each** of the hikes you completed. If you did a continuous trek, you can write your reports as daily entries in a trek journal.
 
 Once you have completed all five reports, prepare to share them with your merit badge counselor. They will love seeing the trail through your eyes!
 

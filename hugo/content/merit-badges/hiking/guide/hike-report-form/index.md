@@ -80,7 +80,7 @@ group_title: "Printable Worksheet"
 </div>
 
 <div class="req-worksheet__section">
-  <h3 class="req-worksheet__section-title">Personal Reflections</h3>
+  <h3 class="req-worksheet__section-title">Personal Reflections (Optional)</h3>
   <p style="font-size: var(--step--1); color: var(--gray-600); margin-top: 0;">What did you learn about yourself, the outdoors, or the people you hiked with?</p>
 
   <div class="req-worksheet__writing-area" style="min-height: 140px;"></div>
