@@ -32,7 +32,7 @@ It ran four minutes, or six | Close enough. Nobody has to hit five on the dot.
 It ran three minutes | It depends on what they wrote. If there's about five minutes of speech in it and nerves sped it up, it's met. With cards, ask them to talk you through the points they rushed. If it was planned short, not met yet.
 It ran two minutes | Not met yet. Ask "What did you most want them to remember? What would help them remember it?" They add that and give it again.
 They read it word for word | Still met. The text doesn't say how to deliver it.
-They made it up on the spot | Not met. The requirement says to write it first.
+They made it up on the spot | Not met yet. The requirement says to write it. They write down what they said, fix what they'd like, and give it from that.
 Only bullet points on a card | It depends on the card. If you can follow the whole speech from it, it counts: the pamphlet tells Scouts to use cards for this and not to write the speech out word for word. If it's three words, the speech wasn't written yet. Have the Scout tell it to you, then the Scout writes down the opening, the points and the ending, and gives it from that.
 They gave it to you, or to their parents at home | Not met. It has to be at a meeting of a group. Next week's patrol meeting would do.
 A family reunion or a holiday dinner | It works if people stop to listen, as they would at a meeting. The text doesn't say what kind of group.

@@ -65,3 +65,13 @@ All four rechecked. Resolved or accepted except as below. New and surviving find
 | T17 | An argument in the first bullet on 3 | Fixed | Moved to the row about cards |
 | T18, T19 | "Above" points into 7b; definition in a label | Fixed | |
 | T (open) | "Not met", "Not met as written", "Not as written" | Fixed | One phrase: "Not met" |
+
+## Second recheck (commit b41be73e)
+
+Hank only, the last recheck the procedure allows. He would hand the guide on as it stands. The fixes below weren't re-reviewed.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H14 | 4: the follow-up question row has no ruling | Fixed · **Ruling** | Still met if they listened; the text doesn't ask for follow-up questions |
+| H15 | The parent line reads like a condition on 4 and 6 | Fixed | |
+| H16 | 3: improvised speech has no way forward | Fixed | |

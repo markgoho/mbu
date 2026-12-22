@@ -6,7 +6,7 @@ description: "A plan to teach a skill or explain something, with your approval, 
 glance: "With your approval, plan a lesson, make teaching aids, teach it, then work out with you whether it was learned."
 weight: 6
 ---
-The Scout teaches someone one small thing, then works out with you whether they learned it. You approve the topic first. If the learner is an adult outside the family, plan for a parent to come along or listen in.
+The Scout teaches someone one small thing, then works out with you whether they learned it. You approve the topic first. If the learner is an adult outside the family, plan for a parent to come along or listen in. That's a safety step, not part of the requirement.
 
 **You can't ask for:** a topic you choose, the EDGE method, a written lesson plan, a class full of learners, or a learner who got everything right.
 
