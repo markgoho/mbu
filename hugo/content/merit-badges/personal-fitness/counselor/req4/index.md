@@ -63,6 +63,6 @@ Back scratch | One hand over the shoulder, the other up the back. Measure the ga
 4b: They can't do one push-up | Try push-ups from the knees or with hands on a bench, as the replacement exercise. Write down which, and use the same one every time.
 4b: Zero pull-ups | Zero is a result, but it's hard to build on. Suggest push-ups instead.
 4b: A plank **and** sit-ups | Not yet. That's two from the same pair. They need a push-up or pull-up count too.
-4b: Chin-ups, palms facing in | Not as the pull-up test: the text says pull-ups. If they can't do a pull-up safely and correctly, you can agree on chin-ups as the replacement exercise. The official chart is for chin-ups, so don't use it for pull-ups.
+4b: Chin-ups, palms facing in | The text says pull-ups, and this guide's reading is palms facing away. The text doesn't set a grip, so if they've been doing full chin-ups, the same way every round, you can reasonably accept them. If they can't do a pull-up safely and correctly, you can agree on chin-ups as the replacement exercise. The official chart is for chin-ups, so don't use it for pull-ups.
 4c: Touching their toes | Fine, if it's measured the same way each time. "I touched them" isn't something you can track; inches past or short of the toes is.
 {{< /mbc/qa >}}
