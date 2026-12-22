@@ -21,7 +21,7 @@ A 10-mile hike is a significant undertaking, taking most hikers between four and
 
 ### Planning Your 10-Mile Hikes
 
-You can’t just lace up your boots and walk out the door for a 10-mile trek. For this requirement, every single hike must have a **written hike plan** that is approved by your counselor or an adult leader before you start.
+You can’t just lace up your boots and walk out the door for a 10-mile trek. For this requirement, every single hike must have a **written hike plan** that is approved by your counselor, or by someone your counselor names, before you start.
 
 Think back to [Requirement 1a](/merit-badges/hiking/guide/req1a/) where we discussed the **Five W’s of a Trip Plan**:
 
@@ -102,7 +102,7 @@ Try to find:
 - **Different Seasons:** If your schedule allows, seeing a trail in the fall colors versus the spring bloom is a totally different experience.
 - **Different Challenges:** One hike might be flat and fast, while another might be rocky and technical.
 
-Remember: **Each hike must be on a different day.** You cannot do 5 miles in the morning, 5 in the afternoon, and count it as a 10-mile hike. It must be a single, continuous effort.
+Remember: **Each hike must be on a different day.** You cannot hike 5 miles in the morning, go home, hike 5 more in the afternoon, and count it as a 10-mile hike. It must be a single, continuous effort, with only short rests and one meal stop.
 
 ## Requirement 4d: Pace Your Fourth 10-Mile Hike
 

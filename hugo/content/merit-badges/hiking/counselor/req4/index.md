@@ -1,0 +1,92 @@
+---
+title: "The five hikes"
+group_title: "The hikes"
+req_number: "4"
+description: "What each hike plan needs, what to check before you approve it, and which miles count."
+glance: "Four 10-mile hikes and one 20-mile hike, each on its own day, with a written plan approved before each one."
+weight: 4
+---
+Your part comes **before** each hike: read the plan, ask about anything that worries you, and approve it. The rest of the hike happens without you.
+
+**You can't ask for:** a certain pace, a certain trail, hills, a loaded pack, a Scouting event, a phone track, or being there yourself.
+
+**Find a situation:** [plans and approval](#plans-and-approval), [which miles count](#which-miles-count), [stops and days](#stops-and-days).
+
+{{< mbc/expect path="4" >}}
+**The hikes**
+
+- Four of at least 10 miles, and one of at least 20
+- Five different days, in any order
+- Continuous: one hike from start to finish, with short rests and up to one meal stop
+
+**The plan,** written by the Scout before each hike:
+
+- the route on a map
+- a list of clothing and equipment
+- a list of food for a trail lunch
+
+**The approval,** from you or your designee, before the hike starts.
+{{< /mbc/expect >}}
+
+## Before you approve a plan
+
+The three parts above are what the text asks for. Your approval says two more things: this route is long enough to count, and it's sensible to start. Ask about anything below that the plan doesn't show. The Scout can answer out loud, and doesn't have to write it in.
+
+{{< mbc/qa >}}
+Distance | Does the route add up to 10 or 20? Suggest a little extra. An app and a trail sign often disagree by half a mile.
+Time and daylight | At two miles an hour, 10 miles is five hours of walking and 20 is ten, before any stops. Short winter days may not have room for 20.
+Who's going | Don't approve a plan that sends a Scout out alone. The text doesn't give a group size, but the approval is yours, and Scouting's buddy system exists for days like this.
+Someone at home | Who has a copy of the plan, and when will they start to worry?
+Water | Where will they fill up? If it's a stream, how will they treat it?
+A way out | Where could they stop early and be picked up? This matters most on the 20-mile hike.
+Weather | What will make them put it off? Who decides on the day?
+Shoes and socks | Have they walked in these shoes before? Is there a spare pair of socks?
+{{< /mbc/qa >}}
+
+If something isn't safe, say what needs to change and approve it when it has. Don't hold a plan back over neatness, spelling, or a list that isn't the one you'd pack.
+
+## Situations
+
+### Plans and approval
+
+{{< mbc/qa >}}
+The hike happened, and the plan came afterward | That hike doesn't count. The text says "before starting the hike". Be kind about it, and approve the next one now.
+A parent or leader approved the plan because you couldn't be reached | If you had named them, it's approved. If you hadn't, it's your call. This guide would accept a written plan that an adult approved before the start. Then name them for next time.
+The Scout went after sending the plan, but before you answered | Not approved, so it doesn't count as written. If a leader or parent on the hike had looked over the plan and said yes, use the row above. This is why it helps to agree on a deadline and a backup person.
+The same plan for all four 10-mile hikes | Fine if it's the same route. The Scout goes over it before each hike and changes what the date and weather change. You approve it each time.
+The whole patrol hands in one plan | They can work out the route together. Each Scout prepares a plan of their own, with their own clothing, equipment and lunch.
+The parent wrote it | Not met. Ask the Scout to redo it in their own words. A parent can check it.
+The map is a link or a phone screenshot | Fine if you can see the route. Talk about what they'll do when the phone dies.
+"We'll buy lunch on the way" | They can eat where they like, but the plan still needs a list of items for a trail lunch.
+The official template, or the worksheet in the Scout's guide | Both are good, and neither is required. The [official template](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Hiking/Pre%20Hike%20Plan%20Template.pdf) has extra lines, such as start and end times. Leaving those blank doesn't fail a plan.
+They took a different route on the day | Fine if it was still 10 or 20 continuous miles. A closed trail or a storm is a good reason to change. The report can say what happened.
+{{< /mbc/qa >}}
+
+### Which miles count
+
+{{< mbc/qa >}}
+9.5 miles | Not 10. If the map says 10 and an app says 9.7, that's a measuring difference: go by the planned route. If the route really was short, that hike doesn't count.
+Twelve miles | It counts as one 10-mile hike. Extra miles don't carry over.
+The 20-mile hike as two 10s | No. It's one hike on one day, so it counts once.
+Out and back, or two laps of a 5-mile loop | Fine. No rule says the miles have to be different ones.
+City sidewalks, a rail trail, or a park path | Fine. The text doesn't say what to walk on.
+A treadmill, or steps added up over a day | No. Those aren't a hike with a route on a map.
+The same route five times | Allowed. Suggest some variety, but don't require it.
+A ride in the middle | The miles have to be continuous, so a lift between two halves breaks the hike.
+With family, not the troop | Fine. The text doesn't ask for a Scouting activity.
+They ran part of it, or took nine hours | Both fine. No pace is set.
+Stopped at 7 miles for a storm, an injury or tired legs | The right decision, and it doesn't count. Say so in that order. They start again from zero on another day.
+{{< /mbc/qa >}}
+
+### Stops and days
+
+{{< mbc/qa >}}
+How long is a "short" rest? | The text gives no number. This guide's reading: a stop to rest, drink, fix a foot or look at a view is part of the hike. Going home, sleeping, or an afternoon at the pool ends it.
+Lunch took an hour | Fine. One meal stop is allowed, and no limit is given.
+Stopped for lunch and again for dinner | The text allows "one meal". Snacks at rest stops don't count as meals. If they sat down for two real meals, that isn't as written.
+Two hikes in one day | One of them counts. Each hike is on a different day.
+A night hike that finishes after midnight | One hike, if they didn't stop to sleep. The next hike is on another day.
+Hikes on a trek, such as five days in a row | They can count. Requirement 5 plans for "one continuous trek". Each day needs its own 10 or 20 continuous miles, and camping overnight comes **between** hikes, not in the middle of one. The Scout can hand in one plan before the trek if it shows each day's route and lunch.
+Two 10-mile days in one weekend | Allowed. Ask how they felt after the last one before you approve it.
+The 20-mile hike first | Allowed, but it's the hardest one. If the Scout isn't ready for it, say so, and don't approve it yet.
+{{< /mbc/qa >}}
