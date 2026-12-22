@@ -60,6 +60,7 @@ import {
 } from "./lib/requirement-field-type.ts";
 import type {
   Column,
+  PlanEntry,
   PlanField,
   PlanHashes,
   WorksheetPlan,
@@ -67,6 +68,7 @@ import type {
 import {
   coversChildren,
   hashRequirements,
+  optionLabel,
   optionVariants,
   pickCount,
   planLabel,
@@ -1232,6 +1234,10 @@ function buildGrid(sheet: Sheet, spec: GridSpec, x: number): Block[] {
   });
   // At least two rows on each side of a page break.
   if (rows.length > 1) {
+    // A small table stays on one page.
+    if (rows.length <= 5) {
+      for (const row of rows.slice(0, -1)) row.keepWithNext = true;
+    }
     rows[0]!.keepWithNext = true;
     rows.at(-2)!.keepWithNext = true;
   }
@@ -1561,13 +1567,15 @@ function renderPlanned(
     if (own.reduce((h, b) => h + b.space + b.height, 0) < KEEP_WHOLE_MAX) {
       for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
+    // Its last answer line has no hold on the requirement after it.
+    if (fields.length) sheet.blocks.at(-1)!.keepWithNext = false;
   }
   // A choice made here ("Sheep or Goat") stays with the work that depends on it.
   if (kids.length && fields.at(-1)?.kind === "pick") {
     sheet.blocks.at(-1)!.keepWithNext = true;
   }
   if (entry?.optionPages && kids.length > 1) {
-    addOptionIndex(sheet, kids, plan, depth, choiceFor);
+    addOptionIndex(sheet, entry, kids, plan, depth, choiceFor);
   } else if (!coversChildren(entry)) {
     kids.forEach((kid, i) => {
       renderPlanned(sheet, kid, plan, depth + 1, entry?.each, pick > 0);
@@ -1618,6 +1626,7 @@ function addOptionHeader(sheet: Sheet, label: string): void {
  */
 function addOptionIndex(
   sheet: Sheet,
+  entry: PlanEntry,
   kids: Requirement[],
   plan: WorksheetPlan,
   depth: number,
@@ -1629,10 +1638,18 @@ function addOptionIndex(
     "Print or fill in only the pages for your option",
     x - MARGIN_X,
   );
-  for (const kid of kids) {
+  const titles = kids.map(kid => {
+    const letter = kid.text.match(/^Option [A-Z]/)?.[0];
+    const label = optionLabel(entry, kid);
+    return letter ? `${letter}—${label}` : label;
+  });
+  const longest = Math.max(
+    ...titles.map(t => sheet.font.widthOfTextAtSize(t, SIZE_BODY)),
+  );
+  const pagesX = x + CHECKBOX + 8 + Math.max(200, longest + 20);
+  for (const [i, kid] of kids.entries()) {
     const option: OptionPages = { req: kid, blocks: [], showPages: () => {} };
     const { name, tooltip } = choiceFor(kid);
-    const title = stripMarkdown(kid.text).split(/\.\s/)[0]!;
     sheet.blocks.push({
       height: 17,
       space: 2,
@@ -1647,11 +1664,11 @@ function addOptionIndex(
             color,
           });
         addCheckbox(page, sheet, name, tooltip, x, top - 2);
-        text(title, x + CHECKBOX + 8, INK);
+        text(titles[i]!, x + CHECKBOX + 8, INK);
         option.showPages = (first, last) =>
           text(
             first === last ? `Page ${first}` : `Pages ${first} to ${last}`,
-            x + 230,
+            pagesX,
             OLIVE,
           );
       },
@@ -1940,10 +1957,12 @@ function addFooters(doc: PDFDocument, font: PDFFont, title: string): void {
       page.getWidth() > page.getHeight() ? LANDSCAPE_MARGIN : MARGIN_X;
     page.drawText(left, { ...opts, x: margin });
     const num = `Page ${i + 1} of ${pages.length}`;
-    page.drawText(num, {
-      ...opts,
-      x: page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER),
-    });
+    const x =
+      page.getWidth() - margin - font.widthOfTextAtSize(num, SIZE_FOOTER);
+    if (margin + font.widthOfTextAtSize(left, SIZE_FOOTER) + 8 > x) {
+      throw new Error(`"${title}" is too long for the footer`);
+    }
+    page.drawText(num, { ...opts, x });
   });
 }
 
@@ -2095,7 +2114,8 @@ async function generateWorksheet(
     );
     option.showPages(first, doc.getPageCount());
   }
-  addFooters(doc, font, title);
+  // An option's name takes the place of "Merit Badge Worksheet", to fit the line.
+  addFooters(doc, font, option ? `${data.title}: ${option}` : title);
   finishFieldAppearances(sheet.form);
   return doc.save({ updateFieldAppearances: false });
 }

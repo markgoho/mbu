@@ -27,12 +27,12 @@ The eight points of Safe Swim Defense are:
 8. **Discipline** — Everyone follows the rules. No exceptions. Horseplay, diving in shallow water, and ignoring boundaries are not tolerated.
 
 {{< drg/tip >}}
-Memorize these eight points. Your counselor will expect you to know them and explain how each one prevents drowning. A helpful mnemonic: **Q**uiet **P**eople **S**hould **R**eally **L**earn **A**bout **B**eing **D**isciplined (Qualified supervision, Personal health review, Safe area, Response personnel, Lookout, Ability groups, Buddy system, Discipline).
+You do not have to memorize these eight points. What matters is being able to talk about how they prevent drowning. If a memory aid helps, try this one: **Q**uiet **P**eople **S**hould **R**eally **L**earn **A**bout **B**eing **D**isciplined (Qualified supervision, Personal health review, Safe area, Response personnel, Lookout, Ability groups, Buddy system, Discipline).
 {{< /drg/tip >}}
 
 ## Common Drowning Situations
 
-Your counselor will want you to explain how Safe Swim Defense addresses each of these specific scenarios. Here is what you need to know:
+These are examples of situations to review with your counselor, and how Safe Swim Defense deals with each one:
 
 ### Unfenced Residential Pools
 

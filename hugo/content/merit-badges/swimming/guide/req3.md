@@ -93,17 +93,17 @@ Practice the sidestroke on both sides, not just your dominant side. In a real re
 
 ### Breaststroke
 
-The breaststroke is one of the oldest known swimming strokes and is popular for recreational swimming because your head can stay above water.
+The breaststroke is one of the oldest known swimming strokes and is popular for recreational swimming because it lets you rest between strokes.
 
 **Body position:** Facedown with your body as streamlined as possible. During the glide, your arms are extended forward and legs are together.
 
 **Arm movement:** Start with arms extended. Sweep your hands outward and downward in a heart-shaped pattern. Pull back to your chest, then shoot your hands forward into the glide position.
 
-**Kick:** Whip kick (frog kick) — bring your heels toward your buttocks, turn your feet outward, then push back and together in a circular motion. The kick provides most of the power in the breaststroke.
+**Kick:** Whip kick — bring your heels toward your buttocks with your knees about hip width apart, turn your feet outward so they are wider than your knees, then whip them out, back and together. A wide-kneed frog kick is not the right kick for this badge. The kick provides most of the power in the breaststroke.
 
 **Breathing:** Lift your head forward to breathe during the arm pull. Your head comes up naturally as your arms sweep outward.
 
-**Timing:** Pull, breathe, kick, glide. The glide is important — rushing eliminates the resting phase and makes the stroke less efficient.
+**Timing:** Pull, breathe, kick, glide. The long glide is part of good form for this badge. If you swim breaststroke on a team, slow down: the pamphlet says a fast, bobbing racing breaststroke does not count.
 
 ## Requirement 3e: Elementary Backstroke
 

@@ -97,7 +97,7 @@ Many Scouts feel nervous about headfirst dives. That is completely normal. Here 
 - **Start low.** Practice diving from a seated position on the deck, then kneeling, then crouching, then standing.
 - **Focus on your hands.** If your hands enter first, the rest of your body follows cleanly.
 - **Do not look at the water.** Look at your hands. Where your head goes, your body goes.
-- **Use a spotter.** Have your counselor or an experienced swimmer stand in the water near your entry point.
+- **Keep the water clear.** Nobody should be in the water where you will land. Your counselor can coach you from the deck.
 - **Breathe.** Take a deep breath, commit, and go. Hesitation causes bad dives.
 {{< /drg/be-prepared >}}
 

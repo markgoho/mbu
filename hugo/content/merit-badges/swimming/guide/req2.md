@@ -20,7 +20,9 @@ The swimmer test consists of the following:
 1. **Jump feetfirst into water over your head.** You must completely submerge and then return to the surface.
 2. **Swim 75 yards** in a strong manner using one or more of the following strokes: sidestroke, breaststroke, trudgen, or crawl.
 3. **Swim 25 yards** using an easy resting backstroke.
-4. **Float on your back** for one minute with minimal movement.
+4. **Rest by floating** when you finish the swim.
+
+Swim the 100 yards without stopping, and make at least one sharp turn without pushing off the side or the bottom.
 
 The total swimming distance is 100 yards (75 + 25). The test is not timed for speed — the focus is on demonstrating strong, controlled swimming and the ability to rest and float in the water.
 
@@ -56,9 +58,9 @@ After your 75-yard swim, switch to an easy resting backstroke for the final 25 y
 
 Keep your breathing steady and your movements unhurried. This is your chance to recover and demonstrate control.
 
-### The One-Minute Float
+### The Resting Float
 
-After swimming 100 yards, you must float on your back for at least one minute with minimal movement. This tests your ability to rest in the water without expending energy.
+After swimming 100 yards, rest by floating. No time is set. You need to float long enough for the person testing you to see that you are resting and could keep going. Treading water does not count. Floating on your back is best.
 
 **Tips for floating:**
 - Lean your head back so your ears are in the water
@@ -71,7 +73,7 @@ After swimming 100 yards, you must float on your back for at least one minute wi
 Some people have a harder time floating than others due to body composition. If you tend to sink:
 - **Focus on your lungs.** Keep them full of air — this is your built-in flotation.
 - **Spread out.** Arms and legs wide distribute your weight.
-- **Use small sculling motions** with your hands near your hips if needed. Minimal movement is allowed.
+- **Let your legs hang.** Many people float with their legs pointing down. That still counts.
 - **Practice in shallow water** first so you can stand up if needed.
 {{< /drg/be-prepared >}}
 
@@ -81,7 +83,8 @@ Some people have a harder time floating than others due to body composition. If 
 - Feetfirst entry into deep water: Practice at your local pool until it feels natural.
 - 75 yards of strong swimming: Swim at least 100 yards continuously in practice so 75 feels easy.
 - 25 yards of resting backstroke: Practice the elementary backstroke until you can do it smoothly.
-- One-minute back float: Time yourself floating at home and work up to two minutes for confidence.
+- Resting float: Practice floating at a pool, with someone watching, until you can stay relaxed.
+- Sharp turn: Practice turning around in deep water without touching the wall.
 - Full sequence: Run through the entire test from start to finish at least once.
 {{< /drg/checklist >}}
 

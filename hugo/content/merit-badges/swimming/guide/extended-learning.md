@@ -8,7 +8,7 @@ prev_title: "Req 9 — Fitness Benefits"
 
 ## A. Congratulations!
 
-You have completed all nine requirements for the Swimming merit badge — one of the most important Eagle-required badges in Scouting. You now have the knowledge and skills to swim safely, rescue others, survive in the water, and stay fit for life. But earning the badge is just the beginning. The world of swimming and water activities is enormous, and there is always more to explore.
+You have completed all nine requirements for the Swimming merit badge — one of the badges that can count toward Eagle. You now have the knowledge and skills to swim safely, rescue others, survive in the water, and stay fit for life. But earning the badge is just the beginning. The world of swimming and water activities is enormous, and there is always more to explore.
 
 ## B. Competitive Swimming and Racing
 

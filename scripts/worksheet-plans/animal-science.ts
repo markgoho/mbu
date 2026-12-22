@@ -202,7 +202,7 @@ const plan: WorksheetPlan = {
   "6.beef-cattle.a": {
     list: true,
     prompt:
-      "Before a visit, write three questions for the operator. What surprised you? What would be the hardest part of the job?",
+      "What would you most like to ask the operator? What surprised you? What would be the hardest part of the job?",
     fields: [
       { kind: "line", labels: ["Where you went, or what you watched or read"] },
       {

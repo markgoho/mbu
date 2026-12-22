@@ -174,6 +174,27 @@
         }
       ]
     },
+    "geology": {
+      "requirement": "4",
+      "worksheets": [
+        {
+          "label": "Surface and Sedimentary Processes",
+          "file": "geology-surface-and-sedimentary-processes-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Energy Resources",
+          "file": "geology-energy-resources-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Mineral Resources",
+          "file": "geology-mineral-resources-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Earth History",
+          "file": "geology-earth-history-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
     "plant-science": {
       "requirement": "8",
       "worksheets": [
@@ -188,6 +209,31 @@
         {
           "label": "Field Botany",
           "file": "plant-science-field-botany-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "radio": {
+      "requirement": "8",
+      "worksheets": [
+        {
+          "label": "Amateur Radio",
+          "file": "radio-amateur-radio-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Radio Broadcasting",
+          "file": "radio-radio-broadcasting-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Shortwave and Medium-Wave Listening",
+          "file": "radio-shortwave-and-medium-wave-listening-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Amateur Radio Direction Finding",
+          "file": "radio-amateur-radio-direction-finding-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "FRS and GMRS Walkie Talkies",
+          "file": "radio-frs-and-gmrs-walkie-talkies-merit-badge-worksheet.pdf"
         }
       ]
     }
