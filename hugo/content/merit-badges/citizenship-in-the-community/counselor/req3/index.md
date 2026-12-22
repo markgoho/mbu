@@ -32,7 +32,7 @@ One issue from that meeting on which people expressed different opinions, and wh
 
 {{< mbc/qa >}}
 The Scout watched a livestream or a recording | Not met. The requirement says in person.
-You weren't there, and there's no proof | None is required. The Scout's word meets 3a, and 3b shows what they heard. For a prerequisite at an event, see the [overview](../#judgment-calls). If you have questions, you may check with an adult who was there (7.0.3.1).
+You weren't there, and there's no proof | None is required. The Scout's word meets 3a, and 3b shows what they heard. For a prerequisite at an event, see the [overview](/merit-badges/citizenship-in-the-community/counselor/#judgment-calls). If you have questions, you may check with an adult who was there (7.0.3.1).
 They left before it ended | The requirement sets no length. Leaving early doesn't undo 3a. For 3b, they still need an issue they heard people disagree about.
 They went to some other government meeting without asking you | Not met as written: it had to be approved in advance. Agree on the next one now.
 Student council, a homeowners association, a troop committee | Not met. None of these is a government meeting.

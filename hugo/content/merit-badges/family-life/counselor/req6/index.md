@@ -56,7 +56,7 @@ A parent objects to a topic | It can't be skipped, but the family decides how fa
 ### 6b: The meeting
 
 {{< mbc/qa >}}
-The family can't or won't meet | Still open: this one needs a family meeting. See [When home is hard](../#when-home-is-hard).
+The family can't or won't meet | Still open: this one needs a family meeting. See [When home is hard](/merit-badges/family-life/counselor/#when-home-is-hard).
 Some family members weren't there | Fine. The text doesn't say who has to come. The pamphlet suggests including as many of the people at home as possible, and leaving some out of certain topics.
 The Scout and one parent | A family of two can hold a family meeting.
 By video, with a parent who is away | Fine. The pamphlet suggests it.
@@ -67,5 +67,5 @@ The Scout has no idea what "dangers and addictions" means | Point them to the li
 6b3: The Scout is embarrassed | Don't ask what was said, or explain it yourself. "Did you and your parent have that talk?" is enough.
 6b4: The parents won't share what they earn | They don't have to. Talking about how the family decides what to buy or save covers it.
 6b5: "We've never had a crisis" | It can be one that might happen, such as a storm, a job loss or an illness. The topic also covers who they'd turn to. You don't need to hear the answer.
-6b2, 6b5: The Scout tells you something that worries you | Listen, don't probe, and don't promise to keep it secret. Then follow [If a Scout may not be safe](../#if-a-scout-may-not-be-safe). It matters more than the badge.
+6b2, 6b5: The Scout tells you something that worries you | Listen, don't probe, and don't promise to keep it secret. Then follow [If a Scout may not be safe](/merit-badges/family-life/counselor/#if-a-scout-may-not-be-safe). It matters more than the badge.
 {{< /mbc/qa >}}
