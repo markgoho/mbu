@@ -16,7 +16,11 @@ The step is done when the owner has said where the guide lives.
 
 - The official requirements: `hugo/data/merit-badges/<badge>.json`. Read every path and its exact text. The verbs (*discuss*, *explain*, *show*, *prepare*, *do*) set the bar; `hugo/content/counselors/evaluating-requirements/` says what each one asks for.
 - The Scout's guide, `hugo/content/merit-badges/<badge>/guide/`, if it exists. It tells you what the Scout has been told.
-- The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. scouting.org blocks automated reading, but the section PDFs open: `https://filestore.scouting.org/filestore/pdf/gta-section-7.pdf` (merit badges) and `gta-section-4.pdf`. Otherwise leave it out and say it's unverified in the PR.
+- The badge's page on scouting.org and its official digital guide. Look for notes outside the numbered list: our data file can lack them, and they bind. Cooking and Cycling both have one above requirement 1.
+- The Guide to Advancement topics you cite. Cite a topic number only if you have checked it. The section PDFs are at `https://filestore.scouting.org/filestore/pdf/gta-section-7.pdf` (merit badges) and `gta-section-4.pdf`; read them with plain `pdftotext`, because `-layout` mixes the columns. Otherwise leave it out and say it's unverified in the PR.
+- A source you have opened for every current fact: a law, a price, a safety rule, a count. Don't write one from memory. The [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/) backs the leadership, registration and buddy rules.
+
+scouting.org can be read with `curl`. If a page is refused or comes back empty, send a Safari User-Agent and browser `Accept` and `Accept-Language` headers.
 
 The step is done when you can name, for every requirement, its verb, any clock (a span of days or weeks), and anything the Scout makes or keeps.
 
@@ -78,7 +82,7 @@ Then, in order:
 - A sub-requirement gets its own block when its expectation says something its text doesn't. Personal Management's 1a–1c, 2a–2d, 3a–3h, 4a–4e and 7a–7e are examples.
 - When the sub-items are short, or the expectation would only restate them, use one stem block with its children shown. Add bullets only for the sub-items that add something (req8, req9).
 - When the sub-items are a list of named things (5a "Common stocks"), use a stem block with its children shown, then a "What to listen for" table (req5, req6).
-- When the stem's text is only "Do the following:", leave the stem block out (req2, req10).
+- When the stem's text is only "Do the following:", leave the stem block out (req2, req10). If it also carries a note, show it, with `children="false"` (Family Life 6).
 - Use `children="false"` on a stem whose sub-items get their own blocks.
 
 In a block, the expectation says what a reasonable Scout shows, in a sentence or a few bullets. Bullets for sub-items lead with the bold id (`**8c**`). End the block with a conversation opener when there is a good one: its own paragraph, `**Ask:** "…"`, open-ended, never yes/no. An Ask goes only on a requirement whose verb asks for a conversation or an explanation (*discuss*, *explain*, *describe*, *tell*), so it never implies more than the text asks. Situations rows about one sub-requirement start with its id (`4e2: …`) and run in requirement order. Past ten rows, split them under `###` headings that carry the id (`### 7c: Which hours count`) and drop it from the rows. Facts to look up go in `mbc/terms`, not `mbc/qa`, so they don't read as rulings.
@@ -86,10 +90,13 @@ In a block, the expectation says what a reasonable Scout shows, in a sentence or
 ## Rules for what you write
 
 - **As written.** The requirement text is the requirement: read its structure. Its instructions and limits bind ("Provide prices from at least two different price sources", "a project on paper, not a real-life project"). Sentences that list ways to do an instruction are means, not extra requirements (1c2's "Call around; study ads. Look for a sale…" are ways to comparison shop). An expectation never adds to the requirement or takes away from it. If the text says "ways", two or more ways meets it. If it lists examples, they're only examples.
-- **The verb decides the form.** *Discuss* is a conversation with you, so a worksheet alone doesn't meet it. *Written* means written, even for a Scout who would rather talk. *View*, *watch*, *read* or *attend* on its own asks only that it happened: the Scout's word meets it. Its block gets no Ask line and no "if they can say…". Ask for an explanation only where the requirement's own verb asks for one.
+- **Process steps are the counselor's call.** Approval before an activity, who approved it, and the order of steps are written as "Your call. The text expects X. If you'd have approved it, you can accept it", never as a flat "doesn't count" (Hiking 4). Three things stay firm: Scout safety; the work itself, including a plan, a baseline or a record that had to exist first, and any number or time span in the text; and an approval that belongs to someone else, such as a landowner or the patrol leaders' council.
+- **Say when it's a reading.** Where the text is vague and you had to choose, write "this guide's reading", so the counselor can tell it from the requirement.
+- **The verb decides the form.** *Discuss* is a conversation with you and *tell* is said to you, so a worksheet alone doesn't meet either (7.0.4.8). *Explain* and *describe* can be spoken or written, in the Scout's own words. *Written* means written, even for a Scout who would rather talk. *View*, *watch*, *read* or *attend* on its own asks only that it happened: the Scout's word meets it. Its block gets no Ask line and no "if they can say…". Ask for an explanation only where the requirement's own verb asks for one.
 - **The family's privacy.** Ask for the Scout's work, not the family's income, records or accounts.
 - **No advice** on products, investments or providers. You're judging the Scout's explanation.
 - **Youth Protection.** Never one adult alone with one Scout, in the text or in images. A session with one Scout needs a parent or guardian present; with two or more, two registered leaders (7.0.3.1). A buddy or "another adult" isn't enough. Where a page can surface something personal, include the reporting row from Personal Management's overview.
 - **Accuracy.** Subject facts must hold up to Dana, a professional in the field. Name the specific thing ("the named beneficiary", not "the family").
 - **Images** only when they help a counselor decide, placed after Situations. Use `mbc/image` with `images.json`, feature Maya, and keep image files out of git (ADR 0001).
+- **Links.** Link to the overview by its full path, `/merit-badges/<badge>/counselor/#judgment-calls`, never `](../#judgment-calls)`: the relative form renders to the badge page, where the anchor doesn't exist (#419).
 - **Style.** Short sentences, plain words, no icons in the article. Cite Guide to Advancement topics in parentheses, `(7.0.3.3)`.
