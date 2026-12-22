@@ -16,7 +16,7 @@ The Scout picks one option and does all of it. The test is with you. The rides a
 
 {{< mbc/expect path="6" children="false" >}}
 - **One option,** the Scout's choice, start to finish
-- **A buddy on every ride.** Usually that's another youth. Their parent or guardian can be the buddy too ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A solo ride doesn't count.
+- **A buddy on every ride.** Usually that's another youth of the same sex, or a group of three. Their parent or guardian can be the buddy too ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). A solo ride doesn't count.
 - **No e-bikes.** See [the official note, quoted in the overview](/merit-badges/cycling/counselor/#no-electric-bikes).
 {{< /mbc/expect >}}
 
@@ -128,7 +128,7 @@ A brother and sister, or a boy and a girl, as the pair | That isn't the buddy sy
 The buddy is a friend who isn't a Scout | Our reading: fine. The rule says "two youth".
 The buddy turned back halfway | Then the Scout should have too, or joined another rider. Miles ridden alone don't count.
 A big organized tour | They still need a buddy. A crowd isn't one.
-Does an adult have to go along? | The requirement asks for a buddy, not an adult. A unit ride is a Scouting activity, so two registered leaders go. If two Scouts want to ride on their own, the parents decide, and they should check with the unit leader first. A parent riding along settles it.
+Does an adult have to go along? | The requirement asks for a buddy, not an adult. A unit ride is a Scouting activity, so two registered leaders go. We found no rule about two Scouts riding on their own outside a unit activity, so they ask their parents and the unit leader first. The simplest answer is the Scout's own parent as the buddy.
 {{< /mbc/qa >}}
 
 ### Every test with you
@@ -152,12 +152,12 @@ The Scout only wants to turn left by walking | Both ways are required. If the la
 ### 6b1 and 6b2: The trail skills and test
 
 {{< mbc/qa >}}
-6b1b: The bike has one gear | They need one with gears to show shifting. Borrow one.
+6b1b: The bike has one gear | They need one with gears to show shifting. Borrow one. If a Scout with a disability can't ride one with gears, don't press it: ask the council advancement committee.
 6b1c: Nothing steep nearby | A short hill is enough to show going up and down. They can tell you when they'd sit, crouch or stand on a bigger one.
 6b2a: Nobody else is on the trail | Have the parent or a leader walk toward them as the hiker, or ride up as the other cyclist.
 6b2b: They get off and walk every obstacle | Met. The text allows it.
 6b2c: This trail has no rocks, or no roots | All three are named. Use another trail or another day. A small patch of each is enough.
-6b2c: They walk the rocks | Walking is the right choice when it's too hard for them. This test is about riding, though, so find an easier patch. This is our reading.
+6b2c: They walk the rocks | The text says "cross", not "ride", so walking a patch that's too hard for them is crossing it properly. Invite them to ride an easier one too, but don't hold the sign-off for it. This is our reading.
 {{< /mbc/qa >}}
 
 ### 6a2 and 6b4: The six rides and the report
@@ -202,5 +202,5 @@ An e-bike with the motor off | Not met. The note says no electric or hybrid-elec
 A tricycle, handcycle or recumbent on the road option | Fine. It's powered by the rider, and option A doesn't name a kind of bike.
 A tandem | Option B allows it, if the Scout pedals along with the other rider. Option A doesn't mention one. Our reading: the same rule works for the road rides. In a safety test the Scout has to steer, so they sit in front, if it fits them and they can hold, steer and stop it. If not, use another bike. If a disability rules that out, ask the council advancement committee first.
 A gravel or hybrid bike | Fine for either option.
-They switch from road to trail, or back | Allowed. A finished ride counts only if it meets the new option's text. An 8-mile ride on a trail you approve does. One on a street doesn't.
+They switch from road to trail, or back | Allowed, but they finish everything in the new option. A finished ride counts only if it meets that option's text. A 10-mile road ride on a rail trail can count as one of the 8s if you approve the trail. One on a street can't.
 {{< /mbc/qa >}}

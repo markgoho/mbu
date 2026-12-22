@@ -47,7 +47,7 @@ Tell every Scout at the first session. Someone who finds out after 100 miles on 
 
 ## Road or trail
 
-The Scout chooses **one** option in requirement 6 and does all of it. You can't choose for them, and the two can't be mixed.
+The Scout chooses **one** option in requirement 6 and does all of it. You can't choose for them. They can switch, but they can't finish with some of each.
 
 {{< mbc/split >}}
 {{< mbc/card title="Option A: Road" >}}
@@ -65,7 +65,7 @@ Fewer miles doesn't make B the easy one: trail miles are slower and harder. Ask 
 Before anything else, ask whether the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.3.0).
 
 {{< mbc/timeline label="Suggested session plan" >}}
-First session | Talk and choose | Hazards (1a), and clothing and gear (3). Road or trail? What bike, and who's the buddy? Ask them to look up the bike laws (2) before bike day, because 4f needs them. For trails, agree on which ones (6b4). Explain what the ride report needs.
+First session | Talk and choose | Hazards (1a), and clothing and gear (3). Road or trail? What bike, and who's the buddy? Check that the pair [fits the rule](/merit-badges/cycling/counselor/req6/#the-buddy). Ask them to look up the bike laws (2) before bike day, because 4f needs them. For trails, agree on which ones (6b4). Explain what the ride report needs.
 Second session | Bike day | Everyone brings a bike and a checklist. Inspect, adjust and fix a flat (4). Then the riding skills in an empty lot (5).
 Third session | The safety test | Go over the laws and how to ride in traffic (2), then ride it (6a1). For the trail option, 2 is still a talk; then the trail skills, the test and the trail rules (6b1 to 6b3).
 Over the next weeks | Six rides | Shortest first is wise, not required. The Scout notes the date, the route and what they saw after each one. Fit in first aid (1b).
@@ -88,7 +88,7 @@ You take it on evidence | That the rides happened. The Scout's report is usually
 
 ## Requirements at a glance
 
-On these pages, an **Ask** line gives you a question to open the conversation. Not every requirement needs one.
+On these pages, an **Ask** line gives you a question to open the conversation. Where the Scout shows you something instead, any coaching question is in the opening lines.
 
 {{< mbc/glance >}}
 
@@ -100,7 +100,7 @@ On these pages, an **Ask** line gives you a question to open the conversation. N
 Rides from before the Scout met you | Your call (7.0.0.3). If a ride met the text (the distance, a buddy, no main highways, no e-bike) and the Scout can report on it, accept it. It has to be from after they joined Scouts BSA, Venturing or Sea Scouts (7.0.0.0). For the trail option, you also have to approve the trail.
 One ride for two badges | Fine if it does everything each one asks (4.2.3.6). A 15-mile ride on a troop campout can also be the bike trip in the Camping merit badge.
 A First Aid merit badge | It doesn't sign off 1b by itself. Be satisfied that the Scout remembers it (4.2.3.6). It should go quickly.
-A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
+A partial from another counselor | A partial is a record of the requirements already finished, on a blue card or in Scoutbook. Accept what's signed off. Declining should be rare (7.0.3.3).
 The requirements changed partway through | A Scout who had already started may finish under the old requirements or switch to the new ones (7.0.4.3). Ask which version they have. The official page says these were recently updated.
 The pamphlet says something different | The requirement wins. The pamphlet still uses older numbers in places, such as "requirement 7" for the ride reports.
 {{< /mbc/qa >}}
@@ -124,6 +124,7 @@ A filled-in worksheet | Fine for the ride report. It can't replace explaining, d
 - **A younger Scout.** Short sessions, and short rides first. Small hands may struggle with a tight tire: coach as much as you like, but the Scout does it.
 - **A quiet Scout.** Start at the bike. Many will show you far more than they'll say. If you get "I don't know", point: "What would happen if this came loose?"
 - **A nervous rider.** Stay in the parking lot until stopping and scanning are easy. For the street, pick a quiet hour and ride the route together first, with the parent along.
+- **A Scout who reads slowly or loses focus.** Read each checklist line aloud and let them show it. Take one part at a time. The ride report can be told to you.
 - **An older Scout who hardly rides.** The bar is the same. Let them set the pace and the routes, and find a buddy near their own level.
 - **A strong, experienced rider.** The bar is the same. Fast riders often skip the shoulder check, so watch for it. The talk can go further: "How would you lead a group of new riders on this road?" Don't make the sign-off depend on it.
 - **A Scout who wants more.** Point them to a local club ride, a day helping at a community bike shop, or a trail work day. None of it is part of the badge.

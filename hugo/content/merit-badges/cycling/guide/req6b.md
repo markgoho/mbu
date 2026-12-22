@@ -18,7 +18,7 @@ This option can be completed using a mountain bike, gravel bike, tandem bike, ha
 {{< /drg/did-you-know >}}
 
 {{< drg/safety-first >}}
-All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. Get counselor approval for all trails before riding them.
+All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. A buddy pair can't be one boy and one girl: add a third youth, or ride with your own parent or guardian. Get counselor approval for all trails before riding them.
 {{< /drg/safety-first >}}
 
 ---

@@ -14,7 +14,7 @@ next_title: "Trail Biking Option"
 If you prefer trail or mixed-surface riding, see [Req 6b — Trail Biking Option](/merit-badges/cycling/guide/req6b/). You only need to complete **one** of the two options.
 
 {{< drg/safety-first >}}
-All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. Plan your routes in advance and share them with a responsible adult.
+All rides for Requirement 6 must be done using the Scouting America buddy system. Never ride alone. A buddy pair can't be one boy and one girl: add a third youth, or ride with your own parent or guardian. Plan your routes in advance and share them with a responsible adult.
 {{< /drg/safety-first >}}
 
 ---
