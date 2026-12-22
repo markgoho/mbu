@@ -31,6 +31,7 @@
     "drg:coverage": "bun scripts/drg-coverage.ts",
     "search:pdf": "python3 scripts/search-pdf.py",
     "worksheets": "bun scripts/generate-worksheets.ts",
+    "check:worksheets": "bun scripts/generate-worksheets.ts --check",
     "test:worksheets": "bun test scripts/lib",
     "worksheets:pilot": "BADGE_SLUGS='aviation,camping,first-aid,personal-management' bun scripts/generate-worksheets.ts",
     "dev:platform": "bun scripts/dev-platform.ts",

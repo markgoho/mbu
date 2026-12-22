@@ -9,6 +9,7 @@
  *   BADGE_SLUGS="camping,first-aid" bun scripts/generate-worksheets.ts
  *   TEST_MODE=1 bun scripts/generate-worksheets.ts
  *   OUT_DIR=/tmp/worksheets BADGE_SLUGS="camping" bun scripts/generate-worksheets.ts
+ *   bun scripts/generate-worksheets.ts --check   # write nothing; exit 1 if a committed PDF is out of date
  */
 
 import fontkit from "@pdf-lib/fontkit";
@@ -54,6 +55,7 @@ import {
   parseLabeledPair,
   parseOralActionLabel,
   parsePrompts,
+  topicFieldType,
 } from "./lib/requirement-field-type.ts";
 import { MERIT_BADGES } from "./merit-badges.ts";
 
@@ -817,7 +819,9 @@ function renderRequirement(
       sheet,
       req,
       depth,
-      isDiscussContainer ? "label-only" : "demonstrate",
+      isDiscussContainer
+        ? "label-only"
+        : (topicFieldType(req.text) ?? "demonstrate"),
     );
 
     // "Discuss the following with your counselor:" → one completion checkbox
@@ -836,7 +840,8 @@ function renderRequirement(
 
   // Leaf: parse into prompt segments; each gets its own text + field(s).
   let segments = parsePrompts(req.text);
-  const children = (): void => renderChildren(sheet, req, depth);
+  const children = (): void =>
+    renderChildren(sheet, req, depth, topicFieldType(req.text) ?? undefined);
 
   // The first segment carries the marker; later ones continue in the text column.
   const drawSegment = (seg: PromptSegment, i: number): void => {
@@ -1220,7 +1225,9 @@ function deleteAppearanceStreams(widget: PDFDict): void {
 const FONT_DIR = path.join(import.meta.dir, "fonts");
 
 async function generateWorksheet(data: BadgeData): Promise<Uint8Array> {
-  const doc = await PDFDocument.create();
+  // No creation date or producer stamp: the same input must give the same bytes,
+  // so --check can compare the committed PDFs with a fresh build.
+  const doc = await PDFDocument.create({ updateMetadata: false });
   doc.registerFontkit(fontkit);
   // One weight only: each embedded weight adds several KB to every PDF, and
   // size, color and the olive markers carry the hierarchy well enough.
@@ -1256,6 +1263,7 @@ async function generateWorksheet(data: BadgeData): Promise<Uint8Array> {
 async function main(): Promise<void> {
   const badgeSlugsEnv = process.env.BADGE_SLUGS;
   const testMode = process.env.TEST_MODE === "1";
+  const check = process.argv.includes("--check");
 
   let slugs: string[];
   if (badgeSlugsEnv) {
@@ -1272,6 +1280,7 @@ async function main(): Promise<void> {
   const baseDir = process.env.OUT_DIR ?? siteDir;
 
   const generated: string[] = [];
+  const stale: string[] = [];
   for (const slug of slugs) {
     const dataPath = path.join(
       import.meta.dir,
@@ -1283,13 +1292,31 @@ async function main(): Promise<void> {
       continue;
     }
     const data: BadgeData = JSON.parse(readFileSync(dataPath, "utf8"));
-    console.log(`[gen] ${data.title}...`);
+    if (!check) console.log(`[gen] ${data.title}...`);
     const outDir = path.join(baseDir, slug);
-    mkdirSync(outDir, { recursive: true });
     const outPath = path.join(outDir, `${slug}-merit-badge-worksheet.pdf`);
-    writeFileSync(outPath, await generateWorksheet(data));
+    const pdf = await generateWorksheet(data);
     generated.push(slug);
+    if (check) {
+      if (!existsSync(outPath) || !readFileSync(outPath).equals(pdf)) {
+        stale.push(slug);
+      }
+      continue;
+    }
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(outPath, pdf);
     console.log(`  -> ${outPath}`);
+  }
+
+  if (check) {
+    if (stale.length) {
+      console.error(
+        `Out of date: ${stale.join(", ")}\nRun \`bun run worksheets\` and commit the PDFs.`,
+      );
+      process.exit(1);
+    }
+    console.log(`${generated.length} worksheets are up to date.`);
+    return;
   }
 
   // The manifest drives the site's worksheet links, so only a full run into the

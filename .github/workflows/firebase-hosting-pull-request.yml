@@ -36,6 +36,8 @@ jobs:
         run: bun run check:llm-text
       - name: Check guide requirement quotes read from the data
         run: bun run check:drg-quotes
+      - name: Check worksheet PDFs match the badge data
+        run: bun run check:worksheets
       - uses: FirebaseExtended/action-hosting-deploy@v0.11.0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
