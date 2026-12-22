@@ -1,6 +1,6 @@
 ---
 title: "The Scout's own project"
-group_title: "Work at home"
+group_title: "At home"
 req_number: "4"
 description: "A project the Scout does around the home to benefit the family: your approval, what counts, and the two conversations afterward."
 glance: "One project of their own around the home, approved by a parent or guardian and by you. Then a talk about its goal and results."
@@ -20,14 +20,13 @@ The only requirement in the badge that needs **your approval**. Give a quick ans
 
 ## Approving the project
 
-Check four things. If they're all there, say yes:
+Check five things. If they're all there, say yes:
 
 1. It's the Scout's own project, not a job shared out among the family.
 2. It's around the home.
 3. The Scout can say how it would help the family.
 4. A parent or guardian has agreed.
-
-Ask how they'll stay safe if there are ladders, power tools, chemicals or electricity. An adult should be there for those.
+5. If there are ladders, power tools, chemicals or electricity, the Scout can say how they'll stay safe and which adult will be there. If they can't, hold your yes until they can.
 
 ## Situations
 
@@ -39,7 +38,7 @@ It's one of the chores from 3 | A regular chore isn't a project. Doing dishes is
 It helps mostly the Scout, such as painting their own room | It can count. Ask how it benefits the family. The pamphlet lists "paint your room or another room in the house".
 It's for a neighbor or the troop | Not for this one: it has to be around the home and benefit the family.
 The Scout lives in an apartment or a youth home | Home is where they live. A shared closet, a meal or a set of family photos needs no yard.
-They finished it before you approved it | Your call (7.0.0.3). Approval belongs at the start. If a parent agreed beforehand and you would have approved it too, you can accept it. If you wouldn't have, say why, and plan another.
+They finished it before you approved it | Your call. The text asks for approval but doesn't say "in advance", and the Guide leaves prior work to you (7.0.0.3). If a parent agreed to it and it passes the checks above, you can approve it now. If it doesn't, say why, and plan another.
 {{< /mbc/qa >}}
 
 ### Doing it
@@ -55,7 +54,7 @@ It's half finished | Not yet. The conversations come after completion.
 ### Afterward
 
 {{< mbc/qa >}}
-They talked to you before the family | The text puts the family first. Send them home to have that talk, then hear what they'd add.
+They talked to you before the family | The text puts the family first. If the family is with you, they can talk now while you listen. Otherwise the Scout has that talk at home, then tells you what they'd add.
 The family talk was two minutes at dinner | That counts. The Scout's word is enough.
 "It went well" | Ask "How can you tell?" or "What would your family say?"
 {{< /mbc/qa >}}

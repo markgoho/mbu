@@ -1,14 +1,18 @@
 ---
 title: "The family meeting"
-group_title: "Family meetings"
+group_title: "At home"
 req_number: "6"
 description: "A talk with you about running a family meeting, an agenda with seven topics, and at least one meeting that stays private."
 glance: "A talk with you about how to run a family meeting. Then an agenda with all seven topics, reviewed with a parent, and the meetings themselves."
 weight: 6
 ---
-You discuss **how** to hold a family meeting (6a). What the family says in it (6b) is theirs. Nothing in 6b asks the Scout to tell you about it, and the note in the requirement tells you to use discretion.
+You discuss **how** to hold a family meeting (6a). What the family says in it (6b) is theirs. Nothing in 6b asks the Scout to tell you about it.
 
 **You can't ask for:** what was said, minutes, a parent's signature, a recording, or a talk with you about any of the seven topics.
+
+{{< mbc/expect path="6" children="false" >}}
+The note is for you. Using discretion means asking about the plan and the agenda, not about what the family said.
+{{< /mbc/expect >}}
 
 {{< mbc/expect path="6.a" >}}
 A conversation about both parts:
@@ -16,7 +20,7 @@ A conversation about both parts:
 - **Planning:** choosing a time and place, who to invite, what goes on the agenda
 - **Carrying it out:** who leads, how everyone gets a turn, what to do if it gets heated, how to finish
 
-**Ask:** "How would you get your family to sit down together? What would you do if two people started arguing?"
+**Ask:** "How would you get your family to sit down together? How would you make sure everyone gets a turn, even the quiet one? What if two people started arguing?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="6.b" >}}
@@ -24,18 +28,8 @@ A conversation about both parts:
 - **Reviewed** with a parent or guardian before the meeting
 - **One or more meetings,** run by the Scout, until all seven have been talked about. **6b3** is a talk with a parent or guardian, so it can be private.
 
-For the review and the meetings, the Scout's word is enough.
+For the review and the meetings, the Scout's word is enough. Three questions check it without prying: "Did you go over the agenda with a parent or guardian first?" "How many meetings did it take?" "Did you get to all seven topics?" If the Scout wants to tell you more, listen. If they don't, stop there.
 {{< /mbc/expect >}}
-
-## Checking 6b without prying
-
-Three questions are enough:
-
-1. "Did you go over the agenda with a parent or guardian first?"
-2. "How many meetings did it take?"
-3. "Did you get to all seven topics?"
-
-If the Scout wants to tell you more, listen. If they don't, stop there.
 
 ## Situations
 
@@ -70,5 +64,5 @@ The Scout has no idea what "dangers and addictions" means | Point them to the li
 6b3: The Scout is embarrassed | Don't ask what was said, or explain it yourself. "Did you and your parent have that talk?" is enough.
 6b4: The parents won't share what they earn | They don't have to. Talking about how the family decides what to buy or save covers it.
 6b5: "We've never had a crisis" | It can be one that might happen, such as a storm, a job loss or an illness. Who they'd turn to is the part to be sure of.
-6b2, 6b5: The Scout tells you something that worries you | Listen, don't probe, and don't promise to keep it secret. Then follow [Watch-outs](../#watch-outs). It matters more than the badge.
+6b2, 6b5: The Scout tells you something that worries you | Listen, don't probe, and don't promise to keep it secret. Then follow [If a Scout may not be safe](../#if-a-scout-may-not-be-safe). It matters more than the badge.
 {{< /mbc/qa >}}

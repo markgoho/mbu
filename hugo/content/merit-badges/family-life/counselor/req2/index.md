@@ -1,6 +1,6 @@
 ---
-title: "Why you matter at home"
-group_title: "You and your family"
+title: "Why the Scout matters at home"
+group_title: "The Scout and the family"
 req_number: "2"
 description: "A list of several reasons the Scout is important to their family, discussed with a parent or guardian and with you."
 glance: "A list of several reasons, talked over with a parent or guardian and with you."
@@ -35,5 +35,5 @@ Every reason is a chore | That's fine. Ask "What about when there's nothing to d
 They talked to you first | Fine. The text names two conversations, not an order. This one stays open until they've talked with a parent or guardian.
 The parent is in your session | Their conversation can happen right there, with you listening. The Scout goes first.
 The parent wrote the list | Not met. The Scout lists the reasons. A parent can suggest one, and the Scout can add it.
-The Scout says they don't matter to anyone | Slow down. Don't argue them out of it, and don't hurry past it. Ask whether there's someone who looks after them, and whether they'd like to finish another day. Tell the parent or guardian if it worries you, unless home is the worry. If you think they might hurt themselves or aren't safe, follow the steps in [Watch-outs](../#watch-outs).
+The Scout says they don't matter to anyone | Slow down. Don't argue them out of it, and don't hurry past it. Ask whether there's someone who looks after them, and whether they'd like to finish another day. Tell the parent or guardian if it worries you, unless home is the worry. If you think they might hurt themselves or aren't safe, follow the steps in [If a Scout may not be safe](../#if-a-scout-may-not-be-safe).
 {{< /mbc/qa >}}

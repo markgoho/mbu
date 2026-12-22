@@ -35,7 +35,7 @@ Roles and responsibilities | Keeping children fed, housed, healthy and safe. Tea
 Qualities, but no reasons | Ask "What happens to a kid when a parent doesn't do that?" The text asks why.
 "One who lets you do what you want" | Don't correct it. Ask "What about a five-year-old who wants to play in the road?" and let them work it out.
 The Scout looks at their parent before answering | Move it away from home: a parent in a book or a film, or a coach. Ask the parent to save their thoughts for the end.
-The Scout criticizes their own parent | Don't take a side. Ask "So what would an effective parent do?" If what they describe isn't safe, see [Watch-outs](../#watch-outs).
+The Scout criticizes their own parent | Don't take a side. Ask "So what would an effective parent do?" If what they describe isn't safe, see [If a Scout may not be safe](../#if-a-scout-may-not-be-safe).
 Their view of a parent's role isn't yours | Families, faiths and cultures differ. You're listening for the Scout's thinking, not for agreement.
 A Scout in foster care, or who has lost a parent | They can talk about guardians, grandparents, teachers or an idea of what a parent should be. Let them choose.
 The pamphlet's section is about marriage and future families | Useful reading, but this requirement doesn't ask about marriage or whether the Scout wants children.

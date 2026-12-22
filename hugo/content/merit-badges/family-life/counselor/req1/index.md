@@ -1,6 +1,6 @@
 ---
 title: "What a family is"
-group_title: "You and your family"
+group_title: "The Scout and the family"
 req_number: "1"
 description: "An outline on what a family is, and a conversation about why families matter and how one person's actions affect the rest."
 glance: "An outline on what a family is, then a talk about why families matter and how one person affects the others."
@@ -37,5 +37,5 @@ Their definition isn't yours | It isn't your definition to grade. Ask "Why did y
 The outline is copied from a website | Ask them to put one point in their own words and give an example. If they can't, have them outline what **they** think a family is.
 Only individuals, nothing about society | Not met yet, and easy to fix. Ask "What would a town be like if nobody had anyone to look after them?"
 "It just affects them" | Ask "Say one person stops talking to everyone for a week. What happens at dinner?"
-The Scout describes something painful at home | Thank them, and don't dig. A made-up family works for the rest. If you're worried about their safety, see [Watch-outs](../#watch-outs).
+The Scout describes something painful at home | Thank them, and don't dig. A made-up family works for the rest. If you're worried about their safety, see [If a Scout may not be safe](../#if-a-scout-may-not-be-safe).
 {{< /mbc/qa >}}
