@@ -6,7 +6,7 @@ description: "The mile, two strength tests and a flexibility test: which are fix
 glance: "Agree with you on a timed mile, two strength tests, a flexibility test, and the food log."
 weight: 4
 ---
-This is a decision you make **together**, and it comes first. The Scout takes the same tests four times, so pick ones they can repeat the same way: same course, same surface, same rules. Let the Scout say what each test measures and which one they'd want to retake.
+This is a decision you make **together**, and it comes first. The Scout takes the same tests four times, so pick ones they can repeat the same way: same course, same surface, same rules. Let the Scout tell you what each test measures, which choices in 4b and 4c they'd want to repeat, and why. That's coaching, not part of the sign-off.
 
 **You can't ask for:** a weigh-in, BMI or body measurements; a passing score; more tests than these; or running instead of walking.
 

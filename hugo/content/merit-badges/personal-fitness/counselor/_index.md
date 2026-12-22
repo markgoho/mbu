@@ -34,7 +34,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 - **Bodies are private.** Never weigh or measure a Scout, ask for a weight or a BMI, or comment on a body. No requirement asks for any of those.
 - **Health is private.** The Scout tells you *when* they last saw a doctor and a dentist, and *whether* they're immunized as advised. Don't ask for results, conditions, medicines or records.
 - **No medical or diet advice.** Weight loss, supplements, vaccines and pain are for the family and their doctor.
-- **Before anyone runs a fast mile,** ask the parent: "Is there anything about hard exercise we should plan around?" They don't have to tell you why. Chest pain, faintness or unusual trouble breathing means stop and get medical help. If someone collapses, call 911.
+- **Before anyone runs a fast mile,** ask the parent: "Is there anything about hard exercise we should plan around?" They don't have to tell you why. Chest pain, dizziness, faintness or unusual trouble breathing means stop and get medical help. If someone collapses, call 911.
 
 ## If a Scout may not be safe
 
@@ -45,9 +45,9 @@ Talking about food, weight, moods or home can bring something up. Listen, don't 
 - **They may hurt themselves.** Stay with them, tell the parent or guardian unless home is the danger, and call or text 988 together.
 - **Skipping meals, making themselves sick, or exercising as punishment.** Tell the parent or guardian so they can see a doctor. Pause the food log and any talk of weight.
 
-**Getting back to the badge** after a pause: the Scout's health comes first, and the doctor decides when. A pause of less than two weeks is an illness under 7a, so they pick up where they left off. After a longer one, they start a new 12 weeks. If a doctor says they shouldn't keep a food log at all, don't waive it yourself. Send the family to the council advancement committee; the unit leader knows how to reach it.
+The Scout's health comes before the badge. [Requirement 7](/merit-badges/personal-fitness/counselor/req7/#7a-missed-days-and-weeks) covers how they pick it up again.
 
-If a Scout is hungry because there isn't enough food at home, that isn't a badge problem. Talk with the parent or the unit leader about help. If you think it's neglect, report it as above.
+If a Scout is hungry because there isn't enough food at home, that isn't a badge problem. Talk with the unit leader about help, and with the parent if home is safe. If you think it's neglect, report it as above.
 
 ## A plan that works
 
@@ -60,7 +60,7 @@ Before you meet | Your first reply | Copy an adult. Ask what they like to do tha
 First session | Choose the tests | Agree on the tests (4) and write them down. Start requirement 1. Explain what has to be done before week 1, so the Scout can do it that week.
 The week after | The Scout prepares | The first tests (5a) and three days of food (5c). They draft the two goals and a program.
 Second session | Outline the program | Go over the results and goals (5b, 5d), then the program (6). Put the dates of weeks 4, 8 and 12 on a calendar together. Agree on what the log will look like. A video call is enough.
-Weeks 1–12 | Check in | Around week 4, week 8 and week 12, ask what's going well and what got in the way, then look at the log and the tests together. Fit in 2, 3 and 8. A short message with an adult copied is a check-in.
+Weeks 1–12 | Check in | Around week 4, week 8 and week 12, ask what's going well, what got in the way and what they'll change next. Then look at the log and the tests together. Remind them that the food log is due in week 12, and to keep going until you've met. Fit in 2, 3 and 8. A short message with an adult copied is a check-in.
 Within two weeks after week 12 | Final session | The last tests are done, then the discussion (7d) and anything still open.
 {{< /mbc/timeline >}}
 
@@ -86,8 +86,8 @@ A filled-in worksheet | Fine for the test record, the logs and the outline. It i
 ### Events, versions and timing
 
 {{< mbc/qa >}}
-A one-day event or a week at camp | Neither can hold 12 weeks. Expect a partial: you sign what's done, on the blue card or in Scoutbook, and the rest is finished later (7.0.3.3). The Guide names this badge's calendar requirement as a reason a unit leader may question a badge signed off at an event (7.0.4.7). An event is good for 1, 4 and the first tests, and tell each Scout who can do the outline (6) with them.
-A group class | Good for 1, 4, 6 and trying the tests. For 1, have each Scout write or sketch a fit person before anyone speaks. For 4 and 6, each drafts their own and has a turn with you while the others work in pairs. Never post results or compare Scouts aloud. Hear 2 and 3 apart from the group, in view of other adults. Each Scout answers for themselves (7.0.3.2).
+A one-day event or a week at camp | Neither can hold 12 weeks. Expect a partial: you sign what's done, on the blue card or in Scoutbook, and the rest is finished later (7.0.3.3). The Guide names this badge's calendar requirement as a reason a unit leader may question a badge signed off at an event (7.0.4.7). An event is good for 1, 4 and the first tests. If the program starts months later, suggest taking the tests again just before week 1. Tell each Scout who can do the outline (6) with them.
+A group class | Good for 1, 4, 6 and trying the tests. For 1, give everyone a minute to think, jot or sketch before anyone speaks. Those notes are theirs, so don't collect them. For 4 and 6, each drafts their own and has a turn with you while the others work in pairs. Never post results or compare Scouts aloud. Hear 2 and 3 apart from the group, in view of other adults. Each Scout answers for themselves (7.0.3.2).
 The pamphlet says something different | The requirement wins. The pamphlet still describes an older version: it asks for a dentist's statement, and for improvement in the aerobic, flexibility **and** strength tests. The current text asks for neither.
 The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask which version they have. In the older one, the numbers differ and improvement is needed in each test category.
 The Scout is close to 18 | Count back from the birthday: the food log and first tests, 12 full weeks, the last tests and the discussion. If that doesn't fit, tell the Scout and unit leader now. Partials end at 18 (7.0.3.3), and extensions for Eagle are very rare (9.0.4.0). If it does fit, do 4, 5 and 6 this week.
@@ -97,7 +97,7 @@ The Scout is close to 18 | Count back from the birthday: the food log and first 
 
 - **A Scout who isn't athletic.** This badge measures them against their own first result, never against a chart or a teammate. A 16-minute mile walked as fast as they can is a real result, and a good starting point.
 - **A Scout who's already very fit.** Small gains are still gains. Ask which area they've paid the least attention to. It's often flexibility.
-- **A younger or quiet Scout.** Short answers in 1 to 3 may be whole answers. Give them the questions a few days ahead. Ask about something they did before something they feel. After you ask, wait. If you get "I don't know", narrow it: "Think of someone on your team. What can they do all day?"
+- **A younger or quiet Scout.** Short answers in 1 to 3 may be whole answers. Give them the questions a few days ahead. Ask about something they did before something they feel. After you ask, count to five before you say anything. If you get "I don't know", narrow it: "Think of someone on your team. What can they do all day?"
 - **A Scout who finds long talks hard.** Split 1 and 3 over several short sessions, or talk while you both walk a lap with their parent.
 - **An older Scout.** The bar is the same. The conversation can go further: "What will you keep doing when nobody's checking a log?" Don't make the sign-off depend on it.
 - **A Scout with a disability.** The requirements build in room: another aerobic test (4a), and another strength exercise for any Scout who can't do one safely (4b). A Scout who uses a wheelchair or another device in daily life can use it here (10.1.2.1). Talk with the Scout and parents about what works. If a requirement can't be met as written, send the family to the council advancement committee.

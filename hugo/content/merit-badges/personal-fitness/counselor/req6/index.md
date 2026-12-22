@@ -53,7 +53,7 @@ This is an example to talk about, not a model to copy. If a Scout is just starti
 
 - **Dates.** Write down week 1, and the dates of weeks 4, 8 and 12. Look for exams, trips and the end of a sports season.
 - **The log.** It has to cover exercise **and** nutrition (7a). The [official form](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Personal%20Fitness/physical_fitness_12week_program%20%28fillable%29.pdf) has boxes for exercise and none for nutrition, so agree on where that goes.
-- **Their reasons.** Let the Scout walk you through one week: what each part is for, which day will be hardest, and what they'll do if they miss it. That's coaching, not part of the sign-off.
+- **Their reasons.** Let the Scout walk you through one week: what each part is for, which goal it serves, which day will be hardest, and what they'll do if they miss it. That's coaching, not part of the sign-off.
 - **Rest.** Most plans need at least one easy day a week.
 - **Weights.** Someone who knows the lifts teaches them first. Good form comes before heavier weight.
 

@@ -27,18 +27,21 @@ Weeks are counted in the **program**, not on the calendar. If a Scout is sick fo
 
 It doesn't always mean 12 more weeks. The text needs 12 consecutive weeks, with the tests and food logs in the right ones. This guide's reading: if the Scout has kept the program and the log going, you can count from a later week 1.
 
-The simple way to do it: **the last tests they took become the week 4 tests, and they do eight more weeks from there.**
+The simple way to do it: **they take the tests now. This week becomes week 4, and they do eight more weeks.**
 
 {{< mbc/terms >}}
 Week 4 tests taken in week 5 | Week 5 becomes week 4. They finish at the end of week 13 of the original plan: **one week late.**
-Week 8 food log missed, tests done on time | Week 8 becomes week 4. They finish at the end of week 16: **four weeks late.**
 Week 8 tests taken in week 9 | Week 9 becomes week 4. They finish at the end of week 17: **five weeks late.**
-Week 12 food log missed, final tests taken in week 13 | Week 13 becomes week 4. They finish at the end of week 21: **nine weeks late.**
+Week 12 food log missed | They take the tests in week 13, which becomes week 4. They finish at the end of week 21: **nine weeks late.**
 {{< /mbc/terms >}}
 
-From the new week 4 on, everything is due again: tests in week 8, food logs in weeks 8 and 12, then the final tests. The first tests and the first food log still stand, because they came before the new week 1. All of this works only if the program and the log have kept going. If either stopped for more than the text allows, it's a new 12 weeks.
+**One shortcut.** If only the week 8 food log was missed, the week 8 tests can be the new week 4 tests, as long as you notice by week 12. Week 12 becomes week 8, so the tests **and** a food log are due that week. They finish at the end of week 16: **four weeks late.**
 
-The sooner you spot it, the less it costs. That's the reason to check in around weeks 4 and 8.
+From the new week 4 on, everything is due again: tests in week 8, food logs in weeks 8 and 12, then the final tests. Write down the new dates right away. The first tests and the first food log still stand, because they came before the new week 1.
+
+All of this works only if the program and the log have kept going. A few days off around the final tests don't break it. If either stopped for more than the text allows, it's a new 12 weeks. So suggest that the Scout keeps going until you've looked at everything together. It isn't required, but it can save them from starting over.
+
+The sooner you spot a miss, the less it costs. Check in around weeks 4 and 8, and send a reminder in week 11.
 
 ## What each part asks for
 
@@ -77,6 +80,8 @@ They just stopped for a week or more | That isn't illness or an unavoidable conf
 They swapped running for swimming | Fine. The parts have to stay the same, not the exercises. If a whole part changes, talk it over first.
 Summer camp in week 6 | Usually no interruption at all. Swimming, hiking and a stretch at the campsite keep the program going. They log it.
 An injury | They stop, and a doctor or parent decides when to start again. If they can safely swap in something for the injured part, such as swimming for running, all six parts continue and the 12 weeks keep running. If a part has to stop for two weeks or more, the 12 weeks start again when they're cleared.
+An injury, and a test is due | The same tests are still due in weeks 4 and 8. The mile can be walked, if a doctor or parent says it's safe. If they paused the program, the test week moves with the pause. If they kept going but can't test that week, take the tests when they can and count from there: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed).
+The program or the food log was paused for the Scout's health | Their health comes first, and the doctor decides when they go back. If the **program** stopped for less than two weeks, that's an illness: they pick up where they left off. Longer, and it's a new 12 weeks. If only the food log was paused and none was due, they've lost nothing. If one was missed, see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). If a doctor says they shouldn't keep a food log at all, don't waive it yourself. Send the family to the council advancement committee; the unit leader knows how to reach it.
 {{< /mbc/qa >}}
 
 ### 7a: The log
@@ -95,7 +100,7 @@ It looks too neat | Ask about one week. A believable answer is enough.
 The week 4 or 8 test was missed | First check the count: added days may mean it's still that week. If it really was missed, they take the tests now and you count from there: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed).
 Faster mile, same push-ups | Met. Ask why one moved and the other didn't.
 One got better and others got worse | Met on this guide's reading. Save the "why" for 7d.
-Nothing got better | Not yet. They can retest inside the two weeks after the program: rested, on the same course, in cooler weather. Check that each test was done the same way. If there's still no gain, look at the plan with them and agree on what comes next. If they've kept going, it can be eight more weeks instead of 12: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). This should be rare if you looked at weeks 4 and 8.
+Nothing got better | Not yet. They can retest inside the two weeks after the program: rested, on the same course, in cooler weather. Check that each test was done the same way. If there's still no gain, look at the plan with them and agree on what comes next. If they've kept going, those final tests can become week 4, with eight more weeks to go: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). This should be rare if you looked at weeks 4 and 8.
 Better in week 8, worse at the end | The final tests are the ones to compare. They can retest inside the two weeks, especially after a cold or a bad night.
 They were very fit already | Flexibility and the plank usually have room. Any gain counts.
 They changed a test partway | "Repeat the same tests" is in the text. A replacement has no first result to compare. If they can still do the old one safely, go back to it.
@@ -110,7 +115,7 @@ One goal moved and the other didn't | Look for any movement in week 8 or week 12
 Week 12 is over and a goal hasn't moved in either log | Not yet, on this guide's reading. If they've kept going, use the count in [When a test or food log was missed](#when-a-test-or-food-log-was-missed): the logs come due again in the new weeks 8 and 12.
 They set three goals in 5d | 6f plans for two, so movement on two is enough on this guide's reading.
 Better in week 8, worse in week 12 | Met, if week 8 shows movement toward the goals. Talk about what changed.
-The week 12 log was missed | Not yet, and one more week doesn't fix it, because the tests would then fall in the wrong weeks. See [When a test or food log was missed](#when-a-test-or-food-log-was-missed). A reminder from you in week 11 is much cheaper.
+The week 12 log was missed | Not yet, and one more week doesn't fix it, because the tests would then fall in the wrong weeks. They take the tests now, or use the final tests if they're done, and you count from there: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). A reminder from you in week 11 is much cheaper.
 They reached the goal by week 3 | Great. The logs show it.
 {{< /mbc/qa >}}
 

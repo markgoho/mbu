@@ -39,6 +39,7 @@ In the Law | Any point that fits: *cheerful* for emotional, *friendly* for socia
 ## Situations
 
 {{< mbc/qa >}}
+Any part: "I don't know" | Wait, then make it smaller: "Think of someone on your team. What can they do all day?"
 1a: "Skinny" or "ripped" | Ask "What can that person do?" Looks don't tell you much about fitness. Point to people of different sizes, and to athletes with disabilities.
 1b: One answer for all three | Ask for the missing ones: "That's handling stress. How about getting along with people?" Mental and emotional overlap, so don't argue over where the line is.
 1c: "I'm not religious" | Ask "What matters most to you? How would someone see that in what you do?" Don't correct or test anyone's faith.

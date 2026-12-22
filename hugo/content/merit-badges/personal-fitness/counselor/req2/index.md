@@ -29,6 +29,8 @@ The Scout explains why the exams matter and says when they last had them. That's
 
 ## What to listen for
 
+These are examples, not an answer key. The Scout doesn't have to name them all, but the five in 2a each need a reason.
+
 {{< mbc/qa >}}
 Overall health | Growth, blood pressure, heart and lungs, year to year. Some problems have no symptoms at first.
 Immunizations | Whether any are due, and what protection they already have.
@@ -43,7 +45,7 @@ Daily care | Brushing and flossing remove plaque, the sticky film of bacteria th
 ## Situations
 
 {{< mbc/qa >}}
-2a or 2b: They've never had one, or it was years ago | Met, if they tell you and can discuss why it matters. The text asks **when**, not that it was recent. Don't ask why: cost, insurance and family choices are private.
+2a or 2b: They've never had one, or it was years ago | Met on this guide's reading, if they tell you and can discuss why it matters. The text asks **when**, not that it was recent. Don't ask why: cost, insurance and family choices are private.
 2a or 2b: They don't know when | They can ask a parent. A rough date is fine.
 2a: They start telling you their medical history | Stop them kindly: "You don't need to share yours. Just tell me why a doctor asks."
 2a: They hand you a health form | Hand it back without reading it. You don't need it, and you shouldn't keep a copy.

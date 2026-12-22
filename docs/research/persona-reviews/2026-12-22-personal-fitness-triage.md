@@ -46,3 +46,26 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 | T10 | The example week doesn't name the parts | Fixed | |
 | T11 | Definitions run past the line length | Reported | Shared style, outside this PR |
 | T12 | 1c repeats the text | Fixed | |
+
+# First recheck
+
+At commit 73cad468: [Dana](2026-12-22-personal-fitness-new-subject-expert-agy-default-recheck.md), [Hank](2026-12-22-personal-fitness-veteran-counselor-claude-opus-recheck.md), [Ines](2026-12-22-personal-fitness-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214-recheck.md), [Theo](2026-12-22-personal-fitness-information-designer-claude-opus-recheck.md).
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H11, T13 | The recount rule can give a date that's already gone | Fixed · **Ruling** | The rule now starts with "take the tests now". The week 8 food log is a shortcut that works only if noticed by week 12 |
+| H12, D11 | Nobody tells the Scout to keep going until the final session | Fixed · **Ruling** | Advice, marked as not required. A few days off around the final tests don't break the count |
+| H13, T14 | "A pause" of what; and it sits in the emergency section | Fixed · **Ruling** | Moved to 7. Only a stopped *program* restarts the 12 weeks |
+| H14 | An injured Scout keeps the program and misses the test | Fixed · **Ruling** | New row on 7 |
+| H15 | Old results from an event | Fixed | |
+| H16 | "Never" (2) and "explored" (8a) aren't labeled as readings | Fixed | |
+| H17 | The group opener reads like a writing assignment | Fixed | |
+| H (open) | 5c "period of three days" | Kept | See D4. Labeled as a reading |
+| D12, I8 | The new line on 4 is unclear and not marked as coaching | Fixed | |
+| I4 | "I don't know" has no row on the page | Fixed on 1 | |
+| I9 | The plan walk-through leaves out the goals | Fixed | |
+| I10 | The check-in on the overview has no next step | Fixed | |
+| I11 | Hungry Scout: the parent shouldn't come first | Fixed | |
+| T15 | Check-in weeks don't match | Fixed | |
+| T16 | "Not an answer key" missing on 2 | Fixed | |
+| T17 | Two versions of the stop signs | Fixed | |
