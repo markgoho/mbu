@@ -11,7 +11,7 @@ A day hike is enough. It's the only requirement where the food has to be carried
 **You can't ask for:** an overnight trip, a set distance, written recipes, freeze-dried food, or two hot meals.
 
 {{< mbc/expect path="6.a" >}}
-- **One breakfast, one lunch, one dinner, one snack.** None repeats a menu from 4 or 5.
+- **One breakfast, one lunch, one dinner, one snack.** None repeats a menu from 4 or 5 ([note above requirement 1](../#the-note-above-requirement-1)).
 - For **three to five people**, counting the Scout. They can be any age.
 - **Light** enough to carry, and **nothing that needs a fridge**
 - Built from **MyPlate or the current USDA model**
@@ -68,6 +68,7 @@ On a real hike or backpacking trip, from the menu:
 6d: What an "approved" stove is | A store-bought stove, used with the fuel it was made for, where the land manager allows it. Homemade alcohol stoves aren't allowed ([fuel policy](https://www.scouting.org/health-and-safety/gss/chemical-fuels-equipment/)).
 6d: No fires allowed | The stove meets it. If even stoves are banned, choose another trail or date.
 6d: Meals for 5 and 6 on one trip | Fine, but each meal counts once.
+6e: Nobody was asked at the time | The text says after each meal, not how soon. The Scout goes back and asks the people who ate, about each meal that was missed, then judges it too.
 6f: No bears where they hike | Mice, raccoons and squirrels are enough reason. Ask how they'd keep those out.
 6f: They haven't done it | They don't have to. It says explain and discuss.
 {{< /mbc/qa >}}

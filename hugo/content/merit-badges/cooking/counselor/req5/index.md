@@ -2,8 +2,8 @@
 title: "Camp cooking"
 group_title: "Meals to cook"
 req_number: "5"
-description: "Four meals, a snack and a dessert planned and cooked outdoors for a group of youth, with clean-up and Leave No Trace."
-glance: "Plan and cook four meals, a snack and a dessert outdoors for a group, three different ways, and lead the clean-up."
+description: "Four meals, a snack and a dessert planned, made and served outdoors for a group of youth, with clean-up and Leave No Trace."
+glance: "Plan four meals, a snack and a dessert, make and serve them outdoors for a group, and lead the clean-up."
 weight: 5
 ---
 The biggest requirement in the badge, and the one that depends on other people's calendars. Go over the plan while there's still time to change it.
@@ -59,7 +59,7 @@ What they did, for each of the seven principles and the four parts of the Outdoo
 **Ask:** "What would the next group notice about your kitchen?"
 {{< /mbc/expect >}}
 
-## The seven principles in a camp kitchen (5h)
+## Leave No Trace and the Outdoor Code in a camp kitchen (5h)
 
 {{< mbc/terms >}}
 Plan ahead and prepare | Repackage food, plan amounts so little is left, check the fire rules.
@@ -80,25 +80,25 @@ The Outdoor Code | Be clean in my outdoor manners, careful with fire, considerat
 Charcoal instead of wood | Count it as campfire coals. The pamphlet treats charcoal as another way to make a cooking fire.
 A Dutch oven on a propane stove | That's one of the stove meals, not the coals meal.
 Foil or skewers over something other than coals | Fine. The fourth meal has to be in foil or on a skewer. The text doesn't name the heat.
-A fire ban, or a park that doesn't allow fires | The [note above requirement 1](../#the-note-above-requirement-1) lets you adjust the requirement to meet the law. Check first whether charcoal is allowed. If it isn't, the closest swap is the same skillet or Dutch oven meal over a stove. Email the Scout what you agreed and why, with a parent and the unit leader copied, so the next counselor can see it.
+A fire ban, or a park that doesn't allow fires | The [note above requirement 1](../#the-note-above-requirement-1) lets you adjust the requirement to meet the law. Check first whether charcoal is allowed. If it isn't, the closest swap is the same skillet or Dutch oven meal over a stove. Email the Scout what you agreed and why, with a parent and the unit leader copied. The Scout keeps it with their partial, to show another counselor if they change.
 A camp or a family that would just rather not | The note covers the law, not a preference. Cook that meal somewhere else, or on another date.
 The same stove for both stove meals | Fine, and so is one of each kind.
 A homemade alcohol stove | Not allowed by Scouting America's fuel policy. Use a store-bought stove with the fuel it was made for.
 Lighter fluid to start the charcoal | The same policy bars liquid fuel for starting any fire. A chimney starter with newspaper works.
 {{< /mbc/qa >}}
 
-### Everything else
+### 5a to 5h: Plans, meals and clean-up
 
 {{< mbc/qa >}}
-5a: Only four Scouts are going | Fine. "Up to eight" is a limit, and the text sets no minimum. Plan for the group you'll have.
+5a: Only four Scouts are going | Fine. "Up to eight" is a limit, and the text gives no smallest number. This guide reads "a group of youth" as at least two besides the Scout.
 5b: The troop buys the food | The Scout still makes the list and works out the cost per person.
 5c: They cooked before showing you the plan | It counts if the plan came first and you now talk it through.
-5d: Cooked in the backyard or a park | It counts. The plan is for a camping trip, but the cooking only has to be "in the outdoors", and you can't add to that (10.1.2.0). They still serve the patrol or a group of youth: at least two besides the Scout. Friends and brothers and sisters count.
+5d: Cooked in the backyard or a park | It counts. The plan is for a camping trip, but the cooking only has to be "in the outdoors", and you can't add to that (10.1.2.0). They still serve the patrol or a group of youth. Friends and brothers and sisters count.
 5d: Served only to parents | Not met. It says the patrol or a group of youth. Adults are welcome to eat too.
 5d: Everyone made their own foil pack | Not enough by itself. The Scout plans it, prepares the ingredients, runs the coals and serves. Others can fill and mark their own.
 5d: Patrol members helped | Fine for hauling water and chopping an onion. The Scout does the cooking and is in charge.
 5d: All four meals in one day | Not all four. Two breakfasts means two mornings, on one trip or two. Pancakes at 3 p.m. aren't a second breakfast.
-5d: Two of the meals on one trip, two on another | Fine. The note says so.
+5d: Two of the meals on one trip, two on another | Fine. The [note above requirement 1](../#the-note-above-requirement-1) says meals can be on different trips.
 5e: S'mores for dessert | Fine, if the Scout sets them up and serves them.
 5f: Nobody was asked at the time | The text says after each meal, not how soon. The Scout goes back and asks the people who ate, about each meal that was missed, then judges it too.
 5g: "The cook doesn't do dishes" | In this requirement, the cook leads it. A leader who was there can tell you.

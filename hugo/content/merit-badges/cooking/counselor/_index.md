@@ -38,7 +38,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## The note above requirement 1
 
-The [official requirements page](https://www.scouting.org/merit-badges/cooking/) has a note before the numbered list. It binds as much as the requirements do, and it's easy to miss.
+The [official requirements page](https://www.scouting.org/merit-badges/cooking/) has a note before the numbered list. It binds as much as the requirements do, and it's easy to miss. Here it is, word for word:
 
 > **Repeating Meals or Menus:** The meals prepared for Cooking merit badge requirements 4, 5, and 6 will count only toward this merit badge and may not be used for rank advancement or any other merit badge. Meals prepared for rank advancement or other merit badges may not be counted toward the Cooking merit badge. Menus used for meals in requirements 4, 5, and 6 must not be repeated.
 >
@@ -83,8 +83,10 @@ In all, the Scout plans 16 meals, and makes and serves nine of them plus two sna
 
 ## A plan that works
 
+Before anything else, check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.0.3, 7.0.3.0).
+
 {{< mbc/timeline label="Suggested session plan" >}}
-Before you meet | Your first reply | Copy an adult. Check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.0.3, 7.0.3.0). Ask what they already cook, what they'd like to learn to make, and when the next campout and hike are. Suggest they start the five-day log (2c) and a draft of the home menus (4a).
+Before you meet | Your first reply | Copy an adult. Ask what they already cook, what they'd like to learn to make, and when the next campout and hike are. Suggest they start the five-day log (2c) and a draft of the home menus (4a).
 First session | Safety first | Requirement 1, because everything else depends on it. Have a clean towel handy (1b) and a food package with a label (1e). Then 3, and a first look at the home plan (4c).
 At home | Cook and log | The home meals, any time the family is free. The Scout keeps notes on each one.
 Second session | Food and plans | Requirement 2, with a Nutrition Facts label for 2e. Talk about the home meals (4f). Go over the camp plan (5c) and the trail plan (6c) while there's still time to change them.
@@ -104,17 +106,17 @@ This is a suggestion, not a rule. The seven requirements can be done in any orde
 
 {{< mbc/qa >}}
 How do I know they cooked it? | For home meals, an adult tells you (4e). For camp and trail meals, ask the Scout to bring photos or a short word from an adult who was there. The Guide names Cooking meals as an example (7.0.3.1). You don't have to be at the meal.
-The food was a disaster | It can still count. No requirement says the food has to be good. If the Scout cooked and served it, the burnt pancakes are the best part of the talk afterward. Undercooked meat is different. If the Scout catches it, it goes back on the heat until it's safe, and that's good cooking. If it was served that way, or can't be made safe, that meal is cooked again.
+The food was a disaster | It can still count. No requirement says the food has to be good. If the Scout cooked and served it, the burnt pancakes are the best part of the talk afterward. Undercooked meat is different. If the Scout catches it, even at the table, it goes back on the heat until it's safe, and that's good cooking. If people ate it that way, or it can't be made safe, that meal is cooked again.
 Several Scouts bring the same menus | The plan has to be the Scout's own (7.0.3.2). A template or a swapped idea is fine. Ask "Why did you pick this one? Who's it for?" If they can't say, it isn't their plan yet.
 A filled-in worksheet | Fine for menus, lists, costs and the activity log. It isn't enough where a Scout must *discuss*, *tell* or *show*, and you can't require one (7.0.4.8).
-The answer matches the pamphlet but not current advice | Accept either. Ask what they think changed and why, then fill in the rest. Three to know: the pamphlet lists eight major allergens and U.S. law now has nine; it keeps leftovers three days and the USDA says three to four; it rinses a roast and the USDA advises against washing raw meat. If an answer could make someone sick by any source, it isn't met yet.
+The answer matches the pamphlet but not current advice | Accept either. Ask what they think changed and why, then fill in the rest. Three to know: the pamphlet lists eight major allergens and U.S. law now has nine; it keeps leftovers three days and the USDA says three to four; it rinses a roast and the USDA advises against washing raw meat. An unsafe answer that neither one supports isn't met yet.
 {{< /mbc/qa >}}
 
 ### Earlier and shared work
 
 {{< mbc/qa >}}
 Meals cooked before the Scout met you | A Scout may start before contacting a counselor, and accepting prior work is your call (7.0.0.3). It has to meet the requirement as written: planned first, served to the right people, evaluated after each meal. Nothing from Cub Scouts or from before joining counts (7.0.0.0).
-Two Scouts cooking on the same trip | Each plans and cooks their own meals; two Scouts can't both claim one breakfast. They can each cook a different breakfast the same morning, each for their own group. Otherwise it may take two trips.
+Two Scouts cooking on the same trip | Each plans and cooks their own meals; two Scouts can't both claim one breakfast. They can each cook a different breakfast the same morning, each for their own group of at least two other youth. Otherwise it may take two trips.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
 {{< /mbc/qa >}}
 
@@ -140,7 +142,7 @@ A Scout says something worrying about food or home | Don't probe, and don't give
 ## Different Scouts
 
 - **A younger Scout.** Simple food is fine. Eggs and toast, a grilled cheese and spaghetti are a breakfast, a lunch and a dinner. An adult stays close to knives and heat, but the Scout does the cooking.
-- **A quiet or nervous Scout.** Start with the food: "Tell me about the best thing you made." Photos of the meals help. Give them the questions for 1 and 3 a few days ahead. After you ask, wait. If you get "I don't know", ask them to tell you just the first step.
+- **A quiet or nervous Scout.** Start with the food: "Tell me about the best thing you made." Photos of the meals help. Give them the questions for 1 and 3 a few days ahead. After you ask, wait. If you get "I don't know", ask for just the first step, or offer two answers to choose between.
 - **An older Scout.** The bar to sign off is the same. They can stretch with a new cuisine or a from-scratch Dutch oven dinner. Don't make the sign-off depend on it.
 - **A Scout with their own allergy or medical diet.** They plan around it, and they're the expert. They never have to taste or handle a food that isn't safe for them. If a doctor or dietitian has set how they eat, that plan comes first: in 2c and 2d, talk about how the MyPlate groups fit around it.
 - **A Scout with special needs.** Requirements can't be changed, but how the work is done often isn't fixed: a recipe can be pictures, a menu can be dictated, and a discussion can lean on notes (10.1.2.0). Equipment they use in daily life is fine here too. Talk with the unit leader and parents about what helps. If a requirement can't be met as written, send the family to the council advancement committee.

@@ -64,8 +64,8 @@ Cold | 40°F or below, in the fridge and in the cooler.
 Left out | No more than two hours, or one hour above 90°F.
 Raw meat, fish and chicken | Sealed, below or apart from food that's ready to eat. Don't rinse them: it spreads germs around the sink.
 Thawing | In the fridge. Or, if it's cooked right away, in the microwave, or in a leak-proof bag in cold water changed every 30 minutes. Not on the counter.
-Eggs | In their carton, in the fridge. Throw out cracked ones.
-Dairy | Kept cold, on ice in a cooler. Check the date.
+Eggs | Kept cold, in the fridge or a cooler, in a carton or case that protects them. Throw out cracked ones.
+Dairy | Kept cold, in the fridge or on ice in a cooler. Check the date.
 Vegetables | Rinsed under running water, on a clean board.
 Safe temperatures | For when they cook; 1c doesn't ask for them. All chicken and turkey, ground too, and leftovers 165°F. Other ground meat and egg dishes 160°F. Steaks, chops and roasts 145°F, then a three-minute rest. Fish 145°F.
 Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame. The requirement names seven; fish and sesame are worth teaching.
@@ -79,10 +79,10 @@ Major allergens | Milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy an
 1a: Only the kitchen | Ask "What changes with a camp stove or a campfire?" The badge has them cook on both.
 1b: They tell you what they'd do | Not met yet for the first aid. It says **show**. Hand them a towel: "My hand's been splashed. Show me."
 1b: Five minutes of cooling, or twenty | Sources differ. Accept a clear answer that uses cool running water for several minutes. Ask "Why might longer be better?"
-1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it, and the Scout's guide on this site shows it. Teach five and five.
+1b: Abdominal thrusts without back blows | Accept it. It's an older way of teaching it, and the Scout's guide on this site shows it. Ask "What have you heard about back blows?" Then show them five and five.
 1b: Butter, ice or toothpaste on a burn | Not met yet. Correct it, and let them show it again.
 1b: They earned First Aid already | The badge doesn't cover this by itself. If you're satisfied they remember it, a quick run through all four is enough.
-1c: They'd wash the chicken | The pamphlet rinses a roast in one example, so don't hold it against them. Ask "Where does the splash go?"
+1c: They'd wash the chicken | Don't hold 1c for it, because the pamphlet rinses a roast in one example. Ask "Where does the splash go?" Then tell them the USDA says to skip the rinse.
 1c: "Cook it to 165" | True, but 1c is about before the food hits the pan. Ask "And how did it get home from the store?"
 1c: They don't eat meat or fish | They still describe how it's handled. They don't have to touch it.
 1d: They call lactose intolerance an allergy | Not met yet. Ask "Which one could stop someone breathing?"

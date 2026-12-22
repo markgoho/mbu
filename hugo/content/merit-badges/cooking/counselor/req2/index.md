@@ -93,6 +93,7 @@ Protein | Builds and repairs the body.
 {{< mbc/qa >}}
 2a: The two models don't agree | They don't have to. The Scout picks one and uses it all the way through 2a.
 2a: White bread or a tomato in the "wrong" group | White bread is a grain in MyPlate; the newer model counts whole grains. A tomato counts as a vegetable here. Beans can be a vegetable or a protein.
+2a: They're stuck for foods | Start with what they ate yesterday, sorted into the groups.
 2a: Five kinds of apple | Not five foods yet. Ask "What else could be in the bowl?"
 2a: Amounts for a different age | Fine. The text doesn't say whose.
 2b: "Oil is healthy now" | Olive oil and nuts are good choices in both models. It still packs in calories, and that's the reason to limit it.

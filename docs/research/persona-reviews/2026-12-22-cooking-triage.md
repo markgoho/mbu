@@ -44,3 +44,24 @@ Guide to Advancement topics were read in the official section PDFs (4, 7, 9, 10)
 | T9 | Repeated rows | Fixed in part | Double-counting row cut. The partial row stays, as in every guide |
 | T11 | Menu group names | Fixed in part | "Meals to cook". "Getting Started" is shared |
 | T12 | Verb highlighter | Not here | Shared code; reported as a suggestion |
+
+## Recheck 1 (commit d1e7d10a)
+
+[Dana](2026-12-22-cooking-new-subject-expert-agy-default-recheck.md), [Hank](2026-12-22-cooking-veteran-counselor-claude-opus-recheck.md), [Ines](2026-12-22-cooking-progressive-educator-claude-or-deepseek_deepseek-v4.1-flash-1214-recheck.md), [Theo](2026-12-22-cooking-information-designer-claude-opus-recheck.md). All four would hand the guide on. R marks a finding from this recheck.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H-R1 | No minimum, or at least two? | Fixed · **Ruling** | "A group of youth" is read as at least two besides the Scout, and the page says that's this guide's reading |
+| H-R2 | The next counselor won't see the email | Fixed | The Scout keeps it with the partial |
+| H-R3 | Late evaluation missing from requirement 6 | Fixed · **Ruling** | Same as 4f and 5f |
+| H-R4 | Undercooked meat caught at the table | Fixed · **Ruling** | |
+| H-R5 | Link the note from 6 | Fixed | |
+| H-R6 | Which cheese answer passes? | Left open | No official source read that settles it |
+| D-R1 | Eggs and dairy: fridge and cooler | Fixed | |
+| I-R1 | Old advice gets two verdicts | Fixed · **Ruling** | Rinsing meat isn't a reason to hold 1c, because the official pamphlet does it. An unsafe answer that neither source supports isn't met |
+| I1 | An opener for 2a | Fixed another way | A situation row, not an Ask |
+| I2 | "Teach five and five" | Fixed | Asks first |
+| I4 | Point to Different Scouts on every page | Declined | Same layout in every guide. The choice of two answers was added |
+| I (open) | A mixed-age group | Not here | Not badge-specific |
+| T-R1, T-R3 to T-R6 | "Cook" in the summary; headings; the plan's first card; "the note" | Fixed | |
+| T-R2 | The official note doesn't look official | Fixed in part | "Here it is, word for word". The gray box is shared styling |
