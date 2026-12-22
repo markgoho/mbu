@@ -401,9 +401,23 @@ function parseSortOrder({ value }: { value: string }): number {
   return parsedValue;
 }
 
+const PAMPHLET_BASE_URL =
+  "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets";
+
+// Official notices that link to another badge's pamphlet. A correction applies
+// only while the official link is still the wrong one.
+const PAMPHLET_CORRECTIONS: Record<string, { wrong: string; right: string }> = {
+  journalism: {
+    wrong: `${PAMPHLET_BASE_URL}/Law.pdf`,
+    right: `${PAMPHLET_BASE_URL}/Journalism.pdf`,
+  },
+};
+
 function extractPamphletUrl({
+  badgeSlug,
   requirementRows,
 }: {
+  badgeSlug: string;
   requirementRows: ApiRequirementRow[];
 }): string | undefined {
   for (const requirementRow of requirementRows) {
@@ -413,7 +427,8 @@ function extractPamphletUrl({
 
     const pdfMatch = requirementRow["name"].match(/href="([^"]+\.pdf[^"]*)"/i);
     if (pdfMatch?.[1] !== undefined) {
-      return pdfMatch[1];
+      const correction = PAMPHLET_CORRECTIONS[badgeSlug];
+      return correction?.wrong === pdfMatch[1] ? correction.right : pdfMatch[1];
     }
   }
 
@@ -1348,6 +1363,7 @@ async function main(): Promise<void> {
 
   console.log("\n📄 Step 6: Extracting pamphlet URL...\n");
   const pamphletUrl = extractPamphletUrl({
+    badgeSlug: badge["slug"],
     requirementRows: requirementsResponse["requirements"],
   });
   console.log(`   Pamphlet URL: ${pamphletUrl ?? "Not found"}`);

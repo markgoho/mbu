@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Agribusiness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Plant%20Science.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "If collecting is permitted, do so ethically and sustainably. Collect sparingly, only taking what you need, and ensure that your collection practices do not harm the surrounding environment. Be aware of and adhere to local laws regarding collection. Pictures or sketches may suffice for a collection and limit impacted disturbances."
+  ],
   "requirements": [
     {
       "req_id": "1",

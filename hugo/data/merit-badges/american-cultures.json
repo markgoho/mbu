@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Personal Development",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/American%20Cultures.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "Choose THREE groups that have different racial, cultural, national, or ethnic backgrounds, one of which comes from your own background. Use these groups to meet requirements 1, 2, and 3."
+  ],
   "requirements": [
     {
       "req_id": "1",

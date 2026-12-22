@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Sports",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Shotgun%20Shooting.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "To enable safe and responsible learning and enjoyment of range and target activities, Scouting America has established rigorous standards for approved equipment and materials, ranges, qualified supervision, training, proper technique, and discipline. Details of the requirements and safe practices for activities in this merit badge may be found in the current Scouting America Guide to Safe Scouting and the National Range and Target Activities Manual."
+  ],
   "requirements": [
     {
       "req_id": "1",

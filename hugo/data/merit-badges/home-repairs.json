@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Home%20Repairs.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "A parent, guardian, or the counselor may supervise the Scout's work on any Home Repairs requirements."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -207,10 +210,6 @@
             },
             {
               "title": "Fix Split Furniture with Wood Glue (video)",
-              "url": "https://www.youtube.com/watch?v=66rQe_aB1v0"
-            },
-            {
-              "title": "Fix Split Furniture with Wood Glue (video)",
               "url": "https://youtu.be/66rQe_aB1v0"
             },
             {
@@ -226,7 +225,7 @@
           "resources": [
             {
               "title": "Refurbishing a Table (video)",
-              "url": "https://youtube.com/shorts/bIis1JZHoKI?si=OxxplR648XUIuUcE"
+              "url": "https://youtube.com/shorts/bIis1JZHoKI"
             },
             {
               "title": "3 BIG Door Painting Mistakes DIYers Don't Know They're Making (video)",
@@ -239,10 +238,6 @@
             {
               "title": "How To Paint an Exterior Door (video)",
               "url": "https://youtu.be/w2ZR7hDqGcc"
-            },
-            {
-              "title": "Refurbishing a Table (video)",
-              "url": "https://youtube.com/shorts/bIis1JZHoKI"
             }
           ]
         },
@@ -262,14 +257,6 @@
           "path": "3.f",
           "text": "Repair a loose step or railing.",
           "resources": [
-            {
-              "title": "How to Repair a Broken Stair Tread (video)",
-              "url": "https://www.youtube.com/watch?v=b4ixXEoCMRw"
-            },
-            {
-              "title": "How to Repair a Loose Newel Post (video)",
-              "url": "https://youtu.be/u6_TNkcGL5I?si=IZ3WIUKz3Ldi2VXw"
-            },
             {
               "title": "How To Repair a Broken Stair Tread (video)",
               "url": "https://youtu.be/b4ixXEoCMRw"
@@ -323,10 +310,6 @@
           "text": "Replace an electrical cord or repair a plug or lamp socket.",
           "resources": [
             {
-              "title": "How to Replace a Lamp Cord (video)",
-              "url": "https://youtu.be/SsvPe1bo2Qs?si=I7LQZlgGuur8XkG3"
-            },
-            {
               "title": "How To Replace a Lamp Cord (video)",
               "url": "https://youtu.be/SsvPe1bo2Qs"
             }
@@ -354,15 +337,11 @@
             },
             {
               "title": "How To Change an Outlet (video)",
-              "url": "https://www.youtube.com/watch?v=OC-b-00d-R0"
+              "url": "https://youtu.be/OC-b-00d-R0?si=uLx_WNclhiSbWhrx"
             },
             {
               "title": "How To Replace an Electrical Outlet (website w/ video)",
               "url": "https://www.homedepot.com/c/ah/how-to-replace-an-electrical-outlet/9ba683603be9fa5395fab908943e20a"
-            },
-            {
-              "title": "How To Change an Outlet (video)",
-              "url": "https://youtu.be/OC-b-00d-R0?si=uLx_WNclhiSbWhrx"
             }
           ]
         }
@@ -379,27 +358,19 @@
       "resources": [
         {
           "title": "Two Methods to Turn Off Your Homes Water Supply (video)",
-          "url": "https://youtu.be/aDkaq8RKFAc?si=pLStQ8VDEfPAyLUX"
+          "url": "https://youtu.be/aDkaq8RKFAc"
         },
         {
           "title": "Main Water Shutoff Valve for Private Pumps and Wells (video)",
           "url": "https://youtu.be/QKUWWgr2kcQ"
         },
         {
-          "title": "How to Shut Off the Water Main to Your Home (video)",
-          "url": "https://youtu.be/4RhYOAygA7I?si=FQPSokR-DPv43nQz"
+          "title": "How To Shut Off the Water Main to Your Home (video)",
+          "url": "https://youtu.be/4RhYOAygA7I"
         },
         {
           "title": "How To Turn Off the Water to Your House (website)",
           "url": "https://www.homedepot.com/c/ah/how-to-turn-off-the-water-to-your-house/9ba683603be9fa5395fab9017ab28c8a"
-        },
-        {
-          "title": "Two Methods to Turn Off Your Homes Water Supply (video)",
-          "url": "https://youtu.be/aDkaq8RKFAc"
-        },
-        {
-          "title": "How To Shut Off the Water Main to Your Home (video)",
-          "url": "https://youtu.be/4RhYOAygA7I"
         }
       ],
       "subrequirements": [
@@ -467,10 +438,6 @@
             {
               "title": "Replace a Sprinkler Head in 5 Minutes (video)",
               "url": "https://www.youtube.com/watch?v=Fu9rKGWbbMw"
-            },
-            {
-              "title": "How to Clean a Sprinkler Head (video)",
-              "url": "https://www.youtube.com/watch?v=K6qXBbpL8VE"
             },
             {
               "title": "How To Clean a Sprinkler Head (video)",

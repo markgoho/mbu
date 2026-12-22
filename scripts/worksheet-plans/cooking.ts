@@ -88,7 +88,7 @@ const plan: WorksheetPlan = {
           { name: "Anticipate and help prevent", w: 1.6 },
           { name: "Mitigate and respond", w: 1.6 },
         ],
-        lines: 3,
+        lines: 2.6,
       },
     ],
   },

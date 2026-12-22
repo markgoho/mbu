@@ -31,6 +31,14 @@ describe("extractBadgeNotes", () => {
     ]);
   });
 
+  test("keeps a heading with the paragraph below it (Search and Rescue)", () => {
+    expect(
+      extractBadgeNotes([
+        "<b>NOTE: <u>Prohibited Activities</u> <br>Flying is prohibited.</b>",
+      ]),
+    ).toEqual(["Prohibited Activities: Flying is prohibited."]);
+  });
+
   test("a badge with only boilerplate has no notes", () => {
     expect(
       extractBadgeNotes([

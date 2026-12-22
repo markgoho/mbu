@@ -6,7 +6,11 @@
   "eagle_required": false,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Collections.pdf",
-  "last_updated": "2026-07-29",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "Stamp and coin collecting are excluded from eligibility for this merit badge.",
+    "Scouts must remember to follow the Leave No Trace Seven Principles and the Outdoor Code while on field trips and when collecting specimens. Make sure you have permission of the land manager prior to taking any samples for your collection. Collecting is prohibited in most National and State Parks. Pictures or sketches may suffice for a collection and limit impacted disturbances."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -379,14 +383,6 @@
       "path": "7",
       "text": "Find out about career opportunities in collecting. Pick one and find out the education, training, and experience required for this profession. Discuss this with your counselor, and explain why this profession might interest you.",
       "resources": [
-        {
-          "title": "Curators, Conservators, and Museum Workers Career Video (video)",
-          "url": "https://youtu.be/zLYjrT_jvY0?si=p78dVOqsf4ntE4yz"
-        },
-        {
-          "title": "Dream Jobs: Antiquer (video)",
-          "url": "https://youtu.be/bvMjvg23mBk?si=zAYSwNmi7tMyZeqV"
-        },
         {
           "title": "Curators, Conservators, and Museum Workers Careers (video)",
           "url": "https://youtu.be/zLYjrT_jvY0"

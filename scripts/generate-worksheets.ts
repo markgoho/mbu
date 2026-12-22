@@ -80,6 +80,8 @@ import { MERIT_BADGES } from "./merit-badges.ts";
 interface BadgeData {
   title: string;
   slug: string;
+  /** The official note above requirement 1, as paragraphs. */
+  notes?: string[];
   requirements: Requirement[];
 }
 
@@ -1870,6 +1872,50 @@ function addHeader(sheet: Sheet, data: BadgeData, option?: string): void {
   });
 }
 
+/** The official note binds every requirement, so it prints above the first. */
+function addNotes(sheet: Sheet, notes: string[]): void {
+  const { font } = sheet;
+  const pad = 10;
+  const size = SIZE_LABEL + 0.5;
+  const lineH = size * LEADING;
+  const paragraphGap = 4;
+  const paragraphs = notes.map(note =>
+    wrapText(note, font, size, CONTENT_W - pad * 2),
+  );
+  const lineCount = paragraphs.flat().length + 1;
+  const height =
+    pad * 2 + lineCount * lineH + paragraphs.length * paragraphGap - 2;
+  sheet.blocks.push({
+    height,
+    space: 10,
+    draw(page, top) {
+      page.drawRectangle({
+        x: MARGIN_X,
+        y: top - height,
+        width: CONTENT_W,
+        height,
+        color: HEAD_FILL,
+      });
+      const x = MARGIN_X + pad;
+      let y = top - pad - size;
+      page.drawText("Official note for this badge", {
+        x,
+        y,
+        size,
+        font,
+        color: OLIVE,
+      });
+      for (const lines of paragraphs) {
+        y -= paragraphGap;
+        for (const line of lines) {
+          y -= lineH;
+          page.drawText(line, { x, y, size, font, color: INK });
+        }
+      }
+    },
+  });
+}
+
 /**
  * Points to the shorter worksheets on page 1, before a Scout types answers
  * here that they would have to type again there.
@@ -2113,6 +2159,7 @@ async function generateWorksheet(
     options: [],
   };
   addHeader(sheet, data, option);
+  if (data.notes?.length) addNotes(sheet, data.notes);
   const split = option ? undefined : optionVariants(plan, data.requirements)[0];
   if (split) addOptionCallout(sheet, data.slug, split.requirement);
   if (plan) collectLogs(sheet, data.requirements, plan);

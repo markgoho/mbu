@@ -6,7 +6,10 @@
   "eagle_required": false,
   "category": "Conservation",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Forestry.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "Scouts must remember to follow the Leave No Trace Seven Principles and the Outdoor Code while on field trips and when collecting specimens. Make sure you have permission of the land manager prior to taking any samples for your collection. Collecting is prohibited in most National and State Parks. Pictures or sketches may suffice for a collection and limit impacted disturbances."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -14,16 +17,12 @@
       "text": "Prepare a field notebook, make a collection, and identify 15 species of trees, wild shrubs, or vines in a local forested area. Write a description in which you identify and discuss the following:",
       "resources": [
         {
-          "title": "How to Press Leaves (video)",
-          "url": "https://youtu.be/06nhKenT4109"
+          "title": "How To Press Leaves (video)",
+          "url": "https://youtu.be/06nhKenT410"
         },
         {
           "title": "Best Tree ID Apps Reviewed (app)",
           "url": "https://youtu.be/AtoSxXlRzsM"
-        },
-        {
-          "title": "How To Press Leaves (video)",
-          "url": "https://youtu.be/06nhKenT410"
         }
       ],
       "subrequirements": [
