@@ -22,17 +22,17 @@ This guide's reading: each of the five parts gets an effect, and each of the fou
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.b" >}}
-- **One practice** in their community that can't go on forever without doing harm, and why
+- **One practice** in their community that can't go on forever without doing harm
 - **A written plan** to fix it: what would change, and how. It doesn't have to be carried out.
 
-**Ask:** "Who would have to say yes for this to happen?"
+**Ask:** "Why did you pick this one? Who would have to say yes for it to change?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="4.c" >}}
 - **Five factors** that make a home more or less sustainable
-- **A rating** of their own home on each of the five, on any scale, and why
+- **A rating** of their own home on each of the five, on any scale
 
-**Ask:** "Which one could you change yourself? Which one is up to someone else?"
+**Ask:** "How did you decide on the ratings? Which one could you change yourself? Which one is up to someone else?"
 {{< /mbc/expect >}}
 
 ## Factors that come up in 4c

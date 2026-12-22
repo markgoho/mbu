@@ -1,12 +1,12 @@
 ---
-title: "Two big questions"
+title: "Two topics about the planet"
 group_title: "The wider world"
 req_number: "7"
 description: "Two of six: a UN goal, Earth's life-support systems, a product's life cycle, population, species decline, or a century of temperature."
 glance: "Two of six topics about the planet, each researched and then talked over with you."
 weight: 7
 ---
-The hardest reading in the badge. Suggest that the Scout look at all six before choosing.
+The hardest reading in the badge. Suggest that the Scout look at all six before choosing. Then go straight to the situations for the two they picked: [7a UN goal](#7a-a-un-goal), [7b life-support systems](#7b-life-support-systems), [7c product life](#7c-a-products-life), [7d population](#7d-population), [7e species decline](#7e-species-decline), [7f temperature](#7f-a-century-of-temperature).
 
 **You can't ask for:** one option instead of another, a report or slides, or agreement with you on climate, population or policy.
 
@@ -32,7 +32,7 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 
 {{< mbc/expect path="7.c" >}}
 - **How the stages** of a product's life affect sustainability, now and later
-- **One common product,** taken through **all five** stages: design, sourcing, production, use, and disposal or reuse. They can walk you through it with the thing itself, a drawing or just words.
+- **One common product,** taken through **all five** stages: design, sourcing, production, use, and disposal or reuse. This guide's reading of *demonstrate*: the product is the example, so walking you through the stages does it, with the thing itself, a drawing or just words.
 
 **Ask:** "At which stage could someone make the biggest difference?"
 {{< /mbc/expect >}}
@@ -41,11 +41,11 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 - **How the number of people** affects what Earth can keep supplying
 - **Three human activities** that may put Earth at risk, now **and** in the future
 
-**Ask:** "Is it how many of us there are, or how we live?"
+**Ask:** "What matters more: how many of us there are, or how we live? Why?"
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="7.e" >}}
-- **What species decline means,** for plants and animals, in their own words
+- **What species decline means,** for plants or animals, in their own words
 - **What people do** that adds to it: more than one activity
 - **What can be done** to help turn it around
 - **What the decline does** to a sustainable environment
@@ -63,11 +63,17 @@ The hardest reading in the badge. Suggest that the Scout look at all six before 
 
 ## What to listen for
 
+These are examples. Other answers are fine.
+
 {{< mbc/terms >}}
-7b: Soil, freshwater, oceanic | Grow food, supply water, hold heat and carbon.
-7b: Climate, atmospheric | Keep temperatures in a livable range, give us air to breathe, block harmful rays.
-7b: Nutrient | Carbon, nitrogen and phosphorus move from soil to plants to animals and back.
-7b: Ecosystems, species | Living things that depend on one another: they pollinate, clean water and build soil.
+7b: Soil | Grows food, filters water, stores carbon.
+7b: Climate | Keeps places warm, cool, wet or dry enough for the life that's there.
+7b: Freshwater | Drinking water, crops, rivers and wetlands.
+7b: Atmospheric | Air to breathe, a shield from harmful rays, a blanket that holds heat.
+7b: Nutrient | Carbon, nitrogen and phosphorus cycle among air, water, soil and living things. Plants take carbon from the air, and most of their nitrogen and phosphorus from the soil.
+7b: Oceanic | Takes in heat and carbon, makes oxygen, feeds people.
+7b: Ecosystems | Living things and their surroundings working together: a wetland cleans water and slows floods.
+7b: Species | Each has a part to play: bees pollinate, fungi break things down.
 7d: Human activities | Burning fossil fuels, clearing forests, overfishing, some farming practices, pollution, waste.
 7e: Causes of decline | Lost habitat, overhunting and overfishing, invasive species, pollution, disease, a changing climate.
 7f: Factors | Greenhouse gases, the sun's output, volcanoes, tiny particles in the air, ocean patterns such as El Niño, changes in land and ice.
@@ -87,9 +93,10 @@ The family doesn't like the UN | The other five options don't mention it. The Sc
 
 {{< mbc/qa >}}
 Five of the eight | Not met yet. Hand over the list and ask about the ones they missed.
-Climate and atmosphere sound the same | Fair. The atmosphere is the air itself. Climate is the usual weather over many years.
+Climate and atmosphere sound the same | Fair. Ask "Which one could you put in a jar?" The atmosphere is the air itself. Climate is the usual weather over many years.
 A list with no links | Not met yet. Take one: "A forest burns. What happens to the soil? Then to the stream?"
 Only natural events, or only human ones | Fine. The text says "or".
+Tidy sentences that sound borrowed | Pick one: "Show me where that happens around here." One example of their own tells you they understand it.
 {{< /mbc/qa >}}
 
 ### 7c: A product's life
@@ -113,7 +120,7 @@ They think technology will fix it | A fair view. They still discuss three activi
 
 {{< mbc/qa >}}
 "It means extinct" | Close. Decline is fewer and fewer. Extinct is none. Ask for a species that's falling but still here.
-Only animals | The text says plant or animal. Ask "Could it happen to a tree?"
+Only animals | Fine. The text says plant **or** animal.
 No example species | You can't require one, but it makes the talk easier. Suggest one from your area.
 Hunting comes up | Overhunting has driven species down. Regulated hunting is different, and license fees help pay for habitat. Let the Scout make the point their way.
 {{< /mbc/qa >}}
@@ -125,6 +132,6 @@ A line graph | Not met yet. It shows the change but not where. The text says a w
 A video of a map that changes over time | It counts, if it shows the world and at least 100 years. The official resources link one that runs from 1880 to 2022.
 They can't find a map | NASA's [map maker](https://data.giss.nasa.gov/gistemp/maps/) covers 1880 to now. Choose "Trends" and set the years.
 The map covers 50 years | Not met yet. They find a longer one.
-Three greenhouse gases as three factors | Those are one factor, in this guide's reading. Ask what else changes the temperature: the sun, volcanoes, the oceans.
+Three greenhouse gases as three factors | Three is three. Carbon dioxide, methane and nitrous oxide each trap heat. You can ask what else might change the temperature over many years, but not require it.
 "I don't believe in climate change" | Don't argue. The text asks what **scientists believe,** so they tell you that. For the last part, they can explain what a warmer or drier climate would do to a crop or a river.
 {{< /mbc/qa >}}

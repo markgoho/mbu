@@ -34,7 +34,7 @@ The four can be any foods. They needn't cover the three kinds.
 {{< mbc/expect path="3.c" >}}
 - **A baseline:** what the household throws out before anything changes, counted or measured in some way
 - **A plan** to waste less. It can be spoken. The text doesn't say written.
-- **Two weeks** of results, recorded as they went. This guide reads that as 14 days in a row.
+- **Two weeks** of results, recorded as they went. This guide reads that as 14 days. Days that get missed are added at the end.
 
 The waste doesn't have to go down.
 
@@ -76,7 +76,7 @@ Factors with no link to sustainability | Not met yet. Take one: "If the soil kee
 {{< mbc/qa >}}
 How long is the baseline? | The text doesn't say. A few ordinary days works. A full week is easier to compare.
 What counts as measuring? | Weight, cups, a tally of items, photos of the bin: anything they can compare later. If you want one tip, use the same method both times.
-No baseline, but two weeks of records | Not met yet. The baseline comes first, "and then" the tracking. They go back to normal habits for a few days, measure, and do the two weeks again.
+No baseline, but two weeks of records | Not met yet. The baseline comes first, "and then" the tracking. If nothing had changed at home yet, those records **are** the baseline: they start the plan and track two more weeks. If the plan was already running, they go back to normal habits for a few days, measure, then do the two weeks.
 The plan is only to compost | It counts. The pamphlet treats composting as part of cutting food waste. Ask what would keep the food from being wasted at all: EPA ranks prevention first ([Wasted Food Scale](https://www.epa.gov/sustainable-management-food/wasted-food-scale)).
 A day is missing | If they fill it in within a day or so, that's a record. Otherwise they add a day at the end. The text doesn't ask for daily entries, so one weighing that covers several days is fine too.
 The family went away for the weekend | They add those days at the end.

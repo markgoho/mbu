@@ -12,7 +12,7 @@ All three parts are required. 8a needs a date on the calendar, so ask about it a
 
 {{< mbc/expect path="8.a" >}}
 - **An outdoor Scouting activity** they went to: a campout, a hike, a service project
-- **Notes** about what they and the other Scouts did, made there or soon after
+- **Notes** on the sustainable things they and the other Scouts did, made there or soon after
 - **All eight things** looked at: transportation, forestry, soil, water, habitat, buildings, campsites and sanitation. "There weren't any buildings" is an observation.
 - **A talk with you** about what they saw and learned
 
@@ -20,7 +20,7 @@ All three parts are required. 8a needs a date on the calendar, so ask about it a
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="8.b" >}}
-How **each of the four** helps them live sustainably in **daily life,** not only at camp: the Scout Oath, the Scout Law, the Leave No Trace Seven Principles and the Outdoor Code. They can look at the words. They don't have to cover all 12 points or all seven principles.
+How **each of the four** helps them live sustainably in **daily life,** not only at camp: the Scout Oath, the Scout Law, the Leave No Trace Seven Principles and the Outdoor Code. They can look at the words, and so can you: the Scout's guide has [all four on one page](/merit-badges/sustainability/guide/req8b/). They don't have to cover all 12 points or all seven principles.
 
 **Ask:** "Which point of the Scout Law would change what your family throws away?"
 {{< /mbc/expect >}}
@@ -33,7 +33,7 @@ How **each of the four** helps them live sustainably in **daily life,** not only
 
 ## What to look for in 8a
 
-Ideas for a Scout who's stuck. None of these has to be in the notes.
+All eight have to be looked at. What's listed beside each is only an idea for a Scout who's stuck.
 
 {{< mbc/terms >}}
 Transportation | Carpools, how far they drove, whether they walked in
@@ -55,7 +55,7 @@ A day hike, or a park clean-up | Fine. The text says "a campout or other outdoor
 A family camping trip, or a school one | Not met. It has to be a Scouting activity.
 A lock-in at a museum | Not outdoors, so no.
 There were no buildings, or no forest | They write that, and how the group managed without. Seven observed and one "none here" is complete.
-The notes cover three things | Ask about the rest. If they remember what they saw, they add it now. If they never looked, they watch for those at the next activity.
+The notes cover three things | Ask what they saw of the other five. This guide's reading: the notes are on the practices, and all eight things are observed and shared, so they can just tell you about the rest. If they never looked, they watch for those at the next activity.
 No notes at all | Not met yet. This guide's reading: written in the car home or the next day is fine. Weeks later, from memory, isn't. They take notes at the next one.
 Notes on a phone, or photos with captions | Both count.
 Everything was "good" | Ask what they'd tell the next troop to do differently.
@@ -67,7 +67,7 @@ The troop did something harmful | An honest note, and no reason to refuse. Don't
 {{< mbc/qa >}}
 "A Scout is thrifty", and that's all | A good start on one of the four. Ask what the Oath adds. "Help other people" can include people who aren't born yet.
 Only camp examples | Ask "What does 'dispose of waste properly' look like in your kitchen?"
-They don't know the Outdoor Code | Read it together. It's four short lines. Then ask which one they already do at home.
+They don't know the Outdoor Code | Read it together: "Be clean in my outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded." Then ask which one they already do at home.
 Duty to God comes up | Let the Scout say what it means to them, in their own faith. Don't add yours.
 {{< /mbc/qa >}}
 

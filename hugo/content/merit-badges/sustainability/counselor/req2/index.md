@@ -21,7 +21,7 @@ weight: 2
 {{< /mbc/expect >}}
 
 {{< mbc/expect path="2.b" >}}
-- **Why we need water:** more than one reason
+- **Why we need water,** explained. The text gives no number of reasons.
 - **A diagram they made** of their own household's water: the natural source, how it's made clean, home, and where it goes after the drain
 - **Two ways** to keep the **community's** water clean and available in the future
 
@@ -40,6 +40,8 @@ weight: 2
 {{< mbc/terms >}}
 Aquifer | Rock or sand underground that holds water. Wells draw from it.
 Watershed | All the land that drains to one river, lake or bay.
+Water treatment plant | Cleans river, lake or well water before it reaches the tap.
+Wastewater treatment plant | Cleans what goes down the drains, then returns it to a river, a lake or the sea. Sewer pipes carry it there.
 Stormwater | Rain that runs off streets and roofs. In many towns it goes to a stream untreated.
 Septic system | A tank and drain field on the property that treat the home's wastewater.
 Flood mitigation | Anything that makes flooding less harmful: levees, wetlands, raised houses, moving homes out of the way.

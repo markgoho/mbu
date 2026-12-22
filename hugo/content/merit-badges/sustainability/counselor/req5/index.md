@@ -16,7 +16,7 @@ weight: 5
 - **Three** energy sources that are common in the United States
 - For **each,** what making it does to sustainability, **and** what using it does
 
-They read up on all eight in the text, but you don't test them on all eight.
+They read up on all eight in the text, but you don't need to hear about all eight.
 
 **Ask:** "Pick one. What's the best thing about it, and the worst?"
 {{< /mbc/expect >}}
@@ -43,13 +43,13 @@ Most ways of using less also shrink the carbon footprint and take better care of
 Every source has a cost. None of these has to be named.
 
 {{< mbc/terms >}}
-Petroleum | *Making it:* drilling, spills, refining. *Using it:* carbon dioxide and air pollution, mostly from vehicles.
-Natural gas | *Making it:* drilling, and leaks of methane. *Using it:* carbon dioxide, but less than half as much as coal for the same electricity ([EIA](https://www.eia.gov/tools/faqs/faq.php?id=74&t=11)).
-Coal | *Making it:* mines that scar land and water. *Using it:* the most carbon dioxide, plus soot and ash.
-Nuclear | *Making it:* uranium mining, and plants that are costly to build. *Using it:* no carbon dioxide from the reactor, but waste that stays dangerous for a very long time.
-Hydropower | *Making it:* dams flood land and block fish. *Using it:* steady and low in carbon, but less in a drought.
-Wind and solar | *Making it:* land, metals and mining. *Using it:* no fuel and no smoke, but it needs storage or backup, and old parts need recycling.
-Geothermal | *Making it:* drilling, in the right places. *Using it:* steady, with small amounts of gas released.
+Petroleum | *Making it:* drilling, spills, refining.<br>*Using it:* carbon dioxide and air pollution, mostly from vehicles.
+Natural gas | *Making it:* drilling, and leaks of methane.<br>*Using it:* carbon dioxide, but less than half as much as coal for the same electricity ([EIA](https://www.eia.gov/tools/faqs/faq.php?id=74&t=11)).
+Coal | *Making it:* mines that scar land and water.<br>*Using it:* the most carbon dioxide, plus soot and ash.
+Nuclear | *Making it:* uranium mining, and plants that are costly to build.<br>*Using it:* no carbon dioxide from the reactor, but waste that stays dangerous for a very long time.
+Hydropower | *Making it:* dams flood land and block fish.<br>*Using it:* steady and low in carbon, but less in a drought.
+Wind and solar | *Making it:* land, metals and mining.<br>*Using it:* no fuel and no smoke, but it needs storage or backup, and old parts need recycling.
+Geothermal | *Making it:* drilling, in the right places.<br>*Using it:* steady, with small amounts of gas released.
 {{< /mbc/terms >}}
 
 In 2025, petroleum supplied about 38% of the country's energy, natural gas about 36%, and coal and renewables about 9% each ([EIA](https://www.eia.gov/energyexplained/us-energy-facts/)). Nuclear power is in the same range as those last two.
@@ -72,7 +72,7 @@ Lights, TV and phone chargers listed separately | They count. The list in the te
 The family has no car | A bus, a train, a ride with a friend or a delivery is transportation too.
 "Drive less" three times | Ask for different ways: combine errands, carpool, slow down, check the tires, walk the short trips.
 Three ways in all, not six | This guide's reading is three for each. Usually a minute's talk finds the rest.
-They've never heard of a carbon footprint | Explain it: the greenhouse gases that come from what a person does. Then ask which of their eight adds most.
+They've never heard of a carbon footprint | Ask what they think it could mean. If they're stuck, tell them: the greenhouse gases that come from what a person does. Then ask which of their eight adds most.
 {{< /mbc/qa >}}
 
 ### 5c: Five ways to use less
@@ -81,7 +81,7 @@ They've never heard of a carbon footprint | Explain it: the greenhouse gases tha
 None of the five was tried | Ask why. If a parent said no, it costs too much, or the landlord controls it, it wasn't possible, and that meets it. If nothing stood in the way, they try the ones they can and come back.
 How many do they have to do? | The text gives no number: each one they can.
 "There's no risk" | Ask "Who might not like it? What if it went too far?" A dim hallway or a stuffy room is enough.
-Lowering the hot-water temperature | A listed example. An adult makes the change. A fair risk is that germs can grow if the tank is kept too cool.
+Lowering the hot-water temperature | A listed example. An adult makes the change. A fair risk is that bacteria, such as *Legionella*, can grow in a tank that's kept too cool.
 Opening windows | Also listed. Smoke, pollen, rain and security are fair risks.
 Heating with the oven, a grill or a camp stove | Unsafe: it can kill with carbon monoxide. Tell them why, and have them choose another.
 Turning the heat far down | Ask about a baby, an older relative or the pipes. A few degrees is a safer idea.

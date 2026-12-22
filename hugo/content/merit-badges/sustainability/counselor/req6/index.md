@@ -44,7 +44,7 @@ The trash vortex | Also called the Great Pacific Garbage Patch. Turning ocean cu
 The numbers, 1 to 7 | They name the kind of plastic. They don't promise that it can be recycled where the Scout lives ([EPA](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables)).
 More often recycled | 1 (PET, drink bottles) and 2 (HDPE, milk jugs). Many programs now take 5 (PP, yogurt cups) too.
 Less often recycled | 3, 4, 6 and 7. Bags and film (often 2 or 4) usually go to a store drop-off, not the bin.
-Electronics | Metals such as copper and gold can be recovered. Batteries come out and are recycled on their own.
+Electronics | Metals such as copper and gold can be recovered. A battery that comes out easily is recycled on its own. A device with a sealed battery, such as a phone, goes whole to an electronics recycler. Nobody pries a battery out, and it never goes in the trash or the recycling bin: it can catch fire ([EPA](https://www.epa.gov/recycle/used-lithium-ion-batteries)).
 {{< /mbc/terms >}}
 
 ## Situations
@@ -56,7 +56,7 @@ You'd call it a want | Ask why it's a need for them. A phone or a bike can be ei
 Everything is a need | Ask "Which would you replace first if you lost them all? Which would you never replace?"
 All 15 are the same kind of thing | The text doesn't forbid it. Suggest looking in another drawer.
 They have nothing extra | It can be true, most of all for a Scout who doesn't have much. If they looked, there's nothing to pass on, and it's met. Don't push.
-They sold it | Fine. Someone else is using it, and the pamphlet lists selling too.
+They sold it | This guide's reading: that counts. Someone else is using it, and the pamphlet lists selling too.
 It's in a bag by the door | Nearly there. The text says donate, repurpose or recycle, not plan to. They can tell you when it's gone.
 Something private or painful is on the list | The Scout chooses what to list and what to talk about. Move on.
 {{< /mbc/qa >}}
