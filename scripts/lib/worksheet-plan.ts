@@ -175,6 +175,19 @@ export function pickCount(req: Requirement): number {
     : 0;
 }
 
+const COUNT_WORDS = ["", "one", "two", "three", "four", "five", "six"];
+
+/** "Choose 5", or "Choose at least 5" when the text sets a minimum. */
+export function pickLabel(req: Requirement): string {
+  const count = pickCount(req);
+  const number = `(?:${count}${COUNT_WORDS[count] ? `|${COUNT_WORDS[count]}` : ""})`;
+  const minimum = new RegExp(
+    `\\bat least ${number}\\b|\\b${number} or more\\b`,
+    "i",
+  );
+  return `Choose ${minimum.test(req.text) ? "at least " : ""}${count}`;
+}
+
 /** "6.hog.c.1" as a Scout would say it: "6 (Hog) c1". */
 export function planLabel(path: string): string {
   return path

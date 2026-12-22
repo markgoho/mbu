@@ -71,6 +71,7 @@ import {
   optionLabel,
   optionVariants,
   pickCount,
+  pickLabel,
   planLabel,
   planProblems,
 } from "./lib/worksheet-plan.ts";
@@ -1074,7 +1075,7 @@ function renderChildren(
 ): void {
   const children = req.subrequirements ?? [];
   const pick = pickCount(req);
-  if (pick) addLabel(sheet, `Choose ${pick}`, (depth + 1) * GUTTER, 6);
+  if (pick) addLabel(sheet, pickLabel(req), (depth + 1) * GUTTER, 6);
   for (const child of children) {
     renderRequirement(sheet, child, depth + 1, inherited, pick > 0);
   }
@@ -1548,7 +1549,7 @@ function renderPlanned(
   });
   if (inline && !fields.length) sheet.blocks.at(-1)!.keepWithNext = false;
   const addPick = () =>
-    pick && addLabel(sheet, `Choose ${pick}`, indent + GUTTER, 6);
+    pick && addLabel(sheet, pickLabel(req), indent + GUTTER, 6);
   if (entry?.list) {
     addPick();
     for (const kid of kids) {
@@ -1580,15 +1581,18 @@ function renderPlanned(
     }
   });
   // Below the requirement's own fields, so none of them looks like a choice.
-  if (!entry?.list) addPick();
+  if (!entry?.list) {
+    if (pick && fields.length) sheet.blocks.at(-1)!.keepWithNext = true;
+    addPick();
+  }
   // A short requirement stays on one page with all of its space.
   if (!kids.length) {
     const own = sheet.blocks.slice(firstBlock);
     if (own.reduce((h, b) => h + b.space + b.height, 0) < KEEP_WHOLE_MAX) {
       for (const block of own.slice(0, -1)) block.keepWithNext = true;
     }
-    // Its last answer line has no hold on the requirement after it.
-    if (fields.length) sheet.blocks.at(-1)!.keepWithNext = false;
+    // Its last line has no hold on the requirement after it.
+    if (fields.length || inline) sheet.blocks.at(-1)!.keepWithNext = false;
   }
   // A choice made here ("Sheep or Goat") stays with the work that depends on it.
   if (kids.length && fields.at(-1)?.kind === "pick") {
