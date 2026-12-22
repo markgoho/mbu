@@ -220,7 +220,7 @@
 {{ end }}
 
 {{/* The badge data has no paragraph breaks. These two labels start a new one. */}}
-{{ $text := replaceRE ` (Safety Note|Alternative Requirement): ` "<br><br>**$1:** " $req.text }}
+{{ $text := replaceRE ` (Safety Note|Alternative Requirement): ` "\n\n**$1:** " $req.text }}
 
 {{ return (dict
   "path" $req.path
