@@ -7,7 +7,10 @@
   "category": "Sports",
   "eagle_group": "fitness",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "Requirements in this merit badge are to be completed using a manually-powered cycle. Use of electric or hybrid-electric bikes is not permitted."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -27,14 +30,6 @@
           "resources": [
             {
               "title": "Avoiding Road Hazards (video)",
-              "url": "https://www.youtube.com/watch?v=dcRpBP9WvKg%20"
-            },
-            {
-              "title": "Avoiding Road Hazards (video)",
-              "url": "https://www.youtube.com/watch?v=dcRpBP9WvKg "
-            },
-            {
-              "title": "Avoiding Road Hazards (video)",
               "url": "https://www.youtube.com/watch?v=dcRpBP9WvKg"
             }
           ]
@@ -44,14 +39,6 @@
           "path": "1.b",
           "text": "Show that you know first aid for injuries or illnesses that could occur while cycling, including cuts, scratches, concussions, blisters, sunburn, heat exhaustion, heatstroke, hypothermia, frostbite, dehydration, insect stings, tick bites, and snakebite. Explain to your counselor why you should be able to identify the poisonous plants and poisonous animals that are found in your area.",
           "resources": [
-            {
-              "title": "First Aid Guide for Mountain Bikers (video)",
-              "url": "https://www.youtube.com/watch?v=oPCWzECMD_4%20"
-            },
-            {
-              "title": "First Aid Guide for Mountain Bikers (video)",
-              "url": "https://www.youtube.com/watch?v=oPCWzECMD_4 "
-            },
             {
               "title": "First Aid Guide for Mountain Bikers (video)",
               "url": "https://www.youtube.com/watch?v=oPCWzECMD_4"
@@ -126,22 +113,6 @@
           "resources": [
             {
               "title": "Bike Tips: Finding and Fitting the Right Bike (video)",
-              "url": "https://www.youtube.com/watch?v=dsM9brngVmc&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=6%20"
-            },
-            {
-              "title": "How to Set Your Bicycle Seat Height (video)",
-              "url": "https://www.youtube.com/watch?v=jh5Zv6Dcn6k%20"
-            },
-            {
-              "title": "Bike Tips: Finding and Fitting the Right Bike (video)",
-              "url": "https://www.youtube.com/watch?v=dsM9brngVmc&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=6 "
-            },
-            {
-              "title": "How to Set Your Bicycle Seat Height (video)",
-              "url": "https://www.youtube.com/watch?v=jh5Zv6Dcn6k "
-            },
-            {
-              "title": "Bike Tips: Finding and Fitting the Right Bike (video)",
               "url": "https://www.youtube.com/watch?v=dsM9brngVmc&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=6"
             },
             {
@@ -157,11 +128,7 @@
           "resources": [
             {
               "title": "Bike Tips: Proper Shifting Technique (video)",
-              "url": "https://www.youtube.com/watch?v=7kc-CHtlQyM&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=7%20"
-            },
-            {
-              "title": "Bike Tips: Proper Shifting Technique (video)",
-              "url": "https://www.youtube.com/watch?v=7kc-CHtlQyM&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=7 "
+              "url": "https://www.youtube.com/watch?v=7kc-CHtlQyM&list=PLHGEvyG5wuthKCwDfpQIZfTfan4mI6XTe&index=7"
             }
           ]
         },
@@ -190,14 +157,6 @@
           "path": "4.f",
           "text": "Show that the bicycle meets local laws.",
           "resources": [
-            {
-              "title": "Rules of the Road (video)",
-              "url": "https://www.youtube.com/watch?v=-Jp0SSAeCiY%20"
-            },
-            {
-              "title": "Rules of the Road (video)",
-              "url": "https://www.youtube.com/watch?v=-Jp0SSAeCiY "
-            },
             {
               "title": "Rules of the Road (video)",
               "url": "https://www.youtube.com/watch?v=-Jp0SSAeCiY"
@@ -267,19 +226,11 @@
                   "resources": [
                     {
                       "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M%20"
+                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
                     },
                     {
                       "title": "Bike Hand Signals (PDF)",
                       "url": "https://static.nhtsa.gov/nhtsa/downloads/NTI/Responsible_Walk-Bike_Activities/ComboLessons/L3Handouts/8009_HandSignals_122811_v1a.pdf"
-                    },
-                    {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M "
-                    },
-                    {
-                      "title": "Bike Safety | Hand Signals (video)",
-                      "url": "https://www.youtube.com/watch?v=v_hRsNHlq8M"
                     }
                   ]
                 },
@@ -321,14 +272,6 @@
                   "path": "6.a.1.e",
                   "text": "Cross railroad tracks properly.",
                   "resources": [
-                    {
-                      "title": "How to Cross Railroad Tracks (video)",
-                      "url": "https://www.youtube.com/watch?v=62jc3-6Jgdw%20"
-                    },
-                    {
-                      "title": "How to Cross Railroad Tracks (video)",
-                      "url": "https://www.youtube.com/watch?v=62jc3-6Jgdw "
-                    },
                     {
                       "title": "How To Cross Railroad Tracks (video)",
                       "url": "https://youtu.be/62jc3-6Jgdw"
@@ -413,14 +356,6 @@
                     {
                       "title": "The Basics of Cornering: Berms and Flat Corners (video)",
                       "url": "https://youtu.be/UCWu6zXDjXM?si=akxjbkFYRrChevnX"
-                    },
-                    {
-                      "title": "Advanced MTB Cornering Techniques: Body Position & Technical Terrain (video)",
-                      "url": "https://www.youtube.com/watch?v=Ammz64zxnhg%20"
-                    },
-                    {
-                      "title": "Advanced MTB Cornering Techniques: Body Position & Technical Terrain (video)",
-                      "url": "https://www.youtube.com/watch?v=Ammz64zxnhg "
                     },
                     {
                       "title": "Advanced MTB Cornering Techniques: Body Position & Technical Terrain (video)",
@@ -533,11 +468,7 @@
                 },
                 {
                   "title": "Tread Lightly (website)",
-                  "url": "https://treadlightly.org/learn/recreation-tips/sharing-our-trails/%20"
-                },
-                {
-                  "title": "Tread Lightly (website)",
-                  "url": "https://treadlightly.org/learn/recreation-tips/sharing-our-trails/ "
+                  "url": "https://treadlightly.org/learn/recreation-tips/sharing-our-trails/"
                 },
                 {
                   "title": "Sharing Our Trails (website)",

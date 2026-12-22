@@ -6,7 +6,11 @@
   "eagle_required": true,
   "category": "Hobbies",
   "pamphlet_url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cooking.pdf",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
+  "notes": [
+    "Repeating Meals or Menus: The meals prepared for Cooking merit badge requirements 4, 5, and 6 will count only toward this merit badge and may not be used for rank advancement or any other merit badge. Meals prepared for rank advancement or other merit badges may not be counted toward the Cooking merit badge. Menus used for meals in requirements 4, 5, and 6 must not be repeated.",
+    "Outdoor Cooking: Where local regulations do not allow you to build a fire, the counselor may adjust the requirement to meet the law. The meals in requirements 5 and 6 may be prepared for different trips and need not be prepared consecutively. Scouts working on this badge in summer camp should take into consideration foods that can be obtained at the camp commissary."
+  ],
   "requirements": [
     {
       "req_id": "1",
@@ -36,14 +40,6 @@
             {
               "title": "Treating Burns and Cuts (video)",
               "url": "https://www.youtube.com/watch?v=tm0mRPy2VH4"
-            },
-            {
-              "title": "Food Allergy with Anaphylaxis (video)",
-              "url": "https://www.youtube.com/watch?v=veHAMX6vukY"
-            },
-            {
-              "title": "What to Do When an Adult is Choking (Responsive) (video)",
-              "url": "https://youtu.be/8R3RWC-xx1I?si=SzH8cXYSs0BrEKwR"
             },
             {
               "title": "Food Allergy with Anaphylaxis (video)",
@@ -556,10 +552,6 @@
             {
               "title": "How to Use a Propane Stove (video)",
               "url": "https://youtu.be/6il0aDjwSGI?si=IMrR6Ycu03lWzTtU"
-            },
-            {
-              "title": "How to Use a Liquid Fuel Stove (video)",
-              "url": "https://youtu.be/2XRqdVIqimY?si=Wj7JsttaHkIADW9a"
             },
             {
               "title": "6 Tips to Master Foil Packet Cooking (video)",

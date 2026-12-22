@@ -1,13 +1,10 @@
 import * as cheerio from "cheerio";
+import { extractBadgeNotes } from "./lib/badge-notes";
 import { decodeEntities, htmlToText } from "./lib/requirement-html-text";
 import { resolveAlignedRequirementId } from "./lib/requirement-id-alignment";
+import { cleanResources, type Resource } from "./lib/resource-links";
 import type { MeritBadge } from "./merit-badges";
 import { findBadgeBySlug } from "./merit-badges";
-
-type Resource = {
-  title: string;
-  url: string;
-};
 
 type Requirement = {
   req_id: string;
@@ -34,6 +31,8 @@ type BadgeData = {
   discontinued_date?: string;
   pamphlet_url?: string;
   last_updated: string;
+  // The official note above requirement 1, one string per paragraph.
+  notes?: string[];
   requirements: Requirement[];
 };
 
@@ -447,6 +446,30 @@ function isArtifactRequirementRow({
   );
 }
 
+// The unnumbered top-level rows above requirement 1. Rows that a parent or a
+// number ties to one requirement are not badge-level notes.
+function extractNotes({
+  requirementRows,
+}: {
+  requirementRows: ApiRequirementRow[];
+}): string[] {
+  return extractBadgeNotes(
+    requirementRows
+      .filter(
+        requirementRow =>
+          isArtifactRequirementRow({ requirementRow }) &&
+          requirementRow["parentRequirementId"].trim() === "" &&
+          requirementRow["listNumber"].trim() === "" &&
+          requirementRow["requirementNumber"].trim() === "",
+      )
+      .sort(
+        (firstRow, secondRow) =>
+          Number(firstRow["sortOrder"]) - Number(secondRow["sortOrder"]),
+      )
+      .map(requirementRow => requirementRow["name"]),
+  );
+}
+
 function extractResourcesFromRequirementHtml({
   html,
 }: {
@@ -456,7 +479,7 @@ function extractResourcesFromRequirementHtml({
   const extractedResources: Resource[] = [];
 
   $("details a[href]").each((_, linkElement) => {
-    const href = $(linkElement).attr("href");
+    const href = $(linkElement).attr("href")?.trim();
     const title = normalizeWhitespace({
       text: decodeHtmlEntities({ text: $(linkElement).text() }),
     });
@@ -893,16 +916,10 @@ function mergeResources({
     return undefined;
   }
 
-  const resourcesByUrl = new Map<string, Resource>();
-  for (const resource of existingResources ?? []) {
-    resourcesByUrl.set(resource["url"], { ...resource });
-  }
-
-  for (const resource of nextResources ?? []) {
-    resourcesByUrl.set(resource["url"], { ...resource });
-  }
-
-  return [...resourcesByUrl.values()];
+  return cleanResources([
+    ...(existingResources ?? []),
+    ...(nextResources ?? []),
+  ]);
 }
 
 function alignWithExistingRequirements({
@@ -1163,9 +1180,11 @@ function getLastUpdatedBaseline({
 
 function resolveLastUpdatedFromBaseline({
   requirements,
+  notes,
   baselineBadgeData,
 }: {
   requirements: Requirement[];
+  notes: string[];
   baselineBadgeData?: BadgeData;
 }): string {
   const today = new Date().toISOString().split("T")[0];
@@ -1177,11 +1196,12 @@ function resolveLastUpdatedFromBaseline({
     return today;
   }
 
-  const existingRequirements = JSON.stringify(
+  const existingContent = JSON.stringify([
+    baselineBadgeData["notes"] ?? [],
     baselineBadgeData["requirements"],
-  );
-  const newRequirements = JSON.stringify(requirements);
-  if (existingRequirements === newRequirements) {
+  ]);
+  const newContent = JSON.stringify([notes, requirements]);
+  if (existingContent === newContent) {
     return baselineBadgeData["last_updated"] ?? today;
   }
 
@@ -1191,11 +1211,13 @@ function resolveLastUpdatedFromBaseline({
 function buildBadgeData({
   badge,
   requirements,
+  notes,
   pamphletUrl,
   lastUpdated,
 }: {
   badge: MeritBadge;
   requirements: Requirement[];
+  notes: string[];
   pamphletUrl?: string;
   lastUpdated: string;
 }): BadgeData {
@@ -1219,6 +1241,7 @@ function buildBadgeData({
       pamphlet_url: pamphletUrl,
     }),
     last_updated: lastUpdated,
+    ...(notes.length > 0 && { notes }),
     requirements,
   };
 }
@@ -1320,9 +1343,15 @@ async function main(): Promise<void> {
   });
   console.log(`   Pamphlet URL: ${pamphletUrl ?? "Not found"}`);
 
+  const notes = extractNotes({
+    requirementRows: requirementsResponse["requirements"],
+  });
+  console.log(`   Official note paragraphs: ${notes.length}`);
+
   console.log("\n💾 Step 7: Writing badge JSON...\n");
   const lastUpdated = resolveLastUpdatedFromBaseline({
     requirements,
+    notes,
     baselineBadgeData: getLastUpdatedBaseline({
       existingBadgeData,
       committedBadgeData,
@@ -1331,6 +1360,7 @@ async function main(): Promise<void> {
   const badgeData = buildBadgeData({
     badge,
     requirements,
+    notes,
     pamphletUrl,
     lastUpdated,
   });

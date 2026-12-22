@@ -97,9 +97,9 @@ The requirement asks you to explain what *you* do to eat well. Here are some pra
 - **Eat together.** Family meals tend to be more balanced than eating alone or on the go.
 
 {{< drg/external-link
-    title="USDA MyPlate"
-    url="https://www.myplate.gov/eat-healthy/what-is-myplate"
-    description="Interactive tools, quizzes, and meal planning resources to help you build a balanced diet." >}}
+    title="What Is MyPlate? (archived)"
+    url="https://web.archive.org/web/20251215010014/https://www.myplate.gov/eat-healthy/what-is-myplate"
+    description="An archived copy of USDA's MyPlate page on the five food groups. The live MyPlate site is no longer online." >}}
 
 {{< drg/next-page
     text="You now understand how to fuel your body for athletic performance."
