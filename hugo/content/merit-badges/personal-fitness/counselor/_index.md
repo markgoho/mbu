@@ -44,10 +44,9 @@ Talking about food, weight, moods or home can bring something up. Listen, don't 
 - **Someone may be hurting or neglecting them.** Follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council. If home is the worry and a parent is in the room, don't confront the parent. Close the session calmly and report right away.
 - **They may hurt themselves.** Stay with them, tell the parent or guardian unless home is the danger, and call or text 988 together.
 - **Skipping meals, making themselves sick, or exercising as punishment.** Tell the parent or guardian so they can see a doctor. Pause the food log and any talk of weight.
+- **Hungry because there isn't enough food at home.** Talk with the unit leader about help, and with the parent if home is safe. If you think it's neglect, report it as above.
 
 The Scout's health comes before the badge. [Requirement 7](/merit-badges/personal-fitness/counselor/req7/#7a-missed-days-and-weeks) covers how they pick it up again.
-
-If a Scout is hungry because there isn't enough food at home, that isn't a badge problem. Talk with the unit leader about help, and with the parent if home is safe. If you think it's neglect, report it as above.
 
 ## A plan that works
 
@@ -60,7 +59,7 @@ Before you meet | Your first reply | Copy an adult. Ask what they like to do tha
 First session | Choose the tests | Agree on the tests (4) and write them down. Start requirement 1. Explain what has to be done before week 1, so the Scout can do it that week.
 The week after | The Scout prepares | The first tests (5a) and three days of food (5c). They draft the two goals and a program.
 Second session | Outline the program | Go over the results and goals (5b, 5d), then the program (6). Put the dates of weeks 4, 8 and 12 on a calendar together. Agree on what the log will look like. A video call is enough.
-Weeks 1–12 | Check in | Around week 4, week 8 and week 12, ask what's going well, what got in the way and what they'll change next. Then look at the log and the tests together. Remind them that the food log is due in week 12, and to keep going until you've met. Fit in 2, 3 and 8. A short message with an adult copied is a check-in.
+Weeks 1–12 | Check in | Around week 4, week 8 and week 12, ask what's going well, what got in the way and what they'll change next. Then look at the log and the tests together. **In week 11, remind them that the food log is due in week 12.** Ask them to keep going until you've met. Fit in 2, 3 and 8. A short message with an adult copied is a check-in.
 Within two weeks after week 12 | Final session | The last tests are done, then the discussion (7d) and anything still open.
 {{< /mbc/timeline >}}
 

@@ -69,3 +69,19 @@ At commit 73cad468: [Dana](2026-12-22-personal-fitness-new-subject-expert-agy-de
 | T15 | Check-in weeks don't match | Fixed | |
 | T16 | "Not an answer key" missing on 2 | Fixed | |
 | T17 | Two versions of the stop signs | Fixed | |
+
+# Second recheck
+
+At commit a20ed17a: [Hank](2026-12-22-personal-fitness-veteran-counselor-claude-opus-recheck2.md) and [Theo](2026-12-22-personal-fitness-information-designer-claude-opus-recheck2.md), whose first rechecks still had major findings. Dana and Ines had only minor ones. The fixes below were not re-reviewed: two rechecks is the limit.
+
+| # | Finding | Decision | Why / how |
+| --- | --- | --- | --- |
+| H18 | A paused food log and the nutrition half of the 12-week log disagree | Fixed · **Ruling** | One line a week about the nutrition plan keeps the log going |
+| H19, T20 | A pause before week 1 has no answer | Fixed | Week 1 waits |
+| H20 | The shortcut leaves out a missed week 4 | Fixed · **Ruling** | Works whenever the week 8 tests were done and three days are left in week 12 |
+| H21 | 5c doesn't give its reason | Fixed | |
+| H22 | Days off around the final tests aren't labeled | Fixed | |
+| T18, T19 | The health row is hard to reach and read | Fixed | Now three rows, first in their group |
+| T21, T22, T23 | Scanning: the repair section, the hungry Scout, the check-in card | Fixed | |
+| H (open) | What a family brings to the council committee | Left open | A general question, for the shared pages (#363) |
+| T (open) | One place to keep the dates | Left open | A printable calendar would be a new resource |

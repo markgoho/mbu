@@ -33,11 +33,11 @@ At least two goals about food or drink that come from what the log shows. They n
 5a: One test is missing | Finish it before week 1. Without a first result, there's nothing to compare in 7b.
 5a: They held back so they'd "improve" | Ask "Is that your best?" If not, let them try again before week 1. It's a good moment for *trustworthy*.
 5b: Everything looks weak, or strong | Ask which felt hardest and which felt easiest. The text asks for one of each, not for a chart.
-5c: The three days weren't in a row | Not yet, on this guide's reading. It costs three more days. Two school days and a weekend day in a row show the most.
+5c: The three days weren't in a row | Not yet, on this guide's reading: "a **period** of three days" is one stretch of time. 7c says only "for three days", so those logs don't have to be in a row. It costs three more days. Two school days and a weekend day in a row show the most.
 5c: It was a birthday or a camp weekend | It still counts. Suggest ordinary days if they haven't started.
 5c: They wrote it from memory | A log is kept as it happens. Last night's dinner, written this morning, is fine. A week later isn't: do another three days.
 5c: Only meals | Ask about snacks and drinks. The text says eat and drink.
-5c: The log is hard for this Scout | If food is a source of worry, stop and talk with the parent. [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe) covers what to do. [Requirement 7](/merit-badges/personal-fitness/counselor/req7/#7a-missed-days-and-weeks) covers how they get back to the badge.
+5c: The log is hard for this Scout | If food is a source of worry, stop and talk with the parent. [If a Scout may not be safe](/merit-badges/personal-fitness/counselor/#if-a-scout-may-not-be-safe) covers what to do. Week 1 waits until the doctor says they can go back and the three days are done. If a doctor says no food log at all, see [requirement 7](/merit-badges/personal-fitness/counselor/req7/#7a-missed-days-and-weeks).
 5c: You see something you'd change | Ask what **they** notice. Don't label foods good or bad, or guess what the family can afford.
 5d: "Lose 10 pounds" | Not a nutrition goal, and not one to encourage. Ask what they'd like to eat or drink more or less often.
 5d: Two goals that have nothing to do with the log | Ask "Where do you see that in your three days?" The text says *based on your diet log*.

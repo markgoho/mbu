@@ -35,11 +35,11 @@ Week 8 tests taken in week 9 | Week 9 becomes week 4. They finish at the end of 
 Week 12 food log missed | They take the tests in week 13, which becomes week 4. They finish at the end of week 21: **nine weeks late.**
 {{< /mbc/terms >}}
 
-**One shortcut.** If only the week 8 food log was missed, the week 8 tests can be the new week 4 tests, as long as you notice by week 12. Week 12 becomes week 8, so the tests **and** a food log are due that week. They finish at the end of week 16: **four weeks late.**
+**One shortcut.** If the week 8 tests were done, they can be the new week 4 tests, even if the week 4 tests or the week 8 food log was missed. Week 12 becomes week 8, so the tests **and** a food log are due that week. You have to notice while there are still three days left in week 12. They finish at the end of week 16: **four weeks late.**
 
-From the new week 4 on, everything is due again: tests in week 8, food logs in weeks 8 and 12, then the final tests. Write down the new dates right away. The first tests and the first food log still stand, because they came before the new week 1.
+**What's due again.** From the new week 4 on, everything: tests in week 8, food logs in weeks 8 and 12, then the final tests. Write down the new dates right away. The first tests and the first food log still stand, because they came before the new week 1.
 
-All of this works only if the program and the log have kept going. A few days off around the final tests don't break it. If either stopped for more than the text allows, it's a new 12 weeks. So suggest that the Scout keeps going until you've looked at everything together. It isn't required, but it can save them from starting over.
+**Only if they kept going.** This works only if the program and the log didn't stop. On this guide's reading, a few days off around the final tests don't break it. If either stopped for more than the text allows, it's a new 12 weeks. So suggest that the Scout keeps going until you've looked at everything together. It isn't required, but it can save them from starting over.
 
 The sooner you spot a miss, the less it costs. Check in around weeks 4 and 8, and send a reminder in week 11.
 
@@ -72,6 +72,9 @@ A real conversation after everything's done: their results, improvements, insigh
 ### 7a: Missed days and weeks
 
 {{< mbc/qa >}}
+The program was paused for the Scout's health | Their health comes first, and the doctor decides when they go back. Under two weeks is an illness: they pick up where they left off. Two weeks or more, and it's a new 12 weeks.
+Only the three-day food log was paused for their health | If none was due, they've lost nothing, as long as the 12-week log still says how the nutrition plan is going. One line a week is enough, and it doesn't have to list food. If the nutrition plan stopped too, the program stopped: see the row above. If a food log was missed, see [When a test or food log was missed](#when-a-test-or-food-log-was-missed).
+A doctor says no food log at all | Don't waive it yourself. Send the family to the council advancement committee; the unit leader knows how to reach it. This goes for 5c as well.
 Sick for five days, or exams, or a family trip | Under two weeks, so they pick up where they left off and add the missed days at the end. The text covers illness and "unavoidable conflicts". Take the Scout's word on what couldn't be avoided.
 Away or sick for two weeks or more | Two weeks isn't "less than two weeks", so the 12 weeks start again when they're back. The plan and goals can stay the same. Suggest new first tests: after a layoff, the old ones make improvement harder to show.
 Two or three short interruptions | This guide's reading: each one has to be under two weeks. They all get added at the end.
@@ -81,7 +84,6 @@ They swapped running for swimming | Fine. The parts have to stay the same, not t
 Summer camp in week 6 | Usually no interruption at all. Swimming, hiking and a stretch at the campsite keep the program going. They log it.
 An injury | They stop, and a doctor or parent decides when to start again. If they can safely swap in something for the injured part, such as swimming for running, all six parts continue and the 12 weeks keep running. If a part has to stop for two weeks or more, the 12 weeks start again when they're cleared.
 An injury, and a test is due | The same tests are still due in weeks 4 and 8. The mile can be walked, if a doctor or parent says it's safe. If they paused the program, the test week moves with the pause. If they kept going but can't test that week, take the tests when they can and count from there: see [When a test or food log was missed](#when-a-test-or-food-log-was-missed).
-The program or the food log was paused for the Scout's health | Their health comes first, and the doctor decides when they go back. If the **program** stopped for less than two weeks, that's an illness: they pick up where they left off. Longer, and it's a new 12 weeks. If only the food log was paused and none was due, they've lost nothing. If one was missed, see [When a test or food log was missed](#when-a-test-or-food-log-was-missed). If a doctor says they shouldn't keep a food log at all, don't waive it yourself. Send the family to the council advancement committee; the unit leader knows how to reach it.
 {{< /mbc/qa >}}
 
 ### 7a: The log
