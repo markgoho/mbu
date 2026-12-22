@@ -19,7 +19,7 @@ A good camp snack is easy to prepare, packs energy, and does not require refrige
 
 **No-cook snacks:**
 - Trail mix (nuts, dried fruit, chocolate chips, seeds)
-- Granola bars (homemade or store-bought)
+- Granola bars you make yourself (handing out store-bought ones is not preparing a snack)
 - Fresh fruit (apples, oranges, bananas — sturdy fruits that travel well)
 - Peanut butter on crackers or celery
 

@@ -56,7 +56,7 @@ Plan your meals in chronological order. Use perishable items (fresh meat, eggs, 
 - Stew or soup simmered over the fire
 
 **Snack and dessert ideas:**
-- Trail mix, granola bars, fresh fruit
+- Trail mix you make, homemade granola bars, cut-up fruit
 - Dutch oven cobbler, banana boats in foil, s'mores, campfire popcorn
 
 ### Cooking Methods at Camp

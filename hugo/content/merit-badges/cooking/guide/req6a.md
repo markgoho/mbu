@@ -52,7 +52,7 @@ Dinner is usually when you set up camp and cook your one big meal of the day.
 
 **Snack — Sustained Energy**
 - Trail mix (nuts, seeds, dried fruit, chocolate)
-- Energy bars or granola bars
+- Homemade energy or granola bars
 - Dried fruit (apricots, mango, banana chips)
 - Jerky
 
@@ -77,7 +77,7 @@ It is harder to get adequate fruits and vegetables on the trail, but dried fruit
 Your trail cook kit should be ultralight and multipurpose:
 
 {{< drg/checklist title="Trail Cooking Equipment" subtitle="Keep it light and simple" >}}
-- Backpacking stove (canister or alcohol) with fuel
+- Backpacking stove (canister or liquid fuel, store-bought) with the fuel it was made for
 - Lighter or waterproof matches (in a sealed bag)
 - One pot (1–2 liter, depending on group size)
 - Spork or lightweight utensil for each person
