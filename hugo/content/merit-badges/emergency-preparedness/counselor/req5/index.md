@@ -17,7 +17,7 @@ All three parts, **shown**. Real gear, homemade gear or a mock-up all work. The 
 {{< mbc/expect path="5.a" >}}
 **Three** ways. Between them they do both jobs: get noticed, and send a message.
 
-- **Get noticed:** a mirror flash, three fires in a triangle, smoke, bright cloth, waving
+- **Get noticed:** a mirror flash, three fires in a triangle, smoke, bright cloth
 - **Send a message:** [symbols on the ground](#ground-symbols), or body signals
 
 Aircraft **or** drones: either is enough. The pamphlet doesn't mention drones. The same signals work for one with a camera.
@@ -53,7 +53,7 @@ These come from the [Federal Aviation Administration](https://www.faa.gov/air_tr
 ## Other facts to have at hand
 
 {{< mbc/terms >}}
-Body signals | The pamphlet has all 11 on page 47. Both arms up: pick us up.
+Body signals | The pamphlet has all 11 on page 47. Both arms held straight up: pick us up. Both arms **waved** overhead: don't land here.
 The pilot's answer | Rocking the wings side to side means "understood".
 Aiming a mirror | Hold out the other hand with two fingers in a V around the target. Put the flash on the fingers, then tilt it through the V.
 SOS | Three short, three long, three short.
@@ -74,7 +74,7 @@ Fires | Lay three small piles of sticks and leave them unlit.
 5a: Only two ways | Not met yet. It says three.
 5a: Three ways to get noticed, no message | Not met yet. It says attracting **and communicating**. Laying out an X is quick.
 5a: An X made of string on a table | Fine as a model if it's the right shape. Ask how big it would really be, and what they'd make it from.
-5a: The Scout uses "LL" or "I" from an older chart | Those are from an old code. Teach the five that are used now. Don't hold the badge for it.
+5a: The Scout uses "LL" or "I" from an older chart | They aren't in the FAA's current table. Teach the five that are. Don't hold the badge for it.
 5a, 5b, 5c: The same mirror for all three | Fine, if they show how they'd use it each time. Each part still needs its own number of ways.
 5b: "I'd call for help on my phone" | A good first move, and it counts as one. Ask what they'd do with no signal.
 5b: Only shouting | That's one way, and it wears out fast. What else?

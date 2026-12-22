@@ -104,7 +104,7 @@ Drowning is one of the leading causes of accidental death. A drowning person is 
 **Don't Go:** Do not swim out to a drowning person unless you are a trained lifeguard with proper equipment. A panicking person will push you underwater.
 
 {{< drg/safety-first >}}
-**Ice rescue is extremely dangerous.** If someone falls through ice, do not walk out to them. Call 911. If you must attempt a rescue, lie flat on the ice to distribute your weight and push a long object (ladder, rope, branch) toward the person. Stay as far from the break as possible.
+**Ice rescue is extremely dangerous.** If someone falls through ice, do not walk out to them. Call 911. Stay on shore and off the ice. Push something long (ladder, pole, branch) across the ice to the person, or slide them a rope with a loop tied in the end.
 {{< /drg/safety-first >}}
 
 {{< drg/video title="Reach, Throw, Row, but Don't Go!" url="https://youtu.be/WyOkVhEEFQI" >}}
