@@ -58,7 +58,7 @@ A Lone Scout, with no troop at all | Ask the council advancement committee befor
 
 {{< mbc/qa >}}
 Adults handed out the awards | Normal. The master of ceremonies runs the program and doesn't have to do every part.
-Two Scouts shared the job | Not met if each did half. Each Scout needs a program of their own to plan, script and lead. A campfire and a court of honor would give them one each.
+Two Scouts shared the job | The text asks each Scout to plan, write the script and serve as master of ceremonies, and this guide's reading is a program of their own: a campfire and a court of honor would give them one each. If they ran one program together and each planned, scripted and led a clear part of it, you can reasonably accept it.
 It went wrong: rain, a missing skit, lost notes | Still met if they led it through. Ask what they did, because recovering is the skill. If it was called off, they need another date.
 They left the script and spoke freely | Fine. They wrote it, and they led.
 You weren't there | You don't need to be. If you have questions, check with a leader who was (7.0.3.1).
