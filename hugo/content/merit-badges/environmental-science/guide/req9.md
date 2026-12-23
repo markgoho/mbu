@@ -101,7 +101,7 @@ Consider choosing one invasive plant and one invasive animal for your two specie
     url="https://www.invasivespeciesinfo.gov/"
     description="Comprehensive federal resource for identifying and managing invasive species across the United States." >}}
 
-{{< drg/image src="images/invasive-species-examples.avif" alt="A split illustration showing kudzu vine covering trees on one side and spotted lanternflies clustered on a tree trunk on the other side" >}}
+{{< drg/image src="images/lanternflies-on-a-tree.avif" alt="Two Scouts look through a magnifying glass at spotted lanternflies on a tree trunk" caption="Spotted lanternflies have gray wings with black spots and red underneath." >}}
 
 ---
 
