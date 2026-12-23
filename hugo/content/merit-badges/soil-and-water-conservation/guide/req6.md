@@ -96,7 +96,7 @@ A clear drawing should include:
 
 Use arrows to show direction of flow, and label each stage with one short note about what it removes or accomplishes.
 
-{{< drg/image src="images/wastewater-treatment-flow.avif" alt="Simple flow diagram of complete wastewater treatment showing screening, primary settling, secondary biological treatment, clarification, disinfection, and effluent discharge" >}}
+{{< drg/image src="images/treatment-plant-flow.avif" alt="Wastewater treatment flow from top to bottom: screens and grit tank, primary settling, aeration tank, secondary clarifier, disinfection, then clean water to a river. Sludge from both settling steps goes to a digester." >}}
 
 {{< drg/safety-first >}}
 Never enter treatment structures, drainage channels, or stormwater facilities on your own. Observe only from public access points or as part of an approved tour with proper supervision.

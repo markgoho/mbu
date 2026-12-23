@@ -78,8 +78,6 @@ Place it where birds feel safe, with cover nearby but not so close that predator
 - Note which species use which setup most often.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/backyard-bird-station-observation.avif" alt="Scout observing a feeder and birdbath from a notebook station while different birds visit" >}}
-
 Birds train your eyes to spot movement and pattern fast. Next, shift from feathers to fur and learn how mammals leave clues even when you never see them directly.
 
 {{< drg/next-page
