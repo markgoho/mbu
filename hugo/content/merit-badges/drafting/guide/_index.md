@@ -39,6 +39,8 @@ Today, most professional drafting happens on a computer screen. CAD software lik
 
 Drafting shows up everywhere — from skyscrapers to smartphones. Here are the major branches you will encounter in this badge and beyond.
 
+{{< drg/image src="images/three-drawing-types.avif" alt="Three kinds of drawing. Architectural: a room from above. Electrical: a battery, switch, resistor and LED drawn as symbols. Mechanical: three views of one bracket beside a picture of it" caption="Choose one kind for your hand drawing and one for your CAD drawing. They can be the same." >}}
+
 ### Architectural Drafting
 
 Architectural drafters create the plans for buildings — floor plans showing room layouts, elevation drawings showing what a structure looks like from the outside, and detail drawings showing how walls, roofs, and foundations are assembled. If you have ever looked at a house plan or a blueprint for a school addition, you have seen architectural drafting. You will have the option to create an architectural drawing for Requirements 2 and 3.

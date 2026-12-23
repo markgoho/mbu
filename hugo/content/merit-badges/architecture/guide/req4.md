@@ -131,7 +131,7 @@ These are the most common mistakes Scouts make on this requirement — and how t
     url="https://casn.berkeley.edu/wp-content/uploads/resource_files/intro_arch_drafting.pdf"
     description="A beginner handout on drawing floor plans to ¼-inch scale, with the tools and standard architectural symbols." >}}
 
-{{< drg/image src="images/floor-plan-example.avif" alt="A clean, neatly drawn floor plan on graph paper showing a bedroom with labeled walls, a door with swing arc, two windows, a closet, and a title block in the corner with name, date, room name, and scale" >}}
+{{< drg/image src="images/bedroom-floor-plan.avif" alt="Floor plan of a bedroom 14 feet by 12 feet on graph paper. It shows thick walls, a door with its swing, two windows and a closet. A box in the corner has places for the room name, scale, your name and the date" caption="One square is one foot." >}}
 
 ---
 
