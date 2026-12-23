@@ -3,16 +3,6 @@
   "style_context": "Insect anatomy, field observation, pollination, colony structure, and conservation concepts",
   "images": [
     {
-      "id": "ant-bee-hazard-scan-comparison",
-      "file": "req1.md",
-      "style": "comparison",
-      "description": "Split comparison scene for field safety around ants and bees. Left side shows unsafe behavior: a Scout in a clean field outfit kneeling directly into an ant mound and standing in front of a hive flight path, with agitated ants and bees. Right side shows safe behavior: the same Scout scanning the ground before kneeling, observing from the side of a hive, wearing appropriate protective gear, and keeping clear of entrances. Realistic outdoor setting, clean educational composition, no branding or organizational text.",
-      "value": "Shows safe versus unsafe body position around ant mounds and hive flight paths — hazard-recognition cues and spacing that text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "27187b59"
-    },
-    {
       "id": "insect-spider-millipede-comparison-grid",
       "file": "req2.md",
       "style": "comparison",

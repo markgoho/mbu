@@ -61,16 +61,6 @@
       "v": "8b9182fc"
     },
     {
-      "id": "hazard-tree-warning-signs",
-      "file": "req6a.md",
-      "style": "annotated-photo",
-      "description": "Realistic educational scene of a tree beside a campsite with a tent pad and picnic table nearby. Show several clearly visible hazard features: a dead hanging limb, a major trunk crack, fungal decay at the base, a lean toward the target area, and soil heaving around roots. Use only a few precise callouts pointing to the defects. No branding or extra text.",
-      "value": "Shows multiple hazard defects in one realistic target setting — tree-risk assessment depends on seeing defect location and target relationship, which text alone cannot teach",
-      "width": 800,
-      "height": 447,
-      "v": "9ec1bcd6"
-    },
-    {
       "id": "forest-threats-comparison",
       "file": "req7.md",
       "style": "comparison",

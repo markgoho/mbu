@@ -27,8 +27,6 @@ A soft emergency muzzle can be improvised with gauze, a leash, or a long strip o
 
 The fit should be firm enough to control biting but not so tight that it adds unnecessary distress. It should be used only long enough to handle the emergency safely.
 
-{{< drg/image src="images/emergency-muzzle-steps.avif" alt="Four-step sequence showing how to place an improvised emergency muzzle on a dog using gauze or cloth" >}}
-
 {{< drg/checklist title="Before Using an Emergency Muzzle" subtitle="Ask these questions first" >}}
 - **Is the dog breathing normally?** If not, do not muzzle.
 - **Does the dog have facial trauma?** If yes, a muzzle may be unsafe.

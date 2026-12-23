@@ -28,8 +28,6 @@ No matter where the bandage goes, the main rules stay the same:
 
 Foot bandages are common because paws are easily cut outdoors. Body and head bandages can be harder to secure and often need extra care to avoid slipping.
 
-{{< drg/image src="images/paw-bandage-technique.avif" alt="Annotated photo showing a correctly wrapped dog paw bandage with dressing pad, wrap, and toes left visible" >}}
-
 ### Common Problems With Bandages
 
 The biggest mistake is wrapping too tightly. A bandage that looks neat but cuts off circulation is dangerous. Another common mistake is leaving a bandage on too long without checking it. Moisture, swelling, and shifting can all turn a helpful bandage into a harmful one.

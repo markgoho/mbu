@@ -120,8 +120,6 @@ Contact your local bird observatory, wildlife management area, or university bio
     url="https://www.usgs.gov/labs/bird-banding-laboratory"
     description="Learn about the federal bird banding program, find banding stations, and report a banded bird." >}}
 
-{{< drg/image src="images/bird-banding-station.avif" alt="A researcher carefully holding a small songbird while attaching a numbered aluminum band to its leg at a banding station, with mist nets visible in the background" >}}
-
 {{< drg/safety-first >}}
 Never attempt to capture or band a bird on your own. Only trained, federally permitted individuals may handle wild birds. Improper handling can injure or kill the bird and violates federal law (the Migratory Bird Treaty Act).
 {{< /drg/safety-first >}}
