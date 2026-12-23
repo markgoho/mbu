@@ -15,7 +15,7 @@ next_title: "Stakeholder Goals"
 
 This is one of the most challenging — and rewarding — requirements in the merit badge. You are not just picking a side and defending it. You are arguing **both** sides of the same issue: first as management, then as labor. This skill — understanding perspectives that differ from your own — is valuable far beyond this merit badge.
 
-{{< drg/image src="images/debate-podium.avif" alt="A Scout standing at a simple podium with note cards, preparing to present arguments about management and labor perspectives" >}}
+{{< drg/image src="images/debate-podium-plain.avif" alt="A Scout standing at a simple podium with note cards, preparing to present arguments about management and labor perspectives" >}}
 
 ### Choosing Your Issue
 

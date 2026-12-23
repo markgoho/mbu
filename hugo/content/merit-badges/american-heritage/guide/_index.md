@@ -31,7 +31,7 @@ Today, Americans engage with their heritage in ways the founders never imagined.
 
 **Get Ready!** You are about to explore some of the most powerful ideas in human history — and discover how they connect to your hometown, your family, and your future. Let's dig in.
 
-{{< drg/image src="images/declaration-quill-pen.avif" alt="A close-up of a quill pen resting on aged parchment with handwritten text, evoking the signing of the Declaration of Independence" >}}
+{{< drg/image src="images/declaration-1823-engraving.avif" alt="The Declaration of Independence, with John Hancock's large signature at the center below the text" caption="A print of the Declaration of Independence from a plate engraved in 1823. The original has faded so much that most people know it from this copy." >}}
 
 ---
 
@@ -64,8 +64,6 @@ Every community has places where history happened. Battlefields, courthouses, tr
 ### Stories & Culture
 
 Music, film, literature, and family stories are powerful ways to experience heritage. A folk song from the Civil War era can make you feel what soldiers felt. A family immigration story can connect you to a chapter of American history that is uniquely yours.
-
-{{< drg/image src="images/family-history-album.avif" alt="A Scout sitting with a grandparent, looking through an old family photo album together at a kitchen table" >}}
 
 ---
 

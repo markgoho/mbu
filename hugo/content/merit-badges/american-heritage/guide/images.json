@@ -3,12 +3,15 @@
   "style_context": "American history, civic heritage, national symbols, and community engagement scenes. Warm, patriotic tones with a mix of historical and modern settings. Diverse Scouts in clean uniforms when depicted.",
   "images": [
     {
-      "id": "declaration-quill-pen",
+      "id": "declaration-1823-engraving",
       "file": "_index.md",
-      "description": "A close-up of a quill pen resting on aged parchment with elegant handwritten calligraphy text visible, evoking the signing of the Declaration of Independence. Warm candlelight illuminates the scene. No specific readable text, just the suggestion of historic handwriting on yellowed parchment.",
-      "width": 800,
-      "height": 447,
-      "v": "08bb3e4f"
+      "style": "photo",
+      "drawn": true,
+      "description": "The Declaration of Independence, with John Hancock's large signature at the center below the text",
+      "value": "The real document, in the public domain, in place of a made-up one",
+      "width": 1600,
+      "height": 1899,
+      "v": "188550db"
     },
     {
       "id": "american-symbols-collage",
@@ -19,36 +22,14 @@
       "v": "f929914a"
     },
     {
-      "id": "family-history-album",
-      "file": "_index.md",
-      "description": "A Scout in a clean uniform sitting at a kitchen table with a grandparent, looking through an old family photo album together. The table has a few old black-and-white photographs spread out. Warm, cozy lighting. Both people are engaged and smiling. Diverse representation.",
-      "width": 800,
-      "height": 447,
-      "v": "87d3f544"
-    },
-    {
-      "id": "declaration-closeup",
-      "file": "req1.md",
-      "description": "A Scout sitting at a desk reading a printed copy of the Declaration of Independence. A notebook and pencil are nearby. The Scout is focused and engaged, perhaps with a furrowed brow of concentration. Clean uniform, well-lit study environment. The printed document is clearly visible on the desk.",
-      "width": 800,
-      "height": 447,
-      "v": "e542a658"
-    },
-    {
-      "id": "scout-interviewing-veteran",
-      "file": "req2.md",
-      "description": "A Scout in a clean uniform sitting across from a veteran in a comfortable living room setting. The Scout is holding a notebook and listening attentively. The veteran is an older adult in casual clothing, gesturing while telling a story. Warm natural lighting from a window. Respectful, engaged atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "410f569a"
-    },
-    {
-      "id": "scout-reading-news",
+      "id": "scout-reading-news-plain",
       "file": "req3a.md",
       "description": "A Scout sitting in a library reading area, with a newspaper spread on the table and a laptop open nearby. Historical reference books are stacked to one side. The Scout is focused, taking notes in a spiral notebook. Bright library lighting with bookshelves visible in the background.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "85673eb0"
+      "v": "874326dd"
     },
     {
       "id": "great-seal-eagle",
@@ -75,20 +56,14 @@
       "v": "dd2ee82b"
     },
     {
-      "id": "scout-listening-music",
+      "id": "scout-listening-music-plain",
       "file": "req5.md",
       "description": "A Scout wearing over-ear headphones in a library setting, surrounded by books about American history and music. A laptop is open in front of them showing a music player interface. The Scout has a notebook and is writing notes while listening. Engaged, studious atmosphere.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "81349acc"
-    },
-    {
-      "id": "park-ranger-speaking",
-      "file": "req6.md",
-      "description": "A National Park Service ranger in the iconic flat hat and gray-and-green uniform giving an animated presentation to a small group of diverse visitors at a historic site. A historic brick building or monument is visible in the background. The ranger is gesturing enthusiastically while the visitors listen with interest. Bright outdoor setting.",
-      "width": 800,
-      "height": 447,
-      "v": "1b130b66"
+      "v": "4b5b2e52"
     }
   ]
 }

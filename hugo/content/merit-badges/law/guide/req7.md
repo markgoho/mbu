@@ -85,8 +85,6 @@ Do not get discouraged if the first person you contact says no. Lawyers are busy
     url="https://www.americanbar.org/careercenter/"
     description="Explore the wide range of legal careers available, from corporate law to public service." >}}
 
-{{< drg/image src="images/scout-lawyer-office.avif" alt="A Scout sitting across a desk from a lawyer in a professional office, engaged in conversation" >}}
-
 ---
 
 {{< drg/next-page

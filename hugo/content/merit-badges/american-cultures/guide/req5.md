@@ -40,8 +40,6 @@ Start with an outline. Here is a structure that works well:
 The best talks use personal experience. Instead of saying "festivals help people understand each other," say "When I went to [specific festival], I learned [specific thing], and it changed how I think about [specific group]." Real stories are more powerful than general statements.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-giving-talk.avif" alt="A Scout standing confidently in front of a troop meeting, gesturing while giving a talk, with a simple visual aid on an easel behind them" >}}
-
 #### Delivery Tips
 
 {{< drg/checklist title="Talk Delivery Checklist" subtitle="Before and during your talk" >}}

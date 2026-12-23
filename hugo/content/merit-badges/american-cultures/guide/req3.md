@@ -41,8 +41,6 @@ Here are some categories to explore:
 Fasting — going without food for a set period as a spiritual practice — appears in nearly every major world religion. Christians fast during Lent, Muslims fast during Ramadan, Jews fast on Yom Kippur, Hindus fast on various holy days, and Buddhists may fast as part of meditation practice. Different methods, same core idea: self-discipline as a path to spiritual growth.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/comparing-customs-chart.avif" alt="A Scout creating a colorful three-column comparison chart on a large poster board, with each column representing a different cultural group" >}}
-
 ### Understanding "Social Customs"
 
 Social customs are the everyday habits, traditions, and unwritten rules that shape how people in a group interact with each other and with outsiders.

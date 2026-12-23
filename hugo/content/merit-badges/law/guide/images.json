@@ -3,12 +3,14 @@
   "style_context": "Law, justice, and the legal system — courthouses, courtrooms, legal documents, scales of justice, community settings, diverse professionals",
   "images": [
     {
-      "id": "scout-courthouse-steps",
+      "id": "scout-courthouse-steps-plain",
       "file": "_index.md",
       "description": "A Scout in a clean Scout uniform standing at the base of a grand courthouse with tall neoclassical columns, looking up with curiosity and interest. The courthouse has wide stone steps and an American flag. Bright daytime lighting, welcoming atmosphere.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "8f86fd20"
+      "v": "7b2a475a"
     },
     {
       "id": "scales-of-justice-cityscape",
@@ -20,29 +22,15 @@
       "v": "92e86689"
     },
     {
-      "id": "law-sources-diagram",
-      "file": "req1.md",
-      "style": "diagram",
-      "description": "An illustrated educational diagram showing five sources of law branching out from a central wooden gavel icon. The five branches are labeled Constitution, Statutes, Case Law, Regulations, and Treaties, each with a small representative icon (scroll, capitol building, judge's bench, document, handshake). Clean, colorful infographic style suitable for teens.",
-      "width": 800,
-      "height": 447,
-      "v": "94c2d416"
-    },
-    {
-      "id": "magna-carta-document",
+      "id": "magna-carta-1215-original",
       "file": "req2.md",
-      "description": "A stylized illustration of an aged parchment document with elegant calligraphy text and a large red wax seal at the bottom, representing the Magna Carta. A quill pen and ink pot rest beside the document on a dark wooden table. Warm candlelight illumination, medieval atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "3423729e"
-    },
-    {
-      "id": "jury-deliberation",
-      "file": "req2.md",
-      "description": "A diverse group of twelve jurors seated around a large rectangular table in a jury deliberation room. They are engaged in thoughtful discussion, some leaning forward, some taking notes. The room has wood-paneled walls and a single clock on the wall. Professional, serious atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "9bf014a2"
+      "style": "photo",
+      "drawn": true,
+      "description": "A 1215 Magna Carta: a wide sheet of parchment filled with tiny lines of handwritten Latin",
+      "value": "The real document, in the public domain, in place of a made-up one",
+      "width": 1600,
+      "height": 1067,
+      "v": "13bd4ff9"
     },
     {
       "id": "courtroom-split-view",
@@ -54,20 +42,14 @@
       "v": "55b77dc0"
     },
     {
-      "id": "scout-interview-community",
-      "file": "req4.md",
-      "description": "A Scout in a clean Scout uniform holding a small notebook, interviewing a friendly community member outside a local small business. Both are standing and smiling. The background shows a pleasant downtown street with storefronts and trees. Natural daytime lighting, welcoming community atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "5e9295d6"
-    },
-    {
-      "id": "consumer-protection-scene",
+      "id": "consumer-protection-scene-plain",
       "file": "req5.md",
       "description": "A Scout in a clean Scout uniform examining a product label in a bright, well-organized store aisle. A magnifying glass effect highlights safety certification marks and warranty information on the product packaging. Clean, modern retail environment with good lighting.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "1040f7b0"
+      "v": "027fa2b4"
     },
     {
       "id": "mock-trial-setup",
@@ -76,14 +58,6 @@
       "width": 800,
       "height": 447,
       "v": "83858e1c"
-    },
-    {
-      "id": "scout-lawyer-office",
-      "file": "req7.md",
-      "description": "A Scout in a clean Scout uniform sitting across a professional desk from a lawyer in a modern office. They are engaged in conversation. Behind the lawyer are bookshelves filled with law books and a framed diploma on the wall. Natural light coming through a window, warm professional atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "077488af"
     },
     {
       "id": "law-school-graduation",
@@ -118,14 +92,6 @@
       "width": 800,
       "height": 447,
       "v": "b592afd1"
-    },
-    {
-      "id": "national-archives-rotunda",
-      "file": "extended-learning.md",
-      "description": "The grand rotunda of the National Archives building in Washington, D.C. Visitors stand before the large glass display cases containing the founding documents. The room has a domed ceiling with dramatic lighting, marble walls, and a reverent atmosphere. American flags flank the displays.",
-      "width": 800,
-      "height": 447,
-      "v": "54e417ec"
     }
   ]
 }
