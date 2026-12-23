@@ -46,8 +46,6 @@ The total on an electric bill is often larger than the energy-use line alone. Ut
 
 These charges vary by state and utility, so your explanation should be based on the actual bill your family receives.
 
-{{< drg/image src="images/sample-electric-bill-breakdown.avif" alt="Mock electric bill with the usage line, energy charge, delivery charges, taxes, fees, and total due clearly highlighted" >}}
-
 {{< drg/tip >}}
 Bring a marked-up copy of the bill to your counselor. Circle the energy-use line, underline the taxes and fees, and write short notes about what each one seems to represent.
 {{< /drg/tip >}}

@@ -28,7 +28,7 @@ A normal single-pole switch has only one path to open or close. A 3-way system u
 
 This is really an application of SPDT switching logic from [Req 10d — Single-Pole, Double-Throw Switch](/merit-badges/electricity/guide/req10d/), just arranged so two switches work together.
 
-{{< drg/image src="images/three-way-switch-traveler-paths.avif" alt="Two 3-way switches with traveler wires showing the light on when the path matches and off when the path is broken" >}}
+{{< drg/image src="images/three-way-switch-circuit.avif" alt="The same circuit twice, with two switches joined by two traveler wires. When both switches touch the same traveler, current flows and the light is on. When they touch different travelers, there is a gap and the light is off" caption="A battery stands in for household power here. Flip either switch and the light changes." >}}
 
 {{< drg/checklist title="Best way to explain 3-way switching" subtitle="Focus on path completion, not memorizing wire colors" >}}
 

@@ -71,7 +71,7 @@ Here is a clear one-line guide to each term:
 - **Distribution system:** delivers electricity from substations to homes and businesses at usable levels.
 - **Wind turbine:** machine that captures wind energy and drives a generator.
 
-{{< drg/image src="images/generation-to-home-grid-flow.avif" alt="Diagram showing electricity flowing from generation through transmission, substations, transformers, distribution, and home protection devices" >}}
+{{< drg/image src="images/grid-voltage-steps.avif" alt="Electricity’s path in two rows. A wind turbine feeds a transformer that raises the voltage for the transmission lines. A substation lowers the voltage for the distribution lines, and a transformer on a pole lowers it again for a home" caption="The voltage goes up once, for the long trip, and comes down in steps on the way to your home." >}}
 
 {{< drg/checklist title="How these terms fit together" subtitle="From power plant to plug" >}}
 

@@ -36,7 +36,7 @@ But the movement does something else too: it breaks the electrical contact at th
 
 That repeating on-off cycle is why an electric bell can ring again and again while the button is held down.
 
-{{< drg/image src="images/battery-bell-circuit-diagram.avif" alt="Labeled battery and electric bell circuit showing the coil, armature, striker, bell, and interrupter cycle" >}}
+{{< drg/image src="images/electric-bell-circuit.avif" alt="An electric bell circuit with the button pressed. Current goes from the battery through the push button, the coil, the springy armature and the contact screw, then back to the battery. A hammer on the armature hangs beside the gong" caption="The coil pulls the armature to the left. The hammer hits the gong, and the armature leaves the contact screw, so the current stops. The spring brings it back, and the cycle starts again." >}}
 
 {{< drg/checklist title="What your drawing should show" subtitle="Focus on function, not artistic detail" >}}
 

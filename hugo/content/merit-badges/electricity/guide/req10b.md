@@ -25,7 +25,7 @@ A basic classroom-style motor usually includes:
 
 The exact design depends on whether you build from raw parts or use a kit, but the idea is the same: current in the coil interacts with a magnetic field and creates torque.
 
-{{< drg/image src="images/simple-motor-part-layout.avif" alt="Simple electric motor layout with a battery, wire coil, support contacts, magnets, and the direction of spin" >}}
+{{< drg/image src="images/simple-motor-parts.avif" alt="A simple motor. A round coil of wire rests by its two straight ends in two metal loops, above a magnet. Wires join the loops to the plus and minus ends of a battery. One wire end is bare all around, and the other is bare on one half only" caption="The half-bare end switches the current off for half of each turn, so the coil keeps spinning the same way. Give the coil a gentle push to start it." >}}
 
 ## What to Watch For When It Runs
 

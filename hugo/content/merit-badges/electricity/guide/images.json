@@ -13,14 +13,15 @@
       "v": "7e2e6f1e"
     },
     {
-      "id": "electromagnet-coil-around-nail",
+      "id": "electromagnet-around-nail",
       "file": "req3.md",
       "style": "diagram",
-      "description": "Educational parts diagram of a simple electromagnet built from an iron nail wrapped with insulated copper wire, with wire leads connected to a small battery and several paper clips attracted to the nail tip. Short horizontal labels identify battery, wire coil, iron nail core, current path, and paper clips. Clean white background, realistic proportions, no extra scenery, visual-first layout.",
-      "value": "Labeled relationship between battery, coiled wire, iron core, and attracted metal objects — component arrangement and cause-effect that text alone cannot show",
-      "width": 800,
-      "height": 447,
-      "v": "2954032c"
+      "drawn": true,
+      "description": "An electromagnet: insulated wire runs from the plus end of a battery, wraps many times around an iron nail, and returns to the minus end. Paper clips hang from the nail’s point",
+      "value": "Shows one wire going from the battery, around the nail and back",
+      "width": 1200,
+      "height": 710,
+      "v": "94bd189c"
     },
     {
       "id": "ac-dc-wave-comparison",
@@ -33,124 +34,114 @@
       "v": "aaff33f5"
     },
     {
-      "id": "battery-bell-circuit-diagram",
+      "id": "electric-bell-circuit",
       "file": "req5.md",
       "style": "diagram",
-      "description": "Clear labeled educational diagram of a simple battery and electric bell circuit. Show a battery, wires, push button switch, electromagnet coil, moving armature, striker hammer, bell gong, and contact screw interrupter in one loop. Include a few simple arrows showing the repeating sequence from closed switch to energized coil to armature movement to broken contact. White background, short horizontal labels, clean mechanical layout, no branding.",
-      "value": "Labeled sequence of parts and motion in a battery-powered bell circuit — the repeating interrupter action and component roles that text alone cannot show",
-      "width": 800,
-      "height": 447,
-      "v": "ea1e246d"
+      "drawn": true,
+      "description": "An electric bell circuit with the button pressed. Current goes from the battery through the push button, the coil, the springy armature and the contact screw, then back to the battery. A hammer on the armature hangs beside the gong",
+      "value": "Shows how the armature is both the hammer and part of the circuit, so its own movement breaks the current",
+      "width": 1240,
+      "height": 940,
+      "v": "b3cc899e"
     },
     {
-      "id": "overload-wattage-add-up-example",
+      "id": "breaker-reset-steps",
       "file": "req6.md",
       "style": "diagram",
-      "description": "Simple educational diagram showing three kitchen appliances on one branch circuit: microwave labeled 1200 W, toaster labeled 900 W, coffee maker labeled 800 W, all feeding into one 120-volt branch circuit line with a note at the end showing total 2900 W and about 24.2 A compared against a 15 A and 20 A breaker scale. Use large readable numbers and short labels only. White background, visual-first layout, no paragraphs.",
-      "value": "Visual add-up of appliance wattages compared to branch-circuit amp limits — numerical overload relationship that is easier to grasp visually than in text alone",
-      "width": 800,
-      "height": 447,
-      "v": "722d29d3"
+      "drawn": true,
+      "description": "Four breakers. A working breaker’s handle is at ON. A tripped one is in the middle. To reset it, first push the handle fully to OFF, then push it back to ON",
+      "value": "Shows the middle position of a tripped handle and the order of the two moves",
+      "width": 1320,
+      "height": 660,
+      "v": "6e68b9af"
     },
     {
-      "id": "tripped-breaker-reset-sequence",
-      "file": "req6.md",
-      "style": "comparison",
-      "description": "Three-position educational comparison of a household circuit breaker handle showing ON, TRIPPED middle position, and OFF then reset to ON. Emphasize the middle tripped position and the motion sequence to reset: move fully to OFF first, then firmly to ON. Clean panel fragment only, short horizontal labels, arrows between positions, white background.",
-      "value": "Breaker handle positions and reset motion sequence — physical handle states and movement that text alone cannot convey clearly",
-      "width": 800,
-      "height": 447,
-      "v": "dc8a47c0"
-    },
-    {
-      "id": "room-wiring-floor-plan-example",
+      "id": "room-wiring-plan",
       "file": "req7.md",
       "style": "diagram",
-      "description": "Top-down educational floor plan of a simple bedroom showing door, window, ceiling light, wall switch, four duplex outlets, and labels tying each device to breaker 12. Include one line from the wall switch to the ceiling light to show control relationship. Simple legend with light, switch, and outlet symbols. Clean white background, uncluttered blueprint-like layout, only short horizontal labels.",
-      "value": "Top-down spatial map linking outlets, switch, light fixture, and breaker number within one room — layout relationships impossible to communicate as clearly in text",
-      "width": 800,
-      "height": 447,
-      "v": "c4aee2ca"
+      "drawn": true,
+      "description": "A room seen from above with a door, a window, four outlets, a wall switch and a ceiling light. A dashed line joins the switch to the light. Each device has a tag with breaker number 12, and a key explains the symbols",
+      "value": "Shows how symbols, a switch line and breaker numbers fit on one simple plan",
+      "width": 1220,
+      "height": 930,
+      "v": "b366ae1e"
     },
     {
-      "id": "sample-electric-bill-breakdown",
-      "file": "req8.md",
-      "style": "diagram",
-      "description": "Clean mock electric bill with a few large highlighted sections only: meter reading previous and current, total usage 750 kWh, energy charge, delivery charge, taxes and fees, and total due. Use oversized callout boxes instead of dense text. Simple utility bill layout on white paper, high legibility, no real company name, no branding.",
-      "value": "Highlighted structure of a utility bill showing which numbers map to usage, energy charges, and fees — document anatomy that text alone cannot show as effectively",
-      "width": 800,
-      "height": 447,
-      "v": "7fae86ad"
-    },
-    {
-      "id": "generation-to-home-grid-flow",
+      "id": "grid-voltage-steps",
       "file": "req9.md",
       "style": "diagram",
-      "description": "Horizontal educational flow diagram showing electricity path from generation to home: power plant and wind turbine at left, high-voltage transmission towers, substation, step-down transformer, neighborhood distribution lines, GFCI outlet and surge protector in a home at right. Minimal horizontal labels for generation, transmission, substation, transformer, distribution, and use. Clean white background, simple icons, no dense text.",
-      "value": "End-to-end visual map from generating source through transmission, substation, transformer, distribution, and household protection devices — system flow that text alone cannot visualize well",
-      "width": 800,
-      "height": 447,
-      "v": "3101d991"
+      "drawn": true,
+      "description": "Electricity’s path in two rows. A wind turbine feeds a transformer that raises the voltage for the transmission lines. A substation lowers the voltage for the distribution lines, and a transformer on a pole lowers it again for a home",
+      "value": "Shows where the voltage is raised and lowered along the grid",
+      "width": 1400,
+      "height": 1085,
+      "v": "0cf80c92"
     },
     {
-      "id": "basic-circuit-loop-with-switch",
+      "id": "circuit-switch-open-closed",
       "file": "req10a.md",
       "style": "diagram",
-      "description": "Simple educational circuit diagram showing a battery, switch, light bulb, and wires in one complete loop. Include one inset state with switch open and bulb off, and one with switch closed and bulb glowing. Minimal labels only: battery, switch, load, open, closed. White background, beginner-friendly textbook style.",
-      "value": "Open-versus-closed circuit loop with current path through battery, switch, and load — the complete-path concept that text alone cannot show as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "48d7f47f"
+      "drawn": true,
+      "description": "The same circuit twice: a battery, a switch and a bulb in one loop. With the switch open there is a gap and the bulb is off. With the switch closed, current flows around the loop and the bulb is on",
+      "value": "Shows that one gap in the loop stops the current everywhere",
+      "width": 1220,
+      "height": 670,
+      "v": "01065503"
     },
     {
-      "id": "simple-motor-part-layout",
+      "id": "simple-motor-parts",
       "file": "req10b.md",
       "style": "diagram",
-      "description": "Educational diagram of a simple classroom electric motor with a wire coil suspended between two support contacts above a battery, permanent magnets on each side, and a curved arrow showing rotation. Short labels identify battery, coil, contacts, magnets, and spin direction. Clean white background, no clutter, no branding.",
-      "value": "Arrangement of coil, magnets, contacts, and rotation in a simple motor — magnetic interaction and physical layout that text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "89d445dd"
+      "drawn": true,
+      "description": "A simple motor. A round coil of wire rests by its two straight ends in two metal loops, above a magnet. Wires join the loops to the plus and minus ends of a battery. One wire end is bare all around, and the other is bare on one half only",
+      "value": "Shows how the coil rests in the supports that carry the current, and where the wire is bare",
+      "width": 1240,
+      "height": 925,
+      "v": "b45e77bf"
     },
     {
-      "id": "rheostat-contact-path-change",
+      "id": "rheostat-slider-circuit",
       "file": "req10c.md",
       "style": "diagram",
-      "description": "Educational diagram of a beginner rheostat showing a resistive strip and a movable slider contact in two positions. Left position shows a shorter active resistive path and brighter bulb, right position shows a longer active path and dimmer bulb. Short labels only: slider, resistive path, less resistance, more resistance. White background, clear arrows, visual-first layout.",
-      "value": "Movable contact changing the effective resistive path length and resulting bulb brightness — variable-resistance behavior that text alone cannot show clearly",
-      "width": 800,
-      "height": 447,
-      "v": "f663ddca"
+      "drawn": true,
+      "description": "The same rheostat circuit twice. Current enters one end of a resistive strip and leaves through a slider to a bulb. With the slider near the start the path is short and the bulb is bright. With the slider far along the path is long and the bulb is dim",
+      "value": "Shows which part of the strip carries current at each slider position",
+      "width": 1080,
+      "height": 1180,
+      "v": "104f5225"
     },
     {
-      "id": "spdt-switch-two-load-paths",
+      "id": "spdt-switch-circuit",
       "file": "req10d.md",
       "style": "diagram",
-      "description": "Clear educational diagram of a single-pole, double-throw switch with one common terminal connected to a battery and two output paths leading to two separate light bulbs. Show the switch lever selecting light A in one position and light B in the other. Minimal labels only: common, throw A, throw B, load A, load B. White background, clean routing lines.",
-      "value": "One common input routed to one of two output paths in an SPDT switch — current-routing logic that text alone cannot illustrate as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "a7d52ce5"
+      "drawn": true,
+      "description": "The same circuit twice. A battery feeds the common contact of a switch. With the switch on contact A, current flows through bulb A and bulb B is off. With the switch on contact B, bulb B is lit and bulb A is off",
+      "value": "Shows the full path of the current for each switch position",
+      "width": 1080,
+      "height": 1210,
+      "v": "e0e0b3ec"
     },
     {
-      "id": "three-way-switch-traveler-paths",
+      "id": "three-way-switch-circuit",
       "file": "req10e.md",
       "style": "diagram",
-      "description": "Educational wiring logic diagram for a 3-way lighting circuit with two switches and one light. Show the two traveler wires between switches, one common feed on the first switch, and the light on the second switch common. Include two simple rows: top row with both switches on matching traveler path and light on, bottom row with mismatched traveler path and light off. Use only short horizontal labels: switch 1, switch 2, traveler 1, traveler 2, light on, light off.",
-      "value": "Traveler-wire path matching versus mismatching between two 3-way switches controlling one light — switching logic that text alone is hard to visualize",
-      "width": 800,
-      "height": 447,
-      "v": "60f088a1"
+      "drawn": true,
+      "description": "The same circuit twice, with two switches joined by two traveler wires. When both switches touch the same traveler, current flows and the light is on. When they touch different travelers, there is a gap and the light is off",
+      "value": "Shows the whole loop, and why flipping either switch makes or breaks it",
+      "width": 1220,
+      "height": 1190,
+      "v": "6ce91cad"
     },
     {
-      "id": "series-parallel-two-bulb-comparison",
+      "id": "series-parallel-circuits",
       "file": "req10f.md",
-      "style": "comparison",
-      "description": "Side-by-side educational comparison of the same battery, switch, and two bulbs wired two ways. Left panel shows a series circuit with one path and two dimmer bulbs; right panel shows a parallel circuit with two branches and brighter bulbs. Include a small inset showing one bulb removed: in series both go dark, in parallel one branch stays lit. Minimal labels only: series, parallel, one path, two branches. White background, clean textbook look.",
-      "value": "Direct visual comparison of one-path series wiring versus two-branch parallel wiring and the different bulb behavior — circuit behavior that text alone cannot show as immediately",
-      "width": 800,
-      "height": 447,
-      "v": "098eaabd"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four circuits, each with a battery, a closed switch and two bulbs. In series both bulbs are dim, and with one bulb removed the other goes dark. In parallel both bulbs are bright, and with one removed the other stays lit",
+      "value": "Shows one path against two, and what removing a bulb does to each",
+      "width": 1460,
+      "height": 1160,
+      "v": "b8850530"
     },
     {
       "id": "electric-careers-at-work-grid",
@@ -171,6 +162,17 @@
       "width": 800,
       "height": 447,
       "v": "7e545695"
+    },
+    {
+      "id": "downed-line-stay-in-car",
+      "file": "req1.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A power line lies across the hood of a car and the driver stays inside, calling 911. Below, only if the car is on fire: a person jumps clear through the air with feet together and arms in, then shuffles away with both feet on the ground",
+      "value": "Shows staying in the car first, then the body position for a clear jump and a shuffle",
+      "width": 1200,
+      "height": 1290,
+      "v": "17154833"
     }
   ]
 }
