@@ -36,7 +36,7 @@ Hiking is a premier aerobic activity for several reasons:
 By regularly participating in aerobic activities like hiking, you are actually training your heart and lungs to be more efficient. Over time, your resting heart rate may go down, and you’ll find that hills that once left you breathless are now much easier to climb.
 
 {{< drg/did-you-know >}}
-Hiking is a serious calorie burner! Depending on your pace, the weight of your pack, and the steepness of the terrain, you can burn between 400 and 700 calories every single hour you are on the trail. That is why it’s so important to pack plenty of snacks!
+Hiking is a serious calorie burner! Depending on your pace, the weight of your pack, and the steepness of the terrain, you can burn hundreds of calories every hour you are on the trail. That is why it’s so important to pack plenty of snacks!
 {{< /drg/did-you-know >}}
 
 ### Why Conditioning Matters
@@ -70,7 +70,7 @@ It is better to walk for 30 minutes three times a week than to do nothing all we
 Don't wait until the day of your 10-mile hike to wear your hiking boots and carry your pack!
 
 - **Break in your boots:** Wear them on your neighborhood walks to prevent blisters later.
-- **Add weight gradually:** Start with a light daypack, then slowly add your "Ten Essentials," and eventually add extra weight (like water bottles) to simulate a full load.
+- **Add weight gradually:** Start with a light daypack, then slowly add your Scout Basic Essentials, and eventually add extra weight (like water bottles) to simulate a full load.
 
 {{< drg/video title="Training for Elevation Gain" url="https://youtu.be/wrAzopMgriU?si=POvk4jZLbzeTos5t" >}}
 

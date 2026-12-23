@@ -31,7 +31,7 @@ Always check the land manager’s website or call the ranger station before you 
 
 ---
 
-### 2. Travel on Durable Surfaces
+### 2. Travel and Camp on Durable Surfaces
 
 The goal is to keep the "wild" in wilderness. When we walk on plants, we crush them. Durable surfaces include established trails, rock, gravel, and dry grass. The most important rule is to **stay on the trail**. Even if the path is muddy, walk through the middle. Walking around puddles creates "social trails" that widen the path and cause erosion.
 
@@ -93,7 +93,7 @@ We are the guests in the homes of animals. Respecting wildlife means giving them
 
 {{< drg/image src="images/watching-deer-from-far.avif" alt="Two Scouts stand on a trail. One looks through binoculars at a deer that is far across the meadow with its head down, eating" caption="The deer keeps eating, so the Scouts are far enough away." >}}
 
-### 7. Be Considerate of Other Visitors
+### 7. Be Considerate of Others
 
 Most people hike to enjoy the peace of nature. Excessive noise and loud music ruin the experience for others. Yielding is another vital part of trail etiquette: generally, hikers going **uphill** have the right of way. Also, yield to horses by stepping off the trail to the downhill side and talking quietly to the rider.
 
