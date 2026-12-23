@@ -141,7 +141,7 @@ A mini-marking disc is a small but important rules tool. It marks the lie so you
     title="Using a Mini Marking Disc (video)"
     url="https://youtu.be/drip90Ta9XQ?si=VXT2OTYHY-tC0iII" >}}
 
-In most cases, you place the mini marker according to the rules, establish your lie, and then take the next throw from the correct position. Small details matter because foot faults and lie mistakes can affect fairness.
+Before you pick up your thrown disc, place the mini on the ground touching the front of it, on the line toward the target. Then pick up the thrown disc and throw from behind the mini. You can also leave the thrown disc where it is and use it as your marker. Small details matter because foot faults and lie mistakes can affect fairness.
 
 {{< drg/checklist title="What a Counselor Will Notice" subtitle="Habits that matter across almost every skill" >}}
 

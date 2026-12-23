@@ -30,6 +30,8 @@ For each discipline, think about questions like these:
 
 It also helps to know the order of events in the formats you may choose. In a **triathlon**, you swim first, then bike, then run. In a **duathlon**, you run, bike, and run again. In an **aquathlon**, you swim and then run. In an **aquabike**, you swim and then bike.
 
+Know the distances too. For this badge, the triathlon in Requirement 7 is a 100 m swim, a 3 km bike ride, and a 1 km run. The duathlon is a 1.5 km run, 3 km bike ride, and 0.75 km run. The aquathlon is a 100 m swim and 1 km run, and the aquabike is a 100 m swim and 3 km bike ride. Adult races are much longer: an Olympic-distance triathlon is a 1.5 km swim, a 40 km bike ride, and a 10 km run.
+
 {{< drg/video
     title="Empowering Youth Through Multisport (video)"
     url="https://youtu.be/qmW51zdyduc" >}}

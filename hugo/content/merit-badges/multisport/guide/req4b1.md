@@ -18,7 +18,7 @@ The bike section in duathlon uses the same core cycling habits as triathlon: be 
 
 {{< drg/requirement number="4b1a" />}}
 
-Good riding is about being easy to understand. Hold your line, signal your choices, and scan ahead for hazards before they become emergencies.
+Good riding is about being easy to understand. Ride on the right, in the same direction as traffic, and obey signs and signals. Hold your line, signal your choices, and scan ahead for hazards before they become emergencies.
 
 {{< drg/video
     title="Bike Safety | Hand Signals (video)"

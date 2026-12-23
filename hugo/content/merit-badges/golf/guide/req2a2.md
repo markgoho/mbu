@@ -27,7 +27,7 @@ Before the WHS, different countries used different handicap systems. That made i
 
 - **Score posting**: Golfers enter scores after rounds.
 - **Course difficulty matters**: A score on a very hard course is not judged the same way as the same score on an easier course.
-- **Your best recent play counts most**: The system uses recent scoring information to estimate ability.
+- **Your best recent play counts most**: The system averages the best 8 of your last 20 rounds, after adjusting each one for how hard the course was.
 - **The number can change**: If your play improves, your handicap can go down. If you struggle, it can go up.
 
 {{< drg/video

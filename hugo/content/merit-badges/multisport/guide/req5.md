@@ -27,6 +27,7 @@ A good training plan is realistic, not heroic. It should match your current leve
 
 A simple four-week plan usually includes:
 
+- **At least 25 minutes in every session**, with a warmup before and stretching after (the requirement says so)
 - **2–3 focused sessions each week**
 - **At least one easier or recovery day between harder efforts**
 - **Practice in the disciplines your format requires**

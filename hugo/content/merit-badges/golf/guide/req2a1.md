@@ -46,7 +46,7 @@ A good way to explain these categories to your counselor is to connect each one 
 
 {{< drg/requirement number="2a1b" />}}
 
-Golf has its own vocabulary, and learning it makes the game far less confusing. Words like **par**, **birdie**, **bogey**, **tee box**, **fairway**, **rough**, **hazard**, **bunker**, **green**, **stroke**, and **penalty area** come up constantly. You do not need to sound like a TV announcer. You do need to understand what the terms mean so you can follow directions, talk with your counselor, and know what is happening during play.
+Golf has its own vocabulary, and learning it makes the game far less confusing. Words like **par**, **birdie**, **bogey**, **tee box**, **fairway**, **rough**, **bunker**, **green**, **stroke**, and **penalty area** come up constantly. You do not need to sound like a TV announcer. You do need to understand what the terms mean so you can follow directions, talk with your counselor, and know what is happening during play.
 
 {{< drg/video
     title="Basic Golf Terminology (video)"
@@ -62,7 +62,14 @@ Do not study golf terms as a random list. Group them by place on the course, sco
 
 {{< drg/requirement number="2a1c" />}}
 
-Amateur status is about keeping the game based on skill, competition, and integrity rather than turning every event into a money contest. In simple terms, amateur golfers may compete and win certain prizes under the rules, but there are limits on accepting prize money or acting like a professional player without changing status. You should understand that the rules protect fairness and keep amateur competition separate from professional golf.
+Amateur status is about keeping the game based on skill, competition, and integrity rather than turning every event into a money contest. You lose amateur status if you:
+
+- accept a prize worth more than $1,000
+- accept any prize money in a competition that uses handicaps (in a "scratch" event, with no handicaps, an amateur may take cash up to $1,000)
+- play as a professional
+- get paid to teach golf, with a few exceptions
+
+ You should understand that the rules protect fairness and keep amateur competition separate from professional golf.
 
 {{< drg/video
     title="Rules of Amateur Status (video)"

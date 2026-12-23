@@ -23,6 +23,8 @@ You must choose exactly one option from this requirement. This page helps you de
 
 ## How to Choose
 
+If your option has a swim, all eight parts of Safe Swim Defense must be in place, with lifeguards and a lookout watching.
+
 {{< drg/checklist title="Choosing your race simulation" subtitle="Compare the practical demands of each option" >}}
 - **Triathlon:** Requires confidence in all three disciplines and the most gear. You gain the fullest multisport experience.
 - **Duathlon:** Best if you want to stay on land. You gain more pacing practice across two runs.

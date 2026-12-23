@@ -28,18 +28,18 @@ Whether you choose traditional golf or disc golf, good safety starts before the 
   {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-If you hear thunder, do not wait to see lightning again. Leave open fairways, ridges, isolated trees, and metal fencing immediately. Head to a substantial building or a fully enclosed vehicle and stay there until the storm has clearly passed.
+If you hear thunder, do not wait to see lightning again. Leave open fairways, ridges, isolated trees, and metal fencing immediately. Head to a substantial building or a hard-topped car. A golf cart, a tree, and an open shelter are not safe. Put down your clubs. Wait 30 minutes after the last thunder before you go back out.
 {{< /drg/safety-first >}}
 
 ## First Aid Problems Golfers Commonly Face
 
 ### Lightning
 
-Lightning is the most serious weather threat on a golf course because players are often in wide-open spaces. If someone is struck, call 911 immediately. A lightning victim does **not** carry an electrical charge, so it is safe to touch them. Check breathing and responsiveness first. If the person is not breathing and you are trained, begin CPR and use an AED if one is available.
+Lightning is the most serious weather threat on a golf course because players are often in wide-open spaces. If someone is struck, call 911 immediately. A lightning victim does **not** carry an electrical charge, so it is safe to touch them. Check breathing and responsiveness first. If the person does not respond and is not breathing normally, start CPR and send someone for an AED. If you have not been trained, push hard and fast in the center of the chest and follow what the 911 operator tells you. Watch out for more lightning, and move to safety if you can.
 
 ### Heat Reactions
 
-Heat exhaustion can build slowly during a long round. Warning signs include heavy sweating, weakness, dizziness, headache, nausea, and pale or clammy skin. Move the person to shade, loosen tight clothing, cool them with wet cloths, and give small sips of water if they are awake and not vomiting. Heat stroke is an emergency: the person may be confused, stop sweating, or have hot, dry skin. Call 911 right away.
+Heat exhaustion can build slowly during a long round. Warning signs include heavy sweating, weakness, dizziness, headache, nausea, and pale or clammy skin. Move the person to shade, loosen tight clothing, cool them with wet cloths, and give small sips of water if they are awake and not vomiting. Call 911 if they get worse or are not better in 15 minutes. Heat stroke is an emergency: the person may be confused, slur their speech, pass out, or have very hot skin that is dry or sweaty. Call 911 right away and cool them as fast as you can. A tub of cold water up to the neck works best, with someone holding their head up. If you have no tub, pour cold water over them and put ice packs on the neck, armpits, and groin. Do not give them anything to drink.
 
 ### Sunburn and Dehydration
 
@@ -55,7 +55,13 @@ A serious sunburn does more than hurt. It can raise your body temperature, speed
 
 ### Animal or Bug Bites
 
-Mosquitoes, ants, bees, wasps, ticks, and even snakes may be present along rough, wooded, or grassy edges of a course. For typical insect bites or stings, wash the area, use a cold pack, and watch for swelling. If the person has trouble breathing, widespread hives, or swelling of the face or throat, this may be an allergic reaction and needs emergency help immediately.
+Mosquitoes, ants, bees, wasps, ticks, and even snakes may be present along rough, wooded, or grassy edges of a course. For typical insect bites or stings, wash the area, use a cold pack, and watch for swelling. If the person has trouble breathing, widespread hives, or swelling of the face or throat, this may be an allergic reaction and needs emergency help immediately: call 911 and help them use their epinephrine auto-injector if they have one.
+
+If a tick is attached, grab it close to the skin with fine-tipped tweezers and pull straight up. Then wash the bite.
+
+If an animal bites and breaks the skin, wash the bite with soap and water for 15 minutes and see a doctor, because animals can carry rabies.
+
+For a snakebite, move away from the snake and call 911. Keep the person still and calm, and take off rings or anything tight near the bite. Do not cut the bite, suck on it, put ice on it, or use a tourniquet.
 
 ### Poison Ivy Exposure
 
