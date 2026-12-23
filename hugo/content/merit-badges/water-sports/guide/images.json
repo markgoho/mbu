@@ -3,59 +3,59 @@
   "style_context": "Waterskiing, wakeboarding, lake safety, life jacket fitting, skier signals, and deep-water riding techniques",
   "images": [
     {
-      "id": "watersports-two-skis-vs-wakeboard",
-      "file": "_index.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Side-by-side instructional comparison of two water-sports start positions on calm lake water: left panel shows a rider on two skis in a compact crouched deepwater-start posture with ski tips up and close together, right panel shows a rider on a wakeboard with both feet attached and the board turned sideways before the pull; clean educational layout, minimal short labels only, no logos or branding",
-      "value": "Shows the distinct body and equipment setup differences between two-ski and wakeboard starts, a side-by-side comparison text alone cannot teach quickly",
-      "width": 800,
-      "height": 447,
-      "v": "656680a6"
-    },
-    {
-      "id": "help-position-cold-water",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Educational cold-water survival diagram of a person floating in a life jacket in the HELP position with knees drawn up, arms folded in close, head above water, and body compact to reduce heat loss; simple side and front views with very short labels only, clean water background, no branding",
-      "value": "Shows the compact body posture of the HELP position, a survival shape that is difficult to picture correctly from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "96ae10a6"
-    },
-    {
-      "id": "life-jacket-fit-check-water-sports",
-      "file": "req2.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Close instructional view of a teenager wearing a Type III water-sports life jacket while checking zipper, chest buckles, side straps, and shoulder fit, with small callouts highlighting snug waist fit, secured closures, and limited ride-up at the shoulders; realistic dockside or boat-ramp setting, no visible logos or words on clothing, minimal labels only",
-      "value": "Shows the exact closure points and snug shoulder-to-waist fit a rider should check before launch, details that text alone cannot demonstrate clearly",
-      "width": 800,
-      "height": 447,
-      "v": "5e1b1c2d"
-    },
-    {
-      "id": "skier-hand-signals-water-sports",
-      "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Clean six-panel educational diagram showing standard water-sports hand signals with a single rider silhouette in each panel: skier safe with hands clasped overhead, faster, slower, turn, back to dock, cut motor, plus a separate skier-in-water panel with one ski held upright above the head; plain background, large simple labels only, no branding",
-      "value": "Shows the actual shapes of the standard skier signals, visual forms a Scout must see in order to reproduce and recognize them accurately",
-      "width": 800,
-      "height": 447,
-      "v": "b64e03dc"
-    },
-    {
-      "id": "wake-crossing-path",
+      "id": "wake-crossing-drawn",
       "file": "req5.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Top-down diagram of a towboat wake pattern on a lake with a rider path beginning outside the wakes, crossing both wakes, returning to the center wake, then repeating the pattern multiple times; clear wake lines, rider arrows, and centerline shown with short labels only, no logos or decorative text",
-      "value": "Shows the repeated outside-to-center wake-crossing path spatially, a movement pattern that prose alone cannot make instantly clear",
-      "width": 800,
-      "height": 447,
-      "v": "eef68a36"
+      "drawn": true,
+      "description": "A towboat and its two wakes from above. The rider starts outside the right wake, crosses both wakes to the left side, then comes back to the center between the wakes.",
+      "value": "Shows where to start, which wakes to cross and where to finish",
+      "width": 1100,
+      "height": 1150,
+      "v": "d61c6e61"
+    },
+    {
+      "id": "deepwater-ski-start",
+      "file": "req5.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A skier in a life jacket floats and leans back, ready to start. The knees are bent, the arms are straight, and the tips of both skis stick out of the water with the rope between them.",
+      "value": "Shows how the body, skis and rope line up before the boat pulls",
+      "width": 1500,
+      "height": 900,
+      "v": "6208fbe2"
+    },
+    {
+      "id": "help-position-drawn",
+      "file": "req1.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A person in a life jacket floats with their head out of the water. Their arms are held tight against the chest and their knees are pulled up.",
+      "value": "Shows how the head, arms and knees go together in the position",
+      "width": 1100,
+      "height": 900,
+      "v": "7bb3c8a3"
+    },
+    {
+      "id": "water-sports-life-jacket-lift-test",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A buddy stands behind a rider and lifts both shoulders of the rider’s buckled life jacket. The jacket stays below the chin.",
+      "value": "Shows where the buddy holds the jacket and where it has to stay",
+      "width": 1200,
+      "height": 900,
+      "v": "e2c516a7"
+    },
+    {
+      "id": "skier-signals-drawn",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Eight skier signals. Skier safe: hands clasped overhead. Skier in water: one ski held upright. Back to dock: a hand on the head. Faster: thumb up. Slower: thumb down. Cut motor: a hand moved across the throat. Turn right and turn left: an arm held straight out to that side.",
+      "value": "Shows the position of the hands for each signal",
+      "width": 1320,
+      "height": 1560,
+      "v": "a1545c7d"
     }
   ]
 }

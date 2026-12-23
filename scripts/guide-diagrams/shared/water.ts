@@ -93,16 +93,8 @@ export function liftTest() {
   const w = 1200;
   const chin = 372;
   // the buddy stands behind; each hand closes over a shoulder of the jacket
-  const buddyArm = (s: 1 | -1) =>
-    limb(
-      [
-        [600 + s * 120, 560],
-        [600 + s * 245, 440],
-        [600 + s * 100, 402],
-      ],
-      46,
-      SKIN,
-    );
+  const buddyArm = (shoulder: Point, elbow: Point, s: 1 | -1) =>
+    limb([shoulder, elbow, [600 + s * 100, 402]], 46, SKIN);
   const hand = (s: 1 | -1) =>
     `<ellipse cx="${600 + s * 92}" cy="408" rx="36" ry="27" fill="${SKIN}" stroke="${INK}" stroke-width="5"/>` +
     [-15, 0, 15]
@@ -114,7 +106,7 @@ export function liftTest() {
   const strap = (y: number) =>
     `<rect x="455" y="${y}" width="290" height="24" fill="#2c2f33"/><rect x="563" y="${y - 9}" width="74" height="42" rx="8" fill="#d9dde0" stroke="${INK}" stroke-width="5"/>`;
   const body =
-    `<path d="M668 200 Q664 330 752 330 Q840 330 836 200 Q832 100 752 100 Q672 100 668 200 Z" fill="${SKIN}" stroke="${INK}" stroke-width="6"/><path d="M662 215 Q655 78 752 78 Q850 78 842 215 Q825 150 752 148 Z" fill="${HAIR}" stroke="${INK}" stroke-width="5"/><circle cx="790" cy="218" r="7" fill="${INK}"/><path d="M640 480 Q660 340 752 330 Q840 350 850 480 Z" fill="${JACKET}" stroke="${INK}" stroke-width="6"/>` +
+    `<path d="M668 200 Q664 330 752 330 Q840 330 836 200 Q832 100 752 100 Q672 100 668 200 Z" fill="${SKIN}" stroke="${INK}" stroke-width="6"/><path d="M662 215 Q655 78 752 78 Q850 78 842 215 Q825 150 752 148 Z" fill="${HAIR}" stroke="${INK}" stroke-width="5"/><circle cx="790" cy="218" r="7" fill="${INK}"/><path d="M720 310 h64 v60 h-64 Z" fill="${SKIN}" stroke="${INK}" stroke-width="6"/><path d="M640 480 Q660 370 752 356 Q880 366 892 450 V900 H640 Z" fill="${JACKET}" stroke="${INK}" stroke-width="6"/>` +
     limb(
       [
         [450, 490],
@@ -133,8 +125,8 @@ export function liftTest() {
       62,
       CLOTH,
     ) +
-    buddyArm(1) +
-    buddyArm(-1) +
+    buddyArm([862, 440], [912, 540], 1) +
+    buddyArm([650, 440], [385, 520], -1) +
     `<path d="M450 800 H750 V900 H450 Z" fill="${CLOTH}" stroke="${INK}" stroke-width="6"/>` +
     `<path d="M555 330 h90 v110 h-90 Z" fill="${SKIN}" stroke="${INK}" stroke-width="6"/>` +
     `<path d="M448 470 Q458 415 548 398 L600 520 L652 398 Q742 415 752 470 L760 810 Q600 842 440 810 Z" fill="${JACKET}" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>` +

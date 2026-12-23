@@ -43,8 +43,6 @@ If you are new to the sport, focus on smooth basics before chasing speed. A cont
 
 A wakeboard keeps both feet attached to one board, so your stance feels different from waterskiing right away. Many Scouts find wakeboarding easier for deepwater starts because the board naturally stays under both feet, but edging and board control still take practice. Wakeboarding rewards patience and repeated, clean attempts.
 
-{{< drg/image src="images/watersports-two-skis-vs-wakeboard.avif" alt="Side-by-side comparison of a rider starting on two skis and another rider starting on a wakeboard" >}}
-
 ### Recreational vs. Competitive Riding
 
 Some people ride just for fun with family and friends. Others practice course skiing, jumps, wake tricks, or tournament-style runs. Both paths matter. Recreational riding teaches confidence, safety, and teamwork, while competitive riding adds precision, timing, and performance goals.

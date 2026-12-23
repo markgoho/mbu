@@ -84,6 +84,8 @@ A **tack** turns the bow through the wind. The sails move across as the boat cha
 
 A **jibe** turns the stern through the wind. Because the boom can swing across more forcefully, jibing demands more control and communication than many beginners expect.
 
+{{< drg/image src="images/tack-and-jibe.avif" alt="Two views from above with the wind from the top. Tack: a boat sails at an angle toward the wind, turns its bow through the wind while the sail flaps, and sails off on the other side with the sail across. Jibe: a boat sails away from the wind, turns its stern through the wind with the boom pulled in, and sails off with the boom on the other side. The crew stays inside the boat, on the side the wind comes from." caption="In a tack the bow goes through the wind. In a jibe the stern does. Pull the boom in before a jibe, and stay low." >}}
+
 {{< drg/safety-first >}}
 Jibes deserve respect. The crew should know the maneuver is coming, stay low, and keep clear of the boom as it crosses.
 {{< /drg/safety-first >}}

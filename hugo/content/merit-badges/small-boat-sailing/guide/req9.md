@@ -48,7 +48,7 @@ The wind comes mostly from behind. This feels simple, but it requires attention 
 - **Mention one handling challenge** such as tacking upwind or avoiding an accidental jibe while running.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/points-of-sail-small-boat-sailing.avif" alt="Top-down diagram of a sailboat showing beating, close reach, beam reach, broad reach, and running relative to wind direction" >}}
+{{< drg/image src="images/points-of-sail-drawn.avif" alt="Sailboats from above in a circle, with the wind from the top. A no-go zone reaches about 45 degrees to each side of the wind. Beating is just outside it with the sail in tight. Close reach is a little farther from the wind. Beam reach is straight across the wind with the sail halfway out. Broad reach is angled away from the wind with the sail more than halfway out. Running goes straight with the wind with the sail all the way out." caption="The farther you turn from the wind, the farther out you let the sail." >}}
 
 ## Types of sailboats in use today
 

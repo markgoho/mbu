@@ -56,7 +56,7 @@ When you describe your boat to your counselor, group parts by job:
 - **Keep people safe and organized:** hiking straps, flotation, bailer, painter, and other small-boat gear.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/small-boat-sailing-parts-labeled.avif" alt="Labeled training sailboat showing hull, bow, stern, mast, boom, mainsail, jib, rudder, tiller, mainsheet, and centerboard" >}}
+{{< drg/image src="images/sailboat-parts-drawn.avif" alt="A small sailboat from the side with the bow on the right. Labels: mast, mainsail, jib, boom, mainsheet, tiller, stern, rudder, centerboard, hull and bow. The mainsheet runs from the boom down to the hull." >}}
 
 ## Tailor your answer to the actual boat you sail
 

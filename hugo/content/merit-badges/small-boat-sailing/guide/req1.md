@@ -153,8 +153,6 @@ Everyone follows instructions, stays alert, and avoids horseplay. Sailing gets u
 - **Discipline:** Why do quick responses matter during a tack, jibe, or capsize?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/safety-afloat-small-boat-sailing-grid.avif" alt="Nine-panel visual guide showing each Safety Afloat point in a small-boat sailing context" >}}
-
 {{< drg/external-link
     title="Scouting America Safety Afloat"
     url="https://www.scouting.org/health-and-safety/safety-afloat/"

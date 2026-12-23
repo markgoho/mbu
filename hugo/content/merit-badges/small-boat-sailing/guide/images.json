@@ -3,26 +3,15 @@
   "style_context": "Small-boat sailing, dinghy handling, sailing safety, wind awareness, ropework, and sailboat seamanship",
   "images": [
     {
-      "id": "safety-afloat-small-boat-sailing-grid",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean nine-panel instructional diagram showing the nine Safety Afloat points in a small-boat sailing context. Each panel should use a simple visual scene rather than text-heavy labels: trained adult supervising at a dock, health form review, swimmer readiness, fitted life jacket, buddy check, beginner sailing lesson, float plan with route and return time, inspected sailboat gear, and disciplined crew during a maneuver. Use only very short horizontal labels for the nine point names. Plain uncluttered background, no branding, no logos.",
-      "value": "Shows the full Safety Afloat system as nine distinct small-boat sailing situations at a glance — the visual structure and real-world applications are easier to grasp together than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "15971bf6"
-    },
-    {
-      "id": "small-boat-sailing-parts-labeled",
+      "id": "sailboat-parts-drawn",
       "file": "req3.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean side-view educational diagram of a small training sailboat on plain water with the major parts labeled using short horizontal labels only: hull, bow, stern, mast, boom, mainsail, jib, rudder, tiller, mainsheet, and centerboard. Keep the background simple and the label lines unambiguous. No decorative scenery, no branding, no logos.",
-      "value": "Shows the spatial relationship of the major sailboat parts in one view — readers learn positions and names much faster visually than from a paragraph list",
-      "width": 800,
-      "height": 447,
-      "v": "0c9f9c62"
+      "drawn": true,
+      "description": "A small sailboat from the side with the bow on the right. Labels: mast, mainsail, jib, boom, mainsheet, tiller, stern, rudder, centerboard, hull and bow. The mainsheet runs from the boom down to the hull.",
+      "value": "Shows where each part is and what it connects to",
+      "width": 1500,
+      "height": 1180,
+      "v": "44997014"
     },
     {
       "id": "small-boat-sailing-clothing-comparison",
@@ -47,26 +36,26 @@
       "v": "e05ea68d"
     },
     {
-      "id": "sailing-knots-and-line-types",
-      "file": "req7.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Clean instructional board-style diagram showing six sailing knots in separate boxes: square knot, clove hitch, two half hitches, bowline, cleat hitch, and figure-eight knot, alongside three simple line samples labeled sheet, halyard, and dock line. Use short horizontal labels only and keep the line textures distinct but simple. Plain background, no extra paragraph text, no branding.",
-      "value": "Shows the visible shapes of the required knots and compares common sailing line types in one reference view — knot form and line distinctions are much easier to study visually than by description alone",
-      "width": 800,
-      "height": 447,
-      "v": "4239211c"
-    },
-    {
-      "id": "points-of-sail-small-boat-sailing",
+      "id": "points-of-sail-drawn",
       "file": "req9.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Top-down educational diagram of a small sailboat with wind direction clearly shown and five surrounding positions labeled with short horizontal labels only: beating, close reach, beam reach, broad reach, and running. Show the boat orientation and sail trim angle changing at each position with clean simple arrows and no curved text. Minimal background, no branding, no logos.",
-      "value": "Shows how boat angle, wind direction, and sail trim change across the five points of sail in one unified view — a spatial relationship that is difficult to communicate fully through prose",
-      "width": 800,
-      "height": 447,
-      "v": "c29e40df"
+      "drawn": true,
+      "description": "Sailboats from above in a circle, with the wind from the top. A no-go zone reaches about 45 degrees to each side of the wind. Beating is just outside it with the sail in tight. Close reach is a little farther from the wind. Beam reach is straight across the wind with the sail halfway out. Broad reach is angled away from the wind with the sail more than halfway out. Running goes straight with the wind with the sail all the way out.",
+      "value": "Shows each boat’s angle to the wind and how far its sail is out",
+      "width": 1400,
+      "height": 1130,
+      "v": "fc19e54d"
+    },
+    {
+      "id": "tack-and-jibe",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two views from above with the wind from the top. Tack: a boat sails at an angle toward the wind, turns its bow through the wind while the sail flaps, and sails off on the other side with the sail across. Jibe: a boat sails away from the wind, turns its stern through the wind with the boom pulled in, and sails off with the boom on the other side. The crew stays inside the boat, on the side the wind comes from.",
+      "value": "Shows which end of the boat passes through the wind and where the boom goes",
+      "width": 1280,
+      "height": 1000,
+      "v": "c3b49efd"
     }
   ]
 }
