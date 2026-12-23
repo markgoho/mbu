@@ -99,10 +99,11 @@ function screenSpline(): Diagram {
         'stroke-dasharray="16 7"',
       ) +
       circle(675, 470, 50, RUBBER) +
-      circle(675, 292, 122, "#dfe6d3") +
-      circle(675, 292, 20, DARK_STEEL) +
-      arrow(675, 40, 675, 150) +
-      pointer(960, 220, 775, 260) +
+      // the wheel edge-on, narrower than the groove it rolls along
+      box(610, 268, 130, 26, DARK_STEEL, 8) +
+      box(645, 142, 60, 278, "#dfe6d3", 22) +
+      arrow(675, 20, 675, 128) +
+      pointer(960, 220, 698, 220) +
       big(975, 235, "Roller", "start") +
       pointer(960, 480, 712, 472) +
       big(975, 497, "Spline", "start") +

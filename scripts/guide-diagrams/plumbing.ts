@@ -319,7 +319,7 @@ function basinWrench(): Diagram {
       // threaded shank, washer and mounting nut
       box(640, 300, 50, 210, STEEL) +
       Array.from({ length: 8 }, (_, i) =>
-        stroke(`M640 ${366 + i * 18} l50 7`, 4),
+        stroke(`M640 ${366 + i * 18} l50 -7`, 4),
       ).join("") +
       box(600, 300, 130, 22, RUBBER) +
       box(608, 322, 114, 56, BRASS, 4) +
@@ -333,7 +333,7 @@ function basinWrench(): Diagram {
       stroke("M850 1050 V392", 22, DARK_STEEL) +
       shape("M840 402 V324 H650 Q634 350 650 376 H800 V402 Z", DARK_STEEL) +
       stroke("M740 1050 H960", 26, DARK_STEEL) +
-      curvedArrow("M762 1120 Q850 1160 938 1112") +
+      curvedArrow("M938 1112 Q850 1160 762 1120") +
       pointer(560, 425, 612, 364) +
       big(575, 475, "Mounting", "end", 48) +
       big(575, 529, "nut", "end", 48) +
@@ -344,7 +344,7 @@ function basinWrench(): Diagram {
       big(1015, 700, "Long shaft", "start") +
       big(1015, 756, "fits behind", "start") +
       big(1015, 812, "the bowl", "start") +
-      big(980, 1066, "Turn here", "start") +
+      big(980, 1066, "Turn to loosen", "start") +
       big(205, 390, "Bowl") +
       pointer(280, 980, 280, 918) +
       big(280, 1030, "Shutoff valve"),
