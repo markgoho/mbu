@@ -15,7 +15,7 @@ All fingerprints fall into one of three basic pattern categories: arches, loops,
 
 ## The Three Basic Pattern Types
 
-### **Pattern 1: Arch (5% of the population)**
+### **Pattern 1: Arch (about 5% of fingerprints)**
 
 An arch is the simplest fingerprint pattern. The ridge lines flow from one side of the finger to the other, creating a wave-like or arch shape. There is no circular pattern, no loop. If you imagine a gentle hill across your fingertip, that's an arch.
 
@@ -26,14 +26,14 @@ Arches are further divided into two subcategories:
 The ridges flow smoothly from one side to the other, creating a gentle, uniform wave. There are no loops or circular features. The pattern is straightforward: in one side, up and over, out the other side.
 
 {{< drg/did-you-know >}}
-Only about 5% of people have arch patterns on their fingertips. Arches are the least common pattern, which is one reason they're easy to identify—when you see one, you notice it's different from loops and whorls.
+Only about 5% of all fingerprints are arches. Arches are the least common pattern, which is one reason they're easy to identify—when you see one, you notice it's different from loops and whorls.
 {{< /drg/did-you-know >}}
 
 **Tented Arch**
 
-A tented arch looks like a plain arch, except the central ridge (the one at the peak of the wave) is sharper and more pointed, like a tent. There might also be a loop-like feature at the center, but it doesn't fully circle. A tented arch is more distinctive than a plain arch.
+A tented arch looks like a plain arch, except the central ridge (the one at the peak of the wave) is sharper and more pointed, like a tent. To tell it from a loop, check for a ridge that curves sharply back on itself. If one does, it is a loop. A tented arch is more distinctive than a plain arch.
 
-### **Pattern 2: Loop (60-70% of the population)**
+### **Pattern 2: Loop (about 65% of fingerprints)**
 
 A loop is the most common fingerprint pattern. The ridges form a pattern that enters from one side of the finger, curves back, and exits from the same side it entered. Imagine a river flowing in from the left, looping around, and flowing back out to the left. That's a loop.
 
@@ -51,19 +51,19 @@ The loop opens toward the pinky side of the hand (the ulnar side, meaning toward
 A helpful way to remember: "ulnar" sounds like "outer," and ulnar loops open toward the outer edge of your hand (the pinky side). It's not a perfect memory aid, but it works for many people.
 {{< /drg/tip >}}
 
-### **Pattern 3: Whorl (25-35% of the population)**
+### **Pattern 3: Whorl (about 30% of fingerprints)**
 
-A whorl is a circular pattern. The ridges spiral or circle around a central point, much like a fingerprint or a spiral galaxy. Instead of flowing in one direction like an arch, or looping back like a loop, whorls spiral or circle around.
+A whorl is a circular pattern. The ridges make circles, ovals, or spirals around a central point. Whorls have two or more **deltas**, the spots near the edge of the pattern where ridges split apart like a river delta. Instead of flowing in one direction like an arch, or looping back like a loop, whorls spiral or circle around.
 
 Whorls are the most complex patterns and are divided into subcategories:
 
 **Plain Whorl**
 
-A plain whorl has two circular or spiral loops within the pattern, creating a distinctive circular or spiral appearance. The ridges form concentric circles (circles within circles) around a center point.
+In a plain whorl, one or more ridges make a complete circuit, such as a circle, an oval, or a spiral. It has two deltas. An imaginary line between the deltas touches or crosses at least one of the circling ridges.
 
 **Central Pocket Loop (CPL)**
 
-A central pocket loop whorl has a loop-like feature (which would make it look like a loop at first glance) but with additional circular features that make it a whorl. Think of a loop that's been wrapped inside a circle. These are less common than plain whorls.
+A central pocket loop whorl has a loop-like feature (which would make it look like a loop at first glance) but with additional circular features that make it a whorl. It also has two deltas, but an imaginary line between them does not touch the circling ridges in the center. These are less common than plain whorls.
 
 **Double Loop**
 
@@ -78,8 +78,8 @@ An accidental whorl doesn't fit the standard whorl categories. It might combine 
 | Pattern | Key Features | Subcategories | Frequency |
 |---------|---|---|---|
 | **Arch** | Ridges flow from side to side, no loops or circles | Plain Arch, Tented Arch | ~5% |
-| **Loop** | Ridges enter and exit from same side, loop back | Radial Loop, Ulnar Loop | ~60-70% |
-| **Whorl** | Circular or spiral pattern around center | Plain Whorl, Central Pocket Loop, Double Loop, Accidental Whorl | ~25-35% |
+| **Loop** | Ridges enter and exit from same side, loop back | Radial Loop, Ulnar Loop | ~65% |
+| **Whorl** | Circular or spiral pattern around center | Plain Whorl, Central Pocket Loop, Double Loop, Accidental Whorl | ~30% |
 
 ## Identifying Patterns on Your Hand
 
@@ -127,8 +127,8 @@ Continue this process for all fingers. Create a chart like this:
 
 Most people have a mix of patterns. A typical person might have:
 
-- **7-8 loops** (mostly ulnar, some radial)
-- **1-2 whorls** (usually plain whorls)
+- **6-7 loops** (mostly ulnar, some radial)
+- **About 3 whorls**
 - **0-1 arches** (relatively rare)
 
 This is just an average. Your pattern distribution is unique to you. Some people have all loops. Some people have a mix. The important thing is that the specific pattern on each finger is unique.
@@ -144,15 +144,15 @@ Forensic examiners use pattern classification to organize and search fingerprint
 
 **Database Organization**
 
-The FBI's fingerprint system is organized by pattern. When a new print is added to the system, it's classified as arch, loop (radial/ulnar), or whorl. This allows examiners to narrow their search. If they're looking for a match to a whorl, they don't have to search through millions of loops first.
+Paper fingerprint files were organized by pattern. When a new card was added, each print was classified as arch, loop (radial/ulnar), or whorl. This let examiners narrow their search. If they were looking for a match to a whorl, they did not have to search through all the loops first.
 
 **Henry Classification System**
 
-The original Henry Classification System (developed in 1901) used pattern classification to organize fingerprint cards in filing cabinets. Each pattern was assigned a number. This allowed officers to find matching prints in a cabinet of thousands of cards in minutes instead of hours.
+The Henry Classification System, used in England and Wales from 1901, gave number values to the fingers that had whorls. Those numbers told clerks where to file a card and where to look for it later.
 
 **Modern AFIS**
 
-Today's Automated Fingerprint Identification System (AFIS) uses similar logic. When you scan a fingerprint, AFIS identifies the pattern, then searches the database in a smart way. It doesn't randomly compare against all millions of prints—it focuses on prints with similar patterns first.
+Today's Automated Fingerprint Identification Systems (AFIS) mostly compare the small details, such as where ridges end and split. The pattern type can still help narrow a search.
 
 {{< drg/be-prepared title="Showing Your Patterns to Your Counselor" >}}
 When you meet with your counselor to show you can identify patterns, here's what to expect:

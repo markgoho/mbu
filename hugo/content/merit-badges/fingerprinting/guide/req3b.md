@@ -23,21 +23,21 @@ Uniqueness is the foundation of everything. If your fingerprint was the same as 
 
 **How We Know It's True**
 
-For over 100 years, forensic scientists have examined billions of fingerprints. No two have ever been found to be identical. Fingerprint examiners use specific ridge characteristics—the ridge endings, ridge dots, splits in ridges, and patterns of loops and whorls—to compare fingerprints. When an examiner says two prints match, they've found enough matching characteristics to rule out everyone else in the world.
+For over 100 years, forensic scientists have examined billions of fingerprints. No two have ever been found to be identical. Fingerprint examiners use specific ridge characteristics—the ridge endings, ridge dots, splits in ridges, and patterns of loops and whorls—to compare fingerprints. When an examiner says two prints match, they have found so much matching detail, with no unexplained differences, that they do not expect to see it in a print from anyone else.
 
 Modern studies using digital fingerprint technology confirm this. The FBI's AFIS system has searched fingerprints from millions of people and never found two people with identical prints.
 
 {{< drg/did-you-know >}}
-Even identical twins have completely different fingerprints. Identical twins share the same DNA, but their fingerprints form randomly during fetal development based on small variations in the womb environment. Scientists still don't fully understand why identical DNA leads to different fingerprints, but the fact that it does is very useful for forensics and security—you can distinguish identical twins by their fingerprints alone.
+Even identical twins have different fingerprints. They start with the same DNA, so their overall patterns can look alike, but small differences in the womb change the fine details. An examiner can tell identical twins apart by their fingerprints.
 {{< /drg/did-you-know >}}
 
 **The Physics Behind Uniqueness**
 
-Your fingerprints form during fetal development, around 10 to 20 weeks into pregnancy. The ridges develop randomly, shaped by tiny variations in the amniotic fluid, pressure, and blood flow. Even microscopic differences in the womb create unique patterns. Once formed, your fingerprints stay exactly the same throughout your life. They don't change due to age, injury, or anything else—although severe burns or cuts might temporarily obscure them, the underlying ridge pattern remains unchanged.
+Your fingerprints form during fetal development, around 10 to 20 weeks into pregnancy. The ridges develop randomly, shaped by tiny variations in the amniotic fluid, pressure, and blood flow. Even microscopic differences in the womb create unique patterns. Once formed, your fingerprints stay exactly the same throughout your life. Scrapes, small cuts, and other minor injuries do not change them: the same ridges grow back. A deep cut or burn that reaches the lower layer of skin can leave a permanent scar in the print, but the ridges around the scar stay the same.
 
 ## Principle 2: Permanence
 
-**The Principle:** Your fingerprints remain exactly the same from birth until death. They are permanent and unchanging.
+**The Principle:** Your ridge pattern forms before birth and stays the same for as long as you live. The prints only get bigger as you grow. The merit badge pamphlet calls this principle **persistence**.
 
 **Why It Matters**
 
@@ -45,27 +45,27 @@ Permanence means fingerprints are reliable for a lifetime. A fingerprint you lef
 
 **How We Know It's True**
 
-Scientists have studied fingerprints across entire lifespans. People fingerprinted as children 60 years ago, when fingerprinted again as elderly adults, have identical fingerprints. Burn victims who lost their fingerprints temporarily during extreme heat still had their original ridge patterns underneath. People who suffered severe injuries and scarring still had unchanged fingerprint patterns.
+Scientists have studied fingerprints across entire lifespans. When people are fingerprinted again many years later, the ridge details still match. After a minor injury heals, the same ridges come back, because the pattern starts in the lower layer of skin.
 
 **What Does and Doesn't Change Your Fingerprints**
 
 | What DOESN'T Change Your Fingerprints | What CAN Temporarily Obscure Them |
 |-------|-----|
-| Age (they're the same at 5, 25, 65, and 95) | Severe burns (pattern unchanged underneath) |
-| Scars or injuries to your fingertips | Extreme dryness or moisture |
+| Growing older | Blisters and light burns |
+| Scrapes, small cuts, and other minor injuries | Extreme dryness or moisture |
 | Work or calluses from manual labor | Dirt or ink buildup |
 | Skin condition or dermatitis | Temporary swelling or inflammation |
 | DNA or genes (even in identical twins) | Medical conditions affecting skin texture |
 
 {{< drg/tip >}}
-If someone claims to have changed their fingerprints through surgery or chemical treatment, it's almost certainly not true. The ridge pattern is in multiple layers of skin and is nearly impossible to erase completely. Even if someone burned or scarred their fingertips, the underlying pattern would still be identifiable by a forensic examiner.
+Some criminals have scarred or cut their fingertips to hide who they are. It rarely works. The scars make examiners suspicious, and enough of the original ridges are often left to identify the person. In one case, an FBI examiner cut apart pictures of rearranged prints and put them back together like a jigsaw puzzle.
 {{< /drg/tip >}}
 
 ## How These Two Principles Work Together
 
 **Uniqueness** means your fingerprints are different from everyone else. **Permanence** means your fingerprints are the same today as they were yesterday and will be tomorrow. Together, these principles create a perfect identification system:
 
-- **For Law Enforcement**: A fingerprint from a crime scene can be matched to a suspect's fingerprints on file with certainty that only one person in the world has those ridge patterns.
+- **For Law Enforcement**: A clear fingerprint from a crime scene can be matched to a suspect's fingerprints on file, even years later.
 - **For Biometrics**: Your enrolled fingerprint will match your finger every time you scan it, for your entire life.
 - **For Civil Identification**: Your fingerprints at age 8 will match your fingerprints at age 80, making them suitable for background checks and licensing across decades.
 
@@ -77,7 +77,7 @@ Scientists have found a few rare conditions where fingerprints can be slightly a
 
 **Leprosy and certain skin diseases** can temporarily obscure fingerprints by damaging the skin surface, but the underlying ridge pattern remains unchanged.
 
-**Advanced scar tissue** from severe burns might affect the outer skin layer, but forensic examiners can still identify ridge patterns in the deeper layers of skin.
+**Deep scars** from burns or cuts can change part of a print for good. Examiners use the ridges that are left, and the scar itself becomes one more detail to compare.
 
 These exceptions are so rare that they actually strengthen the rule: for virtually all people, your fingerprints are unique to you and unchanged throughout your life.
 

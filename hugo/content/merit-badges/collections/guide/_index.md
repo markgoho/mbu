@@ -58,7 +58,7 @@ You do not need an expensive collection to earn this badge. A collection of inte
 Rocks, minerals, fossils, seashells, pressed flowers, and insects are all popular natural collections. If you have earned the [Geology](/merit-badges/geology/) merit badge, you already have a head start on mineral identification. Natural specimen collecting connects you to earth science, biology, and the outdoors.
 
 {{< drg/safety-first >}}
-Always follow local, state, and federal laws about collecting natural items. Many national parks and protected areas prohibit removing rocks, fossils, plants, or other specimens. Collect only where it is legal and ethical to do so.
+Always follow local, state, and federal laws about collecting natural items. Many national parks and protected areas prohibit removing rocks, fossils, plants, or other specimens. Collect only where it is legal and ethical to do so. Get the landowner's or land manager's permission first. Do not pick up wild bird feathers, nests, or eggs: federal law protects most native birds, even when the feather was already on the ground.
 {{< /drg/safety-first >}}
 
 ### Sports Memorabilia & Trading Cards

@@ -59,6 +59,8 @@ Search for events in your area by looking up your hobby's national organization 
 | Vintage items | Antique show directories, flea market guides |
 | Any hobby | Facebook groups, Reddit communities, Meetup.com |
 
+Get your parent or guardian's permission before you join an online group, and go to shows and meetups with an adult your family approves. Many social media sites do not allow anyone under 13.
+
 {{< drg/be-prepared title="Making the Most of Your First Show" >}}
 Walking into a big collector show can be overwhelming. Here is how to get the most out of it:
 

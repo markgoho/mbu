@@ -21,7 +21,7 @@ Technology has transformed authentication. Ultraviolet (UV) light reveals repair
 The rise of professional grading services (PSA, NGC, PCGS, BGS) has created a new layer of trust. When a reputable service authenticates and grades an item, the sealed holder and certification number provide assurance that survives across multiple future sales. But even grading services make mistakes, and learning to form your own opinion — rather than blindly trusting a label — is what separates a true expert from a casual buyer.
 
 {{< drg/did-you-know >}}
-In 2020, a "1943 copper penny" appeared at auction with an estimated value of over $1 million. Authentication experts discovered it was actually a 1943 steel penny that had been copper-plated — a clever fake that fooled initial screening. The XRF test caught it instantly by revealing the steel core beneath the copper coating.
+Most 1943 pennies are steel, and the few real copper ones are worth a lot. So people have coated steel pennies with copper to fool buyers. The U.S. Mint says to try a magnet first: if the penny sticks, it is not copper. If it does not stick, it still needs an expert to check it.
 {{< /drg/did-you-know >}}
 
 ## C. Digital Collecting and Technology
@@ -34,10 +34,10 @@ The internet has changed collecting in ways that would be unrecognizable to a co
 
 **Online marketplaces** have expanded access enormously. A collector in a small town now has access to the same inventory as someone in New York or London. But online buying also requires new skills — reading seller feedback, understanding return policies, recognizing misleading photographs, and shipping items safely.
 
-**Digital collectibles** represent the newest frontier. Non-fungible tokens (NFTs), digital trading cards (like NBA Top Shot), and blockchain-verified ownership are still evolving. Whether these become a permanent part of the collecting landscape or a passing trend is an open question — but understanding the technology is worth your time.
+**Digital collectibles** represent the newest frontier. Non-fungible tokens (NFTs), digital trading cards (like NBA Top Shot), and blockchain-verified ownership are still evolving. Prices have swung wildly, scams are common, and buyers usually must be adults. Do not spend money on them without your parent or guardian.
 
 {{< drg/tip >}}
-Set up a free account on a platform relevant to your hobby — Numista for coins, StampWorld for stamps, TCDB for trading cards. Browse other collectors' portfolios to discover items and varieties you never knew existed. These communities are some of the most generous and helpful on the internet.
+With your parent or guardian's permission, set up a free account on a platform relevant to your hobby — Numista for coins, StampWorld for stamps, TCDB for trading cards. Browse other collectors' portfolios to discover items and varieties you never knew existed. These communities are some of the most generous and helpful on the internet.
 {{< /drg/tip >}}
 
 ## D. Collecting and Conservation Ethics

@@ -14,6 +14,12 @@ next_title: "Read Aloud for Comfort"
 
 Choose exactly one option for this requirement. The point is not just to read more. It is to use reading to help someone else. Some options focus on direct service to people. Others focus on access to books and literacy materials. All of them ask you to give your time in a way that matters.
 
+Before you start, get permission from **both** your counselor and your parent or guardian. You need at least **four hours** of service on the one activity you choose.
+
+{{< drg/safety-first >}}
+Do not be alone with a child or with an adult you do not know well. Read where a parent, teacher, librarian, or staff member can see and hear you. Have your parent or guardian, or another adult your family approves, come along for visits and deliveries.
+{{< /drg/safety-first >}}
+
 ## Your Options
 
 - **[Req 6a — Read Aloud for Comfort](/merit-badges/reading/guide/req6a/)**: Read to someone who may be isolated, sick, blind, or homebound. You gain patience, empathy, and read-aloud skill.

@@ -33,23 +33,23 @@ Your entire palm—not just your fingertips—is covered in friction ridges. Pal
 
 ### **Soles of the Feet**
 
-The bottom of your foot, including the heel, arch, and ball of your foot, has friction ridges. Newborn babies have unique footprints, and hospitals use footprints (sometimes along with fingerprints) to identify newborns. The pattern of ridges on your sole is as unique as your fingerprints.
+The bottom of your foot, including the heel, arch, and ball of your foot, has friction ridges. The pattern of ridges on your sole is as unique as your fingerprints.
 
 {{< drg/did-you-know >}}
-Footprints are so unique that some hospitals still use them as backup identification for newborns, even though DNA testing is now available. A baby's footprint record can prove parentage decades later if needed.
+Many hospitals ink a newborn's feet and give the prints to the family. The baby already has a full set of friction ridges, which formed months before birth.
 {{< /drg/did-you-know >}}
 
 ### **Toes (Volar Surface)**
 
 Your toes have friction ridges similar to your fingers. While toe prints are less commonly used in forensics than fingerprints, they are equally unique and can be used for identification purposes.
 
-### **The Inner Forearm (Volar Surface)**
+### **Not on Your Arms**
 
-The inside of your arm, from your wrist partway up toward your elbow, also has friction ridges. This is less commonly discussed because fingerprints and palm prints are more distinctive, but the forearm does have ridge patterns.
+Your wrists and forearms do **not** have friction ridges. The skin there is smooth. Try picking up a cold, wet glass with the inside of your elbow and you will notice the difference.
 
 ## The Volar Surface: A Key Term
 
-All the locations where friction ridges are found are called the "volar surface" of the body. "Volar" comes from the Latin word for palm, and it refers to the inner surfaces of hands and feet—the surfaces that face inward when your arms are at your sides and your palms are facing forward. These are the surfaces most involved in gripping and handling objects, which is why they developed friction ridges.
+All the locations where friction ridges are found are called the "volar surface" of the body. "Volar" comes from a Latin word for the palm or the sole of the foot. It refers to the gripping side of your hands and the bottoms of your feet. These are the surfaces most involved in gripping and handling objects, which is why they developed friction ridges.
 
 {{< drg/tip >}}
 When forensic examiners talk about "volar surfaces," they're referring to the palms, fingers, soles, and toes. When a detective says "We found a latent print on the doorknob," they almost always mean a fingerprint, but they could also mean a partial palm print or even a toe print, depending on the crime scene.
@@ -59,7 +59,7 @@ When forensic examiners talk about "volar surfaces," they're referring to the pa
 
 Friction ridges are found only on the volar surfaces because these are the areas that make contact with objects when you grip, hold, or manipulate them. Your fingers, palms, and soles are your primary contact points with the world around you. Your back, your forehead, and your legs don't need extra grip, so they don't have friction ridges.
 
-During fetal development, friction ridges form in specific patterns at these locations. The ridges develop randomly, influenced by small variations in pressure and blood flow in the womb. Even identical twins—who share the same DNA—develop different ridge patterns because the conditions in the womb are slightly different for each twin.
+During fetal development, friction ridges form in specific patterns at these locations. The ridges develop randomly, influenced by small variations in pressure and blood flow in the womb. Even identical twins—who start with the same DNA—develop different ridge details because the conditions in the womb are slightly different for each twin.
 
 ## Using Knowledge of Ridge Location in Forensics
 
@@ -74,8 +74,7 @@ Forensic examiners and crime scene investigators understand that friction ridges
 - [ ] Two palms (volar surface of hands)
 - [ ] Two soles of feet
 - [ ] Ten toes
-- [ ] Inner forearms
-- [ ] Any other locations?
+
 {{< /drg/checklist >}}
 
 ---

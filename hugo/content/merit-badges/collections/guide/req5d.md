@@ -31,7 +31,8 @@ Coins use a 1–70 numerical scale developed by Dr. William Sheldon in 1949. Key
 | Grade | Abbreviation | Condition |
 |---|---|---|
 | 1 | PO (Poor) | Barely identifiable |
-| 4 | AG (About Good) | Very heavily worn, outline visible |
+| 3 | AG (About Good) | Very heavily worn, outline visible |
+| 4 | G (Good) | Heavily worn, but the main design is clear |
 | 12 | F (Fine) | Moderate wear, major details clear |
 | 30 | VF (Very Fine) | Light wear on high points only |
 | 50 | AU (About Uncirculated) | Slight wear, nearly mint |
@@ -45,15 +46,15 @@ Card grading services (PSA, BGS, SGC) use a 1–10 scale:
 
 | Grade | Condition |
 |---|---|
-| PSA 10 (Gem Mint) | Perfect — no visible flaws under magnification |
+| PSA 10 (Gem Mint) | Virtually perfect: sharp corners, sharp focus, full gloss |
 | PSA 9 (Mint) | One minor flaw |
 | PSA 8 (NM-MT) | Minor flaws, sharp corners |
 | PSA 7 (NM) | Slight wear, minor surface issues |
-| PSA 5 (EX) | Noticeable wear, may have light creases |
+| PSA 5 (EX) | Slightly rounded corners, some surface wear |
 | PSA 1 (Poor) | Major damage, missing parts |
 
 {{< drg/did-you-know >}}
-PSA (Professional Sports Authenticator) has graded over 50 million trading cards since it was founded in 1991. Only about 2–3% of cards submitted receive the coveted PSA 10 "Gem Mint" grade.
+PSA (Professional Sports Authenticator) was founded in 1991 and has graded more than 50 million trading cards and other items.
 {{< /drg/did-you-know >}}
 
 ### Stamps: Grading Standards

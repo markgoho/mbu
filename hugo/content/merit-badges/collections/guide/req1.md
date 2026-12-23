@@ -38,7 +38,7 @@ This is the heart of your report. What keeps you going back? Is it the thrill of
 Collecting teaches you things you might not expect. Maybe you have learned about geography from stamps, metallurgy from coins, geology from rocks, or graphic design from trading cards. Maybe you have learned patience, budgeting, or negotiation. Think beyond the obvious.
 
 {{< drg/did-you-know >}}
-President Franklin D. Roosevelt was one of the most famous stamp collectors in American history. He collected over 40,000 stamps during his lifetime and even helped design several U.S. postage stamps while in office.
+President Franklin D. Roosevelt was one of the most famous stamp collectors in American history. His presidential library says he collected over 1.2 million stamps during his lifetime. He even helped design several U.S. postage stamps while in office.
 {{< /drg/did-you-know >}}
 
 ## Report or Outline?

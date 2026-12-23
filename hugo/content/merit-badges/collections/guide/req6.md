@@ -58,7 +58,7 @@ Collecting does not have to be expensive, but it helps to think about how much y
 - **Trade value:** Items in your collection that you would be willing to trade toward an upgrade
 
 {{< drg/did-you-know >}}
-Warren Buffett, one of the world's most successful investors, started his journey as a stamp and coin collector when he was a kid. He credits his childhood collecting hobby with teaching him the fundamentals of valuation, patience, and spotting underpriced items.
+President Franklin D. Roosevelt kept collecting stamps from childhood until the end of his life. A plan that can grow with you is how a hobby lasts that long.
 {{< /drg/did-you-know >}}
 
 ## Expanding vs. Specializing

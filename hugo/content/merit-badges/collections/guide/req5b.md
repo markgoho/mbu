@@ -50,7 +50,7 @@ Pick two groups that show different aspects of your collection. Good combination
 - Two **different categories** — shows the breadth of your interests
 
 {{< drg/did-you-know >}}
-The American Philatelic Society organizes its competitive exhibits using a detailed scoring system where "treatment and organization" counts for 30% of the total score — more than any other single category. How you organize matters as much as what you collect.
+Judges at stamp shows do not look only at how rare the stamps are. They also score how well an exhibit is organized and how clearly it tells its story.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Presentation

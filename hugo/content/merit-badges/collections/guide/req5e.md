@@ -35,7 +35,7 @@ Collector associations are the backbone of the hobby world. They publish researc
 | Art | American Alliance of Museums (AAM) | Museum standards, professional development, publications |
 
 {{< drg/did-you-know >}}
-The American Numismatic Association, founded in 1891, has a special membership tier for young collectors under 18. Their "Young Numismatists" program includes a free bi-monthly magazine, access to summer seminars, and exclusive events at national conventions.
+The American Numismatic Association, founded in 1891, has a special membership tier for young collectors under 18. Its "Young Numismatists" program has activities made for young collectors. Check the ANA website for what is offered now.
 {{< /drg/did-you-know >}}
 
 ## Finding State and Local Associations
@@ -76,7 +76,7 @@ Your counselor wants to know that you have done the research. Be prepared to:
 {{< drg/external-link
     title="American Numismatic Association — Young Numismatists"
     url="https://www.money.org/young-numismatists"
-    description="The ANA's youth program for collectors under 18, with free magazine, summer seminars, and convention programs." >}}
+    description="The ANA's youth program for collectors under 18, with learning activities and programs." >}}
 
 {{< drg/next-page
     text="You have identified the organizations that support your hobby"

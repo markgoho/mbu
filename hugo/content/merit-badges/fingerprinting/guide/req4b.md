@@ -70,7 +70,7 @@ Gently peel the tape away from your finger. You should see your fingerprint in g
 
 ### **Step 6: Mount the Tape on Paper**
 
-Press the tape—graphite side up (so the ridge patterns are visible)—onto your sheet of plain paper. Press it down firmly and smooth out any air bubbles. Label the tape with the finger name and date (e.g., "Right Index, 3/8/2025").
+Press the tape, sticky side down, onto your sheet of plain paper. You will see the print through the clear tape. Touch as little of the sticky side as you can. Press it down firmly and smooth out any air bubbles. Label the tape with the finger name and date (e.g., "Right Index, 3/8/2025").
 
 ### **Step 7: Repeat for All Fingers**
 
@@ -83,7 +83,7 @@ The requirement allows you to record your own fingerprints or someone else's (wi
 1. Have them coat their finger in graphite (same process as step 2).
 2. They can either press their finger onto a piece of tape, or you can press the tape onto their finger (both work).
 3. Mount the tape on paper.
-4. Have them sign the paper to verify you have their fingerprints.
+4. Write which hand and finger each print came from. When you are done, let the person keep the prints or watch you destroy them.
 
 This is especially useful if you want to compare fingerprints from multiple people and show that each person has unique patterns.
 
