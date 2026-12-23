@@ -88,7 +88,7 @@ The color wheel gives you a visual way to defend your choices. If your counselor
 Professional painters and designers often test several versions of "the same" color because nearby colors, room lighting, and surface sheen can change how your eye reads it.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/color-wheel-project-board.avif" alt="Painted sample board showing color-wheel pairings next to a simple furniture project sketch" >}}
+{{< drg/image src="images/color-pairs-on-the-wheel.avif" alt="Color wheel with two example pairs: blue and orange are opposites, and blue and blue-green are neighbors" caption="Opposites stand out. Neighbors look calm together." >}}
 
 Once you can choose a finish and a color plan, the next skill is keeping your tools in good shape. Good tool care saves money and makes every future job easier.
 

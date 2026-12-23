@@ -38,7 +38,7 @@ Stage lights (called "instruments") come in several types, each designed for a s
 Before electric lights were invented in the late 1800s, theaters used candles, oil lamps, and gas lamps to light the stage. The term "limelight" comes from an actual technique where a block of lime (calcium oxide) was heated until it glowed white-hot, producing an intensely bright light used to spotlight performers.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/lighting-instruments.avif" alt="Various stage lighting instruments hanging from a lighting pipe above a stage, including an ellipsoidal, a fresnel, and LED fixtures, with colored gel frames visible" >}}
+{{< drg/image src="images/stage-light-beams.avif" alt="Beams from four kinds of stage light compared, from a narrow hard-edged spot to a wide soft wash" caption="The white loops are safety cables. Every light needs one." >}}
 
 ### The Hands-On Work
 
