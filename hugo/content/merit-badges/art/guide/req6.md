@@ -82,9 +82,9 @@ Use this simple framework: **See — Think — Wonder.**
 This approach works for any artwork, even ones you do not immediately understand.
 {{< /drg/be-prepared >}}
 
-### Virtual Options
+### Look Online Before You Go
 
-While an in-person visit is ideal, many world-class museums offer virtual tours and online collections. If travel is genuinely not possible, ask your counselor if a virtual visit might be acceptable. These resources can supplement your in-person experience as well:
+The requirement says to **visit**, so plan to go in person. A local gallery, a library exhibit, or an artist's workshop can be closer than a big museum. Museum websites are a good way to choose what you want to see, or to look again afterward:
 
 {{< drg/external-link
     title="Google Arts & Culture — Virtual Museum Tours"
