@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/model-design-and-building/guide/req6/"
-prev_title: "Req 6 — Careers in Design and Building"
+prev_title: "Careers in Design and Building"
 next: "/merit-badges/model-design-and-building/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
