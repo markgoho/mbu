@@ -196,7 +196,7 @@ For every station you identify:
 | **Date** | 2026-04-05 |
 | **Time (UTC)** | 0230 |
 | **Frequency** | 9,580 kHz |
-| **Station** | Radio Australia |
+| **Station** | Radio Romania International |
 | **Language** | English |
 | **Signal** | Strong / Moderate / Weak |
 | **Notes** | News, some fading |

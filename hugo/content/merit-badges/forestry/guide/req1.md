@@ -68,7 +68,7 @@ It helps to compare similar species side by side. A red oak and a white oak may 
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-Some tree species can be identified by smell alone. Crushed sassafras leaves often smell spicy or citrusy, and yellow birch twigs can smell like wintergreen when gently scratched.
+Some tree species can be identified by smell alone. Crushed sassafras leaves often smell spicy or citrusy, and yellow birch twigs can smell like wintergreen when gently scratched. Before you touch or scratch any plant, make sure it is not poison ivy, poison oak, or poison sumac. If you touch one, rinse your skin right away with dish soap and lots of water.
 {{< /drg/did-you-know >}}
 
 ## Requirement 1b — Habitat

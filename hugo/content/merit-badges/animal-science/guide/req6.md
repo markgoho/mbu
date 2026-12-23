@@ -68,6 +68,10 @@ Design a poultry house, understand overcrowding risks, learn egg grading and chi
 ---
 
 {{< drg/tip >}}
+{{< drg/safety-first >}}
+Farm animals can kick, crush, or charge, even when they seem calm. On any farm visit, stay with an adult and do what the farmer tells you. Stay out of pens unless the farmer takes you in. Never walk up to an animal from behind, where it cannot see you. Keep well away from bulls, boars, and mothers with young.
+{{< /drg/safety-first >}}
+
 Choose the option that gives you the best learning opportunity. If you can visit a local farm or ranch that raises one of these animals, that option may be the easiest to complete — and the most memorable.
 {{< /drg/tip >}}
 

@@ -182,7 +182,7 @@ This requirement has seven parts (a through g). Prepare to discuss all of them w
 
 **FRS:** No license of any kind is needed. Anyone can use an FRS radio immediately after purchase.
 
-**GMRS:** Requires an FCC license. The license costs $35, is valid for 10 years, requires no examination, and covers the licensee plus their immediate family members. Apply online at the FCC's Universal Licensing System (ULS).
+**GMRS:** Requires an FCC license. The license costs $35, is valid for 10 years, and requires no examination. Only a person who is 18 or older can get one. It covers that person and family members such as parents, children, brothers, sisters, aunts, uncles, and grandparents. It does not cover friends or the rest of your troop, except to send an emergency message. For a troop activity, use FRS radios unless each family has its own license. Apply online at the FCC's Universal Licensing System (ULS).
 
 ---
 
@@ -237,7 +237,7 @@ More power generally means greater range, but the relationship is not linear —
 - Family communication at theme parks, campgrounds, ski resorts
 - Hiking and trail communication (checking on group members ahead/behind)
 - Event coordination (Scout activities, community events, races)
-- Construction and work sites (GMRS with license)
+- Construction and work sites (FRS)
 - Hunting and fishing groups
 - Neighborhood watch coordination
 - Road trips (car-to-car communication in a convoy)

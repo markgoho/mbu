@@ -45,9 +45,20 @@ These terms describe the age structure of a stand.
 
 In an even-aged stand, most trees began growing around the same time, so they are close in age. This often happens after a major disturbance such as fire, clearcutting followed by regeneration, or a large storm event. Even-aged systems may be used for species that need a lot of sunlight to regenerate well.
 
+Three silvicultural systems create even-aged stands:
+
+- **Clear-cutting**: Almost all the trees in an area are cut. New trees grow from seeds, sprouts, or planted seedlings.
+- **Seed-tree**: A few healthy trees are left on each acre to drop seed for the new stand.
+- **Shelterwood**: The old trees are cut in several steps over a period of years. The trees left standing give seed and shade until the young trees are strong.
+
 ### Uneven-Aged Management
 
 In an uneven-aged stand, trees of many ages grow together. Some are seedlings, some are saplings, some are mature, and some are very old. This can create a more layered structure and is often used where continuous cover is important.
+
+Two silvicultural systems keep a stand uneven-aged:
+
+- **Single-tree selection**: Foresters choose single trees to cut as they mature. New trees grow in the small gaps. This suits species that grow well in shade.
+- **Group selection**: Small groups of trees are cut. New trees grow in the openings.
 
 Neither approach is automatically better. The right choice depends on species, site conditions, wildlife goals, fire regime, and management objectives.
 

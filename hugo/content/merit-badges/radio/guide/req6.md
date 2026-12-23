@@ -263,7 +263,7 @@ Over a noisy radio channel, letters can sound alike. "B" and "D" sound similar. 
 When a ham operator identifies as W5ABC, they would say: **"Whiskey Five Alpha Bravo Charlie."** This eliminates any ambiguity, even over a weak, noisy signal.
 
 The phonetic alphabet is used in:
-- **Amateur radio** (required for call sign identification)
+- **Amateur radio** (FCC rules encourage it when you give your call sign)
 - **Aviation** (pilots and air traffic control)
 - **Military** communications
 - **Emergency services** (police, fire, EMS dispatchers)

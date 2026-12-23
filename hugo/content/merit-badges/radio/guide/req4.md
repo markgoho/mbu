@@ -262,7 +262,7 @@ The pattern: simpler, narrower signals travel farther; faster, wider signals are
 
 - Wi-Fi is convenient but shares bandwidth among all connected devices and is affected by interference from other Wi-Fi networks, Bluetooth, and microwave ovens.
 - Ethernet and fiber provide dedicated, consistent bandwidth with almost no latency.
-- Fiber optic is the fastest because light travels through glass with virtually no loss — and light can be modulated at frequencies trillions of times higher than radio waves, allowing enormous data rates.
+- Fiber optic is the fastest because light travels through glass with virtually no loss — and light waves have a frequency tens of thousands of times higher than Wi-Fi's radio waves, which leaves room for enormous data rates.
 - For most home and office use, Wi-Fi is "good enough." For applications demanding maximum speed and minimum latency (gaming, video editing, data centers), wired connections are superior.
 
 ---

@@ -25,7 +25,7 @@ When describing a breed's merits, focus on the traits that make it valuable for 
 
 ## Dairy Cattle
 
-Dairy breeds have been selected for high milk production, butterfat content, or both. The **Holstein** (from the Netherlands) dominates commercial dairy production worldwide, producing more milk per cow than any other breed. The **Jersey** (from the Isle of Jersey, England) is smaller but produces milk with exceptionally high butterfat content — ideal for cheese and butter. Other dairy breeds include the **Guernsey**, **Brown Swiss**, and **Ayrshire**, each with its own strengths.
+Dairy breeds have been selected for high milk production, butterfat content, or both. The **Holstein** (from the Netherlands) dominates commercial dairy production worldwide, producing more milk per cow than any other breed. The **Jersey** (from Jersey, an island in the English Channel) is smaller but produces milk with exceptionally high butterfat content — ideal for cheese and butter. Other dairy breeds include the **Guernsey**, **Brown Swiss**, and **Ayrshire**, each with its own strengths.
 
 {{< drg/did-you-know >}}
 A single Holstein cow can produce over 23,000 pounds of milk per year — that is about 2,700 gallons, enough to fill a small swimming pool.

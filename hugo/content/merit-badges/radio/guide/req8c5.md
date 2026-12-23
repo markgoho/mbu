@@ -198,7 +198,7 @@ Show your counselor that you can:
    - **NHK World** (Japan) — English-language service
    - **All India Radio** — multiple languages
 
-3. **Explain the difference** between this internet-streamed listening and the over-the-air shortwave listening you did earlier. Key point: the smartphone is using the cellular or Wi-Fi internet connection, not receiving radio waves directly. The audio travels as digital data packets, not as an analog radio signal.
+3. **Explain the difference** between this internet-streamed listening and the over-the-air shortwave listening you did earlier. Key point: the smartphone is using its cellular or Wi-Fi internet connection, not picking up the station's own radio signal. The audio travels as digital data packets, not as an analog radio signal.
 
 {{< drg/did-you-know >}}
 Radio Garden (radio.garden) is one of the most fascinating radio apps. It shows a 3D globe covered with green dots — each dot is a live radio station. Spinning to Lagos, Tokyo, or Reykjavik and hearing live local radio is a visceral demonstration of how radio connects the world.
