@@ -39,7 +39,7 @@ The same thing happens with planets:
 
 - **For inferior planets (Mercury, Venus):** These planets orbit faster than Earth and periodically overtake us. When Mercury or Venus is on the near side of the Sun and moving "past" Earth, it appears to move retrograde briefly.
 
-{{< drg/image src="images/retrograde-motion-diagram.avif" alt="A diagram showing Earth passing Mars in their orbits around the Sun, with numbered positions and corresponding apparent positions of Mars against the background stars showing a retrograde loop" >}}
+{{< drg/image src="images/mars-moves-backward.avif" alt="Earth on an inner orbit passes Mars on an outer orbit at five numbered times. The line from Earth to Mars swings up from time 1 to 2, down through 3 to 4, then up again to 5, so in the sky Mars goes forward, backward, then forward" caption="Positions are about 35 days apart. Mars never really backs up. Earth, on the faster inner track, passes it at 3." >}}
 
 {{< drg/did-you-know >}}
 Retrograde motion confused astronomers for over 1,500 years. The ancient Greek astronomer Ptolemy needed over 80 epicycles (circles on circles) to predict planetary positions in his Earth-centered model. Copernicus's Sun-centered model explained the same observations simply and elegantly — planets only appear to go backward because we are passing them.

@@ -55,8 +55,6 @@ Cold is the more common threat for astronomers. Standing or sitting still on a c
 - Do not use direct heat like a campfire or heating pad.
 - Seek medical attention for severe cases.
 
-{{< drg/image src="images/first-aid-cold-weather.avif" alt="A Scout helping another Scout wrap up in an emergency blanket on a cold observing night with a telescope nearby" >}}
-
 ### Dehydration
 
 Dehydration happens when your body loses more fluids than it takes in. You may not feel thirsty on a cool night, but your body is still losing water through breathing and perspiration.

@@ -45,9 +45,9 @@ Craters are circular depressions created by the impact of asteroids and comets o
 
 **Plato** — A dark-floored crater on the northern edge of Mare Imbrium. Its floor was flooded with lava, making it appear smooth and dark compared to the bright, rough highlands around it.
 
-**Aristarchus** — The brightest spot on the entire Moon. This crater is so reflective that it is sometimes visible on the unlit (earthshine) portion of the Moon. It sits on the western edge of a large plateau.
+**Aristarchus** — The brightest spot on the entire Moon. This crater is so reflective that it is sometimes visible on the unlit (earthshine) portion of the Moon. It sits on the southeastern edge of a raised block of land called the Aristarchus plateau.
 
-{{< drg/image src="images/labeled-moon-map.avif" alt="A photograph or detailed illustration of the full Moon with five maria and five craters labeled with connecting lines" >}}
+{{< drg/image src="images/moon-map-seas-and-craters.avif" alt="The full near side of the Moon with seven seas labeled, Imbrium, Procellarum, Nubium, Serenitatis, Crisium, Tranquillitatis and Fecunditatis, and five craters circled, Plato, Aristarchus, Kepler, Copernicus and Tycho" caption="Blue names are seas and yellow names are craters, as seen from the Northern Hemisphere. Some telescopes flip this view. Image: NASA/GSFC/Arizona State University." >}}
 
 ### How to Sketch the Moon
 

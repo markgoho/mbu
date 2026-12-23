@@ -27,7 +27,7 @@ These are the planets you can see without any telescope or binoculars:
 
 **Saturn** — The farthest visible planet and the faintest of the five, but still brighter than most stars. Saturn has a warm, golden color. Through a telescope, its famous rings are visible.
 
-{{< drg/image src="images/five-planets-lineup.avif" alt="An illustrated lineup of the five visible planets (Mercury, Venus, Mars, Jupiter, Saturn) with size comparisons and key identifying features labeled" >}}
+{{< drg/image src="images/venus-phases-from-earth.avif" alt="Five places of Venus on its orbit around the Sun and how it looks from Earth at each. 1, beyond the Sun: small and full. 2: gibbous. 3: half. 4, near Earth: a large crescent. 5, between Earth and the Sun: largest, and dark" caption="The Sun always lights half of Venus. What changes is how much of that half faces us, and how big Venus looks." >}}
 
 ### Why Some Planets Show Phases
 
@@ -41,7 +41,7 @@ Here is the key concept: **only planets that orbit between Earth and the Sun can
 
 Galileo's discovery of Venus's phases in 1610 was revolutionary — it proved that Venus orbits the Sun, not Earth, and helped confirm the Sun-centered model of the solar system.
 
-**Mars, Jupiter, and Saturn do NOT show a full range of phases.** These are **superior planets** — they orbit farther from the Sun than Earth does. Because we are always between them and the Sun (or close to it), we always see most of their sunlit side. Mars can show a slight "gibbous" phase (slightly less than full), but it never appears as a crescent. Jupiter and Saturn are so far away that they always look essentially full from our perspective.
+**Mars, Jupiter, and Saturn do NOT show a full range of phases.** These are **superior planets** — they orbit farther from the Sun than Earth does. They never pass between us and the Sun, so we always see most of their sunlit side. Mars can show a slight "gibbous" phase (slightly less than full), but it never appears as a crescent. Jupiter and Saturn are so far away that they always look essentially full from our perspective.
 
 {{< drg/did-you-know >}}
 When Galileo first observed Venus through his telescope in 1610, he saw it go through phases — from crescent to full — just like the Moon. This was impossible under the old Earth-centered model of the universe and was powerful evidence that Venus orbits the Sun.
@@ -55,7 +55,7 @@ Think of it like standing in a room with a lamp (the Sun) in the center:
 - If your friend moves to the side, the lamp illuminates half their face — a "quarter" phase.
 - If your friend is on the far side of the lamp, you see their fully lit face — a "full" phase.
 
-Now imagine a friend (Jupiter) who is always on the far side of the room from the lamp. No matter where they stand, the lamp always illuminates most of their face from your viewpoint. You never see their dark side because the lamp is always between you and them.
+Now imagine a friend (Jupiter) who walks around the lamp far outside you, near the walls of the room. From that far out, you and the lamp are in nearly the same direction, so the side of their face toward you is always the lit side.
 
 {{< drg/tip >}}
 To tell a planet from a star, watch for two clues: planets shine with a steady light (they do not twinkle as much as stars), and over weeks they slowly change position relative to the background stars. Stars stay fixed relative to each other.

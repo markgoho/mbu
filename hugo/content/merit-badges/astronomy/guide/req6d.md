@@ -29,7 +29,7 @@ Between these four phases are the transitional phases: **waxing crescent** (betw
 
 **Waxing** means the lit portion is growing. **Waning** means it is shrinking.
 
-{{< drg/image src="images/moon-phases-diagram.avif" alt="A circular diagram showing the Moon at eight positions around Earth with the Sun's light coming from one side, illustrating how the phase changes depending on the Moon's orbital position" >}}
+{{< drg/image src="images/moon-phases-eight-places.avif" alt="The Moon at eight places around Earth with sunlight from the right. The inner ring shows the half of the Moon that is lit. The outer ring shows the phase seen from Earth, counterclockwise from the Sun's side: new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, last quarter, waning crescent" caption="The inner ring is the view from above the North Pole. The outer ring is what you see from the Northern Hemisphere. Not to scale." >}}
 
 ### Why We Do Not Get Eclipses Every Month
 

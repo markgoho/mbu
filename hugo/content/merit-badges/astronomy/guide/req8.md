@@ -75,8 +75,6 @@ A star party is an event where you invite others to observe the sky with you. Ho
 - Consider having a star chart or app demonstration to start the evening.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/scout-star-party.avif" alt="A group of Scouts gathered around a telescope at a star party, with one Scout pointing at the sky and explaining something to the group" >}}
-
 ---
 
 ### Option D: Help an Astronomy Club Star Party

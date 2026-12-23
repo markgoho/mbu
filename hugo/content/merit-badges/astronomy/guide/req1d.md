@@ -31,11 +31,13 @@ There are several proven, safe ways to observe the Sun. Each method has its adva
 - Put the glasses on before looking up, and look away before removing them.
 - Do NOT use eclipse glasses with binoculars or a telescope — the concentrated light will melt through them.
 
-**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Cap or remove the finder scope too, because it has no filter. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning.
+**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Cap or remove the finder scope too, because it has no filter. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning. Fasten the filter so that wind or a bump cannot knock it off, and never use a small filter that screws into the eyepiece.
 
-**Solar Projection** — This method does not require looking at the Sun at all. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it or its finder scope!) and project the image onto a white card or screen held a foot or so behind the eyepiece. Cap the finder scope and the other side of the binoculars, and never leave the setup alone, so nobody can look into it. You will see a clear image of the Sun's disk, including sunspots. It works great for groups because everyone can see the projected image at once.
+**Solar Projection** — This method does not require looking at the Sun at all, but the light behind the eyepiece can burn skin and eyes, so do it only with an adult who has experience with it. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it or its finder scope!) and project the image onto a white card or screen held a foot or so behind the eyepiece. Cap the finder scope and the other side of the binoculars, and never leave the setup alone, so nobody can look into it. You will see a clear image of the Sun's disk, including sunspots. It works great for groups because everyone can see the projected image at once.
 
-**Pinhole Projection** — The simplest method of all. Poke a small hole in a piece of cardboard and hold it so sunlight passes through the hole onto a second piece of white paper. The hole acts like a tiny lens and projects a small image of the Sun. During a partial eclipse, you will see the Moon's shadow taking a bite out of the Sun's disk.
+**Pinhole Projection** — The simplest method of all. Poke a small hole in a piece of cardboard and hold it so sunlight passes through the hole onto a second piece of white paper. The hole projects a small image of the Sun. Stand with your back to the Sun and look only at the paper, never through the hole at the Sun. During a partial eclipse, you will see the Moon's shadow taking a bite out of the Sun's disk.
+
+{{< drg/image src="images/sun-three-safe-ways.avif" alt="Three safe ways to see the Sun: a person looks up wearing eclipse glasses; a telescope has a solar filter over its front end and a capped finder; a person with their back to the Sun holds up a card with a pinhole and looks at the small image of the Sun on a white screen" caption="The filter goes over the front of the telescope, never at the eyepiece. With a pinhole, look at the image on the screen, never through the hole at the Sun." >}}
 
 ### Observing Solar Eclipses
 
@@ -66,7 +68,7 @@ Planets like Mercury and Venus sometimes appear very close to the Sun in the sky
 - Use a planetarium app to know exactly where Mercury or Venus will appear relative to the Sun.
 
 {{< drg/tip >}}
-If you want to practice solar projection, try it with binoculars first. Cover one barrel with a lens cap, point the open barrel at the Sun (without looking through it!), and project the image onto a white card. You will be amazed at how clearly you can see sunspots using this simple technique.
+If you and an experienced adult want to practice solar projection, try it with binoculars first. Cover one barrel with a lens cap, point the open barrel at the Sun (without looking through it!), and project the image onto a white card. You will be amazed at how clearly you can see sunspots using this simple technique.
 {{< /drg/tip >}}
 
 {{< drg/external-link title="How to View the Sun Safely" url="https://eclipse.aas.org/eye-safety" description="The American Astronomical Society's comprehensive guide to safe solar viewing methods and recommended filters." >}}
