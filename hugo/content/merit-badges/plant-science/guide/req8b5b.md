@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b5b"
 req_path: "8.b.5.b"
 prev: "/merit-badges/plant-science/guide/req8b5a/"
-prev_title: "Bedding Plants"
+prev_title: "Bedding Plants Through the Season"
 next: "/merit-badges/plant-science/guide/req8b5c/"
-next_title: "Woody Ornamentals"
+next_title: "Woody Ornamentals in the Landscape"
 ---
 
 {{< drg/requirement number="8b5b" />}}
@@ -40,6 +40,8 @@ Pruning fruit plants serves distinct purposes from ornamental pruning:
 - **Berry bushes**: Blueberries benefit from removing oldest canes; raspberries and blackberries have specific first- and second-year cane management.
 - **Grapes**: Prune dramatically each dormant season—up to 90% of the previous year's growth is removed to control the fruiting zone and prevent overcrowding.
 
+Prune with both feet on the ground, and wear eye protection and gloves. Do not use a power saw or prune from a ladder. Leave high branches and anything near a power line to trained adults.
+
 Explain to your counselor *why* each cut you make is necessary—not just where to cut.
 
 ## Official Resources
@@ -65,6 +67,8 @@ Grafting joins the **scion** (desired fruiting variety) to a **rootstock** (chos
 - **Whip-and-tongue graft**: Interlocking cuts on same-diameter stock and scion; good for pencil-thick material
 - **Budding (T-bud)**: Insert a single bud under a flap of bark; used commercially for roses and fruit trees
 
+Grafting knives are very sharp. Practice on cut twigs first with an experienced adult, cut away from your body and your other hand, and wear a cut-resistant glove on the hand that holds the wood.
+
 Secure with grafting tape or strips and protect the union until the scion begins to grow. Document with photos if your graft is attempted before your counselor conference.
 
 ## Official Resources
@@ -82,7 +86,7 @@ Choose any one crop and describe the steps from harvest to a finished product. Y
 **Examples:**
 - **Pecans**: Harvested when husks split open; hulled, dried, and sorted; cracked mechanically or by hand; shelled halves graded and packaged.
 - **Grapes to raisins**: Harvested clusters laid on paper trays; sun-dried 2–4 weeks; mechanically harvested from trays; sorted, washed, dried further to target moisture content; packaged.
-- **Apples to cider**: Washed and sorted; ground into a mash (pomace); pressed to extract juice; juice filtered and pasteurized (or left raw for hard cider fermentation).
+- **Apples to cider**: Washed and sorted; ground into a mash (pomace); pressed to extract juice; juice filtered and pasteurized. Pasteurizing means heating the juice to kill germs. Raw cider can make people very sick, so if you make your own, have an adult help you pasteurize it first.
 
 Be specific—name the crop and walk through the major processing steps in order.
 

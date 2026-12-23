@@ -17,7 +17,7 @@ next_title: "Following the News"
 
 When the Continental Congress declared independence in 1776, they immediately formed a committee to design a national seal — a symbol that would represent the new nation to the world. Benjamin Franklin, John Adams, and Thomas Jefferson were all on the committee. After six years and three different committees, the final seal was approved.
 
-The motto "E Pluribus Unum" was placed on a ribbon held in the beak of the bald eagle at the center of the seal. The phrase came from an ancient Latin poem and had been used on the cover of a popular colonial magazine called *The Gentleman's Magazine*, where it described how many articles came together in a single publication. For the new nation, it described how many states — and many people — came together to form a single country.
+The motto "E Pluribus Unum" was placed on a ribbon held in the beak of the bald eagle at the center of the seal. Many colonists knew the phrase from *The Gentleman's Magazine*, a London magazine that printed it on its title page, where it described how many articles came together in a single publication. For the new nation, it described how many states — and many people — came together to form a single country.
 
 ### What Does It Mean?
 
@@ -30,7 +30,7 @@ Think about it this way:
 - **Out of many perspectives** — one democracy
 
 {{< drg/did-you-know >}}
-You can find "E Pluribus Unum" on every piece of U.S. currency. Check a quarter or a dollar bill — the motto is right there. It has appeared on American coins since 1795.
+Federal law requires "E Pluribus Unum" on every U.S. coin. Check a quarter — the motto is right there. It is also on the back of the one-dollar bill, as part of the Great Seal. The requirement calls it the "traditional" motto because Congress made "In God We Trust" the official national motto in 1956.
 {{< /drg/did-you-know >}}
 
 ### Where You Will Find It
@@ -38,8 +38,8 @@ You can find "E Pluribus Unum" on every piece of U.S. currency. Check a quarter 
 The motto appears on many national symbols and places:
 
 - **The Great Seal** — on official government documents, passports, and the back of the one-dollar bill
-- **U.S. coins and paper currency** — on virtually every denomination
-- **The Presidential Seal** — above the eagle's head
+- **U.S. coins** — on every one made today
+- **The Presidential Seal** — on the ribbon in the eagle's beak
 - **Government buildings** — carved into stone on federal buildings across Washington, D.C.
 - **Military insignia** — on the seals of many branches and agencies
 
@@ -47,7 +47,7 @@ The motto appears on many national symbols and places:
 
 ### Why It Matters Today
 
-"E Pluribus Unum" is a reminder that the strength of the United States has always come from its ability to bring together people with different ideas, different traditions, and different stories. The country was founded by immigrants. It has been built by people from every continent on Earth. Every time the nation has faced a challenge — whether a war, a natural disaster, or a social crisis — it has survived because people chose to work together.
+"E Pluribus Unum" is a reminder that the strength of the United States has always come from its ability to bring together people with different ideas, different traditions, and different stories. Native peoples lived here for thousands of years before the country began, and their nations are still here. Others came from every continent on Earth, some by choice and some brought by force as enslaved people. All of them built the country. Every time the nation has faced a challenge — whether a war, a natural disaster, or a social crisis — it has survived because people chose to work together.
 
 As a Scout, you see this principle at work every time your patrol or troop comes together. Each person brings different skills, different strengths, and different perspectives. When you combine them, the whole is greater than the sum of its parts. That is "E Pluribus Unum" in action.
 

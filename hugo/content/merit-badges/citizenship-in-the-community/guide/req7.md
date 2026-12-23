@@ -138,8 +138,8 @@ Research shows that people who volunteer as teenagers are twice as likely to con
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="VolunteerMatch — Find Volunteer Opportunities"
-    url="https://www.volunteermatch.org/"
+    title="Idealist — Find Volunteer Opportunities"
+    url="https://www.idealist.org/en/volunteer"
     description="Search for volunteer opportunities near you by cause, skill, or location. Many listings are open to youth volunteers." >}}
 
 ---

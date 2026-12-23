@@ -19,7 +19,7 @@ This badge is unusual because it combines hands-on science (you'll draw spectrum
 
 In 1895, Guglielmo Marconi sent the first radio signals across a field in Italy. By 1901 he had transmitted the letter "S" in Morse code across the Atlantic Ocean — 2,100 miles through empty air. People called it "wireless telegraphy," and it felt like magic.
 
-Radio transformed the 20th century. Ships at sea could call for help (the Titanic's distress calls in 1912 led directly to modern maritime radio laws). Families gathered around living room radios to hear news, music, and fireside chats from the president. During World War II, radio was the backbone of military communication — and after the war, thousands of returning servicemembers brought their radio skills home and launched the amateur radio hobby that thrives today.
+Radio transformed the 20th century. Ships at sea could call for help (the Titanic's distress calls in 1912 led directly to modern maritime radio laws). Families gathered around living room radios to hear news, music, and fireside chats from the president. During World War II, radio was the backbone of military communication — and after the war, thousands of returning servicemembers brought their radio skills home and joined the amateur radio hobby, which had started before World War I.
 
 Scouting embraced radio early. The Radio merit badge was first offered in 1923, making it over a century old — one of the longest-running merit badges in BSA history.
 

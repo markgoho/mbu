@@ -80,7 +80,7 @@ This is a setup requirement, not a speed requirement. Your goal is to create a c
 
 ### Start with the big decision
 
-Pick the process your counselor wants you to use for the hands-on welds in Req 6. That process determines which parts of the setup matter most. For example:
+Choose the process you will set up and use for the hands-on welds in Req 6. The choice is yours, but ask your counselor which machines are available. That process determines which parts of the setup matter most. For example:
 
 - **Stick** uses cables, holder, work clamp, and the correct electrode selection.
 - **MIG** adds wire feed, shielding gas, regulator/flowmeter, and polarity settings.
@@ -129,6 +129,6 @@ The inspection is not just a rule to slow you down. It is a chance to catch unsa
 If you can explain your station clearly — what process it is, what each component does, and why the area is safe — you are in great shape for the practical welds that come next.
 
 {{< drg/next-page
-    text="You have compared welding processes and planned a shop setup your counselor can inspect and approve."
+    text="You have compared welding processes and set up one of them for your counselor to inspect and approve."
     teaser="Next, put that setup to work by running beads and making simple joints on practice plates."
     url="/merit-badges/welding/guide/req6/" >}}

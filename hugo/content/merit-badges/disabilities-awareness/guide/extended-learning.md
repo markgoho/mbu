@@ -43,7 +43,7 @@ The beauty of universal design is that it helps everyone, not just people with d
 - **Textured sidewalk edges** (called truncated domes) alert people who are blind to street crossings — but they also warn distracted pedestrians looking at their phones.
 
 {{< drg/did-you-know >}}
-The typewriter, the telephone, and email were all originally developed for or by people with disabilities. The typewriter was invented to help a blind Italian countess write. Alexander Graham Bell's telephone grew out of his work with deaf students. And the first email system was developed at a university lab where a deaf engineer needed a way to communicate with colleagues.
+One of the first typewriters was built in Italy in the early 1800s so that a blind countess could write her own letters. Some of the letters she typed still exist.
 {{< /drg/did-you-know >}}
 
 ## C. Disability in Media — Representation Matters
@@ -81,7 +81,7 @@ The ADA was a watershed moment for disability rights in the United States, but t
 
 **2006 — Convention on the Rights of Persons with Disabilities (CRPD):** The UN adopted the CRPD, the first international treaty to address the rights of people with disabilities. It has been ratified by over 180 countries. (The United States signed the treaty in 2009 but has not yet ratified it.)
 
-**Present day:** Despite progress, roughly 80% of people with disabilities live in developing countries, where access to healthcare, education, and employment is severely limited. The World Health Organization estimates that 1 billion people worldwide — about 15% of the global population — live with some form of disability.
+**Present day:** Despite progress, roughly 80% of people with disabilities live in developing countries, where access to healthcare, education, and employment is severely limited. The World Health Organization estimates that 1.3 billion people worldwide — about 16% of the global population — live with a significant disability.
 
 ### What Scouts Can Do
 

@@ -17,7 +17,7 @@ This is a big responsibility — and an incredibly rewarding one.
 
 ### Choosing Your Play
 
-Your play needs to be at least 10 minutes long. You can use the play you wrote for Requirement 2, find a published one-act play, or choose a scene from a longer work. Consider these factors:
+Your play needs to be at least 10 minutes long. You can use the play you wrote for Requirement 2, or find a published one-act play. Published plays usually need permission from the publisher, and often a fee, before you perform them for an audience. Consider these factors:
 
 - **Cast size** — How many actors do you have available? Choose a play that matches your resources.
 - **Complexity** — For your first time directing, a simpler play with a clear story will let you focus on learning the craft.

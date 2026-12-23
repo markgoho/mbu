@@ -103,6 +103,7 @@ A few major orders show up often in basic insect study:
 - **Lepidoptera** — butterflies and moths. Wings covered in tiny scales.
 - **Diptera** — true flies. One pair of wings instead of two.
 - **Hymenoptera** — ants, bees, and wasps. Narrow waists are common, and many are social.
+- **Hemiptera** — true bugs, such as stink bugs, cicadas, and aphids. Mouthparts shaped like a beak for piercing and sucking.
 - **Orthoptera** — grasshoppers and crickets. Strong hind legs for jumping.
 - **Odonata** — dragonflies and damselflies. Long bodies, big eyes, strong flight.
 

@@ -58,7 +58,7 @@ Bone-dry ware looks sturdy, but it can snap or chip very easily. Handle greenwar
 
 **Porcelain** — A very fine, smooth clay body that fires hard and often white. It can be beautiful and translucent, but it is less forgiving to work with.
 
-**Glaze** — A glass-like coating that melts onto pottery during firing. Glaze can add color, texture, shine, food-safe surfaces, or waterproofing.
+**Glaze** — A glass-like coating that melts onto pottery during firing. Glaze can add color, texture, shine, or waterproofing. Not every glaze is safe for food.
 
 {{< drg/checklist title="A useful way to organize the terms" subtitle="Group them by what they describe" >}}
 

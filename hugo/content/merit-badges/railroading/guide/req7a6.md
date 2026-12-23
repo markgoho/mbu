@@ -61,10 +61,6 @@ If you are building for this requirement and do not have a power pack, borrow on
 
 Run a locomotive (and some cars, if you have them) around your layout. Then tell your counselor what you enjoyed most. This can be the building process, the moment a train first ran, the scenery work, or the wiring challenge — anything genuine.
 
-{{< drg/did-you-know >}}
-Some of the most famous model railroad layouts in the world were built by groups over many years. The California Zephyr module at the National Model Railroad Association (NMRA) national conventions is assembled fresh each year from hundreds of modules contributed by modelers around the country — all snapping together on a standard module spec.
-{{< /drg/did-you-know >}}
-
 {{< drg/checklist title="Ready to Show Your Counselor?" subtitle="Your layout should include all of these" >}}
 - Track is laid on roadbed and secured
 - Ballast is applied and glued around the ties

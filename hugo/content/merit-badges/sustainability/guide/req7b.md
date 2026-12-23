@@ -73,7 +73,7 @@ Every species plays a role in its ecosystem. Pollinators enable food production.
 **When disrupted:** When species go extinct, the ecosystem loses functions that may not be replaceable. The decline of bee populations, for example, threatens the pollination of crops worldwide.
 
 {{< drg/did-you-know >}}
-Earth's systems are so interconnected that scientists use the term "planetary boundaries" to describe nine critical thresholds. If we push past these boundaries, Earth may shift into a state that is fundamentally different — and potentially hostile to human civilization. As of now, six of the nine boundaries have been crossed.
+Earth's systems are so interconnected that scientists use the term "planetary boundaries" to describe nine critical thresholds. If we push past these boundaries, Earth may shift into a state that is fundamentally different — and potentially hostile to human civilization. A 2025 report found that seven of the nine boundaries have been crossed.
 {{< /drg/did-you-know >}}
 
 ## How These Systems Interact

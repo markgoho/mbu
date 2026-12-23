@@ -29,7 +29,7 @@ Throughout American history, leaders have used speeches to inspire, challenge, c
 
 First, get your counselor's approval for the speech you want to study. Pick one that genuinely interests you. Here are some well-known speeches to consider — but you are not limited to this list:
 
-- **George Washington's Farewell Address (1796)** — Warned against political parties and foreign entanglements as he left office after two terms.
+- **George Washington's Farewell Address (1796)** — Warned against political parties and foreign entanglements as he prepared to leave office after two terms. He never gave it as a speech; it was printed in newspapers. Ask your counselor whether it counts.
 - **Abraham Lincoln's Gettysburg Address (1863)** — Redefined the meaning of the Civil War and the promise of equality in just 272 words.
 - **Frederick Douglass, "What to the Slave Is the Fourth of July?" (1852)** — A powerful challenge to the nation to live up to its founding ideals.
 - **Franklin D. Roosevelt's First Inaugural Address (1933)** — "The only thing we have to fear is fear itself" — spoken during the Great Depression.

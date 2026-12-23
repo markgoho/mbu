@@ -70,7 +70,7 @@ Things to consider:
 In this scenario, a new student is being targeted because of their national origin. The comments about their speech, clothes, and the phrase "go back home where you came from" are examples of **xenophobia** — fear or hostility toward people from other countries.
 
 {{< drg/did-you-know >}}
-The United States has always been a nation of people from many different countries. As of the most recent census, more than 44 million Americans were born in another country. The diversity of backgrounds, languages, and traditions is one of the country's greatest strengths.
+The United States has always been a nation of people from many different countries. The Census Bureau estimates that more than 44 million people living here were born in another country. The diversity of backgrounds, languages, and traditions is one of the country's greatest strengths.
 {{< /drg/did-you-know >}}
 
 Things to consider:

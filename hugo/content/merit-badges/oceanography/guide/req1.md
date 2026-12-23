@@ -70,7 +70,7 @@ Coral reefs, kelp forests, estuaries, and deep-sea habitats support amazing biod
 Scientists have mapped much of the Moon and Mars in surprising detail, yet large parts of Earth's seafloor remain less familiar. There are still unknown habitats, species, and processes waiting to be studied.
 
 {{< drg/did-you-know >}}
-More people have walked on the Moon than have visited the deepest part of the ocean in person.
+Only 12 people have walked on the Moon. The deepest part of the ocean is almost as lonely: only a few dozen people have ever been there.
 {{< /drg/did-you-know >}}
 
 ## Putting It All Together

@@ -11,11 +11,11 @@ next_title: "Habitat Improvement Project"
 
 {{< drg/requirement number="5b" />}}
 
-Every morning, somewhere around 50 million Americans look out a window and watch birds at a feeder. Most of them see this as a relaxing hobby. You're going to turn it into something more disciplined — a systematic observation project that mirrors the kind of population monitoring real wildlife managers conduct. Two weeks of daily written records, feeder placement analyzed by habitat and season, and species you may never have noticed are right outside your window.
+Every day, millions of Americans look out a window and watch birds at a feeder. Most of them see this as a relaxing hobby. You're going to turn it into something more disciplined — a systematic observation project that mirrors the kind of population monitoring real wildlife managers conduct. Two weeks of daily written records, feeder placement analyzed by habitat and season, and species you may never have noticed are right outside your window.
 
 ## Building Your Feeders
 
-The requirement says "construct" — so you'll need to build at least the main feeder yourself, rather than buying one. The good news is that functional bird feeders are among the easier woodworking projects you'll encounter.
+The requirement says to "construct" bird **feeders**, more than one. That means building at least two yourself, not buying them. The good news is that functional bird feeders are among the easier woodworking projects you'll encounter.
 
 **Platform/tray feeder**: The simplest design. A flat board (16" × 16" or larger) with 1" sides to keep seed from blowing off and drainage holes drilled in the floor. Hang it from a branch or mount it on a pole. Attracts the widest variety of species.
 
@@ -33,12 +33,12 @@ Black-oil sunflower seed is the single best seed for attracting the most diverse
 
 Place feeders where you can observe them easily — a window you pass by frequently, or an outdoor spot where you can sit quietly. Placement also affects safety:
 
-- Within 3 feet of a window or more than 30 feet away: birds either don't build up enough speed to be injured in a window strike, or they're far enough that a strike is unlikely. The danger zone is 10–30 feet from a window.
+- Within 3 feet of a window or more than 30 feet away: birds either don't build up enough speed to be injured in a window strike, or they're far enough that a strike is unlikely. The danger zone is in between. Dots or tape in a pattern on the outside of the glass, no more than 2 inches apart, also help birds see it.
 - Near shrubs or brush piles where birds can perch and watch for predators before flying in
 - Away from areas with heavy foot traffic, which discourages timid species
 
 {{< drg/safety-first >}}
-Keep feeders and the ground beneath them clean. Bird feeders concentrate birds, which concentrates bacteria and fungal diseases like salmonellosis and aspergillosis. Scrub feeders with a 10% bleach solution weekly. Remove spoiled or wet seed. If you see sick-looking birds — puffed, lethargic, discharge from eyes — take feeders down for two weeks and let the birds disperse before cleaning and rehanging.
+Keep feeders and the ground beneath them clean. Bird feeders concentrate birds, which concentrates bacteria and fungal diseases like salmonellosis and aspergillosis. Every week or two, wash them with warm water and dish soap. To disinfect, have an adult help you soak the clean parts for 10 minutes in 1 part bleach mixed with 9 parts water, outdoors or with windows open. Rinse well and let them dry completely before you refill them. Wear gloves, never mix bleach with another cleaner, and wash your hands afterward. Remove spoiled or wet seed. Where bears live, put feeders up only when the bears are hibernating. If you see sick-looking birds — puffed, lethargic, discharge from eyes — take feeders down for two weeks and let the birds disperse before cleaning and rehanging.
 {{< /drg/safety-first >}}
 
 ## Your Two-Week Observation Project
@@ -53,7 +53,7 @@ Once your feeders are up, the main work is daily observation and recording. Here
 - **Weather conditions** (temperature, overcast/sunny, precipitation)
 
 {{< drg/did-you-know >}}
-Weather has a dramatic effect on feeder activity. On the day before a winter storm, birds "load up" on calories in anticipation — feeder activity can spike to 2–3 times normal. Scientists have documented that birds can detect dropping barometric pressure and respond by feeding more intensively, even before any visible weather change.
+Weather has a dramatic effect on feeder activity. On the day before a winter storm, birds "load up" on calories in anticipation. Scientists have documented that birds can detect dropping barometric pressure and respond by feeding more intensively, even before any visible weather change.
 {{< /drg/did-you-know >}}
 
 ## Identifying Your Visitors

@@ -47,7 +47,7 @@ The rail network depends on an enormous amount of physical infrastructure: hundr
 
 ### 3. Signaling and Train Control Technology
 
-Modern railroads operate sophisticated electronic systems that control train movements, prevent collisions, and manage traffic across thousands of miles of track. Positive Train Control (PTC) — the federally mandated collision-avoidance system — required hundreds of millions of dollars in technology from this sector.
+Modern railroads operate sophisticated electronic systems that control train movements, prevent collisions, and manage traffic across thousands of miles of track. Positive Train Control (PTC) — the federally mandated collision-avoidance system — required billions of dollars in technology and work.
 
 **What they do:**
 - Design and install wayside signals (trackside lights and signs)
@@ -56,7 +56,7 @@ Modern railroads operate sophisticated electronic systems that control train mov
 - Provide dispatch software and traffic management systems
 - Supply locomotive cab displays and event recorders
 
-**Major companies:** Wabtec Signal (formerly GE Signaling), Alstom, Siemens Mobility, Hitachi Rail (formerly Ansaldo), and Ansaldo STS.
+**Major companies:** Wabtec Signal (formerly GE Signaling), Alstom, Siemens Mobility, and Hitachi Rail (formerly Ansaldo STS).
 
 {{< drg/did-you-know >}}
 Positive Train Control (PTC) was mandated by Congress after the 2008 Chatsworth, California collision killed 25 people. Railroads spent an estimated $15 billion and over a decade implementing PTC across the U.S. network. The technology automatically stops a train if it is about to run a stop signal, exceed a speed limit, or enter a work zone.

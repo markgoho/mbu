@@ -173,7 +173,9 @@ A message sent in ten seconds can have legal, school, and personal consequences 
 {{< drg/be-prepared title="If a digital situation turns harmful" safety="true" >}}
 
 - **Stop replying if replying makes it worse.**
-- **Save evidence** with screenshots, usernames, and dates.
+- **Save evidence** such as messages, usernames, and dates. Do not delete your account or messages.
+- **Never screenshot, save, or forward a sexual image of anyone under 18**, even as proof. That can be a crime too. Show a trusted adult and let police or the National Center for Missing & Exploited Children (NCMEC) handle it.
+- **Do not pay or send more pictures** if someone threatens to share one. Paying rarely stops them, and it is not your fault. Report it at report.cybertip.org or call 1-800-THE-LOST. The free Take It Down service (takeitdown.ncmec.org) can help get images removed.
 - **Block and report** through the platform when appropriate.
 - **Tell a trusted adult** right away if threats, coercion, or explicit content are involved.
   {{< /drg/be-prepared >}}

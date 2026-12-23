@@ -61,9 +61,9 @@ Freedom of speech has limits. It does not protect threats of violence, incitemen
 
 Ratified in 1868, after the Civil War, the 14th Amendment is one of the most important amendments ever added to the Constitution. It has three key provisions:
 
-**Citizenship Clause** — Anyone born or naturalized in the United States is a citizen. This overturned the Supreme Court's Dred Scott decision, which had ruled that African Americans could not be citizens.
+**Citizenship Clause** — All people born or naturalized in the United States, "and subject to the jurisdiction thereof," are citizens. In 2026 the Supreme Court ruled again that this covers nearly every child born here. The clause overturned the Supreme Court's Dred Scott decision, which had ruled that African Americans could not be citizens.
 
-**Due Process Clause** — No state can deprive any person of life, liberty, or property without due process of law. This extended the protections of the Bill of Rights to apply against state governments, not just the federal government.
+**Due Process Clause** — No state can deprive any person of life, liberty, or property without due process of law. Over time, the Supreme Court has used this clause to apply most of the Bill of Rights to state governments, not just the federal government.
 
 **Equal Protection Clause** — No state can deny any person the equal protection of the laws. This clause has been the foundation for landmark civil rights cases, including Brown v. Board of Education (which ended school segregation) and Obergefell v. Hodges (which established marriage equality).
 

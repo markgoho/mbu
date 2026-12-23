@@ -57,7 +57,7 @@ Make a chart with dates, times, weather, and species seen. You do not need birds
 
 ### What makes the setup work
 
-Place it where birds feel safe, with cover nearby but not so close that predators can hide easily. Keep baths and feeders clean. If you use a feeder, use the right food and refill it consistently.
+Place it where birds feel safe, with cover nearby but not so close that predators can hide easily. Do not keep feathers, nests, or eggs that you find. Federal law protects most wild birds, and it is illegal to have these without a permit. Leave a nest with eggs or chicks alone. Keep baths and feeders clean. If you use a feeder, use the right food and refill it consistently.
 
 {{< drg/video
     title="DIY Birdhouse (video)"

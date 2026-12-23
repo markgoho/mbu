@@ -21,11 +21,15 @@ That makes relief printing both simple in concept and demanding in practice. The
 
 {{< drg/image src="images/relief-block-and-print.avif" alt="A printing block with a raised backward letter R beside the print, where the R reads forward" caption="Carve or set your design backward so the print reads the right way." >}}
 
+## Start With an Electronic Layout
+
+The requirement asks you to create your layout in electronic form and send it to the press or printer. If the shop has no way to do that, you may print a paper copy of the layout and scan it. Ask your counselor before you start how your layout will become a raised plate or block in your shop.
+
 ## Main Tasks for This Option
 
 {{< drg/checklist title="Relief Printing Workflow" subtitle="Think through the physical setup before beginning the run" >}}
 
-- **Prepare the layout**: Decide what text or image will be printed and how it should be arranged.
+- **Prepare the layout on a computer**: Decide what text or image will be printed and how it should be arranged.
 - **Set type or make the plate**: Build the raised image surface your counselor approves.
 - **Lock up the form**: Secure the type or plate so nothing shifts while printing.
 - **Ink and test**: Print trial sheets and adjust pressure or alignment.
@@ -45,7 +49,7 @@ This option also shows why older print shops needed skilled craftspeople. Settin
 Watch for how the raised image surface is prepared and how pressure affects the finished print.
 
 {{< drg/safety-first >}}
-Relief printing may involve sharp tools, hard pressure surfaces, rollers, and presses. Keep your hands clear of pinch points, handle blades carefully, and do not adjust equipment unless your counselor tells you to do so.
+Relief printing may involve sharp tools, hard pressure surfaces, rollers, and presses. A platen press can crush your hand. Run one only with an adult right beside you, and give it your full attention. When you carve a block, clamp it down, push the blade away from your body, and keep your other hand behind the blade. Old metal type contains lead, so do not eat or drink near it, and wash your hands with soap when you finish.
 {{< /drg/safety-first >}}
 
 ## What Good Relief Prints Show

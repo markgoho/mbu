@@ -50,7 +50,7 @@ When talking with your counselor, ask questions like these:
 This video helps you visualize the plate, blanket, and paper path before you stand next to the equipment.
 
 {{< drg/safety-first >}}
-Never reach into a running press or near moving rollers, gears, or feed mechanisms. Follow every shop instruction exactly, wear any required protective gear, and keep fingers, sleeves, and loose items away from the machine.
+Run the press only with an adult right beside you. Never reach into a running press or near moving rollers, gears, or feed mechanisms. Never look at the bright light that exposes the plate. Wash-up solvents burn easily and give off fumes, so wear gloves, keep air moving, and put used rags in a closed metal safety can. Follow every shop instruction exactly, wear any required protective gear, and keep fingers, sleeves, and loose items away from the machine.
 {{< /drg/safety-first >}}
 
 ## Signs of a Good Run

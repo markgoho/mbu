@@ -30,7 +30,7 @@ Wood kilns create long, labor-intensive firings and can leave ash effects on the
 
 ### Raku kilns
 
-Raku firing is usually fast and dramatic. Pieces are often removed while still glowing hot and placed into combustible materials, creating smoky surface effects. Because of the heat and rapid handling, raku demands strict adult supervision and serious safety practices.
+Raku firing is usually fast and dramatic. Pieces are often removed while still glowing hot and placed into combustible materials, creating smoky surface effects. Pulling pots from a hot kiln takes a knowledgeable adult, a fire suit, a face shield, insulating gloves, and shoes that will not melt or catch fire. On a visit, watch from where the staff tell you to stand. Finished raku is porous and not very strong, so it is for decoration, not for food or drink.
 
 {{< drg/safety-first >}}
 On a kiln-yard visit, stay with the host or instructor, follow marked paths, and never touch kiln surfaces, shelves, or ware unless you are clearly invited to do so. Even an idle kiln area may contain sharp materials, heavy shelves, and dangerous heat.

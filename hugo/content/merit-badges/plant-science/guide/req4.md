@@ -69,7 +69,7 @@ Soil texture refers to the size of the mineral particles:
 | **Silt** | Medium | Smooth, like flour |
 | **Clay** | Smallest | Sticky when wet |
 
-**Loam** — a roughly even mix of sand, silt, and clay — is considered the ideal garden soil because it drains well, holds moisture, and provides good nutrient retention.
+**Loam** — a mix of sand and silt with a smaller amount of clay — is considered the ideal garden soil because it drains well, holds moisture, and provides good nutrient retention.
 
 ## Soil Structure
 

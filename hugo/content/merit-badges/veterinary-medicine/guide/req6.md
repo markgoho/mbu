@@ -43,7 +43,7 @@ No matter which path you choose, your presentation should answer three questions
 Bring a notebook, ask permission before taking photos or recordings, and be ready to respect privacy rules. In a clinic, that means patient and client confidentiality. In a public-health or research setting, that may mean restricted spaces or information.
 
 {{< drg/safety-first >}}
-Observe professionally. Follow instructions, stay where you are told, wash your hands when asked, and do not touch animals, equipment, medicines, or samples unless a supervising adult clearly invites you to and says it is safe.
+Bring a parent, guardian, or other adult you trust. A Scout should not be alone with one adult, even on a job visit. Observe professionally. Follow instructions, stay where you are told, wash your hands when asked, and do not touch animals, equipment, medicines, or samples unless a supervising adult clearly invites you to and says it is safe.
 {{< /drg/safety-first >}}
 
 Start with the first option page. Even if you later choose 6b, it helps to see what a strong observation plan looks like.

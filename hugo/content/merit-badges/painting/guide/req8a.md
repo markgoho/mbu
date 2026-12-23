@@ -44,13 +44,15 @@ Your counselor will expect more than a job title. Build a short profile of the c
 
 ## Strong ways to gather information
 
+Get your parent or guardian's permission before you search the internet, interview someone, or visit a workplace.
+
 ### Interview a professional
 
 This is often the best method because it gives you real answers instead of generic ones. Ask what they wish they had known when they started, what tools they use most, and what part of the job surprises people.
 
 ### Visit a work site or shop
 
-If your parent or guardian approves and the visit is allowed, seeing the environment can teach you a lot. Notice whether the work is indoors or outdoors, how much prep is involved, what safety gear people use, and how organized the crew is.
+If your parent or guardian approves and the visit is allowed, seeing the environment can teach you a lot. Bring a parent or another adult you trust to a visit or interview. Notice whether the work is indoors or outdoors, how much prep is involved, what safety gear people use, and how organized the crew is.
 
 ### Use reliable career sources
 

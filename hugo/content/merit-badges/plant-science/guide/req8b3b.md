@@ -7,7 +7,7 @@ req_path: "8.b.3.b"
 prev: "/merit-badges/plant-science/guide/req8b3a/"
 prev_title: "Propagation Methods"
 next: "/merit-badges/plant-science/guide/req8b3c/"
-next_title: "Pruning Techniques"
+next_title: "Pruning with Purpose"
 ---
 
 {{< drg/requirement number="8b3b" />}}

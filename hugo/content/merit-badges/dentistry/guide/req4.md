@@ -86,6 +86,7 @@ The water-to-powder ratio matters. Too much water makes a weak, porous cast. Too
 
 - **Follow the manufacturer's instructions** for the exact ratio — it varies by brand.
 - **Add powder to water**, not the other way around, to reduce air bubbles.
+- **Protect your eyes and lungs.** Pour the powder slowly so you do not breathe the dust, and wear safety glasses near the model trimmer.
 - **Mix quickly but thoroughly** — you have a limited working time before the stone starts to set.
 - **Use the vibrator consistently** — it is your best tool for eliminating bubbles.
 {{< /drg/be-prepared >}}

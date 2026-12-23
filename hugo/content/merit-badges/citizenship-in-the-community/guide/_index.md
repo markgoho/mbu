@@ -17,14 +17,14 @@ This is one of the Eagle-required merit badges, and for good reason. A Scout is 
 
 ### Then — The Town Meeting
 
-In early America, citizenship was intensely local. Colonial towns held open meetings where every citizen could speak, vote, and shape the rules they all lived by. There were no professional politicians — ordinary people served as selectmen, constables, and tax collectors. If a road needed fixing or a school needed building, the community came together and made it happen.
+In early America, citizenship was intensely local. Many New England towns held meetings where voters could speak and shape the rules they all lived by. Not everyone had a say: in most places only men who owned property could vote, and women, enslaved people, and Native people were left out. There were few professional politicians — townspeople served as selectmen, constables, and tax collectors. If a road needed fixing or a school needed building, the community came together and made it happen.
 
 - **Purpose:** Self-governance, survival, mutual aid
 - **Mindset:** "This is our town and our responsibility"
 
 ### Now — The Connected Community
 
-Today, communities are larger and more complex, but the core idea is the same: citizens working together to solve shared problems. You can attend a city council meeting in person or stream it online. You can volunteer at a food bank, advocate for a new park, or organize a neighborhood cleanup — all before you are old enough to vote. Young people have more tools than ever to make their voices heard.
+Today, communities are larger and more complex, but the core idea is the same: citizens working together to solve shared problems. You can attend a city council meeting in person, and many are also shown online. You can volunteer at a food bank, advocate for a new park, or organize a neighborhood cleanup — all before you are old enough to vote. Young people have more tools than ever to make their voices heard.
 
 - **Purpose:** Civic participation, service, advocacy, belonging
 - **Mindset:** "I may be young, but I can still make a difference"
@@ -46,7 +46,7 @@ There are many ways to be an active citizen. Here are some of the most common �
 Volunteering means giving your time and energy to help others without being paid. It could be serving meals at a shelter, cleaning up a park, tutoring younger students, or helping at a community event. Volunteering is one of the most direct ways to strengthen your community.
 
 {{< drg/did-you-know >}}
-According to the Corporation for National and Community Service, volunteers contribute services worth over $180 billion to the U.S. economy every year. That is more than the annual revenue of most Fortune 500 companies.
+AmeriCorps reports that more than 75 million people volunteered through an organization in 2023, and that their time was worth more than $167 billion. That is more than the annual revenue of most Fortune 500 companies.
 {{< /drg/did-you-know >}}
 
 ### Civic Participation

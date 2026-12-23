@@ -26,7 +26,7 @@ A fishery improvement project addresses a specific problem in a water body — a
 - Removing accumulated debris that blocks fish passage in a small stream
 - Establishing a no-fishing buffer zone on a small pond and documenting changes over a season
 
-**Before you start**: Check with the water body owner and your state fish and wildlife agency. Many states regulate what can be done in or near water bodies, and some interventions require permits. Always get permission before working on land or water you don't own.
+**Before you start**: Check with the water body owner and your state fish and wildlife agency. Many states regulate what can be done in or near water bodies, and some interventions require permits. Always get permission before working on land or water you don't own. Work near water only with a buddy and an adult, wear a life jacket on or beside deep water, and stay out when it is cold, high, or fast. Contact 811 a few business days before you dig.
 
 {{< drg/video
     title="Fisheries Management: It's Better with Predators — Pew"

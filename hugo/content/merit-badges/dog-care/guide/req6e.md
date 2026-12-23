@@ -57,8 +57,8 @@ If your dog seems to be overheating:
 - **Move the dog to shade or a cooler area immediately.**
 - **Stop exercise right away.**
 - **Offer cool water in small amounts.**
-- **Use cool, not ice-cold, water on the body if needed.**
-- **Contact a veterinarian quickly if the dog seems weak, confused, or distressed.**
+- **Start cooling right away.** Wet the dog with cool water, not ice-cold water, and use a fan if you have one. Do not put the dog in an ice bath.
+- **Get to a veterinarian as soon as you can, even if the dog seems better.** Heatstroke is an emergency. Have an adult call the clinic on the way.
 {{< /drg/be-prepared >}}
 
 ### Match Care to Your Own Region

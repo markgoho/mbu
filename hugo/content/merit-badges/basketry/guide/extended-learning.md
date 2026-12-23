@@ -16,21 +16,21 @@ The reed you used for your merit badge projects was commercially prepared — cu
 
 **Willow** is the classic European basket-making material. Basket willows are grown specifically for weaving — they are coppiced (cut back to the base) each winter, and the long, straight shoots that grow the following year are harvested in fall. Fresh willow must be dried and then re-soaked before weaving, but it produces baskets with a beautiful, organic feel that commercial reed cannot match.
 
-**White oak splint** is a traditional material in Appalachian basketry. A freshly felled white oak log is pounded with a mallet until the growth rings separate into thin, flexible strips. This process, called "riving," requires considerable strength and skill, but the resulting splints are incredibly strong and durable.
+**White oak splint** is a traditional material in Appalachian basketry. A freshly cut white oak log is split into smaller and smaller pieces with a wedge-like blade called a froe and a heavy wooden hammer called a maul. Splitting wood this way is called "riving." The maker then splits and smooths the pieces into thin, flexible strips that are strong and durable.
 
 **Sweetgrass, pine needles, and raffia** are commonly used in coiled baskets. Sweetgrass (Hierochloe odorata) is especially prized by Native American weavers — it has a pleasant vanilla-like fragrance that lasts for years. Pine needles are abundant, free, and surprisingly strong when bundled and stitched into coils.
 
 **Birch bark** has been used for centuries by Indigenous peoples of the northern forests to create lightweight, waterproof containers. Bark is carefully peeled from living trees (without harming the tree), and then folded and stitched into baskets, canoes, and storage vessels.
 
 {{< drg/tip >}}
-If you want to try foraging your own basket materials, start with something accessible. Grapevines, honeysuckle vines, and cattail leaves can often be found in parks and backyards. Always get permission before harvesting on someone else's land, and never take more than you need.
+If you want to try foraging your own basket materials, start with something accessible. Grapevines, honeysuckle vines, and cattail leaves can often be found in backyards. Learn to recognize poison ivy, poison oak, and poison sumac first, because their vines and stems can grow in the same places. Always get permission from the landowner. Many parks do not allow any harvesting. Never take more than you need.
 {{< /drg/tip >}}
 
 ### C. Deep Dive: Basketry Traditions Around the World
 
 Basketry is a universal craft — every culture on Earth has its own basket-making traditions. Understanding these traditions deepens your appreciation for what you are doing and connects your work to a global community of makers.
 
-**Gullah-Geechee sweetgrass baskets** (Southeast United States) are coiled baskets made from sweetgrass, bulrush, and palmetto, sewn with strips of palm leaf. This tradition was brought to the Carolina Lowcountry by enslaved West Africans and has been passed down through families for over 300 years. Today, Gullah basket makers sell their work in the historic Charleston City Market and at roadside stands along Highway 17 in South Carolina. In 2023, Gullah sweetgrass basket making was recognized on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.
+**Gullah-Geechee sweetgrass baskets** (Southeast United States) are coiled baskets made from sweetgrass, bulrush, and palmetto, sewn with strips of palm leaf. This tradition was brought to the Carolina Lowcountry by enslaved West Africans and has been passed down through families for over 300 years. Today, Gullah basket makers sell their work in the historic Charleston City Market and at roadside stands along Highway 17 in South Carolina. In 2006, South Carolina made the sweetgrass basket its official state Lowcountry handcraft.
 
 **Japanese bamboo basketry** (called *take zaiku* or *chikugei*) produces incredibly refined, sculptural works using thin bamboo strips. Japanese basket makers train for years to master the intricate plaiting and twisting techniques required. Some bamboo baskets are designated as Important Cultural Properties and are displayed in museums alongside paintings and ceramics.
 
@@ -52,7 +52,7 @@ Once you have mastered the basics, here are some techniques that will push your 
 
 **Handles and lids.** Adding a handle transforms a basket from a container into a carrying tool. Handles can be wrapped, braided, or carved from a single piece of wood. Lids add functionality — a lidded basket can store and protect its contents. Both require careful fitting and attachment.
 
-**Dyeing and finishing.** Reed can be dyed with fabric dyes, natural plant dyes (walnut hulls, onion skins, berries), or commercial wood stains. Finished baskets can be sealed with a light coat of polyurethane or lacquer to increase durability and water resistance.
+**Dyeing and finishing.** Reed can be dyed with fabric dyes, natural plant dyes (walnut hulls, onion skins, berries), or commercial wood stains. Finished baskets can be sealed with a light coat of polyurethane or lacquer to increase durability and water resistance. Work with an adult, outdoors or with plenty of fresh air, away from flames, and wear gloves. Read the label first.
 
 {{< drg/tip >}}
 Start your first color project with just two colors in a simple twill pattern. As you gain confidence with color placement, add a third color and try more complex designs. Mistakes in color patterns are hard to fix, so plan carefully.

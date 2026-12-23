@@ -46,7 +46,7 @@ The welding arc gives off intense ultraviolet and infrared radiation. That can i
 Ways to prevent or lessen eye hazards:
 
 - Use the correct helmet and lens shade for the process and amperage.
-- Wear safety glasses under the helmet so you stay protected when chipping slag or grinding.
+- Wear safety glasses under the helmet so you stay protected when chipping slag or when someone nearby is grinding. Scouting America's tool rules let only adults use metal grinders.
 - Use welding curtains or shields so bystanders are protected too.
 - Never watch another welder's arc with unprotected eyes.
 

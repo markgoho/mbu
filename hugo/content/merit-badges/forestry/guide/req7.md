@@ -67,6 +67,8 @@ Once you describe a threat, ask what could make the situation better. The answer
 - **Wildfire or absence of fire**: prescribed burning, thinning, defensible space, education, and prevention.
 - **Insects and diseases**: monitoring, quarantine rules, removing infested material, increasing species diversity, and reducing tree stress.
 - **Overbrowsing or overgrazing**: fencing, herd management, rotational grazing, and protecting regeneration.
+- **Loss of pollinators**: protecting and planting native flowering plants, and using fewer insecticides.
+- **Air pollution**: cutting pollution from vehicles, power plants, and factories.
 - **Improper harvest**: better planning, stream buffers, erosion control, and regeneration standards.
 - **Urbanization**: smart land-use planning, green corridors, retaining tree cover, and invasive-species control.
 
@@ -81,6 +83,8 @@ If you discover a forest fire, your job is not to fight it. Your job is to repor
 3. **Give the best location you can** using road names, trail names, mile markers, GPS, landmarks, or map coordinates.
 4. **Warn nearby adults or staff** if you are in a park, camp, or recreation area.
 5. **Leave the area if directed or if the fire is spreading toward you.**
+
+The requirement also asks you to name your state or local wildfire control agency. In many states it is the state forestry agency. Look yours up before you meet with your counselor, and save its phone number.
 
 Professional crews may control a wildfire with hand tools, engines, dozers, aircraft, hose lays, fireline construction, burnout operations, and careful use of weather and terrain. They study wind, slope, fuels, and access before acting.
 

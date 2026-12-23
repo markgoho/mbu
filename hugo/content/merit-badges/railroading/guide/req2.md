@@ -26,10 +26,10 @@ By the 1960s, private railroads had been losing money on passenger trains for de
 
 In 1970, Congress passed the **Rail Passenger Service Act**, which created Amtrak (a contraction of "American track"). Amtrak launched on May 1, 1971, taking over the operation of most intercity passenger trains. The private railroads paid to join the program and handed off their passenger obligations; in return they could focus entirely on freight. The federal government would fund the losses.
 
-Today Amtrak is a government-owned corporation (not a federal agency, but dependent on federal funding) that operates about 300 trains per day to more than 500 destinations in 46 states. It carries roughly 30 million passengers per year.
+Today Amtrak is a government-owned corporation (not a federal agency, but dependent on federal funding) that operates about 300 trains per day to more than 500 destinations in 46 states. It carried a record 37.1 million passenger trips in its 2026 budget year.
 
 {{< drg/did-you-know >}}
-Amtrak owns only about 600 miles of track — mainly the Northeast Corridor between Washington, D.C. and Boston. For every other route, Amtrak trains run over tracks owned by freight railroads. This means Amtrak trains must yield to freight trains, which is one reason long-distance Amtrak trains often run late.
+Amtrak owns only about 600 miles of track — mainly the Northeast Corridor between Washington, D.C. and Boston. For every other route, Amtrak trains run over tracks owned by freight railroads. Federal law says Amtrak trains get preference over freight trains, but freight traffic still delays them, which is one reason long-distance Amtrak trains often run late.
 {{< /drg/did-you-know >}}
 
 ### Planning Your Rail Trip
@@ -95,7 +95,7 @@ Rail transit is not one thing — it is a family of systems, each designed for a
 
 **Characteristics:** Very high frequency (trains every 2–5 minutes at peak), high capacity (600–1,200 passengers per train), powered by third rail or overhead catenary.
 
-**Examples in the U.S.:** New York City Subway, Chicago L, Washington Metro (WMATA), BART (San Francisco Bay Area), Boston T (Red/Blue/Orange/Green Lines).
+**Examples in the U.S.:** New York City Subway, Chicago L, Washington Metro (WMATA), BART (San Francisco Bay Area), Boston T (Red, Orange, and Blue Lines; the Green Line is light rail).
 
 ### Light Rail Transit (LRT)
 
@@ -123,7 +123,7 @@ Rail transit is not one thing — it is a family of systems, each designed for a
 
 **What it is:** A rail system that runs on a single beam, either suspended beneath it (hanging monorail) or balanced on top. Most common in amusement parks and airports, but a few city systems exist.
 
-**Examples:** Seattle Monorail (short tourist/city link), Las Vegas Monorail (resort corridor), Disney's WEDway/PeopleMover systems.
+**Examples:** Seattle Monorail (short tourist/city link), Las Vegas Monorail (resort corridor), Walt Disney World Monorail (Florida).
 
 ### Automated People Movers (APM)
 
@@ -133,7 +133,7 @@ Rail transit is not one thing — it is a family of systems, each designed for a
 
 ### Maglev (Magnetic Levitation)
 
-**What it is:** A system that uses magnetic fields to lift and propel vehicles — no wheels or rails in contact. Nearly silent, extremely low friction, capable of very high speeds. Currently operational in Japan (SCMaglev) and China (Shanghai Transrapid).
+**What it is:** A system that uses magnetic fields to lift and propel vehicles — no wheels or rails in contact. Nearly silent, extremely low friction, capable of very high speeds. China's Shanghai Maglev and Japan's Linimo line near Nagoya carry passengers now. Japan is also testing and building a much faster line, the SCMaglev.
 
 **U.S. status:** No operational maglev passenger line exists in the U.S. as of 2026, but projects have been proposed for the Northeast Corridor.
 

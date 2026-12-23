@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/gardening/guide/req9b/"
-prev_title: "Req 9b — Gardening as a Hobby & Healthy Lifestyle"
+prev_title: "Gardening as a Hobby & Healthy Lifestyle"
 ---
 
 ## A. Keep Growing

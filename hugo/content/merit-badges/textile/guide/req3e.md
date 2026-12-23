@@ -18,6 +18,10 @@ Dyeing lets you see fabric finishing in action. The color of a textile is not ju
 
 Common natural dye sources include onion skins, red cabbage, turmeric, black beans, tea, avocado pits, and some berries or flowers. Different sources can produce very different shades depending on the fabric, the water, and whether a mordant or fixative is used.
 
+Use only plants you can name for certain and know are not poisonous. If you are not sure, use food from the kitchen.
+
+A **mordant** helps color hold to the fabric. Alum, sold in the spice section of many stores, is the one the merit badge pamphlet uses. Do not use chrome, tin, or copper mordants. They can harm you and pollute water.
+
 ## Start With the Right Fabric
 
 Natural fibers such as cotton, linen, silk, or wool usually accept natural dyes better than many synthetics. If you dye a polyester-rich fabric, the result may be weak or uneven.
@@ -49,7 +53,7 @@ These short videos can help if you want a resist pattern rather than a single so
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Work with adult supervision if you use hot pots, stovetops, or heated dye baths. Use tools and containers meant for craft work, not food preparation, and protect clothing and surfaces from stains.
+Get your parent or guardian's permission and help before you start. Hot dye baths can scald you. Wear rubber gloves for the mordant and the dye, and keep the room well ventilated. Use tools and containers meant for craft work, not food preparation, and protect clothing and surfaces from stains.
 {{< /drg/safety-first >}}
 
 ## Compare Your Two Dyes

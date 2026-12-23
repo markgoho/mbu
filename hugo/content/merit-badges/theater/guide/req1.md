@@ -22,7 +22,7 @@ Before you can create theater, you need to experience it. This requirement asks 
 - **Regional and professional theaters** — Larger cities have professional companies with seasons of shows
 - **Outdoor festivals** — Shakespeare in the Park and similar events are often free
 
-If live performances are not available near you, you can **read plays** instead. Your local library will have collections of plays. Here are some great choices for Scouts:
+Watching a play on television, on video, or as a movie does not count for this requirement. If live performances are not available near you, you can **read plays** instead. Your local library will have collections of plays. Here are some great choices for Scouts:
 
 - *Our Town* by Thornton Wilder — A classic about small-town life
 - *The Phantom Tollbooth* adapted by Susan Nanus — A fantasy adventure based on the beloved novel

@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b5d"
 req_path: "8.b.5.d"
 prev: "/merit-badges/plant-science/guide/req8b5c/"
-prev_title: "Woody Ornamentals"
+prev_title: "Woody Ornamentals in the Landscape"
 next: "/merit-badges/plant-science/guide/req8c/"
-next_title: "Field Botany Overview"
+next_title: "Option C: Field Botany"
 ---
 
 {{< drg/requirement number="8b5d" />}}
@@ -75,7 +75,7 @@ Nine techniques must be demonstrated. Here is what to know about each and *why* 
 
 **Fertilizing**: Replenishes nutrients that plants consume and rain leaches away. Match fertilizer type to plant needs (nitrogen for leafy growth, phosphorus for roots and flowers, potassium for overall vigor).
 
-**Pest management**: Identify the pest before treating. Integrated pest management (IPM) uses the least-harmful effective control first—physical removal, barriers, beneficial insects, then targeted pesticides as a last resort.
+**Pest management**: Identify the pest before treating. Integrated pest management (IPM) uses the least-harmful effective control first—physical removal, barriers, beneficial insects, then targeted pesticides as a last resort, used by an adult who follows the label.
 
 **Pruning**: Removing dead or diseased tissue, shaping plants, or pinching back growth to direct energy where it's needed (e.g., pinching basil tips to prevent bolting and promote leafy growth).
 

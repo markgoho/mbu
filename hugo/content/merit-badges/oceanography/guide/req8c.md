@@ -12,7 +12,7 @@ next_title: "Tools of Ocean Science"
 
 {{< drg/requirement number="8c" />}}
 
-This option is about explaining ocean science clearly to other people. A five-minute talk is not very long, so your job is to organize your ideas and choose a few strong examples instead of trying to say everything.
+This option is about explaining ocean science clearly to your troop. A five-minute talk is not very long, so your job is to organize your ideas and choose a few strong examples instead of trying to say everything.
 
 ## Choose Your Angle
 

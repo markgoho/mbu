@@ -127,7 +127,7 @@ The **ICJ** is the principal judicial body of the United Nations, located in The
 
 ### 5. World Health Organization (WHO)
 
-The **WHO** is a UN agency that works to promote health, keep the world safe, and serve the vulnerable. It coordinates international responses to disease outbreaks (like COVID-19 and Ebola), sets health guidelines, and supports vaccination campaigns. WHO's goal is the highest possible level of health for all people.
+The **WHO** is a UN agency that works to promote health, keep the world safe, and serve the vulnerable. It coordinates international responses to disease outbreaks (like COVID-19 and Ebola), sets health guidelines, and supports vaccination campaigns. WHO's goal is the highest possible level of health for all people. The United States left the WHO in January 2026.
 
 ### 6. Amnesty International
 

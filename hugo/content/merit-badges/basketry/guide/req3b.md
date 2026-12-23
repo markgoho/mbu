@@ -25,10 +25,10 @@ Just like the square basket, planning comes first:
 
 - **Size:** A 5- to 7-inch diameter base with 3- to 4-inch walls is a manageable first round basket.
 - **Materials:** Round reed for spokes (sizes #3 to #6 are common) and round or flat reed for weavers (a size or two thinner than the spokes).
-- **Number of spokes:** An odd number works best for simple weave — this ensures the over-under pattern alternates on each round. Start with 7 or 9 spokes.
+- **Number of spokes:** Continuous weaving needs an odd number of spokes around the wall, so the over-under pattern alternates on each round. If your base gives you an even number, split one spoke down the middle to make two.
 
 {{< drg/tip >}}
-If you use an even number of spokes, the simple weave pattern will not alternate properly — you will end up going over the same spokes every row. Either use an odd number or switch to a twining weave, which works with any number.
+If you use an even number of spokes, the simple weave pattern will not alternate properly — you will end up going over the same spokes every row. Split one spoke to get an odd number, weave one row at a time, or switch to twining, which works with any number.
 {{< /drg/tip >}}
 
 ### Materials You Will Need
@@ -68,7 +68,7 @@ The ends of round reed spokes can be sharp, especially after cutting. Be careful
 
 Just like the square basket, you need to bend the spokes upward to create walls. Gently bend each spoke at the edge of the base so it points upward. Because round reed is already somewhat curved, this step usually feels more natural than with flat reed.
 
-Soak the base in water again if the reed has dried out — cracking a spoke at this point means starting over.
+Mist the spokes with water first if the reed has dried out, and bend them slowly. Do not worry if a spoke cracks a little.
 
 #### 5. Weave the Walls
 

@@ -36,7 +36,7 @@ But the biggest revolution is not about technology — it is about prevention. F
 - **Impact:** The average American today has far fewer cavities than their grandparents did at the same age
 
 {{< drg/did-you-know >}}
-In 1900, the average American lost all of their teeth by age 50. Today, thanks to fluoride, better hygiene, and preventive care, most Americans keep the majority of their natural teeth for life.
+A century ago, many people expected to lose most of their teeth as they grew older. Today, thanks to fluoride, better hygiene, and preventive care, most Americans can keep their natural teeth for life.
 {{< /drg/did-you-know >}}
 
 ---

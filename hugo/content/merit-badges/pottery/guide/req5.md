@@ -95,7 +95,7 @@ When a figurine looks wrong, step back and check the silhouette. If the outline 
 
 {{< drg/inherited-requirement number="5c" req_path="5.c" />}}
 
-A functional form is something meant to be used: a cup, bowl, cylinder, or small vase. For most beginners, a straight cylinder is the best starting point because it teaches centering, opening, and pulling walls.
+A functional form is something meant to be used: a cup, bowl, cylinder, or small vase. If anyone will eat or drink from it, use a glaze labeled lead-free and safe for food, and have it fired the way the label says. For most beginners, a straight cylinder is the best starting point because it teaches centering, opening, and pulling walls.
 
 ### Key wheel-throwing stages
 

@@ -20,7 +20,11 @@ Ladders are useful because they put you where the work is. They are dangerous be
 
 ### Before climbing
 
-Check that the ladder is in good condition. Look for cracked rails, bent parts, loose feet, or anything slippery on the steps. Set it on firm, level ground. If the floor or soil is uneven, stop and fix that problem first instead of trying to balance the ladder with scrap wood or guesswork.
+Check that the ladder is in good condition. Look for cracked rails, bent parts, loose feet, or anything slippery on the steps. Set it on firm, level ground, away from doors and power lines. If the floor or soil is uneven, stop and fix that problem first instead of trying to balance the ladder with scrap wood or guesswork.
+
+### How high you may go
+
+Scouting America limits ladders on service projects. Scouts who are 14, or 13 and finished with eighth grade, may use only the first three steps. Working 4 feet up or higher is for adults only. Younger Scouts should paint from the ground, with a roller on an extension pole.
 
 ### While working
 
@@ -31,7 +35,7 @@ Keep three points of contact when climbing: two hands and one foot, or two feet 
     url="https://www.youtube.com/watch?v=b7ArZilnnTE" >}}
 
 {{< drg/safety-first >}}
-Do not stand on the top step or top cap of a step ladder unless the ladder is specifically designed for it. If the ladder is too short for the job, the fix is a taller ladder, not riskier behavior.
+Never stand or sit on the top or the shelf of a stepladder, and never have two people on one ladder. If you cannot reach from the steps you are allowed to use, leave that part to an adult.
 {{< /drg/safety-first >}}
 
 ## Personal hygiene matters on a paint job
@@ -71,7 +75,7 @@ PPE means personal protective equipment. It is the gear that creates a barrier b
 The right PPE depends on what you are doing.
 
 - Rolling low-odor interior wall paint in a ventilated room may need basic eye and skin protection.
-- Sanding an old painted surface may require much more serious dust protection.
+- Sanding makes dust, so wear eye protection and the dust mask or respirator the label calls for. Never sand paint that may contain lead.
 - Using strong cleaners or solvent-based coatings may require gloves and ventilation that go beyond a simple open window.
 
 {{< drg/checklist title="Ask these questions before you start" subtitle="They will tell you what protection you need" >}}

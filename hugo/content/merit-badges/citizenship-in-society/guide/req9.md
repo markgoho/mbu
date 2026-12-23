@@ -55,7 +55,7 @@ Active listening means giving someone your full attention when they speak — no
 - Resist the urge to jump in with your own story or advice
 
 {{< drg/did-you-know >}}
-Most people listen to respond, not to understand. Research shows that the average person remembers only about 25% of what they hear. Active listening is a skill that takes practice, but it dramatically improves your relationships and your ability to lead.
+Most people listen to respond, not to understand. Active listening is a skill that takes practice, but it dramatically improves your relationships and your ability to lead.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/active-listening-pair-plain.avif" alt="Two young people sitting face-to-face, one speaking and the other listening attentively with engaged body language" >}}

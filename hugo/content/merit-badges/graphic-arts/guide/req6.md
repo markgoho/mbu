@@ -34,6 +34,8 @@ You must choose exactly one option. This requirement is about seeing graphic art
 If you already enjoyed the production side of this badge, a commercial printing visit may be the best match. If you are more curious about careers and training, the school program or professional website option may give you better long-term insight.
 {{< /drg/tip >}}
 
+On a visit, bring a parent or another adult you trust, so you are never alone with one adult. Stay with your guide and away from the machines.
+
 No matter which option you choose, take notes during the experience. Write down what surprised you, what steps seemed most important, and how people in the field described their work. Those observations will make your counselor discussion stronger.
 
 You are ready to start exploring the field beyond your own project work.

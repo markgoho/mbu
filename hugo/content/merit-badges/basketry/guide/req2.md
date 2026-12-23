@@ -49,7 +49,7 @@ Coiled baskets are built by spiraling a bundle of material (the "core" or "found
 **Common uses:** Decorative bowls, storage containers, and ceremonial objects.
 
 {{< drg/did-you-know >}}
-The oldest known baskets are coiled fragments found in Guitarrero Cave in Peru, dating back roughly 10,000 to 12,000 years. That means people were weaving baskets thousands of years before they started making pottery.
+Pieces of woven plant fiber found in Guitarrero Cave in Peru are about 12,000 years old. They may have come from bags, baskets, or mats. That means people were weaving baskets thousands of years before they started making pottery.
 {{< /drg/did-you-know >}}
 
 ### Wicker Baskets
@@ -97,7 +97,7 @@ The simplest and most fundamental weave pattern. The weaver goes over one spoke,
 - **Look:** Even, uniform surface
 - **Strength:** Good for everyday baskets
 - **Best for:** Beginners and most basic basket projects
-- **Requirement:** Requires an odd number of spokes so the pattern alternates correctly on each row
+- **Number of spokes:** Any number works if you weave one row at a time and start each new row on the opposite side of a spoke. If you weave in one long spiral without stopping (called **continuous weave**), you need an odd number
 
 ### Twill Weave
 
@@ -117,9 +117,9 @@ Twining uses two weavers at the same time. The weavers twist around each other b
 
 ### Other Weaves Worth Knowing
 
-While you only need to describe three weaves, here are two more that you may encounter:
+While you only need to describe three weaves, here are two more terms that you may encounter:
 
-- **Randing** — A simple over-one, under-one weave using a single weaver, common in wicker baskets. Very similar to plain weave but specifically used with round reed on round forms.
+- **Randing** — Another name for plain weave done with a single weaver, often used for wicker baskets. Do not count it as a separate weave.
 - **Coiling stitch** — Used in coiled baskets. The stitching wraps around the core and attaches to the previous row. There are many named stitches (lazy stitch, figure-eight, Navajo), each producing a different look.
 
 {{< drg/image src="images/plain-twill-twining.avif" alt="Three weaves compared: plain goes over one and under one, twill goes over two and under two and shifts each row, and twining twists two weavers around each stake" caption="In twill, each row starts one stake over. That makes the diagonal steps." >}}

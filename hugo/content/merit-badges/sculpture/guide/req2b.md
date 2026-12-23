@@ -39,7 +39,7 @@ Clean and dry the fruit or vegetable. Decide how it will sit while the mold mate
 
 ### 2. Build the mold
 
-Plaster sets quickly, so have your materials ready before mixing. Work neatly and watch for trapped air bubbles. Your goal is to capture the shape without making the mold too thin or weak.
+The requirement asks for a **plaster** mold. Plaster sets quickly, so have your materials ready before mixing. Put the water in the container first, then sprinkle the plaster into it. Work neatly and watch for trapped air bubbles. Your goal is to capture the shape without making the mold too thin or weak.
 
 ### 3. Make the copy
 
@@ -53,13 +53,17 @@ Once the mold is ready, you can create a copy by filling it with casting materia
 - Let the mold set fully before trying to remove the original or cast the copy.
 {{< /drg/checklist >}}
 
+{{< drg/safety-first >}}
+Plaster gets hot as it sets, hot enough to cause serious burns. Never put your hand or any other part of your body into plaster to make a mold. If plaster splashes on you, rinse it off right away. Mix it with an adult nearby, wear eye protection and gloves, and do not breathe the powder.
+{{< /drg/safety-first >}}
+
 ## Watch for Common Problems
 
 Mold making can fail in ways that are useful to learn from. If the cast surface looks pitted, you may have trapped air bubbles. If the mold breaks, it may have been too thin or removed too roughly. If the copy sticks, the mold design may not allow easy release.
 
 That is why your explanation to the counselor matters. Even if the result is not perfect, you can still show strong understanding by explaining what happened and what you would change next time.
 
-The official website resource below walks through a fruit-and-vegetable mold project that can help you picture the full sequence before you begin.
+The official website resource below walks through a fruit-and-vegetable mold project that can help you picture the full sequence before you begin. It makes its molds from silicone, so do not copy that step. Your mold needs to be plaster.
 
 {{< drg/external-link
     title="Fruit and Vegetable Art - Silicone Moulds and Plaster Casts (website)"

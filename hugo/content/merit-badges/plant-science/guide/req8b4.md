@@ -7,7 +7,7 @@ req_path: "8.b.4"
 prev: "/merit-badges/plant-science/guide/req8b3d/"
 prev_title: "Planting a Tree or Shrub"
 next: "/merit-badges/plant-science/guide/req8b5/"
-next_title: "Choose a Growing Project"
+next_title: "Choose a Horticulture Project"
 ---
 
 {{< drg/requirement number="8b4" />}}

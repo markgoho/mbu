@@ -58,7 +58,7 @@ If age rules allow, help with cleaning, enrichment, events, or supply drives. Ev
 
 ### Shadow a Professional
 
-A veterinarian, trainer, groomer, or shelter worker can show you how much planning and communication happen behind the scenes. This is one of the best ways to connect badge knowledge to real life.
+A veterinarian, trainer, groomer, or shelter worker can show you how much planning and communication happen behind the scenes. Bring a parent or guardian. A Scout should not be alone with one adult. This is one of the best ways to connect badge knowledge to real life.
 
 ### Keep a Longer Training or Care Journal
 
@@ -84,11 +84,11 @@ The ASPCA shares resources on adoption, behavior, safety, and animal welfare. It
 
 <https://www.aspca.org>
 
-### The Humane Society of the United States
+### Humane World for Animals
 
-This organization provides information about animal protection, community support, and welfare issues affecting dogs and other animals.
+Until 2025 this group was called the Humane Society of the United States. It provides information about animal protection, community support, and welfare issues affecting dogs and other animals.
 
-<https://www.humanesociety.org>
+<https://www.humaneworld.org>
 
 ### Pet Partners
 

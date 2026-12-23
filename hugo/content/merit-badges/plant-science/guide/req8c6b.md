@@ -7,7 +7,7 @@ req_path: "8.c.6.b"
 prev: "/merit-badges/plant-science/guide/req8c6a/"
 prev_title: "Tree Inventory"
 next: "/merit-badges/plant-science/guide/req8c6b1/"
-next_title: "Visit Two Sites"
+next_title: "Choosing Two Transect Sites"
 ---
 
 {{< drg/requirement number="8c6b" />}}

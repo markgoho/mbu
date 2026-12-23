@@ -63,6 +63,8 @@ Being a passenger does not mean safety becomes someone else's problem. You still
 
 {{< drg/inherited-requirement number="8c" req_path="8.c" />}}
 
+### Check that you are allowed to ride
+If you are under 18, you can ride alone with Uber or Lyft only through a teen account that a parent or guardian sets up. Otherwise, an adult needs to ride with you.
 ### Verify the car before you get in
 
 Rideshare safety starts before the door opens. Check the app, the license plate, the car model, and the driver's name. Ask, "Who are you picking up?" instead of saying your own name first.

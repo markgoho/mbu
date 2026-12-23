@@ -24,7 +24,7 @@ In a typical restorative justice process, the victim, the offender, and members 
 
 ### Does It Work?
 
-Research from the University of Pennsylvania and other institutions shows that restorative justice programs reduce reoffending rates by 25–30% compared to traditional criminal processing. Victims who participate in restorative justice processes report higher satisfaction with the outcome than those whose cases go through traditional courts. They feel heard, they get answers to their questions ("Why did you do this to me?"), and they have a say in the resolution.
+Many studies have found that people who go through restorative justice programs are less likely to commit another crime, although results differ from program to program. Victims who participate in restorative justice processes report higher satisfaction with the outcome than those whose cases go through traditional courts. They feel heard, they get answers to their questions ("Why did you do this to me?"), and they have a say in the resolution.
 
 ### Where It's Used
 
@@ -47,7 +47,7 @@ When investigators arrive at a crime scene, their first job is to **secure and p
 ### Types of Forensic Evidence
 
 - **DNA evidence** — Extracted from blood, saliva, hair follicles, or skin cells. Modern techniques can develop a DNA profile from just a few cells left on a surface someone touched. The Combined DNA Index System (CODIS) database contains millions of profiles that can link suspects to crime scenes across the country.
-- **Fingerprint analysis** — Every person's fingerprints are unique, and they remain unchanged throughout life. The Integrated Automated Fingerprint Identification System (IAFIS) can search a fingerprint against a database of over 150 million records in minutes.
+- **Fingerprint analysis** — Every person's fingerprints are unique, and they remain unchanged throughout life. The FBI's Next Generation Identification (NGI) system can search a fingerprint against a database of millions of records.
 - **Digital forensics** — Recovering deleted files, tracing IP addresses, analyzing phone records, and extracting evidence from encrypted devices. This is the fastest-growing field in forensic science as more crime moves online.
 - **Ballistics** — Examining bullets and shell casings to determine what weapon fired them and linking them to other crime scenes through the National Integrated Ballistic Information Network (NIBIN).
 - **Trace evidence** — Analyzing tiny materials like fibers, glass fragments, paint chips, and soil samples that transfer between people, objects, and locations during a crime.

@@ -11,7 +11,7 @@ next_title: "Managed Forest Visit"
 
 {{< drg/requirement number="5" />}}
 
-You choose exactly **one** field experience for this requirement. The goal is to see forestry as a real-world practice, not just a set of definitions. Each option teaches you to observe, ask questions, and write a short report based on what you learned.
+You choose exactly **one** field experience for this requirement. Get approval from your parent or guardian **and** from your counselor before you start. The goal is to see forestry as a real-world practice, not just a set of definitions. Each option teaches you to observe, ask questions, and write a short report based on what you learned.
 
 ## Your Three Options
 

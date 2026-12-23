@@ -21,6 +21,8 @@ Archaeology does not end when artifacts are pulled from the ground. The final st
 
 Museum exhibits are how most people encounter archaeology. A well-designed exhibit does not just display objects — it tells a story, teaches a concept, and sparks curiosity. Helping prepare one gives you insight into how archaeologists communicate with the public.
 
+Whichever option you choose, you must work under the supervision of a qualified archaeologist or instructor.
+
 #### What an Exhibit Needs
 
 {{< drg/checklist title="Exhibit Planning Checklist" subtitle="Key elements of a good archaeological exhibit" >}}
@@ -63,14 +65,14 @@ Here are examples of experimental archaeology projects appropriate for Scouts (a
 
 **Fire starting** — Use a bow drill, hand drill, or flint-and-steel to create fire the way people did for thousands of years. (This connects to your Scouting skills too.)
 
-**Flintknapping** — Under careful supervision, learn to shape stone into tools by striking flakes off a core, just as people did for millions of years. This requires protective gear and expert guidance.
+**Flintknapping** — Under careful supervision, learn to shape stone into tools by striking flakes off a core, just as people did for millions of years. The flakes are razor sharp and the dust can scar your lungs. Work outdoors with an expert. Wear safety glasses, gloves, long pants, closed-toe shoes, and a dust mask, put a thick leather pad on your leg, and clean up every flake.
 
-**Natural dyes** — Experiment with plants, minerals, and other natural materials to dye fabric or cordage, recreating ancient coloring techniques.
+**Natural dyes** — Use only plants and minerals your instructor says are safe, and never use dye pots or spoons for food again. Experiment with plants, minerals, and other natural materials to dye fabric or cordage, recreating ancient coloring techniques.
 
-**Cooking with ancient methods** — Prepare food using techniques from the past — pit roasting, stone boiling (heating rocks and dropping them into water in a container), or grinding grain with a mano and metate.
+**Cooking with ancient methods** — Prepare food using techniques from the past — pit roasting, stone boiling (heating rocks and dropping them into water in a container, with your instructor picking the rocks), or grinding grain with a mano and metate.
 
 {{< drg/safety-first >}}
-Some experimental archaeology projects involve sharp tools, fire, or heated materials. Always work under qualified supervision. Wear appropriate protective equipment — safety glasses for flintknapping, gloves when handling hot stones, and closed-toe shoes for all hands-on work.
+Some experimental archaeology projects involve sharp tools, fire, or heated materials. Never heat rocks from a river, stream, or wet ground. Water trapped inside turns to steam, and the rock can explode. Move hot rocks with metal tongs or a shovel, never by hand. Always work under qualified supervision. Wear appropriate protective equipment — safety glasses for flintknapping, gloves when handling hot stones, and closed-toe shoes for all hands-on work.
 {{< /drg/safety-first >}}
 
 #### Writing Your Report
@@ -88,7 +90,7 @@ After your experiment, write a brief report covering:
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-In the 1990s, a team of researchers in England built a full-size replica of a Bronze Age boat using only tools and materials available 3,500 years ago. They then sailed it across the English Channel. The project revealed that ancient boat-building required far more skill and knowledge than anyone had previously estimated.
+A team in Dover, England, built a half-size copy of a 3,500-year-old Bronze Age boat with copies of Bronze Age tools. On the first try in 2012, it began to sink. The team fixed it, tried again, and it floated. That is experimental archaeology: even a failure teaches you something about how skilled the first builders were.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/experimental-archaeology.avif" alt="A Scout under instructor supervision carefully shaping a clay pot using the coil method, with finished examples of ancient-style pottery visible on a worktable nearby" >}}

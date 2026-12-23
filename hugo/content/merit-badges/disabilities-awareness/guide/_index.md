@@ -7,7 +7,7 @@ next: "/merit-badges/disabilities-awareness/guide/req1a/"
 next_title: "Key Terminology"
 ---
 
-One in four adults in the United States lives with some form of disability. That means in a troop of twenty Scouts, statistically five of them — or their parents, siblings, or close friends — are directly affected. Disabilities are not rare, they are not always visible, and they are not something that only happens to "other people." They are part of everyday life.
+More than one in four adults in the United States lives with some form of disability. That means in a room of twenty adults, about five have one. Disabilities are not rare, they are not always visible, and they are not something that only happens to "other people." They are part of everyday life.
 
 The Disabilities Awareness merit badge asks you to look at the world through a wider lens. You will learn the language people use to talk about disability, practice the etiquette that shows genuine respect, meet people who navigate the world differently than you do, and evaluate how well your school, place of worship, and community actually serve everyone. By the end, you will not just be aware — you will be an advocate.
 
@@ -71,7 +71,7 @@ Conditions like depression, anxiety disorders, bipolar disorder, PTSD, and schiz
 
 ### Learning Disabilities
 
-Dyslexia, dyscalculia, ADHD, and other learning disabilities affect how the brain processes information. A person with dyslexia might be highly intelligent and creative but struggle with reading. These disabilities do not reflect a person's effort or intelligence — they reflect differences in how the brain is wired.
+Dyslexia, dyscalculia, and other learning disabilities affect how the brain processes information. ADHD is a separate condition, but it can also make learning harder, and many people have both. A person with dyslexia might be highly intelligent and creative but struggle with reading. These disabilities do not reflect a person's effort or intelligence — they reflect differences in how the brain is wired.
 
 ### Invisible Disabilities
 

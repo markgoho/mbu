@@ -45,7 +45,7 @@ Here are some categories to help you brainstorm. This is not an exhaustive list 
 
 **Indigenous Peoples' Rights**
 - Formal apologies and recognition of the historical treatment of Native Americans
-- The establishment of the National Museum of the American Indian (2004)
+- The opening of the National Museum of the American Indian in Washington, D.C. (2004)
 
 **Cultural Moments**
 - Jackie Robinson breaking the color barrier in Major League Baseball (1947)

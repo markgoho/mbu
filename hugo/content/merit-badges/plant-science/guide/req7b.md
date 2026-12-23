@@ -24,11 +24,11 @@ You are not limited to this list, but these are common starting points for plant
 
 **Bonsai** — The art of growing miniature trees in containers. Bonsai blends horticulture, artistic design, and patient observation. Starter trees and basic tools run $30–80; advanced trees and pots can cost hundreds of dollars. The National Bonsai and Penjing Museum in Washington, D.C. and local bonsai clubs are excellent resources.
 
-**Beekeeping** — Beekeepers work directly with one of the most important pollinators on earth. A starter hive, protective equipment, and first-year supplies typically cost $300–600. Most states require registration with the state department of agriculture. The American Beekeeping Federation and local beekeeping associations offer beginner courses and mentorship.
+**Beekeeping** — Beekeepers work directly with one of the most important pollinators on earth. Expect to spend several hundred dollars or more on a starter hive, bees, protective equipment, and first-year supplies. You need an experienced beekeeper beside you, and you should skip this hobby if you have a severe sting allergy. Most states require registration with the state department of agriculture. The American Beekeeping Federation and local beekeeping associations offer beginner courses and mentorship.
 
 **Fairy gardening / miniature gardens** — Creating small-scale planted landscapes in containers or garden beds. Low startup cost ($20–50), highly creative, and a good introduction to container horticulture and plant selection.
 
-**Foraging** — Learning to identify and harvest wild edible and medicinal plants. Requires strong plant identification skills (directly from this badge) and knowledge of local regulations. Local foraging guides, herbalist organizations, and nature centers often offer guided walks.
+**Foraging** — Learning to identify and harvest wild edible and medicinal plants. Requires strong plant identification skills (directly from this badge) and knowledge of local regulations. Local foraging guides and nature centers often offer guided walks. **This hobby can kill you if you guess wrong.** Some deadly plants and mushrooms look almost the same as safe ones. Never eat any wild plant or mushroom unless an expert who is there with you has identified it and a parent agrees. A phone app or a photo is not enough.
 
 ## What to Research
 
@@ -58,7 +58,7 @@ Your counselor will ask about both. Here are some examples to get you thinking:
 | Native plant garden | Plant a 4×4-foot pollinator patch with 3 species | Replace the front lawn with a certified wildlife habitat |
 | Bonsai | Style one juniper into a basic upright form | Develop a 10-year-old tree with established nebari |
 | Beekeeping | Complete a beginner course and join a local club | Manage two thriving hives and harvest honey |
-| Foraging | Confidently identify 10 local edible plants | Lead a guided foraging walk for friends or family |
+| Foraging | Confidently identify 10 local edible plants | Take a multi-day course with an expert forager |
 
 {{< drg/video
     title="Fairy Gardens"

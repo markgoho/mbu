@@ -37,7 +37,7 @@ Violations of ARPA can result in fines of up to $100,000 and prison sentences of
 
 Archaeological protection extends beyond national borders. Several international agreements help protect sites worldwide:
 
-**UNESCO World Heritage Convention (1972)** — Countries that sign this treaty agree to identify, protect, and preserve cultural and natural heritage sites of "outstanding universal value." There are more than 1,100 World Heritage Sites around the world, including archaeological sites like Machu Picchu, the Pyramids of Giza, and Mesa Verde.
+**UNESCO World Heritage Convention (1972)** — Countries that sign this treaty agree to identify, protect, and preserve cultural and natural heritage sites of "outstanding universal value." There are more than 1,200 World Heritage Sites around the world, including archaeological sites like Machu Picchu, the Pyramids of Giza, and Mesa Verde.
 
 **1970 UNESCO Convention** — Addresses the illegal import, export, and transfer of cultural property. It aims to prevent the international trade in looted artifacts by requiring countries to return stolen cultural objects.
 

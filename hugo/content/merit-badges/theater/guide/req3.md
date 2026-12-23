@@ -26,6 +26,7 @@ Backstage areas are often dark, cluttered with props, and crisscrossed with cabl
 - Always use a work light when moving backstage
 - Never run on stage or backstage
 - Keep walkways and emergency exits clear of props and equipment
+- Stay back from the edge of the stage, an open trapdoor, and the orchestra pit
 - Use glow tape on step edges and obstacles in dark areas
 
 **Electrical Hazards**
@@ -41,6 +42,7 @@ Theaters use a huge amount of electrical equipment — lighting instruments, sou
 
 Scenery pieces, lighting instruments, and tools are often suspended above the stage. The fly system (used to raise and lower scenery) involves heavy counterweights.
 
+- Leave the fly system, its ropes, and its counterweights to trained adults
 - Never stand directly under scenery being raised or lowered
 - Always call out "heads!" before lowering anything from above
 - Secure all tools and hardware when working at height
@@ -54,6 +56,17 @@ Building scenery involves power saws, drills, paint, and other shop tools.
 - Use hearing protection around loud power tools
 - Keep your workspace clean and organized
 - Never use a tool you have not been trained on — ask for instruction first
+- Leave power saws to adults
+
+**Fire, Weapons, and Fog**
+
+- Keep scenery, curtains, and costumes away from hot lights and open flames
+- Never use a real weapon as a prop, and never point a prop weapon at anyone unless the adult in charge has set and rehearsed the move
+- Tell the director if fog, dust, or paint fumes bother your breathing
+
+**Dressing Rooms**
+
+- Youth and adults change in separate spaces, and nobody takes phones or cameras in
 
 {{< drg/checklist title="Theater Safety Basics" subtitle="Know these before you start any theater work" >}}
 - Location of all emergency exits and fire extinguishers.

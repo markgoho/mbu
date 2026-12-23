@@ -67,7 +67,7 @@ Goats are one of the most versatile livestock species. They produce milk, meat, 
 
 ### Hogs
 
-Pork is the most widely consumed meat in the world. Modern hog production focuses on efficient growth, lean meat quality, and animal welfare. Breeds like the Yorkshire, Duroc, and Hampshire have been refined over generations to produce high-quality pork.
+Pork is one of the two most produced meats in the world, along with chicken. Modern hog production focuses on efficient growth, lean meat quality, and animal welfare. Breeds like the Yorkshire, Duroc, and Hampshire have been refined over generations to produce high-quality pork.
 
 ### Poultry
 

@@ -27,7 +27,7 @@ The skills you've been building throughout this badge — field observation, dat
 
 **Salary range**: Entry-level state wildlife biologist positions typically start at $35,000–$50,000 depending on the state. Federal positions start somewhat higher under the General Schedule pay system ($45,000–$65,000 at GS-7 or GS-9). Senior biologists and managers can earn $70,000–$100,000+.
 
-**Job outlook**: Employment of zoologists and wildlife biologists is projected to grow about 5% over the next decade (Bureau of Labor Statistics). Competition for state positions can be intense, and field experience differentiates candidates.
+**Job outlook**: Employment of zoologists and wildlife biologists is projected to grow about 4% from 2025 to 2035, and the median pay was $76,780 in May 2025 (Bureau of Labor Statistics). Competition for state positions can be intense, and field experience differentiates candidates.
 
 ### 2. Fisheries Biologist
 

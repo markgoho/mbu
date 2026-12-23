@@ -55,7 +55,7 @@ Plays rely on dialogue, action, and stagecraft to tell their stories — no sing
 Comedy theater is built to make you laugh, from scripted farces to completely unscripted improv shows where performers make everything up on the spot based on audience suggestions. Improv builds quick thinking, teamwork, and confidence — skills that help far beyond the stage.
 
 {{< drg/did-you-know >}}
-The world's longest-running play is Agatha Christie's *The Mousetrap*, which has been performed in London's West End since 1952 — over 70 years of continuous performances.
+The world's longest-running play is Agatha Christie's *The Mousetrap*, which has been performed in London's West End since 1952 — for more than 70 years. It closed only for the COVID-19 shutdown in 2020 and 2021.
 {{< /drg/did-you-know >}}
 
 ### Community and School Theater

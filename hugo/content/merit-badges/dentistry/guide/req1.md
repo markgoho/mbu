@@ -36,7 +36,7 @@ When you look at a dental X-ray, you should be able to identify:
 - **Dark spots or shadows** — possible areas of decay
 
 {{< drg/did-you-know >}}
-Wilhelm Roentgen discovered X-rays in 1895. Just 14 days later, a dentist in New Orleans named C. Edmund Kells took the first dental X-ray in the United States. Dental X-rays were one of the very first medical applications of this new technology.
+Wilhelm Roentgen discovered X-rays in 1895. About two weeks after the news came out, a German dentist named Otto Walkhoff took the first dental X-ray, of his own teeth. In 1896, C. Edmund Kells, a dentist in New Orleans, was one of the first people to take dental X-rays in the United States. Dental X-rays were one of the very first medical applications of this new technology.
 {{< /drg/did-you-know >}}
 
 ## Requirement 1b: Draw and Label a Lower Molar

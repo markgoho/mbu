@@ -45,7 +45,7 @@ Use this as a starting point for your research and reflection:
 
 ### Locomotive Engineer
 
-Engineers are responsible for operating the locomotive safely and efficiently. They follow the dispatcher's instructions, manage throttle and brakes, and respond to signal indications. Becoming an engineer typically starts as a conductor, with a multi-year apprenticeship and qualification process. Engineers are well compensated — starting salaries at Class I railroads often exceed $70,000, with experienced engineers earning $100,000+.
+Engineers are responsible for operating the locomotive safely and efficiently. They follow the dispatcher's instructions, manage throttle and brakes, and respond to signal indications. Becoming an engineer typically starts as a conductor, with a multi-year apprenticeship and qualification process. Engineers are well paid for a job that does not need a college degree. Look up current pay in the Bureau of Labor Statistics Occupational Outlook Handbook (bls.gov/ooh).
 
 ### Train Dispatcher
 
@@ -61,7 +61,7 @@ Positive train control (PTC), advanced dispatch software, locomotive monitoring 
 
 
 {{< drg/did-you-know >}}
-Class I freight railroads provide some of the best-compensated blue-collar jobs in the country. Locomotive engineers at BNSF, Union Pacific, and CSX regularly earn $90,000–$130,000 per year with full benefits, because the job requires skill, responsibility, and irregular hours. Union contracts govern most operating positions.
+Class I freight railroads provide some of the best-compensated blue-collar jobs in the country. The pay is good because the job requires skill, responsibility, and irregular hours. Union contracts govern most operating positions.
 {{< /drg/did-you-know >}}
 
 ## Talking to Your Counselor

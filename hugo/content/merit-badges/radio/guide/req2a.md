@@ -182,7 +182,7 @@ This requirement asks you to create a visual map of the radio spectrum — the r
 
 {{< drg/inherited-requirement number="2a1" req_path="2.a.1" />}}
 
-Your chart should show frequencies from **300 kHz** (the low end of the medium-frequency band) to **3,000 MHz** (the upper edge of the UHF band, which is also the start of microwaves). That's a factor of 10,000 in frequency — so you'll want to use a **logarithmic scale** rather than a linear one.
+Your chart should show frequencies from **300 kHz** (the low end of the medium-frequency band) to **3,000 MHz** (the upper edge of the UHF band). That's a factor of 10,000 in frequency — so you'll want to use a **logarithmic scale** rather than a linear one.
 
 ### How to Set Up Your Chart
 
@@ -209,7 +209,7 @@ The International Telecommunication Union (ITU) divides the radio spectrum into 
 | High Frequency | HF | 3 MHz – 30 MHz | Shortwave, long-distance skywave propagation |
 | Very High Frequency | VHF | 30 MHz – 300 MHz | FM broadcast, TV channels 2–13, public safety |
 | Ultra High Frequency | UHF | 300 MHz – 3,000 MHz | TV channels 14+, cellular, Wi-Fi, GPS |
-| Microwave | — | 3,000 MHz and above | Satellite links, radar, 5G mmWave |
+| Microwave | — | About 1,000 MHz and above, so it overlaps the top part of UHF | GPS, Wi-Fi, satellite links, radar |
 
 Color-code or shade each band on your chart so the boundaries are visually clear.
 
@@ -251,7 +251,7 @@ Wi-Fi and Bluetooth share the same 2.4 GHz band — that's why your Bluetooth he
 
 - Use **arrows or brackets** to show that a service spans a range, not just a single point.
 - **Label clearly** — small text next to each service mark, with a line pointing to its position on the frequency axis.
-- Four amateur bands is the minimum. If you have room, adding all six listed above shows real depth.
+- Four amateur bands is the minimum. If you have room, adding all seven listed above shows real depth.
 - Your counselor will want to see that you understand *where* things live in the spectrum and *why* — lower frequencies travel farther but carry less data; higher frequencies carry more data but need line-of-sight.
 
 ---

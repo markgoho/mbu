@@ -18,7 +18,7 @@ Most international agreements begin when countries recognize a shared problem th
 
 Negotiations can take months or even years. Each country arrives with its own interests, red lines, and domestic political pressures. Diplomats draft language, argue over details, make compromises, and revise the text dozens of times. Even the word order in a single sentence can be debated for days because each word carries legal weight.
 
-Once a treaty text is agreed upon, countries "sign" it — but signing is just the beginning. Most treaties require **ratification**, meaning each country's legislature must formally approve it before it becomes binding. In the United States, the Senate must ratify treaties by a two-thirds vote. Some treaties have been signed but never ratified, meaning the U.S. agreed in principle but never made it law.
+Once a treaty text is agreed upon, countries "sign" it — but signing is just the beginning. Most treaties require **ratification**, meaning each country's legislature must formally approve it before it becomes binding. In the United States, two-thirds of the senators present must approve a treaty before the president can ratify it. Some treaties have been signed but never ratified, meaning the U.S. agreed in principle but never made it law.
 
 After ratification, implementation begins. Countries must change their own laws, create enforcement mechanisms, and report on compliance. International bodies monitor whether countries are keeping their promises. When disputes arise, they may be resolved through the mechanisms you learned about in Requirement 4 — negotiation, mediation, arbitration, or international courts.
 

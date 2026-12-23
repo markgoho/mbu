@@ -81,7 +81,7 @@ Feathers do far more than enable flight. They are critical for survival in every
 
 **Waterproofing:** Ducks and other waterfowl have tightly interlocking outer feathers coated with oil from the preen gland near the tail. This creates a waterproof barrier that keeps the soft down feathers (and the bird's skin) completely dry, even after hours of swimming.
 
-**Insulation:** Penguins have the densest feathers of any bird — about 100 feathers per square inch. This extreme insulation allows them to survive Antarctic temperatures far below zero.
+**Insulation:** Penguins have short, stiff feathers packed close together, with fluffy down underneath. This helps them stay warm in icy water and wind.
 
 **Camouflage:** Many ground-nesting birds (like the American Woodcock or Killdeer) have mottled brown plumage that blends perfectly with leaves, soil, and grass. A sitting woodcock is nearly invisible from a few feet away.
 

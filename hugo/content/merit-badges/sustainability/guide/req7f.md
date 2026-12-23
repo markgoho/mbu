@@ -13,7 +13,7 @@ next_title: "Campout Observations"
 
 ## Temperature Change Over 100+ Years
 
-NASA and NOAA maintain detailed records of global temperatures dating back to 1880. These records show a clear pattern: Earth's average surface temperature has risen by about 1.1°C (2°F) since the late 1800s, with most of the warming occurring since the 1970s.
+NASA and NOAA maintain detailed records of global temperatures dating back to 1880. These records show a clear pattern: Earth's average surface temperature was about 1.4°C to 1.5°C (2.6°F) higher in 2025 than in the late 1800s, with most of the warming occurring since the 1970s.
 
 World maps showing temperature change over time — called **temperature anomaly maps** — use color coding to show which regions have warmed and by how much. Key observations from these maps:
 

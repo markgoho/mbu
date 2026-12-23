@@ -25,7 +25,8 @@ This process works best with strong shapes, limited colors, and designs that do 
 
 - **Finalize the artwork**: Simplify shapes and make sure the design suits the surface.
 - **Create the stencil**: Use a hand-cut or photographic method approved by your counselor.
-- **Attach and mask the screen**: Block any areas where stray ink could leak.
+- **Prepare the screen**: Stretch and clean the mesh yourself, with your counselor's help.
+- **Attach the stencil and mask the screen**: Block any areas where stray ink could leak.
 - **Register the material**: Keep each shirt, page, or surface in the same position.
 - **Print the run**: Apply ink consistently and produce at least 20 copies.
   {{< /drg/checklist >}}
@@ -45,7 +46,7 @@ If the first print looks good but the next ones drift up or to the side, your re
 Watch how the screen is prepared and how the squeegee pressure affects the result.
 
 {{< drg/safety-first >}}
-Inks, emulsions, cleaning chemicals, and washout areas all require care. Wear the protection your counselor requires, keep chemicals off your skin and out of your eyes, and never rush when using blades, lights, or cleanup materials.
+Choose water-based ink if you can, because it washes up with water. Other inks need solvents that burn easily and give off fumes. Use those only with an adult, with gloves, moving air, and no flames nearby. Ask your counselor how to get rid of solvent-soaked rags. Never look at the ultraviolet light that exposes a stencil. It can damage your eyes. Wear the protection your counselor requires, keep chemicals off your skin and out of your eyes, and never rush when using blades, lights, or cleanup materials.
 {{< /drg/safety-first >}}
 
 ## Making the Run Look Consistent

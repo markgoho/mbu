@@ -25,7 +25,7 @@ For most of human history, people lived their entire lives within a few miles of
 
 ### Now — A Connected Planet
 
-Today, you can video-call a Scout in Kenya, read a newspaper from Japan, and track a humanitarian crisis in real time — all from your phone. The United Nations, founded in 1945 after the devastation of World War II, brought 193 countries together to work on shared problems like poverty, disease, and conflict. International organizations, trade agreements, and the internet have made the world smaller and more interdependent than ever before.
+Today, you can video-call a Scout in Kenya, read a newspaper from Japan, and track a humanitarian crisis in real time — all from your phone. The United Nations, founded in 1945 after the devastation of World War II, now brings 193 countries together to work on shared problems like poverty, disease, and conflict. International organizations, trade agreements, and the internet have made the world smaller and more interdependent than ever before.
 
 - **Mindset:** "What happens across the world affects me, and I can affect it too."
 - **Communication:** Instant, global, multilingual.
@@ -45,7 +45,7 @@ Being a "citizen of the world" means different things depending on how you look 
 
 ### Political Citizenship
 
-Political citizenship is the legal relationship between a person and a country. It determines your rights (like voting and free speech), your duties (like obeying the law), and your obligations (like paying taxes or serving on a jury). Every country defines citizenship differently, and some people hold citizenship in more than one nation.
+Political citizenship is the legal relationship between a person and a country. It determines your rights (like voting and free speech), your duties (like obeying the law, paying taxes, and serving on a jury), and your obligations (like voting and staying informed). Every country defines citizenship differently, and some people hold citizenship in more than one nation.
 
 {{< drg/did-you-know >}}
 About 200 countries exist in the world today, and each has its own set of rules about how someone becomes a citizen. Some countries grant citizenship if you are born on their soil. Others require that at least one parent is a citizen. A few countries even allow you to buy citizenship through investment programs.

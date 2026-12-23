@@ -65,11 +65,11 @@ Check your state's invasive species list for the five most relevant to your area
 
 The requirement specifically asks about control methods that do not harm humans, wildlife, or the environment:
 
-- **Manual removal** — Pulling, digging, or cutting invasive plants by hand. Most effective for small infestations. Remove the entire root system when possible.
+- **Manual removal** — Pulling, digging, or cutting invasive plants by hand. Most effective for small infestations. Remove the entire root system when possible. Know the plant before you touch it, and wear gloves, long sleeves, and long pants. Leave poison ivy, giant hogweed, and wild parsnip to adults with training. Hogweed and parsnip sap can cause bad burns when sunlight hits your skin.
 - **Mowing and cutting** — Repeated mowing or cutting weakens invasives over time by depleting their energy reserves.
 - **Mulching and smothering** — Covering infested areas with thick mulch, cardboard, or landscape fabric blocks light and prevents regrowth.
 - **Biological control** — Introducing natural predators or diseases specific to the invasive species. This must be done carefully and is usually managed by government agencies.
-- **Targeted herbicide use** — When necessary, spot-applying herbicide directly to invasive plants (rather than broadcasting it) minimizes impact on surrounding life.
+- **Targeted herbicide use** — When necessary, spot-applying herbicide directly to invasive plants (rather than broadcasting it) minimizes impact on surrounding life. This is a job for an adult who follows the label.
 - **Prescribed fire** — Controlled burns can suppress invasives and promote native fire-adapted species. This is used by land managers in prairies and some forests.
 - **Planting natives** — After removing invasives, replanting with native species fills the gap and prevents reinvasion.
 

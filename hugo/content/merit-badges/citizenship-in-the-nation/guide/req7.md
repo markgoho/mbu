@@ -92,14 +92,16 @@ If visiting a physical site is not possible, this option lets you research a Uni
 
 **Some national monuments to consider:**
 
-- **Statue of Liberty** — A gift from France, symbolizing freedom and welcome
-- **Lincoln Memorial** — Honors the 16th President and the preservation of the Union
-- **Mount Rushmore** — Features the carved faces of four Presidents in the Black Hills of South Dakota
-- **Washington Monument** — The tallest structure in Washington, D.C., honoring the first President
-- **Martin Luther King Jr. Memorial** — Honors the civil rights leader on the National Mall
-- **Pearl Harbor National Memorial** — Commemorates the attack that brought the U.S. into World War II
-- **Statue of Liberty / Ellis Island** — Gateway for millions of immigrants arriving in America
-- **Devils Tower** — The first national monument, designated by President Theodore Roosevelt in 1906
+- **Statue of Liberty National Monument** (New York and New Jersey) — A gift from France, symbolizing freedom and welcome. It includes Ellis Island, where millions of immigrants arrived.
+- **Devils Tower National Monument** (Wyoming) — The first national monument, designated by President Theodore Roosevelt in 1906, and a sacred place to many Native nations
+- **Fort McHenry National Monument and Historic Shrine** (Maryland) — The fort whose flag inspired "The Star-Spangled Banner"
+- **George Washington Carver National Monument** (Missouri) — The birthplace of the scientist and teacher
+- **African Burial Ground National Monument** (New York) — A resting place of free and enslaved Africans from the 1600s and 1700s
+- **César E. Chávez National Monument** (California) — Honors the leader who fought for farmworkers' rights
+
+"National monument" is an official title. The Lincoln Memorial, the Washington Monument, Mount Rushmore, the Martin Luther King Jr. Memorial, and Pearl Harbor are officially national *memorials*, even though people call some of them monuments. If you would rather study one of those, ask your counselor first. The National Park Service list at [nps.gov](https://www.nps.gov/aboutus/national-park-system.htm) shows which is which.
+
+Get your parent or guardian's permission before you do research online.
 
 **What to research:**
 
@@ -110,7 +112,7 @@ If visiting a physical site is not possible, this option lets you research a Uni
 - Would you want to visit it in person? Why or why not?
 
 {{< drg/did-you-know >}}
-President Theodore Roosevelt — an Eagle Scout supporter and outdoorsman — used the Antiquities Act of 1906 to establish 18 national monuments during his presidency, including the Grand Canyon. Roosevelt believed that America's natural and historical wonders belonged to all citizens and should be preserved for future generations.
+President Theodore Roosevelt used the Antiquities Act of 1906 to establish 18 national monuments during his presidency, including the Grand Canyon. Roosevelt believed that America's natural and historical wonders belonged to all citizens and should be preserved for future generations.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/national-monuments-collage.avif" alt="A scenic collage featuring the Lincoln Memorial, the Statue of Liberty, and Mount Rushmore against a blue sky background" >}}

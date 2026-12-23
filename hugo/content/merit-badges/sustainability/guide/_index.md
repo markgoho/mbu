@@ -44,7 +44,7 @@ Sustainability is not just about "going green." It is a way of thinking that app
 This is what most people think of first — protecting the natural world. Clean air, clean water, healthy forests, thriving wildlife, and a stable climate all depend on how we treat the environment. Environmental sustainability means using natural resources at a rate that allows them to replenish themselves.
 
 {{< drg/did-you-know >}}
-Earth Overshoot Day marks the date each year when humanity has used more from nature than the planet can renew in an entire year. In recent years, that date has fallen in late July or early August — meaning we use about 1.7 Earths' worth of resources every year.
+Earth Overshoot Day marks the date each year when humanity has used more from nature than the planet can renew in an entire year. In recent years, that date has fallen in late July or early August — meaning we use more than one and a half Earths' worth of resources every year.
 {{< /drg/did-you-know >}}
 
 ### Economic Sustainability

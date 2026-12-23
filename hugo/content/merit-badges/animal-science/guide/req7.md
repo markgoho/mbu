@@ -71,7 +71,7 @@ Animal science opens the door to a wide range of careers — far more than most 
 - **Skills:** Communication, teaching, community engagement
 
 {{< drg/did-you-know >}}
-The United States has a significant shortage of large-animal veterinarians, especially in rural areas. The USDA offers a loan repayment program that will pay up to $25,000 per year toward a veterinarian's student loans if they agree to practice in an underserved area.
+The United States has a significant shortage of large-animal veterinarians, especially in rural areas. The USDA offers a loan repayment program that will pay up to $40,000 per year toward a veterinarian's student loans if they agree to work for three years in an area with a shortage.
 {{< /drg/did-you-know >}}
 
 ## Preparing for Your Discussion

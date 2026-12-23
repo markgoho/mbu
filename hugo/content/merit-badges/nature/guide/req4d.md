@@ -63,7 +63,7 @@ Research the species before you begin. Some insects need fresh host plants. Some
     url="https://www.youtube.com/watch?v=G-nriWdyR5w" >}}
 
 {{< drg/safety-first >}}
-Do not handle stinging insects, venomous spiders, or unknown species with bare hands. Observation containers should be secure, humane, and suited to the animal’s needs.
+Do not handle stinging insects, venomous spiders, or unknown species. Work with bees only alongside an experienced beekeeper, in protective gear, and not at all if you have a severe sting allergy. If someone who was stung has trouble breathing or swelling of the face or throat, use their epinephrine auto-injector and call 911. Observation containers should be secure, humane, and suited to the animal’s needs.
 {{< /drg/safety-first >}}
 
 {{< drg/checklist title="Good bug-study notes" subtitle="Keep your records useful" >}}

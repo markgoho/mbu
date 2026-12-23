@@ -60,7 +60,7 @@ You do not need access to a commercial timber yard to do this well. Good sources
 This option also pairs nicely with Req 5b later. If you visit a logging operation or wood-using manufacturing plant, you will see how raw logs are sorted by species and quality before becoming finished products.
 
 {{< drg/safety-first >}}
-If tools are involved in trimming or sanding samples, use eye protection and follow adult supervision rules. Never use power tools by yourself unless you already have permission, training, and direct supervision appropriate for your age and experience.
+If tools are involved in trimming or sanding samples, use eye protection and follow adult supervision rules. With training and an adult watching, you may use a handsaw or a small palm sander. Only adults may use chain saws, circular saws, band saws, and scroll saws.
 {{< /drg/safety-first >}}
 
 ## A Strong Final Result

@@ -82,7 +82,7 @@ A clear limitation is that oxy-fuel cutting has **poorer tolerances compared wit
 - **Stop forcing the process**: A bad cut usually gets worse if you rush it.
 - **Check the setup**: Recheck clamp position, consumables, torch settings, or blade condition.
 - **Ask what caused it**: Speed, angle, tip condition, heat, and material thickness all matter.
-- **Clean up before welding**: A rough edge may need grinding, dressing, or re-cutting before it is ready for a sound weld.
+- **Clean up before welding**: A rough edge may need filing, grinding, or re-cutting before it is ready for a sound weld. You can use a file or wire brush. Leave a power grinder to an adult: Scouting America's tool rules make metal grinders adult-only.
   {{< /drg/be-prepared >}}
 
 When you talk with your counselor, connect cutting back to the final weld. A better cut usually means easier fit-up, better tacks, and less frustration later. That is exactly why the next requirement asks you to compare welding processes and set one up correctly.

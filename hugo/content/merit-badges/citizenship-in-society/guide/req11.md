@@ -50,7 +50,7 @@ This part asks you to explain the practical value of including diverse thoughts 
 **Better decisions through different opinions:** When everyone in a room thinks the same way, you only get one perspective. When people with different backgrounds, experiences, and viewpoints contribute, the group sees problems from multiple angles and finds solutions that a homogeneous group would miss.
 
 {{< drg/did-you-know >}}
-A study by Harvard Business Review found that diverse teams are 45% more likely to report growth in market share and 70% more likely to capture a new market. Diversity is not just a moral good — it is a competitive advantage.
+In a 2013 survey described in *Harvard Business Review*, employees of companies whose leaders had diverse backgrounds and experiences were 45% likelier to say their company's market share had grown in the past year.
 {{< /drg/did-you-know >}}
 
 ### Part C: The Cost of Limiting Diverse Input

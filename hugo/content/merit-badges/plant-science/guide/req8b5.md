@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b5"
 req_path: "8.b.5"
 prev: "/merit-badges/plant-science/guide/req8b4/"
-prev_title: "Landscape Design Principles"
+prev_title: "Smart Landscape Choices"
 next: "/merit-badges/plant-science/guide/req8b5a/"
-next_title: "Bedding Plants"
+next_title: "Bedding Plants Through the Season"
 ---
 
 {{< drg/requirement number="8b5" />}}

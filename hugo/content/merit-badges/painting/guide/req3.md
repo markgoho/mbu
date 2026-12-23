@@ -16,6 +16,10 @@ This requirement is where the badge stops being mostly talk and becomes real cra
 
 Before you do anything else, get your counselor's approval.
 
+{{< drg/safety-first >}}
+Ask how old the building is. If it was built before 1978, or nobody knows, do not use it for this requirement. The old paint may contain lead. Also skip old painted furniture unless you know the paint is lead-free. Choose something that keeps your feet on the ground, too.
+{{< /drg/safety-first >}}
+
 {{< drg/download
     title="Painting Project Planner"
     url="/merit-badges/painting/guide/project-planner/"

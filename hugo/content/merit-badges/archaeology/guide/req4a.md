@@ -43,7 +43,7 @@ For every site you choose, you should be able to answer these questions:
 **Lascaux Cave, France** — Discovered in 1940 by four teenagers and their dog, Lascaux contains some of the most spectacular prehistoric cave paintings in the world, dating to about 17,000 years ago. The paintings depict bulls, horses, deer, and abstract symbols, offering a window into the minds and lives of Ice Age people.
 
 {{< drg/did-you-know >}}
-The cave paintings at Lascaux were discovered when a dog named Robot fell into a hole while chasing a rabbit. The teenagers who followed him down found themselves surrounded by art that had not been seen by human eyes in 17,000 years.
+One popular story says a dog named Robot led the way to the hole that opened into Lascaux. The teenagers who climbed down found themselves surrounded by art that had not been seen by human eyes in 17,000 years.
 {{< /drg/did-you-know >}}
 
 ### Comparing Ages

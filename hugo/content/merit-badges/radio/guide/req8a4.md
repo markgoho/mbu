@@ -184,7 +184,7 @@ The international radiotelephone distress signal is **"MAYDAY"** (from the Frenc
 
 1. Tune to a commonly monitored frequency:
    - **146.520 MHz** — the national 2-meter FM simplex calling frequency
-   - **7.030 MHz** or **14.300 MHz** — HF voice emergency frequencies
+   - **14.300 MHz** — an HF voice frequency where volunteer nets often listen
    - Any active repeater frequency in your area
 2. Transmit: **"MAYDAY, MAYDAY, MAYDAY. This is [your call sign], [your call sign], [your call sign]."**
 3. Give your **location** (as precisely as possible — coordinates, landmarks, or nearest town).
@@ -205,7 +205,7 @@ The international distress signal in CW is **SOS**: three dots, three dashes, th
 Send SOS repeatedly, followed by your call sign and location information. On HF, 7.030 MHz is a common CW calling frequency.
 
 {{< drg/safety-first >}}
-The FCC rules (§97.405) explicitly state that no amateur radio rule prevents an operator from providing communications needed for the immediate safety of human life or immediate protection of property. In a true emergency, use whatever frequency and mode gives you the best chance of being heard. Worry about the rules later.
+Practice emergency calls off the air. Never send MAYDAY or SOS unless the emergency is real. The FCC rules (§97.403 and §97.405) say that no amateur radio rule stops an amateur station from using any means it has to call for help, or to protect life and property when normal communication is not available. In a true emergency, use whatever frequency and mode gives you the best chance of being heard. Worry about the rules later.
 {{< /drg/safety-first >}}
 
 ---

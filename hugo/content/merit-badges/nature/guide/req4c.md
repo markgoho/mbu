@@ -32,7 +32,9 @@ A strong answer includes more than “this one is dangerous.” Be ready to expl
     url="https://youtu.be/KxXfWrI6bB4?si=6TMzt9gUfQdxCvWc" >}}
 
 {{< drg/safety-first >}}
-Never try to catch, pin, move, or pose a snake for a photo. Recognition means identifying it safely from a distance and knowing how to avoid a bite.
+Never try to catch, pin, move, or pose a snake for a photo. Recognition means identifying it safely from a distance and knowing how to avoid a bite. Do not touch a dead snake either. It can still bite.
+
+If a snake bites someone, move away from the snake and call 911. Keep the person still and calm. Take off rings and watches before swelling starts. Wash the bite with soap and water and cover it with a clean, dry dressing. Do not cut the bite, suck out venom, use ice, or put on a tourniquet.
 {{< /drg/safety-first >}}
 
 ## Requirement 4c2
@@ -46,6 +48,8 @@ Turtles may bask on logs. Frogs gather near shallow water. Salamanders often sta
 ### What details help with identification
 
 Look at body shape, skin texture, color pattern, tail shape, toes, and where the animal was found. Reptiles usually have dry scales. Amphibians usually have moist skin and stay closer to water or damp cover.
+
+Look, but do not pick them up. Reptiles and amphibians often carry *Salmonella* germs, and some toads and salamanders have poison in their skin. If you do touch one, or the water it lives in, wash your hands with soap and water before you eat or touch your face.
 
 {{< drg/external-link
     title="Reptiles of the United States (website)"

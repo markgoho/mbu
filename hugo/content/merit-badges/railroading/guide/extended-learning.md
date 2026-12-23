@@ -54,7 +54,7 @@ Understanding how American railroads were built, financed, competed, and consoli
 
 **The railroad barons:** In the late 19th century, a small number of men — Cornelius Vanderbilt, Jay Gould, E.H. Harriman, James J. Hill — controlled enormous railroad empires. Their competition and consolidation shaped the geography of cities, the settlement of the West, and the development of American capitalism. Understanding their strategies — rate wars, pooling agreements, stock manipulation, and political influence — is a master class in business history.
 
-**The decline of passenger rail:** In the 1940s, American railroads carried the majority of the country's intercity passengers. By 1970, passenger rail had nearly vanished — killed by the interstate highway system, cheap air travel, and the railroads' own preference for freight over passengers. The creation of Amtrak in 1971 was a last-ditch effort to save intercity rail. Understanding how this collapse happened — and what it means for current debates about rail investment — is highly relevant today.
+**The decline of passenger rail:** In the first half of the 1900s, trains were a main way to travel between cities. By 1970, passenger rail had nearly vanished — killed by the interstate highway system, cheap air travel, and the railroads' own preference for freight over passengers. The creation of Amtrak in 1971 was a last-ditch effort to save intercity rail. Understanding how this collapse happened — and what it means for current debates about rail investment — is highly relevant today.
 
 {{< drg/external-link
     title="Smithsonian National Museum of American History — Railroads"
@@ -76,7 +76,7 @@ The National Model Railroad Association holds a national convention each summer 
 {{< drg/be-prepared title="Volunteer at a Heritage Railroad" >}}
 Most heritage railroad operations rely heavily on volunteers. Tasks available to young volunteers typically include: painting fences and buildings, ground maintenance, guiding visitors, helping at concession stands, and assisting with restoration under supervision. Some operations have formal youth volunteer programs.
 
-- **First step:** Find a heritage railroad near you (heritagerailalliance.com has a directory)
+- **First step:** Find a heritage railroad near you (heritagerail.org has a directory)
 - **Contact:** Call or email the volunteer coordinator and explain that you are a Scout interested in helping
 - **Age:** Many operations take volunteers 14 and up; some 16 and up for mechanical work
 {{< /drg/be-prepared >}}
@@ -117,8 +117,8 @@ These organizations can help you continue your railroading journey beyond the me
     description="A national organization with local chapters in most major cities, publishing the NRHS Bulletin and hosting excursions, meetings, and preservation activities." >}}
 
 {{< drg/external-link
-    title="Heritage Rail Alliance"
-    url="https://www.heritagerailalliance.com/"
+    title="HeritageRail Alliance"
+    url="https://www.heritagerail.org/"
     description="The trade association for heritage railroad operators and railroad museums in the US and Canada, with a searchable directory of member operations." >}}
 
 {{< drg/external-link

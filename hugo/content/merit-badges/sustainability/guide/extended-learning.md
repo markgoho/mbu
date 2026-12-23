@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/sustainability/guide/req9/"
-prev_title: "Req 9 — Career Exploration"
+prev_title: "Career Exploration"
 ---
 
 ## A. Congratulations!
@@ -68,7 +68,7 @@ Notable citizen science programs include:
 - **Globe Observer (NASA)** — Measure cloud cover, tree height, land cover, and mosquito habitats. Your observations help validate satellite data.
 - **Christmas Bird Count (Audubon Society)** — The longest-running citizen science project in the world (since 1900). Volunteers count birds during a specific period each winter.
 - **CoCoRaHS** — Measure daily precipitation with a simple rain gauge. Your data helps meteorologists improve weather forecasts and track drought.
-- **Water quality monitoring** — Many local organizations train volunteers to test streams and rivers for pH, dissolved oxygen, temperature, and pollutants.
+- **Water quality monitoring** — Go with an adult and a buddy, and stay out of fast, deep, or flooded water. Many local organizations train volunteers to test streams and rivers for pH, dissolved oxygen, temperature, and pollutants.
 
 Most citizen science projects require no special equipment beyond a smartphone and some patience. They are perfect for Scouts who want to combine outdoor time with meaningful contributions to science.
 

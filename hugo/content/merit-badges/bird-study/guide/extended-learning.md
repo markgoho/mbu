@@ -22,7 +22,7 @@ Scientists have identified several navigation systems that birds use — often s
 
 **Star compass** — Many nocturnal migrants orient themselves using the pattern of stars around the North Star (Polaris). Young birds learn the star pattern during their first summer and use it for life.
 
-**Magnetic sense** — Birds have tiny iron-rich crystals in their beaks and a protein called cryptochrome in their eyes that allows them to sense the Earth's magnetic field. Some researchers believe birds can literally "see" magnetic field lines overlaid on their visual field.
+**Magnetic sense** — Birds can sense the Earth's magnetic field. Scientists are still working out how. One idea is that a protein in their eyes, called cryptochrome, does the job. Some researchers believe birds can literally "see" magnetic field lines overlaid on their visual field.
 
 **Sun compass** — Daytime migrants use the sun's position to orient themselves, compensating for its movement across the sky using an internal clock.
 
@@ -31,7 +31,7 @@ Scientists have identified several navigation systems that birds use — often s
 ### Record-Breaking Migrants
 
 - **Arctic Tern** — Flies from Arctic to Antarctic and back every year — a round trip of roughly 44,000 miles. Over a 30-year lifespan, an Arctic Tern flies the equivalent of three round trips to the moon.
-- **Bar-tailed Godwit** — Holds the record for the longest nonstop flight by any bird: over 7,000 miles from Alaska to New Zealand without landing, eating, or drinking — a flight that takes 9–11 days.
+- **Bar-tailed Godwit** — Holds the record for the longest nonstop flight by any bird. In 2022, a young godwit flew about 8,425 miles from Alaska to Tasmania in 11 days without landing.
 - **Ruby-throated Hummingbird** — Weighing less than a nickel, this tiny bird crosses the Gulf of Mexico in a single nonstop flight of 500+ miles. It fuels this journey by nearly doubling its body weight in fat before departure.
 
 ### Flyways

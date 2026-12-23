@@ -39,7 +39,7 @@ Goat cuts are similar to lamb but goat meat (called **chevon** or **cabrito** wh
 - **Breast** — Ribs, stew meat
 
 {{< drg/did-you-know >}}
-Goat is the most widely consumed red meat in the world. More people eat goat than beef. In the United States, demand for goat meat has grown significantly in recent decades, driven by immigrant communities from Latin America, the Caribbean, Africa, and Asia.
+Goat meat is eaten in many parts of the world. In the United States, demand for goat meat has grown significantly in recent decades, driven by immigrant communities from Latin America, the Caribbean, Africa, and Asia.
 {{< /drg/did-you-know >}}
 
 ## Requirement 6b — Wool Sorting and Grading

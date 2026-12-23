@@ -38,9 +38,9 @@ Unlike beef, pork grading is less commonly used at retail. The USDA grades for p
 - **U.S. No. 2** — Slightly less muscling and slightly more backfat than No. 1.
 - **U.S. No. 3** — Average muscling and moderate backfat.
 - **U.S. No. 4** — Below-average muscling and excessive backfat.
-- **Utility** — Lowest grade. Very thin, poorly muscled carcasses or those with defects.
+- **U.S. Utility** — Lowest grade. The meat is soft or oily, or the belly is too thin.
 
-**Basis for grading:** Pork grades are based primarily on two measurements:
+**Basis for grading:** Graders first check the quality of the lean and fat, such as firmness, color, and belly thickness. Carcasses that fail are graded U.S. Utility. The No. 1 to No. 4 grades then depend on how much lean meat the carcass will give, which is judged from two things:
 
 1. **Backfat thickness** — Measured at the last rib. Less backfat means a leaner, higher-graded carcass.
 2. **Muscling** — Evaluated by the size of the loin eye (the cross-section of the longissimus muscle at the last rib). Larger loin eyes indicate more lean meat.

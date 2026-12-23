@@ -24,7 +24,7 @@ Sustainability is not just a hobby or a badge topic — it is a rapidly growing 
 - **Education:** Bachelor's degree in environmental science, biology, or chemistry (some positions require a master's)
 - **Training:** Fieldwork experience, GIS (geographic information systems), data analysis
 - **Example roles:** Environmental consultant, conservation biologist, water quality specialist, wildlife manager
-- **Median salary:** About $76,000 per year
+- **Median salary:** $82,220 per year (May 2025)
 
 ### Renewable Energy
 
@@ -36,7 +36,7 @@ The transition to clean energy is creating thousands of jobs in solar, wind, geo
 - **Median salary:** $48,000–$100,000+ depending on role
 
 {{< drg/did-you-know >}}
-Solar panel installer and wind turbine technician are among the fastest-growing occupations in the United States. Wind turbine technician jobs are projected to grow by 44% over the next decade — far faster than almost any other career.
+Solar panel installer and wind turbine technician are among the fastest-growing occupations in the United States. Wind turbine technician jobs are projected to grow by 30% from 2025 to 2035 — far faster than almost any other career.
 {{< /drg/did-you-know >}}
 
 ### Urban Planning and Architecture

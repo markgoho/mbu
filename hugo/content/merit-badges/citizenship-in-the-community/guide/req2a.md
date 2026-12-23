@@ -18,7 +18,7 @@ Knowing where things are in your community is one of the most practical skills y
 Mapping also reveals something surprising: how much your community offers that you may never have noticed. Most people drive past government buildings, parks, and historical sites every day without giving them a second thought. This exercise changes that.
 
 {{< drg/did-you-know >}}
-The average American lives within 10 minutes of a fire station. Fire departments strategically locate their stations so they can reach any address in their coverage area within 4–8 minutes — because in a fire, every second counts.
+Fire departments plan where to put their stations so that crews can reach people in a few minutes — because in a fire, every second counts.
 {{< /drg/did-you-know >}}
 
 ## Choosing Your Mapping Tool

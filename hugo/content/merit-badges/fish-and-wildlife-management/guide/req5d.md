@@ -21,7 +21,7 @@ The most important decision you make is where to put the blind. A blind in the w
 
 **Water sources** in dry seasons attract every animal that lives within a mile. A pond edge, a stream crossing, a stock tank, or even a large birdbath in a yard can produce remarkable diversity. Position yourself with the water in front of you and the sun behind you (animals are harder to photograph into the sun; the blind itself casts less visible shadow when lit from behind).
 
-**Salt licks** attract deer, moose, elk, and many other ungulates throughout the year — placed mineral blocks can be purchased at farm supply stores and are legal in most states outside of hunting season. Check your state's regulations before placing one.
+**Salt licks** attract deer, moose, elk, and many other ungulates throughout the year — but many states ban putting out salt or mineral blocks, some all year, because deer gather there and spread chronic wasting disease. Use a natural lick, or choose another spot, unless your state wildlife agency says a block is legal where you are.
 
 **Bird feeders or birdbaths**: If you set up your feeder for Req 5b, this is an obvious combination — build a blind and photograph the birds visiting the feeder. Easy access, predictable activity, and you already know what species to expect.
 
@@ -50,7 +50,7 @@ A wildlife blind can be as simple as a natural-material lean-to or as elaborate 
 - An entrance that can be closed without making noise
 
 {{< drg/safety-first >}}
-Always tell someone where your blind is located and when you plan to be there. In areas with large predators (bears, mountain lions), carry bear spray and make noise approaching and leaving. If you're building near water, wear appropriate footwear — stream banks, pond margins, and wetland edges are slippery and may have steep drop-offs. Wear blaze orange if you're working in or near areas where hunting is underway.
+Go with a buddy, and always tell an adult where your blind is and when you will be back. Never set up close to a bear, a den, or a carcass that a predator may be feeding on. In areas with large predators (bears, mountain lions), carry bear spray and make noise approaching and leaving. If you're building near water, wear appropriate footwear — stream banks, pond margins, and wetland edges are slippery and may have steep drop-offs. Wear blaze orange if you're working in or near areas where hunting is underway.
 {{< /drg/safety-first >}}
 
 ## Getting Your 10 Species
@@ -84,7 +84,7 @@ The requirement says "any combination of 10 wild birds, mammals, reptiles, or am
 
 ## Patience and Practice
 
-Most beginners underestimate how long wildlife observation takes. Animals are on their own schedule. Plan for a minimum of 1–2 hours per session, and accept that some sessions produce one species and others produce six. The average professional wildlife photographer spends 10–20 hours of blind time per quality image.
+Most beginners underestimate how long wildlife observation takes. Animals are on their own schedule. Plan for a minimum of 1–2 hours per session, and accept that some sessions produce one species and others produce six.
 
 Enter the blind early — before animals are active — and settle in before making any more noise or movement. Many experienced observers report that the first 15–20 minutes after arrival are unproductive as animals in the area process the disturbance of your arrival. After that window, things often pick up dramatically.
 

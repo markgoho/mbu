@@ -42,6 +42,10 @@ Trimming is the final cleanup cut that removes excess paper and brings the print
     url="https://www.colorvisionprinting.com/blog/finishing-in-printing-what-are-the-most-requested-options"
     description="This overview shows how common finishing operations change printed sheets into polished final products." >}}
 
+{{< drg/safety-first >}}
+Paper cutters and paper drills can cut off a finger. Only a trained adult should run a power or guillotine cutter. Keep your hands away from the blade.
+{{< /drg/safety-first >}}
+
 {{< drg/tip >}}
 When you discuss finishing with your counselor, do not just define each operation. Explain what problem it solves. That shows you understand why the step exists, not just what it is called.
 {{< /drg/tip >}}

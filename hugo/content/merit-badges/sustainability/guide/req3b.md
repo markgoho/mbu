@@ -13,7 +13,7 @@ next_title: "Reducing Food Waste"
 
 ## What Limits Food Availability?
 
-The world produces enough food to feed everyone on the planet — yet nearly 800 million people go hungry. The problem is not just about growing enough food. It is about getting food to where it is needed, keeping it affordable, and making the systems that produce it sustainable.
+The world produces enough food to feed everyone on the planet — yet about 645 million people faced hunger in 2025, according to the United Nations. The problem is not just about growing enough food. It is about getting food to where it is needed, keeping it affordable, and making the systems that produce it sustainable.
 
 Here are key factors that limit food availability around the world:
 

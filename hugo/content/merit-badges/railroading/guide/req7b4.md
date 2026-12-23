@@ -64,7 +64,7 @@ The requirement ends with "explain to your counselor what you saw." This is open
 - **The equipment:** What type of locomotive (electric, diesel)? How old are the coaches?
 
 {{< drg/did-you-know >}}
-Amtrak's long-distance trains do not own their own tracks — they run on freight railroad track owned by Class I railroads like BNSF, UP, and CSX. By federal law (the Passenger Rail Investment and Improvement Act), freight railroads are required to give Amtrak trains preference — but delays still happen when freight volume is heavy. This is why on-time performance varies so much between Amtrak's Northeast Corridor (which Amtrak owns) and its long-distance routes (which it does not).
+Amtrak's long-distance trains do not own their own tracks — they run on freight railroad track owned by Class I railroads like BNSF, UP, and CSX. By federal law, freight railroads are required to give Amtrak trains preference — but delays still happen when freight volume is heavy. This is why on-time performance varies so much between Amtrak's Northeast Corridor (which Amtrak owns) and its long-distance routes (which it does not).
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Trip Planning Checklist" subtitle="Complete this before your counselor meeting" >}}

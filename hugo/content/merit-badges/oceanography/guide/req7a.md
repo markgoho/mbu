@@ -45,7 +45,7 @@ Good places include:
 - a slow tow from a rowboat
 
 {{< drg/safety-first >}}
-Collect samples only where you have safe footing, calm conditions, and the permission you need. If you are near a dock, boat ramp, or deeper water, wear a properly fitted life jacket and work with an adult.
+Collect samples only where you have safe footing, calm conditions, and the permission you need. Always go with a buddy and an adult. Everyone in a rowboat must wear a properly fitted life jacket, and you should wear one on a dock or near deep or moving water too. If you wade, stay in calm water below your knees, wear closed-toe water shoes, and check the tide times first at the coast. Get out of the water if you hear thunder. Skip water with a green, blue, or red scum, which can be toxic.
 {{< /drg/safety-first >}}
 
 ## Examining the Sample

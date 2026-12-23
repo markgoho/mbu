@@ -34,7 +34,7 @@ Here is a solid set of ten that covers both freight and passenger rail. Learn th
 
 **6. Well Car (Double-Stack Car)** — A specialized car with a low center section (the "well") that allows two standard ocean containers to be stacked on top of each other. Used exclusively in intermodal service — the backbone of modern long-distance container shipping by rail.
 
-**7. Autorack** — A multi-level steel rack car that carries new automobiles and light trucks. Typically two or three levels high. The vehicles are driven on and secured at loading facilities. Autoracks carry virtually every new car sold in the U.S. that was not manufactured near its dealership.
+**7. Autorack** — A multi-level steel rack car that carries new automobiles and light trucks. Typically two or three levels high. The vehicles are driven on and secured at loading facilities. Autoracks carry most of the new cars and trucks sold in the U.S.
 
 **8. Centerbeam Flatcar** — A flatcar with a vertical steel beam down the center. Loads of lumber, wallboard, or fence posts are stacked on both sides and strapped to the beam for stability during transit.
 

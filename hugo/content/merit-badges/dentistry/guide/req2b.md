@@ -25,7 +25,7 @@ Traumatic tooth loss happens when a strong impact knocks a tooth partially or co
 - **Accidents during recreation** — Being hit by a ball, puck, bat, elbow, or stick.
 
 {{< drg/did-you-know >}}
-The American Dental Association estimates that mouth guards prevent approximately 200,000 oral injuries in high school and college football alone each year. Athletes who do not wear mouth guards are 60 times more likely to suffer dental injuries.
+A mouth guard protects more than your teeth. It also helps prevent injuries to your lips, tongue, and jaw.
 {{< /drg/did-you-know >}}
 
 ## Types of Mouth Guards

@@ -65,9 +65,10 @@ If you are walking with a group, do not spread across the shoulder or cross casu
 
 School bus stops are high-risk places because children can be small, hard to see, and unpredictable in movement. Drivers must be extra cautious, not just legally but morally.
 
-Four key measures include:
+Key measures include:
 
-- stop when the law requires it for a bus with stop arm and flashing signals
+- slow down and get ready to stop when the yellow lights flash
+- stop at a safe distance when the red lights flash and the stop arm is out
 - never pass a stopped school bus illegally
 - watch carefully for children crossing in front of or behind the bus
 - stay stopped until the signals stop and the path is clearly safe

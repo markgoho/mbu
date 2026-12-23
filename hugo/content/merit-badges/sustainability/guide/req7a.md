@@ -29,7 +29,7 @@ The requirement focuses on eight of the 17 SDGs. Here is a brief overview of eac
 
 **Aim:** End hunger, achieve food security, improve nutrition, and promote sustainable agriculture.
 
-- 828 million people worldwide are chronically hungry
+- About 645 million people faced hunger in 2025
 - Climate change threatens crop yields in the most vulnerable regions
 - Connects to food waste, sustainable farming, and equitable food distribution
 
@@ -37,15 +37,15 @@ The requirement focuses on eight of the 17 SDGs. Here is a brief overview of eac
 
 **Aim:** Ensure availability and sustainable management of water and sanitation for all.
 
-- 2 billion people lack safely managed drinking water
-- 3.6 billion people lack safely managed sanitation
+- 2.1 billion people lack safely managed drinking water
+- 3.4 billion people lack safely managed sanitation
 - Connects to water conservation, pollution prevention, and ecosystem health
 
 ### SDG 7 — Affordable and Clean Energy
 
 **Aim:** Ensure access to affordable, reliable, sustainable, and modern energy for all.
 
-- 675 million people worldwide have no access to electricity
+- Hundreds of millions of people still have no electricity
 - Fossil fuels remain the dominant energy source globally
 - Connects to renewable energy, energy efficiency, and carbon emissions
 
@@ -69,7 +69,7 @@ The requirement focuses on eight of the 17 SDGs. Here is a brief overview of eac
 
 **Aim:** Take urgent action to combat climate change and its impacts.
 
-- Global temperatures have risen about 1.1°C above pre-industrial levels
+- 2025 was about 1.4°C to 1.5°C warmer than the late 1800s
 - Extreme weather events are increasing in frequency and severity
 - Connects to greenhouse gas emissions, adaptation, and resilience
 
@@ -90,7 +90,7 @@ The requirement focuses on eight of the 17 SDGs. Here is a brief overview of eac
 - Connects to deforestation, soil degradation, and biodiversity loss
 
 {{< drg/did-you-know >}}
-The 17 SDGs have 169 specific targets and over 230 indicators to measure progress. Every country reports on its progress annually, creating one of the largest collaborative efforts in human history.
+The 17 SDGs have 169 specific targets and over 230 indicators to measure progress. The United Nations publishes a progress report every year.
 {{< /drg/did-you-know >}}
 
 ## How to Approach This Requirement

@@ -97,6 +97,19 @@ Hazing is forcing someone to do humiliating, degrading, or dangerous things as a
 
 Scouting has a zero-tolerance policy for hazing. No tradition, no matter how long-standing, justifies putting someone through a humiliating or dangerous experience.
 
+### Signs That a Friend May Be Bullying You or Someone Else
+
+The requirement asks about this one directly, because it can be hard to see when the person is your friend. A friend may be bullying you or someone else if they:
+
+- Put someone down or embarrass them again and again, then say "just kidding"
+- Keep going after being asked to stop
+- Threaten to end the friendship, leave someone out, or share a secret to get their way
+- Push, hit, or take or break someone's things
+- Post or send mean messages, rumors, or embarrassing photos
+- Pressure you to join in or to keep quiet about it
+
+A real friend stops when you say it hurts. If they don't, spend time with other people and tell a trusted adult.
+
 ### Warning Signs That a Friend Is Being Bullied
 
 - Sudden reluctance to go to school or participate in activities

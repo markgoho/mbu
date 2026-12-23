@@ -7,7 +7,7 @@ req_path: "8"
 prev: "/merit-badges/plant-science/guide/req7b/"
 prev_title: "Plant Science as a Hobby"
 next: "/merit-badges/plant-science/guide/req8a/"
-next_title: "Agronomy Overview"
+next_title: "Agronomy Roadmap"
 ---
 
 {{< drg/requirement number="8" />}}

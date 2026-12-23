@@ -94,9 +94,9 @@ The USDA grades eggs based on interior and exterior quality:
 Chicken meat is classified by the age and sex of the bird at harvest:
 
 - **Cornish game hen (poussin)** — A very young chicken (usually under 5 weeks), weighing about 2 pounds. Despite the name, it can be either sex.
-- **Broiler/Fryer** — A young chicken (usually 6–8 weeks), weighing 2.5–4.5 pounds. This is the most common type of chicken sold in the United States.
-- **Roaster** — A young chicken (usually 8–12 weeks), weighing 5–7 pounds. Larger and more mature than a broiler, with more fat for roasting.
-- **Capon** — A castrated male chicken, usually 4–8 months old, weighing 6–10 pounds. Capons have tender, well-marbled meat and are considered a specialty product.
+- **Broiler/Fryer** — A young chicken of either sex, less than 10 weeks old, with tender meat. This is the most common type of chicken sold in the United States.
+- **Roaster** — A young chicken, less than 12 weeks old, weighing 5.5 pounds or more when ready to cook. Larger and more mature than a broiler, with more fat for roasting.
+- **Capon** — A castrated male chicken. The USDA rule is now less than 4 months old. The merit badge pamphlet gives the older limit of 8 months. Capons have tender, well-marbled meat and are considered a specialty product.
 - **Hen/Stewing hen** — A mature female chicken (over 10 months), typically a retired layer. The meat is tougher and requires slow cooking (stewing, braising) but has excellent flavor.
 
 ## Requirement 6d — Raise or Visit
@@ -119,6 +119,8 @@ Chicken meat is classified by the age and sex of the bird at harvest:
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
+Chicks and chickens can carry *Salmonella* even when they look healthy and clean. Wash your hands with soap and water every time you touch the birds, their eggs, or anything in their area. Do not kiss or snuggle them, and do not eat or drink near them.
+
 If you choose to raise chickens from hatching, start with a reliable incubator and follow the manufacturer's instructions carefully. Temperature (99.5°F for forced-air incubators) and humidity (40–50% for days 1–18, then 65–75% for the final 3 days) must be maintained precisely. Chicken eggs take 21 days to hatch.
 {{< /drg/tip >}}
 

@@ -5,7 +5,7 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6a"
 req_path: "8.c.6.a"
 prev: "/merit-badges/plant-science/guide/req8c6/"
-prev_title: "Choose a Field Study"
+prev_title: "Choose a Field Botany Project"
 next: "/merit-badges/plant-science/guide/req8c6b/"
 next_title: "Transect Study"
 ---

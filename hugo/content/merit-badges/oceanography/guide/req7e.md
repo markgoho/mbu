@@ -16,7 +16,7 @@ This option lets you see wave behavior instead of just imagining it. A ripple ta
 
 ## Build a Simple Wave Generator
 
-A shallow clear tray, pan, or plastic bin can work as your tank. You need enough water to make small waves and enough room to place barriers or sloping bottoms.
+Keep electricity away from the water. Light the tank with a battery flashlight, not a plug-in lamp. A shallow clear tray, pan, or plastic bin can work as your tank. You need enough water to make small waves and enough room to place barriers or sloping bottoms.
 
 You can generate waves by:
 

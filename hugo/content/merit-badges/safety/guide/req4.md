@@ -64,7 +64,7 @@ Follow camp staff and troop leaders quickly. Go to the designated shelter area, 
 
 ### What makes a shelter choice safer
 
-The best shelter depends on the hazard. A sturdy building is usually better than a tent in severe weather. Low ground is bad in a flood. Isolated trees are bad in lightning. An open pavilion may be better than nothing for rain, but not enough for the worst storms.
+The best shelter depends on the hazard. A sturdy building is usually better than a tent in severe weather. Low ground is bad in a flood. In lightning, only an enclosed building or a closed, hard-topped vehicle is safe. Tents, dining flies, trees, and open pavilions are not. Stay inside until 30 minutes after the last thunder.
 
 {{< drg/tip >}}
 Ask on the first day of camp: "Where is the shelter for lightning, severe weather, and wildfire?" Knowing that answer early is part of being prepared, not being nervous.

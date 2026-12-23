@@ -49,7 +49,7 @@ The best leatherworkers build safety into the setup, not just the cleanup. Start
 - Ventilate the space: Open windows or work where fresh air moves through the room when using dyes, cements, or finishes.
 - Secure the leather: Hold or clamp the piece so it does not shift under the tool.
 - Cap or close chemicals: Keep lids on whenever possible so spills and fumes stay lower.
-- Wear appropriate protection: Safety glasses are smart when punching, setting hardware, or trimming stiff leather.
+- Wear appropriate protection: Wear rubber or latex-free gloves for dyes, cements, and finishes. Safety glasses are smart when punching, setting hardware, or trimming stiff leather.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
@@ -104,11 +104,11 @@ Do not dig into the wound yourself. If an object is still stuck in the body, lea
 
 ### Ingested poisoning
 
-This is less common, but it matters because leatherworking uses products that should never be swallowed. If someone drinks a finish, dye, cleaner, or cement by mistake, do not guess what to do. Tell an adult immediately, check the product label, and call Poison Help or emergency services as directed. Do not force vomiting unless a medical professional tells you to do that.
+This is less common, but it matters because leatherworking uses products that should never be swallowed. If someone drinks a finish, dye, cleaner, or cement by mistake, do not guess what to do. Tell an adult immediately, keep the container so you can read the label, and call **Poison Help at 1-800-222-1222**. Call **911** instead if the person collapses, has a seizure, has trouble breathing, or cannot be woken. Do not make the person vomit.
 
 ### Chemical exposure reactions
 
-A Scout may get chemicals on the skin, in the eyes, or breathe too much vapor. Skin exposure usually calls for removing the chemical and washing with plenty of water. Eye exposure is more urgent: flush the eye with clean running water right away and keep flushing while an adult gets help. Breathing trouble after fumes or chemical exposure means move to fresh air immediately and get help fast.
+A Scout may get chemicals on the skin, in the eyes, or breathe too much vapor. For skin, take off any clothing with the chemical on it and rinse with running water for at least 15 minutes. Eye exposure is more urgent: take out contact lenses and flush the eye with room-temperature running water right away, for at least 15 to 20 minutes, while an adult gets help. If fumes make someone feel sick, move them to fresh air. Then call Poison Help. Call 911 for trouble breathing.
 
 {{< drg/safety-first >}}
 If a chemical gets in the eye, begin flushing with clean water right away. Do not wait to see whether it starts feeling better first.

@@ -15,7 +15,7 @@ A dog hit by a car may have injuries you can see and injuries you cannot. Broken
 
 ### Step 1: Make the Scene Safe
 
-Before rushing in, look for traffic and other hazards. A second accident helps no one. If possible, get adult help immediately and warn approaching drivers.
+Before rushing in, look for traffic and other hazards. A second accident helps no one. Get an adult right away. Do not go into the road and do not try to stop cars yourself. If the dog is in the road, have an adult call 911 or animal control for help.
 
 ### Step 2: Approach Carefully
 
@@ -52,7 +52,7 @@ If the dog is injured and panicking near a road:
 
 - **Do not sprint straight at it if that may drive it farther into danger.**
 - **Use a calm, low voice.**
-- **Create barriers with people or vehicles only if it is safe to do so.**
+- **Stay out of the road yourself.** Never use people as a barrier to traffic.
 - **Use a leash, blanket, or board if available.**
 - **Call emergency veterinary help or animal control if you cannot safely secure the dog.**
 {{< /drg/be-prepared >}}

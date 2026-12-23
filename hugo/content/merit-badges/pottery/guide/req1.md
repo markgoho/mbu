@@ -20,7 +20,7 @@ A pottery studio can feel calm and creative, but it includes the same kind of ha
 
 The most important safety habit in pottery is controlling dust. Dry clay, glaze ingredients, and sweeping can send tiny particles into the air. Some of that dust contains silica, which is dangerous to breathe over time.
 
-That is why potters clean with a damp sponge or wet mop instead of dry sweeping. It is also why bags of dry materials should be opened carefully and mixed only with good ventilation and adult supervision.
+That is why potters clean with a damp sponge or wet mop instead of dry sweeping. It is also why bags of dry materials should be opened carefully and mixed only with good ventilation and adult supervision. Wear a protective mask that fits when you handle dry clay or sand a dry pot. Ask your instructor which mask the studio uses for silica dust.
 
 {{< drg/safety-first >}}
 Never blow clay dust off a table, apron, or tool with your mouth or compressed air. That only sends the dust into the air where people can breathe it in.
@@ -36,11 +36,15 @@ A wheel head can grab loose sleeves, hoodie strings, jewelry, or long hair. Befo
 
 ### Glazes and Other Materials
 
-Some glaze ingredients are safe to use only when handled correctly. Never taste materials. Never assume a powder is harmless because it looks like flour or chalk. Read labels, keep containers closed, and wash your hands before eating or touching your face.
+Some glaze ingredients are safe to use only when handled correctly. Never taste materials. Never assume a powder is harmless because it looks like flour or chalk. Read labels, keep containers closed, and wash your hands before touching your face. Do not eat or drink in the studio.
+
+Use glazes labeled lead-free. Lead is toxic, and a lead glaze can harm both the potter and anyone who eats or drinks from the finished piece.
+
+Wet clay can also irritate skin. If you get a rash, wash the clay off, stop handling it, and tell an adult. See a health-care provider if it does not clear up.
 
 ### Kilns and Hot Ware
 
-Kilns are never casual equipment. Even the outside of a kiln can be hot, and the inside can cause severe burns. Only load, unload, or operate a kiln with trained adult guidance. Use kiln shelves, posts, and tongs the right way, and stay clear of hot lids and peepholes.
+Kilns are never casual equipment. Even the outside of a kiln can be hot, and the inside can cause severe burns. Only load, unload, or operate a kiln with trained adult guidance. Use kiln shelves, posts, and tongs the right way, and stay clear of hot lids and peepholes. Look into a peephole only if the instructor says so, and wear the eye protection made for it. A firing kiln also gives off fumes, so the kiln area needs its own ventilation.
 
 ## Safe Studio Habits
 
@@ -61,7 +65,7 @@ For example:
 
 - You tie back your hair because a wheel spins fast enough to catch it.
 - You wet-clean the floor because dry sweeping spreads silica dust.
-- You ask before glazing because not every surface is food-safe.
+- You ask before glazing a cup or bowl because not every glaze is safe for food.
 - You stay with an adult near a kiln because heat injuries happen fast.
 
 {{< drg/be-prepared title="If the studio starts getting dusty" >}}

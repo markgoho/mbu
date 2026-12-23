@@ -5,7 +5,7 @@ group_title: "5. Road Design and Traffic Signs"
 req_number: "5a"
 req_path: "5.a"
 prev: "/merit-badges/traffic-safety/guide/req5/"
-prev_title: "Choose Your Roadway Focus"
+prev_title: "Road Designs and Signs"
 next: "/merit-badges/traffic-safety/guide/req5b/"
 next_title: "Reading Signs, Signals, and Markings"
 ---
@@ -49,7 +49,7 @@ Many of the safest road features are ones drivers barely notice when everything 
 
 {{< drg/image src="images/divided-road-safety-parts.avif" alt="Divided road from above, with labels on the paved shoulder, edge line, median, turn lane and crosswalk" caption="The median keeps the two directions apart. The turn lane takes a waiting car out of the through lanes. The shoulder leaves room to recover or pull over." >}}
 
-In the other option, you will study the messages roads send through signs, signals, and markings. Whether you choose this path or not, remember the big lesson: good design helps ordinary people make safer decisions.
+In the second part of this requirement, you will study the messages roads send through signs, signals, and markings. Remember the big lesson: good design helps ordinary people make safer decisions.
 
 {{< drg/next-page
     text="You have seen how physical roadway features lower risk before a driver even reacts."

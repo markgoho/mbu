@@ -124,7 +124,7 @@ Ten minutes of stage time is roughly 8–12 pages of script, depending on how mu
 - A climax where the tension peaks and something changes.
 - Dialogue that sounds natural when read aloud.
 - Stage directions that help actors know what to do.
-- A running time of at least 10 minutes (approximately 8+ pages).
+- A running time of at least 10 minutes (read it aloud and time it).
 {{< /drg/checklist >}}
 
 ### Explore More Resources

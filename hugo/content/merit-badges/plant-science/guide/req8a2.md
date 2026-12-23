@@ -7,7 +7,7 @@ req_path: "8.a.2"
 prev: "/merit-badges/plant-science/guide/req8a1/"
 prev_title: "Preparing a Seedbed"
 next: "/merit-badges/plant-science/guide/req8a3/"
-next_title: "Crop Pests, Diseases & Weeds"
+next_title: "Crop Pests and Weeds"
 ---
 
 {{< drg/requirement number="8a2" />}}
@@ -25,6 +25,10 @@ You can make a basic tester with paper towels, water, and a tray or plastic bag.
 - 50 seeds each of four different crops from the approved list
 - Pencil and notebook
 {{< /drg/checklist >}}
+
+{{< drg/safety-first >}}
+Farm seed is often coated with pesticide and dyed a bright color such as pink, red, blue, or green. Ask for **untreated** seed. If all you can get is treated seed, wear gloves, wash your hands, keep it away from food, children, and animals, and never eat the seeds or sprouts or feed them to anything.
+{{< /drg/safety-first >}}
 
 ## How to Run the Test
 

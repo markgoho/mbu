@@ -51,7 +51,7 @@ A successful visit starts with preparation. Before you go, take time to plan wha
 - Bring a notebook: You will want to take notes on what you see and hear.
 - Collect printed materials: Ask for brochures, program guides, or annual reports — many agencies are happy to share.
 - Dress appropriately: Wear your Scout uniform to show you are representing Scouting.
-- Bring a parent or guardian: Some agencies may require an adult to accompany you.
+- Bring a parent, guardian, or another approved adult: Never be alone with an adult you are meeting for this badge.
 {{< /drg/checklist >}}
 
 ## Questions to Ask

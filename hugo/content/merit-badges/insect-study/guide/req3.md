@@ -59,7 +59,7 @@ Here is the general process:
 3. **Provide the right food plant** for the larval stage.
 4. **Keep the container clean, ventilated, and escape-proof**.
 5. **Record changes every day** so you can explain what happened.
-6. **Release it appropriately** if that is the correct and legal next step.
+6. **Return it to the place where you caught it**, in most cases. Ask your counselor first if it came from a kit or from another area, because it may not belong where you live.
 
 {{< drg/safety-first >}}
 Do not collect insects from protected habitats, and do not assume every caterpillar is fair game. Check local rules first. Also, do not bring wild insects indoors unless you can provide the correct food and conditions. A bad setup can kill the animal quickly.

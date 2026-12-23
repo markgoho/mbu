@@ -16,7 +16,7 @@ Railroading is one of the forces that built America. Trains moved settlers west,
 
 ### Then
 
-On May 10, 1869, a golden spike was driven at Promontory Summit, Utah, completing the first transcontinental railroad. What had taken months by wagon now took days by train. By 1900 the United States had more miles of railroad track than the rest of the world combined. Steam locomotives thundered over mountain passes, telegraph lines followed the rails, and entire towns sprang up wherever a depot opened. The railroad industry was the largest employer in the country and set the pace for everything from standardized time zones to modern corporate management.
+On May 10, 1869, a golden spike was driven at Promontory Summit, Utah, completing the first transcontinental railroad. What had taken months by wagon now took days by train. By 1900 the United States had more miles of railroad than any other country. Steam locomotives thundered over mountain passes, telegraph lines followed the rails, and entire towns sprang up wherever a depot opened. The railroad industry was the largest employer in the country and set the pace for everything from standardized time zones to modern corporate management.
 
 ### Now
 
@@ -31,7 +31,7 @@ A single freight train can carry the same load as roughly 300 trucks, burning fa
 You don't need to live near a rail yard or own a model railroad to earn this badge. You need curiosity and a willingness to look carefully — at maps, at equipment, at how large systems are organized. Every town in America has a railroad story. Most still have tracks nearby. Keep your eyes open as you work through these requirements and you'll start seeing the network everywhere.
 
 {{< drg/tip >}}
-Before your first counselor meeting, take a short drive or walk to the nearest railroad crossing or overpass. Notice the type of cars on any passing trains, the color scheme of the locomotives, and any signage. Even a five-minute observation will give you something concrete to discuss.
+Before your first counselor meeting, go with an adult to the nearest public railroad crossing or overpass. Stay on public property, at least 15 feet from the nearest rail. Notice the type of cars on any passing trains, the color scheme of the locomotives, and any signage. Even a five-minute observation will give you something concrete to discuss.
 {{< /drg/tip >}}
 
 ## Kinds of Railroading

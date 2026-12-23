@@ -76,11 +76,11 @@ Keep records for each species:
 
 **Mammals**: Early morning and late evening are peak activity times. Track mud near water for footprints that confirm a species is present even if you don't see it directly. Deer are everywhere; squirrels and rabbits are easy; nighttime walks near open water can reveal bats.
 
-**Reptiles**: Sunny mornings in spring through fall. Look for basking snakes and turtles on rocks and logs. Lift flat boards or pieces of cover in meadow edges with permission and care — garter snakes, ring-necked snakes, and skinks often shelter beneath them. Always replace cover as you found it.
+**Reptiles**: Sunny mornings in spring through fall. Look for basking snakes and turtles on rocks and logs. Do not reach under logs, boards, or rocks, because venomous snakes shelter there too. If an experienced adult is with you and you have permission, they can lift cover with a hook or long stick, tipping it up so the open side faces away from everyone. Always replace cover as you found it. Never pick up a snake.
 
-**Amphibians**: Spring and early summer near ponds, streams, and wetlands. Night walks after rain in spring produce incredible numbers of frogs and salamanders crossing roads to breeding ponds. Vernal pools (temporary spring ponds) are hotspots.
+**Amphibians**: Spring and early summer near ponds, streams, and wetlands. Night walks after rain in spring can turn up large numbers of frogs and salamanders. Go with an adult, carry a light, and stay off the road. Vernal pools (temporary spring ponds) are hotspots.
 
-**Fish**: Snorkeling with a mask in clear streams, fishing and identifying catches, or watching from a bridge or dock over clear water. Many streams in warm weather have visible minnow schools, crayfish, and darters visible without getting wet.
+**Fish**: Fishing and identifying catches, or watching from a dock or a bridge walkway over clear water. Snorkel only with your troop or family, with trained adults following Safe Swim Defense. Many streams in warm weather have visible minnow schools, crayfish, and darters visible without getting wet.
 
 {{< drg/checklist title="Getting to 25 Species" subtitle="Start with the easiest groups and work toward the harder ones" >}}
 - **Birds: target 12–15** (they're the most accessible group — check off house sparrow, robin, blue jay, crow, mourning dove, and you're already at 5)

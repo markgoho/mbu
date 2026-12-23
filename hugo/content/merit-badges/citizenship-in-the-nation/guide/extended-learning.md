@@ -14,7 +14,7 @@ Congratulations — you have worked through every requirement of the Citizenship
 
 You have learned that the judicial branch interprets the Constitution. But what does that actually look like in practice? Understanding how a Supreme Court case works helps you see how nine justices can shape the lives of hundreds of millions of people.
 
-A case reaches the Supreme Court when someone believes a law or government action violates the Constitution. The Court receives about 7,000 requests per year but agrees to hear only about 70–80 cases. These are usually cases where lower courts have disagreed or where a major constitutional question needs to be settled.
+A case reaches the Supreme Court when someone believes a law or government action violates the Constitution. The Court gets thousands of requests every year but usually agrees to hear fewer than 100 cases. These are usually cases where lower courts have disagreed or where a major constitutional question needs to be settled.
 
 Once a case is accepted, both sides submit written arguments called "briefs." Then the justices hear oral arguments — typically 30 minutes per side — where lawyers answer tough questions from the bench. After that, the justices discuss the case privately, take a vote, and the majority writes an opinion explaining their decision and reasoning. Justices who disagree write "dissenting opinions," which sometimes become the basis for future changes in the law.
 

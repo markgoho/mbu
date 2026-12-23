@@ -26,7 +26,7 @@ First the leather may need surface prep. Then the dye or stain goes on. After th
 Apply color evenly. Use light coats instead of flooding the surface. Test on scrap from the same leather if possible because different leathers absorb dye differently. If you have carving or stamping, pay attention to how dye settles into the lower areas of the design.
 
 {{< drg/safety-first >}}
-Use dyes, stains, and finishes only in a well-ventilated area and keep them away from flames or heat sources. Read the label before you open the container so you know the hazards and cleanup steps.
+Use dyes, stains, and finishes only in a well-ventilated area and keep them away from flames or heat sources. Many leather dyes contain alcohol, which burns easily. Wear gloves to keep dye off your skin. Read the label before you open the container so you know the hazards and cleanup steps.
 {{< /drg/safety-first >}}
 
 ### What a finish does

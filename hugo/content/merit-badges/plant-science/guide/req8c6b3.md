@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6b3"
 req_path: "8.c.6.b.3"
 prev: "/merit-badges/plant-science/guide/req8c6b2/"
-prev_title: "Run the Transect"
+prev_title: "Running a Transect"
 next: "/merit-badges/plant-science/guide/req8c6c/"
-next_title: "Nested Plot"
+next_title: "Nested Plot Study"
 ---
 
 {{< drg/requirement number="8c6b3" />}}

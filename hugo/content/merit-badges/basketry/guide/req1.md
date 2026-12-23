@@ -30,7 +30,8 @@ Before we talk about hazards, let's meet the tools you will be working with:
 
 - **Reed cutters or side cutters** — Used to trim reed to length. They have sharp blades that can cut skin just as easily as reed.
 - **Awl** — A pointed tool used to open up spaces in a weave. The sharp tip can poke or puncture skin.
-- **Utility knife or craft knife** — Used to trim and shape materials. These are the sharpest tools in your kit.
+- **Scissors** — Used to cut flat reed. Point them away from your body and keep your other hand out of their path.
+- **Pocketknife** — Used only if you gather willow or other natural materials. Always cut away from your body.
 - **Spray bottle or soaking tub** — Used to keep reed damp and flexible. Wet floors or tables can be a slip hazard.
 - **Packing tool or flat screwdriver** — Used to push weavers tightly into place. Usually blunt, but can slip and cause bruising.
 
@@ -61,7 +62,7 @@ Your counselor will want to hear you use these four words. Here is what they mea
 {{< drg/checklist title="The Four Steps" subtitle="How to handle basketry hazards" >}}
 - Anticipate: Before you start, look at your workspace and tools. Are there sharp edges? Is the floor wet? Is your reed properly soaked? Identify what could go wrong.
 - Prevent: Set up your workspace safely. Use sharp tools correctly. Wear protective gloves when handling rough reed. Keep your work area clean and dry.
-- Mitigate: If something does go wrong, minimize the damage. Have a first-aid kit within reach. Know where the nearest water source is for cleaning a wound.
+- Mitigate: Set things up so that any harm is smaller. Have a first-aid kit within reach. Know where the nearest water source is for cleaning a wound.
 - Respond: Treat injuries immediately. Clean cuts with soap and water, apply antibiotic ointment, and bandage them. Tell an adult if the injury is more than minor.
 {{< /drg/checklist >}}
 
@@ -94,6 +95,7 @@ The best injury is the one that never happens. Here are some practical ways to p
 - **Clean the wound.** Rinse it under clean running water. Use soap around (not in) the wound to remove debris.
 - **Apply antibiotic ointment.** A thin layer helps prevent infection.
 - **Bandage it.** Cover with an adhesive bandage or sterile gauze secured with tape.
+- **If the wound is deep or bleeds heavily,** keep pressing on it with a clean dressing, tell an adult, and get medical help right away.
 - **Watch for infection.** Over the next few days, look for increasing redness, swelling, warmth, or pus. If you see these signs, tell an adult and seek medical attention.
 {{< /drg/be-prepared >}}
 

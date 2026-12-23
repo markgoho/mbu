@@ -15,12 +15,14 @@ This is where everything comes together. You have learned about the Constitution
 
 ### Who Represents You?
 
-Every American is represented by three people in Congress:
+If you live in a state, three people represent you in Congress:
 
 - **Two U.S. Senators** — Each state has exactly two senators, regardless of population. They serve six-year terms.
 - **One U.S. Representative** — Representatives are assigned by congressional district based on population. They serve two-year terms.
 
-You need to know the names of all three of your representatives. Here is how to find them:
+If you live in Washington, D.C., or a U.S. territory such as Puerto Rico or Guam, you have one delegate (or resident commissioner) in the House and no senators.
+
+You need to know the names of all of your representatives. Here is how to find them:
 
 {{< drg/external-link
     title="USA.gov — Find Your Elected Officials"
@@ -62,7 +64,7 @@ Here is a general format you can follow. Replace the brackets with your own info
 
 > **Dear [Senator/Representative] [Last Name],**
 >
-> My name is [Your Name], and I am a [grade/age] from [City, State]. I am a member of [Troop/Pack Number] in the Boy Scouts of America, and I am working on my Citizenship in the Nation merit badge.
+> My name is [Your Name], and I am a [grade/age] from [City, State]. I am a member of [Troop Number] in Scouting America, and I am working on my Citizenship in the Nation merit badge.
 >
 > I am writing to share my views on [national issue]. I believe that [your position on the issue].
 >
@@ -79,7 +81,7 @@ Here is a general format you can follow. Replace the brackets with your own info
 > [Your Address]
 
 {{< drg/safety-first >}}
-Always include your real home address when writing to Congress. This is how they verify that you are a constituent. However, never share your address publicly (such as on social media). Your letter is private correspondence between you and your representative.
+Let your parent or guardian know before you send your letter or fill in a website form. Include your real home address when writing to Congress. This is how they verify that you are a constituent. However, never share your address publicly (such as on social media). Your letter is private correspondence between you and your representative.
 {{< /drg/safety-first >}}
 
 ### Sending Your Letter
@@ -97,7 +99,7 @@ You have several options for getting your letter to your representative:
 Members of Congress receive thousands of letters, emails, and phone calls. A staff member will read your message and may send a form response, a personalized letter, or both. It can take several weeks to receive a reply.
 
 {{< drg/did-you-know >}}
-Congressional offices track every piece of correspondence by issue. Your letter is tallied alongside others on the same topic, and these tallies directly influence how your representative votes. Every letter genuinely counts.
+Congressional offices sort and count the messages they get by issue. That tells members what the people in their district or state care about.
 {{< /drg/did-you-know >}}
 
 {{< drg/be-prepared title="What If You Do Not Get a Response?" >}}

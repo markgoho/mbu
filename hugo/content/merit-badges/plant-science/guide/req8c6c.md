@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6c"
 req_path: "8.c.6.c"
 prev: "/merit-badges/plant-science/guide/req8c6b3/"
-prev_title: "Record & Graph"
+prev_title: "Recording and Graphing Transect Data"
 next: "/merit-badges/plant-science/guide/req8c6c1/"
-next_title: "Visit Two Sites"
+next_title: "Choosing Two Nested Plot Sites"
 ---
 
 {{< drg/requirement number="8c6c" />}}

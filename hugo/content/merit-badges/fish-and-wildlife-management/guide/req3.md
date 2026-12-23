@@ -41,12 +41,12 @@ Practical steps:
 
 ## Be a Responsible Angler and Hunter
 
-If you fish or hunt, you're already participating in the most direct form of wildlife support — because fishing and hunting license fees and equipment taxes fund the vast majority of state fish and wildlife agency budgets. Being responsible means:
+If you fish or hunt, you're already participating in the most direct form of wildlife support — because fishing and hunting license fees and equipment taxes pay for much of the work of state fish and wildlife agencies. Being responsible means:
 
 - **Follow regulations.** Size and bag limits are based on population data. Keeping undersized fish or exceeding bag limits removes animals from the breeding population.
 - **Practice catch-and-release carefully.** Use barbless hooks when possible, minimize handling time, keep the fish in water, and revive exhausted fish before release.
 - **Pick up your gear.** Lost monofilament, lead sinkers, and discarded fishing line injure and kill millions of birds and mammals each year. Carry a small bag for trash.
-- **Report violations.** Most states have a hotline or app for reporting poaching. Poached wildlife is wildlife that isn't available for anyone — hunter, angler, or wildlife watcher.
+- **Report violations.** Most states have a hotline or app for reporting poaching. Never confront a poacher yourself. Move away and tell an adult. Poached wildlife is wildlife that isn't available for anyone — hunter, angler, or wildlife watcher.
 
 {{< drg/did-you-know >}}
 Lead ammunition fragments into hundreds of tiny particles when a bullet hits an animal. When deer gut piles left in the field are scavenged by bald eagles, California condors, and other raptors, those birds ingest lead fragments that cause neurological damage and death. Switching to non-lead (copper) ammunition costs slightly more but eliminates this exposure entirely.
@@ -61,11 +61,11 @@ Domestic and feral cats kill an estimated 1.3 to 4 billion birds and 6 to 22 bil
 Vehicle strikes are a major source of mortality for deer, turkey, turtles, amphibians, and other species that must cross roads to complete their life cycles.
 
 - **Slow down near wetlands and forest edges** during dawn and dusk — peak movement times for most wildlife.
-- **Watch for turtles on roads** in spring and early summer, especially near water. If you can safely stop and help one across, move it in the direction it was heading.
-- **Never relocate turtles.** Moving a turtle far from its home pond almost always results in its death. Turtles have tiny territories they know intimately; a new environment is unfamiliar and stressful.
+- **Watch for turtles on roads** in spring and early summer, especially near water. Never step into traffic for a turtle. If an adult has parked safely and the road is clear, they can help it across in the direction it was heading. Keep hands away from a snapping turtle, and wash your hands after touching any turtle, because turtles can carry *Salmonella*.
+- **Never relocate turtles.** A turtle moved far from its home may wander for a long time trying to get back, and may die. Many turtles have small territories they know intimately; a new environment is unfamiliar and stressful.
 
 {{< drg/safety-first >}}
-Never brake suddenly to avoid a large animal on a highway — especially deer, elk, or moose. A controlled, straight-ahead braking is safer than swerving, which can roll a vehicle or bring you into oncoming traffic. Reduce speed in posted wildlife crossing areas and use high beams on rural roads when no other vehicles are present.
+If an animal steps in front of the car, the driver should brake firmly and stay in the lane. Do not swerve. Swerving can roll a vehicle or send it into a tree or oncoming traffic, which is usually worse than hitting the deer. Reduce speed in posted wildlife crossing areas and use high beams on rural roads when no other vehicles are present.
 {{< /drg/safety-first >}}
 
 ## Support Conservation Organizations and Citizen Science

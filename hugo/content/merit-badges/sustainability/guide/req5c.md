@@ -27,6 +27,7 @@ This requirement goes beyond just identifying energy use — it asks you to prop
 **Risks:**
 - Family members may feel uncomfortable at first (bodies adjust in a few days)
 - In extreme climates, setting the thermostat too low in winter could risk frozen pipes
+- Babies, older adults, and people who are sick can be harmed by a home that is too hot or too cold, so check with them first
 
 ### 2. Use Window Shades Strategically
 
@@ -51,6 +52,7 @@ This requirement goes beyond just identifying energy use — it asks you to prop
 - Slows mineral buildup in the water heater, extending its life
 
 **Risks:**
+- Do not go below 120°F. Germs called *Legionella* can grow in cooler tanks and cause a serious lung infection. If someone at home has a weak immune system, your family should ask their doctor what setting is safest
 - Water may feel slightly less hot in the shower (most people adjust quickly)
 - Dishwashers may need a booster heater if they require higher temperatures (most modern ones have built-in heaters)
 
@@ -84,6 +86,8 @@ Have a parent or guardian adjust the water heater temperature. The water heater 
 - Not practical on very hot, very cold, or very humid days
 - May let in pollen (a concern for allergy sufferers)
 - Security considerations — do not leave ground-floor windows open when away
+- Small children can fall out of open windows, and a screen will not stop them
+- Keep windows closed when the air is smoky or the air quality is poor
 
 ### 6. Unplug "Vampire" Electronics
 

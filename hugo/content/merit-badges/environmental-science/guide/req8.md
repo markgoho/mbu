@@ -83,6 +83,10 @@ When listing your five pollinators and their plants, be specific. Instead of jus
 - **Where:** A garden, wildflower meadow, park with flower beds, community garden, or botanical garden. Choose a spot with a variety of flowering plants.
 - **What to bring:** Notebook, pencil, camera or phone, a watch, and optionally a magnifying glass.
 
+{{< drg/safety-first >}}
+Watch from a few feet away and move slowly. Do not swat at bees or go near a nest or hive. If you have a sting allergy, tell the adult with you and carry your epinephrine. If anyone has trouble breathing, swelling of the face or throat, or feels faint after a sting, use their epinephrine right away and call 911.
+{{< /drg/safety-first >}}
+
 ### What to Record
 
 For each observation, note:

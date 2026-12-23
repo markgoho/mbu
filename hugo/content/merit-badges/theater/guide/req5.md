@@ -29,7 +29,7 @@ In arena staging (also called "theater in the round"), the audience sits on all 
 
 **Thrust Staging**
 
-A thrust stage extends out into the audience, with seating on three sides. The back of the stage connects to a backstage area (sometimes with a proscenium arch behind it). Thrust stages are the oldest form of staging — Shakespeare's Globe Theatre used a thrust. They give the audience a closer connection to the actors than a proscenium while still allowing some scenic elements at the back.
+A thrust stage extends out into the audience, with seating on three sides. The back of the stage connects to a backstage area (sometimes with a proscenium arch behind it). Thrust stages are one of the oldest forms of staging. Shakespeare's Globe Theatre used one. They give the audience a closer connection to the actors than a proscenium while still allowing some scenic elements at the back.
 
 {{< drg/image src="images/three-stage-types.avif" alt="Three stages seen from above: proscenium with the audience on one side, thrust with the audience on three sides, and arena with the audience all around" caption="Look at where the audience sits." >}}
 

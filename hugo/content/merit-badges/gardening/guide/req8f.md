@@ -26,6 +26,8 @@ This option is the classic gardening project. You choose a site, choose plants, 
 
 The requirement says your garden should include at least three types of plants approved by your counselor. That means you need a thoughtful plan, not random planting. Pick plants with a realistic chance of success in your season and space.
 
+Contact 811 a few business days before you dig a new bed, so buried pipes and wires can be marked. Do not grow food in old treated wood, which can leak arsenic into the soil.
+
 You can do this outdoors in a bed, raised bed, or containers. Indoor container gardening can also work if the light is strong enough and the containers are appropriate.
 
 {{< drg/image src="images/garden-layout-spacing-plan.avif" alt="Top-down garden bed plan showing three crop types with mature spacing, support trellis placement, walking access, and sun direction" >}}
@@ -46,7 +48,7 @@ This is where lessons from [Req 8a](/merit-badges/gardening/guide/req8a/) or [Re
 
 ## Starting From Seed or Plantings
 
-You may begin from seeds, transplants, or a mix, depending on your counselor's approval and your season. Seeds teach patience and early-stage care. Plantings or transplants give you a head start. Either way, you need to maintain the garden through harvest or for 90 days.
+You may begin from seeds, transplants, or a mix, depending on your counselor's approval and your season. Seeds teach patience and early-stage care. Plantings or transplants give you a head start. Either way, you need to maintain the garden through harvest or for 90 days, whichever comes first.
 
 Good observations include how quickly different plants establish, how often they need water, when they begin flowering or fruiting, and what problems come up.
 

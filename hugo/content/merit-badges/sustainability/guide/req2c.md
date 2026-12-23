@@ -38,7 +38,7 @@ A **flood** occurs when water overflows onto normally dry land. Floods can be ca
 Flooding is the most common natural disaster in the United States. It can happen in every state and in any season.
 
 {{< drg/did-you-know >}}
-Flash floods can produce walls of water 10 to 20 feet high. They can roll boulders, tear out trees, and destroy buildings. Most flood-related deaths happen when people try to walk or drive through floodwater — just six inches of moving water can knock you off your feet.
+Flash floods can produce walls of water 10 to 20 feet high. They can roll boulders, tear out trees, and destroy buildings. Most flood-related deaths happen when people try to walk or drive through floodwater — just six inches of moving water can knock you off your feet. Never walk, bike, or ride through floodwater. Turn around and go another way.
 {{< /drg/did-you-know >}}
 
 ## Does This Affect Where You Live?

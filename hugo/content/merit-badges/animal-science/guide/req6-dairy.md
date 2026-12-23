@@ -73,7 +73,7 @@ For your chart, consider using a pie chart or bar graph to make the comparisons 
 
 ### Grade A Milk Standards
 
-Grade A milk is produced under strict sanitation standards enforced by the U.S. Food and Drug Administration (FDA) through the Pasteurized Milk Ordinance (PMO). Requirements include:
+Grade A milk is produced under strict sanitation standards. The U.S. Food and Drug Administration (FDA) publishes them in the Pasteurized Milk Ordinance (PMO), and states inspect farms and enforce them. Requirements for cow's milk include:
 
 - **Somatic cell count (SCC)** must be below 750,000 cells per mL — high SCC indicates udder infection (mastitis)
 - **Bacteria count** must be below 100,000 colony-forming units per mL before pasteurization

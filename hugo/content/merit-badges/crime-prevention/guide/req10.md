@@ -13,6 +13,10 @@ next_title: "Crime Prevention Careers"
 
 Talking to someone who works in crime prevention every day is one of the most valuable parts of this badge. You'll hear real stories, learn about careers you may not have known existed, and get a perspective that no book or website can provide.
 
+{{< drg/safety-first >}}
+Before you contact anyone, get **your parent or guardian's permission** and **your counselor's approval**. The requirement asks for both. Bring a parent, guardian, or another trusted adult to the interview, or have one with you on the call. Never meet someone alone.
+{{< /drg/safety-first >}}
+
 ## Who Can You Interview?
 
 The requirement says "a law enforcement officer or a civil servant." That gives you a wide range of options:
@@ -89,7 +93,9 @@ You'll want to cover two main areas: **how they chose their career** and **their
 - How do you handle the stress of working in crime prevention?
 
 {{< drg/checklist title="Interview Preparation Checklist" subtitle="Be ready before your interview" >}}
+- Your parent or guardian has given permission
 - Counselor has approved your interview plan
+- An adult is coming with you or joining the call
 - Interview subject confirmed with date, time, and location
 - List of 5–7 questions written out (bring a printed copy)
 - Notebook and pen for taking notes (or ask permission to record)

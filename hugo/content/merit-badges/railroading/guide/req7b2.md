@@ -24,7 +24,7 @@ This requirement asks you to experience a preserved or scenic railroad as a pass
 Both types qualify. Modern Amtrak or commuter rail trips do not qualify for this requirement (though they qualify for 7b4).
 
 {{< drg/did-you-know >}}
-The United States has more than 500 tourist and heritage railroad operations — more than any other country in the world. The Durango & Silverton Narrow Gauge Railroad in Colorado has been in continuous operation since 1882. Its original narrow gauge track, historic steam locomotives, and Victorian-era passenger cars are all part of a National Historic Landmark.
+The Durango & Silverton Narrow Gauge Railroad in Colorado has been in continuous operation since 1882. Its original narrow gauge track, historic steam locomotives, and Victorian-era passenger cars are all part of a National Historic Landmark.
 {{< /drg/did-you-know >}}
 
 ## Purchasing Tickets

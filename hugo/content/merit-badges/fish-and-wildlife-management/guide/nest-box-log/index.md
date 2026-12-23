@@ -16,7 +16,7 @@ group_title: "Printable Worksheet"
 
 <h2 class="req-worksheet__title">Nest Box Monitoring Log</h2>
 <p class="req-worksheet__subtitle">Fish and Wildlife Management Merit Badge — Requirement 5a</p>
-<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Print one copy per nest box — check boxes every 5–7 days throughout nesting season</p>
+<p class="req-worksheet__subtitle" style="font-style: italic; margin-top: 0.25rem;">Print one copy per nest box — check boxes every 3–7 days throughout nesting season</p>
 
 <div class="req-worksheet__section">
   <h3 class="req-worksheet__section-title">Box Information</h3>

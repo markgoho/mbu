@@ -26,11 +26,11 @@ The railroad right-of-way is private property. Trains cannot swerve, brake quick
 
 Operation Lifesaver (OL) is a nonprofit public-education program founded in 1972 in Idaho after a series of crossing accidents. It has since grown into a national effort involving railroads, state agencies, law enforcement, and volunteer presenters. The Federal Railroad Administration (FRA) supports it as the country's primary rail-safety outreach program.
 
-**Mission statement (in your own words for the counselor):** Operation Lifesaver's mission is to end collisions, deaths, and injuries at highway-rail grade crossings and along railroad tracks through education, engineering, and enforcement.
+**Mission:** Operation Lifesaver provides rail safety education and public awareness campaigns to save lives. It works to end deaths and injuries from collisions and trespassing on or near the tracks. It promotes the three E's: Education, Enforcement, and Engineering. Practice saying this in your own words.
 
 ### What OL Does
 
-- Trains volunteer "OL Ambassador" presenters who visit schools, community groups, and driving schools.
+- Trains volunteers who give free safety talks at schools, community groups, and driving schools.
 - Develops public-service campaigns aimed at pedestrians, drivers, and teens.
 - Works with law enforcement to enforce crossing laws.
 - Tracks national crossing-accident statistics published annually by the FRA.
@@ -38,7 +38,7 @@ Operation Lifesaver (OL) is a nonprofit public-education program founded in 1972
 
 ### Key Statistics to Know
 
-The FRA records every grade-crossing and trespassing incident in the United States. In a typical recent year, approximately **2,100 collisions** occur at highway-rail grade crossings, and roughly **500 people** are killed at crossings or along tracks. Most incidents involve a vehicle or pedestrian who did not yield to an active warning.
+The FRA records every grade-crossing and trespassing incident in the United States. In 2025 there were more than **2,200 collisions** at highway-rail grade crossings, and more than **280 people** died in them. Trespassing on the tracks kills even more people, more than **700** a year. Early figures change a little as reports come in, so check oli.org for the latest.
 
 {{< drg/did-you-know >}}
 Operation Lifesaver's "See Tracks? Think Train!" campaign is one of the most widely recognized rail-safety slogans in North America. You may already know it without realizing it came from an organized national program.
@@ -96,7 +96,7 @@ These nine considerations are specifically for pedestrians who may be legitimate
 {{< drg/image src="images/track-clearance-end-view.avif" alt="Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that." caption="The train is wider than the track. Fifteen feet from the nearest rail is where a driver or walker stops at a public crossing. Anywhere else, stay off railroad property completely." >}}
 
 {{< drg/safety-first >}}
-Distraction is the number-one factor in pedestrian incidents at crossings. Even a brief glance at a phone can cost a second of reaction time that matters enormously when a train is seconds away.
+Distraction is deadly near tracks. Even a brief glance at a phone can cost a second of reaction time that matters enormously when a train is seconds away.
 {{< /drg/safety-first >}}
 
 ---
@@ -123,12 +123,12 @@ This is a "tell" requirement—prepare a clear explanation, not just a list. Org
 
 ### If Stalled on the Crossing
 
-- **Evacuate everyone immediately.** Do not try to restart the vehicle.
-- **Move away from the tracks at a 45-degree angle** in the direction of the approaching train—this keeps you clear of debris if the train strikes your vehicle.
-- **Call 911** and the emergency number on the ENS sign at the crossing (if visible) to alert the railroad dispatcher.
+- **Get everyone out and far away immediately**, even if you do not see a train. Do not try to restart the vehicle.
+- **If a train is coming, move away from the tracks at a 45-degree angle** toward the direction the train is coming from—this keeps you clear of debris if the train strikes your vehicle.
+- **Call the number on the blue and white ENS sign** and give the crossing identification number. This is the fastest way to warn the railroad. If you can't find a sign, call 911.
 
 {{< drg/did-you-know >}}
-Freight trains traveling at highway speed can take a mile or longer to stop after the engineer applies emergency brakes. Even at 30 mph, the stopping distance is several hundred feet—much longer than a car.
+Freight trains traveling at highway speed can take a mile or longer to stop after the engineer applies emergency brakes. That is about the length of 18 football fields. By the time the engineer sees you, it is too late to stop.
 {{< /drg/did-you-know >}}
 
 ---
@@ -141,7 +141,7 @@ Light rail (streetcar-style systems in cities like Dallas, Denver, and Portland)
 
 ### At the Station or Platform
 
-- Stand behind the yellow tactile strip or safety line at all times until the train has completely stopped and the doors open.
+- Stand behind the yellow tactile strip or safety line, at least 3 feet from the train, until it has completely stopped and the doors open. Never sit on the platform edge.
 - Do not lean over the platform edge to look for the train.
 - Keep luggage and belongings pulled close so nothing falls onto the track bed.
 - If an item falls onto the tracks, **do not jump down to retrieve it**—report it immediately to a station employee.

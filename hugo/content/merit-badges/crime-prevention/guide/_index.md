@@ -37,7 +37,7 @@ Crime prevention isn't about living in fear — it's about being prepared, stayi
 
 ### Personal Safety and Awareness
 
-The most basic form of crime prevention starts with you. Situational awareness — paying attention to your surroundings, trusting your instincts, and avoiding risky situations — is your first line of defense. This includes knowing how to protect yourself online, recognizing warning signs of dangerous situations, and understanding the three R's of personal safety: Recognize, Resist, and Report.
+The most basic form of crime prevention starts with you. Situational awareness — paying attention to your surroundings, trusting your instincts, and avoiding risky situations — is your first line of defense. This includes knowing how to protect yourself online, recognizing warning signs of dangerous situations, and understanding the three R's of personal safety: Recognize, Respond, and Report.
 
 ### Community Crime Prevention
 

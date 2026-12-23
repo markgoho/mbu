@@ -5,7 +5,7 @@ group_title: "9. Leave No Trace"
 req_number: "9"
 req_path: "9"
 prev: "/merit-badges/plant-science/guide/req8c6e/"
-prev_title: "Conservation Organization"
+prev_title: "Visiting a Plant Conservation Organization"
 next: "/merit-badges/plant-science/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
@@ -16,11 +16,13 @@ Plant science puts you in places where a careless step can crush seedlings, spre
 
 ## Leave No Trace and Plant Science
 
-Every Leave No Trace principle applies, but a few matter especially strongly for this badge:
+The requirement covers all seven Leave No Trace principles. Here is how each one fits this badge:
 
 - **Plan ahead and prepare** so you know where collecting is allowed and where sensitive areas should be avoided.
 - **Travel and camp on durable surfaces** so you do not trample rare plants or compact fragile soil.
+- **Dispose of waste properly** by packing out all trash, string, and plastic bags.
 - **Leave what you find** except where you have permission to collect common specimens for the badge.
+- **Minimize campfire impacts** because fires scorch soil, roots, and seeds.
 - **Respect wildlife** because plants and animals are connected through food webs, pollination, and habitat.
 - **Be considerate of others** so everyone can enjoy and study natural places.
 

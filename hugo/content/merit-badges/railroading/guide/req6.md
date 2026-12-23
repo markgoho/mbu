@@ -152,8 +152,8 @@ A **fusee** is a red burning flare used by railroad crews. When placed on the tr
 
 In a true emergency where no fusee or phone is available:
 
-- **Stand in a clearly visible position trackside** (not on the track itself).
-- **Wave any large object** (coat, backpack, shirt) in large sweeping motions across your body horizontally, or in circles.
+- **Stand where the engineer can see you, at least 15 feet from the nearest rail** and never on the track.
+- **Wave any object** (your arm, a flag, a shirt) back and forth in large sweeps.
 - Engineers are trained to respond to any unusual and urgent trackside signal by applying brakes.
 
 {{< drg/safety-first >}}
@@ -210,7 +210,7 @@ The motion sensor confirms whether the rear of the train is still moving. This p
 The caboose required a crew of conductors to ride at the rear to monitor the train and the track behind it. Advances in sensors, radio communication, and on-board monitoring technology made it possible to perform all of those monitoring functions electronically, without additional crew.
 
 {{< drg/did-you-know >}}
-"FRED" was originally a joking acronym used by railroad workers: "Flashing Rear End Device" or, in the less formal version, "F---ing Rear End Device." The official name is EOTD, but FRED stuck. Some crews also use "HEU" (head-end unit) to refer to the locomotive-cab display that receives FRED's transmissions.
+"FRED" is the nickname railroad workers gave the "Flashing Rear End Device." The official name is EOTD, but FRED stuck. Some crews also use "HEU" (head-end unit) to refer to the locomotive-cab display that receives FRED's transmissions.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="EOTD / FRED Key Points" subtitle="Be able to explain each function clearly" >}}

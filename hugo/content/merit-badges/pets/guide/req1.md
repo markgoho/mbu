@@ -28,7 +28,7 @@ A good log usually tracks things like:
 - **Appointments and supplies:** Vet visits, nail trims, medicine, filter changes, new bedding, or food purchases.
 {{< /drg/checklist >}}
 
-If your pet is part of a family routine, make sure you can show which part of the care was yours. This is one reason the counselor approval matters before you begin.
+If your pet is part of a family routine, make sure you can show which part of the care was yours. Get your counselor's approval **before** the four months start. Pet care you did for another merit badge, such as Dog Care, does not count for this requirement.
 
 {{< drg/tip >}}
 Short notes beat perfect notes. A log entry like "Fed 1 cup kibble, fresh water, 20-minute walk, checked ears, no issues" is far more useful than waiting a week and trying to remember everything at once.

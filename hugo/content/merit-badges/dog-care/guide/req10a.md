@@ -6,7 +6,7 @@ req_number: "10a"
 prev: "/merit-badges/dog-care/guide/req10/"
 prev_title: "Careers or Hobbies"
 next: "/merit-badges/dog-care/guide/req10b/"
-next_title: "Dog Skills for Life and Hobbies"
+next_title: "Hobbies and Healthy Lifestyles"
 ---
 
 {{< drg/requirement number="10a" />}}

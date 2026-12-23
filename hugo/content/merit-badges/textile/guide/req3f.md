@@ -48,7 +48,7 @@ You might use a commercial waterproofing spray or treatment, wax a fabric such a
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Some sprays, sealers, or wax products give off fumes or require heat. Use them only with adult supervision, follow the label exactly, and work in a well-ventilated area away from flames.
+Some sprays, sealers, or wax products give off fumes or require heat. Use them only with adult supervision, follow the label exactly, and work outdoors or in a well-ventilated area away from flames. Wear rubber gloves. Never warm wax mixed with a solvent, such as turpentine, on a stove or fire.
 {{< /drg/safety-first >}}
 
 ## What to Explain to Your Counselor

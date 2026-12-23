@@ -32,7 +32,7 @@ Pick the option that interests you more — but consider choosing Option B if yo
 
 {{< drg/image src="images/accessibility-audit-clipboard.avif" alt="A Scout standing at a building entrance with a clipboard, evaluating the accessibility of a ramp and stairs side by side" >}}
 
-For both options, you will need to note **five things that could be improved** and **five things that are already done well** at each location. That means looking carefully at both the positives and the negatives — most places get some things right and other things wrong.
+For Option A, your notes need **five things that could be improved** and **five things that are already friendly to people with disabilities**. For Option B, there is no set number. Instead, you ask staff members to explain accommodations that are not obvious, and you note anything that could be done better.
 
 Choose your option and dive in:
 

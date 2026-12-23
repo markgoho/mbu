@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/nature/guide/req7b/"
-prev_title: "Req 7b — Nature as a Lifelong Hobby"
+prev_title: "Nature as a Lifelong Hobby"
 next: "/merit-badges/nature/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

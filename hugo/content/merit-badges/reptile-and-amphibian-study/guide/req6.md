@@ -78,7 +78,7 @@ You can make that even stronger by naming the kind of movement you observed and 
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Observe wild snakes from a safe distance and never try to pick one up. Even nonvenomous snakes may bite if threatened, and a mistaken identification can be dangerous.
+Observe wild snakes from a safe distance and never try to pick one up. Even nonvenomous snakes may bite if threatened, and a mistaken identification can be dangerous. If any snake bites you and you are not sure what kind it is, treat it as venomous and call 911.
 {{< /drg/safety-first >}}
 
 Because [Req 7](/merit-badges/reptile-and-amphibian-study/guide/req7/) focuses on venomous species, this is a good time to practice watching snakes carefully without getting too close.

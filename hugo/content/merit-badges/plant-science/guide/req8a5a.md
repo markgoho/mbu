@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a5a"
 req_path: "8.a.5.a"
 prev: "/merit-badges/plant-science/guide/req8a5/"
-prev_title: "Choose a Crop"
+prev_title: "Choose a Crop Study"
 next: "/merit-badges/plant-science/guide/req8a5b/"
-next_title: "Cotton"
+next_title: "Cotton from Field to Fiber"
 ---
 
 {{< drg/requirement number="8a5a" />}}
