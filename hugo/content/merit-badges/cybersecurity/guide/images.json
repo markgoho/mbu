@@ -29,13 +29,15 @@
       "v": "e0b7d5cf"
     },
     {
-      "id": "ergonomic-desk-setup",
+      "id": "desk-posture-from-the-side",
       "file": "req1c.md",
       "style": "diagram",
-      "description": "A clean side-view technical diagram of a teenager sitting at a properly configured computer workstation. The figure is shown in a neutral seated posture. Labeled arrows point to key ergonomic elements: 'Screen at eye level' pointing to the monitor top, 'Back supported' pointing to the chair lumbar area, 'Elbows at 90 degrees' pointing to the arm position, 'Wrists neutral' pointing to the keyboard hand position, and 'Feet flat on floor' pointing to the feet. Simple line-art style with a white background, using blue for the figure and green for the label arrows and text. Educational diagram format.",
-      "width": 800,
-      "height": 447,
-      "v": "2743595b"
+      "drawn": true,
+      "description": "Side view of a person at a desk. The top of the screen is at or just below eye level and 20 to 40 inches away. The back is supported, elbows bend about 90 degrees, wrists are straight, and feet are flat on the floor",
+      "value": "Shows body, chair and screen positions together.",
+      "width": 1300,
+      "height": 980,
+      "v": "03394787"
     },
     {
       "id": "scout-law-digital-icons",
@@ -47,13 +49,15 @@
       "v": "5e66df48"
     },
     {
-      "id": "ethics-decision-flowchart",
+      "id": "ethics-three-questions",
       "file": "req2b.md",
       "style": "diagram",
-      "description": "A simple decision flowchart with three diamond-shaped decision nodes connected by arrows on a white background. First diamond reads 'Do I have permission?' with 'Yes' going right and 'No' going down to a red stop sign labeled 'Stop'. Second diamond reads 'Could this harm someone?' with 'No' going right and 'Yes' going down to a yellow caution sign labeled 'Report it'. Third diamond reads 'Would I do this if watched?' with 'Yes' going to a green checkmark labeled 'Proceed carefully' and 'No' going to a red octagon labeled 'Stop and reconsider'. Clean flowchart lines, simple shapes, readable labels.",
-      "width": 800,
-      "height": 447,
-      "v": "013fa7f1"
+      "drawn": true,
+      "description": "Three questions in a row. Do I have permission? If no, stop. Could it harm someone? If yes, stop. Would I do it if my family were watching? If no, stop. If you pass all three, go ahead. Not sure? Stop and ask an adult you trust",
+      "value": "Gives a simple check to use before acting.",
+      "width": 1200,
+      "height": 1130,
+      "v": "672414ff"
     },
     {
       "id": "cia-triad-diagram",
@@ -74,13 +78,15 @@
       "v": "df0dd2de"
     },
     {
-      "id": "public-wifi-risks",
+      "id": "public-wifi-with-vpn",
       "file": "req4c.md",
-      "style": "comparison",
-      "description": "A split-screen comparison showing safe vs unsafe public Wi-Fi usage. Left side (green tint, labeled 'Safe') shows a laptop connected through a glowing encrypted tunnel tube to a Wi-Fi router with a padlock on the tunnel, representing VPN protection. Right side (red tint, labeled 'Unsafe') shows a laptop connected to a Wi-Fi router with a dark hooded figure silhouette positioned between the laptop and router, intercepting the data flow shown as visible document and key icons floating between them. Clean, diagrammatic style, clear visual contrast.",
-      "width": 800,
-      "height": 447,
-      "v": "3fa736e1"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two pictures of a laptop on public Wi-Fi with a snoop on the same network. With no protection the snoop can read the message. With a VPN the message is scrambled until it reaches the VPN server",
+      "value": "Shows what a snoop sees with and without protection.",
+      "width": 1300,
+      "height": 920,
+      "v": "e7d3aa9e"
     },
     {
       "id": "scout-reading-cyber-news",
@@ -109,31 +115,37 @@
       "v": "1916c8d8"
     },
     {
-      "id": "encryption-key-lock",
+      "id": "one-key-or-two",
       "file": "req6a.md",
       "style": "diagram",
-      "description": "A side-by-side comparison diagram of symmetric versus asymmetric encryption on a white background. Left side: two person silhouettes on opposite sides of a locked box, each holding an identical gold key, with bidirectional arrows. Label: 'Symmetric'. Right side: one person holds a green key and another holds a red key, with directional arrows showing encrypt and decrypt flow through a locked box. Label: 'Asymmetric'. Clean diagram style. ABSOLUTELY NO headers, banners, branding, borders, or decorative text beyond the two labels.",
-      "width": 800,
-      "height": 447,
-      "v": "c7d71f26"
+      "drawn": true,
+      "description": "Symmetric: one shared key locks the message and the same key opens it. Asymmetric: a public key locks the message and a different, private key opens it",
+      "value": "Shows the difference between the two kinds of encryption.",
+      "width": 1300,
+      "height": 850,
+      "v": "be200197"
     },
     {
-      "id": "cipher-wheel-activity",
+      "id": "cipher-wheel-shift-3",
       "file": "req6c.md",
-      "style": "illustrated",
-      "description": "A colorful cipher wheel illustration showing two concentric circular rings. The outer ring displays the standard alphabet A through Z in evenly spaced positions. The inner ring displays the same alphabet but rotated by several positions, showing the substitution mapping. Small arrows indicate the rotation direction. A decorative compass-rose style center holds the two rings together. The color scheme uses a golden outer ring and a blue inner ring with white letters. Clean educational illustration suitable for a hands-on cryptography activity.",
-      "width": 800,
-      "height": 447,
-      "v": "e04d2c26"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A cipher wheel with two rings of the alphabet. The inner ring is turned so that D sits under A. With this setting, SCOUT becomes VFRXW",
+      "value": "A complete wheel the Scout can use to check a coded message.",
+      "width": 1040,
+      "height": 1190,
+      "v": "50b1afbd"
     },
     {
-      "id": "iot-smart-home-network",
+      "id": "one-router-many-devices",
       "file": "req7.md",
-      "style": "illustrated",
-      "description": "A cutaway cross-section view of a two-story house showing IoT devices in different rooms. Living room: a smart speaker on a shelf. Hallway: a smart thermostat on the wall. Front door: a smart video doorbell camera. Upstairs bedroom: a gaming console connected to a TV. Nightstand: a fitness tracker charging. All devices have thin dotted connection lines leading to a central Wi-Fi router positioned in the middle of the house. The house has a clean, modern interior. Illustrated cross-section style with clear room divisions and labeled devices.",
-      "width": 800,
-      "height": 447,
-      "v": "2fd8507c"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Outline of a house with one router in the middle. Dotted lines join it to a smart TV, a video doorbell, a game console, a smart speaker, a smart thermostat and a phone",
+      "value": "Shows how many devices share one home network.",
+      "width": 1300,
+      "height": 960,
+      "v": "7bbe84e7"
     },
     {
       "id": "scouts-cyber-competition",

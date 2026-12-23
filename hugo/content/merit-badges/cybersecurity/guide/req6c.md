@@ -99,7 +99,7 @@ This is the most advanced option and gives you direct experience with asymmetric
     url="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:online-data-security/xcae6f4a7ff015e7d:data-encryption-techniques/a/encryption-decryption-and-code-cracking"
     description="Interactive exercises on encryption techniques from basic ciphers to modern cryptography." >}}
 
-{{< drg/image src="images/cipher-wheel-activity.avif" alt="A colorful cipher wheel with outer and inner alphabet rings offset for encoding and decoding messages" >}}
+{{< drg/image src="images/cipher-wheel-shift-3.avif" alt="A cipher wheel with two rings of the alphabet. The inner ring is turned so that D sits under A. With this setting, SCOUT becomes VFRXW" caption="To read a coded message, find each letter on the inner ring and write down the letter outside it." >}}
 
 {{< drg/next-page
     text="You have experienced cryptography firsthand"
