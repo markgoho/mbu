@@ -52,7 +52,7 @@ Not every surface should be covered with opaque paint. Wood stain and varnish le
 Some coatings are mainly about durability. Think of concrete floor coatings, rust-resistant paints for metal, or enamel finishes on surfaces that get touched a lot. These products are chosen for toughness, washability, and resistance to moisture or wear.
 
 {{< drg/safety-first >}}
-Painting products may look harmless in a closed can, but dust, fumes, skin contact, and ladders all bring real risks. Safety starts before the first coat goes on: read labels, ventilate the area, protect your eyes and skin, and never rush surface prep.
+Painting products may look harmless in a closed can, but dust, fumes, skin contact, and ladders all bring real risks. Safety starts before the first coat goes on: read labels, ventilate the area, protect your eyes and skin, and never rush surface prep. Do not sand or scrape paint in a building from before 1978. It may contain lead.
 {{< /drg/safety-first >}}
 
 

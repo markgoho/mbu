@@ -39,7 +39,7 @@ Painting can expose you to dust, solvents, and splashes. The right gear depends 
 - **A respirator or mask rated for the task** may be needed when sanding old coatings, spraying finishes, or working with strong fumes.
 
 {{< drg/safety-first >}}
-If you are working on an older building, never assume old paint is harmless. Older coatings may contain lead. If lead is possible, stop and get adult guidance before sanding, scraping, or creating dust.
+Paint in buildings from before 1978 may contain lead, which is poisonous. **Never sand, scrape, or remove it yourself.** If the building is from before 1978, or nobody knows how old it is, choose a different project. Removing lead paint is a job for a certified professional. Old furniture can have lead paint too.
 {{< /drg/safety-first >}}
 
 ## Prep Work Has Its Own Hazards
@@ -70,9 +70,9 @@ Use only the amount you need. Keep products in labeled containers. Never mix cle
 {{< drg/be-prepared title="If a product splashes in your eye" safety="true" >}}
 Stay calm and act fast.
 
-- **Flush with clean water immediately** for the amount of time listed on the product label.
+- **Flush with room-temperature water immediately** and keep going for at least 15 minutes. Take out contact lenses.
 - **Tell an adult right away** if you are not already working directly with one.
-- **Bring the product label** if medical help is needed.
+- **Call Poison Help at 1-800-222-1222**, and have the product label with you.
   {{< /drg/be-prepared >}}
 
 ## Safe Application Habits
@@ -97,7 +97,7 @@ Fresh paint may feel dry to the touch long before all of its vapors have fully c
 
 ## Think Ahead About Cleanup
 
-Safe painters plan cleanup before they begin. Know where used rags, empty containers, and dirty tools will go. Know whether your cleanup water or solvent can be poured out safely or whether it must be handled differently.
+Safe painters plan cleanup before they begin. Know where used rags, empty containers, and dirty tools will go. Rags with oil-based paint, stain, or varnish on them can heat up and catch fire by themselves. Know whether your cleanup water or solvent can be poured out safely or whether it must be handled differently.
 
 That matters because a rushed cleanup leads to accidents. The brush gets left where someone steps on it. The paint can stays open. The used rag sits in a bad spot. A clean finish starts with a clean finish to the job too.
 

@@ -98,7 +98,7 @@ A nonwoven fabric is made by matting, tangling, fusing, gluing, or melting fiber
 
 ### Worsted
 
-Worsted refers to a tightly woven wool fabric made from long, combed fibers. The result is smoother and firmer than bulkier woolen fabrics.
+Worsted is wool yarn spun from long fibers that have been combed, and the tightly woven fabric made from that yarn. The result is smoother and firmer than bulkier woolen fabrics.
 
 ### Greige Goods
 

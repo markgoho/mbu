@@ -20,7 +20,7 @@ Removing paint can create the biggest health risks of the whole project. Scrapin
 
 ### Dust and old coatings
 
-Dust from paint removal can irritate the eyes and lungs even when the paint is modern. On older buildings, the risk may be much higher if the coating contains lead. That is why older painted surfaces should never be treated casually.
+Dust from paint removal can irritate the eyes and lungs even when the paint is modern. In buildings from before 1978, the paint may contain lead. Lead dust is poisonous, and it is most dangerous for young children and during pregnancy. Never remove that paint yourself. It is a job for a certified professional.
 
 ### Chemical strippers
 
@@ -63,6 +63,8 @@ Paint or solvent poured on the ground, into a storm drain, or down a sink can co
 - **Keep products in labeled containers** so no one has to guess what they are.
 - **Store leftovers safely** until you know the correct disposal or recycling option.
 - **Never pour paint into storm drains or onto soil.**
+- **Let a small amount of leftover water-based paint dry hard** with the lid off, away from children and pets. Then many places let you put it in the trash.
+- **Take oil-based paint and solvents to a hazardous waste drop-off.**
 - **Ask about local recycling or take-back programs** for paint and related materials.
   {{< /drg/checklist >}}
 
