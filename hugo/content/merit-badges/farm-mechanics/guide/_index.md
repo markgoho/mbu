@@ -40,7 +40,7 @@ Farm mechanics applies to diverse equipment and environments. Here is what you m
 Tractors, combines, balers, grain drills, sprayers, and countless other machines use diesel engines (or occasionally gasoline engines) to power their work. Each type has its own operating schedule, maintenance intervals, and specific repair needs. A combine might operate intensely for just a few weeks during harvest, while a tractor might work year-round.
 
 {{< drg/safety-first >}}
-Farm equipment can kill or seriously injure you in seconds. Always treat every machine as though it is dangerous — never assume an engine is off if you cannot be certain, always lock out and tag out power before working on equipment, and never work alone near large machinery.
+Farm equipment can kill or seriously injure you in seconds. Always treat every machine as though it is dangerous — never assume an engine is off if you cannot be certain, always lock out and tag out power before working on equipment, and never work alone near large machinery. Do all the work for this badge with a knowledgeable, responsible adult supervising, and follow the operator's manual for the machine.
 {{< /drg/safety-first >}}
 
 ### Tools & Hand Equipment

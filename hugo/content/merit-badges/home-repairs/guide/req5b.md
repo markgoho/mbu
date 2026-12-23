@@ -32,7 +32,7 @@ A good repair usually includes:
 Set parts on a towel in the exact order you remove them. That simple habit can save a lot of confusion during reassembly.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/faucet-parts-order-layout.avif" alt="Faucet repair parts laid out in removal order on a towel with the shutoff identified below the sink" >}}
+{{< drg/image src="images/faucet-parts-in-order.avif" alt="The parts of a one-handle faucet in the order they come out: 1, the screw; 2, the handle; 3, the nut; 4, the cartridge with its rubber rings. The faucet body is last and stays in place." caption="Turn off the water under the sink first. Your faucet may have different parts." >}}
 
 This repair pairs nicely with [Req 5d — Repairing a Hose or Connector](/merit-badges/home-repairs/guide/req5d/) because both problems often come down to seals, washers, or worn connections.
 

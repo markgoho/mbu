@@ -102,6 +102,7 @@ Doors close automatically when an alarm sounds, compartmentalizing fire. Dampers
 
 **If a fire alarm sounds:**
 
+1. **If you find a fire first,** don't shout and start a panic. Tell a manager or another adult, pull the fire alarm, and leave.
 1. **Treat every alarm as real.** Do not assume it's a drill unless building management explicitly says so.
 2. **Leave immediately.** Do not finish what you're doing, do not collect belongings.
 3. **Use designated exit routes.** Follow arrows and signs.

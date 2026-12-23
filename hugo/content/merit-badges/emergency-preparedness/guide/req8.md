@@ -85,10 +85,11 @@ A mobilization plan is a written document that tells your troop how to assemble 
 
 {{< drg/checklist title="Mobilization Plan Elements" subtitle="What every troop mobilization plan should cover" >}}
 
-- Notification system: How will troop members be alerted? (Phone tree, group text, email)
+- Notification with phones working: Who calls or texts whom? (The pamphlet calls this plan B)
+- Notification with phones down: Who goes to whose home? (Plan A: each Scout tells two members who live nearby)
 - Assembly point: Where does the troop meet?
 - Timeline: How quickly should members report? (Goal: within 2 hours of notification)
-- Roles and assignments: Who does what? (Scoutmaster = IC, patrol leaders = team leads)
+- Roles and assignments: Who does what? (Scoutmaster leads the troop, patrol leaders lead their patrols)
 - Equipment list: What does each Scout bring? (Personal emergency service pack — see 8c)
 - Transportation plan: How will the troop get to the incident?
 - Communication plan: How will the troop stay in contact during the event?
@@ -114,7 +115,12 @@ Your personal emergency service pack is what you grab when the call comes in. It
 - Flashlight or headlamp with extra batteries
 - Rain gear or poncho
 - Extra socks and underwear
-- Work gloves
+- Work gloves, hard hat, and safety glasses or goggles
+- Boots, long pants, and a long-sleeved shirt
+- Sleeping bag and waterproof ground cloth
+- Map of the area and a compass or GPS
+- Dust masks
+- Battery-powered radio
 - Pocket knife or multi-tool
 - Notepad and pencil
 - Whistle
@@ -133,7 +139,7 @@ Your personal emergency service pack is what you grab when the call comes in. It
 
 ### Requirement 8d: Emergency Service Project
 
-The final part of Requirement 8 is participation. You need to take part in an actual emergency service project or a practice exercise. Here are some options:
+The final part of Requirement 8 is participation. You need to take an active part in a real emergency service project or a practice exercise. The pamphlet says that just being there is not enough, and that a practice mobilization alone does not count. Here are some options:
 
 - **Community disaster drill** organized by your local emergency management agency
 - **Red Cross shelter exercise** at a local school or community center

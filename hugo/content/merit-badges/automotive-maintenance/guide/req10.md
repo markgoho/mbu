@@ -76,7 +76,7 @@ Most vehicles today use **disc brakes on the front wheels** (which do 60–80% o
 The front brakes do the majority of the stopping work because when you brake, the vehicle's weight shifts forward. This is why front brake pads typically wear out about twice as fast as rear brake pads — and why front brakes are almost always disc brakes for better performance.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/disc-vs-drum-brakes.avif" alt="A side-by-side comparison showing a cutaway of a disc brake system (rotor, caliper, and brake pad) on the left and a drum brake system (drum, brake shoes, and wheel cylinder) on the right, with key parts labeled" >}}
+{{< drg/image src="images/disc-and-drum-brakes.avif" alt="Left, a disc brake seen from the edge: a caliper reaches over the spinning rotor and squeezes a pad against each side of it. Right, a drum brake with the cover off: a wheel cylinder at the top pushes two curved shoes outward against the inside of the drum." >}}
 
 {{< drg/video title="Disc vs Drum Brakes" url="https://youtu.be/RAQcvP07RHE?si=ppH7voCgequLWmeo" >}}
 
@@ -125,7 +125,7 @@ If you hear a grinding noise when braking:
 - The repair will likely include new brake pads and possibly new or resurfaced rotors.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/brake-pad-inspection.avif" alt="A gloved hand pointing to a brake pad visible through the wheel spokes of a vehicle, with a ruler or caliper showing the pad thickness measurement" >}}
+{{< drg/image src="images/brake-pad-wear.avif" alt="Two brake pads against a rotor. The new pad has 10 to 12 millimeters of lining on its steel backing. The worn-out pad has 3 millimeters or less." caption="Measure only the lining, not the steel backing." >}}
 
 {{< drg/video title="How to Check Brake Pads and Rotors" url="https://youtu.be/WzXjTrMu3lg?si=WU6olZplgEwSJXrU" >}}
 

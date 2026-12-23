@@ -57,8 +57,6 @@ Maybe the season gets canceled, you move, or you cannot meet the competition req
 - **Do not wait until the end** and hope the missing competitions will somehow count.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/sports-choice-planner.avif" alt="Scout comparing two sports options with schedule, equipment, travel, and competition boxes on a planning sheet" >}}
-
 Once you have chosen two sports that truly fit the badge, you can build the training plan and season tracking system that carry the rest of the work.
 
 {{< drg/next-page

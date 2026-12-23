@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/swimming/guide/req9/"
-prev_title: "Req 9 — Fitness Benefits"
+prev_title: "Fitness Benefits"
 ---
 
 ## A. Congratulations!

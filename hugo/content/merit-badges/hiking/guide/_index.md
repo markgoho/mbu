@@ -54,7 +54,7 @@ Urban hikers share the path with cyclists, joggers, and vehicles. Stay on sidewa
 Back-roads hiking follows unpaved country roads, farm lanes, and rural paths. You will often encounter open fields, rolling hills, and very few other people. This is hiking at its most peaceful.
 
 {{< drg/safety-first >}}
-Be ready to step onto the shoulder of the road to give vehicles plenty of room. When hiking on a road, always walk single file on the left shoulder — facing oncoming traffic.
+Be ready to step onto the shoulder of the road to give vehicles plenty of room. When hiking on a road, always walk single file on the left shoulder — facing oncoming traffic. Wear light-colored, reflective clothing or a bright orange vest so drivers notice you.
 {{< /drg/safety-first >}}
 
 ### Snow Hiking
@@ -108,7 +108,7 @@ Every member of your group needs a reliable headlamp or flashlight with fresh ba
 Trail hiking is the most common type. You follow a marked, maintained path through forests, mountains, or valleys. Trails are rated by difficulty, so you can find one that matches your experience level.
 
 {{< drg/safety-first >}}
-Even on a well-marked trail, conditions can change. Check weather forecasts, tell someone your plans, and always carry the Scout Essentials — the items every Scout should have on every outdoor outing.
+Even on a well-marked trail, conditions can change. Check weather forecasts, tell someone your plans, and always carry the Scout Basic Essentials — the items every Scout should have on every outdoor outing.
 {{< /drg/safety-first >}}
 
 ---

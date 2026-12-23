@@ -94,7 +94,7 @@ Heavy water means rough, confused, fast-moving, or otherwise challenging conditi
 - **Large chop, heavy wake, or current-driven rough water**
 
 {{< drg/safety-first >}}
-If lightning is possible, or if heavy weather is building faster than expected, the correct move is usually to head in early. Good judgment on the water often looks like ending the trip before anyone else thinks it is necessary.
+If you see lightning, hear thunder, or notice heavy weather building, head in right away. Get off the water, go into a building or hard-topped vehicle, and wait until 30 minutes after the last thunder or lightning. Good judgment on the water often looks like ending the trip before anyone else thinks it is necessary.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="The Forecast Looked Fine, But the Wind Starts Building" >}}
@@ -121,11 +121,11 @@ This requirement asks for more than repeating the words. “Promise” matters b
 
 ### Meaning of qualified supervision and health review
 
-Scouting activities do not run on guesswork. A qualified adult leads, and the group knows about health issues that could matter on the water.
+Scouting activities do not run on guesswork. An adult age 21 or older, trained in Safety Afloat within the last two years, leads. There is at least one trained adult, staff member, or guide for every 10 people, and at least one leader is trained in first aid and CPR. Everyone turns in a health history and tells the leader about recent illness or injury.
 
 ### Meaning of swimming ability, life jackets, and buddy system
 
-These three points assume that people end up in the water when they did not plan to. That is why they are non-negotiable.
+These three points assume that people end up in the water when they did not plan to. The swimmer test is taken every year. Someone who has not passed it may ride in a motorboat only with a group and a skilled adult driver. Everyone wears a life jacket while boating. Buddies stay aware of each other the whole time and are counted at regular times.
 
 ### Meaning of skill proficiency, planning, equipment, and discipline
 
@@ -141,7 +141,18 @@ Many serious incidents happen after people decide that a rule can be ignored “
 
 Required equipment varies by boat size, location, and state rules, but some categories are common. You should be ready to identify the equipment, explain what it is for, and show where it belongs on the boat.
 
-Common required items include wearable life jackets, a sound-producing device, fire extinguisher, navigation lights, registration materials, and sometimes throwable flotation or visual distress signals depending on boat type and waters used.
+Federal rules for a motorboat under 26 feet include:
+
+- **Life jackets:** One U.S. Coast Guard-approved wearable life jacket for each person. Boats 16 feet or longer also need one throwable device, ready to use at once.
+- **Fire extinguisher:** One marine-type extinguisher rated 5-B, easy to reach and not expired. An outboard boat may be exempt if its design cannot trap fuel vapor.
+- **Engine cut-off switch link:** If the boat has the switch, the operator must use the link.
+- **Sound signal:** A whistle or horn.
+- **Navigation lights:** Used from sunset to sunrise and in poor visibility.
+- **Visual distress signals:** On coastal waters and the Great Lakes. Boats under 16 feet need only night signals, and only after dark.
+- **Ventilation:** For closed spaces with a gasoline engine or tank.
+- **Registration:** The certificate aboard and the numbers on the hull.
+
+Your state may add more, so check both lists.
 
 ### “Explain and show” means more than naming
 
@@ -165,7 +176,13 @@ If your counselor asks about a fire extinguisher, do not just point. Explain whe
 
 {{< drg/requirement number="4f" />}}
 
-Ventilation is about preventing explosive fuel-vapor buildup and reducing dangerous fumes. Some boats, especially those with enclosed fuel or engine spaces, need powered or natural ventilation systems by law or design standard.
+Ventilation is about preventing explosive fuel-vapor buildup and reducing dangerous fumes. Federal law covers boats built after July 31, 1980, that have a gasoline engine:
+
+- **Powered ventilation:** A closed space with a built-in gasoline engine that starts with a starter motor must have an exhaust blower. The blower pulls air from the lowest third of the space, where heavy gasoline vapor sinks.
+- **Natural ventilation:** That space, and some fuel tank spaces, must also have openings or ducts that let fresh air in and vapor out.
+- **Warning label:** A label near the ignition tells you to run the blower for 4 minutes before starting and to check the engine space for vapor.
+
+A space that is open to the air does not need these systems. That is why many small outboard boats do not have them. Check your state agency for any added state rules.
 
 The reason is simple: gasoline vapors can collect in low spaces and ignite violently. A proper ventilation system helps remove those vapors before engine start or while systems are operating.
 
@@ -178,6 +195,26 @@ When you explain this to your counselor, connect the rule to the hazard. Ventila
 Lights help other boaters know where you are, what direction you are facing, and whether you are visible in low light. Sound signals help communicate presence or intention when distance, traffic, or visibility makes voice communication impossible.
 
 You do not need to become a professional navigator for this requirement, but you should understand that signals exist to prevent confusion. If two operators interpret a situation differently, risk rises fast.
+
+### Lights to know
+
+Use lights from sunset to sunrise and whenever it is hard to see, such as in fog.
+
+- **Red** is on the port (left) side, and **green** is on the starboard (right) side.
+- A motorboat under 12 meters (39.4 feet) also shows one **white** light that can be seen from all around.
+- A boat at anchor shows one all-around white light.
+- If you see both red and green, a boat is coming toward you. If you see only white, you may be behind a boat, or it may be anchored.
+
+### Sound signals to know
+
+| Signal | Meaning on U.S. inland waters |
+| --- | --- |
+| 1 short blast | I intend to leave you on my port side |
+| 2 short blasts | I intend to leave you on my starboard side |
+| 3 short blasts | My engine is in reverse |
+| 5 or more short blasts | Danger, or I do not understand what you are doing |
+| 1 prolonged blast (4 to 6 seconds) | Leaving a dock, or nearing a blind bend |
+| 1 prolonged blast at least every 2 minutes | Motorboat moving in fog |
 
 ### Why they matter
 
@@ -197,7 +234,15 @@ Anchoring sounds simple until wind, bottom type, and swinging room start working
 
 ### Common anchor ideas
 
-Different anchors hold differently in mud, sand, rock, or mixed bottoms. Some common recreational categories include lightweight fluke-style anchors, plow-style anchors, and utility-style anchors for small boats. Your counselor may have local preferences based on the waters where you boat.
+Different anchors hold differently in mud, sand, rock, or mixed bottoms.
+
+- **Danforth (fluke):** Light, folds flat, and digs into hard sand or mud. It holds poorly on rock, grass, and very soft mud.
+- **Plow (CQR):** Good in sand, rock, weeds, and grass. It is weak in soft bottoms.
+- **Navy (kedge):** Good on rock, hard sand, and heavy grass. It is poor in mud or loose sand.
+- **Mushroom:** Sinks into soft bottoms and is mostly used for moorings.
+- **Grapnel:** Hooks onto rock or reef but does not hold much.
+
+Your counselor may have local preferences based on the waters where you boat.
 
 ### Proper anchoring techniques
 
@@ -205,7 +250,8 @@ A good explanation should include these ideas:
 
 - choose a suitable spot with enough depth and swinging room
 - lower, do not throw, the anchor
-- let out enough line for a solid hold
+- head slowly into the wind or current, stop, and lower it from the bow, never the stern
+- let out about 7 feet of line for every foot of depth in moderate weather
 - back down gently to set it
 - check landmarks or references to confirm you are not dragging
 - raise and stow the anchor carefully before getting underway

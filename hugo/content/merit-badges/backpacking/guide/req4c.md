@@ -24,7 +24,7 @@ Look up, look down, and look around before you set up camp.
 - **Around you**: Look for signs of animal activity — tracks, scat, claw marks on trees. Move on if you find evidence that bears or other large animals frequent the area.
 
 {{< drg/safety-first >}}
-In bear country, set up your cooking area at least 200 feet downwind from your sleeping area. Store food in bear canisters or hang it from a bear pole or line at least 200 feet from your tent and 10 feet off the ground.
+In bear country, set up your cooking area at least 200 feet downwind from your sleeping area. Store food in bear canisters or hang it from a bear pole or line at least 200 feet from your tent and 12 feet off the ground.
 {{< /drg/safety-first >}}
 
 **2. Flat, durable ground.**
@@ -43,7 +43,7 @@ You need water for drinking, cooking, and washing, so camping near a water sourc
 
 A campsite sheltered by trees, rock formations, or natural terrain features is warmer and more comfortable than one exposed to wind. In mountain environments, ridgetops and passes are the windiest spots — drop down to a sheltered bench or valley floor. In hot environments, shade from afternoon sun makes a big difference.
 
-{{< drg/image src="images/backcountry-camp-plan.avif" alt="A camp seen from above. The tents, cooking area, food and cathole are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. Cook downwind of the tents, and hang food at least 10 feet up and 4 feet from the trunk." >}}
+{{< drg/image src="images/backcountry-camp-plan.avif" alt="A camp seen from above. The tents, cooking area, food and cathole are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. Cook downwind of the tents, and hang food at least 12 feet up and 4 feet from the trunk." >}}
 
 **5. Environmental impact.**
 

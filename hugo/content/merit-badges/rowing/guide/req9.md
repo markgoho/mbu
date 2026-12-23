@@ -28,7 +28,7 @@ It also helps the rower develop smoother hand control. Feathering is one of thos
 
 Strong winds and heavy waves change everything: speed, steering, balance, docking, and rescue difficulty. The best precaution is often not launching at all.
 
-If you are already on the water, stay calm, lower your risk, and head for the safest reachable shore or dock. Keep the bow positioned as instructed for the conditions and avoid choices that let waves hit you broadside if that increases instability.
+If you are already on the water, stay calm, lower your risk, and head for the safest reachable shore or dock. Sit as low in the boat as you can, on the bottom if possible. Steer into the waves at a slight angle, not straight on, and do not let the boat turn sideways to them. Bail out any water. If you cannot move ahead, trail a bucket or sea anchor from the bow to keep the bow pointed into the wind.
 
 {{< drg/safety-first >}}
 Windstorms are not a test of toughness. When conditions outrun your plan or your skill, the correct decision is to land early.
@@ -53,7 +53,18 @@ For winter or long storage, clean the boat thoroughly, dry it well, relieve unne
 
 Proper oar length depends on the kind of boat, the rowing setup, and the intended use. A good match helps the rower apply power comfortably without awkward handle overlap or poor blade work.
 
-You do not usually guess this by eye alone. Rowing programs often choose oar size based on boat type, rigging, and rower needs. The main idea for your counselor is that oars are matched to the system, not chosen randomly.
+For a **fixed-seat** rowboat, measure the beam (the width at the widest point). The *Rowing* pamphlet recommends these lengths:
+
+| Beam | Oar length |
+| --- | --- |
+| 36 inches | 6 feet, 6 inches |
+| 42 inches | 7 feet, 6 inches |
+| 48 inches | 8 feet, 6 inches |
+| 54 inches | 9 feet, 6 inches |
+
+How high the sides sit above the water also matters. The oar should let you take a long, sweeping stroke and feel almost balanced at the oarlock, with the blade end slightly heavier.
+
+For a **sliding-seat** boat, sculling oars are usually 9½ to 10 feet long, and sweep oars are about 12 feet to 12 feet, 8 inches. Smaller rowers use slightly shorter oars.
 
 {{< drg/tip >}}
 If a boat feels cramped, awkward, or hard to keep balanced, the issue may not be your effort. Setup matters.

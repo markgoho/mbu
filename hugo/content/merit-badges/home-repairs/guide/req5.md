@@ -36,7 +36,7 @@ A leaking hose can waste water. A failed supply line can flood a room. Knowing h
 
 These resources are valuable because they show that not every home is set up the same way. Municipal water systems, basement shutoffs, curb-side shutoffs, and private wells all change where the key controls are.
 
-{{< drg/image src="images/main-water-shutoff-types.avif" alt="Visual comparison of common main water shutoff setups for municipal water, curb shutoff access, and private well systems" >}}
+{{< drg/image src="images/water-shutoff-handles.avif" alt="Three valve handles. A lever in line with the pipe is open. A lever across the pipe is closed. A round handle turns clockwise to close." >}}
 
 ## Your Repair Options
 

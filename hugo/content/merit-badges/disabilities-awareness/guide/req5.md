@@ -125,8 +125,6 @@ For this option, you need to present your list to a group — not just hand it t
 3. **Present the facts** from your research
 4. **Share what this means in daily life** for people with disabilities
 
-{{< drg/image src="images/advocacy-presentation.avif" alt="A Scout presenting about disability awareness to a group of Cub Scouts using a colorful poster board in a well-lit meeting room" >}}
-
 {{< drg/external-link
     title="National Disability Rights Network"
     url="https://www.ndrn.org/"

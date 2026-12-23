@@ -38,8 +38,6 @@ The exact steps vary by window type, but the basic process often includes:
 
 This is a good resource because it shows how much of the work happens before the new glass is even touched. Careful cleanup, measurement, and frame preparation matter just as much as the final installation.
 
-{{< drg/image src="images/window-pane-replacement-ppe.avif" alt="Safe broken-window repair setup with protective gear, contained glass cleanup, and measured replacement pane" >}}
-
 ## Why Measuring Matters So Much
 
 A pane that is too large may not fit safely. A pane that is too small may rattle, leave gaps, or sit poorly in the frame. Window repairs reward accuracy.

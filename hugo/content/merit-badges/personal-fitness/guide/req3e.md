@@ -34,7 +34,7 @@ BMI was invented in the 1830s by a Belgian mathematician. It was designed as a p
 
 Your healthcare provider uses BMI along with other factors — your medical history, physical exam, diet, activity level, and family history — to determine if your weight is healthy for you.
 
-{{< drg/image src="images/growth-chart-example.avif" alt="A simplified, friendly illustration of a BMI-for-age growth chart with a highlighted healthy range zone" >}}
+{{< drg/image src="images/bmi-for-age-range.avif" alt="Two charts of BMI by age from 11 to 18. For boys the healthy range runs from about 15 to 20 at age 11 and from about 18 to 26 at age 18. For girls it runs from about 14 to 21 at age 11 and from about 18 to 26 at age 18" caption="The healthy range goes from the 5th to the 85th percentile, and it moves up as you grow. Your provider uses the full CDC chart." >}}
 
 ### Maintaining a Healthy Weight
 

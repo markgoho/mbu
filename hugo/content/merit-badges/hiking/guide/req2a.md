@@ -31,7 +31,7 @@ Most of your hiking will happen during the day, but daylight doesn't mean you ca
 
 {{< drg/safety-first >}}
 **Hydration is Not Optional.**
-Don't wait until you feel thirsty to drink water. By the time you feel "parched," your body is already starting to dehydrate. A good rule of thumb is to drink about half a liter to a full liter of water for every two hours of hiking, depending on the heat and the difficulty of the trail.
+Don't wait until you feel thirsty to drink water. By the time you feel "parched," your body is already starting to dehydrate. Sip often, and drink enough that your urine stays clear or pale. In hot weather or on a steep trail you can lose a liter or more every hour, so carry extra.
 {{< /drg/safety-first >}}
 
 Finally, always hike as a group. In Scouting, we use the buddy system for a reason. Assign a "Lead" hiker to set the pace and a "Sweep" hiker at the back to make sure no one falls behind. The group should always move at the pace of its slowest member.

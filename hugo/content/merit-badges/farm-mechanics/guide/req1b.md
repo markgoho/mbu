@@ -49,7 +49,7 @@ Every farm shop must include these non-negotiable items:
 - Know which extinguisher is which: Class A (ordinary combustibles like wood), Class B (flammable liquids like gasoline and oil), Class C (electrical fires).
 - For a farm shop, Class B is mandatory; ABC multi-purpose is best because it handles most farm workshop fires.
 
-**No smoking rule:** Post a "No Smoking" sign. Gasoline, diesel, and hydraulic fluid vapors are extremely flammable. One spark can cause an explosion.
+**No smoking rule:** Post a "No Smoking" sign. Gasoline vapor is extremely flammable, and diesel fuel, oil, and hydraulic fluid can burn too. One spark can cause an explosion.
 
 {{< drg/safety-first >}}
 Never use water on a grease fire or flammable liquid fire. Water causes the burning liquid to splatter and spread. Use a Class B fire extinguisher or smother the fire by cutting off oxygen (sliding a lid over a pan, closing an oven door, or blanketing the fire with sand). For fires involving electrical equipment, use a Class C extinguisher.
@@ -59,9 +59,9 @@ Never use water on a grease fire or flammable liquid fire. Water causes the burn
 
 **Exhaust fans or windows:** Engine exhaust, welding fumes, and solvent vapors accumulate in enclosed spaces and become hazardous. A good farm shop has either windows that can be opened or mechanical exhaust fans that pull fumes out.
 
-- If you run an engine inside the shop (for testing or warming up), always position it so the exhaust points toward a window or fan.
+- Run engines outdoors whenever you can. Engine exhaust contains carbon monoxide, which can kill you and has no smell. If an engine must run in the shop, its exhaust must be piped all the way outside. Pointing it at a window or fan is not enough.
 - Natural ventilation (open door and window) is the simplest solution for small shops.
-- Larger shops with welding or engine work benefit from a ceiling exhaust fan and makeup air inlet.
+- The welding area needs its own exhaust fan or hood and its own fire extinguisher. Keep it apart from the oil and grease area.
 
 ### Electrical Safety
 
@@ -77,7 +77,7 @@ Never use water on a grease fire or flammable liquid fire. Water causes the burn
 
 **Clear walkways:** Mark the main pathways with yellow paint so people do not trip over hoses, cables, or tools left on the floor. Keep walkways at least 3 feet wide.
 
-**Drain for spills:** If you are doing work that involves liquids (draining oil, flushing radiators), a floor drain or sloped floor directing fluids toward a collection point prevents them from accumulating and becoming a slip hazard.
+**Drain for spills:** If you are doing work that involves liquids (draining oil, flushing radiators), use a drain pan and clean up every spill right away. Never let oil, fuel, or coolant run into a floor drain that leads to a sewer, a septic tank, or the ground.
 
 ### Access & Emergency Exits
 
@@ -122,12 +122,12 @@ Your plan does not need to be fancy — it can be drawn on plain paper. But it s
 {{< drg/be-prepared title="You Discover a Fuel Spill in Your Shop" safety="true" >}}
 While getting ready to work on a tractor, you notice gasoline leaking from a fuel can onto the concrete floor. What do you do?
 
-- **Step 1:** Do NOT ignore it or think you will clean it up later. Do it now.
-- **Step 2:** Stop anyone from using electrical tools or creating sparks in that area.
-- **Step 3:** Put on gloves and grab absorbent material (sand, cat litter, oil-absorbent pads).
+- **Step 1:** Get everyone away and tell an adult. Open the big doors. If the spill is large or the smell is strong, stay out and call 911.
+- **Step 2:** Prevent sparks. Don't turn any switch, tool, engine, or fan on or off near the spill.
+- **Step 3:** If the spill is small, an adult puts on gloves and gets absorbent material (sand, cat litter, oil-absorbent pads).
 - **Step 4:** Spread the absorbent material over the spill and let it soak for a few minutes.
 - **Step 5:** Sweep up the saturated material and place it in a metal container (not a trash can — use a designated spill kit container or metal drum).
-- **Step 6:** Ventilate the area by opening windows or running the exhaust fan.
+- **Step 6:** Leave the doors and windows open until the smell is gone. Keep the metal container outdoors.
 - **Step 7:** Repair or replace the fuel can so the leak does not happen again.
 {{< /drg/be-prepared >}}
 

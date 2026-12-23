@@ -24,11 +24,13 @@ The pamphlet explains that when you capsize, you should make the safety of the p
 
 ### Procedures to follow
 
-Key steps from the pamphlet include holding onto the boat when you can, staying upstream of it so you are not pinned between boat and rock, swimming aggressively for shore in certain situations, and floating on your back with feet high if you must ride out current before escaping.
+If the boat is upright and you can stay in it, even full of water, do so. If you are in the water, the pamphlet's key steps include holding onto the boat when you can, staying upstream of it so you are not pinned between boat and rock, and floating on your back with your feet high and pointing **downstream** if you must ride out a rapid.
+
+Swim hard for shore if you are thrown clear of your boat, the water is very cold, worse rapids are coming, or no rescue is on the way. If the current is sweeping you into a strainer, roll over, swim headfirst at it, and pull yourself up on top.
 
 ### Wet exit if necessary
 
-If you are in a kayak or tightly connected solo canoe and must get out, a wet exit needs to be calm and practiced. Get free of the boat cleanly, keep hold of it when possible, and avoid standing in fast water above your knees because foot entrapment is a serious hazard.
+If you are in a kayak or tightly connected solo canoe and must get out, a wet exit needs to be calm and practiced. For a kayak, pull off the spray skirt, lean forward with your forehead near the deck, and push on the sides of the cockpit rim with your hands. In a canoe with thigh straps, loosen the straps. Get free of the boat cleanly, keep hold of it when possible, and avoid standing in fast water above your knees because foot entrapment is a serious hazard.
 
 ## Requirement 11b
 
@@ -40,7 +42,7 @@ The pamphlet describes a throw rope as a floating line stored in a throw bag. To
 
 ### Why technique matters
 
-A throw rope only works if the rescuer stays anchored and the swimmer can grab the rope correctly. A wild throw or a tied-off rope can turn help into a new hazard.
+A throw rope only works if the rescuer stays anchored and the swimmer can grab the rope correctly. Sit down if you need to, so the pull does not drag you in. Then pull the swimmer in, or let them swing to the bank. Never tie the rope to anything. A wild throw or a tied-off rope can turn help into a new hazard.
 
 ### Practice habits
 
@@ -56,7 +58,7 @@ The swimmer should grab the rope, roll onto the back, hold the rope across the c
 
 ### Why body position matters
 
-That body position helps the swimmer face upstream enough to deal with obstacles while avoiding being jerked into an awkward twist.
+On your back with the rope over your shoulder, your face stays up and your feet can fend off rocks while the rope pulls you in.
 
 ### Critical safety rule
 
@@ -68,7 +70,7 @@ The pamphlet is clear: do **not** wrap the rope around a hand or tie it to your 
 
 ### Where portaging is appropriate
 
-Portage around hazards that exceed the group's skill, around features with serious consequence, or anywhere the line is unclear and the risk is not worth it.
+Always portage around lowhead dams, weirs, and any sheer drop or strainer you cannot safely avoid. Also portage around hazards that exceed the group's skill, around features with serious consequence, or anywhere the line is unclear and the risk is not worth it.
 
 ### When to choose portaging
 
@@ -76,7 +78,7 @@ Choose it before the group drifts into the hazard, not after. Early decisions ar
 
 ### How to portage well
 
-Land in control above the hazard, organize gear, choose a safe walking route, and move as a team. This is the practical version of the judgment you already studied in [Req 2d](/merit-badges/whitewater/guide/req2d/).
+Land in control above the hazard, organize gear, choose a safe walking route, and move as a team. Two people can lift a canoe over their heads together, so that one can carry it on the yoke while the other leads the way. Two people can also carry a kayak by the handles at its ends. This is the practical version of the judgment you already studied in [Req 2d](/merit-badges/whitewater/guide/req2d/).
 
 ## Requirement 11e
 

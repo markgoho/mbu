@@ -94,8 +94,6 @@ For counselor discussion, learn one safe identification clue and one habitat clu
     title="How Do Snakes Move? (video)"
     url="https://www.youtube.com/watch?v=aPV0HpPRH2A" >}}
 
-{{< drg/image src="images/venomous-reptiles-us-overview.avif" alt="Overview panel comparing major venomous reptiles of the United States with range cues and body patterns" >}}
-
 {{< drg/next-page
     text="You have the safety mindset and recognition basics needed to talk about venomous reptiles responsibly."
     teaser="Next, choose a longer observation project with either hands-on animal care or repeated study at a zoo, rescue, or nature center."

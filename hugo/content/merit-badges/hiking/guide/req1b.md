@@ -28,14 +28,14 @@ Even in the summer, temperatures can drop unexpectedly, especially at high altit
 Hypothermia occurs when your body loses heat faster than it can produce it, causing your core temperature to drop to dangerous levels. It is often caused by a combination of "Cold, Wet, and Wind."
 
 - **Signs and Symptoms:** Look for the "umbles"—stumbling, mumbling, fumbling, and grumbling. The victim may shiver uncontrollably, seem confused, or become unusually quiet.
-- **First Aid:** Get the person out of the wind and rain. Replace wet clothing with dry layers. Wrap them in blankets or a sleeping bag. Give them warm, non-caffeinated liquids if they are conscious and able to swallow.
+- **First Aid:** Get the person out of the wind and rain. Replace wet clothing with dry layers. Wrap them in blankets or a sleeping bag. If they are alert and can swallow, give small sips of a warm drink with no caffeine. Warm them slowly, because warming too fast can cause a dangerous heart rhythm. **Call 911** if they are confused or drowsy, stop shivering while still cold, or pass out.
 
 ### Frostbite
 
 Frostbite is the actual freezing of body tissue, usually affecting fingers, toes, the nose, or ears.
 
 - **Signs and Symptoms:** The skin may look waxy, white, or grayish-yellow. It will feel very cold and numb. In severe cases, the skin may feel hard to the touch.
-- **First Aid:** Move the person to a warm area. Do **not** rub the affected area, as this can damage the frozen tissue. Gently warm the area using skin-to-skin contact (like putting cold fingers in an armpit). If there is a risk of the area refreezing, do not attempt to thaw it until you reach medical help.
+- **First Aid:** Move the person to a warm area. Do **not** rub the affected area, as this can damage the frozen tissue. Gently warm the area using skin-to-skin contact (like putting cold fingers in an armpit). If there is any chance the area could freeze again, do not thaw it. If the skin is hard, numb, or blistered, wrap it in something dry and get the person to a doctor.
 
 {{< drg/image src="images/emergency-blanket-buddy.avif" alt="A Scout wrapped in an emergency blanket being helped by a buddy on a cold misty trail" >}}
 
@@ -59,14 +59,14 @@ Dehydration is simply not having enough water in your body to function properly.
 Heat exhaustion happens when your body overheats and can no longer cool itself effectively through sweating.
 
 - **Signs and Symptoms:** Heavy sweating, pale skin, muscle cramps, tiredness, dizziness, and nausea. The person's pulse might be fast but weak.
-- **First Aid:** Move the person to a shady or cool area. Have them lie down and loosen their clothing. Apply cool, wet cloths to their skin and fan them. Give them small sips of water.
+- **First Aid:** Move the person to a shady or cool area. Have them lie down and loosen their clothing. Apply cool, wet cloths to their skin and fan them. Give them sips of a sports drink or water. **Call 911** and stop giving drinks if they do not improve, vomit, or become confused.
 
 ### Heatstroke
 
 Heatstroke is a true medical emergency. The body's temperature control system has failed completely.
 
-- **Signs and Symptoms:** The skin may be hot, red, and dry (sweating may have stopped). The person will be confused or may lose consciousness. They may have a very rapid, strong pulse.
-- **First Aid:** Call for emergency help immediately. Move the person to shade and cool them down as fast as possible by any means available—dousing them with water, fanning, or applying ice packs to the neck, armpits, and groin.
+- **Signs and Symptoms:** The key sign is confusion, strange behavior, or passing out in the heat. The skin may be hot and dry, or the person may still be sweating. They may have a very rapid, strong pulse.
+- **First Aid:** Call for emergency help immediately. Move the person to shade and cool them down as fast as possible by any means available—dousing them with water, fanning, or applying ice packs to the neck, armpits, and groin. Do not give them anything to drink.
 
 ### Sunburn
 
@@ -88,14 +88,14 @@ Changing elevation and physical exertion can affect how you breathe and how your
 Hyperventilation is rapid or deep breathing, usually caused by anxiety, panic, or extreme overexertion.
 
 - **Signs and Symptoms:** Fast breathing, a feeling of "air hunger," chest tightness, and tingling in the fingers and toes.
-- **First Aid:** Help the person remain calm. Have them sit down and focus on breathing slowly. Encourage them to breathe through their nose and exhale through pursed lips.
+- **First Aid:** Help the person remain calm. Have them sit down and focus on breathing slowly. Encourage them to breathe through their nose and exhale through pursed lips. Fast breathing can also come from asthma, an allergic reaction, or a heart or lung problem. If it is the first time, does not ease, or comes with chest pain, blue lips, or fainting, call 911.
 
 ### Altitude Sickness
 
 Altitude sickness occurs when you travel to a high elevation (usually above 8,000 feet) too quickly and your body cannot adapt to the lower oxygen levels.
 
 - **Signs and Symptoms:** Headache (most common), nausea, dizziness, fatigue, and loss of appetite. It often feels like a bad hangover.
-- **First Aid:** The best treatment is to stop ascending. If symptoms do not improve within a few hours or if they get worse, you **must** descend to a lower elevation.
+- **First Aid:** The best treatment is to stop ascending. Then go down. Dropping a few thousand feet almost always helps. If the person is confused, cannot walk straight, or has trouble breathing while resting, call 911 and get them down right away, as safely as you can.
 
 {{< drg/be-prepared title="The Golden Rule of Altitude" safety="true" >}}
 If you feel sick at a higher elevation than you are used to, assume it is altitude sickness until proven otherwise. Never leave a sick person alone, and never go higher until the symptoms are completely gone.
@@ -112,9 +112,10 @@ A sprain is an injury to the ligaments (the tissues that connect bones) caused b
 - **Signs and Symptoms:** Pain, swelling, bruising, and difficulty putting weight on the foot.
 - **First Aid:** Use the **R.I.C.E.** method:
   - **R**est: Stop hiking and take weight off the ankle.
-  - **I**ce: Apply a cold pack (or a bandana soaked in a cold stream).
+  - **I**ce: Apply a cold pack wrapped in a cloth (or a bandana soaked in a cold stream) for up to 20 minutes at a time.
   - **C**ompression: Wrap the ankle firmly with an elastic bandage.
   - **E**levation: Keep the ankle raised above the level of the heart.
+  - If the person cannot put weight on the foot, or it looks bent or out of place, treat it as a broken bone. Keep it still and get medical help.
 
 {{< drg/image src="images/ankle-wrap-rice.avif" alt="Close-up of a properly wrapped ankle with an elastic bandage demonstrating the compression step of RICE" >}}
 
@@ -138,21 +139,21 @@ You aren't the only one using the trail! Insects and animals live there, and som
 Bees, wasps, and hornets are common on many trails.
 
 - **Signs and Symptoms:** Immediate pain, redness, and swelling at the site. Watch closely for signs of a severe allergic reaction (hives, difficulty breathing, or swelling of the face).
-- **First Aid:** If a stinger is left behind, scrape it away with the edge of a credit card or a dull knife—don't use tweezers, as this can squeeze more venom into the skin. Wash the area and apply ice to reduce swelling.
+- **First Aid:** If a stinger is left behind, get it out as fast as you can. Speed matters more than method: scrape it out or use tweezers. Wash the area and apply a cold pack wrapped in a cloth. For trouble breathing, a swollen face or throat, widespread hives, or faintness, help the person use their epinephrine auto-injector right away and call 911, even if they have no known allergy.
 
 ### Tick Bites
 
 Ticks are small parasites that latch onto your skin to feed on blood. They can carry diseases like Lyme Disease.
 
 - **Signs and Symptoms:** You will usually see the tick itself attached to the skin. There may be a small red bump after it is removed.
-- **First Aid:** Use fine-tipped tweezers to grasp the tick as close to the skin as possible. Pull upward with steady, even pressure. Do not jerk or twist. Wash the area with soap and water.
+- **First Aid:** Use fine-tipped tweezers to grasp the tick as close to the skin as possible. Pull upward with steady, even pressure. Do not jerk or twist. Wash the area and your hands with soap and water. See a doctor if a rash, fever, or flu-like illness shows up in the next few weeks.
 
 ### Snakebite
 
-Most snakes are harmless, but some are venomous. In North America, you should watch for rattlesnakes, copperheads, and water moccasins.
+Most snakes are harmless, but some are venomous. In North America, you should watch for rattlesnakes, copperheads, cottonmouths (water moccasins), and coral snakes.
 
 - **Signs and Symptoms:** Puncture marks, intense pain, swelling, and skin discoloration.
-- **First Aid:** Keep the victim calm and still. This slows the spread of venom. Wash the bite area and keep the injured limb at or slightly below the level of the heart. Do **not** apply a tourniquet, do **not** use ice, and do **not** try to suck out the venom. Seek medical help immediately.
+- **First Aid:** **Call 911 for any snakebite**, even if you are not sure the snake was venomous. Keep the person calm and still, and do not let them walk unless there is no other choice. Take off rings and tight clothing near the bite. Do not try to catch the snake. Wash the bite area and keep the bite lower than the heart. Do **not** apply a tourniquet, do **not** use ice, and do **not** cut the bite or try to suck out the venom.
 
 {{< drg/external-link title="American Red Cross — Learn First Aid" url="https://www.redcross.org/take-a-class/resources/learn-first-aid" description="Learn first aid basics from the American Red Cross, with pages on common emergencies." >}}
 

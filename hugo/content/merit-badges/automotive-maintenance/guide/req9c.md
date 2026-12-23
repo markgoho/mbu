@@ -114,7 +114,7 @@ The **drive configuration** describes which wheels receive power from the engine
 The terms "4WD" and "AWD" are often used interchangeably, but they are different systems. Traditional 4WD uses a transfer case with a locking mechanism and is designed for off-road use. AWD uses a center differential or electronic coupling and is designed for on-road traction in rain, snow, and varying conditions. Some modern vehicles blur the line by offering both capabilities.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/drive-configurations.avif" alt="A three-panel top-down diagram showing FWD (front wheels shaded, power arrows pointing to front), RWD (rear wheels shaded, drive shaft visible), and 4WD/AWD (all four wheels shaded, transfer case visible) with labels for each configuration" >}}
+{{< drg/image src="images/drive-wheel-layouts.avif" alt="Three cars from above, front at the top. Front-wheel drive: the engine and transmission drive only the front wheels. Rear-wheel drive: a drive shaft runs back to the rear wheels. Four- or all-wheel drive: a transfer case sends power to the front and the rear." caption="Red wheels are driven. Each gray circle is a differential, and the yellow box is the transfer case." >}}
 
 {{< drg/video title="Ultimate Drive Train Guide" url="https://youtu.be/-cTJqNWwmf0?si=qapozBPNfBih0PCY" >}}
 

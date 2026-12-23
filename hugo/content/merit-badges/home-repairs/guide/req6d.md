@@ -25,7 +25,7 @@ A good drywall patch usually depends on three things:
 - The repair compound is built up in controlled layers
 - The surface is sanded smooth enough to blend before painting
 
-{{< drg/image src="images/drywall-patch-layers.avif" alt="Three-stage drywall repair showing backing, layered patch compound, and a smooth finished surface" >}}
+{{< drg/image src="images/drywall-patch-steps.avif" alt="A wall seen from above in three steps. 1: a board behind the hole is screwed on through the wall at each side. 2: a drywall patch fills the hole and is screwed to the board. 3: tape covers both seams, and thin coats of compound cover the tape and spread onto the wall." caption="Before you put in any screws, look inside the hole for wires and pipes." >}}
 
 {{< drg/safety-first >}}
 Wear eye protection and a dust mask if sanding creates fine drywall dust. Keep the work area ventilated and clean up dust before painting or reinstalling nearby hardware.

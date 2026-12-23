@@ -37,7 +37,7 @@ By answering these five questions, you’ve already started preventing emergenci
 
 Your backpack isn't just for lunch; it’s a mobile survival kit. When we talk about "mitigating" hazards (which just means making a bad situation less severe), your gear is what does the heavy lifting.
 
-{{< drg/checklist title="Scout Essentials" subtitle="The ten things you should never leave without" >}}
+{{< drg/checklist title="Scout Basic Essentials" subtitle="The ten things you should never leave without, plus a whistle" >}}
 
 - Pocketknife: A versatile tool for gear repairs or preparing food (remember your Totin' Chip!).
 - First-aid kit: Essential for treating everything from small scratches to blisters.
@@ -48,7 +48,8 @@ Your backpack isn't just for lunch; it’s a mobile survival kit. When we talk a
 - Sun protection: Sunscreen, a hat, and sunglasses protect you from burns and heat exhaustion.
 - Map and compass: These never run out of batteries; they are your primary navigation tools.
 - Rain gear: A lightweight poncho or jacket keeps you dry, which is the key to staying warm.
-- Whistle: Much louder than your voice and takes less energy to use if you need to signal for help.
+- Matches and fire starters: Keep them dry. A fire can keep you warm in an emergency.
+- Whistle (a smart extra): Much louder than your voice and takes less energy to use if you need to signal for help.
   {{< /drg/checklist >}}
 
 {{< drg/checklist title="Personal First-Aid Kit" subtitle="Must-haves for your individual kit" >}}
@@ -83,7 +84,7 @@ The "prevent" part of hiking safety often comes down to what you're wearing. The
 - Moisture-wicking base layer: Keeps your skin dry by moving sweat away.
 - Insulating mid layer: A fleece or wool sweater that traps your body heat.
 - Waterproof outer shell: Protects you from wind, rain, and snow.
-- Warm hat: You lose a lot of heat through your head; keep it covered!
+- Warm hat: Your head and ears lose heat like any other bare skin; keep them covered!
 - Gloves: Keep your fingers nimble so you can use your gear and stay warm.
 - Wool or synthetic socks: Even if they get wet, these will still keep your feet warm.
   {{< /drg/checklist >}}
@@ -115,7 +116,7 @@ You should absolutely use hiking apps, but **always** carry a physical map and a
 Sometimes, despite your best planning, things go wrong. How you "respond" determines whether a hazard becomes a tragedy or just a tough part of the adventure.
 
 {{< drg/be-prepared title="Run Out of Water?" >}}
-If you find yourself low on water, stop and think. Conservation is key—take small sips and avoid heavy exertion during the hottest part of the day. Never drink untreated water from a stream unless it's an absolute emergency, as it can contain parasites. Always look for ways to purify water before your hike starts, and carry more than you think you need!
+If you find yourself low on water, stop and think. Rest in the shade, share what your group has, and take the shortest safe way back. Do not save your last water while you get sick from thirst. Water from a stream, lake, or spring can carry germs and parasites, so treat it before you drink it. Pack a filter or treatment tablets, and carry more water than you think you need!
 {{< /drg/be-prepared >}}
 
 {{< drg/be-prepared title="Got Lost?" safety="true" >}}
@@ -125,6 +126,15 @@ If the trail disappears or you don't recognize your surroundings, use the **STOP
 - **T**hink: How did you get here? When was the last time you saw a trail marker?
 - **O**bserve: Look for landmarks. Listen for voices or cars. Check your map and compass.
 - **P**lan: If you are sure of the way back, go slowly. If you are truly lost, stay where you are and signal for help using your whistle.
+  {{< /drg/be-prepared >}}
+
+{{< drg/be-prepared title="Hear Thunder?" safety="true" >}}
+Check the forecast before you go, and plan to be off peaks and ridges before the afternoon, when storms are more common. If you can hear thunder, lightning can strike you.
+
+- Go right away to a building or a hard-topped vehicle. A tent or picnic shelter does not protect you.
+- If you cannot reach one, get off high ground. Stay away from water, metal, cliffs, and tall or lone trees. Spread out at least 100 feet apart.
+- Wait 30 minutes after the last thunder before you hike on.
+- If someone is struck, call 911 and be ready to give CPR. The person is safe to touch.
   {{< /drg/be-prepared >}}
 
 {{< drg/be-prepared title="Encounter Wild Animals?" safety="true" >}}

@@ -58,8 +58,6 @@ Wipe metal surfaces clean and dry. Some adults use a light coat of oil to protec
 
 This video is useful because it shows the full cycle: clean, inspect, sharpen, and protect. As you watch, notice how much easier sharpening and cleanup become when the tool is held steady and the work surface is organized.
 
-{{< drg/image src="images/yard-tool-reconditioning-sequence.avif" alt="Four-step sequence showing a yard tool before cleaning, during reconditioning, and after proper storage" >}}
-
 {{< drg/safety-first >}}
 Wear gloves when handling rusty or dirty metal, and wear eye protection if you are brushing, scraping, or sharpening. If a tool has a cracked handle or loose head, do not test it by swinging it. Treat it as unsafe until an adult decides whether it can be repaired.
 {{< /drg/safety-first >}}

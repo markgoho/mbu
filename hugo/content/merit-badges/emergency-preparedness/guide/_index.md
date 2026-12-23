@@ -76,7 +76,7 @@ Every family should have an emergency plan and a disaster kit. You will build bo
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-According to FEMA, nearly 60% of American adults have not practiced what to do in a disaster. By earning this merit badge, you will be better prepared than most adults in the country.
+After a tornado hit Joplin, Missouri, in May 2011, Troop 307 from Deshler, Nebraska, delivered bottled water, furniture, and other donated supplies.
 {{< /drg/did-you-know >}}
 
 ---

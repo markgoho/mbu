@@ -32,7 +32,7 @@ A toilet repair often starts with asking:
 
 Watch the tank through one full flush cycle. That will often tell you what is not closing, lifting, or refilling correctly.
 
-{{< drg/image src="images/toilet-flush-cycle-parts.avif" alt="Cutaway toilet tank diagram showing the handle, chain, flapper, fill valve, float, and flush sequence" >}}
+{{< drg/image src="images/toilet-tank-parts.avif" alt="A toilet tank cut open. The handle lifts an arm and a chain that pulls up the flapper, and water drops to the bowl. The float rides on the water and controls the fill valve, where water comes in. The overflow tube stands higher than the water and drains to the bowl." >}}
 
 {{< drg/be-prepared title="If the Problem Is Outside the Tank" >}}
 You expect a simple tank repair but find water on the floor.

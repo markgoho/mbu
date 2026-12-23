@@ -83,7 +83,7 @@ When dentists describe where a cavity or problem is located, they use specific s
 A helpful way to remember "mesial" vs. "distal": **mesial** faces the **midline** of your mouth (the center, between your two front teeth). Both start with "M." Distal faces away — toward the **distant** back of the mouth.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/molar-anatomy-labeled.avif" alt="A clean cross-section diagram of a lower molar tooth showing labeled parts: enamel, dentin, pulp chamber, root canal, cementum, apical foramen, gingiva, periodontal ligament, and alveolar bone" >}}
+{{< drg/image src="images/lower-molar-section.avif" alt="Lower molar cut in half, with labels: enamel over the crown, dentin under it, the pulp chamber in the middle, a root canal down each root, cementum on the outside of the roots, ligament between the root and the bone, gum at the neck. Arrows show nerves and blood vessels entering at the tip of each root" caption="Ligament is short for periodontal ligament. The opening at each root tip is the apical foramen. For the five surfaces, use the list above." >}}
 
 ## Drawing Your Molar
 
@@ -123,7 +123,7 @@ Here is a step-by-step approach for creating your labeled drawing:
 - Plaque-prone zones highlighted (gumline, fissures, between teeth)
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/plaque-zones-molar.avif" alt="A diagram of a lower molar with three highlighted zones showing where bacterial plaque collects: the gumline, the pits and grooves on the chewing surface, and the contact areas between adjacent teeth" >}}
+{{< drg/image src="images/plaque-spots.avif" alt="Three lower molars from the cheek side. Colored plaque sits in three kinds of places: the grooves on top, the spaces between the teeth and the line where the teeth meet the gum" caption="Brush the gumline and the tops. Use floss or another between-teeth cleaner in the gaps. Deep grooves are hard to brush clean, so dentists often seal them." >}}
 
 {{< drg/be-prepared title="What If I Cannot Get Real X-Rays?" >}}
 Your counselor may provide printed X-ray images, digital files on a screen, or even X-ray images from a textbook. All of these work. The goal is to study what the internal structures look like on a radiograph and use that understanding to inform your drawing.
@@ -138,7 +138,7 @@ Your counselor may provide printed X-ray images, digital files on a screen, or e
     url="https://www.mouthhealthy.org/all-topics-a-z/tooth"
     description="The American Dental Association's patient-friendly guide to the tissues that make up a tooth." >}}
 
-{{< drg/image src="images/dental-xray-annotated.avif" alt="An educational diagram showing how dental radiographs reveal tooth structure, with four simplified tooth cross-sections highlighting enamel, dentin, pulp chamber, and a cavity" >}}
+{{< drg/image src="images/bitewing-densities.avif" alt="Drawing of a dental X-ray with two lower molars. Enamel is nearly white, dentin is gray and pulp is dark. A filling is bright white. Decay is a dark patch on the side of one tooth, where it touches its neighbor. Bone is mottled gray" caption="A drawing, not a real X-ray. The denser the material, the whiter it looks." >}}
 
 {{< drg/next-page
     text="You have explored the anatomy of a tooth from the inside out."

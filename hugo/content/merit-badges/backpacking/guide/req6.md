@@ -70,7 +70,7 @@ Knowing where you are on the map at any given moment is the core skill of backco
 3. Plot those coordinates on your topo map using the grid lines printed on the map.
 
 {{< drg/did-you-know >}}
-GPS satellites orbit about 12,550 miles above Earth and your GPS receiver communicates with at least four of them simultaneously to calculate your position. Despite that incredible technology, a GPS is only as useful as the batteries powering it — which is why you should always carry a map and compass as backup.
+GPS satellites orbit about 12,550 miles above Earth and your GPS receiver listens to signals from at least four of them at the same time to work out your position. Despite that incredible technology, a GPS is only as useful as the batteries powering it — which is why you should always carry a map and compass as backup.
 {{< /drg/did-you-know >}}
 
 ### Requirement 6c: Staying Found

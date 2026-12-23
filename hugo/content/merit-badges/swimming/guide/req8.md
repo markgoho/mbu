@@ -28,7 +28,7 @@ This is a basic standing dive — sometimes called a "front dive" — from the e
 1. **Stand at the edge** with your toes curled over the lip of the pool deck or dock.
 2. **Feet together** or slightly apart (no wider than shoulder width).
 3. **Arms extended overhead,** hands together, biceps squeezing your ears. This creates a streamlined entry shape.
-4. **Head between your arms,** eyes looking at the entry point in the water.
+4. **Head between your arms,** chin tucked to your chest. Pick your entry point first.
 
 ### Execution
 
@@ -77,7 +77,7 @@ The goal is to cover distance, not depth. A good long shallow dive carries you w
 | **Use case** | General entry | Racing starts, rescue entries |
 
 {{< drg/did-you-know >}}
-Competitive swimmers use a variation of the long shallow dive for race starts. Olympic swimmers can cover up to 15 feet in the air before entering the water, hitting the surface at speeds over 8 miles per hour. Their streamlined underwater glide can carry them nearly half the length of the pool before they take their first stroke.
+A shallow dive is not safe everywhere. The pamphlet says never to plunge headfirst below the waves at a beach. A wave can drive your head into the sand.
 {{< /drg/did-you-know >}}
 
 ## Safety Reminders
@@ -86,6 +86,7 @@ Before performing either dive, always verify:
 
 {{< drg/checklist title="Diving Safety Check" subtitle="Verify these before every headfirst dive" >}}
 - Water depth is at least 7 feet (or more if local rules require): Never guess — check.
+- The dock or deck is low: The pamphlet says no more than 18 inches above the water for a dock, pier, or platform.
 - The water is clear enough to see the bottom: If you cannot see the bottom, do not dive headfirst.
 - The area in front of you is clear of other swimmers: Look before you dive.
 - There are no underwater obstructions: No rocks, steps, ledges, or lane lines in your dive path.
@@ -96,7 +97,7 @@ Before performing either dive, always verify:
 Many Scouts feel nervous about headfirst dives. That is completely normal. Here is how to build confidence:
 - **Start low.** Practice diving from a seated position on the deck, then kneeling, then crouching, then standing.
 - **Focus on your hands.** If your hands enter first, the rest of your body follows cleanly.
-- **Do not look at the water.** Look at your hands. Where your head goes, your body goes.
+- **Tuck your chin to your chest,** with your arms covering your ears. Check the water first. Then keep your head down as you roll in.
 - **Keep the water clear.** Nobody should be in the water where you will land. Your counselor can coach you from the deck.
 - **Breathe.** Take a deep breath, commit, and go. Hesitation causes bad dives.
 {{< /drg/be-prepared >}}

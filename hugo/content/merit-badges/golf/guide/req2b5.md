@@ -135,7 +135,7 @@ Putting is about rhythm, commitment, and release angle. A good putting motion st
 
 A mini-marking disc is a small but important rules tool. It marks the lie so you know exactly where the next throw must be made. Using it correctly shows respect for the rules and helps avoid confusion during the round.
 
-{{< drg/image src="images/mini-marker-lie-placement.avif" alt="Diagram showing correct mini marker placement directly in front of a disc and an incorrect placement crossed out" >}}
+{{< drg/image src="images/mini-marker-position.avif" alt="A disc and a mini marker from above. Correct: the mini touches the front edge of the disc, on the line to the basket. Wrong: the mini touches the side of the disc, off that line" caption="Set the mini down touching the front of the disc, on the line to the basket. Then pick up the disc and throw from behind the mini." >}}
 
 {{< drg/video
     title="Using a Mini Marking Disc (video)"

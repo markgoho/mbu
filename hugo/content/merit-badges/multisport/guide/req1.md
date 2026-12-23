@@ -131,8 +131,6 @@ A Scout with possible concussion should not return to training the same day just
 Blisters are one of the smallest injuries that can ruin a big day. In endurance sports, a tiny hot spot can change your stride, slow you down, and lead to bigger problems up the chain in your ankles, knees, and hips.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/multisport-first-aid-kit-layout.avif" alt="Open first-aid kit beside running shoes, bike helmet, and swim gear with key items visible for treating common multisport injuries" >}}
-
 Before you can train hard, you need a body that is ready to train. Next, you will look at medical readiness, healthy habits, and nutrition.
 
 {{< drg/next-page

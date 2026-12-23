@@ -177,8 +177,6 @@ A home repair project can feel harmless right up until something slips, shatters
 - **Who is supervising?** Make sure your parent, guardian, or counselor knows the task and can step in if needed.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/hazard-scan-icons.avif" alt="Six common home-repair hazards and their matching safe responses shown in a visual grid" >}}
-
 {{< drg/safety-first >}}
 Never treat electricity, ladders, broken glass, or power tools as “probably fine.” If you are unsure whether something is safe, stop and ask your supervising adult before continuing. A delayed repair is better than a preventable injury.
 {{< /drg/safety-first >}}

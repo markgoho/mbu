@@ -51,7 +51,7 @@ Most passenger car engines have **four or six cylinders** arranged in a line (in
 A diesel engine compresses air to roughly twice the pressure of a gasoline engine. This extreme compression heats the air inside the cylinder to over 900°F — hot enough to ignite diesel fuel instantly without any spark. This is why diesel engines are sometimes called "compression-ignition" engines.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/four-stroke-cycle.avif" alt="A four-panel diagram showing the four strokes of an internal combustion engine: intake (piston moving down with air-fuel entering), compression (piston moving up), power (explosion pushing piston down), and exhaust (piston pushing gases out)" >}}
+{{< drg/image src="images/four-stroke-engine.avif" alt="One engine cylinder in four steps. 1, intake: the intake valve is open and the piston moves down. 2, compression: both valves are closed and the piston moves up. 3, power: both valves are closed, the spark fires and the piston is pushed down. 4, exhaust: the exhaust valve is open and the piston moves up." caption="The crankshaft turns twice for each set of four strokes." >}}
 
 ### How Hybrid Vehicles Work
 
@@ -69,7 +69,7 @@ A **gasoline-electric hybrid** combines a gasoline engine with one or more elect
 Because hybrids use regenerative braking so extensively, their conventional brake pads often last much longer than those on a gasoline-only vehicle — sometimes 80,000 to 100,000 miles or more. The trade-off is that brake rotors can sometimes develop rust or corrosion from infrequent use.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/hybrid-powertrain-diagram.avif" alt="A simplified diagram of a hybrid vehicle showing the gasoline engine, electric motor, battery pack, and regenerative braking system with arrows indicating energy flow" >}}
+{{< drg/image src="images/hybrid-power-flow.avif" alt="Two drawings of a hybrid. Speeding up: the engine and the battery both send power through the electric motor to the wheels. Slowing down: the engine is off, the wheels turn the motor, and the motor charges the battery." caption="One common design. In others the engine can also drive the wheels directly." >}}
 
 {{< drg/video title="Engines 101: Basics of How Engines Work" url="https://youtu.be/gqK3dCpwzxE?si=UPmmasiMdCvH9Z18" >}}
 

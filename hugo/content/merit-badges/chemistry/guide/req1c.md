@@ -29,7 +29,7 @@ The Globally Harmonized System uses nine standard pictograms. Each one warns abo
 | Gas cylinder | **Gas under pressure** | Contains gas stored under pressure. May explode if heated. |
 | Environment | **Environmental hazard** | Toxic to aquatic life or the environment. |
 
-{{< drg/image src="images/ghs-pictograms-grid.avif" alt="A grid showing all nine GHS hazard pictograms with their red diamond borders, each labeled with its name and description" >}}
+{{< drg/image src="images/ghs-nine-pictograms.avif" alt="The nine GHS hazard pictograms, each a black symbol in a red diamond: a flame for flammable, a flame over a circle for oxidizer, an exploding ball for explosive, a skull and crossbones for toxic, an exclamation mark for irritant, a person with a starburst on the chest for health hazard, liquid eating into metal and a hand for corrosive, a gas cylinder for gas under pressure, and a dead tree and fish for environment" caption="Match each symbol to the table above. 'Toxic' here means a single exposure can kill or badly hurt you." >}}
 
 ### What Pictograms Do Your Three Chemicals Have?
 

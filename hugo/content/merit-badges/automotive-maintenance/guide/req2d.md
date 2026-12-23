@@ -47,8 +47,6 @@ If you find a burned-out bulb:
 - Many exterior bulbs can be replaced at home with basic tools — some headlights and taillights are accessible from inside the engine bay or trunk without removing any panels.
 - Modern vehicles increasingly use **LED lights**, which last much longer than traditional incandescent bulbs but may require replacing an entire light assembly if one fails.
 
-{{< drg/image src="images/light-check-helper.avif" alt="Two people checking vehicle lights: one Scout sitting in the driver's seat operating the headlight controls, another Scout standing behind the vehicle giving a thumbs up as the brake lights illuminate" >}}
-
 {{< drg/video title="How to Check Car Lights" url="https://youtu.be/WLDE5-QVEi8?si=xxbnuJv2QtXKRNuf" >}}
 
 ---
@@ -85,8 +83,6 @@ Many vehicles also have a **cabin air filter** that cleans the air entering the 
 {{< drg/tip >}}
 If you notice musty or unpleasant smells when you turn on the air conditioning or heat, the cabin air filter is a likely culprit. Replacing it is usually a simple, no-tools task that takes less than five minutes.
 {{< /drg/tip >}}
-
-{{< drg/image src="images/air-filter-inspection.avif" alt="A Scout holding up a used engine air filter to the light to check its condition, with a new clean filter sitting on the fender for comparison" >}}
 
 {{< drg/video title="Check and Change Air Filter" url="https://youtu.be/noid4J2TbpU?si=skrUm5VlKpkcKADO" >}}
 

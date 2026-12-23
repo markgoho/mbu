@@ -52,6 +52,8 @@ When someone falls through the ice, the instinct to run toward them is wrong —
 
 **Throw.** If you cannot reach them, throw a rope or a ring buoy tied to a rope. Have them put the loop or the buoy around their body and hold on while you pull from shore.
 
+{{< drg/image src="images/ice-rescue-from-shore.avif" alt="Two ways to help someone who fell through the ice, both from shore. Reach: the rescuer lies flat on shore and slides a ladder across the ice to the person in the hole. Throw: the rescuer stands on shore and holds a rope tied to a ring buoy that the person in the water has grabbed" caption="Call 911 first. Then reach, or throw. The rescuer never leaves the shore." >}}
+
 **Don't go.** If reaching and throwing don't work, stay on shore, keep talking to the person, and point the rescue crew to the exact spot. Going out on the ice is for trained rescuers with ice rescue gear. You may read about making a human chain on the ice. It puts more people on ice that has already broken.
 
 **After the rescue.** Treat for hypothermia immediately — get the victim to a warm, dry environment, remove wet clothing, and wrap in blankets. Call 911 or activate emergency services. Even someone who seems fine after a cold-water immersion should be evaluated medically.

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/motorboating/guide/req5/"
-prev_title: "Req 5 — Boat Handling Underway"
+prev_title: "Boat Handling Underway"
 next: "/merit-badges/motorboating/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

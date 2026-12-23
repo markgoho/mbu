@@ -38,7 +38,7 @@ Farm mechanics is not just a skill — it is the foundation for real careers wit
 - **On-the-job apprenticeship:** Many dealers hire high school graduates and train them over 3–5 years
 - **Voluntary certification:** ASE (Automotive Service Excellence) certification, though less common for farm equipment than for autos
 
-**Starting salary:** $30,000–$40,000 per year (varies by region and dealer)
+**Starting pay:** Look up current pay in the Bureau of Labor Statistics *Occupational Outlook Handbook* and in local job ads.
 
 **Career path:** Technician → Lead Technician → Service Manager → Service Director (management)
 
@@ -50,7 +50,7 @@ Farm mechanics is not just a skill — it is the foundation for real careers wit
 - Indoor work, though you interact with field equipment
 
 {{< drg/tip >}}
-Top-tier technicians at busy dealers can earn $50,000–$70,000+ annually. Good technicians are in high demand and short supply.
+The pamphlet says that technicians with formal training are in demand. Employers generally prefer to hire people who have finished a training program.
 {{< /drg/tip >}}
 
 ### Path 2: Custom Equipment Operator / Field Service
@@ -78,7 +78,7 @@ Examples:
 - **Experience-based:** Many start as general farm workers and move into specialized equipment operation
 - **Specialized certifications:** Some custom applicators need pesticide applicator licenses (varies by state)
 
-**Starting salary:** $25,000–$35,000 per year (seasonal work)
+**Starting pay:** Look up current pay in the Bureau of Labor Statistics *Occupational Outlook Handbook* and in local job ads. Many of these jobs are seasonal.
 
 **Career path:** Equipment operator → Supervisor → Custom applicator owner (self-employed)
 
@@ -108,16 +108,15 @@ Examples:
 - **Dealership sales training:** Most dealers have structured training programs
 - **Equipment knowledge:** Understanding how equipment works (your farm mechanics knowledge helps!)
 - **Communication skills:** Taking sales training courses
-- **Voluntary certification:** Many sales reps pursue ASE certification to build credibility
 - **Networking:** Building relationships with farmers and farming communities
 
-**Starting salary:** $25,000–$40,000 per year (base) + commission (commission can be substantial)
+**Starting pay:** Look up current pay in the Bureau of Labor Statistics *Occupational Outlook Handbook* and in local job ads. Many sales jobs pay a base salary plus commission.
 
 **Career path:** Sales representative → Sales manager → Dealership general manager → District manager (manufacturer level)
 
 **Why it might appeal to you:**
 - Mix of technical knowledge and people skills
-- Income potential: top sales reps earn $75,000–$150,000+ (base + commission)
+- Pay can grow with your sales
 - Relationship-building — you develop long-term customer relationships
 - Business acumen — you learn negotiation and finance
 - Flexibility — some territory-based roles offer independence
@@ -203,7 +202,7 @@ Contact local community colleges and ask about:
 
 - Bureau of Labor Statistics (bls.gov): Search "agricultural equipment technicians" or "farm equipment mechanics"
 - Manufacturer websites: John Deere, AGCO, CNH have career pages explaining job opportunities and training
-- Trade associations: The Equipment Manufacturers Institute (EMI) publishes information on careers
+- Trade associations: The Association of Equipment Manufacturers (aem.org) represents companies that make farm equipment
 
 ### Attend Agricultural Events
 
@@ -258,9 +257,9 @@ Problem-solving appeals to me. I like diagnosing what is wrong with something an
 - Problem-solving every day — never the same issue twice
 
 **Earning potential:**
-- Starting salary: $30,000–$40,000
-- Experienced technician: $50,000–$70,000
-- Lead technician or manager: $60,000–$90,000+
+- Starting pay: the figure I found, and where I found it
+- Pay for an experienced technician
+- Pay for a lead technician or manager
 - No typical seasonal unemployment
 
 **Why this interests me:**

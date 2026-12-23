@@ -105,8 +105,6 @@ Rail transit is not one thing — it is a family of systems, each designed for a
 
 **Examples:** Portland MAX, Dallas DART, Denver RTD, Salt Lake City TRAX, Minneapolis Metro Green Line.
 
-{{< drg/image src="images/heavy-rail-vs-light-rail.avif" alt="Side-by-side comparison of a grade-separated heavy-rail subway train and a street-running light rail vehicle" >}}
-
 ### Commuter Rail
 
 **What it is:** Rail service that connects outlying suburbs and satellite cities to a central urban area, primarily for daily work commuters. Usually runs on tracks shared with or adjacent to freight railroads. Longer trip distances than subway or light rail.

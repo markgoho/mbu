@@ -47,7 +47,7 @@ Don't just name the trail. You should have a physical or digital map that shows 
 
 ### 2. Clothing and Equipment List
 
-This is your chance to double-check your **Scout Essentials**. Your list should change based on the weather. If there is a 30% chance of rain, your plan better include rain gear! If it's going to be 90 degrees, you'll need extra water and sun protection. Refer back to the gear we discussed in Requirement 1a to make sure you aren't forgetting anything like a first aid kit, whistle, or extra socks.
+This is your chance to double-check your **Scout Basic Essentials**. Your list should change based on the weather. If there is a 30% chance of rain, your plan better include rain gear! If it's going to be 90 degrees, you'll need extra water and sun protection. Refer back to the gear we discussed in Requirement 1a to make sure you aren't forgetting anything like a first aid kit, whistle, or extra socks.
 
 ### 3. Trail Lunch Items
 
@@ -128,7 +128,7 @@ The 20-mile hike is the "final boss" of the Hiking merit badge. It is a long day
 1.  **Start Early:** Be on the trail at sunrise. This gives you plenty of daylight and prevents you from having to finish in the dark.
 2.  **Mental Segments:** Don't think of it as 20 miles. Think of it as four 5-mile hikes. Reward yourself with a special snack at each 5-mile mark.
 3.  **Foot Care:** This is the hike where blisters are most likely. Change your socks halfway through. It feels amazing and helps keep your feet dry.
-4.  **Hydration:** You will likely need 3–4 liters of water. If there isn't a water source on the trail, you may need to "cache" water (hide it) along the route beforehand or carry it all.
+4.  **Hydration:** You will likely need at least 3–4 liters of water, and more in hot weather. If there isn't a water source on the trail, you may need to "cache" water (hide it) along the route beforehand or carry it all.
 
 {{< drg/image src="images/scouts-high-five-milestone.avif" alt="Two Scouts high-fiving at a trail marker with a mountain vista in the background" >}}
 

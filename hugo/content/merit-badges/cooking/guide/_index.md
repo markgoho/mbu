@@ -82,7 +82,7 @@ Baking soda and baking powder are not the same thing. Baking soda needs an acid 
 Grilling means cooking food quickly over direct, high heat — think burgers, steaks, and vegetables on a grate. Barbecue (BBQ) is a slower process that uses indirect heat and smoke to transform tougher cuts of meat into tender, flavorful meals over hours. Both are essential outdoor cooking skills.
 
 {{< drg/safety-first >}}
-Never use lighter fluid on an already-lit fire. When grilling, keep a safe zone where nothing flammable can catch a stray spark. Always let coals cool completely before disposing of ash.
+Never use lighter fluid or any other liquid fuel to start a fire or charcoal. Scouting America policy prohibits it. Use a charcoal chimney instead. When grilling, keep a safe zone where nothing flammable can catch a stray spark. Always let coals cool completely before disposing of ash.
 {{< /drg/safety-first >}}
 
 ### Global & Cultural Cuisine

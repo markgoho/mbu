@@ -48,8 +48,6 @@ Never mix different types of coolant unless the manufacturer specifically says i
 Coolant has a sweet taste and smell that attracts pets and wildlife, but it is highly toxic — even a small amount can be fatal. Clean up any spills immediately and store coolant containers with tight, sealed lids in a secure location.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/coolant-types.avif" alt="Three different bottles of antifreeze/coolant (green, orange, and yellow) sitting on a workbench next to a vehicle with an open hood, showing the coolant reservoir" >}}
-
 {{< drg/video title="Role of Antifreeze/Coolant" url="https://youtu.be/E6UieoMzvxM?si=5IYkQMMWHf8N-LIf" >}}
 
 ---
@@ -97,8 +95,6 @@ Keep used coolant in a sealed, labeled container until you can dispose of it. Ne
 {{< drg/did-you-know >}}
 Modern "long-life" coolants (OAT and HOAT formulations) can last up to 150,000 miles or 10 years in some vehicles. Older green IAT coolant typically needed to be changed every 2 years or 30,000 miles. Always follow your specific vehicle's maintenance schedule rather than assuming all coolants last the same.
 {{< /drg/did-you-know >}}
-
-{{< drg/image src="images/coolant-flush-drain.avif" alt="A drain pan catching old greenish coolant from a radiator petcock, with a gloved hand operating the valve and the underside of the vehicle visible above" >}}
 
 {{< drg/video title="Flushing and Filling Your Coolant System" url="https://youtu.be/XdyZDw7jOP0?si=erJ4Yd2RGSk2-DGB" >}}
 

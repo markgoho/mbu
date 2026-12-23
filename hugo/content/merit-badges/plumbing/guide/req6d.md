@@ -30,6 +30,8 @@ This is one of the most recognizable plumbing skills. A good soldered joint depe
 
 The key idea is that you usually heat the **joint**, not the solder directly. If the metal is hot enough and properly prepared, the solder will flow where it needs to go.
 
+{{< drg/image src="images/copper-joint-heating.avif" alt="A copper pipe pushed into a fitting. A torch flame heats the fitting from below. Solder touches the edge of the fitting, where the pipe goes in, on the side away from the flame." caption="The hot metal melts the solder and pulls it into the joint. Keep the solder out of the flame." >}}
+
 {{< drg/safety-first >}}
 A torch is never a casual tool. Clear the area of anything flammable, protect nearby surfaces, keep water or a fire extinguisher available, and work only under close adult supervision. Copper and fittings stay hot after the flame is removed, so treat every recently heated part like it can burn you.
 {{< /drg/safety-first >}}
@@ -50,8 +52,6 @@ A torch is never a casual tool. Clear the area of anything flammable, protect ne
 - **Possible cause**: The joint may have moved.
 - **Best response**: Stop, let the parts cool safely, and review the prep steps with your supervising adult rather than trying to force a bad joint.  
   {{< /drg/be-prepared >}}
-
-{{< drg/image src="images/copper-soldering-workstation.avif" alt="Safe copper soldering setup with cleaned pipe, flux brush, torch, heat shield, and adult supervision near the work area" >}}
 
 Soldering teaches careful preparation and heat control. The next option shifts back to service work in tight spaces by replacing a faucet.
 

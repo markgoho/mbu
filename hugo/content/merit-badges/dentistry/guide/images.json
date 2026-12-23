@@ -3,23 +3,6 @@
   "style_context": "Dental health, oral anatomy, dental office environment, tooth structure, dental instruments, oral hygiene",
   "images": [
     {
-      "id": "scout-dental-office-tour",
-      "file": "_index.md",
-      "description": "A teenager in a clean Scout uniform receiving a tour of a modern dental office. The Scout looks interested as a dentist in a white coat gestures toward a dental chair and overhead light. Bright, clean clinical environment with teal and white color scheme. The Scout is standing beside the dental chair, not sitting in it.",
-      "width": 800,
-      "height": 447,
-      "v": "033b3c31"
-    },
-    {
-      "id": "dental-history-comparison",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Split image. Left panel: a dim medieval barber-surgeon workshop with a wooden chair, iron pliers and simple hand tools on a rough table, candlelight illumination. Right panel: a bright modern dental office with a digital screen showing an X-ray, an adjustable hydraulic chair, LED overhead light, and sleek instruments on a stainless steel tray. Strong visual contrast between the two eras.",
-      "width": 800,
-      "height": 447,
-      "v": "83d8595f"
-    },
-    {
       "id": "dental-specialties-overview",
       "file": "_index.md",
       "style": "infographic",
@@ -29,40 +12,48 @@
       "v": "edda5ecd"
     },
     {
-      "id": "molar-anatomy-labeled",
+      "id": "lower-molar-section",
       "file": "req1.md",
       "style": "diagram",
-      "description": "Clean cross-section diagram of a lower molar tooth in its socket. The crown sits above a dashed gumline. Two roots extend below into bone. Internal layers clearly visible: thin white enamel outer shell on the crown, yellow dentin filling the interior, a hollow pulp chamber in the center, narrow root canals running through each root, thin cementum covering root surfaces, and tiny openings at each root tip. Surrounding structures include pink gingiva, a thin periodontal ligament gap, and alveolar bone. Nine horizontal labels with thin lines pointing to each structure. White background.",
-      "width": 800,
-      "height": 447,
-      "v": "c59081d1"
+      "drawn": true,
+      "description": "Lower molar cut in half, with labels: enamel over the crown, dentin under it, the pulp chamber in the middle, a root canal down each root, cementum on the outside of the roots, ligament between the root and the bone, gum at the neck. Arrows show nerves and blood vessels entering at the tip of each root",
+      "value": "Every internal part and the nerve entry points in one drawing to study",
+      "width": 1290,
+      "height": 1160,
+      "v": "74d48bc0"
     },
     {
-      "id": "plaque-zones-molar",
+      "id": "plaque-spots",
       "file": "req1.md",
       "style": "diagram",
-      "description": "A lower molar tooth shown from the front in its socket with three highlighted zones where bacterial plaque collects. Zone 1 in yellow along the gumline where tooth meets gum. Zone 2 in orange in the pits and grooves on the flat chewing surface. Zone 3 in red on the side contact areas where adjacent teeth touch. Three horizontal labels identify each zone. Simple clean diagram on white background.",
-      "width": 800,
-      "height": 447,
-      "v": "e7279960"
+      "drawn": true,
+      "description": "Three lower molars from the cheek side. Colored plaque sits in three kinds of places: the grooves on top, the spaces between the teeth and the line where the teeth meet the gum",
+      "value": "Shows the three places plaque collects",
+      "width": 1280,
+      "height": 640,
+      "v": "05bc6aa0"
     },
     {
-      "id": "dental-xray-annotated",
+      "id": "bitewing-densities",
       "file": "req1.md",
       "style": "diagram",
-      "description": "An educational diagram showing how dental radiographs reveal tooth structure. Four simplified tooth cross-sections in a row, each highlighting a different feature that appears on a dental image. Tooth 1 highlights the bright white enamel layer. Tooth 2 highlights the gray dentin layer beneath enamel. Tooth 3 highlights the dark pulp chamber space in the center. Tooth 4 shows a small dark spot between two teeth representing a cavity. Each tooth has a short horizontal label beneath identifying the feature. Clean white background with simple educational illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "6ea50a23"
+      "drawn": true,
+      "description": "Drawing of a dental X-ray with two lower molars. Enamel is nearly white, dentin is gray and pulp is dark. A filling is bright white. Decay is a dark patch on the side of one tooth, where it touches its neighbor. Bone is mottled gray",
+      "value": "Shows how bright each tissue looks, so a Scout can read a real X-ray",
+      "width": 1270,
+      "height": 760,
+      "v": "8d8527d2"
     },
     {
-      "id": "decay-cycle-diagram",
+      "id": "acid-attack-curve",
       "file": "req2a.md",
-      "style": "infographic",
-      "description": "A circular four-step diagram showing the tooth decay cycle. Four icons arranged in a circle connected by curved arrows. Step 1: a candy icon representing sugar entering the mouth. Step 2: bacteria cluster icon representing plaque consuming sugar. Step 3: a droplet icon representing acid production. Step 4: a shield icon representing saliva repairing enamel. Each step has a short horizontal label beneath its icon. Clean white background with teal and coral accent colors.",
-      "width": 800,
-      "height": 447,
-      "v": "7b6c12d3"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Graph of acid on a tooth after one sugary snack. The pH drops below 5.5 within about 5 minutes, and enamel dissolves. It climbs back above 5.5 after almost 30 minutes, and saliva starts to repair the enamel",
+      "value": "Shows why how often you eat sugar matters more than how much",
+      "width": 1220,
+      "height": 758,
+      "v": "ee7187bd"
     },
     {
       "id": "healthy-vs-gingivitis-gums",
@@ -109,23 +100,6 @@
       "v": "63c8517e"
     },
     {
-      "id": "scout-dental-visit-prep",
-      "file": "req3.md",
-      "description": "A teenager in a clean Scout uniform sitting in a dental office waiting room, looking down at a small notebook where they have written questions. A friendly reception desk is visible in the background. Clean modern waiting room with comfortable chairs and soft lighting. The Scout appears focused and well-prepared.",
-      "width": 800,
-      "height": 447,
-      "v": "dece774c"
-    },
-    {
-      "id": "dental-exam-steps",
-      "file": "req3.md",
-      "style": "infographic",
-      "description": "Six steps of a dental checkup shown as a horizontal flow of icons. Icon 1: a clipboard for medical history. Icon 2: a mouth mirror for visual exam. Icon 3: a periodontal probe for gum assessment. Icon 4: an X-ray image icon. Icon 5: a polishing cup for professional cleaning. Icon 6: two people talking for findings discussion. Each has a short horizontal label beneath. Six icons in a single row on a clean white background with teal accent color.",
-      "width": 800,
-      "height": 447,
-      "v": "f70198cf"
-    },
-    {
       "id": "dental-instruments-labeled",
       "file": "req4.md",
       "style": "diagram",
@@ -143,13 +117,15 @@
       "v": "d3847a50"
     },
     {
-      "id": "decay-progression-stages",
+      "id": "decay-depth-stages",
       "file": "req6.md",
-      "style": "illustrated",
-      "description": "Four cross-section illustrations of the same molar tooth showing progressive stages of dental decay. Image 1: a healthy tooth with intact white enamel and yellow dentin, labeled Healthy. Image 2: a small brown spot penetrating the enamel surface, labeled Enamel Decay. Image 3: a larger brown area extending through enamel into dentin approaching the pulp, labeled Dentin Decay. Image 4: brown decay reaching the red pulp chamber with a dark circle at the root tip indicating an abscess, labeled Pulp Infection. Four teeth in a row with labels beneath each. Clean white background with educational line-art style.",
-      "width": 800,
-      "height": 447,
-      "v": "a3fbcc5d"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four drawings of the same molar. Healthy; a small hole in the enamel; the hole reaches the dentin; the hole reaches the pulp, which is infected, with an abscess at the tip of a root",
+      "value": "Shows how deep each stage goes",
+      "width": 1200,
+      "height": 1440,
+      "v": "524065f3"
     },
     {
       "id": "fluoride-delivery-methods",
@@ -170,13 +146,15 @@
       "v": "0de9bde5"
     },
     {
-      "id": "dental-careers-spectrum",
+      "id": "dental-training-years",
       "file": "req7.md",
-      "style": "infographic",
-      "description": "Six dental career paths arranged vertically from shortest to longest education path. Each row has a small icon, career name, and education duration. Row 1: Dental Assistant, 1 year. Row 2: Dental Hygienist, 2-4 years. Row 3: Lab Technician, 2 years. Row 4: General Dentist, 8 years. Row 5: Orthodontist, 10-11 years. Row 6: Oral Surgeon, 12-14 years. A vertical progress bar on the left side shows increasing education. Clean layout on white background with teal accent color.",
-      "width": 800,
-      "height": 447,
-      "v": "671b6e25"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Bar chart of years of training after high school. Dental assistant 1, lab technician 2, hygienist 2 to 4, dentist 8, orthodontist 10 to 11, oral surgeon 12 to 14",
+      "value": "Compares training time across six careers",
+      "width": 1310,
+      "height": 750,
+      "v": "8d141932"
     },
     {
       "id": "dental-professional-at-work",
@@ -193,6 +171,17 @@
       "width": 800,
       "height": 447,
       "v": "5ebd3cd4"
+    },
+    {
+      "id": "knocked-out-tooth-steps",
+      "file": "req2c.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four steps for a knocked-out adult tooth. 1: hold it by the white crown, not the root. 2: if it is dirty, rinse it under running water for up to 10 seconds. 3: put it back into its socket, root first. 4: or, if that is not possible, put it in milk",
+      "value": "Shows which part to hold and which way the tooth goes in",
+      "width": 1280,
+      "height": 1280,
+      "v": "396aa1ac"
     }
   ]
 }

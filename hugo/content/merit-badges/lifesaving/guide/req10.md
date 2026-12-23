@@ -69,7 +69,7 @@ Practice the lead-and-wait technique even when your practice partner is cooperat
 Sometimes a victim will not calm down, will not follow you, and continues to thrash. In these situations:
 
 - **Keep talking.** Your voice is your most powerful tool.
-- **Stay patient.** They will tire. It feels like an eternity, but it is usually less than a minute.
+- **Stay patient, but watch the face.** Wait only while they can keep their head above water. If they start to go under, stop moving, or drift toward danger, act at once.
 - **Approach from behind** if you must make contact. The rear approach is the safest position because the victim cannot easily grab you.
 - **Call for backup.** If another rescuer is available, a two-person rescue is far safer.
 

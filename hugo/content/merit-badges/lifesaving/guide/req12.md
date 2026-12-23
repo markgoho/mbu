@@ -36,6 +36,8 @@ A victim grabs your wrist as you extend your arm toward them.
 3. **Pull sharply** in the direction of their thumb gap. Your wrist will slide free.
 4. **Swim away underwater** — at least 6 feet — and resurface.
 
+**If they hold your wrist with both hands:** Push down to pull them lower in the water. Make a fist with the trapped hand, grab it with your free hand, and jerk both upward.
+
 **Key detail:** Always turn toward the thumb. Even if a person has a crushing grip, the opening between their thumb and fingers is a natural weak point that you can exploit.
 
 {{< drg/tip >}}
@@ -101,7 +103,7 @@ You are in the water and a panicking swimmer lunges at you, wrapping arms around
 {{< /drg/be-prepared >}}
 
 {{< drg/did-you-know >}}
-Lifeguard training programs typically require rescuers to practice escape techniques blindfolded or with their eyes closed to simulate the disorientation of being grabbed and pulled underwater. The goal is to make the escape response completely automatic — a reflex, not a decision.
+The head-hold escape has a nickname: "suck, tuck, and duck." Suck in a quick breath, tuck your chin, and duck under.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

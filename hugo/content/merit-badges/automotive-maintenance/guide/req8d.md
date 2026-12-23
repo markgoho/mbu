@@ -38,6 +38,8 @@ Car batteries produce hydrogen gas, which is flammable. A spark near the battery
 - Drive the jump-started vehicle for at least 15 to 20 minutes to allow the alternator to recharge the battery.
 {{< /drg/checklist >}}
 
+{{< drg/image src="images/jumper-cable-order.avif" alt="Two cars side by side with four numbered clamps. 1: the red cable on the plus post of the dead battery. 2: its other end on the plus post of the good battery. 3: the black cable on the minus post of the good battery. 4: its other end on bare metal on the engine of the car with the dead battery, away from that battery." caption="Clamp 1, 2, 3, 4. Take the clamps off in the order 4, 3, 2, 1." >}}
+
 ### Why the Last Connection Goes to the Engine Block
 
 The final connection (the black cable to the engine block of the dead vehicle) is made **away from the battery** on purpose. When you make this last connection, a small spark is likely. If that spark happened right next to the battery, it could ignite the hydrogen gas that dead batteries sometimes vent. By connecting to the engine block instead, the spark occurs safely away from the battery.
@@ -54,10 +56,6 @@ If the dead vehicle cranks slowly or does not start after several minutes of cha
 {{< drg/tip >}}
 Consider carrying a **portable jump starter** (also called a jump pack) in your vehicle. These battery-powered devices can jump-start a car without needing a second vehicle. Many modern jump packs are small enough to fit in a glove compartment and can also charge your phone.
 {{< /drg/tip >}}
-
-{{< drg/image src="images/jumper-cable-connection.avif" alt="A clear diagram showing two cars facing each other with jumper cables connected in the correct order: red cable on dead battery positive, red on good battery positive, black on good battery negative, and black on dead car engine block — with numbered steps" >}}
-
-{{< drg/image src="images/jump-start-action.avif" alt="Two Scouts jump-starting a car in a parking lot, one connecting the jumper cable to the engine block while an adult supervises nearby" >}}
 
 {{< drg/video title="How to Properly Jump Start a Car" url="https://youtu.be/iI1o2hNy2hE?si=t_Z0kfFFLqNt1lkQ" >}}
 

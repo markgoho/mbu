@@ -22,7 +22,10 @@ The Whitewater pamphlet describes the **International Scale of River Difficulty*
 
 - **Class I**: Fast-moving water with riffles and small waves. Few or no obstructions. Risk to swimmers is slight; self-rescue is easy.
 - **Class II**: Straightforward rapids with wide, clear channels. Some maneuvering may be required, but rocks and medium-size waves are usually easy for trained paddlers to avoid.
-- **Class III** and above: More complex, more powerful, and increasingly serious.
+- **Class III**: Moderate, uneven waves that can swamp an open canoe. Often needs complex moves. Some risk to swimmers, who may need help from the group.
+- **Class IV**: Powerful but predictable rapids that need precise boat handling. Large waves and holes or narrow passages. Risk to swimmers is moderate to high, and self-rescue may be hard.
+- **Class V**: Very long, blocked, or violent rapids with large drops. Swims are dangerous, and rescue is hard even for experts.
+- **Class VI**: Almost never attempted. Mistakes can be deadly, and rescue may be impossible.
 
 For this badge, your counselor-approved river should fall in the beginner range you can handle safely, usually Class I or Class II. When you apply the scale, do not just guess based on whether the rapid looks exciting. Tie the class to visible features and consequences.
 

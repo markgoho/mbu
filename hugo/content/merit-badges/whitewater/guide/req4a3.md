@@ -20,14 +20,18 @@ A low brace uses the back face of the paddle close to the water surface. It is u
 
 ### High brace
 
-A high brace gives stronger support on the power face of the blade, but it must be done with good body position to protect your shoulders. Think torso rotation and hip snap, not muscling the paddle downward with your arms.
+A high brace is a quick draw stroke on the power face of the blade. In a canoe, use it when the boat tips away from your paddle side. It usually works less well than a low brace, and it must be done with good body position to protect your shoulders.
+
+In a tandem canoe, the two paddlers do different braces. If the boat tips toward the bow paddler's side, the bow paddler does a low brace and the stern paddler does a high brace. If it tips the other way, they switch.
+
+ Think torso rotation and hip snap, not muscling the paddle downward with your arms.
 
 ### Righting pry
 
-A righting pry uses the paddle and gunwale together to help recover balance. In a canoe, it can be a useful support move when the hull is tipping and you need leverage to bring it back under you.
+A righting pry uses the paddle and gunwale together to help recover balance. Use it when the canoe tips away from your paddle side. Hold the shaft straight up and down against the side of the boat, then pull your top hand quickly toward the center of the canoe.
 
 {{< drg/safety-first >}}
-High braces can stress the shoulder if done with elbows lifted too high or arms extended awkwardly. Practice under qualified supervision and focus on body mechanics, not brute force.
+High braces can dislocate a shoulder. Keep your elbows bent and in front of you, and keep your upper hand no higher than your forehead. Practice under qualified supervision and focus on body mechanics, not brute force.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

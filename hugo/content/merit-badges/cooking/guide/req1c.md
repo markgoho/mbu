@@ -78,7 +78,7 @@ Cross-contamination is the transfer of harmful bacteria from one food, surface, 
 {{< drg/checklist title="Preventing Cross-Contamination" subtitle="Follow these rules every time you cook" >}}
 - Use separate cutting boards for raw meat and ready-to-eat foods (many cooks use color-coded boards).
 - Wash hands with soap and warm water for at least 20 seconds after touching raw meat, poultry, fish, or eggs.
-- Sanitize countertops, cutting boards, and utensils with hot soapy water after they contact raw proteins.
+- Wash countertops, cutting boards, and utensils with hot soapy water after they touch raw meat, poultry, fish, or eggs.
 - Store raw meats on the lowest shelf in the refrigerator, never above other foods.
 - Use separate utensils for raw and cooked foods — never put cooked meat back on the plate that held it raw.
 - Wash all produce under running water before eating or cooking, even if you plan to peel it.

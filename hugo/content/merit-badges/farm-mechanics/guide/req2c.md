@@ -68,7 +68,7 @@ A traditional manual transmission uses a clutch and a gear shift:
 - Can stall if you shift wrong
 - Older tractors with manual transmissions can be tiring to operate
 
-### Power Shift / Powerglide Transmission
+### Power Shift Transmission
 
 A power shift transmission allows you to change gears without using a clutch or stopping the machine.
 
@@ -88,7 +88,7 @@ A power shift transmission allows you to change gears without using a clutch or 
 
 ### Continuously Variable Transmission (CVT)
 
-The newest transmission technology uses a belt or chain running on cone-shaped pulleys that can continuously change the ratio from one extreme to another.
+This transmission can change its ratio smoothly, without steps. In many cars, a belt or chain runs on cone-shaped pulleys. Many farm tractors instead combine gears with a hydraulic pump and motor.
 
 - No discrete gears or shifts.
 - The transmission automatically adjusts to keep the engine running at its most efficient speed.
@@ -125,7 +125,7 @@ The PTO shaft connects to the implement via a driveline (a shaft with universal 
 3. **Implement operation:** The implement's gears and belts convert PTO shaft rotation into the specific motion needed — a combine's auger spins, a baler's belts and pistons operate, a spreader's beater spins.
 
 {{< drg/safety-first >}}
-The PTO shaft is one of the most dangerous parts of a tractor. It rotates at 540 or 1,000 RPM — fast enough to catch loose clothing, hair, or a hand in a fraction of a second. Always shut down the tractor before working near the PTO shaft. Never wear loose clothing or long sleeves when working around PTOs. Always use a PTO guard — if the guard is missing or broken, do not operate the equipment.
+The PTO shaft is one of the most dangerous parts of a tractor. It rotates at 540 or 1,000 RPM — fast enough to catch loose clothing, hair, or a hand in a fraction of a second. Before you go near the PTO shaft, disengage it, shut off the tractor, take the key, and wait until everything stops turning. Never step over a turning shaft. Never wear loose clothing or long sleeves when working around PTOs. Always use a PTO guard — if the guard is missing or broken, do not operate the equipment.
 {{< /drg/safety-first >}}
 
 ## How Power Flows Through a Tractor

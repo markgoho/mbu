@@ -56,7 +56,7 @@ Lay the removed parts on a towel in the order they came apart. That makes it muc
 Trap water can smell bad and may contain bacteria. Wear gloves if appropriate, avoid splashing, and clean the area afterward. If the trap is metal and badly corroded, do not force it with too much pressure.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/p-trap-cleanout-sequence.avif" alt="Step-by-step sink trap removal and reinstallation with bucket, slip nuts, washers, and cleaned trap pieces labeled" >}}
+{{< drg/image src="images/sink-trap-parts.avif" alt="The parts of a sink trap pulled apart. At each end of the U-shaped trap, a slip nut slides onto the upper pipe first, then a washer with its narrow side down, toward the trap. A bucket sits under the trap." >}}
 
 This repair teaches how drainage parts fit together. The next task is smaller, but it rewards the same careful attention to detail: applying thread tape correctly.
 

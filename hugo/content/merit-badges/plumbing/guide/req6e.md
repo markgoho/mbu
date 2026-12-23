@@ -50,7 +50,7 @@ Keep the old faucet and parts together until the new one is installed and workin
 Under-sink spaces are cramped and easy to rush through. Protect your eyes, move slowly, and watch for sharp cabinet edges, old corrosion, and leftover water in supply lines. If the shutoff valves fail, stop and let the supervising adult decide the next step.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/faucet-replacement-under-sink.avif" alt="Under-sink view of faucet replacement showing supply shutoffs, basin wrench, supply lines, and mounting hardware" >}}
+{{< drg/image src="images/basin-wrench-reach.avif" alt="The space under a sink. The faucet goes down through the counter behind the bowl, where a mounting nut holds it. A basin wrench reaches up with a long shaft. Its jaw grips the nut, and you turn the bar at the bottom. To loosen the nut, the near side of the bar moves left. The faucet's hose runs down to a shutoff valve." caption="Close the shutoff valves before you loosen anything." >}}
 
 After supply-side service work, the next task moves to the drainage side by taking apart and reinstalling a trap.
 

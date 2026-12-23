@@ -74,7 +74,7 @@ Beyond personal gear, a properly equipped shop has safety features built into th
 - Ventilation: An open garage door, exhaust fan, or tailpipe hose. Essential whenever the engine is running.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/jack-stands-safety.avif" alt="A car properly supported on jack stands on a flat concrete surface, with wheel chocks visible on the rear tires and a hydraulic floor jack set to the side" >}}
+{{< drg/image src="images/jack-stands-safety.avif" alt="A car with its front end held up by two jack stands on a flat concrete floor. Wheel chocks are against both rear tires, and the floor jack is still under the front. A Scout kneels beside the car and points at a front brake." >}}
 
 ### Keeping Your Workspace Clean
 

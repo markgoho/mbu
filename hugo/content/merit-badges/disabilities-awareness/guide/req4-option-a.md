@@ -57,7 +57,7 @@ Use the categories below as your audit checklist. At each location, work through
 - Are outdoor paths paved, level, and wide enough for a wheelchair?
 - Are there curb cuts connecting the parking lot to the sidewalk?
 
-{{< drg/image src="images/accessibility-features-building.avif" alt="A diagram of a building entrance showing key accessibility features including a wheelchair ramp, automatic door opener, tactile warning strip, accessible parking sign, and curb cut" >}}
+{{< drg/image src="images/ramp-one-in-twelve.avif" alt="An accessible entrance drawn to scale. A ramp 24 feet long climbs 2 feet, with handrails that run past both ends. A person using a wheelchair is on it. At the top is a flat landing, a wide door and a button that opens the door" caption="Drawn to scale: 1 foot up needs 12 feet of ramp. A steeper ramp is hard to climb and easy to tip on." >}}
 
 {{< drg/checklist title="Audit Note-Taking Template" subtitle="Record five positives and five areas for improvement at each location" >}}
 - Location name and date of visit: Write down where you went and when.

@@ -58,17 +58,6 @@
       "v": "75f7051f"
     },
     {
-      "id": "venomous-reptiles-us-overview",
-      "file": "req7.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "United States overview panel with simple range insets and clear side-by-side silhouettes or portraits of copperhead, cottonmouth, timber rattlesnake, eastern diamondback rattlesnake, western diamondback rattlesnake, coral snake, and Gila monster, emphasizing body shape and pattern differences, clean natural-history poster style, minimal labels only",
-      "value": "Combines range and appearance in one visual so readers can compare the main U.S. venomous reptiles without relying on long separate descriptions",
-      "width": 800,
-      "height": 447,
-      "v": "0a325c37"
-    },
-    {
       "id": "frog-calling-throat-sac",
       "file": "req9a.md",
       "style": "annotated-photo",

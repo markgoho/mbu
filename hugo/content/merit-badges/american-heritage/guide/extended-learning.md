@@ -128,4 +128,3 @@ The NPS preserves and interprets America's natural and cultural heritage across 
     url="https://www.nps.gov/"
     description="Plan visits, explore educational resources, and find volunteer and internship opportunities at America's national parks and historic sites." >}}
 
-{{< drg/image src="images/historic-building-preservation.avif" alt="Volunteers working together to restore the exterior of a historic brick building, with scaffolding and tools visible" >}}

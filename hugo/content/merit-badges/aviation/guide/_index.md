@@ -69,8 +69,6 @@ Unmanned Aircraft Systems — commonly called drones — are the fastest-growing
 Flying a drone is real aviation. In the United States, all recreational drone pilots must pass The Recreational UAS Safety Test (TRUST) before flying. You must also follow FAA rules: stay below 400 feet, keep the drone in visual line of sight, and never fly near airports or over people without authorization.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/types-of-aircraft-lineup.avif" alt="A lineup showing different types of aircraft side by side: a commercial jetliner, a small single-engine Cessna, a military helicopter, and a quadcopter drone" >}}
-
 ### Space and Emerging Aviation
 
 The boundary between aviation and space is blurring. Companies are developing aircraft that fly at the edge of space, electric-powered air taxis designed to carry passengers across cities, and supersonic jets that could cut transoceanic flight times in half. The next chapter of aviation is being written right now — and you could be part of it.

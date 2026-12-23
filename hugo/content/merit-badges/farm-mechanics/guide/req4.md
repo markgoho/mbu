@@ -45,11 +45,13 @@ Modern farm equipment has grease fittings (also called zerks or grease nipples) 
 
 **Safety note:** Before you start, ensure the engine is OFF, keys are removed, and the equipment is parked on level ground with wheels chocked (blocked) to prevent accidental movement.
 
+If the machine has a loader or other raised part, lower it to the ground. Never get under a machine that is held up only by a jack or by hydraulics. Use jack stands or blocks. Follow the operator's manual, and have a knowledgeable adult with you.
+
 **2. Grease All Fittings**
 
-- Attach a grease gun to the first fitting.
-- Pump until fresh grease comes out around the fitting (you should see the old, dark grease being displaced).
-- Typically, 2–4 pumps per fitting is enough.
+- Wipe the first fitting clean, then attach the grease gun.
+- Use the kind and amount of grease in the manual. Some joints should show a little fresh grease at the edge, but sealed ones should not.
+- Do not overgrease. The pamphlet calls it a common mistake.
 - Move to the next fitting and repeat.
 - Wipe away excess grease with a rag.
 
@@ -57,9 +59,10 @@ Modern farm equipment has grease fittings (also called zerks or grease nipples) 
 
 **3. Change the Engine Oil**
 
+- Work with the engine level, shut off, and still warm but not hot. Warm oil drains better, but hot oil and exhaust parts can burn you.
 - Locate the oil drain plug on the engine (usually at the lowest point of the oil pan).
 - Place a drain pan underneath.
-- Using a wrench, loosen and remove the drain plug. Be careful — the oil may be warm, even if the engine has been off for a while.
+- Using a wrench, loosen and remove the drain plug. Wear gloves and safety glasses, and keep your hand and arm out of the way of the oil.
 - Allow the old oil to drain completely (10–15 minutes).
 - Wipe the drain plug clean and reinstall it. Tighten snugly but do not over-tighten.
 
@@ -70,7 +73,7 @@ Modern farm equipment has grease fittings (also called zerks or grease nipples) 
 - Using an oil filter wrench, loosen the old filter and unscrew it by hand.
 - Clean the filter mounting surface on the engine.
 - Install a new filter (the same make and model as specified in the manual).
-- Tighten the new filter by hand until it is snug, then turn it an additional 3/4 turn. Do not over-tighten.
+- Wipe a little clean oil on the new filter's gasket. Turn the filter until the gasket touches the base, then tighten no more than one-half turn, or as the manual says. Make sure the old gasket came off.
 
 **5. Add Fresh Engine Oil**
 
@@ -81,27 +84,42 @@ Modern farm equipment has grease fittings (also called zerks or grease nipples) 
 
 **6. Check Oil Level**
 
-- Wait 2–3 minutes for the new oil to settle.
+- With the machine outdoors, start the engine and let it idle. Watch the oil pressure gauge, and look for leaks without reaching near moving parts.
+- Shut off the engine and wait 2–3 minutes for the oil to settle.
 - Pull out the dipstick, wipe it clean, reinsert it fully, then pull it out again to check the level.
 - The oil should reach the "full" mark on the dipstick.
-- Add more oil if needed.
+- Add more oil if needed, but never above the full line.
+- Take the used oil and filter to a recycling site. Never dump oil on the ground or down a drain.
 
 **7. Clean or Replace the Air Filter**
 
 - Locate the air filter housing (usually a large plastic or metal box near the top of the engine).
 - Remove the old filter or cartridge.
 - If it is a disposable filter: replace it with a new one of the same size.
-- If it is a reusable filter: wash it with soap and water, let it dry completely, and reinstall it (some filters require a light coating of oil on the foam).
+- If it is a reusable filter: clean it the way the manual or the label says (see Requirement 6b). Let a washed filter dry for a day or longer.
 
 **8. Clean the Radiator Fins**
 
+- Shut off the engine, take the key, and let everything cool. The fan can cut you, and the radiator can burn you. **Never open a hot radiator cap.** Steam and boiling coolant can spray out.
 - Locate the radiator (a metal grid-like component in front of the engine or to the side).
 - Radiator fins accumulate dust and chaff from field work.
-- Using a stiff brush or compressed air, gently clean the fins to remove accumulated debris.
+- Wear eye protection. Using a soft brush or low-pressure air, gently clean the fins to remove accumulated debris.
 - Do not use water pressure (too much pressure can damage fins) unless it is low-pressure rinse.
 - Work carefully — bent fins reduce cooling efficiency.
 
-**9. Document Your Work**
+**9. Replace the Fuel Filters**
+
+The requirement includes this step, and it needs extra care. Work outdoors with the engine off and cool, away from flames and sparks. The manual for your machine has the exact steps. The pamphlet gives these for a diesel tractor:
+
+1. Close the fuel shutoff valve at the tank.
+2. Clean the dirt from the filter and the area around it.
+3. Drain the filter if it has a drain plug. Catch the fuel in a container.
+4. Remove the filter. If there is a bowl, clean it.
+5. Install the new filter with new gaskets.
+6. Loosen the vent (bleed) screw, open the shutoff valve, and let the air out as the manual says. A diesel engine won't run properly with air in the fuel.
+7. Tighten everything, wipe up all the fuel, and check for leaks before you start the engine.
+
+**10. Document Your Work**
 
 - Take photos of your work.
 - Note the date, the machine (tractor model, serial number), and the supplies used (oil type and amount, filter models, etc.).
@@ -120,12 +138,12 @@ Design a checklist form that includes these mandatory items:
 - [ ] Look for leaks under the engine
 
 **Engine Coolant:**
-- [ ] Check level (radiator or overflow tank at proper level)
+- [ ] Check level at the overflow tank, or at the radiator only when the engine is cold. Never open a hot radiator cap
 - [ ] Look for leaks or discoloration
 
 **Hydraulic Fluid (if applicable):**
 - [ ] Check level in hydraulic reservoir
-- [ ] Look for leaks in hoses or cylinders
+- [ ] Look for leaks in hoses or cylinders. Use cardboard, never your hand
 - [ ] Test controls for smooth, responsive operation
 
 **Transmission/Differential Fluid (if applicable):**
@@ -135,7 +153,7 @@ Design a checklist form that includes these mandatory items:
 **Battery:**
 - [ ] Battery connections are clean and tight
 - [ ] Battery cables are not cracked or worn
-- [ ] Battery voltage (using a voltmeter): should be 12V when engine is off, 13.5–14.5V when running
+- [ ] Battery voltage (using a voltmeter): 12.0 to 12.6 volts or higher for a 12-volt system with everything turned off. Touch the red lead to the positive terminal and the black lead to the negative one
 
 **Fuel System:**
 - [ ] Fuel level adequate for the day's work
@@ -151,6 +169,11 @@ Design a checklist form that includes these mandatory items:
 - [ ] All lights (headlights, running lights, warning lights) function
 - [ ] Gauges (oil pressure, temperature, fuel) are readable
 
+**Tires and Fasteners:**
+
+- [ ] Tires are in good condition and properly inflated
+- [ ] No loose or missing nuts and bolts
+
 **Safety Equipment:**
 - [ ] Operator's seat is secure
 - [ ] Safety bars or ROPS (roll-over protective structure) are intact
@@ -158,7 +181,7 @@ Design a checklist form that includes these mandatory items:
 
 **PTO Shaft (if applicable):**
 - [ ] Guard is in place and undamaged
-- [ ] Shaft rotates freely with no wobble
+- [ ] With the engine off and the key out: shaft turns freely with no wobble
 - [ ] Connection to implement is secure
 
 ### Using Your Checklist
@@ -189,14 +212,14 @@ Farm equipment is often idle for 3–6 months during winter. Proper storage prev
 
 **2. Drain or Stabilize Fuel**
 
-- **Option A (safest):** Drain the fuel tank completely into a proper fuel container. This eliminates the risk of stale fuel or water condensation in the tank.
-- **Option B:** Add a fuel stabilizer to the fuel tank, then run the engine for 5–10 minutes to circulate the treated fuel through the system. This preserves the fuel during storage.
+- **Option A (in the pamphlet):** With an adult, drain the fuel tank outdoors into an approved fuel container. Never drain a propane (LP-gas) tank. Ask the dealer. This eliminates the risk of stale fuel or water condensation in the tank.
+- **Option B:** Add a fuel stabilizer to the fuel tank, then run the engine outdoors for 5–10 minutes to circulate the treated fuel through the system. This preserves the fuel during storage.
 - **Why:** Diesel fuel can absorb moisture (which causes microbial growth and fuel system corrosion) and can oxidize (turning to varnish) during long storage.
 
-**3. Change the Oil and Filter (Optional but Recommended)**
+**3. Change the Oil and Filter**
 
 - Old oil accumulates acidic combustion byproducts that promote rust from the inside.
-- If you are performing full storage, change the oil and filter before putting the equipment away.
+- Change the oil and filter, then run the engine outdoors for a few minutes so fresh oil coats every part.
 - **Why:** Fresh oil protects internal engine surfaces during idle periods.
 
 **4. Fill Antifreeze/Coolant**
@@ -220,25 +243,28 @@ Farm equipment is often idle for 3–6 months during winter. Proper storage prev
 
 - Check hydraulic fluid level and top up if low.
 - Inspect hoses for cracks or leaks.
-- Activate all hydraulic controls briefly to ensure smooth operation, then lower all raised components (bucket, boom) to neutral position.
-- **Why:** Prevents crystallization of hydraulic fluid during cold storage and ensures seals remain lubricated.
+- Activate all hydraulic controls briefly to ensure smooth operation, then lower all raised parts (bucket, boom) all the way to the ground.
+- Coat bare metal, such as piston rods and axles, with grease or a rust preventative.
+- **Why:** Lowered parts can't fall on anyone, and coated metal won't rust.
 
 **8. Protect Against Rodents**
 
 - Inspect around the engine compartment and cab for rodent entry points.
 - Use rodent-deterrent tape or hardware cloth to block obvious gaps.
-- Leave the engine compartment hood open slightly (or with a loose cover) to discourage rodents from nesting inside.
+- Seal the air inlet, exhaust, and breather pipes with plastic bags and tape. Hang a bright tag on the key so that no one starts the engine before they are removed.
 - **Why:** Mice and rats can chew wiring and damage fuel systems.
 
 **9. Battery Care**
 
-- **Option A (best):** Remove the battery, clean the terminals, and store it in a warm location indoors on a trickle charger.
+- **Option A (in the pamphlet):** Remove the battery, taking off the negative cable first. Clean the terminals and store it in a cool, dry place that stays above freezing. Check it each month and recharge it if needed. Charge it where there is fresh air and no flame or spark, because a charging battery gives off explosive gas.
 - **Option B:** If leaving the battery in the equipment, disconnect the negative terminal and ensure the battery is clean and dry.
 - **Why:** Cold temperatures reduce battery output. A removed and charged battery will start the equipment reliably in spring.
 
 **10. Document and Store**
 
 - Create a list of everything you did: date, maintenance performed, any problems found.
+- Loosen drive belts and chains, and touch up rusty spots with primer and paint.
+- Check the tires. If the manual says to raise the machine, support it on stands or blocks, never on a jack alone.
 - Store equipment in a dry location if possible (covered with a tarp if necessary).
 - Keep this documentation with the equipment so the spring start-up crew knows what has been done.
 

@@ -46,7 +46,7 @@ Fire safety is one of the most critical responsibilities of any outdoorsperson. 
 - **The "Cold Out" Rule:** If you do use an established fire ring, never leave it unattended. Before you head back down the trail, the ashes should be "cold to the touch." This means dousing the fire with water, stirring the ashes, and dousing it again until you can safely put your hand in the pit.
 
 {{< drg/safety-first >}}
-Wildfires can start from the smallest spark. If you see a fire that hasn't been properly extinguished by a previous group, take the time to put it out completely. It's an act of service that could save an entire forest.
+Wildfires can start from the smallest spark. If you see a fire that hasn't been properly extinguished by a previous group, tell an adult and put it out completely, but only if it is small, inside its ring, and you have enough water. If it is spreading, get away and call 911. It's an act of service that could save an entire forest.
 {{< /drg/safety-first >}}
 
 ---

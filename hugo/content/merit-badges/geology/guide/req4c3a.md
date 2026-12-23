@@ -21,7 +21,7 @@ For each specimen, include:
 - **Whether it is a rock or a mineral**
 - **Rock class or mineral identity**
 - **Origin**
-- **Chemical composition** if you can determine it
+- **Chemical composition**: For a mineral, look up its formula once you have identified it. For a rock, list the main minerals in it
 - **Physical properties**
 - **Where you obtained it**
 

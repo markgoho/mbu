@@ -69,8 +69,6 @@ There are three levels of EV charging, each progressively faster:
 Most EV owners do about 80% of their charging at home, overnight — just like charging a phone. The average American drives about 37 miles per day, which means even a Level 1 charger can fully replenish a day's driving in about 8 to 10 hours.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/ev-charging-levels.avif" alt="A three-panel illustration showing the three levels of EV charging: a car plugged into a regular household outlet (Level 1), a car connected to a wall-mounted home charger (Level 2), and a car at a commercial DC fast charging station (Level 3)" >}}
-
 ---
 
 {{< drg/requirement number="8f" />}}
