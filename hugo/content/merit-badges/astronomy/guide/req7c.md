@@ -27,8 +27,6 @@ This relationship between color and temperature works just like heating a piece 
 
 Astronomers classify stars by their color/temperature using a system of **spectral types**: O (hottest/blue) → B → A → F → G → K → M (coolest/red). The Sun is a G-type star.
 
-{{< drg/image src="images/star-colors-temperature.avif" alt="An illustrated temperature scale showing stars ranging from cool red on the left to hot blue on the right, with example stars labeled at each color" >}}
-
 ### Stars to Identify
 
 Here are excellent examples of each color that you can find in the night sky:

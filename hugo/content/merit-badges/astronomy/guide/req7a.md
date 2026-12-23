@@ -34,7 +34,7 @@ The Sun has several distinct layers:
 - **Chromosphere** — A thin layer above the photosphere, visible as a reddish glow during total solar eclipses.
 - **Corona** — The Sun's outer atmosphere, extending millions of miles into space. It is visible as a ghostly white halo during total solar eclipses. Strangely, the corona is far hotter than the photosphere — over 1 million °F — and scientists are still working to fully explain why.
 
-{{< drg/image src="images/sun-cross-section.avif" alt="A cross-section diagram of the Sun showing its core, radiative zone, convective zone, photosphere, chromosphere, and corona with labels and approximate temperatures" >}}
+{{< drg/image src="images/sun-layers-cut-open.avif" alt="The Sun cut open. From the center: core at 27 million °F, radiative zone, convective zone with churning loops, the photosphere at 10,000 °F, the thin chromosphere, and the corona at over 1 million °F" caption="The photosphere and chromosphere are drawn thicker than they are, so you can see them." >}}
 
 ### The Sun Among the Stars
 

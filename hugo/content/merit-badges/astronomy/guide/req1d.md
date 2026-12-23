@@ -15,7 +15,7 @@ The Sun is the most spectacular object you can observe, but it is also the most 
 
 ### The Golden Rule of Solar Observation
 
-**Never look at the Sun with your naked eyes, binoculars, or a telescope without a certified solar filter.** This rule has no exceptions. Even during a partial solar eclipse, the remaining sliver of Sun is bright enough to cause permanent retinal damage. Regular sunglasses, stacked sunglasses, smoked glass, exposed film, and CDs are NOT safe solar filters — they let through invisible infrared and ultraviolet radiation that burns your retina.
+**Never look at the Sun with your naked eyes, binoculars, or a telescope without a certified solar filter.** The only exception is totality in a total eclipse, explained below. Even during a partial solar eclipse, the remaining sliver of Sun is bright enough to cause permanent retinal damage. Regular sunglasses, stacked sunglasses, smoked glass, exposed film, and CDs are NOT safe solar filters — they let through invisible infrared and ultraviolet radiation that burns your retina.
 
 {{< drg/safety-first >}}
 The Sun is 400,000 times brighter than the full Moon. Looking at it through binoculars or a telescope without a proper solar filter concentrates that light and can cause instant, permanent blindness. There is no safe amount of time to look at the unfiltered Sun through optics — even a split second can cause damage.
@@ -27,15 +27,17 @@ There are several proven, safe ways to observe the Sun. Each method has its adva
 
 **Eclipse Glasses (ISO 12312-2 Certified)** — These special-purpose glasses block 99.997% of visible light and all harmful ultraviolet and infrared radiation. They allow you to look directly at the Sun and see sunspots, eclipses, and planetary transits. Make sure your glasses meet the ISO 12312-2 international safety standard — the certification should be printed on the glasses.
 
-- Inspect glasses before each use. If they are scratched, wrinkled, or more than three years old, discard them.
+- Inspect glasses before each use. If they are scratched, punctured, torn, or coming loose from the frame, discard them.
 - Put the glasses on before looking up, and look away before removing them.
 - Do NOT use eclipse glasses with binoculars or a telescope — the concentrated light will melt through them.
 
-**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Cap or remove the finder scope too, because it has no filter. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning.
+**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Cap or remove the finder scope too, because it has no filter. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning. Fasten the filter so that wind or a bump cannot knock it off, and never use a small filter that screws into the eyepiece.
 
-**Solar Projection** — This method does not require looking at the Sun at all. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it or its finder scope!) and project the image onto a white card or screen held a foot or so behind the eyepiece. Cap the finder scope and the other side of the binoculars, and never leave the setup alone, so nobody can look into it. You will see a clear image of the Sun's disk, including sunspots. It works great for groups because everyone can see the projected image at once.
+**Solar Projection** — This method does not require looking at the Sun at all, but the light behind the eyepiece can burn skin and eyes, so do it only with an adult who has experience with it. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it or its finder scope!) and project the image onto a white card or screen held a foot or so behind the eyepiece. Cap the finder scope and the other side of the binoculars, and never leave the setup alone, so nobody can look into it. You will see a clear image of the Sun's disk, including sunspots. It works great for groups because everyone can see the projected image at once.
 
-**Pinhole Projection** — The simplest method of all. Poke a small hole in a piece of cardboard and hold it so sunlight passes through the hole onto a second piece of white paper. The hole acts like a tiny lens and projects a small image of the Sun. During a partial eclipse, you will see the Moon's shadow taking a bite out of the Sun's disk.
+**Pinhole Projection** — The simplest method of all. Poke a small hole in a piece of cardboard and hold it so sunlight passes through the hole onto a second piece of white paper. The hole projects a small image of the Sun. Stand with your back to the Sun and look only at the paper, never through the hole at the Sun. During a partial eclipse, you will see the Moon taking a bite out of the Sun's disk.
+
+{{< drg/image src="images/sun-three-safe-ways.avif" alt="Three safe ways to see the Sun: a person looks up wearing eclipse glasses; a telescope has a solar filter over its front end and a capped finder; a person with their back to the Sun holds up a card with a pinhole and looks at the small image of the Sun on a white screen" caption="The filter goes over the front of the telescope, never at the eyepiece. With a pinhole, look at the image on the screen, never through the hole at the Sun." >}}
 
 ### Observing Solar Eclipses
 
@@ -52,7 +54,7 @@ During a total solar eclipse, follow this sequence:
 
 - **Before totality:** Wear your eclipse glasses at all times.
 - **At second contact (totality begins):** When the last bead of sunlight disappears and the corona appears, you may carefully remove your glasses.
-- **During totality:** Observe with your naked eyes or unfiltered binoculars. This lasts only 1–4 minutes depending on the eclipse.
+- **During totality:** Observe with your naked eyes or unfiltered binoculars. This lasts only 1–7 minutes depending on the eclipse.
 - **At third contact (totality ends):** The instant you see the first flash of sunlight returning, put your glasses back on immediately. This happens fast — be ready.
 - **After totality:** Keep your glasses on for the rest of the partial phase.
 {{< /drg/be-prepared >}}
@@ -62,11 +64,11 @@ During a total solar eclipse, follow this sequence:
 Planets like Mercury and Venus sometimes appear very close to the Sun in the sky, especially around dawn and dusk. When searching for these objects:
 
 - Never sweep your binoculars or telescope toward the Sun while searching. The Sun could enter your field of view without warning.
-- Wait until the Sun is fully below the horizon before scanning that region of the sky.
+- In the evening, wait until the Sun has fully set before you scan that part of the sky. In the morning, stop and put the optics away well before sunrise.
 - Use a planetarium app to know exactly where Mercury or Venus will appear relative to the Sun.
 
 {{< drg/tip >}}
-If you want to practice solar projection, try it with binoculars first. Cover one barrel with a lens cap, point the open barrel at the Sun (without looking through it!), and project the image onto a white card. You will be amazed at how clearly you can see sunspots using this simple technique.
+If you and an experienced adult want to practice solar projection, try it with binoculars first. Cover one barrel with a lens cap, point the open barrel at the Sun (without looking through it!), and project the image onto a white card. Never leave the setup alone. You will be amazed at how clearly you can see sunspots using this simple technique.
 {{< /drg/tip >}}
 
 {{< drg/external-link title="How to View the Sun Safely" url="https://eclipse.aas.org/eye-safety" description="The American Astronomical Society's comprehensive guide to safe solar viewing methods and recommended filters." >}}

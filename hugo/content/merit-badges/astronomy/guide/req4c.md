@@ -51,7 +51,7 @@ Here is a step-by-step approach for creating accurate, useful sketches:
 8. Repeat the same process from the same position, facing north.
 9. You will notice that the constellation has rotated around Polaris — the handle or W will be pointing in a different direction, and the constellation may be higher or lower relative to the horizon.
 
-{{< drg/image src="images/big-dipper-sketches.avif" alt="Two side-by-side astronomical sketches showing the Big Dipper at different orientations around Polaris, with horizon landmarks, dates, and times labeled" >}}
+{{< drg/image src="images/big-dipper-turns-around-polaris.avif" alt="Two views facing north over the same tree and house. At 8 p.m. the Big Dipper is to the right of Polaris with its handle down. At 11 p.m. it has swung counterclockwise and is high above Polaris. In both, a dashed line from the end of the bowl points to Polaris" caption="March 1 at 40° north. In three hours the Dipper turns 45° around Polaris, and the two stars at the end of its bowl keep pointing there." >}}
 
 ### What You Should Observe
 

@@ -59,7 +59,7 @@ The easiest way to find stars is to use patterns that connect them:
 
 **Arc to Arcturus, Speed on to Spica** — Follow the curved handle of the Big Dipper in an arc and you will reach the bright orange star Arcturus. Continue that arc in a straight line and you will reach Spica.
 
-{{< drg/image src="images/star-hopping-patterns.avif" alt="A star chart showing the Winter Triangle (Sirius, Betelgeuse, Procyon), the Summer Triangle (Vega, Deneb, Altair), and the arc from the Big Dipper to Arcturus and Spica" >}}
+{{< drg/image src="images/star-hops-three-patterns.avif" alt="Three star patterns. Winter Triangle: Betelgeuse in Orion, Sirius and Procyon. Summer Triangle: Deneb, Vega and Altair. The curve of the Big Dipper's handle leads to Arcturus and then to Spica" caption="Plotted from a star catalog, each at its own scale. Orion's belt also points down and left to Sirius." >}}
 
 ### Telling Stars Apart
 

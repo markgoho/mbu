@@ -48,8 +48,6 @@ Staying warm is important, but there are several other precautions that will mak
 
 **Watch Your Footing** — Dew makes grass and rocks slippery after dark. Walk slowly and deliberately. Keep pathways to and from your observing area clear of equipment and cables.
 
-{{< drg/image src="images/layered-astronomer-night.avif" alt="A warmly dressed Scout at a telescope on a cold clear night, wearing layers with a red headlamp, thermos nearby" >}}
-
 ### Warm-Weather Nighttime Precautions
 
 Not all stargazing happens in the cold. Summer nights bring their own challenges:

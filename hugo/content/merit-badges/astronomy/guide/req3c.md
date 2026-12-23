@@ -49,7 +49,7 @@ A **spectrograph** (or spectrometer) is one of the most powerful tools in all of
 - **Motion** — If an object is moving toward or away from us, its spectral lines shift slightly. Lines shift toward blue if the object approaches and toward red if it recedes. This is the **Doppler effect**, and it is how astronomers measure the speeds of stars, galaxies, and the expansion of the universe itself.
 - **Density and pressure** — The width and shape of spectral lines tell astronomers about conditions in a star's atmosphere.
 
-{{< drg/image src="images/spectrograph-rainbow.avif" alt="A prism or diffraction grating splitting starlight into a colorful spectrum with labeled absorption lines" >}}
+{{< drg/image src="images/sunlight-dark-lines.avif" alt="The spectrum of sunlight from violet to red, crossed by dark lines labeled calcium in the violet, hydrogen in the blue-violet and blue, magnesium in the green, sodium in the yellow, and hydrogen in the red" caption="The strongest dark lines in sunlight. Each element always takes out the same colors, so the lines show what a star is made of." >}}
 
 ### Filters
 

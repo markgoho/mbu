@@ -35,22 +35,6 @@
       "v": "89cf1873"
     },
     {
-      "id": "first-aid-cold-weather",
-      "file": "req1b.md",
-      "description": "One Scout (age 14) helping another Scout wrap up in a reflective emergency blanket on a cold clear night. A telescope and tripod are visible in the background. The helping Scout is calm and focused. Both wear clean Scout uniforms with warm layers. Stars are visible in the dark sky above.",
-      "width": 800,
-      "height": 447,
-      "v": "e1e0dd2d"
-    },
-    {
-      "id": "layered-astronomer-night",
-      "file": "req1c.md",
-      "description": "A warmly dressed Scout at a telescope on a cold, clear winter night. The Scout wears multiple visible layers: a base layer, fleece mid-layer, and outer shell jacket, plus a warm hat and gloves. A red headlamp glows on the hat. A thermos and folding chair are nearby. Stars fill the sky above.",
-      "width": 800,
-      "height": 447,
-      "v": "814f2c12"
-    },
-    {
       "id": "bortle-scale-comparison",
       "file": "req2.md",
       "style": "comparison",
@@ -60,30 +44,24 @@
       "v": "6f35cc78"
     },
     {
-      "id": "binoculars-telescope-comparison",
-      "file": "req3a.md",
-      "description": "Two Scouts side by side at night. The Scout on the left looks through a pair of binoculars held to the eyes. The Scout on the right looks through the eyepiece of a telescope on a tripod. Both Scouts wear clean Scout uniforms with warm jackets. Stars are visible in the background sky.",
-      "width": 800,
-      "height": 447,
-      "v": "625d4026"
-    },
-    {
-      "id": "three-telescope-types",
+      "id": "telescope-light-paths",
       "file": "req3b.md",
-      "style": "diagram",
-      "description": "A clean educational diagram showing three telescope designs side by side with light paths traced: a refractor (lens at front, eyepiece at back), a Newtonian reflector (mirror at bottom, eyepiece on side), and a compound/Schmidt-Cassegrain (corrector plate at front, mirror at back, eyepiece at back). Light rays are shown entering each telescope and being focused. Labeled clearly.",
-      "width": 800,
-      "height": 447,
-      "v": "d7d2709f"
+      "description": "Light paths in three telescopes. Refractor: a front lens bends light to the eyepiece at the back. Reflector: a curved mirror at the back sends light to a small flat mirror, which turns it out the side to the eyepiece. Compound: light passes a thin front lens, bounces off a curved back mirror and a small front mirror, and goes out through a hole in the back",
+      "value": "Shows how each telescope type bends or bounces light",
+      "drawn": true,
+      "width": 1400,
+      "height": 1410,
+      "v": "ec5e6cce"
     },
     {
-      "id": "spectrograph-rainbow",
+      "id": "sunlight-dark-lines",
       "file": "req3c.md",
-      "style": "diagram",
-      "description": "A prism or diffraction grating splitting a beam of white starlight into a colorful rainbow spectrum. Dark absorption lines are visible at specific wavelengths across the spectrum. The spectrum transitions smoothly from red on one end through orange, yellow, green, blue, to violet on the other end. Labels indicate key absorption lines.",
-      "width": 800,
-      "height": 447,
-      "v": "6758d823"
+      "description": "The spectrum of sunlight from violet to red, crossed by dark lines labeled calcium in the violet, hydrogen in the blue-violet and blue, magnesium in the green, sodium in the yellow, and hydrogen in the red",
+      "value": "Shows real absorption lines in their true places",
+      "drawn": true,
+      "width": 1400,
+      "height": 580,
+      "v": "3069136e"
     },
     {
       "id": "telescope-storage-setup",
@@ -94,30 +72,34 @@
       "v": "15e950cc"
     },
     {
-      "id": "constellation-chart-zodiac",
+      "id": "zodiac-four-constellations",
       "file": "req4a.md",
-      "style": "diagram",
-      "description": "A stylized star chart showing several zodiac constellations against a deep blue-black background. Leo, Scorpius, Taurus, and Gemini are shown with their star patterns connected by thin lines and labeled with constellation names and key star names (Regulus, Antares, Aldebaran, Castor, Pollux). Stars are shown as bright dots of varying sizes.",
-      "width": 800,
-      "height": 447,
-      "v": "a4ca2a9c"
+      "description": "Star charts of Leo with Regulus, Taurus with Aldebaran and the Pleiades, Gemini with Castor and Pollux, and Scorpius with Antares, with lines joining the stars of each pattern",
+      "value": "Shows the true shapes to look for",
+      "drawn": true,
+      "width": 1400,
+      "height": 1240,
+      "v": "3054fce5"
     },
     {
-      "id": "star-hopping-patterns",
+      "id": "star-hops-three-patterns",
       "file": "req4b.md",
-      "style": "diagram",
-      "description": "A star chart showing three major star-hopping patterns: the Winter Triangle (Sirius, Betelgeuse, Procyon connected by dashed lines), the Summer Triangle (Vega, Deneb, Altair connected by dashed lines), and an arrow curving from the Big Dipper's handle through Arcturus and on to Spica. Stars are labeled and shown at varying brightness. Background is deep blue-black.",
-      "width": 800,
-      "height": 447,
-      "v": "77657418"
+      "description": "Three star patterns. Winter Triangle: Betelgeuse in Orion, Sirius and Procyon. Summer Triangle: Deneb, Vega and Altair. The curve of the Big Dipper's handle leads to Arcturus and then to Spica",
+      "value": "Shows the hops that the page describes",
+      "drawn": true,
+      "width": 1400,
+      "height": 1300,
+      "v": "cd71609a"
     },
     {
-      "id": "big-dipper-sketches",
+      "id": "big-dipper-turns-around-polaris",
       "file": "req4c.md",
-      "description": "Two side-by-side astronomical sketches on white paper as if drawn by a Scout. Each shows the Big Dipper at a different orientation around Polaris. The left sketch shows the Big Dipper in one position with Polaris labeled and a horizon line with simple landmarks (tree, house). The right sketch shows the same view hours later with the Big Dipper rotated counterclockwise. Dates and times are written on each.",
-      "width": 800,
-      "height": 447,
-      "v": "42a4a52f"
+      "description": "Two views facing north over the same tree and house. At 8 p.m. the Big Dipper is to the right of Polaris with its handle down. At 11 p.m. it has swung counterclockwise and is high above Polaris. In both, a dashed line from the end of the bowl points to Polaris",
+      "value": "Shows the turn a Scout's two sketches should record",
+      "drawn": true,
+      "width": 1400,
+      "height": 1140,
+      "v": "3e1a3451"
     },
     {
       "id": "milky-way-dark-sky",
@@ -128,31 +110,24 @@
       "v": "9630bf6e"
     },
     {
-      "id": "five-planets-lineup",
+      "id": "venus-phases-from-earth",
       "file": "req5a.md",
-      "style": "illustrated",
-      "description": "An illustrated lineup of the five naked-eye planets in order from the Sun: Mercury (small, gray), Venus (bright, yellowish-white), Mars (reddish-orange), Jupiter (large, banded), and Saturn (golden with prominent rings). Each planet is labeled with its name. They are shown at roughly proportional sizes with artistic styling.",
-      "width": 800,
-      "height": 447,
-      "v": "d8b3a32d"
+      "description": "Five places of Venus on its orbit around the Sun and how it looks from Earth at each. 1, beyond the Sun: small and full. 2: gibbous. 3: half. 4, near Earth: a large crescent. 5, between Earth and the Sun: largest, and dark",
+      "value": "Shows why Venus has phases and changes size",
+      "drawn": true,
+      "width": 1400,
+      "height": 1030,
+      "v": "c69d4221"
     },
     {
-      "id": "planet-visibility-timeline",
-      "file": "req5b.md",
-      "style": "infographic",
-      "description": "A colorful horizontal timeline chart showing 12 months across the top. Five rows represent Mercury, Venus, Mars, Jupiter, and Saturn. Colored bars indicate periods when each planet is visible in the evening sky. Each planet has a different color. The chart is clean and easy to read with month labels and planet names.",
-      "width": 800,
-      "height": 447,
-      "v": "fe3a34af"
-    },
-    {
-      "id": "retrograde-motion-diagram",
+      "id": "mars-moves-backward",
       "file": "req5c.md",
-      "style": "diagram",
-      "description": "A diagram showing Earth and Mars orbiting the Sun, with numbered positions showing Earth passing Mars. Above, against a backdrop of stars, the apparent positions of Mars are shown connected by a line that forms a loop — demonstrating retrograde motion. Arrows show the direction of orbital motion. The retrograde loop is highlighted.",
-      "width": 800,
-      "height": 447,
-      "v": "5745c656"
+      "description": "Earth on an inner orbit passes Mars on an outer orbit at five numbered times. The line from Earth to Mars swings up from time 1 to 2, down through 3 to 4, then up again to 5, so in the sky Mars goes forward, backward, then forward",
+      "value": "Shows how passing Mars makes it seem to move backward",
+      "drawn": true,
+      "width": 1400,
+      "height": 1280,
+      "v": "2872982f"
     },
     {
       "id": "planet-observation-notebook",
@@ -163,48 +138,54 @@
       "v": "a9d535ec"
     },
     {
-      "id": "labeled-moon-map",
+      "id": "moon-map-seas-and-craters",
       "file": "req6a.md",
-      "style": "annotated-photo",
-      "description": "A detailed photograph or illustration of the full Moon with labels pointing to five dark maria (Mare Tranquillitatis, Mare Serenitatis, Mare Imbrium, Mare Crisium, Oceanus Procellarum) and five craters (Tycho, Copernicus, Kepler, Plato, Aristarchus). Thin lines connect each label to its feature. The image is clear and educational.",
-      "width": 800,
-      "height": 447,
-      "v": "5699c622"
+      "description": "The full near side of the Moon with seven seas labeled, Imbrium, Procellarum, Nubium, Serenitatis, Crisium, Tranquillitatis and Fecunditatis, and five craters circled, Plato, Aristarchus, Kepler, Copernicus and Tycho",
+      "value": "A real map to check a Moon sketch against",
+      "drawn": true,
+      "width": 1600,
+      "height": 1040,
+      "v": "91156644"
     },
     {
-      "id": "moon-phase-sketches-four-nights",
+      "id": "moon-four-evenings",
       "file": "req6b.md",
-      "description": "Four observation sketches arranged in a row, each showing the Moon at a slightly different phase and position over four consecutive nights. Each sketch has a consistent horizon with the same landmarks (tree, building, hill). The Moon moves slightly eastward and grows from crescent toward half-Moon across the four sketches. Dates and times are written below each.",
-      "width": 800,
-      "height": 447,
-      "v": "12b5f596"
+      "description": "The Moon over a house and a tree at the same time on four evenings, facing west. It starts as a thin crescent low in the west and each night is higher, farther left and thicker, with the lit side toward the Sun below the horizon",
+      "value": "Shows the two changes the sketches should catch",
+      "drawn": true,
+      "width": 1400,
+      "height": 1110,
+      "v": "b41206d2"
     },
     {
-      "id": "moon-orbit-forces",
+      "id": "moon-orbit-speed-and-gravity",
       "file": "req6c.md",
-      "style": "diagram",
-      "description": "A diagram showing the Moon in orbit around Earth. A large arrow points from the Moon toward Earth (labeled Gravity). A second arrow points tangent to the orbit in the direction of motion (labeled Velocity). The curved orbital path is shown as a dashed ellipse. Earth is at the center. The diagram is clean and educational.",
-      "width": 800,
-      "height": 447,
-      "v": "dea89bf0"
+      "description": "The Moon on its orbit around Earth. One arrow shows its speed, straight ahead along the orbit. The other shows gravity pulling toward Earth. A dotted straight line shows the path with no gravity",
+      "value": "Shows the two factors at right angles to each other",
+      "drawn": true,
+      "width": 1300,
+      "height": 1190,
+      "v": "9826ae10"
     },
     {
-      "id": "moon-phases-diagram",
+      "id": "moon-phases-eight-places",
       "file": "req6d.md",
-      "style": "diagram",
-      "description": "A circular diagram showing the Moon at eight positions around Earth. Parallel arrows from the left represent sunlight. At each position, the Moon is shown half-lit by the Sun, and a small image shows what the Moon looks like from Earth at that phase. Phases labeled: New Moon, Waxing Crescent, First Quarter, Waxing Gibbous, Full Moon, Waning Gibbous, Last Quarter, Waning Crescent.",
-      "width": 800,
-      "height": 447,
-      "v": "bc3cea7c"
+      "description": "The Moon at eight places around Earth with sunlight from the right. The inner ring shows the half of the Moon that is lit. The outer ring shows the phase seen from Earth, counterclockwise from the Sun's side: new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, last quarter, waning crescent",
+      "value": "Links each place in the orbit to the phase seen",
+      "drawn": true,
+      "width": 1520,
+      "height": 1330,
+      "v": "3062fa27"
     },
     {
-      "id": "sun-cross-section",
+      "id": "sun-layers-cut-open",
       "file": "req7a.md",
-      "style": "diagram",
-      "description": "A cross-section diagram of the Sun showing its internal layers. The core is at the center (labeled Core), surrounded by the Radiative Zone, then the Convective Zone (shown with circular convection cells), then the Photosphere (visible surface), the thin Chromosphere, and the extended Corona. Each layer is labeled with its name and approximate temperature.",
-      "width": 800,
-      "height": 447,
-      "v": "f8554eb8"
+      "description": "The Sun cut open. From the center: core at 27 million °F, radiative zone, convective zone with churning loops, the photosphere at 10,000 °F, the thin chromosphere, and the corona at over 1 million °F",
+      "value": "Shows the order of the Sun's layers",
+      "drawn": true,
+      "width": 1520,
+      "height": 1120,
+      "v": "42e0e328"
     },
     {
       "id": "sunspot-closeup",
@@ -215,23 +196,6 @@
       "v": "5ad1ef27"
     },
     {
-      "id": "star-colors-temperature",
-      "file": "req7c.md",
-      "style": "infographic",
-      "description": "An illustrated temperature scale showing stars ranging from cool to hot. On the left, a large red star (labeled Betelgeuse, 3,500°C). In the center, a medium yellow star (labeled Capella, 5,000°C). On the right, a bright blue-white star (labeled Rigel, 12,000°C). A temperature gradient bar runs along the bottom from red to blue. Each star is shown at its approximate relative color.",
-      "width": 800,
-      "height": 447,
-      "v": "d9a52626"
-    },
-    {
-      "id": "scout-star-party",
-      "file": "req8.md",
-      "description": "A group of five Scouts (ages 12-16, diverse) gathered around a telescope at a star party on a clear night. One Scout looks through the eyepiece while another points at the sky explaining something. A few other Scouts look upward. They all wear clean Scout uniforms with warm jackets. A red-light lantern provides dim illumination. Stars fill the background sky.",
-      "width": 800,
-      "height": 447,
-      "v": "acfe1010"
-    },
-    {
       "id": "astronomy-careers-collage",
       "file": "req9.md",
       "description": "A collage showing three astronomy career scenes: (1) A researcher at a computer with astronomical data and graphs on screen, (2) An engineer in a clean room working on a satellite or telescope instrument, (3) A planetarium educator presenting to an audience in a domed theater with star projections on the ceiling. Each scene is distinct and professional.",
@@ -240,13 +204,14 @@
       "v": "492ce11b"
     },
     {
-      "id": "space-telescopes-comparison",
-      "file": "extended-learning.md",
-      "style": "comparison",
-      "description": "A side-by-side comparison of the Hubble Space Telescope and the James Webb Space Telescope floating in space. Hubble is shown as a silver cylinder with solar panels. Webb is shown with its distinctive gold hexagonal mirror array and diamond-shaped sunshield. The Earth is visible in the background. Labels identify each telescope.",
-      "width": 800,
-      "height": 447,
-      "v": "7f976884"
+      "id": "sun-three-safe-ways",
+      "file": "req1d.md",
+      "description": "Three safe ways to see the Sun: a person looks up wearing eclipse glasses; a telescope has a solar filter over its front end and a capped finder; a person with their back to the Sun holds up a card with a pinhole and looks at the small image of the Sun on a white screen",
+      "value": "Shows where the filter goes and which way to face, which is where people get hurt",
+      "drawn": true,
+      "width": 1400,
+      "height": 1350,
+      "v": "2145a802"
     }
   ]
 }
