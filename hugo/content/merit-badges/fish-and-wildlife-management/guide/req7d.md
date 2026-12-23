@@ -57,7 +57,7 @@ Never collect alone near water. Wear appropriate footwear — stream and pond bo
 - Water milfoil (native species, not Eurasian milfoil) — dense structure
 - Arrowhead — emergent plant, provides above-water stem structure
 
-**Four or more native animal species** — the requirement examples are helpful guides:
+**Four or more animal species** — only the plants have to be native, but local animals are the best choice. The requirement examples are helpful guides:
 - **Whirligig beetles** (Gyrinidae): Small oval beetles that spin circles on the water surface; predatory
 - **Freshwater shrimp** (scuds/amphipods): Tiny crustaceans in leaf litter and among plants; important prey base
 - **Tadpoles**: American toad, green frog, or bullfrog tadpoles are robust and easy to observe

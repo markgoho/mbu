@@ -18,8 +18,8 @@ A well-built wildlife scrapbook isn't just a homework assignment you hand to you
 The requirement is quite specific about structure. Follow it exactly:
 
 1. **A binder or notebook** with tabbed dividers — one per animal group: Mammals, Birds, Reptiles, Amphibians, Fish
-2. **One species per sheet** (or set of sheets), arranged alphabetically within each section
-3. **At least five species per group** — 25 total minimum
+2. **Each animal on a separate sheet**, in alphabetical order within each section
+3. **At least five articles per group** — 25 total minimum. Using a different animal for each article is the simplest way to do it, and the rest of this page works that way
 4. **Articles, pictures, and clippings** from credible sources
 5. **Life history topics** covered: habitat, behavior, feeding habits, range, reproduction
 
@@ -79,7 +79,7 @@ For each of your 25 species, aim to have:
 - **At least 5 reptiles** on separate sheets, alphabetical by common name
 - **At least 5 amphibians** on separate sheets, alphabetical by common name
 - **At least 5 fish** on separate sheets, alphabetical by common name
-- **Each species has at least one picture**
+- **Pictures wherever you can find them**
 - **Each species covers at least one required topic** (life history, habitat, behavior, or feeding)
 - **Sources cited** on each sheet
 {{< /drg/checklist >}}

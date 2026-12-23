@@ -104,5 +104,5 @@ When your project is complete and you've shared the results with your counselor,
 
 {{< drg/next-page
     text="Habitat projects change the land — wildlife blinds help you watch what lives there"
-    teaser="Explore Req 5d and learn how to build a blind and document 10 wild species through photographs or sketches."
+    teaser="Explore Req 5d and learn how to build a blind and document 10 wild animals through photographs or sketches."
     url="/merit-badges/fish-and-wildlife-management/guide/req5d/" >}}

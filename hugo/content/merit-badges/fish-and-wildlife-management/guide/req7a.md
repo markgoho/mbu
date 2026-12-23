@@ -27,7 +27,7 @@ Under a hand lens or low-power microscope, you count the annuli from the center 
 
 **Important nuances**:
 - Count annuli, not rings — one annulus is the entire wide + narrow growth band combination
-- Scales near the lateral line (the sensory line running down the fish's side) are generally the most readable
+- Do not use scales from the lateral line itself (the sensory line running down the fish's side). Each one has a tube through its center that hides the rings. Take scales from just above or below the line, where your state agency or counselor suggests for that kind of fish
 - Some species have more readable scales than others — perch, bluegill, and bass age well; catfish, which have no scales, use spines and otoliths (ear bones) instead
 - Regenerated scales (scales that grew back after one fell off) don't have early life history recorded and will give wrong results — look for scales with complete histories from the center
 

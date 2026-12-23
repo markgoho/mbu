@@ -53,15 +53,15 @@ A wildlife blind can be as simple as a natural-material lean-to or as elaborate 
 Go with a buddy, and always tell an adult where your blind is and when you will be back. Never set up close to a bear, a den, or a carcass that a predator may be feeding on. In areas with large predators (bears, mountain lions), carry bear spray and make noise approaching and leaving. If you're building near water, wear appropriate footwear — stream banks, pond margins, and wetland edges are slippery and may have steep drop-offs. Wear blaze orange if you're working in or near areas where hunting is underway.
 {{< /drg/safety-first >}}
 
-## Getting Your 10 Species
+## Getting Your 10 Animals
 
-The requirement says "any combination of 10 wild birds, mammals, reptiles, or amphibians" — so a mix of species counts. A single species photographed or sketched 10 times does not. Each of the 10 must be a different species.
+The requirement says "any combination of 10 wild birds, mammals, reptiles, or amphibians" — so any mix counts. The requirement asks for 10 animals, not 10 species, so two different robins are two animals. Ten pictures of the same robin are still one. Different species make a more interesting set.
 
 **Photography tips**:
 - Camera phones work fine for most situations; birds and large mammals from 20–30 feet away are well within phone camera range
 - Shoot with the light source (sun or open sky) at your back
 - Fill the frame — a tiny bird in the corner of a large photo is not a "good photograph" as the requirement describes
-- Take multiple shots of each species; keep the best
+- Take multiple shots of each animal; keep the best
 
 **Sketching tips**:
 - You don't need artistic talent — you need observation. Sketches should record size, proportions, field marks (distinctive colors, patterns, shapes), and behavior
@@ -69,17 +69,17 @@ The requirement says "any combination of 10 wild birds, mammals, reptiles, or am
 - Write the date, time, location, and species name (or "unknown — see notes") on every sketch
 - Field sketching is actually better practice for wildlife identification than photography, because it forces you to really look
 
-{{< drg/checklist title="10-Species Tracking Checklist" subtitle="Check off each species as you document it" >}}
-- Species 1: _________________________ (bird / mammal / reptile / amphibian)
-- Species 2: _________________________ (bird / mammal / reptile / amphibian)
-- Species 3: _________________________ (bird / mammal / reptile / amphibian)
-- Species 4: _________________________ (bird / mammal / reptile / amphibian)
-- Species 5: _________________________ (bird / mammal / reptile / amphibian)
-- Species 6: _________________________ (bird / mammal / reptile / amphibian)
-- Species 7: _________________________ (bird / mammal / reptile / amphibian)
-- Species 8: _________________________ (bird / mammal / reptile / amphibian)
-- Species 9: _________________________ (bird / mammal / reptile / amphibian)
-- Species 10: ________________________ (bird / mammal / reptile / amphibian)
+{{< drg/checklist title="10-Animal Tracking Checklist" subtitle="Check off each animal as you document it" >}}
+- Animal 1: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 2: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 3: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 4: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 5: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 6: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 7: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 8: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 9: _________________________ (bird / mammal / reptile / amphibian)
+- Animal 10: ________________________ (bird / mammal / reptile / amphibian)
 {{< /drg/checklist >}}
 
 ## Patience and Practice

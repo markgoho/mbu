@@ -35,7 +35,7 @@ The skills you've been building throughout this badge — field observation, dat
 
 **Where they work**: State fish and wildlife agencies (fisheries divisions), federal agencies (USFWS, Bureau of Reclamation, Army Corps of Engineers), tribal fisheries departments, and private consulting firms.
 
-**Education**: Bachelor's degree in fisheries biology, aquatic sciences, or related field. The American Fisheries Society (AFS) is the professional organization; the AFS Certified Fisheries Professional (CFP) credential is the career standard.
+**Education**: Bachelor's degree in fisheries biology, aquatic sciences, or related field. The American Fisheries Society (AFS) is the professional organization; the AFS Certified Fisheries Professional (FP-C) credential is the career standard.
 
 **Unique pathways**: Aquaculture (fish farming for food production) is a rapidly growing field that applies many of the same skills. Marine fisheries offers opportunities in coastal states. Water quality consulting combines fisheries and environmental science.
 

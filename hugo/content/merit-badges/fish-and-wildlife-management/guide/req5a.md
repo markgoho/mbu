@@ -31,7 +31,7 @@ Your nest box plan should start with the question: what cavity-nesting wildlife 
 
 **Tree swallow**: Similar habitat to bluebird — open fields and meadows near water. Accepts the same boxes. Often the first species to move in if bluebirds are slow to arrive.
 
-**Flying squirrel or gray squirrel**: Woodland edges and forest interiors. Larger boxes (3" entrance) mounted 10–20 feet up a tree by an adult.
+**Flying squirrel or gray squirrel**: Woodland edges and forest interiors. The two need different boxes. A flying squirrel box has a 1½" entrance. A gray squirrel box is larger, with a 4" entrance on the side next to the trunk. An adult mounts either one 12 to 30 feet up a tree.
 
 **Screech-owl**: Woodland edges, suburban trees, orchards. Medium box (3" hole) mounted 10–15 feet up in a tree or on a post by an adult.
 

@@ -35,7 +35,9 @@ A non-native species becomes "invasive" when it establishes itself in a new ecos
 
 **Invasive plants** like purple loosestrife, buckthorn, and kudzu crowd out native vegetation, reducing food and cover quality for wildlife. An upland bird that evolved to nest in native switchgrass is poorly equipped to use a dense stand of invasive phragmites.
 
-**Invasive animals** can devastate native species directly. Sea lampreys nearly wiped out lake trout in the Great Lakes. Asian carp outcompete native fish for food and space. Zebra and quagga mussels filter so much plankton from water bodies that they starve native fish. Brown-headed cowbirds, which expanded their range following deforestation, parasitize the nests of dozens of songbird species. Feral hogs — present in at least 35 states — root up habitat, prey on ground-nesting birds, and spread disease.
+**Invasive animals** can devastate native species directly. Sea lampreys nearly wiped out lake trout in the Great Lakes. Asian carp outcompete native fish for food and space. Zebra and quagga mussels filter so much plankton from water bodies that they starve native fish. Feral hogs — present in at least 35 states — root up habitat, prey on ground-nesting birds, and spread disease.
+
+Not every problem animal is invasive. Brown-headed cowbirds are native to North America, but they spread widely after forests were cleared. They lay their eggs in the nests of many songbirds.
 
 **Diseases** introduced via non-native species (or spread by human movement) also threaten wildlife. Chronic wasting disease (CWD) has spread to deer and elk herds in many states. White-nose syndrome, caused by a fungus accidentally introduced from Europe, has killed millions of bats.
 
@@ -44,7 +46,7 @@ A non-native species becomes "invasive" when it establishes itself in a new ecos
 - **Southeast**: Kudzu, feral hogs, Burmese pythons (Florida), lionfish (coastal waters)
 - **Midwest**: Asian carp (bighead, silver, black), zebra mussels, garlic mustard, white-nose syndrome in caves
 - **West**: Quagga mussels, tamarisk (saltcedar), cheatgrass, bullfrogs displacing native frogs
-- **All regions**: Chronic wasting disease in deer/elk, sea lampreys (Great Lakes), brown-headed cowbirds
+- **All regions**: Chronic wasting disease in deer/elk, sea lampreys (Great Lakes)
 {{< /drg/checklist >}}
 
 ## Pollution and Water Quality Degradation
