@@ -234,9 +234,10 @@ Can make some plants more digestible and preserve them:
 - Altered vision or hallucinations
 
 **Treatment:**
-- Rinse mouth with water
-- If available, induce vomiting (unless specifically told not to)
-- Seek medical care immediately
+- Spit out what is left and rinse the mouth with water
+- **Do not make the person throw up.** It can cause more harm
+- Call Poison Control right away at 1-800-222-1222. Call 911 if the person collapses, has a seizure, has trouble breathing, or can't be woken
+- With no phone service, get the person to medical care as fast as you safely can
 - Bring the plant or a photo if possible (helps doctors identify poison)
 
 ## Researching Your Area
