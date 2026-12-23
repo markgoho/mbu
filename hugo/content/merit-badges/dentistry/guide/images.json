@@ -91,24 +91,6 @@
       "v": "1a114ebf"
     },
     {
-      "id": "tooth-first-aid-steps",
-      "file": "req2c.md",
-      "style": "infographic",
-      "description": "Four-panel horizontal infographic showing knocked-out tooth first aid steps. Panel 1: a hand holding a tooth by the crown with a red X over the root area. Panel 2: a tooth under a gentle stream of water. Panel 3: a tooth being placed back into a socket opening. Panel 4: a tooth submerged in a glass of milk. Each panel has a short label beneath: Hold by Crown, Rinse Gently, Reimplant, or Store in Milk. Clean white background with four panels in a row.",
-      "width": 800,
-      "height": 447,
-      "v": "72457195"
-    },
-    {
-      "id": "tooth-storage-options",
-      "file": "req2c.md",
-      "style": "comparison",
-      "description": "Three tooth storage options arranged left to right from best to acceptable. Left: a small commercial tooth preservation kit container with green checkmark. Center: a glass of cold white milk with yellow checkmark. Right: a person touching their cheek indicating storing the tooth in the mouth with orange checkmark. Three horizontal labels beneath: Preservation Kit (Best), Cold Milk (Good), and Saliva (Acceptable). Clean white background.",
-      "width": 800,
-      "height": 447,
-      "v": "7043eff2"
-    },
-    {
       "id": "tobacco-oral-effects",
       "file": "req2d.md",
       "style": "infographic",

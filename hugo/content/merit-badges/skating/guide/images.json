@@ -3,16 +3,6 @@
   "style_context": "Ice skating, roller skating, inline skating, and skateboarding techniques, equipment, and safety",
   "images": [
     {
-      "id": "ice-rescue-reach-throw-go",
-      "file": "req2a2.md",
-      "style": "diagram",
-      "description": "Top-down illustrated diagram of a frozen lake shoreline showing three labeled rescue zones: REACH zone (rescuer lying flat on ice near shore extending a long branch or rope to a person who has fallen through the ice), THROW zone (rescuer standing on shore throwing a rope ring toward the victim), and GO zone (human chain of three rescuers lying flat gripping each other's ankles extending toward the victim). Each zone has a bold label and a simple arrow. The victim is shown in an ice hole in the center. Ice texture in blue-white. Labels in white text on dark background strips. Clean instructional illustration style.",
-      "value": "Bird's-eye spatial layout of the three rescue zones showing exact body positions, distances, and sequencing — the spatial relationship between rescuer and victim positions cannot be conveyed in a text list",
-      "width": 800,
-      "height": 447,
-      "v": "58b0b59e"
-    },
-    {
       "id": "ice-skate-types-comparison",
       "file": "req2a3.md",
       "style": "diagram",
