@@ -53,8 +53,6 @@ Here are the hazards you are most likely to encounter:
 
 **Wet and slippery surfaces.** Soaking reed is a necessary part of basketry, but water on your table or floor creates a slip hazard. Wipe up spills promptly and keep your soaking tub in a stable location.
 
-{{< drg/image src="images/basketry-tools-labeled.avif" alt="Labeled drawing of basketry tools: side cutters for reed, a craft knife, an awl, a packing tool, spray bottles for dampening reed, and thin work gloves" >}}
-
 ### Anticipate, Prevent, Mitigate, Respond
 
 Your counselor will want to hear you use these four words. Here is what they mean in a basketry context:
