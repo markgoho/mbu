@@ -49,8 +49,6 @@ Every place has its own weather habits. Mountains push air upward and help cloud
 
 Weather is what is happening now or in the next few days. Climate is the long-term pattern of temperature, precipitation, and seasons in a place. A desert climate, a humid subtropical climate, and a polar climate all produce very different everyday weather.
 
-{{< drg/image src="images/weather-tools-overview.avif" alt="Educational diagram collage showing radar, satellite imagery, a weather balloon, and clouds over a campsite" >}}
-
 ## Next Steps
 
 You are about to start with the big picture: what meteorology is, how weather differs from climate, and why forecasts matter so much to people whose work and safety depend on the sky.

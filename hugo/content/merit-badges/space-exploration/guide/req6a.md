@@ -69,7 +69,7 @@ Artemis II is especially useful for this requirement because it is a current exa
 The Space Shuttle reached orbital speed in about eight and a half minutes. That means it went from sitting still on the pad to traveling fast enough to circle Earth in less time than many Scouts take to set up camp chairs.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/crewed-orbital-vehicle-sections.avif" alt="Comparative cutaway diagram of a crew capsule and shuttle-style orbital vehicle with major systems highlighted" >}}
+{{< drg/image src="images/capsule-and-shuttle-sections.avif" alt="Parts of two spacecraft. A capsule has a docking hatch at the nose, a crew cabin, a heat shield under the cabin, and a service section with solar panels and an engine. The Space Shuttle has a crew cabin at the front, a docking port and cargo bay behind it, wings, heat tiles underneath, and main engines at the back" caption="The service section is dropped before the capsule comes home, which uncovers the heat shield. Not to scale: the Shuttle was far bigger." >}}
 
 {{< drg/next-page
     text="You have seen how a vehicle can carry people into orbit and back."

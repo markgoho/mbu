@@ -25,15 +25,14 @@
       "v": "e43fc058"
     },
     {
-      "id": "model-rocket-fin-alignment",
+      "id": "rocket-fins-straight-or-crooked",
       "file": "req3.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Instructional diagram of a model rocket viewed from side and rear angles, fins highlighted with straight guide lines showing correct alignment, small inset showing a crooked fin as incorrect, minimal horizontal labels only, clear educational style, no branding",
-      "value": "Shows how properly aligned fins should look from multiple angles, including a visible wrong example, which is hard to teach precisely with words alone",
-      "width": 800,
-      "height": 447,
-      "v": "aaaecfc6"
+      "description": "Two model rockets. On the straight one, the fins line up with the body and, seen from below, are evenly spaced 120 degrees apart. It flies true. On the crooked one, the fins tilt and are unevenly spaced. It spins and veers",
+      "value": "Shows what crooked looks like, so a Scout can check",
+      "drawn": true,
+      "width": 1300,
+      "height": 1260,
+      "v": "14d409a6"
     },
     {
       "id": "satellite-image-transmission-flow",
@@ -47,17 +46,6 @@
       "v": "0af5460b"
     },
     {
-      "id": "planetary-mission-presentation-board",
-      "file": "req5b.md",
-      "style": "annotated-photo",
-      "verb_family": "create",
-      "description": "Realistic tabletop view of a Scout-made mission presentation board or slideshow planning sheet with sections for destination, spacecraft, discoveries, and current status, tidy printed photos and captions, a few large callout labels pointing to the sections, clean non-muddy Scout uniform sleeve visible nearby but no text on clothing, no branding",
-      "value": "Shows how to turn scattered mission facts and images into a clear audience-facing layout, something text alone cannot demonstrate as effectively",
-      "width": 800,
-      "height": 447,
-      "v": "44f78064"
-    },
-    {
       "id": "sample-return-mission-diagram",
       "file": "req5c.md",
       "style": "diagram",
@@ -69,26 +57,14 @@
       "v": "86f0f154"
     },
     {
-      "id": "crewed-orbital-vehicle-sections",
+      "id": "capsule-and-shuttle-sections",
       "file": "req6a.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean comparative cutaway diagram showing a crew capsule and a shuttle-style orbital vehicle side by side, each with major systems highlighted: crew cabin, docking system, power source, thermal protection, and life-support area, minimal horizontal labels only, no logos or branding",
-      "value": "Shows how two different crewed orbital vehicles arrange similar systems in different shapes, a structural comparison that is much easier to understand visually than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "448f9929"
-    },
-    {
-      "id": "lunar-or-mars-base-cutaway",
-      "file": "req7.md",
-      "style": "diagram",
-      "verb_family": "create",
-      "description": "Cutaway diagram of a future off-world base on a Moon-like or Mars-like surface with labeled habitat modules, airlock, power system, greenhouse, rover bay, and robotic construction equipment outside, underground or shielded sections visible, minimal horizontal labels only, no branding",
-      "value": "Shows how the major systems of a space base fit together spatially, which is essential for understanding habitat planning in a way text alone cannot provide",
-      "width": 800,
-      "height": 447,
-      "v": "764b980c"
+      "description": "Parts of two spacecraft. A capsule has a docking hatch at the nose, a crew cabin, a heat shield under the cabin, and a service section with solar panels and an engine. The Space Shuttle has a crew cabin at the front, a docking port and cargo bay behind it, wings, heat tiles underneath, and main engines at the back",
+      "value": "Shows where each component sits",
+      "drawn": true,
+      "width": 1400,
+      "height": 1370,
+      "v": "05e28d48"
     }
   ]
 }

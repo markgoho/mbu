@@ -45,8 +45,6 @@ Each slide, page, or scrapbook spread should have one main idea. If you try to s
 
 Photographs are not decorations here. Use them to support a point. A launch image can show scale. A map can show destination. A spacecraft diagram can explain instruments. A planetary image can show what scientists are studying.
 
-{{< drg/image src="images/planetary-mission-presentation-board.avif" alt="Annotated photo of a mission presentation layout with sections for destination, spacecraft, discoveries, and current status" >}}
-
 {{< drg/be-prepared title="A strong closing for your project" >}}
 
 - **What has this mission already taught us?**

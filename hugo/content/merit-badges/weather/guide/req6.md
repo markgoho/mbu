@@ -56,7 +56,7 @@ Stratocumulus clouds appear lumpy or rolled but still stay in a broad layer. The
 
 ### Nimbostratus
 
-Nimbostratus clouds are dark, thick, and widespread. They are classic rain-or-snow clouds that often bring steady precipitation.
+Nimbostratus clouds are dark, thick, and widespread. They are classic rain-or-snow clouds that often bring steady precipitation. They form at the middle level, but their bases often sink low, so many charts list them as low clouds.
 
 ## Towering storm clouds
 
@@ -80,11 +80,11 @@ Cumulonimbus clouds are the giants of thunderstorm weather. They grow tall becau
 | **Cirrostratus** | Upper | Moisture increasing aloft; front may be on the way |
 | **Altostratus** | Middle | Thickening sky; rain or snow may follow |
 | **Stratus** | Low | Gray, damp, drizzly weather |
-| **Nimbostratus** | Low | Steady rain or snow |
+| **Nimbostratus** | Middle, sinking to low | Steady rain or snow |
 | **Cumulus** | Low to growing vertical | Fair weather if small and scattered |
 | **Cumulonimbus** | Towering vertical | Thunderstorms and severe weather risk |
 
-{{< drg/image src="images/cloud-family-chart.avif" alt="Cloud family chart showing common cloud types by altitude band" >}}
+{{< drg/image src="images/cloud-types-by-height.avif" alt="Clouds by height. High, above 20,000 feet: cirrus, cirrocumulus and cirrostratus. Middle, 6,500 to 20,000 feet: altocumulus and altostratus. Low, below 6,500 feet: stratus, stratocumulus and cumulus. Nimbostratus starts in the middle level and reaches down into the low one, with rain below it. A cumulonimbus rises from the low level into the high level" caption="Usual heights of cloud bases in the United States. The levels overlap and sit lower in winter and nearer the poles." >}}
 
 {{< drg/tip >}}
 The best way to learn clouds is to look up every day at about the same time. Write down the cloud type, the temperature, and what weather followed a few hours later. Patterns will start to stand out.
