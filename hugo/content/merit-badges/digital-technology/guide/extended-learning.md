@@ -26,7 +26,7 @@ You do not need a huge budget. A capable general-purpose computer can be built f
 
 1. **Research components** using sites like PCPartPicker, which checks compatibility between parts and compares prices across retailers
 2. **Watch build guides** on YouTube — channels like Linus Tech Tips and JayzTwoCents have step-by-step tutorials for first-time builders
-3. **Unplug the power cord** before you touch anything inside, and never open the power supply: it can hold a dangerous charge even when it is unplugged. Then **ground yourself** before handling components to avoid static electricity damage (an anti-static wrist strap costs a few dollars)
+3. **Ground yourself** before handling components to avoid static electricity damage (an anti-static wrist strap costs a few dollars)
 4. **Take your time** — a first build typically takes 2–4 hours, and that is perfectly fine
 5. **Install the operating system** — consider trying Linux (free) alongside or instead of Windows
 
@@ -87,6 +87,7 @@ CTF challenges are designed to be educational. Each one teaches a specific secur
 
 - **picoCTF** (picoctf.org) — Designed specifically for middle and high school students by Carnegie Mellon University. Problems range from beginner to advanced, with hints and learning resources built in.
 - **OverTheWire Bandit** (overthewire.org/wargames/bandit/) — A series of challenges that teach Linux command-line skills and basic security concepts in a progressive difficulty curve.
+- **CyberStart** (cyberstart.com) — A gamified platform used by many Scout councils and school programs to introduce cybersecurity.
 
 These are not just games — colleges and employers recognize CTF experience as evidence of genuine cybersecurity skills. Top CTF competitors are regularly recruited for internships and jobs.
 
@@ -125,7 +126,7 @@ Ask your counselor, parents, or school career counselor to help arrange a job sh
 
 ### CompTIA
 
-The Computing Technology Industry Association offers certifications, career resources, and educational programs for people entering the IT field. Their Tech+ certification, which replaced IT Fundamentals (ITF+) in 2025, is designed for beginners.
+The Computing Technology Industry Association offers certifications, career resources, and educational programs for people entering the IT field. Their IT Fundamentals (ITF+) certification is designed for beginners and validates basic IT knowledge.
 
 {{< drg/external-link
     title="CompTIA — IT Career Resources"

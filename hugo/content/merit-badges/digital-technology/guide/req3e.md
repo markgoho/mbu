@@ -89,7 +89,7 @@ Here is what happens when you load a webpage:
 This entire round trip typically takes less than a second — even when the server is on another continent.
 
 {{< drg/did-you-know >}}
-Over 550 undersea fiber-optic cables crisscross the ocean floor, carrying more than 99% of intercontinental internet traffic. Some of these cables are over 20,000 kilometers long and sit on the ocean floor up to 8,000 meters deep. They carry data as pulses of light, which travel through glass at about two-thirds of the speed of light in empty space.
+Over 550 undersea fiber-optic cables crisscross the ocean floor, carrying more than 99% of intercontinental internet traffic. Some of these cables are over 20,000 kilometers long and sit on the ocean floor up to 8,000 meters deep. They carry data at the speed of light — literally.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

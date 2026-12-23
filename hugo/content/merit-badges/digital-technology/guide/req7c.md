@@ -15,10 +15,10 @@ Intellectual property disputes are not abstract legal theory — they involve bi
 
 ## How to Find a Case
 
-Get your parent or guardian's permission before you look for an article online. Search for recent IP disputes using these strategies:
+Search for recent IP disputes using these strategies:
 
 **Search terms to try:**
-- `intellectual property lawsuit technology` and this year's date
+- `intellectual property lawsuit technology 2025`
 - `patent dispute tech company`
 - `copyright infringement software case`
 - `trademark lawsuit recent`
@@ -43,11 +43,11 @@ Get your parent or guardian's permission before you look for an article online. 
 
 ## Notable Cases to Research
 
-If you are having trouble finding a case on your own, here are some well-documented disputes. The requirement asks for a **recent** case, so use the older ones to learn how these disputes work, or look for newer news about them:
+If you are having trouble finding a case on your own, here are some well-documented disputes you can research. Each involves a different type of intellectual property:
 
 ### Patent: Apple vs. Samsung (Smartphones)
 
-Apple sued Samsung in 2011, claiming that Samsung's Galaxy phones copied the iPhone's design — including the rounded rectangle shape, the icon grid layout, and touch gestures. The case lasted years, went to the U.S. Supreme Court, and ended in a private settlement in 2018, soon after a jury said Samsung owed Apple $539 million. This case raised fundamental questions about how much protection a product's visual design should receive.
+Apple sued Samsung in 2011, claiming that Samsung's Galaxy phones copied the iPhone's design — including the rounded rectangle shape, the icon grid layout, and touch gestures. The case lasted years, went to the U.S. Supreme Court, and resulted in Samsung paying Apple over $500 million. This case raised fundamental questions about how much protection a product's visual design should receive.
 
 ### Copyright: Google vs. Oracle (Software Code)
 

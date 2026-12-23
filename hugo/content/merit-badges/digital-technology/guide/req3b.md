@@ -29,7 +29,7 @@ Lossless compression is essential when **every bit of data matters**:
 
 - **Documents and spreadsheets** (ZIP, GZIP) — changing even one character in a contract or formula could cause problems
 - **Software and programs** (ZIP) — a single corrupted bit in code can crash an application
-- **Medical images** (often stored in a format called DICOM) — doctors need every detail to make accurate diagnoses
+- **Medical images** (PNG) — doctors need every detail to make accurate diagnoses
 - **Audio production** (FLAC, ALAC) — recording studios need perfect copies for editing and mixing
 
 {{< drg/did-you-know >}}
@@ -69,7 +69,7 @@ Every time you save a JPEG image, it re-compresses and loses a little more quali
 | **Best for** | Documents, code, archival, medical | Streaming, sharing, everyday media |
 | **Common formats** | ZIP, PNG, FLAC, GZIP | JPEG, MP3, AAC, MP4, H.264 |
 
-{{< drg/image src="images/lossy-vs-lossless.avif" alt="Comparison of a crisp lossless mountain photo versus the same photo with visible lossy JPEG compression artifacts" >}}
+{{< drg/image src="images/same-photo-two-ways.avif" alt="The same mountain photo twice. The left one is sharp with a smooth sky. The right one has blocks and bands of color in the sky and softer edges" caption="Left: lossless. Right: heavy lossy compression. Look at the sky." >}}
 
 ## A Real-World Analogy
 

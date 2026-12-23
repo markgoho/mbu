@@ -17,7 +17,7 @@ This requirement covers the environmental impact of digital technology. You will
 
 {{< drg/requirement number="8a" />}}
 
-The world threw away 62 million metric tons of electronic waste (e-waste) in 2022 — and less than a quarter of it was recorded as properly recycled. The rest ends up in landfills, incinerators, or informal recycling operations in developing countries where workers — sometimes children — disassemble electronics by hand without protective equipment.
+The world generates over 50 million tons of electronic waste (e-waste) each year — and less than 20% of it is properly recycled. The rest ends up in landfills, incinerators, or informal recycling operations in developing countries where workers — sometimes children — disassemble electronics by hand without protective equipment.
 
 ### Why Proper Disposal Matters
 
@@ -73,9 +73,9 @@ Uncertified recyclers may:
 
 Many organizations collect old electronics for recycling or refurbishment. Search for organizations in your area using terms like "electronics recycling near me" or "e-waste collection [your city]." Some well-known national organizations include:
 
-- **Best Buy** — accepts many kinds of electronics at its stores. Some items, such as TVs, can cost money to drop off, and rules differ by state
+- **Best Buy** — accepts most electronics for free recycling at any store location
 - **Goodwill** — partners with Dell Reconnect to refurbish or responsibly recycle donated computers
-- **The Battery Network** (called Call2Recycle until 2026) — specializes in battery collection and recycling at thousands of drop-off points
+- **Call2Recycle** — specializes in battery collection and recycling at thousands of drop-off points
 
 When researching, find out:
 - What types of devices do they accept?
@@ -101,7 +101,7 @@ If there is an electronics recycling facility near you, arrange a visit. This is
 
 {{< drg/requirement number="8e" />}}
 
-Batteries require special recycling because they contain hazardous chemicals and can catch fire if damaged or improperly handled. **Never put lithium, button-cell, rechargeable, or car batteries in the trash or a recycling bin.** Many places allow ordinary alkaline batteries in the trash, but some do not, and recycling them is better.
+Batteries require special recycling because they contain hazardous chemicals and can catch fire if damaged or improperly handled. **Never throw batteries in the regular trash.**
 
 ### Types of Batteries and Recycling Methods
 
@@ -110,26 +110,22 @@ Batteries require special recycling because they contain hazardous chemicals and
 | **Lithium-ion** | Phones, laptops, tablets, power tools | Shredded in controlled environment; lithium, cobalt, and nickel recovered |
 | **Alkaline** (AA, AAA, D) | Remote controls, flashlights, toys | Steel casing recycled; zinc and manganese recovered |
 | **Lead-acid** | Car batteries, UPS systems | 99% recyclable; lead and acid recovered separately |
-| **Button cells** | Watches, hearing aids, key fobs | Taken to a battery recycler; metals such as silver recovered |
+| **Button cells** | Watches, hearing aids, key fobs | Mercury and silver recovered |
 
 {{< drg/safety-first >}}
-Lithium-ion batteries can catch fire or explode if punctured, crushed, or exposed to extreme heat. Never put lithium-ion batteries in your regular recycling bin — the mechanical sorting process can crush them and start a fire. Put non-conductive tape, such as electrical tape, over the terminals and take them to a battery recycling drop-off point.
-
-If a battery is swollen, hot, leaking, or damaged, don't charge, press, or puncture it. Keep away from it and tell an adult. The adult should ask the battery or device maker how to handle it, because many drop-off points do not take damaged batteries.
-
-Button and coin batteries can badly hurt or kill a small child who swallows one. Keep them out of reach. If someone swallows one, call the National Battery Ingestion Hotline at 800-498-8666 or Poison Help at 800-222-1222 right away. Don't wait for signs of harm, and don't make them vomit.
+Lithium-ion batteries can catch fire or explode if punctured, crushed, or exposed to extreme heat. Never put lithium-ion batteries in your regular recycling bin — the mechanical sorting process can crush them and start a fire. Always take them to a designated battery recycling drop-off point. If a lithium-ion battery is swollen or damaged, place it in a non-flammable container and take it to a recycling center immediately.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="The Battery Network — Find a Battery Drop-Off Location"
-    url="https://batterynetwork.org/locator/"
-    description="Search for battery recycling drop-off locations near you. Check which batteries each location takes before you go." >}}
+    title="Call2Recycle — Find a Battery Drop-Off Location"
+    url="https://www.call2recycle.org/locator/"
+    description="Search for battery recycling drop-off locations near you — accepts rechargeable batteries from phones, laptops, power tools, and more." >}}
 
 {{< drg/image src="images/ewaste-recycling-process.avif" alt="Illustrated four-stage e-waste recycling process: collection, sorting, shredding, and material recovery" >}}
 
-## Connecting to the Scout Law
+## Connecting to the Scout Oath
 
-The Scout Law says a Scout is thrifty, and the Outdoor Code asks us to be conservation-minded. Responsible technology disposal is a direct extension of these principles. Every device you recycle properly is one less source of groundwater contamination, one less pile of toxic waste in a landfill, and one more batch of valuable materials returned to the supply chain.
+The Scout Law tells us to be thrifty and to leave places better than we found them. Responsible technology disposal is a direct extension of these principles. Every device you recycle properly is one less source of groundwater contamination, one less pile of toxic waste in a landfill, and one more batch of valuable materials returned to the supply chain.
 
 You have considered the environmental impact of technology. Your final requirement connects digital technology to your future — through careers and hobbies.
 

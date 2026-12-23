@@ -19,7 +19,7 @@ Pick apps that serve **different purposes** so you can show your counselor the r
 
 ### Communication & Social
 
-These apps connect you with other people. Most of them require you to be at least 13, so check the age limit and get your parent or guardian's permission before you sign up:
+These apps connect you with other people:
 
 - **Messaging apps** (iMessage, WhatsApp, Discord) — instant text, voice, and video communication with friends, family, and Scout groups
 - **Email** (Gmail, Outlook) — formal communication for school, organizations, and official correspondence

@@ -66,7 +66,7 @@ Under the hood, all three are computers. The differences come from *how* these c
 | **Portability** | Low (desktop) / Medium (laptop) | Very high | Low |
 | **Upgradeable?** | Yes (especially desktops) | No | No |
 | **Input method** | Keyboard & mouse | Touchscreen | Game controller |
-| **Typical price range** | $300–$3,000+ | $200–$1,500 | About $500–$900 new (2026) |
+| **Typical price range** | $300–$3,000+ | $200–$1,500 | $250–$500 |
 | **Battery powered?** | Laptops yes, desktops no | Yes | No (except Switch) |
 
 ## The Lines Are Blurring
@@ -74,7 +74,7 @@ Under the hood, all three are computers. The differences come from *how* these c
 These categories used to be more distinct, but they are converging. Modern smartphones are powerful enough to edit 4K video. Gaming consoles can stream Netflix and browse the web. Laptops with high-end graphics cards rival consoles for gaming performance. Cloud gaming services like Xbox Cloud Gaming let you play console-quality games on a phone or tablet.
 
 {{< drg/did-you-know >}}
-A modern smartphone can do more calculations per second than the Cray-2, the fastest supercomputer in the world in 1985. The A17 Pro chip in the iPhone 15 Pro contains 19 billion transistors.
+The processor in a modern smartphone is more powerful than the supercomputers that cost millions of dollars in the early 2000s. The iPhone 15's A17 chip contains 19 billion transistors — more than the processors in the original Xbox and PlayStation 2 combined, by a factor of thousands.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}

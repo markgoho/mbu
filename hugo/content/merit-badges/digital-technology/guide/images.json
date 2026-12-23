@@ -46,13 +46,15 @@
       "v": "5e15b94b"
     },
     {
-      "id": "sound-digitization",
+      "id": "sound-wave-samples",
       "file": "req3a.md",
       "style": "diagram",
-      "description": "A clean educational diagram showing a smooth curved sine wave on the left side transitioning to a stepped staircase-like digital representation on the right side. Vertical dashed lines are evenly spaced along the wave showing sampling points. Two simple labels: Sample Rate with an arrow pointing to the spacing between vertical lines, and Bit Depth with an arrow pointing to the height of a single step. White background, blue wave line, gray dashed lines. Minimal text.",
-      "width": 800,
-      "height": 447,
-      "v": "ebc3036b"
+      "drawn": true,
+      "description": "A smooth sound wave with 16 dots on it. Below, each dot has become a bar whose height is the number the computer stores",
+      "value": "Shows what a sample is and why more of them match the wave better.",
+      "width": 1300,
+      "height": 1000,
+      "v": "5a22e0a8"
     },
     {
       "id": "pixel-zoom-example",
@@ -64,13 +66,14 @@
       "v": "ecf2279e"
     },
     {
-      "id": "lossy-vs-lossless",
+      "id": "same-photo-two-ways",
       "file": "req3b.md",
       "style": "comparison",
-      "description": "Two panels side by side. Left panel shows a crisp, detailed photograph of a snow-capped mountain landscape with sharp edges and smooth sky gradients. Right panel shows the same mountain photo but with visible compression artifacts: blocky patches in the sky, slight color banding, and softened edges around the mountain ridgeline. Below each panel a simple file size indicator: left shows a larger file icon, right shows a smaller file icon. No text labels on the images themselves.",
+      "description": "The same mountain photo twice. The left one is sharp with a smooth sky. The right one has blocks and bands of color in the sky and softer edges",
+      "value": "Shows what lossy compression throws away.",
       "width": 800,
-      "height": 447,
-      "v": "32ef0694"
+      "height": 358,
+      "v": "088aa319"
     },
     {
       "id": "smartwatch-programming",
@@ -100,13 +103,15 @@
       "v": "97bd9287"
     },
     {
-      "id": "cpu-fetch-decode-execute",
+      "id": "cpu-three-step-cycle",
       "file": "req4a.md",
       "style": "diagram",
-      "description": "A circular flow diagram showing three stages arranged clockwise around a central CPU chip icon. Three labeled boxes connected by curved arrows in a loop: Fetch with a small arrow-from-memory icon, Decode with a small gear icon, and Execute with a small checkmark icon. The arrows flow clockwise from Fetch to Decode to Execute and back to Fetch. Clean flat design, white background, blue and gray color scheme. Only three labels.",
-      "width": 800,
-      "height": 447,
-      "v": "2588c85b"
+      "drawn": true,
+      "description": "A cycle of three steps: 1 fetch, get the instruction; 2 decode, work out what it is; 3 execute, do it; then back to fetch",
+      "value": "Shows the three steps in the right order.",
+      "width": 1200,
+      "height": 830,
+      "v": "14927e62"
     },
     {
       "id": "malware-types-overview",
@@ -118,13 +123,15 @@
       "v": "5f230454"
     },
     {
-      "id": "barcode-vs-qr-code",
+      "id": "upc-and-qr-code",
       "file": "req4d.md",
       "style": "diagram",
-      "description": "A side-by-side comparison diagram. On the left, a standard UPC barcode with its vertical black and white lines and a row of digits beneath it. A simple callout points to the lines indicating they encode data in one dimension. On the right, a QR code with its characteristic square pixel pattern and three position markers in the corners. A simple callout indicates it encodes data in two dimensions. Both are shown at similar scale on a white background. Minimal labels.",
-      "width": 800,
-      "height": 447,
-      "v": "ce1215a7"
+      "drawn": true,
+      "description": "A UPC barcode, which is read across only and holds 12 digits, beside a QR code, which is read across and down and can hold a web address",
+      "value": "Shows how the two codes differ, with codes that scan.",
+      "width": 1300,
+      "height": 760,
+      "v": "0349b19b"
     },
     {
       "id": "data-transfer-methods",

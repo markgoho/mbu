@@ -59,8 +59,8 @@ Software updates often include **security patches** that fix vulnerabilities. Wh
 
 ### Use Strong, Unique Passwords
 
-- Make passwords at least 16 characters long. Length matters most.
-- Use a random mix of letters, numbers, and symbols, or a phrase of 4 to 7 unrelated words
+- Make passwords at least 12 characters long
+- Use a mix of uppercase letters, lowercase letters, numbers, and symbols
 - Never reuse the same password across multiple accounts
 - Consider using a **password manager** to generate and store unique passwords for every account
 

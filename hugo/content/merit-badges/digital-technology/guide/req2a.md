@@ -17,7 +17,7 @@ Your grandparents probably did not have a computer in their house growing up. Yo
 
 ### The 1940s–1950s: The Dawn of Computing
 
-The first electronic computers were built to solve military problems during and after World War II. **ENIAC** (1945) could calculate artillery firing tables. **UNIVAC** (1951) became the first computer made for sale in the United States — and famously predicted the outcome of the 1952 presidential election on live television, stunning the nation.
+The first electronic computers were built to solve military problems during and after World War II. **ENIAC** (1945) could calculate artillery firing tables. **UNIVAC** (1951) became the first commercially produced computer — and famously predicted the outcome of the 1952 presidential election on live television, stunning the nation.
 
 These machines used **vacuum tubes** — glass tubes the size of light bulbs that acted as electronic switches. They generated enormous heat, consumed massive amounts of electricity, and broke down constantly. Programming meant physically rewiring cables or feeding in stacks of punched cards.
 
@@ -31,7 +31,7 @@ The 1970s brought the **microprocessor** — an entire computer processor on a s
 
 ### The 1980s: Computers Come Home
 
-The **Apple II** (1977), **IBM PC** (1981), and **Macintosh** (1984) brought computers into homes and schools. For the first time, ordinary families could own a computer. Home computers used **floppy disks**. Early ones held only a few hundred kilobytes, and by the late 1980s a disk held 1.44 megabytes — less than a single smartphone photo today.
+The **Apple II** (1977), **IBM PC** (1981), and **Macintosh** (1984) brought computers into homes and schools. For the first time, ordinary families could own a computer. Early home computers used **floppy disks** that held about 1.44 megabytes — less than a single smartphone photo today.
 
 Video games also exploded during this era. The Atari 2600, Nintendo Entertainment System, and arcade cabinets introduced millions of kids to digital technology for the first time.
 
@@ -73,7 +73,7 @@ Take notes during your conversation. Your counselor will want to hear specific e
 
 ## The Speed of Change
 
-One of the most striking things about digital technology is how fast it evolves. **Moore's Law** comes from Gordon Moore, who later co-founded Intel. In 1965 he noticed that the number of parts on a computer chip was doubling every year. In 1975 he changed his prediction to every two years. This prediction held remarkably accurate for decades, driving exponential growth in computing power while costs dropped.
+One of the most striking things about digital technology is how fast it evolves. **Moore's Law** — an observation made by Intel co-founder Gordon Moore in 1965 — predicted that the number of transistors on a computer chip would double roughly every two years. This prediction held remarkably accurate for decades, driving exponential growth in computing power while costs dropped.
 
 To put it in perspective:
 

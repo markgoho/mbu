@@ -64,7 +64,7 @@ Building a PC on paper is one of the best ways to actually understand what each 
 - **Case and fans**: House everything and keep it cool — overheating parts slow down or shut off to protect themselves.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/pc-parts-labeled-diagram.avif" alt="Labeled diagram of a desktop gaming PC showing CPU, motherboard, RAM, graphics card, power supply, storage drive, and case fans" >}}
+{{< drg/image src="images/inside-a-gaming-pc.avif" alt="Inside a desktop computer: motherboard, CPU under its cooler, SSD storage, graphics card, RAM, case fans, power supply and case" caption="The CPU is hidden under its cooler. The graphics card plugs into the motherboard." >}}
 
 {{< drg/download
     title="Dream Gaming PC Parts List"
