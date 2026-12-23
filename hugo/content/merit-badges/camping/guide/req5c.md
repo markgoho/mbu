@@ -6,7 +6,7 @@ req_number: "5c"
 prev: "/merit-badges/camping/guide/req5b/"
 prev_title: "Footwear"
 next: "/merit-badges/camping/guide/req5d/"
-next_title: "Outdoor Essentials"
+next_title: "Scout Basic Essentials"
 ---
 
 {{< drg/requirement number="5c" />}}
@@ -101,5 +101,5 @@ Follow these three rules and your gear will last for years of adventures.
 
 {{< drg/next-page
     text="You know how to keep your gear in top condition."
-    teaser="Learn about the outdoor essentials — the items you should carry on every campout."
+    teaser="Learn about the Scout Basic Essentials — the items you should carry on every campout."
     url="/merit-badges/camping/guide/req5d/" >}}

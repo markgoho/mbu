@@ -73,7 +73,7 @@ Here is a sample menu for a patrol of six. Adjust quantities based on your group
 - Water
 
 #### Lunch 2: Summer Sausage and Cheese
-- Summer sausage (shelf-stable, no refrigeration needed)
+- Summer sausage (buy a kind whose label does not say "keep refrigerated")
 - Cheese and crackers
 - Dried fruit
 - Granola bars
@@ -94,7 +94,7 @@ Here is a sample menu for a patrol of six. Adjust quantities based on your group
 - Lemonade mix
 
 #### Supper 2: Foil Packet Dinners
-- Ground beef or turkey (pre-cooked for safety, or use shelf-stable protein for backpacking)
+- Ground beef or turkey (keep it in a cooler at 40°F or below and cook it to 160°F, or 165°F for turkey; use shelf-stable protein for backpacking)
 - Sliced potatoes, carrots, and onions
 - Seasoning (salt, pepper, garlic powder)
 - Wrap in heavy-duty foil and cook on coals or stove

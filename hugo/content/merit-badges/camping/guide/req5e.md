@@ -4,7 +4,7 @@ layout: guide
 group_title: "5. Clothing & Gear"
 req_number: "5e"
 prev: "/merit-badges/camping/guide/req5d/"
-prev_title: "Outdoor Essentials"
+prev_title: "Scout Basic Essentials"
 next: "/merit-badges/camping/guide/req6a/"
 next_title: "Types of Tents"
 ---
@@ -18,7 +18,7 @@ This requirement is your chance to show that you can put it all together. You ar
 When you present yourself for inspection, your Scoutmaster wants to see that:
 
 - **You are dressed appropriately** for the expected weather and terrain
-- **Your pack contains the outdoor essentials** from [Requirement 5d](/merit-badges/camping/guide/req5d/)
+- **Your pack contains the Scout Basic Essentials** from [Requirement 5d](/merit-badges/camping/guide/req5d/)
 - **Your clothing is appropriate** for the season, as covered in [Requirement 5a](/merit-badges/camping/guide/req5a/)
 - **Your footwear is suitable** for the conditions, as discussed in [Requirement 5b](/merit-badges/camping/guide/req5b/)
 - **Your gear is organized** so you can find what you need without dumping everything out
@@ -28,7 +28,7 @@ When you present yourself for inspection, your Scoutmaster wants to see that:
 {{< drg/checklist title="Pre-Inspection Checklist" subtitle="Make sure you can answer yes to each" >}}
 - Am I wearing weather-appropriate clothing (layers for cold, light and wicking for warm)?
 - Am I wearing proper footwear for the terrain and weather?
-- Does my pack contain all ten outdoor essentials?
+- Does my pack contain all the Scout Basic Essentials?
 - Do I have appropriate sleeping gear (sleeping bag rated for the expected temperatures)?
 - Do I have my share of patrol gear and food?
 - Is my pack organized so frequently needed items are accessible?

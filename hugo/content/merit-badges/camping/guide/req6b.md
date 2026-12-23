@@ -40,9 +40,9 @@ Proper dishwashing in camp prevents the spread of bacteria from meal to meal.
 
 1. **Wash bucket** — Hot water with a small amount of biodegradable camp soap. Scrub dishes, pots, and utensils.
 2. **Rinse bucket** — Clean hot water to rinse off soap residue.
-3. **Sanitize bucket** — Hot water with a capful of bleach or a sanitizing tablet. Dip items briefly to kill remaining bacteria.
+3. **Sanitize bucket** — Cold water with a few drops of bleach or a sanitizing tablet. Follow the label for how much to use and how long to soak. Never mix bleach with another cleaner.
 
-After washing, let dishes air dry on a clean surface or dry them with a clean towel. Strain all wash water through a fine mesh strainer to catch food particles, and pack those particles out with your trash.
+After washing, let dishes air dry on a clean surface. Strain all wash water through a fine mesh strainer to catch food particles, and pack those particles out with your trash.
 
 {{< drg/video title="How to Wash Dishes at Camp" url="https://youtu.be/4tNLdcjBlQc?si=stW_EkBO7EoTrniD" >}}
 
@@ -87,7 +87,7 @@ Chemical tablets or drops (iodine or chlorine dioxide) kill pathogens in water.
 
 - Drop the tablet into your water bottle, shake, and wait the recommended time (usually 30 minutes to 4 hours depending on the product)
 - **Pros:** Lightweight, inexpensive, easy to carry as a backup
-- **Cons:** Takes time to work, can leave a chemical taste, some products are not effective against Cryptosporidium
+- **Cons:** Takes time to work, can leave a chemical taste, some products are not effective against Cryptosporidium. Do not use iodine if you are pregnant, have a thyroid problem, or are allergic to it
 
 #### 4. UV Light Treatment
 

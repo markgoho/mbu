@@ -91,7 +91,7 @@ Pitching a tent is a team task — it goes much faster and smoother with a partn
 A well-maintained tent lasts for years. A neglected one falls apart in a season.
 
 {{< drg/safety-first >}}
-Never cook inside or near the vestibule of a tent. Camp stoves produce carbon monoxide, which is odorless and deadly in an enclosed space. Stove flare-ups can also ignite tent fabric in seconds. Cook at least 15 feet away from any tent.
+Never cook inside or near the vestibule of a tent. Camp stoves produce carbon monoxide, which is odorless and deadly in an enclosed space. Stove flare-ups can also ignite tent fabric in seconds. Never use a stove, candle, heater, or lantern with a flame in or near a tent. In bear country, cook at least 200 feet from your tents.
 {{< /drg/safety-first >}}
 
 - **Dry before storing.** This is the most important rule. A tent packed away wet will develop mold and mildew, and the waterproof coatings will delaminate. If you must pack a wet tent in the field, set it up to dry as soon as you get home.

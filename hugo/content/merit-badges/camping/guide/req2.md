@@ -21,9 +21,9 @@ The Leave No Trace Center for Outdoor Ethics developed these seven principles to
 
 Good planning prevents problems before they start. Research your destination, know the regulations, prepare for extreme weather, and plan your meals to minimize waste. When you plan well, you make better decisions in the field.
 
-#### 2. Travel on Durable Surfaces
+#### 2. Travel and Camp on Durable Surfaces
 
-Stick to established trails and campsites. Walking off-trail damages fragile plants and soil that can take years to recover. When hiking, walk single file in the center of the trail, even if it is muddy — stepping around mud widens the trail and causes erosion.
+Stick to established trails and campsites, and camp at least 200 feet from lakes and streams. Walking off-trail damages fragile plants and soil that can take years to recover. When hiking, walk single file in the center of the trail, even if it is muddy — stepping around mud widens the trail and causes erosion.
 
 #### 3. Dispose of Waste Properly
 
@@ -95,7 +95,7 @@ Your plan does not have to be long or fancy. The most important thing is that yo
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The Leave No Trace Center for Outdoor Ethics trains over 30,000 educators and volunteers each year. Scouts can earn the Leave No Trace Awareness Award by completing training and teaching others in their troop.
+Leave No Trace calls its Seven Principles habits, not rules. They work for a day hike, a bike ride, or a river trip as well as for camping.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link title="Leave No Trace / Outdoor Code Planning Handout" url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Camping/Leave_No_Trace_Outdoor_Code_Handout_Spaced.pdf" description="A printable worksheet from Scouting America to help you create your personal and group Leave No Trace plan." >}}

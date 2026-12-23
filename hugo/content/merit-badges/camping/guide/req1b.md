@@ -66,10 +66,12 @@ Rain is the most common weather challenge. It makes everything harder — gear g
 
 #### Thunderstorms and Lightning
 
-Lightning kills more people in the outdoors than any other weather hazard. If you can hear thunder, you are close enough to be struck.
+If you can hear thunder, you are close enough to be struck. Do not wait and count the seconds.
 
 {{< drg/safety-first >}}
-When a thunderstorm approaches, use the 30/30 rule: if the time between a flash of lightning and the sound of thunder is 30 seconds or less, seek shelter immediately. Wait at least 30 minutes after the last thunder before going back outside. If you are caught in the open, get to low ground, crouch down on the balls of your feet, and stay away from tall trees, metal poles, and water.
+When thunder roars, go indoors! The first time you hear thunder or see lightning, get into a building with walls, a roof, and plumbing or wiring, or into a hard-topped vehicle. Stay there until 30 minutes after the last thunder. A tent, tarp, or picnic shelter does not protect you from lightning.
+
+No place outside is safe in a thunderstorm. If you cannot reach a building or vehicle, lower your risk: get off hilltops, ridges, and open fields, stay near a lower stand of trees and away from tall, isolated ones, keep away from water and metal, and spread your group 100 feet apart if you can.
 {{< /drg/safety-first >}}
 
 #### Extreme Heat
@@ -93,9 +95,10 @@ Cold weather brings the risk of hypothermia and frostbite. These conditions can 
 {{< drg/be-prepared title="Storm Rolls In While You Are at Camp" safety="true" >}}
 - Secure your tent — tighten guylines and stake down the rain fly.
 - Move gear under cover and into waterproof bags.
-- Stay away from tall, isolated trees and metal structures.
-- If lightning is close, get inside a hard-topped vehicle if available. If not, crouch in a low area away from water and tall objects.
-- Keep calm, stay together, and wait it out.
+- At the first thunder, stop and go to a building or hard-topped vehicle. Do not stay in your tent.
+- If you cannot reach one, stay off high ground, away from tall, isolated trees, water, and metal, and spread out 100 feet apart if you can.
+- Keep calm, keep track of each other, and wait until 30 minutes after the last thunder.
+- If someone is struck, call 911 and be ready to give CPR. A person who has been struck is safe to touch.
 {{< /drg/be-prepared >}}
 
 ### Weather Resources

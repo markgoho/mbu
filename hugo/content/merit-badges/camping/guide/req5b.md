@@ -76,7 +76,7 @@ Even with the best footwear, you need to take care of your feet:
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-The average backpacker takes about 2,000 steps per mile. On a 10-mile hiking day, that is 20,000 impacts on each foot. This is why proper footwear is not optional — it is essential protection.
+Most people take about 2,000 steps per mile. On a 10-mile hiking day, that is about 20,000 steps, or 10,000 on each foot. This is why proper footwear is not optional — it is essential protection.
 {{< /drg/did-you-know >}}
 
 {{< drg/video title="Choosing Between Hiking Boots, Shoes, and Trail Runners" url="https://youtu.be/liJtac-GvZw?si=ToQQv90HyVEIqwe_" >}}

@@ -100,7 +100,7 @@ Take a moment to appreciate what you have accomplished. You have spent 20 nights
 But this is not the end — it is the beginning. The skills and values you built through this badge will serve you for the rest of your life, whether you are leading a backpacking trip, mentoring a new Scout, or simply making good decisions when things get tough.
 
 {{< drg/did-you-know >}}
-The Camping merit badge has been part of the Eagle Scout requirements since 1972. Before that, camping skills were tested through other requirements, but the importance of outdoor experience has been central to Scouting since its founding in 1910.
+Camping has been part of Scouting since before there was a Boy Scouts of America. Robert Baden-Powell tried out his ideas at a camp on Brownsea Island, England, in 1907.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/eagle-scout-trail-sunset.avif" alt="A Scout standing on a mountain overlook at sunset, looking out over a vast landscape, symbolizing the journey and achievement of completing the Camping merit badge" >}}
