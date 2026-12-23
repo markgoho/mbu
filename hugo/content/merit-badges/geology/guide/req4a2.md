@@ -41,7 +41,7 @@ These names describe pattern, not just speed. That is why you need the map and g
 4. Measure the distance between those points along the stream path.
 5. Divide elevation change by distance.
 
-{{< drg/image src="images/stream-gradient-patterns.avif" alt="Four topographic-map-style examples of straight, meandering, dendritic, and trellis streams with elevations and measured channel paths" >}}
+{{< drg/image src="images/stream-patterns-four.avif" alt="Four stream patterns seen from above: straight, one direct channel; meandering, wide loops; dendritic, branches like a tree; trellis, side streams that join at right angles" caption="To find a gradient, divide the drop by the distance along the stream. A stream that drops 200 feet in 2 miles has a gradient of 100 feet per mile." >}}
 
 {{< drg/checklist title="Gradient Workflow" subtitle="Use the same method for all four stream types" >}}
 - **Mark the start and end points clearly.**

@@ -39,7 +39,7 @@ Most volcanoes, earthquakes, and mountain belts are not scattered randomly. They
 - **Earthquakes** are common where plates collide, separate, or slide past.
 - **Mountain belts** often form where plates converge and crust is compressed.
 
-{{< drg/image src="images/plate-boundaries-and-hazards.avif" alt="Three-panel diagram of divergent, convergent, and transform boundaries with their typical hazards and landforms" >}}
+{{< drg/image src="images/plate-boundaries-three-kinds.avif" alt="Three plate boundaries. Divergent: two plates move apart and magma rises at a ridge. Convergent: an ocean plate slides under a continent, with a trench and a volcano. Transform, seen from above: two plates slide past each other and a road across the fault is broken and shifted" caption="Two continents can also meet at a convergent boundary. Then neither one sinks far, and they push up mountains." >}}
 
 {{< drg/checklist title="How to Explain Plate Tectonics" subtitle="A simple structure for your chart or counselor talk" >}}
 - **What are plates?** Rigid pieces of Earth's outer shell.

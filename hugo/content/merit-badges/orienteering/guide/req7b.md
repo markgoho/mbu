@@ -71,8 +71,6 @@ Keep it organized. A good format:
 
 One to two pages per event is plenty. Quality analysis beats quantity.
 
-{{< drg/image src="images/event-report-map.avif" alt="Close-up of an orienteering map with a red line showing a competitor's route, annotations highlighting a wrong turn that lost 3 minutes, and a dotted blue line showing the ideal route for comparison" >}}
-
 {{< drg/did-you-know >}}
 Elite orienteers use GPS watches during training (not competition — GPS is banned in races) to record their exact route. Afterward, they upload the data and compare their route to other competitors on platforms like Livelox and 2DRerun. This "route gadget" analysis is the modern version of what you are doing with your paper report.
 {{< /drg/did-you-know >}}

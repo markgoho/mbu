@@ -54,7 +54,7 @@ Faults are breaks where rocks moved. On the map they often appear as lines cutti
 
 Intrusions are bodies of magma that pushed into older rock underground. On a map they may cut across surrounding layers instead of following them. That cross-cutting relationship is a big clue that the intrusion is younger than the rock it enters.
 
-{{< drg/image src="images/geologic-map-legend-and-patterns.avif" alt="Simplified geologic map with legend, fold pattern, fault offset, intrusion, and strike-and-dip symbols" >}}
+{{< drg/image src="images/geologic-map-arch-and-fault.avif" alt="A simple geologic map. Bands of shale, limestone, sandstone, limestone and shale repeat, with the oldest rock in the middle and tilt symbols pointing away from it. A fault shifts the lower half to the right. A granite body cuts across the bands. A side view along the lower edge shows the layers bent into an arch. The legend runs from granite, Jurassic, to sandstone, Devonian" caption="An invented map. Bands that repeat show a fold, bands that jump show a fault, and a body that cuts across the bands is an intrusion." >}}
 
 {{< drg/checklist title="How to Read a Geologic Map" subtitle="A step-by-step approach for your counselor discussion" >}}
 - **Pick one map area.** Do not try to interpret the whole state at once.

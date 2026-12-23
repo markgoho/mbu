@@ -27,9 +27,9 @@ Control description symbols are organized into a table with up to eight columns.
 | B | Control code (marker ID) | 101, 205, 47 |
 | C | Which of similar features | Northern, middle, eastern |
 | D | Feature (what the control is on) | Boulder, re-entrant, path crossing |
-| E | Appearance / size | Large, small, shallow, deep |
-| F | Dimensions | 2m × 3m, height 5m |
-| G | Position relative to feature | North side, foot, bend |
+| E | Appearance / size | Low, shallow, deep, overgrown |
+| F | Dimensions, or how two features meet | 2m × 3m, height 5m, crossing |
+| G | Position relative to feature | North side, foot, upper part |
 | H | Other information | First aid, refreshment, manned |
 
 For this requirement, you need to identify 20 symbols and explain what they mean. Focus on the most common ones — these are the symbols you will encounter at nearly every event.
@@ -63,7 +63,7 @@ These symbols describe the terrain feature where the control is placed:
 ### Vegetation Features (Column D)
 
 - **Open land** — Field, meadow, or clearing.
-- **Distinct tree** — A single tree that stands out from its surroundings.
+- **Prominent tree** — A single tree that stands out from its surroundings.
 - **Vegetation boundary** — The line where one type of vegetation meets another (e.g., forest edge).
 
 ### Human-Made Features (Column D)
@@ -81,14 +81,19 @@ These symbols describe the terrain feature where the control is placed:
 - **Upper part** — Control is on the upper portion.
 - **Lower part / Foot** — Control is at the base.
 - **Between** — Control is between two features.
-- **Bend / Corner** — Control is at a bend in a linear feature.
-- **Junction / Crossing** — Control is where features meet.
+- **Corner** — Control is at a sharp corner of a feature.
+
+### Combination Symbols (Column F)
+
+- **Bend** — Control is where a linear feature curves.
+- **Junction** — Control is where two features meet. The features go in columns D and E.
+- **Crossing** — Control is where two linear features cross. The features go in columns D and E.
 
 {{< drg/tip >}}
 You do not need to memorize every IOF symbol — there are over 100 of them. Start with the 20–30 most common ones. Print out the IOF symbol reference sheet and study it before your first event. After a few competitions, the common symbols will become second nature.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/control-description-symbols.avif" alt="Educational infographic showing 12 common IOF control description symbols in a grid: boulder, re-entrant, spur, cliff, depression, knoll, stream junction, path crossing, distinct tree, marsh, earth bank, and vegetation boundary" >}}
+{{< drg/image src="images/iof-control-symbols-twelve.avif" alt="Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with three teeth and two ends; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y" caption="From the International Orienteering Federation's 2024 rules. A crossing or junction uses three boxes: the two features in columns D and E, then the X or Y in column F." >}}
 
 {{< drg/external-link
     title="International Orienteering Symbols — Reference Sheet"

@@ -36,7 +36,7 @@ Use your local geologic map, state survey, or counselor-approved source to ask:
 
 If your region has mostly sedimentary rocks from one period, that suggests one major environment may have dominated for a long time. If your area includes rocks from many ages, the history may be much more complex.
 
-{{< drg/image src="images/geologic-timescale-and-local-rocks.avif" alt="Vertical geologic timescale aligned with a simplified regional rock column and matching periods" >}}
+{{< drg/image src="images/geologic-time-to-scale.avif" alt="The geologic time scale with bars drawn to scale. Cenozoic: Quaternary, Neogene, Paleogene, back to 66 million years. Mesozoic: Cretaceous, Jurassic, Triassic, back to 252. Paleozoic: Permian, Pennsylvanian, Mississippian, Devonian, Silurian, Ordovician, Cambrian, back to 539. Below is the Precambrian, back to about 4,600 million years" caption="Ages from the International Commission on Stratigraphy, 2026. The Precambrian is not to scale: it would be more than seven times as tall as everything above it." >}}
 
 {{< drg/tip >}}
 Tie this page back to Req 3. If you already used a geologic map there, check the legend again and look for the period labels attached to each unit.

@@ -47,7 +47,7 @@ The skills you learn for this badge are the same ones used by:
 
 Even in everyday life, orienteering builds spatial reasoning, decision-making under pressure, and the ability to stay calm when you are temporarily "lost" — a skill that translates far beyond the woods.
 
-{{< drg/image src="images/orienteering-event-overview.avif" alt="Close-up of a real orienteering map showing colorful terrain details, a printed course with start triangle, numbered control circles, and a finish symbol, with a compass resting on the corner" >}}
+{{< drg/image src="images/orienteering-course-on-map.avif" alt="A small orienteering map with a course in purple. A triangle marks the start and points toward control 1. Lines join numbered circles 1 to 5, and a double circle marks the finish. The map shows brown contour lines, a blue stream, dashed black paths, black dots for boulders, a yellow clearing and a green thick patch" caption="White is open forest that you can run through, yellow is open ground, and green is hard to push through. The control is at the center of its circle." >}}
 
 {{< drg/video
     title="Start Orienteering — A Newcomer's Guide"

@@ -19,12 +19,12 @@ Look for evidence that points downstream or shows where the current was stronger
 
 - **Point bars:** These build on the inside of bends where water slows.
 - **Cut banks:** These form on the outside of bends where erosion is stronger.
-- **Ripple marks or small dunes:** Their shapes can show current direction.
-- **Imbricated pebbles:** Flat pebbles may lean in a preferred direction in flowing water.
+- **Ripple marks or small dunes:** The steeper side usually faces downstream.
+- **Imbricated pebbles:** Flat pebbles often stack like fallen dominoes, with their upper edges pointing downstream.
 - **Log jams and debris:** Sticks and plant material often pile up against the upstream side of obstacles, where the water pushed them.
 - **Channel shape:** Narrower, deeper zones may mark the stronger flow path.
 
-{{< drg/image src="images/dry-streambed-flow-clues.avif" alt="Dry streambed annotated with ripple marks, imbricated pebbles, point bar, debris pile, and downstream flow direction" >}}
+{{< drg/image src="images/dry-stream-three-clues.avif" alt="Three side views of a dry streambed where water flowed left to right. Ripples have their steep side facing downstream. Flat pebbles lean with their tops pointing downstream. Sticks and leaves are piled on the upstream side of a rock" caption="Look for two or three clues that agree before you decide." >}}
 
 ## What to Put in Your Notebook
 

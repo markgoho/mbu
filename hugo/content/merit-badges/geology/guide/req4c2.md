@@ -52,7 +52,7 @@ Luster is how light reflects from a mineral surface — metallic, glassy, pearly
 
 Crystal form describes the outward shape a mineral tends to grow when it has room. Quartz often forms six-sided prisms, while halite tends to form cubes.
 
-{{< drg/image src="images/mineral-properties-identification-grid.avif" alt="Diagram of mineral identification properties showing hardness, streak, cleavage, luster, and crystal form with simple specimen examples" >}}
+{{< drg/image src="images/mohs-scale-common-objects.avif" alt="The Mohs scale from 1 to 10: talc, gypsum, calcite, fluorite, apatite, orthoclase, quartz, topaz, corundum, diamond. Common objects are placed beside it: fingernail 2.5, copper penny 3.5, glass or a knife 5.5, steel nail 6.5, masonry drill bit 8.5" caption="A harder thing scratches a softer one. If a mineral scratches a penny but not glass, its hardness is between 3.5 and 5.5. Values from the National Park Service. Wear safety glasses for scratch tests." >}}
 
 {{< drg/checklist title="Best Mineral-ID Habit" subtitle="Do not rely on only one property" >}}
 - **Start with luster and hardness.**

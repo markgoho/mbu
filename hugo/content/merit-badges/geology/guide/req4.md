@@ -42,8 +42,6 @@ This requirement is where the Geology merit badge becomes personal. You will pic
 | 4c | Scouts who enjoy specimens and practical materials | Rock classes, mineral properties, mining uses |
 | 4d | Scouts fascinated by fossils and deep time | Paleoenvironments, tectonics, Earth history |
 
-{{< drg/image src="images/choose-your-geology-path-grid.avif" alt="Four-quadrant overview of streams, energy resources, mineral resources, and Earth history pathways" >}}
-
 {{< drg/tip >}}
 If you already enjoyed Req 3 and want to keep using maps, Option 4a or 4b may feel like a natural next step. If you like identifying objects in your hand, Option 4c is a strong fit. If fossils are the reason you chose this badge, Option 4d is probably your best match.
 {{< /drg/tip >}}

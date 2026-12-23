@@ -73,8 +73,6 @@ Make sure the total points available exceed what anyone could reasonably collect
 
 Standard score orienteering deducts points for exceeding the time limit — typically 10 points per minute over. State this rule clearly in the event briefing.
 
-{{< drg/image src="images/course-design-map.avif" alt="Topographic map excerpt showing a well-designed orienteering course with a start triangle, five numbered control circles on distinct terrain features, connecting lines showing the course sequence, and a finish double-circle" >}}
-
 ## Preparing the Master Map and Control Description Sheet
 
 Both options require these two documents:
