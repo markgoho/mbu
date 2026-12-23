@@ -89,7 +89,7 @@ Two Scouts from one household | They can share the facts: the same water bills, 
 Work from before the Scout met you | Accepting it is your call (7.0.0.3). Notes from last summer's campout can count for 8a. The discussions with you still have to happen. Work from before joining Scouts BSA, Venturing or Sea Scouts doesn't count (7.0.0.0).
 A school project, or work for another badge such as Environmental Science | Good, if it does everything the requirement asks (4.2.3.6). They still talk it over with you.
 A partial from another counselor | Accept what's signed off. Declining should be rare (7.0.3.3).
-The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask which version they have. The numbers may not match this guide.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise. Ask which version they have. The numbers may not match this guide.
 {{< /mbc/qa >}}
 
 ### Events and deadlines

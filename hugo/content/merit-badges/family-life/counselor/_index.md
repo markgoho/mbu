@@ -90,7 +90,7 @@ Two Scouts in one family | Family chores, projects and meetings can overlap, but
 {{< mbc/qa >}}
 You're the Scout's parent or relative | The Guide allows it, and encourages Scouts to work with adults outside the family (7.0.0.3). For this badge, talking about home with someone who doesn't live there is often the point. If you do counsel your own Scout, they still have both conversations in requirements 2 and 4: one with you as parent, one as counselor.
 The pamphlet says something different | The requirement wins. The pamphlet asks for your approval of the family project (5) and has a different list of meeting topics (6b).
-The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask when they started and which version they have.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise. Ask when they started and which version they have.
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). If the chores haven't started and fewer than 90 days remain, requirement 3 can't be finished: tell the Scout and the unit leader now. The 90 days can run at the same time as the 13 weeks in Personal Management.
 {{< /mbc/qa >}}
 
