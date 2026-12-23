@@ -52,7 +52,7 @@ If you are using a crimp system, ask your supervising adult to show you how the 
 Keep fingers clear of crimp tools and cutters. PEX work usually feels lower-risk than soldering, but pinch points and sharp cut edges still matter.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/pex-connection-demo.avif" alt="Close-up of a Scout and adult making a PEX connection with labeled tubing cutter, crimp ring, fitting, and crimp tool" >}}
+{{< drg/image src="images/pex-crimp-cutaway.avif" alt="A finished PEX crimp joint cut open. The tubing is pushed over the ribbed end of the fitting until it touches the fitting's shoulder. The crimp ring goes around the tubing, over the ribs, about 1/8 to 1/4 inch from the end of the tubing." >}}
 
 You have now practiced two very different joining methods. Next comes one of the most traditional plumbing skills: soldering copper with a torch.
 

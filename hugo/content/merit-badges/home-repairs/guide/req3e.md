@@ -33,7 +33,7 @@ The best repair depends on the cause. Tightening a hinge may solve one problem, 
 Open and close the door or gate slowly several times before you start. Listen, watch where it rubs, and notice whether the misalignment changes as the weight shifts.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/sagging-door-diagnosis-points.avif" alt="Sagging door with callouts showing loose hinge area, rubbing point, and uneven frame gap" >}}
+{{< drg/image src="images/sagging-door-signs.avif" alt="A sagging door. The top hinge has pulled loose, so the door leans away from it. There is a wide gap above the door. The top corner on the knob side rubs the frame, and the bottom corner on that side drags on the floor." caption="The lean is drawn larger than real life. Start with the screws in the top hinge." >}}
 
 ### What to Explain to Your Counselor
 

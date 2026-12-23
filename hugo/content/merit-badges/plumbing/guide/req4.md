@@ -68,7 +68,7 @@ Soldering involves heat, open flame, and very hot metal. For this badge, treat s
 Do not try to memorize the list as random vocabulary. Ask yourself what each part does in the system: seal, connect, branch, redirect, close, measure, or protect.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/plumbing-terms-reference-board.avif" alt="Labeled board showing common plumbing fittings and parts including elbow, tee, coupling, union, plug, trap, washer, retaining nut, plunger, and water meter" >}}
+{{< drg/image src="images/pipe-fittings-chart.avif" alt="Nine parts. Elbow: turns a corner. Tee: three openings. Coupling: a short straight sleeve. Union: a large nut in the middle joins two pipes. Nipple: a short pipe with threads at both ends. Plug: a threaded end with a square head. Washer: a flat rubber ring. Retaining nut: a wide, thin nut. Trap: a U-shaped bend." >}}
 
 Now that the parts have names, you are ready to compare the pipe materials those parts connect to in real plumbing systems.
 

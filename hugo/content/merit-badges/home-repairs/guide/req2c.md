@@ -54,7 +54,7 @@ Many caulk jobs need to be smoothed right away so the material presses into the 
 
 The resource above is worth watching because it shows how professionals avoid the biggest beginner mistake: adding too much caulk and trying to fix it afterward.
 
-{{< drg/image src="images/caulk-bead-correct-vs-incorrect.avif" alt="Messy oversized exterior caulk bead compared with a neat bead that follows the joint cleanly" >}}
+{{< drg/image src="images/caulk-bead-size.avif" alt="Two joints cut open to show the caulk between trim and siding. Too much: a lumpy pile that sticks out past the joint. Neat bead: a small curved fillet that touches both surfaces and fills the corner." >}}
 
 {{< drg/safety-first >}}
 Wear eye protection when scraping old material and follow the product label for ventilation and cleanup. If the old joint may contain deteriorated paint or rotten material, ask your supervising adult whether the area needs a larger repair before you seal it.

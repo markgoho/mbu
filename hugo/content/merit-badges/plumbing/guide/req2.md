@@ -62,7 +62,7 @@ Ways to protect the system from freezing include:
 When drawing the supply system, use one color for cold water and another for hot water. That makes it much easier to explain the layout to your counselor.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/house-water-supply-diagram.avif" alt="Simple labeled diagram showing water entry, shutoff, water meter, water heater, hot branches, cold branches, and fixture shutoffs" >}}
+{{< drg/image src="images/home-supply-lines.avif" alt="Water comes in from the street through the meter and the main shutoff. The cold line runs to the kitchen sink, shower, clothes washer and toilet, and to the water heater. The hot line runs from the heater to the sink, shower and washer, but not to the toilet. The sink, washer and toilet each have their own shutoffs." caption="Where a red line breaks, it passes behind the cold line without joining it. In some homes the main shutoff is before the meter." >}}
 
 ## Requirement 2b
 

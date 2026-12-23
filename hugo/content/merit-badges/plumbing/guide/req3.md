@@ -67,8 +67,6 @@ Never put your full body weight on a tool just to “make it work.” If a fitti
 If you are choosing which five tools to show, pick tools that cover different kinds of tasks: gripping, cutting, tightening in tight spaces, and clearing clogs. That gives you a better demonstration than five tools that all do nearly the same thing.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/plumbing-hand-tools-layout.avif" alt="Five labeled plumbing hand tools laid out on a workbench: pipe wrench, tongue-and-groove pliers, basin wrench, tubing cutter, and closet auger" >}}
-
 Once you know the tools, the next step is learning the language of plumbing parts so you can recognize what those tools are working on.
 
 {{< drg/next-page

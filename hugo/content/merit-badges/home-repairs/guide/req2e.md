@@ -28,7 +28,7 @@ Whether you patch a small damaged spot or replace the whole mesh, the finished s
 
 As you watch, notice how the installer keeps the mesh straight and uses the spline to hold even tension. That balance is what prevents wrinkles and loose corners.
 
-{{< drg/image src="images/screen-repair-parts-layout.avif" alt="Top-down layout of a screen frame, mesh, spline, and roller tool before assembly" >}}
+{{< drg/image src="images/screen-spline-groove.avif" alt="A screen frame cut open. The mesh runs over the frame and down into a groove. A roller pushes a round rubber spline into the groove on top of the mesh, which locks the mesh in. The extra mesh sticks out on the far side." caption="Trim the extra mesh on the outside of the spline." >}}
 
 ## Common Steps in a Full Replacement
 

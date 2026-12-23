@@ -35,7 +35,7 @@ That means the job starts with judgment:
 - Will the finished installation be safe if someone bumps it lightly?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/drywall-anchor-load-comparison.avif" alt="Cutaway wall showing a screw pulling out of bare drywall compared with an anchor spreading the load behind the wall" >}}
+{{< drg/image src="images/wall-anchor-types.avif" alt="Three walls cut open from the side. A screw goes through the drywall into a wood stud: strongest. A plastic anchor spreads behind the drywall: for light things. A toggle bolt has wings that open behind the drywall: for heavier things." caption="Check the weight limit on the package." >}}
 
 This project connects directly to [Req 6c — Hanging Curtains or Drapes](/merit-badges/home-repairs/guide/req6c/): good placement matters, but support matters just as much.
 
