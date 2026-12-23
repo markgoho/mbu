@@ -59,7 +59,7 @@ To **anticipate** hazards, check the forecast, inspect the launch area, and look
 {{< /drg/be-prepared >}}
 
 {{< drg/safety-first >}}
-If you hear thunder or see lightning, get off the water immediately. Do not wait for “one more piece” or “one more pass.”
+If you hear thunder or see lightning, get off the water immediately. Do not wait for “one more piece” or “one more pass.” Go into a building or a hard-topped vehicle, and wait until 30 minutes after the last thunder or lightning before you row again.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
@@ -83,14 +83,23 @@ Learn the warning signs your counselor will expect you to recognize:
 
 - **Blisters:** hot spots, rubbing, tenderness, raised skin
 - **Hypothermia:** shivering, clumsiness, poor speech, confusion
-- **Heat illness:** headache, dizziness, nausea, heavy sweating, weakness
+- **Heat exhaustion:** headache, dizziness, nausea, heavy sweating, weakness, cramps
+- **Heatstroke:** confusion, strange behavior, or passing out in the heat, with or without sweating
 - **Dehydration:** thirst, dark urine, dry mouth, low energy, poor focus
 - **Sunburn:** red or painful skin that may blister later
 - **Sprains and strains:** swelling, pain, weakness, or reduced range of motion
 
 ### First Aid
 
-Basic first aid follows the same pattern as good rowing judgment: notice the problem early and stop it from getting worse. Protect blisters before they open. Get a cold rower dry, sheltered, and warmed. Move a heat-exhausted rower to shade, cool them, and rehydrate. Rest and protect sprains and strains instead of trying to “row through it.”
+Basic first aid follows the same pattern as good rowing judgment: notice the problem early and stop it from getting worse.
+
+- **Blisters:** Stop the rubbing. Leave the blister unbroken and cover it.
+- **Hypothermia:** Get off the water. Put the person in dry clothes in a warm, sheltered place, and warm them slowly. Give small sips of a warm drink with no caffeine if they are alert and can swallow. Call 911 if they are confused or drowsy, stop shivering while still cold, or pass out.
+- **Heat exhaustion:** Move the person to shade, lay them down, cool them with wet cloths and a fan, and give sips of water or a sports drink. Call 911 and stop giving drinks if they do not improve, vomit, or become confused.
+- **Heatstroke:** Call 911. Cool the person as fast as you can with cold water, wet towels, or ice packs. Do not give them anything to drink.
+- **Dehydration:** Rest in the shade and sip water or a sports drink. Get medical help if the person is confused, faints, or cannot keep fluids down.
+- **Sunburn:** Get out of the sun, cover up, and cool the skin with wet cloths. Do not break blisters.
+- **Sprains and strains:** Stop and rest the injured part. Put a cold pack, wrapped in a thin towel, on it for up to 20 minutes at a time. Get medical care if the pain is bad, will not go away, or could be a broken bone.
 
 {{< drg/tip >}}
 On long outings, do a self-check every so often: When did I last drink? Am I gripping too hard? Am I getting colder or hotter than I expected? Those simple questions prevent many bigger problems.
@@ -113,11 +122,11 @@ Safety Afloat is the framework behind every safe Scout boating activity. In rowi
 
 ### How Safety Afloat applies to rowing
 
-- **Qualified supervision:** A trained adult leader oversees the activity and matches the outing to the group's skill.
-- **Personal health review:** Leaders know who has asthma, injuries, heat concerns, or other conditions that matter on the water.
+- **Qualified supervision:** An adult age 21 or older, with Safety Afloat training from the last two years, oversees the activity and matches the outing to the group's skill.
+- **Personal health review:** Everyone turns in a health history, so leaders know who has asthma, injuries, heat concerns, or other conditions that matter on the water.
 - **Swimming ability:** Scouts complete the swimmer test before advanced on-the-water work.
-- **Life jackets:** Properly fitted life jackets are worn whenever required for the activity.
-- **Buddy system:** No one rows unnoticed or gets separated without someone knowing.
+- **Life jackets:** Everyone wears a properly fitted, U.S. Coast Guard-approved life jacket the whole time they are rowing.
+- **Buddy system:** Everyone has a buddy. Buddies ride in the same boat or stay near each other.
 - **Skill proficiency:** Beginners learn basics in controlled settings before harder water or more complex drills.
 - **Planning:** Route, weather, float plan, and emergency response are thought through ahead of time.
 - **Equipment:** Boats, oars, lines, and safety gear are checked before launch.
