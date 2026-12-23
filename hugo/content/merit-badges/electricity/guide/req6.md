@@ -90,7 +90,13 @@ A short circuit can cause current to rise so fast that a breaker trips almost in
 
 {{< drg/requirement number="6d" />}}
 
-To find a **blown fuse**, go to the fuse box and look for the affected branch. Depending on the type, the blown fuse may show a broken internal element, discoloration, or a visible indicator.
+To find a **blown fuse**, go to the fuse box and look for the affected branch. Depending on the type, the blown fuse may look black or show a gap in the metal strip.
+
+Replacing a fuse is a job for an adult:
+
+1. Turn off or unplug what was on the circuit.
+2. Open the main disconnect. Never stand on a wet or damp floor.
+3. Unscrew the blown fuse and put in a new one with the **same amp rating**. A fuse with a higher rating lets the wires overheat, and that can start a fire.
 
 To find a **tripped breaker**, go to the service panel and look for a breaker handle that is not lined up with the others. Many tripped breakers sit in a middle position between fully on and fully off.
 

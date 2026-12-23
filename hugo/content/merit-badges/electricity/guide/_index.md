@@ -75,7 +75,7 @@ As you work through this badge, keep two scales in mind at the same time: the ti
 
 ---
 
-You have the big picture. Now start where every electrician, lineline worker, engineer, and careful homeowner starts: safety in an emergency.
+You have the big picture. Now start where every electrician, line worker, engineer, and careful homeowner starts: safety in an emergency.
 
 {{< drg/next-page
     text="You now know why electricity matters and the main forms you will encounter in this badge."

@@ -19,7 +19,7 @@ Electricity can injure you before you have time to think, which is why this requ
 - **Rescuing safely:** helping without touching the hazard yourself.
 - **Vehicle utility-wire danger:** knowing when staying put is safer than getting out.
 - **Electrical shock first aid:** caring for an unconscious person after the current is no longer a threat.
-- **Electrical burns:** cooling and covering the injury correctly.
+- **Electrical burns:** calling 911, cooling the burn, and what not to put on it.
 - **Electrical fires:** choosing the right response and the wrong things to avoid.
 - **Lightning safety:** lowering your risk when a storm moves in fast.
   {{< /drg/checklist >}}
@@ -38,7 +38,7 @@ Most homes have a **service panel** — often called a breaker panel — that co
 
 If the problem is limited to one room or one device, go to the service panel and look for the breaker label. A well-labeled panel might say "kitchen counter outlets," "garage," or "bedrooms." Move the correct breaker fully to the **off** position.
 
-If the panel uses fuses instead of breakers, the faulty branch circuit is usually protected by an individual screw-in fuse or cartridge fuse. You should learn how your home is arranged, but for badge work, discussion and identification are more important than doing hands-on work inside the panel.
+If the panel uses fuses instead of breakers, the faulty branch circuit is usually protected by an individual screw-in fuse or cartridge fuse. To turn off a fuse circuit, an adult first opens the main disconnect, then unscrews the fuse for that circuit. Learn how your home is arranged so you can explain it.
 
 ### Turning Off the Whole House
 
@@ -62,13 +62,17 @@ The first choice is always to **shut off the power**. If you can safely switch o
 
 If you cannot turn off the power immediately and your counselor is asking for a demonstration, the key point is that you must separate the person from the source **without becoming part of the circuit yourself**. That means using a dry, nonconductive object such as a wooden broom handle or dry fiberglass tool handle to push the wire away or move the person away from the wire.
 
+Before you do that, stand on something dry that doesn't conduct electricity, such as a rubber mat or a wooden stool. Don't touch pipes, faucets, or other metal. If you can't push the wire away, the pamphlet's last choice is to loop a dry sweater or towel around the person without touching them, and pull them clear.
+
+This is only for household wires. **Never try to rescue someone who is touching a power line outdoors.** Stay at least 20 feet away, keep others back, and call 911. Wait until the utility company says the power is off.
+
 {{< drg/be-prepared title="A Person Frozen to a Damaged Appliance Cord" safety="true" >}}
 You walk into the laundry room and someone is gripping a damaged cord and cannot let go.
 
 - **Do not touch the person directly.**
 - **Cut the power** at the breaker or unplug the appliance if you can do so safely.
 - **If the current is still live and the scene is otherwise safe,** use a dry nonconductive object to separate the person from the source.
-- **Call 911 immediately.**
+- **Call 911 immediately.** Have someone else call while you cut the power, if you can.
 - **Once the source is no longer energizing the victim,** check breathing and responsiveness and begin first aid.
 {{< /drg/be-prepared >}}
 
@@ -104,7 +108,7 @@ An unconscious electrical-shock victim may have breathing problems, cardiac arre
 
 First, confirm the scene is safe. Then tap and shout to check responsiveness. If the person is unconscious, have someone call 911 or do it yourself on speaker phone. Check for normal breathing.
 
-If the person is not breathing normally and you are trained, begin CPR and use an AED if one is available. If the person is breathing, place them in the recovery position only if you do not suspect a neck, back, or major fall injury. Monitor breathing closely until help arrives.
+If the person is not breathing normally, start CPR right away and send someone for an AED. If you aren't trained in CPR, do hands-only CPR: push hard and fast in the center of the chest, 100 to 120 times a minute, until help takes over. Turn on the AED as soon as it arrives and follow its instructions. If the person is breathing, place them in the recovery position only if you do not suspect a neck, back, or major fall injury. Monitor breathing closely until help arrives.
 
 {{< drg/safety-first >}}
 Do not begin care until you are certain the current is off or the person is separated from the source. Electrical current can stop the heart, disturb its rhythm, or damage deep tissues that are not obvious from the outside.
@@ -120,17 +124,19 @@ This requirement connects directly to first-aid skills. If you have also worked 
 
 Electrical burns can look small on the surface but still cause serious damage deeper inside the body. That is why they should be treated carefully and taken seriously.
 
-After the source of electricity is off and the scene is safe, cool the burned area with cool — not icy — running water for several minutes if that can be done safely. Remove jewelry or tight items near the injury before swelling starts, but do not pull away clothing that is stuck to the burn.
+Call 911 for any electrical burn. After the source of electricity is off and the scene is safe, check the person's breathing first. Then cool the burned area with cool — not icy — running water for at least 15 minutes, if that can be done safely. Remove jewelry or tight items near the injury before swelling starts, but do not pull away clothing that is stuck to the burn.
 
-Cover the burn loosely with a clean, dry, nonstick dressing or sterile gauze. Keep the person warm and calm. Seek medical evaluation, especially if the burn is large, deep, on the face or hands, or was caused by household current or more.
+Look for two burns, because electricity can leave one mark where it enters the body and another where it leaves.
+
+Leave the burn uncovered while you wait. If help is delayed, or the person has to be moved, cover it loosely with a sterile or clean dry dressing or plastic wrap. Don't use ice, butter, ointment, fluffy cotton, or sticky bandages, and don't break blisters. Keep the person still, warm, and calm.
 
 {{< drg/be-prepared title="Small Burn, Big Problem" safety="true" >}}
 A person grabs a damaged extension cord and ends up with a small burned spot on one hand.
 
 - **Do not assume the injury is minor just because the mark is small.**
 - **Cool the burn safely** once the electrical source is no longer a danger.
-- **Cover it with a clean dressing.**
-- **Get medical advice or emergency care** because internal injury may be worse than the skin suggests.
+- **Leave it uncovered** unless help is delayed. Then use a loose, clean dressing.
+- **Call 911** because internal injury may be worse than the skin suggests.
 {{< /drg/be-prepared >}}
 
 ## Requirement 1f
@@ -139,7 +145,7 @@ A person grabs a damaged extension cord and ends up with a small burned spot on 
 
 An electrical fire is dangerous because the wiring or energized equipment can keep feeding the problem. The right response starts with removing the power source if you can do so safely.
 
-If the fire is small and you can reach the breaker or unplug the device without risk, cut the power first. Then use the correct extinguisher — typically a **Class C** extinguisher for energized electrical equipment. If the fire is growing, producing a lot of smoke, or blocking your exit, get everyone out and call 911.
+If the fire is small and you can reach the breaker or unplug the device without risk, cut the power first. Then have an adult use the correct extinguisher, one marked **Class C** (or **ABC**) for electrical equipment. Have someone call 911 even for a small fire. If the fire is growing, producing a lot of smoke, or blocking your exit, get everyone out and call 911.
 
 {{< drg/safety-first >}}
 Never throw water on an electrical fire. Water conducts electricity and can turn a small fire into a shock emergency. Never stay in a building to fight a fire that is spreading or filling the area with smoke.
@@ -158,7 +164,7 @@ Never throw water on an electrical fire. Water conducts electricity and can turn
 
 If you can hear thunder, you are close enough to be struck by lightning. An open field, hilltop, isolated tree, dock, or metal fence line becomes much more dangerous during a storm.
 
-The best move is to get to a substantial building or a fully enclosed metal-roof vehicle as fast as you safely can. Avoid lone trees, open water, ridge tops, tents, picnic shelters, and metal objects. If you are trapped outside with no better shelter, move to a lower area away from tall isolated objects and spread your group out so one strike does not injure everyone at once.
+The best move is to get to a substantial building or a fully enclosed metal-roof vehicle as fast as you safely can. Avoid lone trees, open water, ridge tops, tents, picnic shelters, and metal objects. If you are trapped outside with no better shelter, move to a lower area away from tall isolated objects and spread your group out so one strike does not injure everyone at once. In a forest, stay near a lower stand of trees. Never lie flat on the ground. Stay in your safe shelter until at least 30 minutes after the last thunder you hear.
 
 Older advice sometimes mentioned a crouch position as if it were a safe solution. It is really only a last-ditch way to reduce risk when no real shelter exists. The true goal is always to reach safer shelter early.
 

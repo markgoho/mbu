@@ -50,7 +50,8 @@ Examples include:
 
 - **Hydroelectric power:** moving water turns the turbine.
 - **Wind power:** wind spins the blades and shaft.
-- **Natural gas or coal plants:** fuel heats water into steam, and the steam spins the turbine.
+- **Coal plants:** burning coal heats water into steam, and the steam spins the turbine.
+- **Natural gas plants:** many burn the gas so the hot gases spin a turbine directly. Some also use the leftover heat to make steam for a second turbine.
 - **Nuclear power:** heat from nuclear reactions makes steam, which spins the turbine.
 
 ### 2. Solar Photovoltaic Cells

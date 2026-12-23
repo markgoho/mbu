@@ -51,6 +51,8 @@ Attraction is the easier part to demonstrate. Your electromagnet should attract 
 
 Repulsion takes a second magnet. If you bring your electromagnet near a permanent magnet or another electromagnet, sometimes the poles will attract and sometimes they will push apart. That depends on which magnetic poles are facing each other. Like poles repel. Opposite poles attract.
 
+A compass or a small magnet hanging from a string makes this easy to see. Bring one end of your electromagnet near it, and watch it swing toward you or away. (A strong magnet won't work as well, because it sticks to the iron nail even when the current is off.)
+
 One neat experiment is to reverse the battery connections. When you reverse the current direction through the coil, the magnetic poles reverse too. That can change an attraction setup into a repulsion setup.
 
 {{< drg/tip >}}
