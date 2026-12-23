@@ -72,7 +72,7 @@ The official video gives you a quick visual reference for how a finished plaster
     title="Plaster Fruit Cast (video)"
     url="https://youtu.be/FN7WLH5tNaY?si=mxbwZBRnf3lv6s6f" >}}
 
-{{< drg/image src="images/sculpture-fruit-mold-sequence.avif" alt="Three-panel process showing original pear, plaster mold half, and finished cast copy" >}}
+{{< drg/image src="images/two-part-fruit-mold.avif" alt="Three steps of a two-part plaster mold: plaster over a pear half set in clay, plaster over the other half, and the closed mold filled through an opening" caption="Before step 2, coat the plaster edge with petroleum jelly so the halves come apart. Coat the hollow too before you fill it." >}}
 
 ## Tools and Materials You May Mention
 

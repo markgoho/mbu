@@ -43,8 +43,6 @@ Before you start weaving, it helps to know that not all baskets are built the sa
 
 Plaited baskets are made by weaving flat strips over and under each other at right angles — like a checkerboard pattern. Think of how you might weave strips of paper together in a craft project. The materials are usually flat reed, splint, or palm leaves. Plaited baskets tend to have a clean, geometric look.
 
-{{< drg/image src="images/plaited-basket-closeup.avif" alt="Close-up of a plaited basket showing the over-under checkerboard weave pattern with flat reed strips" >}}
-
 ### Coiled Baskets
 
 Coiled baskets are built by wrapping a bundle of material (called the "core") in a spiral and stitching each new row to the one below it. The stitching holds everything together. Coiled baskets are often associated with Native American and African traditions and can be incredibly detailed, with patterns woven right into the stitching.

@@ -14,26 +14,26 @@
       "v": "7d79f446"
     },
     {
-      "id": "cardboard-loom-weaving",
+      "id": "cardboard-loom-warp-weft",
       "file": "req3b.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Homemade cardboard loom viewed from above with a Scout's hands weaving a narrow band. Clear visual labels for warp yarns running lengthwise, weft yarn crossing over-under, top and bottom notches, and gentle edge arc to prevent pulling too tight. Clean instructional craft diagram, minimal text, realistic yarn colors.",
-      "value": "Shows warp direction, weft path, and correct edge handling on a simple loom — spatial weaving relationships that are hard to grasp from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "de882cfd"
+      "drawn": true,
+      "description": "Cardboard loom with warp yarn held in notches at the top and bottom and one weft yarn weaving back and forth, over one and under one",
+      "value": "Shows how one yarn makes every row",
+      "width": 1170,
+      "height": 940,
+      "v": "77c55c39"
     },
     {
-      "id": "woven-knit-nonwoven-closeup",
+      "id": "woven-knit-nonwoven",
       "file": "req3c.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Three-panel magnified textile comparison: left panel woven fabric with clear over-under grid, center panel knitted fabric with interlocking loop structure, right panel nonwoven felt with random matted fibers. Short labels only: woven, knitted, nonwoven. High-clarity educational close-up textures on plain background.",
-      "value": "Three textile constructions shown at matching magnification — readers can instantly see grid, loop, and matted-fiber structures that text descriptions cannot replace",
-      "width": 800,
-      "height": 447,
-      "v": "effad399"
+      "drawn": true,
+      "description": "Three fabrics magnified: woven yarns go over and under, knitted yarns make loops through loops, and nonwoven fibers lie tangled",
+      "value": "Shows how the three structures differ",
+      "width": 1540,
+      "height": 640,
+      "v": "b34303e9"
     },
     {
       "id": "wet-felting-steps",
@@ -58,37 +58,37 @@
       "v": "fe70f806"
     },
     {
-      "id": "waterproofing-water-bead-test",
+      "id": "water-soaks-or-beads",
       "file": "req3f.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Close-up comparison of two fabric samples under water droplets: untreated sample darkening and absorbing water on one side, treated sample showing round beaded droplets on the other. Simple callouts point to absorption versus beading behavior. Realistic textile test setup on neutral tabletop, no visible brand names.",
-      "value": "Shows the visible difference between absorption and water beading on treated fabric — performance behavior that prose cannot demonstrate as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "c134d9b8"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Side view of two cloths: water soaks into the untreated cloth and beads up on the treated cloth",
+      "value": "Shows the result to look for in the test",
+      "width": 1330,
+      "height": 640,
+      "v": "e01db824"
     },
     {
-      "id": "fiber-identification-comparison",
+      "id": "fibers-under-a-microscope",
       "file": "req3g.md",
-      "style": "comparison",
-      "verb_family": "identify",
-      "description": "Split comparison image: left side microscope-style close view of different textile fibers with visibly different shapes and textures, right side hands performing a simple controlled breaking test on labeled sample strands. Minimal short labels only, clean scientific comparison layout, neutral background.",
-      "value": "Pairs microscopic appearance with hands-on break behavior so readers can compare two identification methods visually rather than imagining them from text",
-      "width": 800,
-      "height": 447,
-      "v": "4ead0c03"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Three fibers magnified: cotton is a twisted flat ribbon, wool has overlapping scales, and polyester is a smooth even rod",
+      "value": "Shows the shapes to look for under a microscope",
+      "width": 1560,
+      "height": 690,
+      "v": "7bc720e7"
     },
     {
-      "id": "textile-terms-reference",
+      "id": "loom-parts-side-view",
       "file": "req4.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Educational textile glossary diagram combining a simple loom side view with labeled parts: warp, harness, heddle, shed, loom, plus a separate small manufactured-fiber section showing spinneret, extrusion, sliver, yarn, and staple concept. Clean white background, short labels only, uncluttered layout.",
-      "value": "Maps several abstract textile terms onto concrete visual parts and process stages — positional meaning that is much easier to learn by seeing than by reading definitions alone",
-      "width": 800,
-      "height": 447,
-      "v": "db37efce"
+      "drawn": true,
+      "description": "Side view of a loom with the warp beam, warp, two harnesses, a heddle, the open shed where the weft goes, and the finished cloth",
+      "value": "Shows how the loom parts work together",
+      "width": 1420,
+      "height": 800,
+      "v": "46bcf53d"
     }
   ]
 }

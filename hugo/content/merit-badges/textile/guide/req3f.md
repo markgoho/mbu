@@ -65,7 +65,7 @@ A strong explanation includes:
 Choose a fabric small enough to test safely and repeatedly. A scrap of canvas or nylon is easier to evaluate than trying to treat a whole large item on your first attempt.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/waterproofing-water-bead-test.avif" alt="Comparison of treated fabric beading water and untreated fabric absorbing water droplets" >}}
+{{< drg/image src="images/water-soaks-or-beads.avif" alt="Side view of two cloths: water soaks into the untreated cloth and beads up on the treated cloth" caption="Try a few drops on both and compare." >}}
 
 Waterproofing is about how a textile performs after finishing. The next option focuses on identifying what a fiber actually is.
 

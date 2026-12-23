@@ -41,7 +41,7 @@ Wear eye protection when striking hardware setters. Small metal parts can shift 
 
 Check the fold, closure direction, and the thickness of all leather layers before you set hardware. If the post is too short, the hardware may not hold. If it is too long, the set may feel loose or uneven.
 
-{{< drg/image src="images/snap-rivet-alignment-checkpoints.avif" alt="Diagram comparing correctly aligned snap and rivet placement with misaligned hardware, showing centered holes and straight setter position" >}}
+{{< drg/image src="images/rivet-length-and-setter.avif" alt="Rivet posts that are the right length, too short and too long, above a setter held straight and a setter held at a tilt" caption="The post should stand just above the leather. Hold the setter straight." >}}
 
 In the next step, you will see how edges complete the project visually. A well-set snap on a rough edge still looks unfinished.
 

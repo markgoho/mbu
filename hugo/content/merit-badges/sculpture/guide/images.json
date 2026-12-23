@@ -14,15 +14,15 @@
       "v": "6fdc280d"
     },
     {
-      "id": "sculpture-fruit-mold-sequence",
+      "id": "two-part-fruit-mold",
       "file": "req2b.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Three-panel step-by-step diagram showing a pear as the original object, a plaster mold half capturing its shape, and a finished cast copy removed from the mold. Include only short labels such as original, mold, and cast, plus one simple arrow between panels. Clean white background, minimal text, no branding.",
-      "value": "Shows how a positive object becomes a negative mold and then a positive cast again — that transformation is much easier to understand visually than through explanation alone",
-      "width": 800,
-      "height": 447,
-      "v": "217cea86"
+      "drawn": true,
+      "description": "Three steps of a two-part plaster mold: plaster over a pear half set in clay, plaster over the other half, and the closed mold filled through an opening",
+      "value": "Shows a cutaway of the mold that no photo can show",
+      "width": 1560,
+      "height": 600,
+      "v": "16799401"
     },
     {
       "id": "sculpture-public-art-context",
@@ -34,6 +34,17 @@
       "width": 800,
       "height": 447,
       "v": "05fb3b3b"
+    },
+    {
+      "id": "gouge-cut-away-from-hands",
+      "file": "req1.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Wood block clamped to a bench, with both gloved hands on a gouge behind its sharp edge and the cut going away from the hands",
+      "value": "Shows safe hand positions for carving",
+      "width": 1390,
+      "height": 880,
+      "v": "69fbc3b2"
     }
   ]
 }
