@@ -19,6 +19,8 @@ Drywall holes are common because walls take bumps from doorknobs, furniture, and
 
 ## The Main Idea
 
+Ask how old the wall is before you cut or sand it. Homes built before 1978 may have lead paint, and some old wall materials contain asbestos. If the wall is old or you aren't sure, have an expert check it, or choose a different option.
+
 A good drywall patch usually depends on three things:
 
 - The patch has backing or support if needed

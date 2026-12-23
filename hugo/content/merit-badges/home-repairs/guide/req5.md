@@ -18,6 +18,11 @@ This requirement begins with the most important plumbing skill of all: knowing h
 - **Part one:** locate and understand the main water shutoff, including well pump shutdown if your home uses one.
 - **Part two:** choose two plumbing repair options from 5a through 5e.
 
+## How to Turn Off the Water
+
+- **City water:** Find the main valve where the water pipe enters the house, or near the water meter. Turn a lever so it crosses the pipe, or turn a round handle clockwise. Then open a faucet to check that the water stops.
+- **Well:** Turn off the pump at its switch or breaker. Then close the water valve just past the pressure tank. Water left in the tank can still flow until you close that valve.
+
 ## Why the Main Shutoff Matters
 
 A leaking hose can waste water. A failed supply line can flood a room. Knowing how to turn off the main supply can save floors, cabinets, drywall, and a lot of cleanup time.

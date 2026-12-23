@@ -17,6 +17,12 @@ Flooring repairs demand accuracy because the finished surface is used constantly
     title="How to Patch a Sheet Vinyl Floor (video)"
     url="https://www.youtube.com/watch?v=hPh6XEDUHeE" >}}
 
+## Check for Asbestos First
+
+Old vinyl tile, linoleum, and the glue under them can contain asbestos. **Don't sand, scrape, cut, or pull up old flooring until an expert has checked it.** If you can't find out, choose a different option. Breathing in asbestos dust can cause lung disease years later.
+
+Open the windows too, because flooring glues can give off harmful fumes.
+
 ## What to Watch For
 
 - Is the damage a tear, crack, chip, or loose edge?

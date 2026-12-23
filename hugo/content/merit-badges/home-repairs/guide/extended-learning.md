@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/home-repairs/guide/req7b/"
-prev_title: "Req 7b — Building a DIY Hobby or Lifestyle"
+prev_title: "Building a DIY Hobby or Lifestyle"
 ---
 
 ## A. Keep Building Your Repair Mindset
