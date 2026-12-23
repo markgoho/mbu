@@ -50,6 +50,8 @@ Less common today, this model has voters elect a small group of commissioners. E
 More than half of U.S. cities with populations over 25,000 use the council-manager form of government. The idea was popularized in the early 1900s as a way to run cities more like efficient businesses and reduce corruption.
 {{< /drg/did-you-know >}}
 
+{{< drg/image src="images/two-city-government-charts.avif" alt="Two org charts. Mayor-council: voters elect a mayor and a city council, and the mayor appoints department heads. Council-manager: voters elect a council, the council appoints a city manager, and the manager appoints department heads." caption="An arrow points to the office that is chosen. Solid boxes are elected and dashed boxes are appointed. A council-manager city may also have a mayor, who mostly leads meetings and ceremonies." >}}
+
 ## State Government Structure
 
 If you choose to chart your state government instead, the structure generally mirrors the federal government with three branches:
@@ -68,8 +70,6 @@ If you choose to chart your state government instead, the structure generally mi
 ### Judicial Branch
 - **State Supreme Court Justices** — Elected or appointed, varies by state.
 - **Lower court judges** — Elected or appointed, varies by state.
-
-{{< drg/image src="images/government-org-chart.avif" alt="A clean, colorful organizational chart showing the structure of a typical city government with the mayor at the top, city council beside them, and department heads below" >}}
 
 ## How to Create Your Chart
 

@@ -71,8 +71,6 @@ For your counselor discussion, be prepared to explain E Pluribus Unum in your ow
     url="https://diplomacy.state.gov/the-great-seal/"
     description="The history and use of the Great Seal of the United States, with an information packet you can open." >}}
 
-{{< drg/image src="images/currency-motto-collage.avif" alt="A collection of U.S. coins and a dollar bill arranged to show the E Pluribus Unum motto visible on each piece of currency" >}}
-
 {{< drg/next-page
     text="Now that you understand America's traditional motto"
     teaser="Put your citizenship into practice by following the national news and analyzing current issues."

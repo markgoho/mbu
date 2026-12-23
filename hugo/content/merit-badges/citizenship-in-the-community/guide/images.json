@@ -27,47 +27,25 @@
       "v": "615fade5"
     },
     {
-      "id": "rights-duties-obligations",
-      "file": "req1.md",
-      "style": "diagram",
-      "description": "A Scout studying a large poster-sized diagram on a classroom wall showing the three pillars of citizenship labeled Rights, Duties, and Obligations, with bullet points under each pillar",
-      "width": 800,
-      "height": 447,
-      "v": "8702e1e2"
-    },
-    {
-      "id": "scout-good-citizen",
-      "file": "req1.md",
-      "description": "A Scout in a clean uniform helping an elderly neighbor carry grocery bags up a front porch walkway on a residential sidewalk, both smiling warmly",
-      "width": 800,
-      "height": 447,
-      "v": "71e9e5de"
-    },
-    {
-      "id": "scout-mapping-community",
+      "id": "scout-mapping-community-plain",
       "file": "req2a.md",
       "description": "A Scout sitting at a desk using a laptop showing a digital map application, with a printed community map spread out beside the laptop and an open notebook with handwritten notes",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "812d41ec"
+      "v": "f3c98aff"
     },
     {
-      "id": "community-landmarks",
-      "file": "req2a.md",
-      "style": "illustrated",
-      "description": "An illustrated bird's-eye view of a small American town showing labeled community landmarks including a city hall with a flag, a fire station with a red truck, a green park with playground equipment, a library building, and a hospital with a cross symbol",
-      "width": 800,
-      "height": 447,
-      "v": "05215d66"
-    },
-    {
-      "id": "government-org-chart",
+      "id": "two-city-government-charts",
       "file": "req2b.md",
       "style": "diagram",
-      "description": "A clean, colorful organizational chart on a whiteboard showing the structure of a typical city government with the Mayor at the top, City Council beside them, and department heads like Police Chief, Fire Chief, and Public Works Director connected by lines below",
-      "width": 800,
-      "height": 447,
-      "v": "a45d19d1"
+      "drawn": true,
+      "description": "Two org charts. Mayor-council: voters elect a mayor and a city council, and the mayor appoints department heads. Council-manager: voters elect a council, the council appoints a city manager, and the manager appoints department heads.",
+      "value": "Gives a model for the chart that the requirement asks for",
+      "width": 1330,
+      "height": 1150,
+      "v": "442ee861"
     },
     {
       "id": "scout-researching-government",
@@ -94,28 +72,14 @@
       "v": "92bab876"
     },
     {
-      "id": "scout-researching-issue",
+      "id": "scout-researching-issue-plain",
       "file": "req4.md",
       "description": "A Scout reviewing a local newspaper spread out on a table and taking notes about a community issue in a notebook, with a window showing a city hall building in the background",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "71cca2f7"
-    },
-    {
-      "id": "scout-interview",
-      "file": "req4.md",
-      "description": "A Scout in a clean uniform sitting across a desk from a friendly government official in a municipal office, the Scout holding a pen and notebook while the official gestures as they explain something, both appearing engaged in conversation",
-      "width": 800,
-      "height": 447,
-      "v": "6f1ad69a"
-    },
-    {
-      "id": "scout-watching-movie",
-      "file": "req5.md",
-      "description": "A Scout watching a movie on a television screen in a living room setting with a parent sitting nearby, a notebook and pen resting on the coffee table ready for note-taking, warm lamp lighting in the room",
-      "width": 800,
-      "height": 447,
-      "v": "245d5b05"
+      "v": "d1ff0c7c"
     },
     {
       "id": "film-community-impact",
@@ -143,12 +107,14 @@
       "v": "a5ef72c0"
     },
     {
-      "id": "scout-volunteering-food-bank",
+      "id": "scout-volunteering-food-bank-plain",
       "file": "req7.md",
       "description": "A Scout in a clean uniform sorting canned goods and boxed food items at a community food bank alongside other volunteers of different ages, with organized shelves of donated food visible in the background",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "5fab9513"
+      "v": "32ab7e13"
     },
     {
       "id": "scout-presenting",
