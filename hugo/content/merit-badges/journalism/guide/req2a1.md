@@ -22,6 +22,8 @@ Start with one event that got broad coverage on the same day. Then compare these
 - a news magazine, either printed or online
 - a social media news feed, with parent or guardian permission
 
+Get your parent or guardian's permission before you use **any** online source for this option, not only social media.
+
 The goal is not to decide which source you personally like best. The goal is to notice how each source handles the same basic facts.
 
 ### Story length

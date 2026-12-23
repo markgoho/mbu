@@ -20,7 +20,7 @@ Parliamentary procedure is a set of rules for running meetings fairly and effici
 The core idea behind parliamentary procedure is simple: every member of a group deserves a fair chance to speak, propose ideas, and vote — and no one person should dominate the conversation.
 
 {{< drg/did-you-know >}}
-The original edition of Robert's Rules of Order was just 176 pages. Today's edition is over 700 pages and covers everything from how to take a vote to what happens if someone falls asleep during a meeting. Do not worry — you only need to know the basics for this requirement.
+The original edition of Robert's Rules of Order was just 176 pages. Today's edition is over 700 pages. Do not worry — you only need to know the basics for this requirement.
 {{< /drg/did-you-know >}}
 
 ### Key Roles in a Meeting
@@ -70,13 +70,15 @@ Not all motions are created equal. Some motions take priority over others. Here 
 
 **Amendment** — Changes a motion that is already on the table. "I move to amend the motion to specify blue T-shirts instead of red." The amendment is voted on first, then the original motion (as amended, if the amendment passes).
 
-**Motion to Table** — Temporarily sets aside a motion to deal with something more urgent. "I move to table this motion until next month's meeting."
+**Motion to Lay on the Table** — Sets aside a motion for a short time so the group can deal with something more urgent. "I move to lay the motion on the table."
+
+**Motion to Postpone** — Puts off a motion until a set time. "I move to postpone this motion until next month's meeting." People often say "table" when they mean this.
 
 **Motion to Adjourn** — Ends the meeting. "I move that we adjourn." This motion requires a second and a vote.
 
 **Point of Order** — A member believes a rule is being broken and asks the chair to correct it. "Point of order — we have not had a second on this motion." The chair rules on it immediately.
 
-**Point of Information** — A member asks a factual question. "Point of information — how much money is in the treasury?" This does not require a vote.
+**Point of Information** (now also called a **Request for Information**) — A member asks a factual question. "Point of information — how much money is in the treasury?" This does not require a vote.
 
 ### Running the Meeting Yourself
 

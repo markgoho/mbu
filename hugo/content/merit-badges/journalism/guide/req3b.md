@@ -13,6 +13,8 @@ next_title: "Profile a Journalist"
 
 A strong interview is more than a list of questions. It is a conversation designed to uncover details, stories, and insight that people would not learn from a short biography.
 
+Before you contact anyone, get your parent or guardian's permission **and** your counselor's approval. The requirement asks for both.
+
 ## Choosing the Right Person
 
 Look for someone whose experiences connect to your community in a real way. This could be a mayor, teacher, coach, business owner, artist, veteran, nonprofit leader, doctor, engineer, firefighter, or another person with meaningful influence or experience.
@@ -41,7 +43,7 @@ Listen carefully instead of rushing to the next question. If the person says som
 Take notes even if you have permission to record. Notes help you mark important moments, emotions, and exact wording you may want to quote later.
 
 {{< drg/safety-first >}}
-Follow your parent or guardian's guidance about where and how the interview happens. Meet in a safe, appropriate place or use an approved virtual option. Be respectful about topics the person does not want to discuss.
+Follow your parent or guardian's guidance about where and how the interview happens. Bring them or another trusted adult to the interview, or have them on the call. Never meet the person alone. Be respectful about topics the person does not want to discuss.
 {{< /drg/safety-first >}}
 
 ## Turning It Into a Report
