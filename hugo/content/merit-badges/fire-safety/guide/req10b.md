@@ -54,9 +54,9 @@ Pick one of the three careers above (or another fire-related career you're inter
 
 ### Costs
 
-- **Fire academy:** Usually free if hired by a department (they send you). If paying privately, $2,000–$5,000.
-- **Certifications:** EMT/Paramedic training, $1,000–$3,000.
-- **Gear:** Once hired, departments provide all equipment. Personal gear (boots, watch) may cost $200–$500.
+- **Fire academy:** Usually free if a department hires you and sends you. If you pay yourself, ask local academies what they charge.
+- **Certifications:** Ask a community college what its EMT and paramedic courses cost.
+- **Gear:** Once hired, departments provide all equipment.
 - **Volunteer firefighting:** Often free to join; you cover your own gear costs.
 
 ### Job Prospects
@@ -69,11 +69,11 @@ Pick one of the three careers above (or another fire-related career you're inter
 
 ### Starting Salary & Advancement
 
-- **Firefighter:** $35,000–$50,000/year to start (varies widely by location and department size).
-- **With experience:** After 10–15 years, experienced firefighters earn $55,000–$85,000/year.
-- **Leadership:** Fire chiefs in large departments can earn $100,000+.
+- **Firefighter:** Starting pay varies widely by location and department size. Look at local job postings.
+- **With experience:** Find the median pay in the Bureau of Labor Statistics *Occupational Outlook Handbook*.
+- **Leadership:** Officers and chiefs earn more than firefighters.
 - **Investigation/Prevention:** Similar pay scale to firefighting, sometimes slightly higher.
-- **Wildland:** Seasonal work, typically $15/hour–$20/hour; full-time positions offer better pay.
+- **Wildland:** Many jobs are seasonal. Check current federal and state postings for pay.
 
 ### Advancement Opportunities
 

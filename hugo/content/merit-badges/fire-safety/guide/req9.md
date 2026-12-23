@@ -27,13 +27,13 @@ Wildland fires (also called wildfires or forest fires) are some of nature's most
 - **Volcanic activity:** In volcanic regions, lava or hot ash can ignite fires.
 - **Spontaneous combustion:** Rare, but can happen in extreme heat if fuel is dense and lacks airflow.
 
-**Human Causes (the majority):**
+**Human Causes (nearly 85 percent of wildland fires in the United States):**
 
-- **Unattended campfires:** The leading human cause. A campfire left smoldering can reignite hours or days later.
+- **Unattended campfires:** A campfire left smoldering can reignite hours or days later.
 - **Discarded cigarettes:** Smokers throwing lit cigarettes into dry brush.
 - **Burning debris:** Outdoor trash fires that escape control.
 - **Machinery use:** Sparks from equipment running in dry conditions.
-- **Arson:** Deliberately set fires, usually for destructive or insurance fraud motives.
+- **Arson:** Fires set on purpose to do wrong.
 - **Uncontrolled prescribed burns:** Intentional burns set by land managers that escape due to poor conditions or human error.
 
 ## Prevention Strategies
@@ -68,7 +68,7 @@ Wildland fires (also called wildfires or forest fires) are some of nature's most
 
 ### Economic Consequences
 
-- **Suppression costs:** Firefighting (aircraft, personnel, equipment) costs hundreds of millions annually.
+- **Suppression costs:** Firefighting (aircraft, personnel, equipment) costs federal agencies about $3 billion a year.
 - **Property loss:** Homes, barns, equipment destroyed. A large fire can cause billions in damage.
 - **Timber loss:** Destroyed forests represent lost economic value.
 - **Indirect costs:** Business interruption, medical costs from smoke exposure, tourism impact.
@@ -91,7 +91,7 @@ The 2018 Camp Fire in California (the deadliest wildfire in state history) kille
 
 Understanding how wildfires behave helps you stay safe:
 
-- **Wind-driven:** Fires spread upwind faster than downwind (flames angle forward). Wind can push a fire miles in hours.
+- **Wind-driven:** Fires spread fastest downwind, in the direction the wind is blowing. Never let yourself be downwind or uphill of a wildfire if you can avoid it. Wind can push a fire miles in hours.
 - **Topography matters:** Fires spread uphill faster because heat rises and preheats fuel above. Ridge-top fires can advance rapidly.
 - **Fuel type:** Dense, dry vegetation burns faster than sparse, green vegetation.
 - **Spotting:** Embers carry ahead of the main fire, igniting new fires miles away.

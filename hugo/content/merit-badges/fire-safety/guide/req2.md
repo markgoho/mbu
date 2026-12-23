@@ -66,7 +66,7 @@ The label shows which classes the extinguisher handles, and the rating number (l
 **Water & Foam Extinguishers** (Class A, some B)
 - Use water or water-based foam
 - Effective on burning wood, paper, cloth
-- Never use on electrical fires or flammable liquid fires
+- Never use water on electrical fires or flammable liquid fires. Use foam on a Class B fire only if the label says B, and never on an electrical fire.
 - Heavy and large; common in homes and offices
 
 **Dry Powder Extinguishers** (ABC, BC, or D)
@@ -89,7 +89,7 @@ The label shows which classes the extinguisher handles, and the rating number (l
 - Never use water instead—it will cause the oil to splatter
 
  {{< drg/tip >}}
-Most homes should have at least one ABC multipurpose extinguisher in the kitchen (where fires are most common) and another in a garage or workshop. Check the pressure gauge annually and note the expiration date.
+Most homes should have at least one ABC multipurpose extinguisher in the kitchen (where fires are most common) and another in a garage or workshop. Mount it near a doorway. Check the gauge and look for damage once a month, and follow the maintenance schedule on the tag.
  {{< /drg/tip >}}
 
 ## Requirement 2c: Using Extinguishers and Blankets
@@ -100,7 +100,14 @@ Most homes should have at least one ABC multipurpose extinguisher in the kitchen
     title="How to Use a Fire Extinguisher Using the PASS Method — CQ Fire & Safety"
     url="https://www.youtube.com/watch?v=PQV71INDaqY" >}}
 
-The standard method for using any fire extinguisher is remembered as **PASS**:
+**Before you touch the extinguisher:**
+
+1. Sound the alarm so that everyone else can leave.
+2. Have someone call the fire department.
+3. Fight the fire only if it is small and contained, like a fire in a wastebasket.
+4. Stand with a clear exit behind you, so the fire is never between you and the way out.
+
+If you can't do all four, leave. The standard method for using any fire extinguisher is remembered as **PASS**:
 
 **P — Pull the pin** at the top of the extinguisher. This breaks the seal and readies the device.
 
@@ -129,20 +136,20 @@ A **fire blanket** is a woven sheet made from fire-resistant material (usually f
 
 1. **Locate the blanket.** Keep it accessible in the kitchen or near a fireplace.
 2. **Pull the corners** to unfold it fully.
-3. **Hold it at arm's length** to protect your hands.
-4. **Drape it over the fire** completely, covering all flames. If it's a pan fire, carefully place it over the pan.
-5. **Leave it in place** for several minutes to cool the fuel and ensure the fire doesn't restart.
+3. **Hold it at arm's length** with the top edge folded over your hands to protect them. Keep the blanket between you and the flames.
+4. **Drape it over the fire** completely, covering all flames. For a pan fire, a lid is the first choice. If you use the blanket, turn off the burner first if you can reach it safely.
+5. **Leave it in place** until everything under it is cool. Call the fire department.
 6. **Do not remove it too quickly.** If you pull it away and flames reignite, you've just made the problem worse.
 
 Fire blankets are best for small fires in pots or pans. For larger fires, a fire extinguisher or evacuation is safer.
 
  {{< drg/safety-first >}}
-A fire blanket works only on small, contained fires. Never use one on a person whose clothing is on fire—use stop, drop, and roll instead (see Req 3a). And never use a fire blanket on a chemical fire—some chemicals react violently with certain materials.
+A fire blanket works only on small, contained fires. If someone's clothing is on fire, they should stop, drop, and roll first (see Req 3a). If they can't, smother the flames with a blanket or towel once they are on the ground. Don't use a fire blanket on burning chemicals or metals.
  {{< /drg/safety-first >}}
 
 ## Practice Matters
 
-The best time to learn how to use a fire extinguisher is *before* a fire happens. Some fire departments offer training sessions or allow public observation of extinguisher training. If your merit badge counselor can arrange a supervised demonstration or training, take advantage of it. Holding a real extinguisher and hearing the sound it makes when discharged will prepare you far better than reading about it alone.
+The best time to learn how to use a fire extinguisher is *before* a fire happens. Some fire departments offer training sessions or allow public observation of extinguisher training. You must demonstrate both the extinguisher and the blanket, so ask your counselor how you will do it. A practice extinguisher works, or a real one with the pin left in. You don't need a real fire. Holding a real extinguisher and hearing the sound it makes when discharged will prepare you far better than reading about it alone.
 
 ---
 
