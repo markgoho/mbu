@@ -26,7 +26,7 @@ A water garden feels different from other gardening projects the moment you see 
 
 A water garden still needs the gardening basics: light, plant choice, maintenance, and observation. But now you also need to think about water depth, container stability, algae, and how plants behave in or around standing water.
 
-Container water gardens are often the easiest starting point because they are small and manageable. A shallow decorative pond can work too, but it needs safe planning and careful upkeep.
+Container water gardens are often the easiest starting point because they are small and manageable. Your container must be at least 12 by 6 inches and 6 inches deep. A small decorative pond can work too, but it needs safe planning and careful upkeep. It can be no larger than 6 by 3 feet and 24 inches deep.
 
 ## Choosing Plants for a Water Garden
 
@@ -59,8 +59,10 @@ A water garden is a small ecosystem, so changes in sunlight, nutrient buildup, a
 Even a small water feature deserves careful attention. Standing water can become slippery, and deeper ponds need more supervision and stability than many people expect.
 
 {{< drg/safety-first >}}
-Place the water garden where it will not be a tripping hazard and where younger children or pets cannot fall into it accidentally. If you build an in-ground feature, make sure an adult approves the location and construction plan.
+A small child can drown in shallow water, and it can happen fast and quietly. Put the water garden where young children and pets cannot get to it, or use a fence or a strong cover. If you build a pond in the ground, get an adult to approve the plan, and contact 811 a few business days before you dig so buried pipes and wires can be marked.
 {{< /drg/safety-first >}}
+
+Mosquitoes lay eggs in still water. Check the water every week for wiggling larvae. A small pump that keeps the water moving helps, and so does changing the water in a small container each week.
 
 ## Why This Option Helps Gardeners
 

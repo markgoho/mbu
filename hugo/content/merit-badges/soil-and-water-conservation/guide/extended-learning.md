@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/soil-and-water-conservation/guide/req7f/"
-prev_title: "Req 7f — Design Your Own Conservation Project"
+prev_title: "Design Your Own Conservation Project"
 next: "/merit-badges/soil-and-water-conservation/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
@@ -49,7 +49,7 @@ A great next step is to ask a local conservation district, extension office, sta
 
 {{< drg/experience-card
   title="Map Problem Spots at Camp After a Storm"
-  details="After a heavy rain, walk camp roads, trails, and drainage channels with permission. Note puddling, muddy runoff, exposed roots, or fresh sediment. This kind of observation is how many useful conservation projects begin."
+  details="After the storm has passed, walk with a buddy and with permission along camp roads, trails, and drainage channels. Stay out of moving water and back from soft, undercut banks. Note puddling, muddy runoff, exposed roots, or fresh sediment. This kind of observation is how many useful conservation projects begin."
 >}}
 
 ## Organizations

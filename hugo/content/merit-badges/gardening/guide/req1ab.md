@@ -41,7 +41,7 @@ Gardening often happens outdoors in warm weather, and many Scouts keep working l
 Prevent heat problems by drinking water before you feel thirsty, taking breaks in shade, wearing a hat, and working during cooler morning or evening hours when possible. If someone becomes dizzy, weak, or overheated, stop work immediately, move them to shade, loosen tight clothing, give cool water if they are awake and alert, and ask an adult for help.
 
 {{< drg/safety-first >}}
-If a person becomes confused, stops sweating, vomits repeatedly, or loses consciousness in the heat, treat it as a medical emergency. Call 911 right away. Heat stroke can become life-threatening very quickly.
+If a person becomes confused, slurs their words, has very hot skin, has a seizure, or passes out in the heat, treat it as heat stroke, even if they are still sweating. Call 911 right away. While you wait, move them to shade, take off extra clothing, and cool them fast with cold water, wet cloths, and a fan. Do not give drinks to someone who is confused or passed out. Heat stroke can kill.
 {{< /drg/safety-first >}}
 
 ### Repetitive Motion and Heavy Lifting
@@ -65,10 +65,9 @@ Most bites and stings are annoying rather than dangerous, but severe allergies a
 {{< drg/be-prepared title="A Bee Sting Turns Serious" safety="true" >}}
 If someone is stung and starts showing signs of anaphylaxis:
 
-- **Get adult help immediately.** Do not wait to see if it gets better.
-- **Use the person's prescribed epinephrine auto-injector if trained and authorized to help.**
-- **Call 911 right away.** Even if symptoms improve, the person still needs medical care.
-- **Keep them lying down or sitting still unless they are vomiting or having breathing trouble in a different position.**
+- **Use the person's epinephrine auto-injector right away.** Help them use it, or follow the directions printed on it. Do not wait to see if it gets better.
+- **Call 911 right away.** Have someone else call and get an adult while you help. Even if symptoms improve, the person still needs medical care.
+- **Keep them still and comfortable.** If breathing is hard, let them sit up.
 {{< /drg/be-prepared >}}
 
 {{< drg/video
@@ -79,7 +78,7 @@ If someone is stung and starts showing signs of anaphylaxis:
 
 Not every garden uses chemical products, but many do. Fertilizers can irritate skin and eyes. Pesticides can be dangerous if breathed in, swallowed, or absorbed through skin. Even some plants can irritate skin — poison ivy is the classic example, but sap from some ornamentals can also cause rashes.
 
-The safest rule is this: use the least hazardous method that works. Often that means hand-pulling weeds, removing pests by hand, improving plant health, or using barriers before reaching for a chemical spray. If a product is used, read the label first, wear the recommended protection, and wash hands after handling it.
+The safest rule is this: use the least hazardous method that works. Often that means hand-pulling weeds, removing pests by hand, improving plant health, or using barriers before reaching for a chemical spray. If a product is used, an adult should be right there with you. Read the label first and follow it exactly, because the label is the law. Never mix products. Wear the protection the label lists, wash your hands and clothes afterward, and keep people and pets away until the spray is dry or the dust has settled.
 
 {{< drg/video
     title="Pesticide Safety"
@@ -108,11 +107,13 @@ Small scratches are common in the garden, especially around tomato cages, thorny
 
 ### Puncture Wounds
 
-Puncture wounds are more serious than they look because the opening is small but the damage can go deep. A nail, thorn, or sharp stake can drive dirt and bacteria below the skin. Wash the wound, cover it, and tell an adult right away. Deep punctures should be evaluated by a medical professional. Tetanus protection may matter.
+Puncture wounds are more serious than they look because the opening is small but the damage can go deep. A nail, thorn, or sharp stake can drive dirt and bacteria below the skin. Rinse the wound with clean running water for about five minutes, cover it, and tell an adult right away. If a large object is stuck in the wound, do not pull it out. Hold it steady with bandages or gauze and get medical help. A medical professional should look at any deep puncture and check whether the person needs a tetanus shot.
 
 ### Insect Bites and Stings
 
 For ordinary bites or stings, wash the area, use a cold pack to reduce swelling, and avoid scratching. If a bee stinger is still present, remove it promptly by scraping it away with a fingernail or card edge. Watch for worsening swelling or allergic symptoms.
+
+If you find a tick, grip it with clean fine-tipped tweezers as close to the skin as you can and pull straight out. Do not twist it, burn it, or cover it with petroleum jelly. Wash the bite and your hands. See a doctor if a rash or fever shows up in the next several weeks.
 
 ### Heat Reactions
 
@@ -120,7 +121,12 @@ Heat cramps, heat exhaustion, and heat stroke are on the same danger spectrum. T
 
 ### Exposure to Pesticides and Fertilizers
 
-If a product gets on skin, rinse with lots of water. If it gets in the eyes, flush the eyes with clean water right away and keep flushing. If a product is swallowed or inhaled, get adult help immediately and use the label directions or Poison Control guidance. The label is not decoration — it tells you exactly what to do in an exposure emergency.
+Get an adult right away, have the label ready, and call Poison Control at 1-800-222-1222. Call 911 if the person passes out, has trouble breathing, or has a seizure.
+
+- **On skin:** Take off clothing that got the product on it. Brush off dry chemicals with a gloved hand. Rinse the skin with running water for 15 to 20 minutes.
+- **In the eyes:** Hold the eyelids open and rinse with clean, gently running water for 15 to 20 minutes.
+- **Breathed in:** Move to fresh air.
+- **Swallowed:** Do not make the person throw up unless Poison Control or a doctor says to.
 
 {{< drg/tip >}}
 Store garden chemicals in their original containers. Never pour them into drink bottles or food containers. That is one of the easiest ways to cause a dangerous mistake.

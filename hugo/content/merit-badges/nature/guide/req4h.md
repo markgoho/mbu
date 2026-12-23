@@ -52,7 +52,7 @@ Some rocks have visible grains. Others are smooth and dense. Some break into lay
 
 ### Keep location with the rock
 
-Where you found the rock matters. Stream rocks are often rounded by water. Road cuts may reveal local layers. Gravel piles may contain stones brought from somewhere else, so local natural sites usually make better evidence.
+Where you found the rock matters. Stream rocks are often rounded by water. Road cuts may reveal local layers, but look at them from a safe place away from traffic and falling rock. Gravel piles may contain stones brought from somewhere else, so local natural sites usually make better evidence.
 
 ### Use plain language if needed
 

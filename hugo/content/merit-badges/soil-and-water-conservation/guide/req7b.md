@@ -37,7 +37,7 @@ A good project starts with the site. Ask:
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Use the right tools, lift carefully, and protect young plants from mower damage, trampling, or drought after planting. A rushed planting day can lead to poor survival if follow-up care is ignored.
+Contact 811 a few business days before you dig, so buried pipes and wires can be marked. Work near a stream only with a buddy and an adult, and stay out of the water when it is high or fast. Use the right tools, lift carefully, and protect young plants from mower damage, trampling, or drought after planting. A rushed planting day can lead to poor survival if follow-up care is ignored.
 {{< /drg/safety-first >}}
 
 Req 7c is similar in spirit but works at a larger area scale using grasses or legumes instead of woody plants.
