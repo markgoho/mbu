@@ -51,7 +51,13 @@ Keep the lead rope in your hands in loose folds, never wrapped. Turn the horse a
 
 A tied horse should be attached to a safe, solid object at an appropriate height, usually around wither height or a little higher depending on local instruction. The rope should be short enough to prevent tangling but long enough for comfort.
 
-Most barns teach a quick-release knot so the horse can be freed fast in an emergency. Cross-ties may also be used in some aisles, but only when the horse is trained and the setup is safe.
+Most barns teach a quick-release knot so the horse can be freed fast in an emergency. Watch how it is tied, tested, and released with one pull on the loose end. Keep your fingers out of the loops, because a horse that pulls back can tighten them in an instant.
+
+{{< drg/video
+    title="How To Correctly Tie a Quick Release Knot — Riding Warehouse"
+    url="https://www.youtube.com/watch?v=fG6LiX10hlU" >}}
+
+Cross-ties may also be used in some aisles, but only when the horse is trained and the setup is safe.
 
 ### What Makes a Good Tie Spot
 
