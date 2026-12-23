@@ -19,7 +19,7 @@ A muzzle limits a dog's ability to bite. In an emergency, it gives the handler a
 
 ### When Not to Use One
 
-You should not muzzle a dog that is vomiting, struggling to breathe, overheating, or has a serious facial injury. In those cases, a muzzle may make the emergency worse. This is why thinking first matters more than acting fast.
+You should not muzzle a dog that is vomiting, struggling to breathe, overheating, or has a serious facial or chest injury. Do not tie a muzzle on a short-nosed breed, such as a pug or bulldog, because it can block its breathing. In those cases, a muzzle may make the emergency worse. This is why thinking first matters more than acting fast.
 
 ### Basic Emergency Muzzle Method
 
@@ -27,9 +27,11 @@ A soft emergency muzzle can be improvised with gauze, a leash, or a long strip o
 
 The fit should be firm enough to control biting but not so tight that it adds unnecessary distress. It should be used only long enough to handle the emergency safely.
 
+{{< drg/image src="images/gauze-muzzle-three-steps.avif" alt="Three steps for a gauze muzzle: loop it halfway down the muzzle and pull it snug, bring the ends down and knot them under the jaw, then tie them in a bow behind the ears. The nose stays clear." caption="Keep the nose clear and tie a bow, so you can take it off fast. Practice on a stuffed dog first." >}}
+
 {{< drg/checklist title="Before Using an Emergency Muzzle" subtitle="Ask these questions first" >}}
 - **Is the dog breathing normally?** If not, do not muzzle.
-- **Does the dog have facial trauma?** If yes, a muzzle may be unsafe.
+- **Does the dog have a face or chest injury, or a short nose?** If yes, do not muzzle.
 - **Is the dog overheating or vomiting?** If yes, do not muzzle.
 - **Do I truly need bite protection to help safely?** Use the least restraint needed.
 - **Do I have help?** A second calm person can make the process safer.

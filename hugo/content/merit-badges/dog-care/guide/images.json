@@ -13,24 +13,13 @@
       "v": "82100c6d"
     },
     {
-      "id": "dog-anatomy-labeled",
+      "id": "dog-body-parts",
       "file": "req2.md",
-      "style": "diagram",
-      "description": "A side-view educational dog anatomy diagram with at least twelve clearly labeled external body parts. Include short horizontal labels for nose, muzzle, stop, ears, neck, chest, brisket, withers, back, abdomen, tail, elbow, pastern, stifle, hock, and paw. Use a simple realistic dog outline on a plain light background. Labels should be clean, readable, and arranged neatly outside the body with short connector lines. Keep the diagram visual-first and uncluttered.",
-      "value": "Labeled external anatomy map of a dog with parts in their exact positions — the spatial relationship of terms like withers, brisket, stifle, and hock cannot be learned as effectively from a text list alone",
-      "width": 800,
-      "height": 447,
-      "v": "01a8bfb4"
-    },
-    {
-      "id": "dog-selection-comparison",
-      "file": "req3c.md",
-      "style": "comparison",
-      "description": "Two-panel split image. Left panel shows a high-energy herding or working-type dog running hard in an open field with an alert focused posture and clear motion. Right panel shows a calm lower-energy companion-type dog resting comfortably indoors on a couch in a relaxed pose. No text in the image. Clean, simple backgrounds. The contrast should clearly show two different energy and lifestyle fits rather than specific famous breeds.",
-      "value": "Side-by-side contrast of a high-drive dog versus a low-energy companion dog in their natural settings — the lifestyle mismatch risk becomes visually obvious in a way a list of traits cannot show",
-      "width": 800,
-      "height": 447,
-      "v": "2547b82e"
+      "description": "Side view of a dog with labels for the nose, stop, ears, muzzle, neck, chest, withers, back, abdomen, tail, elbow, pastern, stifle, hock and paw",
+      "value": "Gives names to parts that are hard to find from words, such as the hock and withers.",
+      "width": 1390,
+      "height": 1000,
+      "v": "451c1bd0"
     },
     {
       "id": "puppy-vaccine-timeline",
@@ -71,6 +60,26 @@
       "width": 800,
       "height": 447,
       "v": "3bb2796d"
+    },
+    {
+      "id": "gauze-muzzle-three-steps",
+      "file": "req7b.md",
+      "drawn": true,
+      "description": "Three steps for a gauze muzzle: loop it halfway down the muzzle and pull it snug, bring the ends down and knot them under the jaw, then tie them in a bow behind the ears. The nose stays clear.",
+      "value": "Shows the path of the gauze, which is hard to follow in words.",
+      "width": 1360,
+      "height": 1500,
+      "v": "64f925b5"
+    },
+    {
+      "id": "paw-bandage-layers",
+      "file": "req7d.md",
+      "drawn": true,
+      "description": "Three layers of a paw bandage: a clean pad over the wound, soft gauze wrapped from the toes up, and a snug outer wrap. The two middle toes show at the end.",
+      "value": "Shows the order of the layers and why two toes stay in view.",
+      "width": 1430,
+      "height": 700,
+      "v": "e52e5da8"
     }
   ]
 }

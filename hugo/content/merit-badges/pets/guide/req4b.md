@@ -50,8 +50,6 @@ A finished trick may look smooth, but training usually happens in pieces. A roll
 
 That is called shaping: rewarding closer and closer versions of the behavior you want.
 
-{{< drg/image src="images/pet-training-shaping-steps.avif" alt="Step-by-step sequence showing a pet learning a trick through small rewarded stages" >}}
-
 ## Keep Records of Progress
 
 Your counselor may want more than a final performance. Be ready to explain how you trained the behaviors and what changed over time.
