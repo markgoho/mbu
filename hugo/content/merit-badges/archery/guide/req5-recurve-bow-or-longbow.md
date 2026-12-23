@@ -64,27 +64,29 @@ USA Archery's 11 Steps of Shooting break down the entire shot process into a rep
 
 ### The 11 Steps
 
-1. **Stance:** Stand with your feet shoulder-width apart, straddling the shooting line or with your toes just behind it. Your body should be perpendicular to the target, with your non-dominant shoulder pointing at the target.
+1. **Stance:** Stand with one foot on each side of the shooting line, feet shoulder-width apart. Your non-dominant shoulder points at the target. Move the foot closest to the target back about 3 inches, and turn the toes of both feet about 30 degrees toward the target.
 
-2. **Nock:** Place the arrow on the arrow rest and clip the nock onto the bowstring at the nocking point. Make sure the index fletching faces away from the bow.
+2. **Nock:** Place the arrow on the arrow rest and snap the nock onto the bowstring at the nocking point. Make sure the index fletching faces away from the bow.
 
-3. **Set Draw Hand:** Place your drawing fingers on the string — index finger above the arrow, middle and ring fingers below. This is called a "split-finger" or "Mediterranean" grip.
+3. **Hook and Grip:** Curl the tips of your first three fingers around the string to make a hook. The merit badge pamphlet puts the index finger above the arrow and the other two below. Some instructors teach all three below, so do what yours says. Set the bow in the Y between your thumb and index finger with a loose hand. A tight grip twists the bow and sends arrows off target.
 
-4. **Set Bow Hand:** Place the bow grip into the web between your thumb and index finger. Your fingers should be relaxed and open — do not grip the bow tightly. A tight grip torques the bow and sends arrows off target.
+4. **Posture/Alignment (Set):** Keep your stance, hook, and grip. Stand tall with your shoulders down, and turn your head toward the target. Turn your bow arm so the elbow is out of the string's path.
 
-5. **Pre-Draw:** Raise the bow toward the target with your bow arm while beginning to pull back slightly with your draw hand. Keep both shoulders down and relaxed.
+5. **Raise Bow (Set-Up):** Lift the bow toward the target. Stop when your bow hand is at shoulder height.
 
-6. **Draw:** Pull the bowstring back smoothly using your back muscles (not just your arm) until your draw hand reaches your anchor point.
+6. **Draw:** Pull the bowstring straight back toward your face, smoothly, using your back muscles and not just your arm.
 
-7. **Anchor:** Your draw hand reaches a consistent position on your face — typically with the index finger touching the corner of your mouth or just below your jawbone. This is your anchor point, and it must be the same every single time.
+7. **Anchor:** Settle your index finger into the corner of your mouth. This is your anchor point, and it must be the same every single time.
 
-8. **Aim:** With the bow at full draw and your anchor set, focus on the target and align your sight (or the tip of the arrow if shooting barebow) with where you want the arrow to hit.
+8. **Transfer to Hold:** Move your drawing elbow slightly behind the arrow. This shifts the weight of the bow from your arms and shoulders to your back.
 
-9. **Release:** Relax your draw fingers smoothly and let the string slide off. Do not grab, pluck, or jerk the string. A clean release comes from simply relaxing.
+9. **Aim:** Put your sight, or the point of the arrow if you have no sight, on the spot you want to hit.
 
-10. **Follow-Through:** After the release, keep your bow arm up and your draw hand near your face. Do not drop the bow or pull your head away. Hold this position until the arrow hits the target.
+10. **Release/Follow-Through:** Relax your fingertips and let the string roll off them. Do not pluck or jerk it. Keep your bow arm up, and let your drawing hand finish between your ear and your shoulder.
 
-11. **Feedback:** After the arrow lands, think about the shot. Did everything feel right? Where did the arrow hit? What would you adjust for the next shot? This mental review builds awareness and improvement.
+11. **Feedback:** Think about the shot. Where did the arrow hit? What would you improve next time?
+
+The merit badge pamphlet describes the same 11 steps. If your instructor explains a step a little differently, follow your instructor.
 
 {{< drg/image src="images/recurve-archer-full-draw.avif" alt="A Scout at full draw with a recurve bow, demonstrating proper anchor point with fingers at the corner of the mouth, bow arm extended toward the target" >}}
 

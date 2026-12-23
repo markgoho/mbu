@@ -21,7 +21,7 @@ There are four standard whistle commands. Each one means something specific, and
 
 ### Two Blasts — "Archers to the Shooting Line"
 
-Two short whistle blasts mean it is time to step up to the shooting line. Pick up your equipment, move to your assigned position on the line, and get ready. You may straddle the line or stand just behind it, depending on range rules — but you do not nock an arrow yet.
+Two short whistle blasts mean it is time to step up to the shooting line. Pick up your equipment, move to your assigned position on the line, and get ready. Do not touch an arrow yet.
 
 ### One Blast — "Begin Shooting"
 
@@ -37,11 +37,12 @@ Three whistle blasts mean shooting has ended and it is safe to walk downrange to
 
 ### Five or More Blasts — "STOP! Emergency!"
 
-Five or more rapid whistle blasts mean there is an emergency. Stop what you are doing immediately:
+Five or more rapid whistle blasts mean there is an emergency. (The merit badge pamphlet says four or more. If you hear more than three blasts, stop.) Stop what you are doing immediately:
 
 - If you are at full draw, **let down carefully** — do not release the arrow.
 - Place your arrow back in your quiver.
 - Set your bow down.
+- Go behind the waiting line.
 - Wait for instructions from the range officer.
 
 This signal is used when someone has entered the range unexpectedly, an injury has occurred, or any other dangerous situation develops.
