@@ -15,10 +15,10 @@ A permanent tooth gets knocked out during a basketball game. What happens in the
 
 ## Why Speed Matters
 
-When a tooth is knocked out (the dental term is **avulsion**), the cells on the root surface begin to die within minutes. These cells — the periodontal ligament fibers — are what allow the tooth to reattach to the bone. If the tooth is reimplanted within 30 minutes, there is a strong chance it will survive. After two hours, the odds drop sharply.
+When a tooth is knocked out (the dental term is **avulsion**), the cells on the root surface begin to die within minutes. These cells — the periodontal ligament fibers — are what allow the tooth to reattach to the bone. The first 30 minutes are critical. The sooner the tooth is back in its socket, the better its chance.
 
 {{< drg/did-you-know >}}
-A knocked-out tooth that is reimplanted within five minutes has up to a 95% survival rate. After 30 minutes, the rate drops to about 50%. After two hours outside the mouth, the chance of long-term survival is very low.
+Even a tooth that has been put back in place needs follow-up. The body can slowly break down the roots, so the dentist takes X-rays in the months afterward to make sure they are still healthy.
 {{< /drg/did-you-know >}}
 
 ## The Step-by-Step Procedure
@@ -27,14 +27,14 @@ A knocked-out tooth that is reimplanted within five minutes has up to a 95% surv
 Someone takes an elbow to the mouth during a game and spits out a permanent tooth. Here is exactly what to do:
 
 - **Step 1: Stay calm and find the tooth.** Pick it up by the **crown** (the white part you normally see). **Never touch the root** — the fragile cells on the root surface are what allow the tooth to reattach.
-- **Step 2: Assess the tooth.** Is it a permanent (adult) tooth? Baby teeth should **not** be reimplanted — they could damage the developing permanent tooth underneath.
+- **Step 2: Assess the tooth.** Is it a permanent (adult) tooth? Do **not** put a baby tooth back yourself, because you could damage the permanent tooth growing underneath. Keep it moist and take the child and the tooth to a dentist.
 - **Step 3: Gently rinse if dirty.** If the tooth fell on the ground, rinse it briefly (no more than 10 seconds) under clean running water. **Do not scrub, scrape, or use soap.** Do not wrap it in tissue or let it dry out.
-- **Step 4: Try to reimplant it.** If possible, gently push the tooth back into its socket with steady pressure. Have the person bite down on a clean cloth to hold it in place. This is the best option by far.
+- **Step 4: Try to reimplant it.** If the person is awake and alert, gently push the tooth back into its socket with steady pressure, without touching the root. Have the person bite down on a clean cloth to hold it in place. This is the best option by far.
 - **Step 5: If you cannot reimplant it, keep it moist.** Place the tooth in one of these storage solutions (listed from best to worst):
   1. **Tooth preservation kit** (such as Save-a-Tooth or Hank's Balanced Salt Solution) — best option if available
   2. **Cold milk** — the next best choice; the pH and osmolality are close to what root cells need
   3. **Saliva** — have the person hold the tooth inside their cheek (only if they are old enough not to swallow it)
-  4. **Saline solution** (contact lens solution)
+  4. **Plain saline** (salt water made for rinsing; not contact lens cleaning or disinfecting solution)
   5. **Water** — last resort; it will cause root cells to swell and die faster than the other options, but it is better than letting the tooth dry out
 - **Step 6: Get to a dentist immediately.** Time is critical. Call ahead so the dentist can prepare. If no dentist is available, go to an emergency room.
 {{< /drg/be-prepared >}}

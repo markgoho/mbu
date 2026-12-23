@@ -53,7 +53,7 @@ Here are examples of specific, actionable commitments. Use these as inspiration,
 
 - "I will share what I learned about invisible disabilities with my patrol and encourage them to be more understanding."
 - "When I hear a myth about disability, I will share the facts I learned in this badge."
-- "I will be the person in my friend group who speaks up when someone uses the word 'retarded' or makes jokes about disability."
+- "I will be the person in my friend group who speaks up when someone uses the "r-word" or makes jokes about disability."
 
 {{< drg/image src="images/scout-reflection-journal.avif" alt="A Scout sitting outdoors on a park bench writing thoughtfully in a journal, with late afternoon light and a peaceful setting" >}}
 
@@ -70,7 +70,7 @@ When you present your commitment to your counselor, structure it like this:
 Disability awareness is not a merit badge you earn and forget. The Scout Law says a Scout is kind, helpful, and friendly — and those values apply to every person you meet, including people whose abilities are different from yours. The world is full of barriers, and some of them are physical — stairs, narrow doorways, missing captions. But the biggest barriers are in people's attitudes. Your commitment today is a step toward tearing those down.
 
 {{< drg/did-you-know >}}
-Research from the National Organization on Disability shows that positive attitudes toward people with disabilities are most effectively changed through direct personal contact — exactly what you have done during this badge. Your conversations and experiences have done more to shift your perspective than any textbook could.
+Spending time with someone often changes your mind more than reading about them does. Think about which conversation or visit during this badge changed yours the most.
 {{< /drg/did-you-know >}}
 
 ---

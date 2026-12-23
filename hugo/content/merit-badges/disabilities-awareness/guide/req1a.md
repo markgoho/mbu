@@ -92,11 +92,11 @@ Never assume you know what someone is capable of based on how they look. A perso
 
 **Person-first language** puts the person before the disability. Instead of defining someone by their condition, you describe them as a person who happens to have a condition.
 
-| Person-First (Preferred) | Identity-First (Avoid Unless Requested) |
+| Person-First | Not Person-First (Avoid Unless the Person Prefers It) |
 |---|---|
 | A person with a disability | A disabled person |
 | A student with autism | An autistic student |
-| A person who uses a wheelchair | A wheelchair-bound person |
+| A person who uses a wheelchair | A wheelchair-bound person (always avoid) |
 | A person with epilepsy | An epileptic |
 | A person with a visual impairment | A blind person |
 | A child with Down syndrome | A Down syndrome child |

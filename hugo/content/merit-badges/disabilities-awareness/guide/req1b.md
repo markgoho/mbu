@@ -29,7 +29,7 @@ These core principles apply regardless of the specific disability:
 - Ask before helping: Never assume someone needs assistance. A simple "Can I help with anything?" gives the person the choice.
 - Speak directly to the person: Even if the person has a companion, interpreter, or aide, look at and talk to the person with the disability — not their helper.
 - Respect personal space and equipment: A wheelchair, cane, or walker is part of a person's personal space. Do not lean on, move, or touch mobility equipment without permission.
-- Do not pet or distract service animals: A service dog wearing a harness is working. Petting, calling, or feeding the dog can distract it from keeping its handler safe.
+- Do not pet or distract service animals: A service dog is working, even if it is not wearing a vest or special harness. Petting, calling, or feeding the dog can distract it from keeping its handler safe.
 - Avoid making assumptions: Do not decide what a person can or cannot do based on their disability. Let them tell you.
 - Use person-first language: As you learned in [Req 1a](/merit-badges/disabilities-awareness/guide/req1a/), lead with the person, not the condition — unless they prefer otherwise.
 {{< /drg/checklist >}}

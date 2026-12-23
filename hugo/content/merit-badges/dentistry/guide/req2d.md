@@ -30,7 +30,7 @@ Remember the stages of gum disease you learned in [Req 2a](/merit-badges/dentist
 
 ### Oral Cancer
 
-This is the most serious oral health consequence of tobacco use. Oral cancer can develop on the lips, tongue, cheeks, floor of the mouth, gums, and throat. About 75% of oral cancers are linked to tobacco use.
+This is the most serious oral health consequence of tobacco use. Oral cancer can develop on the lips, tongue, cheeks, floor of the mouth, gums, and throat. Tobacco is one of its main causes.
 
 Warning signs include:
 
@@ -43,7 +43,7 @@ Warning signs include:
 When caught early, oral cancer has a survival rate above 80%. When caught late, that rate drops below 40%.
 
 {{< drg/safety-first >}}
-Oral cancer kills approximately 11,000 Americans every year. Tobacco users should have regular oral cancer screenings — and anyone who notices a sore, lump, or patch in their mouth that does not heal within two weeks should see a dentist immediately.
+Oral cancer kills thousands of Americans every year. Tobacco users should have regular oral cancer screenings — and anyone who notices a sore, lump, or patch in their mouth that does not heal within two weeks should see a dentist immediately.
 {{< /drg/safety-first >}}
 
 ### Tooth Decay and Loss
