@@ -7,7 +7,7 @@ req_path: "3.c"
 prev: "/merit-badges/music/guide/req3b/"
 prev_title: "Family Music Interview"
 next: "/merit-badges/music/guide/req3d/"
-next_title: "Influential Americans in Music"
+next_title: "Important People in American Music"
 ---
 
 {{< drg/requirement number="3c" />}}
@@ -49,7 +49,7 @@ A Scout who quietly counts and enters at the right time is already serving the g
 
 ## If You Choose the Solo Path
 
-Public solo performances do not all have to be huge formal recitals. What matters is that you perform for other people in a real public setting. That could be a school concert, worship service, community event, talent show, or another approved setting.
+Public solo performances do not all have to be huge formal recitals. What matters is that you perform for other people in a real public setting. That could be a school concert, worship service, community event, talent show, or another place where people come to listen.
 
 Solo work teaches you to carry the full musical story by yourself. You must begin with confidence, recover from mistakes without stopping, and keep the listener engaged from first note to last.
 

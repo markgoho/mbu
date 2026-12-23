@@ -1,5 +1,5 @@
 ---
-title: "Influential Americans in Music"
+title: "Important People in American Music"
 layout: "guide"
 group_title: "3. Choose Two Music Experiences"
 req_number: "3d"

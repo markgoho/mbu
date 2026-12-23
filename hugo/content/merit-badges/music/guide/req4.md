@@ -5,7 +5,7 @@ group_title: "4. Choose One Music Project"
 req_number: "4"
 req_path: "4"
 prev: "/merit-badges/music/guide/req3d/"
-prev_title: "Influential Americans in Music"
+prev_title: "Important People in American Music"
 next: "/merit-badges/music/guide/req4a/"
 next_title: "Teach and Lead Songs"
 ---
