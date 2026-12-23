@@ -104,7 +104,7 @@ Many compound bows use a **D-loop** instead of a traditional nocking point. A D-
 Whether you use a crimp-on nock set, dental floss, or a D-loop, the process is the same:
 
 1. Attach a bow square to the string to find the correct height relative to the arrow rest.
-2. Position the nocking point so the arrow sits slightly above perpendicular (typically 1/8 to 1/4 inch).
+2. Find where the arrow meets the string at a 90-degree angle, then measure 3/8 inch up from the bottom of the arrow, as the merit badge pamphlet says. Your bow's manual or your instructor may give a different height.
 3. Secure the marker in place.
 
 Your instructor will help you determine whether a traditional nock set or a D-loop is appropriate for your bow setup.
