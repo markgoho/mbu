@@ -54,7 +54,7 @@ If your game involves movement, throwing, tagging, running, physical contact, or
 Think about boundaries, spacing, contact rules, equipment choice, and the age of the players. Could someone trip, collide, or misuse the equipment? Could unclear instructions cause a dangerous situation?
 
 {{< drg/safety-first >}}
-If your prototype uses physical movement, walk the play area before starting. Remove hazards, mark boundaries clearly, and explain any no-contact or low-contact rules before anyone begins. Use safe equipment and stop the test immediately if players begin improvising unsafe actions.
+If your prototype uses physical movement, walk the play area before starting. Remove hazards, mark boundaries clearly, and explain any no-contact or low-contact rules before anyone begins. Use safe equipment and stop the test immediately if players begin improvising unsafe actions. Leave out anything that has players throw or shoot things at each other; the Guide to Safe Scouting does not allow it.
 {{< /drg/safety-first >}}
 
 ### Record the Version Clearly

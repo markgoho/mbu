@@ -93,7 +93,7 @@ For each strategy, explain the *connection* explicitly. "Muting a toxic player r
 
 {{< drg/requirement number="2c" />}}
 
-The **ESRB** rates games the way the movie industry rates films — but instead of just an age category, it also lists specific **content descriptors** (like "Violence," "Strong Language," or "In-Game Purchases") explaining exactly why a game earned its rating.
+The **ESRB** rates games the way the movie industry rates films — but instead of just an age category, it also lists specific **content descriptors** (like "Violence" or "Strong Language") explaining why a game earned its rating. A third part, **interactive elements**, tells you about features such as "In-Game Purchases" or "Users Interact." Those do not change the rating, but they matter for your wallet and your safety. Chat with other players is not covered by the rating.
 
 {{< drg/checklist title="ESRB Rating Categories" subtitle="From most to least restrictive" >}}
 - **Adults Only (AO)**: Content suitable only for ages 18 and up.
@@ -101,7 +101,7 @@ The **ESRB** rates games the way the movie industry rates films — but instead 
 - **Teen (T)**: Ages 13 and up — violence, suggestive themes, crude humor, and/or minimal blood.
 - **Everyone 10+ (E10+)**: Ages 10 and up — more cartoon, fantasy, or mild violence than the Everyone category.
 - **Everyone (E)**: Content generally suitable for all ages.
-- **Early Childhood (EC)**: Content intended for young children.
+- **Rating Pending (RP)**: Used in ads for a game that does not have its final rating yet.
 {{< /drg/checklist >}}
 
 When you compare your own games' ratings to your age group, be honest about what you find — the goal isn't to prove you only play "appropriate" games, it's to think critically about whether the rating actually matches your experience playing it.
