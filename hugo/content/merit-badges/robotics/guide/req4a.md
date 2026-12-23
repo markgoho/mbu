@@ -26,8 +26,10 @@ Examples of strong project ideas include:
 
 - a robot that follows a line and stops at a marked zone
 - a robotic arm that sorts two object types by color or position
-- a robot that backs away when it senses an obstacle
+- a robot that finds its way around an obstacle to reach a goal, using a distance sensor
 - a subsystem that raises and lowers an attachment to set positions using a limit switch or encoder
+
+The pamphlet says a robot that only bumps into a wall and comes back would not meet requirement 4. Give yours a real task to finish.
 
 A weak project is one where the sensor is just decoration. If the robot would behave the same way with the sensor unplugged, the task probably needs improvement.
 
