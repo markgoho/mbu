@@ -50,14 +50,7 @@ bun run build
 
 ### Fillable worksheets
 
-```bash
-bun run worksheets                      # Rebuild every worksheet PDF (about 15 s); commit the PDFs
-BADGE_SLUGS="camping" bun run worksheets
-bun run check:worksheets                # What CI runs: the committed PDFs match the badge data
-bun run worksheets --accept             # Record that the plans fit the current requirement text
-```
-
-A badge with a plan in `scripts/worksheet-plans/<slug>.ts` gets the answer space the plan names; the others get a guess from the verbs. A plan holds our labels only, never requirement text. Every label must trace to the requirement's own words or say "(optional)". Put a wide table in a `log`: it prints landscape at the end. `optionPages` on a "do ONE of these" requirement also makes one complete PDF per option, which the site and page 1 of the full PDF point to in a callout; use it where each option fills two pages or more and its PDF is at least four pages shorter than the full one. The rules for writing a plan are in `docs/agents/worksheet-plans.md`. When synced text changes under a plan, the check fails: review the plan first, then run `--accept`.
+`bun run worksheets` rebuilds the committed worksheet PDFs. Before you change a worksheet, a plan in `scripts/worksheet-plans/`, or synced requirement text, read `docs/agents/worksheet-plans.md`.
 
 ### Local event platform
 

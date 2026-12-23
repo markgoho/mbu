@@ -2,6 +2,17 @@
 
 A plan (`scripts/worksheet-plans/<slug>.ts`) says which answer space each requirement of a badge gets on its fillable PDF. The types are in `scripts/lib/worksheet-plan.ts`; use the short forms in `scripts/lib/worksheet-plan-fields.ts`. Read `geology.ts` and `personal-management.ts` before you write one. The repeated career and hobby requirements have shared entries: `careers()`, `threeCareers()`, `pickedCareer()` and `hobby()`.
 
+## Commands
+
+```bash
+bun run worksheets                         # Rebuild every PDF; commit them
+BADGE_SLUGS="camping" bun run worksheets   # One badge
+bun run check:worksheets                   # What CI runs: the committed PDFs match the badge data
+bun run worksheets --accept                # Record that the plans fit the current requirement text
+```
+
+When synced text changes under a plan, the check fails: review the plan first, then run `--accept`. A badge with no plan gets a guess from the requirement's verbs.
+
 ## Labels
 
 - The PDF prints the official text above your fields. Never copy requirement text into a plan.
@@ -43,7 +54,7 @@ Good: "Follow one mouthful of feed from start to finish. Where does it spend the
 - Portrait cells narrower than about a quarter of the page hold only a few words.
 - `lines`: 2 for a definition, 3 to 5 for an explanation, 6 or more for a plan, report or paragraph. Do not pad.
 - `list: true` prints sub-requirements as a list above one shared set of fields. Use it when they are items of one table or one talk. `list: "plain"` leaves out the choice boxes, for a number in the text that counts something else (Citizenship in Society 9).
-- `optionPages: true` makes one PDF per option. Use it where a Scout picks one option, each option fills two pages or more, and the option PDF is at least four pages shorter than the full one. Give short names by path when an option's own title is long or repeats the badge name.
+- `optionPages: true` makes one PDF per option. The rule: where a Scout picks one option, split if every option PDF is at least 4 pages shorter than the single PDF was before the split; otherwise don't. Build a draft both ways and compare the page counts. Give short names by path when an option's own title is long or repeats the badge name.
 - `short: true` columns are for dates and amounts.
 
 ## Check a draft
