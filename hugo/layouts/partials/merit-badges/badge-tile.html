@@ -8,6 +8,8 @@
   title_vt - true to name the title mb-title-<slug>, the morph into the
              badge page. A name may appear once per document, so leave
              it off where the badge is listed a second time.   (optional)
+  mark_eagle - true to give an Eagle-required badge a gold border and say
+             so in the muted line. For mixed lists only.       (optional)
 */}}
 {{ $slug := .page.File.ContentBaseName }}
 {{ $json := index hugo.Data "merit-badges" $slug }}
@@ -20,5 +22,8 @@
 }}
 {{ if .title_vt }}
   {{ $tile = merge $tile (dict "title_vt" (printf "mb-title-%s" $slug)) }}
+{{ end }}
+{{ if and .mark_eagle $json.eagle_required }}
+  {{ $tile = merge $tile (dict "gold" true "meta" (printf "%s · Eagle" $tile.meta)) }}
 {{ end }}
 {{ partial "link-tile.html" $tile }}
