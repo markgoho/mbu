@@ -96,7 +96,7 @@ Tool storage should protect shape, cleanliness, and safety.
 - Keep products and tools away from heat, flames, and small children.
 
 {{< drg/safety-first >}}
-Rags, solvents, and leftover paint products should never be piled carelessly in a corner. Follow the product label for safe storage and disposal, especially for anything flammable.
+Rags with oil-based paint, stain, varnish, or solvent on them can heat up and catch fire by themselves. Never pile them up, stuff them in a bag, or leave them in the sun. Have an adult put them in a metal container with a tight lid and dispose of them the way your town requires. Follow the product label for safe storage and disposal, especially for anything flammable.
 {{< /drg/safety-first >}}
 
 
