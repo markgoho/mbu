@@ -32,9 +32,10 @@ When you choose one career, be ready to discuss:
 - **Experience**: Do people usually begin by volunteering, assisting at events, working in a shop, coaching new players, or helping with course projects?
 - **Why it interests you**: What part of the work sounds satisfying, creative, competitive, or meaningful?
 
-{{< drg/video
+{{< drg/external-link
     title="Disc Golf as a Career (video)"
-    url="https://youtu.be/y64MQTh98j4?si=XygGG0xzsfpsQurS" >}}
+    url="https://www.youtube.com/watch?v=y64MQTh98j4"
+    description="A local news story about a graduate who made disc golf a career. Opens on YouTube." >}}
 
 {{< drg/video
     title="Being a Professional Disc Golfer (video)"

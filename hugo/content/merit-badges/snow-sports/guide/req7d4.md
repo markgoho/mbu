@@ -62,10 +62,6 @@ A small repair kit for winter outings: duct tape, a spare binding strap (or para
     title="How to Repair Snowshoes (video)"
     url="https://youtu.be/7BwDagdaXew" >}}
 
-{{< drg/video
-    title="How to Store Snowshoes (video)"
-    url="https://youtu.be/scwZ1geZpWA" >}}
-
 ---
 
 {{< drg/next-page

@@ -67,19 +67,15 @@ Traversing reduces the effective steepness of terrain and is often the safest wa
 
 {{< drg/image src="images/snowshoe-techniques-sequence.avif" alt="Four-panel instructional sequence showing trail breaking, uphill kick-stepping, downhill plunge stepping, and sideways traversing on a snowy slope" >}}
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
-    title="How to Break Trail (video)"
-    url="https://youtu.be/9gLm2viPkT4?si=GIe05Kq-w67IMEe_" >}}
+    title="Snowshoeing Basics: Movement and Techniques — Jared Manninen"
+    url="https://www.youtube.com/watch?v=r90Wf9_FOj4" >}}
 
 {{< drg/video
     title="How to Snowshoe on Hills (video)"
     url="https://youtu.be/Mr1uR6ENxBY?si=3Y1zY3mtDaQJfdlb" >}}
-
-{{< drg/video
-    title="How to Sidestep (video)"
-    url="https://youtu.be/zWabuDZBcVQ" >}}
 
 ---
 

@@ -37,11 +37,11 @@ The fit should be firm enough to control biting but not so tight that it adds un
 - **Do I have help?** A second calm person can make the process safer.
 {{< /drg/checklist >}}
 
-The official video below is important here because this is a show-and-do skill, not just a discussion topic.
+The video below, made by two veterinarians, is important here because this is a show-and-do skill, not just a discussion topic.
 
 {{< drg/video
-    title="How Do I Safely Muzzle a Pet in an Emergency? (video)"
-    url="https://www.youtube.com/watch?v=E7_77X7hAqQ" >}}
+    title="How to Muzzle a Dog Like a Pro (Without Needing a Muzzle!) — Dogtor Pete"
+    url="https://www.youtube.com/watch?v=NVv49a3A_Ts" >}}
 
 {{< drg/safety-first >}}
 Never leave a dog unattended in an emergency muzzle. Remove it as soon as it is safe to do so and the immediate handling task is finished.

@@ -19,8 +19,8 @@ This option helps you see that conservation is not only about farms and streams.
 Look for closed-loop cooling, reuse systems, monitoring equipment, treatment units, leak detection, and efforts to reduce both water and energy use.
 
 {{< drg/video
-    title="Water Use in the Paper Industry (video)"
-    url="https://youtu.be/qaeXBpag72Q" >}}
+    title="Water Use in Pulp and Paper Mills — NCASI"
+    url="https://www.youtube.com/watch?v=UWrhUG_7GHk" >}}
 
 {{< drg/video
     title="How Data Centers Optimize Energy and Water for Cooling Solutions (video)"

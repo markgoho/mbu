@@ -60,9 +60,10 @@ Secure with grafting tape or rubber budding strips and keep the union humid unti
     title="How to Propagate Plants: 4 Methods to Master (video)"
     url="https://youtu.be/WHiv1OvXGcI" >}}
 
-{{< drg/video
-    title="Vegetative Propagation-Asexual Reproduction in Plants-Leaving Cert Biology (video)"
-    url="https://youtu.be/7sr1Sd8T2YU?si=lJ1gbe9HuKIyzFim" >}}
+{{< drg/external-link
+    title="Vegetative Propagation: Asexual Reproduction in Plants (video)"
+    url="https://www.youtube.com/watch?v=7sr1Sd8T2YU"
+    description="A biology lesson on how plants reproduce without seeds. Opens on YouTube." >}}
 
 {{< drg/video
     title="Propagation Techniques for Prolific Plants - Growing Spaces Greenhouses (video)"

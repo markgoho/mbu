@@ -37,7 +37,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 {{< drg/video
     title="First Call"
-    url="https://www.youtube.com/watch?v=cIuRLWqkAJQ" >}}
+    url="https://www.youtube.com/watch?v=RMK05-Pt0BE" >}}
 
 ### Mess Call
 
@@ -45,7 +45,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 {{< drg/video
     title="Mess Call"
-    url="https://www.youtube.com/watch?v=av0KwEhfbEE" >}}
+    url="https://www.youtube.com/watch?v=bCdvLUsB4cE" >}}
 
 ### Assembly
 
@@ -53,7 +53,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 {{< drg/video
     title="Assembly"
-    url="https://www.youtube.com/watch?v=i6fg7Rt8ilM" >}}
+    url="https://www.youtube.com/watch?v=GORYLppu2j0" >}}
 
 ### Recall
 
@@ -69,7 +69,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 {{< drg/video
     title="Drill Call"
-    url="https://www.youtube.com/watch?v=MnAkgjY66g8" >}}
+    url="https://www.youtube.com/watch?v=5CCM5xPLyxg" >}}
 
 ### Fatigue Call
 

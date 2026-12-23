@@ -118,8 +118,8 @@ Yarn can become fabric in several ways:
 Fresh fabric is often unfinished. It may be dyed, softened, preshrunk, waterproofed, brushed, flame resistant, or given other treatments depending on its purpose.
 
 {{< drg/video
-    title="From Cotton to Yarn (video)"
-    url="https://youtu.be/vFaNiTlHeCY" >}}
+    title="Cotton Yarn Manufacturing Process — Textile Vlog"
+    url="https://www.youtube.com/watch?v=g90lWCZshIk" >}}
 
 {{< drg/video
     title="Weaving Process (video)"

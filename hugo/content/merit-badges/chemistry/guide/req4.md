@@ -42,7 +42,9 @@ For your experiment, cut identical swatches of fabric (old cotton T-shirt materi
 
 **For your counselor discussion:** Tents need breathability so moisture from your breath does not condense inside — silicone sprays are a great choice. Boots need durability and full water blockage — wax treatments hold up better under heavy use and mud.
 
-{{< drg/video title="Waterproofing Fabrics" url="https://youtu.be/y83uXupu5tY" >}}
+{{< drg/video
+    title="How to Waterproof a Tent — REI"
+    url="https://www.youtube.com/watch?v=XiLeIv7y0KE" >}}
 
 ---
 

@@ -81,15 +81,15 @@ For singers, it often helps to speak the lyrics in rhythm before singing them. F
 
 Ask yourself what the song is supposed to sound like. Is it gentle, joyful, solemn, playful, or strong? Your technique should support that character.
 
-The official videos below can help you listen for good tone and clear demonstration on different instruments.
+The videos below can help you listen for good tone and clear demonstration on different instruments.
 
 {{< drg/video
     title="Violin Demonstration (video)"
     url="https://youtu.be/XbppMuZF3_8?si=c9BYdNXj6_VO4WEY" >}}
 
 {{< drg/video
-    title="Instrument Demonstration for Beginning Band (video)"
-    url="https://youtu.be/CCTeSjpDsIs?si=NZkosauuFJR21A14" >}}
+    title="Instrument Demonstration for Beginning Band — U.S. Army Field Band"
+    url="https://www.youtube.com/watch?v=ys1hYoTSuk8" >}}
 
 {{< drg/be-prepared title="If You Get Nervous" >}}
 Performance nerves are normal. Use a simple reset:

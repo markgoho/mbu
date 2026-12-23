@@ -29,12 +29,11 @@ Work through all ten requirements below. The first nine are knowledge and skills
 - **[Req 7d9 — 2-Mile Snowshoe Hike](/merit-badges/snow-sports/guide/req7d9/)**: Complete a 2-mile hike demonstrating ability to handle varied snow conditions.
 - **[Req 7d10 — Map & Compass](/merit-badges/snow-sports/guide/req7d-10/)**: Demonstrate proper use of a topographic map and compass.
 
-## Official Resources
+## Video Resources
 
-{{< drg/external-link
-    title="How to Choose Snowshoes (video)"
-    url="https://youtu.be/vsco4SkXSTc?si=hyEIP4kbTHuAYHjt"
-    description="Watch on YouTube for a clear walkthrough of snowshoe sizing, flotation, and terrain-based selection. This official video cannot be embedded here." >}}
+{{< drg/video
+    title="How to Choose Snowshoes — REI"
+    url="https://www.youtube.com/watch?v=RgIXMULKFR0" >}}
 
 {{< drg/next-page
     text="You have an overview of all ten Option D requirements."

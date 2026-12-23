@@ -69,11 +69,11 @@ Your counselor is watching for:
 
 You do not need to move fast. This is a skills demonstration, not a race.
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
-    title="How to Travel Cross-Country on Snowshoes (video)"
-    url="https://youtu.be/3U37kHrGlvo?si=FozGoulaHs_9Ssqi" >}}
+    title="How to Snowshoe — L.L.Bean"
+    url="https://www.youtube.com/watch?v=uepDuBXXBM8" >}}
 
 ---
 

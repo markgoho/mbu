@@ -53,11 +53,11 @@ Snowshoes come in sizes for children as young as three or four, and special adap
 **Access to winter landscapes**
 Snowshoeing opens terrain that is inaccessible by any other means in winter — old-growth forests, frozen meadows, remote ridgelines — giving you a perspective on the landscape few people ever see.
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
-    title="Benefits of Snowshoeing (video)"
-    url="https://youtu.be/Iej5x5vk304?si=-olKS2XTAsH5n3p8" >}}
+    title="5 Reasons to Love Snowshoeing — Jared Manninen"
+    url="https://www.youtube.com/watch?v=dvWn8NfF_KU" >}}
 
 ---
 

@@ -41,8 +41,8 @@ A reactor is designed so the chain reaction stays controlled instead of racing o
     url="https://youtu.be/O2pyRDQgVjk?si=xYh6mItbfRQoaWqN" >}}
 
 {{< drg/video
-    title="What is Critical Mass | Nuclear Chain Reaction| Fission Chain Reaction| Critical Mass Of Uranium (video)"
-    url="https://youtu.be/czjAtx8GjjA?si=l0xUwP2x5pJyQB85" >}}
+    title="Nuclear Fission Visually Explained — Higgsino Physics"
+    url="https://www.youtube.com/watch?v=ojkeBfOckIk" >}}
 
 {{< drg/video
     title="Mousetrap Fission (video)"
