@@ -15,8 +15,6 @@ When you step onto a trail, you are more than just a visitor; you are a steward 
 
 ---
 
-{{< drg/image src="images/leave-no-trace-sign.avif" alt="A trail sign at a wilderness boundary showing Leave No Trace principles on a wooden kiosk" >}}
-
 ### 1. Plan Ahead and Prepare
 
 Good stewardship starts before you tie your boots. When we don't plan, we are more likely to make mistakes that hurt the environment or put ourselves in danger. Poor planning often leads to "survival mode" where you might cut corners on ethics just to stay safe.
@@ -93,7 +91,7 @@ We are the guests in the homes of animals. Respecting wildlife means giving them
 
 ---
 
-{{< drg/image src="images/wildlife-observation.avif" alt="A Scout observing a deer through binoculars from a safe distance on a mountain meadow trail" >}}
+{{< drg/image src="images/watching-deer-from-far.avif" alt="Two Scouts stand on a trail. One looks through binoculars at a deer that is far across the meadow with its head down, eating" caption="The deer keeps eating, so the Scouts are far enough away." >}}
 
 ### 7. Be Considerate of Other Visitors
 

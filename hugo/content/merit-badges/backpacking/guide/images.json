@@ -1,6 +1,6 @@
 {
   "badge": "backpacking",
-  "style_context": "Backpacking and wilderness trekking with Scouts BSA members ages 11-17",
+  "style_context": "Backpacking and wilderness trekking",
   "images": [
     {
       "id": "scout-loaded-pack-trailhead",
@@ -19,12 +19,13 @@
       "v": "a302b589"
     },
     {
-      "id": "base-camp-mountain-lake",
+      "id": "base-camp-far-from-lake",
       "file": "_index.md",
-      "description": "A backpacking base camp set up near a clear mountain lake. Two lightweight tents pitched on durable ground, a small cooking area with a backpacking stove, and snow-capped mountain peaks reflected in the lake. Late afternoon golden light. Clean, organized camp with no visible trash.",
-      "width": 800,
-      "height": 447,
-      "v": "164082e4"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. A backcountry base camp in open pine forest high on a bench above a valley. Two small backpacking tents on bare, level dirt under healthy trees. Three young teenagers, Maya, James and Ethan, sit on a log between the tents looking at a folded map; daypacks at their feet. Far below and far away, at least a quarter mile off, a small mountain lake with peaks behind. No water near the tents, no fire, no stove, no fire ring.",
+      "value": "Shows what a camp well back from a lake looks like",
+      "width": 1376,
+      "height": 768,
+      "v": "9c4602a4"
     },
     {
       "id": "hydration-break-shade",
@@ -41,15 +42,6 @@
       "width": 800,
       "height": 447,
       "v": "8319df24"
-    },
-    {
-      "id": "ten-essentials-flatlay",
-      "file": "req2a.md",
-      "style": "diagram",
-      "description": "A flat-lay arrangement of the ten essential backpacking items on a clean wooden surface, each item clearly labeled with text: topographic map, baseplate compass, LED headlamp, sunscreen bottle, compact first-aid kit, folding knife, waterproof matches, energy bars, water filter, and ultralight emergency bivy sack. Clean white labels with black text, items spaced evenly.",
-      "width": 800,
-      "height": 447,
-      "v": "348ffb9f"
     },
     {
       "id": "pack-weight-comparison",
@@ -85,39 +77,35 @@
       "v": "94d37d3b"
     },
     {
-      "id": "ideal-campsite-diagram",
+      "id": "backcountry-camp-plan",
       "file": "req4c.md",
       "style": "diagram",
-      "description": "A bird's-eye view diagram of an ideal backcountry campsite layout. The tent area is at center, with labeled arrows showing: cooking area 200 feet downwind, water source (stream) 200 feet away, bear hang tree 200 feet from tent, and cathole area 200 feet from water and camp. Distances labeled with '200 ft' markers. Simple, clean illustration with green for trees, blue for water, and clear labels.",
-      "width": 800,
-      "height": 447,
-      "v": "b7773961"
+      "drawn": true,
+      "description": "A camp seen from above. The tents, cooking area, food and cathole are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area",
+      "value": "Shows how the 200-foot distances and the wind direction fit together in one camp",
+      "width": 1300,
+      "height": 1240,
+      "v": "aef1afb3"
     },
     {
-      "id": "water-treatment-methods",
-      "file": "req5.md",
-      "style": "comparison",
-      "description": "Four water treatment methods shown in a 2x2 grid, each in its own quadrant with a label. Top-left: 'Pump Filter' showing a hand-pump water filter connected to a water bottle. Top-right: 'Chemical Tablets' showing water purification tablets next to a water bottle. Bottom-left: 'Boiling' showing a pot of water on a small backpacking stove with steam rising. Bottom-right: 'UV Purifier' showing a SteriPEN-style UV device being stirred in a clear water bottle. Clean backgrounds in each quadrant.",
-      "width": 800,
-      "height": 447,
-      "v": "36edd4bd"
-    },
-    {
-      "id": "topo-map-features",
+      "id": "contour-map-features",
       "file": "req6.md",
       "style": "diagram",
-      "description": "An illustrated educational diagram of a topographic map showing terrain features. Brown contour lines of varying spacing illustrate steep and gentle slopes. A hilltop is shown with concentric circles. A valley is shown with V-shaped contour lines. A dashed trail line winds through the terrain. A blue stream runs through the valley. Clean, colorful educational illustration style with labeled features.",
-      "width": 800,
-      "height": 447,
-      "v": "a78c12aa"
+      "drawn": true,
+      "description": "A contour map with two hills. Labels point to a hilltop, the saddle between the hills, a steep slope where lines are close together, a gentle slope where they are far apart, a ridge where the curves point downhill, and a stream where they point uphill",
+      "value": "Shows what each terrain feature looks like in contour lines",
+      "width": 1200,
+      "height": 1000,
+      "v": "ba2c44a4"
     },
     {
-      "id": "compass-map-navigation",
+      "id": "map-and-compass-on-rock",
       "file": "req6.md",
-      "description": "A Scout holding a clear baseplate compass flat over a topographic map that is spread out on a large flat rock. The Scout is orienting the map to match the terrain. Mountain terrain is visible in the background with distinct ridgelines that match features on the map. Clear, bright day. The Scout wears clean hiking clothes.",
-      "width": 800,
-      "height": 447,
-      "v": "eec27fc8"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. Two teenagers, Maya and James, lean over an unfolded topographic map lying flat on a big flat rock beside a mountain trail. Maya holds a clear baseplate compass flat on the map. James points at the map. Backpacks beside them. Mountains behind. The map shows only contour lines, green shading and a stream, with no readable words.",
+      "value": "Shows the map flat, the compass lying level on it, and two people checking each other",
+      "width": 1376,
+      "height": 768,
+      "v": "80fc113e"
     },
     {
       "id": "rain-gear-trail",
@@ -137,21 +125,15 @@
       "v": "bf850821"
     },
     {
-      "id": "hike-plan-writing",
-      "file": "req9.md",
-      "description": "A Scout (age 13-14) sitting at a wooden picnic table writing a hike plan on lined paper. A topographic map is spread out beside the paper, with a compass sitting on top of it. The Scout holds a pencil and is concentrating. Clean Scout activity uniform shirt. Outdoor setting with trees in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "37c4249a"
-    },
-    {
-      "id": "pack-adjustment-labeled",
+      "id": "pack-fit-side-view",
       "file": "req9.md",
       "style": "diagram",
-      "description": "A side-view diagram of a Scout wearing a properly fitted backpacking pack. Labeled arrows point to key adjustment points: 'Hip Belt' on the iliac crest, 'Shoulder Straps' wrapping over the shoulders, 'Load Lifters' at 45-degree angle from top of shoulders to top of pack, 'Sternum Strap' across the chest. A note reads '70-80% of weight on hips.' Clean illustration style with a neutral background.",
-      "width": 800,
-      "height": 447,
-      "v": "9f8dd62c"
+      "drawn": true,
+      "description": "A person wearing a pack, from the side. The hip belt sits on the hip bones, the shoulder strap wraps the shoulder with no gap, the load lifter runs up to the pack at about 45 degrees, the sternum strap crosses the chest, and heavy gear is close to the back",
+      "value": "Shows where each strap sits on the body and the angle of the load lifter",
+      "width": 1260,
+      "height": 1180,
+      "v": "e910ed9c"
     },
     {
       "id": "backpackers-mountain-trail",
@@ -162,20 +144,23 @@
       "v": "b1298fd0"
     },
     {
-      "id": "trek-planning-spread",
-      "file": "req11.md",
-      "description": "A planning workspace on a large table showing all the elements of a five-day trek plan: a topographic map with a route marked in red, a handwritten daily schedule on lined paper, a food list with checkboxes, and gear sorted into small piles on the table. The scene is organized and systematic. Indoor setting with natural light from a window.",
-      "width": 800,
-      "height": 447,
-      "v": "dcb6a4b3"
-    },
-    {
       "id": "journal-writing-campfire",
       "file": "req11.md",
       "description": "A Scout sitting on a log at a backcountry campsite in the evening, writing in a small notebook by the warm light of a headlamp. The Scout's backpack leans against a nearby tree. A tent is pitched in the background. The sky shows sunset colors fading to deep blue. Peaceful, contemplative scene. Clean hiking clothes.",
       "width": 800,
       "height": 447,
       "v": "fc73141a"
+    },
+    {
+      "id": "pump-filter-two-hoses",
+      "file": "req5.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A pump filter with two hoses. One runs from a strainer hanging under a float in the stream. The other runs from the pump into a water bottle",
+      "value": "Shows which hose is dirty and which is clean",
+      "width": 1320,
+      "height": 1080,
+      "v": "222ae347"
     }
   ]
 }

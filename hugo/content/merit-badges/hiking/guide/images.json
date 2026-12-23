@@ -11,14 +11,6 @@
       "v": "b00bfe7e"
     },
     {
-      "id": "historical-explorers",
-      "file": "_index.md",
-      "description": "Historical illustration or painting of early American explorers walking through rugged wilderness with heavy packs — contrast with the modern hiking scene",
-      "width": 800,
-      "height": 447,
-      "v": "ef9d9428"
-    },
-    {
       "id": "desert-trail-sunrise",
       "file": "_index.md",
       "description": "Scouts hiking along a desert trail at sunrise with red rock mesas in the background, wide-brimmed hats and hydration packs visible",
@@ -27,12 +19,15 @@
       "v": "25e1bd51"
     },
     {
-      "id": "trip-plan-clipboard",
+      "id": "trip-plan-five-ws",
       "file": "req1a.md",
-      "description": "A Scout's handwritten trip plan on a clipboard, with a map and pencil beside it on a picnic table",
-      "width": 800,
-      "height": 447,
-      "v": "d4206ba5"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A filled-in trip plan. Who: 4 Scouts and 2 adults. What: day hike, 7 miles. When: leave 9:00 am, back by 3:00 pm. Where: Mill Road trailhead, Ridge Trail to the pond. Why: train for a 10-mile hike",
+      "value": "Shows a finished plan with one short answer for each W, and the return time marked",
+      "width": 1020,
+      "height": 1050,
+      "v": "f703a5cb"
     },
     {
       "id": "layering-system",
@@ -41,22 +36,6 @@
       "width": 800,
       "height": 447,
       "v": "2da40b45"
-    },
-    {
-      "id": "trail-map-compass",
-      "file": "req1a.md",
-      "description": "A Scout pausing on a trail to read a map and compass, with forest in the background",
-      "width": 800,
-      "height": 447,
-      "v": "592de5b8"
-    },
-    {
-      "id": "first-aid-kit-trail",
-      "file": "req1b.md",
-      "description": "An open first-aid kit on a rock with bandages, moleskin, and antiseptic wipes visible — trail setting",
-      "width": 800,
-      "height": 447,
-      "v": "7a06cec8"
     },
     {
       "id": "emergency-blanket-buddy",
@@ -75,12 +54,13 @@
       "v": "99ee3063"
     },
     {
-      "id": "single-file-trail",
+      "id": "scouts-in-single-file",
       "file": "req2a.md",
-      "description": "A group of Scouts hiking single-file on a well-maintained forest trail, demonstrating proper trail etiquette",
-      "width": 800,
-      "height": 447,
-      "v": "26aacefb"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. Seen from a low bank beside the trail, at an angle: four teenagers with daypacks walk one directly behind another, a few steps apart, down the middle of a narrow dirt footpath through ferns and forest. Order: Maya in front, then Ethan, Sofia, Kai. The path is only one person wide. All look ahead at the trail. Nobody holds anything. Plants on both sides untouched.",
+      "value": "Shows single file on a narrow trail, with everyone on the tread",
+      "width": 1376,
+      "height": 768,
+      "v": "72db772e"
     },
     {
       "id": "headlamp-dusk-hike",
@@ -99,14 +79,6 @@
       "v": "3c4f3de9"
     },
     {
-      "id": "leave-no-trace-sign",
-      "file": "req2b.md",
-      "description": "A trail sign at a wilderness boundary showing Leave No Trace principles posted on a wooden kiosk",
-      "width": 800,
-      "height": 447,
-      "v": "eea2669d"
-    },
-    {
       "id": "trail-litter-pickup",
       "file": "req2b.md",
       "description": "A Scout picking up a piece of trail litter and placing it in a small trash bag attached to their pack",
@@ -115,28 +87,22 @@
       "v": "a615e9d2"
     },
     {
-      "id": "wildlife-observation",
+      "id": "watching-deer-from-far",
       "file": "req2b.md",
-      "description": "A Scout observing a deer through binoculars from a safe distance on a mountain meadow trail",
-      "width": 800,
-      "height": 447,
-      "v": "cdf68dec"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. Seen from behind and slightly above: two teenagers, Maya and James, stand on a trail at the edge of a huge mountain meadow. Maya looks through binoculars, aimed straight ahead across the meadow, away from the camera. Far across the meadow, more than a hundred yards away, one very small deer grazes with its head down. The deer is tiny in the frame. Mountains behind.",
+      "value": "Shows how far away “from a safe distance” is",
+      "width": 1376,
+      "height": 768,
+      "v": "4d5fbd80"
     },
     {
-      "id": "scenic-overlook-stewardship",
+      "id": "stove-on-bare-rock",
       "file": "req2c.md",
-      "description": "A Scout standing at a scenic overlook, looking out at a pristine wilderness valley — embodying stewardship",
-      "width": 800,
-      "height": 447,
-      "v": "0ceb76e1"
-    },
-    {
-      "id": "backpacking-stove",
-      "file": "req2c.md",
-      "description": "A compact backpacking stove heating water on a flat rock, with no fire ring or scorched ground visible",
-      "width": 800,
-      "height": 447,
-      "v": "0e3839ff"
+      "description": "Photograph, no people. A lightweight backpacking stove: a small burner screwed directly on top of a squat, round, plain, unmarked isobutane fuel canister that stands flat on the rock. A small titanium pot with a lid sits level on the burner's supports above a small blue flame. It all stands in the middle of a very wide, flat, completely bare granite slab. No leaves, needles, grass, moss or gear on the slab. Forest far in the background. No lettering on the canister or the pot.",
+      "value": "Shows a stove set level on bare rock with clear space all around",
+      "width": 1376,
+      "height": 768,
+      "v": "c7ed7a9c"
     },
     {
       "id": "trail-jogging",
@@ -153,6 +119,17 @@
       "width": 800,
       "height": 447,
       "v": "061ec160"
+    },
+    {
+      "id": "ten-percent-hike-weeks",
+      "file": "req3.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A bar chart of the longest hike each week. It starts at 4 miles and grows 10 percent a week: 4.4, 4.8, 5.3, 5.9, 6.4, 7.1, 7.8, 8.6, 9.4 and, in week 11, 10.4 miles",
+      "value": "Shows that 10 percent a week takes eleven weeks to go from 4 miles to 10",
+      "width": 1240,
+      "height": 800,
+      "v": "3e6930fe"
     },
     {
       "id": "topo-map-route",
@@ -179,28 +156,12 @@
       "v": "c4abd501"
     },
     {
-      "id": "scout-writing-notebook",
-      "file": "req5.md",
-      "description": "A Scout sitting on a log writing in a small notebook, backpack beside them, forest trail in the background",
-      "width": 800,
-      "height": 447,
-      "v": "ed575cc5"
-    },
-    {
       "id": "hand-drawn-trail-map",
       "file": "req5.md",
       "description": "A close-up of a hand-drawn trail map in a notebook with colored pencil annotations marking wildlife sightings and scenic spots",
       "width": 800,
       "height": 447,
       "v": "5ac459df"
-    },
-    {
-      "id": "scrapbook-hike-report",
-      "file": "req5.md",
-      "description": "An open scrapbook-style hike report with photos, pressed leaves, and handwritten notes on a desk",
-      "width": 800,
-      "height": 447,
-      "v": "6a0ea525"
     },
     {
       "id": "footwear-lineup",

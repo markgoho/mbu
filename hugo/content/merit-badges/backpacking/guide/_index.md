@@ -87,7 +87,7 @@ With base camp backpacking, you hike to a central location, set up camp, and the
 Base camp backpacking is a smart strategy for your merit badge treks. Set up camp at a central location, then use day hikes to explore nearby peaks, lakes, or viewpoints without hauling your full pack.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/base-camp-mountain-lake.avif" alt="A backpacking base camp set up near a mountain lake with tents, a cooking area, and mountain peaks in the background" >}}
+{{< drg/image src="images/base-camp-far-from-lake.avif" alt="Three Scouts sit on a log and read a map. Behind them, two tents stand among pine trees and a mountain lake lies far below" caption="Camp at least 200 feet from the lake, and walk down to it for the day." >}}
 
 ---
 

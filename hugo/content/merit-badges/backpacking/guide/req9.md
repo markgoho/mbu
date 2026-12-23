@@ -54,8 +54,6 @@ A good hike plan is your roadmap for the day. It keeps your crew organized, on s
 A common hiking pace with a loaded pack is about 2 miles per hour on flat terrain, dropping to 1–1.5 mph on steep uphills. Add 30 minutes per 1,000 feet of elevation gain. Use these estimates to build a realistic schedule — rushing leads to injuries and poor decisions.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/hike-plan-writing.avif" alt="A Scout sitting at a picnic table writing a hike plan on paper, with a topographic map spread out beside them" >}}
-
 ### Requirement 9b: Pre-Hike Inspection
 
 {{< drg/requirement number="9b" />}}
@@ -121,7 +119,7 @@ A poorly adjusted pack causes sore shoulders, back pain, and blisters on your hi
 3. **Load lifters:** These small straps connect the top of your shoulder straps to the top of the pack frame. Tighten them to about a 45-degree angle to pull the pack weight closer to your body and off your shoulders.
 4. **Sternum strap:** Buckle across your chest and adjust so it sits comfortably without restricting breathing.
 
-{{< drg/image src="images/pack-adjustment-labeled.avif" alt="A diagram of a Scout wearing a backpack from the side, with labeled arrows pointing to the hip belt, shoulder straps, load lifters, sternum strap, and proper positioning on the body" >}}
+{{< drg/image src="images/pack-fit-side-view.avif" alt="A person wearing a pack, from the side. The hip belt sits on the hip bones, the shoulder strap wraps the shoulder with no gap, the load lifter runs up to the pack at about 45 degrees, the sternum strap crosses the chest, and heavy gear is close to the back" caption="Adjust in this order: hip belt, shoulder straps, load lifters, sternum strap." >}}
 
 ### Requirement 9e: Your 2-Mile Hike
 

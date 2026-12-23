@@ -41,8 +41,6 @@ Today, hiking is something you choose to do for fun, fitness, and connection wit
 
 There are many ways to hike. Before you hit the trail, take a look at the variety of hiking styles you can explore.
 
-{{< drg/image src="images/historical-explorers.avif" alt="Early American explorers walking through rugged wilderness with heavy packs" >}}
-
 ### Urban Hiking
 
 You do not need a mountain to go hiking. Urban hiking takes you through neighborhoods, parks, waterfronts, and historic districts. It is a great way to explore a city on foot and discover places you would miss from a car window.

@@ -15,8 +15,6 @@ next_title: "Hiking Practices"
 First aid knowledge is one of the most important skills a hiker can possess. However, reading this guide is not a substitute for hands-on training. To truly "Be Prepared," you should take a formal first aid course through the Red Cross, Scouting America, or a similar organization. Always hike with a buddy and ensure someone knows your itinerary before you head out.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/first-aid-kit-trail.avif" alt="An open first-aid kit on a rock with bandages, moleskin, and antiseptic wipes visible" >}}
-
 When you are miles away from the nearest trailhead, you are the first responder. Whether it is a small blister or a serious heat-related illness, knowing how to recognize symptoms and provide immediate care can make the difference between a successful hike and a dangerous emergency.
 
 In the previous section (Requirement 1a), we discussed the environmental hazards you might face and the essential items for your first-aid kit. Now, let’s look at how to use those supplies and your knowledge to treat 13 common trail conditions.

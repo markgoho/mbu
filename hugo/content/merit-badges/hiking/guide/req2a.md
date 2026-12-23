@@ -13,7 +13,7 @@ next_title: "Leave No Trace"
 
 Hiking is one of the best ways to explore the great outdoors, but it isn’t just "walking in the woods." To have a successful trek, you need to master the art of being a prepared, responsible, and safe hiker. Whether you are heading out for a two-mile stroll or a twenty-mile expedition, the way you treat the trail, the people you meet, and—most importantly—your own feet will determine how much fun you have.
 
-{{< drg/image src="images/single-file-trail.avif" alt="A group of Scouts hiking single-file on a forest trail demonstrating proper trail etiquette" >}}
+{{< drg/image src="images/scouts-in-single-file.avif" alt="Four Scouts walk one behind another in the middle of a narrow forest trail" caption="Walk in single file down the middle, so the trail doesn’t get wider." >}}
 
 ## The Foundation: Outdoor Ethics
 

@@ -59,6 +59,8 @@ Where are you starting? If you haven't done much hiking lately, your "Week 1" mi
 
 A common mistake is trying to double your distance from one week to the next. Instead, try to increase your total weekly mileage (or your longest hike) by about 10% each week. This "progressive overload" is the safest way to build endurance without getting hurt.
 
+{{< drg/image src="images/ten-percent-hike-weeks.avif" alt="A bar chart of the longest hike each week. It starts at 4 miles and grows 10 percent a week: 4.4, 4.8, 5.3, 5.9, 6.4, 7.1, 7.8, 8.6, 9.4 and, in week 11, 10.4 miles" caption="Start at 4 miles and add 10% a week, and you pass 10 miles in week 11. Count back from your hike to see when to start." >}}
+
 #### 3. Frequency and Consistency
 
 It is better to walk for 30 minutes three times a week than to do nothing all week and try to hike 10 miles on Saturday. Consistency tells your body that it needs to stay ready for activity. Aim for 3-4 days of activity every week.

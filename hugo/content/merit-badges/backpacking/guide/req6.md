@@ -43,7 +43,7 @@ With practice, you can "see" the landscape by looking at contour lines:
 - **Closed circles** = hilltop or summit
 - **Concentric closed circles with tick marks** = depression
 
-{{< drg/image src="images/topo-map-features.avif" alt="A section of a topographic map with labeled callouts pointing to contour lines, a summit, a valley, a ridge, a stream, a trail, and the contour interval in the legend" >}}
+{{< drg/image src="images/contour-map-features.avif" alt="A contour map with two hills. Labels point to a hilltop, the saddle between the hills, a steep slope where lines are close together, a gentle slope where they are far apart, a ridge where the curves point downhill, and a stream where they point uphill" caption="Lines close together are steep. Along the stream the curves point uphill. Along the ridge they point downhill." >}}
 
 {{< drg/tip >}}
 Practice reading topo maps at home before your trek. Print out the map for a local park or trail you know well and compare the contour lines to the terrain you have already walked. The features will click much faster when you can match map to memory.
@@ -102,7 +102,7 @@ If you realize you do not know where you are, use the **STOP** method:
 If you are truly lost and cannot find your way, staying put is almost always safer than wandering. Search and rescue teams look for you based on your trip plan and last known location. The farther you wander from that area, the harder you are to find.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/compass-map-navigation.avif" alt="A Scout holding a compass over a topographic map spread on a rock, with mountain terrain visible in the background" >}}
+{{< drg/image src="images/map-and-compass-on-rock.avif" alt="Two Scouts lean over a map spread flat on a rock. One holds a baseplate compass flat on the map and the other points to the map" >}}
 
 ### Video Resources
 
