@@ -56,7 +56,7 @@ If you enjoyed shooting for your merit badge, competitive archery offers a path 
 
 **USA Archery tournaments.** USA Archery runs a full national tournament schedule, including indoor nationals, outdoor nationals, and the U.S. Open. Events are organized by age group and equipment division (recurve, compound, barebow), so you are always competing against archers with similar equipment and experience.
 
-**World Archery and the Olympics.** At the international level, World Archery governs the sport, and archery has been part of the Olympic Games since 1900 (with some interruptions). Olympic archery uses recurve bows exclusively, while the World Archery Championships include all divisions.
+**World Archery and the Olympics.** At the international level, World Archery governs the sport, and archery has been part of the Olympic Games since 1900 (with some interruptions). Olympic archery has used recurve bows, and a compound mixed team event joins the Games in Los Angeles in 2028.
 
 {{< drg/external-link
     title="USA Archery — JOAD Program"
