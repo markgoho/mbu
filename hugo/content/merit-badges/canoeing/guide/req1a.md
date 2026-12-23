@@ -53,8 +53,6 @@ Sometimes the biggest hazard is the paddler — and that is the hazard you have 
 
 **Motorized boat traffic** is common on many lakes and rivers. Powerboats create large wakes that can swamp a canoe. Paddle defensively — turn your bow into oncoming wakes and give motorized traffic plenty of room.
 
-{{< drg/image src="images/canoe-weather-hazards.avif" alt="A split scene showing two conditions: calm sunny canoeing on the left and a dark stormy sky with wind-driven whitecaps approaching on the right" >}}
-
 ## The Four-Step Hazard Approach
 
 Your counselor will want to hear you think through hazards using four steps:

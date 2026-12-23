@@ -36,7 +36,7 @@ A canoe has a deceptively simple design, but every part serves a purpose.
 - **Ribs** — Curved internal supports running across the bottom of the hull. Found mainly in traditional wood-and-canvas canoes, ribs give the hull its shape and strength.
 - **Planking** — Thin strips of wood running lengthwise inside a wood-and-canvas canoe, layered over the ribs. In modern canoes, the hull material itself replaces traditional planking.
 
-{{< drg/image src="images/canoe-parts-labeled.avif" alt="A side-view and top-view diagram of a canoe with all major parts labeled: bow, stern, gunwales, thwarts, yoke, seats, decks, keel, hull, ribs" >}}
+{{< drg/image src="images/canoe-parts-drawn.avif" alt="A canoe from above and from the side, with the bow on the right. Labels: stern seat, thwarts, yoke, bow seat, decks, gunwale, hull and keel line. The bow seat is farther from its end than the stern seat." >}}
 
 {{< drg/tip >}}
 Not sure which end is which? Look at the seats. In most tandem canoes, the stern seat is close to the end of the canoe. The bow seat is farther from its end, so the bow paddler has room for their legs.

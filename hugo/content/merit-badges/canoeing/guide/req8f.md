@@ -29,6 +29,8 @@ A throw bag is one of the simplest and most effective rescue tools in paddlespor
 4. **Follow through** with your arm pointing toward the target, like bowling.
 5. **Brace yourself** for the pull. When the swimmer grabs the rope, the current (if any) and the swimmer's weight will pull on you. Bend your knees and lean back.
 
+{{< drg/image src="images/throw-bag-drawn.avif" alt="A Scout in a life jacket has just thrown a rope bag underhand from the shore. The other hand holds the rope. The rope curves over a swimmer’s shoulder, and the bag is going past the swimmer." caption="One hand throws. The other hand only holds the rope, so you can let go." >}}
+
 {{< drg/tip >}}
 The most common mistake is throwing too hard. A throw bag is not a baseball — it does not need power. A smooth, controlled underhand toss with a full follow-through is far more accurate than a hard overhand throw. Practice landing the bag consistently, not launching it to maximum distance.
 {{< /drg/tip >}}
@@ -50,8 +52,6 @@ Throw bags are designed for a second throw:
 3. **Keep holding the end of the rope** in your other hand, and throw the coiled rope to the swimmer using the same underhand motion. The loose coils will spread out, giving the swimmer more rope to grab.
 
 This is why practice matters. Your first throw should be accurate — but knowing the backup technique gives you confidence.
-
-{{< drg/image src="images/throw-bag-technique.avif" alt="A Scout on shore in a throwing stance, releasing a throw bag underhand toward a target in the water, with the rope paying out behind the bag in an arc" >}}
 
 ## How to Repack a Throw Bag
 

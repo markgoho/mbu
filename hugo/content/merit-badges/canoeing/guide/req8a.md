@@ -32,15 +32,16 @@ Getting back in is harder than getting out. The main challenge is climbing over 
 
 ### With Assistance from Your Partner
 
-1. **Your partner moves to the opposite side** of the canoe and leans their weight out over that gunwale, acting as a counterbalance. They may grip the far gunwale with both hands and lean over it.
-2. **Position yourself** alongside the canoe near the center (not at the ends), facing the canoe.
-3. **Kick hard** with your legs while pulling yourself up and over the near gunwale. Think of it like getting out of a swimming pool — a strong kick combined with an arm pull.
-4. **Roll into the canoe** belly-first, keeping your weight low. Do not try to swing a leg over — this raises your center of gravity and invites a capsize.
-5. **Once your torso is over the gunwale**, rotate and lower yourself to a kneeling or sitting position as quickly as possible.
-6. **Stabilize** the canoe before your partner shifts back to their normal position.
+1. **Position yourself** beside the canoe near the middle, facing it. The side is lowest there.
+2. **Your partner leans the canoe a little toward you** so the gunwale is lower.
+3. **Hold the near gunwale and float up flat,** with your legs behind you at the surface. It is much easier to slide in from this position than to pull yourself up from below.
+4. **Reach across the canoe** with one hand, then the other, and grab the far gunwale or a thwart. If the middle of the canoe is open, you can put both hands on the bottom of the canoe instead. Do not push down on the near gunwale. That can swamp the canoe.
+5. **Kick hard and slide in** until your hips are on the gunwale. As you come up, your partner leans away from you to balance your weight.
+6. **Roll onto your back and sit down** on the bottom of the canoe, then bring in your legs. Do not try to put a knee or a foot in first.
+7. **Get settled** before your partner moves back to their normal position.
 
 {{< drg/tip >}}
-The person in the water should give a count ("one, two, three, GO") so the counterbalancing partner knows exactly when to lean hard on the opposite side. Timing matters — if the kick and the counterbalance are not coordinated, the canoe can roll.
+Give your partner a count ("one, two, three, go") so they know when to lean away. If they lean before you kick, or too late, the canoe can roll.
 {{< /drg/tip >}}
 
 ### Using a Rescue Sling
@@ -50,8 +51,6 @@ If the canoe is equipped with a rescue sling (a loop of webbing hung over the si
 ## Practice Makes Perfect
 
 This is a skill that feels awkward and difficult the first few times. Practice in calm, warm water with your counselor present. The more times you do it, the smoother and more confident it becomes. When you need this skill in a real situation, muscle memory will take over.
-
-{{< drg/image src="images/canoe-reentry-assist.avif" alt="One Scout in the water gripping the near gunwale of a canoe while the other Scout leans over the far side to counterbalance during a deep-water reentry" >}}
 
 {{< drg/external-link
     title="American Canoe Association — Safety & Rescue"

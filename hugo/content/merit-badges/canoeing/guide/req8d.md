@@ -50,6 +50,8 @@ The lift is a job for both rescuers. The swimmers holding the far side of your c
 4. **The counterbalance from your canoe** prevents the empty canoe from tipping as the swimmers climb in.
 5. **Once both paddlers are aboard** and settled, release the canoes and separate.
 
+{{< drg/image src="images/canoe-over-canoe-steps.avif" alt="Four views from above. 1: the canoes are side by side, and the swimmers hold the far side of the rescue canoe, one at each end. 2: the swamped canoe is upside down and makes a T, with its end lifted onto the rescue canoe. 3: it balances across the rescue canoe and drains. 4: the canoes are side by side again, and a swimmer climbs in from the outer side while both rescuers hold the canoes together." caption="In step 4, the swimmers go to the outer side of their own canoe, away from the rescue canoe." >}}
+
 {{< drg/safety-first >}}
 Do not drift between the two canoes. Fingers and hands can be crushed between the gunwales. The safest place to climb in is the far side — the side away from the rescue canoe. The Canoeing pamphlet also shows a way to climb in from between the canoes. Only try it with your counselor there and with both rescuers holding the canoes still.
 {{< /drg/safety-first >}}

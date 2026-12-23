@@ -54,6 +54,8 @@ If you are borrowing a PFD from a camp or rental fleet, take the time to find on
 
 The lift test is the most important check. Here is why: when you are in the water, the buoyancy of the PFD pushes upward. If the PFD is too loose, it pushes up while you stay down — and the PFD ends up around your face, blocking your vision and airway.
 
+{{< drg/image src="images/canoe-life-jacket-lift-test.avif" alt="A buddy stands behind a Scout and lifts both shoulders of the Scout’s buckled life jacket. The jacket stays below the chin." caption="Your buddy lifts both shoulders. A jacket that fits stays below your chin." >}}
+
 A properly fitted PFD should:
 
 - Stay in place when pulled upward from the shoulders
@@ -65,8 +67,6 @@ A properly fitted PFD should:
 {{< drg/safety-first >}}
 Never wear a life jacket with unfastened buckles or an open zipper. Every closure must be secured before you get on the water. An unbuckled PFD can slip off during a capsize — exactly when you need it most.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/pfd-fitting-steps.avif" alt="A step-by-step sequence showing a Scout putting on a life jacket: loosening straps, zipping up, buckling clips, tightening, and a buddy performing the lift test" >}}
 
 ## Common Fitting Mistakes
 

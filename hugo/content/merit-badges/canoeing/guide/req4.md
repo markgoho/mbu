@@ -46,7 +46,7 @@ The wide, flat section at the bottom of the paddle that moves through the water.
 - The **power face** is the side of the blade that pushes against the water during a forward stroke. The **back face** is the opposite side.
 - The **tip** is the bottom edge of the blade.
 
-{{< drg/image src="images/paddle-parts-labeled.avif" alt="A single canoe paddle shown vertically with all parts labeled: grip (showing both T-grip and palm grip variations), shaft, throat, blade (with power face and back face indicated), and tip" >}}
+{{< drg/image src="images/paddle-parts-labeled.avif" alt="A canoe paddle with the grip, shaft, throat and blade labeled, and small drawings of a T-grip and a palm grip" >}}
 
 {{< drg/did-you-know >}}
 Some competitive paddlers use bent-shaft paddles angled at 12–14°. The bend keeps the blade vertical in the water longer during each stroke, which transfers more power into forward motion. But bent-shaft paddles are less versatile for steering strokes — so most beginners start with a straight shaft.
@@ -64,6 +64,8 @@ The best way is to check the paddle in the canoe. You can also do it on land.
 2. Hold the paddle straight up and down beside the canoe.
 3. Lower the blade into the water up to the throat (where the shaft meets the blade).
 4. Look at the grip. It should come **between your shoulder and your chin**.
+
+{{< drg/image src="images/paddle-size-in-canoe.avif" alt="A Scout in a life jacket sits in a canoe and holds a paddle straight up beside it. The whole blade is underwater, with the throat at the surface. The grip is between the shoulder and the chin." caption="Blade underwater up to the throat, grip between your shoulder and your chin." >}}
 
 ### On Land
 
@@ -98,8 +100,6 @@ Like canoes, paddles come in different materials:
 | **Aluminum shaft / plastic blade** | Medium | High | Low | Camp programs, rentals |
 | **Fiberglass** | Light | Medium–High | Medium–High | Touring, recreational |
 | **Carbon fiber** | Very light | Medium | High | Racing, long-distance touring |
-
-{{< drg/image src="images/paddle-sizing-demo.avif" alt="A Scout in a life jacket standing on a lakeshore with a wooden canoe paddle, in front of a green canoe" >}}
 
 {{< drg/external-link
     title="REI — How to Choose Canoe Paddles"

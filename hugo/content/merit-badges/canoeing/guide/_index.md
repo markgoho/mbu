@@ -67,7 +67,7 @@ Whitewater canoeing takes you into moving water — rapids, eddies, and currents
 Whitewater canoeing carries significantly higher risk than flatwater paddling. Never attempt rapids without proper training, appropriate equipment (helmet, spray skirt, flotation bags), and experienced supervision.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/canoe-types-variety.avif" alt="Three different canoe styles side by side on a grassy shore — a wide recreational canoe, a long touring/tripping canoe, and a short whitewater canoe — with labels" >}}
+{{< drg/image src="images/canoe-types-drawn.avif" alt="Three canoes from the side, drawn to one scale. The 16-foot recreational canoe and the 18-foot touring canoe have nearly flat bottoms. The 12-foot whitewater canoe curves up at both ends." caption="That upward curve is called rocker. It helps the whitewater canoe turn fast. The two longer canoes go straighter." >}}
 
 ### Racing & Sprint Canoeing
 
