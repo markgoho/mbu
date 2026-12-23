@@ -13,7 +13,7 @@ next_title: "Extended Learning"
 
 ## Careers in Environmental Science
 
-Environmental science is one of the fastest-growing career fields. As communities, businesses, and governments work to address pollution, climate change, and resource management, the demand for people with environmental skills continues to rise.
+Jobs in environmental science are growing faster than average. As communities, businesses, and governments work to address pollution, climate change, and resource management, the demand for people with environmental skills continues to rise.
 
 Here are career paths to consider when identifying your three options. Each uses the same skills you have been developing throughout this merit badge — observation, research, data analysis, and problem-solving.
 
@@ -66,7 +66,7 @@ Conservation scientists and foresters manage the overall quality of forests, par
 - **What they do:** Develop land management plans, oversee timber harvests, restore degraded lands, prevent and manage wildfires.
 
 {{< drg/did-you-know >}}
-The Bureau of Labor Statistics projects that employment in environmental science and protection occupations will grow faster than the average for all occupations through the next decade. The push for clean energy, pollution control, and climate adaptation is creating thousands of new positions.
+The Bureau of Labor Statistics expects jobs for environmental scientists and specialists to grow 6% from 2025 to 2035. The average for all jobs is 3%. Their median pay was $82,220 a year in May 2025. Median means half earned more and half earned less, so a first job usually pays less.
 {{< /drg/did-you-know >}}
 
 ## Researching Your Chosen Career

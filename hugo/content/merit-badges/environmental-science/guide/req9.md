@@ -29,7 +29,7 @@ The U.S. Department of the Interior says invasive species are, in large proporti
 
 Invasive species reach new ecosystems through many pathways:
 
-- **Intentional introduction** — Some species were brought on purpose. Kudzu was planted across the southeastern U.S. in the 1930s to control erosion. European starlings were released in New York City in the 1890s by a group that wanted every bird mentioned in Shakespeare's plays to live in America.
+- **Intentional introduction** — Some species were brought on purpose. Kudzu was planted across the southeastern U.S. in the 1930s to control erosion. European starlings were released in New York City in the 1890s by people who liked the idea of adding European birds to America. (You may hear that they wanted every bird in Shakespeare's plays. Researchers found no good evidence for that story.)
 - **Accidental transport** — Ships carry organisms in their ballast water. Packing materials harbor insects. Firewood moves forest pests from state to state.
 - **Escape from cultivation or captivity** — Pet snakes released in the Everglades. Aquarium plants dumped in lakes. Garden plants that jump the fence and spread into wild areas.
 - **Natural spread after introduction** — Once established, invasive species expand their range through wind, water, and animal dispersal.

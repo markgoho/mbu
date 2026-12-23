@@ -50,6 +50,8 @@ Imagine you are hiking and you spot something unusual in the dirt — a piece of
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
+If you find an old bullet, shell, grenade, or anything that might be ammunition or a bomb, do not touch it, even if it looks rusty and old. Move away the way you came, keep others back, and call 911.
+
 If you find human remains at an archaeological site or anywhere outdoors, do not touch or disturb them. Leave the area, mark the general location, and contact local law enforcement immediately. Human remains are protected by federal and state laws, and disturbing them — even accidentally — can have serious legal consequences.
 {{< /drg/safety-first >}}
 

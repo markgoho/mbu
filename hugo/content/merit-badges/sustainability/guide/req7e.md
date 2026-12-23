@@ -19,14 +19,13 @@ Species decline is not just about individual animals or plants disappearing. It 
 
 ### The Scale of the Problem
 
-Scientists estimate that species are currently going extinct at a rate 1,000 times higher than the natural background rate. The International Union for Conservation of Nature (IUCN) Red List — the world's most comprehensive assessment of species status — currently lists:
+Scientists estimate that species are currently going extinct at a rate 1,000 times higher than the natural background rate. The International Union for Conservation of Nature (IUCN) Red List — the world's most comprehensive assessment of species status — currently lists more than 50,000 species as threatened with extinction. Other findings are also serious:
 
-- Over 44,000 species as threatened with extinction
-- About 1 million plant and animal species at risk overall
-- Recent steep declines in insects, amphibians, and freshwater species
+- A 2019 United Nations-backed report estimated that about 1 million plant and animal species are at risk
+- Scientists have recorded steep declines in insects, amphibians, and freshwater species
 
 {{< drg/did-you-know >}}
-Since 1970, wildlife populations (mammals, birds, fish, reptiles, and amphibians) have declined by an average of 69%, according to the World Wildlife Fund. That does not mean 69% of animals are gone — it means that on average, monitored populations are less than one-third the size they were 50 years ago.
+Since 1970, wildlife populations (mammals, birds, fish, reptiles, and amphibians) have declined by an average of 73%, according to the World Wildlife Fund's 2026 report. That does not mean 73% of all animals are gone. It is the average change in the populations scientists track. About half of those populations shrank, and the rest stayed steady or grew.
 {{< /drg/did-you-know >}}
 
 ## Human Activities That Cause Species Decline

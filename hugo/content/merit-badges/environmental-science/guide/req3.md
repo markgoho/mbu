@@ -47,7 +47,7 @@ A simple but effective experiment is the **sticky card test**:
 
 1. Coat several index cards with a thin layer of petroleum jelly.
 2. Place them in different locations — near a road, in a park, inside your home, near a parking lot.
-3. Leave them exposed for 24–48 hours.
+3. Leave them exposed for 24–48 hours. Get permission for each spot, and keep yourself and your cards back from traffic.
 4. Collect the cards and compare them. Use a magnifying glass to examine what settled on each one.
 5. Record which locations collected the most particles and describe what you see.
 

@@ -42,6 +42,9 @@ The problem is that chemicals do not stay where they are applied.
 
 ### How to Research Your Site
 
+You only need to make a list. Do not open, move, or touch the chemicals, and stay off any area that was just treated until the label says it is safe. Let the adult in charge read you the labels.
+
+
 Talk to the groundskeeper, farm manager, or homeowner who manages the area. Ask:
 
 - What products do you use? (Get brand names and active ingredients)
@@ -123,6 +126,9 @@ As of today, there are over 1,300 sites on the NPL, with hundreds more that have
 - **Iron Mountain Mine, California** — An abandoned copper mine that leaches highly acidic, metal-laden water into the Sacramento River watershed. It has been called the most toxic spot in the country.
 
 ### How to Research a Superfund Site
+
+Do this research online. Never go onto a contaminated site or climb its fence.
+
 
 1. Visit the EPA's Superfund site search tool (search "EPA Superfund site search" online).
 2. Search by your state or zip code to find sites near you.
