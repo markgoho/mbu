@@ -78,8 +78,6 @@ What if a friend or family member shows you a cool arrowhead they dug up, or a n
 - **Be a positive example.** Your own actions and attitude can influence the people around you more than any rule or law.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-leaving-artifact.avif" alt="A Scout on a hiking trail noticing an artifact partially exposed in the soil, choosing to photograph it with a phone instead of picking it up, with a national forest setting in the background" >}}
-
 {{< drg/external-link
     title="NPS — Looting and Vandalism of Archaeological Sites"
     url="https://www.nps.gov/subjects/archeology/looting-and-vandalism.htm"

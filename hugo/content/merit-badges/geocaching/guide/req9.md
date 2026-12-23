@@ -23,8 +23,6 @@ For example, a conservation geohunt might send players to stations about water, 
 
 Your course needs at least four waypoints, but the best courses are not just four random dots on a screen. The waypoints should make sense as a sequence. They should also be safe, easy to supervise, and suitable for the age of the players.
 
-{{< drg/image src="images/geohunt-course-layout.avif" alt="Bird's-eye course diagram showing a start area, four waypoints, leader supervision positions, and a safe route loop so readers can see how a youth geohunt should be laid out" >}}
-
 When designing the course, think about:
 
 - how far players will walk

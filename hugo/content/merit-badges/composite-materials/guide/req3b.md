@@ -111,8 +111,6 @@ Nylon represents the thermoplastic side of composite resins. When reinforced wit
 A single injection-molding machine can produce a nylon composite car part in under 60 seconds — then the scrap plastic from trimming and rejected parts gets ground up and fed back into the machine. Try doing that with a thermoset.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/resin-types-comparison.avif" alt="Three resin types shown in their working state: a two-part epoxy system being mixed in a cup, liquid polyester resin being catalyzed with MEKP drops, and nylon pellets next to a molded nylon gear" >}}
-
 ## Reading the SDS for Resins
 
 Just like with reinforcement materials, you need to obtain and read the SDS for each resin you choose. Here is what to focus on:

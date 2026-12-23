@@ -57,8 +57,6 @@ Some of the biggest discoveries happen indoors. A scientist studying how a disea
 Only about 29 percent of the seafloor had been mapped in detail as of April 2026. Even on our own planet, there are still major places and processes we do not fully understand.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/exploration-domains-collage.avif" alt="Four-panel comparison of ocean, space, field, and laboratory exploration settings with the tools used in each" >}}
-
 ## Next Steps
 
 The first step in this badge is getting clear about what exploration actually is. Once you can separate true exploration from ordinary travel or recreation, the rest of the badge starts to make sense.

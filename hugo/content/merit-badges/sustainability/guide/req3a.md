@@ -65,8 +65,6 @@ The requirement asks you to pick four foods and trace their journey. Here is wha
 Check the labels on foods in your kitchen. Many list the country of origin. For packaged foods, the ingredients list and company website can help you trace the supply chain. Look for certifications like Fair Trade, Rainforest Alliance, or Marine Stewardship Council — these indicate sustainability efforts.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/food-journey-map.avif" alt="An illustrated map showing the journey of different foods from their source (farm, ocean, orchard) through processing and transportation to a grocery store" >}}
-
 {{< drg/external-link
     title="FoodPrint — Understanding Your Food"
     url="https://foodprint.org/"

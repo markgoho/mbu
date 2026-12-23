@@ -138,8 +138,6 @@ This documentation is what your counselor will want to see. It proves you used t
 
 {{< drg/image src="images/systems-engineering-process.avif" alt="A step-by-step flow diagram showing the systems engineering process with eight labeled stages — Define Problem, Identify Requirements, Research, Generate Concepts, Select Design, Build Prototype, Test, and Refine — connected by arrows in a cycle" >}}
 
-{{< drg/image src="images/prototype-building-workbench.avif" alt="A teenager in a Scout uniform at a workbench building a prototype from wood and simple materials, with sketches pinned to a corkboard behind them and basic tools visible" >}}
-
 {{< drg/external-link
     title="NASA Systems Engineering Handbook (Simplified)"
     url="https://www.nasa.gov/reference/systems-engineering-handbook/"

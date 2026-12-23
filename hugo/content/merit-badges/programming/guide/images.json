@@ -25,17 +25,6 @@
       "v": "5038d7e1"
     },
     {
-      "id": "programming-history-timeline",
-      "file": "req2.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Horizontal visual timeline of programming history with simple illustrated milestones: punched cards and room-sized computer, early high-level language era, home computer, web browser era, and modern laptop or mobile app development, using short era labels only, no brand names, no dense paragraphs",
-      "value": "Visual sequence of major eras and hardware shifts across time — readers grasp progression faster from the timeline layout than from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "b48ddbe2"
-    },
-    {
       "id": "everyday-programmed-devices",
       "file": "req3.md",
       "style": "diagram",
@@ -80,28 +69,6 @@
       "v": "965f7edb"
     },
     {
-      "id": "three-project-summary-board",
-      "file": "req5c.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Scout in a clean field uniform reviewing three finished programming projects on a table with a laptop and printed notes, simple callouts highlighting language, environment, debugging lesson, and output for each project, indoor meeting setting, no visible organizational text",
-      "value": "Concrete side-by-side comparison of three completed projects and what changed between them — the visual summary makes transfer of skills across projects easier to grasp",
-      "width": 800,
-      "height": 447,
-      "v": "4ad8c532"
-    },
-    {
-      "id": "programming-career-pathways",
-      "file": "req6a.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Branching career pathways diagram starting from programming skills and expanding to software developer, web developer, game programmer, robotics programmer, data analyst, and cybersecurity analyst, each with small icons for education, daily duties, and advancement, short labels only, no logos",
-      "value": "Branching relationships among different programming careers and their focus areas — the career landscape is easier to compare visually than in a list",
-      "width": 800,
-      "height": 447,
-      "v": "7b12f456"
-    },
-    {
       "id": "scout-coding-hobby-goals",
       "file": "req6b.md",
       "style": "annotated-photo",
@@ -111,17 +78,6 @@
       "width": 800,
       "height": 447,
       "v": "4169bb1a"
-    },
-    {
-      "id": "scout-physical-computing-project",
-      "file": "extended-learning.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Scout in a clean field uniform testing a small microcontroller project with sensors and a compact display on a camp table, with subtle callouts for sensor input, program logic, and output display, outdoor but orderly setting, no logos or visible organizational text",
-      "value": "Shows how code connects to sensors and real-world output in one physical setup — that hardware-software relationship is much easier to understand visually",
-      "width": 800,
-      "height": 447,
-      "v": "cefa899a"
     }
   ]
 }

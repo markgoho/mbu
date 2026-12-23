@@ -95,8 +95,6 @@ Here are proven strategies — pick five that apply to your home and explain why
 Never open electrical panels, modify wiring, or work with live electrical circuits. Reading your electric meter from the outside is safe, but leave any work inside the breaker box to a licensed electrician. If you use a kill-a-watt meter, only plug it into standard outlets — never attempt to measure hardwired appliances like your oven or central air conditioner.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/home-electricity-audit.avif" alt="A teenager in a Scout uniform in a kitchen, crouching to read the label on the back of a microwave oven, with a notebook in hand documenting wattage information for an electricity audit" >}}
-
 {{< drg/external-link
     title="U.S. Energy Information Administration — Electricity Explained"
     url="https://www.eia.gov/energyexplained/electricity/"

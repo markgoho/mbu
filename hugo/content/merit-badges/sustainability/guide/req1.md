@@ -65,8 +65,6 @@ Some people may not be familiar with sustainability or may think it does not aff
 - **Keep it positive.** Focus on solutions and opportunities, not guilt or doom.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-nature-observation.avif" alt="A Scout kneeling beside a stream in a forest, writing observations in a notebook, with sunlight filtering through the trees" >}}
-
 {{< drg/external-link
     title="What Is Sustainability? — U.S. EPA"
     url="https://www.epa.gov/sustainability/learn-about-sustainability"

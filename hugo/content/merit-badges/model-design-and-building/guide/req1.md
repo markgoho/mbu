@@ -104,8 +104,6 @@ A laser cutter can safely cut some materials, but cutting the wrong plastic can 
     url="https://www.osha.gov/laser-hazards"
     description="A helpful summary of why lasers require controlled procedures, supervision, and eye protection." >}}
 
-{{< drg/image src="images/modelmaking-safety-bench.avif" alt="A well-organized modelmaking bench with safety glasses, cutting mat, clamps, labeled glue, and a clear blade path" >}}
-
 Once you know how to stay safe, you are ready to learn what different models are meant to do and which tools and materials fit each kind of project.
 
 {{< drg/next-page

@@ -3,17 +3,6 @@
   "style_context": "Model design, scale drawing, prototypes, architecture, structural framing, plumbing systems, mechanical devices, vehicle modeling, and concept design",
   "images": [
     {
-      "id": "modelmaking-safety-bench",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "A clean modelmaking workbench in a bright workshop with a teenager in a clean Scout uniform shirt standing beside it, pointing to a cutting mat, safety glasses, clamps holding material, capped glue, and a marked safe blade direction area. Only five labels total: safety glasses, cutting mat, clamp, capped glue, blade path. No extra text.",
-      "value": "Shows the physical layout of a safe bench setup and the clear blade path that text alone cannot communicate as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "f834b211"
-    },
-    {
       "id": "model-types-comparison-board",
       "file": "req2.md",
       "style": "diagram",
@@ -34,17 +23,6 @@
       "width": 800,
       "height": 447,
       "v": "7fca1ad1"
-    },
-    {
-      "id": "architectural-house-model",
-      "file": "req4a.md",
-      "style": "annotated-photo",
-      "verb_family": "create",
-      "description": "A neatly built 1:48 scale house model on a table beside matching floor plan and elevation drawings. The model shows doors, windows, roof shape, and a simple walkway with shrubs. Three short horizontal labels only: floor plan, elevation, finished model. Bright indoor studio lighting.",
-      "value": "Shows the relationship between drawings and the finished architectural model in one glance, which text alone cannot demonstrate as directly",
-      "width": 800,
-      "height": 447,
-      "v": "c56c7594"
     },
     {
       "id": "wood-frame-corner-model",
@@ -100,17 +78,6 @@
       "width": 800,
       "height": 447,
       "v": "7ba039e0"
-    },
-    {
-      "id": "model-design-overview-collage",
-      "file": "_index.md",
-      "style": "annotated-photo",
-      "verb_family": "describe",
-      "description": "A Scout in a clean Scout uniform shirt at a worktable comparing three stages of one project: hand sketches on paper, a foam-board physical model, and a laptop displaying a 3D model. Three short horizontal labels only: sketch, physical model, digital model. Warm studio lighting.",
-      "value": "Shows the three main forms of model development together in one scene, helping readers see the full workflow beyond what text can summarize",
-      "width": 800,
-      "height": 447,
-      "v": "09615623"
     }
   ]
 }

@@ -37,14 +37,6 @@
       "v": "d33716fe"
     },
     {
-      "id": "scout-sketching-building",
-      "file": "req1a.md",
-      "description": "A Scout (age 13, diverse appearance) sitting on a park bench with a sketchbook open on their lap, carefully drawing a historic brick building visible in the background. The Scout wears a clean Scout uniform and concentrates on capturing the building's arched windows and decorative cornice. A pencil case sits on the bench beside them. Warm natural lighting, peaceful neighborhood setting.",
-      "width": 800,
-      "height": 447,
-      "v": "1fc89cfa"
-    },
-    {
       "id": "historical-achievements-montage",
       "file": "req1b.md",
       "description": "A montage of four famous architectural achievements arranged in a grid: the Roman Colosseum with its tiered arches (top left), a Gothic cathedral with soaring flying buttresses and stained glass windows (top right), the Eiffel Tower against a blue sky (bottom left), and the Sydney Opera House with its distinctive white shell-shaped roofs on the harbor (bottom right). Each image is vivid and dramatic, showcasing the grandeur of these structures.",
@@ -71,14 +63,6 @@
       "v": "f498bda5"
     },
     {
-      "id": "scout-measuring-room",
-      "file": "req4.md",
-      "description": "A Scout (age 15, diverse appearance) in a clean Scout uniform kneeling in a well-lit bedroom, using a long tape measure to measure the width of a wall from corner to corner. A notepad with measurements written on it and a pencil sit on the hardwood floor nearby. The room has a window, a door, and a small closet — typical features a Scout would need to include in a floor plan. Natural light comes through the window. The Scout is focused and careful.",
-      "width": 800,
-      "height": 447,
-      "v": "03699e0f"
-    },
-    {
       "id": "floor-plan-example",
       "file": "req4.md",
       "style": "diagram",
@@ -94,15 +78,6 @@
       "width": 800,
       "height": 447,
       "v": "6018bd7e"
-    },
-    {
-      "id": "architect-tools-evolution",
-      "file": "extended-learning.md",
-      "style": "infographic",
-      "description": "A visual timeline showing the evolution of architecture tools arranged left to right on a long wooden desk: on the far left, traditional hand drafting tools including a T-square, triangular scale ruler, compass, French curves, and fine-point mechanical pencils on a tilted drafting table. In the middle, a 1990s-era CAD workstation with a bulky CRT monitor showing wireframe drawings and a digitizing tablet. On the far right, a modern setup with a large curved monitor displaying colorful BIM software with a 3D building model, and a small white 3D-printed architectural model sitting on the desk beside it. Warm studio lighting, clean organized workspace.",
-      "width": 800,
-      "height": 447,
-      "v": "7cef348d"
     }
   ]
 }

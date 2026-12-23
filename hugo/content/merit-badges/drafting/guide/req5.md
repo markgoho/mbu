@@ -60,8 +60,6 @@ CAD files can be emailed, stored in the cloud, and worked on by multiple people 
 
 CAD software can automatically generate bills of materials, calculate areas, count components, and produce reports — tasks that require manual counting and calculation with hand drawings.
 
-{{< drg/image src="images/manual-vs-cad-comparison.avif" alt="Split comparison showing the same simple mechanical bracket: hand-drawn pencil version on the left, clean CAD version on the right" >}}
-
 {{< drg/did-you-know >}}
 The Boeing 777, which first flew in 1995, was the first commercial aircraft designed entirely with CAD — no paper drawings at all. Over 230 design teams around the world worked on the same digital model simultaneously. The result was a plane that fit together on the first try, with fewer engineering changes than any previous Boeing aircraft.
 {{< /drg/did-you-know >}}

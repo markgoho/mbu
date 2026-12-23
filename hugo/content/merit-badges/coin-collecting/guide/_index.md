@@ -25,8 +25,6 @@ Modern numismatics is a blend of tradition and technology. Third-party grading s
 
 The U.S. Mint itself has become a collector's best friend, releasing special programs like the 50 State Quarters, America the Beautiful series, and American Women Quarters that turn pocket change into a nationwide treasure hunt. More people collect coins today than at any point in history — and many of them started exactly where you are right now.
 
-{{< drg/image src="images/coin-cabinet-modern.avif" alt="A diverse group of young Scouts examining coins with magnifying glasses at a table covered with coin albums, holders, and a laptop showing a coin catalog" >}}
-
 ## Get Ready!
 
 You are about to dive into a hobby that connects you to history, art, geography, and economics — all through objects small enough to fit in your palm. By the time you finish this badge, you will know how to read a coin like a book, spot the details most people walk right past, and build a collection that is uniquely yours.
@@ -62,8 +60,6 @@ Every country that has ever existed has produced coins, and many of them are bea
 ### Ancient Coin Collecting
 
 Speaking of ancient coins — yes, you can actually own them. Bronze coins from the Roman Empire regularly sell for under $20, and holding a coin that was last used to buy bread in a Roman market town is an experience no photograph can match. Ancient coin collecting requires learning about different civilizations, their leaders, and the symbols they chose to put on their money.
-
-{{< drg/image src="images/coin-types-variety.avif" alt="A flat-lay arrangement of diverse coins: a Lincoln cent, Buffalo nickel, Walking Liberty half dollar, Morgan silver dollar, a Roman bronze coin, and a colorful modern world coin, arranged on a dark felt background" >}}
 
 ## Your Collecting Journey Starts Here
 

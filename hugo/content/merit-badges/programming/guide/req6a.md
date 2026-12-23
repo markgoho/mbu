@@ -85,8 +85,6 @@ That is normal.
 - **Focus on trends**: Your counselor wants thoughtful research, not fake precision.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/programming-career-pathways.avif" alt="A branching diagram showing several programming-related careers with icons for education, daily duties, and advancement paths" >}}
-
 If the professional path sounds interesting, notice why. Is it the teamwork, the pay, the creativity, the problem solving, or the chance to build something useful? That personal reflection is part of the requirement too.
 
 {{< drg/next-page

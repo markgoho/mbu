@@ -73,8 +73,6 @@ The Outdoor Code's call to be **conservation-minded** is a direct charge to prac
 For your counselor discussion, do not just list connections — give specific examples from your own life. "Being thrifty connects to sustainability because I started using a reusable water bottle instead of buying disposable ones" is more powerful than "A Scout is thrifty, and sustainability means being thrifty."
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-oath-outdoors.avif" alt="A group of Scouts reciting the Scout Oath at a trailhead before a hike, with a Leave No Trace principles sign visible nearby" >}}
-
 {{< drg/external-link
     title="Leave No Trace Center for Outdoor Ethics"
     url="https://lnt.org/"

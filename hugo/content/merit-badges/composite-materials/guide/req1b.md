@@ -54,8 +54,6 @@ Proper storage keeps materials usable, prevents accidents, and protects the envi
 MEKP catalyst (methyl ethyl ketone peroxide) is an organic peroxide and one of the most dangerous chemicals in a composites shop. A spill of concentrated MEKP can ignite on contact with certain materials. It must always be stored separately from resins, away from heat, and handled with extreme care. Never add resin to catalyst — always add catalyst to resin.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/composite-materials-storage.avif" alt="A well-organized workshop storage area showing labeled shelves for composite materials: resin containers on one shelf, hardener on a separate shelf, rolled fiberglass fabric stored horizontally, and a red flammable liquids cabinet for solvents" >}}
-
 ## Disposal: Environmental Responsibility
 
 Composite materials cannot be poured down a drain, tossed in a regular trash can, or dumped outside. Many components are classified as **hazardous waste** under federal and state environmental regulations.

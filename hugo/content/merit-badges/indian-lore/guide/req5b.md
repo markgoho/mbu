@@ -40,8 +40,6 @@ You do not need to understand everything at once. Choose a few things to notice 
 
 The last question matters most. Your discussion with your counselor should make clear that Native cultures are living cultures, not museum pieces.
 
-{{< drg/image src="images/powwow-etiquette-scene.avif" alt="Contemporary Native gathering showing arena, audience, and respectful guest observation areas." >}}
-
 {{< drg/video
     title="Celebration of Powwow | The Living History of Native American Gatherings — NBC News"
     url="https://www.youtube.com/watch?v=N2CmYbpjIz8" >}}

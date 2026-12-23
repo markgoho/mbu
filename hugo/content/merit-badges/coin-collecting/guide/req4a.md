@@ -51,8 +51,6 @@ The year 2009 marked the 200th anniversary of Lincoln's birth and the 100th anni
 The 2009 Lincoln cents are still relatively easy to find, but they were produced in smaller quantities than normal because fewer cents were needed during the 2008–2009 economic recession. Check coin rolls from your bank — you may still find them. If not, a coin dealer or online seller can supply all four designs for a few dollars.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/lincoln-cent-reverses.avif" alt="Side-by-side comparison showing three Lincoln cent reverse designs: the Lincoln Memorial (1959-2008), one of the four 2009 bicentennial designs (log cabin), and the Union Shield (2010-present), each clearly labeled with years and designer initials" >}}
-
 ## Finding the Designer Initials
 
 Part of this requirement asks you to locate the designer's name and initials on each coin. Here is a quick reference:

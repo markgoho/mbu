@@ -19,14 +19,6 @@
       "v": "6f089d49"
     },
     {
-      "id": "digital-safety-awareness",
-      "file": "req1.md",
-      "description": "A teenager in a clean Scout uniform sitting at a desk with a parent beside them, both looking at a laptop screen together. The setting is a well-lit home office with bookshelves in the background. Both have attentive, focused expressions. No visible text on the laptop screen.",
-      "width": 800,
-      "height": 447,
-      "v": "d95ab3ec"
-    },
-    {
       "id": "computing-timeline",
       "file": "req2a.md",
       "style": "infographic",
@@ -117,15 +109,6 @@
       "v": "2588c85b"
     },
     {
-      "id": "apps-in-daily-life",
-      "file": "req4b.md",
-      "style": "illustrated",
-      "description": "An illustrated smartphone shown at a slight angle displaying a grid of colorful generic app icons on its screen. The icons are organized in four rows of three, representing different categories: messaging bubble icons in the top row, document and spreadsheet icons in the second row, map pin and compass icons in the third row, and music note and film reel icons in the bottom row. Clean flat illustration style with rounded icon shapes. No real brand logos or text.",
-      "width": 800,
-      "height": 447,
-      "v": "9339c30b"
-    },
-    {
       "id": "malware-types-overview",
       "file": "req4c.md",
       "style": "infographic",
@@ -160,15 +143,6 @@
       "width": 800,
       "height": 447,
       "v": "8f9f241f"
-    },
-    {
-      "id": "https-browser-indicators",
-      "file": "req5c.md",
-      "style": "annotated-photo",
-      "description": "A close-up view of a web browser address bar showing a secure connection. Three callout bubbles point to key elements: one points to the padlock icon on the left of the URL, one points to the https prefix in the URL text, and one points to a dropdown panel showing certificate details like issuer name and expiration date. The browser chrome is shown in a modern minimal style. Only three callout labels total.",
-      "width": 800,
-      "height": 447,
-      "v": "fcd33b47"
     },
     {
       "id": "digital-projects-collage",

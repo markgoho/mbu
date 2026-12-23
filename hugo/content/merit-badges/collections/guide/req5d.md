@@ -101,8 +101,6 @@ Learn to grade your own items before paying for professional grading. Study phot
 
 Professional grading removes subjectivity. When two collectors disagree about whether a coin is VF-35 or EF-40, a professional grading service provides a definitive answer — and that answer directly affects the price. For high-value items, the cost of professional grading (typically $15–$50 per item) is easily justified.
 
-{{< drg/image src="images/grading-scale-visual.avif" alt="An educational diagram showing a single type of collectible item (like a coin) at five different grades from Poor to Mint State, with labeled arrows pointing to the specific signs of wear that distinguish each grade" >}}
-
 {{< drg/external-link
     title="NGC — Coin Grading Scale"
     url="https://www.ngccoin.com/coin-grading/grading-scale/"

@@ -85,8 +85,6 @@ Good storage protects against five enemies of collectibles:
 - Pest prevention: Keep food away from storage areas and inspect regularly.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/preservation-supplies.avif" alt="An array of archival preservation supplies laid out on a table: acid-free album pages, cotton gloves, stamp tongs, coin capsules, penny sleeves, top-loaders, and a soft felt pad" >}}
-
 {{< drg/external-link
     title="American Institute for Conservation — Caring for Your Treasures"
     url="https://www.culturalheritage.org/resources/caring-for-your-treasures"

@@ -115,8 +115,6 @@ Explorers learn from setbacks.
 - **If you reached only part of the objective**, describe what you would do differently next time.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/expedition-report-layout.avif" alt="Two-page expedition report layout showing objectives, notes, map, findings, problems, and conclusion" >}}
-
 By the time you finish this requirement, you will have done something many people only talk about: planned, completed, and documented a real exploration activity.
 
 {{< drg/next-page

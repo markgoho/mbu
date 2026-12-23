@@ -91,10 +91,6 @@ Pick the career that interests you most and dig into the details. Your counselor
 - What can experienced professionals earn?
 - What are the advancement paths? (Senior drafter, lead designer, project manager, engineering manager)
 
-{{< drg/image src="images/drafting-career-paths.avif" alt="An infographic showing three career paths branching from a central drafting skills hub to architectural, mechanical, and electrical engineering careers" >}}
-
-{{< drg/image src="images/drafting-salary-outlook.avif" alt="Infographic showing drafting career facts: entry with associate degree, median salary around $60,000, and stable demand across industries" >}}
-
 {{< drg/external-link
     title="U.S. Bureau of Labor Statistics — Drafters"
     url="https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm"

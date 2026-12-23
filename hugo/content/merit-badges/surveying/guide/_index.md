@@ -11,8 +11,6 @@ Surveying is the science of figuring out exactly where things are on the land. S
 
 A good surveyor is part detective, part mathematician, and part outdoor problem-solver. You will practice safe fieldwork, use real measuring methods, sketch a scaled map, and see how modern tools like GPS, drones, and laser scanning are changing the profession.
 
-{{< drg/image src="images/surveying-overview-field-crew.avif" alt="Two surveyors using a tripod-mounted total station and prism pole on an open lot with corner stakes visible" >}}
-
 ## Then and Now
 
 ### Then

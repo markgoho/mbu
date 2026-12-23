@@ -180,8 +180,6 @@ Documentation is what turns an experience into exploration. Without records, dis
     url="https://matadornetwork.com/notebook/the-7-fundamentals-of-documenting-your-travels/"
     description="Offers practical ideas for recording what happens so you can share a clear story and useful evidence afterward." >}}
 
-{{< drg/image src="images/expedition-planning-board.avif" alt="Expedition planning board organizing route, schedule, budget, hazards, gear, and team roles in one layout" >}}
-
 If Requirement 6 feels long, that is because real exploration depends on strong planning. The next requirement asks you to turn these ideas into preparations for your own expedition.
 
 {{< drg/next-page

@@ -13,16 +13,6 @@
       "v": "adebd06c"
     },
     {
-      "id": "geocache-types-overview",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Four-panel comparison layout with minimal text. Panel 1 shows a traditional cache hidden under natural cover beside a trail. Panel 2 shows a puzzle cache with a printed clue sheet and coordinates puzzle on a clipboard. Panel 3 shows an urban cache search in a public park with nearby bystanders and a discreet seeker. Panel 4 shows a small trackable item with a tag being moved between two cache containers. Clean educational composition, easy-to-distinguish scenes, no branding or logos, no dense text.",
-      "value": "Four distinct geocaching formats shown side by side so readers can immediately recognize how traditional, puzzle, urban, and trackable-based experiences differ — category distinctions easier to grasp visually than through prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "35cfedc1"
-    },
-    {
       "id": "buried-vs-hidden-cache-comparison",
       "file": "req2.md",
       "style": "comparison",
@@ -83,16 +73,6 @@
       "v": "ebab3a2d"
     },
     {
-      "id": "cache-maintenance-cycle",
-      "file": "req8c.md",
-      "style": "diagram",
-      "description": "Circular workflow diagram with five stages around a center icon of a cache container: publish cache, review logs, inspect site, replace wet or damaged supplies, archive when no longer maintainable. Use arrows showing the cycle and keep each label very short. Clean educational style, horizontal text only, no branding.",
-      "value": "Shows cache ownership as a repeating responsibility cycle rather than a one-time action, helping readers grasp the long-term stewardship pattern visually",
-      "width": 800,
-      "height": 447,
-      "v": "367f850e"
-    },
-    {
       "id": "cito-before-and-after-cleanup",
       "file": "req8d.md",
       "style": "comparison",
@@ -101,16 +81,6 @@
       "width": 800,
       "height": 447,
       "v": "b0faadb4"
-    },
-    {
-      "id": "geohunt-course-layout",
-      "file": "req9.md",
-      "style": "diagram",
-      "description": "Bird's-eye course diagram for a youth geohunt in a park or camp setting. Show a clearly marked start area, four waypoints in a loop, leader supervision positions, and a safe walking route that avoids hazards. Include simple icons for trees, trail, open field, and gathering area. Labels must be very short and horizontal. No branding or dense text.",
-      "value": "Bird's-eye spatial layout shows waypoint sequence, supervision coverage, and safe routing all at once — relationships that are difficult to communicate clearly in paragraph form",
-      "width": 800,
-      "height": 447,
-      "v": "940cc60c"
     },
     {
       "id": "advanced-cache-types-overview",

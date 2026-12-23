@@ -23,8 +23,6 @@ That comparison is where design insight lives.
 
 ### Separate Outcome from Opinion
 
-{{< drg/image src="images/prediction-vs-results-analysis-board.avif" alt="Analysis board comparing the original game, predicted effects, and actual results to help explain how accurate rule-change predictions were." >}}
-
 Start with facts. Did the game speed up? Did players cooperate more? Did one team gain a large advantage? Did confusion increase? Once you describe those outcomes, then explain whether that was good, bad, or just interesting.
 
 This matters because a change can “work” in one sense and fail in another. Maybe it made the game faster, just like you predicted, but it also made it less fair. Both observations belong in your analysis.

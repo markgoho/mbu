@@ -11,7 +11,7 @@ Someone just stole 150 million people's personal data — names, addresses, Soci
 
 Cybersecurity is the practice of protecting computers, networks, programs, and data from unauthorized access, damage, or theft. Every time you unlock your phone, log into a game, or send a message, layers of security work behind the scenes to keep your information safe. This merit badge teaches you how those protections work — and how to be part of the solution instead of part of the problem.
 
-{{< drg/image src="images/cybersecurity-digital-shield.avif" alt="A glowing digital shield icon overlaid on a network of connected devices including a laptop, smartphone, smart home hub, and gaming console" >}}
+{{< drg/image src="images/cybersecurity-digital-shield.avif" alt="A glowing shield in the middle of four connected devices: two laptops, a Wi-Fi router and a game console" >}}
 
 ## Then and Now
 
@@ -72,8 +72,6 @@ OpSec is the area where you personally have the most power. You cannot control e
 This is the area most directly relevant to your daily life. Personal security covers protecting your own devices, accounts, and identity online. It includes choosing strong passwords, recognizing phishing attempts, securing your home Wi-Fi, backing up your data, and managing your digital footprint — the trail of information you leave behind as you use the internet.
 
 Everything you learn in this merit badge ties back to personal security. Even if you never work in cybersecurity professionally, these skills will protect you for the rest of your life.
-
-{{< drg/image src="images/cybersecurity-domains-overview.avif" alt="Five domains of cybersecurity: Network Security, Application Security, Information Security, Operational Security, and Personal Security" >}}
 
 {{< drg/next-page
     text="Now that you know what cybersecurity is and why it matters"

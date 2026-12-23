@@ -46,8 +46,6 @@ Some of the most exciting programming happens when code leaves the screen and af
 
 That opens the door to projects connected to Scouting life, such as a campsite weather display, a gear checklist app, a simple trail-condition dashboard, or a hydration reminder system.
 
-{{< drg/image src="images/scout-physical-computing-project.avif" alt="A Scout testing a simple microcontroller project with sensors and a small display on a camp table" >}}
-
 ## Real-World Experiences
 
 {{< drg/checklist title="Programming experiences worth trying" subtitle="Each one helps you keep learning after the badge" >}}

@@ -11,15 +11,6 @@
       "v": "064eaf5f"
     },
     {
-      "id": "drafting-types-trio",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Three-panel comparison image. Left panel: a clean architectural floor plan showing rooms, walls, doors, and dimension lines on white paper. Center panel: a mechanical orthographic drawing showing front, top, and side views of a simple bracket with dimensions. Right panel: an electrical schematic diagram with standard component symbols including resistors, capacitors, and a battery. Each panel is clearly distinct with professional drafting quality.",
-      "width": 800,
-      "height": 447,
-      "v": "42ab6859"
-    },
-    {
       "id": "cad-3d-model-screen",
       "file": "_index.md",
       "description": "A large computer monitor displaying a 3D CAD model of a mechanical assembly with multiple parts in different colors, dimension callouts visible, and a toolbar along one side. The screen sits on a modern desk in an office environment with natural light from a window.",
@@ -90,15 +81,6 @@
       "v": "a75ecbba"
     },
     {
-      "id": "cad-vs-manual-tools",
-      "file": "req3.md",
-      "style": "comparison",
-      "description": "Split comparison. Left side: traditional manual drafting tools arranged neatly on a drawing board — T-square, triangle, compass, mechanical pencil, architect's scale, eraser, and a partially completed hand drawing. Right side: a modern computer workstation with dual monitors showing CAD software, a mouse, keyboard, and the same drawing displayed digitally with crisp lines and automatic dimensions. Equal lighting on both sides.",
-      "width": 800,
-      "height": 447,
-      "v": "67fc2efd"
-    },
-    {
       "id": "redlined-drawing-example",
       "file": "req4.md",
       "style": "annotated-photo",
@@ -117,15 +99,6 @@
       "v": "bdefa558"
     },
     {
-      "id": "manual-vs-cad-comparison",
-      "file": "req5.md",
-      "style": "comparison",
-      "description": "Split comparison of the same simple mechanical bracket drawing. Left side: a hand-drawn pencil version on white drafting paper with visible construction lines, hand-written dimensions, and slight imperfections characteristic of manual drafting. Right side: the same bracket drawn in CAD with perfectly straight lines, precise automated dimensions, and crosshatch fill in the section view. Both drawings show the same object but demonstrate the visual difference between manual and digital methods.",
-      "width": 800,
-      "height": 447,
-      "v": "605cf73c"
-    },
-    {
       "id": "cad-revision-ease",
       "file": "req5.md",
       "style": "comparison",
@@ -135,47 +108,12 @@
       "v": "5daeb2dd"
     },
     {
-      "id": "scout-lettering-project",
-      "file": "req6.md",
-      "description": "A teenager at a desk carefully hand-lettering Gothic text on a formatted drawing sheet with visible border and title block. Light blue guidelines are drawn across the sheet. The teenager holds a mechanical pencil at a slight angle, concentrating on forming uniform letters. A soft eraser and a ruler sit beside the sheet. Natural light from a window, focused composition.",
-      "width": 800,
-      "height": 447,
-      "v": "861a86e0"
-    },
-    {
       "id": "professional-drafting-office",
       "file": "req7.md",
       "description": "A modern engineering office with two large widescreen monitors on a desk showing CAD drawings of architectural floor plans. A large-format plotter printer against the wall is printing a full-size engineering drawing. Two engineers in business casual clothing stand nearby discussing a printed drawing spread on a table. The office has bright fluorescent lighting and technical reference materials on shelves.",
       "width": 800,
       "height": 447,
       "v": "75159f98"
-    },
-    {
-      "id": "drafting-tools-evolution",
-      "file": "req7.md",
-      "style": "comparison",
-      "description": "Split comparison showing drafting tool evolution. Left side: a vintage drafting setup with a wooden drawing board, T-square, ink ruling pen, compass, French curves, and a roll of vellum paper, all arranged in warm sepia-toned lighting suggesting the past. Right side: a modern CAD workstation with a high-resolution monitor showing a 3D model, a graphics tablet with stylus, and a 3D printer producing a prototype in the background. Bright, modern lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "a12972dd"
-    },
-    {
-      "id": "drafting-career-paths",
-      "file": "req8.md",
-      "style": "infographic",
-      "description": "Infographic showing three career paths branching from a central hub labeled 'Drafting Skills.' Left branch leads through 'Architectural Drafter' to 'Architect' with icons of buildings. Center branch leads through 'Mechanical Drafter' to 'Mechanical Engineer' with icons of gears. Right branch leads through 'Electrical Drafter' to 'Electronics Engineer' with icons of circuits. Each branch has small milestone markers showing education levels: 'Associate Degree,' 'Bachelor's Degree,' 'Professional License.' Clean, modern design with blue and gray color palette.",
-      "width": 800,
-      "height": 447,
-      "v": "42dc7136"
-    },
-    {
-      "id": "drafting-salary-outlook",
-      "file": "req8.md",
-      "style": "infographic",
-      "description": "Simple infographic showing drafting career facts. Three horizontal rows with icons. Row 1: a graduation cap icon with text 'Entry: Associate Degree (2 years).' Row 2: a dollar sign icon with text 'Median Salary: $60,000/year.' Row 3: an upward arrow icon with text 'Growth: Stable demand across industries.' Clean white background, blue accent colors, modern sans-serif typography, minimal design.",
-      "width": 800,
-      "height": 447,
-      "v": "eda49737"
     }
   ]
 }

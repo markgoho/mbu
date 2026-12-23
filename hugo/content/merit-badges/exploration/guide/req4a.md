@@ -98,8 +98,6 @@ A simple timeline often helps:
 
 That structure keeps your report focused on exploration, not random life details.
 
-{{< drg/image src="images/living-explorer-presentation-board.avif" alt="Scout presentation display showing a living explorer's route map, timeline, and expedition highlights" >}}
-
 If you would rather focus on a mission than a person, the next page may be a better fit.
 
 {{< drg/next-page

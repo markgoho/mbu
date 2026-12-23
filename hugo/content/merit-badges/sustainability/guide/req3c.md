@@ -91,8 +91,6 @@ Changing habits can be hard, and not everyone in your household may be on board 
 - **Lead by example.** When your family sees you eating leftovers, composting scraps, and planning meals, they are more likely to join in.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/food-waste-tracking.avif" alt="A Scout at a kitchen table logging food waste in a notebook, with a small compost bin and organized refrigerator visible in the background" >}}
-
 {{< drg/external-link
     title="Save the Food — NRDC"
     url="https://savethefood.com/"

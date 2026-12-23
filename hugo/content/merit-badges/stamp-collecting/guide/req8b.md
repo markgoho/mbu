@@ -24,8 +24,6 @@ Unlike a standard album sorted in rows, this one asks you to connect each stamp 
 - separate continental maps
 - regional pages such as Africa, Europe, Asia, and the Americas
 
-{{< drg/image src="images/regional-stamp-map-layout.avif" alt="Album page mockup showing a readable regional map with stamps mounted beside labeled countries and uncluttered geographic space preserved" >}}
-
 {{< drg/tip >}}
 If the map becomes too crowded, divide the project by region. A clear set of pages is better than one overcrowded world map.
 {{< /drg/tip >}}

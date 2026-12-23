@@ -153,8 +153,6 @@ To find out what is available near you:
     url="https://earth911.com/"
     description="Search by material type and zip code to find recycling, disposal, and drop-off options near you." >}}
 
-{{< drg/image src="images/reduce-reuse-recycle.avif" alt="A Scout organizing items into three labeled bins — Reduce, Reuse, Recycle — with common household items like bottles, cans, and bags" >}}
-
 ---
 
 From conserving resources, we turn to one of nature's most essential processes.

@@ -73,8 +73,6 @@ Your model should answer basic design questions like:
 
 Then make a materials list for the working prototype you hope to build next.
 
-{{< drg/image src="images/cardboard-model-to-prototype-materials-comparison.avif" alt="Comparison between a rough cardboard model and the real materials needed for a prototype" >}}
-
 ### Think ahead to prototype materials
 
 Your list might include:

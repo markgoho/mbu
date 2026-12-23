@@ -47,8 +47,6 @@ The backs of U.S. bills are just as interesting as the fronts:
 - **$50** — The U.S. Capitol Building
 - **$100** — Independence Hall
 
-{{< drg/image src="images/us-currency-portraits.avif" alt="An infographic showing all seven U.S. currency denominations arranged in order ($1 through $100), each showing the portrait side with the person's name and title labeled beneath, in a clean educational layout" >}}
-
 ## Where U.S. Currency Is Printed
 
 U.S. paper money is produced by the **Bureau of Engraving and Printing (BEP)**, a division of the U.S. Department of the Treasury. The BEP operates two production facilities:

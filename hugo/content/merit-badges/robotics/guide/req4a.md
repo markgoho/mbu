@@ -64,8 +64,6 @@ That statement already includes action, sensor feedback, and programming.
 When you talk with your counselor, bring two ideas instead of one. If your first idea is too large, you can quickly shift to a simpler backup plan without losing momentum.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/robotics-notebook-mission-plan.avif" alt="Open engineering notebook with robot mission statement, sensor notes, and success criteria" >}}
-
 The mission comes first. Next, turn that mission into a design you can actually build.
 
 {{< drg/next-page

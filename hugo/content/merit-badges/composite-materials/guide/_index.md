@@ -29,8 +29,6 @@ New frontiers include 3D-printed composites, bio-based resins derived from plant
 The carbon fibers used in aerospace composites are thinner than a human hair — about 5 to 10 micrometers in diameter — yet a bundle of them can be stronger than steel at a fraction of the weight.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/composite-history-timeline.avif" alt="Timeline showing key milestones in composite materials history from ancient mud bricks to modern carbon fiber aircraft" >}}
-
 ## Get Ready!
 
 This badge puts real tools and real chemistry in your hands. You will learn how fibers and resins work together to create materials stronger than steel, lighter than aluminum, and more versatile than either. Then you will actually build something with them. Along the way, you will pick up safety skills, materials science knowledge, and hands-on fabrication experience that engineers and technicians use every day.

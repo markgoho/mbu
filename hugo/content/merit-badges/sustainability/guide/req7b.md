@@ -95,8 +95,6 @@ When your counselor asks what happens when these systems are disrupted, use a sp
 The key difference: natural disruptions are usually temporary. Human disruptions are often permanent or very long-lasting.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/planetary-systems-web.avif" alt="An illustrated web diagram showing Earth's eight life-support systems connected by arrows, demonstrating their interactions, with Earth at the center" >}}
-
 {{< drg/external-link
     title="Earth's Systems — NASA Climate Kids"
     url="https://climatekids.nasa.gov/menu/big-questions/"

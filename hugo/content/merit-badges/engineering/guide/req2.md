@@ -98,8 +98,6 @@ When you tell your counselor what you learned, structure your presentation like 
 The Haber-Bosch process — an engineering method for converting nitrogen from the air into ammonia for fertilizer — is estimated to support the food supply for roughly half the world's population. Without this single chemical engineering achievement, billions of people alive today could not be fed.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/great-engineering-achievements-montage.avif" alt="A panoramic illustrated scene showing iconic engineering achievements — a large suspension bridge, a rocket launch pad, and a hydroelectric dam — set against a dramatic sky" >}}
-
 {{< drg/image src="images/engineer-research-process.avif" alt="A teenager in a Scout uniform at a library table surrounded by open books, a laptop showing a bridge diagram, and handwritten notes with sketches, actively researching an engineering topic" >}}
 
 {{< drg/external-link

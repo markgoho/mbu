@@ -68,8 +68,6 @@ In most collections, a small number of items account for the majority of the val
 Sometimes research reveals that an item you thought was ordinary is actually valuable — or that something you paid a lot for is worth much less than expected. Both are normal. The collectibles market fluctuates, and prices from a decade ago may not reflect today's reality. Stay curious, keep researching, and let the data guide your expectations.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/value-research-tools.avif" alt="A Scout's desk with value research tools: a Red Book price guide opened to a coin listing, a laptop showing eBay sold listings, and a smartphone displaying a grading service population report" >}}
-
 {{< drg/external-link
     title="eBay — Sold Items Search"
     url="https://www.ebay.com/sch/i.html"

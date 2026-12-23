@@ -29,8 +29,6 @@ Geocaching began in 2000, soon after the U.S. government improved civilian GPS a
 
 Today, geocachers use phones or GPS receivers to search for hidden caches in city parks, forests, trails, historic districts, and public spaces. The technology is newer, but the best habits are old-fashioned: pay attention, respect the land, and be honest in your logging and stewardship.
 
-{{< drg/image src="images/geocache-types-overview.avif" alt="Four-panel overview showing a traditional cache, a puzzle cache, an urban hide with nearby bystanders, and a trackable item moving between caches so readers can see how common geocaching experiences differ" >}}
-
 - **Main tools:** GPS receivers, smartphones, apps, and online cache listings
 - **Main goal:** Combine navigation, exploration, and outdoor ethics
 - **Main lesson:** Technology helps, but judgment still matters most

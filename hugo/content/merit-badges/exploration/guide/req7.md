@@ -102,8 +102,6 @@ The SAFE Checklist helps you go over the four parts of SAFE: **S**upervision, **
 If your pre-expedition check reveals that a route is too risky, the weather window is poor, or your group lacks an important skill, the right answer is to change the plan. Responsible explorers do not force a mission to happen just because it was scheduled.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/scout-safe-checklist-review.avif" alt="Scout and adult leader reviewing a SAFE checklist, route map, and gear before an expedition" >}}
-
 A strong pre-expedition check shows maturity. It proves you understand that good exploration depends on preparation, not luck.
 
 The next requirement is the one you have been building toward: actually going on the expedition.

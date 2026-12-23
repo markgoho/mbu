@@ -87,8 +87,6 @@ When explaining how the Engineer's Code of Ethics connects to the Scout Oath and
 2. **Use real examples** — The Challenger disaster, building collapses from corrupt construction practices, or the Flint water crisis all illustrate why ethics in engineering matter.
 3. **Show that you understand the priority** — Both the Scout Oath and the Engineering Code put service to others above personal gain. A Scout helps other people; an engineer holds public safety paramount.
 
-{{< drg/image src="images/ethics-comparison-chart.avif" alt="An infographic with two columns comparing the Scout Law points on the left with corresponding Engineering Code of Ethics canons on the right, with connecting lines showing parallels" >}}
-
 {{< drg/external-link
     title="NSPE Code of Ethics for Engineers"
     url="https://www.nspe.org/career-growth/nspe-code-ethics-engineers"

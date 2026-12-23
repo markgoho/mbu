@@ -111,8 +111,6 @@ You do not have to wait for college to start building cybersecurity skills:
     url="https://cyber.org/career-exploration/degrees-certifications"
     description="Learn about the education and certification pathways into cybersecurity careers." >}}
 
-{{< drg/image src="images/cybersecurity-career-paths.avif" alt="Career progression infographic showing paths from Entry Level to Security Analyst, Penetration Tester, Forensics Investigator, Security Engineer, and CISO" >}}
-
 {{< drg/next-page
     text="You have explored the career possibilities in cybersecurity"
     teaser="go deeper with extended learning resources, competitions, and organizations."

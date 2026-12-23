@@ -135,8 +135,6 @@ Engineering graduates earn some of the highest starting salaries of any bachelor
 - Prepare to discuss what makes this career interesting to you.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/engineering-career-paths.avif" alt="An infographic showing three engineering career paths — civil, mechanical, and electrical — each as a vertical progression from high school through college, early career, and senior positions, with salary ranges and key milestones" >}}
-
 {{< drg/external-link
     title="Bureau of Labor Statistics — Architecture and Engineering Occupations"
     url="https://www.bls.gov/ooh/architecture-and-engineering/home.htm"

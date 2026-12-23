@@ -135,4 +135,3 @@ These organizations offer resources, volunteer opportunities, and educational ma
     url="https://drawdown.org/"
     description="A research organization that identifies and analyzes the most impactful solutions to climate change, ranked by potential to reduce greenhouse gas emissions." >}}
 
-{{< drg/image src="images/extended-learning-exploration.avif" alt="Scouts participating in a citizen science activity outdoors, photographing plants with smartphones and recording observations in notebooks, in a meadow with wildflowers" >}}

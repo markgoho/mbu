@@ -65,8 +65,6 @@ Age appropriateness is not just about content. It also includes reading level, f
 
 ### Comparing Player Structures
 
-{{< drg/image src="images/game-design-terms-map.avif" alt="Diagram mapping major game design terms around a central game concept to show how ideas like story, balance, pace, and player structure relate." >}}
-
 Several terms on this list ask you to compare two design directions:
 
 - **Single-player vs. multiplayer**: Is the experience built for one person or several?

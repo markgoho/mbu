@@ -78,8 +78,6 @@ Never intentionally download, create, or run malware — even for "research." Ma
     url="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:online-data-security/xcae6f4a7ff015e7d:cyber-attacks/a/computer-malware"
     description="An interactive article explaining different malware types with examples and prevention tips." >}}
 
-{{< drg/image src="images/malware-types-comparison.avif" alt="Comparison chart of six malware types: Virus, Worm, Trojan, Backdoor, Spyware, and Ransomware" >}}
-
 {{< drg/next-page
     text="Now you understand how malware works"
     teaser="learn about a common situation where your data is especially vulnerable — public Wi-Fi."

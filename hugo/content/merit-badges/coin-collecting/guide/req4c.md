@@ -37,8 +37,6 @@ If you compare a pre-1965 and post-1965 dime edge-on, the difference is obvious.
 The design itself did not change in 1965 — only the metal composition. This makes the Roosevelt dime a perfect example of a coin that looks almost identical on the surface but has a completely different story hidden in its edge. Bring both a pre-1965 silver dime and a post-1965 clad dime to show your counselor the difference, if you can find one.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/roosevelt-dime-details.avif" alt="A large, detailed view of a Roosevelt dime showing both obverse and reverse, with labeled callouts pointing to: Roosevelt's portrait, JS initials on neck, LIBERTY text, date, mint mark location, torch on reverse, olive branch, oak branch, and denomination. An edge-on view shows the copper-nickel clad layers" >}}
-
 ## A Design That Endures
 
 Unlike the cent, nickel, and quarter — which have all received new reverse designs in recent decades — the Roosevelt dime has kept essentially the same design since 1946. Minor adjustments have been made (the mint mark moved from the reverse to the obverse in 1968, and the lettering has been slightly refined), but the overall design remains John Sinnock's original vision.

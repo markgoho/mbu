@@ -52,8 +52,6 @@ A rough but clear sketch is more useful than a polished drawing that hides how t
 
 ### Think About Interface Design
 
-{{< drg/image src="images/game-elements-sketch-sheet.avif" alt="Sketch sheet showing rough game element drawings such as a board section, cards, tokens, score tracker, player aid, and menu mockup." >}}
-
 This is where [Req 2](/merit-badges/game-design/guide/req2/) becomes useful again. Your game elements are part of the interface. If your card layout is cluttered, your players may make mistakes. If your score tracker is confusing, players may stop trusting the results. If your field boundaries are unclear, arguments may replace fun.
 
 Good element design reduces friction. It helps the rules feel easier, even when the game itself is thoughtful.

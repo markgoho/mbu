@@ -84,8 +84,6 @@ Pick several items from your collection and be ready to point out their identifi
 - How you use it to identify, catalog, or value the item
 - Why the mark was put there in the first place
 
-{{< drg/image src="images/identification-marks-closeup.avif" alt="A magnified close-up view showing identification marks on collectibles: a coin mint mark, a stamp catalog number, a hallmark on silver, and a serial number on a graded card slab, all labeled with arrows" >}}
-
 {{< drg/external-link
     title="Online Encyclopedia of Silver Marks, Hallmarks & Maker's Marks"
     url="https://www.925-1000.com/"

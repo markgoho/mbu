@@ -159,8 +159,6 @@ The EPA and state environmental agencies issue permits, monitor water quality, a
     title="The Hydrologic Cycle"
     url="https://www.youtube.com/watch?v=ArBYU1SPZ48" >}}
 
-{{< drg/image src="images/water-treatment-facility.avif" alt="An aerial view of a water treatment facility with settling ponds, surrounded by green landscape, with a river flowing nearby" >}}
-
 ---
 
 From water, we move to the ground beneath our feet.

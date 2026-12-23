@@ -96,8 +96,6 @@ Pick three of these technologies to discuss with your counselor. For each one, b
     url="https://www.ibm.com/think/topics/network-security"
     description="An overview of how organizations protect their networks, including multifactor authentication, VPNs, and network segmentation." >}}
 
-{{< drg/image src="images/defense-technologies-layers.avif" alt="Layered defense diagram showing Firewall, IDS/IPS, VPN, Antivirus, and Access Controls from outer to inner" >}}
-
 {{< drg/next-page
     text="You know about the major defense technologies"
     teaser="now learn about one of the simplest and most important defenses — keeping your software updated."

@@ -73,8 +73,6 @@ Some collectors focus on paintings, pottery, or furniture from a specific period
 
 Vinyl records, enamel pins, stickers, sneakers, Lego sets, patches, keychains, vintage video games — if it exists, someone collects it. Niche collections can be the most rewarding because you often become an expert in a subject that few others know deeply.
 
-{{< drg/image src="images/collection-variety-grid.avif" alt="A grid showing six types of collections: stamps in an album, coins in a display case, colorful mineral specimens, trading cards in protective sleeves, vintage comic books, and vinyl records on a shelf" >}}
-
 {{< drg/next-page
     text="Now that you have a sense of how broad and exciting the world of collecting can be"
     teaser="learn how to write a compelling report about your own collection."

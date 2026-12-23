@@ -76,8 +76,6 @@ Bee, wasp, hornet, ant, and spider problems range from annoying to life-threaten
 
 Ticks are a surveying hazard because crews work in grass, brush, and woods where ticks wait to latch onto clothing or skin. Use tweezers to remove a tick close to the skin with steady pressure. Then wash the area and tell an adult leader or parent so the bite can be monitored.
 
-{{< drg/image src="images/tick-check-after-fieldwork.avif" alt="Scout checking socks and pant legs for ticks after brushy fieldwork with survey gear nearby" >}}
-
 {{< drg/be-prepared title="If your work area is full of brush" >}}
 Before you begin, tuck pant legs into socks if needed, use insect repellent as directed, and choose a break spot away from tall grass. When the session ends, do a full tick check before riding home.
 {{< /drg/be-prepared >}}

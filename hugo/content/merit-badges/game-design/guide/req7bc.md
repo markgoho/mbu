@@ -36,8 +36,6 @@ As you observe, resist the urge to help. If players misread a rule, skip a setup
 
 ### Requirement 7c: Reflect and Improve
 
-{{< drg/image src="images/blind-playtest-observation-scene.avif" alt="Blind playtest scene showing new players using a prototype and written instructions while the designer watches silently and takes notes." >}}
-
 {{< drg/requirement number="7c" />}}
 
 This final conversation is about growth. Your notebook should show the journey from concept to prototype to revised design. Your counselor is not only looking at the finished game. They are also looking at how you learned from the process.

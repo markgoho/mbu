@@ -83,8 +83,6 @@ Set a routine — maybe every time you acquire a new item, or once a month for a
 - Photo: At least one clear image linked or attached.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/cataloging-methods-comparison.avif" alt="An infographic showing three cataloging methods side by side: a physical notebook with handwritten entries, a spreadsheet on a laptop screen, and a mobile phone with a specialized collection app" >}}
-
 {{< drg/external-link
     title="Numista — Free Online Coin Catalog"
     url="https://en.numista.com/"

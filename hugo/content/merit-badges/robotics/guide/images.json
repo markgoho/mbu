@@ -14,17 +14,6 @@
       "v": "6e74462c"
     },
     {
-      "id": "robotics-ppe-bench",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Instructional workshop scene showing a Scout at a robotics workbench wearing safety glasses and closed-toe shoes, long hair secured, no dangling jewelry, tools neatly organized, power disconnected on the robot, with short callouts for eye protection, tidy workspace, and safe clothing, no branding or visible organizational text",
-      "value": "Shows the combination of correct protective gear, secured clothing, and tidy bench setup in one glance — a full safety posture that text alone cannot demonstrate as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "5529610e"
-    },
-    {
       "id": "robot-mobility-types",
       "file": "req2.md",
       "style": "diagram",
@@ -45,17 +34,6 @@
       "width": 800,
       "height": 447,
       "v": "184f56a8"
-    },
-    {
-      "id": "robotics-notebook-mission-plan",
-      "file": "req4a.md",
-      "style": "annotated-photo",
-      "verb_family": "create",
-      "description": "Top-down view of an open engineering notebook on a clean table with a small robot sketch, a short mission statement, labeled sensor note, and simple success criteria checklist, pencil and ruler nearby, with subtle callouts for task, sensor feedback, and success definition, no branding or visible organizational text",
-      "value": "Shows how a clear robot mission is organized on the page with task, sensor role, and success criteria together — planning structure is easier to model visually than from prose",
-      "width": 800,
-      "height": 447,
-      "v": "5dff6577"
     },
     {
       "id": "robotics-design-sketch",

@@ -64,8 +64,6 @@ Composites have moved from specialty applications to mainstream manufacturing:
 - **3D-printed composites** — continuous fiber 3D printers now lay carbon fiber directly into parts, eliminating the need for molds
 - **Recyclable thermoplastics** — new resin systems that can be melted and reformed, addressing the long-standing problem of composite waste
 
-{{< drg/image src="images/composite-evolution-examples.avif" alt="Four examples showing the evolution of composites: an ancient mud brick with visible straw fibers, a WWII-era fiberglass boat hull, a carbon fiber F1 car monocoque, and a modern wind turbine blade being transported on a flatbed truck" >}}
-
 {{< drg/video
     title="Intro to Composites"
     url="https://youtu.be/WYqCnEvTRUQ" >}}

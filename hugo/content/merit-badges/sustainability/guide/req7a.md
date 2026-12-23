@@ -121,8 +121,6 @@ Pick the goal that interests you most and research it in depth. For your discuss
 The official UN SDG website has dedicated pages for each goal with current data, stories, and progress reports. Use these as your primary research source — the information is authoritative and frequently updated.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/un-sdg-goals-display.avif" alt="A colorful display of the United Nations 17 Sustainable Development Goals icons arranged in a grid, with a Scout studying them at a library table" >}}
-
 {{< drg/external-link
     title="United Nations Sustainable Development Goals"
     url="https://sdgs.un.org/goals"

@@ -40,8 +40,6 @@ Your counselor needs to see that you can care for the cache for three months. A 
 
 A weak plan says, "I will check it sometimes." A strong plan says, "I will review logs each week, inspect the container in person when needed, replace damaged materials quickly, and archive the cache if I can no longer maintain it responsibly."
 
-{{< drg/image src="images/cache-maintenance-cycle.avif" alt="Circular maintenance workflow showing publish, monitor logs, inspect the container, replace wet or damaged supplies, and archive when ownership ends so readers can see cache care as an ongoing cycle" >}}
-
 {{< drg/checklist title="Three-Month Maintenance Plan" subtitle="What your counselor should see in your plan" >}}
 - **Check logs regularly:** Review the listing often enough to spot problems quickly.
 - **Inspect the cache when needed:** Respond to wet containers, missing logs, or repeated DNFs.

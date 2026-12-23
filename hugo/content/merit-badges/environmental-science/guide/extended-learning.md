@@ -61,7 +61,7 @@ One of the most impactful things a Scout can do for the environment is create ha
 
 A pollinator garden also makes an excellent Eagle Scout service project, conservation project, or community service initiative. Contact your local extension office for advice on plants, and consider partnering with a school, park, or community center.
 
-{{< drg/image src="images/citizen-science-collage.avif" alt="A Scout using a phone to photograph a wildflower for iNaturalist, with a bird flying overhead and a rain gauge mounted on a post nearby" >}}
+{{< drg/image src="images/citizen-science-collage.avif" alt="A Scout uses a phone to photograph a purple wildflower for identification. A bluebird sits on a fence post, and a rain gauge is mounted on a post beside the Scout" >}}
 
 ### E. Real-World Experiences
 

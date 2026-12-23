@@ -55,8 +55,6 @@ Mechanical drafting covers machines, tools, vehicles, and manufactured parts. A 
 
 Electrical drafters produce schematic diagrams — drawings that use standardized symbols to represent components like resistors, capacitors, transistors, and switches. A schematic does not show what a circuit looks like physically; it shows how the components connect electrically. If you have ever built a circuit from a kit, the instruction diagram was an electrical schematic.
 
-{{< drg/image src="images/drafting-types-trio.avif" alt="Three-panel comparison showing an architectural floor plan, a mechanical orthographic drawing, and an electrical schematic diagram" >}}
-
 ### Civil Drafting
 
 Civil drafters work on infrastructure projects — roads, bridges, dams, water systems, and land surveys. Their drawings include topographic maps showing elevation contours, site plans for construction projects, and profile views of roads and pipelines.

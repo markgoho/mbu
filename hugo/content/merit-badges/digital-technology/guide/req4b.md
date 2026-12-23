@@ -55,8 +55,6 @@ These apps help you get work done:
 - **Scoutbook** — tracking merit badges, rank advancement, and service hours
 - **Hiking apps** (AllTrails) — finding trails, tracking hikes, downloading offline maps for areas without cell service
 
-{{< drg/image src="images/apps-in-daily-life.avif" alt="Illustrated smartphone screen showing a grid of colorful app icons organized by category" >}}
-
 ## Explaining How Each One Helps
 
 When you talk to your counselor, go beyond just naming the app. Explain the **specific benefit** it provides. Here is the difference:

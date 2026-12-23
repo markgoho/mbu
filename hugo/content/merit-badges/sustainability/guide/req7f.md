@@ -81,8 +81,6 @@ Climate change is not a separate problem from sustainability — it is woven int
 Climate change is increasing the frequency of extreme weather events — heat waves, hurricanes, wildfires, and severe storms. Stay informed about weather conditions in your area, especially before outdoor activities. Know your community's emergency plans and have a family preparedness kit ready.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/temperature-change-globe.avif" alt="A stylized globe showing temperature change patterns over 100 years, with color gradients from blue (cooler) to red (warmer), with the Arctic showing the most intense warming" >}}
-
 {{< drg/external-link
     title="NASA Global Climate Change — Vital Signs"
     url="https://climate.nasa.gov/"

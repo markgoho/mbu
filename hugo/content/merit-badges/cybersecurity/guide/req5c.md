@@ -144,8 +144,6 @@ Pick options that you have the equipment and access to complete. Here is a sugge
 - **Option 4 (virus scan)** + **Option 5 (processes)** + **Option 6 (network connections)** — a trio focused on understanding what is happening on your computer
 - **Option 7 (backup)** + **Option 8 (home network)** + **Option 9 (find a vulnerability)** — a trio that protects your whole household
 
-{{< drg/image src="images/system-security-hands-on.avif" alt="A teenager at a computer with floating panels showing a password manager, authenticator app, and terminal with running processes" >}}
-
 {{< drg/next-page
     text="You have strengthened your system security"
     teaser="now explore the science of keeping secrets — cryptography."

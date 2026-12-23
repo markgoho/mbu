@@ -140,8 +140,6 @@ Always visit restoration sites with a parent or guardian. Stay on designated pat
 
 {{< drg/image src="images/bald-eagle-recovery.avif" alt="A bald eagle soaring over a river valley with a healthy forest below, symbolizing species recovery" >}}
 
-{{< drg/image src="images/scout-habitat-restoration.avif" alt="Scouts in work clothes planting native seedlings at a habitat restoration site along a stream, with a natural resource professional guiding them" >}}
-
 ---
 
 Species need healthy ecosystems. Healthy ecosystems need us to reduce pollution and use resources wisely.
