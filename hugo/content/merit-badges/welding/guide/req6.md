@@ -59,7 +59,7 @@ This is one of the classic beginner welding exercises because it teaches bead sp
 
 {{< drg/requirement number="6c" />}}
 
-A tack weld is a small weld that holds the parts in alignment before the full weld is made. In a butt joint, the edges meet in the same plane. Your tacks should hold the plates square and keep the gap and alignment acceptable for the full weld.
+A tack weld is a small weld that holds the parts in alignment before the full weld is made. In a butt joint, the edges meet in the same plane. "Square groove" means the edges are straight, not cut at an angle. Tacks are usually ¼ to ½ inch long, with one at each end of the joint. Your tacks should hold the plates square and keep the gap and alignment acceptable for the full weld.
 
 ### What makes a good tack
 
@@ -101,9 +101,11 @@ A T joint places one piece against another at roughly a right angle. The weld th
 
 The tack stage is where your counselor can still help you fix fit-up problems. If the pieces are not square or the root area is poor, the full weld will only lock those mistakes in place.
 
+After your counselor has checked the tacks, weld a fillet along **both sides** of the joint.
+
 ### What to think about during the fillet weld
 
-- Keep the work angle aimed to reach both members of the joint.
+- Keep a work angle of about 45 degrees so the weld reaches both plates.
 - Watch for equal fusion into both plates.
 - Do not rush the corners or the ends.
 
@@ -116,6 +118,8 @@ The tack stage is where your counselor can still help you fix fit-up problems. I
 {{< drg/requirement number="6f" />}}
 
 In a lap joint, one plate overlaps another. This setup changes how heat moves through the metal, and beginners sometimes melt the edge of the top piece if they stay too long in one place.
+
+Have your counselor check the tacks first. Then weld a fillet on **both sides**: one on the top, and one on the back after you turn the plates over with pliers.
 
 ### What to focus on in a lap joint
 
