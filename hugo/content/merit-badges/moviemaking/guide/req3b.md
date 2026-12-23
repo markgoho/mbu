@@ -28,7 +28,7 @@ The zoom ring changes focal length. Turning it makes the frame go wider or tight
 
 ### 2. Focus ring
 
-The focus ring controls what looks sharp. If focus is wrong, even a well-composed shot can become unusable. As focal length changes, focus may need attention too, especially on more advanced lenses.
+The focus ring controls what looks sharp. If focus is wrong, even a well-composed shot can become unusable. On many zoom lenses, changing the focal length also shifts the focus, so check your focus again after you zoom.
 
 ### 3. Aperture or iris control
 

@@ -43,10 +43,6 @@ Spread the tripod legs wide enough to feel stable, especially outdoors. A tall, 
     title="7 Tripod Tricks for Filmaking (video)"
     url="https://youtu.be/pAvn034VcCg" >}}
 
-{{< drg/video
-    title="Camera Panning (video)"
-    url="https://youtu.be/Km7Rfpda_Lw" >}}
-
 ## Requirement 2c2
 
 {{< drg/inherited-requirement number="2c2" req_path="2.c.2" />}}
@@ -62,6 +58,12 @@ Start with your body balanced and your tripod or stance ready. Pick a clear begi
 ### Common mistakes
 
 Beginners often start moving before the shot begins or stop abruptly at the end. Hold still for a moment before and after the move so editing is easier.
+
+{{< drg/image src="images/pan-turns-on-the-tripod.avif" alt="Camera on a tripod seen from above, turning from a start view on the left to an end view on the right while the tripod stays in place" caption="Pick your start and end frames before you record." >}}
+
+{{< drg/video
+    title="Camera Panning (video)"
+    url="https://youtu.be/Km7Rfpda_Lw" >}}
 
 ## Requirement 2c3
 
@@ -87,32 +89,6 @@ Busy backgrounds, cut-off body parts, and too much empty space can weaken the sh
     title="Frame it Right Essential Framing (short video)"
     url="https://www.youtube.com/shorts/DAwz2Wnrr90?feature=share" >}}
 
-{{< drg/image src="images/pan-turns-on-the-tripod.avif" alt="Camera on a tripod seen from above, turning from a start view on the left to an end view on the right while the tripod stays in place" caption="Pick your start and end frames before you record." >}}
-
-{{< drg/video
-    title="Filmmaking 101: 5 Camera Angles (video)"
-    url="https://youtu.be/nfHvSnILXl0?si=9ObCi1MwUvu3CHyW" >}}
-
-{{< drg/video
-    title="12 CAMERA ANGLES to Enhance Your Films (video)"
-    url="https://youtu.be/SlNviMsi0K0" >}}
-
-{{< drg/video
-    title="Ultimate Guide to Cinematic Lighting (video)"
-    url="https://youtu.be/r2nD_knsNrc" >}}
-
-{{< drg/video
-    title="Zack Snyder Justice League Martian Man Hunter Meets Lois (video)"
-    url="https://youtu.be/zdZ2zza5WbY?si=m3eF-8tZrS-NaOC5" >}}
-
-{{< drg/video
-    title="5 Tips for Shooting Handheld Videos (video)"
-    url="https://youtu.be/LuJdvwm8-0k" >}}
-
-{{< drg/video
-    title="Birdman: Anatomy of a Scene (video)"
-    url="https://youtu.be/PVmaJAmQ3yQ" >}}
-
 ## Requirement 2c4
 
 {{< drg/inherited-requirement number="2c4" req_path="2.c.4" />}}
@@ -128,6 +104,14 @@ Ask what the audience should feel in that moment. For a ceremony, a respectful e
 ### Common mistakes
 
 Do not pick unusual angles just because they look fancy. If the angle hides important action or confuses the viewer, it is not helping.
+
+{{< drg/video
+    title="Filmmaking 101: 5 Camera Angles (video)"
+    url="https://youtu.be/nfHvSnILXl0?si=9ObCi1MwUvu3CHyW" >}}
+
+{{< drg/video
+    title="12 CAMERA ANGLES to Enhance Your Films (video)"
+    url="https://youtu.be/SlNviMsi0K0" >}}
 
 ## Requirement 2c5
 
@@ -149,6 +133,14 @@ Avoid harsh backlight, mixed light colors, and strong overhead shadows across th
 Use lighting gear carefully. Keep hot lamps away from fabric, do not overload outlets, and tape down cables so no one trips during filming.
 {{< /drg/safety-first >}}
 
+{{< drg/video
+    title="Ultimate Guide to Cinematic Lighting (video)"
+    url="https://youtu.be/r2nD_knsNrc" >}}
+
+{{< drg/video
+    title="Zack Snyder Justice League Martian Man Hunter Meets Lois (video)"
+    url="https://youtu.be/zdZ2zza5WbY?si=m3eF-8tZrS-NaOC5" >}}
+
 ## Requirement 2c6
 
 {{< drg/inherited-requirement number="2c6" req_path="2.c.6" />}}
@@ -169,6 +161,14 @@ Too much shake makes viewers work harder than they should. Handheld is a style c
     title="The American Society of Cinematographers"
     url="https://theasc.com"
     description="Cinematography resources and interviews that can help you understand why professionals choose specific camera techniques." >}}
+
+{{< drg/video
+    title="5 Tips for Shooting Handheld Videos (video)"
+    url="https://youtu.be/LuJdvwm8-0k" >}}
+
+{{< drg/video
+    title="Birdman: Anatomy of a Scene (video)"
+    url="https://youtu.be/PVmaJAmQ3yQ" >}}
 
 ## Pulling It All Together
 
