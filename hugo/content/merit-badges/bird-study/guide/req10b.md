@@ -33,7 +33,9 @@ The **Whooping Crane** is the tallest bird in North America, standing nearly 5 f
 - A self-sustaining wild population of at least 1,000 individuals across multiple flocks.
 - Sufficient protected habitat along migration corridors and at breeding/wintering grounds.
 
-### Red-cockaded Woodpecker (Endangered)
+### Red-cockaded Woodpecker (Threatened)
+
+This bird was listed as endangered until 2024, when the U.S. Fish and Wildlife Service changed it to threatened because its numbers had grown.
 
 The **Red-cockaded Woodpecker** is the only North American woodpecker that excavates its nest cavity in living pine trees — specifically old-growth longleaf pines, which take 80–120 years to mature.
 
@@ -59,8 +61,6 @@ The **Piping Plover** is a small, sand-colored shorebird that nests on open sand
 - Beach closures and fencing during nesting season.
 - Predator management near nesting areas.
 - Public education campaigns about sharing the beach with nesting birds.
-
-{{< drg/image src="images/endangered-birds-trio.avif" alt="Three-panel illustration showing a Whooping Crane in wetland habitat, a Red-cockaded Woodpecker on a longleaf pine, and a Piping Plover on a sandy beach" >}}
 
 ## How to Research Your Chosen Species
 

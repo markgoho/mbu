@@ -77,7 +77,7 @@ Birds have a completely unique digestive system adapted for flight — lightweig
 When drawing your digestive tract models, label each organ clearly and use arrows to show the direction food travels. Color-coding the organs by function (storage, fermentation, chemical digestion, absorption) can make your diagrams easier to understand.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/digestive-tract-comparison.avif" alt="A side-by-side educational diagram showing simplified outlines of four digestive systems: a ruminant with four stomach compartments labeled, a horse with its large cecum highlighted, a pig with its simple stomach, and a chicken with its crop and gizzard labeled" >}}
+{{< drg/image src="images/four-guts-compared.avif" alt="Four digestive tracts, each laid out in a line. Cow: rumen, reticulum, omasum and abomasum. Horse: small stomach, large cecum and large colon. Pig: one simple stomach, small intestine and large intestine. Chicken: crop, proventriculus, gizzard, two ceca and cloaca." caption="Food moves from left to right. The parts are not drawn to one scale. Yellow-brown marks the main places where microbes break down fiber." >}}
 
 ## Why Structure Determines Diet
 

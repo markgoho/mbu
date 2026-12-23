@@ -67,8 +67,6 @@ Design a poultry house, understand overcrowding risks, learn egg grading and chi
 
 ---
 
-{{< drg/image src="images/six-specialty-options.avif" alt="Six panels showing each specialty: a beef steer in a feedlot, a dairy cow being milked, a horse in a paddock, sheep on a green hillside, a pig in a clean pen, and chickens in a well-ventilated coop" >}}
-
 {{< drg/tip >}}
 Choose the option that gives you the best learning opportunity. If you can visit a local farm or ranch that raises one of these animals, that option may be the easiest to complete — and the most memorable.
 {{< /drg/tip >}}

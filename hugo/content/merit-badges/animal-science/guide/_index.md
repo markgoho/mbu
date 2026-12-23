@@ -77,7 +77,7 @@ Poultry includes chickens, turkeys, ducks, and geese raised for meat and eggs. C
 Always wash your hands thoroughly with soap and water after handling any livestock or poultry. Animals can carry bacteria like Salmonella and E. coli that do not make them sick but can cause serious illness in humans. This is especially important after visiting farms, petting zoos, or fairs.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/livestock-montage.avif" alt="A collage showing six types of livestock: beef cattle in a green pasture, a dairy cow being milked, a horse in a paddock, sheep on a hillside, a goat browsing shrubs, a pig in a clean pen, and chickens in a well-ventilated coop" >}}
+{{< drg/image src="images/livestock-montage.avif" alt="Six photos of livestock: beef cattle, a dairy cow, a horse, sheep, a pig, and chickens" >}}
 
 ---
 

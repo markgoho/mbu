@@ -36,22 +36,14 @@
       "v": "8d885da5"
     },
     {
-      "id": "ecosystem-web-birds",
-      "file": "req1.md",
-      "style": "infographic",
-      "description": "Infographic showing birds at the center of an ecosystem web. A central bird silhouette is surrounded by connected icons representing seeds, insects, fish, plants, predators (hawk, fox), and decomposition (vulture). Arrows show relationships: seed dispersal, pollination, pest control, food chain connections. Clean, modern design with a nature color palette of greens, blues, and earth tones.",
-      "width": 800,
-      "height": 447,
-      "v": "aab4ff1b"
-    },
-    {
-      "id": "perched-bird-labeled",
+      "id": "songbird-parts",
       "file": "req2a.md",
-      "style": "diagram",
-      "description": "Detailed side-view scientific diagram of a perched songbird (similar to an American Robin) showing all major external anatomy parts with labeled lines: crown, forehead, nape, eye ring, lore, chin, throat, upper mandible, lower mandible, breast, belly, flanks, back, rump, wing bars, tail, tarsus, toes. Clean white background, precise labels with thin leader lines. Educational reference style.",
-      "width": 800,
-      "height": 447,
-      "v": "e014520e"
+      "drawn": true,
+      "description": "Perched songbird with 18 parts labeled: crown, forehead, nape, eye ring, lore, chin, throat, upper mandible, lower mandible, breast, belly, flank, back, rump, wing bars, tail, tarsus and toes.",
+      "value": "Shows where every part named in the requirement is on a bird.",
+      "width": 1460,
+      "height": 1230,
+      "v": "4e2d339f"
     },
     {
       "id": "scout-sketching-bird",
@@ -62,13 +54,14 @@
       "v": "e3dc052e"
     },
     {
-      "id": "extended-wing-labeled",
+      "id": "spread-wing-feathers",
       "file": "req2b.md",
-      "style": "diagram",
-      "description": "Detailed top-view scientific diagram of a bird wing fully extended and spread open, showing all six major feather groups clearly labeled with bracket lines: primaries (at the wingtip), secondaries (mid-wing), tertials (innermost), greater coverts, lesser coverts, and alula (thumb feathers). Clean white background with precise anatomical labels and leader lines. Each feather group is slightly different in shade for visual distinction.",
-      "width": 800,
-      "height": 447,
-      "v": "3e942429"
+      "drawn": true,
+      "description": "Spread bird wing seen from above with six feather groups in different colors: primaries at the tip, secondaries, tertials near the body, greater coverts, lesser coverts, and the alula at the bend of the wing.",
+      "value": "Shows where each feather group sits on a spread wing.",
+      "width": 1690,
+      "height": 940,
+      "v": "5107b0a9"
     },
     {
       "id": "wing-feather-comparison",
@@ -78,15 +71,6 @@
       "width": 800,
       "height": 447,
       "v": "5ca9eeb2"
-    },
-    {
-      "id": "optics-comparison",
-      "file": "req3a.md",
-      "style": "comparison",
-      "description": "Three birding optics displayed side by side on a wooden table: a pair of 8x42 binoculars (left), a spotting scope mounted on a small tripod (center), and a compact monocular (right). Each device has its specification numbers visible. A size comparison is evident. Clean, well-lit product-style photography.",
-      "width": 800,
-      "height": 447,
-      "v": "c69bd936"
     },
     {
       "id": "binocular-adjustment-steps",
@@ -114,22 +98,14 @@
       "v": "398e3560"
     },
     {
-      "id": "field-guide-spread",
+      "id": "practice-range-map",
       "file": "req4.md",
-      "style": "illustrated",
-      "description": "An open bird field guide book showing a spread with a detailed bird illustration on the left page (a colorful warbler with field marks indicated by arrows pointing to wing bars, eye ring, and breast color) and a species account on the right page with a small color-coded range map, habitat description, and size information. The book is lying on a rustic wooden surface with binoculars beside it.",
-      "width": 800,
-      "height": 447,
-      "v": "7044f90b"
-    },
-    {
-      "id": "range-map-example",
-      "file": "req4.md",
-      "style": "illustrated",
-      "description": "A sample range map of the Red-tailed Hawk showing North America with three color-coded regions: orange/red for breeding range (covering most of Canada), blue for wintering range (covering parts of Mexico), and purple for year-round range (covering most of the continental United States). A simple legend in the corner identifies each color. Clean cartographic style with state/province boundaries visible.",
-      "width": 800,
-      "height": 447,
-      "v": "f335758b"
+      "drawn": true,
+      "description": "Practice range map of North America for a made-up bird. Area 1, in the north, is orange: summer only. Area 2, across the middle, is purple: all year. Area 3, in the south, is blue: winter only.",
+      "value": "Lets a Scout practice reading range colors before looking up real birds.",
+      "width": 1300,
+      "height": 1240,
+      "v": "903869af"
     },
     {
       "id": "field-notebook-entry",
@@ -139,14 +115,6 @@
       "width": 800,
       "height": 447,
       "v": "f36e7049"
-    },
-    {
-      "id": "scout-field-birding",
-      "file": "req5.md",
-      "description": "A Scout (age 15) standing in a grassy meadow writing in a small field notebook, looking up at a bird perched on a wooden fence post about 15 feet away. The Scout has binoculars hanging from a neck strap and a field guide tucked in a back pocket. Morning light, wildflowers in the grass, blue sky.",
-      "width": 800,
-      "height": 447,
-      "v": "20f8599a"
     },
     {
       "id": "beak-adaptations",
@@ -184,49 +152,14 @@
       "v": "94009488"
     },
     {
-      "id": "backyard-habitat-plan",
+      "id": "bird-yard-plan",
       "file": "req9.md",
-      "style": "illustrated",
-      "description": "Illustrated overhead view of a backyard designed as bird habitat. The scene shows a yard with native shrubs bearing berries along a fence, a shallow birdbath near the center, a nest box on a pole, a small brush pile in a corner, flowering wildflowers in a garden bed, and a tree with a bird feeder hanging from a branch. Birds are visiting various features. Warm, inviting illustration style with green and brown tones.",
-      "width": 800,
-      "height": 447,
-      "v": "f8a3a553"
-    },
-    {
-      "id": "conservation-continuum",
-      "file": "req10a.md",
-      "style": "infographic",
-      "description": "Horizontal infographic showing the conservation status continuum as a gradient bar from left to right: Healthy (green), Declining (yellow-green), Threatened (orange), Endangered (red), Extinct (dark gray/black). Above each stage is a bird silhouette — full and vibrant on the left, fading and ghostly toward the right. A bracket labeled 'ESA Protection Zone' spans the Threatened and Endangered sections. Clean, modern design with clear typography.",
-      "width": 800,
-      "height": 447,
-      "v": "cdd3e16d"
-    },
-    {
-      "id": "endangered-birds-trio",
-      "file": "req10b.md",
-      "style": "illustrated",
-      "description": "Three-panel scientific illustration. Left panel: a Whooping Crane standing tall in a wetland marsh with cattails. Center panel: a Red-cockaded Woodpecker clinging to the bark of a longleaf pine tree, with its small red cockade visible. Right panel: a Piping Plover standing on a sandy beach near the waterline. Each panel is labeled with the species name and 'Endangered' or 'Threatened.' Clean background, natural habitat colors, precise linework.",
-      "width": 800,
-      "height": 447,
-      "v": "8cab5720"
-    },
-    {
-      "id": "habitat-protection-strategies",
-      "file": "req10c.md",
-      "style": "infographic",
-      "description": "Three-section infographic showing habitat protection strategies. Section 1 'Preserve': a forest with a protective boundary line and a shield icon. Section 2 'Restore': a before/after split showing degraded brown land transforming into green wetland with birds. Section 3 'Connect': an aerial view of green habitat patches linked by green corridor strips across a developed landscape. Each section has a bold title and short descriptor. Nature color palette with greens, blues, and earth tones.",
-      "width": 800,
-      "height": 447,
-      "v": "21305694"
-    },
-    {
-      "id": "invasive-birds-trio",
-      "file": "req11.md",
-      "style": "illustrated",
-      "description": "Three-panel scientific illustration of invasive bird species. Left: a House Sparrow (male, with black bib and brown cap) perched on a fence. Center: a European Starling in iridescent breeding plumage perched on a wire. Right: a Rock Pigeon (classic gray with iridescent neck) standing on pavement. Each panel is labeled with common name and origin (e.g., 'House Sparrow — Europe'). Clean white background, detailed naturalist illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "88014e7b"
+      "drawn": true,
+      "description": "Plan of a yard from above with a house, berry shrubs, a shade tree, a birdbath, a nest box, a brush pile and a bed of native wildflowers.",
+      "value": "Gives a model of a simple, readable plan.",
+      "width": 1300,
+      "height": 1180,
+      "v": "75db01a8"
     },
     {
       "id": "ethical-birding-scene",

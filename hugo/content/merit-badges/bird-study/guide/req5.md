@@ -45,7 +45,7 @@ Your field notebook can be a physical notebook, a binder with printed pages, or 
 
 **Residency status** — Is this bird a year-round resident, a summer breeder, a winter visitor, or a migrant passing through? Your field guide's range map will help you determine this. Check what color your area falls in on the range map.
 
-{{< drg/image src="images/field-notebook-entry.avif" alt="A sample field notebook page showing a neatly filled-out entry for an American Robin with all four required data points labeled" >}}
+{{< drg/image src="images/field-notebook-entry.avif" alt="Notebook page for an American Robin with the species, date, time, location, habitat, feeding habitat, food and residency written in, beside a sketch of the bird with its field marks labeled" >}}
 
 ## How to Find 20 Species
 
@@ -115,8 +115,6 @@ If you are working on this badge during migration season (spring or fall), you m
     title="eBird — Explore Your Area"
     url="https://ebird.org/explore"
     description="See which bird species have been reported recently near any location. Great for knowing what to look for before you head out." >}}
-
-{{< drg/image src="images/scout-field-birding.avif" alt="A Scout writing in a field notebook while looking at a bird perched on a fence post in a meadow habitat" >}}
 
 ---
 
