@@ -11,55 +11,15 @@
       "v": "b5038516"
     },
     {
-      "id": "five-aspects-diagram",
-      "file": "req1a.md",
-      "style": "diagram",
-      "description": "A circular diagram showing the five aspects of emergency preparedness in a cycle: Prevention, Protection, Mitigation, Response, Recovery — with icons for each",
-      "width": 800,
-      "height": 447,
-      "v": "07d560af"
-    },
-    {
-      "id": "community-recovery",
-      "file": "req1a.md",
-      "description": "Volunteers working together to clean up a neighborhood after a storm, stacking debris and helping neighbors carry belongings",
-      "width": 800,
-      "height": 447,
-      "v": "30039b46"
-    },
-    {
-      "id": "emergency-chart-example",
-      "file": "req1b.md",
-      "description": "A Scout sitting at a table filling in a chart with emergency scenarios listed in rows and the five aspects of emergency preparedness as column headers",
-      "width": 800,
-      "height": 447,
-      "v": "34abacfb"
-    },
-    {
-      "id": "family-meeting",
-      "file": "req2a.md",
-      "description": "A family gathered around a kitchen table discussing emergency plans, with papers, a map, and a notebook spread out",
-      "width": 800,
-      "height": 447,
-      "v": "31e64a15"
-    },
-    {
-      "id": "evacuation-route-map",
+      "id": "two-evacuation-routes",
       "file": "req2a.md",
       "style": "diagram",
-      "description": "A hand-drawn neighborhood map showing two different evacuation routes marked with arrows and a meeting point marked with a star",
-      "width": 800,
-      "height": 447,
-      "v": "8aaf561b"
-    },
-    {
-      "id": "floor-plan-sketch",
-      "file": "req2b.md",
-      "style": "diagram",
-      "description": "A simple hand-drawn floor plan of a home showing rooms labeled, doors and windows marked, and two different escape routes drawn with colored arrows",
-      "width": 800,
-      "height": 447,
-      "v": "b1ddb668"
+      "drawn": true,
+      "description": "A street map with two different routes from home to one meeting place, one solid and one dashed",
+      "value": "Shows what two separate routes look like: they share no street",
+      "width": 1240,
+      "height": 940,
+      "v": "9599f13a"
     },
     {
       "id": "smoke-detector-test",
@@ -70,20 +30,23 @@
       "v": "954ba73d"
     },
     {
+      "id": "home-escape-plan",
+      "file": "req2b.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A floor plan with a first way out of every room through the front door and a second way out through a window, all ending at one tree",
+      "value": "Shows a finished plan with two exits from every room",
+      "width": 1580,
+      "height": 890,
+      "v": "f1f381cb"
+    },
+    {
       "id": "disaster-kit-spread",
       "file": "req2c.md",
       "description": "A family disaster kit laid out on a table showing water jugs, canned food, flashlights, batteries, first aid kit, weather radio, and important documents in a waterproof bag",
       "width": 800,
       "height": 447,
       "v": "dcb9df4d"
-    },
-    {
-      "id": "home-safety-inspection",
-      "file": "req3.md",
-      "description": "A Scout and an adult walking through a kitchen with a clipboard checklist, the Scout pointing at a fire extinguisher mounted on the wall",
-      "width": 800,
-      "height": 447,
-      "v": "883262dd"
     },
     {
       "id": "ground-to-air-signals",
@@ -94,14 +57,6 @@
       "v": "960c8e7e"
     },
     {
-      "id": "improvised-stretcher",
-      "file": "req6.md",
-      "description": "Two Scouts carefully carrying an improvised blanket-and-poles stretcher through a wooded trail, demonstrating proper carrying technique",
-      "width": 800,
-      "height": 447,
-      "v": "9c9c9a6b"
-    },
-    {
       "id": "stretcher-carry-trail",
       "file": "req6.md",
       "description": "Four Scouts working as a team to carry a stretcher along a narrow woodland trail, communicating and watching the path",
@@ -110,30 +65,26 @@
       "v": "f81729df"
     },
     {
-      "id": "ics-chart",
+      "id": "blanket-stretcher-folds",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "End view of a blanket stretcher in three steps: one pole on the blanket, the second pole on the folded part, the rest folded back over",
+      "value": "Shows how the layers wrap both poles, which is what holds the patient",
+      "width": 960,
+      "height": 890,
+      "v": "d95481bb"
+    },
+    {
+      "id": "incident-command-chart",
       "file": "req7.md",
       "style": "diagram",
-      "description": "An organizational chart showing the Incident Command System structure: Incident Commander at the top with Operations, Planning, Logistics, and Finance/Administration sections below, each with relevant icons",
-      "width": 800,
-      "height": 447,
-      "v": "6e267d0e"
-    },
-    {
-      "id": "go-bag-contents",
-      "file": "req8.md",
-      "description": "A personal emergency service go bag laid out on a table with all contents organized and visible: water bottle, food, first aid kit, flashlight, rain gear, gloves, notepad, and whistle",
-      "width": 800,
-      "height": 447,
-      "v": "3e77a9ae"
-    },
-    {
-      "id": "emergency-career-paths",
-      "file": "req10.md",
-      "style": "infographic",
-      "description": "A career path infographic showing different emergency services careers (firefighter, EMT, emergency manager, dispatcher, HAZMAT technician) branching from a central Emergency Preparedness label",
-      "width": 800,
-      "height": 447,
-      "v": "42aafc3a"
+      "drawn": true,
+      "description": "The Incident Commander above four equal sections: Operations, Planning, Logistics and Finance",
+      "value": "Shows who reports to whom at an incident",
+      "width": 1280,
+      "height": 500,
+      "v": "43cc35c2"
     }
   ]
 }

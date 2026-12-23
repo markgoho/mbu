@@ -27,8 +27,6 @@ Start with a simple sketch of your home. It does not need to be to scale or arch
 
 Label each room so anyone looking at the plan can quickly understand the layout.
 
-{{< drg/image src="images/floor-plan-sketch.avif" alt="A simple hand-drawn floor plan of a home showing rooms, doors, windows, and marked escape routes" >}}
-
 ---
 
 ### Marking Escape Routes
@@ -39,6 +37,8 @@ For each room — especially bedrooms — identify **two ways out**:
 2. **Secondary route:** Usually through a window. This matters if the hallway is blocked by fire or smoke.
 
 Draw arrows on your floor plan showing both routes for each room. Use different colors or line styles (solid vs. dashed) to distinguish primary from secondary routes.
+
+{{< drg/image src="images/home-escape-plan.avif" alt="A one-floor plan with two bedrooms, a bath, a kitchen and a living room. Solid lines go from every room through the hall and out the front door. Dashed lines go out a window in every room and around the house. All of them end at a tree marked Meet here, well away from the house" caption="Two ways out of every room, and one meeting place." >}}
 
 {{< drg/safety-first >}}
 If your secondary escape route is through a second-story window, your family should consider purchasing a collapsible escape ladder that hooks over the windowsill. Practice deploying it before an emergency — the middle of a fire is not the time to read instructions.

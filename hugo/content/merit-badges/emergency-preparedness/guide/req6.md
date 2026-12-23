@@ -40,11 +40,13 @@ You will not always have a commercial stretcher in the backcountry. These two me
 **How to build it:**
 
 1. Lay the blanket flat on the ground.
-2. Place one pole about one-third of the way from one edge of the blanket.
+2. Place one pole about two-fifths of the way in from one edge.
 3. Fold the short side of the blanket over the pole.
-4. Place the second pole on top of the folded blanket, near the fold.
-5. Fold the remaining blanket over the second pole.
-6. The weight of the patient on the blanket locks the folds in place — no knots or ties are needed.
+4. Place the second pole on the folded-over part, about 6 inches from its edge. Bring that edge back over the pole.
+5. Fold the rest of the blanket over the second pole and back toward the first.
+6. The weight of the patient on the blanket locks the folds in place — no knots or ties are needed. Test the stretcher with someone uninjured before you carry a patient.
+
+{{< drg/image src="images/blanket-stretcher-folds.avif" alt="A blanket stretcher from the end of the poles, in three steps. 1: one pole sits on the flat blanket, two-fifths of the way in. 2: the short side is folded over it, and the second pole sits on the folded part near its edge. 3: that edge wraps over the second pole, and the rest of the blanket folds over both poles" caption="Seen from the end. The patient lies on top, and their weight holds the folds." >}}
 
 **Why it works:** The patient's weight creates friction that holds the blanket wrapped around the poles. The wider the blanket, the more stable and comfortable the stretcher.
 
@@ -59,8 +61,6 @@ You will not always have a commercial stretcher in the backcountry. These two me
 3. Space the jackets evenly along the poles to support the patient's head, torso, and legs.
 
 **Why it works:** The jacket sleeves act as loops that hold the poles in place. Multiple jackets distribute the weight across the length of the stretcher. This method is fast to assemble with materials almost always available on a camping trip.
-
-{{< drg/image src="images/improvised-stretcher.avif" alt="Two Scouts carrying an improvised blanket-and-poles stretcher through a wooded trail" >}}
 
 ---
 

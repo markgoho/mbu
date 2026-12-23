@@ -90,4 +90,4 @@ The surface diving skills you learned in Requirement 7 are the gateway to a whol
     url="https://www.stopdrowningnow.org/"
     description="A nonprofit dedicated to drowning prevention through education, water safety resources, and community outreach." >}}
 
-{{< drg/image src="images/extended-learning-diving.avif" alt="A Scout snorkeling in clear water, looking down at colorful fish and a coral formation, wearing a mask and snorkel" >}}
+{{< drg/image src="images/snorkel-buddies-at-surface.avif" alt="Two snorkelers in bright vests float side by side at the surface and look down through their masks. The tips of their snorkels are in the air, and a coral reef full of fish is below them" >}}

@@ -83,6 +83,28 @@
       "v": "feac237e"
     },
     {
+      "id": "feetfirst-dive-steps",
+      "file": "req7.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four stages of a feetfirst surface dive, upright from start to finish",
+      "value": "Shows that the feet stay down the whole way and when the arms push up",
+      "width": 1280,
+      "height": 900,
+      "v": "c4d2f879"
+    },
+    {
+      "id": "pike-dive-steps",
+      "file": "req7.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four stages of a pike surface dive, from a glide to a vertical body with the legs in the air",
+      "value": "Shows the sharp bend at the waist and the vertical finish",
+      "width": 1280,
+      "height": 900,
+      "v": "3281d982"
+    },
+    {
       "id": "standing-dive",
       "file": "req8.md",
       "description": "A Scout standing on a pool deck in diving position, about to perform a standing headfirst dive. Arms are extended overhead with hands together, knees slightly bent, toes curled over the pool edge. The pool stretches out in front of them with clear blue water at least 7 feet deep.",
@@ -99,12 +121,13 @@
       "v": "0242643c"
     },
     {
-      "id": "extended-learning-diving",
+      "id": "snorkel-buddies-at-surface",
       "file": "extended-learning.md",
-      "description": "A Scout snorkeling in clear tropical-style water, looking down at colorful fish swimming near a coral formation. The Scout wears a snorkel mask and fins. Shafts of sunlight penetrate the water. The scene is vibrant, adventurous, and inviting.",
-      "width": 800,
-      "height": 447,
-      "v": "cbfb07a0"
+      "description": "Split-level photo at the waterline of a calm tropical bay. Two teenage snorkelers, MAYA and SOFIA, float side by side, face down, flat on the surface. Each wears a mask, fins, a bright snorkeling vest and a snorkel. The top half of each snorkel tube sticks up into the air above the water. Below them, in clear shallow water, is a coral reef with colorful fish. The two are close together as buddies. Nobody is diving down and nobody touches the reef. No text anywhere.",
+      "value": "Shows how a snorkeler floats: face down at the surface, snorkel tip in the air, buddy alongside",
+      "width": 1376,
+      "height": 768,
+      "v": "e620f930"
     }
   ]
 }
