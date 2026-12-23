@@ -62,7 +62,11 @@ Reliable workhorses that burn white gas or multiple fuel types. Used by serious 
 
 ### Alcohol Stoves
 
-Ultra-simple stoves that burn denatured alcohol. Popular with ultralight backpackers.
+Simple stoves that burn liquid alcohol. You may see backpackers use them, so know their pros and cons, but choose another stove for Scouting.
+
+{{< drg/safety-first >}}
+Scouting America does not recommend liquid alcohol fuels, and it prohibits homemade stoves, including the "can" stoves people make from soda cans. Gelled alcohol that is sold ready-made, in its original container, is allowed.
+{{< /drg/safety-first >}}
 
 | Aspect | Detail |
 |---|---|
@@ -71,7 +75,7 @@ Ultra-simple stoves that burn denatured alcohol. Popular with ultralight backpac
 | **Boil time** | Slow (8–12 minutes for 1 liter) |
 
 **Advantages:**
-- Almost no weight — some are made from a single soda can
+- Almost no weight
 - No moving parts — nothing to break or maintain
 - Fuel is inexpensive and widely available (hardware stores, gas stations)
 - Nearly silent operation
@@ -136,7 +140,7 @@ Small stoves designed to burn twigs, pinecones, and other natural fuel found at 
 |---|---|
 | Weekend Scout campout | Canister stove (easy, reliable) |
 | Winter camping | Liquid fuel stove (cold-weather performance) |
-| Ultralight backpacking | Canister, alcohol, or solid fuel |
+| Ultralight backpacking | Canister or solid fuel |
 | Large group cooking | Liquid fuel or large canister stove |
 | Emergency / backup | Solid fuel tablets (lightweight, long shelf life) |
 
@@ -145,7 +149,7 @@ The best stove is the one you know how to use safely. Whatever stove your patrol
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The first portable camp stove was patented in 1849. It weighed over 25 pounds. Today, ultralight canister stoves weigh as little as 3 ounces — less than a baseball.
+Today, the lightest canister stoves weigh as little as 3 ounces — less than a baseball.
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page

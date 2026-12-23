@@ -54,7 +54,7 @@ Cleaning up properly is just as important as cooking. Follow the three-bucket sy
 
 1. **Wash** — Hot water with biodegradable soap
 2. **Rinse** — Clean hot water
-3. **Sanitize** — Hot water with a capful of bleach
+3. **Sanitize** — Cold water with a few drops of bleach or a sanitizing tablet
 
 Strain all food particles from wash water and pack them out. Scatter gray water broadly at least 200 feet from water sources. Leave your cooking area cleaner than you found it.
 

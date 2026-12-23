@@ -104,7 +104,7 @@ Your sleeping bag provides insulation from the cold air above you, but the cold 
 4. **Sleeping bag** — Laid on top of the sleeping pad.
 
 {{< drg/safety-first >}}
-A sleeping pad is not optional — it is essential. Even in summer, the ground pulls heat away from your body. Without a pad, you will be cold no matter how good your sleeping bag is. The ground's temperature stays around 50–55°F year-round in most areas, which is cold enough to chill you through a sleeping bag.
+A sleeping pad is not optional — it is essential. Even in summer, the ground pulls heat away from your body. Without a pad, you will be cold no matter how good your sleeping bag is.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

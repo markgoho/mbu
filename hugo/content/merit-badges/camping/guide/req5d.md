@@ -1,5 +1,5 @@
 ---
-title: "Outdoor Essentials"
+title: "Scout Basic Essentials"
 layout: guide
 group_title: "5. Clothing & Gear"
 req_number: "5d"
@@ -11,11 +11,11 @@ next_title: "Pack Inspection"
 
 {{< drg/requirement number="5d" />}}
 
-The outdoor essentials are the items that every Scout should carry on every outdoor outing, regardless of how long or how far you are going. These are not optional extras — they are the gear that keeps you safe when things go wrong. A sunny day hike can turn into a cold, rainy night if you get lost or injured. The essentials are what get you through.
+The Scout Basic Essentials are the items that every Scout should carry on every outdoor outing, regardless of how long or how far you are going. These are not optional extras — they are the gear that keeps you safe when things go wrong. A sunny day hike can turn into a cold, rainy night if you get lost or injured. The essentials are what get you through.
 
-### The Scout Outdoor Essentials
+### The Scout Basic Essentials
 
-{{< drg/checklist title="Scout Outdoor Essentials" subtitle="Carry these on every outing" >}}
+{{< drg/checklist title="Scout Basic Essentials" subtitle="Carry these on every outing" >}}
 - **Pocketknife:** A versatile tool for everything from cutting rope to preparing food to making emergency repairs. Remember: you need your Totin' Chip to carry and use a knife on Scout outings.
 - **First-aid kit:** Contains the supplies to treat cuts, blisters, sprains, insect stings, and other common injuries. Your kit should be personalized — if you need specific medications (like an inhaler or epinephrine), they go in here.
 - **Extra clothing:** At minimum, an extra pair of socks and an insulating layer. Conditions can change rapidly, and wet or cold clothing is a direct path to hypothermia. Having dry layers available can save your life.
@@ -41,7 +41,7 @@ Every item on this list addresses a specific survival need. Think of them in ter
 - **Tools:** Pocketknife
 
 {{< drg/did-you-know >}}
-The Scout outdoor essentials are based on the "Ten Essentials" system developed by The Mountaineers climbing club in the 1930s. The original list has been updated over the decades, but the core idea remains the same: carry the items that address your fundamental survival needs.
+You will also see this list called the Scout outdoor essentials. It is much like the "Ten Essentials" system developed by The Mountaineers climbing club in the 1930s. The original list has been updated over the decades, but the core idea remains the same: carry the items that address your fundamental survival needs.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}

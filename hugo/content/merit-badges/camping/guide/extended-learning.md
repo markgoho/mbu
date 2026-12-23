@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/camping/guide/req10/"
-prev_title: "Req 10 — Scout Spirit & Reflection"
+prev_title: "Scout Spirit & Reflection"
 ---
 
 ### A. Introduction
@@ -25,13 +25,13 @@ As you gain experience, you may want to lighten your pack for longer and more am
 Going ultralight requires experience and good judgment. You need to understand the conditions you will face well enough to know what you can safely leave behind. Start by lightening one piece of gear at a time rather than overhauling your entire kit.
 {{< /drg/tip >}}
 
-### C. Deep Dive: Leave No Trace Master Educator
+### C. Deep Dive: Leave No Trace Instructor
 
-If conservation and outdoor ethics inspired you during this badge, consider pursuing a Leave No Trace Master Educator course. This multi-day training goes deep into outdoor ethics, backcountry skills, and teaching techniques. Graduates are qualified to train others in LNT principles — a valuable leadership skill for your troop and beyond.
+If conservation and outdoor ethics inspired you during this badge, consider becoming a Leave No Trace instructor. The Level 2 Instructor course, which used to be called Master Educator, takes five days. It goes deep into outdoor ethics, backcountry skills, and teaching techniques. Graduates can teach Level 1 Instructor courses — a valuable leadership skill for your troop and beyond.
 
 The Leave No Trace Center for Outdoor Ethics offers courses for youth and adults, often in partnership with land management agencies and outdoor organizations.
 
-{{< drg/external-link title="Leave No Trace Training Courses" url="https://lnt.org/get-involved/training-courses/" description="Find Leave No Trace Awareness, Trainer, and Master Educator courses near you." >}}
+{{< drg/external-link title="Leave No Trace Training Courses" url="https://lnt.org/get-involved/training-courses/" description="Find Leave No Trace workshops and Level 1 and Level 2 Instructor courses near you." >}}
 
 ### D. Deep Dive: Wilderness First Aid
 
@@ -65,7 +65,7 @@ These organizations support outdoor recreation, conservation, and education. Con
 
 {{< drg/org-card name="Leave No Trace Center for Outdoor Ethics" description="Protects the outdoors by teaching and inspiring people to enjoy it responsibly. Offers training courses, educational materials, and volunteer programs." url="https://lnt.org/" >}}
 
-{{< drg/org-card name="American Camping Association" description="Accredits camps and provides resources for campers and camp professionals. Their website helps you find accredited camps across the country." url="https://www.acacamps.org/" >}}
+{{< drg/org-card name="American Camp Association" description="Accredits camps and provides resources for campers and camp professionals. Their website helps you find accredited camps across the country." url="https://www.acacamps.org/" >}}
 
 {{< drg/org-card name="The National Park Foundation" description="The official charity of the National Park Service. Supports conservation, education, and access programs for America's national parks." url="https://www.nationalparks.org/" >}}
 
@@ -73,6 +73,6 @@ These organizations support outdoor recreation, conservation, and education. Con
 
 {{< drg/org-card name="American Hiking Society" description="Protects and promotes hiking trails and the hiking experience. Organizes National Trails Day and volunteer trail maintenance events." url="https://americanhiking.org/" >}}
 
-{{< drg/org-card name="REI Co-op" description="An outdoor recreation cooperative that offers classes, events, and expert advice on camping, hiking, and outdoor skills. Many locations offer free or low-cost workshops." url="https://www.rei.com/" >}}
+{{< drg/org-card name="REI Co-op" description="An outdoor gear cooperative. Its website has free advice on camping, hiking, and outdoor skills." url="https://www.rei.com/" >}}
 
 {{< drg/image src="images/scouts-stargazing-camp.avif" alt="A group of Scouts lying on sleeping pads outside their tents, looking up at a star-filled night sky in a remote camping area" >}}

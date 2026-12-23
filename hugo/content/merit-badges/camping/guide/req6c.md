@@ -80,7 +80,7 @@ Your tent is just one part of your campsite. Think about the overall camp layout
 - **Fire ring** — Use existing fire rings when available. Never build a new fire ring if one already exists nearby.
 
 {{< drg/did-you-know >}}
-In popular camping areas, always use established campsites rather than creating new ones. This concentrates the impact in areas that are already affected, rather than spreading damage to pristine spots. Leave No Trace Principle #2: Travel on Durable Surfaces.
+In popular camping areas, always use established campsites rather than creating new ones. This concentrates the impact in areas that are already affected, rather than spreading damage to pristine spots. Leave No Trace Principle #2: Travel and Camp on Durable Surfaces.
 {{< /drg/did-you-know >}}
 
 {{< drg/video title="How to Pick a Campsite" url="https://youtu.be/dfpE0x6xTPU?si=6HMKmTSPu-t1vVA3" >}}

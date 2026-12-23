@@ -19,12 +19,14 @@ next_title: "Stove Types"
 
 Camp stoves are essential tools for outdoor cooking, but they produce open flames, intense heat, and flammable fuel vapor. Using them safely requires knowledge, attention, and respect for the hazards involved.
 
+Scouting America policy says an adult who knows about chemical fuels and equipment must supervise whenever youth store, handle, or use them. Read the maker's instructions for your stove first, and follow them exactly.
+
 ### Propane and Butane/Propane Stoves
 
 Canister stoves use pressurized fuel canisters containing propane, butane, or a blend of both. They are the most common type of camp stove because they are easy to use and reliable.
 
 {{< drg/safety-first >}}
-All camp stove cooking must be done outdoors in a well-ventilated area. Never cook inside a tent, vehicle, or enclosed space. Camp stoves produce carbon monoxide, an odorless, colorless gas that can be fatal in enclosed spaces.
+All camp stove cooking must be done outdoors in a well-ventilated area. Never use a stove inside or near a tent, or in a vehicle or enclosed space. Camp stoves produce carbon monoxide, an odorless, colorless gas that can be fatal in enclosed spaces.
 {{< /drg/safety-first >}}
 
 **Safety procedures for canister stoves:**
@@ -32,7 +34,7 @@ All camp stove cooking must be done outdoors in a well-ventilated area. Never co
 {{< drg/checklist title="Canister Stove Safety" subtitle="Follow these steps every time" >}}
 - Set up the stove on a flat, stable, non-flammable surface. A flat rock or bare ground works well. Never use a stove on a picnic table with a tablecloth or near dry grass.
 - Clear the area around the stove of flammable materials — leaves, paper, clothing, tent fabric.
-- Keep the stove at least 15 feet away from tents, shelters, and gear.
+- Keep the stove well away from tents, shelters, and gear. In bear country, cook at least 200 feet from your tents.
 - Check the canister connection before lighting. Make sure the canister threads cleanly onto the stove with no cross-threading. Listen for hissing that indicates a leak.
 - Light the stove by turning the valve slightly, then using a match or lighter. Some stoves have built-in piezo igniters.
 - Never leave a lit stove unattended.
@@ -55,7 +57,7 @@ Liquid fuel stoves burn white gas (naphtha) or kerosene. Some models can also bu
 - Pressurize the stove by pumping the plunger on the fuel bottle according to the manufacturer's instructions.
 - Open the fuel valve slightly and light the stove. Liquid fuel stoves often "flare up" during priming — stand back and be prepared.
 - Adjust the flame with the control valve once the stove is running steadily.
-- Keep a pot of water nearby when cooking to douse any accidental spill fires.
+- Never pour water on burning fuel. It can spread the fire. Keep a fire extinguisher rated for flammable liquids (Class B or ABC) close by, and know how to shut off the fuel.
 - If the stove malfunctions (sputtering, flaring, leaking), shut off the fuel valve immediately and let it cool before troubleshooting.
 - Never attempt to refuel a hot stove. Wait until it has completely cooled.
 - Check O-rings and gaskets regularly for wear. A damaged seal causes fuel leaks.
@@ -74,9 +76,9 @@ Fuel should be stored away from heat sources, direct sunlight, and sleeping area
 **Fuel storage rules:**
 
 - **Canister fuel:** Store upright in a cool, shaded area. Do not leave canisters in direct sunlight or inside a hot car — heat increases pressure and can cause the canister to vent or rupture. Always transport canisters in the upright position.
-- **Liquid fuel:** Store in approved fuel bottles with tight-fitting caps. Keep the bottle upright. Make sure the cap is on tight and there are no leaks. Store away from food — fuel can contaminate food through fumes or spills.
-- **At camp:** Keep fuel at least 15 feet from cooking fires, stoves in use, and sleeping areas.
-- **At home:** Store fuel in a cool, dry, well-ventilated area away from heat sources and ignition sources. A garage shelf is fine; next to a water heater is not.
+- **Liquid fuel:** Store in its original can or in well-marked metal fuel bottles made for that use, with tight-fitting caps. Keep the bottle upright. Make sure the cap is on tight and there are no leaks. Store away from food — fuel can contaminate food through fumes or spills.
+- **At camp:** Keep spare fuel secured, upright, and away from flames, stoves in use, buildings, and tents.
+- **At home:** Store all fuel in a shed, garage, or other building nobody lives in, never inside your house. Keep it away from anything hot or that can spark, such as a water heater. This goes for empty bottles and canisters too.
 - **Disposing of empty canisters:** Let the canister fully depressurize by running the stove until it goes out. Many outdoor stores and recycling centers accept empty canisters. Never puncture a canister to empty it unless you have a specialized tool designed for that purpose.
 
 {{< drg/tip >}}

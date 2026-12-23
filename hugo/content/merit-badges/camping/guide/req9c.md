@@ -15,7 +15,7 @@ Conservation is at the heart of Scouting. The places where you camp — forests,
 
 ### What Is a Conservation Project?
 
-A conservation project is hands-on work that improves or protects the natural environment. It must be approved by the landowner or the agency that manages the land (like the National Forest Service, National Park Service, state parks, or a private landowner).
+A conservation project is hands-on work that improves or protects the natural environment. It must be approved by the landowner or the agency that manages the land (like the U.S. Forest Service, National Park Service, state parks, or a private landowner).
 
 This does not need to be a massive Eagle Scout-level service project. It can be something practical and focused that makes a real difference in the area where you are camping.
 

@@ -23,7 +23,7 @@ First aid is not a substitute for professional medical care. For any serious inj
 
 **Prevention:** Dress in layers using moisture-wicking fabrics. Stay dry. Eat high-calorie foods and drink warm fluids. Avoid cotton clothing, which holds moisture and pulls heat away from your body.
 
-**First aid:** Get the person out of the cold and wind. Remove any wet clothing and replace with dry layers or a sleeping bag. Give them warm (not hot) drinks if they are alert and conscious. Apply gentle warmth to the core — neck, armpits, groin. Do not rub their skin or put them in hot water. Seek medical help immediately for severe cases (confusion, drowsiness, loss of consciousness).
+**First aid:** Get the person out of the cold and wind. Remove any wet clothing and replace with dry layers or a sleeping bag. If they are alert and can swallow, give small sips of a warm (not hot) drink with no caffeine. Apply gentle warmth, with a dry cloth between any hot water bottle or heating pad and the skin. Warm them slowly: warming too fast can cause a dangerous heart rhythm. Do not rub their skin or put them in hot water. **Call 911** if they are confused or drowsy, stop shivering while still cold, or lose consciousness, and be ready to give CPR.
 
 ### Frostbite
 
@@ -31,17 +31,17 @@ First aid is not a substitute for professional medical care. For any serious inj
 
 **Prevention:** Cover all exposed skin in cold weather. Wear insulated, waterproof gloves and boots. Keep your feet dry with moisture-wicking socks. Wiggle your fingers and toes regularly to maintain circulation.
 
-**First aid:** Get to a warm environment. Warm the affected area gradually by placing it in warm (not hot) water — around 104°F (40°C). Do not rub, massage, or apply direct heat like a campfire or heating pad. Do not break any blisters that form. Wrap loosely with sterile bandages and seek medical attention.
+**First aid:** Get to a warm environment and call for medical help. If the area might freeze again before help arrives, do not thaw it yet: thawing and refreezing does more damage. Otherwise, remove wet clothing and jewelry and soak the area in warm (not hot) water, 99°F to 104°F (37°C to 40°C), until normal color and warmth return. Do not rub, massage, or apply direct heat like a campfire or heating pad. Do not break any blisters that form. Wrap loosely with dry, sterile bandages, with gauze between fingers or toes.
 
 ### Heat Reactions
 
 Heat-related illnesses exist on a spectrum from mild to life-threatening. Know the differences:
 
-**Heat cramps** — Painful muscle spasms, usually in the legs or abdomen. Caused by dehydration and electrolyte loss. Treat by resting in shade, stretching gently, and drinking water with electrolytes.
+**Heat cramps** — Painful muscle spasms, usually in the legs or abdomen. Caused by dehydration and electrolyte loss. Treat by resting in shade, stretching gently, and sipping a sports drink, or water if you have none. Do not take salt tablets.
 
-**Heat exhaustion** — Heavy sweating, weakness, cold/clammy skin, nausea, dizziness, and a fast but weak pulse. Move the person to shade, loosen clothing, apply cool wet cloths, and give small sips of water. If symptoms worsen or last more than an hour, get medical help.
+**Heat exhaustion** — Heavy sweating, weakness, cold/clammy skin, nausea, dizziness, and a fast but weak pulse. Move the person to shade, loosen clothing, apply cool wet cloths, and give sips of a sports drink or water. **Call 911** and stop giving drinks if the person does not improve, vomits, cannot drink, or becomes confused or less alert.
 
-**Heatstroke** — A medical emergency. The body's cooling system fails. Skin is hot, red, and dry (no sweating). Temperature may exceed 103°F. Confusion, rapid pulse, and possible loss of consciousness. **Call 911 immediately.** Cool the person rapidly with cold water, ice packs to the armpits/neck/groin, or any available means.
+**Heatstroke** — A medical emergency. The body's cooling system fails. The key sign is confusion, strange behavior, or passing out in the heat. Skin may be hot and dry, or the person may still be sweating. **Call 911 immediately.** Then cool the person fast. Sitting in cold water up to the neck works best, with someone holding them the whole time. If you cannot do that, use cold wet towels, ice packs, or water and fanning. Do not give anything to drink.
 
 **Prevention:** Drink water before you feel thirsty. Rest in shade during peak heat hours. Wear light-colored, loose-fitting clothing. Acclimatize gradually to hot conditions.
 
@@ -61,11 +61,11 @@ Check the color of your urine — it is the easiest way to monitor hydration. Pa
 
 ### Altitude Sickness
 
-**What it is:** When you travel to elevations above 5,000–8,000 feet, the reduced oxygen can cause headache, nausea, fatigue, dizziness, and shortness of breath. In severe cases, it can lead to life-threatening conditions like high-altitude pulmonary edema (HAPE) or high-altitude cerebral edema (HACE).
+**What it is:** When you travel to high elevations, usually above 8,000 feet, the reduced oxygen can cause headache, nausea, fatigue, dizziness, and shortness of breath. In severe cases, it can lead to life-threatening conditions like high-altitude pulmonary edema (HAPE) or high-altitude cerebral edema (HACE).
 
-**Prevention:** Ascend gradually — no more than 1,000 feet of elevation gain per day above 8,000 feet. Stay well-hydrated. Avoid alcohol. Give your body time to acclimatize before strenuous activity.
+**Prevention:** Ascend gradually. The Camping pamphlet suggests a few days at 5,000 to 7,000 feet, then a few more at 8,000 to 10,000 feet. "Climb high, sleep low": hike up during the day, then come down to a lower camp to sleep. Drink plenty of fluids.
 
-**First aid:** The best treatment is descent. Move to a lower elevation. Rest, drink fluids, and take over-the-counter pain relievers for headache. If symptoms are severe (confusion, difficulty walking, persistent vomiting), descend immediately and seek emergency medical care.
+**First aid:** Do not go any higher. The best treatment is to go down; a few thousand feet almost always helps. Rest, fluids, and food may help too. If the person is confused, cannot walk straight, or has trouble breathing while resting, call 911 and get them down right away, as safely as you can.
 
 ### Insect Stings
 
@@ -73,25 +73,25 @@ Check the color of your urine — it is the easiest way to monitor hydration. Pa
 
 **Prevention:** Avoid wearing perfume or scented products in camp. Do not swat at bees — stay calm and move away slowly. Keep food covered and clean up spills promptly. Wear shoes at all times around camp.
 
-**First aid:** Remove the stinger by scraping it out with a flat edge (credit card, knife blade) — do not squeeze it with tweezers, which can inject more venom. Clean the area and apply a cold pack to reduce swelling. For someone with a known allergy, help them use their epinephrine auto-injector immediately and call for emergency help.
+**First aid:** Remove the stinger as fast as you can. Speed matters more than method: a clean fingernail or tweezers are both fine. Wash the area and apply a cold pack wrapped in a thin cloth. Trouble breathing, a swollen face or throat, widespread hives, or faintness means anaphylaxis, even in someone with no known allergy. Help them use their epinephrine auto-injector right away and call 911. They may need a second dose if they are no better after 5 to 10 minutes and help has not arrived.
 
 ### Tick Bites
 
-**What it is:** Ticks attach to your skin and feed on blood. Some ticks carry diseases like Lyme disease, Rocky Mountain spotted fever, and ehrlichiosis. A tick must usually be attached for 24–48 hours to transmit disease, so early removal is critical.
+**What it is:** Ticks attach to your skin and feed on blood. Some ticks carry diseases like Lyme disease, Rocky Mountain spotted fever, and ehrlichiosis. The longer a tick stays attached, the greater the chance of infection, so remove it as soon as you find it.
 
-**Prevention:** Wear long pants tucked into socks and light-colored clothing (so you can spot ticks easily). Apply insect repellent containing DEET or permethrin. Do a thorough tick check every evening — check behind your ears, around your waistband, behind your knees, and in your hair.
+**Prevention:** Wear long pants tucked into socks and light-colored clothing (so you can spot ticks easily). Use a repellent with DEET or picaridin on your skin. Permethrin is only for clothing and gear, never for skin. Do a thorough tick check every evening — check behind your ears, around your waistband, behind your knees, and in your hair.
 
-**First aid:** Remove the tick with fine-tipped tweezers. Grasp the tick as close to your skin as possible and pull straight out with steady, even pressure. Do not twist, crush, or burn the tick. Clean the bite area with soap and water or antiseptic. Save the tick in a sealed bag in case you develop symptoms and need to show it to a doctor.
+**First aid:** Remove the tick with fine-tipped tweezers. Grasp the tick as close to your skin as possible and pull straight out with steady, even pressure. Do not twist, crush, or burn the tick. Clean the bite area with soap and water or antiseptic. Save the tick in a sealed bag. See a doctor if you cannot get all of it out, or if you get a rash or fever in the next few weeks.
 
 {{< drg/external-link title="Bad Bugs and Their Bites" url="https://www.webmd.com/allergies/ss/slideshow-bad-bugs" description="Visual guide to identifying common insect bites and stings, including treatment recommendations." >}}
 
 ### Snakebite
 
-**What it is:** Most snakes in North America are not venomous, but four species are: rattlesnakes, copperheads, cottonmouths (water moccasins), and coral snakes. Venomous snakebites require immediate medical attention.
+**What it is:** Most snakes in North America are not venomous, but four kinds are: rattlesnakes, copperheads, cottonmouths (water moccasins), and coral snakes. Venomous snakebites require immediate medical attention.
 
 **Prevention:** Watch where you put your hands and feet. Step on top of logs rather than over them (snakes like to rest on the far side). Wear sturdy boots and long pants. Use a flashlight when walking around camp at night.
 
-**First aid:** Keep the victim calm and still — movement spreads venom faster. Remove rings, watches, and tight clothing near the bite before swelling starts. Keep the bite area below heart level. Get to a hospital as quickly as possible. **Do not** cut the bite, try to suck out the venom, apply a tourniquet, or apply ice.
+**First aid:** **Call 911 for any snakebite.** Do not try to catch the snake. Keep the person calm and still, and do not let them walk unless there is no other choice. Remove rings, watches, and tight clothing near the bite before swelling starts. Keep the bite still and lower than the heart. Wash it with soap and water and cover it with a clean, dry dressing. **Do not** cut the bite, try to suck out the venom, apply a tourniquet, or apply ice.
 
 {{< drg/video title="First Aid for Snakebites" url="https://youtu.be/DFFzJIy-ak8?si=SnD_WCthjEE-Bi0W" >}}
 
@@ -113,7 +113,7 @@ Carry moleskin and a small pair of scissors in your personal first-aid kit. Trea
 
 **Prevention:** Build confidence through preparation and experience. Knowing your first aid, having the right gear, and trusting your training all reduce anxiety in stressful situations.
 
-**First aid:** Stay calm and reassure the person. Have them sit down in a comfortable position. Coach them to breathe slowly: inhale through the nose for 4 counts, hold for 4 counts, exhale through the mouth for 4 counts. Having them breathe into a paper bag is an outdated technique — focused, slow breathing is more effective and safer.
+**First aid:** Stay calm and reassure the person. Have them sit down in a comfortable position. Coach them to breathe slowly: inhale through the nose for 4 counts, hold for 4 counts, exhale through the mouth for 4 counts. Having them breathe into a paper bag is an outdated technique — focused, slow breathing is safer. If it does not stop, keeps happening, or comes with chest pain, get medical help. Fast breathing can also be a sign of asthma, an allergic reaction, or another illness.
 
 ### Keep Learning
 

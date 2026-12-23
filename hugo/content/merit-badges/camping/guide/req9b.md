@@ -75,7 +75,7 @@ Always wear a properly fitted helmet when cycling. Follow traffic laws, ride wit
 Canoeing, kayaking, or rowing for four hours or five miles gives you a water-based adventure that combines physical effort with the peacefulness of being on a lake or river.
 
 **Preparation:**
-- Ensure everyone has proper swim skills and wears a PFD at all times
+- Go with adult leaders trained in Safety Afloat, which every Scouting boat trip must follow. It covers swim tests, life jackets, the buddy system, and more
 - Check water levels, flow rates, and weather conditions before launching
 - Pack all gear in waterproof bags
 - File a float plan with a responsible adult
@@ -97,6 +97,7 @@ Snow camping is the ultimate test of your camping skills. Everything you have le
 - Extra fuel — stoves consume more fuel in cold weather
 - Calorie-dense food — your body burns more energy staying warm
 - Practice setting up your shelter and stove in cold conditions before the trip
+- Never use a stove, heater, or candle in a tent or snow shelter. Carbon monoxide can kill you
 
 {{< drg/video title="Winter Camping Tips" url="https://youtu.be/ReanLLCCKIc?si=hlHXtTKcefLmsVuJ" >}}
 
@@ -105,7 +106,7 @@ Snow camping is the ultimate test of your camping skills. Everything you have le
 Rappelling is a controlled descent down a rock face or cliff using ropes and specialized equipment. It is an exhilarating experience that builds confidence and trust in your gear and training.
 
 **Key requirements:**
-- **Qualified supervision is mandatory** — this must be done under the guidance of a certified climbing instructor
+- **Qualified supervision is mandatory** — Scouting America requires a leader with current Climb On Safely training, and a trained belayer with a backup
 - Proper equipment: climbing harness, helmet, rappel device, rope
 - Complete a ground-level practice before going to the full route
 - Follow all safety checks before descending
