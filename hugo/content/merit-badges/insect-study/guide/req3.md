@@ -42,7 +42,7 @@ The biggest difference is that the butterfly has a pupal stage and the grasshopp
 - **Major change point**: Butterfly transforms during the pupal stage; grasshopper changes gradually through molts.
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/butterfly-vs-grasshopper-life-cycle-comparison.avif" alt="Comparison diagram showing butterfly stages egg caterpillar chrysalis adult beside grasshopper stages egg nymph adult, with the butterfly path showing a dramatic body-plan change and the grasshopper path showing gradual growth" >}}
+{{< drg/image src="images/two-metamorphoses.avif" alt="Butterfly life cycle: egg, larva, pupa, adult. Grasshopper life cycle: egg, nymph, adult. The nymph already looks like a small adult without full wings." >}}
 
 ## Requirement 3b
 

@@ -28,8 +28,6 @@ The biggest traits that set social insects apart are:
 - **Group defense**: A colony can protect food, brood, and nest space as a team.
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/social-vs-solitary-insect-comparison.avif" alt="Comparison showing a coordinated ant or honey bee colony with brood care and task-sharing beside a solitary insect handling nesting and foraging alone" >}}
-
 Ants and honey bees are classic social insects. Many termites are social too. By contrast, many butterflies, dragonflies, and beetles are solitary. Even if they gather in the same area, that does not automatically make them social. True social behavior means ongoing cooperation, not just being nearby at the same time.
 
 {{< drg/external-link

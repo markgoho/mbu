@@ -3,44 +3,24 @@
   "style_context": "Insect anatomy, field observation, pollination, colony structure, and conservation concepts",
   "images": [
     {
-      "id": "insect-spider-millipede-comparison-grid",
+      "id": "insect-spider-millipede",
       "file": "req2.md",
-      "style": "comparison",
-      "description": "Educational side-by-side comparison of three arthropods on a clean neutral background: a typical insect, a spider, and a millipede. Emphasize visible leg count, body sections, antennae presence or absence, and segmented body pattern. Clear visual separation, simple short labels only for major traits, visual-first composition, no extra text blocks.",
-      "value": "Side-by-side body plans with leg counts, antennae, and segment patterns — a visual distinction beginners need to see rather than only read about",
-      "width": 800,
-      "height": 447,
-      "v": "7b2d3d13"
+      "drawn": true,
+      "description": "An ant with 6 legs, 3 body parts and antennae; a spider with 8 legs, 2 body parts and no antennae; and a millipede with many segments and two pairs of legs on most of them.",
+      "value": "Shows the counts to check on a real animal.",
+      "width": 1440,
+      "height": 930,
+      "v": "cc00dd93"
     },
     {
-      "id": "butterfly-vs-grasshopper-life-cycle-comparison",
+      "id": "two-metamorphoses",
       "file": "req3.md",
-      "style": "comparison",
-      "description": "Comparison diagram of two insect life cycles. One side shows butterfly development in four stages: egg, caterpillar, chrysalis, adult butterfly, with dramatic body changes between stages. Other side shows grasshopper development in three stages: egg, small wingless nymph, larger nymph, adult grasshopper, showing gradual growth. Clean educational layout with horizontal stage flow and minimal short labels only.",
-      "value": "Shows complete versus incomplete metamorphosis as two different visual sequences — stage-to-stage body changes that are much clearer seen than described",
-      "width": 800,
-      "height": 447,
-      "v": "1467eb9c"
-    },
-    {
-      "id": "insect-microhabitat-search-grid",
-      "file": "req4.md",
-      "style": "illustrated",
-      "description": "Illustrated field-guide grid showing five insect-search microhabitats side by side: flower patch, grassy edge, pond margin, rotting log with leaf litter, and porch light at night. Each microhabitat includes representative insects commonly found there, such as bees and butterflies on flowers, grasshoppers in grass, dragonflies near water, ants and beetles in wood, and moths at the light. Clean educational art, no branding, minimal labels only naming each habitat.",
-      "value": "Shows where different insect groups are most likely to be found across distinct microhabitats — habitat-search patterns easier to learn visually than from a list",
-      "width": 800,
-      "height": 447,
-      "v": "e3564fde"
-    },
-    {
-      "id": "social-vs-solitary-insect-comparison",
-      "file": "req5a.md",
-      "style": "comparison",
-      "description": "Split educational comparison. Left side shows a social insect colony scene with ants or honey bees working together: brood care, foraging, nest maintenance, and multiple individuals cooperating. Right side shows a solitary insect alone building a nest, foraging, and operating without helpers. Clear contrast in group behavior versus independent behavior, realistic but uncluttered composition, no branding.",
-      "value": "Contrasts cooperative colony behavior with one-insect independence — division of labor and shared brood care that are easier to understand visually",
-      "width": 800,
-      "height": 447,
-      "v": "ca1aff49"
+      "drawn": true,
+      "description": "Butterfly life cycle: egg, larva, pupa, adult. Grasshopper life cycle: egg, nymph, adult. The nymph already looks like a small adult without full wings.",
+      "value": "Compares the two kinds of life cycle stage by stage.",
+      "width": 1430,
+      "height": 1010,
+      "v": "9b2870f6"
     },
     {
       "id": "ant-colony-chambers-formicarium-diagram",
@@ -53,24 +33,14 @@
       "v": "0934b6f9"
     },
     {
-      "id": "bee-hive-frame-reading-diagram",
+      "id": "brood-frame-map",
       "file": "req5b2.md",
-      "style": "diagram",
-      "description": "Educational diagram of a single bee hive frame viewed straight on. Clearly show the queen, brood area with capped cells, several queen cells, and sections of capped honey. Worker bees present but not overcrowding the view. Clean beekeeping instructional style with short labels only for queen, brood, queen cells, and honey. No branding or long text.",
-      "value": "Shows how brood, queen cells, honey stores, and the queen appear together on one frame — hive-reading patterns that are much easier to grasp visually",
-      "width": 800,
-      "height": 447,
-      "v": "748442bb"
-    },
-    {
-      "id": "insect-food-web-and-pollination-flow",
-      "file": "req6.md",
-      "style": "illustrated",
-      "description": "Two-part educational illustration. Left half shows a simple food web with insects as prey and predators connected to fish, birds, bats, and other insects. Right half shows pollination sequence: insect visiting one flower, carrying pollen on the body, visiting the next flower, and fruit or seed development. Clear arrows, simple uncluttered layout, minimal short labels only.",
-      "value": "Combines feeding relationships and pollen transfer in one visual system — ecosystem connections and process flow that text alone makes harder to picture",
-      "width": 800,
-      "height": 447,
-      "v": "d976f96b"
+      "drawn": true,
+      "description": "Hive frame with honey across the top, an arch of pollen under it, then capped brood, with larvae in the middle. Two queen cells hang from the bottom edge.",
+      "value": "Shows the usual pattern to look for when a frame comes out of a hive.",
+      "width": 1580,
+      "height": 1040,
+      "v": "ec84c4b2"
     },
     {
       "id": "healthy-hive-vs-colony-collapse-comparison",
@@ -83,14 +53,14 @@
       "v": "c2662b46"
     },
     {
-      "id": "monarch-migration-route-and-stopover-habitat",
+      "id": "monarch-fall-routes",
       "file": "req8.md",
-      "style": "illustrated",
-      "description": "Map-style educational illustration of North America showing monarch migration routes from northern breeding regions toward central Mexico and the California coast. Include visual stopover habitat examples along the route such as milkweed patches, flowering nectar gardens, and open meadow habitat. Use clean route lines and simple map shapes with minimal labels only for major destinations.",
-      "value": "Maps the long-distance migration path together with the habitat patches monarchs need along the way — geographic scale and route continuity that text cannot show as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "368de0c4"
+      "drawn": true,
+      "description": "Map of the fall monarch migration. Most monarchs east of the Rocky Mountains fly through Texas to the mountains of central Mexico. Most monarchs west of the Rockies fly to the California coast.",
+      "value": "Shows the two main fall routes and where each one ends.",
+      "width": 1300,
+      "height": 1180,
+      "v": "36c45c42"
     },
     {
       "id": "insect-study-hobby-paths-grid",
@@ -101,6 +71,16 @@
       "width": 800,
       "height": 447,
       "v": "8f32c94d"
+    },
+    {
+      "id": "hive-flight-path",
+      "file": "req1.md",
+      "drawn": true,
+      "description": "Beehive seen from above. The bees fly out from the entrance in front. People stand behind and beside the hive, out of the flight path.",
+      "value": "Shows where to stand near a hive, which prevents most stings.",
+      "width": 1360,
+      "height": 1000,
+      "v": "7a0bb13a"
     }
   ]
 }

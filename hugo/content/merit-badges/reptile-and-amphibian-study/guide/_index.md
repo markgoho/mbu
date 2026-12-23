@@ -63,8 +63,6 @@ Bring a notebook every time you go out. Reptile and amphibian sightings are ofte
 
 Some Scouts get especially interested in the conservation side of this badge. That might mean learning frog calls for a survey, helping with habitat restoration, or tracking which local species are protected. The more you know about the animals around you, the better you can speak up for them.
 
-{{< drg/image src="images/reptile-amphibian-habitats-overview.avif" alt="Three-part habitat overview showing a wetland frog, a forest salamander beneath a log, and a basking turtle near shore" >}}
-
 ## Next Steps
 
 Your first challenge is learning how to identify species instead of just calling everything a frog, turtle, or snake. That means paying attention to patterns, body shape, habitat, and behavior.

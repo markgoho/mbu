@@ -61,7 +61,7 @@ A quick comparison can help:
 | Spiders | 8 | 2 | No | Spinnerets, no wings |
 | Millipedes | Many | Many segments | Yes | Two pairs of legs on most segments |
 
-{{< drg/image src="images/insect-spider-millipede-comparison-grid.avif" alt="Side-by-side identification grid comparing an insect, a spider, and a millipede with clear visual emphasis on leg count, body sections, antennae, and segment pattern" >}}
+{{< drg/image src="images/insect-spider-millipede.avif" alt="An ant with 6 legs, 3 body parts and antennae; a spider with 8 legs, 2 body parts and no antennae; and a millipede with many segments and two pairs of legs on most of them." >}}
 
 {{< drg/video
     title="Insects vs Arachnids ( video)"

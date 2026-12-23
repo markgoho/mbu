@@ -58,8 +58,6 @@ This part is easy to overlook, but it matters. When you find the caller, pay att
 - whether it calls alone or in a chorus
 - whether the call changes when you get closer
 
-{{< drg/image src="images/frog-calling-throat-sac.avif" alt="Nighttime scene of a calling frog with an inflated throat sac while a Scout observes from a respectful distance" >}}
-
 ## Imitating the Call
 
 Your imitation does not need to sound perfect. Your counselor is looking for proof that you learned to notice the pattern. A simple description plus your best imitation is often enough to show the difference between species.
