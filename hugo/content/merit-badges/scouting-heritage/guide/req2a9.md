@@ -1,7 +1,7 @@
 ---
 title: "Edgar Robinson"
 layout: "guide"
-group_title: "2. Scouting Pioneers"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2a9"
 req_path: "2.a.9"
 prev: "/merit-badges/scouting-heritage/guide/req2a8/"

@@ -1,7 +1,7 @@
 ---
 title: "Choose an Accelerator Path"
 layout: "guide"
-group_title: "3. Exploring Accelerator Research"
+group_title: "3. Particle Accelerators"
 req_number: "3b"
 req_path: "3.b"
 prev: "/merit-badges/nuclear-science/guide/req3a/"

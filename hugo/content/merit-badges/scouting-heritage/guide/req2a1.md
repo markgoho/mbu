@@ -1,7 +1,7 @@
 ---
 title: "Daniel Carter Beard"
 layout: "guide"
-group_title: "2. Scouting Pioneers"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2a1"
 req_path: "2.a.1"
 prev: "/merit-badges/scouting-heritage/guide/req2a/"

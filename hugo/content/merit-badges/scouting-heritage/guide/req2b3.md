@@ -1,7 +1,7 @@
 ---
 title: "Scouts BSA Handbook"
 layout: "guide"
-group_title: "2. Scouting Milestones"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2b3"
 req_path: "2.b.3"
 prev: "/merit-badges/scouting-heritage/guide/req2b2/"

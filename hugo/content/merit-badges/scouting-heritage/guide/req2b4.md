@@ -1,7 +1,7 @@
 ---
 title: "Scout Life Magazine"
 layout: "guide"
-group_title: "2. Scouting Milestones"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2b4"
 req_path: "2.b.4"
 prev: "/merit-badges/scouting-heritage/guide/req2b3/"
