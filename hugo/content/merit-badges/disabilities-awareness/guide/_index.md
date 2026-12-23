@@ -43,8 +43,6 @@ The ADA was modeled in part on the Civil Rights Act of 1964. Disability rights a
 
 **Get Ready!** This badge will challenge you to think differently about ability, access, and inclusion. You will meet people, visit places, and have conversations that open your eyes. The world needs more people who understand disability — and you are about to become one of them.
 
-{{< drg/image src="images/ada-signing-historical.avif" alt="A comparison showing the before and after of disability rights — left side shows a 1970s institutional hallway, right side shows a modern inclusive classroom with students of various abilities learning together" >}}
-
 ---
 
 ## Kinds of Disabilities
