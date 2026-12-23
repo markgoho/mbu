@@ -65,7 +65,7 @@ If you can hear thunder, lightning is already close enough to be dangerous. Do n
 
 ## How hail forms
 
-Hail forms inside strong thunderstorm clouds, especially ones with powerful updrafts. A small ice particle gets carried upward into very cold air, where liquid water freezes onto it. The growing hailstone may fall, then get lifted again by another strong updraft. Each trip adds another layer of ice.
+Hail forms inside strong thunderstorm clouds, especially ones with powerful updrafts. The updraft carries raindrops up into very cold air, where they freeze. Each frozen drop then grows as it bumps into more liquid water, which freezes onto its surface.
 
 When the hailstone becomes too heavy for the updraft to support, it falls to the ground.
 
@@ -82,10 +82,10 @@ That means large hail usually tells you the storm has very strong upward motion.
 | **Wind** | Air moves because pressure is different from place to place |
 | **Rain** | Moist air rises, cools, condenses, and droplets grow heavy enough to fall |
 | **Lightning** | Charges separate inside storm clouds and discharge suddenly |
-| **Hail** | Strong storm updrafts lift ice repeatedly so it grows in layers |
+| **Hail** | Strong storm updrafts hold ice up in very cold air, where water freezes onto it until it is too heavy to stay up |
 
 {{< drg/did-you-know >}}
-A hailstone can travel up and down inside a thunderstorm several times before it finally falls. That is why some hailstones have layers, almost like a tiny onion made of ice.
+Some hailstones have clear and cloudy layers, almost like a tiny onion made of ice. Water that freezes instantly traps air bubbles and turns cloudy. Water that freezes slowly lets the bubbles escape and stays clear. You may hear that each layer is one trip up and down inside the storm, but NOAA's storm scientists say it is not that simple. A hailstone can meet different conditions as it moves sideways across the updraft.
 {{< /drg/did-you-know >}}
 
 ## How to explain this to your counselor
