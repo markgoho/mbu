@@ -52,7 +52,7 @@ Ecology is the study of how living things interact with one another and with the
 A big part of this badge happens outdoors. You will observe, identify, compare, and record. That means moving slowly, using all your senses, and keeping accurate notes.
 
 {{< drg/safety-first >}}
-Nature study often takes you near water, uneven ground, insects, poison ivy, or wildlife. Dress for the weather, stay with a buddy, and never handle a wild animal or unknown plant unless a trusted adult says it is safe.
+Nature study often takes you near water, uneven ground, insects, poison ivy, or wildlife. Dress for the weather, stay with a buddy, and don't touch wild animals or plants you don't know. Scouting America's safety rules say to avoid contact with all wild animals.
 {{< /drg/safety-first >}}
 
 ### Conservation and Stewardship

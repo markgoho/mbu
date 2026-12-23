@@ -50,6 +50,8 @@ Record dates, changes in size, feeding behavior, molting, pupation, hatching, or
 
 Research the species before you begin. Some insects need fresh host plants. Some need airflow and dry conditions. Some species should never be collected from the wild in ways that harm local populations.
 
+Think ahead about what happens afterward. Let a local insect go where you found it. Don't let bought insects go outdoors unless the seller confirms it's allowed where you live. Never release ants, even local ones: the U.S. Department of Agriculture says so, because they can spread and cause harm. Moving live ants or butterflies from one state to another can also need a federal permit, so buy only from a seller who has one.
+
 {{< drg/video
     title="Hatch and Raise Monarch Butterflies (video)"
     url="https://www.youtube.com/watch?v=XC_O2MN4iOk" >}}

@@ -93,7 +93,7 @@ Flying robots use propellers to lift and steer. A quadcopter can inspect a roof,
 
 ### Arms, inchworm motion, or snake-like motion
 
-Some robots do not move by rolling at all. A snake robot can wiggle through pipes or tight gaps. An inchworm-style robot can grip, extend, and pull itself forward. These methods work well in cramped inspection spaces where a normal chassis could not fit.
+Some robots do not move by rolling at all. A snake robot can wiggle through pipes or tight gaps. An inchworm-style robot can grip, extend, and pull itself forward. These methods work well in cramped inspection spaces where a normal chassis could not fit. An arm bolted to a bench moves parts, but it does not move the robot itself.
 
 ### When would you choose each?
 

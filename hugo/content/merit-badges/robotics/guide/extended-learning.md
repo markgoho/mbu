@@ -65,7 +65,7 @@ Thinking this way makes your future projects more useful, not just more complica
 {{< drg/external-link
     title="REC Foundation"
     url="https://www.roboticseducation.org/"
-    description="Supports VEX programs, events, and student robotics pathways around the world." >}}
+    description="Runs student robotics competitions and offers robotics programs for schools." >}}
 
 {{< drg/external-link
     title="IEEE"

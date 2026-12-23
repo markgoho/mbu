@@ -18,14 +18,14 @@ Reptiles and amphibians are easy to overlook because many stay hidden, blend int
 
 {{< drg/requirement number="4c1" />}}
 
-Start with your own state or region. Do not try to memorize every venomous snake in North America. Learn the species that actually live near you, where they are found, and what markings, head shape, body pattern, and habitat clues can help you recognize them.
+Start with your own state or region. Do not try to memorize every venomous snake in North America. Learn the species that actually live near you, where they are found, and what colors, pattern, size, and habitat clues can help you recognize them. Don't rely on a triangle-shaped head or the shape of the pupils. Many harmless snakes flatten their heads when they're scared, and you'd have to get too close to see the eyes.
 
 A strong answer includes more than “this one is dangerous.” Be ready to explain how you would avoid disturbing it, back away slowly, and leave it alone.
 
 {{< drg/external-link
     title="How to Tell if a Snake Is Venomous (website)"
     url="https://urbanjunglewildliferemoval.com/blog/how-to-tell-venomous-snake/"
-    description="A starter overview of features people use when learning to recognize venomous snakes, along with caution about not relying on myths." >}}
+    description="A starter overview of features people use when learning to recognize venomous snakes, but it uses head and pupil shape, which can fool you. Learn each local species by its pattern instead." >}}
 
 {{< drg/video
     title="Zoologist Explains Snake Venom - Poisonous vs Venomous (video)"
