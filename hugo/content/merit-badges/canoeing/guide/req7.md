@@ -115,12 +115,12 @@ Switching positions with your partner while the canoe is on the water is a skill
 
 1. **Move to calm, sheltered water** — do not attempt this in current or waves.
 2. **Both paddlers kneel** to lower the center of gravity.
-3. **Stow paddles** along the bottom of the canoe or across the gunwales so they do not get in the way.
-4. **One paddler moves at a time** while the other stays still and stabilizes the canoe.
-5. **The moving paddler stays low** — hands on the gunwales, moving along the centerline of the canoe. Do not stand up.
-6. **Move past each other at the center** of the canoe, keeping weight as low and centered as possible.
-7. **Settle into the new position** before the other paddler begins moving.
-8. **Retrieve paddles** and resume paddling.
+3. **Stow paddles** along the bottom of the canoe so they do not get in the way.
+4. **Only one paddler moves at a time.** The other stays still.
+5. **The stern paddler moves to the center,** keeping low with both hands on the gunwales, then crouches down as small as possible and holds still.
+6. **The bow paddler moves back over the crouching paddler,** staying low, with both hands sliding along the gunwales and feet near the centerline. Do not stand up straight.
+7. **The bow paddler settles in the stern** and steadies the canoe with a paddle in the water.
+8. **The paddler in the center moves forward** to the bow seat. Then both start paddling again.
 
 {{< drg/be-prepared title="The Canoe Tips While Switching" safety="true" >}}
 Despite your best technique, the canoe may rock or feel unstable during a position switch.
