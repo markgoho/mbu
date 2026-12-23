@@ -45,7 +45,7 @@ Wrap the tape in the same direction the fitting will turn when tightened. That w
 Imagine looking straight at the threaded end as you wrap. Ask your supervising adult which way the fitting will tighten, then wrap the tape to match that direction.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/thread-tape-wrapping.avif" alt="Close-up of correct thread tape application on male pipe threads with arrows showing wrap direction and tidy coverage" >}}
+{{< drg/image src="images/thread-tape-direction.avif" alt="Left: a pipe seen from its threaded end, with the roll of tape moving around it clockwise. Right: the same pipe from the side, with the threads at the right. The tape covers the threads but leaves the first one bare." caption="This is the direction for ordinary threads, which tighten when you turn them clockwise." >}}
 
 With the hands-on options complete, the final badge requirement looks ahead to the people who turn these skills into full-time careers.
 

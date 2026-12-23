@@ -11,8 +11,6 @@ Turn on a faucet and clean water appears. Flush a toilet and waste disappears. M
 
 The Plumbing merit badge gives you a look behind the walls. You will learn how water gets into a house, how wastewater leaves, how plumbers use specialized tools, and why good plumbing protects families from contamination, water damage, and disease. This badge mixes science, skilled trades, and hands-on problem solving.
 
-{{< drg/image src="images/plumbing-cutaway-house.avif" alt="Cutaway view of a house showing water supply lines, drains, vents, fixtures, and a water meter" >}}
-
 ## Then and Now
 
 ### Then

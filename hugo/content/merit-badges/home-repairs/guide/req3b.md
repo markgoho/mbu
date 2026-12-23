@@ -32,7 +32,7 @@ Many benches fail because the builder thinks only about the top. The legs, lower
 Measure twice before cutting, and keep your work area clear while assembling. A half-built bench can tip or rack sideways if it is not supported correctly during construction, so work with close adult supervision and steady surfaces.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/workbench-support-structure.avif" alt="Cutaway diagram of a workbench showing how the top, legs, and braces support the load" >}}
+{{< drg/image src="images/workbench-braces.avif" alt="Two workbench frames pushed from the side. Without braces, the legs lean over. With a diagonal brace and a low crosspiece, the frame keeps its square corners." >}}
 
 ## Skills This Project Teaches
 

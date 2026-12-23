@@ -39,7 +39,7 @@ A door or window is a good candidate for this requirement if it shows one or mor
 
 Watch how the installer measures first, cleans the surface, and checks the fit before pressing everything into place. Those steps are what keep the finished job neat and effective.
 
-{{< drg/image src="images/weatherstripping-gap-comparison.avif" alt="Failed weatherstripping with visible gap compared to a properly compressed new seal around a door" >}}
+{{< drg/image src="images/door-seal-from-above.avif" alt="The edge of a closed door seen from above, twice. With a worn, flat strip there is a space between the door and the frame, and a draft flows through it. With a new strip, the door squeezes the strip against the frame and closes the space." >}}
 
 ## Steps for a Successful Repair
 

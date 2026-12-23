@@ -55,7 +55,7 @@ Primer and solvent cement can have strong fumes and are not safe for casual use 
 Mark alignment lines on the pipe and fitting before applying cement. That helps you seat the parts in the right position quickly while the joint is still workable.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/pvc-solvent-weld-sequence.avif" alt="Step-by-step sequence showing square cut pipe, deburring, primer application, cement application, and assembly with coupling tee and elbow" >}}
+{{< drg/image src="images/pvc-joint-steps.avif" alt="Four steps for a plastic pipe joint. 1: primer on the outside of the pipe end and the inside of the fitting. 2: cement on the same two places. 3: push the pipe in and give it a small twist. 4: hold the two together so that the pipe does not push back out." >}}
 
 Plastic pipe joining teaches you the value of clean prep work. Next, compare that process with a very different modern system: flexible PEX connections.
 
