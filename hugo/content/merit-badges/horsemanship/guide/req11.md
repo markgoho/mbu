@@ -112,7 +112,7 @@ The phrase “at ease, and in harmony with the horse” is the heart of the requ
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Always follow the instructions of your counselor or riding instructor about helmets, arena spacing, and whether the horse is ready to trot or jog. Riding skills should be practiced on a suitable horse in a controlled setting.
+Wear an ASTM-approved equestrian helmet, with the strap fastened, the whole time you ride. Follow the instructions of your counselor or riding instructor about arena spacing and whether the horse is ready to trot or jog. Riding skills should be practiced on a suitable horse in a controlled setting.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

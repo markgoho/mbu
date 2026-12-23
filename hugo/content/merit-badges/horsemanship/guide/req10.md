@@ -23,7 +23,7 @@ Open the door carefully and keep it under control. Do not trap yourself between 
 
 ### From a Corral or Field
 
-Use calm body language. Do not chase the horse unless an experienced adult specifically directs a different method. In a group setting, move carefully so other horses do not crowd around you at the gate.
+Never go into a field of horses alone. Use calm body language, and walk toward the horse at an angle. Do not chase the horse unless an experienced adult specifically directs a different method. In a group setting, move carefully so other horses do not crowd around you at the gate.
 
 {{< drg/safety-first >}}
 Always watch gates and doorways. Many horse-handling accidents happen when the handler gets pinned or stepped on in a narrow opening.
@@ -49,7 +49,7 @@ Keep the lead rope in your hands in loose folds, never wrapped. Turn the horse a
 
 ## Tying the Horse Securely
 
-A tied horse should be attached to a safe, solid object at an appropriate height, usually around wither height or a little higher depending on local instruction. The rope should be short enough to prevent tangling but long enough for comfort.
+Use a halter and a strong lead rope. Never tie a horse by its reins. Tie to a safe, solid object, at least as high as the horse's withers. Don't use a smooth pole, because the rope can slide down it. The pamphlet's saying is "Eye high and arm long": tie at about the height of the horse's eye, with about an arm's length of rope.
 
 Most barns teach a quick-release knot so the horse can be freed fast in an emergency. Watch how it is tied, tested, and released with one pull on the loose end. Keep your fingers out of the loops, because a horse that pulls back can tighten them in an instant.
 
