@@ -22,7 +22,7 @@ This is a knowledge and identification requirement. You need to learn the vocabu
 
 The confusion: many people use "gauge" when they really mean "scale." In the hobby, they are technically different things, but the four gauges you need to know each have one standard scale associated with them.
 
-{{< drg/image src="images/model-scale-size-comparison.avif" alt="Comparison of Z, N, HO, and O scale model locomotives lined up with a ruler and coin for size reference" >}}
+{{< drg/image src="images/boxcar-in-four-scales.avif" alt="The same 40-foot boxcar in four scales: O is about 10 inches long, HO about 5½ inches, N about 3 inches and Z about 2¼ inches" caption="The same 40-foot boxcar, drawn to one ruler. An HO car is a little more than half as long as an O car." >}}
 
 ## The Four Most Popular Model Railroad Gauges and Their Scales
 

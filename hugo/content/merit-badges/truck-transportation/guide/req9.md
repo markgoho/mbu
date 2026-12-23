@@ -20,7 +20,7 @@ Trucking has its own working vocabulary. If you understand these words, freight 
 
 The pamphlet says a **bill of lading** is a shipping document that lists the goods in the shipment. It also explains that it tells the driver what is being picked up, where it is going, how much it weighs, and who is paying the freight charge. It acts as a receipt and an important record if a shipment is lost or damaged.
 
-{{< drg/image src="images/bill-of-lading-labeled-example.avif" alt="Clean sample bill of lading layout with major fields visually highlighted such as shipper, consignee, destination, weight, freight charges, and driver receipt copy" >}}
+{{< drg/image src="images/bill-of-lading-boxes.avif" alt="Simple bill of lading with boxes for the shipper, consignee, goods, weight and freight charges, and signature lines for the shipper and driver" caption="A made-up bill of lading. Real forms look different, but they carry the same main facts. The driver's signature shows that the carrier received the goods." >}}
 
 ### ETA
 

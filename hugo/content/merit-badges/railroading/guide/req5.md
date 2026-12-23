@@ -56,6 +56,8 @@ Active devices fail occasionally. If a gate or light appears to be malfunctionin
 
 These are the active devices installed at the crossing itself. They are triggered by the train detection system.
 
+{{< drg/image src="images/crossing-lights-and-gate.avif" alt="Crossing signal with a bell on top, a white crossbuck, two red lights side by side and a red-and-white gate lowered across the lane" caption="Two red lights flash one after the other while the bell rings and the gate comes down. Stop, and wait until the lights go out and the gate is all the way up." >}}
+
 ### Flashing Red Lights (with or without bells)
 
 - **Appearance:** Two round red lights mounted side by side (or on a horizontal bar) that flash alternately—left, right, left, right. Often mounted below a crossbuck sign on the same post. A bell may be mounted on the same assembly and rings while lights flash.
@@ -87,10 +89,10 @@ Road-surface markings give drivers guidance even before they reach the active de
 
 ### Pavement Markings (RXR)
 
-{{< drg/image src="images/rxr-pavement-marking-and-stop-bar.avif" alt="Road-approach diagram showing the white RXR pavement marking, no-passing lines, and stop bar placed before the nearest rail" >}}
+{{< drg/image src="images/crossing-road-marks-overhead.avif" alt="Road from above leading to a track. In the right lane are a large white X with an R on each side, then a white stop line. A double yellow line runs down the middle." caption="Not to scale: on a real road, the X is much farther from the track. The stop line is about 8 feet before a gate, and never less than 15 feet from the nearest rail." >}}
 
-- **Appearance:** A large white "RXR" painted on the road surface, often accompanied by a large white X. Some crossings also have yellow no-passing lines approaching the crossing area.
-- **Where located:** On the pavement on the road leading to the crossing, typically 50–100 feet before the stop bar.
+- **Appearance:** A large white X painted in the lane with a white "R" on each side of it, usually between two white lines that cross the lane. Some crossings also have yellow no-passing lines approaching the crossing area.
+- **Where located:** On the pavement on the road leading to the crossing, usually near the round advance warning sign. The faster the road, the farther back it is.
 - **What they mean:** A railroad crossing is ahead. Drivers should begin reducing speed and preparing to stop if needed.
 - **Required action:** Begin looking and listening for trains. Prepare to stop.
 
@@ -118,13 +120,13 @@ These signs appear on the road before you reach the crossing itself. They are al
 
 ### Advance Warning Sign for Side Streets
 
-- **Appearance:** Same round yellow RXR design, but positioned to warn drivers turning from a side street that they will immediately encounter tracks.
-- **Where located:** On the side street before the turn, so the driver is alerted before they make the turn and find themselves suddenly at a crossing.
+- **Appearance:** A yellow **diamond**, not a circle. It shows a road that runs beside a railroad track, with a side road that crosses the track just after the turn.
+- **Where located:** On the road that runs beside the tracks, ahead of the intersection. A driver who turns there reaches the crossing right away.
 - **Required action:** Same as the standard advance warning sign—slow down and be prepared for a crossing immediately upon turning.
 
 ### No Train Horn Sign
 
-- **Appearance:** Rectangular white sign with black text: "NO TRAIN HORN." May include a graphic of a horn with a line through it. Sometimes called a "quiet zone" sign.
+- **Appearance:** Yellow diamond with black text: "NO TRAIN HORN." The same words may be on a small yellow plaque below the round advance warning sign. Sometimes called a "quiet zone" sign.
 - **Where located:** On the approach road to a crossing in an officially designated quiet zone. Quiet zones require enhanced engineering safety measures to compensate for the absence of the horn.
 - **What it means:** Trains do not routinely sound their horn at this crossing. Enhanced passive or active warning devices are present instead.
 - **Required action:** Do not expect a horn warning. Be especially alert when approaching this crossing.
@@ -135,7 +137,7 @@ Quiet zone crossings can feel safer because they are quieter—but they require 
 
 ### Low Ground Clearance Grade Crossing Sign
 
-- **Appearance:** Yellow rectangular or diamond-shaped sign showing a train over a vehicle with a low clearance symbol. Sometimes shows a specific clearance height.
+- **Appearance:** Yellow diamond with a black picture of a long, low truck and trailer stuck on top of a railroad track. A small plaque below may say "LOW GROUND CLEARANCE."
 - **Where located:** Before crossings where the road dips or humps significantly at the tracks, creating a risk that a low-clearance vehicle (car hauler, RV, flatbed) could become high-centered on the rails.
 - **What it means:** Vehicles with low ground clearance may become stuck on the crossing. This is a known hazard at this location.
 - **Required action:** If you are driving a vehicle that may have low clearance, do not proceed. Use an alternate crossing.
@@ -174,7 +176,7 @@ These signs are mounted at or immediately adjacent to the crossing itself.
 {{< drg/image src="images/crossbuck-and-ens-signs.avif" alt="Grade crossing sign assembly showing a white crossbuck above a blue emergency notification sign and a multiple-track plaque" >}}
 
 - **Appearance:** White X-shaped sign with the words "RAILROAD CROSSING" split across the two diagonal arms. One of the most recognized signs in the United States.
-- **Where located:** At the crossing, on the right side of the road. At passive crossings (no lights or gates), this is often the only active sign at the location.
+- **Where located:** At the crossing, on the right side of the road. At passive crossings (no lights or gates), this may be the main sign at the location, along with a yield or stop sign. It is a passive sign: it looks the same whether or not a train is coming.
 - **What it means:** You are at a railroad crossing.
 - **Required action:** At a passive crossing with a crossbuck and no active devices, you must **yield to any train**. The crossbuck is a yield sign—slow down, look both ways, and cross only when you are certain no train is approaching.
 

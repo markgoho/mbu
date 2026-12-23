@@ -14,7 +14,7 @@ next_title: "Build a Rolling Stock Kit"
 
 This requirement is about design thinking — not construction. You are creating a track plan on paper (or digitally) that shows how a model railroad could fit in a real space. A well-thought-out layout drawing demonstrates that you understand how tracks connect, how trains move, and how the space works.
 
-{{< drg/image src="images/model-layout-track-plan.avif" alt="Top-down beginner model railroad track plan on graph paper showing a loop, siding, small yard, and station area" >}}
+{{< drg/image src="images/ho-track-plan-4x8.avif" alt="Track plan on a grid, 8 feet by 4 feet: an oval main line, a siding on the far side next to a station, and a three-track yard inside the near side" caption="An HO plan for one sheet of plywood. Each square is 6 inches, and the curves have an 18-inch radius. The siding lets one train wait while another passes." >}}
 
 ## What the Drawing Must Include
 

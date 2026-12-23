@@ -11,15 +11,6 @@
       "v": "b542a603"
     },
     {
-      "id": "types-of-crime-infographic",
-      "file": "req1.md",
-      "style": "infographic",
-      "description": "Clean infographic showing four categories of crime arranged in a two-by-two grid. Top left: Property Crimes with icons of a house, car, and flame. Top right: Crimes Against People with icons of a shield and warning symbol. Bottom left: White Collar Crime with icons of a briefcase, document, and dollar sign. Bottom right: Environmental Crime with icons of a factory, tree, and water droplet. Each quadrant uses a distinct color and includes 3-4 example crime names in small text. Title at top reads Types of Crime.",
-      "width": 800,
-      "height": 447,
-      "v": "96c37aae"
-    },
-    {
       "id": "crime-prevention-partners",
       "file": "req2.md",
       "style": "diagram",
@@ -37,13 +28,15 @@
       "v": "c56c0e80"
     },
     {
-      "id": "crime-triangle-diagram",
+      "id": "crime-triangle-sides",
       "file": "req3b.md",
       "style": "diagram",
-      "description": "A clean infographic with three large rectangular boxes arranged in a row. Left box has a person silhouette icon above the bold label Motivated Offender. Center box has a target bullseye icon above the bold label Suitable Target. Right box has an empty shield icon above the bold label Absence of Guardian. A large bold heading at the top reads The Crime Triangle. Below the three boxes, a single line of text reads Remove any one element to prevent the crime. Simple flat design, dark blue and white color scheme, no diagonal or angled text.",
-      "width": 800,
-      "height": 447,
-      "v": "9708f628"
+      "drawn": true,
+      "description": "Triangle with the word Crime in the middle. Its three sides are a motivated offender, a suitable target and no one watching.",
+      "value": "Shows the three-part model that the page explains",
+      "width": 1200,
+      "height": 1000,
+      "v": "39c05de1"
     },
     {
       "id": "cpted-neighborhood-comparison",
@@ -53,14 +46,6 @@
       "width": 800,
       "height": 447,
       "v": "4bc2e487"
-    },
-    {
-      "id": "security-survey-in-action",
-      "file": "req4b.md",
-      "description": "A teenager in a clean Scout uniform holding a clipboard with a printed checklist, walking alongside an adult along the exterior of a single-family home. They are looking up at an exterior light fixture mounted near the garage. The home has a mix of good and improvable security features visible: a deadbolt on the front door, but bushes partially blocking a window. Daytime, clear weather.",
-      "width": 800,
-      "height": 447,
-      "v": "4548c4c6"
     },
     {
       "id": "edge-method-teaching",
@@ -102,32 +87,6 @@
       "width": 800,
       "height": 447,
       "v": "6e500c46"
-    },
-    {
-      "id": "online-safety-practices",
-      "file": "req9.md",
-      "style": "infographic",
-      "description": "Clean infographic showing six online security best practices arranged in a two-column grid. Each practice has an icon and short label: 1. Strong Passwords icon of a lock with stars, 2. Two-Factor Authentication icon of a phone with a checkmark, 3. Software Updates icon of a refresh arrow on a shield, 4. Privacy Settings icon of an eye with a slash through it, 5. Verify Before Clicking icon of a magnifying glass over a link, 6. Report Suspicious Activity icon of a flag. Title at top reads Stay Safe Online. Blue and green color scheme on white background.",
-      "width": 800,
-      "height": 447,
-      "v": "81ecf337"
-    },
-    {
-      "id": "scout-interviewing-officer",
-      "file": "req10.md",
-      "description": "A teenager in a clean Scout uniform sitting in a chair across a desk from a police officer in a police station office. The teenager has a notebook open and is writing while listening. The officer is leaning forward slightly, engaged in conversation. A few items on the desk: a nameplate, a coffee mug, a framed certificate on the wall behind the officer. Professional but friendly atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "15e4a6fd"
-    },
-    {
-      "id": "crime-prevention-careers-montage",
-      "file": "req11.md",
-      "style": "infographic",
-      "description": "A four-panel infographic showing different crime prevention careers. Panel 1 labeled Forensic Scientist: a person in a lab coat examining evidence under a microscope in a laboratory. Panel 2 labeled Cybersecurity Analyst: a person at a desk with multiple computer monitors showing code and network diagrams. Panel 3 labeled Community Officer: a police officer in uniform talking with residents at a neighborhood event. Panel 4 labeled Urban Planner: a person reviewing architectural blueprints and neighborhood maps at a desk. Each panel is a clean illustrated style with career title below. Title at top reads Careers in Crime Prevention.",
-      "width": 800,
-      "height": 447,
-      "v": "d83a58c2"
     }
   ]
 }

@@ -91,7 +91,7 @@ When you review your research with your counselor, organize your notes clearly:
 - Broader prevention: What would prevent similar crimes in the future?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/crime-triangle-diagram.avif" alt="A triangular diagram showing the Crime Triangle with three vertices labeled Motivated Offender, Suitable Target, and Absence of Guardian" >}}
+{{< drg/image src="images/crime-triangle-sides.avif" alt="Triangle with the word Crime in the middle. Its three sides are a motivated offender, a suitable target and no one watching." caption="A crime needs all three sides at the same time. Take away one side, and the crime is much less likely." >}}
 
 {{< drg/external-link
     title="FBI Crime Data Explorer"
