@@ -23,7 +23,7 @@ Vaccination is preventive care. It is usually easier, safer, and less expensive 
 
 Puppies usually receive a series of shots rather than a single one-time vaccine. That is because the protection they get from their mother fades over time, and veterinarians want to build the puppy's own immunity as that happens.
 
-A typical puppy series often begins around 6 to 8 weeks of age and continues every few weeks until about 16 weeks old. Common core vaccines often include protection against diseases such as distemper, parvovirus, and adenovirus. Rabies is usually given later, based on veterinary guidance and local law.
+A typical puppy series often begins around 6 to 8 weeks of age and continues every few weeks until about 16 weeks old. Common core vaccines often include protection against diseases such as distemper, parvovirus, and adenovirus. Since 2024, U.S. veterinary guidelines also list leptospirosis as a core vaccine. People can catch this disease from animals. Rabies is usually given later, based on veterinary guidance and local law.
 
 {{< drg/image src="images/puppy-vaccine-timeline.avif" alt="Timeline showing a puppy vaccine series from 6 to 8 weeks through 16 weeks, followed by adult booster stages" >}}
 

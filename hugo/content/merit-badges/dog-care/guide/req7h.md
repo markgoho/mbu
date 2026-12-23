@@ -62,7 +62,7 @@ The official AVMA resource below adds useful context about disease risk in socia
     description="A veterinarian-reviewed guide to contagious disease risks in places like dog parks, classes, shelters, and boarding facilities." >}}
 
 {{< drg/safety-first >}}
-If a dog may have been exposed to rabies, or is showing serious neurologic signs, do not handle the situation casually. Get adult and veterinary guidance immediately because rabies exposure affects both animal and human safety.
+If a dog may have been exposed to rabies, or is showing serious neurologic signs, do not handle the situation casually. Stay away from the dog and tell an adult, who should call a veterinarian and animal control. If the dog bit or scratched a person, or its saliva got into a cut, wash the spot with soap and water for 15 minutes and see a doctor right away. Do not wait for symptoms. Once symptoms start, rabies almost always kills.
 {{< /drg/safety-first >}}
 
 ### Look for Patterns in Prevention
