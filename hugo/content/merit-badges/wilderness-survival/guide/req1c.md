@@ -97,11 +97,11 @@ Leave the completed form with a responsible adult who will contact rescuers if y
 
 ### Winter Trips
 
-Include avalanche danger assessment, snowfall forecast, and any special winter skills required. Note where you'll shelter if an avalanche occurs or weather forces you to stop.
+Check the avalanche forecast and the snow forecast. Plan a route that stays off and out from under steep, snowy slopes. If the avalanche danger is high, pick another trip. Note where you'll shelter if the weather forces you to stop.
 
 ### Solo Trips
 
-Never go alone into the wilderness. If you absolutely must, leave an extremely detailed trip plan and call your contact person as soon as you return. Solo trips carry much higher risk—rescuers won't know where to look until you're overdue, and by then, a bad situation may be critical.
+Don't go into the wilderness alone. Use the buddy system, and go with adult leaders on Scout trips. If you are hurt and by yourself, nobody can give you first aid or go for help.
 
 ### Technical Trips
 

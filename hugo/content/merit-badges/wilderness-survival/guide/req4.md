@@ -21,8 +21,11 @@ Your first aid kit should be small enough to fit in a pocket or backpack pouch, 
 
 **Bandages & Wound Care:**
 - Adhesive bandages (various sizes)
+- Disposable gloves (non-latex)
 - Sterile gauze pads (2x2" and 4x4")
+- Roller bandage
 - Medical tape
+- Soap or cleansing wipes
 - Antibiotic ointment (small tube)
 - Antiseptic wipes or alcohol prep pads
 - Tweezers (splinters, ticks)
@@ -40,7 +43,9 @@ Your first aid kit should be small enough to fit in a pocket or backpack pouch, 
 
 **Personal Medications:**
 - Any prescription medications you take
-- EpiPen (if you have severe allergies)
+- Epinephrine auto-injector (such as an EpiPen), if one is prescribed for you
+
+Talk with a parent or guardian before you pack or take any medicine, even one sold without a prescription. Never give your medicine to someone else.
 
 ### Organization Tips
 
@@ -52,16 +57,17 @@ Your first aid kit should be small enough to fit in a pocket or backpack pouch, 
 
 ## Building a Personal Survival Kit
 
-Your survival kit is tailored to your environment and trip length. It includes items beyond the Scout Essentials that specifically address survival needs.
+Your survival kit is tailored to your environment and trip length. It adds to the Scout Basic Essentials. Make sure it has a way to start a fire, signal for help, gather and treat water, and gather food.
 
 ### Core Items (Every Trip)
 
 - **Emergency shelter:** Space blanket or emergency bivvy
-- **Paracord:** 30-50 feet (1000 uses in the wilderness)
-- **Signaling mirror:** More visible than a whistle alone
-- **Whistle:** Backup to your voice
+- **Paracord:** 30-50 feet, for shelters and repairs
+- **Signal mirror:** Can be seen from miles away in sunshine
+- **Whistle:** Carries farther than your voice and takes less energy
 - **Fire starters:** Extra matches, lighter, ferro rod in waterproof pouch
-- **Water treatment:** Purification tablets, water filter, or iodine
+- **Water treatment:** Tablets or a filter, plus a metal cup or pot to boil water
+- **Hook and fishing line:** Small and light, but the least important item here
 - **Extra food:** Energy bars, nuts, jerky beyond planned meals
 - **Headlamp:** With extra batteries
 - **Navigation:** Backup map and compass
@@ -88,9 +94,9 @@ Your survival kit is tailored to your environment and trip length. It includes i
 
 When you show your counselor your kits, explain the purpose of each item and how you'd use it:
 
-**First aid kit example:** "This antihistamine treats allergic reactions from insect bites. I'd give it to someone swelling from a bee sting. This elastic bandage immobilizes a sprained ankle. This tweezers removes ticks or splinters."
+**First aid kit example:** "These gloves protect me when I help someone who is bleeding. This gauze goes on a cut, and I press on it to stop the bleeding. This elastic bandage supports a sprained ankle. These tweezers remove ticks and splinters. My antihistamine helps with itching, but trouble breathing after a sting needs epinephrine and 911."
 
-**Survival kit example:** "This space blanket reflects body heat and weighs almost nothing. If I got separated from my tent, I'd use it as emergency shelter. This paracord has 1000 uses—I could build a shelter, secure gear, or create a litter to evacuate an injured person. This signal mirror is visible for miles on a clear day—far more visible than a whistle."
+**Survival kit example:** "This space blanket reflects body heat and weighs almost nothing. If I got separated from my tent, I'd use it as emergency shelter. I can use this cord to put up a tarp or fix my pack. This signal mirror can be seen for miles in sunshine, and my whistle works in fog, trees, and the dark."
 
 {{< drg/external-link
     title="Personal Family Troop First Aid Kit Checklist"
@@ -105,7 +111,7 @@ When you show your counselor your kits, explain the purpose of each item and how
 {{< drg/external-link
     title="Scout Essentials for Wilderness Survival"
     url="https://troopleader.scouting.org/program-features/wilderness-survival/information/"
-    description="Official Scouting guide to wilderness survival essentials." >}}
+    description="Scouting's troop program page on wilderness survival, with the essentials and survival kits." >}}
 
 {{< drg/external-link
     title="Survival Kit List"
@@ -119,7 +125,7 @@ Don't wait until an emergency to learn how to use your kit. Practice at home:
 - Wrap a sprained ankle with the elastic bandage
 - Use tweezers to remove a splinter
 - Apply a bandage to a minor cut
-- Assemble a fire using your fire starter
+- Light a fire with your fire starter, with an adult's permission and in a safe place
 - Use your headlamp in darkness
 - Purify water using your treatment method
 - Use your signal mirror in sunlight
@@ -130,11 +136,11 @@ Familiarity breeds confidence. You want your items to be second nature when you 
 You're 5 miles into a hike and feel a hot spot forming on your heel.
 
 - **Stop immediately.** Don't push through. Early treatment prevents a serious blister.
-- **Clean the area:** Use an antiseptic wipe from your kit.
-- **Apply moleskin:** If you have it, apply moleskin around the hot spot (not on the blister itself yet).
+- **Clean and dry the area.** Change into dry socks if yours are damp.
+- **Cover it:** Put moleskin over the hot spot. If a blister has already formed, cut a donut shape so the hole goes around it.
 - **Tape the area:** Use medical tape to secure it and prevent further rubbing.
 - **Keep monitoring:** Check the area regularly. If a blister forms despite prevention, treat it.
-- **Continue hiking:** The blister is prevented or minimal. You can finish your hike comfortably.
+- **Keep hiking if it feels good.** If it still rubs, stop and fix it again.
 
 Without your first aid kit, a hot spot becomes a painful blister that ends your hike. With it, you keep going.
 {{< /drg/be-prepared >}}
@@ -144,7 +150,7 @@ The items in a good first aid and survival kit rarely get used on any single tri
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}
-Store your kits in locations where you'll actually have them—one in your backpack, one in your car, one at home. If they're not with you, they can't help you.
+Store your kits in locations where you'll actually have them—one in your backpack, one in the family car, one at home. Heat can ruin medicine, so don't leave it in a hot car. If a kit is not with you, it can't help you.
 {{< /drg/tip >}}
 
 {{< drg/next-page

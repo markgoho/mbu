@@ -4,7 +4,7 @@ layout: guide
 group_title: "5. Shelter & Exposure"
 req_number: "5e"
 prev: "/merit-badges/wilderness-survival/guide/req5d/"
-prev_title: "Building Survival Shelters"
+prev_title: "Survival Shelters"
 next: "/merit-badges/wilderness-survival/guide/req6/"
 next_title: "Fire Building"
 ---
@@ -17,13 +17,15 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 
 ### Choose Your Location and Season
 
-**Scout familiar territory.** Don't attempt this in a remote wilderness. Choose a location you know where help is nearby if needed—a Scout camp property, a park with ranger stations, or family land.
+**Scout familiar territory.** Don't attempt this in a remote wilderness. Choose a location you know where help is nearby if needed—a Scout camp property, a park with ranger stations, or family land. At a Scout activity, have the required adult leaders on hand, and make sure they know where each Scout is sleeping.
+
+**Watch the forecast.** Pick another night if thunderstorms, high wind, or very cold weather is expected. If you hear thunder, leave the shelter and go into a building or a hard-topped vehicle. Keep a tent and sleeping bag ready as a backup.
 
 **Pick the right season.** Summer or early fall is ideal for a first shelter test. Cold, wet, or snowy conditions add difficulty—build a warm-weather shelter first.
 
 **Check permissions.** Get explicit permission from the property owner or land manager. Some places prohibit shelter building; others have restrictions on where and how to build.
 
-**Scout the site.** Before committing to building, explore the area. Find high ground, identify water sources, locate natural windbreaks, and note any hazards.
+**Scout the site.** Before committing to building, explore the area. Find level ground that drains well. Look up for dead trees and branches, and look around for loose rock, ant nests, poison ivy, and low spots that could flood.
 
 ### Choose Your Shelter Type
 
@@ -57,7 +59,7 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 - A contractor's wheelbarrow or large bin of leaves compresses to fill a 4x8 foot shelter
 - Target: 8-12 inches of material on the roof
 - Strip bark from fallen logs (don't peel living trees)
-- Collect leaves by the armful
+- Collect leaves by the armful. Wear gloves, and watch for snakes, spiders, ticks, and poison ivy
 
 **Bedding:**
 - Gather a separate pile for floor insulation
@@ -67,18 +69,18 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 **Lashing materials (if needed):**
 - Paracord (ideal but not always available)
 - Bark strips
-- Vines or plant material
+- Vines or plant material (never poison ivy)
 
 ### Building Steps
 
 **1. Position the ridgepole**
-- Lay it on top of two rocks, logs, or lashed between two trees at waist height
-- Test stability by pressing down hard
-- Height matters—6-8 feet is ideal (too low is cramped, too high loses insulation value)
+- Prop one end on a stump, rock, or low tree fork, about 2 to 3 feet off the ground, and rest the other end on the ground
+- Test it by pressing down hard
+- Keep it small. Inside, about 7 feet long, 3 feet wide, and 2 feet high is enough for one person. A low shelter holds your heat better.
 
 **2. Lean the framework**
-- Place branches at a steep angle (60-70 degrees) against the ridgepole
-- Space them 1-2 feet apart
+- Place branches at a steep angle (about 60 degrees) against the ridgepole
+- Place them close together, so the leaves don't fall through
 - They should form a tight A-frame shape
 - If branches are uneven, use rocks or lashing to hold them in place
 
@@ -87,7 +89,7 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 - This holds the insulation material in place
 
 **4. Add insulation**
-- Pile leaves and needles on the roof framework, 6-12 inches thick
+- Pile leaves and needles on the roof framework, 8-12 inches thick
 - Pack it down slightly as you add it
 - The weight of leaves helps insulate—don't pack too hard or you lose air pockets
 - Angle it so water runs off, not into the shelter
@@ -115,7 +117,7 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 - Don't peel bark from living trees.
 - Don't strip bark that damages the tree.
 - Don't cut small trees or saplings.
-- After your night, disassemble or abandon the shelter gracefully—don't leave a mess.
+- After your night, take the shelter apart and scatter the leaves and branches, so nobody can tell you were there.
 
 **Minimize impact:**
 - Use an existing clearing or area already disturbed
@@ -124,11 +126,11 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 
 **Fire safety:**
 - Don't build a fire inside the shelter—carbon monoxide is deadly
-- If you want warmth, build a small fire *outside* the shelter entrance (if weather allows)
-- Keep fire at least 6 feet away from shelter materials
+- Dry leaves catch fire easily. Keep any campfire well away from the shelter and downwind of it, in an existing fire ring if there is one
+- Put the fire dead out before you go to sleep
 
 {{< drg/safety-first >}}
-Carbon monoxide kills. Never build a fire inside any enclosed shelter. Not a small fire, not a controlled fire. Fires consume oxygen and produce CO2 and CO. Inside an enclosed space, these gases accumulate to lethal levels quickly. If you want warmth, build the fire outside and warm yourself before entering, or rely on insulation alone.
+Carbon monoxide kills. Never build a fire inside any enclosed shelter. Not a small fire, not a controlled fire. Fires make carbon monoxide, a gas you can't see or smell. In a small space, it can kill you while you sleep. That goes for stoves, candles, lanterns, and charcoal, too. If you want warmth, build the fire outside and warm yourself before entering, or rely on insulation alone.
 {{< /drg/safety-first >}}
 
 ## Spending the Night
@@ -136,13 +138,14 @@ Carbon monoxide kills. Never build a fire inside any enclosed shelter. Not a sma
 ### Before Dark
 
 - **Gather extra materials.** Collect extra leaves and branches. You'll likely need to adjust the shelter after dark.
-- **Prepare for bathroom breaks.** Decide where your bathroom area is (at least 100 feet from shelter and water).
+- **Prepare for bathroom breaks.** Decide where your bathroom area is (at least 200 feet from your shelter, trails, and water).
 - **Organize your items.** Keep a flashlight, water, and extra clothing accessible.
 - **Test the entrance.** Make sure you can get in and out easily.
 
 ### During the Night
 
 **First hour (before sleep):**
+- Get all food, trash, and anything with a smell at least 200 feet away and stored safely.
 - Get inside and test comfort level.
 - Adjust insulation if there are drafts or cold spots.
 - Your body heat will warm the shelter—it may feel cool at first.
@@ -157,7 +160,8 @@ Carbon monoxide kills. Never build a fire inside any enclosed shelter. Not a sma
 **Toward dawn:**
 - Most shelters are coldest around dawn as body heat has dissipated.
 - If you've planned well, you should be warm enough to sleep.
-- If you're cold, get up and move around to generate heat.
+- If you're cold, add a dry layer, eat a snack, and move around.
+- **If you can't stop shivering, or you feel clumsy or confused, tell a leader and get warm right away.** Stopping early is the smart choice. You can try again another night.
 
 ### What to Expect
 
@@ -209,7 +213,7 @@ Rain comes harder than expected and water is dripping inside.
 - **Identify the leak.** Where is water coming in? The roof? The entrance? A gap you didn't notice?
 - **Grab material.** Use leaves, branches, or clothing to block the leak.
 - **Adjust the roof.** Add material to the leak point, angling it to shed water.
-- **Move if needed.** If the leak is under where you're sleeping, move to a dry spot in the shelter.
+- **Move if needed.** Shift to a dry spot. If you or your clothes are getting soaked, go to your backup tent. Don't stay wet and cold just to finish the night.
 - **Document it.** This is valuable information for the counselor conversation. "The roof wasn't steep enough on the east side" is a great observation.
 
 After the night, assess what failed. Better insulation? Better angle? Different material? This is how you learn.

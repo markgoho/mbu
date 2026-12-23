@@ -11,7 +11,7 @@ next_title: "First Aid & Survival Kits"
 
 {{< drg/requirement number="3" />}}
 
-Panic kills faster than cold, thirst, or hunger. A panicked person makes reckless decisions—they wander deeper into the wilderness instead of staying put, they waste energy on activities that don't help, they become unable to think clearly. Survivors of wilderness emergencies consistently credit staying calm and maintaining morale as the reason they made it out alive.
+Panic can turn a small problem into a deadly one. A panicked person makes reckless decisions—they wander deeper into the wilderness instead of staying put, they waste energy on activities that don't help, they become unable to think clearly. Survivors of wilderness emergencies consistently credit staying calm and maintaining morale as the reason they made it out alive.
 
 ## Why Panic Is Dangerous
 
@@ -21,7 +21,7 @@ Panic triggers your fight-or-flight response. Your heart races, breathing become
 
 **Poor decisions:** A panicked person might hike off-trail in darkness, get more lost. They might abandon shelter to "get help," wandering until exhausted.
 
-**Wasted energy:** Panic burns calories and causes dehydration. You're using up resources on fear instead of survival.
+**Wasted energy:** Rushing around burns energy and makes you sweat. You're using up resources on fear instead of survival.
 
 **Injury:** In panic, people trip, fall, and hurt themselves. Reckless movement causes accidents.
 
@@ -62,10 +62,10 @@ This slows your heart rate and activates your parasympathetic nervous system (th
 You're lost. That's the reality. Fighting against it ("this can't be happening," "I shouldn't be here") wastes mental energy. Accept it, then move forward.
 
 **The STOP method:**
-- **S**top moving
-- **T**hink clearly (take a moment)
-- **O**bserve your situation (what do you have? what are your options?)
-- **P**lan your actions (follow the seven priorities)
+- **S**top moving. Sit down and breathe.
+- **T**hink about what really happened and where you last knew your location.
+- **O**bserve injuries, weather, daylight, and gear.
+- **P**lan what to do, using the seven priorities.
 
 ### 3. **Focus on What You Can Control**
 
@@ -74,13 +74,13 @@ You can't control being lost. You *can* control:
 - Whether you build shelter
 - Whether you signal rescuers
 - Whether you drink water
-- Whether you maintain hygiene
+- Whether you take care of cuts and blisters
 
 Focus on these. Ignore things you can't control (whether rescuers arrive today or tomorrow, whether the weather changes, etc.).
 
 ### 4. **Use the Seven Priorities as an Action Plan**
 
-Action combats panic. Instead of thinking "I'm lost and going to die," think "I need to build a shelter. I'll gather branches for 2 hours, then work on a fire."
+Action combats panic. Instead of thinking "I'm lost and going to die," think "I need to build a shelter. I'll gather branches for one hour, then get wood for a fire."
 
 Having a concrete plan—and following it—keeps you grounded and reduces panic.
 
@@ -116,7 +116,7 @@ Morale isn't about being happy—it's about staying focused and hopeful despite 
 
 ### Factors That Improve Morale
 
-**Hope:** Remind yourself that rescuers are looking. Your trip plan ensures they'll find you. You've survived the first 24 hours, which means help is likely coming soon.
+**Hope:** Remind yourself that rescuers are looking. Your trip plan ensures they'll find you. Most people are found within 24 hours.
 
 **Control:** Every action you take (building shelter, signaling, collecting water) is under your control. Each action improves your situation and builds confidence.
 
@@ -144,7 +144,7 @@ Despair happens when someone stops trying. Prevention is the antidote:
 
 **Don't dwell on time:** Don't count hours or days obsessively. Focus on the present moment and what needs doing now.
 
-**Keep perspective:** You're uncomfortable, but you're not in mortal danger if you follow the priorities. Most wilderness emergencies resolve within 24-72 hours.
+**Keep perspective:** You're uncomfortable, but you're not in mortal danger if you follow the priorities. Most people who are lost are found within 24 hours.
 
 ## Group Dynamics and Morale
 
@@ -165,7 +165,7 @@ It's been raining for 18 hours. You're trapped in your shelter, bored and starti
 
 - **Breathe:** Use box breathing if panic starts creeping in.
 - **Maintain routine:** It's "breakfast time." Eat your rations. Stay on schedule.
-- **Occupy your mind:** Whittle, organize gear, memorize the seven priorities, plan future trips.
+- **Occupy your mind:** Organize gear, memorize the seven priorities, plan future trips.
 - **Maintain your shelter:** Check for leaks, reinforce weak spots. Productive activity improves morale.
 - **Remind yourself:** Rain doesn't last forever. This is temporary. Your shelter is working—you're dry and safe.
 - **Signal when possible:** When rain lightens, blow your whistle, check your signal.
@@ -173,7 +173,7 @@ It's been raining for 18 hours. You're trapped in your shelter, bored and starti
 {{< /drg/be-prepared >}}
 
 {{< drg/did-you-know >}}
-Studies of wilderness survival show that people with skills equal to those without skills often have dramatically different outcomes. The difference? Those who survived maintained hope and kept making good decisions. Those who didn't made reckless choices and gave up.
+STOP works for a group, too. When everyone sits down, has a drink and a snack, and talks through the plan together, people calm each other. A leader who speaks slowly and quietly helps the whole group slow down.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}

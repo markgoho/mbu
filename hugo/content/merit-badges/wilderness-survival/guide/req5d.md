@@ -4,9 +4,9 @@ layout: guide
 group_title: "5. Shelter & Exposure"
 req_number: "5d"
 prev: "/merit-badges/wilderness-survival/guide/req5c/"
-prev_title: "Animal Safety"
+prev_title: "Wildlife Protection"
 next: "/merit-badges/wilderness-survival/guide/req5e/"
-next_title: "Improvised Natural Shelter"
+next_title: "Building & Testing a Shelter"
 ---
 
 {{< drg/requirement number="5d" />}}
@@ -27,9 +27,15 @@ Before building, scout the area:
 
 **Dry materials nearby:** Branches, leaves, and bark should be close. Carrying heavy materials long distances is exhausting.
 
-**Water source:** Ideally within sight or short distance. You'll need water before building, during, and after.
+**Water source:** Close by, but not right next to it. Flash floods, tides, and insects can all be a problem at the water's edge.
 
-**Avoid hazards:** Don't shelter under dead branches (widow makers), in gullies prone to flash flooding, or on exposed ridges that attract lightning.
+**Avoid hazards:** Don't shelter under dead trees or dead branches, below loose rock, in gullies that can flood, or on open ridges where lightning can strike.
+
+**Easy to see:** Pick a spot near an open area where you can put signals. Mark a hidden shelter with bright cloth.
+
+### Keep It Small
+
+Build the smallest shelter that does the job. For one person, about **7 feet long, 3 feet wide, and 2 feet high** is enough. A small shelter takes less work and holds your body heat better. Pace yourself, so you don't soak your clothes with sweat.
 
 ### Basic Forest Shelters
 
@@ -39,8 +45,8 @@ The simplest and fastest shelter to build.
 
 **Structure:**
 1. Find two trees 6-8 feet apart or set up two branches as uprights (secured with stones or dug into the ground)
-2. Place a strong branch horizontally between them as a crossbeam at waist height
-3. Lean branches at an angle against the crossbeam to form a slanted roof
+2. Place a strong branch between them as a crossbeam, no higher than your waist (lower is warmer)
+3. Lean branches against the side the wind comes from, at about a 60-degree angle, so rain runs off
 4. Pile leaves and branches on the slanted roof for insulation
 5. Stuff leaves and branches inside for a bed and insulation from the ground
 
@@ -55,8 +61,8 @@ The simplest and fastest shelter to build.
 More enclosed than a lean-to and excellent for cold conditions.
 
 **Structure:**
-1. Find a long fallen log or place a strong branch between two trees at waist height
-2. Lean branches on both sides of this ridgeline to create an A-frame shape
+1. Prop one end of a long, strong branch on a stump, rock, or low tree fork, about 2 to 3 feet off the ground. Rest the other end on the ground. This is the ridgepole.
+2. Lean branches along both sides of the ridgepole to make an A shape. Leave just enough room inside for your body and bedding.
 3. Layer leaves and branches thickly over the frame
 4. Stuff the interior with leaves and branches for bedding and insulation
 5. Leave one end open slightly for an entrance
@@ -71,14 +77,15 @@ More enclosed than a lean-to and excellent for cold conditions.
 
 Nature often provides partial shelters:
 
-**Rock overhangs or caves:** Provide instant roof and wind protection. Collect branches and leaves to:
-- Create a windbreak across the open side
-- Insulate the floor with leaves
-- Build a small fire for warmth (if ventilation allows)
+**Rock overhangs or caves:** Give you an instant roof and block the wind.
+- Check first for animals, snakes, and loose rock
+- Build a windbreak of branches across the open side
+- Cover the floor with a thick layer of leaves
+- Keep any fire outside the overhang, away from your bedding
 
 **Fallen trees:** A large fallen tree creates a natural windbreak. Lean branches against it and cover with leaves to create shelter.
 
-**Dense evergreen trees:** Branches form a natural shelter. Clear space beneath, add leaves for insulation, and you have a quick shelter.
+**Dense evergreen trees:** Branches form a natural shelter. Add dry leaves or needles to sit on, and you have a quick shelter. Don't use a tree that stands alone or is the tallest around if lightning is possible.
 
 {{< drg/image src="images/forest-shelter-types-comparison.avif" alt="Three forest shelter types in cross-section: lean-to, A-frame debris shelter, and rock overhang with labeled construction details" >}}
 
@@ -86,16 +93,18 @@ Nature often provides partial shelters:
 
 **Ridgepole (main branch):** Must be strong enough to support weight. Test it before committing branches to it. Thicker is better than thin.
 
-**Leaning branches:** Collect branches 6-10 feet long and 2-4 inches diameter. They don't need to be perfectly straight.
+**Leaning branches:** Collect branches 6-10 feet long and 1-3 inches in diameter. They don't need to be perfectly straight.
 
 **Insulation (leaves, needles, bark):** The thicker the better. Aim for 6-12 inches of material on the roof. Leaves compress over time, so add extra.
 
 **Bedding (leaves, pine needles):** Create a layer at least 12 inches deep. Ground is cold—insulation under you is as important as insulation over you.
 
+**Live or dead?** For practice, use only dead material that is already on the ground, and follow Leave No Trace. In a real emergency, your life comes first, so use live branches if you need them.
+
 **Securing materials:** For lashing, use:
 - Paracord (if available)
-- Strips of bark
-- Vines
+- Strips of bark from fallen trees
+- Vines (never poison ivy)
 - Clothing or rope improvised from plant fibers
 
 {{< drg/video
@@ -108,31 +117,34 @@ Snow is an excellent insulator (it's actually mostly air), but it requires diffe
 
 ### Understanding Snow
 
-Snow insulates because it's mostly air pockets. 10 inches of snow provides roughly the same insulation as fiberglass in a wall. Your shelter uses this natural insulation.
+Snow insulates because it holds many tiny pockets of air. Your shelter uses this natural insulation.
 
 **Key principle:** Minimize air exposure and maximize snow's insulation. A snow shelter is warmer than being exposed to wind, even at the same temperature.
 
 ### Snow Cave
 
-The easiest and most effective snow shelter.
+A snow cave gives the best protection in a bad storm. It also takes the most time and work, and digging can soak your clothes. If you are tired or it's getting dark, build a snow trench or use a tree pit.
 
 **Requirements:**
-- Stable snow banks at least 8 feet high
-- Wet snow that bonds together (not dry powder)
+- A deep, stable snowdrift
+- Snow that packs together (not dry powder)
+- Something to dig with, such as a shovel, pot, or strong piece of bark
 - A location away from avalanche terrain
 
 **Building steps:**
-1. **Find the location:** Look for a hillside with stable snow. Avoid slopes steeper than 30 degrees (avalanche risk).
-2. **Dig the entrance low:** Create a horizontal tunnel about 4 feet long, staying low to reduce heat loss. This becomes an air lock.
-3. **Expand the main chamber:** Dig upward and back to create a sleeping cavity larger than the entrance. The floor should be 2-3 feet higher than the entrance.
+1. **Find the location:** Look for a deep drift on flat or gentle ground. Stay off and out from under steep slopes, where avalanches can start or run.
+2. **Dig the entrance low:** Dig a tunnel that slants **up** into the drift for several feet. Warm air rises, so it stays inside.
+3. **Expand the main chamber:** Dig upward and back to create a sleeping cavity larger than the entrance. The sleeping floor should be higher than the entrance.
 4. **Maximize insulation:** The raised floor uses gravity—warm air rises, cold air sinks into the entrance. This creates natural stratification.
 5. **Smooth the roof:** Smooth the interior ceiling so dripping water rolls down the walls instead of dripping on you.
-6. **Create ventilation:** A small hole in the roof allows air exchange without heat loss.
+6. **Make air holes:** Use a ski pole or stick to poke several holes in the roof. Check them often, because snow can plug them. **You can suffocate without them.**
 7. **Insulation from the ground:** Use tree branches or pine boughs as a bed layer.
 
-**Time to build:** 1-3 hours depending on snow conditions
+**Mark it:** Put a ski pole, branch, or bright cloth outside so rescuers can find you and nobody walks on the roof. Keep your digging tool inside with you.
 
-**Protection:** Excellent insulation. The snow blocks wind completely. Interior temperature stays around 32°F even in extreme cold outside.
+**Time to build:** Several hours
+
+**Protection:** Excellent insulation. The snow blocks wind completely. Inside, it can be much warmer than outside, though still near freezing.
 
 {{< drg/image src="images/snow-cave-cross-section.avif" alt="Cross-section of a snow cave showing entrance tunnel, raised sleeping platform, ventilation hole, and cold air sump" >}}
 
@@ -142,13 +154,13 @@ The easiest and most effective snow shelter.
 
 ### Snow Trench
 
-Simpler than a cave, slower to build, but effective.
+Simpler and faster to build than a cave.
 
 **Building steps:**
 1. **Dig a trench:** Dig down into the snow 2-3 feet deep, making the trench long enough to lie down in.
 2. **Create insulation underneath:** Line the bottom with pine branches or clothing to insulate from the ground.
 3. **Build a roof:** Lay branches over the top of the trench and pile snow on them to create a roof.
-4. **Create openings:** Make an entrance/exit at one end and a small vent at the other.
+4. **Create openings:** Make an entrance at one end, and poke a few air holes. Check them often.
 
 **Time to build:** 1-2 hours
 
@@ -159,7 +171,7 @@ Simpler than a cave, slower to build, but effective.
 The fastest shelter when time is critical.
 
 **Building steps:**
-1. **Dig a shallow pit:** Create a depression in the snow just deep enough for your body.
+1. **Dig a shallow pit:** Dig or stamp out a hollow in a drift, just deep enough for your body and out of the wind.
 2. **Insulate the bottom:** Use pine boughs or branches.
 3. **Create a windbreak:** Build a small wall on the windward side using snow blocks or branches.
 4. **Use available materials:** Drape your jacket or an emergency shelter material over the top for minimal protection.
@@ -174,23 +186,27 @@ The fastest shelter when time is critical.
 
 **Roof thickness:** The roof should be at least 18 inches thick for insulation and structural strength.
 
-**Ventilation:** Without a vent hole, CO2 builds and oxygen depletes. Always include ventilation.
+**Air:** Always make air holes and keep them clear.
+
+**No flames inside:** Never use a stove, candle, lantern, or fire in a snow shelter. Carbon monoxide has no smell, and it can kill you.
 
 **Entrance height:** Keep the entrance low. This prevents wind from entering and keeps warm air from escaping.
 
 **Avoid avalanche terrain:** Never dig a cave or trench on a slope that could avalanche. Stick to flat or gentle terrain.
 
 {{< drg/did-you-know >}}
-Snow is so good at insulation that people have survived outdoor temperatures of -40°F inside properly built snow caves. The interior temperature stays around 32°F due to the insulation, making snow shelters warmer than exposed tents in extreme cold. The only danger is poor ventilation (CO2 buildup) or moisture accumulation (which decreases insulation).
+The snow under a big evergreen tree is often much shallower than the snow around it. Crawl in and clear a small space, and you have a **tree pit**, one of the quickest snow shelters. Be careful as you get close: deep, loose snow beside a tree can swallow a person.
 {{< /drg/did-you-know >}}
 
 ## Key Principles for Any Survival Shelter
 
-**Location matters most.** A great shelter in a bad location is worse than a poor shelter in a good location. High ground, natural windbreaks, near water, and away from hazards matter more than construction quality.
+**Location matters most.** A great shelter in a bad location is worse than a poor shelter in a good location. Being safe from floods, falling branches, and avalanches matters more than how well you build.
 
 **Insulation is critical.** Insulation under you (bed) and over you (roof) matter equally. Many survival shelters fail because Scouts insulate the roof but sleep on cold ground.
 
-**Airflow is necessary.** Your shelter needs ventilation. Too tight and you suffocate or get wet from condensation. Proper ventilation with a small entrance/vent is the balance.
+**Airflow is necessary.** Your shelter needs ventilation. If it is sealed too tightly, you can run out of fresh air or get wet from your own breath. Leave a small entrance and air holes.
+
+**Never build a fire or light a stove inside a shelter.** It can fill the space with carbon monoxide or set it on fire.
 
 **Speed matters in emergencies.** A simple shelter you can build in an hour is better than the perfect shelter you can't finish before dark.
 
@@ -198,10 +214,10 @@ Snow is so good at insulation that people have survived outdoor temperatures of 
 
 {{< drg/checklist title="Shelter Building Checklist" >}}
 **Before You Start:**
-- [ ] Location is high ground
+- [ ] Location is level, drains well, and is above flood level
 - [ ] Windbreak or natural protection
-- [ ] Water source nearby
-- [ ] Away from hazards (dead trees, flood zones, avalanche terrain)
+- [ ] Water source nearby, but not right beside it
+- [ ] Away from hazards (dead trees, loose rock, flood zones, avalanche terrain)
 
 **Forest Shelter:**
 - [ ] Ridgepole is strong and secure
@@ -214,7 +230,9 @@ Snow is so good at insulation that people have survived outdoor temperatures of 
 - [ ] Terrain is safe (not avalanche slope)
 - [ ] Entrance is low and narrow
 - [ ] Sleeping area is elevated above entrance
-- [ ] Ventilation hole is open
+- [ ] Several air holes are open
+- [ ] No flames inside
+- [ ] Marked on the outside
 - [ ] Roof is smooth (drips roll down walls)
 - [ ] Bedding insulates from snow floor
 {{< /drg/checklist >}}

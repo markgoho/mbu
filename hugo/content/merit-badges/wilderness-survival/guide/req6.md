@@ -4,37 +4,34 @@ layout: guide
 group_title: "6. Signaling & Water"
 req_number: "6"
 prev: "/merit-badges/wilderness-survival/guide/req5e/"
-prev_title: "Improvised Natural Shelter"
+prev_title: "Building & Testing a Shelter"
 next: "/merit-badges/wilderness-survival/guide/req7a/"
 next_title: "Ground Rescue Signals"
 ---
 
 {{< drg/requirement number="6" />}}
 
-Fire is ancient technology, but it's one of the most important survival skills. In the wilderness, fire provides warmth, purifies water, signals rescuers, and boosts morale. The challenge: you won't always have matches. This requirement teaches you three reliable methods to build fire without them.
+Fire is ancient technology, but it's one of the most important survival skills. In the wilderness, fire gives warmth, boils water to make it safe, signals rescuers, and boosts morale. The challenge: you won't always have matches. This requirement asks you to build and light three fires, each in a different way, without matches.
 
 ## Understanding Fire's Needs
 
 Before you build a fire, understand what it requires:
 
 **Tinder (catches sparks or flame easily):**
-- Dry grass, bark, leaves
+- Dry grass, dead leaves, bark from fallen trees
 - Wood shavings or sawdust
 - Lint from pocket dryer
 - Char cloth (cotton cloth burned in low oxygen)
 - Pine pitch
-- Magnifying glass-focused sunlight
-- Electrical spark or friction heat
 
 **Kindling (small wood that catches tinder flame):**
 - Small twigs (pencil-sized or thinner)
 - Thin bark strips
 - Small branches split lengthwise
-- Dead leaves or dry grass
+- Slivers shaved from a dry stick
 
 **Fuel (larger wood that burns hot and long):**
-- Branches (wrist-sized or thicker)
-- Logs (shoulder-sized and larger)
+- Dead branches from the ground, no thicker than your wrist
 - Well-seasoned hardwood burns longer than softwood
 
 **Oxygen:** Fire needs air. The arrangement of tinder, kindling, and fuel must allow airflow through the fire.
@@ -43,9 +40,9 @@ Before you build a fire, understand what it requires:
 
 {{< drg/image src="images/fire-building-stages.avif" alt="Three stages of fire building shown left to right: tinder bundle catching spark, kindling teepee with small flames, and established fuel fire with labeled materials at each stage" >}}
 
-## Method 1: Ferro Rod (Flint and Steel)
+## Method 1: Ferro Rod
 
-A ferro rod is a small metal stick that produces sparks when scraped with steel. It works when wet and is incredibly reliable.
+A ferro rod is a small metal stick that makes sparks when you scrape it with steel. It is a modern relative of flint and steel, in which you strike a piece of steel on a hard, sharp rock and catch the spark on char cloth. It works when wet and is incredibly reliable.
 
 ### How a Ferro Rod Works
 
@@ -73,7 +70,8 @@ The rod contains ferrocerium, a rare-earth metal alloy that sparks at 3,000°F w
 
 **2. Create a spark catcher**
 - Hold the ferro rod at a 45-degree angle over the tinder bundle
-- Scrape a knife, steel, or hard rock along the rod toward yourself
+- Hold the steel scraper still, close to the tinder, and pull the **rod** back toward you. This keeps you from knocking the tinder away.
+- Use the scraper that came with the rod, or the back of a knife blade, never the sharp edge
 - Sparks shower down onto the tinder
 
 **3. Light the tinder**
@@ -89,8 +87,7 @@ The rod contains ferrocerium, a rare-earth metal alloy that sparks at 3,000°F w
 
 **5. Build to fuel wood**
 - As kindling burns hotter, add wrist-sized branches
-- Eventually transition to larger fuel logs
-- Once the fire is established, you can stop nursing it
+- Keep the fire small. Never leave it, even when it is burning well
 
 **Pro tip:** Practice with a ferro rod at home before relying on it in the wilderness. The feeling of good sparks and the timing of ignition are learned skills.
 
@@ -182,14 +179,14 @@ All friction methods share the same principle: create heat through sustained fri
 **Before you attempt a fire start, gather tinder:**
 
 **In forest:**
-- Dead bark (birch bark is excellent)
+- Bark from dead, fallen trees (birch bark is excellent)
 - Pine needles or dead grass
 - Dead leaves (if completely dry)
 - Rotten wood (dry rotten wood is excellent tinder)
 - Cattail fluff or milkweed pods (if available)
 
 **From supplies (always bring):**
-- Char cloth (create it by burning cotton scraps in a low-oxygen environment, like a tin with holes)
+- Char cloth (cotton heated in a closed tin; make it outdoors with an adult)
 - Cotton lint from laundry
 - Jute twine
 - Petroleum jelly on cotton balls (burns long and hot)
@@ -241,7 +238,9 @@ When demonstrating for your merit badge counselor:
 
 **Safety during demonstration:**
 - Clear area of dry material (to prevent spread)
-- Have water or extinguishing method nearby
+- Have a full bucket of water and a shovel nearby
+- Check for burn bans, get permission, and have an adult there
+- **Never** use gasoline, lighter fluid, or any other liquid fuel to start or boost a fire. Scouting does not allow it.
 - Don't let fires burn large—you're demonstrating technique, not building campfires
 - Fully extinguish each fire before leaving
 
@@ -256,11 +255,11 @@ When demonstrating for your merit badge counselor:
 If a fire fails, that's okay—you can try again. The requirement is demonstrating three successful fires, so you'll have opportunity to restart.
 
 {{< drg/safety-first >}}
-Never leave a fire unattended. Always have water or a way to extinguish nearby. Fires spread fast and uncontrollably. Build in a cleared area with no dry material nearby. Before leaving, cool the fire completely and ensure no embers remain.
+Never leave a fire unattended. Always have water or a way to extinguish nearby. Fires spread fast and uncontrollably. Build in a cleared area with no dry material nearby. To put it out, drown it with water, stir the ashes, and add more water. Feel for heat with the back of your hand held just above the ashes. If it's too hot to touch, it's too hot to leave.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The ability to make fire from friction alone is what separates humans who can survive indefinitely in the wilderness from those who become desperate. Historically, the loss of fire-making ability was so critical that early human groups protected their fire like treasure—some groups never let a fire completely die out, instead carrying embers from place to place.
+You can start a fire with sunlight. A magnifying lens focuses the sun into one tiny, very hot spot. Hold it steady on dark, dry tinder until it smokes, then blow gently. It is a good choice for your third fire on a sunny day. Never look at the sun through the lens.
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page

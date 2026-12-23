@@ -21,7 +21,7 @@ Survival in different exposure conditions requires understanding what kills you 
 
 ### Survival Strategy
 
-**Insulation is everything.** Your body loses heat 25 times faster to snow and cold than to air at the same temperature. You need insulation from the ground and protection from wind.
+**Stay insulated.** Cold ground and snow pull heat out of your body when you sit or lie on them. Put padding under you, and get out of the wind.
 
 **Build a shelter:**
 - Find a windbreak (dense trees, rock outcropping, or natural depression)
@@ -29,11 +29,13 @@ Survival in different exposure conditions requires understanding what kills you 
 - Build a simple lean-to: prop branches against trees or rocks, cover with bark or foliage
 - In deep snow, dig a snow cave—snow is excellent insulation
 
-**Stay dry:** Wet clothing kills you faster than cold. Remove wet layers. Keep dry clothes dry by using a waterproof barrier.
+**Stay dry:** Wet clothing chills you fast. Once you have shelter, change out of wet layers. Keep dry clothes dry by using a waterproof barrier.
 
 **Layer clothing:** Wear multiple thin layers that you can adjust. Remove layers before sweating; add layers before shivering.
 
-**Build a fire:** In cold conditions, fire is life-saving. Focus on warmth, not cooking.
+**Build a fire:** In cold conditions, fire can save your life. Build it outside your shelter. Use it to get warm, dry your clothes, and melt snow.
+
+**Keep drinking.** You lose water in the cold, too, even when you don't feel thirsty. Melt snow instead of eating it.
 
 {{< drg/video
     title="Cold Weather Survival Skills"
@@ -46,11 +48,11 @@ Survival in different exposure conditions requires understanding what kills you 
 
 ## Wet Conditions
 
-**Killer:** Hypothermia (water cools you 25-30 times faster than air)
+**Killer:** Hypothermia (water takes heat from your body much faster than air does)
 
 ### Survival Strategy
 
-**Stay dry:** The wet itself isn't the killer—it's the evaporative cooling. Get out of water, get out of wet clothes, get dry.
+**Stay dry:** Put on rain gear before you get wet. Being wet, with even a light wind, can cause hypothermia on a cool summer day.
 
 **Build a waterproof shelter:** Your shelter must shed water. A lean-to covered with bark, branches, and leaves works if tilted to shed rain. A cave or overhanging rock is ideal.
 
@@ -74,18 +76,20 @@ Survival in different exposure conditions requires understanding what kills you 
 
 **Shade is your shelter.** In extreme heat, a covered area is more important than a traditional shelter. Any source of shade—overhanging rocks, dense trees, a lean-to—reduces heat stress.
 
-**Reduce activity:** Don't hike during peak heat (10 AM - 4 PM). Move during early morning and evening.
+**Reduce activity:** Don't hike during peak heat (10 AM - 4 PM). If you must do something, do it in the early morning or evening. Stay put if you are lost.
 
-**Conserve water:** Don't ration excessively, but don't waste it either. Sipping regularly is better than binge-drinking.
+**Drink your water:** Don't save it until you feel sick. Lower your need for it by resting in the shade and keeping your skin covered.
 
-**Find water:** Look for water sources—seeps in rocks, water-filled plants, digging in dry creek beds. Without water, you'll die in days.
+**Find water:** Look for seeps along cliffs and pools in rocks. Leave cactus and other plants alone, because the liquid in many of them can make you sick. In hot weather without water, you may have only hours.
+
+**Get ready for night:** Deserts can turn cold after dark. Keep your extra layers handy.
 
 **Key steps:**
 1. Find or create shade
 2. Rest during heat of day
-3. Move during cooler hours
-4. Find water as absolute priority
-5. Wear light colors to reflect heat
+3. Do necessary jobs during cooler hours
+4. Drink, and look for more water close by
+5. Wear loose, light-colored clothes, a hat, and long sleeves
 
 {{< drg/video
     title="10 Desert Survival Tips"
@@ -100,14 +104,13 @@ Survival in different exposure conditions requires understanding what kills you 
 **Break the wind.** Wind magnifies cold. A 30°F day with 20 mph wind feels like about 17°F (wind chill). You need shelter that breaks the wind.
 
 **Find or create windbreak:**
-- Dense trees block wind
+- Dense, living trees block wind (stay away from dead trees and branches that could fall)
 - Rock outcroppings shelter you
 - Build a shelter with a strong windward side
-- Bury shelter partially in earth for added protection
 
 **Layer clothing:** Wind can find gaps in single layers. Multiple layers trap dead air (the actual insulation).
 
-**Keep humidity down:** Wind evaporates moisture, including from your skin and breath. This increases heat loss.
+**Block it with your clothes:** Put on a rain jacket or another windproof layer. Wind also dries you out, so keep drinking water, even on a hot day when the wind feels good.
 
 **Key steps:**
 1. Identify wind direction
@@ -126,24 +129,30 @@ Survival in different exposure conditions requires understanding what kills you 
 
 ### Survival Strategy
 
-**Assume water rescue isn't coming immediately.** Your priority is staying afloat, staying warm, and signaling rescuers.
+**Wear a life jacket every time you are on the water.** Scouting requires one for all activities afloat. Your first job is to keep everyone breathing. Then stay as warm as you can and signal for help.
 
-**If in water:**
-- Tread water or float to conserve energy
-- Assume a Heat Escape Lessening Posture (HELP): curl into a ball to minimize heat loss
-- If in a group, huddle together for warmth
-- Wear bright clothing (helps rescuers spot you)
+**If your boat tips over:**
+- **Very close to shore?** Get everyone out of the water right away.
+- **Far from shore?** Stay with the boat, even if it is damaged. It may still float, and it is easier to see than a person's head.
+- Climb onto or into the boat to get as much of your body out of the water as you can. If you can't, hold on to the side.
+- Call out to each other and count heads.
 
-**If capsized:**
-- Stay with your boat if possible (easier for rescuers to spot)
-- Move toward shallower water or shore
-- Help other swimmers if possible
+**If you have to stay in the water:**
+- Keep your life jacket and clothes on. Move as little as you can. Swimming hard uses up your heat.
+- **Alone:** Use the Heat Escape Lessening Posture (HELP). Keep your head out of the water and pull your knees up to your chest.
+- **In a group:** Huddle with your sides touching.
 
-**If stranded on shore/island:**
-- Find freshwater source (often inland from shore)
-- Build shelter and fire visible to rescuers
-- Build signal mirror or use bright cloth
-- Don't attempt to swim to shore unless certain you can make it
+**If you are in a fast river:**
+- Get on your back with your feet pointing **downstream**, so your feet hit rocks before your head does.
+- Don't fight the current. Use a backstroke to steer toward calm water.
+- Don't try to stand up in fast water. Your foot could get trapped.
+
+**If you are stranded on a shore, an island, or a boat:**
+- Never drink salt water. It dries you out faster than drinking nothing.
+- Look inland for fresh water, or collect rain and dew.
+- Stay in the shade, out of the wind, and above the high-tide line.
+- Set up signals on open ground, where boats and aircraft can see them.
+- Stay where you are and wait for help. Don't try to swim for it.
 
 {{< drg/external-link
     title="What to do if Your Boat Capsizes"
@@ -151,11 +160,11 @@ Survival in different exposure conditions requires understanding what kills you 
     description="Water safety and rescue procedures." >}}
 
 {{< drg/tip >}}
-The common thread across all exposure conditions: shelter is priority one. The specific type of shelter changes (snow cave vs. shade shelter vs. wind break), but the principle is the same—protect yourself from the environment that's trying to kill you.
+The first steps are the same in every kind of weather: STOP, give first aid, then get sheltered. Only the kind of shelter changes, such as a snow trench, a patch of shade, or the calm side of a boulder. When you explain each condition, name the main danger first, then what you would do about it.
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The most dangerous part of being lost isn't usually the first day—it's the first night. If you can survive the first night safely sheltered, you're far more likely to survive overall.
+Hypothermia does not need freezing weather. It can happen on a rainy day in the 50s if you are wet, tired, and out in the wind.
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page
