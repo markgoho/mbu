@@ -22,7 +22,7 @@ Every person's combination of fillings, crowns, missing teeth, root canal treatm
 
 Forensic dentistry also plays a role in estimating the age of unidentified remains. Children's teeth erupt in a predictable sequence, and adult teeth show measurable changes with age — wear patterns, root transparency, and secondary dentin formation can all help narrow down an age range.
 
-In criminal cases, forensic dentists analyze bite mark evidence, though this area has become increasingly controversial. Modern DNA analysis has largely replaced bite mark comparison in courtrooms, but the broader field of dental identification remains an indispensable tool for disaster response teams worldwide. Organizations like DMORT (Disaster Mortuary Operational Response Teams) include forensic dentists as core members who deploy to mass casualty events.
+In some criminal cases, forensic dentists have compared bite marks with a suspect's teeth. A review by the National Institute of Standards and Technology found that this method does not have enough science behind it. The broader field of dental identification remains an indispensable tool for disaster response teams worldwide. Organizations like DMORT (Disaster Mortuary Operational Response Teams) include forensic dentists as core members who deploy to mass casualty events.
 
 If you are interested in both dentistry and criminal justice, forensic odontology sits at the intersection of the two. It requires a dental degree plus specialized training in forensic science.
 

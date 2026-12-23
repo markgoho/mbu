@@ -22,8 +22,9 @@ Safeguarding rules are designed to remove secrecy, reduce opportunities for abus
 
 ### Core principles Scouts should understand
 
-- **No one-on-one situations in private** between an adult and a youth member
-- **Two-deep leadership and supervision** in appropriate settings
+- **No one-on-one contact** between an adult leader and a youth member, whether in person, online, by phone, or by text
+- **Two registered adult leaders, 21 or older**, at all Scouting activities
+- **Separate sleeping and restroom areas** for adults and youth, and for males and females; youth sharing a tent must be no more than two years apart in age
 - **Respect for privacy** in showers, restrooms, and changing areas
 - **Appropriate communication** that follows Scouting rules and includes transparency
 - **Buddy system habits** so youth are not isolated
@@ -88,7 +89,7 @@ Anyone can report suspicious behavior: you, another Scout, a parent, a leader, c
 
 - tell a trusted parent or guardian immediately
 - tell a leader or other responsible adult
-- use the Scouts First Helpline or the current Scouting America reporting channel
+- call the Scouts First Helpline at **1-844-SCOUTS1** (1-844-726-8871)
 - call 911 if someone is in immediate danger
 - report to child protective services or law enforcement when the situation calls for it
 

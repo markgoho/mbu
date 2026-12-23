@@ -48,7 +48,7 @@ Fluoride delivery falls into two categories: **systemic** (ingested, reaches tee
 | **Fluoride toothpaste** | Topical | The most widely used fluoride delivery method. Brushing twice daily with fluoride toothpaste provides direct contact with tooth surfaces. |
 | **Fluoride mouth rinse** | Topical | Over-the-counter or prescription rinses that bathe teeth in fluoride. Often recommended for people at higher risk of cavities. |
 | **Professional fluoride treatments** | Topical | A dentist or hygienist applies a concentrated fluoride gel, foam, or varnish directly to your teeth during a dental visit. Much stronger than toothpaste. |
-| **Fluoride supplements** | Systemic | Prescription tablets or drops for children in areas without fluoridated water. Taken during the years teeth are developing. |
+| **Fluoride supplements** | Systemic | Prescription tablets or drops, taken only if a dentist or doctor prescribes them. In 2025 the FDA said they should be limited to children age 3 and older who have a high risk of tooth decay. |
 | **Fluoridated dental materials** | Topical | Some fillings and sealants slowly release fluoride into the surrounding tooth structure over time. |
 
 {{< drg/tip >}}

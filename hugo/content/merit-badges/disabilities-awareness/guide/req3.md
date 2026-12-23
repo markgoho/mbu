@@ -45,7 +45,7 @@ Focus on what the Scout has accomplished, not on their limitations. Ask about th
 - "What would you want people my age to know?"
 
 {{< drg/safety-first >}}
-Remember: it is never okay to ask someone about their disability unless they volunteer the information or you have a trusted relationship. If you are reaching out to someone you do not know well, explain your merit badge project first and let them decide if they want to participate.
+Remember: it is never okay to ask someone about their disability unless they volunteer the information or you have a trusted relationship. If you are reaching out to someone you do not know well, explain your merit badge project first and let them decide if they want to participate. Have your parent, guardian, or another approved adult with you, and do not hold the conversation alone with an adult, in person or online.
 {{< /drg/safety-first >}}
 
 ---
@@ -68,7 +68,7 @@ People with disabilities compete at the highest levels of athletic performance. 
 | Wheelchair rugby | Also called "murderball" — full contact in reinforced chairs | USA Wheelchair Rugby |
 
 {{< drg/did-you-know >}}
-The Paralympic Games feature over 500 events across 22 sports. At the 2024 Paris Paralympics, over 4,400 athletes from more than 180 countries competed. Athletes use racing wheelchairs, running blades, tandem bicycles, and other specialized equipment designed for peak performance.
+The Paralympic Games feature over 500 events across 22 sports. At the 2024 Paris Paralympics, about 4,400 athletes from about 170 delegations competed. Athletes use racing wheelchairs, running blades, tandem bicycles, and other specialized equipment designed for peak performance.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/adaptive-sports-montage.avif" alt="A wheelchair basketball game in action, with athletes in sport wheelchairs racing down the court showing intense competitive focus" >}}
@@ -94,8 +94,9 @@ The Paralympic Games feature over 500 events across 22 sports. At the 2024 Paris
 **Service animals:**
 - Guide dogs for people who are blind
 - Hearing dogs that alert their handlers to sounds like doorbells, alarms, and approaching vehicles
-- Psychiatric service dogs trained to recognize and respond to anxiety attacks, PTSD episodes, or seizures
-- Service miniature horses (yes, really — the ADA recognizes them as service animals)
+- Psychiatric service dogs trained to recognize and respond to anxiety attacks or PTSD episodes
+- Seizure response dogs
+- Miniature horses (yes, really — under the ADA only dogs count as service animals, but businesses must also allow trained miniature horses where reasonable)
 
 **Daily living aids:**
 - Braille displays and refreshable braille keyboards
@@ -131,7 +132,7 @@ If you choose this option, try to go beyond just listing aids. Learn how specifi
 - Invite a speaker with a disability to share their story with your troop or pack
 
 {{< drg/safety-first >}}
-Disability simulations can be powerful learning tools, but they must be handled with care. A five-minute wheelchair ride does not replicate the lifelong experience of a disability — and poorly designed simulations can actually reinforce negative stereotypes (like the idea that disability is tragic or limiting). Always pair a simulation with a conversation with someone who actually has the disability. Focus on environmental barriers, not on how "hard" it is to be disabled.
+Disability simulations can be powerful learning tools, but they must be handled with care. Keep them physically safe: anyone who cannot see or hear well, or who is new to a wheelchair, needs a partner beside them and must stay away from stairs, ramps, and traffic. A five-minute wheelchair ride does not replicate the lifelong experience of a disability — and poorly designed simulations can actually reinforce negative stereotypes (like the idea that disability is tragic or limiting). Always pair a simulation with a conversation with someone who actually has the disability. Focus on environmental barriers, not on how "hard" it is to be disabled.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/awareness-activity-troop.avif" alt="A Scout presenting about disability awareness to an engaged group of fellow Scouts at a troop meeting using a poster board" >}}

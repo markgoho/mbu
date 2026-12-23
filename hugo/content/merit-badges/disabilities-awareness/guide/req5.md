@@ -31,7 +31,7 @@ Advocacy takes many forms:
 The disability rights motto captures it perfectly: **"Nothing about us without us."** The best advocacy amplifies the voices of people with disabilities rather than speaking over them.
 
 {{< drg/did-you-know >}}
-Judy Heumann, often called the "mother of the disability rights movement," was denied a teaching license in New York City in 1970 because she used a wheelchair. She sued, won, and spent the next 50 years fighting for disability rights — including helping draft the ADA. Her memoir, *Being Heumann*, is a powerful introduction to disability advocacy.
+Judy Heumann, often called the "mother of the disability rights movement," was denied a teaching license in New York City in 1970 because she used a wheelchair. She sued, won, and spent the next 50 years fighting for disability rights — including helping lead the 1977 sit-in that pushed the government to enforce Section 504, and working to get the ADA passed. Her memoir, *Being Heumann*, is a powerful introduction to disability advocacy.
 {{< /drg/did-you-know >}}
 
 ---
@@ -55,7 +55,7 @@ Judy Heumann, often called the "mother of the disability rights movement," was d
 ### Presentation Ideas
 
 - **Language activity:** Show two versions of the same sentence (one with person-first language, one without) and ask the audience which sounds better and why
-- **Empathy station:** Set up stations where participants try writing with their non-dominant hand, navigating with a blindfold, or reading with simulation goggles — then discuss how adaptations help
+- **Empathy station:** Set up stations where participants try writing with their non-dominant hand, walking a short, clear path in a blindfold with a sighted partner, or reading with simulation goggles — then discuss how adaptations help
 - **Meet the technology:** Bring examples of assistive technology (a screen reader demo on a laptop, a braille card, a hearing aid) and explain how they work
 - **Story sharing:** If someone with a disability is willing to co-present, their personal story will have more impact than any slide deck
 
@@ -102,7 +102,7 @@ When you contact an organization to volunteer:
 
 ### Common Myths About Disability
 
-Here are some myths to get your research started — but do your own digging too. Use sources like disability advocacy organizations, government reports, and news articles to build your list.
+Here are some myths to get your research started — but do your own digging too. Use sources like disability advocacy organizations, government reports, and news articles to build your list. Get your parent or guardian's permission before you research on the internet.
 
 | Myth | Reality |
 |---|---|

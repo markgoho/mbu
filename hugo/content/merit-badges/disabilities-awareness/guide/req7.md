@@ -74,7 +74,7 @@ These professionals evaluate, recommend, and train people to use assistive techn
 - **Social worker** — Coordinates services and support systems for people with disabilities and their families
 
 {{< drg/did-you-know >}}
-The Bureau of Labor Statistics projects that demand for occupational therapists, physical therapists, and speech-language pathologists will grow much faster than average through 2032. An aging population and advances in medical treatment mean more people than ever will need rehabilitation and assistive services.
+The Bureau of Labor Statistics projects that demand for occupational therapists, physical therapists, and speech-language pathologists will grow much faster than average. An aging population and advances in medical treatment mean more people than ever will need rehabilitation and assistive services.
 {{< /drg/did-you-know >}}
 
 ## Researching Your Chosen Profession

@@ -46,8 +46,11 @@ A safer home usually comes from small repeatable actions:
 
 - **Floors and stairs**: Clear clutter, secure rugs, and make sure handrails are solid.
 - **Kitchen**: Keep handles turned in, knives stored safely, and towels away from burners.
+- **Water heater**: Set it below 120°F so tap water cannot scald anyone.
 - **Bathrooms**: Use non-slip mats and clean up water quickly.
 - **Storage**: Lock or separate medicines, cleaners, and sharp tools.
+- **Poison Help**: Post **1-800-222-1222**. Call 911 instead if the person collapses, has a seizure, has trouble breathing, or cannot be woken.
+- **Carbon monoxide**: You cannot see or smell it. Have a working alarm, and get outside and call 911 if it sounds.
   {{< /drg/checklist >}}
 
 ## Official Resources
@@ -109,6 +112,7 @@ Home fires often start from ordinary routines: cooking left unattended, dryers c
 
 - Stay in the kitchen when frying or broiling.
 - Keep anything that can burn away from stoves and heaters.
+- Put a smoke alarm in every bedroom, outside each sleeping area, and on every level of the home.
 - Test smoke alarms monthly.
 - Replace damaged cords instead of taping them.
 - Clean the dryer lint trap every load.
@@ -178,14 +182,14 @@ Families waste precious time when people scatter outside and then start looking 
 
 ### Practice the drill
 
-A plan is only useful if people can follow it quickly. Practice moving out without stopping for pets, phones, shoes, or valuables. The goal is to get out, stay out, and meet at the agreed place.
+A plan is only useful if people can follow it quickly. Practice moving out without stopping for pets, phones, shoes, or valuables. Close doors behind you to slow the smoke and fire. The goal is to get out, stay out, and meet at the agreed place. Practice at least twice a year.
 
 {{< drg/be-prepared title="If smoke blocks the hallway" >}}
 
 - **Stay low** because smoke and heat rise.
 - **Feel the door first** with the back of your hand.
 - **Use your second exit** if the door is hot or smoke is heavy.
-- **Call 911 from outside** once everyone is out.
+- **Call 911 as soon as you are outside.** If someone is missing, tell the 911 operator or a firefighter. Never go back in.
   {{< /drg/be-prepared >}}
 
 ## Official Resources
@@ -222,8 +226,8 @@ An emergency supplies kit is not random camping gear thrown in a bin. It should 
 
 Common items include:
 
-- water
-- nonperishable food
+- water (one gallon per person per day, for several days)
+- nonperishable food for several days
 - flashlight and extra batteries
 - first-aid supplies
 - medications
@@ -232,7 +236,7 @@ Common items include:
 - hygiene supplies
 - pet supplies if needed
 
-{{< drg/checklist title="What makes a useful family emergency kit" subtitle="Think about what your family would actually need in the first 24–72 hours" >}}
+{{< drg/checklist title="What makes a useful family emergency kit" subtitle="Think about what your family would actually need for several days on your own" >}}
 
 - **Basic survival**: Water, food, light, and warmth.
 - **Medical needs**: Prescriptions, glasses, inhalers, or other essential items.
