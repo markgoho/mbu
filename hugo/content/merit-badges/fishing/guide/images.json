@@ -33,14 +33,15 @@
       "v": "0dfd07de"
     },
     {
-      "id": "barbed-hook-advance-and-cut-sequence",
+      "id": "hook-removal-string-method",
       "file": "req1c.md",
       "style": "diagram",
-      "description": "Clean four-panel medical technique diagram showing the advance-and-cut method for a single barbed fishhook lodged shallowly in the fleshy part of an arm. Panel 1 shows hook entry and barb position. Panel 2 shows the hook point advanced through skin. Panel 3 shows cutting pliers removing the barb tip. Panel 4 shows the remaining shaft backing out through the original entry path. Use minimal labels, horizontal only, and one crossed-out small inset for dangerous locations like eye or face. No logos or branding.",
-      "value": "Step-by-step sequence of hook position, barb removal, and safe extraction path — tissue direction and tool sequence are hard to understand from words alone",
-      "width": 800,
-      "height": 447,
-      "v": "c242c72b"
+      "drawn": true,
+      "description": "Three steps of the string method for a barbed hook in an arm: loop the line around the bend, press the shank down and hold it, jerk the line away from the eye",
+      "value": "Shows where the line goes, where to press and which way to pull",
+      "width": 960,
+      "height": 1190,
+      "v": "fc30de2d"
     },
     {
       "id": "spinning-vs-baitcasting-outfit-parts",
