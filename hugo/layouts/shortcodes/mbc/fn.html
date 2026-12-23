@@ -1,0 +1,7 @@
+{{- /* A footnote mark, linked to its row in mbc/footnotes. Param: the
+  number. Works inside mbc/expect and mbc/qa. Only the first mark for a
+  number gets the id the footnote links back to. One line, no trailing
+  newline: mbc/qa splits its rows on newlines. */ -}}
+{{- $n := .Get 0 -}}{{- $key := printf "fnref-%s" $n -}}
+<sup class="mbc-fn"><a href="#fn-{{ $n }}"{{ if not (.Page.Store.Get $key) }} id="{{ $key }}"{{ end }} aria-label="Footnote {{ $n }}">{{ $n }}</a></sup>
+{{- .Page.Store.Set $key true -}}
