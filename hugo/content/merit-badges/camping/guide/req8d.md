@@ -48,8 +48,6 @@ Great trail meal options:
 Trail meals should follow the "boil water, add food" model. The less cooking you have to do on the trail, the faster you eat and get moving again. Pre-package ingredients at home so you can just boil water and add the mix.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/trail-meal-stove.avif" alt="A Scout cooking a simple trail meal on a lightweight canister stove at a trail rest stop, with a small pot of boiling water and a food packet nearby" >}}
-
 ### Cleanup
 
 Cleaning up properly is just as important as cooking. Follow the three-bucket system from [Requirement 6b](/merit-badges/camping/guide/req6b/):

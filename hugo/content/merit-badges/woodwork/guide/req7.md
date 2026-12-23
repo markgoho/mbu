@@ -99,8 +99,6 @@ In many areas, carpenters (including finish carpenters) are represented by the U
 The United Brotherhood of Carpenters, founded in 1881, is one of the oldest trade unions in North America. It represents over 500,000 members in the United States and Canada.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/finish-carpenter-installing-trim.avif" alt="A finish carpenter carefully installing crown molding in a residential room, using a miter saw on a portable stand, with precise trim work already completed along the walls" >}}
-
 {{< drg/external-link
     title="U.S. Bureau of Labor Statistics — Woodworkers"
     url="https://www.bls.gov/ooh/production/woodworkers.htm"

@@ -54,7 +54,27 @@ When you talk with your counselor, do not only say whether the salary sounds goo
 - **What gave me pause**: Mention a challenge honestly, such as cost, competition, or long training.
   {{< /drg/be-prepared >}}
 
-This requirement has no official resource links, so the quality of your research notes and your discussion will matter most.
+## Official resources
+
+These cover a few space careers. Use them as a starting point, even if you choose a different job.
+
+{{< drg/external-link
+    title="Astronaut Requirements (website)"
+    url="https://www.nasa.gov/humans-in-space/astronauts/astronaut-requirements/"
+    description="NASA explains what it asks for in people who apply to be astronauts." >}}
+
+{{< drg/video
+    title="So You Want to Be an Aerospace Engineer (video)"
+    url="https://youtu.be/uTreDAUe7w4" >}}
+
+{{< drg/video
+    title="Should I Become an Aerospace Engineer? (video)"
+    url="https://youtu.be/2Y2fNtYnsFQ" >}}
+
+{{< drg/external-link
+    title="Becoming an Astrobiologist (website)"
+    url="https://astrobiology.nasa.gov/resources/graphic-histories/"
+    description="NASA graphic histories about astrobiology, the search for life beyond Earth." >}}
 
 {{< drg/next-page
     text="You have explored how space missions work and how people build careers around them."

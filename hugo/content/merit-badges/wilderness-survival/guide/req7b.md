@@ -74,9 +74,9 @@ If you don't have a mirror, improvise:
 
 1. **Identify your target:** Where is the rescue asset? Aircraft overhead, ship on horizon, rescuer on distant ridge?
 
-2. **Position the sun:** You need sun behind you, reflecting toward the target. If the sun is behind the target, you can't signal it.
+2. **Position the sun:** It is easiest when the sun and the target are both in front of you. The wider the angle between them, the harder it gets, so turn your body until you can catch the sun and still see the target.
 
-3. **Hold the mirror:** Keep the mirror at arm's length, positioned between you and the sun (but not blocking the sun from your eyes).
+3. **Hold the mirror:** Hold it next to your eye, with the shiny side facing the target. Never look straight at the sun, in the sky or in the mirror.
 
 ### Aiming (with a Sighting Hole)
 
@@ -94,15 +94,13 @@ If you don't have a mirror, improvise:
 
 ### Aiming (without a Sighting Hole)
 
-1. **Position the sun:** Keep it behind you.
+1. **Hold the mirror beside your eye.** Face so that you can see the target and the sun can reach the mirror.
 
-2. **Observe the reflection:** Watch where the reflected light appears on the ground or a nearby object.
+2. **Make a V with two fingers.** Stretch out your other arm and put the target between your two fingers.
 
-3. **Adjust toward target:** Tilt the mirror so the reflection moves toward your target's direction.
+3. **Find the bright spot.** Tilt the mirror until the reflected light lands on your fingers.
 
-4. **Estimate the aiming point:** Use landmarks. "The flash needs to hit that ridge 2 degrees to the left." Adjust incrementally.
-
-5. **Send the signal:** Flash toward where the target should be. It takes longer than a sighted mirror but it works.
+4. **Send the flash.** Keep the target between your fingers and move the light back and forth across the V.
 
 ## Signaling Patterns
 
@@ -178,7 +176,7 @@ Practice aiming a mirror at targets:
 ## Troubleshooting
 
 **"I'm aiming but the flash isn't reaching my target"**
-- Sun position: Is the sun behind or beside you? (It must be behind)
+- Sun position: Can sunlight reach the mirror while you face the target? The farther the sun is from the target, the more you need to turn
 - Angle: Tilt the mirror more or less steeply
 - Target distance: Closer targets are easier to hit—start there
 - Persistence: Try 10 different angles if needed
@@ -231,7 +229,7 @@ Mirror signals were used before radio and are still the standard for wilderness 
 You hear a plane and realize rescuers might be searching.
 
 - **Grab your mirror immediately.** Don't delay—the plane is moving fast.
-- **Position the sun:** Is it behind you and the plane? If the sun is behind the plane, your reflection won't reach it.
+- **Position the sun:** Turn so that sunlight hits the mirror while you can still see the plane.
 - **Aim quickly:** You don't have time for perfect aim. Get a rough fix on the aircraft and flash.
 - **Commit to signaling:** Flash repeatedly every 5-10 seconds. The pilot isn't expecting it, so repetition is critical.
 - **Continue even if it seems hopeless:** The plane might not see you, but multiple signal attempts make it more likely.

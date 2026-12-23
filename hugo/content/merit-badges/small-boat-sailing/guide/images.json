@@ -47,17 +47,6 @@
       "v": "e05ea68d"
     },
     {
-      "id": "small-boat-sailing-underway-sequence",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Six-panel visual-first instructional sequence for a small training sailboat: pre-sail check on shore, clean launch, tack, jibe with crew ducking the boom, safety position with sails luffing on a close reach, and end-of-day securing at dock or beach. Use tiny horizontal panel labels only, avoid dense text, and keep each panel simple and easy to scan. No branding or logos.",
-      "value": "Shows the sequence and body-position changes across several key small-boat sailing actions — the flow of maneuvers and crew movement is clearer visually than text alone",
-      "width": 800,
-      "height": 447,
-      "v": "8241b2e4"
-    },
-    {
       "id": "sailing-knots-and-line-types",
       "file": "req7.md",
       "style": "diagram",

@@ -11,7 +11,7 @@ next_title: "Swamped Canoe Recovery"
 
 {{< drg/requirement number="8b" />}}
 
-Capsizing — intentionally tipping your canoe over — is one of the most valuable exercises in this merit badge. It teaches you that a capsize is not a disaster. When you know what to expect, you can stay calm, stay with the boat, and take care of yourself and your partner.
+Filling your canoe with water on purpose is one of the most valuable exercises in this merit badge. It teaches you that a capsize is not a disaster. When you know what to expect, you can stay calm, stay with the boat, and take care of yourself and your partner.
 
 ## Why Practice Capsizing?
 
@@ -24,13 +24,14 @@ A capsized canoe still floats. Even swamped and upside down, a canoe provides si
 1. **Choose calm, deep water** — deep enough that you will not hit the bottom, calm enough that you can focus on technique.
 2. **Secure or remove any loose gear** so it does not become a hazard in the water.
 3. **Both paddlers confirm they are ready.** Life jackets must be properly fitted and secured.
-4. **On a count of three**, both paddlers lean to the same side. Shift your weight toward one gunwale until the canoe rolls over.
-5. **As the canoe tips**, tuck your chin and roll with it. Do not fight it — go with the motion.
-6. **Surface and grab the canoe.** Reach for the hull, gunwale, or any part of the canoe you can hold.
-7. **Account for your partner** immediately. Make eye contact and confirm they are okay.
+4. **Sit side by side on the bottom of the canoe,** facing the same side, with your legs hanging over the gunwale.
+5. **Hold both gunwales.** Put the arm closest to your partner on the gunwale behind you. Put your other hand on the gunwale in front of you.
+6. **Rock the canoe** until the gunwale in front of you dips under and water starts to come in. Keep rocking until the canoe is full.
+7. **Let the canoe settle.** It should fill and sink low in the water. It should not flip over.
+8. **Stay with the canoe and check on your partner** immediately. Make eye contact and confirm they are okay.
 
 {{< drg/safety-first >}}
-During a capsize, the canoe may come over on top of you. Do not panic. There is air trapped under the overturned hull. Tuck your chin to protect your head, then push out from under the canoe or pull yourself along the hull to the side. A PFD will bring you to the surface quickly.
+Do not lean to one side until the canoe rolls over. A canoe that flips can land on you or your partner and cause a head injury. Filling it slowly keeps you both in control. If a canoe ever does flip over you by accident, stay calm, protect your head with your arms, and move out to the side. Your life jacket will bring you up.
 {{< /drg/safety-first >}}
 
 ## Staying with the Capsized Canoe
@@ -46,8 +47,8 @@ Once both paddlers are in the water with the canoe, the priority is simple: **do
 
 ### How to Float with a Capsized Canoe
 
-1. **Position yourselves on opposite ends** of the overturned canoe — one at the bow, one at the stern.
-2. **Hold the canoe** by the gunwale, keel, or end grab. Relax your body and let the life jacket do the work.
+1. **If the canoe is right-side up and full of water,** sit inside it on the bottom, facing the same way as your partner. It will hold you both up.
+2. **If it is upside down, or you are beside it,** hold on at opposite ends — one at the bow, one at the stern. Relax your body and let the life jacket do the work.
 3. **Kick gently** if you need to move the canoe toward shore, but do not exhaust yourself.
 4. **Communicate** with your partner. Stay positive and talk through your plan.
 

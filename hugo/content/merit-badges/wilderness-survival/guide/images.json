@@ -53,16 +53,6 @@
       "v": "8d9b2c80"
     },
     {
-      "id": "food-storage-methods-comparison",
-      "file": "req5c.md",
-      "style": "comparison",
-      "description": "Two food storage methods shown side-by-side with labeled components. Left panel: bear canister method — hard-sided canister on the ground 200 feet from camp, labeled 'bear canister.' Right panel: bear hang method — a rope over a high tree branch (at least 12 feet up and 6 feet from trunk) with a stuff sack hanging from it, measurements labeled with arrows showing the 12-foot height and 6-foot distance from trunk",
-      "value": "Bear hang measurements (12ft high, 6ft from trunk) as proportional diagram relative to a tree — makes abstract numbers spatially concrete",
-      "width": 800,
-      "height": 447,
-      "v": "d18b9e3a"
-    },
-    {
       "id": "forest-shelter-types-comparison",
       "file": "req5d.md",
       "style": "comparison",
@@ -83,26 +73,6 @@
       "v": "f7fca6b6"
     },
     {
-      "id": "shelter-interior-annotated",
-      "file": "req5e.md",
-      "style": "annotated-photo",
-      "description": "Interior view of a completed debris shelter with annotated labels pointing to key survival features: thick leaf and pine needle bedding layer labeled '12+ inches ground insulation', dense branch and leaf roof overhead labeled '6+ inches roof insulation', small cramped interior space labeled 'small space retains body heat', entrance at one end labeled 'entrance faces away from wind'",
-      "value": "Visual scale reference for what 12+ inches of ground insulation and 6+ inches of roof insulation actually look like",
-      "width": 800,
-      "height": 447,
-      "v": "dabd5033"
-    },
-    {
-      "id": "ferro-rod-technique-annotated",
-      "file": "req6.md",
-      "style": "annotated-photo",
-      "description": "Close-up of proper ferro rod fire-starting technique with annotated labels. Hands holding a ferro rod and striker over a prepared tinder bundle of dry grass and shredded bark. Arrows and labels show: '45-degree angle between rod and striker', 'push striker forward while holding rod steady', 'tinder bundle positioned to catch sparks', 'dry fine tinder like shredded cedar bark'. Bright sparks visible flying into the tinder",
-      "value": "Hand positions, 45-degree striker angle, spark trajectory, tinder placement — technique that cannot be taught in text",
-      "width": 800,
-      "height": 447,
-      "v": "23e45c1c"
-    },
-    {
       "id": "fire-building-stages",
       "file": "req6.md",
       "style": "diagram",
@@ -111,16 +81,6 @@
       "width": 800,
       "height": 447,
       "v": "6de06b0e"
-    },
-    {
-      "id": "ground-to-air-signals",
-      "file": "req7a.md",
-      "style": "diagram",
-      "description": "Five standard ground-to-air signals shown from an aerial perspective, each in its own panel with a clear label: large X labeled 'unable to proceed / need help', large V labeled 'need assistance', arrow shape labeled 'traveling this direction', large F labeled 'need food and water', single straight line labeled 'all is well.' All signals shown at minimum 10-foot scale with a human figure for size reference",
-      "value": "The actual X, V, arrow, F, line symbols at scale with human figure — you must SEE these shapes to reproduce them",
-      "width": 800,
-      "height": 447,
-      "v": "24bc9466"
     },
     {
       "id": "signal-mirror-aiming-diagram",

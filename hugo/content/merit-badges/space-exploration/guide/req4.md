@@ -14,6 +14,8 @@ next_title: "Choose Two Missions"
 
 This requirement turns model rocketry into real space science. You need to connect a few core ideas: thrust comes from action and reaction, engines create that thrust, satellites stay up because they are falling around Earth instead of straight down, and images from space only become useful when spacecraft can collect and send data back home.
 
+The requirement says **discuss and demonstrate**, so plan to talk about each idea and show it too. There is a demonstration you can do at a table for each part below. You can also come up with your own.
+
 ## Requirement 4a
 
 {{< drg/inherited-requirement number="4a" req_path="4.a" />}}
@@ -53,6 +55,8 @@ If your counselor asks for a simple answer, say: "A rocket engine works by creat
     url="https://plus.nasa.gov/video/how-do-we-launch-things-into-space/"
     description="A NASA overview connecting launch physics to real missions and real vehicles." >}}
 
+**Show it:** Thread a string through a straw and tie the string tightly between two chairs. Blow up a balloon, pinch the end shut, and tape it to the straw. Let go, and it shoots along the string. Point out what each piece stands for: the air is the hot gas, and the opening is the nozzle. Then say what is missing. A real engine burns fuel and oxidizer to make its gas. Never light or cut open a rocket engine to show how it works.
+
 ## Requirement 4c
 
 {{< drg/inherited-requirement number="4c" req_path="4.c" />}}
@@ -60,6 +64,8 @@ If your counselor asks for a simple answer, say: "A rocket engine works by creat
 Satellites do not stay up because there is no gravity. They stay in orbit because gravity is constantly pulling them downward while they are moving sideways fast enough to keep missing Earth.
 
 Imagine throwing a ball. If you throw it softly, it lands nearby. Throw it harder, and it goes farther before hitting the ground. A satellite moves so fast sideways that as it falls, Earth's curved surface drops away beneath it. That is orbit.
+
+**Show it:** Draw a big circle for Earth, with a tall mountain on top. Draw a ball thrown sideways from the peak, landing close by. Draw a faster throw that lands farther around the curve. Then draw one so fast that it curves all the way around and never lands. Explain each path as you draw it: gravity pulls on the ball the same way every time, and only the sideways speed changes.
 
 {{< drg/did-you-know >}}
 Astronauts aboard the International Space Station feel weightless not because gravity disappeared, but because the station and everything inside it are falling together around Earth.
@@ -82,6 +88,8 @@ Space images begin with sensors. Some cameras collect visible light like your ey
 Next, the data must be sent to Earth. The spacecraft uses antennas and radio signals to transmit the information to ground stations. Computers on Earth turn those numbers into pictures scientists and the public can use.
 
 Not every space image is a simple snapshot. Some are built from many narrow strips scanned over time. Others use colors added later to highlight materials, temperature, or cloud patterns. That means a space picture is both a measurement and a visual tool.
+
+**Show it:** Draw a grid of 8 by 8 squares on graph paper and shade a simple picture, such as a planet. Give each square a number from 0 (white) to 3 (black). Keep the picture hidden and read the numbers aloud, row by row, while a partner shades a blank grid. You are the spacecraft, your voice is the radio signal, and your partner is the computer on Earth. Pictures of Earth and pictures of other planets both work this way, but a signal from another planet travels much farther and is much weaker when it arrives.
 
 {{< drg/image src="images/satellite-image-transmission-flow.avif" alt="Diagram showing how a spacecraft collects image data, transmits it to Earth, and turns it into a final picture" >}}
 

@@ -101,8 +101,6 @@ A counselor is usually looking for a complete, practical setup:
 Clothing that looks harmless in a classroom can be dangerous in a welding bay. Synthetic hoodies, torn jeans, loose sleeves, and shoes with fabric mesh can all catch sparks, melt, or let hot metal reach your skin. Dress for the spark, not for comfort alone.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/welding-ppe-check.avif" alt="Scout dressed correctly for welding with helmet, safety glasses, gloves, long sleeves, pants, and leather boots labeled" >}}
-
 {{< drg/video
     title="Welding Safety PPE Guide | Must-Have Essentials for Safe Welding Practices (video)"
     url="https://youtu.be/YsAmLFF03jI?si=llTGf61a3qyktawl" >}}

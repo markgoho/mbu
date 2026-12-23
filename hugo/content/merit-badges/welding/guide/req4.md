@@ -72,8 +72,6 @@ A clear limitation is that oxy-fuel cutting has **poorer tolerances compared wit
 | Common shop use | Straight cuts, repeated sizing, cleaner edges | Fast cutting, field work, thicker steel, irregular shapes |
 | Main tradeoff | May require more machine setup or specific tooling | Can create heat-affected zones, sparks, fumes, and rougher edges |
 
-{{< drg/image src="images/cutting-methods-compare.avif" alt="Mechanical cutting tools and thermal cutting torch and plasma examples shown side by side with labeled differences" >}}
-
 {{< drg/external-link
     title="Types of Cutting Methods: Mechanical, Thermal & More (website)"
     url="https://engineerfix.com/types-of-cutting-methods-mechanical-thermal-more/"

@@ -61,24 +61,6 @@
       "v": "65883c1d"
     },
     {
-      "id": "cyclist-lane-position",
-      "file": "req2.md",
-      "style": "diagram",
-      "description": "Diagram showing a cyclist riding in the correct lane position on a two-lane road, with arrows indicating traffic flow and a safe 4-foot gap from parked cars on the right",
-      "width": 800,
-      "height": 447,
-      "v": "05adc51d"
-    },
-    {
-      "id": "hand-signals-diagram",
-      "file": "req2.md",
-      "style": "illustrated",
-      "description": "Clear illustration showing the three standard bicycle hand signals side by side: left turn (left arm straight out), right turn (right arm straight out), and stop (left arm down with palm back)",
-      "width": 800,
-      "height": 447,
-      "v": "a16f9245"
-    },
-    {
       "id": "helmet-fit-check",
       "file": "req3.md",
       "description": "Close-up of a Scout demonstrating the 2-V-1 helmet fitting method, showing the helmet sitting two fingers above the eyebrow, straps forming a V below the ear, and chin strap snug",
@@ -117,30 +99,6 @@
       "width": 800,
       "height": 447,
       "v": "d9203790"
-    },
-    {
-      "id": "scout-hand-signal-turn",
-      "file": "req5.md",
-      "description": "A Scout riding a bicycle on a quiet residential street extending their left arm straight out to signal a left turn, wearing a helmet and bright clothing",
-      "width": 800,
-      "height": 447,
-      "v": "70770ff6"
-    },
-    {
-      "id": "road-safety-skills",
-      "file": "req6a.md",
-      "description": "A Scout cycling on a suburban street demonstrating proper lane position, riding past a row of parked cars with a safe 4-foot clearance, wearing helmet and reflective vest",
-      "width": 800,
-      "height": 447,
-      "v": "3485c20c"
-    },
-    {
-      "id": "road-cycling-scenic",
-      "file": "req6a.md",
-      "description": "Two Scouts riding road bikes side by side along a scenic rural road with rolling green hills and a clear blue sky, wearing helmets and bright jerseys",
-      "width": 800,
-      "height": 447,
-      "v": "937a6e0f"
     },
     {
       "id": "mtb-ready-position",

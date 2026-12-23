@@ -75,8 +75,6 @@ These two are related, but not the same.
 Heat can reflect off water almost like a second sun. That means anglers may absorb more heat and UV exposure than they expect, even on breezy days that do not feel especially hot.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/heat-exhaustion-vs-heatstroke.avif" alt="Side-by-side comparison of heat exhaustion versus heatstroke in anglers on a sunny dock" >}}
-
 ### Sunburn
 
 Sunburn is damage from ultraviolet radiation. It hurts, increases long-term skin cancer risk, and can make the rest of a fishing trip miserable.

@@ -15,138 +15,55 @@ Pilots and aerial rescue teams are trained to recognize specific ground signals.
 
 ## The Five Core Ground-to-Air Signals
 
-### Signal 1: X (Distress / Need Help)
+These five come from the code that the Federal Aviation Administration publishes for survivors. Make each one as big as you can. Arms 30 to 40 feet long are easy to see from the air.
 
-**Pattern:** Large X made from rocks, logs, or bright material on the ground
+### Signal 1: V
 
-**What it means:** "We are in distress and need immediate assistance"
+**What it means:** "Require assistance"
 
-**Size:** Make it large—30-40 feet per arm. Pilots scanning from hundreds of feet up need to see it clearly.
+**When to use it:** You need help, but nobody needs a doctor. You might be lost, stuck, or out of supplies.
 
-**How to make it:**
-- Lay two long logs or rock lines crossing each other
-- Or arrange rocks/logs in an X pattern
-- Use contrasting colors (white cloth on dark ground, dark rocks on light sand)
-- Make it visible from multiple angles (don't position in a narrow clearing)
+**How to make it:** Lay two lines that meet at one end.
 
-**When to use it:** If you're injured, equipment is damaged, or you need rescue. This is the "I'm in trouble" signal.
+### Signal 2: X
 
-**Recognition:** Every pilot knows X means distress. It's unambiguous.
+**What it means:** "Require medical assistance"
 
----
+**When to use it:** Someone is hurt or sick. Rescuers will plan to bring medical help, so do not use it if everyone is healthy.
 
-### Signal 2: V (Need Assistance)
+**How to make it:** Lay two lines that cross in the middle.
 
-**Pattern:** Large V shape on the ground, pointing upward
+### Signal 3: N
 
-**What it means:** "We need assistance but not immediate distress"
+**What it means:** "No"
 
-**Size:** 30-40 feet tall, proportional width
+**When to use it:** To answer a question from rescuers.
 
-**How to make it:**
-- Arrange rocks or logs in a V shape
-- Can use bright cloth to make it visible
-- Point upward (toward the sky/rescue)
+**How to make it:** Lay two upright lines and one slanted line that joins the top of the first to the bottom of the second.
 
-**When to use it:** If you need help but aren't in immediate danger. Examples: minor injury, equipment issue, lost but safe.
+### Signal 4: Y
 
-**Recognition:** V is standard aviation signal for "assistance needed."
+**What it means:** "Yes"
 
----
+**When to use it:** To answer a question from rescuers.
 
-### Signal 3: → (Arrow Pointing Direction)
+**How to make it:** Make a small V, then add a straight line down from its point.
 
-**Pattern:** Large arrow made from rocks or logs pointing in a specific direction
+### Signal 5: Arrow (→)
 
-**What it means:** "Go in this direction" or "Safe landing area is in this direction"
+**What it means:** "Proceeding in this direction"
 
-**Size:** 40-50 feet long, clearly visible
+**When to use it:** You are leaving the spot, so searchers know which way you went. Staying put is usually safer.
 
-**How to make it:**
-- Create arrow shaft from rocks/logs
-- Add arrowhead at both ends if possible
-- Make it obviously point in a specific direction
-
-**When to use it:**
-- To point toward an injured person's location if you're signaling from a different spot
-- To show the direction of shelter or water
-- To indicate a safe landing zone (point toward flat, open terrain)
-
-**Recognition:** Arrows are universal direction signals. Pilots understand "arrow points this way, go there."
+**How to make it:** Lay one long line and put an arrowhead on **one** end only. The head points the way you are going.
 
 ---
 
-### Signal 4: F (Need Food and Water)
+## If You Forget the Code
 
-**Pattern:** Large F letter shaped from rocks or logs on the ground
+Spell out **SOS** in letters as large as you can make them. Everyone knows it means "I need help."
 
-**What it means:** "We need food and water"
-
-**Size:** 30-40 feet tall
-
-**How to make it:**
-- Arrange rocks/logs in the shape of the letter F
-- Make it clear and readable from above
-
-**When to use it:** If you're stranded for an extended period and supplies are critical. This tells rescuers what to prioritize dropping.
-
-**Recognition:** Standard aviation signal. Pilots recognize F and can relay this to rescue coordinators.
-
----
-
-### Signal 5: ✓ (All Well / OK)
-
-**Pattern:** Large checkmark or "✓" symbol on the ground
-
-**What it means:** "All well, we don't need immediate assistance" or "We received your message and understand"
-
-**Size:** 30-40 feet, clearly visible
-
-**How to make it:**
-- Arrange rocks/logs in a checkmark pattern
-- Make the pattern obvious and readable
-
-**When to use it:**
-- If rescuers drop supplies and you've received them safely
-- If you're injured but stable and not in immediate danger
-- To acknowledge that you've seen the aircraft
-
-**Recognition:** Checkmark is universal "OK" signal. Pilots understand this means "situation is managed."
-
----
-
-## Other Common Ground-to-Air Signals
-
-### SOS (Morse Code Distress)
-
-**Pattern:** Three dots (·), three dashes (—), three dots (·) in large letters
-
-**What it means:** "I am in distress, need help"
-
-**Representation on ground:**
-- Use rocks/logs in line for dashes (longer)
-- Use rocks/logs in line for dots (shorter)
-- Space patterns clearly apart
-
-**Recognition:** Pilots know SOS is the ultimate distress signal. However, X is simpler and just as understood.
-
-### N (Not Understood / Repeat)
-
-**Pattern:** Large N on the ground
-
-**What it means:** "I don't understand your signal, please repeat"
-
-**When to use it:** If rescuers drop supplies or try to communicate and you need clarification.
-
-### Y (Yes) and LL (All Well)
-
-**Pattern:** Y or two tall lines (LL)
-
-**What it means:**
-- Y = "Yes" or affirmative
-- LL = "All well, no assistance needed"
-
-**When to use it:** In response to aerial signals or questions.
+You may see other symbols in older books, such as **F** for food and water and **LL** for all is well. They come from an older, longer code. If your counselor asks for the current five, use V, X, N, Y, and the arrow.
 
 ## Making Signals Visible and Permanent
 
@@ -220,7 +137,7 @@ A Scout using all five signals is far more likely to be found than one relying o
 
 2. **Assess supplies:** You have rocks and a bright emergency blanket.
 
-3. **Create X:**
+3. **Create X, because someone is hurt:**
    - Arrange rocks in two crossing lines, 30-40 feet per arm
    - Make it level and readable from above
    - Take 2-3 hours
@@ -229,9 +146,9 @@ A Scout using all five signals is far more likely to be found than one relying o
    - Spread bright emergency blanket in center of X
    - This adds visibility and color contrast
 
-5. **Create arrow:**
-   - If your location isn't ideal, create arrow pointing to your actual camp
-   - Allows rescuers to find you exactly
+5. **Stay close:**
+   - Keep your camp next to the signal, so rescuers who see it also find you
+   - If you must move, leave an arrow that shows which way you went
 
 6. **Maintain signals:**
    - Check and repair after wind or rain
@@ -250,36 +167,33 @@ A Scout using all five signals is far more likely to be found than one relying o
 - Stay visible and in the same location
 
 **If rescuers drop supplies:**
-- Create a checkmark (✓) to signal receipt
+- Wave both arms so they can see that you are there
 - Clear the drop zone of people for safety
 - They may drop more supplies if you're still visible
 
 **If multiple signals are needed:**
-- Show X first (distress)
-- If they ask for clarification, show F (food needed) or other specific signal
-- Use additional signals sequentially, not simultaneously
+- Show V or X first, whichever fits
+- Answer their questions with Y (yes) or N (no)
+- Show one message at a time, so nobody mixes them up
 
 {{< drg/tip >}}
-Memorizing five signals meets the requirement, but understanding the logic behind them helps you remember and use them effectively. X = emergency (the shape looks urgent), V = victim/vulnerability (pointing up for help), → = direction, F = F-ood, ✓ = checkmark means "correct/OK". The patterns make sense.
+Here is one way to remember the five. **V** has one point, for one simple message: help. **X** looks like crossed bandages, for medical help. **N** is no, **Y** is yes, and the **arrow** shows the way you went.
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-These ground-to-air signals have saved countless lives. During disasters, stranded people create X or SOS and aerial rescuers spot them. The signals are standardized so they work across countries and languages. A pilot from any nation recognizes X as distress.
+The code is short on purpose. With only five symbols, you can remember them all, and a pilot from another country can read them without knowing your language.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Ground-to-Air Signal Checklist" >}}
-**Five Required Signals (Memorize These):**
-- [ ] X = Distress, need help immediately
-- [ ] V = Need assistance (not emergent)
-- [ ] → = Direction or arrow (go this way)
-- [ ] F = Need food and water
-- [ ] ✓ = All well / OK / understood
+**Five Signals (Memorize These):**
+- [ ] V = Require assistance
+- [ ] X = Require medical assistance
+- [ ] N = No
+- [ ] Y = Yes
+- [ ] → = Proceeding in this direction
 
-**Bonus Signals (Optional):**
-- [ ] SOS = International distress
-- [ ] N = Not understood, repeat
-- [ ] Y = Yes / affirmative
-- [ ] LL = All well, no assistance needed
+**Backup:**
+- [ ] SOS = I need help
 
 **Making Signals Visible:**
 - [ ] Size: 30-40 feet minimum

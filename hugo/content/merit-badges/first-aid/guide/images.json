@@ -36,39 +36,6 @@
       "v": "2a07f908"
     },
     {
-      "id": "tourniquet-placement-zones",
-      "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational diagram of an injured arm and leg with a wound marked, showing correct commercial tourniquet placement 2 to 3 inches above the wound, clear no-go zones over elbow and knee joints, and labeled tourniquet parts including strap, buckle, windlass rod, and retaining clip; simple limb silhouettes, horizontal labels only, no branding",
-      "value": "Shows exact placement relative to wounds and joints, plus tourniquet part layout, in a spatial way text cannot replace",
-      "width": 800,
-      "height": 447,
-      "v": "47103054"
-    },
-    {
-      "id": "recovery-position-body-alignment",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Side-view instructional diagram of an unconscious breathing person placed in the recovery position on the ground, with the lower arm extended, upper hand supporting the cheek, top knee bent forward as a stabilizing kickstand, and head tilted slightly back to keep the airway open; simple arrows marking the key support points, clean white background, short labels only",
-      "value": "Shows the exact body alignment that keeps an unconscious person stable and airway-open, geometry that text alone cannot communicate well",
-      "width": 800,
-      "height": 447,
-      "v": "97c9e6bb"
-    },
-    {
-      "id": "cpr-hand-placement-compression-depth",
-      "file": "req7.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Two-panel CPR teaching diagram: first panel is a top-down view of an adult chest showing heel-of-hand placement on the lower half of the sternum with the second hand on top and fingers lifted off the ribs, second panel is a side-view cross-section showing straight locked arms over the chest and compression depth of about 2 inches with full recoil indicated; simple labels, no branding",
-      "value": "Shows hand placement and compression depth visually, two CPR details that are hard to learn from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "ef9e5803"
-    },
-    {
       "id": "aed-pad-placement-chest",
       "file": "req7.md",
       "style": "diagram",
@@ -122,17 +89,6 @@
       "width": 800,
       "height": 447,
       "v": "610663d1"
-    },
-    {
-      "id": "femur-splint-improvised-layout",
-      "file": "req8e.md",
-      "style": "diagram",
-      "verb_family": "create",
-      "description": "Top-down educational diagram of a person lying on the ground with an improvised femur splint using two long padded rigid supports: outer splint from armpit to foot and inner splint from groin to foot, with tie points marked above the fracture, at the leg, knee, ankle, and foot, and knots placed on the outside; simple field gear such as trekking poles and cravats, clean layout, horizontal labels only",
-      "value": "Shows the full splint layout, support lengths, and tie locations for a femur injury, spatial relationships prose cannot communicate reliably",
-      "width": 800,
-      "height": 447,
-      "v": "c5cc9a67"
     },
     {
       "id": "box-breathing-cycle",

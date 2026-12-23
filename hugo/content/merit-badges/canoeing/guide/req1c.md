@@ -31,7 +31,7 @@ Every participant must have a current health history on file. Parents or guardia
 
 Participants are classified by swimming ability: swimmer, beginner, or nonswimmer. For canoeing, participants must meet the requirements for "swimmer" — which is why Requirement 2 of this merit badge requires you to pass the BSA swimmer test.
 
-**Canoeing application:** Everyone in a canoe must be a classified swimmer. No exceptions.
+**Canoeing application:** To paddle for this badge, you must be a classified swimmer. Safety Afloat has one exception for outings: on calm water, someone who is not a swimmer may paddle or ride in a canoe with an adult swimmer who is skilled in canoeing. The test must be passed again every year.
 
 ### 4. Life Jackets
 

@@ -41,8 +41,6 @@ Each of the four required strokes has a specific role in lifesaving. Understandi
 When practicing the 400-yard swim, do not sprint. Focus on smooth, sustainable technique. In a real rescue, you need to arrive at the victim with enough energy to perform the rescue — not gasping and exhausted from the swim out.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/four-strokes-diagram.avif" alt="Four side-by-side illustrations showing the body position for front crawl, sidestroke, breaststroke, and elementary backstroke" >}}
-
 #### What "Strong Manner" and "Good Form" Mean
 
 Your counselor is looking for more than just getting from one end of the pool to the other. Here is what strong, good-form swimming looks like:

@@ -186,8 +186,6 @@ A plan is only useful if people can follow it quickly. Practice moving out witho
 - **Call 911 from outside** once everyone is out.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/fire-escape-map-home.avif" alt="A simple home floor plan with two exits marked from bedrooms and a clear outdoor meeting place" >}}
-
 ## Official Resources
 
 {{< drg/external-link

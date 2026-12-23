@@ -68,8 +68,6 @@ Camping teaches citizenship in surprising ways. Working with your patrol, follow
 - Being considerate of other campers and the environment
 - Giving back through service
 
-{{< drg/image src="images/scout-campfire-reflection.avif" alt="A Scout sitting by a small campfire at dusk, journal in hand, reflecting on their camping experiences with a tent and starry sky in the background" >}}
-
 ### Scout Spirit, the Scout Oath, and the Scout Law
 
 Your counselor will ask how Scout spirit and the Scout Oath and Law connect to camping and outdoor ethics. Here is a framework for thinking about it:

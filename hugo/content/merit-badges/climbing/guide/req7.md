@@ -100,8 +100,6 @@ Your belayer lowers you, but the rope jams at the anchor and you are stuck hangi
 - If you do not have Prusik cord, communicate with your belayer and wait for assistance.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/five-climbing-knots.avif" alt="Five-panel diagram showing each essential climbing knot: figure eight on a bight, figure eight follow-through, water knot, double fisherman's knot, and Prusik hitch" >}}
-
 ## Practice Until Automatic
 
 Your counselor will ask you to demonstrate each knot and explain its use. Practice at home with a piece of rope or cord until you can tie each one without looking at instructions. A knot you have to think about on the wall is a knot you might tie wrong when it matters most.

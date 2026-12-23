@@ -20,7 +20,10 @@ Edging means tipping the boat while keeping your upper body balanced over the hu
 
 ### Boat edge when entering and exiting an eddy
 
-When crossing an eddy line, edge the boat so the current meets the hull cleanly instead of grabbing the upstream edge and flipping you. In plain language, you want the downstream edge of the hull slightly raised when it might catch current.
+When you cross an eddy line, the water on the other side hits your boat from a new direction. Raise the edge that the new current is about to hit, so the water slides under the hull instead of grabbing that edge and flipping you.
+
+- **Leaving an eddy:** the main current hits you from upstream. Raise your **upstream** edge, so the boat tilts downstream.
+- **Entering an eddy:** the water in the eddy flows back up the river, so it hits you from the downstream side. Tilt the boat into the turn, which raises the edge the eddy water hits.
 
 ### Why edging matters at the eddy line
 
@@ -44,13 +47,11 @@ A ferry is a controlled crossing from one side of the river to the other while t
 
 ### Why edging matters during a ferry
 
-During a ferry, current presses strongly against the side of the boat. The right edge helps the hull slice across the current instead of being shoved broadside. The wrong edge can catch and flip the boat faster than many beginners expect.
+During a ferry, current presses strongly against the side of the boat. Raise your **upstream** edge, whichever way you are crossing and whichever way the bow points. The current then slides under the hull. If you let the upstream edge drop, the current can grab it and flip the boat faster than many beginners expect.
 
 ### How to do it without leaning your body
 
 Set your ferry angle first, then engage a modest edge using your hips. Keep your torso upright and active. Paddle with purpose, but do not over-muscle it. The goal is to let the hull work with the current rather than fighting every ounce of water by brute force.
-
-{{< drg/image src="images/eddy-turn-and-ferry-edge.avif" alt="Two-panel diagram showing correct boat edge for an eddy line crossing and a ferry" >}}
 
 {{< drg/checklist title="Body position for edging" subtitle="What to remember when the water starts pushing back" >}}
 - **Head over the boat**: Stability starts at the top.

@@ -44,7 +44,7 @@ The best launches look almost boring. If a launch feels dramatic, it was probabl
 
 Straight tracking comes from even pressure, matched catches, and noticing drift early. Many beginners wait too long to correct, then overcorrect. Think of steering as a series of small adjustments, not one giant fix.
 
-Pick a landmark ahead of you instead of staring at the bow. That makes it easier to notice whether the boat is wandering.
+You sit facing the stern, so pick a landmark behind the boat and keep the stern lined up with it. That makes it easier to notice whether the boat is wandering. Look over your shoulder every few strokes to check that the way ahead is clear.
 
 ### Stop with intention
 
@@ -55,7 +55,7 @@ Stopping is a skill, not an accident. Reduce power and use controlled strokes so
 A pivot turns the boat around efficiently. Use a combination of stroke length, pressure difference, and backing as needed to swing the bow. Then re-establish straight tracking on the way back instead of rushing the first few strokes.
 
 {{< drg/checklist title="What Makes Straight Rowing Work" subtitle="Simple habits that improve control" >}}
-- **Eyes on a landmark ahead, not just the boat.**
+- **Stern lined up with a landmark behind you, and regular looks over your shoulder.**
 - **Even pressure on both oars whenever possible.**
 - **Small corrections made early.**
 - **A calm stop before the pivot.**

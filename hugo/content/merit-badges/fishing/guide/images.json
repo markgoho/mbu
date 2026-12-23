@@ -23,16 +23,6 @@
       "v": "7cf94a5f"
     },
     {
-      "id": "heat-exhaustion-vs-heatstroke",
-      "file": "req1b.md",
-      "style": "comparison",
-      "description": "Split-frame medical safety comparison for anglers on a sunny dock. Left panel shows a Scout sitting in shade, sweating heavily, pale and weak, being cooled with water and wet cloths to represent heat exhaustion. Right panel shows a more severe emergency with another Scout appearing confused and overheated while an adult urgently cools them and signals for emergency help to represent heatstroke. Keep both panels realistic and uncluttered. No visible branding or organization names.",
-      "value": "Visual contrast between heat exhaustion and heatstroke symptoms and response urgency — severity differences are much easier to recognize visually than through text descriptions alone",
-      "width": 800,
-      "height": 447,
-      "v": "0dfd07de"
-    },
-    {
       "id": "hook-removal-string-method",
       "file": "req1c.md",
       "style": "diagram",
@@ -92,16 +82,6 @@
       "width": 800,
       "height": 447,
       "v": "67706257"
-    },
-    {
-      "id": "cleaning-fish-fillet-sequence",
-      "file": "req10.md",
-      "style": "diagram",
-      "description": "Clean four-panel fish-cleaning sequence on a stable camp or outdoor prep surface. Show a legal-sized fish, safe knife angle, initial cut behind gill plate, fillet lifted along backbone, and final boneless fillet separated cleanly. Emphasize hand placement away from blade path and orderly workspace. Minimal short labels, no blood-heavy imagery, no branding, no logos.",
-      "value": "Step-by-step fillet sequence and knife path show exactly how the cuts progress — blade angle and cut direction are difficult to explain clearly with text alone",
-      "width": 800,
-      "height": 447,
-      "v": "03fb53bb"
     }
   ]
 }

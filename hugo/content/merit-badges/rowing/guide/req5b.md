@@ -53,8 +53,6 @@ Talk through the move before you do it. A five-second plan prevents many pier-si
 - **Treat the reset as good judgment, not failure.** Safe boat handling includes knowing when to restart.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/sliding-seat-pier-exit.avif" alt="A Scout stepping carefully from a sliding-seat rowboat to a dock while a buddy stabilizes the shell" >}}
-
 This option teaches an important truth about rowing shells: low-speed control and careful teamwork matter just as much as powerful strokes. Next, the guide moves into rescue work, starting with how to recover from a swamped boat.
 
 {{< drg/next-page

@@ -40,19 +40,22 @@ When carrying a canoe with two people, the taller person should take the stern (
 
 ## Launching from Shore
 
-1. **Set the canoe at the water's edge** parallel to the shoreline, with the bow pointing in the direction you want to go.
-2. **Slide the canoe into the water** so it is floating freely with the stern still touching shore.
-3. **The stern paddler holds the canoe steady** by gripping the gunwales and bracing from shore.
-4. **The bow paddler boards first** — stepping into the center of the canoe (on the keel line), keeping their weight low, and moving forward to the bow seat.
-5. **Once the bow paddler is seated**, the stern paddler pushes off gently, steps into the center, and moves to the stern seat.
+1. **Put the paddles and gear in the canoe** so your hands are free.
+2. **Slide the canoe into the water, stern first,** straight out from shore. Walk your hands along the gunwales until the canoe is floating and the tip of the bow is at the water's edge. No part of it should rest on the shore.
+3. **The bow paddler holds the bow steady** between their knees, with their hands on the deck plate.
+4. **The stern paddler boards first** — stepping onto the center line, keeping low, and moving back to the stern.
+5. **The stern paddler steadies the canoe** by putting a paddle straight down in the water and holding the shaft against the gunwale.
+6. **The bow paddler steps in** and moves to the bow position, keeping low, while the stern paddler backstrokes away from shore.
+
+Never step into a canoe that has one end on the shore and the other end floating. This is called *bridging*. The canoe is tippy that way, and it can be damaged.
 
 ## Launching from a Dock
 
-1. **Position the canoe alongside the dock** with bow and stern lines loosely secured.
-2. **Hold the canoe steady** by gripping the near gunwale and the dock edge. The canoe should be pulled in tight to the dock.
-3. **The bow paddler boards first** — facing the bow, they step down into the center of the canoe, keeping their weight low and hands on both gunwales.
-4. **The stern paddler boards** after the bow paddler is settled.
-5. **Push off gently** from the dock.
+1. **Bring the canoe alongside the dock** and put the paddles and gear in it.
+2. **The bow paddler holds the canoe steady** by gripping the near gunwale from the dock.
+3. **The stern paddler boards first** — stepping onto the center line near the middle of the canoe, then moving to the stern with hands on both gunwales.
+4. **The stern paddler steadies the canoe** with a paddle held straight down against the side.
+5. **The bow paddler boards** near the middle and moves to the bow.
 
 {{< drg/safety-first >}}
 Never jump into a canoe. Always step into the centerline of the hull with a low center of gravity, keeping three points of contact (two hands on the gunwales, one foot in the boat) at all times. A canoe is most stable when your weight is directly over the keel line.
@@ -64,18 +67,18 @@ Never jump into a canoe. Always step into the centerline of the hull with a low 
 
 ### Landing on Shore
 
-1. **Approach the shore at a gentle angle** — not straight on (which can damage the bow) and not broadside (which makes it hard to exit).
-2. **The bow paddler stops paddling** and prepares to step out as the canoe touches bottom or the bow reaches shore.
-3. **The bow paddler exits first** — stepping out onto stable ground while holding the gunwale, then pulling the canoe in.
-4. **The stern paddler exits** once the canoe is stabilized.
-5. **Pull the canoe up** far enough that it will not float away. In tidal areas, pull it well above the high-water line.
+1. **Point the bow at the shore and come in slowly.** Stop with the bow at the water's edge. Do not drive the canoe up onto the shore. Over time, that wears a hole in the bow.
+2. **The stern paddler steadies the canoe** with a paddle. The canoe should still be floating.
+3. **The bow paddler exits first,** then holds the bow steady with their hands and knees.
+4. **The stern paddler stows the paddle,** moves forward to the bow while keeping low, and steps onto shore.
+5. **Take out the paddles and gear, then lift the canoe out together.** Carry it to where it is stored. Do not drag it.
 
 ## Landing at a Dock
 
 1. **Approach parallel to the dock** at slow speed.
-2. **The bow paddler grabs the dock** and holds the canoe alongside.
-3. **The stern paddler exits first** (they are closer to the dock edge), stepping up onto the dock while keeping weight low.
-4. **The bow paddler exits** once the stern paddler is holding the canoe from the dock.
+2. **The stern paddler steadies the canoe** by holding the dock, or with a paddle on the other side.
+3. **The bow paddler exits first** — moving to the middle of the canoe, holding the gunwales, and stepping onto the dock one foot at a time. Then the bow paddler turns and holds the canoe.
+4. **The stern paddler moves to the middle** and exits the same way.
 5. **Secure the canoe** with painters if you are leaving it at the dock.
 
 ## Requirement 7c: Paddling Positions

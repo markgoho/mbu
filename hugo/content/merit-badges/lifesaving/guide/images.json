@@ -35,15 +35,6 @@
       "v": "86d35e1a"
     },
     {
-      "id": "four-strokes-diagram",
-      "file": "req2.md",
-      "style": "diagram",
-      "description": "A four-panel educational illustration showing the body position and arm movement for four swimming strokes: front crawl (freestyle) in the upper left, sidestroke in the upper right, breaststroke in the lower left, and elementary backstroke in the lower right. Each panel shows a swimmer from the side in clear blue water with labeled arrows indicating arm and leg movements. Clean, instructional style.",
-      "width": 800,
-      "height": 447,
-      "v": "ded86281"
-    },
-    {
       "id": "rip-current-diagram",
       "file": "req3a.md",
       "style": "diagram",
@@ -53,15 +44,6 @@
       "v": "7236bf25"
     },
     {
-      "id": "distress-vs-drowning",
-      "file": "req3b.md",
-      "style": "comparison",
-      "description": "A side-by-side comparison illustration showing two people in water. On the left, a distressed swimmer who can still wave one arm, has their head above water, and is calling for help. On the right, a person experiencing active drowning: mouth barely at water level, arms pressing down to the sides, body vertical with no kick visible, eyes wide with panic. Labeled 'Distressed Swimmer' and 'Active Drowning' respectively. Educational, clear style with blue water background.",
-      "width": 800,
-      "height": 447,
-      "v": "73322b61"
-    },
-    {
       "id": "reach-throw-row-go",
       "file": "req3c.md",
       "style": "diagram",
@@ -69,15 +51,6 @@
       "width": 800,
       "height": 447,
       "v": "143281de"
-    },
-    {
-      "id": "rescue-settings-comparison",
-      "file": "req3d.md",
-      "style": "diagram",
-      "description": "A four-panel illustration comparing rescue approaches in different settings. Top left: a pool with a lifeguard using a reaching pole. Top right: a lake shore with a person throwing a rescue bag. Bottom left: a river bank with a person throwing a rope downstream. Bottom right: an ocean beach with a lifeguard carrying a rescue board into the surf. Each panel labeled with the setting name. Clear, educational style.",
-      "width": 800,
-      "height": 447,
-      "v": "16458c95"
     },
     {
       "id": "shore-based-rescue",
@@ -146,31 +119,6 @@
       "value": "Shows the positions all at once: rescuer between the swimmer and shore, about 10 feet of open water between them, hands empty, back to shore. Spacing and facing that a list of steps cannot show"
     },
     {
-      "id": "cross-chest-carry",
-      "file": "req11.md",
-      "description": "A rescuer performing a cross-chest carry in clear blue water. The rescuer is on their side, swimming with a sidestroke kick. Their right arm reaches across the victim's chest diagonally, securing the victim against their hip. The victim is on their back with face above water, eyes closed, appearing exhausted. Both figures shown from a three-quarter angle in waist-deep to deep water. Instructional, clear positioning.",
-      "width": 800,
-      "height": 447,
-      "v": "1d2f8a96"
-    },
-    {
-      "id": "escape-techniques",
-      "file": "req12.md",
-      "style": "diagram",
-      "description": "A three-panel illustration showing a front head hold escape sequence. Panel 1: A victim has both arms wrapped around the rescuer's head and shoulders from the front, both in deep water. Panel 2: The rescuer tucks chin, submerges, and pushes on the victim's hips, pushing them apart. Panel 3: The rescuer swims away underwater behind the victim, shown with motion lines. Blue water, clear educational style with arrows showing movement direction.",
-      "width": 800,
-      "height": 447,
-      "v": "f7e1d9be"
-    },
-    {
-      "id": "front-approach-wrist-tow",
-      "file": "req13.md",
-      "description": "A rescuer swimming sidestroke while towing an unconscious victim by the wrist. The victim is floating faceup with their arm extended above their head, held by the rescuer's hand. The victim appears limp and unresponsive. The rescuer is on their side, kicking with a scissors kick, eyes forward toward shore. Clear blue pool water. The image shows proper wrist tow technique for an unconscious victim.",
-      "width": 800,
-      "height": 447,
-      "v": "c4c58b13"
-    },
-    {
       "id": "surface-dives-comparison",
       "file": "req14.md",
       "style": "comparison",
@@ -178,14 +126,6 @@
       "width": 800,
       "height": 447,
       "v": "f21155f0"
-    },
-    {
-      "id": "spinal-stabilization-faceup",
-      "file": "req15.md",
-      "description": "A rescuer standing in waist-deep pool water behind a faceup victim, performing in-line spinal stabilization. The rescuer's hands cradle both sides of the victim's head, with forearms braced against the victim's upper arms and shoulders. The victim floats at the surface in a perfectly straight line — head, neck, and body aligned. Calm, clear water. The rescuer's expression is focused and careful. Instructional angle showing proper hand placement.",
-      "width": 800,
-      "height": 447,
-      "v": "adfc8296"
     },
     {
       "id": "cpr-assessment-steps",

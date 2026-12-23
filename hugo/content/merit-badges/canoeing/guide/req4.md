@@ -56,28 +56,27 @@ Some competitive paddlers use bent-shaft paddles angled at 12–14°. The bend k
 
 Using a paddle that is too long or too short makes paddling harder and less efficient. The correct length depends on your body size and whether you paddle from a sitting or kneeling position.
 
-### Sizing for a Sitting Position
+The best way is to check the paddle in the canoe. You can also do it on land.
 
-1. Sit in the canoe seat (or on a chair that is the same height).
-2. Hold the paddle upside down so the grip rests on the seat between your legs.
-3. Reach out with one hand and grip the shaft at the throat (where it meets the blade).
-4. Your upper arm should be roughly parallel to the ground — bent at about a 90° angle at the elbow.
-5. If you have to reach up, the paddle is too long. If your arm angles downward, it is too short.
+### In the Canoe
 
-**Quick rule of thumb:** When sitting, the paddle should reach from the seat to your chin or nose.
+1. Sit on the seat, or kneel, just as you will when you paddle.
+2. Hold the paddle straight up and down beside the canoe.
+3. Lower the blade into the water up to the throat (where the shaft meets the blade).
+4. Look at the grip. It should come **between your shoulder and your chin**.
 
-### Sizing for a Kneeling Position
+### On Land
 
-Kneeling lowers your body closer to the water, so you need a shorter paddle.
+1. Crouch so that you are about as high as you would be above the water when sitting in the canoe.
+2. Turn the paddle upside down and put the grip on the ground.
+3. Look at the throat. It should come **between your shoulder and your nose**.
 
-1. Kneel on the ground (or in the canoe) as you would when paddling.
-2. Use the same upside-down method: grip rests on the ground between your knees, reach for the throat.
-3. Your arm should again be at roughly a 90° angle.
+### Sitting and Kneeling
 
-**Quick rule of thumb:** When kneeling, the paddle should reach from the floor to your chin or just below.
+Do the check once for sitting and once for kneeling. Your shoulders may be higher or lower above the water when you change position, so a different length may fit better. In some canoes the same paddle works for both.
 
 {{< drg/tip >}}
-If you are borrowing or renting a paddle and cannot do the full sizing test, use this shortcut: stand the paddle upright next to you. For sitting, the grip should reach between your chin and nose. For kneeling, aim for between your armpit and shoulder. It is not as precise, but it gets you close.
+Standing a paddle next to you is not a good way to size it, because you do not stand up to paddle. The length also does not have to be exact. A paddle within a few inches of these guidelines will let you learn the strokes properly.
 {{< /drg/tip >}}
 
 ### Why Sizing Matters
@@ -100,7 +99,7 @@ Like canoes, paddles come in different materials:
 | **Fiberglass** | Light | Medium–High | Medium–High | Touring, recreational |
 | **Carbon fiber** | Very light | Medium | High | Racing, long-distance touring |
 
-{{< drg/image src="images/paddle-sizing-demo.avif" alt="A Scout kneeling beside a canoe on shore, holding a paddle upside down with the grip on the ground, demonstrating the 90-degree arm angle sizing method" >}}
+{{< drg/image src="images/paddle-sizing-demo.avif" alt="A Scout in a life jacket standing on a lakeshore with a wooden canoe paddle, in front of a green canoe" >}}
 
 {{< drg/external-link
     title="REI — How to Choose Canoe Paddles"

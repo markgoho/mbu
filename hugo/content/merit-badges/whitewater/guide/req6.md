@@ -35,8 +35,6 @@ These signals let the lead paddler warn the group, confirm a swimmer's condition
 The pamphlet gives one especially important reminder: never point directional paddle signals toward hazards. Only point where you want the next paddler to go.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/universal-river-signals.avif" alt="Six-panel diagram showing the universal whitewater river signals with paddle and arm positions" >}}
-
 {{< drg/checklist title="Good signal habits" subtitle="How to make sure the group actually understands you" >}}
 - **Review signals before launch**: Do not assume everyone remembers them.
 - **Use big motions**: Small gestures vanish against whitewater and distance.

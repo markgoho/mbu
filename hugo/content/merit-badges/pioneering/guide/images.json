@@ -3,17 +3,6 @@
   "style_context": "Rope lashings, camp structures, anchoring systems, trestles, bridges, towers, and practical outdoor building techniques",
   "images": [
     {
-      "id": "pioneering-hazard-zones",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean top-down educational diagram of a pioneering work site with a partially assembled camp structure, long spars laid out on the ground, tensioned ropes, anchor points, and safe walking lanes. Short horizontal labels identify spar fall zone, rope tension area, anchor area, tool zone, and clear travel path. No logos, no branding, minimal text.",
-      "value": "Shows the spatial layout of danger zones and safe movement paths around a pioneering site, which is hard to understand from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "e2ec9b06"
-    },
-    {
       "id": "tripod-wash-station-labeled",
       "file": "req3.md",
       "style": "diagram",
@@ -45,17 +34,6 @@
       "width": 800,
       "height": 447,
       "v": "5587c3f6"
-    },
-    {
-      "id": "anchoring-systems-comparison",
-      "file": "req7.md",
-      "style": "comparison",
-      "verb_family": "describe",
-      "description": "Side-by-side educational diagrams comparing a 3-2-1 anchoring system and a log-and-stake anchoring system for pioneering. Each panel shows stakes, rope attachment point, log placement where applicable, and arrows for direction of pull using short horizontal labels only. Neutral ground cross-section style, no branding.",
-      "value": "Shows how the two anchor systems are arranged in space and how the pull direction relates to each setup, which text alone cannot make immediate",
-      "width": 800,
-      "height": 447,
-      "v": "1a9584c6"
     },
     {
       "id": "trestle-load-path",

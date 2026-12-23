@@ -125,8 +125,6 @@ Hand signals communicate your intentions to drivers and other cyclists. You lear
 
 The key is timing: signal early enough for others to react (at least 100 feet before your turn), then return your hand to the handlebar before you make the maneuver. You need both hands on the handlebars to control the bike during a turn or stop.
 
-{{< drg/image src="images/scout-hand-signal-turn.avif" alt="A Scout on a bicycle extending their left arm to signal a left turn, riding on a quiet residential street" >}}
-
 ### Putting It All Together
 
 When your counselor evaluates you, they are looking for smooth, confident execution of all these skills. The best way to prepare is to practice each skill individually and then combine them into a continuous ride:

@@ -41,8 +41,6 @@ You are about to learn skills that let you move vertically through the world —
 
 In top-rope climbing, the rope runs from the climber up to an anchor at the top of the route and back down to the belayer on the ground. Because the rope is always above you, a fall is short — usually just a few inches. This is how most Scouts will learn to climb and how you will complete several requirements for this badge. Top-roping is the safest form of roped climbing and the best way to build confidence on the wall.
 
-{{< drg/image src="images/top-rope-climbing-overview.avif" alt="Two teenagers on an outdoor rock face with top-rope setup, showing the rope running through an anchor at top and back down to the belayer at the base" >}}
-
 ### Lead Climbing
 
 Lead climbing raises the stakes. The climber carries the rope up and clips it into protection points (called quickdraws) along the route. If you fall, you drop to below your last clip — potentially a much longer distance than in top-roping. Lead climbing demands more experience, better technique, and stronger nerves. Your counselor will explain this style, though the merit badge focuses on top-rope skills.

@@ -56,8 +56,6 @@ A properly fitted life jacket should feel secure, allow deep breathing, and stay
 - **Full rowing motion:** You can reach, recover, and swing without binding.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/rowing-pfd-fit-check.avif" alt="A Scout in a low-profile life jacket while a buddy performs the shoulder lift test, with fit checkpoints called out" >}}
-
 ## Why Rowers Must Always Wear It
 
 Rowers spend time around docks, shells, launches, and cold water. A capsize may happen close to shore, but that does not make it harmless. Cold shock, injury, tangled gear, and simple surprise can all steal time. A life jacket buys that time back.

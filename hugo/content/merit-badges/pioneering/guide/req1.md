@@ -46,7 +46,7 @@ The most common pioneering hazards are not mysterious. They are the predictable 
 4. **Inspect as you go.** Tight lashings can loosen. Anchors can creep. Poles can settle. Stop and re-check often.
 
 {{< drg/safety-first >}}
-Never stand under a spars being raised. Keep fingers away from pinch points where poles cross or lashings tighten. If a structure feels unstable, stop using it immediately and fix the problem before anyone climbs, leans, or loads it.
+Never stand under a spar being raised. Keep fingers away from pinch points where poles cross or lashings tighten. If a structure feels unstable, stop using it immediately and fix the problem before anyone climbs, leans, or loads it.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="A spar starts to slip during setup" >}}
@@ -63,8 +63,6 @@ The official Safe Pioneering video is worth watching before your first large bui
 {{< drg/video
     title="Safe Pioneering (video)"
     url="https://youtu.be/hWDLLkUPFCI?si=8JSQve7lVV65fKp9" >}}
-
-{{< drg/image src="images/pioneering-hazard-zones.avif" alt="Camp pioneering layout labeled with spar fall zones, rope tension areas, anchor areas, and walking lanes" >}}
 
 ## Requirement 1b
 

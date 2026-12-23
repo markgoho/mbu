@@ -57,8 +57,6 @@ The cross-chest carry is used for an **exhausted victim who is still responsive 
 6. **Keep the victim's mouth and nose above water** at all times.
 7. **Communicate:** "I've got you. Stay still and let me swim."
 
-{{< drg/image src="images/cross-chest-carry.avif" alt="A rescuer performing a cross-chest carry, with the victim on their back against the rescuer's hip, both faces above water" >}}
-
 ### Key Differences
 
 | Element | Armpit Tow | Cross-Chest Carry |

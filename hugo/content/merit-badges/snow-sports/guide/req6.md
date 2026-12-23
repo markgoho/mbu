@@ -20,34 +20,43 @@ Requirement 6 covers the three safety codes that every snow sport participant �
 
 The **Your Responsibility Code** is the foundational code of conduct at ski areas across North America. It sets the rules of the mountain — the same way traffic laws set the rules of the road. Every skier, snowboarder, and snowshoer is expected to know it and follow it.
 
-### The Seven Elements
+### The Ten Points
 
-**1. Always stay in control and be able to stop or avoid other people or objects.**
+The National Ski Areas Association updated the Code in 2022. It now has ten points instead of seven.
+
+**1. Always stay in control. You must be able to stop or avoid people or objects.**
 You are responsible for where you go and how fast you travel. If you cannot stop before hitting someone or something, you are going too fast for your ability or the current conditions.
 
-**2. Remember that people ahead of you (or below you) have the right of way. It is your responsibility to avoid them.**
-The person downhill from you has no idea you are coming. They cannot dodge you. You must watch for them and route around them — always.
+**2. People ahead or downhill of you have the right-of-way. You must avoid them.**
+The person downhill from you has no idea you are coming. You must watch for them and route around them, always.
 
-**3. Do not stop in any place where you obstruct a trail or are not visible from above.**
-Stopping at the bottom of a blind rise, in a narrow chute, or right below a terrain feature puts you in the path of someone who cannot see you. Always stop where others can see you from above.
+**3. Stop only where you are visible from above and do not restrict traffic.**
+Stopping below a blind rise, in a narrow chute, or right below a jump puts you in the path of someone who cannot see you.
 
-**4. Whenever starting downhill or merging into a trail, look uphill and yield to others.**
-Entering a slope is like pulling onto a highway — you yield to traffic already on the road. Look uphill before you push off.
+**4. Look uphill and avoid others before starting downhill or entering a trail.**
+Entering a slope is like pulling onto a highway: you yield to traffic already on the road. Look uphill before you push off.
 
-**5. Use safety devices to help prevent runaway equipment.**
-Ski brakes, leashes, and retention straps keep your skis and snowboard from flying downhill when you fall. A runaway ski can travel at high speed and seriously injure someone.
+**5. You must prevent runaway equipment.**
+Ski brakes, leashes, and straps keep your skis and snowboard from flying downhill when you fall. A runaway ski can seriously injure someone.
 
-**6. Observe all posted signs and warnings. Keep off closed trails and out of closed areas.**
-Closed signs exist because an area is dangerous — avalanche risk, thin snowcover, drops, or cliff edges. Ignoring closure signs puts you and rescue workers in danger.
+**6. Read and obey all signs, warnings, and hazard markings.**
+Signs warn you about things like slow zones, cliffs, thin snow, and trails that merge.
 
-**7. Know how to load, ride, and unload safely prior to using any lift.**
-Chairlift accidents happen during loading and unloading. Watch what others do, ask for help your first time, and know where the stop buttons are.
+**7. Keep off closed trails and out of closed areas.**
+A closed area is dangerous, even when it looks fine. Going in puts you and the people who would have to rescue you at risk.
+
+**8. You must know how and be able to load, ride and unload lifts safely. If you need assistance, ask the lift attendant.**
+Many lift accidents happen while people get on and off. Watch what others do, and ask for help your first time.
+
+**9. Do not use lifts or terrain when impaired by alcohol or drugs.**
+They slow your reactions and hurt your judgment. That puts everyone around you at risk.
+
+**10. If you are involved in a collision or incident, share your contact information with each other and a ski area employee.**
+Stay at the scene, help anyone who is hurt, and call the ski patrol.
 
 ### Why Every Person Must Follow This Code
 
 Snow sport areas concentrate many people of varying skill levels on the same terrain. Without a shared set of rules, collisions and injuries multiply. Following the Code is not just courteous — it is how you protect yourself and every other person on the mountain.
-
-{{< drg/image src="images/your-responsibility-code-diagram.avif" alt="Diagram showing the seven points of Your Responsibility Code with simple mountain-scene icons for control, right of way, safe stopping, yielding when merging, safety devices, signs and closures, and lift use" >}}
 
 ## Official Resources
 

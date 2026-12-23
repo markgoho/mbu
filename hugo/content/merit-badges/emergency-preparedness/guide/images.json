@@ -11,14 +11,6 @@
       "v": "b5038516"
     },
     {
-      "id": "kinds-of-emergencies",
-      "file": "_index.md",
-      "description": "Four panels showing different types of emergencies: a tornado in the distance, a house fire, a power outage with a dark neighborhood, and a first aid situation on a trail",
-      "width": 800,
-      "height": 447,
-      "v": "ad4c532b"
-    },
-    {
       "id": "five-aspects-diagram",
       "file": "req1a.md",
       "style": "diagram",
@@ -94,15 +86,6 @@
       "v": "883262dd"
     },
     {
-      "id": "reach-throw-row",
-      "file": "req4.md",
-      "style": "illustrated",
-      "description": "Three panels showing nonswimming water rescue methods: reaching with a pole from a dock, throwing a ring buoy, and rowing a small boat toward a person in the water",
-      "width": 800,
-      "height": 447,
-      "v": "77b01e58"
-    },
-    {
       "id": "ground-to-air-signals",
       "file": "req5.md",
       "description": "Overhead view of large ground-to-air signal symbols (V, X, arrow) made from rocks and branches arranged on a sandy clearing in a forest opening",
@@ -151,14 +134,6 @@
       "width": 800,
       "height": 447,
       "v": "42aafc3a"
-    },
-    {
-      "id": "cert-training",
-      "file": "extended-learning.md",
-      "description": "Teens wearing CERT green helmets and vests practicing light search and rescue techniques during a training exercise at a simulated disaster scene",
-      "width": 800,
-      "height": 447,
-      "v": "0138754f"
     }
   ]
 }

@@ -29,7 +29,7 @@ The international system used in North America assigns a shape and color to each
 
 ### Additional Markers You Will See
 
-**Orange rectangle or "Terrain Park" signs** — Marks areas with jumps, rails, boxes, and other freestyle features. Terrain parks require additional skills and come with their own SMART Style code (see Req 6b).
+**Orange oval or "Terrain Park" signs** — Marks areas with jumps, rails, boxes, and other freestyle features. Terrain parks require additional skills and come with their own SMART Style code (see Req 6b).
 
 **Closed signs** — A large orange or red "CLOSED" X across a trail entrance means the run is officially closed. Do not enter. Closed runs may hide cliff drops, thin snowcover over rocks, or avalanche hazard.
 

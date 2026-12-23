@@ -82,8 +82,6 @@ Soft goods include harnesses, slings, webbing, helmets, and climbing shoes.
 - **Store at room temperature** in a ventilated area
 - **Stuff with newspaper** if they are particularly damp to absorb moisture
 
-{{< drg/image src="images/gear-storage-organized.avif" alt="A well-organized gear storage area with rope in a bag, carabiners on a gear sling, harness on a peg, helmet on a shelf, and climbing shoes airing out" >}}
-
 ## Gear Lifespan
 
 Even with perfect storage, climbing gear does not last forever. Here are general guidelines:

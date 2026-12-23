@@ -63,8 +63,6 @@ This technique is called **in-line stabilization.** You keep the victim's head, 
 6. **Lower yourself** so that the victim's head and body float at the surface. The water provides buoyancy — you provide stability.
 7. **Hold this position** and wait for help. Do not move the victim unless they are in immediate danger (e.g., the water is rising).
 
-{{< drg/image src="images/spinal-stabilization-faceup.avif" alt="A rescuer standing behind a faceup victim in waist-deep water, hands cradling the victim's head with forearms bracing the shoulders, victim floating at the surface in a straight line" >}}
-
 ### Requirement 15c: Turning Facedown Victim Faceup
 
 A facedown victim with a potential spinal injury cannot breathe. You must turn them faceup — but you must do it without bending or twisting their spine. This technique is called a **log roll** or **vice grip turn.**

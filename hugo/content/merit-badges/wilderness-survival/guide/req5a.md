@@ -97,7 +97,7 @@ Survival in different exposure conditions requires understanding what kills you 
 
 ### Survival Strategy
 
-**Break the wind.** Wind magnifies cold. A 30°F day with 20 mph wind feels like -10°F (wind chill). You need shelter that breaks the wind.
+**Break the wind.** Wind magnifies cold. A 30°F day with 20 mph wind feels like about 17°F (wind chill). You need shelter that breaks the wind.
 
 **Find or create windbreak:**
 - Dense trees block wind

@@ -87,10 +87,6 @@ The key idea is that space exploration is not separate from life on Earth. It of
     title="Space Exploration, Is It Really Worth It? Yes. (video)"
     url="https://youtube.com/shorts/jPuqA136SfA?si=EgcAXSXcMBJmVLw4" >}}
 
-{{< drg/video
-    title="10 Surprising Ways Space Exploration Benefits Life on Earth (video)"
-    url="https://youtube.com/shorts/_2uSv1C-FDw?si=JCFVs8xAXqeJvozN" >}}
-
 ## Requirement 1d
 
 {{< drg/inherited-requirement number="1d" req_path="1.d" />}}
@@ -111,8 +107,8 @@ International cooperation also means science becomes stronger. A mission may use
   {{< /drg/be-prepared >}}
 
 {{< drg/video
-    title="What Role Does International Cooperation Play in Space Exploration? (video)"
-    url="https://youtu.be/TS27Br2-XgY?si=W1CeXgcrzOZ-Trgm" >}}
+    title="The Power of International Collaboration in Space Exploration (video)"
+    url="https://youtu.be/HvH8fmT9r6U" >}}
 
 By the time you finish this requirement, you should be able to explain space exploration as a mix of history, science, practical benefits, and teamwork — not just as a list of famous launches.
 

@@ -26,11 +26,11 @@ Many pioneering failures do not start with a snapped lashing. They start with a 
 
 The 3-2-1 system uses multiple stakes driven into the ground and tied together so the load is shared.
 
-- **Three stakes** are set in line with the pull.
-- **Two stakes** help distribute the force and support the main line of pull.
-- **One anchor point** is created where the load line attaches.
+- **Three stakes** go in a row nearest the load. The load line pulls on this row.
+- **Two stakes** go about 24 inches behind them.
+- **One stake** goes about 12 inches behind the two.
 
-The exact arrangement can vary by instruction style, but the main idea stays the same: spread the force across several stakes instead of trusting a single point.
+That makes six stakes. Tie a rope from the top of each set to the bottom of the set behind it, and twist it tight. When the front row starts to lean, the stakes behind hold it back, so the force is spread across all six.
 
 ## The log-and-stake anchoring system
 
@@ -61,8 +61,6 @@ The rope-making video is also useful here because anchors depend on understandin
 {{< drg/video
     title="Making a Rope from Twine (video)"
     url="https://youtu.be/1yb5fqq4dxU?si=Zkl9MOFSFyIRwdwD" >}}
-
-{{< drg/image src="images/anchoring-systems-comparison.avif" alt="Diagram comparing a 3-2-1 anchoring system and a log-and-stake anchoring system with arrows showing direction of pull" >}}
 
 In [Req 8](/merit-badges/pioneering/guide/req8/), you will look at trestles, pole placement, and X braces—the structural pieces that make a project resist movement before the anchors even engage.
 

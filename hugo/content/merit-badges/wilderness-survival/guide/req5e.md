@@ -108,8 +108,6 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 - Add more insulation to weak spots
 - Make sure it's cozy, not spacious
 
-{{< drg/image src="images/shelter-interior-annotated.avif" alt="Annotated interior of a completed debris shelter showing labeled survival features: thick leaf bedding, insulation layers, ridgepole, and entrance orientation" >}}
-
 ### Environmental Responsibility
 
 **Leave no trace:**

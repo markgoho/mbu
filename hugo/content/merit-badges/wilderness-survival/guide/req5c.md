@@ -60,8 +60,6 @@ Every Bear Country regulation starts with the same rule: store food so bears can
 
 **Distance matters:** The bag should be at least 100 feet from your sleeping area. If a bear finds it, you want distance between yourself and the problem.
 
-{{< drg/image src="images/food-storage-methods-comparison.avif" alt="Bear canister vs bear hang food storage methods with height and distance measurements labeled" >}}
-
 {{< drg/safety-first >}}
 Never keep food in your tent. Not a little bit. Not "just for breakfast." Tent fabric provides zero protection. A bear will tear through a tent to reach food. Sleeping near food is one of the most dangerous camping mistakes possible.
 {{< /drg/safety-first >}}

@@ -27,14 +27,6 @@
       "v": "a6d4c964"
     },
     {
-      "id": "campsite-safety-overview",
-      "file": "req1a.md",
-      "description": "A well-organized campsite demonstrating safety practices. A bear bag hangs from a tree branch high off the ground. A contained campfire burns inside a fire ring with a bright blue water bucket beside it. Tents are pitched on level ground away from dead trees. The scene is a model of a properly set up, safe campsite in a mixed forest.",
-      "width": 800,
-      "height": 447,
-      "v": "3434ef14"
-    },
-    {
       "id": "scout-checking-map-safety",
       "file": "req1a.md",
       "description": "A Scout at a camp table reviewing a topographic map. A first-aid kit is open on the table showing bandages and supplies. Safety gear including a headlamp, whistle, and compass are laid out nearby. Forest campsite setting with dappled sunlight.",
@@ -296,14 +288,6 @@
       "v": "136414df"
     },
     {
-      "id": "camp-stove-safety-setup",
-      "file": "req8a.md",
-      "description": "A camp stove set up on bare, level ground with a clear area around it free of flammable materials. A pot of water is heating on the stove. A tent is visible at a safe distance in the background (at least 15 feet away). A water bottle and pot gripper sit nearby.",
-      "width": 800,
-      "height": 447,
-      "v": "4781ffc3"
-    },
-    {
       "id": "fuel-storage-labeled",
       "file": "req8a.md",
       "description": "A red fuel bottle with a bright label reading 'WHITE GAS — FUEL ONLY' and a green propane canister stored upright in a shaded area at camp. They are clearly separated from a group of water bottles and food bags by several feet. A tree provides shade over the fuel storage area.",
@@ -320,36 +304,12 @@
       "v": "b1656f15"
     },
     {
-      "id": "scout-cooking-canister-stove",
-      "file": "req8b.md",
-      "description": "A Scout cooking a simple meal on a canister stove at a campsite. The Scout holds a pot gripper and is stirring pasta in a small pot. A water bottle, food packet, and spork sit nearby on a flat rock. Trees and a tent are visible in the soft-focus background.",
-      "width": 800,
-      "height": 447,
-      "v": "827431a4"
-    },
-    {
       "id": "camp-menu-planning-table",
       "file": "req8c.md",
       "description": "A patrol of Scouts gathered around a kitchen table at home during a planning meeting. A whiteboard on the wall shows a meal planning grid with slots for breakfasts, lunches, and dinners. One Scout writes on the whiteboard while others discuss. A grocery list notepad and some food items are on the table.",
       "width": 800,
       "height": 447,
       "v": "c44e7ee2"
-    },
-    {
-      "id": "bear-bag-hanging",
-      "file": "req8c.md",
-      "description": "A properly hung bear bag suspended from a tree branch in a forest. A rope goes over a high branch with the food bag hanging at least 12 feet off the ground and 6 feet from the trunk. The bag is a stuff sack. Tall trees surround the scene. Dusk lighting to suggest evening food storage.",
-      "width": 800,
-      "height": 447,
-      "v": "bddfef1b"
-    },
-    {
-      "id": "trail-meal-stove",
-      "file": "req8d.md",
-      "description": "A Scout sitting on a rock beside a trail, cooking a simple trail meal on a lightweight canister stove. A small pot of water is boiling. A food packet (ramen or oatmeal) sits nearby. The Scout's daypack leans against the rock. A forest trail winds behind them.",
-      "width": 800,
-      "height": 447,
-      "v": "7ed79b2c"
     },
     {
       "id": "patrol-eating-together",
@@ -376,14 +336,6 @@
       "v": "ef254169"
     },
     {
-      "id": "adventure-activities-collage",
-      "file": "req9b.md",
-      "description": "A four-panel collage showing Scouts in different adventure activities. Top left: a Scout hiking up a steep mountain trail with trekking poles. Top right: two Scouts paddling a canoe on a calm lake with forest shoreline. Bottom left: a Scout in a climbing harness rappelling down a rock face with a safety rope. Bottom right: two Scouts snowshoeing through a snowy forest.",
-      "width": 800,
-      "height": 447,
-      "v": "f79595de"
-    },
-    {
       "id": "scouts-trail-maintenance",
       "file": "req9c.md",
       "description": "A group of Scouts performing trail maintenance in a deciduous forest. They use hand tools — loppers, a bow saw, and rakes — to clear brush and repair a water bar across a hiking trail. They wear work gloves and some have safety glasses. An adult leader supervises nearby.",
@@ -399,14 +351,6 @@
       "width": 800,
       "height": 447,
       "v": "cb8029d1"
-    },
-    {
-      "id": "scout-campfire-reflection",
-      "file": "req10.md",
-      "description": "A Scout sitting alone by a small campfire at dusk, holding an open journal and pen, looking thoughtful. A tent is visible behind them. The sky shows early stars appearing. The scene conveys quiet reflection and personal growth. Warm firelight on the Scout's face.",
-      "width": 800,
-      "height": 447,
-      "v": "3ac0c968"
     },
     {
       "id": "eagle-scout-trail-sunset",

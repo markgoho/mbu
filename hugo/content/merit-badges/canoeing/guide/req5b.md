@@ -15,15 +15,16 @@ A life jacket that does not fit properly is almost as dangerous as not wearing o
 
 ## Selecting the Right Size
 
-Life jackets are sized by **chest measurement** for adults and by **weight** for youth.
+Life jackets are sized first by **weight**. Adult sizes also go by **chest measurement**.
 
-### Youth Sizing
+### Sizing by Weight
 
 | Weight Range | Label |
 |---|---|
-| 30–50 lbs | Youth Small |
-| 50–90 lbs | Youth Medium/Large |
-| Over 90 lbs | Adult or Youth XL |
+| 33 lbs or less | Infant |
+| Over 33 to 55 lbs | Child |
+| Over 55 to 88 lbs | Youth |
+| Over 88 lbs | Adult |
 
 ### Adult Sizing
 
