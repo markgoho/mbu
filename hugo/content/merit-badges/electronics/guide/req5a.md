@@ -48,12 +48,12 @@ I = V / R = 9 / 450 = 0.02 amps = **20 milliamps (mA)**
 
 **You want to limit current through an LED to 20mA using a 5V power supply. What resistor do you need?**
 
-Given: V = 5V, I = 20mA = 0.02A
+Given: supply = 5V, I = 20mA = 0.02A. The LED itself uses up about 2V, so the resistor gets what is left: V = 5 - 2 = 3V
 Find: R
 
-R = V / I = 5 / 0.02 = **250 ohms**
+R = V / I = 3 / 0.02 = **150 ohms**
 
-(In practice, you would use the nearest standard resistor value: 270 ohms.)
+(The 2V figure fits a typical red LED. Check the "forward voltage" for yours, because blue and white LEDs need about 3V.)
 
 ### Example 3: Find the Voltage
 

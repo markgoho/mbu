@@ -32,7 +32,7 @@ Ask yourself, “If I removed this part, would the system behave differently?”
 
 {{< drg/requirement number="3b" />}}
 
-The primary source is where the chain begins. In a plugged-in appliance, that source may be electrical energy. In a bicycle, it is chemical energy from food in your body. In a gasoline lawn mower, it is chemical energy in the fuel. In a solar-powered device, it is radiant energy from the Sun.
+The primary source is where the chain begins. A plugged-in appliance runs on electricity, but trace it back one more step to the fuel, wind, water, or sunlight that made the electricity. In a bicycle, it is chemical energy from food in your body. In a gasoline lawn mower, it is chemical energy in the fuel. In a solar-powered device, it is radiant energy from the Sun.
 
 Be careful not to confuse the **carrier** with the **source**. Electricity often carries energy, but the deeper source might be coal, natural gas, wind, water, nuclear fuel, or sunlight used to generate that electricity.
 

@@ -68,7 +68,7 @@ The three main ALARA tools are simple:
 A strong counselor answer sounds like a plan: "First I would understand the setup. Then I would gather materials, decide where everyone stands, make measurements efficiently, and step back when I am done."
 
 {{< drg/safety-first >}}
-ALARA is about control, not luck. Do not touch sources, shielding, or x-ray equipment unless your counselor or another qualified adult directs you to do so. If you are unsure where to stand or what to handle, stop and ask before continuing.
+ALARA is about control, not luck. Adults must handle all radioactive materials for this badge. Do not touch sources or X-ray equipment yourself. If you are unsure where to stand or what to handle, stop and ask before continuing.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
@@ -143,7 +143,7 @@ Your own body is naturally radioactive because it contains potassium, including 
 
 The hazards depend on the type of radiation, how much dose is received, how long the exposure lasts, and whether contamination gets inside the body. Large doses can damage cells and tissues. Contamination can spread through air, water, soil, or food webs if it is not contained. Wildlife can be affected for the same reasons people are: radiation can damage living tissue and change how organisms grow, reproduce, or survive.
 
-For your dose comparison, use a trusted calculator and pay attention to units. A useful answer is not just a number. It is a comparison with context, such as whether your annual background dose is lower than, similar to, or higher than an occupational dose limit or a typical worker's monitored dose.
+For your dose comparison, use a trusted calculator and pay attention to units. The average person in the United States gets about 620 millirem (mrem) a year. The yearly limit for people who work around radioactive materials is 5,000 mrem, and most get far less than the limit. A useful answer is not just a number. It is a comparison with context, such as whether your annual background dose is lower than, similar to, or higher than an occupational dose limit or a typical worker's monitored dose.
 
 {{< drg/be-prepared title="How to explain your dose comparison" >}}
 Before you meet with your counselor, write down three things:

@@ -101,7 +101,7 @@ A hotter iron is not necessarily better. Higher temperatures increase the risk o
 
 A **printed circuit board** (PCB) is a flat board made of fiberglass or similar insulating material with thin copper pathways — called **traces** — printed (etched) onto its surface. These traces replace the tangle of individual wires that would otherwise be needed to connect components. The board provides both the electrical connections and the physical structure to hold everything in place.
 
-Modern PCBs can have multiple layers of traces sandwiched inside the board, with tiny holes called **vias** connecting traces on different layers. Your smartphone's motherboard has dozens of layers packed into a board thinner than a credit card.
+Modern PCBs can have multiple layers of traces sandwiched inside the board, with tiny holes called **vias** connecting traces on different layers. The board inside your smartphone has many layers packed into a very thin sheet.
 
 {{< drg/image src="images/circuit-board-parts.avif" alt="A circuit board from above. Silkscreen: a white outline marked R1 between two holes. Through-hole pads: copper rings around holes. Trace: a copper path between pads. Via: a small plated hole at the end of a trace. Surface-mount pads: two copper rectangles with no holes." caption="The trace that ends at the via carries on along another layer of the board." >}}
 

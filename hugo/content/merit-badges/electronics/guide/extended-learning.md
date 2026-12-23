@@ -105,7 +105,7 @@ Holding a PCB you designed yourself — with your name and revision number print
 {{< drg/checklist title="Electronics Experiences to Seek Out" subtitle="Hands-on opportunities to deepen your skills" >}}
 - Maker Faire or local maker meetup: Meet other electronics hobbyists, see projects, and learn new techniques. Many cities host regular maker events.
 - Ham radio license (Technician class): Earn your amateur radio license and build your own radio equipment. The Technician license exam covers basic electronics and radio theory — topics you already know from this badge.
-- Science museum or tech museum visit: Many museums have electronics exhibits with interactive circuit-building stations. The Computer History Museum in Mountain View, CA and the National Electronics Museum in Linthicum, MD are especially relevant.
+- Science museum or tech museum visit: Many museums have electronics exhibits with interactive circuit-building stations. The Computer History Museum in Mountain View, CA is especially relevant.
 - Electronics repair cafe: Community events where volunteers help people repair broken electronics. You bring your skills and learn by fixing real devices with real problems.
 - Robotics competition: FIRST Robotics, VEX Robotics, and Science Olympiad all include electronics challenges. These competitions let you apply your skills in a team environment with real deadlines.
 {{< /drg/checklist >}}

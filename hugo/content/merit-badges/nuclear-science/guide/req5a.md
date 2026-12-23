@@ -50,7 +50,7 @@ When you compare three shielding materials, do not just list the readings. Expla
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Only a qualified adult should provide the source, meter, and setup for this activity. Never point unknown materials at a detector just to "see what happens," and never handle sources unless you have direct instruction to do so.
+Only a qualified adult should provide the source, meter, and setup for this activity. Never point unknown materials at a detector just to "see what happens," and never handle a source yourself. An adult moves the source, and you read the meter.
 {{< /drg/safety-first >}}
 
 If you want to explore a radiation issue that shows up in ordinary buildings, the radon option is next.

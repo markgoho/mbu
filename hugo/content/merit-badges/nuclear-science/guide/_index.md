@@ -36,7 +36,7 @@ This badge rewards curiosity and careful thinking. You do not need to memorize e
 One part of nuclear science is learning what radiation is, where it comes from, and how it affects people and living things. This includes background radiation, contamination, dose, and medical uses such as imaging and treatment.
 
 {{< drg/safety-first >}}
-In nuclear science, safety starts before any activity begins. Never handle a radioactive source, survey meter, or x-ray equipment unless a trained adult or your counselor says it is part of a supervised activity. Curiosity is good. Shortcuts are not.
+In nuclear science, safety starts before any activity begins. Adults must handle radioactive materials. Never touch a radioactive source or X-ray equipment yourself, and use a survey meter only when an adult is running the activity. Curiosity is good. Shortcuts are not.
 {{< /drg/safety-first >}}
 
 ### Atomic Structure and Isotopes
