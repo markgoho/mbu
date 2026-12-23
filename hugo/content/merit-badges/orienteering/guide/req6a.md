@@ -47,7 +47,8 @@ These symbols describe the terrain feature where the control is placed:
 - **Quarry** — An excavated area, typically with steep sides.
 - **Depression** — A hollow or pit in the ground.
 - **Small depression** — A smaller version, often just 1–2 meters across.
-- **Hill / Knoll** — A distinct rise in the ground.
+- **Hill** — A high point shown with contour lines.
+- **Knoll** — A small, obvious mound.
 - **Cliff** — A steep rock face.
 - **Boulder** — A distinct large rock.
 - **Boulder field** — An area covered with boulders.
@@ -68,9 +69,10 @@ These symbols describe the terrain feature where the control is placed:
 
 ### Human-Made Features (Column D)
 
-- **Path or trail crossing** — Where two paths intersect.
+- **Path** — A trail made by people or animals.
 - **Road** — A wider, more developed path.
-- **Fence** — A fence, wall, or similar linear barrier.
+- **Fence** — A wire or wooden barrier.
+- **Wall** — A barrier of stone or similar material.
 - **Building** — A structure.
 - **Ruin** — Remains of a structure.
 
@@ -79,8 +81,9 @@ These symbols describe the terrain feature where the control is placed:
 - **North side** — Control is on the north side of the feature.
 - **Southeast corner** — Control is at the SE corner.
 - **Upper part** — Control is on the upper portion.
-- **Lower part / Foot** — Control is at the base.
-- **Between** — Control is between two features.
+- **Lower part** — Control is near the bottom of the feature.
+- **Foot** — Control is where the slope meets the ground below.
+- **Between** — Control is between two features, which go in columns D and E.
 - **Corner** — Control is at a sharp corner of a feature.
 
 ### Combination Symbols (Column F)
@@ -93,7 +96,7 @@ These symbols describe the terrain feature where the control is placed:
 You do not need to memorize every IOF symbol — there are over 100 of them. Start with the 20–30 most common ones. Print out the IOF symbol reference sheet and study it before your first event. After a few competitions, the common symbols will become second nature.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/iof-control-symbols-twelve.avif" alt="Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with three teeth and two ends; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y" caption="From the International Orienteering Federation's 2024 rules. A crossing or junction uses three boxes: the two features in columns D and E, then the X or Y in column F." >}}
+{{< drg/image src="images/iof-control-symbols-twelve.avif" alt="Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with four short strokes hanging from it; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y" caption="From the International Orienteering Federation's 2024 rules. A crossing or junction uses three boxes: the two features in columns D and E, then the X or Y in column F." >}}
 
 {{< drg/external-link
     title="International Orienteering Symbols — Reference Sheet"

@@ -11,7 +11,7 @@ next_title: "Magnetic Declination"
 
 {{< drg/requirement number="4b" />}}
 
-Contour lines tell you the shape of the land. Map symbols tell you everything *on* the land — roads, rivers, buildings, vegetation, and boundaries. A topographic map uses a standardized symbol system so that anyone, anywhere, can read any map without a tutorial. Your job for this requirement is to recognize at least 10 of these symbols and know what they represent.
+Contour lines tell you the shape of the land. Map symbols tell you everything *on* the land — roads, rivers, buildings, vegetation, and boundaries. A topographic map uses a standardized symbol system so that once you learn it, you can read most of them. Check the legend, because some maps differ. Your job for this requirement is to recognize at least 10 of these symbols and know what they represent.
 
 ## The Five Color Groups
 
@@ -19,13 +19,13 @@ USGS topographic maps organize symbols by color, and each color represents a cat
 
 | Color | Represents | Examples |
 |---|---|---|
-| **Brown** | Terrain / elevation | Contour lines, spot elevations, sand, cuts, fills |
+| **Brown** | Terrain / elevation | Contour lines, sand, cuts, fills |
 | **Blue** | Water | Rivers, lakes, streams, springs, swamps, canals |
 | **Green** | Vegetation | Forest cover, orchards, scrub, vineyards |
-| **Black** | Human-made features | Buildings, roads, trails, railroads, boundaries, labels |
+| **Black** | Human-made features | Buildings, roads, trails, railroads, boundaries, spot elevations, labels |
 | **Red** | Important roads & survey | Major highways, land survey lines, built-up areas |
 
-Some modern maps add **purple** for features updated from aerial photography since the last full survey revision.
+Some older maps show later updates from aerial photographs in **purple**.
 
 ## Symbols You Should Know
 
@@ -43,7 +43,7 @@ You need 10 for your counselor. Study these and be able to point them out on a r
 10. **Woodland** (green tint area) — Forested or densely vegetated area.
 11. **Cleared land** (white area within green) — Open fields surrounded by forest.
 12. **Benchmark** (black X with "BM" and elevation) — A surveyed point with precisely known elevation.
-13. **Church** (black square with cross) — A church with a prominent steeple visible as a landmark.
+13. **Church** (black square with cross) — A church or other house of worship.
 14. **Power line** (black, thin line with dots for poles or squares for towers) — Overhead electrical transmission line.
 15. **Railroad** (black, line with cross-ties) — Active or abandoned rail line.
 

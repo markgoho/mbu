@@ -11,7 +11,7 @@ next_title: "Magnetic North-South Lines"
 
 {{< drg/requirement number="4c" />}}
 
-Here is a fact that surprises most beginners: your compass does not point to the North Pole. It points to the Earth's *magnetic* north pole, which is located in a different place — currently in the Arctic Ocean, roughly 300 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
+Here is a fact that surprises most beginners: your compass does not point to the North Pole. It lines up with Earth's magnetic field where you stand, and that is usually a little east or west of true north. Even the *magnetic* north pole is in a different place — currently in the Arctic Ocean, roughly 300 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
 
 ## True North vs. Magnetic North
 
@@ -38,7 +38,7 @@ A 10° error over 1 kilometer puts you roughly 175 meters off target — that is
 
 ## How to Correct for Declination
 
-There are two approaches:
+There are three approaches. Use only one at a time, or you will correct twice and be just as far off:
 
 ### Method 1: Adjust the Bearing Mathematically
 
@@ -51,7 +51,7 @@ A common mnemonic: **"East is least (subtract), West is best (add)."** This refe
 
 ### Method 2: Set the Declination on Your Compass
 
-Many orienteering compasses have an adjustable declination correction — a small screw or mechanism that offsets the orienting arrow by the declination value. Once set, all your readings are automatically corrected and you never need to do the math in the field. This is the preferred method for most orienteers.
+Many orienteering compasses have an adjustable declination correction — a small screw or mechanism that offsets the orienting arrow by the declination value. Once set, all your readings are automatically corrected and you never need to do the math in the field. On an orienteering map, or any map with magnetic north lines, set it back to 0.
 
 ### Method 3: Draw Magnetic North Lines on Your Map
 

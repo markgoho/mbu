@@ -42,7 +42,7 @@ The requirement asks for **relative** grain size, which means you are comparing 
 | Medial channel bar | Sand to gravel | Sediment drops where the flow splits or slows enough in-channel |
 | Lake delta near stream mouth | Coarse to medium near the front, finer outward | Energy drops quickly as stream water enters still water |
 
-{{< drg/image src="images/stream-bend-bars-and-delta.avif" alt="A winding stream flows into a lake. Cut banks are on the outside of both bends and point bars are on the inside. A medial bar lies in the middle of the channel. A delta fans out into the lake, with coarse sand near the mouth and finer sediment farther out" caption="The requirement also calls a point bar a fill bank." >}}
+{{< drg/image src="images/stream-bend-bars-and-delta.avif" alt="A winding stream flows into a lake. Cut banks are on the outside of both bends and point bars are on the inside. A medial bar lies in the middle of the channel. A delta fans out into the lake, with coarse sand near the mouth and finer sediment farther out" caption="The requirement also asks for a fill bank. That is the inside bank, where sediment builds up and the point bar forms." >}}
 
 {{< drg/tip >}}
 When you label your diagram, think **outside bend = erosion** and **inside bend = deposition**. That one idea helps place several of the features correctly.

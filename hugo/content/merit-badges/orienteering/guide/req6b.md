@@ -11,7 +11,7 @@ next_title: "Navigation Techniques"
 
 {{< drg/requirement number="6b" />}}
 
-Every orienteering event gives you two essential documents: a map and a **control description sheet** (also called "clue sheet" or "control card"). The map shows *where* each control circle is located. The control description sheet tells you *exactly what feature* the flag is on and where on that feature to find it. Without it, you would arrive at the general area of a control and have to search blindly — a massive waste of time in competition.
+Every orienteering event gives you two essential documents: a map and a **control description sheet** (also called a "clue sheet"). The map shows *where* each control circle is located. The control description sheet tells you *exactly what feature* the flag is on and where on that feature to find it. Without it, you would arrive at the general area of a control and have to search blindly — a massive waste of time in competition.
 
 ## Anatomy of a Control Description Sheet
 
@@ -21,7 +21,7 @@ A control description sheet is a grid with one row per control point and up to e
 |---|---|---|---|---|---|---|---|
 | 1 | 101 | | Boulder | | 3m | North side | |
 | 2 | 205 | Eastern | Re-entrant | Shallow | | Upper part | |
-| 3 | 47 | | Path | Path | Crossing | | Water |
+| 4 | 47 | | Path | Path | Crossing | | Water |
 
 ### What Each Column Means
 
@@ -46,13 +46,11 @@ A control description sheet is a grid with one row per control point and up to e
 Above the grid, the sheet shows:
 
 - **Event name and date**
-- **Course name or class** (e.g., "Orange Course" or "M16" for Males age 16)
+- **Course name or class** (e.g., "Orange Course" or "M16" for males 16 and younger)
 - **Course length and climb** (e.g., 4.2 km, 150m climb)
-- **Number of controls**
 
-Below the grid, special symbols may indicate:
+The first row describes the start, next to a triangle. Other special rows may show:
 
-- **Start:** A triangle symbol with the start location description
 - **Finish:** A double circle with the finish location description
 - **Route markings:** Sections where you must follow a marked (taped) route rather than navigate freely
 
@@ -68,7 +66,7 @@ Imagine you are running a cross-country course and your control description shee
 
 This tells you: "Control 3 (code 117) is on the northwest side of the southern knoll, which is about 2 meters high." When you arrive at the control circle on your map, you might see two knolls. You are looking for the southern one. Walk to its northwest side, and you should see flag #117.
 
-{{< drg/image src="images/control-sheet-five-controls.avif" alt="A control description sheet for a course named Orange, 3.1 kilometers with 90 meters of climb. Under the column letters A to H are a start row, five controls and the route to the finish. Control 3 has code 117, an arrow pointing south, a knoll dot, the number 2, and a dot at the upper left of a circle" caption="Row 3 is the example above: code 117, the southern knoll, 2 meters high, northwest side. The red letters are here to help you and are not on a real sheet." >}}
+{{< drg/image src="images/control-sheet-five-controls.avif" alt="A control description sheet for a course named Orange, 3.1 kilometers with 90 meters of climb. Under the column letters A to H are a start row, five controls and the route to the finish. Control 3 has code 117, an arrow pointing south, a knoll dot, the number 2, and a dot at the upper left of a circle" caption="Row 3 is the example above: code 117, the southern knoll, 2 meters high, northwest side. The red letters are here to help you and are not on a real sheet, which also has the event's name at the top." >}}
 
 {{< drg/tip >}}
 Before the race starts, study your control descriptions. Pre-reading them lets you plan your approach to each control. For example, if the description says "re-entrant, upper part," you know to approach from above rather than climbing up from below — saving both time and energy.

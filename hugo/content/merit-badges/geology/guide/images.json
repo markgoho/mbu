@@ -30,7 +30,7 @@
       "drawn": true,
       "width": 1400,
       "height": 1030,
-      "v": "37564fc2"
+      "v": "92434362"
     },
     {
       "id": "sediment-settling-jar-sequence",
@@ -60,7 +60,7 @@
       "drawn": true,
       "width": 1400,
       "height": 1000,
-      "v": "c6774b45"
+      "v": "f8871642"
     },
     {
       "id": "fine-sediment-magnifier-comparison",
@@ -118,9 +118,9 @@
       "description": "The Mohs scale from 1 to 10: talc, gypsum, calcite, fluorite, apatite, orthoclase, quartz, topaz, corundum, diamond. Common objects are placed beside it: fingernail 2.5, copper penny 3.5, glass or a knife 5.5, steel nail 6.5, masonry drill bit 8.5",
       "value": "Lets a Scout test hardness with things at home",
       "drawn": true,
-      "width": 1240,
+      "width": 1340,
       "height": 1076,
-      "v": "d9cb78da"
+      "v": "513bf577"
     },
     {
       "id": "road-material-layers-cross-section",
@@ -150,7 +150,7 @@
       "drawn": true,
       "width": 1300,
       "height": 1338,
-      "v": "cb406e65"
+      "v": "aff09093"
     },
     {
       "id": "fossil-mold-and-cast",

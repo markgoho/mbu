@@ -26,7 +26,7 @@
       "drawn": true,
       "width": 1300,
       "height": 1000,
-      "v": "8c85cb53"
+      "v": "28a44fc1"
     },
     {
       "id": "baseplate-compass-parts",
@@ -56,7 +56,7 @@
       "drawn": true,
       "width": 1300,
       "height": 1676,
-      "v": "96591e05"
+      "v": "8886447a"
     },
     {
       "id": "usgs-symbols-twelve",
@@ -97,7 +97,7 @@
     {
       "id": "iof-control-symbols-twelve",
       "file": "req6a.md",
-      "description": "Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with three teeth and two ends; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y",
+      "description": "Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with four short strokes hanging from it; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y",
       "value": "The real symbols, correct enough to study from",
       "drawn": true,
       "width": 1320,
@@ -122,7 +122,7 @@
       "drawn": true,
       "width": 1400,
       "height": 1300,
-      "v": "5265cb71"
+      "v": "3e8f19cc"
     },
     {
       "id": "orienteering-event-start",
@@ -164,7 +164,7 @@
       "drawn": true,
       "width": 1330,
       "height": 1480,
-      "v": "4cfc961a"
+      "v": "13199df7"
     }
   ]
 }
