@@ -44,18 +44,19 @@ Fires that start through human action but *without* intent to cause a fire. Thes
 - A child playing with matches ignites a couch.
 - A faulty space heater placed too close to curtains overheats and starts a fire.
 - An unattended pot of oil on the stove overheats and ignites.
+- A legal backyard brush fire escapes and spreads to a neighbor's property.
 - Embers from a cleaning fireplace are not fully extinguished and later ignite nearby wood.
 
 Accidental fires are tragic and often preventable through awareness and maintenance. They may result in negligence charges in extreme cases, but the intent was never to cause harm.
 
 **Incendiary Fires**
 
-Fires *deliberately* set by someone. This includes arson (setting a fire to damage property or injure people), but also includes intentional fires set without criminal motive—like a controlled burn set by a land manager.
+Fires set *on purpose* by someone who knows the fire should not be set. Arson is the crime of purposely setting a fire for wrongdoing. A campfire or a land manager's planned burn is set on purpose, but it is not incendiary, because it is allowed.
 
 *Examples:*
 - Someone deliberately pours gasoline in a house and ignites it to collect insurance money.
 - A disgruntled employee sets a fire to damage their employer's business.
-- A homeowner sets a controlled backyard burn to clear brush, but the fire escapes and spreads to a neighbor's property.
+- Someone sets fire to an empty building to see it burn.
 - Someone sets a fire during a protest or riot.
 
 Incendiary fires that are criminally motivated are arson, which carries serious legal penalties.
@@ -85,13 +86,13 @@ When a fire is determined to be incendiary (deliberately set) with intent to cau
 
 - **Intent**: The person deliberately started the fire, not by accident.
 - **Damage or danger**: The fire damaged property or endangered lives.
-- **Motive**: Often financial (insurance fraud), revenge, or destruction.
+- **Motive**: Investigators look for one, such as insurance money or revenge.
 
 **Penalties:**
 
-Arson convictions carry severe penalties:
-- **Prison time**: Typically 5–20 years, depending on circumstances. If someone dies, charges are much more serious.
-- **Fines**: Often $10,000–$100,000 or more.
+Penalties are different in each state, but they are severe:
+- **Prison time**: Arson is a felony that can bring a long sentence. The sentence can be longer if someone is hurt. If someone dies, the charge can be murder.
+- **Fines**: Set by state law.
 - **Restitution**: The convicted person may be ordered to pay for fire suppression, property damage, and medical costs.
 - **Permanent consequences**: A felony conviction affects employment, housing, and educational opportunities permanently.
 

@@ -36,7 +36,7 @@ If someone is being swept toward a strainer, the goal is to avoid going undernea
 
 Rocks shape the river, but they also create wrap points, pinning hazards, and awkward lines. A boat that hits a rock sideways can broach, meaning the current presses the hull broadside against the obstacle. That can stop the boat cold and make escape harder.
 
-To prevent rock problems, keep your eyes up and choose a line before you reach the rapid. Maintain boat angle and momentum instead of drifting sideways into obstacles. If you do hit a rock, stay calm, keep weight where your instructor or trained leader directs, and avoid jumping into moving current unless leaving the boat is clearly the safer choice.
+To prevent rock problems, keep your eyes up and choose a line before you reach the rapid. Maintain boat angle and momentum instead of drifting sideways into obstacles. If your boat is about to hit a rock sideways, lean downstream, **toward the rock**. The current can then slide under the hull instead of flipping or wrapping the boat.
 
 ### Hydraulics, Holes, and Lowhead Dams
 
@@ -58,7 +58,7 @@ Cold water and cold air are another major whitewater hazard because water steals
 
 Moving water and open paddles make a bad mix during a storm. Lightning can strike open water, exposed paddlers, or high points along the river corridor. Heavy rain can also raise water levels and change rapids quickly.
 
-At the first sign of thunder or lightning, get off the river as soon as it is safe to do so. Follow the trip leader's instructions, move away from the water's edge, and wait until the storm has fully passed before resuming. The Whitewater pamphlet's Safety Afloat guidance also reminds paddlers to wait at least 30 minutes after the last thunder or lightning before going back on the water.
+At the first sign of thunder or lightning, get off the river as soon as it is safe to do so. Follow the trip leader's instructions, and go into a building or hard-topped vehicle if you can reach one. The Whitewater pamphlet's Safety Afloat guidance also reminds paddlers to wait at least 30 minutes after the last thunder or lightning before going back on the water.
 
 {{< drg/checklist title="Hazard Scan Before You Launch" subtitle="Ask these questions before the first paddle stroke" >}}
 - **What is in the current?** Look for trees, brush, undercut rocks, and obvious strainers.
@@ -104,7 +104,7 @@ Shivering, clumsy hands, slurred speech, confusion, and unusual tiredness are ea
 
 #### First aid for hypothermia
 
-Move the person out of wind and wet clothing. Insulate the head and torso with dry layers, warm the core gradually, and get medical help for moderate or severe cases. Give warm drinks only if the person is fully awake and can swallow.
+Move the person out of wind and wet clothing. Insulate the head and torso with dry layers, warm the core gradually, and handle the person gently. Give small sips of a warm drink with no caffeine only if the person is alert and can swallow. Call 911 if they are confused or drowsy, stop shivering while still cold, or pass out.
 
 ### Head, neck, and back injuries
 
@@ -128,11 +128,11 @@ Drink before you feel thirsty, take shade breaks on hot days, wear light breatha
 
 #### Signs and symptoms of heat-related illnesses
 
-Early signs include muscle cramps, heavy sweating, headache, dizziness, and nausea. Heat exhaustion may progress to heatstroke—hot skin, confusion, vomiting, collapse, or altered behavior—which is a life-threatening emergency.
+Early signs include muscle cramps, heavy sweating, headache, dizziness, and nausea. Heat exhaustion may progress to heatstroke—confusion, strange behavior, or passing out in the heat, with or without sweating—which is a life-threatening emergency.
 
 #### First aid for heat-related illnesses
 
-Move the person to shade, loosen extra layers, and cool them with water and wet cloths. For heatstroke, call for emergency help and cool aggressively. Give fluids only if the person is fully alert.
+Move the person to shade, loosen extra layers, and cool them with water and wet cloths. For heat exhaustion, give sips of water or a sports drink. Call 911 and stop giving drinks if the person vomits, becomes confused, or does not improve. For heatstroke, call 911, cool the person as fast as you can with cold water, and do not give them anything to drink.
 
 ### Sunburn
 
@@ -222,7 +222,7 @@ Rest the injury, apply cold if available, and avoid using the joint until it can
 
 #### Prevention of shoulder dislocation
 
-Use proper lifting technique when carrying boats and gear. Avoid reaching overhead to catch a heavy load or bracing a fall with an outstretched arm on slick rocks.
+Most whitewater dislocations come from a paddle stroke, such as a high brace, that reaches overhead or lets the elbow go behind the shoulder. Keep a slight bend in your elbows, and keep your upper hand no higher than your forehead. Turn your whole upper body instead of reaching back.
 
 #### Signs and symptoms of shoulder dislocation
 
@@ -230,7 +230,7 @@ Severe pain, obvious deformity, and inability to move the arm normally. The shou
 
 #### First aid for shoulder dislocation
 
-Keep the arm still and support it in the most comfortable position. Do not try to force the joint back into place. Get medical help for reduction and follow-up care.
+Call 911 or get medical care as quickly as possible. Do not move the joint or try to put it back in place. Place a pad between the arm and chest, and support the arm in a sling in the position you found it. Watch for shock.
 
 ### Submersion injuries
 
@@ -240,11 +240,11 @@ Wear a life jacket, know your swimming limits, scout hazards before committing t
 
 #### Signs and symptoms of submersion injuries
 
-Coughing, difficulty breathing, blue lips, confusion, or unconsciousness after being underwater. Symptoms may appear minutes after the person seems fine—a condition sometimes called secondary drowning.
+Coughing, difficulty breathing, blue lips, confusion, or unconsciousness after being underwater. Breathing trouble can also develop after the person seems fine.
 
 #### First aid for submersion injuries
 
-Get the person out of the water and check breathing. Begin CPR if needed and call for emergency help. Even a brief underwater struggle can injure the lungs, so anyone who was submerged and is having trouble breathing needs medical evaluation.
+Get the person out of the water and check breathing. If the person is not breathing, call 911 and start CPR with rescue breaths. A health care provider should check anyone who nearly drowned, even if they seem fine. Anyone who needed rescue breaths or CPR must go to a hospital.
 
 {{< drg/be-prepared title="A swimmer comes out shivering and panicked" safety="true" >}}
 - **Get them out of the current**: Move to shore or into a stable rescue position first.
@@ -277,7 +277,7 @@ From the Whitewater pamphlet, the nine points are:
 8. **Equipment**
 9. **Discipline**
 
-Each one closes a different safety gap. Qualified supervision and skill proficiency make sure people are not attempting water beyond their ability. Planning and equipment prepare the group for weather, route changes, and emergencies. Discipline matters because rules only work when everyone follows them.
+Each one closes a different safety gap. The supervisor must be at least 21, with Safety Afloat training from the last two years. Everyone wears a U.S. Coast Guard-approved life jacket that is right for whitewater the whole time they paddle. Units may run Class III water on their own only after everyone has American Canoe Association or equal training. Class IV is allowed only in rafts with a professional guide in each one, and anything harder is not allowed. Qualified supervision and skill proficiency make sure people are not attempting water beyond their ability. Planning and equipment prepare the group for weather, route changes, and emergencies. Discipline matters because rules only work when everyone follows them.
 
 ### Key American Whitewater safety guidelines to know
 
@@ -289,7 +289,13 @@ The Whitewater pamphlet highlights these points from American Whitewater's safet
 4. **Do not boat out of control.**
 5. **Be aware of river hazards.**
 6. **Avoid broaching.**
-7. **Avoid boating alone.**
+7. **Avoid boating alone.** The smallest group is three people in at least two craft. For this badge, Requirement 11e asks for three people and three craft.
+8. **Know the limits of your boating ability.**
+9. **Be in good physical and mental condition.**
+10. **Be practiced in self-rescue.**
+11. **Be trained in rescue skills, CPR, and first aid.**
+12. **Be suitably equipped and prepared for emergencies.**
+13. **Be responsible for your own safety.**
 
 Those guidelines are more specific to rapids. They focus on the reality that moving water adds rocks, holes, strainers, pinning hazards, and fast-changing conditions.
 

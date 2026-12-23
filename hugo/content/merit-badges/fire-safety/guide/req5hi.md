@@ -28,11 +28,11 @@ Natural gas is odorless, so gas companies add a chemical odorant (mercaptan) tha
 **What to DO:**
 
 1. **Leave immediately.** Get outside the building as quickly as possible. Do not waste time investigating or collecting items.
-2. **Do not use electrical switches, phones, or anything that might create a spark.** (Turn off light switches, do not call from inside the house.)
+2. **Do not use electrical switches, phones, or anything that might create a spark.** Leave light switches exactly as they are, on or off. Don't use a flashlight or make a call inside the house.
 3. **Do not light a match or create any flame.**
 4. **Once outside, call 911 or your gas company's emergency line** from a safe distance (at least 100 feet away).
 5. **Do not re-enter the building** until the gas company or fire department clears it.
-6. **Ventilate the building:** If it's safe to do so (if gas is not immediately threatening), open windows and doors from outside to help dissipate the gas.
+6. **Don't stay to open windows or hunt for the leak.** The pamphlet says that for a faint smell you can check whether a burner was left on and open windows. Leaving first is safer, because you can't tell how much gas is in the air.
 
 **What NOT to do:**
 
@@ -56,7 +56,7 @@ Smoke means fire is burning somewhere. Even if you can't see flames, assume a fi
 
 **What to DO:**
 
-1. **Alert others immediately.** Yell "FIRE!" to wake or alert people nearby.
+1. **Alert others immediately.** At home, yell "FIRE!" In a public building, don't shout. Tell a manager or another adult, pull the fire alarm, and leave.
 2. **Leave the building using your evacuation plan.** Use stairs (never elevators).
 3. **If smoke is thick, stay low.** Crawl below the smoke where air is cleaner and cooler.
 4. **Feel doors before opening them.** Place the back of your hand on a door. If it's hot, the fire is likely on the other side. Use an alternate route.
@@ -88,6 +88,7 @@ When you call 911 to report a fire, the dispatcher needs specific information to
 
 **When calling 911:**
 
+1. **Get out first.** Never stay in a burning building to make the call.
 1. **Stay calm.** Speak clearly. The dispatcher is trained to understand emergencies.
 2. **Give your location first:** "I'm calling about a fire at 123 Main Street" or "There's a fire at the corner of Oak and Elm."
 3. **Describe the fire:**

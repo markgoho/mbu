@@ -21,7 +21,17 @@ Campfires are at the heart of Scout tradition. Learning to build, tend, and exti
 
 ### Leave No Trace & Camping Fires
 
-**Leave No Trace Principle 5: Camp with Care** applies directly to camping fires:
+The requirement asks about all seven Leave No Trace principles and the Outdoor Code. Here is how each principle applies to a fire:
+
+1. **Plan ahead and prepare:** Check fire rules, permits, and fire danger before you go. Bring a stove.
+2. **Travel and camp on durable surfaces:** Use an existing fire ring or bare mineral soil, not grass or roots.
+3. **Dispose of waste properly:** Don't burn trash. Pack out food scraps and foil.
+4. **Leave what you find:** Don't cut live trees or break branches off standing ones.
+5. **Minimize campfire impacts:** Use a stove when you can. Keep any fire small.
+6. **Respect wildlife:** Don't take or burn logs that animals live in.
+7. **Be considerate of others:** Keep smoke and noise away from other campers.
+
+In the **Outdoor Code**, you promise to be clean in your outdoor manners, be careful with fire, be considerate in the outdoors, and be conservation-minded. Principle 5 has the most to say about fires:
 
 - **Use established fire rings** when available. Do not create new rings, which damage soil.
 - **Keep fires small.** Only burn what you need for cooking and warmth.
@@ -45,17 +55,19 @@ A campfire managed with Leave No Trace principles leaves the campsite as untouch
 
 **Strike-Anywhere Matches**
 
-- Ignite on any rough surface (rock, boot, thumbnail, striking strip).
+- Ignite on many rough surfaces. Use the striking strip or a rock, never your boot, teeth, or thumbnail.
+- Use them only with an adult supervising.
 - Phosphorus is on the matchhead itself.
 - More convenient for camping (no need for a striking surface).
 - Greater fire risk if mishandled (can ignite accidentally if jostled in a pack).
 
 **Safe match handling:**
 
-- Hold the match away from your body.
-- Strike downward at a 45° angle.
+- Take out one match and close the box.
+- Hold the match away from your body and check that no one is in front of you.
+- Strike it in a quick motion away from your body.
 - Wait a second for the flame to fully develop (don't bring it to your face immediately).
-- To extinguish, blow gently or dip the flame into water (do not wave it, which spreads embers).
+- To extinguish, blow gently or dip the flame into water (or shake it out). Then hold it until it is cold.
 - Dispose of spent matches in a fire or in water-filled container (never leave them on the ground).
 
 ## Requirement 8c: Flint and Steel / Ferro Rod
@@ -68,7 +80,7 @@ Strike hardened steel against flint to create sparks. Requires skill and practic
 
 **Ferro Rod** (modern alternative)
 
-Strike a steel striker down the length of a magnesium/iron alloy rod to produce hot sparks. Easier to use and more reliable for beginners.
+Strike a steel striker down the length of a ferrocerium rod (a mix of iron and soft metals) to produce hot sparks. Easier to use and more reliable for beginners.
 
 **To use:**
 
@@ -85,10 +97,11 @@ Strike a steel striker down the length of a magnesium/iron alloy rod to produce 
 
 Safe and efficient for cooking:
 
+1. **Set up outdoors on level ground,** with an adult, at least 10 feet from anything that burns. Never use charcoal in a tent, cabin, garage, or vehicle, even after it turns gray, because it gives off carbon monoxide.
 1. **Use a charcoal chimney** (metal cylinder with grates). Pour charcoal in the top, light crumpled paper underneath.
 2. **Wait 10–15 minutes** until coals are white on the edges (fully ignited).
-3. **Carefully dump coals** into the grill or cooking area.
-4. **Never use lighter fluid** in a Scout setting (hazardous).
+3. **Carefully pour the coals** into the grill or cooking area. Wear heat-resistant gloves.
+4. **Never use lighter fluid.** The pamphlet describes how some people use it, but Scouting America's safety policy bans liquid fuels for starting any fire, including charcoal.
 5. **Cook as heat decreases** (don't add more charcoal mid-meal—it won't ignite properly and creates smoke).
 6. **Fully extinguish** by spreading coals and letting them cool, then drowning with water.
 
@@ -110,11 +123,13 @@ Lean kindling against a large log or branch. Tinder goes under the lean-to. Refl
 
 **Tinder, Kindling, Fuel:**
 
-- **Tinder:** Fine, dry material that catches flame easily (dry grass, bark, feather sticks, cotton balls).
+- **Tinder:** Fine, dry material that catches flame easily (dry grass, fallen bark, feather sticks, cotton balls).
 - **Kindling:** Small sticks (pencil-thin to thumb-thick) that burn quickly and build heat.
 - **Fuel:** Larger wood (wrist-thick to arm-thick) that burns slowly and sustains the fire.
 
-Always gather more wood than you think you'll need.
+Gather only what you need for a small fire. Scatter what is left over.
+
+**To put the fire out:** Splash water on the embers, stir the ashes with a stick, and splash again. Repeat until you feel no heat when you hold your hand just above the ashes.
 
 **Following Leave No Trace:**
 
@@ -127,7 +142,7 @@ Always gather more wood than you think you'll need.
 
 ### Camp Stoves
 
-Cleaner and safer than campfires:
+Stoves leave less trace than campfires. You must demonstrate one, with an adult who knows the stove supervising:
 
 - **Liquid-fueled (white gas):** Most reliable in cold; requires priming.
 - **Propane cartridge:** Convenient, consistent, but heavy for backpacking.
@@ -138,9 +153,9 @@ Cleaner and safer than campfires:
 1. Use on stable, level ground away from tents and flammable items.
 2. Ensure ventilation (never use inside tents or enclosed spaces).
 3. Follow manufacturer's instructions for your stove type.
-4. Keep fuel separate from flames.
+4. Keep spare fuel at least 20 feet from tents and buildings, and away from flames. Don't overload the stove with a heavy pot.
 5. Clean stove if it clogs.
-6. Fully cool before refueling.
+6. Let the stove cool fully before you refuel or change the canister. Do it outdoors, away from any flame.
 
 ## Requirement 8g: Campsite Fire Safety
 
@@ -154,14 +169,17 @@ Cleaner and safer than campfires:
 - **Clear the area.** Remove leaves, pine needles, and grass in a 10-foot radius.
 - **Keep water nearby.** Bucket or hose for emergencies.
 - **Attend fires.** Never leave a campfire unattended.
-- **Fully extinguish.** Feel ashes with your hand—they should be cold.
+- **Fully extinguish.** Hold your hand just above the ashes. If you feel heat, add water and stir again.
+- **No flames in tents.** Use battery-powered lights.
+- **Choose a fire warden** to watch each fire, and check that all fires are out before bed.
+- **Agree on an alarm** that everyone in camp can hear, and know how to call for help.
 - **Never use gas camp stoves inside tents** (carbon monoxide risk).
 - **Cooking stove away from tent.** Set up outside and downwind.
 - **Store fuel safely.** Away from camp, away from heat.
 
 ## Requirement 8h: Teaching Fire Skills
 
-Create a lesson plan for a fire safety skill using the EDGE method (Explain, Demonstrate, Guide, Enable):
+Write a lesson plan and review it with your counselor **before** you teach. Then teach one or more Scouts using the EDGE method (Explain, Demonstrate, Guide, Enable):
 
 1. **Explain** why the skill matters.
 2. **Demonstrate** the skill carefully, step-by-step.

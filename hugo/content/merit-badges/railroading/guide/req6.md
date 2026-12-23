@@ -170,8 +170,6 @@ Your counselor will most likely ask you to describe the ENS system in detail and
 
 The **End-of-Train Device (EOTD)**—informally called **FRED** (Flashing Rear End Device)—is a small electronic unit attached to the rear coupler of the last car on a freight train. It replaced the traditional caboose beginning in the 1980s and is now required on most freight trains in North America.
 
-{{< drg/image src="images/eotd-fred-rear-device.avif" alt="Close-up of an end-of-train device attached to the rear of a freight car with its red flashing light visible" >}}
-
 ### What It Looks Like
 
 A compact box or cylinder, roughly the size of a large toolbox, attached to the rear coupler of the last car. It has:
