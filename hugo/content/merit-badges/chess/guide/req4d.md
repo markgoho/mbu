@@ -86,7 +86,7 @@ The Fried Liver Attack (also called the Fegatello Attack — Italian for "dead a
 
 After 7. Qf3+ Ke6, Black's king is on e6 — in the middle of the board in the opening! White has a powerful attack, and the position is extremely difficult for Black to survive.
 
-**Lesson**: This is why king safety matters. If you can force your opponent's king into the open early, even a material sacrifice can be worthwhile. As Black, the best defense against the Fried Liver is 5...Na5 (the Traxler Counterattack) or 4...d5 5. exd5 b5 (the Ulvestad Variation).
+**Lesson**: This is why king safety matters. If you can force your opponent's king into the open early, even a material sacrifice can be worthwhile. As Black, don't recapture with 5...Nxd5. The most common choice is 5...Na5, which attacks the bishop. Another is 5...b5, the Ulvestad Variation.
 
 {{< drg/safety-first >}}
 When demonstrating these patterns for your counselor, make sure you can explain not just the *moves* but the *ideas*. Why does each trap work? What mistake did the losing side make? How could they have defended? A Scout who understands the "why" impresses more than one who just memorizes moves.
@@ -102,16 +102,17 @@ When demonstrating these patterns for your counselor, make sure you can explain 
 3. Bb5   a6
 4. Ba4   d6
 5. d4    b5
-6. Bb3   Na5!
-7. dxe5  Nxb3
-8. axb3  dxe5
+6. Bb3   Nxd4
+7. Nxd4  exd4
+8. Qxd4?? c5
+9. Qd5   Be6
+10. Qc6+ Bd7
+11. Qd5  c4
 ```
 
-Unlike the other patterns, Noah's Ark Trap does not end in checkmate — it wins material. Arising from the Ruy Lopez (which you learned in [Req 4c](/merit-badges/chess/guide/req4c/)), Black uses pawn advances (...a6, ...b5) and a knight maneuver (...Na5) to trap White's bishop on b3. The bishop has no escape squares, and White loses a piece.
+Unlike the other patterns, Noah's Ark Trap does not end in checkmate. It wins material. It comes from the Ruy Lopez (which you learned in [Req 4c](/merit-badges/chess/guide/req4c/)). White's mistake is taking back with the queen on move 8. Black attacks the queen with 8...c5, and White tries threats of its own against f7 and the rook on a8. Black answers each one, then plays 11...c4. Now the bishop on b3 is shut in by Black's pawns on b5 and c4 and by White's own pawns. It can't escape, so White loses it for a pawn.
 
-This trap has been catching inattentive players since at least the 1620s — which is supposedly why it is called "Noah's Ark" (it is that old).
-
-**Lesson**: Always check whether your pieces have retreat squares. A piece that advances deep into enemy territory without an escape route can become trapped.
+**Lesson**: Always check whether your pieces have retreat squares. Here, 8. Bd5 or 8. c3 keeps the bishop safe. Taking the pawn right away doesn't.
 
 {{< drg/image src="images/chess-scholars-mate.avif" alt="Chess board diagram showing the final position of Scholar's Mate with the queen delivering checkmate on f7 supported by the bishop" >}}
 
@@ -123,7 +124,7 @@ This trap has been catching inattentive players since at least the 1620s — whi
 | Fool's Mate | Kingside pawn weakness | 2 (checkmate) |
 | Légal Mate | Queen sacrifice + coordination | 7 (checkmate) |
 | Fried Liver Attack | Knight sacrifice + king hunt | Ongoing attack |
-| Noah's Ark Trap | Piece trapping | 7 (wins bishop) |
+| Noah's Ark Trap | Piece trapping | 11 (wins bishop) |
 
 {{< drg/external-link
     title="Lichess Checkmate Patterns Practice"
