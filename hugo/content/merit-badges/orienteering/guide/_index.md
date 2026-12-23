@@ -54,8 +54,6 @@ Held in parks, college campuses, or urban areas, sprint courses are short (2–4
 
 Designed for accessibility, trail orienteering tests map-reading precision rather than speed. Competitors follow a marked trail and must identify which of several flags at each control site is the correct one based on the map. This format welcomes participants of all physical abilities.
 
-{{< drg/image src="images/orienteering-types-comparison.avif" alt="Four-panel comparison showing different orienteering formats: cross-country in dense forest, sprint in an urban setting, score orienteering on a hillside, and trail orienteering on a marked accessible path" >}}
-
 ### Night Orienteering
 
 Same concept, but after dark. Competitors carry headlamps and navigate by compass bearing and pace count, since visibility is limited. Reflective markers on controls help, but finding them requires precise navigation. Night orienteering sharpens your skills dramatically because you cannot rely on distant landmarks.

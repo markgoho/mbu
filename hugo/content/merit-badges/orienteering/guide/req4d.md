@@ -37,7 +37,7 @@ You will need your topographic map, a long straightedge (a yardstick works well)
 Use a colored pencil (red works well) so your magnetic north lines stand out from the map's printed features. Draw the lines lightly — you still need to read the map underneath them.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/drawing-mn-lines.avif" alt="Hands drawing magnetic north-south lines on a USGS topographic map using a straightedge and red pencil, with a protractor at the starting point and several parallel red lines already drawn at a slight angle from the printed grid lines" >}}
+{{< drg/image src="images/magnetic-north-lines-on-map.avif" alt="Two maps with gray north-south grid lines and red parallel lines marked MN. With west declination the red lines tilt 12 degrees left of the grid. With east declination they tilt 11 degrees right" caption="Examples for New York (left) and Los Angeles (right). Use the angle for your own map." >}}
 
 ## Using Your Magnetic North Lines
 

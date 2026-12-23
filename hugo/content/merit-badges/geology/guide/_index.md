@@ -39,8 +39,6 @@ Geology includes several branches, and this badge lets you sample quite a few of
 
 Physical geology focuses on the materials and processes that shape Earth right now. It asks questions like: How do streams carry sediment? Why do mountains rise? What causes earthquakes? How do different kinds of rocks form? If you enjoy landforms, erosion, volcanoes, and plate tectonics, this is your lane.
 
-{{< drg/image src="images/geology-branches-overview.avif" alt="Four-panel comparison of physical, historical, economic, and environmental or engineering geology branches" >}}
-
 ### Historical Geology
 
 Historical geology looks backward through deep time. Geologists use fossils, rock layers, and geologic maps to reconstruct ancient environments. A limestone full of marine fossils might show that your area was once covered by a shallow sea. A layer of volcanic ash can mark a dramatic event in the past.

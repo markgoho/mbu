@@ -24,8 +24,6 @@ Look closely at:
 
 Try to decide whether the stone is limestone, marble, or another material. Then look for visible fossil shapes or fragments.
 
-{{< drg/image src="images/fossils-in-building-stone-example.avif" alt="Polished fossiliferous building stone with visible shell fragments, crinoid stem pieces, and coral-like fossil patterns" >}}
-
 {{< drg/tip >}}
 Bring a small notebook and sketch any shell shapes, circular stem pieces, or layered fossil fragments you see. Polished stone can make fossils easier to spot than rough outcrops.
 {{< /drg/tip >}}

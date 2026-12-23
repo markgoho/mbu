@@ -11,7 +11,7 @@ next_title: "Magnetic North-South Lines"
 
 {{< drg/requirement number="4c" />}}
 
-Here is a fact that surprises most beginners: your compass does not point to the North Pole. It points to the Earth's *magnetic* north pole, which is located in a different place — currently in the Canadian Arctic, roughly 500 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
+Here is a fact that surprises most beginners: your compass does not point to the North Pole. It points to the Earth's *magnetic* north pole, which is located in a different place — currently in the Arctic Ocean, roughly 300 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
 
 ## True North vs. Magnetic North
 
@@ -25,6 +25,8 @@ The angle between these two directions, measured from your location, is **magnet
 - **East declination** means magnetic north is east of true north. Your compass needle points slightly right of where the map says north is. This is what you find in the western United States, about 11° in Los Angeles and 15° in Seattle.
 - **West declination** means magnetic north is west of true north. Your compass needle points slightly left of true north. This is what you find in the eastern United States, about 12° in New York and 6° in Atlanta.
 - **Zero declination (agonic line)** is where true north and magnetic north happen to line up. It now runs from Minnesota through Iowa, Missouri, and Arkansas to Louisiana, and it drifts west a little each year. On this line, no correction is needed.
+
+{{< drg/image src="images/declination-us-map-2026.avif" alt="A map of the 48 states with lines of equal declination. A red zero line runs from Minnesota to Louisiana. West of it the lines read 5, 10 and 15 degrees east, marked subtract. East of it they read 5, 10 and 15 degrees west, marked add. Below, a compass needle in Los Angeles points 11 degrees right of true north, and one in New York points 12 degrees left" caption="Declination in December 2026, from the World Magnetic Model. Subtract or add to turn a map bearing into a compass bearing. The lines move, so look up your own place." >}}
 
 ## Why Declination Matters
 

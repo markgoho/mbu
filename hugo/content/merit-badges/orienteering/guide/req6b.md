@@ -19,9 +19,9 @@ A control description sheet is a grid with one row per control point and up to e
 
 | A | B | C | D | E | F | G | H |
 |---|---|---|---|---|---|---|---|
-| 1 | 101 | | Boulder | Large | 3m | North side | |
+| 1 | 101 | | Boulder | | 3m | North side | |
 | 2 | 205 | Eastern | Re-entrant | Shallow | | Upper part | |
-| 3 | 47 | | Path | | | Crossing | Water |
+| 3 | 47 | | Path | Path | Crossing | | Water |
 
 ### What Each Column Means
 
@@ -33,11 +33,11 @@ A control description sheet is a grid with one row per control point and up to e
 
 **Column D — Feature:** The type of terrain or man-made feature the control is placed on. This is the column that uses the IOF symbols you learned in [Req 6a](/merit-badges/orienteering/guide/req6a/).
 
-**Column E — Appearance or size:** Describes the feature further — large, small, shallow, deep, overgrown, ruined.
+**Column E — Appearance or size:** Describes the feature further — low, shallow, deep, overgrown, ruined. For a crossing or junction, it holds the second feature.
 
-**Column F — Dimensions:** The feature's size in meters (height, length, or both).
+**Column F — Dimensions:** The feature's size in meters (height, length, or both). The symbols for a crossing, a junction, and a bend also go here.
 
-**Column G — Position:** Where on the feature the flag is placed — north side, foot, bend, junction, between.
+**Column G — Position:** Where on the feature the flag is placed — north side, foot, upper part, between.
 
 **Column H — Other information:** Special notes like "manned control" (a volunteer is stationed there), first aid station, water/refreshment available, or "follow taped route from here."
 
@@ -64,11 +64,11 @@ At major international events, control descriptions are printed directly on the 
 
 Imagine you are running a cross-country course and your control description sheet shows this for Control 3:
 
-| 3 | 117 | Southern | Knoll | Small | 2m | NW side | |
+| 3 | 117 | Southern | Knoll | | 2m | NW side | |
 
-This tells you: "Control 3 (code 117) is on the northwest side of the southern small knoll, which is about 2 meters high." When you arrive at the control circle on your map, you might see two small knolls. You are looking for the southern one. Walk to its northwest side, and you should see flag #117.
+This tells you: "Control 3 (code 117) is on the northwest side of the southern knoll, which is about 2 meters high." When you arrive at the control circle on your map, you might see two knolls. You are looking for the southern one. Walk to its northwest side, and you should see flag #117.
 
-{{< drg/image src="images/control-description-sheet.avif" alt="Sample orienteering control description sheet for a 5-control course, showing the header with event info and a grid with columns A through H containing control numbers, codes, IOF symbols, and position information" >}}
+{{< drg/image src="images/control-sheet-five-controls.avif" alt="A control description sheet for a course named Orange, 3.1 kilometers with 90 meters of climb. Under the column letters A to H are a start row, five controls and the route to the finish. Control 3 has code 117, an arrow pointing south, a knoll dot, the number 2, and a dot at the upper left of a circle" caption="Row 3 is the example above: code 117, the southern knoll, 2 meters high, northwest side. The red letters are here to help you and are not on a real sheet." >}}
 
 {{< drg/tip >}}
 Before the race starts, study your control descriptions. Pre-reading them lets you plan your approach to each control. For example, if the description says "re-entrant, upper part," you know to approach from above rather than climbing up from below — saving both time and energy.

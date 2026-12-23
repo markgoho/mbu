@@ -25,7 +25,7 @@ A structure map connects equal values, often with contour lines, to reveal highs
 4. Draw contour lines connecting equal values smoothly.
 5. Interpret the finished map.
 
-{{< drg/image src="images/structure-map-from-well-points.avif" alt="Side-by-side view of scattered well data points and the completed subsurface structure contour map they produce" >}}
+{{< drg/image src="images/structure-map-buried-dome.avif" alt="Two maps of the same nine wells. The first shows only the depth to a rock layer at each well, from 2,030 feet in the middle to 2,391 feet near the edge. The second adds smooth contour lines every 50 feet, which form closed rings around the shallow middle" caption="Depths in feet. The rock is closest to the surface in the middle, so it is a dome, which could trap oil or gas." >}}
 
 ## What to Look For
 

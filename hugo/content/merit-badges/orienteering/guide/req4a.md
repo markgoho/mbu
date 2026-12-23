@@ -52,7 +52,7 @@ On the map: closed contour loops with small tick marks (hachures) pointing inwar
 Orienteering maps use a different color system than USGS topographic maps. On an orienteering map, brown still represents contour lines, but green indicates thick vegetation (slow going), white represents open forest (fast running), and yellow shows clearings. A skilled orienteer can estimate their running speed on each terrain type just from the map colors.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/terrain-features-contour.avif" alt="Educational diagram showing five terrain features as 3D landscape views paired with their corresponding contour line patterns: hill, valley, ridge, saddle, and depression" >}}
+{{< drg/image src="images/five-landforms-as-contours.avif" alt="The same land drawn twice, as a stepped model and as a contour map. Two hills are closed rings, a saddle lies between them, a ridge's contours bulge downhill, a valley's contours point uphill, and a depression is a closed ring with tick marks pointing inward" caption="Match each name on the model to the same name on the map. The land falls toward the bottom of the map." >}}
 
 ## More Features Worth Knowing
 
