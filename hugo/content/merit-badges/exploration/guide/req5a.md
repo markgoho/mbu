@@ -41,7 +41,7 @@ When you visit an organization website or location, do not just skim the homepag
     description="Highlights museums, research centers, and collections that support exploration across history, science, culture, and nature." >}}
 
 {{< drg/external-link
-    title="World Wildlife Federation (website)"
+    title="World Wildlife Fund (website)"
     url="https://www.worldwildlife.org/"
     description="Shows how conservation organizations support fieldwork, habitat protection, and science-based understanding of ecosystems." >}}
 

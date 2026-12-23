@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/mining-in-society/guide/req8/"
-prev_title: "Req 8 — Careers in Mining and Minerals"
+prev_title: "Careers in Mining and Minerals"
 next: "/merit-badges/mining-in-society/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

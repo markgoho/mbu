@@ -91,12 +91,12 @@ If one part feels vague, fix it now.
 
 ### Use the SAFE Checklist seriously
 
-The SAFE Checklist helps you evaluate supervision, assessment, fitness, and skill. It is a useful way to test whether your expedition plan matches the team's age, experience, and conditions.
+The SAFE Checklist helps you go over the four parts of SAFE: **S**upervision, **A**ssessment, **F**itness and skill, and **E**quipment and environment. It is a useful way to test whether your expedition plan matches the team's age, experience, and conditions.
 
 {{< drg/external-link
     title="Scouting America SAFE Checklist (PDF)"
     url="https://www.scouting.org/wp-content/uploads/2021/06/680-11421_SAFE.pdf"
-    description="A practical checklist for reviewing supervision, assessment, fitness, and skill before your expedition begins." >}}
+    description="A practical checklist for reviewing supervision, assessment, fitness and skill, and equipment and environment before your expedition begins." >}}
 
 {{< drg/safety-first >}}
 If your pre-expedition check reveals that a route is too risky, the weather window is poor, or your group lacks an important skill, the right answer is to change the plan. Responsible explorers do not force a mission to happen just because it was scheduled.

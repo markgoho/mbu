@@ -63,16 +63,6 @@
       "v": "d3ce04b4"
     },
     {
-      "id": "four-steps-of-finding-a-cache",
-      "file": "req6.md",
-      "style": "comparison",
-      "description": "Four-panel step-by-step sequence with simple panel numbers only. Panel 1: Scout reading a cache listing on a phone or printed sheet and packing gear. Panel 2: Scout hiking toward the coordinates using GPS. Panel 3: Scout searching carefully near ground zero under a log or bench without disturbing the area. Panel 4: Scout signing a small logbook and replacing the cache exactly. Consistent character, clean Scout uniform where appropriate, realistic park or trail setting, no branding.",
-      "value": "Shows the full sequence of preparation, navigation, careful searching, and proper replacement as one visual workflow — procedural flow is easier to retain when seen step by step",
-      "width": 800,
-      "height": 447,
-      "v": "555e394d"
-    },
-    {
       "id": "comparing-three-cache-listings",
       "file": "req7.md",
       "style": "diagram",

@@ -42,7 +42,7 @@ If someone falls, stop moving, check for pain, swelling, or bleeding, and decide
 
 Heat, sun, cold, rain, wind, and lightning can all turn a fun hunt into a bad day. A cache that is easy in cool weather may be risky during a heat wave or a thunderstorm.
 
-Anticipate weather hazards by checking the forecast before you leave. Dress in layers when it is cold. Bring sun protection and extra water when it is hot. If thunder is close enough that you can hear it, stop the activity and move to proper shelter. Geocaching is never worth risking heat illness, hypothermia, or a lightning strike.
+Anticipate weather hazards by checking the forecast before you leave. Dress in layers when it is cold. Bring sun protection and extra water when it is hot. If thunder is close enough that you can hear it, stop the activity and move to a sturdy building or a hard-topped car. Stay there until 30 minutes after the last thunder. Geocaching is never worth risking heat illness, hypothermia, or a lightning strike.
 
 {{< drg/safety-first >}}
 Do not keep hunting just because you are "almost there." Turn around if weather gets dangerous, daylight is fading faster than expected, or the terrain is more difficult than your group can handle safely.
@@ -77,21 +77,21 @@ Most geocaching first aid is simple, but simple only works if you remember the b
 
 Cuts and scrapes are common when searching through brush, reaching near rough surfaces, or slipping on rocky ground. Prevent them by wearing appropriate clothing and searching carefully instead of plunging your hands into hiding spots.
 
-For minor cuts and scrapes, wash the area with clean water, remove dirt if you can do so gently, apply a clean bandage, and watch for signs of infection. If bleeding is heavy or will not stop, apply direct pressure and get help.
+For minor cuts and scrapes, wash the area with soap and clean running water, remove dirt if you can do so gently, apply a clean bandage, and watch for signs of infection. If bleeding is heavy or will not stop, apply direct pressure and get help.
 
 ### Snakebite, insect stings, and tick bites
 
-The best snakebite prevention is simple: watch where you step and place your hands, and never try to touch or move a snake. If someone is bitten, keep them calm, limit movement, and seek medical help right away. Do not cut the wound, suck out venom, or apply a tourniquet.
+The best snakebite prevention is simple: watch where you step and place your hands, and never try to touch or move a snake. If someone is bitten, call 911 right away. Do not wait to see if they feel sick. Have them sit or lie still. Take off rings and watches before the area swells. Wash the bite gently, cover it with a clean, dry dressing, and keep it at or just below heart level. Do not cut the wound, suck out venom, put ice on it, or use a tourniquet. Never handle the snake, even if it is dead.
 
-For insect stings, move away from the insects first. Remove a visible stinger by scraping it out, wash the area, and use a cold pack to help with swelling. Watch closely for an allergic reaction, especially trouble breathing, swelling of the face or throat, or dizziness. That is an emergency.
+For insect stings, move away from the insects first. Remove a visible stinger by scraping it out, wash the area, and use a cold pack to help with swelling. Watch closely for an allergic reaction, especially trouble breathing, swelling of the face or throat, or dizziness. That is an emergency: call 911, and help the person use their epinephrine auto-injector if they have one.
 
-Ticks are common in grassy and wooded areas. Wear long clothing when appropriate, use tick prevention measures, and do a full tick check after the trip. Remove a tick promptly with fine-tipped tweezers, pulling steadily near the skin.
+Ticks are common in grassy and wooded areas. Wear long clothing when appropriate, use tick prevention measures, and do a full tick check after the trip. Remove a tick promptly with fine-tipped tweezers, gripping close to the skin and pulling straight up. Wash the bite. See a doctor if a rash or fever shows up in the weeks after.
 
 ### Poisonous plants
 
 Poison ivy, poison oak, and poison sumac are easier to avoid than to treat. Learn what the plants in your area look like. Stay on durable paths when possible, and do not crawl into vegetation just to chase a difficult cache.
 
-If skin contacts a poisonous plant, wash the area as soon as possible and avoid spreading the plant oil by touching other parts of your body. A rash may need medical attention if it is severe or affects the face or breathing.
+If skin contacts a poisonous plant, wash the area with soap and water as soon as possible and avoid spreading the plant oil by touching other parts of your body. A rash may need medical attention if it is severe or affects the face or breathing.
 
 ### Heat illness, sunburn, and dehydration
 
@@ -99,15 +99,15 @@ Geocaching often involves walking farther than you expected because the search a
 
 Prevent heat problems by drinking water regularly, wearing light clothing in hot weather, resting in shade, and planning strenuous searches for cooler parts of the day. Sunburn is also an injury. Use sunscreen, a hat, and protective clothing.
 
-Heat exhaustion often includes heavy sweating, weakness, headache, nausea, dizziness, and cool clammy skin. Move the person to shade, loosen clothing, cool them, and give water if they are alert.
+Heat exhaustion often includes heavy sweating, weakness, headache, nausea, dizziness, and cool clammy skin. Move the person to shade, loosen clothing, cool them, and give small, frequent sips of cool water if they are alert. Stay with them. If they do not get better soon, get medical care.
 
-Heatstroke is an emergency. Warning signs include confusion, altered behavior, fainting, and very high body temperature. Get emergency help immediately and begin cooling the person.
+Heatstroke is an emergency. Warning signs include confusion, altered behavior, fainting, and very high body temperature. Call 911, then cool the person fast. Move them to shade, take off extra clothing, soak them with cold water, and fan them. Put cold, wet cloths on the head, neck, armpits, and groin. Do not give drinks to someone who is confused or passed out.
 
 ### Cold reactions and hypothermia
 
 Cold weather geocaching brings its own risks. Wet clothing, wind, and long inactive periods can chill you faster than you expect. Dress in layers, keep extra dry clothing if conditions call for it, and avoid cotton in cold wet conditions when possible.
 
-Hypothermia may begin with shivering, clumsiness, and poor judgment. Move the person to shelter, remove wet clothing, warm them gradually, and get help. Do not ignore mental confusion in cold weather. That can be a serious sign.
+Hypothermia may begin with shivering, clumsiness, and poor judgment. Move the person to shelter, remove wet clothing, dry them, and wrap them in blankets. Warm the chest, neck, head, and groin first. Give warm drinks only if they are fully awake. Call 911 if they are confused, very drowsy, or stop shivering without getting warmer.
 
 {{< drg/be-prepared title="If a Search Starts Going Sideways" >}}
 A Scout in your group gets quiet, stops drinking water, and starts moving slowly on a hot afternoon.
@@ -115,7 +115,7 @@ A Scout in your group gets quiet, stops drinking water, and starts moving slowly
 - **Step one:** Stop the search and move everyone to shade.
 - **Step two:** Check for symptoms such as headache, nausea, dizziness, or unusual behavior.
 - **Step three:** Cool the person, encourage small drinks of water if they are alert, and do not restart the hunt until the problem is clearly resolved.
-- **Step four:** If symptoms worsen, especially confusion or collapse, get emergency help immediately.
+- **Step four:** If symptoms worsen, especially confusion or collapse, call 911 immediately.
 {{< /drg/be-prepared >}}
 
 {{< drg/tip >}}

@@ -15,31 +15,31 @@ Your first successful cache find usually feels the same for almost everyone. Fir
 
 ## The four basic steps
 
-There are many ways to describe geocaching, but a beginner-friendly version of the process looks like this:
+The merit badge pamphlet names the four steps **Research, Safety, The Hunt,** and **The Actual Find**. Learn those names for your counselor.
 
-### 1. Choose a cache and prepare
+### 1. Research
 
-Read the listing before you leave. Check the difficulty, terrain, hint, size, attributes, and recent logs. Make sure the cache fits your skill level, time, and conditions. Bring what you need, especially water, appropriate clothing, and a pen for the log.
+Read the listing before you leave. Check the difficulty, terrain, hint, size, attributes, and recent logs. Make sure the cache fits your skill level, time, and conditions. Enter the coordinates in your GPS unit or app, and study a map of the area.
 
-### 2. Navigate to the area
+### 2. Safety
 
-Use your GPS receiver or app to travel toward the cache coordinates. This part gets you close, but not usually all the way. Watch how the distance changes, and use your map-and-compass sense from [Req 5](/merit-badges/geocaching/guide/req5/) to pick a smart route instead of simply walking in a straight line.
+Tell someone where you are going and when you will be back. Take a buddy. Pack water, a first-aid kit, a compass and map, extra batteries, the right clothing, and a pen for the log.
 
-### 3. Search carefully at ground zero
+### 3. The Hunt
+
+Mark your starting point as a waypoint so you can find your way back. Then use your GPS receiver or app to travel toward the cache coordinates. This part gets you close, but not usually all the way. Watch how the distance changes, and use your map-and-compass sense from [Req 5](/merit-badges/geocaching/guide/req5/) to pick a smart route instead of simply walking in a straight line.
 
 Once you arrive near the coordinates, slow down. Accuracy may vary, so look for hiding places that match the terrain, hint, and cache size. Search gently and discreetly. This is where patience matters most.
 
-### 4. Sign, replace, and log the cache
+### 4. The Actual Find
 
 When you find the cache, sign the physical logbook. Then put everything back exactly as you found it so the next geocacher gets the same challenge. Later, post your online log honestly.
 
-{{< drg/image src="images/four-steps-of-finding-a-cache.avif" alt="Four-panel sequence showing a Scout reading a cache listing, navigating with GPS, searching carefully at ground zero, and signing then replacing the cache so readers can see the full flow of a successful hunt" >}}
-
 {{< drg/checklist title="Four-Step Cache Hunt" subtitle="A simple sequence to remember" >}}
-- **Prepare:** Read the listing and gather the right gear.
-- **Navigate:** Use coordinates to get close to the cache area.
-- **Search:** Slow down and observe carefully at ground zero.
-- **Log and replace:** Sign the log and restore the hide exactly.
+- **Research:** Pick a cache, read the listing, and study the map.
+- **Safety:** Tell someone your plan, take a buddy, and pack the right gear.
+- **The Hunt:** Use coordinates to get close, then slow down and search carefully.
+- **The Actual Find:** Sign the log, restore the hide exactly, and log it online.
 {{< /drg/checklist >}}
 
 ## Why the last few feet are the hardest
@@ -67,10 +67,10 @@ After saving it, rename it clearly so you can find it later. A waypoint called "
 
 Your counselor is looking for a clear, practical explanation, not a fancy speech. You might explain it like this in your own words:
 
-1. First I choose a cache and read the listing so I know what kind of trip I am taking.
-2. Then I navigate to the area using GPS and other route-planning skills.
-3. When I get close, I slow down and search carefully because the coordinates are not perfect.
-4. After I find it, I sign the log, replace the cache exactly, and log the result honestly online.
+1. First I research: I choose a cache and read the listing so I know what kind of trip I am taking.
+2. Then I think about safety: I tell someone my plan, take a buddy, and pack my gear.
+3. On the hunt, I use GPS to get close, then slow down and search carefully because the coordinates are not perfect.
+4. At the actual find, I sign the log, replace the cache exactly, and log the result honestly online.
 
 That answer shows you understand the whole experience, not just the moment of finding the box.
 

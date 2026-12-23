@@ -41,7 +41,7 @@ Good objectives are specific. "Explore the creek" is weak. "Document three signs
 
 ### Mission schedule and agenda
 
-A schedule turns objectives into action. It answers questions like: When do we travel? When do we collect data? When do we check in? What happens if weather or delays force a change?
+A schedule turns objectives into action. It answers questions like: When do we travel? When do we collect data? When do we check in? What happens if weather or delays force a change? Before you leave, give a copy to someone at home, so they can send help if you do not check in on time.
 
 ### Documents and permits
 

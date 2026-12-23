@@ -55,7 +55,7 @@ If you cannot find the cache, that is okay. Not every search becomes a find. Rea
 
 ### When you are hiding a cache
 
-A good cache location is legal, safe, publicly accessible, and not environmentally sensitive. The container should keep the log dry, the description should be accurate, and the coordinates should be as precise as possible. Cache owners also have to think about whether the spot will attract damaging search behavior. If dozens of people stomping around the site would harm the area, it is not a good cache location.
+Always get permission from the landowner or land manager first. A good cache location is legal, safe, publicly accessible, and not environmentally sensitive. The container should keep the log dry, the description should be accurate, and the coordinates should be as precise as possible. Cache owners also have to think about whether the spot will attract damaging search behavior. If dozens of people stomping around the site would harm the area, it is not a good cache location.
 
 After you submit a cache listing, it is reviewed before publication. That review process helps protect the game, the environment, and landowner relationships.
 
@@ -100,7 +100,7 @@ This is where geocaching becomes very Scout-like. Finding hidden containers outd
 
 A Scout is **clean** in the outdoors by leaving the place better than they found it.
 
-A Scout is **careful** by preventing damage to trails, plants, structures, and cache sites.
+A Scout is **careful with fire** by never lighting one near a cache site and by following local fire rules on any trip.
 
 A Scout is **considerate** by respecting other visitors, land managers, and the people who maintain the cache.
 

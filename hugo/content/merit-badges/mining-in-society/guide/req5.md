@@ -27,8 +27,8 @@ You must choose exactly one option for this requirement. Each path teaches somet
 
 | Option | Best for Scouts who... | Equipment / travel needs | What you will gain |
 |---|---|---|---|
-| 5a | Need a flexible option from home | Internet access | Comparison skills and a broad look at different mine types |
-| 5b | Like history and museums | Travel to an exhibit | A stronger understanding of mining's role in past events |
+| 5a | Need a flexible option from home | Permission, internet access | Comparison skills and a broad look at different mine types |
+| 5b | Like history and museums | Permission, travel to an exhibit | A stronger understanding of mining's role in past events |
 | 5c | Want the most direct real-world experience | Permission, travel, guided visit | Firsthand insight into how a working mine operates |
 | 5d | Enjoy machinery and engineering | Permission, travel, guided visit | A clear view of how mining equipment supports each work stage |
 | 5e | Prefer chemistry and processing systems | Mostly desk research | A stronger grasp of ore reduction, extraction, and metal production |

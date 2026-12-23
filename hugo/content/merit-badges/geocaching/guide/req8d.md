@@ -41,7 +41,7 @@ Hosting a CITO event is the bigger leadership choice. You need a location, a pla
 
 {{< drg/checklist title="What Makes CITO Effective" subtitle="Whether you create containers or host an event" >}}
 - **Pick a place that needs help:** Focus on a real problem, not a made-up one.
-- **Plan for safety:** Gloves, supervision, weather, and disposal all matter.
+- **Plan for safety:** Gloves, supervision, weather, and disposal all matter. Never pick up needles, broken glass, or anything that might be a chemical. Tell an adult instead.
 - **Make the service visible:** Explain to participants why the cleanup improves the site.
 - **Leave the place better:** The result should be easy to see when the work is done.
 {{< /drg/checklist >}}
@@ -50,7 +50,7 @@ Hosting a CITO event is the bigger leadership choice. You need a location, a pla
 
 CITO helps land managers and the public see geocachers as partners instead of just users of outdoor space. That reputation matters. When people see that the geocaching community cleans up trails, removes trash, and cares about natural areas, they are more likely to welcome the hobby.
 
-CITO also fits the Outdoor Code perfectly. A Scout is clean, careful, considerate, and conservation-minded. This option lets you prove all four at once.
+CITO also fits the Outdoor Code perfectly. It lets you be clean in your outdoor manners, considerate in the outdoors, and conservation-minded all at once.
 
 {{< drg/tip >}}
 If you host a CITO event, keep the goal simple and measurable. "Clean the whole park" is too vague. "Remove litter from the trail loop and picnic area" is clear and easier to complete well.

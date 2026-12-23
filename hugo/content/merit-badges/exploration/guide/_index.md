@@ -54,7 +54,7 @@ Field exploration happens in mountains, forests, deserts, caves, rivers, coastli
 Some of the biggest discoveries happen indoors. A scientist studying how a disease spreads, a chemist testing a new material, or an astronomer analyzing telescope data is exploring something unknown. The setting is different, but the explorer mindset is the same: observe carefully, test ideas, record results, and share conclusions.
 
 {{< drg/did-you-know >}}
-Only a small percentage of the seafloor has been mapped in high detail. Even on our own planet, there are still major places and processes we do not fully understand.
+Only about 29 percent of the seafloor had been mapped in detail as of April 2026. Even on our own planet, there are still major places and processes we do not fully understand.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/exploration-domains-collage.avif" alt="Four-panel comparison of ocean, space, field, and laboratory exploration settings with the tools used in each" >}}

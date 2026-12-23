@@ -12,7 +12,7 @@ next_title: "Visit an Exploration Organization"
 
 {{< drg/requirement number="5" />}}
 
-You must choose exactly one option from this requirement. Both choices put you in contact with real organizations that support discovery, but they emphasize different parts of the exploration world.
+You must choose exactly one option from this requirement. Get your parent or guardian's permission and your counselor's approval before you visit, in person or online. Both choices put you in contact with real organizations that support discovery, but they emphasize different parts of the exploration world.
 
 ## Your Options
 

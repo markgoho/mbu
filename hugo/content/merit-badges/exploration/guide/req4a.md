@@ -23,7 +23,7 @@ Choose a person with a mission, not just a famous name. A strong example usually
 - evidence of what was achieved
 - enough trustworthy sources to support your report
 
-Jane Goodall is a great choice if you want field science and animal behavior. Ranulph Fiennes fits if you want extreme endurance and leadership. Someone like Levison Wood can work if you want journey-based exploration with a strong storytelling side. You might also choose a scientist, marine explorer, astronaut, cave explorer, or polar researcher you discover on your own.
+The requirement says a **living** explorer. Jane Goodall, who studied chimpanzees for more than 60 years, died in October 2025, so she no longer fits. You can still learn from her work, and she would make a fine choice for [Req 2](/merit-badges/exploration/guide/req2/). Ranulph Fiennes fits if you want extreme endurance and leadership. Someone like Levison Wood can work if you want journey-based exploration with a strong storytelling side. You might also choose a scientist, marine explorer, astronaut, cave explorer, or polar researcher you discover on your own.
 
 ## Build Your Report Around Four Questions
 
@@ -63,12 +63,12 @@ You can meet this requirement in more than one way:
 - **Slide presentation**: best if photos, maps, and timelines will help your audience follow the story.
 
 {{< drg/tip >}}
-If you give a presentation to your unit, use fewer facts and stronger visuals. Your goal is not to read a long paper out loud. Your goal is to make other Scouts care about the mission.
+The requirement asks you to share what you learned with both your counselor and your unit, so plan a time with your unit leader. When you present to your unit, use fewer facts and stronger visuals. Your goal is not to read a long paper out loud. Your goal is to make other Scouts care about the mission.
 {{< /drg/tip >}}
 
 ## Official Resources
 
-These videos give you several very different kinds of living explorers to study.
+These videos show several very different kinds of explorers. Check that the person you choose is still living.
 
 {{< drg/video
     title="50 Years of Discovery | Jane Goodall and The Leakey Foundation (video)"
