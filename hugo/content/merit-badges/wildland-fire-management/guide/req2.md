@@ -134,7 +134,7 @@ Public lands exist in large part so people can use them, and fire shuts that dow
 
 **The dollar figures are enormous.** Federal suppression spending alone has run in the billions of dollars annually, and total losses in bad years — structures, business interruption, health costs, watershed damage — run far higher.
 
-{{< drg/image src="images/ember-ignition-home-vulnerabilities.avif" alt="House at the edge of a forest with arrows to the places where blowing embers can start a fire: the roof, the gutter, a vent, the deck, and a woodpile" >}}
+{{< drg/image src="images/ember-ignition-home-vulnerabilities.avif" alt="House with labels and glowing embers at the places where blowing embers can start a fire: the roof, the gutter, a vent, the deck, and a woodpile" >}}
 
 ## Requirement 2f: Air Quality and Public Health
 
