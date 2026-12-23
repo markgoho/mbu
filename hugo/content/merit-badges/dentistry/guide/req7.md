@@ -77,7 +77,7 @@ These professionals work at the population level — designing community program
 - **Education:** Dental degree + master's degree in public health (MPH) or related field
 - **Focus areas:** Water fluoridation policy, school-based sealant programs, access to care for underserved communities
 
-{{< drg/image src="images/dental-careers-spectrum.avif" alt="An infographic showing six dental career paths from shortest to longest education: dental assistant, dental hygienist, lab technician, general dentist, orthodontist, and oral surgeon" >}}
+{{< drg/image src="images/dental-training-years.avif" alt="Bar chart of years of training after high school. Dental assistant 1, lab technician 2, hygienist 2 to 4, dentist 8, orthodontist 10 to 11, oral surgeon 12 to 14" caption="Typical years, from the careers above. Some assistants and lab technicians train on the job." >}}
 
 ## Researching Your Chosen Career
 

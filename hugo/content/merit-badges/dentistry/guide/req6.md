@@ -182,7 +182,7 @@ Create a series of drawings showing the same tooth at different stages:
 Label each drawing clearly with the stage name and a brief description. Use different colors to distinguish healthy structure from decay — for example, draw healthy enamel in white, healthy dentin in yellow, and decayed areas in brown or black. Your drawings do not need to be artistic masterpieces — clarity and accuracy matter more.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/decay-progression-stages.avif" alt="Four cross-section tooth illustrations showing progressive decay stages: healthy tooth, enamel cavity, dentin cavity, and pulp infection with abscess" >}}
+{{< drg/image src="images/decay-depth-stages.avif" alt="Four drawings of the same molar. Healthy; a small hole in the enamel; the hole reaches the dentin; the hole reaches the pulp, which is infected, with an abscess at the tip of a root" caption="You may feel nothing until decay reaches the dentin. Before the first hole comes a white spot, which fluoride can still repair." >}}
 
 ---
 

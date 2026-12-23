@@ -65,6 +65,8 @@ These common mistakes can destroy a knocked-out tooth's chances of survival:
 - Get to a dentist or ER within 30 minutes
 {{< /drg/checklist >}}
 
+{{< drg/image src="images/knocked-out-tooth-steps.avif" alt="Four steps for a knocked-out adult tooth. 1: hold it by the white crown, not the root. 2: if it is dirty, rinse it under running water for up to 10 seconds. 3: put it back into its socket, root first. 4: or, if that is not possible, put it in milk" caption="Adult teeth only. Never put a baby tooth back. Then get to a dentist right away." >}}
+
 ## What If You Earned First Aid?
 
 If you have already worked on the [First Aid](/merit-badges/first-aid/) merit badge, you know about scene assessment and calling for help. Those same skills apply here — check the scene, check the person, call for help, and then focus on the tooth. The principles of Check, Call, Care work for dental emergencies just like any other.
