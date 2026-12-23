@@ -23,7 +23,7 @@ This is hands-on learning. You'll walk through a real home (your own, a relative
 
 **Get the checklist:** The official Fire Safety merit badge pamphlet includes a Home Fire Safety Checklist. If you don't have the pamphlet, ask your counselor for a copy or use one approved by them.
 
-**Recruit an adult:** You cannot do this inspection alone. You need an adult (a parent, counselor, or facility manager) to accompany you. They'll help you understand what you're looking at and can open locked areas if needed.
+**Recruit an adult:** You cannot do this inspection alone. You need an adult, such as a parent or the facility manager, to go with you. Never be alone with your counselor or any other adult who is not your parent or guardian. They'll help you understand what you're looking at and can open locked areas if needed.
 
 **Schedule time:** Plan for 30–45 minutes to thoroughly walk through all areas of a home. Don't rush.
 

@@ -16,7 +16,7 @@ next_title: "Jump-Starting a Battery"
 In a multi-cylinder engine, the cylinders do not all fire at the same time. Instead, they fire in a specific sequence called the **firing order**. This sequence is carefully engineered by the manufacturer to achieve:
 
 - **Smooth power delivery** — If all cylinders fired simultaneously, the engine would produce one massive pulse of power followed by nothing. By staggering the firing, the engine produces a steady, overlapping stream of power pulses.
-- **Reduced vibration** — The firing order is designed so that adjacent cylinders do not fire consecutively. This distributes the forces more evenly across the crankshaft and reduces vibration.
+- **Reduced vibration** — The firing order keeps cylinders that sit next to each other from firing one after the other as much as possible. Some engines cannot avoid it completely. This spreads the forces more evenly along the crankshaft and reduces vibration.
 - **Even heat distribution** — Alternating which cylinders fire helps spread heat more evenly across the engine block.
 
 ### Common Firing Orders

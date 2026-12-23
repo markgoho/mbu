@@ -25,7 +25,7 @@ Water is actually an excellent coolant — it absorbs heat very well. But water 
 **Coolant** (also called antifreeze) is a mixture of water and **ethylene glycol** (or sometimes propylene glycol). This mixture:
 
 - Lowers the freezing point to as cold as -35°F or colder
-- Raises the boiling point to about 265°F (even higher with the system under pressure)
+- Raises the boiling point. A half-and-half mix boils at about 223°F, and the pressure held in by the radiator cap raises that to about 265°F
 - Contains corrosion inhibitors that protect the metal and rubber components inside the cooling system
 
 The standard mix is **50/50** — equal parts coolant concentrate and distilled water. Some coolant is sold pre-mixed; others require you to mix it yourself.

@@ -11,7 +11,7 @@ next_title: "Test, Change, Repeat"
 
 {{< drg/requirement number="6a" />}}
 
-This page is where your game becomes real. A prototype is an early working version built for testing, not perfection. It should be playable enough to reveal what works, what confuses players, and what needs to change.
+This page is where your game becomes real. A prototype is an early working version built for testing, not perfection. It should be playable enough to reveal what works, what confuses players, and what needs to change. Even if you work with a group, each Scout must make their own prototype.
 
 Because the parent requirement says, “Do the following: Note: You must have your counselor's approval of your concept before you begin creating the prototype,” make sure that approval happens first. Once that is done, focus on building something fast, clear, and easy to revise.
 

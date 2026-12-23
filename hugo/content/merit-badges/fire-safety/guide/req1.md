@@ -126,7 +126,7 @@ Now that you understand the four parts of the fire tetrahedron, you understand h
 - **Remove the fuel**: Move unburned wood away from the flames.
 - **Remove the oxygen**: Smother the fire with a lid, a fire blanket, or a CO₂ extinguisher.
 - **Remove the heat**: Cool the fire with water.
-- **Break the chain reaction**: Use certain extinguishing agents (like dry powder or halons) that interrupt the chemical process.
+- **Break the chain reaction**: Use certain extinguishing agents (like dry chemical or halons) that interrupt the chemical process.
 
 Professional firefighters and fire prevention engineers use this model all the time. Building codes require fire-resistant materials because they require higher ignition temperatures (removing heat is harder), or they burn slowly (controlling the chain reaction). Fire suppression systems cool buildings or inject CO₂ to remove oxygen. Understanding what you're fighting gives you the power to fight it effectively.
 

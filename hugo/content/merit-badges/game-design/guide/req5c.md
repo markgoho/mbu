@@ -56,9 +56,9 @@ A sports game might use a movement-and-possession loop. A digital puzzle game mi
 
 ### Define Resources Carefully
 
-Resources are not just physical pieces. A resource can also be time, space, player attention, hidden information, stamina, or a shared pool of points.
+The pamphlet says resources are the things directly under a player's control that can be used as the game goes on. They are not just physical pieces. Health, energy, money, moves, and time can be resources too.
 
-In a board or card game, resources may include cards, dice, tokens, a board, markers, and a score sheet. In a playground game, they may include cones, field boundaries, safety gear, and team assignments. In a digital concept, they might include on-screen energy, inventory, or limited actions.
+In a board or card game, resources may include the cards in your hand, your pieces, or your play money. In a playground game, they may include the ball you hold, your timeouts, or your remaining tries. In a digital game, they might include energy, inventory, or limited actions. A board, a score sheet, or a set of cones is equipment. List it too, but separately.
 
 If a resource is important to decision-making, define it.
 

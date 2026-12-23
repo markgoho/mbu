@@ -29,11 +29,11 @@ Wood, paper, cloth, rubber, most plastics—these are materials in almost every 
 
 **Class B: Flammable Liquids & Gases**
 
-Gasoline, kerosene, paint, propane, natural gas. These burn hot and fast, and water should *never* be used on a Class B fire. Why? Water is denser than gasoline—if you spray water on burning gasoline, the water sinks below the fuel, turns to steam, and explodes upward, spreading burning fuel everywhere. Class B fires need foam, CO₂, or dry powder extinguishers that smother or cool without water.
+Gasoline, kerosene, paint, propane, natural gas. These burn hot and fast, and water should *never* be used on a Class B fire. Why? Water is denser than gasoline—if you spray water on burning gasoline, the water sinks below the fuel, turns to steam, and explodes upward, spreading burning fuel everywhere. Class B fires need foam, CO₂, or dry chemical extinguishers that smother or cool without water.
 
 **Class C: Electrical Equipment**
 
-Fires involving live electrical equipment (appliances plugged in, electrical panels, live wires). The danger is that water conducts electricity—if you spray water on live electrical equipment, the water becomes a path for electricity, and you can be electrocuted. Class C fires need non-conductive agents like CO₂ or dry powder. Once the electricity is turned off, a Class C fire becomes a Class A or B fire, depending on what was burning.
+Fires involving live electrical equipment (appliances plugged in, electrical panels, live wires). The danger is that water conducts electricity—if you spray water on live electrical equipment, the water becomes a path for electricity, and you can be electrocuted. Class C fires need non-conductive agents like CO₂ or dry chemical. Once the electricity is turned off, a Class C fire becomes a Class A or B fire, depending on what was burning.
 
 **Class D: Flammable Metals**
 
@@ -49,9 +49,9 @@ If you're unsure what's burning, do not attempt to extinguish it. Get out, close
 
 | Fire Class | What's Burning | Common Location | Safe Extinguisher |
 |---|---|---|---|
-| **A** | Wood, paper, cloth, plastic | Homes, offices, forests | Water, multipurpose dry powder (ABC) |
-| **B** | Gasoline, oil, propane, paint | Garages, workshops, kitchens | Foam, CO₂, dry powder (ABC, BC, or B) |
-| **C** | Live electrical equipment | Appliances, panels, wiring | CO₂, dry powder (BC or ABC) |
+| **A** | Wood, paper, cloth, plastic | Homes, offices, forests | Water, multipurpose dry chemical (ABC) |
+| **B** | Gasoline, oil, propane, paint | Garages, workshops, kitchens | Foam, CO₂, dry chemical (ABC, BC, or B) |
+| **C** | Live electrical equipment | Appliances, panels, wiring | CO₂, dry chemical (BC or ABC) |
 | **D** | Metals (magnesium, titanium) | Laboratories, industrial sites | Special dry powder (D class) |
 | **K** | Cooking oil and grease | Commercial kitchens | Wet chemical (K class) |
 
@@ -69,12 +69,15 @@ The label shows which classes the extinguisher handles, and the rating number (l
 - Never use water on electrical fires or flammable liquid fires. Use foam on a Class B fire only if the label says B, and never on an electrical fire.
 - Heavy and large; common in homes and offices
 
-**Dry Powder Extinguishers** (ABC, BC, or D)
-- Use pressurized powder that coats fuel and breaks the chain reaction
+**Dry Chemical Extinguishers** (ABC or BC)
+- Spray a fine powder that coats fuel and breaks the chain reaction
 - ABC multipurpose type works on most common fires
 - BC type works on flammable liquids and electrical fires (no Class A)
-- D type is specialized for metal fires
 - Can reduce visibility due to powder cloud; use in short bursts
+
+**Dry Powder Extinguishers** (Class D)
+- Made only for burning metals
+- The names sound alike, but "dry powder" is not the same as "dry chemical." Read the label.
 
 **CO₂ Extinguishers** (Class B, C)
 - Use compressed carbon dioxide gas

@@ -77,7 +77,7 @@ Most CO alarms for homes are electrochemical. The key is that they display CO le
 
 | Location | Type | Installed | Expiration Date |
 |---|---|---|---|
-| Kitchen ceiling | Dual-sensor smoke | March 2019 | March 2029 |
+| Hallway outside the kitchen, 12 feet from the stove | Dual-sensor smoke | March 2019 | March 2029 |
 | Hallway (upstairs) | Ionization smoke | Unknown | September 2023 (EXPIRED) |
 | Master bedroom | Photoelectric smoke | January 2020 | January 2030 |
 | Basement (furnace room) | Electrochemical CO | June 2018 | June 2028 |
