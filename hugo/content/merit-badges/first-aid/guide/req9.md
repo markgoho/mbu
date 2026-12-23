@@ -102,8 +102,10 @@ A head injury and a spinal injury often occur together. The same force that caus
 1. Remove the person from play or activity immediately. There is no such thing as "playing through" a concussion safely.
 2. Assess the ABCs (airway, breathing, circulation).
 3. If any loss of consciousness occurred, even briefly, treat as a potential spine injury until proven otherwise.
-4. Watch for red flag symptoms that require immediate 911: one pupil larger than the other; worsening headache; repeated vomiting; seizure; increasing confusion; inability to recognize people or places; weakness or numbness in a limb.
-5. For a mild concussion with no red flags: rest (both physical and cognitive — no screens, no studying); follow up with a doctor.
+4. Keep them still and check for a neck injury too. The two often happen together.
+5. Don't give any medicine, and especially not aspirin. Painkillers can hide the signs of a serious injury.
+6. Watch for red flag symptoms that require immediate 911: any loss of consciousness; one pupil larger than the other; worsening headache; repeated vomiting; seizure; increasing confusion; inability to recognize people or places; weakness or numbness in a limb.
+7. With no red flags, they still need to see a doctor. Until then: rest, with no sports, no screens, and limited schoolwork, and someone watching for changes.
 
 **Return to play:** A Scout with a concussion should not return to contact activities, climbing, or water activities until cleared by a medical professional. Second-impact syndrome — a second concussion before the first heals — can be fatal.
 

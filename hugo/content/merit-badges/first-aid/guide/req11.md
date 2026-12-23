@@ -121,7 +121,7 @@ Delayed onset muscle soreness (DOMS) isn't a heat condition, but this requiremen
 - Headache
 - Dizziness, possible fainting
 - Normal or slightly elevated core temperature (up to 104°F)
-- Normal mental status (may be mildly confused)
+- Awake and thinking clearly. Confusion means heat stroke, so call 911.
 
 **First aid:**
 1. Move immediately to a cool environment — air conditioning, shade, near water.
@@ -132,7 +132,9 @@ Delayed onset muscle soreness (DOMS) isn't a heat condition, but this requiremen
 6. Give cool fluids slowly if conscious and not nauseated (sports drinks preferred).
 7. Monitor for progression to heat stroke.
 
-**When to call 911:** If symptoms don't improve within 30 minutes, if vomiting prevents fluid intake, or if mental status changes — call immediately.
+**When to call 911:** If they don't get better quickly, vomit, can't drink, or become confused or drowsy — call immediately, stop giving fluids, and keep cooling them.
+
+**Prevention:** Get used to the heat over several days, drink water all day, wear light and loose clothing, rest in the shade often, and do hard work in the cool part of the day.
 
 {{< drg/video
     title="Heat Exhaustion vs Heat Stroke"
@@ -162,10 +164,13 @@ There are two forms:
 2. **Begin cooling immediately — every minute matters.** The faster you lower core temperature, the less organ damage occurs.
 3. **Best method: Cold water immersion** — if available, immerse the patient in cold water up to the neck, stirring the water. This is the most effective cooling method.
 4. If immersion isn't possible: apply ice packs to the neck, armpits, and groin (where major blood vessels are close to the surface); pour cold water over the body; fan aggressively.
-5. Do not give fluids to an altered-level-of-consciousness patient.
+5. Do not give anything to drink to a person who is confused, drowsy, or unconscious.
+6. If they stop breathing, start CPR.
+
+**Prevention:** Do everything that prevents heat exhaustion, treat heat exhaustion right away, and slow down or stop activities when it's very hot and humid.
 
 {{< drg/safety-first >}}
-Heat stroke has a mortality rate exceeding 50% when cooling is delayed. Do not wait to see if the patient "gets better." Begin aggressive cooling and call 911 simultaneously. Every degree of temperature reduction before EMS arrives improves survival.
+Heat stroke can kill when cooling is delayed. Do not wait to see if the patient "gets better." Begin aggressive cooling and call 911 simultaneously. Every degree of temperature reduction before EMS arrives improves survival.
 {{< /drg/safety-first >}}
 
 {{< drg/video
@@ -178,7 +183,7 @@ Heat stroke has a mortality rate exceeding 50% when cooling is delayed. Do not w
 
 {{< drg/inherited-requirement number="11e" req_path="11.e" />}}
 
-**What it is:** Cold air and cold temperatures increase the workload on the heart. Coronary arteries can constrict in cold, reducing blood flow to the heart muscle. For people with underlying heart disease (including undiagnosed heart disease), this can trigger a heart attack. Even shoveling snow — a familiar winter activity — kills thousands of Americans each year.
+**What it is:** Cold air and cold temperatures increase the workload on the heart. Coronary arteries can constrict in cold, reducing blood flow to the heart muscle. For people with underlying heart disease (including undiagnosed heart disease), this can trigger a heart attack. Even shoveling snow — a familiar winter activity — can bring on a heart attack.
 
 **Signs and symptoms:** Chest pain, pressure, or tightness that comes on during exertion in cold weather; shortness of breath; radiation to the arm or jaw; cold sweats; possible collapse.
 
@@ -214,12 +219,13 @@ Most wilderness hypothermia is not from extreme cold — it results from being w
 **The "umbles":** Memory aid for hypothermia progression — the patient tumbles (loss of coordination), grumbles (irritability), stumbles (ataxia), mumbles (slurred speech).
 
 **First aid:**
-1. **Stop heat loss first:** Get the person out of wind, rain, and wet clothes. Cover with dry insulation (sleeping bag, emergency blanket, dry clothing).
-2. **Handle gently:** A hypothermic heart is irritable — rough handling can trigger fatal arrhythmias.
-3. Rewarm gradually: body-to-body warmth in a sleeping bag, warm (not hot) packs to the neck/armpits/groin.
-4. Give warm, sweet fluids if conscious and able to swallow.
-5. Do NOT rub the extremities vigorously — this drives cold blood to the core.
-6. For moderate or severe hypothermia: **do not assume dead**. Begin CPR if no pulse (even in moderate hypothermia the pulse may be very weak). Continue until rewarmed. "You're not dead until you're warm and dead" is a real guideline.
+1. **Call 911** if the person is confused, stops shivering, or gets stiff or sleepy.
+2. **Stop heat loss:** Get the person out of wind, rain, and wet clothes. Cover with dry insulation (sleeping bag, emergency blanket, dry clothing).
+3. **Handle gently:** A hypothermic heart is irritable — rough handling can trigger fatal arrhythmias.
+4. Rewarm gradually, never in a hot bath: body-to-body warmth in a sleeping bag, warm (not hot) water bottles or packs, wrapped in cloth, at the armpits and groin.
+5. Give small sips of a warm drink if they're fully awake and can swallow. No caffeine and no alcohol.
+6. Do NOT rub the arms and legs.
+7. For moderate or severe hypothermia: **do not assume dead**. If they don't respond and aren't breathing normally, begin CPR and continue until help takes over. "You're not dead until you're warm and dead" is a real guideline.
 
 {{< drg/be-prepared title="Hypothermia Prevention on a Wet Hike" safety="true" >}}
 Before heading out in cold, rainy conditions:
@@ -238,7 +244,7 @@ Before heading out in cold, rainy conditions:
 {{< drg/external-link
     title="C.O.L.D. Guidelines for Staying Warm"
     url="https://www.scouting.org/health-and-safety/safety-moments/winter-activity/"
-    description="BSA's safety framework for winter activities: Cover, Overexertion, Layers, and Dry." >}}
+    description="Scouting America's safety framework for winter activities: Cover, Overexertion, Layers, and Dry." >}}
 
 {{< drg/external-link
     title="CDC — Preventing Hypothermia"

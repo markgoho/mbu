@@ -20,7 +20,7 @@ First Aid is one of the oldest and most respected merit badges in Scouting. It c
 
 ### Then
 
-The roots of organized first aid trace back to the battlefield. In the 1860s, Swiss businessman Henry Dunant watched thousands of wounded soldiers die at the Battle of Solferino — not from their injuries, but from lack of basic care. His outrage inspired the founding of the International Red Cross in 1863 and the push to codify first aid training for ordinary citizens.
+The roots of organized first aid trace back to the battlefield. In 1859, Swiss businessman Henry Dunant watched thousands of wounded soldiers die at the Battle of Solferino — not from their injuries, but from lack of basic care. His outrage inspired the founding of the International Red Cross in 1863 and the push to codify first aid training for ordinary citizens.
 
 In the early 1900s, the St. John Ambulance Brigade and the American Red Cross began teaching first aid systematically — using techniques like direct pressure, improvised splints, and artificial respiration that would have seemed revolutionary just decades earlier. When Scouting was founded in 1910, first aid was built in from the start. Baden-Powell understood that a Scout prepared to help others was worth ten times a Scout who could only look after themselves.
 
@@ -28,7 +28,7 @@ For most of the 20th century, standard first aid relied on techniques like the H
 
 ### Now
 
-Modern first aid is built on evidence, not tradition. We now know that hands-only CPR (no mouth-to-mouth required) is highly effective for cardiac arrest. Tourniquets — once shunned — are now recognized as life-saving tools in cases of severe limb bleeding. Automated External Defibrillators (AEDs) can be used by anyone with two minutes of training. Naloxone, a medication that reverses opioid overdoses, is now available without a prescription in most states.
+Modern first aid is built on evidence, not tradition. We now know that hands-only CPR (no mouth-to-mouth required) is highly effective for cardiac arrest. Tourniquets — once shunned — are now recognized as life-saving tools in cases of severe limb bleeding. Automated External Defibrillators (AEDs) can be used by anyone with two minutes of training. Naloxone, a medication that reverses opioid overdoses, is now sold over the counter, without a prescription.
 
 Emergency communication has transformed too. Where Scouts once had to hike out to find help, today's wilderness travelers can use personal locator beacons (PLBs) and satellite messengers to summon help from almost anywhere on Earth. The skills remain essential — technology doesn't replace knowing how to stop bleeding or manage shock — but the tools available to rescuers have never been more powerful.
 

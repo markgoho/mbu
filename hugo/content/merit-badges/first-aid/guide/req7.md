@@ -7,12 +7,12 @@ req_path: "7"
 prev: "/merit-badges/first-aid/guide/req6/"
 prev_title: "Fainting, Seizures & Drowning"
 next: "/merit-badges/first-aid/guide/req8a/"
-next_title: "Understanding Injuries"
+next_title: "Understanding Musculoskeletal Injuries"
 ---
 
 {{< drg/requirement number="7" />}}
 
-Cardiac arrest is the single most common cause of adult death in the United States. Every minute without CPR reduces survival by 7–10%. The skills in this requirement — recognizing a heart attack, performing CPR, and using an AED — could realistically save someone you know. This requirement covers seven sub-requirements:
+Heart disease is the leading cause of death in the United States, and it can lead to cardiac arrest. Every minute without CPR reduces survival by 7–10%. The skills in this requirement — recognizing a heart attack, performing CPR, and using an AED — could realistically save someone you know. This requirement covers seven sub-requirements:
 
 - **7a** — What is a heart attack?
 - **7b** — Symptoms of a heart attack and first aid
@@ -39,7 +39,7 @@ These terms are often confused but refer to different events:
 - A **heart attack** is a plumbing problem — a blocked artery causing damage to heart muscle. The heart is still beating, but part of it is dying.
 - **Cardiac arrest** is an electrical problem — the heart's electrical system fails and the heart stops beating effectively. No pulse, no blood circulation, no consciousness. This is immediately life-threatening.
 
-A heart attack can trigger cardiac arrest — the damaged muscle causes electrical instability. CPR is for cardiac arrest, not for a heart attack. (A conscious, breathing person with chest pain is having a heart attack; call 911 and keep them calm.)
+A heart attack can trigger cardiac arrest — the damaged muscle causes electrical instability. CPR is for cardiac arrest, not for a heart attack. (If a conscious, breathing person has chest pain, treat it as a heart attack: call 911 and keep them calm.)
 
 {{< drg/video
     title="What Happens During a Heart Attack"
@@ -75,7 +75,7 @@ Heart attack symptoms can be subtler, especially in women, diabetics, and elderl
 1. **Call 911 immediately.** Time is critical.
 2. Keep the person calm and have them sit or lie in a position of comfort.
 3. Loosen tight clothing.
-4. If the person is not allergic to aspirin, is conscious, and can swallow, have them chew (not swallow whole) one adult aspirin (325 mg) or four baby aspirin (81 mg each). Aspirin inhibits clotting and can slow the blockage.
+4. Ask about aspirin while you're on the phone with 911. Are they allergic to it? Do they take a blood thinner? Do they have stomach problems? Has a doctor told them not to take it? If every answer is no and they are awake and can swallow, the dispatcher may tell you to have them chew two to four low-dose aspirin (81 mg each) or one regular aspirin (325 mg). Aspirin inhibits clotting and can slow the blockage.
 5. Be ready to perform CPR if they lose consciousness and stop breathing.
 
 {{< drg/tip >}}
@@ -96,7 +96,7 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 
 1. **Unresponsive** — tap the shoulders and shout "Are you okay?" No response.
 2. **Not breathing normally** — absent or abnormal breathing. Gasping/agonal breathing looks like breathing but is a sign of cardiac arrest — begin CPR.
-3. **No pulse** — check the carotid pulse (neck) for no more than 10 seconds. If unsure, start CPR — starting CPR on someone who doesn't need it causes little harm, while not starting it on someone who does is fatal.
+3. **No sign of life.** If you've been trained to check a pulse, feel the neck for no more than 10 seconds. The Red Cross doesn't ask for a pulse check: if the person doesn't respond and isn't breathing normally, start CPR. If unsure, start — starting CPR on someone who doesn't need it causes little harm, while not starting it on someone who does is fatal.
 
 **Do not start CPR if:** The person is breathing normally; they have an obvious, unsurvivable injury; they have a valid Do Not Resuscitate (DNR) order; the scene is unsafe.
 
@@ -120,7 +120,7 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 6. Allow full chest recoil between compressions — don't lean on the chest.
 7. Don't stop except to use an AED.
 
-**CPR with breaths (for trained responders, especially for children and drowning):**
+**CPR with breaths (for trained responders, especially for children and drowning; for a drowning victim, start with the 2 breaths):**
 - 30 chest compressions followed by 2 rescue breaths (tilt the head, lift the chin, seal the mouth, breathe in over 1 second, watch for chest rise).
 - Continue the 30:2 cycle.
 
@@ -184,7 +184,7 @@ Many schools, community centers, gyms, and businesses have AEDs. Knowing where t
 {{< drg/external-link
     title="AEDs in Scouting"
     url="https://blog.scoutingmagazine.org/2024/06/13/does-your-scout-unit-have-an-aed/"
-    description="Scout Life discusses whether Scout units should have AEDs and how to make the case for acquiring one." >}}
+    description="Scouting magazine discusses whether Scout units should have AEDs and how to make the case for acquiring one." >}}
 
 ---
 

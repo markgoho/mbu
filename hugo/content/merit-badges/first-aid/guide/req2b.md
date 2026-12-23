@@ -7,7 +7,7 @@ req_path: "2.b"
 prev: "/merit-badges/first-aid/guide/req2a/"
 prev_title: "Health Records"
 next: "/merit-badges/first-aid/guide/req3/"
-next_title: "Burns, Bites & Skin Injuries"
+next_title: "Wounds Without External Bleeding"
 ---
 
 {{< drg/requirement number="2b" />}}
@@ -22,11 +22,25 @@ A personal hiking first aid kit is small, light, and built for the specific haza
 
 ### Core Items for a Hiking Kit
 
-Use the BSA's official checklist as your starting point. Here are the categories to cover and why each matters:
+The pamphlet's minimum personal kit has these items:
+
+- Adhesive bandages (6)
+- Sterile gauze pads, 3 by 3 inches (2)
+- Adhesive tape (1 small roll)
+- Moleskin, 3 by 6 inches (1)
+- Soap (1 small bar) or alcohol-based hand gel (1 travel size bottle)
+- Triple antibiotic ointment (1 small tube)
+- Scissors (1 pair)
+- Small tweezers with a tick removal slot
+- Nonlatex disposable gloves (1 pair)
+- CPR breathing barrier (1)
+- Pencil and paper
+
+You can use that list, Scouting America's longer checklist (linked below), or another one your counselor approves. Here is why the items matter, with some extras you may want to add:
 
 **Wound care:**
 - Assorted adhesive bandages (multiple sizes — a tiny bandage won't cover a heel blister)
-- Gauze pads (2" × 2" and 4" × 4") for larger wounds
+- Gauze pads (3" × 3", and some 4" × 4") for larger wounds
 - Medical tape (athletic or medical-grade — holds dressings and supports rolled ankles)
 - Antiseptic wipes or solution (to clean wounds before dressing)
 - Antibiotic ointment packets (single-use)
@@ -38,7 +52,7 @@ Use the BSA's official checklist as your starting point. Here are the categories
 - Safety pins (slings, securing bandages)
 - Digital thermometer (know when a fever warrants evacuation)
 
-**Medications (confirm with parents/counselor before packing):**
+**Medications (optional; not on the pamphlet's list. Get a parent's permission first, and never hand your medicine to another Scout):**
 - Antihistamine (diphenhydramine) — for mild allergic reactions, insect bites
 - Pain reliever (ibuprofen or acetaminophen) — injury management and fever
 - Anti-diarrheal medication — stomach illness in the field
@@ -63,7 +77,7 @@ Your counselor will ask you to show them how to use each item. This isn't memori
 {{< drg/external-link
     title="Personal, Family, and Troop First Aid Kit Checklist (PDF)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/First%20Aid/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist.pdf"
-    description="BSA's official checklist covering personal, family, and troop kit contents — the authoritative reference for assembling kits that meet counselor expectations." >}}
+    description="Scouting America's official checklist covering personal, family, and troop kit contents — the authoritative reference for assembling kits that meet counselor expectations." >}}
 
 {{< drg/external-link
     title="First Aid Kit Checklists and Buying Guide"
@@ -82,7 +96,7 @@ Larger shared first aid kits — the kind kept in a patrol box, the family medic
 
 Work through the kit systematically with your counselor and note:
 
-- **Completeness:** Are all essential categories represented? Compare against the BSA checklist.
+- **Completeness:** Are all essential categories represented? Compare it against the pamphlet's home or patrol/troop list.
 - **Expiration dates:** Medications and some supplies have expiration dates. Expired medications can be less effective or potentially harmful.
 - **Condition:** Are sterile items still sealed? Are adhesive bandages dried out or wrinkled? Is tape dried and crumbling?
 - **Organization:** Can you find what you need in an emergency without emptying the whole kit?
