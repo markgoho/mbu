@@ -69,7 +69,6 @@ Your counselor will likely care less about artistic perfection than about whethe
 - the cuts were deliberate and controlled
 - the wood choice matched the design
 - the edges look clean for your skill level
-- you can explain what was challenging and what you learned
 
 {{< drg/be-prepared title="If your flat-surface project starts to splinter or tear" >}}
 

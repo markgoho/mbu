@@ -4,7 +4,7 @@ layout: guide
 group_title: "4. History in Your Backyard"
 req_number: "4"
 prev: "/merit-badges/american-heritage/guide/req3c/"
-prev_title: "Your Family"
+prev_title: "Your Family's Story"
 next: "/merit-badges/american-heritage/guide/req5/"
 next_title: "Heritage Through Media"
 ---

@@ -6,7 +6,7 @@ req_number: "6b"
 prev: "/merit-badges/astronomy/guide/req6a/"
 prev_title: "Lunar Seas & Craters"
 next: "/merit-badges/astronomy/guide/req6c/"
-next_title: "Moon"
+next_title: "Moon's Orbit"
 ---
 
 {{< drg/requirement number="6b" />}}

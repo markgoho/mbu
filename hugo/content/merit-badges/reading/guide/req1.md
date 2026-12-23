@@ -7,7 +7,7 @@ req_path: "1"
 prev: "/merit-badges/reading/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/reading/guide/req2/"
-next_title: "Choose Books You"
+next_title: "Choose Books You'll Actually Finish"
 ---
 
 {{< drg/requirement number="1" />}}

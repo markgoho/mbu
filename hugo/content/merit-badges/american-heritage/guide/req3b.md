@@ -6,7 +6,7 @@ req_number: "3b"
 prev: "/merit-badges/american-heritage/guide/req3a/"
 prev_title: "America in the News"
 next: "/merit-badges/american-heritage/guide/req3c/"
-next_title: "Your Family"
+next_title: "Your Family's Story"
 ---
 
 {{< drg/requirement number="3b" />}}

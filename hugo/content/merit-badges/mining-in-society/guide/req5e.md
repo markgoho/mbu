@@ -7,7 +7,7 @@ req_path: "5.e"
 prev: "/merit-badges/mining-in-society/guide/req5d/"
 prev_title: "Mining Equipment in Action"
 next: "/merit-badges/mining-in-society/guide/req5f/"
-next_title: "Your Community"
+next_title: "Your Community's Mining Story"
 ---
 
 {{< drg/requirement number="5e" />}}

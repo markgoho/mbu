@@ -6,7 +6,7 @@ req_number: "3a"
 prev: "/merit-badges/citizenship-in-the-world/guide/req2/"
 prev_title: "U.S. Citizenship & Comparing Countries"
 next: "/merit-badges/citizenship-in-the-world/guide/req3b/"
-next_title: "A Country"
+next_title: "A Country's Geography & Economy"
 ---
 
 {{< drg/requirement number="3a" />}}

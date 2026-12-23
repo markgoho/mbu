@@ -4,7 +4,7 @@ layout: guide
 group_title: "5. Measurement & Components"
 req_number: "5b"
 prev: "/merit-badges/electronics/guide/req5a/"
-prev_title: "Ohm"
+prev_title: "Ohm's Law"
 next: "/merit-badges/electronics/guide/req5c/"
 next_title: "Resistor Color Codes"
 ---

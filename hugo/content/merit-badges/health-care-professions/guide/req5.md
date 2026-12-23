@@ -6,7 +6,7 @@ req_number: "5"
 prev: "/merit-badges/health-care-professions/guide/req4/"
 prev_title: "Testing, Imaging, and Behind-the-Scenes Care"
 next: "/merit-badges/health-care-professions/guide/req6/"
-next_title: "The Physician"
+next_title: "The Physician's Oath"
 ---
 
 {{< drg/requirement number="5" />}}

@@ -46,7 +46,7 @@ A good in-the-round project has:
 
 **Lay out the design.** Mark important lines and shapes on the wood before cutting.
 
-**Rough out the form.** Remove the biggest extra wood first. This is where your [basic cuts and push cuts](/merit-badges/wood-carving/guide/req4/) do much of the work.
+**Rough out the form.** Remove the biggest extra wood first. This is where your [basic cuts](/merit-badges/wood-carving/guide/req4/) do much of the work.
 
 **Refine the shape.** Start rounding, slimming, or separating major forms.
 
@@ -64,9 +64,9 @@ A good in-the-round project has:
 - **Ask early**: A counselor can often save a project with one good suggestion.
   {{< /drg/be-prepared >}}
 
-### What your counselor will want to hear
+### Think back on your project
 
-You should be ready to explain:
+The requirement is to plan and finish the carving. These questions aren't part of it, but they'll help you with the next one:
 
 - why you chose this project
 - why your wood choice fit the project
