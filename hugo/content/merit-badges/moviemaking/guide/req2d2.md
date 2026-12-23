@@ -25,7 +25,7 @@ The strongest short features for this badge usually have:
 - a small number of performers
 - a running time that stays focused
 
-If your idea needs costumes, large crowds, or hard-to-control locations, simplify it. Leave out stunts, fire, real weapons, and anything that looks like a weapon in a public place, where someone could think it is real.
+If your idea needs costumes, large crowds, or hard-to-control locations, simplify it. Leave out stunts, fire, real weapons, and anything that looks like a weapon in a public place, where someone could think it is real. Never point a real, toy, or prop gun at anyone, even for a scene: Scouting America's range rules don't allow it. Leave out staged fights too.
 
 ## Design shots around the story beat
 
