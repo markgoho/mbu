@@ -67,7 +67,7 @@ Do not only show the finished model. Explain the processes:
 - how tides change where erosion and deposition happen
 - how offshore bars can build up during some conditions and be torn down during others
 
-{{< drg/image src="images/littoral-current-model.avif" alt="Tray model coastline showing longshore sediment movement, berm, low-tide terrace, offshore bar, and cliff" >}}
+{{< drg/image src="images/littoral-drift-and-beach-shape.avif" alt="Two views of a beach. From above, waves arrive at an angle, and sand moves up the beach at an angle and straight back down, so it zigzags along the shore in the same direction as the littoral current. From the side: a cliff, a berm, the high waterline, a low-tide terrace, the low waterline and an offshore bar" caption="If the waves come from the other side, the sand moves the other way." >}}
 
 The next option keeps the water-motion theme but switches to a focused wave experiment.
 

@@ -75,7 +75,7 @@ Bring evidence that shows your process:
 - a list or sketches of the three most common plankton types
 - any photos taken through the microscope, if you have them
 
-{{< drg/image src="images/plankton-sample-microscope.avif" alt="Microscope-slide view of several different plankton forms circled for comparison" >}}
+{{< drg/image src="images/three-common-plankton.avif" alt="Three kinds of plankton. A copepod has one eye, long antennae and a forked tail. Diatoms are glassy boxes in a chain or a round disk with spokes. A dinoflagellate has long horns and a groove around its middle" caption="Not to the same scale. A copepod is often about a millimeter long, and the other two are much smaller." >}}
 
 This page focused on drifting life. The next option shifts from tiny organisms to the long geologic story of coral reef formation.
 

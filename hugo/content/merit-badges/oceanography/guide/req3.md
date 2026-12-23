@@ -94,7 +94,7 @@ The slope of the beach matters too. Gentle slopes often produce spilling breaker
     title="How Do Waves Break? (video)"
     url="https://www.youtube.com/watch?v=aXuQC1qRuEM" >}}
 
-{{< drg/image src="images/breakers-formation-sequence.avif" alt="Step-by-step diagram of a wave steepening from deep water into shallow water until it breaks near shore" >}}
+{{< drg/image src="images/breaker-builds-and-breaks.avif" alt="Waves move toward shore over a rising bottom. In deep water they are low and far apart, with the wavelength measured from crest to crest. In shallow water they get closer together and taller, then the last one curls over and breaks" caption="The bottom slows the wave. The crests bunch up, and the energy is squeezed into taller waves. The rise is drawn steeper than most beaches." >}}
 
 ## Requirement 3d: Rip Currents
 
