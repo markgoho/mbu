@@ -18,7 +18,7 @@ In aquabike, the bike leg is your finish. That means you want to start it safely
 
 {{< drg/requirement number="4d2a" />}}
 
-Safe riders are steady, visible, and alert. They scan ahead, communicate clearly, and begin the ride with equipment that works.
+Safe riders are steady, visible, and alert. They ride on the right, in the same direction as traffic, and obey signs and signals. They scan ahead, communicate clearly, and begin the ride with equipment that works.
 
 {{< drg/video
     title="Bike Safety | Hand Signals (video)"

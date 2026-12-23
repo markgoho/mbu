@@ -20,7 +20,7 @@ The bike leg covers the most ground and usually creates the highest speeds in yo
 
 A safe rider is not mysterious to everyone else on the road or trail. Predictable riders hold their line, signal clearly, and avoid sudden moves.
 
-- **Ride predictably:** keep a steady line and do not weave
+- **Ride predictably:** ride on the right, in the same direction as traffic, obey signs and signals, keep a steady line, and signal and look back before you turn
 - **Be conspicuous:** wear visible clothing and make sure others can see you
 - **Think ahead:** scan for turns, traffic, gravel, and stops before you reach them
 - **Ride ready:** start every ride with working gear and a focused mindset

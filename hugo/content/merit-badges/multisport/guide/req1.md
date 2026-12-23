@@ -81,9 +81,9 @@ This is practical first aid. You are not expected to be a doctor. You are expect
 
 ### Skin injuries: abrasions and blisters
 
-**Abrasions** are scrapes, often from a fall. Clean the area gently, remove dirt, control minor bleeding, and cover it with a clean dressing.
+**Abrasions** are scrapes, often from a fall. Stop any bleeding with gentle pressure, wash the scrape well with clean water until the dirt is out, and cover it with a clean dressing.
 
-**Blisters** come from friction, especially during running. Prevent them with good shoe fit, dry socks, and early treatment of hot spots. A hot spot treated early is much easier than a full blister later.
+**Blisters** come from friction, especially during running. Prevent them with good shoe fit, dry socks, and early treatment of hot spots. Cover a hot spot with moleskin or tape right away. If a blister has formed, do not pop it. Pad around it and cover it.
 
 {{< drg/video
     title="How To Avoid and Treat Foot Blisters (video)"
@@ -91,9 +91,9 @@ This is practical first aid. You are not expected to be a doctor. You are expect
 
 ### Impact injuries: contusions and concussions
 
-A **contusion** is a bruise caused by a direct blow. Rest, protect the area, and watch for swelling or pain that gets worse.
+A **contusion** is a bruise caused by a direct blow. Rest it, put a wrapped cold pack on it for up to 20 minutes, and watch for swelling or pain that gets worse.
 
-A **concussion** is more serious. After a fall or collision, warning signs include headache, confusion, dizziness, vomiting, memory trouble, or unusual behavior. If you suspect a concussion, stop activity immediately and get medical evaluation. Do not “shake it off.”
+A **concussion** is more serious. After a fall or collision, warning signs include headache, confusion, dizziness, vomiting, memory trouble, or unusual behavior. If you suspect a concussion, stop activity immediately and get medical evaluation. Do not “shake it off.” **Call 911** if the person passes out, has a seizure, keeps vomiting, slurs their speech, has one pupil larger than the other, is hard to wake, or has a headache or confusion that keeps getting worse.
 
 {{< drg/safety-first >}}
 A Scout with possible concussion should not return to training the same day just because they say they feel better. Head injuries need serious evaluation.
@@ -101,11 +101,15 @@ A Scout with possible concussion should not return to training the same day just
 
 ### Temperature and fluid problems
 
-**Dehydration** often starts with thirst, dry mouth, reduced performance, and dark urine. Mild dehydration may improve with rest, shade, and fluids.
+**Dehydration** often starts with thirst, dry mouth, reduced performance, and dark urine. Rest in the shade and sip water or a sports drink. Get medical help if the person cannot keep fluids down or seems confused.
 
-**Overheating** can progress from heat cramps to heat exhaustion and then heat stroke. Heat stroke is an emergency.
+**Overheating** can bring on three problems, from mild to deadly:
 
-**Hypothermia** happens when the body loses heat faster than it can make it. Wet clothing, wind, and cold water make it worse.
+- **Heat cramps:** Stop, rest in a cool place, gently stretch the muscle, and sip water or a sports drink.
+- **Heat exhaustion** (heavy sweating, cool clammy skin, headache, nausea, dizziness, weakness): Move to a cool place, take off extra clothing, cool the skin with wet cloths, and sip water. Call 911 if the person gets worse, throws up, becomes confused, or is not better in 15 minutes.
+- **Heat stroke** (very hot, confused, slurred speech, passing out, or a seizure; the skin may be dry or sweaty): **Call 911.** Cool the person as fast as you can. A tub of cold water up to the neck works best, with someone holding their head up. If you have no tub, pour cold water over them and put ice packs on the neck, armpits, and groin. Do not give them anything to drink.
+
+**Hypothermia** happens when the body loses heat faster than it can make it. Wet clothing, wind, and cold water make it worse. Signs are strong shivering, numb hands, clumsiness, slurred speech, and poor judgment. Get the person out of the wind and water, take off wet clothes, and wrap them in dry, warm layers, warming the chest first. If they are fully awake, give warm drinks with no caffeine. **Call 911** if they are confused, very sleepy, or stop shivering without getting warmer. Handle them gently, and do not rub their arms and legs or put them in hot water.
 
 {{< drg/video
     title="Treating Heat Exhaustion and Heat Stroke (video)"
@@ -113,7 +117,7 @@ A Scout with possible concussion should not return to training the same day just
 
 ### Muscle and joint injuries
 
-**Sprains** affect ligaments. **Strains** affect muscles or tendons. Both usually need activity stopped right away. Protect the area, rest, and use the kind of care your counselor may describe as RICE or POLICE depending on current guidance.
+**Sprains** affect ligaments. **Strains** affect muscles or tendons. Both usually need activity stopped right away. Use **RICE**: **R**est it, **I**ce it (a wrapped cold pack for up to 20 minutes), wrap it snugly for **C**ompression, and **E**levate it. Get medical care if the person cannot put weight on it, it looks out of shape, or the pain is bad.
 
 {{< drg/video
     title="R.I.C.E. Treatment for Sprains and Strains (video)"
@@ -124,8 +128,9 @@ A Scout with possible concussion should not return to training the same day just
 1. **Stop the activity**
 2. **Check for danger** to the person and to you
 3. **Assess the problem**
-4. **Give basic care** within your training
-5. **Get adult or medical help** when needed
+4. **Call 911** if the problem is serious. If someone does not respond and is not breathing normally, start CPR and send someone for an AED
+5. **Give basic care** within your training
+6. **Get adult or medical help** when needed
 
 {{< drg/did-you-know >}}
 Blisters are one of the smallest injuries that can ruin a big day. In endurance sports, a tiny hot spot can change your stride, slow you down, and lead to bigger problems up the chain in your ankles, knees, and hips.

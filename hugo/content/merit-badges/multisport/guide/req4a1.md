@@ -18,7 +18,7 @@ Swimming is the first discipline in a triathlon and often the one that feels mos
 
 {{< drg/requirement number="4a1a" />}}
 
-This requirement is here for a reason. In triathlon, swimming happens first, when the field is crowded and your body is still settling into race mode. The Swimming merit badge gives you the basic water safety, stamina, and confidence you need before adding race pressure.
+You must earn the Swimming merit badge before you start Requirements 5 through 8. This requirement is here for a reason. In triathlon, swimming happens first, when the field is crowded and your body is still settling into race mode. The Swimming merit badge gives you the basic water safety, stamina, and confidence you need before adding race pressure.
 
 {{< drg/external-link
     title="Swimming Merit Badge (website)"
@@ -37,13 +37,13 @@ Safe Swim Defense is the system Scouting uses to reduce swimming risk. You shoul
 
 ### The components in plain language
 
-- **Qualified supervision** means a responsible adult is in charge.
+- **Qualified supervision** means a responsible adult, age 21 or older and trained in Safe Swim Defense, is in charge.
 - **Personal health review** means swimmers are medically ready for activity.
 - **Safe area** means the swim site is appropriate for the activity.
-- **Response personnel and equipment** means people and gear are ready if something goes wrong.
-- **Lifeguards or lookouts** means someone is actively watching, not just nearby.
+- **Response personnel (lifeguards)** means trained rescuers with rescue gear are watching and ready.
+- **Lookout** means one person watches the whole swim, the weather, and the rules, and does nothing else.
 - **Ability groups** mean swimmers are matched to their actual skill level.
-- **Buddy system** means no one is alone in the water.
+- **Buddy system** means every swimmer has a buddy, and buddies stay together and answer buddy checks.
 - **Discipline** means everyone follows the plan and rules.
 
 {{< drg/safety-first >}}
@@ -70,7 +70,14 @@ A pool is controlled. The lines are clear, the temperature is more predictable, 
 - More temperature risk
 - Greater need for calm breathing and sighting
 
-Wetsuits are often used when the water is cold enough that extra warmth and buoyancy improve safety and comfort. Your counselor will want to hear that the exact decision depends on event rules, water temperature, and conditions, not just preference.
+**When to wear a wetsuit:** Wetsuits keep you warmer and help you float. USA Triathlon sets the temperatures for most of its races:
+
+- **60.6°F or colder:** you must wear one
+- **60.7°F to 78.0°F:** you may wear one
+- **78.1°F to just under 84°F:** you may wear one, but you can't win an age-group award
+- **84.0°F or warmer:** not allowed, because you could overheat
+
+Always check the rules for your own event. Championship and elite races use lower limits.
 
 {{< drg/video
     title="4 Things To Know Before Your First Open Water Swim (video)"

@@ -40,12 +40,14 @@ Courtesy in disc golf is more than just being polite. It is a set of habits that
 
 The six areas are easiest to understand like this:
 
-1. **Do not distract another player**: Stay quiet, still, and out of the thrower's line of sight while they throw.
-2. **Do not throw when people, animals, or park users could be hit**: Safety comes before speed.
-3. **Help maintain pace of play**: Be ready for your turn, watch where discs land, and move efficiently.
-4. **Take care of the course**: Do not damage trees, signs, baskets, benches, or park property.
-5. **Put trash in its place**: Leave the course cleaner than you found it.
-6. **Show respect to groups around you**: That includes your card, other cards, and people who are not playing at all.
+1. **Throw safely**: Do not throw if you might injure someone or distract another player.
+2. **Throw in order**: Do not throw out of turn unless the others agree and it does not affect anyone.
+3. **Do not be distracting or a bad sport**: No shouting (except to warn someone), cursing, hitting or kicking equipment, moving or talking while someone throws, or walking ahead of the player who is farthest from the target.
+4. **Watch where you leave your gear**: Keep it where it won't distract anyone or get in the way of a disc.
+5. **Do not litter.**
+6. **Do not let smoke bother other players.**
+
+The rule also lists things you must do: help find lost discs, move your gear when asked, keep score properly, and watch the others in your group throw.
 
 Unlike a private golf course, a disc golf course often shares space with walkers, children, cyclists, dogs, or picnic groups. That makes Courtesy especially important. A player who knows the rules but ignores other park users is still not playing the game the right way.
 
@@ -83,15 +85,15 @@ If you are trying to remember Courtesy, think of three priorities in order: peop
 
 Scoring in disc golf sounds simple at first: count every throw until the disc comes to rest in the basket. The details matter because players still need a fair way to handle missed mandatories, penalty throws, out-of-bounds shots, unfinished holes, and score disputes.
 
-A Scout-friendly way to describe the seven scoring areas is to explain the main ideas that section 808 covers:
+Section 808 has seven parts, A through G. In plain words:
 
-1. **Each throw counts as one stroke**.
-2. **Penalty throws add to the score** when the rules require them.
-3. **The hole score is total throws plus penalties** for that hole.
-4. **The round score is the sum of all hole scores**.
-5. **A hole is finished when the disc is holed out correctly** in the target.
-6. **Players are responsible for checking and confirming scores** before the card is submitted.
-7. **Incorrect or incomplete scoring can lead to penalties or corrections**.
+1. **Everyone keeps score**: Each player keeps a scorecard for the whole group.
+2. **Don't hand off the job**: Only your own caddie may keep score for you.
+3. **Write it down after every hole**: Record each player's score, plus any warnings or penalty throws.
+4. **How the score adds up**: A hole score is all your throws plus penalty throws. The round score is all the hole scores plus any extra penalty throws.
+5. **Settle disagreements**: The group goes back over the hole together. If you can't agree, ask an official.
+6. **Turn in the card on time**: Check it and submit it within 30 minutes of finishing. Late means two penalty throws.
+7. **After you submit it, it's final**: With a few exceptions. A wrong or missing score costs you two penalty throws.
 
 The key idea is honesty. Disc golf usually relies on players in the group to keep and confirm one another's scores. That means you should know your throws, admit penalties, and pay attention when the group reviews each hole.
 

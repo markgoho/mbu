@@ -18,7 +18,7 @@ Aquathlon begins in the water, so the swim foundation still matters. This page m
 
 {{< drg/requirement number="4c1a" />}}
 
-The Swimming merit badge gives you the safety, stamina, and confidence needed before you add multisport transitions and race pressure.
+You must earn the Swimming merit badge before you start Requirements 5 through 8. It gives you the safety, stamina, and confidence needed before you add multisport transitions and race pressure.
 
 {{< drg/external-link
     title="Swimming Merit Badge (website)"
@@ -29,7 +29,7 @@ The Swimming merit badge gives you the safety, stamina, and confidence needed be
 
 {{< drg/requirement number="4c1b" />}}
 
-Safe Swim Defense means qualified supervision, a safe area, trained response, ability groups, buddy checks, and clear discipline. You should be able to explain how these show up in your actual swim setting, not just recite them from memory.
+Safe Swim Defense has eight parts: qualified supervision, personal health review, safe area, response personnel (lifeguards), lookout, ability groups, buddy system, and discipline. You should be able to explain how these show up in your actual swim setting, not just recite them from memory.
 
 {{< drg/safety-first >}}
 Open water adds variables like cold, current, and visibility. That makes supervision and planning even more important, not less.
@@ -40,6 +40,13 @@ Open water adds variables like cold, current, and visibility. That makes supervi
 {{< drg/requirement number="4c1c" />}}
 
 Pool swims are controlled. Open water swims require more navigation, more comfort with uncertainty, and more awareness of temperature and conditions.
+
+**When to wear a wetsuit:** Wetsuits keep you warmer and help you float. USA Triathlon sets the temperatures for most of its races:
+
+- **60.6°F or colder:** you must wear one
+- **60.7°F to 78.0°F:** you may wear one
+- **78.1°F to just under 84°F:** you may wear one, but you can't win an age-group award
+- **84.0°F or warmer:** not allowed, because you could overheat
 
 {{< drg/video
     title="4 Things To Know Before Your First Open Water Swim (video)"
