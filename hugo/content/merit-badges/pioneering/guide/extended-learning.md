@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/pioneering/guide/req9-option8/"
-prev_title: "Req 9 — Counselor-Approved Custom Structure"
+prev_title: "Counselor-Approved Custom Structure"
 next: "/merit-badges/pioneering/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

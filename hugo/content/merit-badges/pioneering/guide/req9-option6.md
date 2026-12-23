@@ -12,7 +12,11 @@ next_title: "Double Tripod Chippewa Kitchen"
 
 {{< drg/requirement number="9" option="Four Flag Gateway Tower" />}}
 
-A gateway tower is part structure and part camp statement. It has to look good, but it also has to stand straight, carry flag lines safely, and survive wind and repeated camp traffic around the site.
+A gateway tower is part structure and part camp statement. It has to look good, but it also has to stand straight, hold four flags, and survive wind and repeated camp traffic around the site.
+
+{{< drg/safety-first >}}
+This tower uses 14-foot legs and doesn't stand on its own. Tie on all four guy lines before you raise it, and build the anchors first. You need a full crew, one signal caller, and a safety officer. Keep everyone else out of the fall area. Nobody climbs this tower.
+{{< /drg/safety-first >}}
 
 ### Why this option is useful
 

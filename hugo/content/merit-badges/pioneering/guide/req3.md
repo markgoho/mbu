@@ -26,6 +26,7 @@ A tripod wash station is a great first build because it does real work in camp a
 
 ### What makes a good wash station
 
+- **Square lashings** for the braces between the legs and for the crossbar
 - **Even tripod legs** so the load shares across all three spars
 - **A tight tripod lashing** that lets the legs spread smoothly without slipping loose
 - **Level placement** on the ground so the structure does not rack
@@ -59,9 +60,12 @@ A flagpole build teaches one of the most important ideas in pioneering: tall str
 
 ### What to focus on
 
+- **Overlap**: The pamphlet design uses four 5-foot staves. They overlap about 10 inches, with two tight round lashings at each joint, six in all.
+- **Guy lines**: Tie three 20-foot guy lines about three-quarters of the way up, with rolling hitches or roundturns with two half hitches.
+- **Stakes**: Drive three stakes 7 to 8 feet from the pole, in a triangle with equal sides. Attach each guy line with a rope tackle.
 - **Straight alignment** so the finished pole does not bend or wander sideways
 - **Strong side-by-side joins** because the staves must act like one longer spar
-- **Clean tensioning** with rolling hitches or roundturns where the design calls for them
+- **Even tension** on all three guy lines
 - **Safe raising procedure** with clear commands and enough helpers
 
 {{< drg/checklist title="Before you raise the flagpole" subtitle="Stop and inspect these points" >}}
@@ -69,7 +73,7 @@ A flagpole build teaches one of the most important ideas in pioneering: tall str
 - **All lashings are tight and cinched**
 - **The base area is clear of feet and gear**
 - **Helpers know the raise command**
-- **Guy lines or stabilizing lines are ready if needed**
+- **All three guy lines are tied on, and the stakes are in**
 - **No one is standing in the fall path**
   {{< /drg/checklist >}}
 
@@ -111,7 +115,15 @@ A camp table forces you to think in rectangles instead of triangles. That means 
 
 ### Why this project is valuable
 
-A table uses several kinds of joints in one structure. You may need shear lashings for leg sets, square lashings for right-angle connections, and floor lashings for the top support. That makes it a great review build because each joint has a different job.
+A table uses several kinds of joints in one structure. The Simple Camp Table in the pamphlet is built in this order:
+
+1. **Shear lashings** join the tops of two pairs of staves to make two A-frames.
+2. **Square lashings** hold a crosspiece on each A-frame, about 2½ feet up.
+3. **Clove hitches on a bight** go over the top of one pole of each A-frame, partway along a 20-foot rope.
+4. **Rope tackles** tie each end of that rope to a stake, and pull both A-frames upright.
+5. **Floor lashings** hold the staves that make the tabletop.
+
+That makes it a great review build because each joint has a different job.
 
 {{< drg/be-prepared title="Your table rocks when someone puts weight on it" >}}
 

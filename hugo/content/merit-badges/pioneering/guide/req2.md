@@ -28,13 +28,18 @@ A rope with a frayed end becomes harder to handle, weaker to use, and more annoy
 
 The whipping is not just decoration. It squeezes the strands together and keeps them from untwisting. A good whipping is snug, even, and placed close enough to the end to protect it without slipping off.
 
-{{< drg/checklist title="What to show your counselor" subtitle="Make the demonstration clean, not rushed" >}}
+### How to tie it
 
-- **Start with a neat rope end** so the strands are even.
-- **Wrap with consistent tension** so the whipping does not gap.
-- **Finish with secure knots** that do not loosen when handled.
-- **Trim the tail neatly** without cutting the rope itself.
-  {{< /drg/checklist >}}
+These steps are for a quarter-inch rope. Use about 14 inches of waxed flax cord.
+
+1. Wrap the middle of the cord around the rope, about half to three-quarters of an inch from the end.
+2. Tie a half knot (the first half of a square knot) and pull it tight.
+3. Take both ends around to the back of the rope, and tie another half knot just like the first.
+4. Keep tying half knots, front and back, pulling each one tight. Always tie them the same way, either right over left or left over right.
+5. Stop when the whipping is about as long as the rope is thick.
+6. Finish with a square knot and trim the ends of the cord.
+
+If the rope is plastic, melt the end first with an adult's help.
 
 {{< drg/tip >}}
 Say out loud what you are doing as you demonstrate it. Counselors often care just as much about whether you understand the purpose of each step as whether your hands can repeat it.
@@ -62,7 +67,17 @@ These knots each solve a different problem. That is the key to remembering them.
 
 ### Rope tackle
 
-A rope tackle helps you tighten a line. In pioneering, that matters because loose lines create sloppy structures. Rope tackle gives you mechanical advantage so you can pull harder and hold tension better.
+A rope tackle helps you tighten a line. In pioneering, that matters because loose lines create sloppy structures. Rope tackle gives you mechanical advantage so you can pull harder and hold tension better. It goes where a guy line meets its anchor.
+
+1. Tie a butterfly knot in the standing part of the rope.
+2. Take the running end around the anchor and back through the loop of the butterfly knot.
+3. Pull toward the anchor until the line is tight enough.
+4. Pinch the line to hold it. Tie a half hitch around both tight lines, close to the butterfly knot.
+5. Add a second half hitch, and coil the extra rope under the knots.
+
+{{< drg/safety-first >}}
+Never use a taut-line hitch in a pioneering project. If it slips, the structure can become unstable. Use a rope tackle instead.
+{{< /drg/safety-first >}}
 
 ### Clove hitch formed as two half hitches
 
@@ -136,15 +151,15 @@ If knots are the fasteners of pioneering, lashings are the joints. Each one is b
 
 ### Square lashing
 
-Use square lashing when two spars cross at roughly a right angle and need to stay fixed. This is one of the most common lashings in tables, wash stations, and frames.
+Use square lashing when two spars touch where they cross, at any angle from 45 to 90 degrees. This is one of the most common lashings in tables, wash stations, and frames.
 
 ### Diagonal lashing
 
-Use diagonal lashing when two spars cross but tend to pull apart or rack under strain. It starts by pulling the poles together, which is why it is helpful in bracing.
+Use diagonal lashing when two spars cross but don't touch, so there is a gap to close. It starts with a timber hitch that pulls the poles together. Its most important job is joining the two cross braces in an X brace.
 
 ### Round lashing
 
-Use round lashing when poles lie side by side. It is often used to join spars end-to-end or to attach parallel pieces.
+Use round lashing when poles lie side by side. It is mostly used to make a longer pole. Overlap the two poles, and tie a round lashing near each end of the overlap. It has no frapping turns, because they would loosen it.
 
 ### Shear lashing
 

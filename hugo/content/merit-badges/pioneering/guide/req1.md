@@ -38,6 +38,19 @@ The most common pioneering hazards are not mysterious. They are the predictable 
 - **Tool misuse**: Saws, mallets, and knives used around spars and rope need clear spacing and attention.
   {{< /drg/checklist >}}
 
+### Safety rules from the pamphlet
+
+The *Pioneering* pamphlet lists safety points for every build. Your counselor will expect you to know these:
+
+- **Height limit:** If anyone will be more than 6 feet above the ground, the council's risk management committee must review the project first. Anyone whose feet are more than 6 feet up must be on a top-rope belay.
+- **Weather:** Don't work in rain or wet conditions. Rope and spars get slippery, and knots can slip.
+- **Safety officer:** Choose one person to watch the site, keep it clear, and check anchors and lashings. Mark every guy line with flagging tape.
+- **One voice:** Only one person gives instructions and signals.
+- **Spars:** Don't stand on spars that are lying on the ground. They can roll.
+- **Legs:** Set the legs of a structure in holes about 4 to 6 inches deep.
+- **Materials:** Never swap in a weaker rope or spar than the plan calls for.
+- **Users:** Set a limit on how many people can be on a platform. Only one person at a time goes on a monkey bridge. No jumping, bouncing, or playing around.
+
 ### Four safety habits that prevent most problems
 
 1. **Survey the site first.** Pick level ground when possible. Clear branches, loose gear, and other trip hazards.
@@ -75,23 +88,28 @@ Most pioneering injuries start small. A dry rope can leave splinters. A quick gr
 Natural-fiber rope can leave tiny splinters. Fast-moving rope can scrape or burn skin.
 
 - **Prevent it**: Wear work gloves when appropriate, keep ropes clean and dry, and never let rope slide through bare hands under load.
-- **Treat it**: Remove small splinters carefully with clean tweezers. For rope burns, cool the area with clean water, cover it loosely, and watch for deeper damage.
+- **Treat it**: Remove small splinters carefully with clean tweezers. If you can't get a splinter out, or it is large or deep, get medical help. For rope burns, hold the area under clean, cool running water for 5 to 20 minutes, cover it loosely with a clean, dry dressing, and get medical help if it is deep or large.
 
 ### Cuts, scratches, and falls
 
 Spars, tools, and rough ground can all cause minor wounds. Falls are more serious because they can involve head, neck, or back injuries.
 
 - **Prevent it**: Keep the site tidy, carry spars with enough helpers, and avoid horseplay around builds.
-- **Treat it**: Clean minor cuts and scratches, apply pressure if bleeding, and cover with a clean bandage. After a fall, do not rush to move the person if you suspect a head, neck, or back injury. Get adult help immediately.
+- **Treat it**: Clean minor cuts and scratches, apply pressure if bleeding, and cover with a clean bandage. If someone falls from a structure, or may have a head, neck, or back injury, don't move them. Keep them still and call 911.
 
 ### Insect bites, stings, and weather injuries
 
 Outdoor builds often last long enough for heat, cold, and sun exposure to matter.
 
 - **Prevent it**: Use insect repellent, drink water before you feel thirsty, take shade breaks, wear layers in cold weather, and use sunscreen.
-- **Treat it**: Remove a stinger if present, wash bites or stings, cool sunburned skin, warm a chilled person gradually, and move anyone with heat illness out of the sun right away.
+- **Stings and bites**: Scrape a stinger off with a straight edge, such as a credit card. Wash the area, and put ice wrapped in a cloth on it for 10 minutes on and 10 minutes off. If the person has trouble breathing or swelling of the face or mouth, call 911 and help them use their epinephrine auto-injector if they have one.
+- **Sunburn**: Get out of the sun. Cool the skin with a cool shower or cool, wet cloths. Don't break blisters.
+- **Dehydration**: Rest in the shade and sip water or a sports drink. Get medical help if the person is confused, faints, or doesn't get better.
+- **Heat exhaustion**: Signs include heavy sweating, cool and moist skin, headache, nausea, and dizziness. Move the person to a cool place, lay them down, loosen their clothing, put cool, wet cloths on their skin, and give sips of water. Call 911 if they don't improve or they get confused.
+- **Heatstroke**: This is a life-threatening emergency. The person is very hot and may be confused, faint, or have a seizure. Call 911. Cool them fast. The best way is to put them in cold water up to the neck and hold them so their head stays above water. If you can't, use ice packs, cold wet towels, and a fan.
+- **Hypothermia**: Signs include shivering, confusion, and stumbling. Call 911. Get the person out of the wind and cold, take off wet clothes, and wrap them in dry blankets. Cover their head. If they are fully alert, give a warm, sweet drink.
 
-{{< drg/checklist title="Red Flags That Need Adult Help Fast" subtitle="Do not try to handle these alone" >}}
+{{< drg/checklist title="Red Flags: Call 911 and Get an Adult" subtitle="Do not try to handle these alone" >}}
 
 - **Heatstroke signs**: Confusion, hot skin, fainting, seizure, or loss of consciousness.
 - **Severe dehydration**: Dizziness, very dark urine, or inability to keep fluids down.
@@ -129,7 +147,7 @@ If rope burns come up during counselor discussion, this first-aid reference give
 - **Stop work immediately** and move them to shade.
 - **Loosen gear and clothing** and help them cool down.
 - **Give sips of water** if they are awake and not vomiting.
-- **Tell an adult leader right away** and watch for worsening signs like confusion or fainting.
+- **Tell an adult leader right away.** Call 911 if the person becomes confused, faints, or doesn't improve.
   {{< /drg/be-prepared >}}
 
 In [Req 2](/merit-badges/pioneering/guide/req2/), you will learn the rope skills that make builds stronger and safer from the start.

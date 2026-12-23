@@ -16,27 +16,25 @@ A trestle is one of the most important building blocks in large pioneering proje
 
 ## Lashings used in a trestle
 
-A trestle often uses more than one kind of lashing because different joints do different jobs.
+A basic trestle has nine lashings:
 
-- **Shear lashings** can join legs that spread into a support shape.
-- **Square lashings** secure crosspieces where poles meet at right angles.
-- **Diagonal lashings** may appear where braces need to stop racking or shifting.
-
-The exact combination depends on the design, but your explanation should connect each lashing to the force it resists.
+- **Eight square lashings.** They join the two ledgers (crosspieces) and the ends of the two cross braces to the legs.
+- **One diagonal lashing.** It joins the two cross braces where they cross in the middle.
 
 ## How the poles are positioned
 
-Pole position is not random. A good trestle spreads load clearly.
+A trestle has two legs, two ledgers, and two cross braces.
 
-- **Leg poles** carry weight toward the ground.
-- **Cross members** hold spacing and shape.
-- **Braces** keep the frame from folding sideways.
+1. **Legs**: Lay the two legs side by side with their butt ends (the thick ends) even. Keep them parallel. The only exception is a bridge where two trestles lock together.
+2. **Ledgers**: Lash one near the top and one near the bottom. In a bridge, the top ledger is called the **transom**. It holds up the walkway, so tie it the tightest.
+3. **Cross braces**: Turn the trestle over. Lash both ends of the first brace and the bottom end of the second brace to the back of the legs. Lash the last end to the front. This leaves a small gap where the braces cross.
+4. **Diagonal lashing**: Stand the trestle up. Check that the legs are parallel and the top ledger is level. Then pull the braces together with the diagonal lashing.
 
-If the poles are uneven, misaligned, or set on weak ground, even good lashings will struggle to keep the structure true.
+If the poles are uneven, or set on weak ground, even good lashings will struggle to keep the structure true.
 
 ## Why X braces matter
 
-X braces are a big deal because they fight racking. Racking is the sideways distortion that turns a rectangle into a leaning parallelogram. Without bracing, a frame may feel solid when empty but shift dangerously once someone climbs or crosses it.
+X braces are a big deal because they fight racking. Racking is the sideways distortion that turns a rectangle into a leaning parallelogram. The two braces form four triangles with the legs and ledgers, and a triangle can't be pushed out of shape the way a rectangle can. Without bracing, a frame may feel solid when empty but shift dangerously once someone climbs or crosses it.
 
 {{< drg/be-prepared title="A frame leans sideways during inspection" >}}
 
