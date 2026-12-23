@@ -79,7 +79,7 @@ Common liability risks for youth-run businesses:
 For your business plan, list two or three realistic risks and explain what you would do to minimize each one. For example, a cookie business might address allergens by clearly labeling every ingredient and asking customers about allergies before accepting an order.
 
 {{< drg/safety-first >}}
-If your business involves food preparation, working with tools, or providing services at other people's homes, discuss safety precautions with a parent or guardian before you begin. Some activities may require adult supervision, insurance, or compliance with local health and safety regulations.
+If your business involves food preparation, working with tools, or providing services at other people's homes, get a parent's or guardian's permission and talk through safety before you begin. Make sure they know where you are and when you will be back, and never work alone at a stranger's home. For mowing, the American Academy of Pediatrics says to be at least 12 for a push mower and 16 for a riding mower. Some activities may require adult supervision, insurance, or compliance with local health and safety regulations.
 {{< /drg/safety-first >}}
 
 ### Licensing Requirements
@@ -91,7 +91,7 @@ Some businesses require licenses or permits — even for young entrepreneurs. Th
 - **Sales tax permit:** If your state charges sales tax and you sell products, you may need to collect and remit it.
 - **Zoning laws:** Some neighborhoods restrict home-based businesses — especially those with customer traffic or signage.
 
-For your business plan, research whether any of these apply to your idea. You do not need to actually obtain them for the merit badge — just show that you understand the landscape.
+For your business plan, research whether any of these apply to your idea. You do not need to actually obtain them for the merit badge — just show that you understand the landscape. If you decide to start selling for real, get any license or permit you need first.
 
 {{< drg/external-link
     title="SBA Business License and Permit Guide"

@@ -50,13 +50,13 @@ It also shows how research skills are passed from one generation to another. In 
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-If you are nervous about contacting a group, start with email. Introduce yourself as a Scout working on the Genealogy merit badge and ask two short, specific questions.
+If you are nervous about contacting a group, start with email and copy your parent or guardian. Introduce yourself as a Scout working on the Genealogy merit badge and ask two short, specific questions.
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Federation of Genealogical Societies"
-    url="https://www.fgs.org/"
-    description="Information about genealogy societies and how they support family-history research and local record preservation." >}}
+    title="National Genealogical Society"
+    url="https://www.ngsgenealogy.org/"
+    description="Supports genealogy societies and family historians. The Federation of Genealogical Societies became part of it in 2020." >}}
 
 You now know what genealogical and lineage societies contribute to family history research. Next, look at the work of a professional genealogist.
 

@@ -63,7 +63,7 @@ Genealogy creates a lot of information quickly. You may gather interviews, photo
 
 ### Genetic Genealogy
 
-Some genealogists also use DNA testing to study family connections. This badge does not require DNA analysis, but it is part of the modern genealogy world. DNA can suggest biological relationships and migration patterns, but it should be handled carefully because it raises privacy questions and can reveal unexpected information.
+Some genealogists also use DNA testing to study family connections. This badge does not require DNA analysis, but it is part of the modern genealogy world. DNA can suggest biological relationships and migration patterns, but it should be handled carefully because it raises privacy questions and can reveal unexpected information, such as relatives nobody knew about. If you are under 18, only a parent or guardian can set up a test for you with the big testing companies. Never send in a sample on your own.
 
 {{< drg/tip >}}
 Start with what you know for sure. Write down your own information, then your parents, grandparents, and close relatives. Solid facts from the present make it easier to test clues from the past.

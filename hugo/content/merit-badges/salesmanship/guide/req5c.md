@@ -25,6 +25,8 @@ Retail selling is great practice because it combines several skills at once:
 - handling objections politely
 - completing the sale efficiently
 
+If you want a job in a store, ask about age rules first. Federal law sets 14 as the minimum age for most jobs and limits the hours of workers under 16. Your state may have stricter rules or require a work permit. For a stand, booth, or online shop of your own, get your parent's or guardian's permission and have an adult with you when you sell to the public.
+
 ### Start with observation
 
 If you are new to retail selling, one of the smartest things you can do is observe what customers ask most often. Many questions repeat:

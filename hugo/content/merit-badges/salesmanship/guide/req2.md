@@ -12,7 +12,7 @@ next_title: "Build a Sales Plan"
 
 {{< drg/requirement number="2" />}}
 
-This requirement is a strong example of an **inherited-action** pattern. The parent requirement gives the action — explain **why it is important** — and each child requirement gives a specific habit. Together, they show that good selling is mostly preparation, learning, and follow-through.
+For each of the four habits below, explain **why it is important** for a salesperson. Together, they show that good selling is mostly preparation, learning, and follow-through.
 
 ## Requirement 2a
 

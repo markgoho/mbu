@@ -80,7 +80,7 @@ Ethics are the principles that guide your behavior when no one is watching — a
 **Environmental responsibility.** Your packaging creates a lot of waste. Is it worth the extra cost to switch to biodegradable materials, even if customers do not seem to care?
 
 {{< drg/did-you-know >}}
-A 2023 study by the Edelman Trust Barometer found that 63% of consumers buy from or boycott brands based on the company's values and ethical behavior. Doing the right thing is not just morally correct — it is good business. Customers who trust you become loyal customers.
+Doing the right thing is not just morally correct — it is good business. Customers who trust you become loyal customers.
 {{< /drg/did-you-know >}}
 
 ### Preparing for the Counselor Discussion

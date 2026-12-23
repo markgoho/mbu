@@ -24,7 +24,7 @@ You probably know more entrepreneurs than you realize. Think about:
 - **Small online sellers** — someone who runs an Etsy shop, YouTube channel, or freelance business counts
 
 {{< drg/tip >}}
-Reach out politely by email, phone, or in person. Explain that you are working on a Scout merit badge and would like 20–30 minutes of their time. Most entrepreneurs love talking about their journey — especially to a young person who is genuinely interested.
+Get your parent's or guardian's permission before you contact anyone. Then reach out politely by email, phone, or in person, with your parent or guardian copied or nearby. Explain that you are working on a Scout merit badge and would like 20–30 minutes of their time. Most entrepreneurs love talking about their journey — especially to a young person who is genuinely interested.
 {{< /drg/tip >}}
 
 ### Preparing for the Interview
@@ -74,6 +74,7 @@ Walking in with a plan makes the difference between a great interview and an awk
 - What advice would you give to a young person thinking about starting a business?
 
 {{< drg/checklist title="Interview Preparation Checklist" subtitle="Complete these steps before your interview" >}}
+- Get your parent's or guardian's permission, and plan for them or another trusted adult to be with you, in person or on the call. Never meet the person alone.
 - Identify and contact the entrepreneur at least one week in advance.
 - Confirm the date, time, and location (or video call link).
 - Write out your questions in a notebook or on a printed sheet.

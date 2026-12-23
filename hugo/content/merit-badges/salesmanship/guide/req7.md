@@ -14,7 +14,9 @@ next_title: "Extended Learning"
 
 Sales includes much more than cash registers and cold calls. People work in retail sales, technical sales, real estate, insurance, fundraising, account management, wholesale supply, advertising, recruiting, and many other roles. Some careers are fast-paced and public-facing. Others involve longer relationships and deep product expertise.
 
-This requirement covers two connected tasks:
+Start by investigating career opportunities in sales. Pick a few sales jobs, find out what the work is like, what it pays, and what training it takes, and be ready to report what you learned to your counselor. The links at the end of this page are a good place to look.
+
+Then do two connected tasks:
 
 - **describe your own qualifications and experience so far**
 - **talk honestly about how to prepare for a sales role in the future**
@@ -35,7 +37,7 @@ For a Scout, qualifications might include:
 - school classes such as business, marketing, speech, economics, or computer applications
 - merit badges that show related strengths
 
-Related merit badges might include Communication, Entrepreneurship, American Business, Public Speaking if your program offers it, and of course Salesmanship.
+Related merit badges might include Communication, Entrepreneurship, American Business, Public Speaking, and of course Salesmanship.
 
 ### Keep the statement specific
 

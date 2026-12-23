@@ -13,12 +13,12 @@ The Entrepreneurship merit badge walks you through every step of launching a rea
 
 ### Then and Now
 
-**Then:** Entrepreneurship in America goes back to the colonial era, when Benjamin Franklin — printer, inventor, postmaster — embodied the self-made business owner. In the 1800s, entrepreneurs like Madam C.J. Walker built empires from scratch, and young people regularly started businesses as apprentices or farmstead operators. The lemonade stand became a cultural icon of childhood business instinct. Before the internet, launching a company meant renting a physical storefront, printing flyers, and relying on word of mouth.
+**Then:** Entrepreneurship in America goes back to the colonial era, when Benjamin Franklin — printer, inventor, postmaster — embodied the self-made business owner. In the early 1900s, Madam C.J. Walker built a hair care company from scratch, and young people regularly started businesses as apprentices or farmstead operators. The lemonade stand became a cultural icon of childhood business instinct. Before the internet, launching a company meant renting a physical storefront, printing flyers, and relying on word of mouth.
 
-**Now:** Today, a teenager can launch a global business from a laptop. Platforms like Etsy, Shopify, and YouTube let young entrepreneurs reach customers worldwide without spending a dime on rent. The gig economy, crowdfunding, and social media marketing have lowered the barriers to entry dramatically. In 2023, the U.S. Small Business Administration reported that small businesses make up 99.9% of all American businesses and employ nearly half the private workforce. The tools have changed, but the core spirit — spotting a need and filling it — remains the same.
+**Now:** Today, a teenager can launch a global business from a laptop. Platforms like Etsy, Shopify, and YouTube let sellers reach customers worldwide without paying rent on a store. Check each platform's age rules first: Etsy and Shopify require an adult to own the account, so a Scout under 18 needs a parent or guardian to open it and be responsible for it. Etsy does not allow anyone under 13. The gig economy, crowdfunding, and social media marketing have lowered the barriers to entry dramatically. The U.S. Small Business Administration reports that small businesses make up 99.9% of all American businesses and employ nearly half the private workforce. The tools have changed, but the core spirit — spotting a need and filling it — remains the same.
 
 {{< drg/did-you-know >}}
-More than 5.5 million new business applications were filed in the United States in 2023 alone. That is more than 15,000 new business ideas every single day — and many of them came from people under 30.
+The U.S. Census Bureau counts new business applications every month. In August 2025 alone, people filed more than 470,000 of them.
 {{< /drg/did-you-know >}}
 
 ### Get Ready!

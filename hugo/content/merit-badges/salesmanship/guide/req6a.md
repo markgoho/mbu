@@ -12,13 +12,13 @@ next_title: "Interview a Store Owner"
 
 {{< drg/requirement number="6a" />}}
 
-This page follows an inherited-action pattern. The parent requirement tells you to interview a salesperson, and the numbered parts show what you should learn from that conversation. The goal is not to rush through the questions. The goal is to understand how a real person thinks about the work.
+For this option you interview a salesperson. The numbered parts show what you should learn from that conversation. The goal is not to rush through the questions. The goal is to understand how a real person thinks about the work.
 
 ### Before the interview
 
 Choose someone who really sells for part of their job or all of it. That could be someone in retail, insurance, real estate, fundraising, wholesale supply, technology, or another field your counselor approves.
 
-Send your request politely. Say who you are, which merit badge you are working on, how long the interview should take, and whether you can meet in person, by phone, or by video.
+Get your parent's or guardian's permission first, and have them or another trusted adult with you, in person or on the call. Send your request politely. Say who you are, which merit badge you are working on, how long the interview should take, and whether you can meet in person, by phone, or by video.
 
 ## Requirement 6a1
 

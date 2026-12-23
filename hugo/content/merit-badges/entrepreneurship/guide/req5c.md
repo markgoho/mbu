@@ -93,11 +93,11 @@ Once money starts coming in, where does it go? Your business plan should explain
 
 **Reinvestment.** Putting money back into the business to buy more supplies, upgrade equipment, or expand your offerings. Most young businesses should reinvest a significant portion of early revenue to grow.
 
-**Savings.** Setting aside a percentage for emergencies — unexpected expenses, slow months, or equipment repairs. Financial advisors often recommend saving at least 10–20% of revenue.
+**Savings.** Setting aside a percentage for emergencies — unexpected expenses, slow months, or equipment repairs. Pick a percentage you can keep up and set it aside each time you are paid.
 
 **Personal income.** Paying yourself for your work. You deserve compensation for your time and effort, but smart entrepreneurs resist the temptation to take out too much too early.
 
-**Taxes.** Yes, even young entrepreneurs may owe taxes on business income. If you earn more than a certain threshold, you may need to file taxes on that income. Ask a parent or guardian to help you understand the basics.
+**Taxes.** Yes, even young entrepreneurs may owe taxes on business income. Under current IRS rules, anyone with $400 or more in net self-employment earnings in a year must file a federal tax return, even a minor. Net means what is left after business expenses. Ask a parent or guardian to help you understand the basics.
 
 **Debt repayment.** If you borrowed money to start the business, set a clear schedule for paying it back.
 

@@ -36,7 +36,7 @@ These organizations can be especially helpful when a surname appears in many pla
 
 Surname groups can create exciting connections, but they also require careful thinking. Just because two people share a surname does not mean they belong to the same immediate family line. Some surnames developed independently in different places. Some were changed after immigration. Others were adopted for social or legal reasons.
 
-That means a surname organization is a place to gather clues, not a substitute for evidence. Use what you learn there as a lead to test with records, just as you learned in [Req 4](/merit-badges/genealogy/guide/req4ab/).
+Some surname groups meet only online, so have a parent or guardian with you when you join or write to one. A surname organization is a place to gather clues, not a substitute for evidence. Use what you learn there as a lead to test with records, just as you learned in [Req 4](/merit-badges/genealogy/guide/req4ab/).
 
 {{< drg/checklist title="Questions to Ask a Surname Organization" subtitle="Learn how the group collects and shares family information" >}}
 - **What kinds of records or stories do you collect?**
