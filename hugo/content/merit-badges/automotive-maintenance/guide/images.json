@@ -38,11 +38,11 @@
     {
       "id": "orange-high-voltage-cables",
       "file": "req1c.md",
-      "description": "Close-up photograph under the hood of a modern hybrid car. Thick bright orange high-voltage cables run to a bright orange locking connector on a silver metal inverter housing. Ordinary thin black wires and black rubber hoses are beside them for contrast. No people, no hands, no tools, no text, no labels, no stickers, no logos.",
+      "description": "Close-up photograph under the hood of a modern hybrid car. Two thick high-voltage cables, solid bright orange along their entire visible length, run side by side in a smooth curve from the edge of the frame into one bright orange connector on a clean silver metal inverter housing. The orange cables are unbroken and never change color. A few ordinary thin black wires lie well apart from them. No people, no hands, no tools, no text, no labels, no stickers, no logos.",
       "value": "Shows the exact color and thickness to look for before you reach under the hood",
       "width": 1376,
       "height": 768,
-      "v": "825b8dac"
+      "v": "19f0dd60"
     },
     {
       "id": "owners-manual-schedule",
@@ -171,7 +171,7 @@
       "value": "Shows where on the symbol each of the three facts is printed",
       "width": 1400,
       "height": 800,
-      "v": "f3c15e8c"
+      "v": "5f814df4"
     },
     {
       "id": "coolant-flush-drain",
@@ -212,7 +212,7 @@
       "value": "Traces both loops and shows the current reverse direction at the battery",
       "width": 1600,
       "height": 900,
-      "v": "aa0d5302"
+      "v": "f2d6bb82"
     },
     {
       "id": "headlight-circuit",
@@ -223,7 +223,7 @@
       "value": "Shows a complete loop, including how a small switch current controls the relay",
       "width": 1700,
       "height": 920,
-      "v": "238c347e"
+      "v": "a482770a"
     },
     {
       "id": "spark-plug-gap-gauge",
@@ -322,18 +322,18 @@
       "value": "Shows where the chocks and the jack go and the star order for the lug nuts",
       "width": 1500,
       "height": 780,
-      "v": "1b1aa569"
+      "v": "c7622703"
     },
     {
       "id": "under-hood-map",
       "file": "req2a.md",
       "style": "diagram",
       "drawn": true,
-      "description": "A typical engine bay from above, with the windshield at the top. On the left, from back to front: power steering, coolant and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it.",
+      "description": "A typical engine bay from above, with the windshield at the top. On the left, from back to front: coolant, power steering and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it.",
       "value": "Shows that each fluid has its own place and gives a starting point for finding it",
       "width": 1500,
       "height": 1080,
-      "v": "5ce42ef4"
+      "v": "c18ca318"
     },
     {
       "id": "jumper-cable-order",

@@ -72,7 +72,7 @@ To check and adjust the gap, you use a **gap gauge** (also called a feeler gauge
 Many modern spark plugs come "pre-gapped" from the factory to the most common specification. However, the gap can change during shipping and handling, so it is still good practice to verify the gap before installation. Some specialty spark plugs (like iridium or platinum-tipped plugs) should not be adjusted — check the manufacturer's instructions.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/spark-plug-gap-gauge.avif" alt="The firing end of a spark plug, enlarged. The center electrode points down, and the ground electrode curves under it. The space between them is the gap. A gauge wire just fills that space." caption="The right wire slides through with a light drag." >}}
+{{< drg/image src="images/spark-plug-gap-gauge.avif" alt="The firing end of a spark plug, enlarged. The center electrode points down, and the ground electrode curves under it. The space between them is the gap. A gauge wire just fills that space." caption="The correct wire slides through with a light drag." >}}
 
 {{< drg/video title="What You Need to Know About Spark Plugs" url="https://youtu.be/iGiTXYWmSQs?si=ks9YTt40H9lwDuDR" >}}
 

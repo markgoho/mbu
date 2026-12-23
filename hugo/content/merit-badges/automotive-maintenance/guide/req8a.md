@@ -75,7 +75,7 @@ When creating your diagram, label every component clearly and draw arrows showin
 
 {{< drg/image src="images/starting-and-charging.avif" alt="Two circuits. Starting: current flows from the battery's plus post through the ignition switch to the solenoid, which closes and lets a large current flow from the battery to the starter and to ground. Charging: the engine turns the alternator, and current flows from it back into the battery's plus post. The battery's minus post, the starter and the alternator all connect to ground." caption="The ground symbols are the metal body of the car, which carries the current back." >}}
 
-{{< drg/image src="images/headlight-circuit.avif" alt="A headlight circuit with the low beams on. Current flows from the battery through a fuse, the closed relay and the dimmer switch to the left and right low beams, then to ground. The headlight switch feeds the coil that closes the relay. The high beams get no current because the dimmer is set to low." caption="Red shows where current flows. The arc is a wire that crosses another without touching it." >}}
+{{< drg/image src="images/headlight-circuit.avif" alt="A headlight circuit with the low beams on. Current flows from the battery through a fuse, the closed relay and the dimmer switch to the left and right low beams, then to ground. The headlight switch feeds the coil that closes the relay. The high beams get no current because the dimmer is set to low." caption="Thick red is the current for the lights and thin red is the small current for the relay coil. The arc is a wire that crosses another without touching it." >}}
 
 {{< drg/video title="Car Electrical System Explained" url="https://youtu.be/XO-3nCYHeFQ?si=eNmJgO9ya1a2jzJP" >}}
 

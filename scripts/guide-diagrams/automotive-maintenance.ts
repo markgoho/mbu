@@ -116,8 +116,8 @@ function tireChange(): Diagram {
     body:
       `<g transform="translate(60 560) scale(1.18)">` +
       carSide(true) +
-      chock(580) +
-      chock(440, -1) +
+      chock(562) +
+      chock(458, -1) +
       stroke(
         "M222 -4 H296 M259 -4 L236 -40 L259 -74 L282 -40 Z M236 -40 H282",
         8,
@@ -125,10 +125,10 @@ function tireChange(): Diagram {
       ) +
       stroke("M-30 3 H680", 6) +
       `</g>` +
-      pointer(365, 690, 365, 540) +
+      pointer(365, 690, 365, 472) +
       big(365, 740, "Jack point") +
-      pointer(690, 690, 575, 548) +
-      pointer(690, 690, 780, 548) +
+      pointer(690, 690, 580, 548) +
+      pointer(690, 690, 762, 548) +
       big(690, 740, "Wheel chocks") +
       pointer(130, 660, 200, 530) +
       big(110, 705, "Flat") +
@@ -175,19 +175,19 @@ function underHood(): Diagram {
       big(985, 740, "+", "middle", 64) +
       big(1085, 740, "−", "middle", 64) +
       // coolant tank
-      box(372, 420, 140, 190, "#f0c7cf", 18) +
-      cap(442, 480, 34, INK) +
+      box(372, 230, 140, 190, "#f0c7cf", 18) +
+      cap(442, 290, 34, INK) +
       // power steering
-      cap(442, 300, 50, "#fff") +
-      cap(442, 300, 30, INK) +
+      cap(442, 570, 50, "#fff") +
+      cap(442, 570, 30, INK) +
       // washer
       box(372, 720, 120, 100, BLUE, 14) +
       cap(432, 770, 30, "#2b6cb0") +
-      pointer(260, 285, 410, 300) +
-      big(250, 270, "Power", "end", 46) +
-      big(250, 322, "steering", "end", 46) +
-      pointer(260, 485, 405, 482) +
-      big(250, 500, "Coolant", "end", 46) +
+      pointer(260, 555, 410, 570) +
+      big(250, 540, "Power", "end", 46) +
+      big(250, 592, "steering", "end", 46) +
+      pointer(260, 295, 405, 292) +
+      big(250, 310, "Coolant", "end", 46) +
       pointer(260, 765, 400, 770) +
       big(250, 780, "Washer", "end", 46) +
       pointer(535, 1000, 602, 842) +
@@ -730,9 +730,10 @@ function startAndCharge(): Diagram {
       head(590, 530, 90) +
       circle(590, 660, 90, STEEL) +
       big(590, 676, "Starter", "middle", 46) +
-      quiet("M272 534 V500 H360 V790") +
+      wire("M272 534 V500 H360 V790") +
+      head(360, 650, -90) +
       ground(360, 790) +
-      quiet("M590 750 V790") +
+      wire("M590 750 V790") +
       ground(590, 790) +
       divider(800, 40, 800, 860) +
       big(1200, 70, "Charging", "middle", 58) +
@@ -743,9 +744,11 @@ function startAndCharge(): Diagram {
       wire("M1390 350 V250 H928 V534") +
       head(1160, 250, 180) +
       head(928, 420, 90) +
-      quiet("M1072 534 V500 H1160 V790") +
+      wire("M1072 534 V500 H1160 V790") +
+      head(1160, 650, 90) +
       ground(1160, 790) +
-      quiet("M1390 610 V790") +
+      wire("M1390 610 V790") +
+      head(1390, 700, -90) +
       ground(1390, 790) +
       big(1390, 200, "Engine turns it", "middle", 44),
   };
@@ -778,7 +781,7 @@ function headlights(): Diagram {
       head(460, 270, 0) +
       // relay: the contact is closed because the coil has power
       box(500, 200, 250, 330, PALE, 14) +
-      wire("M520 270 H730") +
+      wire("M500 270 H750") +
       circle(550, 270, 13, "#fff") +
       circle(700, 270, 13, "#fff") +
       big(625, 176, "Relay", "middle", 48) +
@@ -793,7 +796,7 @@ function headlights(): Diagram {
       stroke("M560 620 H600 V470", 7, ARROW) +
       big(515, 690, "Headlight", "middle", 46) +
       big(515, 742, "switch", "middle", 46) +
-      quiet("M655 470 V590 H720 V620") +
+      stroke("M655 470 V590 H720 V620", 7, ARROW) +
       ground(720, 620) +
       wire("M750 270 H860") +
       head(805, 270, 0) +
@@ -820,7 +823,8 @@ function headlights(): Diagram {
       lamp(1260, 720, false, "High") +
       big(1500, 285, "Left", "start", 46) +
       big(1500, 655, "Right", "start", 46) +
-      quiet("M252 534 V500 H350 V790") +
+      wire("M252 534 V500 H350 V790") +
+      head(350, 650, -90) +
       ground(350, 790),
   };
 }
@@ -842,9 +846,9 @@ function oilDonut(): Diagram {
       `<text font-size="50" font-weight="700" text-anchor="middle" fill="${INK}"><textPath href="#arcBottom" startOffset="50%">RESOURCE CONSERVING</textPath></text>` +
       big(cx, 385, "SAE", "middle", 64) +
       big(cx, 455, "5W-30", "middle", 74) +
-      pointer(330, 130, 470, 210) +
-      big(320, 90, "Quality", "end") +
-      big(320, 146, "grade", "end") +
+      pointer(1070, 130, 928, 238) +
+      big(1085, 90, "Quality", "start") +
+      big(1085, 146, "grade", "start") +
       pointer(1080, 400, 840, 420) +
       big(1090, 395, "Thickness", "start") +
       big(1090, 451, "grade", "start") +

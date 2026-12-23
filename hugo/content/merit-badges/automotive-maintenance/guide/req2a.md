@@ -95,7 +95,7 @@ Many newer vehicles use **electric power steering** instead of hydraulic systems
 Battery terminal corrosion can be cleaned with a mixture of baking soda and water and an old toothbrush. Disconnect the cables first (negative terminal first!), scrub the corrosion away, rinse with clean water, dry thoroughly, and reconnect (positive terminal first).
 {{< /drg/tip >}}
 
-{{< drg/image src="images/under-hood-map.avif" alt="A typical engine bay from above, with the windshield at the top. On the left, from back to front: power steering, coolant and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it." caption="One common layout. Yours will differ, so match the symbol on each cap to the owner's manual before you open it. The wrong fluid in the brakes can make them fail." >}}
+{{< drg/image src="images/under-hood-map.avif" alt="A typical engine bay from above, with the windshield at the top. On the left, from back to front: coolant, power steering and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it." caption="One common layout. Yours will differ, so match the symbol on each cap to the owner's manual before you open it. The wrong fluid in the brakes can make them fail." >}}
 
 {{< drg/image src="images/under-hood-fluids.avif" alt="A labeled under-hood diagram of a typical car engine bay showing the locations of the oil dipstick, coolant reservoir, brake fluid reservoir, power steering reservoir, windshield washer fluid, and battery" >}}
 
