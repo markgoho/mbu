@@ -39,7 +39,7 @@ When you spot one of these, do not just patch it quickly. Ask what caused it.
 
 ### Make a Meaningful Change
 
-You must change at least one rule, mechanic, or objective and explain why. A strong change is tied to an observed problem.
+You must change at least one rule, mechanic, or objective and explain why. Then play the game again and write down whether the change had the effect you expected. A strong change is tied to an observed problem.
 
 For example:
 

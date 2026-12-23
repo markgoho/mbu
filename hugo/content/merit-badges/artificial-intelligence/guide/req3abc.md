@@ -65,7 +65,7 @@ Your alarm clock, calendar reminders, and phone notifications are all automated 
 The barcode scanner at a self-checkout reads a product code and looks up the price in a database. It follows a strict sequence of rules. However, some newer systems add AI features like computer vision to identify items without barcodes.
 
 {{< drg/did-you-know >}}
-The first automatic traffic signal was installed in Cleveland, Ohio, in 1914. It had just two positions — "Stop" and "Move" — and had to be manually operated by a police officer. Fully automated traffic lights came later in the 1920s.
+An early electric traffic signal was installed in Cleveland, Ohio, in 1914. It was not automatic: an officer in a nearby booth switched it by hand between "Stop" and "Move." Fully automated traffic lights came later in the 1920s.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}

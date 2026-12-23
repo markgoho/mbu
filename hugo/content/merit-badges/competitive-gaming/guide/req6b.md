@@ -14,6 +14,10 @@ next_title: "Attend an Esports Event"
 
 This option is about watching like an analyst, not just a fan. Major tournaments for games like *League of Legends*, *Valorant*, and *Counter-Strike* stream live and free on platforms like Twitch and YouTube, and collegiate or scholastic leagues (including some run through PlayVS, which you may have seen back in Req 1c) often stream smaller events too.
 
+{{< drg/safety-first >}}
+Ask your parent or guardian before you watch. Live chat can be rude, and strangers may send you messages or links. You can watch most streams without an account; if you want one, check the site's age rule with your parent first. Check the game's ESRB rating too: *Valorant* is rated T and *Counter-Strike* is rated M.
+{{< /drg/safety-first >}}
+
 {{< drg/checklist title="What to Watch For" subtitle="Take notes on all four categories" >}}
 - **Broadcast production**: How many camera angles or views does the broadcast use? Are there replays, instant analysis, or graphics overlays?
 - **Commentary team**: How do the shoutcasters and analysts explain what's happening to viewers who might not follow every detail?
@@ -24,7 +28,7 @@ This option is about watching like an analyst, not just a fan. Major tournaments
 {{< drg/be-prepared title="If You Can't Find a Live Event" >}}
 - **Step one**: Check tournament organizer channels and official game publisher channels for scheduled broadcasts.
 - **Step two**: Look for collegiate or scholastic league streams — these run more frequently than major international tournaments and are usually easier to catch live.
-- **Step three**: If nothing is live when you're ready to complete this requirement, a full VOD (video-on-demand) replay of a recent event works too, as long as you can still observe the broadcast structure and any archived chat activity.
+- **Step three**: If nothing is live when you're ready to complete this requirement, ask your counselor whether a full replay (VOD) of an event that was streamed live is all right. Choose one that still shows the chat.
 {{< /drg/be-prepared >}}
 
 ## What to Bring

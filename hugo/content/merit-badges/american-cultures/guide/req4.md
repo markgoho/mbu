@@ -59,10 +59,10 @@ These examples are here to spark your thinking — not to be your answers. Use t
 
 **Civil rights:** Fred Korematsu, a Japanese American civil rights activist, defied the forced internment of Japanese Americans during World War II. He took his case to the Supreme Court, and although he lost in 1944, his conviction was overturned decades later. He received the Presidential Medal of Freedom in 1998.
 
-**Innovation:** Nikola Tesla, a Serbian Orthodox Christian immigrant from Croatia, invented the alternating current (AC) electrical system that powers virtually every home and business in America today. His work made modern electricity possible.
+**Innovation:** Nikola Tesla, a Serbian Orthodox Christian immigrant from Croatia, invented a motor and a system of generators that ran on alternating current (AC). His patents helped make AC the kind of electricity that powers homes and businesses in America today.
 
 {{< drg/did-you-know >}}
-The first self-made female millionaire in American history was Madam C.J. Walker, an African American entrepreneur who built a hair care empire in the early 1900s. She used her wealth to support Black communities, fund scholarships, and advocate for anti-lynching legislation.
+Madam C.J. Walker is often called the first self-made female millionaire in American history. She was an African American entrepreneur who built a hair care empire in the early 1900s. She used her wealth to support Black communities, fund scholarships, and advocate for anti-lynching legislation.
 {{< /drg/did-you-know >}}
 
 ### What to Include in Your Presentation

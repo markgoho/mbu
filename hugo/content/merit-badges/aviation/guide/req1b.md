@@ -42,7 +42,7 @@ Why it matters: Everything in modern aviation traces back to this moment. The Wr
 
 On May 20–21, 1927, Charles Lindbergh flew solo from New York to Paris in the *Spirit of St. Louis*, covering 3,610 miles in 33.5 hours without stopping. He had no copilot, no radio, and at times he could barely stay awake.
 
-Why it matters: Lindbergh's flight captured the world's imagination and proved that long-distance air travel was practical. Investment in aviation exploded afterward, leading to the first commercial airlines.
+Why it matters: Lindbergh's flight captured the world's imagination and proved that long-distance air travel was practical. Investment in aviation exploded afterward, and the young airlines grew quickly.
 
 ### 3. Breaking the Sound Barrier (1947)
 
@@ -51,7 +51,7 @@ On October 14, 1947, U.S. Air Force Captain Chuck Yeager flew the Bell X-1 rocke
 Why it matters: Yeager's flight opened the door to supersonic aviation and, eventually, to the space program. It proved that the laws of physics could be worked with, not just feared.
 
 {{< drg/did-you-know >}}
-When Chuck Yeager broke the sound barrier, the flight was classified as top secret. The public did not learn about it until months later. Yeager had actually broken two ribs in a horse-riding accident the night before — and he flew anyway.
+When Chuck Yeager broke the sound barrier, the flight was classified as top secret. The public did not learn about it until months later. Yeager had actually broken two ribs in a horse-riding accident shortly before the flight. He hid the injury so he wouldn't be grounded.
 {{< /drg/did-you-know >}}
 
 ### Other Notable Moments Worth Knowing

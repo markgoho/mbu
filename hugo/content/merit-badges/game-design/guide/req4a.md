@@ -33,6 +33,10 @@ Kickball works because changing the number of bases or outs would matter. A card
 - **Record first impressions**: What do players expect before the game begins?
 {{< /drg/checklist >}}
 
+{{< drg/safety-first >}}
+If you pick a sport or playground game, check that Scouting allows it. The Guide to Safe Scouting does not allow games in which players throw or shoot things at each other, such as dodgeball. Your rule changes must not add that either.
+{{< /drg/safety-first >}}
+
 ### Keep the Summary Brief but Clear
 
 Your summary does not need every tiny rule. It should cover the main loop of play. In other words, what do players do again and again until the game ends?

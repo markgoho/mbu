@@ -33,8 +33,10 @@ FTC is another FIRST program, generally for middle school and high school studen
 | Competition | Type of competition | Typical age group | Time commitment | Team size / scale |
 |---|---|---|---|---|
 | FIRST Robotics Competition | Large field game with custom-built robots | High school | High during season | Often large teams |
-| VEX Robotics Competition | Repeated match play with compact robots | Elementary through high school divisions | Moderate to high | Small to medium teams |
+| VEX V5 Robotics Competition | Repeated match play with compact robots | Middle school and high school (VEX IQ is for younger students) | Moderate to high | Small to medium teams |
 | FIRST Tech Challenge | Medium-scale field competition with smaller robots | Middle school and high school | Moderate to high | Small to medium teams |
+
+The requirement also asks **how many teams** are involved. That number changes every season, so look it up on each competition's website and write down the season it is for.
 
 ## What each one teaches
 

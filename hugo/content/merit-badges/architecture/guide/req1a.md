@@ -15,6 +15,8 @@ next_title: "Historical Achievement"
 
 This requirement is your chance to become an architectural detective. You are going to walk through your community — your town, your neighborhood, your downtown — and really *look* at the buildings around you. Not just glance at them, but study them. What shapes do you see? What materials were used? How old does the building look?
 
+Tour with a buddy or an adult, and tell your parent or guardian where you will be. Look from the sidewalk, never from the street, and don't go onto private property or into empty buildings.
+
 Before you head out, grab a notebook (or your phone for notes), a pencil, and a sketchbook. You will want to record what you find.
 
 {{< drg/tip >}}

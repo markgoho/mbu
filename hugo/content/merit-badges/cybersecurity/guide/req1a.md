@@ -18,7 +18,7 @@ Before diving into firewalls and encryption, you need to understand the most bas
 You might think, "I already know not to talk to strangers online." But digital safety goes far beyond that. The video covers situations that are genuinely tricky — moments where the right choice is not always obvious. What do you do when someone you have been chatting with online for months asks to meet in person? What about when a friend shares someone else's embarrassing photo in a group chat? These gray areas are where real digital safety skills matter.
 
 {{< drg/safety-first >}}
-Watch this video with your parent or guardian as required. This is not just a rule — it is a chance to have an honest conversation about online situations you might face. Your parent or guardian can share their perspective, and you can ask questions in a safe setting.
+You need your parent or guardian's permission to view this video. It is a good idea to watch it together: it is a chance to have an honest conversation about online situations you might face. Your parent or guardian can share their perspective, and you can ask questions in a safe setting.
 {{< /drg/safety-first >}}
 
 ## Key Concepts to Watch For

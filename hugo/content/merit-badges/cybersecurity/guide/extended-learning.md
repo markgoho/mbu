@@ -74,16 +74,16 @@ Bug bounties are built on the principle of **responsible disclosure** — the et
 
 ### Getting Started
 
-You do not need to be an expert to start. Many bug bounty platforms have beginner programs with reduced scope and guided tutorials. Combined with CTF experience from [Req 8](/merit-badges/cybersecurity/guide/req8/), you can start developing the skills to earn rewards while making the internet safer for everyone.
+You do not need to be an expert to start. Get your parent or guardian's permission first, read each program's age rules, and test only what the scope allows: testing anything else can be a crime. Combined with CTF experience from [Req 8](/merit-badges/cybersecurity/guide/req8/), you can start developing the skills to earn rewards while making the internet safer for everyone.
 
 ## E. Real-World Experiences
 
 {{< drg/checklist title="Experiences to Seek Out" subtitle="Hands-on opportunities to build cybersecurity skills" >}}
-- CyberPatriot competition: Join or form a team through your school or troop. The national competition runs October–March with regional and national finals.
+- CyberPatriot competition: Join or form a team through your school or troop. Online rounds run from about October to January, with national finals in March.
 - picoCTF challenges: Work through the free online challenges at picoctf.org. Start with the "General Skills" and "Cryptography" categories.
 - Local cybersecurity meetups: Many cities have cybersecurity user groups that welcome students. Search Meetup.com for "cybersecurity" or "infosec" in your area.
 - College cybersecurity programs: Visit a university's cybersecurity lab or attend an open house. Many schools offer summer camps or workshops for high school students.
-- GenCyber camps: Free summer cybersecurity camps funded by the NSA and NSF, available at universities across the country. Search "GenCyber" for locations near you.
+- GenCyber camps: Free summer cybersecurity camps funded by the NSA at some universities. Funding changes from year to year, so search "GenCyber" to see whether there is one near you.
 {{< /drg/checklist >}}
 
 ## F. Organizations
@@ -111,7 +111,7 @@ You do not need to be an expert to start. Many bug bounty platforms have beginne
 {{< drg/external-link
     title="SANS Institute"
     url="https://www.sans.org/"
-    description="The world's largest cybersecurity training organization. Offers CyberStart, a free program for high school students to develop security skills through guided challenges." >}}
+    description="A large cybersecurity training organization, with free resources for beginners." >}}
 
 {{< drg/external-link
     title="ISC² (International Information System Security Certification Consortium)"

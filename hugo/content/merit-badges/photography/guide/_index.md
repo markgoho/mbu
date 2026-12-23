@@ -52,7 +52,7 @@ Documentary photography shows real events, places, and people. Instead of stagin
 Nature photography can include landscapes, weather, plants, insects, and animals. It rewards patience and observation. Often the goal is not just to show what was there, but to show scale, mood, color, or behavior in a way someone else can feel.
 
 {{< drg/safety-first >}}
-When photographing outdoors, protect yourself before you protect the shot. Watch your footing, respect weather, stay clear of cliffs and water hazards, and never approach wildlife so closely that you put yourself or the animal at risk.
+When photographing outdoors, protect yourself before you protect the shot. Watch your footing, respect weather, stay clear of cliffs and water hazards, and stay well back from wildlife. Many national parks require at least 25 yards from most animals and 100 yards from bears and wolves.
 {{< /drg/safety-first >}}
 
 ### Sports and Action Photography

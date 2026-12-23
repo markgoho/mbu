@@ -63,7 +63,7 @@ These terms describe whether workers at a particular workplace are required to j
 - **Union shop** — Workers must join the union (or at least pay dues) within a certain period after being hired. The idea is that since all workers benefit from the union's negotiations, all workers should contribute.
 - **Open shop** — Workers can choose whether or not to join the union. They are not required to pay dues, even though they still benefit from the contract the union negotiated.
 
-This is one of the most debated topics in labor law. Some states have "right-to-work" laws that prohibit union shops, meaning no worker can be required to join a union or pay dues as a condition of employment.
+This is one of the most debated topics in labor law. Some states have "right-to-work" laws that prohibit union shops, meaning no worker can be required to join a union or pay dues as a condition of employment. Government workers in every state have had that same choice since a 2018 Supreme Court ruling, *Janus v. AFSCME*.
 
 {{< drg/tip >}}
 When discussing union shops and open shops with your counselor, try to explain the arguments on both sides. Supporters of union shops say that everyone should pay their fair share. Supporters of open shops say that workers should have the freedom to choose. Understanding both perspectives shows real depth of knowledge.
@@ -103,7 +103,7 @@ Both strikes and lockouts are last-resort measures. They hurt both sides and are
 
 {{< drg/be-prepared title="When Negotiations Break Down" >}}
 Imagine you are a union member and contract talks have stalled. Your union is considering a strike. Here is how the process typically works:
-- **Step one**: The union holds a vote among its members. A majority must approve the strike.
+- **Step one**: The union holds a vote among its members. Each union's own rules say how many must vote yes.
 - **Step two**: The union gives formal notice to the employer and sometimes to a federal mediator.
 - **Step three**: Workers walk off the job and often form picket lines outside the workplace.
 - **Step four**: Negotiations continue, often with greater urgency, until a new agreement is reached.

@@ -40,7 +40,7 @@ Before you start rewriting, read the passage out loud at least twice. Hearing th
 - **Right to alter or abolish:** If a government stops protecting people's rights, the people have the right to change it or replace it.
 
 {{< drg/did-you-know >}}
-Jefferson originally wrote "the pursuit of property" instead of "the pursuit of happiness." The change was deliberate — the founders wanted to express something bigger than just owning land.
+You may hear that Jefferson first wrote "the pursuit of property." He did not. His rough draft already said "the pursuit of happiness." The mix-up comes from John Locke, an English thinker who wrote about the rights of "life, liberty, and estate" almost 90 years earlier.
 {{< /drg/did-you-know >}}
 
 ## Tips for Rewriting

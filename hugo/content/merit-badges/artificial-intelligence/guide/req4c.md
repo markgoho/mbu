@@ -68,13 +68,11 @@ To give you inspiration, here are some principles from real-world AI ethics guid
 
 ### Google's AI Principles (Summarized)
 
-1. Be socially beneficial
-2. Avoid creating or reinforcing unfair bias
-3. Be built and tested for safety
-4. Be accountable to people
-5. Incorporate privacy design principles
-6. Uphold high standards of scientific excellence
-7. Be made available for uses that accord with these principles
+Google first published its principles in 2018 and rewrote them in 2025. The current version has three parts:
+
+1. **Bold innovation** — build AI that helps people, when the likely benefits are much greater than the risks
+2. **Responsible development and deployment** — test for safety, keep human oversight, reduce unfair bias, and respect privacy
+3. **Collaborative progress, together** — make tools that help others, and work with researchers, governments, and communities
 
 ### The EU AI Act (Summarized Core Ideas)
 

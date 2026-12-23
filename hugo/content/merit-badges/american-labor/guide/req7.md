@@ -81,7 +81,7 @@ The requirement specifically asks you to summarize the basic rights and responsi
 - Hire, promote, and manage employees
 - Set reasonable workplace rules and expectations
 - Make business decisions about products, services, and operations
-- Discipline or terminate employees for legitimate cause
+- Discipline or fire employees. In most states an employer can end a job at any time, but never for an illegal reason, such as discrimination. A union contract often requires a good reason
 
 **Responsibilities:**
 - Provide a safe workplace (OSHA requirements)
@@ -96,7 +96,7 @@ The requirement specifically asks you to summarize the basic rights and responsi
 - A safe and healthy workplace
 - Fair wages and overtime pay as required by law
 - Freedom from discrimination and harassment
-- The right to organize and join a union (NLRA)
+- The right to organize and join a union (the NLRA covers most private-sector workers, but not farmworkers or government workers, who may have rights under other laws)
 - The right to report violations without retaliation
 
 **Responsibilities:**

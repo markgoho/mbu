@@ -62,10 +62,6 @@ Then suggest at least one more change. A thoughtful improvement idea shows that 
 A useful reflection sentence is: “The players reacted most strongly to ____, which showed me that ____.” That helps connect observation to design learning.
 {{< /drg/tip >}}
 
-{{< drg/external-link
-    title="NPR — How Game Designers Use Playtesting"
-    url="https://www.npr.org/"
-    description="General reporting on game design often highlights the role of testing, feedback, and revision in making games better." >}}
 
 You have now completed the full design cycle. The last requirement lets you explore real people who teach or work in the field.
 

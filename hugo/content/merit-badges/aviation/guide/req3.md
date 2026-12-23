@@ -43,6 +43,8 @@ Every flight begins on the ground with a **preflight inspection** — a careful,
 - Contact a local flight school, flying club, or a pilot you know. Most flight schools are happy to let a Scout participate in a preflight with an instructor present.
 - The EAA (Experimental Aircraft Association) Young Eagles program is another great resource — volunteer pilots often welcome Scouts.
 
+**Stay safe on the ramp:** Stay with the pilot or instructor the whole time. Keep well away from propellers and rotors, even when they are still, because an engine can start if a propeller is moved. Let the pilot check the propeller and drain the fuel samples while you watch. Keep clear of jet intakes and exhaust.
+
 **What a preflight inspection covers:**
 
 {{< drg/checklist title="Typical Preflight Checklist" subtitle="Items checked during a walk-around of a single-engine airplane" >}}

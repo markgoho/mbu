@@ -26,6 +26,8 @@ This could include:
 
 The key is that the person helps learners build game development skills in an organized teaching setting.
 
+Tell your parent or guardian before you set up the meeting, and have them or another adult they approve there with you, in person or online.
+
 ### Skills Educators Often Emphasize
 
 Most educators highlight a blend of creative, technical, and teamwork skills. Common examples include:

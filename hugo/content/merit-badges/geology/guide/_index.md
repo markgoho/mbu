@@ -56,7 +56,7 @@ Almost every object in a classroom depends on geology somewhere along the way. T
 Environmental geologists study hazards and resources that affect people directly, such as erosion, sinkholes, contaminated groundwater, and unstable slopes. Engineering geologists help decide whether the ground beneath a building, bridge, or highway is strong and safe enough for construction.
 
 {{< drg/safety-first >}}
-Geology often happens outdoors around loose rock, steep slopes, water, road cuts, and active industrial sites. Never climb unstable outcrops, collect specimens where it is not allowed, or enter quarries, stream channels, or work sites without permission and adult supervision.
+Geology often happens outdoors around loose rock, steep slopes, water, road cuts, and active industrial sites. Never climb unstable outcrops, collect specimens where it is not allowed, or enter quarries, stream channels, or work sites without permission and adult supervision. **Never go into an old or abandoned mine, or swim in an old quarry.** They kill people through falls into hidden shafts, deadly gases you cannot smell, cave-ins, old explosives, and drowning.
 {{< /drg/safety-first >}}
 
 ### Paleontology and Fossil Studies

@@ -57,7 +57,7 @@ The FLSA requires that most workers who work more than 40 hours in a week receiv
 The FLSA set limits on when and how many hours minors can work, and it banned children from working in dangerous occupations. Before this law, it was common for children as young as ten to work long hours in factories, mines, and mills.
 
 {{< drg/tip >}}
-The FLSA affects you directly. If you have a part-time job, the hours you are allowed to work and the minimum you are paid are determined by this law. If you are under 16, there are strict limits on how many hours you can work during the school year.
+The FLSA affects you directly. If you have a part-time job, the hours you are allowed to work and the minimum you are paid are determined by this law. If you are 14 or 15, there are strict limits on how many hours, and how late, you can work. Until you turn 18, you may not do jobs the government lists as hazardous, such as roofing or running a meat slicer or forklift. Your state may have stricter rules.
 {{< /drg/tip >}}
 
 ---
@@ -78,7 +78,7 @@ The **Occupational Safety and Health Act** of 1970 created the **Occupational Sa
 Before OSHA, workplace safety was largely up to individual employers. The results were often tragic — thousands of workers died on the job each year, and many more were seriously injured. Since OSHA was created, workplace fatalities have dropped by more than 60%, even as the workforce has grown significantly.
 
 {{< drg/safety-first >}}
-Every worker has the right to a safe workplace. If you ever feel unsafe at a job — whether it is a summer position, a part-time retail job, or volunteer work — you have the right to speak up. OSHA protects workers who report safety concerns from being punished by their employers.
+Every worker has the right to a safe workplace. If you ever feel unsafe at a job — whether it is a summer position or a part-time retail job — stop, speak up, and tell your parent or guardian. The law protects workers who report safety concerns to OSHA from being punished by their employers. If you are a volunteer, the same law may not cover you, but you should still speak up and leave if something is unsafe.
 {{< /drg/safety-first >}}
 
 ---
@@ -99,7 +99,8 @@ Under FMLA, eligible employees can take up to **12 weeks of unpaid leave** per y
 ### Key Rules
 
 - The law applies to employers with 50 or more employees.
-- The employee must have worked for the employer for at least 12 months.
+- The employee must have worked for the employer for at least 12 months, and for at least 1,250 hours in the past 12 months.
+- The employer must have at least 50 employees within 75 miles of where the employee works.
 - The employer must hold the employee's job (or an equivalent one) while they are on leave.
 - The leave is **unpaid** — the law does not require employers to pay wages during leave, though some employers choose to.
 

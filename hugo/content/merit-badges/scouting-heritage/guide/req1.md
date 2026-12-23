@@ -34,7 +34,7 @@ Baden-Powell originally wrote *Aids to Scouting* as a military training manual. 
 
 ## Scouting Comes to America
 
-The most famous version of the story involves **William D. Boyce**, an American newspaper publisher who got lost in London fog in 1909. A boy — an unknown Scout — guided him to his destination and refused a tip, saying a Scout does not accept payment for a Good Turn. Impressed, Boyce learned about Scouting and incorporated the Boy Scouts of America (BSA) on February 8, 1910.
+The most famous version of the story involves **William D. Boyce**, an American newspaper publisher who got lost in London fog in 1909. A boy — an unknown Scout — guided him to his destination and refused a tip, saying a Scout does not accept payment for a Good Turn. Some details of the story, including the fog, may have been added later. Impressed, Boyce learned about Scouting and incorporated the Boy Scouts of America (BSA) on February 8, 1910.
 
 But Scouting's American roots go deeper. **Daniel Carter Beard** had already founded the Sons of Daniel Boone (1905), and **Ernest Thompson Seton** had created the Woodcraft Indians (1902) — both youth programs with ideas very similar to Scouting. When the BSA was formed, Beard and Seton brought their organizations into the new movement, and both served as early leaders. You will learn more about these men in [Requirement 2a](/merit-badges/scouting-heritage/guide/req2a/).
 

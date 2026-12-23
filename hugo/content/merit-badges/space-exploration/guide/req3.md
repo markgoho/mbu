@@ -15,7 +15,14 @@ next_title: "Rockets, Orbits, and Images"
 This is a hybrid requirement. You are not only naming rocket parts — you are building or modeling a rocket, launching and recovering it when allowed, and showing that you understand how every major piece contributes to safe flight. Think of the rocket as a team: each part has a job, and the flight only works when those jobs fit together.
 
 {{< drg/safety-first >}}
-Follow the National Association of Rocketry safety code and all local rules every time. Launch only in an approved area, use the recommended engine for the kit, keep spectators back, and never try to modify motors or igniters. Everyone at the launch wears eye protection, because exhaust and small bits can fly through the air.
+Follow the National Association of Rocketry safety code and all local rules every time. Launch only in an approved area, use the recommended engine for the kit, keep spectators back, and never try to modify motors or igniters. Everyone at the launch wears eye protection, because exhaust and small bits can fly through the air. The code also says:
+
+- **Stand back.** At least 15 feet for a D engine or smaller, and 30 feet for anything larger. Count down out loud, and make sure everyone is watching.
+- **Misfire?** Take out the safety key or disconnect the battery, then wait **60 seconds** after the last try before anyone walks up.
+- **Pick a safe day and place.** No wind over 20 miles per hour, no launching into clouds or near airplanes, and no dry grass near the pad.
+- **Protect your eyes from the launch rod.** Cap the end or keep it above eye level, and point it within 30 degrees of straight up.
+- **Pack flame-resistant wadding** to protect the parachute or streamer.
+- **Let it go** if it lands in power lines, a tall tree, or another dangerous place.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link

@@ -51,7 +51,7 @@ Your counselor wants to hear your opinion on the museum's role in Scouting. Thin
 4. **Connecting generations.** How does the museum link today's Scouts to the millions who came before them?
 
 {{< drg/tip >}}
-If you cannot visit in person, the virtual tour of the Philmont museum (linked below) is an excellent alternative. Take notes as you explore the virtual exhibits just as you would during an in-person visit — your counselor will expect the same depth of reflection either way.
+If you cannot visit in person, the virtual tour of the Philmont museum (linked below) is a great help, along with writing to the museum. Ask your counselor before you count on the tour alone. Take notes as you explore the virtual exhibits just as you would during an in-person visit — your counselor will expect the same depth of reflection either way.
 {{< /drg/tip >}}
 
 ## Official Resources

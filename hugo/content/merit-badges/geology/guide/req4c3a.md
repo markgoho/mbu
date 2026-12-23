@@ -37,7 +37,9 @@ Try to include variety. A collection with ten different-looking pieces is good, 
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Collect only where you have permission and where it is safe. Never hammer unstable outcrops, enter active quarries without approval, or remove specimens from protected lands.
+Collect only where you have permission and where it is safe. Never hammer unstable outcrops, enter active quarries without approval, or remove specimens from protected lands. **Stay out of old and abandoned mines**, even just inside the entrance. When anyone nearby is hammering rock, wear safety glasses, because chips fly. Use a rock hammer, not a carpenter's hammer, and never dig a tunnel or a deep hole.
+
+Collecting is not allowed in national parks. On many Bureau of Land Management lands, you may pick up small amounts of common rocks and minerals for your own use, but some areas are closed and mining claims belong to someone else. Call the local office first.
 {{< /drg/safety-first >}}
 
 ## Official Resources

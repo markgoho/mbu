@@ -27,14 +27,15 @@ Pulling arrows from a target might seem simple, but doing it wrong can result in
 
 Follow these steps to pull each arrow safely:
 
-1. **Check behind you** to make sure no one is standing directly behind you where the arrow will come out.
-2. **Place one hand flat against the target face** near the arrow to brace it. This keeps the target from tearing and gives you control.
-3. **Grip the arrow shaft close to the target** with your other hand. Grip it firmly but do not squeeze so hard that you bend the shaft.
-4. **Pull the arrow straight back** in the same direction it went in. Twisting or angling the arrow can bend or break the shaft and damage the target.
-5. **Place the arrow in your quiver** immediately after pulling it. Do not carry loose arrows in your hand — they can poke you or someone nearby.
+1. **Take turns.** Only one archer at a time pulls arrows from a target. Everyone else waits 6 feet back. Stand to the side of the arrows, never in line with them.
+2. **Check behind you** to make sure no one is standing directly behind you where the arrow will come out.
+3. **Place one hand flat against the target face** near the arrow to brace it. This keeps the target from tearing and gives you control.
+4. **Grip the arrow shaft close to the target** with your other hand. Grip it firmly but do not squeeze so hard that you bend the shaft.
+5. **Pull the arrow straight back** in the same direction it went in. Twisting or angling the arrow can bend or break the shaft and damage the target.
+6. **Place the arrow in your quiver** after pulling it. If you must carry arrows in your hands, cover the points with one hand and hold the arrows near the fletching with the other.
 
 {{< drg/safety-first >}}
-If an arrow has passed through the target, do not try to push it back. Pull it out from the back side in the direction the point is facing. Pushing a broadhead or field point backward through the target can damage both the arrow and the target.
+If an arrow has passed through the target, do not try to push it back. Pull it out from the back side in the direction the point is facing. Pushing an arrow backward through the target can damage both. If you must go behind a target where others cannot see you, first stick an arrow in the top of the target with the fletching up. That warns other archers that you are there.
 {{< /drg/safety-first >}}
 
 ### Handling Stuck Arrows
@@ -42,7 +43,6 @@ If an arrow has passed through the target, do not try to push it back. Pull it o
 Sometimes an arrow buries deep into the target and does not want to come out. Here is what to do:
 
 - **Do not yank it.** Jerking a stuck arrow can snap the shaft and send the back half flying toward your face.
-- **Try twisting it gently** while pulling straight back. A slight rotation can break the suction that holds the point in the foam or straw.
 - **Ask for help** from the range officer or an experienced archer if you cannot get it out. Many ranges keep a small tool called an arrow puller — a rubber grip pad that gives you extra traction on the shaft.
 
 {{< drg/tip >}}

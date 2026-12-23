@@ -69,6 +69,8 @@ Include:
 - labels showing the new feature
 - notes explaining what the improved part does
 
+This requirement asks for a sketch, not a rebuild. Never change a real stove, fuel canister, lantern, or battery to try your idea. That can cause a fire or an explosion.
+
 You can draw the original and improved versions side by side if that helps. A comparison sketch often makes your thinking easier to explain to your counselor.
 
 {{< drg/image src="images/original-vs-improved-camping-product-sketch.avif" alt="Side-by-side sketch showing an original camping lantern and an improved version with a larger raised button" >}}

@@ -48,7 +48,7 @@ Here are careers that directly use drafting skills and knowledge. Choose three t
 **BIM Manager** — Oversees Building Information Modeling processes for construction firms. A growing career that combines drafting, technology, and project management.
 
 {{< drg/did-you-know >}}
-According to the U.S. Bureau of Labor Statistics, the median annual wage for drafters in 2023 was around $60,000, with experienced drafters in specialized fields like aerospace or electrical earning significantly more. Many drafting careers require only a two-year associate degree to get started — not a four-year bachelor's degree.
+According to the U.S. Bureau of Labor Statistics, the median pay for drafters in 2025 was $68,090 a year. That means half earned more and half earned less. Beginners usually start lower. Many drafting careers require only a two-year associate degree to get started — not a four-year bachelor's degree.
 {{< /drg/did-you-know >}}
 
 ## Step 2: Research One Career in Depth

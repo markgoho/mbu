@@ -40,7 +40,7 @@ American labor law is built on a handful of landmark federal laws that you shoul
 
 **The Taft-Hartley Act (1947)** — Passed over President Truman's veto, this law restricted some union activities. It banned closed shops (where you must be a union member *before* being hired), allowed states to pass right-to-work laws, and gave the president the power to intervene in strikes that threaten national safety. Unions criticized it as anti-labor; business groups praised it as restoring balance.
 
-**The Civil Rights Act (1964)** — Title VII of this landmark law prohibits employment discrimination based on race, color, religion, sex, or national origin. It created the Equal Employment Opportunity Commission (EEOC) to enforce these protections. Later amendments added protections based on age, disability, and other characteristics.
+**The Civil Rights Act (1964)** — Title VII of this landmark law prohibits employment discrimination based on race, color, religion, sex, or national origin. It created the Equal Employment Opportunity Commission (EEOC) to enforce these protections. Other laws came later and added protections based on age (1967) and disability (1990).
 
 **The Occupational Safety and Health Act (1970)** — This law created OSHA and established the principle that every worker has the right to a workplace free from recognized hazards. OSHA sets and enforces safety standards and investigates workplace accidents.
 
@@ -76,7 +76,7 @@ The core principle remains the same as it was in the 1800s: workers are stronger
 
 ### F. Organizations
 
-{{< drg/org-card name="AFL-CIO" description="The largest federation of unions in the United States, representing over 60 national and international unions and more than 12 million workers." url="https://aflcio.org/" >}}
+{{< drg/org-card name="AFL-CIO" description="The largest federation of unions in the United States, representing 65 national and international unions and nearly 15 million workers." url="https://aflcio.org/" >}}
 
 {{< drg/org-card name="U.S. Department of Labor" description="The federal agency responsible for occupational safety, wage and hour standards, unemployment insurance, and other worker protections." url="https://www.dol.gov/" >}}
 

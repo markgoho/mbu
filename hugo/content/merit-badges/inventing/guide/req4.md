@@ -36,7 +36,7 @@ If an invention could hurt people when used incorrectly, safety instructions, ad
 
 An invention does not have to be patented to change society. Some useful ideas spread through open sharing, workplace improvements, community innovation, or small businesses that never pursued formal patents. Sometimes the inventor chose not to patent the idea. Sometimes the idea was too local, too simple, too expensive to patent, or better shared freely.
 
-When you pick an unpatented invention to discuss, focus on its impact. Maybe it improved camp organization, made a classroom more efficient, helped a family member with daily tasks, or created a safer way to do a job.
+When you pick an unpatented invention to discuss, focus on its impact. The requirement asks about its impact on **society**, so pick one that reached many people. The World Wide Web is a good example. In 1993 the lab where it was invented, CERN, let everyone use it for free, and it changed how the world shares information.
 
 {{< drg/checklist title="How to talk about an unpatented invention" subtitle="Organize your discussion around impact" >}}
 
@@ -59,7 +59,7 @@ You can deepen this requirement by thinking through questions like these:
 There may not be one perfect answer to every question. What matters is that you think carefully and explain your reasoning.
 
 {{< drg/tip >}}
-A strong example for the second half of this requirement is often a small-scale invention or improvement you have seen in real life. Counselors usually appreciate concrete examples more than vague ones.
+Be concrete. Name the invention, who made it, and one clear way it changed life for many people.
 {{< /drg/tip >}}
 
 This requirement connects to [Req 9](/merit-badges/inventing/guide/req9/), where you will think about the character traits inventors need. Responsibility is one of them. Good inventors do not just make new things. They think about the effect those things will have on real people.

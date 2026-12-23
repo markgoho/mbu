@@ -22,7 +22,10 @@ Etiquette can vary by nation, organizer, and event, so read the event informatio
 {{< drg/checklist title="Guest etiquette at a Native gathering" subtitle="Follow local rules first if they differ" >}}
 - **Listen to the announcer.** Public instructions often explain when visitors may enter, sit, stand, or take photos.
 - **Ask before photographing people.** Some events welcome it in certain moments, while others limit it.
-- **Do not touch regalia, drums, or display items** unless you are invited.
+- **Stand when asked.** At a powwow, guests usually stand for the Grand Entry, flag songs, and honor songs. The announcer will say when to stand and when to take off your hat.
+- **Stay out of the dance circle** unless the announcer invites guests to join.
+- **Never pick up a fallen feather.** It may be an eagle feather, which is sacred. Do not touch it or photograph it. Tell event staff right away.
+- **Do not touch regalia, drums, or display items** unless you are invited. Say "regalia," not "costume."
 - **Dress neatly and act respectfully.** This is not the place for jokes, costumes, or pretending to imitate what you see.
 - **Support respectfully.** If there are vendors, artists, or food booths, treat them the way you would want your own community treated.
 {{< /drg/checklist >}}
@@ -45,7 +48,7 @@ The last question matters most. Your discussion with your counselor should make 
     url="https://www.youtube.com/watch?v=N2CmYbpjIz8" >}}
 
 {{< drg/safety-first >}}
-If the event is crowded, outdoors, or very hot, take normal outing precautions. Stay with your group, keep track of meeting points, drink water, and follow all event staff instructions. Respectful behavior includes basic personal responsibility.
+Get your parent or guardian's permission, and go with them or another trusted adult. If the event is crowded, outdoors, or very hot, take normal outing precautions. Stay with your group, keep track of meeting points, drink water, and follow all event staff instructions. Respectful behavior includes basic personal responsibility.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

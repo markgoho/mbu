@@ -26,7 +26,7 @@ Frederick Russell Burnham (1861-1947) was an American-born frontiersman, militar
 - **Promoting Scouting in America:** After the BSA was founded, Burnham became one of its earliest and most visible supporters. He served on the BSA's National Council and used his fame to promote Scouting to the American public.
 
 {{< drg/did-you-know >}}
-Burnham's life reads like an adventure novel. He survived ambushes, tracked enemies through dense bush at night, and once swam across a crocodile-infested river to deliver a message. Baden-Powell later said that Burnham was the ideal example of the kind of resourceful, observant person Scouting should produce.
+Burnham's life reads like an adventure novel. He told his own story in a book called *Scouting on Two Continents* (1926). It was a time of war over land that already belonged to other people, in both the American West and Africa. Think about how the Native and African people he fought against would tell it.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Summary

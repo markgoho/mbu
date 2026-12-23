@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/scouting-heritage/guide/req9b/"
-prev_title: "Req 9b — Explore Scouting Volunteering"
+prev_title: "Req 9b — Serve as a Scouting Volunteer"
 next: "/merit-badges/scouting-heritage/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

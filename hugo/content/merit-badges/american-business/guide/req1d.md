@@ -29,7 +29,7 @@ As factories spread during the Industrial Revolution, working conditions got wor
 
 Several major unions formed during this period:
 
-- The **Knights of Labor** (1869) was one of the first national unions. It welcomed workers of all trades, races, and genders — unusual for the time.
+- The **Knights of Labor** (1869) was one of the first national unions. It welcomed workers of many trades, and it took in women and Black workers — unusual for the time. But it shut out Chinese workers and pushed for laws to keep them out of the country.
 - The **American Federation of Labor (AFL)** (1886), led by Samuel Gompers, focused on skilled workers and fought for higher wages, shorter hours, and better conditions through collective bargaining.
 
 This era was marked by intense conflict. Strikes sometimes turned violent. The **Pullman Strike** of 1894 shut down railroad traffic across the country. The **Triangle Shirtwaist Factory fire** of 1911, which killed 146 workers (mostly young immigrant women), exposed horrific safety conditions and led to major reforms.
@@ -80,8 +80,8 @@ The best outcomes happen when both sides approach the table with respect and a w
 
 Here are several major unions currently active in the United States. You need to identify at least two for this requirement:
 
-- **AFL-CIO (American Federation of Labor and Congress of Industrial Organizations)** — The largest federation of unions in the U.S., representing over 12.5 million workers across dozens of unions in construction, education, healthcare, public service, and more.
-- **SEIU (Service Employees International Union)** — Represents about 2 million workers in healthcare, public services, and property services. It is one of the fastest-growing unions in the country.
+- **AFL-CIO (American Federation of Labor and Congress of Industrial Organizations)** — The largest federation of unions in the U.S., representing nearly 15 million workers across 65 unions in construction, education, healthcare, public service, and more.
+- **SEIU (Service Employees International Union)** — Represents about 2 million workers in healthcare, public services, and property services. It is part of the AFL-CIO.
 - **NEA (National Education Association)** — The largest labor union in the United States by membership, representing about 3 million teachers and education professionals.
 - **Teamsters (International Brotherhood of Teamsters)** — Represents about 1.3 million workers in trucking, freight, warehousing, and other industries.
 - **UAW (United Auto Workers)** — Represents workers in the automobile, aerospace, and agricultural equipment industries.

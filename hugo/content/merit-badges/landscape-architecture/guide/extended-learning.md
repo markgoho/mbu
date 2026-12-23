@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/landscape-architecture/guide/req5/"
-prev_title: "Req 5 — Exploring Landscape Architecture Careers"
+prev_title: "Exploring Landscape Architecture Careers"
 ---
 
 ## A. Congratulations

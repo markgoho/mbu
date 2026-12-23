@@ -71,7 +71,7 @@ Good Gothic lettering comes down to consistent habits:
 {{< drg/image src="images/single-stroke-letters.avif" alt="The capital letters A to Z and the numbers 0 to 9 in single-stroke vertical Gothic lettering, between guidelines" caption="Every letter fills the space between two guidelines, and every line has the same thickness." >}}
 
 {{< drg/did-you-know >}}
-Before the invention of CAD, government agencies like NASA and the U.S. Army Corps of Engineers required all engineering drawings to use single-stroke Gothic lettering. Military standard MIL-STD-100 specified exact letter proportions, stroke sequences, and minimum heights. A drafter who could not letter neatly was considered unqualified for the job.
+Before CAD, every note and number on a drawing was lettered by hand, so neat lettering was a basic job skill for drafters. A 3 that looked like an 8 could mean a part cut to the wrong size.
 {{< /drg/did-you-know >}}
 
 ## Practice Before the Final Sheet

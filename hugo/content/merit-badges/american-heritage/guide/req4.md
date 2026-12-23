@@ -34,7 +34,7 @@ A property becomes eligible for the National Register if it meets at least one o
 3. **Distinctive design or construction** — architectural significance
 4. **Potential to yield important information** — archaeological significance
 
-The property must also generally be at least 50 years old, though exceptions exist for properties of exceptional importance.
+The property must also still look much the way it did in its important years (this is called **integrity**). It must generally be at least 50 years old, though exceptions exist for properties of exceptional importance.
 
 {{< drg/external-link
     title="National Register of Historic Places — Search by Location"

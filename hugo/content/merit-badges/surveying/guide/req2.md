@@ -64,7 +64,7 @@ Surveying is not only about property boundaries. Real survey crews also pay atte
 
 {{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
-Now you compare two ways of measuring. Use GPS to locate three of the same points you already measured in 2a, then compare those distances with your earlier instrument-based work. Do not expect the numbers to match perfectly. The value of the comparison is understanding why.
+Now you compare two ways of measuring. Use GPS to locate three of the same points you already measured in 2a, then compare those distances with your earlier instrument-based work. Do not expect the numbers to match perfectly. A phone under open sky is usually right to within about 16 feet, so on a small lot the GPS distances can be far off. Survey-grade GPS is much closer. The value of the comparison is understanding why.
 
 ### Use GPS for a fair comparison
 

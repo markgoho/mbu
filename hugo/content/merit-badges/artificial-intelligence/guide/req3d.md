@@ -99,7 +99,7 @@ Smart building systems automate lighting and climate control based on occupancy.
 Every hour a human does not have to spend on a repetitive task is an hour they can spend on higher-value work. Businesses estimate that automation saves hundreds of billions of dollars globally each year by reducing errors and speeding up processes.
 
 {{< drg/safety-first >}}
-Automation is incredibly helpful, but it must be supervised. An automated system following bad rules will produce bad results — quickly and at scale. This is why human oversight is always necessary. A misconfigurated automated email system once sent thousands of customers the wrong bill. The system worked perfectly — it just followed the wrong instructions.
+Automation is incredibly helpful, but it must be supervised. An automated system following bad rules will produce bad results — quickly and at scale. This is why human oversight is always necessary. Imagine an automated billing system that someone set up with the wrong price. It would send the wrong bill to every customer, and it would be working perfectly. It just had the wrong instructions.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link title="IFTTT — If This, Then That" url="https://ifttt.com/" description="A free tool that lets you build simple automations connecting your apps and devices. Great for understanding triggers, rules, and actions." >}}

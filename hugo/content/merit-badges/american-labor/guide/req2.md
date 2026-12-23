@@ -37,7 +37,7 @@ Not sure where to find a local labor organization? Start by searching online for
 
 ### Preparing for Your Visit or Contact
 
-Whether you visit in person, attend a meeting, or reach out online, preparation makes a big difference.
+Whether you visit in person, attend a meeting, or reach out online, preparation makes a big difference. Bring your parent, guardian, or another trusted adult on any visit, meeting, or video call. Never meet anyone alone.
 
 {{< drg/checklist title="Before You Go" subtitle="Steps to prepare for your visit or online contact" >}}
 - Get approval: Confirm with your parent or guardian AND your merit badge counselor before making contact.
@@ -90,7 +90,7 @@ A typical union structure looks something like this:
 - **District or regional council** — Groups several locals together for coordination across a larger area.
 - **State federation** — Coordinates union activities at the state level and lobbies state legislatures.
 - **National/international union** — The parent organization that charters local unions, sets broad policy, and provides resources. Examples: United Steelworkers, AFSCME, SEIU.
-- **AFL-CIO or other federation** — A federation of federations. The AFL-CIO is the largest, representing over 60 national and international unions and over 12 million workers.
+- **AFL-CIO or other federation** — A group of national unions that work together. The AFL-CIO is the largest, representing 65 national and international unions and nearly 15 million workers.
 
 {{< drg/tip >}}
 Ask the people you meet to help you with this diagram. They know their organization's structure better than anyone and can explain how the local chapter connects to the regional and national levels. You might even be able to get an organizational chart from them.

@@ -38,7 +38,7 @@ This deep dive also sharpens your thinking about history. If a language nearly d
 
 - **Visit a tribal museum or cultural center.** Smaller local museums can be especially powerful because they often connect directly to one nation instead of trying to cover all Native history at once.
 - **Attend a public lecture or exhibit opening.** Universities, libraries, and museums sometimes host Native artists, historians, and educators.
-- **Explore your state's Native history sites.** Battlefields, missions, trading posts, village sites, and treaty locations all become more meaningful when you ask whose story is being told.
+- **Explore your state's Native history sites.** Battlefields, missions, trading posts, village sites, and treaty locations all become more meaningful when you ask whose story is being told. Leave every artifact, bone, and rock carving where it is and do not touch it. Taking them from public or tribal land is against federal law.
 - **Watch for Native arts markets or public festivals.** These can help you experience living creativity, not just historical collections.
 - **Look for language or story programs.** Some libraries and museums host public sessions led by Native educators.
 

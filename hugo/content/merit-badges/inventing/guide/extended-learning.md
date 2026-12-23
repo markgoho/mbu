@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/inventing/guide/req9/"
-prev_title: "Req 9 — Skills and Careers of Inventors"
+prev_title: "Skills and Careers of Inventors"
 ---
 
 ## A. Congratulations

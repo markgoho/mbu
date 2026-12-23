@@ -66,7 +66,7 @@ Military airfields and restricted airspace are off-limits to civilian pilots unl
 Unmanned Aircraft Systems — commonly called drones — are the fastest-growing segment of aviation. They range from palm-sized quadcopters to large fixed-wing platforms that can stay airborne for hours. Drones are used for aerial photography, agriculture, infrastructure inspections, search and rescue, and even delivering medical supplies to remote areas.
 
 {{< drg/safety-first >}}
-Flying a drone is real aviation. In the United States, all recreational drone pilots must pass The Recreational UAS Safety Test (TRUST) before flying. You must also follow FAA rules: stay below 400 feet, keep the drone in visual line of sight, and never fly near airports or over people without authorization.
+Flying a drone is real aviation. In the United States, all recreational drone pilots must pass The Recreational UAS Safety Test (TRUST) before flying. You must also follow FAA rules: stay below 400 feet, keep the drone in visual line of sight, get FAA approval before flying in controlled airspace near airports, and don't fly over people.
 {{< /drg/safety-first >}}
 
 ### Space and Emerging Aviation

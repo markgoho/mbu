@@ -51,7 +51,7 @@ Professional architectural firms often print on D-size or E-size sheets — some
 
 Here is a step-by-step approach:
 
-1. **Decide what you are drawing.** For Requirement 2, you will create a manual drawing (architectural, mechanical, or electrical). For Requirement 5 (as referenced in Requirement 1), you will create a lettering project. Make a rough sketch for each.
+1. **Decide what you are drawing.** For Requirement 2, you will create a manual drawing (architectural, mechanical, or electrical). You will also create a lettering project. Requirement 1 calls it "requirement 5", but the lettering project is now Requirement 6. Make a rough sketch for each.
 
 2. **Estimate the object's real-world dimensions.** If you are drawing a floor plan of a room that is 12 feet by 15 feet, write those numbers down. If you are drawing a mechanical part that is 6 inches long, note that.
 

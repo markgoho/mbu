@@ -52,7 +52,7 @@ Professional redlines use standard markup conventions:
 | "RFI" notation | Request for information — the checker has a question |
 
 {{< drg/did-you-know >}}
-In the construction industry, the cost of fixing an error found on a drawing is estimated at about $1. Fixing the same error during construction costs roughly $10. Fixing it after the building is complete can cost $100 or more. The redline review process exists to catch that $1 fix before it becomes a $100 problem.
+A mistake is cheapest to fix while it is still a line on paper. Once the concrete is poured or the metal is cut, the same mistake can cost many times more. The redline review exists to catch it early.
 {{< /drg/did-you-know >}}
 
 ---

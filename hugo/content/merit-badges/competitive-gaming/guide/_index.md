@@ -9,13 +9,13 @@ next_title: "The History of Video Gaming and Esports"
 
 ## Overview
 
-Twenty million people watched the 2023 League of Legends World Championship final live — more than tuned in for that year's NBA Finals. Competitive gaming has grown from a handful of arcade high scores into a global industry with professional athletes, million-dollar prize pools, and college scholarships. This badge is about more than knowing which button combo wins a match. It asks you to think critically about the games you play: their history, the technology behind them, the effect they have on your body and mind, and the character you bring to the screen.
+At its peak, more than 6.4 million people were watching the 2023 League of Legends World Championship final at the same moment, a Guinness World Record that does not even count viewers in mainland China. Competitive gaming has grown from a handful of arcade high scores into a global industry with professional athletes, million-dollar prize pools, and college scholarships. This badge is about more than knowing which button combo wins a match. It asks you to think critically about the games you play: their history, the technology behind them, the effect they have on your body and mind, and the character you bring to the screen.
 
 ## Then and Now
 
 ### Origins
 
-In 1958, physicist William Higinbotham built *Tennis for Two* on an oscilloscope at Brookhaven National Laboratory — mostly to give visitors something fun to do at an open house. Nobody involved thought they were founding an industry. Fifteen years later, *Pong* showed up in bars and arcades, and players lined up with quarters to compete for the highest score chalked on a piece of paper taped to the cabinet. Those handwritten high-score lists were, in a real sense, the first esports leaderboards.
+In 1958, physicist William Higinbotham built *Tennis for Two* on an oscilloscope at Brookhaven National Laboratory — mostly to give visitors something fun to do at an open house. Nobody involved thought they were founding an industry. Fourteen years later, in 1972, *Pong* showed up in bars and arcades, and players lined up with quarters to beat each other. Later arcade games kept a list of high scores on the screen. Those lists were, in a real sense, the first esports leaderboards.
 
 Through the 1980s and 1990s, competition moved from arcades into living rooms and, eventually, onto the early internet. Games like *Street Fighter II* turned arcades into tournament venues, while *Quake* and *StarCraft* built some of the first genuine esports scenes — complete with sponsors, spectators, and prize money — years before "esports" was a word anyone used.
 

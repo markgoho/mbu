@@ -23,7 +23,7 @@ From China, papermaking spread to other regions over centuries. Craftspeople in 
 For a long time, old cloth rags were the main raw material. That became a problem as demand for newspapers, books, and business records exploded. By the 1800s, inventors developed ways to get usable fibers from wood. That change transformed paper from a valuable material into a mass-market product.
 
 {{< drg/did-you-know >}}
-Before wood pulp became common, some people stole drying laundry because worn-out linen rags were valuable to paper mills.
+In the 1700s, French scientist René Antoine Ferchault de Réaumur watched a paper wasp chew wood to build its nest. He saw that paper could be made from wood, but it took more than 100 years for the technology to catch up.
 {{< /drg/did-you-know >}}
 
 ## Why Wood Changed Everything

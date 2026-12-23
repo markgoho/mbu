@@ -77,7 +77,7 @@ You get a notification from a stranger through your family's smart doorbell. The
 - **Smart toys** — connected stuffed animals and games that record conversations
 
 {{< drg/did-you-know >}}
-In 2015, security researchers demonstrated they could remotely take control of a Jeep Cherokee through its internet-connected entertainment system — steering the vehicle, disabling the brakes, and killing the engine while it was on the highway. Chrysler recalled 1.4 million vehicles to patch the vulnerability.
+In 2015, security researchers demonstrated they could remotely take control of a Jeep Cherokee through its internet-connected entertainment system — cutting its power on the highway, and disabling the brakes at low speed. Chrysler recalled 1.4 million vehicles to patch the vulnerability.
 {{< /drg/did-you-know >}}
 
 ## General IoT Protection Rules

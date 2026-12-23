@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/drafting/guide/req8/"
-prev_title: "Req 8 — Drafting Career Exploration"
+prev_title: "Drafting Career Exploration"
 ---
 
 ## A. Congratulations, Drafter
@@ -31,7 +31,7 @@ GD&T matters because it eliminates ambiguity. A basic dimension of 2.000 ± 0.00
 The governing standard is **ASME Y14.5**, and many community colleges and technical schools offer courses in GD&T specifically because it is so in-demand in the job market.
 
 {{< drg/did-you-know >}}
-A machinist who can read GD&T symbols fluently is significantly more valuable to employers than one who cannot. Some estimates suggest that GD&T-trained machinists earn 10-15% more than their peers — just from being able to interpret engineering drawings correctly.
+A machinist who can read GD&T symbols fluently is significantly more valuable to employers than one who cannot. Reading a drawing correctly the first time saves wasted parts and time.
 {{< /drg/did-you-know >}}
 
 ## C. The Rise of 3D Printing and Generative Design
@@ -46,7 +46,7 @@ For a drafter, 3D printing changes the rules. Traditional drafting conventions e
 
 Autodesk Fusion, Siemens NX, and other CAD platforms now include generative design tools. A Scout who learns parametric CAD modeling today is well positioned to use these next-generation tools tomorrow.
 
-The aerospace industry has embraced this combination aggressively. GE Aviation redesigned a fuel nozzle for jet engines using generative design and 3D metal printing. The original nozzle was an assembly of 20 separate parts welded and brazed together. The redesigned version is a single printed piece that weighs 25% less and is five times more durable.
+The aerospace industry has embraced this combination aggressively. GE redesigned the fuel nozzle tip for its LEAP jet engine so it could be 3D printed in metal. The original nozzle was an assembly of 20 separate parts welded and brazed together. The redesigned version is a single printed piece that weighs 25% less and, according to GE, is five times more durable.
 
 ## D. Reading Drawings You Did Not Create
 

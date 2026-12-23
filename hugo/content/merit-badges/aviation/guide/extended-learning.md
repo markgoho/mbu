@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/aviation/guide/req5e/"
-prev_title: "Req 5e — Aviation Careers"
+prev_title: "Aviation Careers"
 ---
 
 ## A. Congratulations, Aviator!

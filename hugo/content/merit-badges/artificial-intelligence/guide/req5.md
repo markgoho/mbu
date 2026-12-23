@@ -23,14 +23,14 @@ Of all the topics in this merit badge, deepfakes may be the most important one f
 
 Deepfakes are created using a type of machine learning called **deep learning** (that is where the "deep" in the name comes from). Here is the basic process:
 
-1. **Data collection** — The AI system is fed hundreds or thousands of images, video clips, or audio recordings of a target person.
+1. **Data collection** — The AI system is given images, video clips, or audio recordings of a target person. Older tools needed hundreds or thousands of images. Newer ones may need only one photo or a short voice clip.
 2. **Training** — The AI studies this data and learns the patterns of the person's face, voice, and mannerisms — how their mouth moves when they speak, how their eyebrows shift when they express emotion, the unique qualities of their voice.
 3. **Generation** — The AI creates new media that mimics the person convincingly. It can swap someone's face onto another person's body, generate a completely fake video of someone speaking, or clone a voice to say anything.
 
-The technology that makes this possible is called a **Generative Adversarial Network (GAN)**. A GAN uses two AI models that work against each other: one generates fake content, and the other tries to detect whether it is fake. They go back and forth, and each round the fake gets more convincing. Think of it like a forger and a detective — the forger keeps getting better because the detective keeps catching mistakes.
+One technology that makes this possible is called a **Generative Adversarial Network (GAN)**. (Many newer tools use other methods, such as diffusion models, which build a picture step by step out of random noise.) A GAN uses two AI models that work against each other: one generates fake content, and the other tries to detect whether it is fake. They go back and forth, and each round the fake gets more convincing. Think of it like a forger and a detective — the forger keeps getting better because the detective keeps catching mistakes.
 
 {{< drg/did-you-know >}}
-Deepfake videos have surged by more than 550% since 2019. By 2023, researchers had documented over 95,000 deepfake videos online. The technology that once required powerful computers and expert skills is now available in free smartphone apps — meaning anyone can create a deepfake in minutes.
+The technology that once required powerful computers and expert skills is now available in free smartphone apps — meaning anyone can create a deepfake in minutes.
 {{< /drg/did-you-know >}}
 
 ---
@@ -56,7 +56,7 @@ Criminals have used AI-cloned voices to impersonate company executives and trick
 Deepfakes of political figures, news anchors, or public officials can spread false information that looks completely real. During elections, fake videos of candidates saying outrageous things could influence how people vote — before anyone can verify the content is fake.
 
 {{< drg/safety-first >}}
-Deepfakes that target individuals — especially minors — may be illegal in many states and countries. Creating, sharing, or possessing deepfakes of anyone without their consent is not just unethical — it can be a crime. If you encounter a deepfake of yourself or someone you know, take it seriously and tell a trusted adult immediately.
+Never make a deepfake of a real person without their permission. Making or sharing a fake nude or sexual picture of anyone under 18 is a serious crime, even if the person who does it is also a minor and even if it was meant as a joke. The federal TAKE IT DOWN Act also makes it a crime to post fake or real intimate images of someone without their consent. If you see a deepfake of yourself or someone you know, tell a trusted adult immediately.
 {{< /drg/safety-first >}}
 
 ---
@@ -94,15 +94,17 @@ Do not respond to the person who created or shared the deepfake. Do not share it
 
 ### Step 2: Document Everything
 
-Before anything gets taken down, save evidence. Take screenshots that include the URL, the poster's username, the date and time, and any comments. This documentation will be important if you need to file a report later.
+Before anything gets taken down, write down the web address (URL), the poster's username, and the date and time. If the deepfake is **not** nude or sexual, take screenshots of the post and the comments too. You may need this if you file a report later.
+
+**If the picture or video is nude or sexual and shows someone under 18, do not screenshot, save, download, or forward it, even as evidence.** Having or sharing that kind of image can be a crime, even when it is fake. Write down the web address and username, then go straight to a trusted adult and to the NCMEC reporting steps below.
 
 ### Step 3: Report the Content
 
-Report the deepfake to the platform where it was posted. Most social media platforms have specific policies against manipulated media and will remove it if reported. Here is where to report on major platforms:
+Report the deepfake to the platform where it was posted. Look for the three dots, a flag, or a Share button on the post, and choose **Report**. The menus change often, so pick the choice that fits best:
 
-- **YouTube**: Click the three dots below the video → Report → Spam or misleading → Manipulated media
-- **Instagram/Facebook**: Tap the three dots → Report → False information
-- **TikTok**: Long press the video → Report → Misinformation
+- **A nude or sexual image:** choose the option for nudity, sexual content, or sharing private images. Under the TAKE IT DOWN Act, platforms must remove these images, including AI-made ones, within 48 hours of a valid request. If a platform does not, you and your parent can report it to the FTC at [takeitdown.ftc.gov](https://takeitdown.ftc.gov/).
+- **A deepfake used to bully someone:** choose bullying or harassment.
+- **A fake of a public figure or event:** choose false, misleading, or AI-generated content.
 
 ### Step 4: Tell a Trusted Adult
 
@@ -115,18 +117,18 @@ If the deepfake is threatening, harassing, or involves a minor, it may be a crim
 - **Local law enforcement** — File a police report
 - **Your school administration** — If the deepfake involves classmates or was shared at school
 - **The Cyberbullying Research Center** — [cyberbullying.org](https://cyberbullying.org/) has resources for youth and families
-- **The National Center for Missing & Exploited Children (NCMEC)** — If the deepfake involves inappropriate content of a minor, report it at [missingkids.org/gethelpnow/cybertipline](https://www.missingkids.org/gethelpnow/cybertipline)
+- **The National Center for Missing & Exploited Children (NCMEC)** — If the deepfake is a nude or sexual image of someone under 18, report it at [missingkids.org/gethelpnow/cybertipline](https://www.missingkids.org/gethelpnow/cybertipline) or call 1-800-843-5678 at any hour. NCMEC's free [Take It Down](https://takeitdown.ncmec.org/) service can also help remove nude or sexual images of you from many platforms. The image never leaves your device.
 
 ### Step 6: Seek Support
 
-Being targeted by a deepfake can be emotionally overwhelming. It is completely normal to feel angry, scared, or embarrassed. Talk to someone you trust about how you are feeling. If you need additional support, the **Crisis Text Line** is available 24/7 — text HOME to 741741.
+Being targeted by a deepfake can be emotionally overwhelming. It is completely normal to feel angry, scared, or embarrassed. Talk to someone you trust about how you are feeling. If you need additional support, the **Crisis Text Line** is available 24/7 — text HOME to 741741. You can also call or text **988**, the Suicide & Crisis Lifeline, at any hour. If anyone is in danger right now, call 911.
 
 {{< drg/be-prepared title="Your Deepfake Response Plan" >}}
 Before a deepfake situation happens, know your plan:
 
 1. **Who is your trusted adult?** Identify 2-3 adults you would tell immediately.
 2. **How do you report on your platforms?** Practice finding the report button on the apps you use.
-3. **Where is your evidence saved?** Have a secure place (like a folder shared with a parent) to store screenshots.
+3. **Where will you keep your notes?** Have a safe place (like a folder shared with a parent) for web addresses, usernames, and dates. Never save nude or sexual images of a minor.
 4. **Do you know your school's policy?** Many schools now have specific policies about AI-generated content and cyberbullying.
    {{< /drg/be-prepared >}}
 

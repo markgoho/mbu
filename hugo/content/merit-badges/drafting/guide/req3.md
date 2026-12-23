@@ -118,7 +118,7 @@ Regardless of which software and drawing type you choose, every CAD drawing for 
 - Proper dimensions with dimension lines, extension lines, and values.
 - Title block filled in with all relevant information.
 - Notes explaining materials, construction methods, or component values.
-- Bill of materials (for architectural and mechanical options).
+- Bill of materials listing all the major components (required for the electrical option).
 - Clean, professional appearance with consistent line weights and text sizes.
 {{< /drg/checklist >}}
 

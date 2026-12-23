@@ -13,7 +13,7 @@ next_title: "History of Flight"
 
 Let's start with the most basic question in aviation: what exactly is an aircraft?
 
-An **aircraft** is any vehicle or machine that is designed to fly by gaining support from the air. That support can come from wings that generate lift, from spinning rotors, from lighter-than-air gases like helium, or even from the thrust of a rocket engine pushing against the atmosphere. If it is built to fly through the air, it is an aircraft.
+An **aircraft** is any vehicle or machine that is designed to fly by gaining support from the air. That support can come from wings that generate lift, from spinning rotors, or from lighter-than-air gases like helium. If it is built to fly through the air, it is an aircraft.
 
 That definition covers a lot of machines. Here are some of the most common kinds you will encounter.
 

@@ -93,7 +93,7 @@ That is normal. Try these fixes:
 {{< /drg/be-prepared >}}
 
 {{< drg/safety-first >}}
-If you make paper at home, use scissors and blenders with adult awareness and follow your household rules. Never put metal, plastic, or unknown scraps into a blender. Keep cords, wet hands, and outlets separated.
+If you make paper at home, get an adult's OK first, and have an adult with you when you use a blender. Keep the lid on, and unplug it before you reach inside. Do not pour leftover pulp down the drain, where it can cause a clog. Strain it and put it in the trash or compost. Never put metal, plastic, or unknown scraps into a blender. Keep cords, wet hands, and outlets separated.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/hand-papermaking-four-steps.avif" alt="Four steps of making paper by hand: soak paper scraps, blend them with the lid on, lift the screen and let it drain, and press the sheet between towels" caption="Lift the screen level so the sheet comes out even." >}}

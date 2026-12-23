@@ -69,7 +69,7 @@ The cost of entering the field may include college tuition, software, field tool
 A landscape architect might start by helping with drafting, planting plans, and site analysis. Later, they may lead projects, specialize in parks or ecological restoration, manage teams, or start a firm.
 
 {{< drg/tip >}}
-When researching salary and job outlook, use current sources and pay attention to location. A public-sector job, a private design firm, and a specialized restoration practice may all have different pay ranges and advancement paths.
+The requirement asks for the **starting** salary, not only the average. The U.S. Bureau of Labor Statistics says half of landscape architects earned more than $79,870 in 2025, and beginners usually earn less. When researching salary and job outlook, use current sources and pay attention to location. A public-sector job, a private design firm, and a specialized restoration practice may all have different pay ranges and advancement paths.
 {{< /drg/tip >}}
 
 ## Questions That Make Your Research Better
@@ -82,7 +82,7 @@ Do not stop at basic facts. Try to learn what the career actually feels like.
 - What high school classes would help someone prepare?
 - What kinds of people thrive in this field?
 
-If possible, interview someone local. A short conversation with a practicing landscape architect, planner, arborist, or contractor can make this requirement much more real.
+If possible, interview someone local, with your parent or another adult along or on the call. A short conversation with a practicing landscape architect, planner, arborist, or contractor can make this requirement much more real.
 
 {{< drg/be-prepared title="Not sure whether you would like the career?" >}}
 Ask yourself which parts of this badge you enjoyed most:

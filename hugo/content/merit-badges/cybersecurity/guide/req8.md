@@ -21,9 +21,9 @@ This requirement takes everything you have learned and puts it into action. Choo
 
 The cybersecurity community runs competitions and activities specifically designed for young people. Here are some of the most well-known:
 
-**CyberPatriot** — The premier youth cyber defense competition, run by the Air & Space Forces Association. Teams of students defend virtual computer networks against simulated attacks. The competition runs from October through March, with regional and national finals.
+**CyberPatriot** — The premier youth cyber defense competition, run by the Air & Space Forces Association. Teams of students defend virtual computer networks against simulated attacks. Online rounds run from about October to January, and the national finals are in March.
 - **Ages:** Middle school and high school students
-- **Time commitment:** Weekly practice sessions plus competition rounds (each round is about 6 hours)
+- **Time commitment:** Weekly practice sessions plus competition rounds (each online round is one four-hour block)
 - **Cost:** Registration fee per team (varies, often covered by sponsors)
 
 **picoCTF** — A free online Capture The Flag competition from Carnegie Mellon University. Participants solve cybersecurity challenges ranging from beginner to expert. "Capture The Flag" (CTF) competitions are the most popular format in cybersecurity — you solve puzzles that test hacking, cryptography, forensics, and web security skills.

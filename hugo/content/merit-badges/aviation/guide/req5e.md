@@ -24,18 +24,18 @@ Airline pilots fly commercial aircraft for passenger and cargo airlines. They pr
 - **Education:** Many airlines prefer a bachelor's degree (any field), though it is not always required
 - **Certification:** ATP certificate, instrument rating, type rating for specific aircraft
 - **Experience:** 1,500 hours minimum for ATP; most successful applicants have 2,000–5,000+ hours
-- **Starting salary:** $50,000–$90,000 as a first officer at a regional airline; major airline captains can earn $200,000–$400,000+
-- **Outlook:** Strong demand — the aviation industry is experiencing a global pilot shortage
+- **Pay:** The median for airline pilots was $232,140 in May 2025. New copilots at small airlines earn much less.
+- **Outlook:** About 8% growth for airline pilots from 2025 to 2035, much faster than average
 
 ### Air Traffic Controller
 
 Air traffic controllers manage the flow of aircraft in the sky and on the ground, keeping everyone safely separated.
 
-- **Education:** Bachelor's degree or 3 years of work experience (or a combination), or graduation from an FAA-approved Collegiate Training Initiative (CTI) program
+- **Education:** Usually a bachelor's degree, up to 3 years of work experience, or a degree from an FAA-approved Collegiate Training Initiative (CTI) program
 - **Training:** FAA Academy in Oklahoma City (2–5 months), followed by on-the-job training at a facility (1–3 years)
-- **Starting salary:** $45,000–$60,000 during training; experienced controllers earn $100,000–$180,000+
+- **Pay:** The median was $148,080 in May 2025. Trainees earn much less.
 - **Age limit:** Must begin training before age 31
-- **Outlook:** Competitive but steady demand, with retirements creating openings
+- **Outlook:** About 2% growth from 2025 to 2035, slower than average, but about 2,100 openings a year as workers leave. Controllers must retire at 56
 
 ### Aircraft Mechanic (A&P Technician)
 
@@ -43,8 +43,8 @@ Airframe and Powerplant (A&P) mechanics inspect, maintain, and repair aircraft. 
 
 - **Education:** Graduate from an FAA-approved aviation maintenance technician school (18–24 months) or gain experience through military service
 - **Certification:** FAA A&P certificate (two written exams and a practical test)
-- **Starting salary:** $45,000–$55,000; experienced mechanics at major airlines earn $80,000–$100,000+
-- **Outlook:** Strong demand — there is a shortage of qualified mechanics, and the fleet of aircraft keeps growing
+- **Pay:** The median for aircraft mechanics was $79,870 in May 2025
+- **Outlook:** About 6% growth from 2025 to 2035 for mechanics and avionics technicians, faster than average
 
 ### Aerospace Engineer
 
@@ -52,8 +52,8 @@ Aerospace engineers design and develop aircraft, spacecraft, satellites, and mis
 
 - **Education:** Bachelor's degree in aerospace engineering, mechanical engineering, or a related field (4 years); many positions prefer a master's degree
 - **Certification:** Engineers can earn a Professional Engineer (PE) license, though it is not always required
-- **Starting salary:** $70,000–$85,000; senior engineers earn $120,000–$160,000+
-- **Outlook:** Steady demand, especially in defense, commercial aviation, and the growing space industry
+- **Pay:** The median was $134,960 in May 2025
+- **Outlook:** About 8% growth from 2025 to 2035, much faster than average
 
 ### Drone (UAS) Operator
 
@@ -61,7 +61,7 @@ Professional drone operators fly unmanned aircraft for commercial, government, a
 
 - **Education:** Varies — some employers require a degree in aviation, geomatics, or a technical field; others prioritize experience and certification
 - **Certification:** FAA Part 107 remote pilot certificate; specialized training for specific industries (thermography, LiDAR, photogrammetry)
-- **Starting salary:** $40,000–$60,000; specialized operators (power line inspection, surveying, cinematography) can earn $80,000–$120,000+
+- **Pay:** It varies a lot by job. Look at real job postings in your area
 - **Outlook:** Rapidly growing field with expanding applications
 
 ### Aviation Meteorologist
@@ -70,8 +70,8 @@ Aviation meteorologists analyze weather patterns and provide forecasts specifica
 
 - **Education:** Bachelor's degree in meteorology or atmospheric science
 - **Certification:** Some positions require FAA or National Weather Service certification
-- **Starting salary:** $50,000–$65,000; experienced meteorologists at the FAA or airlines earn $80,000–$100,000+
-- **Outlook:** Stable demand, with increasing use of data science and AI in forecasting
+- **Pay:** The median for all meteorologists and other atmospheric scientists was $99,070 in May 2025
+- **Outlook:** About 3% growth from 2025 to 2035, about average
 
 {{< drg/image src="images/aviation-careers-collage.avif" alt="A collage showing four aviation professionals at work: a pilot in a cockpit, an air traffic controller at a radar screen, a mechanic inspecting an engine, and an engineer reviewing blueprints of an aircraft wing" >}}
 

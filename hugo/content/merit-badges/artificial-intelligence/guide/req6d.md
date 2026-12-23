@@ -23,6 +23,8 @@ Clear instructions for AI follow the same principles you learned in the prompt e
 
 {{< drg/safety-first >}}
 Using AI to complete your schoolwork and turning it in as your own is academic dishonesty — just like copying from a textbook or another student. Your school likely has a policy about AI use. The examples below show how to use AI as a **study aid and learning tool**, not as a way to cheat. Always follow your school's rules about AI.
+
+Check the age rules before you sign up for any AI tool. ChatGPT, for example, requires users to be at least 13 and to have a parent's or guardian's permission if they are under 18. Never type in your full name, address, school, passwords, or private facts about you or anyone else.
 {{< /drg/safety-first >}}
 
 ---

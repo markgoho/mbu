@@ -54,7 +54,7 @@ These games use physical pieces, visible rules, and shared space. Designers thin
 Some games use bodies, motion, and space instead of tokens and screens. In these games, designers think about safety, fairness, scoring, physical skill, and how rules shape teamwork or competition. Requirement 4 will have you explore exactly this kind of rule change in action.
 
 {{< drg/safety-first >}}
-When you design or modify a physical game, safety is part of the design. Rules should reduce unsafe contact, define clear boundaries, and match the age, ability, and space available for the players.
+When you design or modify a physical game, safety is part of the design. Rules should reduce unsafe contact, define clear boundaries, and match the age, ability, and space available for the players. In Scouting, do not design or play a game in which players throw or shoot things at each other. The Guide to Safe Scouting bans dodgeball, paintball, and sock fights for that reason.
 {{< /drg/safety-first >}}
 
 ### Role-Playing and Story Games

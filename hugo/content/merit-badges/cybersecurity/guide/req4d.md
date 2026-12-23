@@ -42,7 +42,7 @@ Phishing messages are getting more sophisticated every year, but they still leav
 - Urgency and threats: "Your account will be suspended in 24 hours" or "Act now or lose access." Legitimate companies rarely threaten you via email.
 - Generic greetings: "Dear Customer" or "Dear User" instead of your actual name.
 - Suspicious sender address: The display name might say "Apple Support" but the actual email is something like support@apple-verify-id.com. Check the full email address.
-- Misspellings and bad grammar: Professional companies proofread their emails. Multiple errors are a red flag.
+- Misspellings and bad grammar: Multiple errors are a red flag. But scammers now use AI to write clean messages, so good grammar does not prove a message is real.
 - Unexpected attachments: Do not open attachments you did not expect, especially .exe, .zip, or .doc files.
 - Mismatched links: Hover over a link (without clicking) to see where it actually goes. If the display text says "www.paypal.com" but the URL goes somewhere else, it is a phish.
 - Requests for sensitive information: Legitimate companies will never ask for your password, full Social Security number, or credit card number via email.
@@ -65,7 +65,7 @@ Phishing emails often lead to fake websites that look nearly identical to the re
 - **Check the URL carefully.** Look for subtle misspellings: "paypa1.com" (with a number 1 instead of the letter l), "arnazon.com" instead of "amazon.com."
 - **Look for HTTPS.** While HTTPS alone does not guarantee a site is legitimate (attackers can get certificates too), the *absence* of HTTPS on a login page is a definite red flag.
 - **Look for visual inconsistencies.** Blurry logos, broken formatting, or links that do not work can indicate a hastily created fake site.
-- **Test non-critical links.** On a real company website, the "About Us," "Contact," and "Privacy Policy" links all work. On a phishing site, they often lead nowhere.
+- **Don't click around to test it.** If a site looks wrong, close it. Then type the real address yourself or use your own bookmark.
 
 {{< drg/safety-first >}}
 If you accidentally click a phishing link and enter your credentials, change your password immediately from a device you know is secure. Enable multi-factor authentication if you have not already. Monitor the account for unauthorized activity. If the compromised account used the same password as other accounts, change those passwords too — attackers try stolen credentials on multiple sites (this is called **credential stuffing**).

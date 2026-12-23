@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/geology/guide/req6b/"
-prev_title: "Req 6b — Geology as a Hobby or Lifestyle"
+prev_title: "Geology as a Hobby or Lifestyle"
 ---
 
 ## A. Congratulations
@@ -44,7 +44,7 @@ Download a geologic map for your county or region and compare it to the landform
 
 ### 2. Walk a Stream After a Rainstorm
 
-Look for new gravel bars, muddy water, undercut banks, and places where sediment settled out. This is one of the easiest ways to watch geology happening in real time.
+Wait until the storm is over and the water has gone back down, and go with a buddy and an adult. Stay on solid ground away from the edge, because the bank may be undercut. Never enter floodwater. Look for new gravel bars, muddy water, undercut banks, and places where sediment settled out. This is one of the easiest ways to watch geology happening in real time.
 
 ### 3. Study Building Stone in Your Town
 

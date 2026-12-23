@@ -25,6 +25,8 @@ Many local and regional museums include Scouting-related displays, especially in
 - State or regional museums that may feature Scouting in their youth history or civic life exhibits
 
 ### Scouting Historians and Collectors
+Before you visit with a historian or collector, you need your parent or guardian's permission **and** your counselor's approval. Bring your parent, guardian, or another trusted adult, and never meet anyone alone.
+
 Every council has members who have spent decades collecting patches, uniforms, handbooks, photos, and other memorabilia. Your council may officially recognize certain individuals as Scouting historians. To find them:
 
 - Ask your Scoutmaster or district executive

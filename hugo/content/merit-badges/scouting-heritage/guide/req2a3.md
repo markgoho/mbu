@@ -21,9 +21,9 @@ Waite Phillips (1883-1964) was an Oklahoma oil businessman and philanthropist wh
 **Key facts for your biographical summary:**
 
 - **Business career:** Phillips made his fortune in the Oklahoma oil industry. He and his brothers, including Frank Phillips (founder of Phillips Petroleum), were among the most prominent oilmen of the early twentieth century. Waite built his own company and accumulated vast wealth and land holdings in New Mexico.
-- **Philmont Scout Ranch:** In 1938, Phillips donated 35,857 acres of his New Mexico ranch to the BSA, along with his Philtower office building in Tulsa, Oklahoma (to help fund the ranch's operations). In 1941, he donated an additional 91,538 acres. The property, renamed **Philmont Scout Ranch**, became the BSA's premier high-adventure base and the largest youth camp in the world.
+- **Philmont Scout Ranch:** In 1938, Phillips donated 35,857 acres of his New Mexico ranch to the BSA. In 1941, he donated an additional 91,538 acres, his Villa Philmonte home, and his Philtower office building in Tulsa, Oklahoma (to help fund the ranch's operations). The property, renamed **Philmont Scout Ranch**, became the BSA's premier high-adventure base and the largest youth camp in the world.
 - **His vision:** Phillips believed that the wilderness experience would build character in young people. He wanted Scouts to experience the rugged beauty of the Sangre de Cristo Mountains — hiking, camping, and learning to be self-reliant in wild country.
-- **A lasting legacy:** Today, more than 25,000 Scouts and leaders participate in Philmont's backpacking programs each year. The ranch covers over 140,000 acres and remains one of the most transformative experiences in all of Scouting.
+- **A lasting legacy:** Today, thousands of Scouts and leaders hike Philmont's trails each summer. The ranch covers over 140,000 acres and remains one of the most transformative experiences in all of Scouting.
 
 {{< drg/did-you-know >}}
 Phillips's original ranch house, the Villa Philmonte, still stands at Philmont and is open for tours. It is a Mediterranean-style mansion filled with art, books, and artifacts from Phillips's world travels — an unexpected sight in the New Mexico backcountry.

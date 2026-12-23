@@ -25,6 +25,8 @@ This page covers three connected tasks:
 
 A site plan is a top-down view of a place. It does not need to look fancy, but it must be clear and accurate enough that someone else could understand the layout.
 
+Get permission first. The requirement says to ask the right authority, such as the principal, the building manager, or the leader of the place of worship. Then watch where most people arrive by bus or car, and mark that spot.
+
 Start by choosing a study area that is large enough to show how people arrive and move toward the building, but small enough that you can measure it carefully. Include the drop-off or parking edge, the main walk, and the immediate area near the entrance.
 
 ### A Good Measuring Process
@@ -34,6 +36,9 @@ Start by choosing a study area that is large enough to show how people arrive an
 3. Add fixed objects next: poles, drains, benches, signs, trees, utility boxes, and lights.
 4. Label features as you go so nothing gets forgotten later.
 5. Write the drawing scale clearly, such as 1 inch = 5 feet.
+6. Make **two copies** and save the original. You will use one copy for 4b and the other for 4c.
+
+Driveways and bus lanes are the most dangerous part of this job. Measure with an adult when there is no traffic, such as on a weekend. Have one person do nothing but watch for vehicles, and never leave a tape stretched across a driveway.
 
 {{< drg/video
     title="Create Your Own Landscape Design | Site Survey (video)"
@@ -67,7 +72,7 @@ Look for clues even if it is not raining during your visit:
 Draw arrows to show likely flow direction. Mark any ditch, swale, drain, or basin. If you know where puddles form after storms, label those too.
 
 {{< drg/tip >}}
-If possible, visit the site after a rainstorm or ask a staff member where puddles, ice, or muddy spots usually appear. Drainage problems are much easier to understand when you can tie them to real experience.
+If possible, visit the site after a rainstorm has fully passed. Wait 30 minutes after the last thunder, and stay out of moving water, flooded ditches, and storm drains. You can also ask a staff member where puddles, ice, or muddy spots usually appear. Drainage problems are much easier to understand when you can tie them to real experience.
 {{< /drg/tip >}}
 
 {{< drg/be-prepared title="Not sure where the water goes?" >}}

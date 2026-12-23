@@ -84,9 +84,6 @@ All of this data can be used to train AI models or to target you with advertisin
 - **Security:** Is your data stored safely, or could it be stolen in a breach?
 - **Deletion:** Can you ask a company to delete your data? How?
 
-{{< drg/did-you-know >}}
-A 2024 survey found that only 14% of American schools teach AI ethics to all students, while 44% teach no students about ethical AI use at all. By earning this merit badge, you are ahead of the curve.
-{{< /drg/did-you-know >}}
 
 ---
 

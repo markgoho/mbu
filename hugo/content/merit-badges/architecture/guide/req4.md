@@ -78,7 +78,7 @@ Now transfer your measurements to paper using the 1/4 inch = 1 foot scale.
 
 Architects use standard symbols so that anyone reading a floor plan knows exactly what they are looking at:
 
-**Walls** — Draw walls as two parallel lines with a small gap between them (about 1/8 inch apart at a scale of 1/4 inch to a foot). This represents the thickness of the wall.
+**Walls** — Draw walls as two parallel lines with a small gap between them (about 1/8 inch apart on your drawing, which stands for a wall 6 inches thick; measure yours at a doorway). This represents the thickness of the wall.
 
 **Doors** — Show doors as a gap in the wall with a quarter-circle arc indicating the direction the door swings. The arc shows the space the door needs to open.
 

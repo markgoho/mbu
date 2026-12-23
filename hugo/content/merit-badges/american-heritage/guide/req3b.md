@@ -25,10 +25,10 @@ The Continental Congress passed the Flag Resolution on June 14, 1777, establishi
 
 ### Changes
 
-The flag has been redesigned 27 times. The most significant changes came as new states joined the Union. In 1818, Congress passed a law fixing the number of stripes at thirteen (to honor the original colonies) and adding a new star for each new state. The current 50-star flag was designed in 1958 by Robert Heft, a 17-year-old high school student from Ohio, as a class project.
+The flag has changed 26 times since 1777, so there have been 27 versions. The changes came as new states joined the Union. In 1795, the flag went to fifteen stars **and** fifteen stripes. In 1818, Congress passed a law fixing the number of stripes at thirteen (to honor the original colonies) and adding a new star for each new state. President Dwight Eisenhower ordered the current 50-star design in 1959, after Hawaii became a state. It first flew on July 4, 1960.
 
 {{< drg/did-you-know >}}
-Robert Heft's teacher gave him a B- on his 50-star flag design. The teacher promised to raise the grade if the design was accepted by Congress. It was — and Heft got his A.
+You may hear that Robert Heft, a 17-year-old high school student from Ohio, designed the 50-star flag for a class project in 1958. Heft did make one, and he told the story for the rest of his life. But thousands of people sent in ideas, many had the same pattern, and flag historians doubt that his was the one chosen.
 {{< /drg/did-you-know >}}
 
 ### Influence Today
@@ -66,7 +66,7 @@ Congress appointed a committee to design the Great Seal on July 4, 1776 — the 
 
 ### Influence Today
 
-The Great Seal appears on every dollar bill, on U.S. passports, and on official government documents. The bald eagle from the seal became America's national bird and is one of the most recognized symbols of the United States worldwide.
+The Great Seal appears on every dollar bill, on U.S. passports, and on official government documents. The bald eagle from the seal became the official national bird by law in December 2024 and is one of the most recognized symbols of the United States worldwide.
 
 {{< drg/image src="images/great-seal-eagle.avif" alt="A detailed illustration of the front of the Great Seal of the United States, showing the bald eagle with olive branch and arrows" >}}
 
@@ -80,7 +80,7 @@ The United States has two well-known mottos. *E Pluribus Unum* ("Out of Many, On
 
 ### Changes
 
-"In God We Trust" first appeared on U.S. coins during the Civil War in 1864, when the nation was deeply divided and many Americans sought to acknowledge faith on their currency. It became the official national motto by law in 1956, and has appeared on all U.S. paper currency since 1957.
+"In God We Trust" first appeared on U.S. coins during the Civil War in 1864, when the nation was deeply divided and many Americans sought to acknowledge faith on their currency. It became the official national motto by law in 1956. It first appeared on U.S. paper currency in 1957 and was on all new bills by the mid-1960s.
 
 ### Influence Today
 
@@ -92,7 +92,7 @@ You will find the motto on every piece of U.S. currency and in many government b
 
 ### Adoption
 
-"The Star-Spangled Banner" was written by Francis Scott Key on September 14, 1814, after he watched the British bombardment of Fort McHenry during the War of 1812. Key was aboard a British ship negotiating a prisoner release and watched the battle through the night. When dawn broke and the American flag was still flying over the fort, he was inspired to write the poem that became the anthem. Congress officially designated it as the national anthem in 1931.
+"The Star-Spangled Banner" was written by Francis Scott Key on September 14, 1814, after he watched the British bombardment of Fort McHenry during the War of 1812. Key had sailed out to the British fleet to win a prisoner's release. The British held him on his own American truce ship, and from there he watched the battle through the night. When dawn broke and the American flag was still flying over the fort, he was inspired to write the poem that became the anthem. Congress officially designated it as the national anthem in 1931.
 
 ### Changes
 

@@ -24,7 +24,7 @@ Cub Scouting has evolved constantly. The Pinewood Derby arrived in 1953 and beca
 
 This is the original program — the direct descendant of Baden-Powell's vision and the patrol method tested at Brownsea Island. Built around outdoor skills, advancement, service, and youth leadership, it has been the core of American Scouting since the BSA's founding.
 
-The program has adapted through successive editions of the Handbook, updating skills, adding environmental stewardship, and broadening participation. In 2019, girls were welcomed and the program was renamed from "Boy Scouts" to "Scouts BSA." It serves youth ages 11–17.
+The program has adapted through successive editions of the Handbook, updating skills, adding environmental stewardship, and broadening participation. In 2019, girls were welcomed and the program was renamed from "Boy Scouts" to "Scouts BSA." In February 2025, the whole organization changed its name from Boy Scouts of America to Scouting America. It serves youth ages 11–17.
 
 ## Exploring (1949 / reorganized 1998)
 

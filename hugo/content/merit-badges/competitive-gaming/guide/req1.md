@@ -19,7 +19,7 @@ This requirement is about building context. Before you can talk seriously about 
 {{< drg/requirement number="1a" />}}
 
 {{< drg/did-you-know >}}
-The game most historians point to as the first video game, *Tennis for Two*, wasn't built to launch an industry — it was built to give visitors something more interesting to do than stare at nuclear physics displays at a government lab's public open house.
+*Tennis for Two*, often called the first video game made just for fun, wasn't built to launch an industry — it was built to give visitors something more interesting to do than stare at nuclear physics displays at a government lab's public open house.
 {{< /drg/did-you-know >}}
 
 A good timeline does more than list dates — it shows *why* each event mattered. When you research your decades, look for the moment a technology, game, or company changed what was possible next. A few starting points:

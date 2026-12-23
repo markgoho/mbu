@@ -24,7 +24,7 @@ Do not just memorize definitions. Try to think of a real-world example for each 
 Artificial intelligence is the broad field of computer science focused on building systems that can perform tasks that normally require human intelligence. This includes things like recognizing speech, making decisions, translating languages, and identifying objects in photos. AI does not mean a robot that thinks like a person — it means software that can handle complex tasks by finding patterns in data.
 
 {{< drg/did-you-know >}}
-The term "artificial intelligence" was coined in 1956 by John McCarthy at the Dartmouth Conference. He defined it as "the science and engineering of making intelligent machines."
+The term "artificial intelligence" was coined by John McCarthy in a 1955 proposal for a workshop held at Dartmouth College in 1956. He later defined it as "the science and engineering of making intelligent machines."
 {{< /drg/did-you-know >}}
 
 ### Artificial Intelligence Agents

@@ -14,6 +14,8 @@ next_title: "Inside a Pulp Mill"
 
 You must choose exactly **one** option. Each path gives you a different view of the industry: raw fiber, finished paper, box-making, recycling operations, or product development. Your best choice depends on what is available near you and which part of the industry you most want to understand.
 
+Before you start, get your parent or guardian's approval **and** your counselor's approval. For Req 7e, you also need your parent or guardian's permission to use the internet. On a visit, bring a parent or another adult you trust, so you are never alone with one adult.
+
 ## Your Options
 
 - **[Req 7a — Inside a Pulp Mill](/merit-badges/pulp-and-paper/guide/req7a/)**: Focus on the earliest factory stage, where wood is turned into cellulose fibers. You will gain a strong understanding of pulping operations and the chemistry behind fiber separation.

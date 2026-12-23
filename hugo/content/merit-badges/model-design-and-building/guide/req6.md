@@ -59,6 +59,8 @@ What does the person actually do during a normal week? Do they sketch, model, re
 
 ## Ways to Learn More
 
+Interviews and visits need your parent or guardian's permission. Never meet someone from work alone. Bring your parent or another adult, and have that adult join any call or email.
+
 An interview can be especially powerful because professionals often explain details you will not find in a short article. Ask what surprised them about the job, what tools they use most, and what they wish they had learned earlier. If you cannot interview someone, a visit to a design studio, maker space, construction site office, fab lab, museum workshop, or technical classroom can still give you a useful picture.
 
 {{< drg/tip >}}

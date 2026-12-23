@@ -71,7 +71,7 @@ Once you have gathered information, look for connections between your family's e
 | Post-1965 immigration | Family may have arrived from Asia, Latin America, Africa, or the Middle East |
 
 {{< drg/did-you-know >}}
-Between 1892 and 1954, more than 12 million immigrants entered the United States through Ellis Island in New York Harbor. At its peak, the island processed up to 5,000 people per day.
+Between 1892 and 1954, more than 12 million immigrants entered the United States through Ellis Island in New York Harbor. In its busiest years, the island often processed about 5,000 people a day.
 {{< /drg/did-you-know >}}
 
 ## What If You Cannot Find Much?

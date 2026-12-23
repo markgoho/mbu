@@ -62,7 +62,7 @@ Geodetic surveying looks at larger areas and takes the shape of Earth into accou
 Some surveyors work on or under water. Hydrographic surveying maps shorelines, river bottoms, harbors, and other underwater areas. It is important for navigation, construction, and environmental studies.
 
 {{< drg/safety-first >}}
-Surveying often happens near roads, uneven ground, brush, heat, cold, insects, and sharp tools. Before you think about accuracy, think about safety. A safe crew can finish the job. A hurt crew cannot.
+Surveying often happens near roads, uneven ground, brush, heat, cold, insects, and sharp tools. Before you think about accuracy, think about safety. A safe crew can finish the job. A hurt crew cannot. Get permission from the landowner before you step onto any property, and never pull up or move a real survey marker.
 {{< /drg/safety-first >}}
 
 ## Next Steps

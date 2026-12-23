@@ -21,12 +21,12 @@ William "Green Bar Bill" Hillcourt (1900-1992) was a Danish-born Scouter, writer
 **Key facts for your biographical summary:**
 
 - **From Denmark to America:** Born Vilhelm Hans Bjerregaard Jensen in Aarhus, Denmark, Hillcourt became a Scout in Denmark as a teenager. He was so passionate about Scouting that he moved to the United States in 1926 specifically to work at the BSA's national office.
-- **The Scout Handbook:** Hillcourt wrote or co-wrote three editions of the *Boy Scout Handbook* — the 6th (1959), 8th (1972), and 9th (1979) editions. These handbooks shaped the Scouting experience for millions of boys and are among the best-selling books in American publishing history.
-- **Champion of the patrol method:** Hillcourt believed passionately that the patrol method — small groups of Scouts led by youth — was the core of what made Scouting work. He spent decades promoting patrol-based Scouting through his writing, training courses, and personal example. When the BSA experimented with other program models in the early 1970s, Hillcourt led the effort to return to patrol-method Scouting.
+- **The Scout Handbook:** Hillcourt wrote or co-wrote three editions of the *Boy Scout Handbook* — the 6th (1959), 7th (1965), and 9th (1979) editions. These handbooks shaped the Scouting experience for millions of boys and are among the best-selling books in American publishing history.
+- **Champion of the patrol method:** Hillcourt believed passionately that the patrol method — small groups of Scouts led by youth — was the core of what made Scouting work. He spent decades promoting patrol-based Scouting through his writing, training courses, and personal example. In 1972, the BSA put out an 8th edition, by a different author, with much less about camping and outdoor skills. Hillcourt came out of retirement and wrote the 9th edition to bring them back.
 - **Fieldbook and training:** Beyond the handbook, Hillcourt wrote the *Scout Field Book* and created influential training materials for Scoutmasters. He was a fixture at Wood Badge courses and national events, always teaching the fundamentals of good Scouting.
 
 {{< drg/did-you-know >}}
-Hillcourt personally knew Baden-Powell and visited him in Kenya. His 1964 biography, *Baden-Powell: The Two Lives of a Hero*, is considered one of the definitive accounts of the founder's life.
+Hillcourt met Baden-Powell and later worked with Olave, Lady Baden-Powell, on a book about him. The 1964 biography, *Baden-Powell: The Two Lives of a Hero*, is considered one of the definitive accounts of the founder's life.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Summary

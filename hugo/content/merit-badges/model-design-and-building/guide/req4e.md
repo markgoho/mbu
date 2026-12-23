@@ -16,7 +16,7 @@ This option trains your eye. Vehicles are full of curves, proportions, and repea
 
 ## Measure the Real Vehicle Carefully
 
-The requirement specifically tells you to begin by measuring a real passenger-carrying vehicle. That step matters because real measurements keep the project grounded in reality. Record overall length, width, height, wheelbase if possible, wheel size, and the positions of major features such as doors, windows, lights, and bumpers.
+The requirement specifically tells you to begin by measuring a real passenger-carrying vehicle. That step matters because real measurements keep the project grounded in reality. Ask the owner first. Measure only when the vehicle is parked away from traffic with the engine off and the parking brake set, and never crawl under it. Record overall length, width, height, wheelbase if possible, wheel size, and the positions of major features such as doors, windows, lights, and bumpers.
 
 Then turn those measurements into scaled dimensions. Once you choose 1:12 or 1:24, stay consistent. A model where the body is at one scale and the wheels are at another will look wrong even if each part is neat on its own.
 
@@ -62,8 +62,6 @@ Pay extra attention to these areas:
     title="NASA Glenn — Beginners Guide to Aeronautics"
     url="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
     description="Even though it focuses on aircraft, it is a strong example of how real designers study shape, drag, and multiple-view geometry when creating vehicles." >}}
-
-{{< drg/image src="images/passenger-vehicle-scale-model.avif" alt="A blue model car on a wooden base beside a drawing sheet with side, end and top views at 1:16 scale" >}}
 
 You have now reviewed all five build choices. The next requirement shifts from real-world models to something more imaginative: a fantasy spacecraft built with believable design logic.
 

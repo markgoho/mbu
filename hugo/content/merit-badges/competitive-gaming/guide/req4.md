@@ -39,7 +39,9 @@ The goal here isn't to pick a side — it's to hold both truths at once. A game 
 {{< drg/requirement number="4b" />}}
 
 {{< drg/safety-first >}}
-Never share your real name, school, home address, or daily schedule with someone you only know from a game — even if they seem friendly and you've played together many times. People misrepresent who they are online more often in gaming spaces than almost anywhere else, precisely because trust builds quickly over shared matches.
+Never share your real name, school, home address, or daily schedule with someone you only know from a game — even if they seem friendly and you've played together many times. Anyone can lie about who they are online, and trust builds quickly over shared matches.
+
+Stop and tell a parent or guardian right away if someone you met in a game asks you to keep a secret, move the chat to another app, send a picture, or meet in person, or offers you gifts or game money. Never send anyone nude or sexual pictures. If someone threatens you over a picture, do not pay or send more. Block them, keep the messages, and tell a trusted adult. You are not in trouble. You can report it to the NCMEC CyberTipline at [report.cybertip.org](https://report.cybertip.org/) or 1-800-843-5678.
 {{< /drg/safety-first >}}
 
 A few categories to research as you build your list of ten: account security (strong, unique passwords; two-factor authentication), privacy settings (who can see your profile, friend list, or location), communication settings (voice chat controls, block and mute tools), and in-game purchase safety (avoiding scams tied to skins, currency, or "free" items).
@@ -85,6 +87,8 @@ In Req 1c, you learned that coaching and communication are part of what makes a 
 {{< drg/tip >}}
 Pay attention to *how* communication changes the game, not just whether you win. A callout that helps a teammate dodge an attack, or a quick "good move" after a clutch play, are exactly the kind of moments worth bringing up with your counselor afterward.
 {{< /drg/tip >}}
+
+Pick someone you or your family already know in real life. If a community member is an adult, have your parent or guardian there and keep the chat where they can see or hear it. Scouting's youth protection rules do not allow one-on-one contact between an adult and a youth, and that includes online games and chat.
 
 Before your session, agree with your teammate on how you'll communicate — voice chat, text chat, or simply talking in the same room if you're playing locally. Afterward, be ready to describe a specific moment where teamwork made a real difference.
 

@@ -42,7 +42,7 @@ Archery is not just one activity — it is a whole family of shooting sports. He
 Target archery is the style you see at the Olympics. Archers stand at a fixed distance from round, multi-colored targets and shoot a set number of arrows. Distances range from 18 meters indoors to 70 meters outdoors. It is all about precision and consistency — putting arrow after arrow into the center of the target.
 
 {{< drg/safety-first >}}
-On a target range, never cross the shooting line until the range officer gives the "all clear" signal. Arrows travel fast and are nearly invisible in flight. Always follow the range commands exactly.
+On a target range, never cross the shooting line until the range officer signals everyone to retrieve arrows with three whistle blasts. Arrows travel fast and are nearly invisible in flight. Always follow the range commands exactly.
 {{< /drg/safety-first >}}
 
 ### Field Archery
@@ -60,7 +60,7 @@ In 3-D archery, you shoot at life-sized foam animal targets placed along a woode
 Bowhunting uses archery skills in a real hunting setting. It requires additional training, licensing, and a deep understanding of wildlife, ethics, and conservation. Many states have specific bowhunting seasons that are separate from firearm seasons.
 
 {{< drg/safety-first >}}
-Bowhunting has its own set of safety rules and legal requirements beyond target archery. Never hunt with a bow without completing a hunter education course and obtaining all required licenses and permits for your state.
+Bowhunting has its own set of safety rules and legal requirements beyond target archery. Hunting is not an approved activity at any level of Scouting. If you hunt with your family, never do it without completing a hunter education course and obtaining all required licenses and permits for your state.
 {{< /drg/safety-first >}}
 
 ### Traditional Archery

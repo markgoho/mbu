@@ -132,7 +132,8 @@ No matter which option you choose, planning ahead is essential.
 - Talk to your merit badge counselor first — they may know architects in the area or have contacts
 - Check with the American Institute of Architects (AIA) local chapter for volunteer architects
 - Write a polite email or letter explaining who you are and what you are working on
-- Get written permission from your parent or guardian
+- Get your parent or guardian's permission **and** your counselor's approval (Options A and B require both)
+- Bring your parent or another adult to any visit or interview, and never meet someone alone. Have that adult join any call or email too
 - Prepare your questions in advance
 - Bring a notebook and pen to take notes
 - Send a thank-you note after your visit

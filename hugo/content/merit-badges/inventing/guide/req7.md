@@ -14,7 +14,7 @@ next_title: "Choose an Inventing Experience"
 This is the moment when your invention stops being mostly an idea and starts becoming real. A working prototype does not have to be perfect, pretty, or ready for store shelves. It does need to perform the main job you designed it to do.
 
 {{< drg/safety-first >}}
-Do not begin building until your counselor has approved your design and building plan. If your prototype involves tools, electricity, sharp parts, heat, weight-bearing stress, or moving pieces, get adult supervision and use proper safety gear.
+Do not begin building until your counselor has approved your design and building plan. If your prototype involves tools, electricity, sharp parts, heat, weight-bearing stress, or moving pieces, get adult supervision and use proper safety gear, starting with safety glasses. In Scouting, only adults may use power saws, metal grinders, and welders. Run anything electric on small batteries, never on wall current. If the invention has to hold a person's weight, don't test it with a person.
 {{< /drg/safety-first >}}
 
 ## What a working prototype should prove

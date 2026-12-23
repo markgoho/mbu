@@ -46,7 +46,7 @@ A **rubber-band powered balsa wood airplane** uses a wound-up rubber band to spi
 - A balsa wood airplane kit (available at hobby shops and online) or individual balsa wood sheets, sticks, and a propeller kit
 - Rubber bands (the long, thin kind designed for model aircraft)
 - A small propeller and hook assembly
-- Glue, sandpaper, and a craft knife
+- Glue, sandpaper, and a craft knife (cut away from yourself, on a cutting board, and glue where there is fresh air)
 
 **Tips for straight-line flight:**
 - Make sure the wing is mounted perfectly level and centered on the fuselage. A crooked wing makes the airplane turn.
@@ -69,10 +69,11 @@ This option puts you in the pilot's seat of a powered model airplane or a drone.
 {{< drg/safety-first >}}
 Flying a powered model aircraft or drone is real aviation, and the FAA treats it that way. You must:
 
-- Pass the TRUST certification before your first flight.
+- Pass the TRUST certification before your first flight, and carry proof of it.
+- Register with the FAA if the aircraft weighs more than 0.55 pound (250 grams), and mark it with your registration number. Someone 13 or older must register it. An aircraft that must be registered also needs **Remote ID**, unless you fly at an FAA-recognized area for model flying.
 - Keep the aircraft within visual line of sight at all times.
 - Stay below 400 feet above ground level.
-- Never fly near airports, stadiums, or emergency response scenes.
+- Never fly in controlled airspace near an airport unless you have FAA approval first, which you can get through the free LAANC system. Never fly near stadiums during events or near emergency response scenes.
 - Never fly over people who are not part of your flight operation.
 - Yield the right of way to manned aircraft — always.
 {{< /drg/safety-first >}}
@@ -80,6 +81,8 @@ Flying a powered model aircraft or drone is real aviation, and the FAA treats it
 **Getting your TRUST certification:** The FAA has approved several free test providers. Visit the FAA's TRUST page for a list of approved providers. The test is free and you receive a completion certificate immediately.
 
 **Tips for a successful flight:**
+- Fly with an adult who knows the aircraft. Keep fingers, hair, and loose clothing away from the propeller.
+- If you use a fuel engine, let the adult handle the fuel and start the engine, outdoors and away from flames. For batteries, use only the right charger, and never charge, or fly with, a swollen or damaged one.
 - Read the manual for your specific aircraft or drone before powering it on.
 - Find an open area free of obstacles, people, and overhead wires.
 - Start with a hover (for drones) or a low-altitude pass (for airplanes) before attempting a full takeoff-and-landing cycle.

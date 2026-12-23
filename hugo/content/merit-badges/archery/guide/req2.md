@@ -77,7 +77,7 @@ The shaft is the backbone of the arrow, and the material it is made from affects
 
 ### Wood
 
-Wood was the original shaft material and is still used in traditional archery. Cedar is the most popular choice because it is straight-grained, lightweight, and has a pleasant scent. Wood shafts must be carefully selected for straightness and spine (stiffness), and they require more maintenance than modern materials. They are required for use with traditional longbows.
+Wood was the original shaft material and is still used in traditional archery. Cedar is the most popular choice because it is straight-grained, lightweight, and has a pleasant scent. Wood shafts must be carefully selected for straightness and spine (stiffness), and they require more maintenance than modern materials. Some longbow competitions require them.
 
 ### Aluminum
 
@@ -100,6 +100,10 @@ Always flex-test carbon arrows before shooting. Bend the shaft gently and listen
 {{< drg/requirement number="2d" />}}
 
 For this requirement, you choose one option:
+
+{{< drg/safety-first >}}
+Cut or sand a shaft only with an adult. Wear eye protection, and do not breathe the dust, especially from fiberglass or carbon. Use fletching glue with fresh air moving, away from flames.
+{{< /drg/safety-first >}}
 
 ### Option 1: Make a Complete Arrow
 

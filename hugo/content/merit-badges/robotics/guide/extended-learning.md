@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/robotics/guide/req7b/"
-prev_title: "Req 7b — Build a Robotics Hobby"
+prev_title: "Build a Robotics Hobby"
 next: "/merit-badges/robotics/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

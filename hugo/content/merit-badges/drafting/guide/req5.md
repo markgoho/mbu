@@ -61,7 +61,7 @@ CAD files can be emailed, stored in the cloud, and worked on by multiple people 
 CAD software can automatically generate bills of materials, calculate areas, count components, and produce reports — tasks that require manual counting and calculation with hand drawings.
 
 {{< drg/did-you-know >}}
-The Boeing 777, which first flew in 1995, was the first commercial aircraft designed entirely with CAD — no paper drawings at all. Over 230 design teams around the world worked on the same digital model simultaneously. The result was a plane that fit together on the first try, with fewer engineering changes than any previous Boeing aircraft.
+The Boeing 777, which first flew on June 12, 1994, was the first jetliner designed completely with 3D computer graphics. At the busiest point, 238 teams were working on it at once. They checked how the parts fit together on the computer, so Boeing did not have to build a full-size practice model first.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/cad-revision-ease.avif" alt="Split comparison showing a messy manual revision with eraser smudges versus a clean CAD revision with automatic dimension updates" >}}
@@ -85,7 +85,7 @@ When discussing alternatives, organize them by category:
 **2D Drafting (traditional CAD):**
 - AutoCAD — The industry standard for 2D drafting since 1982
 - LibreCAD — Free, open-source 2D CAD
-- DraftSight — Professional 2D CAD with a free version
+- DraftSight — Professional 2D CAD (paid; the free version ended in 2019)
 
 **3D Parametric Modeling:**
 - SolidWorks — Widely used in mechanical engineering and manufacturing
@@ -95,7 +95,7 @@ When discussing alternatives, organize them by category:
 
 **Electrical/Electronics:**
 - KiCad — Free, open-source schematic and PCB design
-- EAGLE — PCB design tool (now part of Autodesk Fusion)
+- Autodesk Fusion — Includes circuit board design (it replaced EAGLE, which Autodesk ended in June 2026)
 - LTspice — Free circuit simulation software
 
 **Architectural (BIM):**

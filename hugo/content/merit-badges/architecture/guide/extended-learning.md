@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/architecture/guide/req5/"
-prev_title: "Req 5 — Career Exploration"
+prev_title: "Career Exploration"
 ---
 
 ### A. Introduction
@@ -26,7 +26,7 @@ Architects and structural engineers use three primary structural systems to resi
 The next time you walk past a construction site, look at the exposed structure before the walls go up. You are seeing the bones of the building — the system that will keep it standing for decades or centuries.
 
 {{< drg/did-you-know >}}
-The ancient Romans invented a type of concrete so durable that structures like the Pantheon — built nearly 2,000 years ago — are still standing. Modern scientists have studied Roman concrete and discovered that seawater actually makes it stronger over time, unlike modern concrete which deteriorates when exposed to saltwater.
+The ancient Romans invented a type of concrete so durable that structures like the Pantheon — built nearly 2,000 years ago — are still standing. Scientists who studied Roman harbor walls found that seawater made that concrete stronger over time. Most modern concrete breaks down in salt water.
 {{< /drg/did-you-know >}}
 
 ### C. Deep Dive: The Architect's Toolkit — From Pencil to Pixel
@@ -65,7 +65,7 @@ Some buildings are worth a special trip. These architectural landmarks across th
 
 {{< drg/experience-card title="Explore a Historic Preservation District" details="Location: Nearly every state has designated historic districts | Highlights: Walk through neighborhoods where buildings from a specific era have been preserved and restored, often with informational plaques describing architectural features and history" >}}
 
-{{< drg/experience-card title="Build with Habitat for Humanity" details="Location: Habitat for Humanity affiliates operate in all 50 states | Highlights: Help build a real house from the ground up while learning about framing, roofing, and construction techniques alongside experienced volunteers" >}}
+{{< drg/experience-card title="Build with Habitat for Humanity" details="Location: Habitat for Humanity affiliates operate in all 50 states | Highlights: Help build a real house alongside experienced volunteers. You must be at least 16 to work on a build site, and volunteers under 18 can't use power tools or work on roofs. Ask your local affiliate what younger Scouts can do" >}}
 
 ### F. Organizations
 

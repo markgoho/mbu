@@ -21,7 +21,7 @@ This requirement runs on real data — your own. Over the next few sections, you
 Gaming research is more nuanced than "good" or "bad" headlines suggest. Some studies link gaming to improved reaction time, problem-solving, and even social connection. Others link heavy gaming to sleep disruption, reduced physical activity, and attention problems. Both can be true — the effect often depends on *how much*, *what kind* of game, and *what else* gaming is replacing in your day.
 
 {{< drg/did-you-know >}}
-Some competitive gamers train reaction time and hand-eye coordination to a level that researchers have compared to elite athletes — one widely cited study found professional *StarCraft* players executing over 300 actions per minute during intense matches.
+Top *StarCraft* players can make more than 300 actions a minute during intense matches. That is about five clicks or key presses every second.
 {{< /drg/did-you-know >}}
 
 As you read your four articles, build a simple comparison chart: list each article's main claim, whether it's framed as a benefit or a risk, and whether the other articles support or contradict it. A chart like this makes it easy to spot where the real scientific disagreement lies — which is usually more interesting than any single article's headline.

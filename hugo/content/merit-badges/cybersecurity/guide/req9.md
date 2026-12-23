@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9" />}}
 
-Cybersecurity has a massive workforce shortage — there are hundreds of thousands of unfilled cybersecurity jobs in the United States alone. This means opportunity for you. Whether you choose Option A or B, you will discover that cybersecurity careers are diverse, well-paying, and in extremely high demand.
+Cybersecurity is growing fast, and employers need people with these skills. Whether you choose Option A or B, you will discover that cybersecurity careers are diverse, well-paying, and in demand.
 
 ---
 
@@ -48,7 +48,7 @@ Here are cybersecurity career paths to consider. Choose three that interest you,
 - **Threat Intelligence Analyst** — researches emerging threats and predicts future attack trends
 
 {{< drg/did-you-know >}}
-The cybersecurity field has a 0% unemployment rate — demand for qualified professionals far exceeds supply. The U.S. has over 500,000 unfilled cybersecurity positions, and the global shortage exceeds 3 million. This gap is expected to persist for years, making cybersecurity one of the most job-secure career paths available.
+The U.S. Bureau of Labor Statistics expects jobs for information security analysts to grow 21% from 2025 to 2035, much faster than average. Their median pay was $129,180 a year in May 2025. That includes experienced workers, so expect less in a first job. First jobs can also be hard to get, so experience from clubs, contests, and internships helps.
 {{< /drg/did-you-know >}}
 
 ### Research Framework
@@ -97,7 +97,7 @@ You do not have to wait for college to start building cybersecurity skills:
 
 - **CyberPatriot** — competitive experience that looks great on college applications
 - **picoCTF** — free, self-paced challenges that build real skills
-- **CompTIA ITF+ and Security+** — certifications available to high school students
+- **CompTIA Tech+ and Security+** — certifications high school students can work toward (Tech+ replaced ITF+ in 2025)
 - **Cisco Networking Academy** — free online courses in networking and cybersecurity
 - **Scholarship programs** — organizations like CyberCorps offer full scholarships for cybersecurity students who commit to government service after graduation
 

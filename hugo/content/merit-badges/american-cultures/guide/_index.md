@@ -40,7 +40,7 @@ When this merit badge talks about "groups," it means the racial, ethnic, and rel
 America is home to people of every racial and ethnic background. African Americans, Asian Americans, Hispanic and Latino Americans, Native Americans, Pacific Islanders, and many others each have rich histories in this country. Some families have been here for centuries. Others arrived recently. Each group's story is different, and each has shaped American life in important ways — through music, food, language, art, law, science, and more.
 
 {{< drg/did-you-know >}}
-The U.S. Census Bureau recognizes over 1,500 distinct tribal entities in the United States. Each has its own government, culture, and history that stretches back thousands of years before European contact.
+For the 2020 Census, people named 1,187 different American Indian and Alaska Native tribes and villages when they described who they are. That is far more than the number of tribes the federal government recognizes.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/cultural-heritage-celebration.avif" alt="Scouts attending an outdoor cultural heritage festival with booths displaying art, food, and traditional clothing from different ethnic communities" >}}
@@ -59,10 +59,10 @@ Throughout American history, communities have formed around shared national orig
 
 ### Indigenous Peoples
 
-Native American nations and Alaska Native peoples were the original inhabitants of this land. Today, there are 574 federally recognized tribes, each with its own sovereignty, language, and cultural practices. Indigenous cultures have contributed deeply to American life — from agriculture (corn, beans, squash) to government (the Iroquois Confederacy influenced the U.S. Constitution) to art, music, and environmental stewardship.
+Native American nations and Alaska Native peoples were the original inhabitants of this land. In 2026, there were 575 federally recognized tribes, each with its own government, history, and cultural practices. Indigenous cultures have contributed deeply to American life — from agriculture (corn, beans, squash) to ideas about government to art, music, and environmental stewardship.
 
 {{< drg/did-you-know >}}
-The Iroquois (Haudenosaunee) Confederacy's system of representative government, with its emphasis on consensus and checks on power, was studied by Benjamin Franklin and other Founders as they designed the American system of government.
+The Haudenosaunee (Iroquois) Confederacy joined several nations under one Great Law long before the United States existed. Benjamin Franklin knew about it and wrote about it in 1751. Historians still debate how much it influenced the U.S. Constitution.
 {{< /drg/did-you-know >}}
 
 ---

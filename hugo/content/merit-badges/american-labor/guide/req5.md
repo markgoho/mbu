@@ -38,12 +38,12 @@ Here are some of the major eras and events you should know about:
 #### The Industrial Revolution (1840s–1890s)
 
 - Factories changed the nature of work. Millions of people — including children — worked long hours in dangerous conditions.
-- The Knights of Labor (founded 1869) was one of the first large-scale labor organizations, welcoming workers of all trades, races, and genders.
+- The Knights of Labor (founded 1869) was one of the first large-scale labor organizations. It welcomed workers of many trades and took in women and Black workers, but it shut out Chinese workers.
 - The American Federation of Labor (AFL), founded in 1886 by Samuel Gompers, focused on skilled workers and practical goals: better wages, shorter hours, and safer conditions.
 - The Haymarket Affair (1886) in Chicago became a turning point in the labor movement, leading to the international observance of May Day as a workers' holiday.
 
 {{< drg/did-you-know >}}
-Labor Day became a federal holiday in 1894, making the United States one of the first countries to set aside a national day to honor workers. It was signed into law just six days after federal troops were used to break up the Pullman Strike in Chicago.
+Labor Day became a federal holiday in 1894, making the United States one of the first countries to set aside a national day to honor workers. President Grover Cleveland signed it into law on June 28, 1894, during the Pullman Strike. Only days later, he sent federal troops to Chicago to break the strike.
 {{< /drg/did-you-know >}}
 
 #### The Progressive Era and World War I (1900s–1920s)
@@ -64,7 +64,7 @@ Labor Day became a federal holiday in 1894, making the United States one of the 
 
 - César Chávez and Dolores Huerta organized farmworkers in California, leading to the creation of the United Farm Workers (UFW) and new protections for agricultural laborers.
 - The Occupational Safety and Health Act (1970) created OSHA and established the right to a safe workplace.
-- Union membership has declined since the 1980s, falling from about 30% of workers to roughly 10% today.
+- Union membership has declined since the 1950s, falling from about one-third of workers to 20% in 1983 and 10% in 2025.
 - Public sector unions (teachers, firefighters, government workers) have become a larger share of the union movement.
 - New debates about gig workers, minimum wage, and worker organizing continue to shape the movement.
 
@@ -104,7 +104,7 @@ If you choose the presentation option, include images, statistics, and real stor
 
 ### Option C: Watch a Labor Movie
 
-Several films explore organized labor in the United States. Here are some well-known examples to discuss with your counselor for approval:
+Several films explore organized labor in the United States. Here are some well-known examples to discuss with your counselor and your parent or guardian. You need approval and permission from both **before** you watch. Check the ratings, because some of these films were made for adults. *Silkwood* is rated R.
 
 - **Norma Rae** (1979) — A textile worker organizes her co-workers to join a union in the face of management opposition.
 - **Newsies** (1992) — Based on the real 1899 New York City newsboys' strike against Joseph Pulitzer's newspaper empire.

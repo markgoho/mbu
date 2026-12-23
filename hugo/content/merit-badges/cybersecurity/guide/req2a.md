@@ -66,7 +66,7 @@ A clean Scout keeps their digital spaces organized and appropriate. This means k
 Reverence online means respecting others' beliefs, cultures, and perspectives — even when they differ from your own. It means not mocking, not starting flame wars over differences, and recognizing that the internet connects people from every background imaginable.
 
 {{< drg/did-you-know >}}
-Research shows that people are 2–3 times more likely to say something hurtful online than they would face-to-face. Psychologists call this the "online disinhibition effect" — the feeling that screens and anonymity remove consequences for bad behavior. Being a Scout means resisting that pull.
+People often say things online that they would never say face-to-face. Psychologists call this the "online disinhibition effect" — the feeling that screens and anonymity remove consequences for bad behavior. Being a Scout means resisting that pull.
 {{< /drg/did-you-know >}}
 
 ## Preparing for Your Counselor

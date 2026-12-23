@@ -25,7 +25,7 @@ Through the 1990s and early 2000s, viruses spread mainly through floppy disks an
 
 ### Now: Everyone Is a Target
 
-Today, cybersecurity is one of the fastest-growing fields in the world. There are over 15 billion internet-connected devices on the planet — more than two for every person alive. Cybercrime costs the global economy trillions of dollars each year. Attacks target everything from personal Instagram accounts to power grids, water treatment plants, and hospital systems.
+Today, cybersecurity is one of the fastest-growing fields in the world. There are more internet-connected devices on the planet than people. Cybercrime costs the global economy trillions of dollars each year. Attacks target everything from personal Instagram accounts to power grids, water treatment plants, and hospital systems.
 
 Modern threats include **ransomware** that locks your files until you pay, **phishing** emails that look exactly like messages from your bank, and **nation-state hackers** backed by entire governments. But here is the encouraging part: the vast majority of successful attacks exploit simple mistakes that you can learn to avoid. Strong passwords, software updates, and knowing how to spot a scam stop most threats before they start.
 
