@@ -38,10 +38,10 @@ The answer was the Bill of Rights: the first ten amendments to the Constitution,
 **Tenth Amendment** — Powers not given to the federal government are reserved for the states or the people. This reinforces the principle of limited government.
 
 {{< drg/did-you-know >}}
-James Madison originally proposed twelve amendments, not ten. The two that were not ratified at the time dealt with congressional pay and the size of congressional districts. The pay amendment was eventually ratified in 1992 — over 200 years later — becoming the 27th Amendment.
+Congress sent twelve amendments to the states in 1789, not ten. The two that were not ratified at the time dealt with congressional pay and the size of congressional districts. The pay amendment was eventually ratified in 1992 — over 200 years later — becoming the 27th Amendment.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/bill-of-rights-document.avif" alt="The Bill of Rights document displayed in a museum case with dramatic lighting, showing the handwritten text of the first ten amendments" >}}
+{{< drg/image src="images/bill-of-rights-original.avif" alt="The original handwritten Bill of Rights, faded with age, under the heading Congress of the United States" caption="The original from 1789 lists twelve amendments. The states approved ten of them in 1791. Photo: National Archives." >}}
 
 ### The First Amendment in Your Daily Life
 

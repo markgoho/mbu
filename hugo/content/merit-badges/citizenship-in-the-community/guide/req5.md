@@ -62,8 +62,6 @@ As you watch the movie, think about these questions. You do not need to write fo
 - What qualities does the main character show that make them a good citizen?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/scout-watching-movie.avif" alt="A Scout watching a movie at home with a parent, with a notebook and pen on the coffee table ready for note-taking" >}}
-
 ## Discussing the Movie with Your Counselor
 
 Your counselor will want to hear more than a plot summary. Focus your discussion on:

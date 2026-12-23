@@ -115,7 +115,7 @@ If you are stuck choosing, try this approach:
     url="https://www.archives.gov/milestone-documents"
     description="Explore 100 milestone documents in American history, including many famous speeches and their historical context." >}}
 
-{{< drg/image src="images/scout-listening-speech.avif" alt="A Scout wearing headphones at a computer, listening to a historic speech recording with a notebook open for notes" >}}
+{{< drg/image src="images/scout-listening-speech-plain.avif" alt="A Scout wearing headphones at a computer, listening to a historic speech recording with a notebook open for notes" >}}
 
 {{< drg/next-page
     text="Now that you have explored the power of words in American history"

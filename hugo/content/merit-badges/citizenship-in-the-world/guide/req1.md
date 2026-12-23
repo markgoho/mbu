@@ -77,8 +77,6 @@ Your counselor will ask you to explain your own view of world citizenship. Here 
     url="https://www.scout.org/"
     description="Learn about Scouting's global presence across 170+ countries and how Scouts worldwide work together." >}}
 
-{{< drg/image src="images/scouting-worldwide.avif" alt="A colorful illustrated world map with Scout emblems pinned to different continents, showing the global reach of the Scouting movement" >}}
-
 ---
 
 Now that you have explored what world citizenship means, let's look at the practical side — how someone actually becomes a citizen.

@@ -117,10 +117,6 @@ For Requirement 5c, you need to show countries using each of your five governmen
     url="https://web.archive.org/web/20260116165706/https://www.cia.gov/the-world-factbook/field/government-type"
     description="A list of every country's government type for your map project. The CIA ended the Factbook in February 2026, so check the news for governments that have changed since." >}}
 
-{{< drg/image src="images/world-governments-map.avif" alt="An illustrated world map with different regions color-coded by government type, including a legend" >}}
-
-{{< drg/image src="images/scout-map-activity.avif" alt="A Scout working on a world map poster at a table, coloring in countries with different markers and creating a legend" >}}
-
 ---
 
 You now know the major types of government and where to find them on the map. Let's explore how these governments communicate and work with each other.
