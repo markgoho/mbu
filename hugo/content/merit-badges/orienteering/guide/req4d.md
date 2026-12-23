@@ -23,7 +23,7 @@ You will need your topographic map, a long straightedge (a yardstick works well)
 
 1. **Find the declination** for your map area. Check the map's declination diagram (usually in the bottom margin) or use the NOAA calculator you learned about in [Req 4c](/merit-badges/orienteering/guide/req4c/).
 
-2. **Choose a starting point.** Pick a point along the left or right edge of the map where a printed north-south grid line (or the map border) intersects.
+2. **Choose a starting point.** Pick a point on the bottom edge of the map where a north-south line meets it. The side borders of a USGS map run true north. The UTM grid lines can be a degree or two off.
 
 3. **Measure the declination angle.** Place your protractor at the starting point. If the declination is east, measure that many degrees clockwise from the grid line. If west, measure counterclockwise.
 
@@ -37,7 +37,7 @@ You will need your topographic map, a long straightedge (a yardstick works well)
 Use a colored pencil (red works well) so your magnetic north lines stand out from the map's printed features. Draw the lines lightly — you still need to read the map underneath them.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/drawing-mn-lines.avif" alt="Hands drawing magnetic north-south lines on a USGS topographic map using a straightedge and red pencil, with a protractor at the starting point and several parallel red lines already drawn at a slight angle from the printed grid lines" >}}
+{{< drg/image src="images/magnetic-north-lines-on-map.avif" alt="Two maps with gray north-south grid lines and red parallel lines marked MN. With west declination the red lines tilt 12 degrees left of the grid. With east declination they tilt 11 degrees right" caption="Examples for New York (left) and Los Angeles (right). Use the angle for your own map." >}}
 
 ## Using Your Magnetic North Lines
 
@@ -45,7 +45,7 @@ Once the lines are drawn, the process from [Req 3b](/merit-badges/orienteering/g
 
 **Before (without MN lines):** Rotate the bezel until the orienting lines align with the map's north-south grid lines, then apply a declination correction.
 
-**After (with MN lines):** Rotate the bezel until the orienting lines align with your **magnetic north-south lines**. No further correction needed — the declination is baked into the line angle.
+**After (with MN lines):** If your compass has a declination setting, set it to 0. Rotate the bezel until the orienting lines align with your **magnetic north-south lines**. No further correction needed — the declination is baked into the line angle.
 
 This saves time and eliminates a common source of error. In competition, where you are taking bearings quickly and under pressure, one fewer step means one fewer place to make a mistake.
 

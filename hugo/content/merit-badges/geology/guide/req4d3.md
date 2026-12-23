@@ -27,7 +27,7 @@ Fossils can form in more than one way:
 - **Carbon films:** Thin carbon remains preserve outlines of leaves or soft parts.
 - **Trace fossils:** Tracks, burrows, and coprolites preserve behavior instead of body parts.
 
-{{< drg/image src="images/fossilization-pathways-grid.avif" alt="Multi-panel comparison of permineralization, replacement, mold and cast, carbon film, and trace fossil formation" >}}
+{{< drg/image src="images/fossil-mold-and-cast.avif" alt="Four steps. 1: mud buries a shell. 2: the mud turns to rock. 3: the shell dissolves and leaves an empty space, a mold. 4: minerals fill the space and make a cast" caption="One of the five ways listed above. The cast has the shell's shape but none of the original shell." >}}
 
 ## Extinction
 

@@ -53,7 +53,7 @@ This technique was briefly introduced in [Req 3b](/merit-badges/orienteering/gui
 
 **When to use it:** When climbing over a hill would cost more time and energy than going around it. The steeper and higher the hill, the more valuable contouring becomes.
 
-{{< drg/image src="images/navigation-techniques.avif" alt="Illustrated orienteering map excerpt demonstrating four navigation techniques with labeled callouts: attack point at a trail junction, catching feature beyond the control, aiming off to one side of a stream target, and following a fence as a handrail" >}}
+{{< drg/image src="images/four-navigation-techniques.avif" alt="Four small maps. Attack point: follow a trail to a junction, then go straight to a boulder. Catching feature: a road past the control means you went too far. Aiming off: aim left of a stream crossing, then turn right along the stream. Handrail: follow a trail, then cut in to the control" caption="The red dots are the route, the triangle is where you are, and the circle is the control." >}}
 
 ## Reading Ahead
 

@@ -11,15 +11,6 @@
       "v": "72a64e3c"
     },
     {
-      "id": "orienteering-types-comparison",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Four-panel comparison showing different orienteering formats. Top-left: a runner moving through dense forest with a map (labeled 'Cross-Country'). Top-right: a runner near urban buildings checking a watch (labeled 'Sprint'). Bottom-left: a group studying a map with multiple flags visible on a hillside (labeled 'Score'). Bottom-right: a person in a wheelchair carefully studying a map on a marked trail with control flags visible (labeled 'Trail'). Each panel has a distinct environment and clear label.",
-      "width": 800,
-      "height": 447,
-      "v": "91ac2760"
-    },
-    {
       "id": "orienteering-first-aid-kit",
       "file": "req1.md",
       "description": "A compact first aid kit laid open on a mossy rock in a forest setting, showing neatly organized supplies: adhesive bandages, gauze pads, moleskin strips, fine-tipped tweezers, antiseptic wipes, a small tube of sunscreen, insect repellent spray, and an orange emergency whistle. A baseplate orienteering compass and a folded topographic map sit beside the kit. Natural lighting, realistic and practical.",
@@ -28,56 +19,64 @@
       "v": "53383149"
     },
     {
-      "id": "orienteering-event-overview",
+      "id": "orienteering-course-on-map",
       "file": "req2.md",
-      "description": "A close-up photograph of a real orienteering map spread flat on a table or the ground, showing the distinctive colorful printing of an orienteering map: brown contour lines, green vegetation areas of varying density, white open forest, yellow clearings, blue water features, and a printed course with a start triangle, numbered control circles connected by straight lines, and a finish double circle. The map is detailed and realistic, showing the level of detail found on a 1:10,000 or 1:15,000 scale orienteering map. A baseplate compass rests on one corner of the map. Natural lighting, sharp focus on the map details.",
-      "width": 800,
-      "height": 447,
-      "v": "54f0f186"
+      "description": "A small orienteering map with a course in purple. A triangle marks the start and points toward control 1. Lines join numbered circles 1 to 5, and a double circle marks the finish. The map shows brown contour lines, a blue stream, dashed black paths, black dots for boulders, a yellow clearing and a green thick patch",
+      "value": "Shows how a course is printed and what the colors mean",
+      "drawn": true,
+      "width": 1300,
+      "height": 1000,
+      "v": "28a44fc1"
     },
     {
-      "id": "orienteering-compass-parts",
+      "id": "baseplate-compass-parts",
       "file": "req3a.md",
-      "style": "diagram",
-      "description": "A detailed labeled diagram of a baseplate orienteering compass viewed from above. All major parts are clearly labeled with lines pointing to each component: the transparent baseplate, direction-of-travel arrow printed on the baseplate, index line where the bezel meets the baseplate, rotating bezel (housing) with degree markings from 0 to 360, orienting arrow (shed/doghouse shape) inside the bezel, parallel orienting lines (meridian lines) inside the bezel, magnetic needle with the north end colored red, magnifying lens on the baseplate, ruler markings along both edges of the baseplate, and lanyard attachment hole. Clean white background with precise labeling.",
-      "width": 800,
-      "height": 447,
-      "v": "c8aecc4b"
+      "description": "A baseplate compass with its parts labeled: ruler, direction-of-travel arrow, index line where you read the bearing, turning dial or bezel, magnetic needle with its red end toward north, orienting arrow or shed, orienting lines, and clear baseplate",
+      "value": "Names the parts the next pages use",
+      "drawn": true,
+      "width": 1300,
+      "height": 1080,
+      "v": "5f0dfbc1"
     },
     {
-      "id": "compass-bearing-steps",
+      "id": "map-bearing-three-steps",
       "file": "req3b.md",
-      "style": "diagram",
-      "description": "A three-step illustrated diagram showing how to take and follow a compass bearing. Step 1 (left panel): hands placing a compass on a topographic map with the baseplate edge connecting a current position dot to a destination dot, direction-of-travel arrow pointing toward the destination. Step 2 (center panel): close-up of fingers rotating the bezel to align the orienting lines parallel with the map's north-south grid lines, with the orienting arrow pointing to the top of the map. Step 3 (right panel): a person standing and holding the compass level at waist height with the direction-of-travel arrow pointing toward a distant distinctive tree, the red needle aligned inside the orienting arrow (red in the shed). Each step is clearly numbered and labeled.",
-      "width": 800,
-      "height": 447,
-      "v": "4863b2b2"
+      "description": "Three steps. 1: the edge of the baseplate lies on the line from A to B on a map. 2: the dial is turned until its N points to map north, and the index line reads 60 degrees. 3: two hands hold the compass flat, and the person turns until the red end of the needle is inside the orienting arrow",
+      "value": "Shows what moves in each step, which words alone leave unclear",
+      "drawn": true,
+      "width": 1300,
+      "height": 1760,
+      "v": "7877e590"
     },
     {
-      "id": "terrain-features-contour",
+      "id": "five-landforms-as-contours",
       "file": "req4a.md",
-      "style": "diagram",
-      "description": "Educational side-by-side diagram showing five terrain features. Each feature is displayed as a pair: a small 3D landscape view on the left and its corresponding contour line pattern on the right. The five features are: Hill (concentric circles with elevation increasing inward), Valley/Re-entrant (V-shaped contour lines pointing uphill), Ridge/Spur (V-shaped contour lines pointing downhill), Saddle (hourglass shape between two hills), and Depression (concentric circles with small inward-pointing tick marks/hachures). Each pair is labeled clearly. Clean educational style with brown contour lines on white background.",
-      "width": 800,
-      "height": 447,
-      "v": "0bbd8809"
+      "description": "The same land drawn twice, as a stepped model and as a contour map. Two hills are closed rings, a saddle lies between them, a ridge's contours bulge downhill, a valley's contours point uphill, and a depression is a closed ring with tick marks pointing inward",
+      "value": "Pairs each landform with its contour pattern",
+      "drawn": true,
+      "width": 1300,
+      "height": 1676,
+      "v": "8886447a"
     },
     {
-      "id": "topo-map-symbols-reference",
+      "id": "usgs-symbols-twelve",
       "file": "req4b.md",
-      "style": "infographic",
-      "description": "An educational reference chart showing 12 common USGS topographic map symbols arranged in a clean 4x3 grid on a light background. Each cell shows the symbol as it appears on a real USGS map on the left side and its name on the right side. The 12 symbols are: contour line (brown curved line), index contour (bold brown line with elevation number), perennial stream (solid blue line), intermittent stream (dashed blue line), lake (blue filled area), swamp/marsh (blue horizontal lines with vegetation tufts), building (small black square), unimproved road (parallel black dashes), trail (single black dashed line), woodland (green tinted area), benchmark (black triangle with BM), and power line (black dashed line with dots). Clear, scannable layout.",
-      "width": 800,
-      "height": 447,
-      "v": "9ff36f2f"
+      "description": "Twelve USGS map symbols: brown contour lines with a heavy index line, a solid blue stream, a dash-and-dot blue seasonal stream, a lake, marsh tufts, green woodland, a black square building, a railroad with cross ticks, a double dashed unimproved road, a single dashed trail, a power line, and a benchmark X with BM and its elevation",
+      "value": "Ten or more symbols a Scout can point to",
+      "drawn": true,
+      "width": 1320,
+      "height": 1200,
+      "v": "d9e61d4c"
     },
     {
-      "id": "drawing-mn-lines",
+      "id": "magnetic-north-lines-on-map",
       "file": "req4d.md",
-      "description": "Close-up overhead photograph of hands drawing magnetic north-south lines on a USGS topographic map spread on a table. A clear plastic protractor is positioned at a starting point on the map edge. Several parallel red pencil lines have already been drawn across the map at a slight angle from the printed grid lines. A baseplate orienteering compass lies nearby for reference. The map shows contour lines, a stream, and trail markings visible between the red lines. Natural indoor lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "2e00ea7f"
+      "description": "Two maps with gray north-south grid lines and red parallel lines marked MN. With west declination the red lines tilt 12 degrees left of the grid. With east declination they tilt 11 degrees right",
+      "value": "Shows which way to tilt the lines",
+      "drawn": true,
+      "width": 1320,
+      "height": 1060,
+      "v": "592cc919"
     },
     {
       "id": "orienting-map-compass",
@@ -96,31 +95,34 @@
       "v": "7b634a40"
     },
     {
-      "id": "control-description-symbols",
+      "id": "iof-control-symbols-twelve",
       "file": "req6a.md",
-      "style": "infographic",
-      "description": "An educational infographic showing 12 of the most common IOF (International Orienteering Federation) control description symbols arranged in a 4x3 grid on a light background. Each cell displays the official IOF pictograph symbol on the left and its meaning labeled on the right. The 12 symbols shown are: boulder (circle), re-entrant (V-shape), spur (inverted V), cliff (thick horizontal line), depression (V with dots), knoll (dot), stream junction (Y-shape), path crossing (X-shape), distinct tree (circle with dot), marsh (horizontal lines), earth bank (filled semicircle), and vegetation boundary (dashed line with dots). Clean, standardized, educational layout.",
-      "width": 800,
-      "height": 447,
-      "v": "7bb3d259"
+      "description": "Twelve control description symbols: boulder, a black triangle; knoll, a black dot; cliff, a line with four short strokes hanging from it; depression, an oval with two short marks inside; re-entrant, a tall arch; spur, a line and a sideways bulge; earth bank, a curve with short ticks; marsh, stacked lines; prominent tree, an outlined tree; vegetation boundary, a dotted angle; path crossing, two dashed lines and an X; stream junction, two wavy lines and a Y",
+      "value": "The real symbols, correct enough to study from",
+      "drawn": true,
+      "width": 1320,
+      "height": 850,
+      "v": "ef1f3b28"
     },
     {
-      "id": "control-description-sheet",
+      "id": "control-sheet-five-controls",
       "file": "req6b.md",
-      "style": "diagram",
-      "description": "A clean educational illustration of a sample orienteering control description sheet for a 5-control course. The header shows a sample event name, course name, distance (3.2 km), and climb (85m). Below is a grid with 5 rows (one per control) and 8 columns labeled A through H. Columns A and B contain numbers, column D contains small IOF pictograph symbols (boulder, re-entrant, path, knoll, stream), and column G contains position symbols. Each column header is labeled with its purpose (Control Number, Code, Which, Feature, Appearance, Dimensions, Position, Other). The start triangle and finish double-circle are shown at the top and bottom of the sheet.",
-      "width": 800,
-      "height": 447,
-      "v": "01de1789"
+      "description": "A control description sheet for a course named Orange, 3.1 kilometers with 90 meters of climb. Under the column letters A to H are a start row, five controls and the route to the finish. Control 3 has code 117, an arrow pointing south, a knoll dot, the number 2, and a dot at the upper left of a circle",
+      "value": "Shows a real sheet's layout and the example the page explains",
+      "drawn": true,
+      "width": 1300,
+      "height": 1114,
+      "v": "5a2a02db"
     },
     {
-      "id": "navigation-techniques",
+      "id": "four-navigation-techniques",
       "file": "req6c.md",
-      "style": "diagram",
-      "description": "An illustrated orienteering map excerpt demonstrating four navigation techniques with labeled callout boxes. The map shows contour lines, a trail, a stream, and forest. Four techniques are highlighted: (1) Attack Point — a trail junction marked with a star symbol near a control circle, with a callout explaining 'Navigate to this obvious feature first.' (2) Catching Feature — a road drawn beyond the control, with a callout 'If you hit this, you have gone too far.' (3) Aiming Off — a bearing line aimed slightly left of a control that sits on a stream, with a callout 'Aim left of target, then follow stream right.' (4) Handrail — a dotted line following a fence toward a control, with a callout 'Follow this linear feature toward the control.' Clean, instructional style.",
-      "width": 800,
-      "height": 447,
-      "v": "87fe0837"
+      "description": "Four small maps. Attack point: follow a trail to a junction, then go straight to a boulder. Catching feature: a road past the control means you went too far. Aiming off: aim left of a stream crossing, then turn right along the stream. Handrail: follow a trail, then cut in to the control",
+      "value": "Shows the route each technique makes",
+      "drawn": true,
+      "width": 1400,
+      "height": 1300,
+      "v": "3e8f19cc"
     },
     {
       "id": "orienteering-event-start",
@@ -129,24 +131,6 @@
       "width": 800,
       "height": 447,
       "v": "795d08b1"
-    },
-    {
-      "id": "event-report-map",
-      "file": "req7b.md",
-      "style": "annotated-photo",
-      "description": "A close-up photograph of an orienteering map lying on a table with a red line drawn showing a competitor's actual route between five control points. The route includes several inefficient detours. Annotated overlays highlight key areas: a circled zone labeled 'Wrong turn — lost 3 min' where the red line deviates from the optimal path, and a dotted blue line showing the 'Ideal route' for comparison on one leg. A red pen and the competitor's punch card sit beside the map.",
-      "width": 800,
-      "height": 447,
-      "v": "74babcfa"
-    },
-    {
-      "id": "course-design-map",
-      "file": "req8.md",
-      "style": "diagram",
-      "description": "A topographic map excerpt showing a well-designed 5-control orienteering course. The map features brown contour lines showing hills and a valley, a blue stream, green forest areas, white open areas, and black trail lines. A red start triangle is in the lower portion, five numbered red control circles are placed on distinct terrain features (1: stream junction, 2: hilltop, 3: trail bend, 4: boulder area, 5: re-entrant), red connecting lines show the course sequence, and a red finish double-circle is near the start. Clean cartographic style.",
-      "width": 800,
-      "height": 447,
-      "v": "7caa055d"
     },
     {
       "id": "event-official-start",
@@ -171,6 +155,16 @@
       "width": 800,
       "height": 447,
       "v": "6d7b0b9b"
+    },
+    {
+      "id": "declination-us-map-2026",
+      "file": "req4c.md",
+      "description": "A map of the 48 states with lines of equal declination. A red zero line runs from Minnesota to Louisiana. West of it the lines read 5, 10 and 15 degrees east, marked subtract. East of it they read 5, 10 and 15 degrees west, marked add. Below, a compass needle in Los Angeles points 11 degrees right of true north, and one in New York points 12 degrees left",
+      "value": "Shows which way the needle is off on each side of the country",
+      "drawn": true,
+      "width": 1330,
+      "height": 1480,
+      "v": "13199df7"
     }
   ]
 }
