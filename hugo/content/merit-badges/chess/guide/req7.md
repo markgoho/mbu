@@ -13,15 +13,15 @@ next_title: "Extended Learning"
 
 This is the capstone requirement — where you take everything you have learned and put it into practice. You choose **one** of three options:
 
-- **Option A**: Play at least three games, record them, and review with your counselor
-- **Option B**: Play in a scholastic tournament and review your games
-- **Option C**: Organize and run a tournament yourself
+- **Option A**: Play at least three games with other Scouts, your counselor, or both. Record them and review them with your counselor
+- **Option B**: Play in a scholastic (youth) tournament and review your games
+- **Option C**: Organize and run a tournament with at least four players, plus you. Each player must play at least two games
 
 ## Option A: Play Three Games
 
 {{< drg/requirement number="7a" />}}
 
-This is the most accessible option. You play at least three recorded games and then analyze them with your counselor.
+This is the most accessible option. You play at least three recorded games **with other Scouts and/or your counselor**, and then analyze them with your counselor. Games against strangers online or a computer do not count.
 
 ### How to Prepare
 
@@ -38,7 +38,7 @@ Replay each game move by move from your score sheet on a real board. For each ga
 - **Good moves**: What did you do right? Which moves are you proud of?
 
 {{< drg/tip >}}
-If you played your games online (with your counselor's approval), you can use the computer analysis feature on Lichess or Chess.com to identify your mistakes. Then bring the annotated game to your counselor meeting.
+If you and another Scout played online (with your counselor's approval), you can use the computer analysis feature on Lichess or Chess.com to identify your mistakes. Then bring the annotated game to your counselor meeting.
 {{< /drg/tip >}}
 
 ## Option B: Play in a Tournament
@@ -77,7 +77,7 @@ First tournaments can feel intimidating. Here is how to handle it:
 
 {{< drg/requirement number="7c" />}}
 
-This option develops leadership and organizational skills. You are not just a player — you are the tournament director.
+This option develops leadership and organizational skills. You are the tournament director. You need **at least four players, not counting yourself**, and every player must play **at least two games**.
 
 ### Planning Your Tournament
 

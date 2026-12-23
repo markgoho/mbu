@@ -77,7 +77,7 @@ Your counselor may ask you to identify which phase a given position is in. Use t
 - **Middle game**: All or most pieces developed, both sides castled, complex position with many pieces.
 - **Endgame**: Few pieces remain (usually kings, pawns, and 1–2 other pieces each), kings are active or should be.
 
-If a position has queens but only a few other pieces, it might be a "queenless middle game" — a transitional phase. Do not worry about labeling these borderline cases perfectly; understanding the *goals* of each phase matters more than pinpointing the exact transition.
+If the queens are gone but many other pieces remain, it might be a "queenless middle game" — a transitional phase. Do not worry about labeling these borderline cases perfectly; understanding the *goals* of each phase matters more than pinpointing the exact transition.
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link

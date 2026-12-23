@@ -80,7 +80,7 @@ Use an **x** between the piece symbol and the destination square:
 | **??** | Blunder |
 
 {{< drg/did-you-know >}}
-The notation system used today was standardized in the 1970s. Before that, many countries used "descriptive notation," which named squares relative to each side (e.g., "P-K4" for "Pawn to King 4"). Algebraic notation is simpler because every square has one fixed name regardless of which side you are playing.
+In 1981, FIDE made algebraic notation the only system it recognizes. Before that, many English-speaking players used "descriptive notation," which named squares relative to each side (e.g., "P-K4" for "Pawn to King 4"). Algebraic notation is simpler because every square has one fixed name regardless of which side you are playing.
 {{< /drg/did-you-know >}}
 
 ## Recording a Game: The Score Sheet
@@ -102,7 +102,7 @@ This is the opening of a real game — the **Ruy Lopez**, one of the oldest and 
 Sometimes two pieces of the same type can move to the same square. In that case, include extra information to clarify which piece moved:
 
 - **Rae1** — the rook on the a-file moves to e1 (to distinguish it from the rook on, say, f1)
-- **N5d4** — the knight on the 5th rank moves to d4 (to distinguish it from a knight on, say, f3)
+- **N5d4** — the knight on f5 moves to d4, not the one on f3 (both are on the f-file, so you give the rank instead)
 - **Raxd1** — the rook on the a-file captures on d1
 
 ## Practice Exercise
