@@ -53,7 +53,7 @@ Your counselor will not expect you to become an expert on every agency. They wil
 ## Health and age rules
 
 {{< drg/safety-first >}}
-Some health conditions can make scuba deadly. Before training starts, you must fill out a scuba health form, and a physician must review and approve it. Tell the truth on it. Scouting America does not allow Scouting dives for anyone who has had seizures or is being treated for asthma. It also sets strict limits for diabetes and for some medicines for ADHD, anxiety, and depression. Talk with your parent, doctor, and counselor **before** you pay for a course.
+Some health conditions can make scuba deadly. Before training starts, you must fill out a scuba health form, and a physician must review and approve it. Tell the truth on it. Scouting America does not allow Scouting dives for anyone under 18 who has diabetes, or for anyone who has had seizures or is being treated for asthma. It also sets limits for people who take medicine for ADHD, anxiety, or depression. Talk with your parent, doctor, and counselor **before** you pay for a course.
 {{< /drg/safety-first >}}
 
 Divers under 15 earn a certification with limits:
