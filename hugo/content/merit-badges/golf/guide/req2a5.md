@@ -19,7 +19,7 @@ This page covers the core traditional golf shots and fundamentals you need befor
 
 Every golf shot starts with setup. A balanced stance, athletic posture, and secure grip make the rest of the swing much easier. Your feet should usually be about shoulder-width apart, your knees slightly flexed, and your upper body tilted from the hips rather than slumped from the shoulders. A good swing stays in balance and returns the clubhead to the ball consistently.
 
-{{< drg/image src="images/golf-setup-checkpoints.avif" alt="Annotated golf setup photo showing grip, shoulder-width stance, slight knee flex, hinge from the hips, and balanced posture" >}}
+{{< drg/image src="images/golf-address-position.avif" alt="A golfer ready to swing, from the front and the side. Front: feet as wide as the shoulders, both hands on the club, ball in the middle. Side: a straight back tilted from the hips, soft knees and arms that hang down to the club" caption="A right-handed golfer with a middle iron. With a driver, the ball moves up toward the front foot." >}}
 
 {{< drg/video
     title="How to Swing a Golf Club: 5 Steps for Beginners (video)"
@@ -75,7 +75,7 @@ Short irons are used for more controlled approach shots. They have more loft, so
 
 These shots are part of the short game. An **approach shot** is played toward the green, often from farther away. A **chip-and-run** stays lower and rolls more after landing. A **pitch shot** goes higher and lands softer. Learning when to roll the ball and when to fly it is a big part of scoring well.
 
-{{< drg/image src="images/chip-vs-pitch-comparison.avif" alt="Side-by-side comparison of a low chip-and-run with long rollout and a higher pitch shot with soft landing and short rollout" >}}
+{{< drg/image src="images/chip-and-pitch-flight.avif" alt="Two shots to the same flag. The chip and run flies low for a short way and rolls most of the distance. The pitch flies high for most of the distance and rolls a little" caption="A chip is mostly roll. A pitch is mostly flight." >}}
 
 {{< drg/video
     title="How to Hit a Chip Shot (video)"

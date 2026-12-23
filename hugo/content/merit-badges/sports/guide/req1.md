@@ -128,8 +128,6 @@ A concussion does not require someone to be knocked unconscious. Many concussion
 - **Stay within your training.** Good first aid is calm and useful. It is not pretending to be a medical professional.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/sports-first-aid-essentials.avif" alt="Sports first-aid kit with elastic wrap, instant cold pack, gauze, athletic tape, blister care, and water bottle arranged for quick access" >}}
-
 If you are already working on First Aid merit badge, many of these terms will feel familiar. That is a good thing. Sports safety works best when you can connect what you know about injuries to the real conditions of practices, meets, and games.
 
 Now that you know how to reduce risk and respond to common injuries, the next step is building the everyday habits that let athletes stay healthy enough to compete well.

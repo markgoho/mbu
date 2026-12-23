@@ -45,7 +45,7 @@ Your setup depends on your format, but the basic idea is the same: place items i
 Never mount your bike until you are in the allowed area and your helmet is on and buckled. Likewise, dismount where required instead of trying to save a second with a risky move.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/multisport-transition-area.avif" alt="Neatly organized beginner transition area with swim gear, helmet, bike shoes, running shoes, and bike laid out in logical order" >}}
+{{< drg/image src="images/transition-spot-layout.avif" alt="One transition spot from above. The bike hangs on the rack by its saddle. Beside it is a towel with the gear in a line. Closest to you is the helmet, upside down with the straps open, then bike shoes, running shoes and a hat" caption="For a triathlon: first use goes closest to you. Swim gear goes behind everything once you take it off." >}}
 
 The next requirement asks you to put your preparation together into a same-day multisport challenge that matches your chosen format.
 

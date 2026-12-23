@@ -3,14 +3,15 @@
   "style_context": "Ice skating, roller skating, inline skating, and skateboarding techniques, equipment, and safety",
   "images": [
     {
-      "id": "ice-skate-types-comparison",
+      "id": "ice-skate-parts",
       "file": "req2a3.md",
       "style": "diagram",
-      "description": "Side-by-side illustration of three ice skates shown from the side at the same scale: left skate labeled FIGURE SKATE with arrows pointing to toe pick, blade rocker curve, high ankle boot, and inside/outside edge. Center skate labeled HOCKEY SKATE with arrows pointing to low-cut boot, flat blade, reinforced toe cap, no toe pick. Right skate labeled SPEED SKATE with arrows pointing to very long blade extending past heel and toe, extremely low boot, nearly flat rocker. Clean white background, each skate rendered in a different color (blue, red, gray). Labels in clean sans-serif black text. Educational diagram style with minimal text per label.",
-      "value": "Three skate types rendered at the same scale with labeled parts showing how blade length, rocker, boot height, and toe-pick presence differ — spatial and proportional differences that text descriptions alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "f202f5ec"
+      "drawn": true,
+      "description": "Side views of three skates. The figure skate has a high boot, toe picks at the front of the blade and a curved blade. The hockey skate has a lower boot, a hard toe cap and no toe picks. The speed skate has a very low boot and a long, flat blade that sticks out past the toe and heel. A fourth picture shows a blade from the end: two edges, inside and outside, with a hollow between them",
+      "value": "Shows where toe picks and edges are, and how the three blades differ",
+      "width": 1100,
+      "height": 1920,
+      "v": "e84a2322"
     },
     {
       "id": "protective-gear-fit-checkpoints",
@@ -33,14 +34,26 @@
       "v": "d6600ff6"
     },
     {
-      "id": "skateboard-parts-diagram",
+      "id": "skateboard-truck-parts",
       "file": "req2d6.md",
       "style": "diagram",
-      "description": "Exploded diagram of a complete skateboard viewed from the side and slightly above, with all major components separated and labeled with short leader lines: DECK (top maple board), GRIP TAPE (black sandpaper layer on top of deck), TRUCK x2 showing BASEPLATE, HANGER, AXLE, KINGPIN, BUSHINGS each labeled, WHEELS x4 (polyurethane cylinders), BEARINGS (shown as small rings inside wheel), HARDWARE (bolt and nut pair). Components are arranged vertically with the deck at top and trucks and wheels spread below. Clean white background. Each component rendered in realistic material color. Labels in black sans-serif. Simple leader lines with no crossing. Educational diagram style.",
-      "value": "Exploded view showing all skateboard components separated and labeled in spatial relationship — readers learn part names, positions, and how they assemble together, which text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "b6c93e24"
+      "drawn": true,
+      "description": "A skateboard taken apart, seen from the end. From the top: grip tape, deck, bolts, baseplate, kingpin, bushing, hanger with the axle through it and a wheel on each end, second bushing, and nut. Below, a wheel from the side with a bearing in its center",
+      "value": "Shows how the truck parts stack, in order",
+      "width": 1080,
+      "height": 1250,
+      "v": "b0cfc7a1"
+    },
+    {
+      "id": "ice-rescue-from-shore",
+      "file": "req2a2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two ways to help someone who fell through the ice, both from shore. Reach: the rescuer lies flat on shore and slides a ladder across the ice to the person in the hole. Throw: the rescuer stands on shore and holds a rope tied to a ring buoy that the person in the water has grabbed",
+      "value": "Shows both rescues done from shore",
+      "width": 1300,
+      "height": 1200,
+      "v": "79fda976"
     }
   ]
 }

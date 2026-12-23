@@ -101,8 +101,6 @@ You do not need a magic pregame meal. Aim for simple, familiar food that gives s
 - **Do not try extreme diets** just because someone online promises better performance.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/athlete-plate-balance.avif" alt="Plate showing balanced athlete meal with grains, lean protein, vegetables, fruit, and water bottle" >}}
-
 These three topics belong together. A physical exam helps you know your starting point, health habits keep you ready day after day, and a healthy diet gives your body what it needs to train well. Together they turn sports from a short burst of effort into a safer, healthier pattern of living.
 
 Next, you will move from health basics into preparation habits that shape how athletes train, compete, and treat other people.
