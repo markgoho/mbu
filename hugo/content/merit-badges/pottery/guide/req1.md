@@ -20,7 +20,7 @@ A pottery studio can feel calm and creative, but it includes the same kind of ha
 
 The most important safety habit in pottery is controlling dust. Dry clay, glaze ingredients, and sweeping can send tiny particles into the air. Some of that dust contains silica, which is dangerous to breathe over time.
 
-That is why potters clean with a damp sponge or wet mop instead of dry sweeping. It is also why bags of dry materials should be opened carefully and mixed only with good ventilation and adult supervision. Wear a protective mask that fits when you handle dry clay or sand a dry pot. Ask your instructor which mask the studio uses for silica dust.
+That is why potters clean with a damp sponge or wet mop instead of dry sweeping. It is also why bags of dry materials should be opened carefully and mixed only with good ventilation and adult supervision. Wear a protective mask that fits when you handle dry clay. Ask your instructor which mask the studio uses for silica dust. Do not sand a dry pot. Smooth it with a damp sponge instead, so no dust gets into the air.
 
 {{< drg/safety-first >}}
 Never blow clay dust off a table, apron, or tool with your mouth or compressed air. That only sends the dust into the air where people can breathe it in.
