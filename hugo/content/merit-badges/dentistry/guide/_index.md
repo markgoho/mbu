@@ -11,8 +11,6 @@ You use them every single day — to bite into an apple, to speak clearly, to sm
 
 This badge will teach you how teeth are built, what destroys them, how dental professionals protect them, and what you can do every day to keep your mouth healthy for life. You will read X-rays, draw tooth anatomy, visit a real dental office, and even teach others what you have learned.
 
-{{< drg/image src="images/scout-dental-office-tour.avif" alt="A Scout in a clean Scout uniform receiving a tour of a modern dental office, looking at equipment with interest while a dentist in a white coat gestures toward the dental chair and instruments" >}}
-
 ## Then and Now
 
 ### Then — When Toothaches Could Kill
@@ -44,8 +42,6 @@ In 1900, the average American lost all of their teeth by age 50. Today, thanks t
 ---
 
 **Get Ready!** You are about to explore the science behind your smile — from the microscopic structure of enamel to the career paths that keep millions of mouths healthy. Get your pencil ready for some drawing, prepare some good questions for your dental visit, and let's get started.
-
-{{< drg/image src="images/dental-history-comparison.avif" alt="Split image showing a medieval barber-surgeon scene with simple iron tools on the left, and a modern dental office with digital screens, an adjustable chair, and high-tech equipment on the right" >}}
 
 ---
 

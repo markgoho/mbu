@@ -69,7 +69,7 @@ The cycle works like this:
 
 If acid attacks happen faster than your saliva can repair the damage, a **cavity** forms. This is why frequent snacking is more damaging than occasional treats.
 
-{{< drg/image src="images/decay-cycle-diagram.avif" alt="A circular diagram showing four stages of tooth decay: sugar enters the mouth, plaque bacteria consume sugar and produce acid, acid dissolves enamel minerals, and saliva repairs the damage" >}}
+{{< drg/image src="images/acid-attack-curve.avif" alt="Graph of acid on a tooth after one sugary snack. The pH drops below 5.5 within about 5 minutes, and enamel dissolves. It climbs back above 5.5 after almost 30 minutes, and saliva starts to repair the enamel" caption="Every snack starts this curve again. Graze all day and your teeth stay in the red zone." >}}
 
 ## Gum Disease — When Plaque Attacks Below the Line
 
