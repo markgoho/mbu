@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/exploration/guide/req9b/"
-prev_title: "Req 9b — Turn Curiosity into a Hobby"
+prev_title: "Turn Curiosity into a Hobby"
 next: "/merit-badges/exploration/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

@@ -20,7 +20,7 @@ This is where the badge becomes real. A plan on paper matters, but now you have 
 
 Your expedition does not have to be extreme to count. What matters is that it takes you to a place you have not previously explored and that you approach it with an explorer's mindset. That means you have an objective, use a plan, gather observations, and work under proper supervision.
 
-A nearby wetland, a new cave system, a research forest, a different shoreline, an observatory program, or a part of your community you have never carefully studied could all qualify if your counselor approves the plan.
+A nearby wetland, a cave you visit with a trained guide, a research forest, a different shoreline, an observatory program, or a part of your community you have never carefully studied could all qualify if your counselor approves the plan. Never go into an abandoned mine or quarry. If your plan includes swimming or boats, your adult leaders must follow Safe Swim Defense or Safety Afloat.
 
 ### What to do during the expedition
 
@@ -41,15 +41,15 @@ Exploration should increase knowledge without carelessly damaging the place bein
 
 ### Outdoor Code
 
-The Outdoor Code reminds Scouts to be clean, careful, and conservation-minded. It shapes attitude as much as action.
+The Outdoor Code asks Scouts to be clean in their outdoor manners, careful with fire, considerate in the outdoors, and conservation-minded. It shapes attitude as much as action.
 
 ### Leave No Trace
 
-Leave No Trace helps you reduce impact through route choice, waste management, respect for wildlife, and camp or travel habits.
+The Seven Principles are: plan ahead and prepare; travel and camp on durable surfaces; dispose of waste properly; leave what you find; minimize campfire impacts; respect wildlife; and be considerate of others. Leave No Trace helps you reduce impact through route choice, waste management, respect for wildlife, and camp or travel habits.
 
 ### Tread Lightly!
 
-Tread Lightly! is especially helpful for travel and recreation involving roads, trails, and motorized access because it emphasizes protecting access, respecting property, and minimizing damage.
+The letters in TREAD stand for **T**ravel responsibly, **R**espect the rights of others, **E**ducate yourself, **A**void sensitive areas, and **D**o your part. Tread Lightly! is especially helpful for travel and recreation involving roads, trails, and motorized access because it emphasizes protecting access, respecting property, and minimizing damage.
 
 ### Apply ethics specifically
 
@@ -99,6 +99,7 @@ Did you reach the objective fully, partly, or not yet? All three answers can be 
 {{< drg/checklist title="Post-Expedition Report Must Include" subtitle="Make sure your report covers every required element" >}}
 
 - **Statement of objectives**
+- **One to three pages in all**, with no more than one page of photos, graphs, or figures
 - **Findings and observations**
 - **Photos, graphs, or figures**
 - **Any discoveries**

@@ -15,7 +15,7 @@ This is the requirement where geocaching becomes real. You are no longer just le
 
 ## Step one: get permission and set up the search
 
-The requirement is very clear: ask your parent or guardian before creating an account or starting the online search. Once you have permission, use Geocaching.com to look for public caches in your area.
+The requirement is very clear: ask your parent or guardian before creating an account or starting the online search. Set up the free account together. Do not put your full name, address, school, or photo in your profile or logs. Once you have permission, use Geocaching.com to look for public caches in your area.
 
 Do not pick the first cache you see just because it is close. Read the listing like a navigator. You are trying to choose a cache that is safe, realistic, and interesting.
 

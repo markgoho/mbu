@@ -48,12 +48,15 @@ Reclamation does not mean turning every site back into exactly what it was befor
 
 ### How reclamation connects to Leave No Trace and the Outdoor Code
 
+The Leave No Trace Seven Principles are: plan ahead and prepare; travel and camp on durable surfaces; dispose of waste properly; leave what you find; minimize campfire impacts; respect wildlife; and be considerate of others.
+
 The connection is not perfect, because Leave No Trace is usually about minimizing impact while visiting the outdoors, not running an industrial site. Still, the values overlap in important ways.
 
+- **Plan ahead and prepare** connects to planning the reclamation before the first load of rock is moved.
 - **Dispose of waste properly** connects to safe handling of waste rock, tailings, fuel, and contaminated water.
 - **Leave what you find** reminds us that landscapes have value, and disturbance should be planned carefully rather than done carelessly.
-- **Protect wildlife and natural features** connects to habitat restoration and long-term land stewardship.
-- **The Outdoor Code** calls Scouts to be conservation-minded, clean in outdoor manners, and careful with natural resources. Reclamation is one way society tries to live up to those responsibilities after resource extraction.
+- **Respect wildlife** connects to habitat restoration and long-term land stewardship.
+- **The Outdoor Code** calls Scouts to be clean in their outdoor manners, careful with fire, considerate in the outdoors, and conservation-minded. Reclamation is one way society tries to live up to those responsibilities after resource extraction.
 
 {{< drg/tip >}}
 When you explain this to your counselor, say clearly that reclamation is not the same as pretending mining never happened. It is a stewardship response to real disturbance.
@@ -67,7 +70,7 @@ This part asks a values question. Why should society care what happens after min
 
 There is also a fairness question. Communities that lived with the impacts of mining often expect something better than permanent damage after the resource is gone. Reclaimed land can become a visible sign that extraction was followed by responsibility.
 
-The Summit Bechtel Family National Scout Reserve is a strong example because it shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
+The Summit Bechtel Family National Scout Reserve, near West Virginia's New River Gorge, is a strong example. In the 1900s part of it was an underground coal mine. It shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
 
 {{< drg/did-you-know >}}
 A reclaimed site does not always return to one single use. The same former mine area might support habitat, stormwater management, trails, and educational programs all at once.

@@ -15,9 +15,18 @@ Hiding a cache may sound like the most exciting option in Requirement 8, but it 
 
 ## Choose a location for the long term
 
-A good geocache site is more than a clever hiding place. It should be legal, publicly accessible, safe, and durable enough to handle repeat visits without damage. Ask yourself whether dozens of seekers could visit over time without trampling plants, bothering neighbors, or creating a trail where none should exist.
+Get permission from the landowner or land manager before you place anything. A good geocache site is more than a clever hiding place. It should be legal, publicly accessible, safe, and durable enough to handle repeat visits without damage. Ask yourself whether dozens of seekers could visit over time without trampling plants, bothering neighbors, or creating a trail where none should exist.
 
 That question matters because cache ownership is really land stewardship. If the site cannot handle traffic well, it is the wrong site.
+
+The pamphlet and Geocaching.com also have these rules:
+
+- **Keep your distance from other caches.** Containers must be at least 528 feet (0.1 mile) apart.
+- **Stay away from places where a hidden box could scare people or put them in danger.** That means schools, government buildings, airports, military sites, cemeteries, dams, highway bridges, railroad tracks, busy intersections, and electric utility boxes.
+- **Never bury a cache or hide it high in a tree.**
+- **Write "Geocache" on the outside.** A clear, waterproof container lets people see that it is harmless.
+- **Put in a logbook and a pencil, and only things that are safe for all ages.** No food, knives, lighters, or liquids.
+- **Scout camps:** Only hide a cache in a part of the camp that is open to the public.
 
 ## Build a real maintenance plan
 

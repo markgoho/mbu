@@ -27,12 +27,14 @@ Old equipment and structures add another layer of risk. Rusted ladders, unstable
 - **Unstable ground and collapsing rock**: Roofs, walls, and slopes may fail without warning.
 - **Deep or contaminated water**: Pools may hide steep edges, machinery, or poor water quality.
 - **Bad air**: Low oxygen or toxic gases may collect in enclosed areas.
+- **Old explosives and chemicals**: Blasting supplies left behind can become unstable and go off, and old containers can leak poison. Never touch either one.
+- **Wild animals**: Snakes, bats, and other animals may live inside.
 - **Unsafe structures**: Rusted ladders, platforms, and buildings can collapse.
 - **No quick rescue**: Remote locations and hidden openings make emergency response much harder.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-The right decision at an abandoned mine or quarry is simple: stay out and stay away. Do not enter openings, climb on structures, or go near water edges, spoil piles, or steep walls. If you find a dangerous-looking site, leave the area and tell a responsible adult or land manager.
+The right decision at an abandoned mine or quarry is simple: stay out and stay away. Do not enter openings, climb on structures, or go near water edges, spoil piles, or steep walls. Never swim or dive in a quarry pond. If you find a dangerous-looking site, leave the area and tell a responsible adult or land manager. If someone falls in or does not come out, call 911 and wait outside. The same bad air or loose rock can kill a rescuer.
 {{< /drg/safety-first >}}
 
 A good discussion with your counselor should explain not only **what** the dangers are, but **why** they are hard to judge from the surface. That is the key lesson. People get hurt because these sites often look less dangerous than they really are.

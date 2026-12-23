@@ -24,7 +24,13 @@ You can choose many valid examples, but common ones include:
 
 ## Three places where the ocean is mined today
 
-The requirement says to list three places, so think geographically. Good examples might include coastal salt-production areas, offshore sand and gravel areas, or regions where seabed mineral interest and activity are concentrated. Be specific enough that your counselor can tell you researched real places rather than making vague claims.
+The requirement says to list three places, so think geographically. Good examples include:
+
+- **San Francisco Bay, California**: Sea salt is harvested from shallow ponds as the sun dries up the water.
+- **Off the coast of Namibia, in southern Africa**: Ships collect diamonds from the seafloor.
+- **Around Bangka Island, Indonesia**: Dredges dig tin ore from shallow water.
+
+Sand and gravel are dredged close to shore in many places too. Mining metal nodules in the deep sea is still being tested and argued over, so do not list it as mining that is happening today unless you can show that it is. Be specific enough that your counselor can tell you researched real places rather than making vague claims.
 
 ## Why mine the oceans?
 
