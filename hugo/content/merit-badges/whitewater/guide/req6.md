@@ -18,7 +18,7 @@ The Whitewater pamphlet says to review river signals before every trip. That mak
 
 ### The key river signals
 
-From the pamphlet's river-signal section:
+River left and river right are always named as if you are facing **downstream**. From the pamphlet's river-signal section:
 
 - **Stop!** Raise and lower a paddle horizontally over your head, or hold both arms out at right angles and wave them up and down.
 - **Help/emergency** Give three long whistle blasts while waving your paddle, helmet, or throw rope over your head.

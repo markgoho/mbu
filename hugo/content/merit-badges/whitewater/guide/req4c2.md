@@ -12,7 +12,7 @@ next_title: "Classifying the River"
 
 {{< drg/requirement number="4c2" />}}
 
-A kayak brace is a fast recovery move that uses the paddle to support you while your hips snap the boat back underneath your body. The low brace is the more common and more naturally protected option. The high brace offers stronger support in some situations, but it requires careful shoulder-safe mechanics.
+A kayak brace is a fast recovery move that uses the paddle to support you while your hips snap the boat back underneath your body. The low brace is the more common and more naturally protected option. The high brace requires careful shoulder-safe mechanics.
 
 ### Low brace
 
@@ -20,10 +20,10 @@ The low brace uses the back face of the paddle near the surface. It is quick, co
 
 ### High brace
 
-The high brace uses the power face of the blade and can provide stronger support, but it should never become a wild slap at the water. Your torso and hips do the real recovery work.
+The high brace uses the power face of the blade. It should never become a wild slap at the water. Your torso and hips do the real recovery work.
 
 {{< drg/safety-first >}}
-In a kayak, poor high-brace form can strain the shoulder. Keep your elbows in a safer position, rotate with your torso, and practice with qualified instruction instead of forcing the movement.
+In a kayak, poor high-brace form can dislocate the shoulder. Keep your elbows bent and in front of you, keep your upper hand no higher than your forehead, rotate with your torso, and practice with qualified instruction instead of forcing the movement.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/whitewater/guide/req12/"
-prev_title: "Req 12 — Plan and Paddle a Real Trip"
+prev_title: "Plan and Paddle a Real Trip"
 next: "/merit-badges/whitewater/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
