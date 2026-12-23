@@ -38,8 +38,6 @@ Here are some of the diseases that vaccines protect you against:
 - **HPV (Human Papillomavirus)** — the most common sexually transmitted infection, which can cause several types of cancer. The vaccine is recommended for preteens.
 - **Influenza (flu)** — a viral infection that causes fever, body aches, and respiratory symptoms. The flu vaccine is updated annually.
 
-{{< drg/image src="images/vaccine-shield-diagram.avif" alt="An illustrated shield with icons representing different diseases that vaccines protect against, with a Scout standing behind the shield looking confident" >}}
-
 ### Your Vaccination Schedule
 
 The CDC publishes a recommended immunization schedule for children and teens. By the time you are working on this merit badge, you have likely already received most of your childhood vaccines. However, there are several that are specifically recommended for preteens and teens:

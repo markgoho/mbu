@@ -60,10 +60,10 @@ The remaining positions test your ability to shoot from different angles and dis
 
 - **Along the key line (left and right):** These are mid-range shots from the sides, about 8–12 feet from the basket. Use the backboard for bank shots from these angles.
 - **Where key line meets free-throw line (left and right):** These are elbow shots — named for the corner of the free-throw lane. Square up to the basket and use your standard shooting form.
-- **Top of the key:** A straight-on shot from the free-throw line extended. No backboard — this is a "swish" shot.
+- **Top of the key:** A straight-on shot from the top of the circle above the free-throw line. No backboard — this is a "swish" shot.
 - **Three-point line:** The longest shot in the set. Maintain your shooting form but generate more power from your legs to cover the extra distance.
 
-{{< drg/image src="images/basketball-court-positions.avif" alt="A basketball court viewed from above with numbered dots showing the eight shooting positions from the requirement, with the key, three-point line, and basket clearly labeled" >}}
+{{< drg/image src="images/eight-shooting-spots.avif" alt="Half court from above with the basket at the top and eight numbered spots. 1 and 2 are close to the basket on the left and right. 3 and 4 are on the two key lines. 5 and 6 are where the free-throw line meets the key lines. 7 is the top of the key. 8 is on the three-point line to the right" caption="1 and 2: layups. 3 and 4: along the key line. 5 and 6: key line meets free-throw line. 7: top of the key. 8: any other spot on the three-point line." >}}
 
 ### Training for Basketball Shooting
 

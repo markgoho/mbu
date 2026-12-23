@@ -25,6 +25,8 @@ A **sprain** is a stretch or tear of a **ligament** — the tough band of tissue
 - **C**ompression — Wrap the area with an elastic bandage to reduce swelling (not too tight!).
 - **E**levation — Raise the injured area above the level of the heart to help fluid drain away.
 
+{{< drg/image src="images/ankle-rice-position.avif" alt="An athlete lies on their back with one leg on a stack of pillows. The ankle is wrapped, with a cold pack on it, and is higher than a line drawn level with the heart" caption="All four parts at once for a sprained ankle. Cold pack on for 15 to 20 minutes, wrap snug but not tight, foot above the heart." >}}
+
 ### Strains
 
 A **strain** is a stretch or tear of a **muscle or tendon** (the cord that attaches muscle to bone). Hamstring and back strains are especially common in running and jumping sports.
@@ -56,8 +58,6 @@ An **abrasion** is a scrape or graze where the outer layers of skin are rubbed o
 2. Apply antibiotic ointment to help prevent infection.
 3. Cover with an adhesive bandage or sterile gauze pad.
 4. Change the dressing daily and watch for signs of infection (increasing redness, warmth, pus, or red streaks).
-
-{{< drg/image src="images/rice-method-diagram.avif" alt="An illustrated diagram showing the four steps of the RICE method: Rest, Ice, Compression, and Elevation, each with a simple visual example" >}}
 
 ### Blisters
 

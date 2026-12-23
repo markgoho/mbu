@@ -33,6 +33,8 @@ The bench press is the standard measure of upper-body pushing strength. It prima
 **Never bench press without a spotter.** If you fail a rep and the bar lands on your chest or neck, it can cause serious injury. A spotter stands behind the bench, ready to assist if you cannot complete a rep. No spotter? Use dumbbells instead — they can be safely dropped to the sides.
 {{< /drg/safety-first >}}
 
+{{< drg/image src="images/bench-press-form.avif" alt="Two views of a bench press. From the side, the lifter lies on the bench with feet flat and the bar over the chest, and a spotter stands behind with a hand close under the bar. From above, the bar crosses the middle of the chest, the upper arms are at 45 degrees to the body, and a collar holds the plate on each end" caption="Top: arms up, spotter ready. Bottom: bar down at mid-chest, seen from above. Put a collar on each end so the plates can't slide." >}}
+
 ### Leg Curls
 
 Leg curls target your hamstrings — the muscles on the back of your thigh. Strong hamstrings are critical for running, jumping, and preventing knee injuries.

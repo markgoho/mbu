@@ -48,8 +48,6 @@ You might wonder why a sports physical involves questions about allergies, medic
 
 **Medical history:** Past injuries, surgeries, or family history of heart conditions can affect your risk during athletics. A family history of sudden cardiac events, for example, may prompt additional screening.
 
-{{< drg/image src="images/doctor-physical-exam.avif" alt="A young athlete sitting on an exam table in a doctor's office, with the doctor listening to their heart with a stethoscope, both smiling" >}}
-
 {{< drg/tip >}}
 Be honest with your doctor during your physical. If you have had pain, dizziness, or shortness of breath during exercise, tell them. They are not there to keep you off the field — they are there to make sure you can play safely.
 {{< /drg/tip >}}

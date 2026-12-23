@@ -60,7 +60,7 @@ You can tell if you are working at the right aerobic intensity with the "talk te
 
 Strength training does not require a gym membership or expensive equipment. Many effective exercises use just your body weight.
 
-{{< drg/image src="images/strength-exercises-grid.avif" alt="A grid of six illustrated exercises showing proper form: push-ups, squats, lunges, planks, rows with a backpack, and farmer's carries" >}}
+{{< drg/image src="images/exercise-form-grid.avif" alt="Six exercises: push-up with a straight body and hands under the shoulders; squat with heels down and arms forward; forward lunge with the front shin upright; front plank on the forearms; bent-over row pulling a loaded backpack to the ribs; farmer's carry standing tall with a water jug in each hand" caption="Keep your back straight in all six. Pick a weight you can lift without rounding your back." >}}
 
 **Upper body exercises:**
 - Push-ups (regular, wide, narrow, incline)
