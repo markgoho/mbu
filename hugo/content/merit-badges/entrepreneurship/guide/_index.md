@@ -11,8 +11,6 @@ A teenager mows lawns every Saturday and earns enough to buy a new bike. Another
 
 The Entrepreneurship merit badge walks you through every step of launching a real business, from the spark of an idea all the way to a written business plan. Along the way, you will learn how to spot opportunities, talk to real entrepreneurs, analyze a market, crunch the numbers, and promote your product or service. These are skills you will use whether you start a Fortune 500 company, run a side hustle in college, or simply manage your own career.
 
-{{< drg/image src="images/teen-entrepreneur-lemonade-stand.avif" alt="A teenager in a clean Scout uniform running a well-organized outdoor stand selling handmade crafts, with a small chalkboard sign listing prices and a cash box on the table" >}}
-
 ### Then and Now
 
 **Then:** Entrepreneurship in America goes back to the colonial era, when Benjamin Franklin — printer, inventor, postmaster — embodied the self-made business owner. In the 1800s, entrepreneurs like Madam C.J. Walker built empires from scratch, and young people regularly started businesses as apprentices or farmstead operators. The lemonade stand became a cultural icon of childhood business instinct. Before the internet, launching a company meant renting a physical storefront, printing flyers, and relying on word of mouth.

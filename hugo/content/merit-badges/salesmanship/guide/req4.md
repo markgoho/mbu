@@ -82,8 +82,6 @@ Closing does not mean pushing. It means helping the customer take the next step.
 - **Keep going honestly** instead of pretending nothing happened.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-sales-presentation.avif" alt="A Scout giving a simple sales presentation with a sample product, note card, and labeled callouts showing eye contact, open posture, and visible product placement" >}}
-
 ## Official Resources
 
 {{< drg/video

@@ -33,7 +33,7 @@ Use a stopwatch or phone timer while you watch and listen. Estimating from memor
 
 Broadcast outlets mix storytelling pieces together. Here are some common elements:
 
-{{< drg/image src="images/broadcast-rundown-timeline.avif" alt="Broadcast rundown timeline showing story order, airtime blocks, and common on-air elements like anchor intro, package, live shot, and feature" >}}
+{{< drg/image src="images/half-hour-newscast-rundown.avif" alt="Made-up rundown for a half-hour newscast: storm closes schools, live shot; city budget vote, reporter package; news in brief; ads; weather; ads; sports; ads; and a feature about a dog that learns to skate" caption="A made-up half-hour newscast. The height of each block shows its time. The biggest news leads, and the feature comes last." >}}
 
 - **Anchor intro:** A short setup read in the studio
 - **Reporter package:** A pre-recorded story with narration, sound, and visuals

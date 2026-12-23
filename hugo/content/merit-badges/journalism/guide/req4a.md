@@ -30,7 +30,7 @@ The facts should stay accurate in both stories, but the reading experience chang
 - In the **inverted pyramid** version, the result or central news comes first.
 - In the **chronological** version, the reader experiences the event as it happened.
 
-{{< drg/image src="images/inverted-pyramid-vs-chronological.avif" alt="Comparison showing an inverted pyramid structure beside a chronological timeline of the same event" >}}
+{{< drg/image src="images/same-game-two-story-orders.avif" alt="The same soccer game told two ways. The inverted pyramid starts with the result, Eagles win 3-2, then the late goal, then records. The chronological story goes from the start at 6:00 to the win at 7:30." caption="Both versions tell the same game. The result comes first in one and last in the other." >}}
 
 {{< drg/checklist title="Before You Draft Both Articles" subtitle="Gather material that works in either structure" >}}
 

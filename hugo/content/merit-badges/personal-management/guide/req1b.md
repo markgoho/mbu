@@ -41,7 +41,7 @@ This is the creative part. Where can your family find extra money each week or m
 - **Redirect savings:** Temporarily pause saving for a less urgent goal
 - **Dedicated savings account:** Set up an account specifically for this purchase so the money does not get mixed in with everyday spending
 
-{{< drg/image src="images/scout-savings-plan.avif" alt="A Scout writing in a notebook at a desk, creating a savings plan with a chart showing weekly savings targets and a goal amount circled at the top" >}}
+{{< drg/image src="images/scout-savings-plan-plain.avif" alt="A Scout writing in a notebook at a desk, creating a savings plan with a chart showing weekly savings targets and a goal amount circled at the top" >}}
 
 ### Step 4: Write It Down
 

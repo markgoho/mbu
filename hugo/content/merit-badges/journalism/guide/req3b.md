@@ -25,8 +25,6 @@ Do background research first. You do not want to waste your interview asking thi
 
 Then write open-ended questions such as:
 
-{{< drg/image src="images/interview-question-funnel.avif" alt="Visual funnel showing broad starter questions leading to deeper follow-up questions and stronger interview answers" >}}
-
 - What experience most shaped the path you took?
 - What challenge tested your leadership the most?
 - What misunderstanding do people often have about your work?

@@ -27,8 +27,6 @@ Your credit report includes:
 - **Public records:** Bankruptcies, tax liens, or court judgments related to debt
 - **Inquiries:** A record of who has looked at your credit report (lenders checking before approving a loan, for example)
 
-{{< drg/image src="images/scout-credit-report.avif" alt="A Scout looking at a document labeled Credit Report with a magnifying glass, with sections highlighted showing payment history, accounts, and credit score" >}}
-
 ### Your Credit Score
 
 Your credit report is used to calculate your **credit score** — a three-digit number (usually between 300 and 850) that summarizes your creditworthiness. The higher the score, the more trustworthy you appear to lenders.

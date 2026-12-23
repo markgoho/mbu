@@ -29,8 +29,6 @@ In [Requirement 4](/merit-badges/personal-management/guide/req4/), you learned a
 
 Think of it like renting. When you rent a bike for a day, you pay a fee for using it. When you borrow money, interest is the "rental fee" for using someone else's cash.
 
-{{< drg/image src="images/scout-understanding-loans.avif" alt="A Scout reading a document labeled Loan Agreement with a magnifying glass focused on the interest rate section, sitting at a desk with a calculator" >}}
-
 ### Understanding APR
 
 The **annual percentage rate (APR)** is the most important number to look at when comparing loans. It tells you the true cost of borrowing money, expressed as a yearly percentage.
