@@ -35,7 +35,7 @@ Follow these steps to pull each arrow safely:
 6. **Place the arrow in your quiver** after pulling it. If you must carry arrows in your hands, cover the points with one hand and hold the arrows near the fletching with the other.
 
 {{< drg/safety-first >}}
-If an arrow has passed through the target, do not try to push it back. Pull it out from the back side in the direction the point is facing. Pushing an arrow backward through the target can damage both. On a range where people cannot see you behind the target, lean your bow against the front of the target first. That warns other archers that you are there.
+If an arrow has passed through the target, do not try to push it back. Pull it out from the back side in the direction the point is facing. Pushing an arrow backward through the target can damage both. If you must go behind a target where others cannot see you, first stick an arrow in the top of the target with the fletching up. That warns other archers that you are there.
 {{< /drg/safety-first >}}
 
 ### Handling Stuck Arrows
