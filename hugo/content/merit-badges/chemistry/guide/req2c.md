@@ -64,7 +64,7 @@ The results show why rubbing alcohol works as a disinfectant on surfaces and unb
 
 - Alcohol **disrupts cell membranes**. Yeast (and bacteria) have membranes made of lipids. Alcohol dissolves these lipids, causing the cells to leak and die.
 - **Concentration matters.** A small amount of alcohol may only slow down microbial growth, while a larger amount kills the organisms outright.
-- **70% alcohol is the sweet spot.** Pure (100%) alcohol actually evaporates too quickly to be as effective. The 70% concentration used in rubbing alcohol gives the best balance — it stays in contact with the microbes long enough to destroy them.
+- **70% alcohol is the sweet spot.** Pure (100%) alcohol kills bacteria less well than alcohol mixed with water. Alcohol works by breaking down proteins, and the CDC says that happens faster when water is present. The best range is 60% to 90% alcohol.
 
 {{< drg/tip >}}
 For extra credit with your counselor, try adding a fourth cup with water instead of alcohol (same volume as Cup C). This proves that it is the alcohol — not the dilution — that is killing the yeast. This is called a **negative control** and it strengthens your experiment.

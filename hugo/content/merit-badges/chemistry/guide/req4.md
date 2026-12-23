@@ -154,7 +154,7 @@ Nylon synthesis kits are available online and contain pre-measured, safer amount
 
 Nylon is everywhere in outdoor gear:
 - **Tents** — Nylon fabric is lightweight, strong, and water-resistant
-- **Backpack straps** — Nylon webbing is tough and does not stretch
+- **Backpack straps** — Nylon webbing is strong, and it stands up to rubbing
 - **Rope and cord** — Paracord and climbing rope are made from nylon
 - **Sleeping bag shells** — Nylon is packable and durable
 
