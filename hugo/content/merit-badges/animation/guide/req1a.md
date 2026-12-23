@@ -15,7 +15,7 @@ next_title: "History of Animation"
 
 At its simplest, animation is the art of creating the illusion of movement from still images. Your brain does most of the work — when you see a series of slightly different pictures shown one after another fast enough, your brain fills in the gaps and perceives smooth, continuous motion.
 
-This trick relies on a concept called **persistence of vision**. Your eyes briefly hold onto an image after it disappears. When the next image appears an instant later, your brain blends the two together. Show enough images per second, and a bouncing ball on paper becomes a bouncing ball in motion.
+The merit badge pamphlet explains this trick with an idea called **persistence of vision**: your eyes briefly hold onto an image after it disappears. Scientists today say that is only a small part of it. Mostly, your brain sees each small change between pictures and fills in the movement. Show enough images per second, and a bouncing ball on paper becomes a bouncing ball in motion.
 
 {{< drg/did-you-know >}}
 Most animated films show 24 frames per second (fps). That means for every single second of a movie, 24 separate images flash across the screen. Some modern video games run at 60 fps or higher for even smoother motion.
@@ -40,7 +40,7 @@ When you describe animation to your counselor, go beyond "it's moving drawings."
 Your counselor wants to hear your own words, not a memorized definition. Here is a framework to help you organize your thoughts:
 
 1. **Start with the basics.** What is happening technically? (Still images shown rapidly to create the illusion of movement.)
-2. **Explain why it works.** What does your brain do with those images? (Persistence of vision fills in the gaps.)
+2. **Explain why it works.** What does your brain do with those images? (It fills in the movement between them.)
 3. **Give examples.** Where do you see animation in daily life? (Movies, games, apps, weather maps, medical imaging.)
 4. **Share what excites you.** What aspect of animation interests you the most?
 

@@ -57,6 +57,14 @@ snap() {
   for try in 1 2; do
     # Never tile the page before as this one.
     rm -f "$tmp/full.png"
+    # A busy server can answer after Chrome has given up and saved a blank
+    # page, and one guide's error makes every page a 500 until it is fixed.
+    # Wait up to a minute for a good answer first.
+    if ! curl -sf -o /dev/null --max-time "${PAGE_TIMEOUT:-60}" \
+      --retry 6 --retry-delay 10 --retry-all-errors "$url"; then
+      echo "no answer (try $try): $url" >&2
+      continue
+    fi
     if timeout -k 5 "${PAGE_TIMEOUT:-60}" "$chrome" --disable-gpu --hide-scrollbars \
       --window-size="$width,$height" --virtual-time-budget=4000 \
       --screenshot="$tmp/full.png" "$url" >/dev/null 2>&1 && [[ -s $tmp/full.png ]]; then
@@ -69,7 +77,7 @@ snap() {
 
 # width, tall window height, tile height
 shoot() {
-  local name=$1 url=$2 label=$3 width=$4 height=$5 tile=$6 y n file rgb blank ended
+  local name=$1 url=$2 label=$3 width=$4 height=$5 tile=$6 y n file rgb blank ended blanks=0
   while true; do
     if ! snap "$url" "$width" "$height"; then
       failed+=("$name-$label")
@@ -94,7 +102,16 @@ shoot() {
       y=$((y + tile))
       n=$((n + 1))
     done
-    [[ -n $ended ]] && return 0
+    if [[ -n $ended ]]; then
+      # A blank first tile is a page that Chrome saved before it was drawn,
+      # not a short one. It comes and goes, so try again.
+      if ((n == 1)); then
+        echo "blank page (try $((blanks += 1))): $url at ${width}x$height" >&2
+        ((blanks < 4)) && continue
+        failed+=("$name-$label")
+      fi
+      return 0
+    fi
     # No blank tile: the page may run past the window. Try a taller one.
     if ((height >= 80000)); then
       echo "still no end of page at ${height}px: $url" >&2

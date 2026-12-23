@@ -46,7 +46,7 @@ Animation is not one single technique — it is an entire family of art forms. H
 This is the classic approach: an artist draws each frame by hand, one after another. When the frames are played back quickly (usually 12 or 24 per second), the drawings appear to move. Classic Disney films like *The Little Mermaid* and *The Lion King* were made this way.
 
 {{< drg/did-you-know >}}
-A 90-minute traditionally animated film can require over one million individual drawings. Teams of artists would work for years to complete a single movie.
+A 90-minute traditionally animated film can require more than 100,000 individual drawings. Teams of artists would work for years to complete a single movie.
 {{< /drg/did-you-know >}}
 
 ### Stop-Motion Animation
