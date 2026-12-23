@@ -41,7 +41,7 @@ These are well-established companies whose products you are likely to find at an
 
 - **Model Railroader** (modelrailroader.com) — The world's largest model railroad magazine; published monthly with layout features, product reviews, and how-to articles
 - **Railroad Model Craftsman** (rrmodelcraftsman.com) — Long-running monthly with emphasis on scratchbuilding and fine craft
-- **Classic Toy Trains** (classictoytrans.com) — Focused on O gauge and G gauge, including Lionel, Marx, and MTH
+- **Classic Toy Trains** (classictoytrains.com) — Focused on O gauge and G gauge, including Lionel, Marx, and MTH
 - **N Scale Magazine** (nscalemagazine.com) — Dedicated entirely to N scale modeling
 
 ## What to Print or Save

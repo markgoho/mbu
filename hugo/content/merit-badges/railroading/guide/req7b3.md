@@ -33,9 +33,9 @@ One of the oldest railroad historical societies in North America (founded 1921).
 **National Railway Historical Society (NRHS)** — nrhs.com
 A large membership organization with chapters in cities and regions across the country. Hosts annual conventions, publishes the *NRHS Bulletin*, and maintains local chapter activities ranging from excursions to volunteer restoration work.
 
-**Railroad Preservation Alliance** — Many individual railroads have their own preservation societies (e.g., the Friends of the 844 for Union Pacific's famous steam locomotive No. 844, or the B&O Railroad Historical Society). Research a specific railroad that interests you and find its associated preservation group.
+**A society for one railroad** — Many individual railroads have their own preservation societies (for example, the Baltimore & Ohio Railroad Historical Society). Research a specific railroad that interests you and find its associated preservation group.
 
-**Tourist Railroad and Museum Association (TRMA)** — trainhistory.org
+**HeritageRail Alliance** — heritagerail.org
 A trade association for heritage railroad operators and museum directors. Its member directory is a useful starting point for finding operating heritage railroads near you.
 
 {{< drg/tip >}}
@@ -51,6 +51,8 @@ For each of the four organizations, note:
 - Does it have a local chapter or affiliated group near you?
 
 ## Talking With a Member
+
+Have a parent or guardian help you make contact and be there when you talk, in person, on the phone, or online.
 
 The requirement asks you to **talk with a member** of one of the four groups and find out how you might help. This is the most important step — it connects research to real people and real opportunities.
 

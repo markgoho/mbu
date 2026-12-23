@@ -15,6 +15,12 @@ next_title: "Plan a Layout"
 You must complete **exactly 2** of the 8 activities listed below. Read the summaries, then choose the two that best match your interests, skills, and what you have access to.
 
 
+Get your parent or guardian's **and** your counselor's approval before you start. The requirement asks for both.
+
+{{< drg/safety-first >}}
+Hobby knives, saws, soldering irons, glues, and spray paints can hurt you. Work with an adult the first time you use one. Cut away from your body, wear eye protection, work where fresh air moves through, and read each label. Use only a power pack made for model trains, never wire anything to a wall outlet yourself, and never open the power pack.
+{{< /drg/safety-first >}}
+
 ## Your Eight Activities
 
 ### 7a1 — Plan a Layout
