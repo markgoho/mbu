@@ -124,7 +124,7 @@ Talk through questions like these:
 If the sky darkens, thunder starts, or water begins rising, do not waste time debating whether the danger is real.
 
 - **Pause the activity**: Stop hiking, swimming, paddling, or camp setup.
-- **Use the safest nearby shelter**: Building first, vehicle second, open area last.
+- **Use the safest nearby shelter**: A sturdy building comes first. A hard-topped vehicle is next best for lightning, but it is not safe in a tornado or on a flooding road. A tent, a picnic shelter, or an open area does not protect you.
 - **Tell others clearly**: A calm, direct warning helps everyone move faster.
 - **Recheck conditions later**: Do not return just because the first burst of weather has passed.
 {{< /drg/be-prepared >}}

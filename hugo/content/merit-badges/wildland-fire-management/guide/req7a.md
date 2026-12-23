@@ -194,7 +194,7 @@ Aviation limits are real: aircraft cannot fly in high wind, heavy smoke, or dark
     title="Mop Up Operations on the Mosquito Fire (video)"
     url="https://youtu.be/DNFv_cr8r7I" >}}
 
-**On your map:** shade the first hundred feet inside your line and show crews gridding it, with a water tender supplying an engine that is supplying hose lays. Mention that you would mop deeper on the side the wind is blowing from.
+**On your map:** shade the first hundred feet inside your line and show crews gridding it, with a water tender supplying an engine that is supplying hose lays. Mention that you would mop deeper on the downwind side, where the wind could carry embers across the line.
 
 ## Requirement 7a6: Repair and Restoration
 

@@ -118,7 +118,7 @@ That is the logic behind community programs:
 - **Utility measures** — line clearance, insulated conductors, and public safety power shutoffs — attack one of the biggest ignition sources in the WUI.
 
 {{< drg/safety-first >}}
-Defensible space work is real work with real hazards. Chain saws, brush cutters, chippers, and ladders all require training, and none of them are appropriate for Scouts to operate without proper instruction, supervision, and protective equipment. Scouting America's Age-Appropriate Guidelines and the *Guide to Safe Scouting* restrict power tool use by age, so check them before planning any project. If you take on [Req 9c](/merit-badges/wildland-fire-management/guide/req9c/), plan a project built on hand work — raking needles, cleaning gutters from the ground, moving woodpiles, hauling brush — and leave the saw work to qualified adults.
+Defensible space work is real work with real hazards. Scouting America's tool rules say only trained adults 21 and older may use chain saws, and only adults may use wood chippers. All work at 4 feet or higher, on a ladder or a roof, is for adults only too. Line trimmers and hedge trimmers are for Scouts who are 14 or older, or 13 and done with eighth grade. If you take on [Req 9c](/merit-badges/wildland-fire-management/guide/req9c/), plan a project built on hand work — raking needles, cleaning gutters from the ground, moving woodpiles, hauling brush — and leave the saw work to qualified adults.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}

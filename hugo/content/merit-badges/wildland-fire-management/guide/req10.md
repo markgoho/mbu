@@ -12,7 +12,7 @@ next_title: "Careers in Wildland Fire"
 
 {{< drg/requirement number="10" />}}
 
-On August 5, 1949, sixteen smokejumpers parachuted into Mann Gulch in Montana to catch what looked like a routine fire. Less than two hours later, thirteen of them were dead. The foreman, Wag Dodge, did something nobody had seen before: with the fire closing in and no chance of outrunning it uphill, he lit a patch of grass in front of himself, let it burn clear, and lay down in the ashes. He survived. Two others survived by finding a gap in the rimrock. Everyone else died on the slope.
+On August 5, 1949, fifteen smokejumpers parachuted into Mann Gulch in Montana to catch what looked like a routine fire. A fire guard who had been fighting it alone joined them on the ground. About two hours later, thirteen of the sixteen were dead or dying. The foreman, Wag Dodge, did something nobody had seen before: with the fire closing in and no chance of outrunning it uphill, he lit a patch of grass in front of himself, let it burn clear, and lay down in the ashes. He survived. Two others survived by finding a gap in the rimrock. Everyone else died on the slope.
 
 That fire changed American firefighting. The **escape fire** Dodge invented on the spot became part of the training. The study of fire behavior as a science expanded dramatically. And eight years later, when a task force sat down to review sixteen tragedy fires and write what became the 10 Standard Firefighting Orders, Mann Gulch was in the stack.
 
