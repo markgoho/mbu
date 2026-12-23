@@ -19,7 +19,7 @@ GPS stands for **Global Positioning System**. A network of satellites orbits Ear
 
 To get a useful position, your device usually needs signals from at least four satellites. With those signals, it estimates your latitude, longitude, elevation, and time. The process is called **trilateration**. Your unit is not asking the satellites where you are. It is measuring how far away the satellites seem to be, then solving the position from those distances.
 
-{{< drg/image src="images/gps-trilateration-diagram.avif" alt="Clean diagram of Earth surface, a GPS receiver, and four satellites with distance circles intersecting at one location to show how trilateration calculates position" >}}
+{{< drg/image src="images/gps-three-distances.avif" alt="Three satellites above the ground. An arc of a circle around each satellite passes through one point on the ground, where the receiver is" caption="Each arc is the set of places at one distance from a satellite. A fourth satellite corrects the clock in your receiver." >}}
 
 ### Why GPS is not perfect
 

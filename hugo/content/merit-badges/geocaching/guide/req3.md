@@ -41,7 +41,7 @@ The **difficulty rating** tells how hard the cache is to find or solve. A low-di
 
 ### Terrain rating
 
-{{< drg/image src="images/difficulty-vs-terrain-grid.avif" alt="Simple two-axis grid with easy-to-hard difficulty on one axis and easy-to-hard terrain on the other, using four example cache scenarios to show how the two ratings describe different kinds of challenge" >}}
+{{< drg/image src="images/difficulty-and-terrain.avif" alt="A chart with four caches. Difficulty goes up the side from 1 to 5 and terrain goes along the bottom from 1 to 5. A large box by a flat path is low in both. A tiny disguised box by a sidewalk is hard to find but easy to reach. An easy box at the end of a steep trail is the opposite. A hard puzzle and a rocky climb is high in both" caption="A cache can be hard to find and easy to reach, or the other way around." >}}
 
 The **terrain rating** tells how physically challenging it is to reach the cache. A low-terrain cache may be accessible from a sidewalk or short easy trail. A higher-terrain cache may involve steep ground, longer hiking, uneven footing, or special conditions.
 
