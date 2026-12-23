@@ -1,0 +1,36 @@
+name: Delete Firebase previews of a closed PR
+
+# Firebase limits the number of preview channels per site. Without this, each
+# merged PR keeps its channel until it expires, and on a busy day new previews
+# fail with "channel quota reached".
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+jobs:
+  delete_previews:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PROJECT: merit-badge-university
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: Delete the PR's channels on both sites
+        shell: bash # Sets pipefail, so that a failed list fails the job.
+        env:
+          SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MERIT_BADGE_UNIVERSITY }}
+        run: |
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/service-account.json"
+          printf '%s' "$SERVICE_ACCOUNT" > "$GOOGLE_APPLICATION_CREDENTIALS"
+          npm install --silent --global firebase-tools@16.0.1
+          for site in merit-badge-university mbu-platform; do
+            # action-hosting-deploy names a channel pr<number>-<branch>.
+            channels=$(firebase hosting:channel:list --project "$PROJECT" --site "$site" --json |
+              jq -r --arg prefix "pr$PR-" '.result.channels[].name | split("/") | last | select(startswith($prefix))')
+            for channel in $channels; do
+              firebase hosting:channel:delete "$channel" --project "$PROJECT" --site "$site" --force
+            done
+          done
