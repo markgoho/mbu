@@ -36,13 +36,14 @@
       "v": "ce6b41d3"
     },
     {
-      "id": "digestive-tract-comparison",
+      "id": "four-guts-compared",
       "file": "req3.md",
-      "style": "diagram",
-      "description": "A side-by-side educational diagram showing simplified outlines of four digestive systems in a textbook illustration style: a ruminant (cow) with four labeled stomach compartments (rumen, reticulum, omasum, abomasum), a horse with its large cecum highlighted, a pig with its simple single-compartment stomach, and a chicken with its crop and gizzard labeled. Arrows show direction of food flow. Clean, colorful, educational poster style.",
-      "width": 800,
-      "height": 447,
-      "v": "661baf40"
+      "drawn": true,
+      "description": "Four digestive tracts, each laid out in a line. Cow: rumen, reticulum, omasum and abomasum. Horse: small stomach, large cecum and large colon. Pig: one simple stomach, small intestine and large intestine. Chicken: crop, proventriculus, gizzard, two ceca and cloaca.",
+      "value": "Lets a Scout compare the four systems part by part before drawing them.",
+      "width": 1440,
+      "height": 2110,
+      "v": "f2ec537d"
     },
     {
       "id": "scout-managing-livestock",
@@ -51,14 +52,6 @@
       "width": 800,
       "height": 447,
       "v": "fe29279a"
-    },
-    {
-      "id": "breeding-selection-process",
-      "file": "req5a.md",
-      "description": "A Scout and a mentor standing in front of a bulletin board in a farm office. The bulletin board displays cattle performance records, EPD charts, and pedigree information pinned up. The mentor is pointing at a chart while the Scout looks on with interest. Clean, professional agricultural office setting.",
-      "width": 800,
-      "height": 447,
-      "v": "95b0bada"
     },
     {
       "id": "pure-vs-crossbreed-diagram",
@@ -76,15 +69,6 @@
       "width": 800,
       "height": 447,
       "v": "8e43922a"
-    },
-    {
-      "id": "six-specialty-options",
-      "file": "req6.md",
-      "style": "infographic",
-      "description": "Six equal-sized panels arranged in a 2x3 grid, each showing a different livestock specialty: a Hereford beef steer standing in a feedlot with grain bunks visible, a Holstein cow being milked in a parlor, a bay horse in a green paddock with white fencing, white sheep on a hillside with a shepherd, pink pigs in a clean indoor pen with straw, and white chickens in a bright, well-ventilated coop.",
-      "width": 800,
-      "height": 447,
-      "v": "d83c2778"
     },
     {
       "id": "beef-cattle-feedlot",

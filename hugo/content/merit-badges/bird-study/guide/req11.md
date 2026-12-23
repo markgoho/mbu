@@ -52,8 +52,6 @@ All 200+ million European Starlings in North America descended from roughly 100 
 - **Disease** — Pigeons can carry diseases transmissible to humans, including histoplasmosis and cryptococcosis.
 - **Competition** — They compete with native species for food and roosting sites in urban areas.
 
-{{< drg/image src="images/invasive-birds-trio.avif" alt="Three-panel illustration showing a House Sparrow, a European Starling, and a Rock Pigeon, each labeled with their common name and origin" >}}
-
 ## How Non-Native Birds Become Damaging
 
 Not every introduced bird becomes a problem, but those that do tend to share certain traits:

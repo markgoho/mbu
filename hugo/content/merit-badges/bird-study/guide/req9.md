@@ -157,7 +157,7 @@ This option is about planning rather than building. You will create a detailed d
 
 Create a bird's-eye-view sketch of the area showing where each feature goes. Label each planting with the species name and note what it provides (food, cover, nesting). Include a legend and a list of target bird species.
 
-{{< drg/image src="images/backyard-habitat-plan.avif" alt="Illustrated overhead view of a backyard bird habitat with native shrubs, a birdbath, nest boxes, a brush pile, and shade trees" >}}
+{{< drg/image src="images/bird-yard-plan.avif" alt="Plan of a yard from above with a house, berry shrubs, a shade tree, a birdbath, a nest box, a brush pile and a bed of native wildflowers." caption="A sample to start from. On yours, add the species of each plant and what it gives the birds." >}}
 
 {{< drg/tip >}}
 Whichever option you choose, take photos of your project at different stages — planning, building, and in use. Bring these to your counselor meeting to show the work you put in.

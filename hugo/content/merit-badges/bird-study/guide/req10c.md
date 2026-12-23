@@ -52,8 +52,6 @@ Habitat loss is the number one threat to birds worldwide. Here are the key strat
 
 Isolated patches of habitat are less valuable than connected ones. Birds — especially migrating species — need continuous corridors of suitable habitat to move safely across the landscape. Wildlife corridors connect fragmented habitat areas, allowing birds and other animals to travel between them.
 
-{{< drg/image src="images/habitat-protection-strategies.avif" alt="Infographic showing three habitat protection strategies: preserving natural areas, restoring degraded land, and connecting habitat corridors" >}}
-
 ## Threats to Migratory Birds
 
 Migratory birds face a gauntlet of threats on their journeys, which can cover thousands of miles twice a year.

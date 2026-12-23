@@ -93,8 +93,6 @@ Pick two or three roles and give a specific bird example for each. This shows yo
     url="https://www.allaboutbirds.org/"
     description="The Cornell Lab's free bird guide with species profiles, range maps, sounds, and ID tips for every North American bird." >}}
 
-{{< drg/image src="images/ecosystem-web-birds.avif" alt="Infographic showing birds at the center of an ecosystem web with arrows connecting them to seeds, insects, plants, predators, and scavengers" >}}
-
 ---
 
 Now that you understand why birds matter, it is time to learn their anatomy — starting with the parts of a perched bird.

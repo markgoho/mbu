@@ -58,8 +58,6 @@ A single-barrel telescope on a tripod. Spotting scopes offer much higher magnifi
 
 A single-barrel, handheld optic — essentially half of a pair of binoculars. Monoculars are compact and lightweight, making them a good backup or budget option. However, viewing through one eye for extended periods is less comfortable than binoculars.
 
-{{< drg/image src="images/optics-comparison.avif" alt="Three birding optics side by side: binoculars, a spotting scope on a tripod, and a compact monocular" >}}
-
 {{< drg/tip >}}
 If you are buying your first pair of binoculars for birding, **8x42** is the sweet spot. The 8x magnification is forgiving for beginners (less image shake), and the 42 mm objectives let in plenty of light for early-morning birding.
 {{< /drg/tip >}}
