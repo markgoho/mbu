@@ -58,7 +58,7 @@ Cold water and cold air are another major whitewater hazard because water steals
 
 Moving water and open paddles make a bad mix during a storm. Lightning can strike open water, exposed paddlers, or high points along the river corridor. Heavy rain can also raise water levels and change rapids quickly.
 
-At the first sign of thunder or lightning, get off the river as soon as it is safe to do so. Follow the trip leader's instructions, and go into a building or hard-topped vehicle if you can reach one. The Whitewater pamphlet's Safety Afloat guidance also reminds paddlers to wait at least 30 minutes after the last thunder or lightning before going back on the water.
+At the first sign of thunder or lightning, get off the river as soon as it is safe to do so. Follow the trip leader's instructions, and go into a building or hard-topped vehicle if you can reach one. If you cannot, move away from the water's edge, open ground, and tall or lone trees. No place outside is safe in a thunderstorm, so check the forecast before you launch. The Whitewater pamphlet's Safety Afloat guidance also reminds paddlers to wait at least 30 minutes after the last thunder or lightning before going back on the water.
 
 {{< drg/checklist title="Hazard Scan Before You Launch" subtitle="Ask these questions before the first paddle stroke" >}}
 - **What is in the current?** Look for trees, brush, undercut rocks, and obvious strainers.
