@@ -15,7 +15,7 @@ Your vehicle's lights are essential for safety — they let you see the road and
 
 ### How to Check Exterior Lights
 
-The best way to check exterior lights is with a helper. One person sits in the vehicle and operates the controls while the other walks around outside and confirms each light works.
+The best way to check exterior lights is with a helper. A licensed adult sits in the driver's seat and works the controls while you walk around outside and confirm each light works. Set the parking brake. **Never stand in front of or behind the car while the engine is on.** Look from the side, well out of its path.
 
 {{< drg/checklist title="Exterior Light Check" subtitle="Test each of these with a helper" >}}
 - Headlights (low beam): Turn on the headlight switch. Both front headlights should illuminate.
@@ -23,14 +23,14 @@ The best way to check exterior lights is with a helper. One person sits in the v
 - Parking/running lights: These are dimmer lights in the front and rear that turn on with the first click of the headlight switch.
 - Turn signals (front and rear): Activate the left turn signal, then the right. Check that both front and both rear signal lights blink.
 - Brake lights: Have your helper press the brake pedal while you check the rear. There should be three: one on each side plus a center high-mount brake light.
-- Reverse/backup lights: Shift into reverse (with the parking brake set and your foot on the brake). White lights on the rear should illuminate.
+- Reverse/backup lights: The adult shifts into reverse with the parking brake set and a foot on the brake. Stand off to the side. White lights on the rear should illuminate.
 - Hazard lights: Press the hazard button. All four turn signals should blink simultaneously.
 - License plate light: Check that the small light above or below the rear license plate is working.
 - Fog lights (if equipped): Check front and/or rear fog lights.
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-If you do not have a helper, you can check brake lights and reverse lights by backing up close to a wall or garage door and looking for the reflection. You can also use your phone's camera to record the rear of the vehicle while you press the brake pedal.
+An adult driver without a helper can check brake lights by parking with the rear of the car near a wall or garage door and looking for the reflection. You can also use your phone's camera to record the rear of the vehicle while you press the brake pedal.
 {{< /drg/tip >}}
 
 ### Checking Interior Lights
@@ -61,13 +61,13 @@ The engine air filter prevents dirt, dust, leaves, and insects from entering the
 
 **How to check it:**
 
-1. Locate the **air filter housing** — a large plastic box in the engine compartment, usually connected to a large hose (the air intake duct) that leads to the engine. It is typically held closed by metal clips or screws.
+1. Turn off the engine. Locate the **air filter housing** — a large plastic box in the engine compartment, usually connected to a large hose (the air intake duct) that leads to the engine. It is typically held closed by metal clips or screws.
 2. Open the housing and remove the filter.
 3. Hold the filter up to a light source. If you can see light passing through the filter material, it still has life left. If the filter is visibly clogged with dirt, dark gray or black, or you cannot see light through it, it should be replaced.
 4. Check for tears or holes in the filter material — a damaged filter should be replaced immediately.
 
 {{< drg/did-you-know >}}
-A clogged engine air filter can reduce fuel efficiency by up to 10% on older vehicles with carburetors. Modern fuel-injected engines compensate by adjusting the air-fuel mixture, but a dirty filter still reduces airflow and can decrease acceleration performance.
+The pamphlet says that changing a clogged air filter can improve fuel efficiency by as much as 10 percent. Newer Department of Energy tests found that this is true only for old cars with carburetors. In a fuel-injected car, a clean filter improves acceleration, not gas mileage.
 {{< /drg/did-you-know >}}
 
 ### Cabin Air Filter

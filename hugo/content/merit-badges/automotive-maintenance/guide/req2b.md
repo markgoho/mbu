@@ -38,12 +38,14 @@ Modern vehicles use **blade-type fuses** that plug into slots. There are three c
 
 Each fuse is **color-coded by amperage** (how much current it can handle before blowing):
 
-- **Orange** = 5A
+- **Tan** = 5A
 - **Red** = 10A
 - **Blue** = 15A
 - **Yellow** = 20A
 - **Clear/White** = 25A
 - **Green** = 30A
+
+These colors are for mini and standard fuses. Maxi fuses use a different set. Always read the number printed on the fuse.
 
 {{< drg/safety-first >}}
 Always replace a blown fuse with one of the **exact same amperage rating**. Installing a higher-rated fuse defeats the protection — the wiring could overheat and start a fire before the fuse blows.
@@ -51,7 +53,7 @@ Always replace a blown fuse with one of the **exact same amperage rating**. Inst
 
 ### How to Replace a Blown Fuse
 
-1. Turn off the ignition and the circuit you suspect is affected.
+1. Turn off the engine, take the key, and turn off the circuit you suspect is affected.
 2. Locate the correct fuse using the diagram in the owner's manual or on the fuse box cover.
 3. Use a **fuse puller** (a small plastic tool often stored in the fuse box) to remove the fuse. Never use pliers or metal tools — you could short a circuit.
 4. Inspect the fuse — hold it up to the light. If the thin metal strip inside is broken or blackened, the fuse is blown.
@@ -76,10 +78,13 @@ Keep a small assortment of spare fuses in your glove compartment. Many auto part
 
 Most modern engines use a single **serpentine belt** — a long, flat, ribbed belt that winds around multiple pulleys to drive the alternator, power steering pump, water pump, and air conditioning compressor all at once. Older vehicles may have multiple V-belts, each driving a single component.
 
+Turn off the engine, take the key, and let everything cool before you touch a belt or a hose. A moving belt can take off a finger.
+
 **How to inspect a belt:**
 
 - **Visual check:** Look for cracks, fraying, glazing (a shiny, smooth surface), missing chunks, or separation of the ribs. Any of these mean the belt should be replaced.
-- **Tension check:** Press on the belt midway between two pulleys with moderate thumb pressure. The belt should deflect about 1/4 to 1/2 inch. Too loose and it will slip (causing a squealing noise); too tight and it puts excessive strain on bearings.
+- **Wear gauge:** Newer serpentine belts can be worn out without looking worn. A gauge approved by the maker shows if the belt needs replacing.
+- **Tension check:** A belt tension gauge is the accurate way. For a rough check, press on the belt midway between two pulleys with moderate thumb pressure. The belt should deflect about 1/4 to 1/2 inch. Too loose and it will slip (causing a squealing noise); too tight and it puts excessive strain on bearings.
 - Most modern vehicles have an **automatic tensioner** — a spring-loaded pulley that maintains proper belt tension. If the tensioner is worn, the belt may appear loose even though you cannot manually adjust it.
 
 {{< drg/did-you-know >}}

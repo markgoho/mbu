@@ -89,7 +89,7 @@ Old tires cannot simply be thrown in the trash. In most states, it is illegal to
 
 **Legal disposal options:**
 
-- **Tire retailers:** When you buy new tires, the shop will typically remove and dispose of your old tires for a small fee (usually $3 to $5 per tire). This is the most common method.
+- **Tire retailers:** When you buy new tires, the shop will typically remove and dispose of your old tires for a small fee. This is the most common method.
 - **Municipal collection events:** Many cities and counties hold periodic tire recycling drives or accept tires at household hazardous waste collection facilities.
 - **Recycling facilities:** Dedicated tire recyclers shred old tires for use in:
   - Rubberized asphalt for road surfaces
@@ -99,7 +99,7 @@ Old tires cannot simply be thrown in the trash. In most states, it is illegal to
   - New rubber products
 
 {{< drg/did-you-know >}}
-About 300 million scrap tires are generated in the United States every year. Thanks to recycling efforts, over 80% of them are now reused or recycled rather than ending up in landfills — a dramatic improvement from the 1990s when most were simply stockpiled.
+The United States generates more than 250 million scrap tires every year. In 2023, about 79% of them were reused or recycled rather than ending up in landfills — a dramatic improvement from the 1990s when most were simply stockpiled.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link title="EPA — Scrap Tires (archived)" url="https://archive.epa.gov/epawaste/conserve/materials/tires/web/html/basic.html" description="Older EPA background on uses for scrap tires, landfill rules, illegal dumping, and health concerns. Check local rules for current disposal options." >}}

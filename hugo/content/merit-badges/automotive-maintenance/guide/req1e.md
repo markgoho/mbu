@@ -60,7 +60,7 @@ While every vehicle is different, here are some typical intervals you will see:
 | Coolant flush | 30,000–60,000 miles or 3–5 years |
 | Transmission fluid | 30,000–60,000 miles |
 | Spark plugs | 30,000–100,000 miles (varies widely) |
-| Timing belt/chain | 60,000–100,000 miles (if applicable) |
+| Timing belt | 60,000–100,000 miles (if applicable) |
 
 ### Why Following the Schedule Matters
 
@@ -91,7 +91,7 @@ Modern seat belts are **three-point harnesses** — they go across your lap and 
 - They are designed for one crash. After a collision, the belt and its mechanisms should be inspected and may need replacement.
 
 {{< drg/safety-first >}}
-Seat belts reduce the risk of death in a crash by about 45% for front-seat passengers and 60% for rear-seat passengers. Wearing your seat belt every time you get in a vehicle — no exceptions — is the simplest and most effective thing you can do to protect yourself on the road.
+The National Highway Traffic Safety Administration estimates that seat belts cut the risk of death for people in the front seat by about 45% in cars and 60% in light trucks. Wearing your seat belt every time you get in a vehicle — no exceptions — is the simplest and most effective thing you can do to protect yourself on the road.
 {{< /drg/safety-first >}}
 
 ### Passive Restraints — Air Bags
@@ -115,6 +115,7 @@ Air bags are called "passive" because they work automatically — you do not nee
 
 - They deploy with tremendous force — fast enough to cause injury if you are too close. Keep at least 10 inches between your chest and the steering wheel.
 - They are supplemental restraints — designed to work with seat belts, not replace them. Without a seat belt, you can slide forward into a deploying air bag, which can cause serious injury.
+- They can badly hurt children. Everyone under age 13 should ride in the back seat. Never put a rear-facing car seat in front of an air bag.
 - They are single-use. After deployment, they must be replaced by a professional.
 
 {{< drg/external-link title="NHTSA — Seat Belt Safety" url="https://www.nhtsa.gov/vehicle-safety/seat-belts" description="Official information on seat belt effectiveness, proper use, and child safety seat guidelines." >}}

@@ -32,6 +32,8 @@ The standard mix is **50/50** — equal parts coolant concentrate and distilled 
 
 ### Choosing the Correct Coolant Type
 
+Do not choose by color. Brands use different dyes, and the pamphlet lists other colors than this table does. Match the type in the owner's manual to the label on the bottle.
+
 Not all coolants are the same. Different vehicles require different formulations, and mixing the wrong types can cause damage.
 
 | Coolant Type | Color | Typical Use |
@@ -74,26 +76,26 @@ A coolant flush is the process of draining the old coolant, cleaning the system,
 - Allow the engine to cool completely. Never open the cooling system when hot.
 - Place a drain pan under the radiator drain valve (petcock), located at the bottom of the radiator.
 - Open the petcock and allow the old coolant to drain completely into the pan.
-- Close the petcock and fill the system with distilled water. Run the engine until it reaches operating temperature, then let it cool and drain again. This flushes out remaining old coolant and debris.
+- Close the petcock and fill the system with water. Move the drain pan away, and run the engine outdoors until it reaches operating temperature, then let it cool and drain again. This flushes out remaining old coolant and debris.
 - Close the petcock and fill the system with the correct type of coolant at the proper mixture ratio (usually 50/50).
 - Start the engine and check for leaks. Top off the coolant reservoir after the engine reaches operating temperature and the thermostat opens.
 - Check the coolant level again after the vehicle has cooled down. Air bubbles may have escaped, lowering the level.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Used coolant is toxic and an environmental hazard. Never pour it down a drain, onto the ground, or into the trash. It must be disposed of properly — most auto parts stores and recycling centers accept used coolant for free.
+Used coolant is toxic and an environmental hazard. Never pour it down a drain, onto the ground, or into the trash. It must be disposed of properly — ask your local waste office where to take it.
 {{< /drg/safety-first >}}
 
 ### Disposing of Used Coolant
 
-- **Auto parts stores** (AutoZone, O'Reilly, NAPA) — Many accept used coolant at no charge.
+- **Auto parts stores** — Many take used oil but not used coolant. Call before you go.
 - **Municipal hazardous waste facilities** — Your local government likely has a drop-off site for automotive fluids.
 - **Service shops** — If you have a coolant flush done professionally, the shop handles disposal.
 
 Keep used coolant in a sealed, labeled container until you can dispose of it. Never mix used coolant with used oil — they must be recycled separately.
 
 {{< drg/did-you-know >}}
-Modern "long-life" coolants (OAT and HOAT formulations) can last up to 150,000 miles or 10 years in some vehicles. Older green IAT coolant typically needed to be changed every 2 years or 30,000 miles. Always follow your specific vehicle's maintenance schedule rather than assuming all coolants last the same.
+Modern "long-life" coolants (OAT and HOAT formulations) can last up to 150,000 miles or five years. Older green IAT coolant typically needed to be changed every 2 years or 30,000 miles. Always follow your specific vehicle's maintenance schedule rather than assuming all coolants last the same.
 {{< /drg/did-you-know >}}
 
 {{< drg/video title="Flushing and Filling Your Coolant System" url="https://youtu.be/XdyZDw7jOP0?si=erJ4Yd2RGSk2-DGB" >}}

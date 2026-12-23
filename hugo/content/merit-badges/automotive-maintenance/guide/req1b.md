@@ -71,7 +71,7 @@ Beyond personal gear, a properly equipped shop has safety features built into th
 - Jack stands: Heavy-duty stands rated for the vehicle's weight. The jack lifts the car; jack stands hold it.
 - Wheel chocks: Blocks placed against the tires that stay on the ground to prevent the vehicle from rolling.
 - Adequate lighting: A drop light or LED work light lets you see what you are doing. Working in the dark leads to mistakes and injuries.
-- Ventilation: An open garage door, exhaust fan, or tailpipe hose. Essential whenever the engine is running.
+- Ventilation: Open the garage door when you use chemicals. Run the engine only outdoors, because an open door or a fan does not make exhaust safe.
 {{< /drg/checklist >}}
 
 {{< drg/image src="images/jack-stands-safety.avif" alt="A car with its front end held up by two jack stands on a flat concrete floor. Wheel chocks are against both rear tires, and the floor jack is still under the front. A Scout kneels beside the car and points at a front brake." >}}
@@ -90,7 +90,7 @@ If brake fluid, coolant, or battery acid splashes in your eyes:
 
 - **Do not rub your eyes.** This can push the chemical deeper.
 - **Flush immediately** with clean water for at least 15 minutes. Use an eyewash station if one is available, or hold your eye open under a gentle stream of cool water.
-- **Seek medical attention** after flushing, even if the pain subsides.
+- **Seek medical attention** after flushing, even if the pain subsides. Have someone call Poison Control (1-800-222-1222) or 911 while you flush.
 
 This is why wearing safety glasses is so important — they prevent the splash from happening in the first place.
 {{< /drg/be-prepared >}}

@@ -14,7 +14,9 @@ next_title: "Electric Vehicles"
 A dead battery is one of the most common roadside problems. Knowing how to safely jump-start a vehicle is a practical skill that every driver — and every Scout — should have. The process is straightforward, but the order of the connections matters for safety.
 
 {{< drg/safety-first >}}
-Car batteries produce hydrogen gas, which is flammable. A spark near the battery can cause an explosion. This is why the last connection is made away from the dead battery — to keep any spark far from the hydrogen gas. Follow the connection order exactly.
+Car batteries produce hydrogen gas, which is flammable. A spark near the battery can cause an explosion. This is why the last connection is made away from the dead battery — to keep any spark far from the hydrogen gas. Follow the connection order exactly. Wear eye protection and gloves, take off jewelry, and have an adult with you.
+
+**Never jump-start a battery that is frozen, cracked, swollen, or leaking.** It can explode. Call for help instead.
 {{< /drg/safety-first >}}
 
 ### What You Need
@@ -26,16 +28,18 @@ Car batteries produce hydrogen gas, which is flammable. A spark near the battery
 ### Step-by-Step: Connecting Jumper Cables
 
 {{< drg/checklist title="Jump-Start Procedure" subtitle="Follow this order exactly" >}}
+- Check the owner's manuals for both vehicles. Some, including many hybrids, have special rules. Put both in park and set the parking brakes.
 - Turn off both vehicles. Remove the keys from the ignition. Turn off all accessories (lights, radio, AC).
 - Identify the positive (+) and negative (-) terminals on both batteries. Positive terminals are usually marked with a "+" sign and may have a red cover. Negative terminals are marked with a "-" sign and may have a black cover.
+- Hold the clamps apart. From now on, never let them touch each other or any other metal.
 - Connect the RED (positive) cable to the POSITIVE (+) terminal of the DEAD battery.
 - Connect the other end of the RED cable to the POSITIVE (+) terminal of the GOOD battery.
 - Connect the BLACK (negative) cable to the NEGATIVE (-) terminal of the GOOD battery.
-- Connect the other end of the BLACK cable to an UNPAINTED METAL SURFACE on the dead vehicle's engine block — not to the dead battery's negative terminal. A bolt or bracket on the engine works well. This is the ground connection.
+- Connect the other end of the BLACK cable to an UNPAINTED METAL SURFACE on the dead vehicle's engine block — not to the dead battery's negative terminal. A bolt or bracket on the engine works well. Stay as far from the battery as possible, and keep the cables away from belts and fans. This is the ground connection.
 - Start the donor vehicle and let it run for 2 to 3 minutes.
 - Try to start the dead vehicle. If it does not start, wait a few more minutes and try again.
 - Once the dead vehicle is running, disconnect the cables in REVERSE order: black from engine block, black from good battery, red from good battery, red from dead battery.
-- Drive the jump-started vehicle for at least 15 to 20 minutes to allow the alternator to recharge the battery.
+- Have the driver drive the jump-started vehicle for 30 minutes or so to allow the alternator to recharge the battery.
 {{< /drg/checklist >}}
 
 {{< drg/image src="images/jumper-cable-order.avif" alt="Two cars side by side with four numbered clamps. 1: the red cable on the plus post of the dead battery. 2: its other end on the plus post of the good battery. 3: the black cable on the minus post of the good battery. 4: its other end on bare metal on the engine of the car with the dead battery, away from that battery." caption="Clamp 1, 2, 3, 4. Take the clamps off in the order 4, 3, 2, 1." >}}

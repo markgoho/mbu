@@ -21,7 +21,7 @@ Never work on a vehicle alone. Always have a responsible adult present who can h
 
 You will encounter many chemicals when working on a car. Engine oil, brake fluid, coolant (antifreeze), transmission fluid, and battery acid are all hazardous in different ways.
 
-- **Coolant/antifreeze** has a sweet smell and taste that attracts animals and small children, but it is highly toxic. Even a small amount can be fatal if swallowed. Always clean up spills immediately and store containers with tight lids.
+- **Coolant/antifreeze** has a sweet smell and taste that attracts animals and small children, but it is highly toxic. Even a small amount can be fatal if swallowed. Always clean up spills immediately and store containers with tight lids. If anyone swallows some, call Poison Control at 1-800-222-1222 right away, even if they feel fine.
 - **Brake fluid** is corrosive — it can damage paint and irritate your skin and eyes. Wear gloves and safety glasses whenever you handle it.
 - **Battery acid** (sulfuric acid) can cause severe chemical burns. Never tip a battery on its side, and always wear eye protection when working near one.
 - **Used motor oil** contains carcinogens (cancer-causing compounds) absorbed during engine operation. Avoid prolonged skin contact and always wash your hands thoroughly after handling it.
@@ -31,6 +31,9 @@ Keep a bag of oil-absorbent material (cat litter works in a pinch) in your garag
 {{< /drg/tip >}}
 
 ### Physical Hazards
+
+**Moving parts:** Turn the engine off and take the key before you reach under the hood. Some electric cooling fans can start by themselves even with the engine off, so keep your hands, hair, and clothes away from fans and belts.
+
 
 Cars are heavy — a typical sedan weighs around 3,500 pounds. When you lift a vehicle with a jack, you are holding thousands of pounds overhead. If the jack fails or the car slips, the results can be fatal.
 
@@ -67,10 +70,10 @@ Gasoline vapors are extremely flammable and heavier than air, so they collect in
 
 ### Exhaust Hazards
 
-Running an engine in an enclosed space produces carbon monoxide (CO), a colorless, odorless gas that can kill within minutes. Always ensure adequate ventilation when an engine is running indoors. If the garage door must be closed, use a tailpipe exhaust hose vented to the outside.
+Running an engine in an enclosed space produces carbon monoxide (CO), a colorless, odorless gas that can kill within minutes. Never run an engine in a garage, even with the door open. Move the vehicle outside first, away from doors and windows. Only a professional shop with a hose that carries the exhaust from the tailpipe to the outdoors can run one inside.
 
 {{< drg/did-you-know >}}
-Carbon monoxide binds to your red blood cells over 200 times more strongly than oxygen does. Even at low concentrations, it quietly replaces the oxygen in your blood. By the time you feel dizzy or confused, you may already be too impaired to get yourself to safety — which is why ventilation and CO detectors are non-negotiable in any garage.
+Carbon monoxide binds to your red blood cells over 200 times more strongly than oxygen does. Even at low concentrations, it quietly replaces the oxygen in your blood. By the time you feel dizzy or confused, you may already be too impaired to get yourself to safety — which is why you run engines outdoors.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/shop-safety-overview.avif" alt="A well-organized garage workspace with safety equipment visible: fire extinguisher on wall, jack stands under a car, safety glasses and gloves on a workbench, and a clearly marked first-aid kit" >}}

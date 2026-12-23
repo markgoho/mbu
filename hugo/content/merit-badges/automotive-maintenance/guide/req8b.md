@@ -26,6 +26,7 @@ Firing orders vary by engine design:
 | Engine Type | Common Firing Order |
 |-------------|-------------------|
 | Inline 4-cylinder | 1-3-4-2 |
+| Inline 6-cylinder | 1-5-3-6-2-4 |
 | V6 | 1-2-3-4-5-6 (varies by manufacturer) |
 | V8 (GM/Chevy) | 1-8-4-3-6-5-7-2 |
 | V8 (Ford) | 1-3-7-2-6-5-4-8 |
@@ -60,7 +61,7 @@ The size of the gap directly affects how the engine runs:
 
 Every engine has a specified spark plug gap, measured in **thousandths of an inch** (e.g., 0.044 inches) or **millimeters** (e.g., 1.1 mm). You can find the correct gap in the owner's manual, the service manual, or on a sticker under the hood.
 
-To check and adjust the gap, you use a **gap gauge** (also called a feeler gauge or gap tool):
+Remove a spark plug only when the engine is cold and off. To check and adjust the gap, you use a **gap gauge** (also called a feeler gauge or gap tool):
 
 1. Select the correct wire or blade on the gauge that matches the specified gap.
 2. Slide it between the two electrodes of the spark plug.
