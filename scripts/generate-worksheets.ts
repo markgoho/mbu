@@ -1946,7 +1946,7 @@ function addOptionCallout(sheet: Sheet, slug: string, req: string): void {
         font,
         color: INK,
       });
-      const lead = "Get the shorter worksheet with only that option: ";
+      const lead = "Get a shorter worksheet for that option: ";
       const y = top - 32;
       page.drawText(lead, { x, y, size: SIZE_BODY, font, color: INK });
       const linkX = x + font.widthOfTextAtSize(lead, SIZE_BODY);

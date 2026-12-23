@@ -64,6 +64,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "2": {
+    optionPages: true,
     fields: [tick("Worked under the supervision of an experienced adult")],
   },
 
@@ -157,7 +158,7 @@ const plan: WorksheetPlan = {
   "2.b.1": {
     prompt: "What would you want a faster skater near you to do?",
     fields: [
-      split(["Roller skating safety rules", "Roller skating etiquette"], 5),
+      split(["Roller skating safety rules", "Roller skating etiquette"], 4),
     ],
   },
   "2.b.2": {
@@ -171,7 +172,7 @@ const plan: WorksheetPlan = {
   "2.b.3": {
     prompt: "Which parts of a skate get dirty, loose or worn?",
     fields: [
-      grid("Five steps to good roller skate care", n(5), [["Step", 1]], 1.6),
+      grid("Five steps to good roller skate care", n(5), [["Step", 1]], 1.5),
     ],
   },
   "2.b.4": {

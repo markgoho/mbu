@@ -64,7 +64,10 @@ const plan: WorksheetPlan = {
     ],
   },
   // Option A: modern shotshell
-  "2": supervised("Shotgun"),
+  "2": {
+    ...supervised("Shotgun"),
+    optionPages: { "2.A": "Modern Shotshell", "2.B": "Muzzleloading" },
+  },
   "2.A.a": {
     prompt:
       "Look at drawings of two different shotguns. Where does each one open?",

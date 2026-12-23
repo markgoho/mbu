@@ -214,6 +214,7 @@ const plan: WorksheetPlan = {
     ],
   },
 
+  "7": { optionPages: true },
   // Option A: Downhill (Alpine) Skiing
   "7.a.1": {
     prompt: "When should a ski come off your boot, and when should it stay on?",

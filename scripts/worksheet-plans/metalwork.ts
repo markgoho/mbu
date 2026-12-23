@@ -141,6 +141,7 @@ const plan: WorksheetPlan = {
     ],
   },
   "5": {
+    optionPages: true,
     fields: [tick("Completed requirements 1 to 4 first")],
   },
 
