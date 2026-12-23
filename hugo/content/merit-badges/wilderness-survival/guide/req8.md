@@ -11,337 +11,173 @@ next_title: "Wild Food Safety"
 
 {{< drg/requirement number="8" />}}
 
-You can survive weeks without food but only days without water. Finding water in the wilderness is often easy—streams, lakes, and springs are common. The problem: untreated water contains parasites, bacteria, and viruses that cause dangerous illnesses. You must treat water before drinking it. This requirement teaches you three reliable treatment methods.
+You can go many days without food, but only a few days without water, and much less than that in hot weather. Streams, lakes, and springs may be easy to find. The problem is that you can't see the germs in them. This page covers three good ways to treat water, and when each one works best.
 
 ## Why Water Treatment Matters
 
-### Common Waterborne Pathogens
+Three kinds of germs in water can make you sick. Each treatment works better on some than on others.
 
-**Bacteria (Giardia, E. coli, Campylobacter):**
-- Cause severe diarrhea, cramps, nausea
-- Can last 2-3 weeks even with treatment
-- Dehydration from diarrhea becomes a survival threat
-- Common in wild water, especially downstream from wildlife
+| Kind of germ | Examples | Good to know |
+| --- | --- | --- |
+| **Bacteria** | *E. coli*, *Campylobacter*, *Salmonella* | Killed by boiling and by disinfectants. Only fine filters remove them. |
+| **Viruses** | Norovirus, hepatitis A, rotavirus | Killed by boiling and by disinfectants. Too small for most filters. |
+| **Parasites** | *Giardia*, *Cryptosporidium* ("Crypto") | Killed by boiling and removed by good filters. Hard to kill with disinfectants, Crypto most of all. |
 
-**Viruses (Hepatitis A, Rotavirus, Norovirus):**
-- Less common in wilderness than bacteria
-- Cause severe gastrointestinal illness
-- Most dangerous at higher elevations or near human settlements
-- Require specific treatment methods
+These germs can cause cramps, vomiting, and diarrhea, which drain water from your body just when you need it. Some people get sick within hours. With *Giardia*, it may take a week or more.
 
-**Parasites (Cryptosporidium):**
-- Highly resistant to many treatment methods
-- Cause severe diarrhea lasting weeks to months
-- Particularly dangerous for children and immunocompromised people
-- Present in most natural water sources
+**Rule:** Treat any water you collect, even if it is clear, cold, and moving fast.
 
-### The "Danger" — Untreated Water
+### Start with the Cleanest Water You Can Find
 
-Even clear, cold-looking water can be contaminated. A stream fed by mountain snow looks pure but can be teeming with Giardia from beaver or muskrat upstream.
+- Pick clear water over cloudy water.
+- Collect upstream from camps, trails, and animals.
+- Stay away from water near mines, farms, factories, or roads, and from water with a colored scum or a strange smell. It may hold chemicals or toxins, and **none of the three methods below makes that water safe.** Boiling can even make chemicals stronger, because some of the water steams away.
 
-**Rule:** Treat all water. No exceptions. Clear water is not safe water.
+### If the Water Is Cloudy
+
+Let it stand until the dirt settles, then pour off the clear water. Strain it through a clean cloth, such as a bandanna or T-shirt. This does not kill germs, but it helps the next step work better.
 
 ## Method 1: Boiling
 
-Boiling is the most reliable treatment method. Heat kills all pathogens.
+Boiling is the surest method. It kills bacteria, viruses, and parasites.
 
-### How Boiling Works
+**How to do it:**
+1. If the water is cloudy, let it settle and strain it.
+2. Heat it to a **rolling boil**, with big bubbles that don't stop when you stir.
+3. Keep it boiling for **1 minute**. Above 6,500 feet, boil it for **3 minutes**, because water boils at a lower temperature up high.
+4. Let it cool by itself. Store it in a clean container with a lid.
 
-High heat denatures proteins in pathogens' cells, destroying them. Boiling also removes some volatile chemicals.
+**Good points:** Kills every kind of germ. Needs only a pot and heat.
 
-**Effectiveness:**
-- Kills bacteria: ✓
-- Kills viruses: ✓
-- Kills parasites: ✓
-- Removes chemical contaminants: Partial (some volatiles evaporate, but dissolved minerals remain)
+**Drawbacks:** Uses fuel, takes time to cool, and can burn you. It does not remove dirt, chemicals, or toxins.
 
-### Boiling Protocol
+## Method 2: Disinfecting Tablets or Drops
 
-**In normal conditions:**
-- Bring water to a rolling boil (100°C / 212°F)
-- Boil for at least 1 minute
-- Let it cool before drinking
+Water treatment tablets and drops use a chemical to kill germs. They are light and small, so they fit well in a survival kit. **Read the label before you start.** The amount and the waiting time are different for each product.
 
-**At high altitude (above 6,500 feet):**
-- Boil for at least 3 minutes
-- Water boils at lower temperatures at elevation, so longer boiling is needed
+| Type | Works on | Watch out for |
+| --- | --- | --- |
+| **Iodine** | Bacteria and viruses | Does not work well on parasites. Not for people who are pregnant, have thyroid problems, or are sensitive to iodine. Nobody should use it for more than a few weeks at a time. |
+| **Chlorine** (including plain, unscented bleach) | Bacteria and viruses | Does not work well on parasites. |
+| **Chlorine dioxide** | Bacteria, viruses, and *Giardia* | Only partly works on Crypto. Can take a long time: one common tablet's label says to wait **4 hours**. |
 
-**With unclear water (cloudy, discolored):**
-- Filter first (remove sediment)
-- Then boil
-- Sediment can harbor pathogens—pre-filtering helps
+**How to do it:**
+1. Filter the water first if you can. If not, let cloudy water settle and strain it.
+2. Measure the water into a clean bottle.
+3. Add the amount the label says for that much water.
+4. Loosen the cap and let a little treated water run over the threads, where you put your mouth.
+5. Wait the **full time on the label**. Many products need longer in cold or cloudy water.
 
-### Advantages
+**Good points:** Light, cheap, and needs no fire or pumping.
 
-- No equipment needed (just heat and a container)
-- No filters to carry or maintain
-- Most reliable method (nearly 100% effective)
-- Works in any weather
+**Drawbacks:** You have to wait. The water may taste odd. Chemicals do not remove dirt or toxins, and they may leave parasites alive. Tablets also expire, so check the date before each trip.
 
-### Disadvantages
+If the taste bothers you, wait until the full treatment time is over before you add a drink mix. Adding it early can stop the chemical from working.
 
-- Requires fuel (fire or stove)
-- Takes time (boiling + cooling)
-- Hot water is uncomfortable in hot weather
-- Doesn't remove minerals or taste issues
-- Heavy fuel load if treating large quantities
+## Method 3: Filtering
 
-### Demonstration
+A filter pushes or pulls water through very tiny holes. Germs bigger than the holes stay behind. The size of the holes, measured in **microns**, tells you what the filter can do.
 
-When showing boiling to your merit badge counselor:
+| Filter | Removes | Does not remove |
+| --- | --- | --- |
+| Absolute pore size of **1 micron or smaller**, or certified to NSF Standard 53 or 58 for cysts | Parasites | Viruses and some bacteria |
+| Absolute pore size of **0.3 micron or smaller** | Parasites and bacteria | Viruses |
 
-1. Collect untreated water from a natural source (stream, pond, etc.)
-2. Heat it to a rolling boil (not just hot—actual bubbles)
-3. Maintain boil for the required time (1 minute normal, 3 minutes at elevation)
-4. Let it cool
-5. Describe what you've done and why it's effective
+**Common types:**
+- **Pump filter:** You pump water through it into a bottle.
+- **Gravity filter:** You hang a bag of water and let it drip through. This is good for a group.
+- **Squeeze or straw filter:** You squeeze water through it from a pouch, or drink straight through it.
+
+**How to do it:**
+1. Read the directions that came with your filter.
+2. Let cloudy water settle first, so it doesn't clog the filter.
+3. Keep the dirty hose or bag away from the clean bottle. One drop of untreated water can put germs back in.
+4. Filter the water into a clean bottle.
+5. Clean the filter as the maker says. Don't let it freeze. Ice can crack the parts inside, and you may not see the damage.
+
+**Good points:** Fast, and there's no bad taste. It takes out dirt as well as germs.
+
+**Drawbacks:** It can clog, freeze, or break. Most filters do not remove viruses.
 
 {{< drg/video
     title="Purifying Water"
     url="https://youtu.be/tD-Ya2SQk3k" >}}
 
-## Method 2: Water Purification Tablets
+{{< drg/image src="images/water-filtration-before-after.avif" alt="A jar of cloudy brown stream water beside a jar of clear water after filtering, with a pump filter next to it" >}}
 
-Chemical tablets (Iodine or Chlorine Dioxide) kill pathogens chemically. They're lightweight, reliable, and easy to use.
+{{< drg/did-you-know >}}
+Clear water isn't the same as safe water. The filtered jar in the picture looks perfect, but viruses are too small for most filters to catch, and far too small for you to see.
+{{< /drg/did-you-know >}}
 
-### How Chemical Purification Works
+## Which Method Works on What?
 
-Iodine or chlorine dioxide oxidizes pathogens' cellular structures, destroying them.
+| Method | Bacteria | Viruses | *Giardia* | Crypto |
+| --- | --- | --- | --- | --- |
+| Rolling boil | Yes | Yes | Yes | Yes |
+| Iodine or chlorine | Yes | Yes | Not reliable | No |
+| Chlorine dioxide | Yes | Yes | Yes | Only partly |
+| Filter, 0.3 micron or smaller | Yes | **No** | Yes | Yes |
 
-**Effectiveness:**
-- Kills bacteria: ✓
-- Kills viruses: ✓
-- Kills parasites: Partial (Iodine is weak against Cryptosporidium; Chlorine Dioxide is better)
-- Removes chemical contaminants: No
+### Using Two Methods Together
 
-### Iodine Tablets
+If you can't boil, the best choice is to **filter first, then disinfect**. The filter takes out the parasites that chemicals miss. The chemical kills the viruses that filters miss. The filter also clears the water, which helps the chemical work.
 
-**How to use:**
-1. Fill a container with untreated water
-2. Drop one tablet per liter/quart
-3. Wait 30 minutes (or longer in cold water)
-4. Water is ready to drink
+If you boil your water long enough, you don't need another treatment for germs.
 
-**Contact time matters:**
-- Warm water: 30 minutes
-- Cold water: 1-2 hours
-- Very cold water: Several hours
+{{< drg/external-link
+    title="CDC — Water Treatment When Hiking, Camping, or Traveling"
+    url="https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html"
+    description="How to boil, filter, and disinfect water outdoors, and what each method does to germs." >}}
 
-**Taste:** Iodine gives water a metallic, slightly bitter taste. Some people don't mind it; others find it unpleasant.
+## Another Choice: Ultraviolet (UV) Light
 
-**Downsides:**
-- Metallic taste
-- Not ideal for long-term use (iodine can affect thyroid in people taking it for months)
-- Weak against Cryptosporidium
+A battery-powered UV light can kill all three kinds of germs in a small amount of **clear** water. It does not work well in cloudy water, because bits of dirt shield the germs. Follow the maker's directions, and carry a backup in case the battery dies.
 
-### Chlorine Dioxide Tablets
+## Showing Your Three Ways
 
-**How to use:**
-1. Fill a container with untreated water
-2. Drop one tablet per liter/quart (follow package directions)
-3. Wait 30 minutes
-4. Water is ready to drink
+Your counselor will watch you treat water three ways. Boiling, tablets, and a filter make a good set.
 
-**Advantages over Iodine:**
-- Better taste (less metallic)
-- More effective against Cryptosporidium
-- Better for extended use
+{{< drg/checklist title="Getting Ready to Demonstrate" subtitle="Ask your counselor what to bring" >}}
+- [ ] A pot, a stove or fire, and an adult who knows how to use them
+- [ ] A watch or timer
+- [ ] Tablets or drops with the label, and not past their date
+- [ ] A filter with its directions
+- [ ] Clean containers for treated water, marked so nobody mixes them up
+- [ ] Water to treat
+{{< /drg/checklist >}}
 
-**Downsides:**
-- More expensive than iodine
-- Still takes 30 minutes to work
-
-### Advantages of Tablets
-
-- Ultra-lightweight (a month's supply weighs ounces)
-- Cheap ($10-20 for hundreds of treatments)
-- No equipment needed
-- Long shelf life (stable for years)
-- Works in any weather, any temperature
-
-### Disadvantages
-
-- Chemical taste/odor
-- Takes 30 minutes to work
-- Doesn't remove sediment
-- Not ideal for large quantities
-- Some people can't use iodine tablets
-
-### Demonstration
-
-When showing tablet purification:
-
-1. Fill a container with untreated water
-2. Add a tablet following package directions
-3. Set timer for the required wait time
-4. Once complete, drink it and describe the process
-5. Note the taste and explain why tablets work
-
-## Method 3: Water Filtration
-
-Filters remove particles and can kill/trap some pathogens. Common types: pump filters, gravity filters, straw filters.
-
-### How Filters Work
-
-**Mechanical filtration:**
-- Water passes through a porous membrane
-- Particles and some pathogens get trapped in the pores
-- Works against bacteria and parasites
-- Less effective against viruses (viruses are very small)
-
-**Absorption filters (activated charcoal):**
-- Charcoal absorbs some chemicals and improves taste
-- Primarily addresses chemical contaminants
-- Not primary pathogen treatment
-
-### Common Filter Types
-
-**Gravity filters (like LifeStraw bags):**
-- Hang a bag of untreated water
-- Water drips through a filter
-- Takes 30 minutes to several hours
-- No effort required once filled
-- Portable and lightweight
-
-**Pump filters (like Katadyn):**
-- Push/pull to force water through a filter
-- Fast (fills bottle in 1-2 minutes)
-- Effective against bacteria and some parasites
-- Requires maintenance and cleaning
-- More durable for extended trips
-
-**Straw filters (like LifeStraw):**
-- Drink directly from the water source through a straw
-- Instant purification as you drink
-- Lightweight and cheap
-- Only works for immediate drinking (can't store treated water)
-- Less effective than pump or gravity filters
-
-### Effectiveness
-
-- Kills bacteria: ✓
-- Kills viruses: Partial (some viruses pass through)
-- Kills parasites: ✓
-- Removes sediment: ✓
-- Removes chemicals: Partial (charcoal helps)
-
-### Advantages
-
-- No wait time (gravity filter) or fast (pump filter)
-- No chemical taste
-- Improves water appearance and taste
-- Reusable (good long-term investment)
-- Some filter multiple liters before needing replacement
-
-### Disadvantages
-
-- Heavy or bulky (compared to tablets)
-- Requires maintenance (cleaning, replacing filters)
-- Doesn't remove all viruses (when used alone)
-- Filters clog in silty water
-- Broken filter = no water treatment
-
-### Demonstration
-
-When showing filtration:
-
-1. Collect untreated water from a natural source (prefer silty or murky water to show the filter works)
-2. Use your filter according to type:
-   - **Gravity filter:** Fill bag and let it drip into container
-   - **Pump filter:** Pump water into container
-   - **Straw filter:** Drink directly from water source
-3. Show the difference between untreated and filtered water (color, clarity)
-4. Explain how the filter works and what it removes
-
-{{< drg/image src="images/water-filtration-before-after.avif" alt="Before and after water filtration comparison: murky brown water on left, clear filtered water on right, with filter device shown between them and labeled particle removal stages" >}}
-
-## Combining Methods for Maximum Safety
-
-One method is good. Two methods are better. Some Scouts combine methods:
-
-**Boiling + Filter:** Filter removes sediment, boiling ensures all pathogens die (most reliable combo)
-
-**Filter + Tablets:** Filter removes sediment, tablets kill any pathogens the filter missed (good backup)
-
-**Boiling + Tablets:** Redundancy—boiling should have killed everything, but tablets ensure any survivors are eliminated
-
-{{< drg/image src="images/water-treatment-comparison.avif" alt="Side-by-side comparison of three water treatment methods (boiling, chemical tablets, filtration) with effectiveness ratings against bacteria, viruses, and parasites, plus weight, cost, and speed metrics" >}}
-
-In a real survival situation with questionable water, combining methods isn't overkill—it's smart.
-
-## Sediment and Taste Issues
-
-### Dealing with Silty or Cloudy Water
-
-**Pre-filter:**
-- Pass water through cloth to remove large particles
-- Cloth doesn't kill pathogens but removes sediment
-- Makes water clearer before treatment
-- Improves tablet/filter effectiveness
-
-**Fine sediment:**
-- Let water sit 12+ hours; sediment settles to the bottom
-- Carefully pour from the top, leaving sediment behind
-- Then treat
-
-### Improving Taste
-
-**Boiled water:** Let it cool, aerate it (pour between containers), or add a pinch of salt
-
-**Iodine taste:**
-- Vitamin C (ascorbic acid) removes iodine taste after purification is complete
-- Add a small amount of powdered drink mix to mask taste
-- Wait 24 hours—iodine taste fades
-
-**Chlorine taste:**
-- Aerate the water (pour back and forth between containers)
-- Vitamin C reduces chlorine taste
-
-## Demonstration Requirements
-
-To fulfill this requirement, demonstrate three different methods. You need to:
-
-1. **Show understanding:** Explain what each method does and why it works
-2. **Demonstrate the process:** Walk through the actual steps for each method
-3. **Use real water:** Use untreated water from a natural source, not purified water from the tap
-4. **Show the result:** If possible, show the difference before and after treatment
+As you work, explain what each method does to germs, how long it takes, and what it does **not** do. The requirement asks you to prepare the water for drinking. It does not ask you to drink it. If you do want to taste it, check with your counselor or another adult that it was treated all the way.
 
 ## Special Situations
 
 ### Melting Snow for Water
 
-Snow is typically safer than liquid water (fewer pathogens) but still needs treatment:
+Snow can hold germs, so treat it like any other water.
 
-1. Melt snow by adding it to boiling water (never eat snow—it lowers core temperature)
-2. Treat as normal water using one of the three methods
-3. Boiling during the melt process counts as treatment
+1. Pick clean, white snow. Leave colored snow alone.
+2. Put a little water in the pot first, so the pot doesn't scorch. Then add snow a bit at a time.
+3. When it has melted, bring it to a rolling boil for 1 minute, or 3 minutes above 6,500 feet. Or treat it another way.
+
+Try not to eat snow when you are cold. Melting it inside your body uses heat you need.
 
 {{< drg/external-link
     title="Melting Snow for Water"
     url="https://scoutlife.org/outdoors/scout-essentials/183133/how-to-safely-melt-snow-to-use-as-drinking-water-on-a-camping-trip/"
-    description="Guide to safely melting and treating snow for drinking water." >}}
+    description="Scout Life's guide to safely melting snow for drinking water." >}}
 
-### Treating Large Quantities
+### When You Can't Treat the Water
 
-If you need to treat a lot of water:
-
-- **Boiling:** Most fuel-efficient method, but slow
-- **Tablets:** Fast and lightweight if you have plenty of time to wait
-- **Filters:** Most practical for large quantities (gravity filters work while you do other things)
+On a normal trip, never drink untreated water. In a real survival emergency, you may have no way to treat it and nothing else to drink. If so, drink it anyway. Dehydration is a bigger danger than an illness that may come later. Choose the clearest water you can find, and tell a doctor afterward.
 
 {{< drg/tip >}}
-In a real wilderness emergency, you likely have access to only one treatment method. Master the method you carry (probably a filter or tablets) and know the others as backup. Your preference should be lightweight and reliable—tablets or filters beat boiling because they don't require fuel.
+Carry two ways to treat water, such as a filter and a few tablets. If the filter breaks or freezes, you still have a backup.
 {{< /drg/tip >}}
 
-{{< drg/did-you-know >}}
-Giardia infections are called "Beaver Fever" because beavers are notorious for spreading Giardia. A single infected beaver upstream means water downstream is contaminated. You can't see Giardia, smell it, or taste it. Clear, cold-looking mountain water is just as likely to carry Giardia as murky pond water.
-{{< /drg/did-you-know >}}
-
 {{< drg/safety-first >}}
-Never drink untreated water from the wilderness, even if it looks clean. Always treat water using one of these three methods. Waterborne illnesses are serious and can linger for weeks even after diagnosis and treatment.
+Clear mountain water can still make you very sick. Wash or clean your hands before you handle treated water, and keep untreated water away from your clean bottles. If you get diarrhea, a fever, or bad cramps after a trip, see a doctor and say that you drank water from the wild.
 {{< /drg/safety-first >}}
 
 {{< drg/next-page
-    text="Water is essential, but food is also important for surviving extended situations"
-    teaser="Learn how to identify edible plants safely in the wilderness."
+    text="You know how to make water safe. What about food?"
+    teaser="Find out why eating wild plants and animals is usually a bad idea."
     url="/merit-badges/wilderness-survival/guide/req9/" >}}

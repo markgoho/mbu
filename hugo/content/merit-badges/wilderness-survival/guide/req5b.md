@@ -6,7 +6,7 @@ req_number: "5b"
 prev: "/merit-badges/wilderness-survival/guide/req5a/"
 prev_title: "Exposure Conditions"
 next: "/merit-badges/wilderness-survival/guide/req5c/"
-next_title: "Animal Safety"
+next_title: "Wildlife Protection"
 ---
 
 {{< drg/requirement number="5b" />}}
@@ -25,7 +25,7 @@ The base layer sits against your skin. Its job is to pull sweat away from your b
 
 - **Synthetic (polyester, nylon)**: Excellent at wicking sweat away. Dries quickly. Best choice for most outdoor activities.
 - **Merino wool**: Naturally wicks moisture, regulates temperature, and resists odor. Expensive but durable.
-- **Avoid cotton**: Cotton absorbs water and holds it against your skin. In cold weather, this leads to hypothermia. Cotton is never appropriate for serious outdoor activities.
+- **Avoid cotton**: Cotton absorbs water and holds it against your skin. In cold weather, this leads to hypothermia. Cotton is fine for a hot, dry day, but leave it home when it may be cool or wet.
 
 **When to wear it:** Always. Even in hot weather, a good base layer keeps you dry.
 
@@ -59,7 +59,7 @@ The shell is your armor against wind and rain. A good shell is breathable so swe
 - **Softshell**: Breathable and stretchy, sheds light rain. Less waterproof than hardshell but more comfortable for active movement.
 - **Lightweight rain jacket**: Good for Scouts who want minimal bulk. Works for light to moderate rain.
 
-**Wind protection:** A shell that's water-resistant also blocks wind. Wind can increase heat loss 25x, so a shell is critical in windy conditions even if rain isn't expected.
+**Wind protection:** A shell that's water-resistant also blocks wind. Wind carries warm air away from your body and makes the day feel colder than the thermometer says. Bring a shell even if rain isn't expected.
 
 {{< drg/tip >}}
 The shell layer is the easiest to add or remove. If you're warming up during a hike, unzip it before you sweat. If clouds roll in, put it on before you get wet. This responsiveness prevents overheating and the wet clothes that cause problems.
@@ -75,18 +75,18 @@ When temperatures drop below 30°F, proper clothing is the difference between a 
 
 1. **Base layer:** Synthetic or merino wool (never cotton)
 2. **Insulating layer:** Thick fleece or wool. Consider wearing two layers if temperature is below 0°F.
-3. **Shell layer:** Wind-resistant jacket and pants. Any breeze will kill you faster than still-air cold.
+3. **Shell layer:** Wind-resistant jacket and pants. Wind makes you lose heat faster, so keep it out.
 
 ### Additional Cold Weather Gear
 
-- **Hat and gloves:** You lose disproportionate heat from your head. A wool or synthetic hat is essential. Gloves (or mittens, which are warmer) keep your fingers functional.
-- **Wool socks:** Wear at least two pairs. Keep your toes warm and you'll keep moving.
+- **Hat and gloves:** Any bare skin loses heat, and your head and ears are easy to forget. Wear a wool or synthetic hat. Gloves (or mittens, which are warmer) keep your fingers functional.
+- **Wool socks:** Wear thick wool socks, or a thin pair under a thick one if your boots have room. Tight boots cut off blood flow and make your feet colder. Pack a dry pair for sleeping.
 - **Neck gaiter or balaclava:** Protects your face and neck from wind. Critical in extreme cold.
 - **Gaiters:** Wrap around your ankle where boot meets pants to keep snow out.
 
 ### Cold Weather Mistakes to Avoid
 
-**Don't overdress.** Overdressing makes you sweat. Wet layers are death. Wear just enough that you're cool at the start—you'll warm up as you move.
+**Don't overdress.** Overdressing makes you sweat, and wet layers chill you. Wear just enough that you're cool at the start—you'll warm up as you move.
 
 **Don't ignore shivering.** Shivering means your body is trying to generate heat. Stop and add a layer before shivering becomes uncontrollable.
 
@@ -111,7 +111,7 @@ In extreme heat, your enemy is sun exposure and dehydration. Clothing serves to 
 
 ### Hot Weather Mistakes to Avoid
 
-**Don't go shirtless.** You'll get severe sunburn and lose fluids through burned skin.
+**Don't go shirtless.** You can get a bad sunburn, and your body gets hotter in direct sun.
 
 **Don't wear dark colors.** They absorb heat. Light colors (white, tan, pale yellow) reflect it.
 
@@ -171,14 +171,13 @@ Your feet are your foundation. Bad footwear ruins hikes and creates survival sit
 
 ### Wet Weather Footwear
 
-- **Waterproof:** Leather or treated synthetic. Check that the insole/sole is waterproof, not just the upper.
-- **Quick-drying:** Avoid leather if possible—it stays wet. Synthetic dries faster.
-- **Good drainage:** Holes or mesh that lets water escape. Boots filled with water are nearly unusable.
+- **For rain and mud:** Wear waterproof boots, and rain pants or gaiters to keep water out of the tops.
+- **For wading or warm, wet trails:** Wear shoes with mesh that drains and dries fast. A waterproof boot holds water in once it fills up.
 
 {{< drg/image src="images/footwear-terrain-selection.avif" alt="Four types of hiking footwear matched to terrain type" >}}
 
 {{< drg/did-you-know >}}
-Cotton clothing kills Scouts. Hypothermia frequently happens in temperatures above freezing, not only in extreme cold. A Scout in cotton clothes soaked by rain at 45°F is in serious danger. Synthetic or wool base layers aren't luxury—they're survival equipment.
+Hypothermia can happen well above freezing. A Scout in rain-soaked cotton on a windy 45°F day can be in real danger. Wool and synthetics hold on to some warmth even when they get wet, and synthetics dry fast.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Clothing Checklist by Condition" >}}
@@ -187,7 +186,7 @@ Cotton clothing kills Scouts. Hypothermia frequently happens in temperatures abo
 - Thick insulating layer (fleece or wool)
 - Wind-resistant shell
 - Hat, gloves, neck protection
-- Two pairs of wool socks
+- Thick wool socks, plus a dry pair
 - Gaiters
 
 **Hot Weather (Above 85°F):**
@@ -214,12 +213,13 @@ Cotton clothing kills Scouts. Hypothermia frequently happens in temperatures abo
 {{< drg/be-prepared title="Your Clothes Get Wet During a Hike" safety="true" >}}
 You're 4 miles from the trailhead and a sudden downpour soaks you.
 
-- **Stay calm:** Wet clothes don't immediately kill you, but hypothermia can develop if you get cold and stay wet.
-- **Keep moving:** Movement generates heat. Walk steadily toward shelter or the trailhead.
-- **Don't remove layers:** Wet layers over dry layers are still better than exposed skin in rain and wind.
+- **Stay calm:** You have time, but hypothermia can start if you stay wet and get cold.
+- **Keep moving if you know the way:** Moving makes heat. Walk steadily toward shelter or the trailhead, and keep your group together.
+- **Put your rain jacket on:** Do it even if you are already wet. It blocks the wind and holds in some heat.
 - **Increase pace slightly:** Without overheating, movement keeps your core temperature up.
-- **Find shelter if possible:** A dense tree grove or rock outcropping breaks wind and reduces rain exposure.
-- **Once sheltered, change:** Remove wet layers and put on anything dry—an emergency jacket, dry socks, extra shirt.
+- **Find shelter if possible:** A thick grove of living trees or a rock outcrop blocks wind and rain. If you hear thunder, get inside a building or a hard-topped vehicle if you can. Stay away from tall trees standing alone and from open ground.
+- **Once sheltered, change:** Take off wet layers and put on anything dry, then cover up again.
+- **Watch each other:** Shivering, mumbling, stumbling, or fumbling means hypothermia is starting. Stop and warm that person up.
 {{< /drg/be-prepared >}}
 
 {{< drg/next-page

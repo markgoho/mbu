@@ -1,5 +1,5 @@
 ---
-title: "Edible Plants"
+title: "Wild Food Safety"
 layout: guide
 group_title: "9. Food & Careers"
 req_number: "9"
@@ -9,302 +9,93 @@ next: "/merit-badges/wilderness-survival/guide/req10/"
 next_title: "Careers & Hobbies"
 ---
 
-{{< drg/requirement number="9" >}}
-Food. Describe how to find and prepare at least five edible plants found in your area.
-{{< /drg/requirement >}}
+{{< drg/requirement number="9" />}}
 
-In a survival situation, food is a lower priority than shelter, water, or rescue. You can survive three weeks without eating. However, knowing which plants are safe to eat prevents starvation in extended situations and boosts morale. The challenge: many plants are poisonous, and misidentification can be deadly.
+Survival shows love to feature someone eating bugs, berries, or a squirrel cooked on a stick. In a real emergency, that is usually a bad trade. You give up energy and take on risk to fix a problem that is not urgent. This page gives you the reasons, so you can explain them to your counselor in your own words.
 
-## The Fundamental Rule
+## Food Is Last on the List
 
-**Only eat plants you can identify with absolute certainty.** Don't guess. A single toxic plant can kill you or cause severe illness. When in doubt, *don't eat it*.
+Food is number seven of the [seven priorities of survival](/merit-badges/wilderness-survival/guide/req2/). Being hungry feels bad, but it is not what puts a lost person in danger first. Cold, heat, injuries, and lack of water can all do that much sooner.
 
-## Finding Edible Plants in Your Area
+- **You have time.** A healthy person can go many days without food. In hot weather, going without water can become dangerous within hours.
+- **You will probably be found first.** Most people who get lost in the backcountry are found within 24 hours, especially when they left a trip plan.
+- **Other jobs help more.** A better shelter, more firewood, clean water, and a signal that can be seen all do more for you than a handful of berries.
 
-### Research Before You Go
+## Why Wild Plants Are a Bad Bet
 
-- **Learn your local flora:** What plants grow in your region? What's edible?
-- **Field guide:** Carry a region-specific plant guide or use your phone
-- **Expert consultation:** Ask a local botanist, Master Naturalist, or park ranger what grows in your area
-- **Seasons matter:** Different plants are edible in different seasons (acorns in fall, shoots in spring)
+**Safe and poisonous plants can look alike.** Water hemlock and poison hemlock are deadly, and both have been mistaken for wild carrots or parsnips. Many poisonous mushrooms look like ones people eat. Even people with years of training make mistakes.
 
-### Safe Identification
+**One mistake can be worse than being hungry.** Vomiting and diarrhea drain water from your body, and you may not have enough to replace it. Some plants and mushrooms can kill you, and you could be hours from a hospital.
 
-Plant identification requires noting:
+**Tests and tricks do not work.** You may hear that a plant is safe if an animal eats it, if it tastes fine, or if you try a small bite and wait. None of these prove a plant is safe for people. Cooking does not make every poisonous plant or mushroom safe, either.
 
-1. **Leaves:** Shape, edge texture (smooth, serrated, lobed), arrangement (opposite, alternate), color
-2. **Stem:** Color, texture (smooth, hairy), growth pattern
-3. **Flowers/Seeds:** Color, shape, number of petals
-4. **Root system:** If applicable
-5. **Smell:** Some plants have distinctive odors
-6. **Growth habitat:** Where it grows (near water, in forest, on rocks)
+**Plants give you little energy.** Leaves and stems have few calories. You could spend an hour gathering them and burn more energy than you eat.
 
-**Cross-check with a guide:** Find the plant in your field guide and match every detail. One match isn't enough—match multiple characteristics.
+If you are not absolutely sure what a plant is **and** that it is safe to eat, leave it alone.
 
-## Common Edible Plants (Examples from Typical Regions)
+## Why Wild Animals Are a Bad Bet
 
-**Note:** These examples are common in North America. Your region will have different plants. Research YOUR area's plants specifically.
+**Hunting burns energy.** Chasing, trapping, and cleaning an animal takes time and strength. You will often end up with nothing. You also sweat, which costs you water and can leave you chilled.
 
-{{< drg/image src="images/edible-plant-identification-grid.avif" alt="Grid of five common edible plants (dandelion, wild onion, wood sorrel, cattail, pine) with labeled identification features: leaf shape, flower type, growth habitat, and edible parts highlighted" >}}
+**Animals can hurt you.** A trapped or cornered animal may bite, scratch, or sting. A bite can cause an infection or expose you to rabies.
 
-### Plant 1: Dandelion (Taraxacum officinale)
+**Wild meat can make you sick.** Animals can carry germs and parasites. Meat has to be cleaned and cooked all the way through, which is hard without tools, clean water, and a good fire.
 
-**Identification:**
-- Bright yellow flowers (ball-shaped, multiple petals)
-- Deeply lobed leaves (resembling teeth—"dent de lion" = lion's tooth)
-- Milky sap when stem is broken
-- Grows in lawns, fields, roadsides
+**Food draws other animals.** Scraps and cooking smells can bring bears and raccoons to your camp.
 
-**Edible parts:**
-- Young leaves (bitter, nutritious)
-- Flowers (sweet)
-- Roots (can be roasted like coffee or eaten boiled)
-
-**Preparation:**
-- **Leaves:** Boil to reduce bitterness, or eat raw if young and tender
-- **Flowers:** Can be eaten raw, made into wine, or fried
-- **Roots:** Dig up, clean, roast in oven until dark, then grind for coffee substitute
-
-**Nutrients:** High in vitamins A, C, K; minerals like iron and calcium
-
-**Season:** Spring (young leaves are best); flowers in spring/early summer; roots fall/winter
-
----
-
-### Plant 2: Wild Onions/Garlic (Allium species)
-
-**Identification:**
-- Grass-like leaves
-- Distinctive onion or garlic smell (the key identifier)
-- Small white, pink, or purple flowers in clusters
-- Bulbs underground
-
-**Edible parts:**
-- Leaves (raw or cooked)
-- Bulbs (raw or cooked)
-- Flowers (raw or cooked)
-
-**Preparation:**
-- **Raw:** Slice leaves or bulbs into salads
-- **Cooked:** Boil, roast, or fry like domestic onions
-
-**Safety note:** The smell is the most reliable identifier. If it doesn't smell like onion/garlic, it's not a wild allium.
-
-**Season:** Spring (leaves), summer (flowers), fall (bulbs)
-
----
-
-### Plant 3: Wood Sorrel (Oxalis species)
-
-**Identification:**
-- Heart-shaped or three-lobed leaves (clover-like)
-- Yellow, pink, or white flowers
-- Slightly tangy/sour taste when chewed (contains oxalic acid)
-- Delicate, low-growing plant
-
-**Edible parts:**
-- Leaves (raw or cooked)
-- Flowers (edible and pretty)
-- Seed pods (edible)
-
-**Preparation:**
-- **Raw:** Leaves in salads (tart, lemony flavor)
-- **Cooked:** Boil or steam
-- **Seed pods:** Can be eaten raw or pickled
-
-**Safety note:** Contains oxalic acid. Safe in moderation but don't eat large quantities regularly.
-
-**Season:** Spring through fall
-
----
-
-### Plant 4: Cattails (Typha species)
-
-**Identification:**
-- Grows near water (marshes, ponds, streams)
-- Long, blade-like leaves
-- Brown, fuzzy flower head (looks like a corn dog on a stick)
-- Thick rhizomes (underground stems) in mud
-
-**Edible parts:**
-- Young shoots (like asparagus)
-- Inner core of shoots (raw or cooked)
-- Immature flower heads (like corn on the cob)
-- Rhizomes (starchy, potato-like)
-
-**Preparation:**
-- **Shoots:** Boil or roast
-- **Flower heads:** Boil, then butter like corn
-- **Rhizomes:** Dig up, clean, boil or roast
-
-**Safety note:** Ensure no pesticides have been used on the water source.
-
-**Season:** Spring (shoots), summer (flower heads), fall/winter (rhizomes)
-
-{{< drg/image src="images/dandelion-cattail-detail.avif" alt="Detailed botanical illustration of dandelion and cattail side by side, with edible parts labeled and color-coded: leaves, flowers, roots/rhizomes, and shoots with preparation notes for each" >}}
-
----
-
-### Plant 5: Pine Nuts and Pine Needles (Pinus species)
-
-**Identification:**
-- Evergreen tree with needle-like leaves
-- Distinctive cones (various sizes/shapes depending on species)
-- Some species produce large nuts in cones
-
-**Edible parts:**
-- Pine nuts (from inside cones)
-- Needles (tea)
-- Inner bark (emergency food)
-
-**Preparation:**
-- **Nuts:** Crack open cones, extract nuts, eat raw or roast
-- **Needles:** Boil or steep in hot water to make vitamin C-rich tea
-- **Inner bark:** Scrape from tree, cook, or eat raw (emergency food)
-
-**Safety note:** Avoid Ponderosa Pine and Norfolk Island Pine (toxic). Most pine species are edible.
-
-**Season:** Nuts depend on species (fall for many); needles year-round; bark year-round (emergency)
-
-## Plants to Avoid
-
-### Poisonous Look-Alikes
-
-Many edible plants have dangerous poisonous cousins:
-
-**Poison Hemlock vs. Wild Carrot/Parsnip:**
-- Poison hemlock has purple/red blotches on the stem and a foul smell
-- All parts are deadly (causes severe skin burns and organ failure)
-- When in doubt, don't eat ANY wild carrot/parsnip
-
-**Deadly Nightshade (Belladonna) vs. Wild Berries:**
-- Nightshade has distinctive flowers (tubular, purple/black berries)
-- All parts are deadly (causes paralysis, death)
-- Never eat wild berries unless 100% certain of ID
-
-**Death Camas vs. Wild Onion:**
-- Death camas has NO onion/garlic smell (this is the key difference)
-- All parts are deadly
-- If it doesn't smell like onion, don't eat it
-
-### The Rule
-
-**If you're not absolutely certain, don't eat it.** Food poisoning can be deadly in a survival situation. Mild hunger for a few days is far better than severe poisoning.
-
-## Preparation Methods
-
-### Boiling
-
-Most wild plants benefit from boiling:
-- Removes bitterness
-- Softens tough leaves
-- Reduces toxins in some plants (like acorns)
-- Cook in water, discard the water if the plant is known to be slightly bitter
-
-### Roasting
-
-Good for:
-- Seeds and nuts
-- Root vegetables
-- Inner bark
-- Roast on rocks near a fire or in a makeshift oven
-
-### Raw
-
-Safe for:
-- Young leaves (tender, less bitter)
-- Fruits and berries (if identified as safe)
-- Some roots and tubers (though tougher than cooked)
-- Flowers
-
-### Fermentation
-
-Can make some plants more digestible and preserve them:
-- Sauerkraut method (salt + time) works for certain greens
-- Reduces digestive upset from some plants
-
-## Signs of Poisoning (If You Eat Something Unsafe)
-
-**Seek medical help immediately for:**
-- Severe burning in mouth or throat
-- Uncontrollable vomiting or diarrhea
-- Difficulty breathing
-- Seizures
-- Severe abdominal pain
-- Altered vision or hallucinations
-
-**Treatment:**
-- Spit out what is left and rinse the mouth with water
-- **Do not make the person throw up.** It can cause more harm
-- Call Poison Control right away at 1-800-222-1222. Call 911 if the person collapses, has a seizure, has trouble breathing, or can't be woken
-- With no phone service, get the person to medical care as fast as you safely can
-- Bring the plant or a photo if possible (helps doctors identify poison)
-
-## Researching Your Area
-
-### Getting Started
-
-1. **Find a field guide** for your region (check library, outdoor stores)
-2. **Take a class** from a local naturalist or university extension
-3. **Join a foraging group** to learn from experienced people
-4. **Visit parks** with educational signs identifying plants
-5. **Use iNaturalist app** to identify plants and verify with community
-
-### Resources for Research
-
-- Regional field guides (get specific to your state/region)
-- University extension programs (often free, plant identification)
-- Local botanical gardens
-- Master Naturalist programs
-- Online plant identification forums (with caution—verify information)
-
-## Practical Exercise: Describing Five Plants for Your Counselor
-
-When preparing for your counselor meeting:
-
-1. **Choose five plants** that actually grow in your area
-2. **Research each thoroughly:**
-   - What does it look like? (detailed description)
-   - When does it grow? (season)
-   - How is it prepared? (cooking method, safety precautions)
-   - What parts are edible? (leaves, roots, flowers, seeds)
-3. **Create a simple reference card** with:
-   - Plant name
-   - Identification characteristics
-   - How to prepare it
-   - Season
-4. **If possible, show samples** or bring photos
-5. **Practice explaining** each plant clearly
-
-## Additional Food Sources
-
-Beyond plants, remember:
-
-**Insects:** Crickets, grasshoppers, termites, ants are edible and high in protein (but only if safe to eat—some have toxic defenses)
-
-**Fish:** If you can catch them, fish are excellent nutrition
-
-**Small animals:** Rabbits, squirrels, mice—if you can trap them (more difficult than plants)
-
-**Eggs:** Bird eggs are edible (but not always legal or ethical to take)
-
-**Nuts:** Acorns, walnuts, hickory nuts (must be properly processed to remove toxins)
-
-Plant knowledge is your most reliable food source in a survival situation.
+What about fishing? A hook and a length of line weigh almost nothing, and an insect or a worm can catch a fish. If your other needs are met and the water is right there, it may be worth a try. In most cases, your energy is still better spent on shelter, water, and signals.
 
 {{< drg/tip >}}
-The best way to learn edible plants is to start NOW, before you're in a survival situation. Walk your local area, identify plants, learn them by heart. By the time you might be lost, you'll already know five (or twenty!) edible plants in your specific region.
+The requirement says it is **usually** not wise. Think about when the answer might change, such as an emergency that lasts many days, or a person who truly knows the plants in that area. Being able to talk about that shows your counselor you understand the reasons.
 {{< /drg/tip >}}
 
-{{< drg/did-you-know >}}
-Native Americans cultivated and managed wild plant communities for thousands of years. What we think of as "wild" plants were actually intentionally cultivated. Dandelions and cattails were so useful that they were protected and encouraged. Modern foraging is, in some ways, rediscovering this knowledge.
-{{< /drg/did-you-know >}}
+## What to Do Instead
+
+- **Pack extra food on every trip.** Trail food is one of the Scout Basic Essentials. Bars, nuts, and dried fruit need no cooking.
+- **Count what you have.** Your group may still have food for camp meals. Share it and make it last.
+- **Rest.** The less energy you use, the less food you need.
+- **Keep drinking water.** Thirst can feel like hunger.
+- **Go back to the list.** Improve your shelter, gather more wood, and check your signals.
+
+## If Someone Eats Something Poisonous
+
+Some poisonous plants and mushrooms make a person sick right away. Others take hours. Do not wait for symptoms before you get help.
 
 {{< drg/safety-first >}}
-Never eat a wild plant unless you are 100% certain of its identification. Poison is not always obvious. Some deadly plants taste fine until symptoms appear (sometimes hours later). When in doubt, go without eating rather than risking poisoning.
+**Do not make the person throw up.** It can cause more harm.
+
+1. Have the person spit out anything left in their mouth.
+2. **Call 911** if the person collapses, has a seizure, has trouble breathing, or can't be woken.
+3. If not, **call Poison Control right away at 1-800-222-1222**. It is free and open day and night. Do what they tell you.
+4. Save a piece of the plant, or take a photo of it. Note what was eaten, how much, and when.
+5. With no phone service, use a satellite messenger or beacon if you have one, or get the person to medical care as fast as you safely can.
 {{< /drg/safety-first >}}
 
+{{< drg/external-link
+    title="First Aid for Poisonings"
+    url="https://www.poison.org/first-aid-for-poisonings"
+    description="What Poison Control says to do for a poison that is swallowed, breathed in, or on the skin or in the eyes." >}}
+
+{{< drg/be-prepared title="Your Friend Finds Some Berries" safety="true" >}}
+You and a friend have been lost since this morning. You are both hungry. Your friend finds a bush covered in red berries and says, "Birds are eating them, so they must be okay."
+
+- **Say no, and say why.** Birds can eat berries that make people sick.
+- **Check your packs.** Share any trail food you still have.
+- **Do a job that helps.** Is the shelter ready for tonight? Can your signal be seen from the air? Is there water?
+- **Remember the clock.** Someone has your trip plan. You are likely to be found long before hunger becomes dangerous.
+{{< /drg/be-prepared >}}
+
+{{< drg/checklist title="Can You Explain It?" subtitle="Points to cover with your counselor" >}}
+- [ ] Why food is last of the seven priorities
+- [ ] Why it is hard to be sure a wild plant is safe
+- [ ] Why getting sick is more dangerous than being hungry
+- [ ] Why hunting and trapping can cost more energy than they give back
+- [ ] How wild animals can injure you or make you sick
+- [ ] What you would do with your time and energy instead
+- [ ] What to do if someone eats a poisonous plant
+{{< /drg/checklist >}}
+
 {{< drg/next-page
-    text="Now that you know how to find and prepare food from plants, you're ready for the final part of signaling"
-    teaser="Learning additional rescue communication methods completes your survival knowledge."
+    text="You've covered every survival skill in the badge, so the last requirement looks ahead"
+    teaser="Explore a career, a hobby, or a way to volunteer with what you've learned."
     url="/merit-badges/wilderness-survival/guide/req10/" >}}

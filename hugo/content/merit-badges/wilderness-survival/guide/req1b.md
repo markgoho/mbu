@@ -11,84 +11,91 @@ next_title: "Trip Planning & Prevention"
 
 {{< drg/requirement number="1b" />}}
 
-The Scout Essentials are 10 pieces of gear that every Scout should carry on every outing, from day hikes to multi-day camps. They're not fancy or expensive—they're the foundation of outdoor safety. Each one addresses a real hazard you might face, and together they dramatically improve your chances of surviving a bad situation.
+The Scout Basic Essentials are ten items to carry on every outing, from a short hike to a long camp. They are not fancy or expensive. Each one helps you deal with a problem that can come up in the backcountry, and together they give you a good start if you ever have to survive.
 
-## The 10 Scout Essentials
+## The Ten Scout Basic Essentials
 
-### 1. Appropriate Clothing
+### 1. Pocketknife
 
-Cold kills faster than hunger or thirst. Hypothermia can strike even in mild weather if you're wet and exposed. Appropriate clothing means layers you can adjust, moisture-wicking fabrics (wool or synthetic, not cotton), and a rain jacket to stay dry.
+A knife or multi-tool helps you make shavings to start a fire, cut cord, fix gear, and cut bandages.
 
-**How it addresses survival:** Keeps your core temperature stable. Protects against heat loss and sun exposure. Gives you options for any weather change.
+**How it helps you survive:** You can make or repair things you don't have. Keep it closed when you aren't using it, and cut away from yourself.
 
-### 2. Sun Protection
+### 2. First Aid Kit
 
-Sunburn isn't just uncomfortable—severe sunburn is a medical emergency. Sun exposure also accelerates dehydration. Sunscreen, a hat, and sunglasses protect your skin and eyes.
+Carry supplies for blisters, cuts, scrapes, bites, and sprains, plus any medicine that is yours. A small, waterproof bag is fine. [Requirement 4](/merit-badges/wilderness-survival/guide/req4/) covers what to put in it.
 
-**How it addresses survival:** Prevents sunburn, skin cancer, and eye damage. Reduces heat stress and dehydration.
+**How it helps you survive:** First aid is the second of the seven priorities. Treating a small problem early can keep it from becoming a big one.
 
-### 3. First Aid Kit
+### 3. Extra Clothing
 
-A personal first aid kit should include bandages, antibiotic ointment, pain relievers, antihistamine, hydrocortisone cream, tweezers (for splinters and ticks), and any personal medications. It doesn't need to be huge—a small plastic bag works fine.
+Pack more layers than you think you need, such as a fleece or wool sweater, a warm hat, and dry socks. Choose wool or synthetics. Cotton is slow to dry and does not keep you warm when it's wet.
 
-**How it addresses survival:** Treats cuts, blisters, sprains, insect bites, and other minor injuries. Prevents infection. Provides pain relief and allergy management.
+**How it helps you survive:** Clothing is your first shelter. Dry layers help prevent hypothermia, even on a cool summer night.
 
-### 4. Knife or Multi-Tool
+### 4. Rain Gear
 
-A sharp knife or multi-tool is incredibly useful. You use it for food prep, gear repair, fire-building, shelter-building, and first aid.
+Bring a rain jacket or poncho, even when the forecast is good. Rain pants help, too.
 
-**How it addresses survival:** Enables you to build shelter, prepare firewood, create tools, repair gear, and manage camp tasks. A knife is one of the most versatile survival tools.
+**How it helps you survive:** It keeps you dry and blocks the wind. Wet clothes and wind can chill you fast. A poncho can also serve as a small shelter.
 
-### 5. Light (Flashlight or Headlamp)
+### 5. Water Bottle
 
-Darkness falls suddenly in the wilderness. Without light, you can't find your way, treat injuries, or navigate after dark. A headlamp is better than a flashlight because it keeps your hands free.
+Start with it full, and drink often. Add water treatment tablets or a filter so you can safely refill it.
 
-**How it addresses survival:** Lets you navigate in darkness. Makes it possible to treat injuries or build shelter after sunset. Useful for signaling rescuers.
+**How it helps you survive:** You need water to think clearly, stay cool, and keep moving.
 
-### 6. Fire-Starting Supplies
+### 6. Flashlight
 
-Matches, a lighter, or a fire steel gives you the ability to start a fire. Fire provides warmth, allows you to cook and purify water, and boosts morale.
+A headlamp works well because it leaves your hands free. Bring extra batteries.
 
-**How it addresses survival:** Enables you to stay warm. Makes water safe to drink. Provides psychological comfort and helps rescuers locate you at night.
+**How it helps you survive:** You can see to give first aid or finish a shelter after dark. You can also signal with it.
 
-### 7. Repair Kit and Tools
+### 7. Trail Food
 
-Duct tape, cord, and a needle and thread let you repair gear in the field. A broken tent, torn backpack, or snapped bootlace can become a major problem if you can't fix it.
+Bring food that needs no cooking, such as nuts, dried fruit, or bars, and pack more than you plan to eat.
 
-**How it addresses survival:** Keeps gear functional. Lets you create improvised tools or repairs. Can save a trip from becoming a disaster.
+**How it helps you survive:** Food gives you energy and lifts your spirits. With your own food along, you have no reason to try wild plants.
 
-### 8. Nutrition
+### 8. Matches and Fire Starters
 
-Energy bars, nuts, or jerky give you calories when you need them. Even a day hike can take longer than expected; you need fuel to keep going.
+Carry matches, a lighter, or a ferro rod, plus some dry tinder, in a waterproof container.
 
-**How it addresses survival:** Maintains your energy and mental function. Prevents hunger-related fatigue and poor decision-making. Boosts morale.
+**How it helps you survive:** A fire warms you, dries clothes, boils water, and signals rescuers.
 
-### 9. Hydration (Water and Water Treatment)
+### 9. Sun Protection
 
-Carrying water and a way to treat water (tablets, filter, or knowledge of boiling) ensures you can stay hydrated and avoid waterborne illness.
+Bring sunscreen, sunglasses, a hat with a brim, and lip balm. You need them in snow, too, because snow reflects sunlight.
 
-**How it addresses survival:** Prevents dehydration, which clouds judgment and weakens you. Ensures you can treat water found in the wilderness.
+**How it helps you survive:** It prevents sunburn and helps you stay cool in hot, dry places.
 
-### 10. Navigation (Map and Compass)
+### 10. Map and Compass
 
-A map and compass (and knowledge of how to use them) let you navigate if you get lost. GPS is useful but batteries die; map and compass don't.
+Carry a map of the area and a compass, and practice using them. A phone or GPS is handy, but batteries die and signals drop out.
 
-**How it addresses survival:** Prevents getting lost in the first place. Helps you navigate if you do get lost. Allows you to signal your location to rescuers.
+**How it helps you survive:** You are less likely to get lost, and if you do, you can work out where you are.
 
 {{< drg/did-you-know >}}
-The Scout Essentials are called "essentials" because they're truly essential, not optional. Scouts who carry all 10 are dramatically less likely to face a serious emergency, and far more likely to survive one if it happens.
+Several of the ten do more than one job. A poncho can be rain gear, a shelter, and a bright signal. A metal water bottle or cup can boil water. When you pack, look for items like these.
 {{< /drg/did-you-know >}}
 
 ## Building Your Personal Survival Kit
 
-A survival kit goes beyond the Scout Essentials. It's tailored to the environment and the length of your trip. A summer day hike in the mountains needs a different kit than a winter overnight camp.
+A survival kit adds to the ten essentials. It is small, and you keep it with you all the time. A good kit has ways to do four things:
+
+1. **Start a fire**
+2. **Signal for help**
+3. **Gather and treat water**
+4. **Gather food**, such as a hook and fishing line
+
+Food matters least, so give it the least space. Then fit the kit to the place and the length of your trip. A summer day hike needs a different kit than a winter overnight camp.
 
 ### Core Items (Every Trip)
 
-- Scout Essentials (all 10)
+- The Scout Basic Essentials (all ten)
 - Extra water or water treatment supplies
-- Extra food (at least 1-2 days beyond planned trip)
-- Whistle (for signaling)
+- Extra food
+- Whistle and signal mirror
 - Emergency shelter (space blanket, emergency bivvy, or plastic sheeting)
 - Paracord or cord (30-50 feet)
 
@@ -111,16 +118,18 @@ A survival kit goes beyond the Scout Essentials. It's tailored to the environmen
 - Quick-dry towel or cloth
 
 {{< drg/checklist title="Personal Survival Kit Checklist" subtitle="Customize for your environment and trip length" >}}
-- [ ] All 10 Scout Essentials
+- [ ] All ten Scout Basic Essentials
 - [ ] Extra water and/or water treatment
 - [ ] Extra food
 - [ ] Whistle or signaling device
+- [ ] Fire starters in a waterproof container
 - [ ] Emergency shelter (space blanket or emergency bivvy)
 - [ ] 30-50 feet of paracord
-- [ ] Mirror for signaling
-- [ ] Headlamp with extra batteries
+- [ ] Signal mirror
+- [ ] Small hook and fishing line
+- [ ] Extra batteries for your light
 - [ ] Weatherproof container to keep items dry
-- [ ] Personal medications or allergies documented
+- [ ] Your own medicines, and a note of any allergies
 - [ ] Emergency contact information
 - [ ] Any environment-specific items (for cold, hot, or wet conditions)
 {{< /drg/checklist >}}
@@ -130,21 +139,21 @@ A survival kit goes beyond the Scout Essentials. It's tailored to the environmen
 Keep your survival kit in a small, waterproof container (a ziplock bag works fine). Distribute it so some items stay in your pack at all times, and other items stay in your camp. If you get separated from your pack, you want survival items on your person—a whistle, a knife, matches, and a space blanket in your pockets can be lifesaving.
 
 {{< drg/be-prepared title="You Get Separated from Your Pack" safety="true" >}}
-You're hiking and accidentally leave your pack at camp, or it falls into a stream. You're 5 miles away.
+You set your pack down to take a photo, wander off the trail, and can't find your way back to it. It will be dark in two hours.
 
-- **Stop and assess:** You're alive and not injured. You don't need to panic.
-- **Signal:** Blow your whistle three times (universal distress signal). Wait and listen. Repeat every 10 minutes.
+- **Stop.** Sit down and breathe. Think, observe, and plan. Check yourself for injuries.
 - **Use what you have:** If you have items on your person (knife, matches, emergency shelter), use them to improve your situation.
-- **Stay put:** Don't wander deeper into the wilderness. Rescuers will find your campsite first.
+- **Stay put:** Don't wander deeper into the wilderness. Rescuers will start with the route in your trip plan.
 - **Build shelter:** If night is coming, use branches, leaves, or your emergency space blanket to create shelter from wind and cold.
 - **Stay warm and dry:** This is more important than finding food or water in the short term.
+- **Signal:** Blow your whistle three times (universal distress signal). Wait and listen. Repeat every 10 minutes.
 - **Stay calm:** Most people who survive emergencies do so because they didn't panic and made good decisions.
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Scout Essentials"
+    title="Scout Basic Essentials"
     url="https://scoutlife.org/outdoors/outdoorarticles/6976/scout-outdoor-essentials-checklist/"
-    description="Official Scout Essentials checklist and detailed information." >}}
+    description="Scout Life's checklist of the ten essentials." >}}
 
 {{< drg/external-link
     title="Checklist for a Wilderness Survival Kit"
