@@ -212,6 +212,8 @@ Good safety gear does not make you invincible, but it gives you a margin of prot
 
 Ladder safety deserves special attention because ladders show up in many home repair tasks. Notice how proper angle, level footing, and not overreaching matter more than speed.
 
+Scouting America also sets a height limit. All work at 4 feet or higher is for adults only. Use a ladder or step stool only below that height, with an adult watching, and leave higher jobs to the adult.
+
 {{< drg/tip >}}
 Lay out your safety gear before you bring out the main tools. If your glasses, gloves, or mask are already in place, you are far less likely to “just start for a minute” without them.
 {{< /drg/tip >}}
@@ -225,7 +227,7 @@ Safe repairers build habits, not just knowledge. You do not want to make one goo
 ### Ten Safe Practices Every Home Repairer Should Use
 
 1. **Read the whole task before starting.** Know the steps, tools, and materials before you begin.
-2. **Use the right tool for the job.** A screwdriver is not a chisel, and a butter knife is not a scraper.
+2. **Use the right tool for the job.** A screwdriver is not a chisel, and a butter knife is not a scraper. Know which tools you may use, too. Scouts may use small power tools such as drills, screwdrivers, and palm sanders with an adult supervising. Belt sanders and other large sanders are for Scouts who are 14 or older, or 13 and done with eighth grade. Circular, reciprocating, band, and scroll saws, metal grinders, and pressure washers are for adults only.
 3. **Inspect tools before use.** Check cords, handles, blades, and moving parts for damage.
 4. **Keep the work area clean.** Clutter causes trips, spills, and lost parts.
 5. **Wear the right protective gear.** Match your clothing and safety equipment to the specific hazard.
