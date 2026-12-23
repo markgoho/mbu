@@ -20,7 +20,7 @@ Your body is changing fast during your teen years. You are growing taller, gaini
 For athletes, the physical is especially important because it determines whether it is safe for you to participate in sports. Most schools and sports leagues require an up-to-date physical before you can compete — and for good reason.
 
 {{< drg/did-you-know >}}
-Scouting America requires a current Annual Health and Medical Record (AHMR) for all participants. The level of medical evaluation required depends on the activity: Level 1 covers basic events, Level 2 requires a health history, and Level 3 requires a full physical exam by a doctor — needed for events lasting 72 hours or more, like summer camp and high-adventure bases.
+Everyone who takes part in Scouting activities needs Parts A and B of the Annual Health and Medical Record (AHMR). For events of 72 hours or more, like summer camp and high-adventure bases, you also need Part C, the physical exam.
 {{< /drg/did-you-know >}}
 
 ### What Happens During a Physical?
@@ -58,7 +58,7 @@ Scouting America takes health screening seriously. The Annual Health and Medical
 
 - **Part A:** Informed consent and hold-harmless agreement
 - **Part B:** General health history, completed by you and your parent/guardian
-- **Part C:** Pre-participation physical, completed and signed by a licensed healthcare provider
+- **Part C:** Pre-participation physical, completed and signed by a doctor, nurse practitioner, or physician assistant
 
 {{< drg/external-link
     title="Scouting America — Annual Health and Medical Record"

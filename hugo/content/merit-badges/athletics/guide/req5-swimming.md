@@ -53,7 +53,7 @@ Pacing matters here. Start at a strong but sustainable effort — about 85–90%
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never swim alone. Always train with a buddy, a coach, or a lifeguard present. Know the depth of the pool before diving. If you feel dizzy, lightheaded, or unusually short of breath, stop swimming and get out of the water immediately.
+Never swim alone. Swim only where a lifeguard or trained adult is on duty and watching, and have a buddy in the water with you too. Do not see how long you can hold your breath. Dive only where the water is deep enough and diving is allowed. If you feel dizzy, lightheaded, or unusually short of breath, stop swimming and get out of the water immediately.
 {{< /drg/safety-first >}}
 
 ### Turns and Push-Offs

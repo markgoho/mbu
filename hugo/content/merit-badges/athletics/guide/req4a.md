@@ -45,7 +45,7 @@ Here are brief overviews of rules for several common athletics activities. Use t
 **Track (Sprinting/Distance)**
 - Runners must stay in their assigned lane for sprint events (100m, 200m).
 - A false start results in disqualification — there are no second chances.
-- In distance events, runners can move to the inside lane after the first curve.
+- In the 800 meters, runners stay in their lanes through the first curve, then can move to the inside. In longer races, they can move in soon after the start.
 - Runners are timed electronically, and finishes are determined by when the torso crosses the finish line.
 
 **Swimming**
@@ -56,13 +56,13 @@ Here are brief overviews of rules for several common athletics activities. Use t
 **Basketball**
 - A game consists of four quarters (8 minutes for high school, 12 for the NBA).
 - Scoring: 2 points for a field goal inside the arc, 3 points outside, 1 point per free throw.
-- Key violations include traveling (moving without dribbling), double dribble, and shot clock violations.
+- Key violations include traveling (moving without dribbling), and double dribble. Many leagues also use a shot clock.
 - Personal fouls are tracked; five personal fouls disqualify a player in most youth and high school leagues.
 
 **Soccer**
 - Two halves (typically 40–45 minutes each for youth leagues).
 - Only the goalkeeper may use their hands, and only inside the penalty area.
-- Offside: An attacking player cannot be closer to the goal than the second-to-last defender when the ball is passed to them.
+- Offside: When the ball is passed, a teammate in the other team's half cannot be closer to the goal line than both the ball and the second-to-last defender.
 - Yellow card means a warning; two yellow cards (or a straight red card) means ejection.
 
 {{< drg/tip >}}

@@ -68,7 +68,7 @@ Always warm up your legs before kicking at full power. Cold muscles are more sus
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The longest field goal in NFL history is 66 yards, kicked by Justin Tucker of the Baltimore Ravens in 2021. At that distance, the ball has to travel roughly 200 feet in the air and still clear a 10-foot crossbar. The kick hit the crossbar, bounced up, and went through.
+Cam Little of the Jacksonville Jaguars set the NFL record with a 68-yard field goal in 2025. At that distance, the ball has to travel more than 200 feet and still clear a 10-foot crossbar. The old record, 66 yards by Justin Tucker in 2021, hit the crossbar, bounced up, and went through.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

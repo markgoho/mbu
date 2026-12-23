@@ -68,7 +68,7 @@ Never sacrifice form for more reps. A half-rep push-up or a kipping pull-up does
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The world record for most push-ups in one hour is over 2,800 — that is more than 46 push-ups per minute, sustained for a full hour. You do not need to be anywhere close to that, but it shows what the human body can achieve with training.
+The world record for most push-ups in one hour is over 3,300 — that is more than 55 push-ups per minute, sustained for a full hour. You do not need to be anywhere close to that, but it shows what the human body can achieve with training.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

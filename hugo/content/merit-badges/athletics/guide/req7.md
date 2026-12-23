@@ -22,10 +22,10 @@ Athletics does not end when the final whistle blows. The skills, habits, and pas
 The world of athletics supports a huge range of careers beyond being a professional athlete. Here are several categories to explore:
 
 **Sports Medicine and Health**
-- **Athletic trainer** — Works directly with athletes to prevent, diagnose, and treat injuries. Requires a bachelor's or master's degree in athletic training and national certification.
+- **Athletic trainer** — Works directly with athletes to prevent, diagnose, and treat injuries. New athletic trainers need a master's degree in athletic training and national certification.
 - **Physical therapist** — Helps athletes recover from injuries and surgery through guided exercise and rehabilitation. Requires a Doctor of Physical Therapy (DPT) degree.
 - **Sports psychologist** — Helps athletes manage performance anxiety, motivation, and mental health. Requires a graduate degree in psychology.
-- **Sports nutritionist/dietitian** — Designs meal plans and nutrition strategies for athletes. Requires a degree in nutrition or dietetics and certification.
+- **Sports nutritionist/dietitian** — Designs meal plans and nutrition strategies for athletes. Registered dietitians need a graduate degree, supervised practice, and a passing score on a national exam.
 
 **Coaching and Instruction**
 - **High school or college coach** — Teaches and leads athletes in a specific sport. May require teaching certification and sport-specific experience.

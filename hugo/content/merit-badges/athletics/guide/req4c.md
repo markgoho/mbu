@@ -35,14 +35,14 @@ A **professional athlete** earns a living from their sport. Their income may com
 | **Support** | Self-funded or family-supported; school facilities | Professional facilities, coaching staffs, medical teams, trainers |
 
 {{< drg/did-you-know >}}
-Until 1992, the Olympic Games were strictly for amateurs — professional athletes were banned from competing. The rules were relaxed starting with the 1992 Barcelona Olympics, which is why the famous U.S. "Dream Team" in basketball (featuring Michael Jordan, Magic Johnson, and Larry Bird) was able to play for the first time.
+For most of the 1900s, the Olympic Games were only for amateurs. In the 1980s the rules began to change, one sport at a time. NBA players were first allowed at the 1992 Barcelona Olympics, which is why the famous U.S. "Dream Team" in basketball (featuring Michael Jordan, Magic Johnson, and Larry Bird) was able to play for the first time.
 {{< /drg/did-you-know >}}
 
 ### The Changing Line Between Amateur and Professional
 
 The distinction between amateur and professional is not as clear-cut as it once was:
 
-- **College athletes** in the United States were long considered amateurs, but recent rule changes now allow NCAA athletes to earn money from their **Name, Image, and Likeness (NIL)** — signing endorsement deals, appearing in advertisements, and getting paid for social media content, all while maintaining their college eligibility.
+- **College athletes** in the United States were long considered amateurs, but recent rule changes now allow NCAA athletes to earn money from their **Name, Image, and Likeness (NIL)** — signing endorsement deals, appearing in advertisements, and getting paid for social media content, all while maintaining their college eligibility. Since July 2025, some colleges also pay their athletes directly.
 
 - **Olympic athletes** may receive stipends, training grants, and sponsorship money. They are technically "professional" by old definitions, but many still hold other jobs to support themselves.
 

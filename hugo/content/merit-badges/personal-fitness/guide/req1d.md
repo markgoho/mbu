@@ -26,7 +26,7 @@ Your body, mind, emotions, and spirit are not separate systems that operate inde
 **Spiritual fitness gives you purpose.** When you know why you are doing something — not just what — you are far more likely to follow through. A strong sense of purpose keeps you motivated during the hard middle weeks of a 12-week fitness program when the excitement of starting has worn off.
 
 {{< drg/did-you-know >}}
-Research shows that people who exercise regularly are 25% less likely to develop depression or anxiety over the next five years. Physical fitness is one of the most effective and accessible tools for protecting your mental health.
+Regular physical activity can help lower the risk of depression and anxiety. It works alongside care from a doctor or counselor. It does not replace it.
 {{< /drg/did-you-know >}}
 
 ### What Happens When One Area Falls Behind

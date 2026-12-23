@@ -40,14 +40,14 @@ Here are some of the diseases that vaccines protect you against:
 
 ### Your Vaccination Schedule
 
-The CDC publishes a recommended immunization schedule for children and teens. By the time you are working on this merit badge, you have likely already received most of your childhood vaccines. However, there are several that are specifically recommended for preteens and teens:
+The CDC publishes a recommended immunization schedule for children and teens. By the time you are working on this merit badge, you have likely already received most of your childhood vaccines. These are the ones usually given to preteens and teens. In 2026 the federal schedule was changed and then put on hold by a court, so lists you find online may not match. Your healthcare provider can tell you which vaccines are advised for you.
 
 {{< drg/checklist title="Recommended Teen Vaccines" subtitle="Talk to your healthcare provider about these" >}}
 - Tdap booster: Protects against tetanus, diphtheria, and pertussis. Usually given at age 11–12.
-- Meningococcal vaccine: First dose at 11–12, booster at 16. Protects against bacterial meningitis.
+- Meningococcal vaccine: First dose at 11–12, booster at 16. Protects against one cause of bacterial meningitis.
 - HPV vaccine: Usually given at 11–12. Prevents several types of cancer later in life.
-- Annual flu vaccine: Recommended every year for everyone 6 months and older.
-- COVID-19 vaccine: Recommended based on current CDC guidance.
+- Annual flu vaccine: Usually given every year.
+- COVID-19 vaccine: Ask your healthcare provider.
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}

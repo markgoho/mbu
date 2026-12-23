@@ -57,7 +57,7 @@ Your dentist can only see you a few times a year. What you do every day at home 
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-If you knock out a permanent tooth, act fast. Pick it up by the crown (the white part — never touch the root), rinse it gently with water, and try to place it back in the socket. If you cannot, put it in a container of milk. Get to a dentist within 30 minutes. Quick action can save the tooth.
+If you knock out a permanent tooth, act fast. Pick it up by the crown (the white part — never touch the root), rinse it gently if it is dirty (do not scrub it), and try to place it back in the socket. If you cannot, put it in a container of milk. Never put a baby tooth back in. Get to a dentist within 30 minutes. Quick action can save the tooth.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

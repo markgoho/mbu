@@ -86,7 +86,7 @@ Most blisters are completely preventable. Wearing moisture-wicking socks, proper
 3. If the person is confused, vomiting, or cannot keep fluids down, call 911 — this could be a sign of heat stroke.
 
 {{< drg/safety-first >}}
-Do not wait until you are thirsty to drink. By the time you feel thirst, you are already mildly dehydrated. Drink water before, during, and after every practice and event. A good rule of thumb: 7–10 ounces every 10–20 minutes of activity.
+Do not wait until you are thirsty to drink. By the time you feel thirst, you are already mildly dehydrated. Drink water before, during, and after every practice and event. A good rule of thumb: about 8 ounces every 15–20 minutes of activity in the heat. Do not drink more than 48 ounces in an hour, because too much water too fast is dangerous too.
 {{< /drg/safety-first >}}
 
 ### Heat Reactions
@@ -101,8 +101,8 @@ Heat-related illnesses are a spectrum that gets progressively more dangerous:
 - *First aid:* Move to a cool area, loosen clothing, apply cool wet cloths, sip water. If symptoms do not improve within 15 minutes or get worse, call 911.
 
 **Heat stroke** — A life-threatening emergency. The body's temperature regulation system has failed.
-- *Signs:* High body temperature (103°F or higher), hot/red/dry skin (sweating may have stopped), rapid strong pulse, confusion, loss of consciousness.
-- *First aid:* **Call 911 immediately.** Move the person to a cool area and try to lower their temperature with cold water, ice packs on the neck, armpits, and groin, or any cooling method available. Do **not** give fluids if the person is confused or unconscious.
+- *Signs:* High body temperature (103°F or higher), hot skin that may be dry or very sweaty, rapid strong pulse, confusion, slurred speech, seizures, loss of consciousness.
+- *First aid:* **Call 911 immediately.** Then cool the person as fast as you can. A tub of cold water up to the neck works best, with someone holding their head up. If you have no tub, pour cold water over them and put ice packs on the neck, armpits, and groin. Keep cooling until help arrives. Do **not** give them anything to drink.
 
 {{< drg/be-prepared title="Teammate Shows Signs of Heat Exhaustion" safety="true" >}}
 During a summer practice, your teammate becomes pale, starts sweating heavily, and says they feel dizzy and nauseous.
@@ -111,7 +111,7 @@ During a summer practice, your teammate becomes pale, starts sweating heavily, a
 - **Move them to shade** or an air-conditioned space.
 - **Remove excess clothing** and apply cool, wet towels to their skin.
 - **Give small sips of water or sports drink** if they are alert and not vomiting.
-- **Monitor closely.** If they become confused, stop sweating, or lose consciousness, call 911 — heat exhaustion may be progressing to heat stroke.
+- **Monitor closely.** If they become confused, collapse, or lose consciousness, call 911 and cool them fast — heat exhaustion may be progressing to heat stroke.
 {{< /drg/be-prepared >}}
 
 ### Concussions
@@ -130,7 +130,7 @@ A **concussion** is a traumatic brain injury caused by a bump, blow, or jolt to 
 **First aid:**
 1. **Remove the athlete from play immediately.** They must not return to activity that day.
 2. Seek medical evaluation — a doctor should clear them before they return to any physical activity.
-3. Monitor for worsening symptoms. If the person becomes increasingly confused, has repeated vomiting, seizures, or loses consciousness, call 911.
+3. Stay with them and watch for danger signs. **Call 911** for loss of consciousness, a headache that keeps getting worse, repeated vomiting, seizures, slurred speech, weakness or numbness, one pupil larger than the other, growing confusion, or if they are hard to wake.
 
 {{< drg/safety-first >}}
 There is no such thing as a "minor" concussion. Every concussion is a brain injury. The rule is simple: **when in doubt, sit it out.** An athlete who returns to play too soon after a concussion risks a second, much more dangerous brain injury.

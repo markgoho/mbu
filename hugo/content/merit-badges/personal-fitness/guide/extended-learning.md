@@ -45,7 +45,7 @@ Chocolate milk has been called "nature's recovery drink" by exercise scientists.
 
 The connection between exercise and mental health is one of the most exciting areas of modern science. Regular physical activity has been shown to:
 
-- Reduce symptoms of depression and anxiety as effectively as some medications
+- Help reduce symptoms of depression and anxiety
 - Improve sleep quality
 - Boost self-esteem and body image
 - Enhance cognitive function and academic performance
@@ -53,7 +53,7 @@ The connection between exercise and mental health is one of the most exciting ar
 
 If you ever feel overwhelmed, anxious, or down, one of the most immediate things you can do is move your body. A 20-minute walk, a set of push-ups, or a bike ride around the block can shift your brain chemistry in a matter of minutes.
 
-This does not mean exercise replaces professional help. If you are struggling with your mental health, talk to a trusted adult and seek support from a counselor or therapist. But exercise is a powerful complement to any mental health strategy.
+This does not mean exercise replaces professional help or medicine. Never stop a prescribed medicine on your own. If you are struggling with your mental health, talk to a trusted adult and seek support from a counselor or therapist. But exercise is a powerful complement to any mental health strategy.
 
 ### E. Real-World Experiences
 

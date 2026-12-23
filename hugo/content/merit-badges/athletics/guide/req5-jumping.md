@@ -69,7 +69,7 @@ Jumping performance depends on three qualities: **speed**, **leg power**, and **
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-The Fosbury Flop — the backward-arching technique used by virtually all modern high jumpers — was invented by Dick Fosbury at the 1968 Mexico City Olympics. Before Fosbury, athletes jumped face-first using techniques like the "straddle" and "scissors." Fosbury won gold, and within a decade, his technique had completely replaced the old methods.
+The Fosbury Flop — the backward-arching technique used by virtually all modern high jumpers — is named for Dick Fosbury, who worked it out in high school and showed it to the world at the 1968 Mexico City Olympics. Before Fosbury, athletes jumped face-first using techniques like the "straddle" and "scissors." Fosbury won gold, and within a decade, his technique had completely replaced the old methods.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

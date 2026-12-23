@@ -27,7 +27,7 @@ Sleep is when your body does its most important repair work. During deep sleep, 
 Water makes up about 60% of your body weight and is involved in every bodily function. Even mild dehydration — losing just 2% of your body weight in fluid — can reduce your strength, speed, and endurance noticeably.
 
 - **Daily baseline:** Aim for at least 8 cups (64 ounces) of water per day, more on training days.
-- **During exercise:** Drink 7–10 ounces every 10–20 minutes of activity.
+- **During exercise:** Drink about 8 ounces every 15–20 minutes of activity in the heat, and no more than 48 ounces in an hour.
 - **After exercise:** Replace fluids lost through sweat. A sports drink with electrolytes helps after intense sessions lasting more than 60 minutes.
 
 #### Rest and Recovery
@@ -80,10 +80,10 @@ Alcohol impairs virtually every aspect of athletic performance:
 
 - **Performance-enhancing drugs (PEDs):** Steroids and other PEDs may seem like a shortcut, but they carry severe health risks including liver damage, heart problems, hormonal imbalances, and mental health issues. They are also banned in virtually all organized sports and are illegal without a prescription.
 - **Recreational drugs:** Marijuana, stimulants, and other drugs impair reaction time, judgment, and motivation. They can also lead to disqualification from competition and legal trouble.
-- **Energy drinks with excessive caffeine:** While moderate caffeine is generally safe for older teens, high doses can cause rapid heartbeat, anxiety, dehydration, and in rare cases, cardiac events during intense exercise.
+- **Energy drinks with excessive caffeine:** Doctors who care for children say energy drinks have no place in the diet of kids and teens. High doses of caffeine can cause rapid heartbeat, anxiety, dehydration, and in rare cases, cardiac events during intense exercise.
 
 {{< drg/did-you-know >}}
-The World Anti-Doping Agency (WADA) maintains a list of banned substances that applies to athletes from youth leagues all the way to the Olympics. Some substances on the list can be found in common over-the-counter supplements and cold medicines. Always check with a doctor before taking any supplement.
+The World Anti-Doping Agency (WADA) maintains the list of banned substances used at the Olympics and in many other organized sports. Some substances on the list can be found in common over-the-counter supplements and cold medicines. Always check with a doctor before taking any supplement.
 {{< /drg/did-you-know >}}
 
 ### The Scout Oath Connection
