@@ -48,7 +48,7 @@ Current, waves, strainers, low-head dams, boat traffic, rocky landings, and chan
 To **anticipate** hazards, study the route, forecast, and launch area before you start. To **prevent** problems, wear your life jacket, dress for the water temperature, stay with your group, and paddle conservative routes. To **mitigate** hazards, keep a whistle, spare paddle when appropriate, throw bag in the right setting, and a communication plan. To **respond**, get off the water early if conditions worsen, help a paddler before they become exhausted, and call for trained emergency help when the situation is beyond your skill.
 
 {{< drg/be-prepared title="Wind Building on the Return Trip" safety="true" >}}
-You launched on a calm lake in the morning, but by afternoon the wind is blowing straight toward your launch point from the far side.
+You launched on a calm lake in the morning, but by afternoon the wind is blowing from your launch point, so you'll paddle into it all the way back.
 
 - **Do not wait until everyone is tired.** Turn back early while the group still has energy.
 - **Stay near shore if possible.** That reduces exposure and gives you landing options.
@@ -62,9 +62,9 @@ If you hear thunder, see lightning, or watch dark storm clouds building fast, ge
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="National Weather Service — Water Safety"
-    url="https://www.weather.gov/safety/water"
-    description="Learn how weather, cold water, flooding, and storms affect people on the water." >}}
+    title="National Weather Service — Cold Water Hazards and Safety"
+    url="https://www.weather.gov/safety/coldwater"
+    description="Learn what cold water does to the body, and how to dress and plan for it." >}}
 
 ## Requirement 1b
 
@@ -126,12 +126,13 @@ It also means the group uses boats and gear that fit the trip. A calm pond, a wi
 {{< drg/checklist title="How Safety Afloat Shows Up in Kayaking" subtitle="What the policy looks like on a real trip" >}}
 - **Qualified supervision:** An experienced adult or trained leader oversees the activity.
 - **Personal health review:** Leaders know about asthma, allergies, recent injuries, and other conditions that affect paddling.
-- **Swimming ability:** Scouts complete the swimmer test before advanced on-water skills.
+- **Swimming ability:** Scouts complete the swimmer test before the kayaking skills in requirements 3 through 8.
 - **Life jackets:** Properly fitted life jackets are worn at all times while paddling.
 - **Buddy system:** Paddlers watch each other and respond quickly when something goes wrong.
 - **Skill proficiency:** Rescue practice and stroke skills happen before harder conditions.
 - **Planning:** The route, forecast, float plan, and emergency plan are all considered in advance.
 - **Equipment:** Boats, paddles, signals, and safety gear fit the activity.
+- **Discipline:** Everyone knows the rules, goes over them before launching, and follows them.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
@@ -140,7 +141,7 @@ Safety rules are not there to make kayaking less fun. They exist because once yo
 
 {{< drg/external-link
     title="Scouting America — Safety Afloat"
-    url="https://www.scouting.org/health-and-safety/gss/gss02/"
+    url="https://www.scouting.org/health-and-safety/gss/aquatics-safety/"
     description="Read the full Safety Afloat policy and see how it applies to all Scouting boating activities." >}}
 
 By now, you have the safety foundation for the whole badge. Next comes the swim test that proves you are ready to build on-water kayak skills with confidence.

@@ -55,9 +55,9 @@ Never fake your swim ability to move ahead faster. In kayaking, overestimating y
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="Scouting America — Aquatics Supervision"
-    url="https://www.scouting.org/health-and-safety/gss/gss02/"
-    description="Review Scouting aquatics supervision guidance that connects swimming ability to safe boating activities." >}}
+    title="Scouting America — Aquatics Safety"
+    url="https://www.scouting.org/health-and-safety/gss/aquatics-safety/"
+    description="Read the swimmer test, Safe Swim Defense, and Safety Afloat in the Guide to Safe Scouting." >}}
 
 Once you have the swim foundation, you are ready to look at the gear that keeps paddlers afloat and prepared when things go wrong.
 

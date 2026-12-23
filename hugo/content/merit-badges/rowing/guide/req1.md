@@ -63,9 +63,9 @@ If you hear thunder or see lightning, get off the water immediately. Do not wait
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="National Weather Service — Water Safety"
-    url="https://www.weather.gov/safety/water"
-    description="Learn how storms, cold water, floods, and other water hazards affect recreation and rescue." >}}
+    title="National Weather Service — Cold Water Hazards and Safety"
+    url="https://www.weather.gov/safety/coldwater"
+    description="Learn what cold water does to the body, and how to dress and plan for it." >}}
 
 ## Requirement 1b
 

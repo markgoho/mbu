@@ -48,7 +48,7 @@ Wear your life jacket every time you paddle, even on warm, shallow, familiar wat
 
 {{< drg/external-link
     title="U.S. Coast Guard Boating Safety — Life Jackets"
-    url="https://www.uscgboating.org/recreational-boaters/life-jackets.php"
+    url="https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
     description="See how to choose, fit, and inspect life jackets for safe boating activities." >}}
 
 ## Requirement 3b
@@ -84,9 +84,9 @@ Your group is halfway across a lake when one paddler's blade cracks.
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="American Canoe Association — Safety Tips"
-    url="https://americancanoe.org/education/resource-hub/safety-tips/"
-    description="Review paddlesports safety advice, equipment basics, and risk-reduction habits." >}}
+    title="American Canoe Association — Smart Start for Safe Paddling"
+    url="https://americancanoe.org/smart-start/"
+    description="A beginner's guide to equipment, conditions, managing risk, and getting ready to paddle." >}}
 
 Now that you know the gear that keeps you safe, the next step is understanding the kayak itself — what each part does, why boats are shaped differently, and how to take care of them.
 

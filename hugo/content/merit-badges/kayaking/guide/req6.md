@@ -112,11 +112,6 @@ This skill teaches good judgment. The objective is not to prove you can do the h
 A rescue is successful only if it actually improves the situation. If repeated reentry attempts are failing, switch to the simpler plan: control the boat, go to shore, warm up, and regroup.
 {{< /drg/safety-first >}}
 
-{{< drg/external-link
-    title="American Canoe Association — Cold Water and Rescue Safety"
-    url="https://americancanoe.org/education/resource-hub/safety-tips/"
-    description="Review rescue-focused paddlesports safety guidance and why controlled practice matters." >}}
-
 {{< drg/video
     title="Kayaking | How to Self-Rescue || REI — REI"
     url="https://www.youtube.com/watch?v=IUHYtQR79Z4" >}}
