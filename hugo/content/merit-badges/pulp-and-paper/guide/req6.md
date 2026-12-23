@@ -55,7 +55,7 @@ If you cannot bring the actual product, take a photo or save part of the packagi
 
 ## Compare Products Like an Engineer
 
-A Scout who says "this is a tissue" is only partly done. A Scout who says "this tissue is thin, soft, and absorbent, so it was designed for comfort rather than strength" is showing real understanding.
+The requirement asks for a list and examples. You can go one step further by thinking about why each product is made the way it is. For example: "This tissue is thin, soft, and absorbent, so it was designed for comfort rather than strength."
 
 Try this comparison method:
 
