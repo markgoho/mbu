@@ -25,17 +25,6 @@
       "v": "111962b1"
     },
     {
-      "id": "fire-escape-map-home",
-      "file": "req2.md",
-      "style": "diagram",
-      "verb_family": "create",
-      "description": "Simple top-down home floor plan diagram with bedrooms, hallway, kitchen, and front and back exits. Mark two possible escape routes from sleeping areas with clear arrows and show one outdoor family meeting place away from the house. Keep labels short and horizontal only, with no decorative furniture clutter.",
-      "value": "Shows the spatial relationship between bedrooms, alternate exits, and the outdoor meeting place — escape-route planning that is much easier to understand visually than from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "485e4b56"
-    },
-    {
       "id": "social-media-oversharing-risks",
       "file": "req7.md",
       "style": "annotated-photo",

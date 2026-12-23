@@ -54,8 +54,6 @@ A victim facing you wraps both arms around your head and shoulders, pressing you
 5. **Swim away underwater** behind them and resurface at a safe distance.
 6. **If possible**, transition to a rear approach position for a safer rescue attempt.
 
-{{< drg/image src="images/escape-techniques.avif" alt="Three-panel illustration showing the stages of a front hold escape: rescuer submerging, pushing the victim's hips, and swimming away underwater" >}}
-
 ### Rear Head Hold Escape
 
 A victim behind you wraps both arms around your head and shoulders from the rear.

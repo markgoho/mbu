@@ -45,8 +45,6 @@ You have learned the Reach-Throw-Row-Go sequence, but rescue is not a one-size-f
 Before any water activity, take a moment to survey the area as a rescuer would. Where is the rescue equipment? How deep is the water? What obstacles exist? Where is the nearest phone? Getting answers to these questions before an emergency means you will not waste precious seconds figuring them out during one.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/rescue-settings-comparison.avif" alt="A four-panel illustration showing rescue approaches in different settings: pool, lake, river, and ocean" >}}
-
 ### How the Victim's Condition Changes Your Approach
 
 The same body of water can require completely different rescue techniques depending on whether the victim is conscious, unconscious, calm, or panicking.

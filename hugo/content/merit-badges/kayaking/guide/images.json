@@ -33,16 +33,6 @@
       "v": "be717187"
     },
     {
-      "id": "wet-exit-sequence-four-panel",
-      "file": "req6.md",
-      "style": "comparison",
-      "description": "Four-panel step-by-step instructional sequence in a simple side-view pool setting with one paddler and one open-cockpit kayak. Panel 1: the kayak is upside down and the paddler is still seated inside underwater. Panel 2: the paddler places both hands forward and pushes out of the cockpit. Panel 3: the paddler's hips and legs slide fully clear of the cockpit while staying close to the boat. Panel 4: the paddler is at the surface beside the overturned kayak and holding the paddle. Keep the same kayak and paddler across all four panels. Emphasize the body moving out of the cockpit. Only four panels total, with one short label per panel and no extra annotations.",
-      "value": "Shows the physical sequence of a wet exit from capsize to resurfacing — an underwater body movement sequence that text alone cannot demonstrate clearly",
-      "width": 800,
-      "height": 447,
-      "v": "1b65b095"
-    },
-    {
       "id": "six-essential-kayak-strokes-grid",
       "file": "req7.md",
       "style": "illustrated",

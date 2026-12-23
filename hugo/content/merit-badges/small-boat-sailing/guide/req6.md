@@ -162,8 +162,6 @@ Think about changing wind, wake, rain, and overnight conditions. A boat left car
 - **Discipline after the sail is over**
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/small-boat-sailing-underway-sequence.avif" alt="Multi-panel sequence showing pre-sail check, launch, tack, jibe, safety position, capsize recovery, and end-of-day securing steps" >}}
-
 Once you can handle the boat underway, the next skill set is the ropework and line knowledge sailors use constantly.
 
 {{< drg/next-page

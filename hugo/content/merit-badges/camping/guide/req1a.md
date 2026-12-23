@@ -66,8 +66,6 @@ Even experienced campers can lose their way, especially in dense forest, fog, or
 - **P**lan your next move. If unsure, stay put and signal for help with a whistle (three blasts is the universal distress signal).
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/campsite-safety-overview.avif" alt="A well-organized campsite showing proper food storage hung from a tree, a contained campfire with water bucket nearby, and tents on level ground" >}}
-
 #### Waterborne Hazards
 
 Streams, rivers, and lakes can look inviting but hide serious risks. Flash floods can fill a dry creek bed in minutes. Cold water can cause hypothermia even on a warm day. And untreated water can contain parasites and bacteria that will make you very sick.

@@ -15,8 +15,21 @@ next_title: "Rockets, Orbits, and Images"
 This is a hybrid requirement. You are not only naming rocket parts — you are building or modeling a rocket, launching and recovering it when allowed, and showing that you understand how every major piece contributes to safe flight. Think of the rocket as a team: each part has a job, and the flight only works when those jobs fit together.
 
 {{< drg/safety-first >}}
-Follow the National Association of Rocketry safety code and all local rules every time. Launch only in an approved area, use the recommended engine for the kit, keep spectators back, and never try to modify motors or igniters. If launches are not allowed where you live, take the alternative requirement seriously and explain the same parts and principles using a model instead.
+Follow the National Association of Rocketry safety code and all local rules every time. Launch only in an approved area, use the recommended engine for the kit, keep spectators back, and never try to modify motors or igniters. Everyone at the launch wears eye protection, because exhaust and small bits can fly through the air.
 {{< /drg/safety-first >}}
+
+{{< drg/external-link
+    title="Scouting America Rocket Safety (website)"
+    url="https://www.scouting.org/health-and-safety/safety-moments/rocket-safety/"
+    description="The rocket safety rules that Scout launches should follow. Read them before launch day." >}}
+
+## If local laws do not allow launches
+
+The alternative is only for places where local laws prohibit launching model rockets. Bad weather or a missing field does not count, so check with your counselor first. The alternative has three parts:
+
+1. **Make a model of a NASA rocket.** Pick a real one, such as the Saturn V, the Mercury-Redstone, or the Space Launch System. You can use a kit, cardboard tubes, or other materials.
+2. **Explain what its parts do.** Talk about the parts of the real rocket, such as its stages, engines, fuel tanks, and the place where the crew or cargo rides.
+3. **Give its history.** Tell why NASA built it, when it flew, and what it did.
 
 {{< drg/checklist title="What makes a successful second launch" subtitle="Pick one clear objective before you fly again" >}}
 

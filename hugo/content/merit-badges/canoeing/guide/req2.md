@@ -17,24 +17,24 @@ This requirement is a gate — you must pass the BSA swimmer test before you can
 
 The BSA swimmer test has two parts, performed without a life jacket:
 
-1. **Jump into deep water** (over your head), swim 75 yards using at least one of these strokes: sidestroke, breaststroke, or crawl (freestyle). Then swim 25 yards using a resting backstroke. The total distance is 100 yards of continuous swimming without stopping or touching the bottom.
+1. **Jump feetfirst into deep water** (over your head), level off, and swim 75 yards in a strong manner using one or more of these strokes: sidestroke, breaststroke, trudgen, or crawl (freestyle). Then swim 25 yards using an easy, resting backstroke. The total distance is 100 yards of continuous swimming without stopping or touching the bottom, and it must include at least one sharp turn.
 
-2. **Float or tread water** for one minute after completing the swim.
+2. **Rest by floating** after completing the swim. There is no set time. You float long enough to show that you are resting and could keep doing it. Treading water does not count, because it tires you out.
 
-You must complete both parts without resting or using the side of the pool. The test is administered by a certified lifeguard, aquatics instructor, or BSA swim test counselor.
+You must complete the swim without stopping or holding the side of the pool. The test can be given by a leader who has current Safe Swim Defense training and knows the strokes and the test rules. Your camp or council may have its own testers.
 
 {{< drg/tip >}}
-If you have not taken the swimmer test recently, practice beforehand. Swim the full 100 yards using the required strokes, then immediately tread water for a minute. Make sure you can do it without stopping. If your troop has a regular swim time, that is a great place to practice.
+If you have not taken the swimmer test recently, practice beforehand. Swim the full 100 yards using the required strokes, then float on your back and rest. Make sure you can do it without stopping. If your troop has a regular swim time, that is a great place to practice.
 {{< /drg/tip >}}
 
 ## Why Swimming Ability Matters for Canoeing
 
 Canoeing puts you on the water — and sometimes in it. Capsizing, swamping, and falling out of a canoe are all normal parts of learning. In Requirement 8, you will deliberately capsize your canoe and practice rescue techniques. You need to be a confident swimmer to handle these situations safely.
 
-Swimming ability also connects directly to Safety Afloat Point 3: every person in a canoe must be a classified swimmer. There are no shortcuts on this one.
+Swimming ability also connects directly to Safety Afloat Point 3: you must be a classified swimmer to paddle for this badge. You also need to pass the test again every year to keep paddling.
 
 {{< drg/did-you-know >}}
-The BSA swimmer test distance — 100 yards — is longer than most swimming pools. A standard pool is 25 yards, so you will swim four full lengths plus tread water for a minute. It is designed to prove you have the endurance to handle a real water emergency, not just a quick splash.
+The BSA swimmer test distance — 100 yards — is longer than most swimming pools. A standard pool is 25 yards, so you will swim four full lengths and then float. It is designed to prove you have the endurance to handle a real water emergency, not just a quick splash.
 {{< /drg/did-you-know >}}
 
 ## Getting Ready for the Test
@@ -43,7 +43,7 @@ If you are not a strong swimmer yet, here are some ways to build up:
 
 - **Practice consistently.** Swimming two or three times a week builds endurance faster than one long session.
 - **Work on your strokes.** The sidestroke and breaststroke are efficient resting strokes — learn them well and they will save your energy.
-- **Build your treading endurance.** Practice treading water for increasing intervals — start with 30 seconds and work up to two minutes.
+- **Practice floating.** Lie back, fill your lungs, and let the water hold you up. Try it when you are already tired from a swim, because that is when you will need it.
 - **Stay relaxed.** Tension wastes energy. Breathe rhythmically, keep your body streamlined, and let the water support you.
 
 {{< drg/image src="images/swimmer-test-diagram.avif" alt="A diagram of a pool showing the 75-yard swim portion in one color and the 25-yard backstroke return in another, with a treading water zone marked at the end" >}}

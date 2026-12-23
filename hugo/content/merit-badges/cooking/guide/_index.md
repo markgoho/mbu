@@ -61,8 +61,6 @@ Camp cooking strips away the convenience of a kitchen and challenges you to prep
 Outdoor cooking requires extra caution with fire. Always have water or a fire extinguisher nearby. Never use a camp stove inside a tent. Keep your cooking area clear of dry leaves and brush.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/camp-cooking-scene.avif" alt="Scouts cooking over a camp stove at a campsite with a picnic table and trees in the background, wearing clean uniforms" >}}
-
 ### Trail & Backpacking Cooking
 
 When you are miles from the nearest road, every ounce in your pack matters. Trail cooking means lightweight, compact, no-refrigeration meals that still give you the energy to keep moving. You will learn to think about food differently — weight, packaging, and calorie density become just as important as taste.

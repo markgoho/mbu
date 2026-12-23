@@ -25,28 +25,6 @@
       "v": "156c883f"
     },
     {
-      "id": "eddy-turn-and-ferry-edge",
-      "file": "req2c.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Two-panel instructional diagram of a paddler in moving water showing correct boat edge while crossing an eddy line and while ferrying across current, torso upright over the hull, current arrows clearly marked, minimal short labels only",
-      "value": "Shows the difference between hull tilt and body lean during eddy-line and ferry moves—precise body-to-boat positioning that text alone cannot convey well",
-      "width": 800,
-      "height": 447,
-      "v": "13d0a130"
-    },
-    {
-      "id": "universal-river-signals",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Six-panel clean instructional diagram of a paddler demonstrating whitewater river signals for stop, are you OK, help emergency, all clear come ahead, run river left, and run river right, with large readable body positions and paddles, no branding or extra text beyond very short signal names",
-      "value": "Shows the exact arm and paddle positions for the universal river signals, which must be seen to be reproduced accurately",
-      "width": 800,
-      "height": 447,
-      "v": "e495e5dd"
-    },
-    {
       "id": "whitewater-core-maneuvers-sequence",
       "file": "req10.md",
       "style": "diagram",

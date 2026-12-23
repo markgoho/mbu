@@ -73,7 +73,7 @@ A forearm fracture (radius, ulna, or both) is common after falling on an outstre
 1. Support the arm in a comfortable position — usually with the elbow bent at 90 degrees, forearm parallel to the ground, palm facing down.
 2. Place padding (rolled clothing, sleeping pad) under and over the forearm.
 3. Apply a rigid splint (a stick, tent pole, folded SAM splint, or rolled sleeping pad) on the underside of the forearm, extending from the palm to well above the elbow.
-4. Secure with cravats, bandages, or strips of clothing — above the fracture, over the fracture, and below it.
+4. Secure with cravats, bandages, or strips of clothing — above the fracture and below it. Never tie directly over the break.
 5. Place the arm in a sling for support during transport.
 6. Check distal PSM after application.
 
@@ -93,11 +93,9 @@ A femur fracture is one of the most serious orthopedic injuries. As discussed in
 1. Check for shock and begin treating it (lay flat and keep warm, but do not raise the legs with a hip or leg fracture).
 2. Gently but firmly support the leg — do not move it unnecessarily.
 3. Place padded splints on the outside of the leg (from armpit to foot) and inside of the leg (from groin to foot). You need two long, rigid objects (trekking poles, straight branches).
-4. Secure with cravats above the fracture, at the fracture, and below it (ankle, knee, hip level). Tie on the outer splint side.
+4. Secure with cravats around the chest, hip, knee, and ankle, plus one above the break and one below it. Never tie directly over the break. Tie on the outer splint side.
 5. Check distal PSM after.
 6. A femur fracture patient should be evacuated as a priority — this injury requires hospital care.
-
-{{< drg/image src="images/femur-splint-improvised-layout.avif" alt="Top-down diagram showing improvised femur splint layout with outer and inner rigid supports and key tie points" >}}
 
 {{< drg/safety-first >}}
 A femur fracture patient may be in or developing shock. Monitor for pale, cool skin, rapid weak pulse, and confusion. Keep them warm with a sleeping bag or emergency blanket. Do not delay transport while perfecting the splint.

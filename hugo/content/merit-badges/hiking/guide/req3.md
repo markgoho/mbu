@@ -92,8 +92,6 @@ This is just an example. Your actual plan should be written down in your noteboo
 - **Saturday:** Training Hike day! Start with a distance that is challenging but doable, like 3 or 4 miles.
 - **Sunday:** Light 15-minute recovery walk.
 
-{{< drg/image src="images/training-calendar.avif" alt="A weekly training calendar pinned to a bulletin board with hiking distances and cross-training activities" >}}
-
 ### Increasing Fitness for Longer Hikes
 
 Once you have mastered the 10-mile hike, you will need to step up your conditioning for the 20-mile hike. To increase your fitness further, you should focus on three main areas:

@@ -35,11 +35,11 @@ The opposite of the draw. Start with the blade alongside the canoe, near the hul
 
 ### Forward Sweep
 
-A wide, arcing stroke that starts at the bow and sweeps outward in a half-circle to the stern. Used to turn the canoe. In the bow, a forward sweep turns the canoe away from your paddle side. In the stern, a forward sweep turns the canoe toward your paddle side.
+A wide, arcing stroke. The blade sweeps outward and back, about a **quarter of a circle**. In the bow, sweep from the front of the canoe until the paddle points straight out to the side. In the stern, start with the paddle straight out and sweep back to the stern. From either seat, a forward sweep turns the canoe **away from** your paddle side.
 
 ### Reverse Sweep
 
-The forward sweep in reverse — a wide arc from stern to bow. In the bow, a reverse sweep turns the canoe toward your paddle side.
+The forward sweep in reverse — the same wide quarter circle, going the other way. From either seat, a reverse sweep turns the canoe **toward** your paddle side.
 
 ### J-Stroke
 
@@ -64,12 +64,16 @@ The J-stroke and the thumb-down rudder stroke achieve the same result — keepin
 **What you do:** From a standstill, spin the canoe 180° to the right, stop, then spin 180° back to the left — staying within 2 boat lengths of your starting position.
 
 **How it works:**
-- **To pivot right:** The bow paddler (paddling on the left) does a forward sweep while the stern paddler (paddling on the right) does a reverse sweep. Or, the bow paddler draws while the stern paddler does a pushaway. Both actions rotate the canoe clockwise.
-- **To pivot left:** Reverse the strokes. The bow paddler does a reverse sweep (or pushaway) and the stern paddler does a forward sweep (or draw).
+
+These directions are for a bow paddler on the **left** and a stern paddler on the **right**. If you trade sides, trade the directions too.
+
+- **To pivot right:** The bow paddler does a forward sweep while the stern paddler does a reverse sweep. Or, **both** paddlers do a pushaway.
+- **To pivot left:** The bow paddler does a reverse sweep while the stern paddler does a forward sweep. Or, **both** paddlers do a draw.
+- **Remember:** With draws and pushaways, you both do the same stroke. With sweeps, you do opposite strokes.
 - **Stay in place:** Keep the strokes balanced so the canoe spins around its center without drifting forward or backward.
 
 {{< drg/did-you-know >}}
-A well-coordinated pivot can spin a 17-foot canoe 180° in about three stroke cycles. The canoe pivots around a point near its center — the closer to the center your strokes apply force, the tighter the spin.
+A well-coordinated pivot can spin a 17-foot canoe 180° in about three stroke cycles. The canoe pivots around a point near its center. Wide sweeps, with the blade far out from the canoe, turn it best.
 {{< /drg/did-you-know >}}
 
 ### Requirement 9b: Sideways Movement
@@ -77,7 +81,7 @@ A well-coordinated pivot can spin a 17-foot canoe 180° in about three stroke cy
 **What you do:** Move the canoe sideways 10 feet in one direction, then return to the starting position. The canoe stays parallel to its original orientation — no turning.
 
 **How it works:**
-- **Both paddlers use draw strokes on the same side** to pull the canoe that direction. Or, one draws while the other pushes away — both moving the canoe the same way.
+- **One paddler draws while the other pushes away.** You are on opposite sides, so opposite strokes move the canoe the same way. If the bow paddler draws and the stern paddler pushes away, the canoe moves toward the bow paddler's side.
 - **To return:** Switch — the paddler who was drawing now does a pushaway, and the other draws.
 - **Keep the canoe straight.** If the bow or stern starts to lead, one paddler adjusts their stroke power or angle.
 
@@ -122,8 +126,8 @@ If your J-stroke is not keeping the canoe straight:
 **What you do:** While paddling forward, turn the canoe 90° to the right in an arc covering 5–10 boat lengths. The bow uses a draw or forward sweep; the stern uses only the forward stroke. Then repeat turning 90° to the left.
 
 **How it works:**
-- **Turning right (when the bow paddles left):** The bow paddler applies a draw stroke or forward sweep that pulls the bow to the right. The stern paddler keeps paddling forward — their strokes on the right side naturally help the turn.
-- **Turning left:** The bow paddler switches technique to push the bow left (forward sweep on the right, or draw if paddling on the right side).
+- **Turning away from the bow paddler's side:** The bow paddler does forward sweeps. The stern paddler keeps doing the forward stroke, but gently. With the bow paddler on the left, this turns the canoe right.
+- **Turning toward the bow paddler's side:** The bow paddler does draws. The stern paddler does strong forward strokes, which help the turn. With the bow paddler on the left, this turns the canoe left.
 - The key is a smooth, gradual turn — not a sharp pivot. Think of tracing a wide curve on the water.
 
 ### Requirement 9g: Backward Paddling

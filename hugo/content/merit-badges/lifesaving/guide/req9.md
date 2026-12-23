@@ -73,7 +73,7 @@ Once you are in the water with your shirt or towel, the rescue follows a similar
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-A nonbuoyant aid tow is significantly more exhausting than a buoyant aid tow. Pace yourself. Use a strong, steady sidestroke and avoid sprinting. If you feel yourself becoming dangled, stop, float on your back for a moment, and reassess. An exhausted rescuer helps no one.
+A nonbuoyant aid tow is significantly more exhausting than a buoyant aid tow. Pace yourself. Use a strong, steady sidestroke and avoid sprinting. If you feel yourself getting tired, stop, float on your back for a moment, and reassess. An exhausted rescuer helps no one.
 {{< /drg/safety-first >}}
 
 ### Making the Most of a Shirt or Towel

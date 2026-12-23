@@ -17,51 +17,50 @@ The canoe-over-canoe rescue (also called the T-rescue) is the classic deep-water
 
 When you see a capsized canoe with paddlers in the water:
 
-1. **Paddle to the scene quickly but calmly.** Approach perpendicular (at a right angle) to the capsized canoe.
+1. **Paddle to the scene quickly but calmly.** As you come in, tell the swimmers to hold on to their canoe and move to the side away from you.
 2. **Check on the swimmers first.** Before touching the swamped canoe, make sure both paddlers are conscious, breathing, and not injured. Ask: "Are you okay? Is anyone hurt?"
 3. **If anyone needs immediate help** (unconscious, panicking, or injured), prioritize the swimmer rescue (see [Requirement 8e](/merit-badges/canoeing/guide/req8e/)) before dealing with the canoe.
-4. **Direct the swimmers** to hold onto the far end of their capsized canoe. This keeps them supported and out of the way during the rescue.
+4. **Come alongside the capsized canoe** and hold on to it.
+5. **Direct the swimmers to your canoe.** They move hand over hand to the **far side of the rescue canoe** and hold on, one at each end. This keeps them supported, out of the way, and helps balance your canoe.
 
 ## Step 2: Position for the T-Rescue
 
-1. **Approach the capsized canoe broadside** so the two canoes form a T shape — your canoe is the crossbar, their canoe is the stem.
-2. **If the swamped canoe is upside down**, the swimmers can flip it right-side up first. Or you can roll it during the next step. Either approach works.
-3. **Your partner stabilizes your canoe** by leaning to the opposite side as a counterbalance while you do the lifting.
+1. **Both rescuers move toward the middle of the rescue canoe,** kneel, and face each other.
+2. **Turn the swamped canoe** together so that it points at the side of your canoe. The two canoes now form a T.
+3. **Turn the swamped canoe upside down.** This takes both of you.
 
 ## Step 3: Lift and Drain
 
 This is the physically demanding part:
 
-1. **Grab the bow (or stern) of the swamped canoe** and begin pulling it up and across your gunwales.
-2. **Pull it across your canoe** perpendicular to your gunwales — the swamped canoe slides across your canoe like a seesaw, with the center of the swamped canoe resting on your gunwales.
-3. **As the canoe comes out of the water**, it drains. Rock it gently back and forth to get the last of the water out.
-4. **Slide the now-empty canoe back into the water** right-side up, parallel to your canoe. The two canoes should be side by side, gunwale to gunwale.
+1. **Tip the swamped canoe slightly to one side** to break the air seal. Then both rescuers lift the near end onto your gunwale. If it is too heavy, ask one swimmer to go to the far end of the swamped canoe and push down on it.
+2. **Slide it across your canoe** perpendicular to your gunwales — the swamped canoe slides across your canoe like a seesaw, with the center of the swamped canoe resting on your gunwales.
+3. **As the canoe comes out of the water**, it drains. Wait until the water stops running out.
+4. **Roll the empty canoe right-side up** across your gunwales, slide it back into the water, and bring it parallel to your canoe. The two canoes should be side by side, gunwale to gunwale.
 
 {{< drg/tip >}}
-When pulling the swamped canoe across your gunwales, start by lifting the end closest to you. Break the suction of the water by rocking the swamped canoe slightly before pulling it up. This makes the lift much easier.
+The lift is a job for both rescuers. The swimmers holding the far side of your canoe help keep it steady, so nobody has to lean out to balance it.
 {{< /drg/tip >}}
 
 ## Step 4: Stabilize for Reentry
 
 1. **Hold the two canoes together** gunwale to gunwale. Both you and your partner grip the gunwales of both canoes. This creates a very stable platform.
-2. **Direct the swimmers to approach** the far side of their now-empty canoe.
+2. **Direct the swimmers to go around the end of the canoes** to the far side of their now-empty canoe, one at a time. They keep a hand on a canoe the whole way.
 3. **One swimmer at a time** reenters their canoe by pulling themselves over the far gunwale (the side away from your canoe). They enter near the center of the canoe, keeping weight low.
 4. **The counterbalance from your canoe** prevents the empty canoe from tipping as the swimmers climb in.
 5. **Once both paddlers are aboard** and settled, release the canoes and separate.
 
 {{< drg/safety-first >}}
-The paddlers in the water should never try to climb in between the two canoes. Fingers and hands can be crushed between gunwales. Always reenter from the far side — the side away from the rescue canoe.
+Do not drift between the two canoes. Fingers and hands can be crushed between the gunwales. The safest place to climb in is the far side — the side away from the rescue canoe. The Canoeing pamphlet also shows a way to climb in from between the canoes. Only try it with your counselor there and with both rescuers holding the canoes still.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/canoe-over-canoe-rescue.avif" alt="A top-down diagram showing the T-rescue sequence: rescue canoe approaching perpendicular, swamped canoe being pulled across the rescue canoe's gunwales to drain, and the two canoes held side-by-side for paddler reentry" >}}
 
 ## Communication During the Rescue
 
 Clear communication makes this rescue work smoothly:
 
-- **Rescue canoe:** "Are you both okay? Hold the far end of your canoe."
-- **Rescue canoe:** "I am going to pull your canoe across ours. Stay clear."
-- **Rescue canoe:** "Your canoe is drained. Come around to the far side."
+- **Rescue canoe:** "Are you both okay? Come around to the far side of our canoe. One of you hold each end."
+- **Rescue canoe:** "We are going to lift your canoe across ours. Keep holding on."
+- **Rescue canoe:** "Your canoe is drained. Come around the end, to the far side of your canoe."
 - **Rescue canoe:** "One at a time — climb in at the center, stay low."
 - **Rescue canoe:** "You are in. We are going to let go now."
 

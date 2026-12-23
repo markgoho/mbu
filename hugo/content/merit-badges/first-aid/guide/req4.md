@@ -136,8 +136,6 @@ Use a tourniquet when:
 - On neck, chest, or abdominal wounds (only for extremities)
 - Over a joint (knee or elbow)
 
-{{< drg/image src="images/tourniquet-placement-zones.avif" alt="Diagram showing correct tourniquet placement 2 to 3 inches above a limb wound, no-go zones over joints, and labeled tourniquet parts" >}}
-
 ### Benefits
 
 - Can stop life-threatening limb hemorrhage within seconds

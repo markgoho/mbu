@@ -138,8 +138,6 @@ Animals are attracted to food by smell — not just food itself, but anything wi
 
 {{< drg/external-link title="USDA Food Safety for Camping" url="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/camping-food-safety" description="Government guidelines for keeping food safe during outdoor cooking and camping." >}}
 
-{{< drg/image src="images/bear-bag-hanging.avif" alt="A properly hung bear bag suspended between two trees, with a rope over a high branch, showing the bag at least 12 feet high and well away from the trunks" >}}
-
 {{< drg/next-page
     text="Your menu is planned and you know how to protect your food."
     teaser="Now it is time to cook — prepare meals for your patrol in the outdoors."

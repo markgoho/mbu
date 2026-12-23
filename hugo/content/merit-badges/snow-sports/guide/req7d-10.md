@@ -47,7 +47,7 @@ A baseplate compass has four main parts: the **magnetic needle** (red end points
 
 1. Place the compass on the map with the baseplate edge connecting your current location to your destination.
 2. Rotate the bezel until the orienting lines inside the bezel align with the North–South grid lines on the map (North end pointing toward the top of the map).
-3. Read the bearing at the index mark (top of the baseplate). That is your magnetic bearing — but check if your map requires a declination correction.
+3. Read the bearing at the index mark (top of the baseplate). That is your map bearing, measured from true North. Correct it for declination before you follow it with the compass.
 
 ### Magnetic Declination
 
@@ -71,8 +71,6 @@ Dead reckoning is estimating your position by tracking how far and in what direc
 3. **Take a bearing** to your next waypoint whenever you lose sight of it (e.g., in trees or during weather).
 4. **Cross-check terrain:** Verify that what you see in the real world (slopes, drainages, hills) matches the map. This is the most reliable way to confirm your position.
 5. **In whiteout conditions:** Stop. Take a bearing to a safe known location and navigate slowly to it. Do not wander.
-
-{{< drg/image src="images/topo-map-compass-workflow.avif" alt="Step-by-step map and compass diagram showing orienting a topo map, lining up a compass edge, rotating the bezel to north, and following a bearing to a landmark" >}}
 
 {{< drg/safety-first >}}
 A map and compass are only useful if you practice with them before you need them in a real emergency. Use this requirement as genuine training — not just a check-off.

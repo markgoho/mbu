@@ -25,17 +25,6 @@
       "v": "636b2130"
     },
     {
-      "id": "safety-afloat-motorboating-grid",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Nine-panel educational grid showing the Safety Afloat points applied to one small motorboat outing. Each panel uses a simple icon-plus-scene approach with minimal horizontal labels only: supervision at dock, health review clipboard, swimmer readiness, worn life jackets, buddy awareness, skill practice at helm, float-plan map, required gear check, and disciplined passenger behavior. Clean visual-first layout, very sparse text, no organization names or logos.",
-      "value": "Shows all nine Safety Afloat ideas as distinct visual situations in one unified boating context — a visual summary that helps readers connect abstract policy points to real actions",
-      "width": 800,
-      "height": 447,
-      "v": "81b4b03e"
-    },
-    {
       "id": "required-motorboat-safety-gear-layout",
       "file": "req4.md",
       "style": "annotated-photo",

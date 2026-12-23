@@ -13,16 +13,6 @@
       "v": "7e2e6f1e"
     },
     {
-      "id": "car-downed-line-exit-sequence",
-      "file": "req1.md",
-      "style": "comparison",
-      "description": "Two-panel educational comparison showing emergency exit from a car with a downed utility wire. Left panel shows the dangerous wrong action: a person stepping out while one hand still touches the car and one foot touches the ground, with a red X. Right panel shows the correct action: the person jumping clear with both feet together, then shuffling away in small steps, with a green check. Downed power line resting on car roof, simple outdoor roadside setting, clear body positions, minimal text labels only reading WRONG and CORRECT.",
-      "value": "Correct versus incorrect body positioning when exiting a car touching a downed wire — a motion and posture comparison that text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "4231414b"
-    },
-    {
       "id": "electromagnet-coil-around-nail",
       "file": "req3.md",
       "style": "diagram",

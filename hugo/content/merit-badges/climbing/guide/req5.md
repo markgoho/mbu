@@ -81,8 +81,6 @@ The belayer is the silent partner through most of the climb, responding to the c
 
 The "ROCK!" signal deserves special emphasis. It is the one signal that everyone at the crag must know and respond to instantly. When you hear "ROCK!" — do not look up. Press against the wall, tuck your head, and let your helmet do its job.
 
-{{< drg/image src="images/climbing-verbal-signals.avif" alt="Diagram of a climber on a wall and belayer at the base with speech bubbles showing the standard call-and-response signal sequence" >}}
-
 ## Requirement 5d: Bouldering and Spotter Signals
 
 Bouldering has no rope system, so signals are simpler — but spotting communication is critical.

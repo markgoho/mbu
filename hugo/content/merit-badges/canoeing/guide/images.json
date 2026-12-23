@@ -157,23 +157,6 @@
       "v": "9f7a3277"
     },
     {
-      "id": "canoe-over-canoe-rescue",
-      "file": "req8d.md",
-      "style": "diagram",
-      "description": "A top-down diagram showing the canoe-over-canoe (T-rescue) sequence in four steps. Step 1: Rescue canoe approaches perpendicular to the capsized canoe, forming a T shape, with swimmers holding the far end. Step 2: The bow of the swamped canoe is being pulled up and across the rescue canoe's gunwales. Step 3: The swamped canoe is balanced across the rescue canoe, draining water (water droplets illustrated). Step 4: The now-empty canoe is slid back into the water alongside the rescue canoe, gunwale to gunwale, with swimmers approaching the far side to reboard. Clean arrows showing movement, labeled steps, blue water background.",
-      "width": 800,
-      "height": 447,
-      "v": "71a3e13b"
-    },
-    {
-      "id": "canoe-swimmer-rescue",
-      "file": "req8e.md",
-      "description": "A rescue canoe approaching a conscious swimmer in calm lake water. The swimmer floats with one hand raised to signal, wearing an orange life jacket. In the canoe, the bow paddler leans forward communicating with the swimmer while the stern paddler positions the canoe alongside. The canoe approaches from the side, not head-on. Both canoe occupants wear life jackets. Clear water, sunny conditions, a sense of controlled urgency.",
-      "width": 800,
-      "height": 447,
-      "v": "4acff0e5"
-    },
-    {
       "id": "throw-bag-technique",
       "file": "req8f.md",
       "style": "annotated-photo",

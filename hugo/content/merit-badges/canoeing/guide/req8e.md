@@ -16,61 +16,33 @@ A swimmer in the water — whether they fell out of their own boat, jumped in to
 ## Approach the Swimmer
 
 1. **Assess the situation** before you paddle over. Is the swimmer calm or panicking? Are they injured? Are there hazards (current, other boats, obstacles) between you and them?
-2. **Approach from downwind or downstream** if possible. This gives you more control as you get close — you can slow down naturally rather than fighting to hold position.
-3. **Approach the swimmer from the side**, not head-on. You do not want to hit them with the bow.
-4. **Communicate clearly.** Call out: "We are coming to get you. Stay calm. We are going to bring you alongside."
+2. **Approach slowly, bow first,** and kneel if you can. Stop a safe distance away so you do not hit the swimmer.
+3. **Communicate clearly.** Call out: "We are here to help. Stay calm. Are you hurt?" Keep talking the whole time.
 
 {{< drg/safety-first >}}
-A panicking swimmer can grab the canoe or the rescuers in ways that capsize the boat. If the swimmer is panicking, extend a paddle or throw a line to them first rather than bringing the canoe directly alongside. A panicking person will instinctively grab whatever they can — give them something to hold that is not you or the gunwale directly.
+A panicking swimmer can grab the canoe or the rescuers in ways that capsize the boat. Always give the swimmer something to hold first, such as a spare life jacket or a paddle. Never try to bring a swimmer into the canoe. The Canoeing pamphlet says a rescue canoe should do this "at no time."
 {{< /drg/safety-first >}}
 
-## Position the Canoe
+## Reach the Swimmer
 
-1. **Bring the canoe alongside the swimmer** so the swimmer is at the center of the canoe (near the widest, most stable point).
-2. **Both paddlers shift their weight to the far side** of the canoe to counterbalance the swimmer's weight as they come aboard.
-3. **If using a rescue sling**, lower it over the near side so the swimmer can step into it.
+1. **Throw something that floats.** A spare life jacket is the easiest thing to carry. Tell the swimmer to hold it against their chest.
+2. **Reach with a paddle.** Once the swimmer has the float, or if you do not have one, the bow paddler holds out a paddle for the swimmer to grab.
+3. **Swing the swimmer to the end of the canoe.** The bow paddler gently swings the bow and the swimmer together until the swimmer can hold the end of the canoe.
+4. **Give clear directions at each step.** "Grab the paddle. Good. Now hold the end of the canoe with both hands."
 
-## Get the Swimmer Aboard
+## Take the Swimmer to Safety
 
-### Method 1: Stern Pickup
-
-This is the most stable approach:
-
-1. **Position the swimmer at the stern** of the canoe, facing the transom.
-2. **The swimmer grabs the stern gunwales** with both hands.
-3. **On a count**, the swimmer kicks hard and pulls themselves up and over the stern, belly-first.
-4. **The bow paddler leans forward** to counterbalance the weight at the stern.
-5. **The swimmer rolls into the canoe** and moves to a stable position.
-
-### Method 2: Side Pickup
-
-Use when the swimmer is alongside the canoe:
-
-1. **The counterbalancing paddler leans hard to the far side**, lowering that gunwale toward the water and raising the near gunwale slightly.
-2. **The swimmer grabs the near gunwale** at the center of the canoe.
-3. **On a count**, the swimmer kicks and pulls over the near gunwale while the paddler counterbalances.
-4. **The swimmer rolls in belly-first**, keeping low, and immediately moves to the center of the canoe.
-
-### Method 3: Paddle Bridge
-
-If the swimmer cannot pull themselves in:
-
-1. **Extend a paddle** across the canoe with the blade resting on the far gunwale and the grip extending over the near gunwale toward the swimmer.
-2. **The swimmer grabs the paddle shaft** and uses it as a rail to pull themselves up and over the gunwale.
-3. **Counterbalance** from the opposite side throughout.
+The swimmer stays in the water and holds the end of the canoe. Paddle gently toward shore, and stop if they need to rest. The bow paddler watches the swimmer and keeps talking to them.
 
 {{< drg/tip >}}
-Practice all three methods. In a real situation, you will use whichever one works for the swimmer's strength, size, and condition. A tired or cold swimmer may not have the strength for a self-rescue over the gunwale — that is when the paddle bridge or rescue sling earns its place.
+Practice in both seats. The bow paddler does the reaching and the talking, and the stern paddler keeps the canoe steady and under control. Both jobs matter.
 {{< /drg/tip >}}
 
 ## After the Rescue
 
-1. **Check the swimmer** for signs of cold-water shock, hypothermia, or injury. Wrap them in a dry layer if available.
-2. **Position the rescued swimmer** low in the center of the canoe for maximum stability.
-3. **Paddle to shore** as directly as possible. A three-person canoe is less stable and harder to maneuver.
-4. **If the swimmer's canoe is still in the water**, decide whether to tow it or return for it after reaching shore.
-
-{{< drg/image src="images/canoe-swimmer-rescue.avif" alt="A rescue canoe approaching a conscious swimmer in the water — the swimmer has one hand raised, the bow paddler is communicating, and the stern paddler is positioning the canoe alongside" >}}
+1. **Help the swimmer out of the water** once you reach the shallows.
+2. **Check the swimmer** for signs of cold-water shock, hypothermia, or injury. Get them warm and dry. Call for help if they need it.
+3. **If the swimmer's canoe is still in the water**, go back for it after the swimmer is safe.
 
 {{< drg/external-link
     title="American Canoe Association — Water Safety"

@@ -11,14 +11,6 @@
       "v": "66afb43f"
     },
     {
-      "id": "camp-cooking-scene",
-      "file": "_index.md",
-      "description": "Two Scouts (ages 13-15, diverse appearances) cooking at a campsite. One operates a camp stove on a picnic table while the other stirs a pot. They wear clean Scout uniforms. Trees and a tent visible in the background. Bright daylight, outdoor setting.",
-      "width": 800,
-      "height": 447,
-      "v": "d7bf9b67"
-    },
-    {
       "id": "global-cuisine-spread",
       "file": "_index.md",
       "description": "A colorful overhead view of a table with dishes from different world cuisines arranged in bowls and plates: pasta with red sauce, a stir-fry with vegetables, tacos with fresh toppings, and a curry with rice. Vibrant colors, appetizing presentation, wooden table surface.",
@@ -281,15 +273,6 @@
       "v": "3863222d"
     },
     {
-      "id": "leave-no-trace-cooking",
-      "file": "req5h.md",
-      "style": "comparison",
-      "description": "A before-and-after split image of a campsite cooking area. Left side shows Scouts actively cooking at a fire ring with equipment spread around. Right side shows the exact same spot after cleanup — completely clean, no trace of cooking activity, natural ground visible. The contrast is dramatic and clear.",
-      "width": 800,
-      "height": 447,
-      "v": "81febda2"
-    },
-    {
       "id": "trail-food-spread",
       "file": "req6a.md",
       "description": "An array of trail-appropriate foods laid out on a flat rock in an outdoor mountain setting. Items include: instant oatmeal packets, tortillas, a jar of peanut butter, bags of trail mix, beef jerky, dehydrated meal pouches, instant rice packets, energy bars, and a small bag of dried fruit. Organized and colorful, natural outdoor backdrop.",
@@ -328,14 +311,6 @@
       "width": 800,
       "height": 447,
       "v": "fdd1913f"
-    },
-    {
-      "id": "bear-bag-hang",
-      "file": "req6f.md",
-      "description": "A Scout (age 15) demonstrating the process of hanging a bear bag from a tall tree branch. A rope extends over a high branch (at least 12 feet up) with a stuff sack hanging from it. The Scout holds the rope end at ground level. Forest campsite setting, dappled woodland light.",
-      "width": 800,
-      "height": 447,
-      "v": "7201e347"
     },
     {
       "id": "culinary-careers",

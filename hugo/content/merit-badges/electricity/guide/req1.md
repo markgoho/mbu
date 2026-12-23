@@ -86,8 +86,6 @@ The safest answer in most cases is **stay in the car**. Call 911, warn others to
 
 If fire or another immediate danger forces you to leave, you must get out without touching the car and ground at the same time. Open the door, keep your arms close, and **jump clear** with both feet together. Then **shuffle away** with short steps or hop with both feet together so you do not create a voltage difference across your body.
 
-{{< drg/image src="images/car-downed-line-exit-sequence.avif" alt="Correct versus incorrect way to exit a car with a downed utility wire, showing the jump-clear and shuffle-away method" >}}
-
 {{< drg/checklist title="Vehicle and downed-wire safety" subtitle="What to remember under stress" >}}
 
 - **Best choice:** Stay inside unless fire or another life-threatening danger makes that impossible.

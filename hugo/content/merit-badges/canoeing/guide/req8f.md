@@ -11,21 +11,21 @@ next_title: "Tandem Maneuvers"
 
 {{< drg/requirement number="8f" />}}
 
-A throw bag is one of the simplest and most effective rescue tools in paddlesports. It is a nylon bag filled with coiled rope. You hold the free end, throw the bag to a swimmer, and the rope pays out in flight. When it works — and with practice, it works reliably — you can get a line to a swimmer 30 feet or more away in seconds.
+A throw bag is one of the simplest and most effective rescue tools in paddlesports. It is a nylon bag packed with rope that floats. You hold the free end, throw the bag to a swimmer, and the rope pays out in flight. When it works — and with practice, it works reliably — you can get a line to a swimmer 30 feet or more away in seconds.
 
 ## How to Throw a Throw Bag
 
 ### Setup
 
-1. **Open the bag** and grab a firm grip on the free end of the rope (the end that is not stuffed inside the bag). Some throw bags have a loop on the free end — put your wrist through the loop or tie it off to something solid on shore.
+1. **Open the bag all the way** and pull out about 3 feet of rope. Hold that rope in your other hand (not your throwing hand). Just hold it, so you can let go. Never put your hand through a loop, and never wrap the rope around your hand or wrist. If the rope has a loop at the end, untie it or hold the rope below it.
 2. **Hold the bag in your throwing hand** by the top, with the opening facing the swimmer.
-3. **Plant your feet** in a stable stance — one foot forward, shoulder-width apart, facing the swimmer.
+3. **Plant your feet** in a stable stance — the foot opposite your throwing hand goes forward. Face the swimmer.
 
 ### The Throw
 
-1. **Make eye contact** with the swimmer and shout: "ROPE!" This alerts them to look for the incoming line.
+1. **Make eye contact** with the swimmer and shout: "Rope, rope, rope!" This alerts them to look for the incoming line.
 2. **Throw underhand** — swing the bag from behind your hip, forward and upward, releasing it toward the swimmer in a smooth arc.
-3. **Aim slightly beyond and to the side** of the swimmer. It is easier for a swimmer to grab a rope that lands across them than one that falls short.
+3. **Aim so the rope lands over the swimmer's shoulder.** The bag should go past them. It is easier for a swimmer to grab a rope that lands across them than one that falls short.
 4. **Follow through** with your arm pointing toward the target, like bowling.
 5. **Brace yourself** for the pull. When the swimmer grabs the rope, the current (if any) and the swimmer's weight will pull on you. Bend your knees and lean back.
 
@@ -47,7 +47,7 @@ Throw bags are designed for a second throw:
 
 1. **Do not try to stuff the rope back in the bag.** There is no time.
 2. **Coil the rope quickly** in large loops in your throwing hand.
-3. **Throw the coiled rope** directly at the swimmer using the same underhand motion. The loose coils will spread out, giving the swimmer more rope to grab.
+3. **Keep holding the end of the rope** in your other hand, and throw the coiled rope to the swimmer using the same underhand motion. The loose coils will spread out, giving the swimmer more rope to grab.
 
 This is why practice matters. Your first throw should be accurate — but knowing the backup technique gives you confidence.
 
@@ -65,7 +65,7 @@ After use, the rope must be repacked correctly so it deploys cleanly next time. 
 6. **Test it.** If you can pull the rope out smoothly, it is packed correctly.
 
 {{< drg/safety-first >}}
-Never tie the free end of a throw bag rope around your hand, wrist, or body. If the swimmer is caught in strong current, the force on the rope can pull you into the water or injure you. Hold the rope in an open grip or anchor it to a solid object on shore.
+Never tie the free end of a throw bag rope around your hand, wrist, or body. If the swimmer is caught in strong current, the force on the rope can pull you into the water or injure you. Hold the rope in your hand so you can let go at any moment.
 {{< /drg/safety-first >}}
 
 ## Meeting the Requirement

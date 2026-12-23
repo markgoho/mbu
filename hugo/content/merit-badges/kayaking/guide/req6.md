@@ -37,8 +37,6 @@ A safe wet exit starts before the capsize. You should know where your body conta
 - **Surface, orient, and account for the boat and paddle.**
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/wet-exit-sequence-four-panel.avif" alt="Four-panel instructional sequence showing a kayaker practicing a wet exit from capsize to resurfacing beside the boat." >}}
-
 {{< drg/safety-first >}}
 Wet exits should be learned under trained supervision in controlled conditions before you ever need one unexpectedly. Panic is reduced by good practice, not by guessing in the moment.
 {{< /drg/safety-first >}}

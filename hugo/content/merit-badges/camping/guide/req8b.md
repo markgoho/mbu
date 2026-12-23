@@ -148,8 +148,6 @@ The best stove is the one you know how to use safely. Whatever stove your patrol
 The first portable camp stove was patented in 1849. It weighed over 25 pounds. Today, ultralight canister stoves weigh as little as 3 ounces — less than a baseball.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/scout-cooking-canister-stove.avif" alt="A Scout cooking pasta on a canister stove at a campsite, with a pot gripper in hand and a water bottle nearby" >}}
-
 {{< drg/next-page
     text="You know the strengths and weaknesses of each stove type."
     teaser="Time to plan your camp menu — breakfasts, lunches, and dinners for the trail."

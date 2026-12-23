@@ -79,8 +79,6 @@ Look beyond the rock face itself. The entire area around the climbing site affec
 
 **Access and terrain:** Evaluate the approach trail. A dangerous approach hike increases overall risk even if the climbing itself is safe. Steep scree slopes, river crossings, and scrambling sections all add hazard.
 
-{{< drg/image src="images/site-safety-evaluation.avif" alt="A climbing area with annotated callouts highlighting weather assessment, rock quality, ground hazards, and approach trail evaluation" >}}
-
 ## Making the Call
 
 Site evaluation is not just an exercise for your counselor — it is a decision-making process. After assessing all factors, you should be able to answer: **Is it safe to climb here, right now?**

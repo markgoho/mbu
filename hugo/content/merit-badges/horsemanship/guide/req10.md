@@ -53,8 +53,6 @@ A tied horse should be attached to a safe, solid object at an appropriate height
 
 Most barns teach a quick-release knot so the horse can be freed fast in an emergency. Cross-ties may also be used in some aisles, but only when the horse is trained and the setup is safe.
 
-{{< drg/image src="images/quick-release-knot-tying-sequence.avif" alt="Step-by-step rope diagram showing how to tie a horse with a quick-release knot to a solid ring" >}}
-
 ### What Makes a Good Tie Spot
 
 - Solid post, ring, or wall tie point

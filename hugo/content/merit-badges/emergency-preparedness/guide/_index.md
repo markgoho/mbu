@@ -75,8 +75,6 @@ Not every emergency makes the news. Food poisoning, a kitchen fire, a family mem
 Every family should have an emergency plan and a disaster kit. You will build both during this merit badge. These are not just requirements — they are tools your family will keep and use long after you earn the badge.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/kinds-of-emergencies.avif" alt="Four panels showing different types of emergencies: a tornado, a house fire, a power outage, and a first aid situation" >}}
-
 {{< drg/did-you-know >}}
 According to FEMA, nearly 60% of American adults have not practiced what to do in a disaster. By earning this merit badge, you will be better prepared than most adults in the country.
 {{< /drg/did-you-know >}}

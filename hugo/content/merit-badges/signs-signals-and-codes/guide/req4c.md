@@ -76,7 +76,7 @@ Good flags to include:
 | **Alpha** | A | Diver down—boaters worldwide recognize this; ignoring it can kill a diver |
 | **Bravo** | B | Dangerous cargo—warns all nearby vessels |
 | **Oscar** | O | Man overboard—one of the most urgent emergency signals |
-| **Victor** | V | Require assistance—the universal distress request |
+| **Victor** | V | Require assistance |
 | **Whiskey** | W | Require medical assistance—critical at sea |
 | **Quebec** | Q | Vessel clear/requesting entry—used at every international port |
 | **November** | N | No/Negative—used in multi-flag messages |

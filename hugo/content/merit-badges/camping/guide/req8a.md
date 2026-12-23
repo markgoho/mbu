@@ -63,8 +63,6 @@ Liquid fuel stoves burn white gas (naphtha) or kerosene. Some models can also bu
 
 {{< drg/video title="How to Use a Liquid Fuel Stove" url="https://youtu.be/2XRqdVIqimY?si=Wj7JsttaHkIADW9a" >}}
 
-{{< drg/image src="images/camp-stove-safety-setup.avif" alt="A camp stove set up on bare ground with a clear area around it, a pot of water heating on top, and the tent visible at a safe distance in the background" >}}
-
 ### Proper Storage of Extra Fuel
 
 Fuel is the most dangerous item in your camping gear if handled improperly.

@@ -83,14 +83,6 @@
       "v": "feac237e"
     },
     {
-      "id": "surface-dive",
-      "file": "req7.md",
-      "description": "A Scout performing a pike surface dive in a swimming pool. The Scout is bent at the waist with their upper body pointed straight down into the water and legs pointing straight up above the surface. The pool water is clear enough to see the pool bottom below.",
-      "width": 800,
-      "height": 447,
-      "v": "8fc5170a"
-    },
-    {
       "id": "standing-dive",
       "file": "req8.md",
       "description": "A Scout standing on a pool deck in diving position, about to perform a standing headfirst dive. Arms are extended overhead with hands together, knees slightly bent, toes curled over the pool edge. The pool stretches out in front of them with clear blue water at least 7 feet deep.",

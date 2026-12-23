@@ -94,8 +94,6 @@ The rod contains ferrocerium, a rare-earth metal alloy that sparks at 3,000°F w
 
 **Pro tip:** Practice with a ferro rod at home before relying on it in the wilderness. The feeling of good sparks and the timing of ignition are learned skills.
 
-{{< drg/image src="images/ferro-rod-technique-annotated.avif" alt="Annotated photo of ferro rod striking technique showing 45-degree rod angle, scraper direction, spark shower onto tinder bundle, and hand positions" >}}
-
 {{< drg/video
     title="4 Emergency Fire Starters"
     url="https://youtu.be/bPMKS0qzzSQ" >}}

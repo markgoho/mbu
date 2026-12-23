@@ -81,8 +81,6 @@ A backup belayer stands behind the primary belayer and holds the brake strand of
 - Be ready to lock the rope at any moment
 - Let go of the rope immediately when the primary belayer signals "off belay"
 
-{{< drg/image src="images/belay-technique-sequence.avif" alt="Four-step diagram showing the top-rope belay cycle: pull rope through device, slide brake hand up, re-grip below, and repeat" >}}
-
 ## Requirement 10d: Belaying a Rappeller
 
 Belaying a rappeller uses a technique called a **fireman's belay**. The belayer stands at the bottom of the rappel, holding the rope ends that hang below the rappeller. If the rappeller loses control, the belayer pulls the ropes taut — this locks the rappeller's device and stops the descent.

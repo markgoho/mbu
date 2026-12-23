@@ -107,8 +107,6 @@ Never swim underwater alone. Always have a buddy watching you from the surface. 
     url="https://www.ymca.org/what-we-do/healthy-living/water-safety"
     description="The YMCA offers swimming instruction at all levels, including underwater skills and surface diving practice." >}}
 
-{{< drg/image src="images/surface-dive.avif" alt="A Scout performing a pike surface dive in a pool, body bent at the waist with legs pointing straight up as they descend headfirst into the water" >}}
-
 ---
 
 {{< drg/next-page

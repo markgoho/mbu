@@ -61,8 +61,6 @@ This technique is used when no equipment is available and the victim is facedown
 7. **Swim on your side** using the sidestroke, pulling the victim by the wrist.
 8. **Remove from the water and position for CPR.**
 
-{{< drg/image src="images/front-approach-wrist-tow.avif" alt="A rescuer swimming sidestroke while towing an unconscious victim by the wrist, the victim floating faceup with their arm extended" >}}
-
 ### Requirement 13c: Rear Approach and Armpit Tow
 
 This technique approaches the victim from behind — the safest approach position if there is any doubt about the victim's consciousness.

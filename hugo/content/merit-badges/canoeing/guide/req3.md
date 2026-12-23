@@ -39,7 +39,7 @@ A canoe has a deceptively simple design, but every part serves a purpose.
 {{< drg/image src="images/canoe-parts-labeled.avif" alt="A side-view and top-view diagram of a canoe with all major parts labeled: bow, stern, gunwales, thwarts, yoke, seats, decks, keel, hull, ribs" >}}
 
 {{< drg/tip >}}
-Here is a quick trick to remember bow vs. stern: "bow" and "front" both have fewer letters than "stern" and "back." The shorter word goes with the shorter distance to the nearest end — the bow paddler sits closer to the front tip.
+Not sure which end is which? Look at the seats. In most tandem canoes, the stern seat is close to the end of the canoe. The bow seat is farther from its end, so the bow paddler has room for their legs.
 {{< /drg/tip >}}
 
 ## Requirement 3b: Design and Performance

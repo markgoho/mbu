@@ -20,6 +20,8 @@ This requirement covers three connected steps:
 - **getting counselor input** before shooting
 - **choosing and arranging** eight to 12 images that tell the story clearly
 
+**Take new pictures for this one.** The requirement asks for images other than the ones you made for requirements 4, 5, and 6.
+
 ### Why planning matters
 
 If you only start shooting without a plan, you may end up with twelve versions of the same kind of image and none of the pictures that explain the whole story. Visual storytellers think in variety: wide shots, close details, action, reaction, and ending shots.

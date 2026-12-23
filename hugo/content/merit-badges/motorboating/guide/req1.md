@@ -174,8 +174,6 @@ The policy includes qualified supervision, personal health review, swimming abil
 - **Show that points work together.** Planning, equipment, and discipline support each other.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/safety-afloat-motorboating-grid.avif" alt="Nine-panel visual guide showing the Safety Afloat points in a motorboating context" >}}
-
 {{< drg/external-link
     title="Scouting America Safety Afloat"
     url="https://www.scouting.org/health-and-safety/safety-afloat/"

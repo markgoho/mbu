@@ -57,7 +57,7 @@ The hardest part of rappelling is the first move — leaning back over the edge.
 2. Feet at the edge, shoulder-width apart
 3. Hold the rope with your **brake hand** below the device (this is your speed control)
 4. Hold the rope above the device lightly with your **guide hand** (for balance only — never use it for braking)
-5. Slowly lean back, walking your feet to the edge until your body forms an L-shape — feet flat on the wall, torso perpendicular to the rock face
+5. Slowly lean back, walking your feet to the edge until your body forms an L-shape — feet flat on the wall, legs straight out from the rock, and torso upright, as if you were sitting in a chair
 6. Begin feeding rope through the device with your brake hand
 
 ### Descending

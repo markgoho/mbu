@@ -28,8 +28,6 @@ This means drowning is almost always **silent.** There is no splashing, no screa
 Drowning is one of the fastest emergencies you will ever encounter. From the moment the instinctive drowning response begins, a person may have less than one minute before going under. Scan the water constantly — every few seconds — when you are responsible for watching swimmers.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/distress-vs-drowning.avif" alt="A side-by-side comparison showing a distressed swimmer versus an actively drowning person" >}}
-
 ### Distressed Swimmer vs. Active Drowning
 
 Not every person in trouble is actively drowning. It is important to tell the difference, because your rescue approach will change.

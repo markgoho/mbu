@@ -24,8 +24,6 @@ Coral reefs are some of the most colorful and crowded ecosystems on Earth. Reef-
 
 For divers, reefs often mean rich wildlife and beautiful scenery, but also delicate habitats. A careless fin kick can break living coral or stir up sand that reduces visibility.
 
-{{< drg/image src="images/coral-reef-buoyancy-control.avif" alt="Diver hovering carefully above a coral reef without touching coral while small reef fish move around the scene" >}}
-
 ### Kelp forests
 
 Kelp forests grow in cooler coastal water where large brown algae anchor to rocky bottoms and stretch upward toward sunlight. They create a vertical habitat that can feel almost like an underwater forest, with fish, invertebrates, and marine mammals using different layers of the water column.

@@ -3,17 +3,6 @@
   "style_context": "Rowing technique, small-boat handling, dockside safety, rescue positioning, life-jacket fitting, and rowing equipment",
   "images": [
     {
-      "id": "rowing-pfd-fit-check",
-      "file": "req3.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Annotated photo at a dock of a teenager in appropriate rowing clothing wearing a low-profile recreational life jacket while a buddy performs the shoulder lift test. Use only a few short callouts highlighting snug torso fit, secured straps, free shoulder movement, and no ride-up past the chin. Calm waterfront background, no branding or logos.",
-      "value": "Shows the visible checkpoints of correct rowing life-jacket fit during the lift test — fit and ride-up details that text alone cannot teach clearly",
-      "width": 800,
-      "height": 447,
-      "v": "5985e564"
-    },
-    {
       "id": "rowboat-pivot-maneuver",
       "file": "req4a.md",
       "style": "diagram",
@@ -34,17 +23,6 @@
       "width": 800,
       "height": 447,
       "v": "0bf256c4"
-    },
-    {
-      "id": "sliding-seat-pier-exit",
-      "file": "req5b.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Annotated photo of a teenager stepping carefully from a sliding-seat rowing shell to a dock while a buddy stabilizes the shell and riggers. Use only a few short callouts marking low center of gravity, stable hand placement, one-foot transfer, and shell support points. Clean boathouse dock setting, no logos or branding.",
-      "value": "Shows the body position, hand placement, and support points for a safe sliding-seat pier exchange — balance details that prose alone cannot make obvious",
-      "width": 800,
-      "height": 447,
-      "v": "62b64d08"
     },
     {
       "id": "stern-tow-rowboat",

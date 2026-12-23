@@ -89,7 +89,7 @@ For your counselor discussion, prepare a list of at least five buoyant aids and 
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The modern rescue tube was invented in the 1960s by a lifeguard named Pete Peterson. Before that, lifeguards used heavy metal rescue cans that weighed over 10 pounds — difficult to swim with and dangerous if they hit a victim. Peterson's lightweight foam tube revolutionized water rescue.
+A lifeguard named Pete Peterson invented the rescue tube in 1935, as an inflatable. A foam version followed in the 1960s. Before that, lifeguards used heavy metal rescue cans that weighed over 10 pounds — difficult to swim with and dangerous if they hit a victim. Peterson's lightweight tube revolutionized water rescue.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

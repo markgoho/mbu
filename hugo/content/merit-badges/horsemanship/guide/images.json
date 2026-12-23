@@ -113,16 +113,6 @@
       "v": "f6fb0b15"
     },
     {
-      "id": "quick-release-knot-tying-sequence",
-      "file": "req10.md",
-      "style": "diagram",
-      "description": "Simple three-step rope diagram showing a horse lead rope tied to a solid ring with a correct quick-release knot. Each panel shows one stage of the knot progression with clear rope path and final pull loop. Minimal horizontal labels only: step 1, step 2, finished quick-release. White background, no horse needed except perhaps a cropped tie ring context, no branding.",
-      "value": "Shows the rope path and finished shape of a quick-release knot step by step — a tying motion that text alone is difficult to reproduce correctly",
-      "width": 800,
-      "height": 447,
-      "v": "d9a34182"
-    },
-    {
       "id": "straight-line-vs-half-circle-riding-patterns",
       "file": "req11.md",
       "style": "diagram",

@@ -42,8 +42,6 @@ Some species are usually filleted. Others may be cooked whole or dressed differe
 A fillet knife is sharp by design. Cut away from your hand whenever possible, keep fingers out of the blade path, and work slowly on a stable surface. Rushing is how people get hurt.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/cleaning-fish-fillet-sequence.avif" alt="Four-panel fillet sequence showing safe knife angle and cut progression for cleaning a fish" >}}
-
 ### Cooking the Fish
 
 The cooking method can be simple. Pan-frying, baking, grilling, or foil-packet cooking are all common options.

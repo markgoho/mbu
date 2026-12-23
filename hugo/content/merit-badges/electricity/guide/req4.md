@@ -19,7 +19,7 @@ This requirement brings together two big ideas. First, you need to understand th
 
 **Direct current (DC)** flows in one direction. Batteries provide DC, and so do many solar panels before their output is changed by other equipment. DC is easy to store in batteries and works well in electronics that need steady voltage.
 
-**Alternating current (AC)** changes direction back and forth many times each second. In the United States, household power alternates at 60 hertz, which means it switches direction 60 times per second. AC became the standard for long-distance power distribution because transformers can change its voltage more easily.
+**Alternating current (AC)** changes direction back and forth many times each second. In the United States, household power alternates at 60 hertz, which means it goes through 60 full back-and-forth cycles every second. AC became the standard for long-distance power distribution because transformers can change its voltage more easily.
 
 {{< drg/image src="images/ac-dc-wave-comparison.avif" alt="Side-by-side comparison of direct current flowing one direction and alternating current reversing direction over time" >}}
 

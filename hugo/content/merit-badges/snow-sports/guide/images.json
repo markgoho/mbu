@@ -14,17 +14,6 @@
       "v": "edab6a11"
     },
     {
-      "id": "your-responsibility-code-diagram",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean seven-panel instructional diagram for the Your Responsibility Code in a snow-sport setting. Each panel shows one mountain scene with minimal text and short horizontal labels only: skier staying in control, uphill skier yielding to downhill rider, safe stopping area off the main trail, rider looking uphill before merging, ski brakes or snowboard retention device preventing runaway gear, closed-trail sign being respected, and safe chairlift loading and unloading. Simple snow background, no branding, no logos.",
-      "value": "Shows the seven mountain-safety rules as concrete situations rather than abstract wording — the practical meaning of each rule is easier to grasp visually than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "3337b45d"
-    },
-    {
       "id": "avalanche-terrain-warning-signs",
       "file": "req6.md",
       "style": "diagram",
@@ -78,17 +67,6 @@
       "width": 800,
       "height": 447,
       "v": "41301c8b"
-    },
-    {
-      "id": "topo-map-compass-workflow",
-      "file": "req7d-10.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Visual-first four-step diagram of map-and-compass use on a simple topo map. Step 1 shows orienting the map to north. Step 2 shows laying the compass edge from current location to destination. Step 3 shows rotating the bezel so orienting lines match map north-south lines. Step 4 shows following the bearing toward a chosen landmark in snowy terrain. Use very short horizontal step labels only. Keep arrows simple, precise, and easy to follow. No branding, no logos.",
-      "value": "Shows the sequence of aligning map, compass, bezel, and travel direction — the order and spatial relationships are difficult to learn from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "a5726776"
     }
   ]
 }

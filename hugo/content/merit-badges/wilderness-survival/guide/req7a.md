@@ -109,13 +109,13 @@ These are large, visible signals you create on the ground that pilots can see fr
 
 **Shapes that signal distress:**
 
-**X (Cross):** Universal distress signal. Clear, unmistakable from the air. Measure 30-40 feet per arm for visibility.
+**X:** "Require medical assistance." Use it when someone is hurt or sick. Make each arm 30-40 feet long if you can.
 
-**SOS:** Morse code in large letters. Takes time but very clear.
+**SOS:** The three letters, as large as you can make them. Everyone knows it, so use it if you forget the others.
 
-**V (Victor):** "Need assistance" in aviation signal language.
+**V:** "Require assistance." Use it when you need help but nobody needs a doctor.
 
-**Arrow:** Points toward your location or toward safe landing area.
+**Arrow:** "Proceeding in this direction." It shows searchers which way you went.
 
 **How to create ground signals:**
 - Use rocks or logs (most permanent and visible)
@@ -123,8 +123,6 @@ These are large, visible signals you create on the ground that pilots can see fr
 - Use contrasting colors: white cloth on dark ground, dark rocks on light sand
 - Make it BIG—pilots are looking from hundreds of feet up
 - Keep it visible from multiple angles (don't hide it in a forest clearing)
-
-{{< drg/image src="images/ground-to-air-signals.avif" alt="Five standard ground-to-air signal symbols (X, V, arrow, F, checkmark) with their meanings labeled, shown at scale against a clearing background" >}}
 
 **Where to place signals:**
 - Open areas: meadows, clearings, beaches, bald ridgetops

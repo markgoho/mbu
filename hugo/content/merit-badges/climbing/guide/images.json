@@ -3,15 +3,6 @@
   "style_context": "Rock climbing, rappelling, belaying, and bouldering in both outdoor crag settings and indoor climbing gym environments. Equipment includes dynamic ropes, harnesses, helmets, carabiners, belay devices, and climbing shoes. Subjects are diverse teenagers ages 11-17 in clean, appropriate climbing attire.",
   "images": [
     {
-      "id": "top-rope-climbing-overview",
-      "file": "_index.md",
-      "style": "annotated-photo",
-      "description": "Two diverse teenagers on an outdoor granite rock face, one climbing on top-rope about 20 feet up with a clean harness and helmet, the other belaying at the base with an ATC device. A dynamic rope runs from the belayer up through an anchor at the top and back down to the climber. Annotated labels point to: 'anchor at top', 'rope always above climber', 'belayer managing rope'. Bright daylight, blue sky, natural rock setting. Both wearing clean athletic clothing, helmets, and climbing shoes.",
-      "width": 800,
-      "height": 447,
-      "v": "5fdc1592"
-    },
-    {
       "id": "indoor-climbing-gym",
       "file": "_index.md",
       "description": "Interior of a modern indoor climbing gym with tall walls covered in colorful plastic holds of various shapes and sizes. Several diverse teenagers are visible: two climbing on different colored routes, one belaying at the base, and one chalking hands near a bouldering wall with thick crash pads on the floor. Bright LED lighting, clean facility, high ceilings. Climbers wearing clean athletic clothing and climbing shoes.",
@@ -81,15 +72,6 @@
       "v": "98d05993"
     },
     {
-      "id": "site-safety-evaluation",
-      "file": "req4c.md",
-      "style": "annotated-photo",
-      "description": "A wide-angle outdoor climbing area photograph with safety evaluation annotations overlaid. The scene shows a moderate cliff face with a trail approaching from the left. Annotated callouts highlight: 'WEATHER: Check forecast, watch for building clouds' with an arrow to the sky, 'ROCK QUALITY: Test for loose holds, check for wet sections' pointing to the cliff face, 'GROUND HAZARDS: Clear fall zone of loose rocks and gear' at the base, 'APPROACH: Evaluate trail conditions' along the path, 'OVERHEAD: Watch for rockfall zones and loose debris' at the top of the cliff. Natural lighting, realistic outdoor crag setting.",
-      "width": 800,
-      "height": 447,
-      "v": "822e0f61"
-    },
-    {
       "id": "emergency-plan-crag",
       "file": "req4d.md",
       "style": "annotated-photo",
@@ -99,15 +81,6 @@
       "v": "d5499f78"
     },
     {
-      "id": "climbing-verbal-signals",
-      "file": "req5.md",
-      "style": "diagram",
-      "description": "A vertical diagram showing a climber on a wall and a belayer at the base, connected by a rope. Between them, a numbered sequence of speech bubbles shows the standard call-and-response signals: 1. Climber: 'On belay?' (arrow down), 2. Belayer: 'Belay on!' (arrow up), 3. Climber: 'Climbing!' (arrow down), 4. Belayer: 'Climb on!' (arrow up). To the side, additional signal boxes list: 'Slack!', 'Take!', 'Falling!', 'Lower!', 'Off belay', 'ROCK!' (highlighted in red). Clean white background, clear directional arrows, easy to read at a glance.",
-      "width": 800,
-      "height": 447,
-      "v": "92a4b2b9"
-    },
-    {
       "id": "rope-inspection-guide",
       "file": "req6.md",
       "style": "comparison",
@@ -115,15 +88,6 @@
       "width": 800,
       "height": 447,
       "v": "f8af46d3"
-    },
-    {
-      "id": "five-climbing-knots",
-      "file": "req7.md",
-      "style": "diagram",
-      "description": "A five-panel instructional diagram showing completed climbing knots on a clean white background. Each panel shows a neatly tied knot in orange rope with labeled parts. Panel 1: 'FIGURE EIGHT ON A BIGHT' — loop visible, characteristic 8 shape. Panel 2: 'FIGURE EIGHT FOLLOW-THROUGH' — rope threaded through two harness tie-in points with parallel strands. Panel 3: 'WATER KNOT' — flat yellow webbing joined end-to-end with tails visible. Panel 4: 'DOUBLE FISHERMAN'S' — two rope ends joined with visible X patterns on each side. Panel 5: 'PRUSIK HITCH' — thin cord wrapped three times around a thicker rope. Each knot has a brief label of its primary use.",
-      "width": 800,
-      "height": 447,
-      "v": "beca5f34"
     },
     {
       "id": "climbing-ppe-fitting",
@@ -144,15 +108,6 @@
       "v": "56053b87"
     },
     {
-      "id": "belay-technique-sequence",
-      "file": "req10.md",
-      "style": "diagram",
-      "description": "A four-step instructional diagram showing the top-rope belay cycle with a tubular device (ATC). Each step shows a simplified view of two hands, the rope, and the belay device attached to a harness belay loop. Step 1 'PULL': Guide hand pulls rope up through the device while brake hand holds below. Step 2 'SLIDE': Brake hand slides up toward the device (rope stays in hand). Step 3 'GRIP': Both hands near the device, brake hand re-grips below. Step 4 'FEED': Guide hand reaches back up the rope, ready to pull again. A prominent red note states: 'BRAKE HAND NEVER LEAVES THE ROPE'. Arrows show the continuous cycle. Clean white background, clear hand positions.",
-      "width": 800,
-      "height": 447,
-      "v": "4b57a0d1"
-    },
-    {
       "id": "climbing-technique-fundamentals",
       "file": "req11.md",
       "style": "annotated-photo",
@@ -169,14 +124,6 @@
       "width": 800,
       "height": 447,
       "v": "7e4cdf70"
-    },
-    {
-      "id": "gear-storage-organized",
-      "file": "req13.md",
-      "description": "A well-organized gear storage area in a clean closet or mudroom. A climbing rope sits neatly in an open rope bag on a middle shelf. Several carabiners and quickdraws hang organized on a gear sling on a hook. A climbing harness hangs from a wide wooden peg. A climbing helmet sits upright on a shelf. Climbing shoes sit on a lower shelf with their openings facing outward to air dry. Everything is clean, dry, and neatly arranged. Warm indoor lighting, wooden shelving, tidy organization.",
-      "width": 800,
-      "height": 447,
-      "v": "8cfe562c"
     },
     {
       "id": "extended-learning-outdoor-climbing",
