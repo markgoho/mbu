@@ -42,7 +42,7 @@ A brachiopod, trilobite, fern impression, ammonite, or coral all tells a differe
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Collect fossils only where it is legal and safe. Protected parks, important public outcrops, and unstable exposures are not places for casual collecting. When in doubt, photograph and leave the specimen in place.
+Collect fossils only where it is legal and safe. Protected parks, important public outcrops, and unstable exposures are not places for casual collecting. When in doubt, photograph and leave the specimen in place. On Bureau of Land Management land, you may collect a reasonable amount of **common** plant fossils and fossils of animals without backbones, such as shells and trilobites, for your own use. You may not sell or trade them. Fossils of animals **with** backbones, such as dinosaurs, fish, and mammals, need a permit. Leave them, and tell the local office. Collecting is not allowed in national parks, and other lands have their own rules. Wear safety glasses when anyone is hammering.
 {{< /drg/safety-first >}}
 
 ## Official Resources

@@ -55,8 +55,8 @@ The FAA operates different types of facilities, each with a specific role in kee
 
 - **ATCT (Airport Traffic Control Tower):** Controllers here manage aircraft on the ground (taxiing) and in the air within about 5 miles of the airport and up to about 3,000 feet. They give takeoff and landing clearances and sequence arriving and departing traffic.
 - **TRACON (Terminal Radar Approach Control):** Controllers manage aircraft within roughly 30–50 miles of a major airport, using radar to guide aircraft toward the runway for landing or out of the airport area after takeoff.
-- **ARTCC (Air Route Traffic Control Center):** These centers manage aircraft flying at high altitudes across large regions of the country. There are 20 ARTCCs in the United States, and together they cover all the airspace.
-- **FSDO (Flight Standards District Office):** FSDOs handle pilot certification, aircraft registration, accident investigation, and regulatory enforcement. This is where pilots go for check rides and where inspectors work.
+- **ARTCC (Air Route Traffic Control Center):** These centers manage aircraft flying at high altitudes across large regions of the country. There are 21 ARTCCs in the continental United States.
+- **FSDO (Flight Standards District Office):** FSDOs handle the certification of flight crews and aircraft, accident prevention and investigation, and enforcement of the rules. This is where FAA safety inspectors work.
 
 {{< drg/tip >}}
 Contact the facility well in advance to schedule a tour. FAA facilities sometimes offer group tours for Scouts, but they require advance arrangement and security clearance. Your merit badge counselor may be able to help make the connection.

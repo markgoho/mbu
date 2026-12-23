@@ -59,6 +59,7 @@ Crystal form describes the outward shape a mineral tends to grow when it has roo
 - **Check streak if it is safe to test.**
 - **Look for cleavage or fracture.**
 - **Notice crystal form if visible.**
+- **Never taste a mineral to identify it.** Some contain lead, arsenic, or mercury. Wash your hands after handling specimens.
 - **Use several clues together before naming the mineral.**
 {{< /drg/checklist >}}
 
