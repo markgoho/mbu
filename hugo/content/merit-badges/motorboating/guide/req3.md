@@ -74,7 +74,14 @@ Fueling and servicing are low-speed jobs, but they deserve high attention. Many 
 
 ### Fuel handling
 
-Turn off the engine. Keep flames and sparks away. Ask passengers to stay still and out of the way. Use the correct fuel. Avoid spills. Cap the tank securely. Ventilate before restart if the boat design requires it.
+Fuel only with your adult leader or a trained instructor.
+
+1. Tie up, turn off the engine, and send passengers ashore.
+2. Allow no smoking, flames, or sparks. Close the hatches and ports so vapor cannot sink into the boat.
+3. Touch the metal nozzle to metal on the boat before you pump, to get rid of static.
+4. Use the correct fuel, and do not overfill.
+5. Wipe up spills and cap the tank tightly.
+6. Open the hatches, run the blower for at least 4 minutes, and sniff for vapor before you start the engine.
 
 ### Engine servicing
 
@@ -134,7 +141,7 @@ This part of the requirement is really about awareness. A motorboat operator is 
 
 ### Swimmers and skiers in the water
 
-People in the water are hard to see, especially in glare or chop. The stern and prop area are especially dangerous. Keep the engine off or in safe condition when appropriate near people in the water, maintain clear communication, and never assume someone can move out of your way quickly enough.
+People in the water are hard to see, especially in glare or chop. The stern and prop area are especially dangerous. Turn the engine off, not just to neutral, whenever someone in the water is close to the boat or boarding. When you tow skiers, Scouting America requires a separate observer, at least 18 years old, on the boat. Watch people in the water at all times, maintain clear communication, and never assume someone can move out of your way quickly enough.
 
 ### Passenger positions underway
 
@@ -147,7 +154,7 @@ Your wake affects other people. It can rock smaller boats, shove someone off bal
 {{< drg/be-prepared title="A Skier Falls and Disappears Behind the Wake" >}}
 - **Throttle down immediately and stay oriented.**
 - **Keep visual contact.** Assign another person to point if possible.
-- **Approach carefully and predictably.** Avoid bringing the prop area near the person.
+- **Approach carefully and predictably.** Avoid bringing the prop area near the person, and turn the engine off before they reach the boat.
 - **Communicate before anyone reboards.** No sudden gear changes.
 {{< /drg/be-prepared >}}
 
