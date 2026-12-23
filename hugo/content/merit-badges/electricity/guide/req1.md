@@ -84,14 +84,16 @@ A car can act like a protective shell if a power line falls on it. The electrici
 
 The safest answer in most cases is **stay in the car**. Call 911, warn others to stay away, and wait for the utility company or emergency responders to say it is safe.
 
-If fire or another immediate danger forces you to leave, you must get out without touching the car and ground at the same time. Open the door, keep your arms close, and **jump clear** with both feet together. Then **shuffle away** with short steps or hop with both feet together so you do not create a voltage difference across your body.
+If fire or another immediate danger forces you to leave, you must get out without touching the car and ground at the same time. Open the door, keep your arms close, and **jump clear** with both feet together. Then **shuffle away** without lifting your feet, or hop with both feet together, so you do not create a voltage difference across your body.
+
+{{< drg/image src="images/downed-line-stay-in-car.avif" alt="A power line lies across the hood of a car and the driver stays inside, calling 911. Below, only if the car is on fire: a person jumps clear through the air with feet together and arms in, then shuffles away with both feet on the ground" caption="Stay in the car until the utility says it’s safe. If fire forces you out, don’t touch the car and the ground at the same time, and shuffle at least 35 feet away without lifting your feet." >}}
 
 {{< drg/checklist title="Vehicle and downed-wire safety" subtitle="What to remember under stress" >}}
 
 - **Best choice:** Stay inside unless fire or another life-threatening danger makes that impossible.
 - **Warn others:** Tell everyone to stay far away from the vehicle and the wire.
 - **If you must exit:** Jump clear without touching the car and ground at the same time.
-- **After landing:** Shuffle away with small steps or hop away with feet together.
+- **After landing:** Shuffle away without lifting your feet, or hop away with feet together.
   {{< /drg/checklist >}}
 
 ## Requirement 1d

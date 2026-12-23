@@ -30,7 +30,7 @@ Connect one battery terminal to the switch. Connect the switch to the load. Conn
 
 When the switch is open, the loop is broken and the load stays off. When the switch is closed, current flows and the light, bell, or buzzer activates.
 
-{{< drg/image src="images/basic-circuit-loop-with-switch.avif" alt="Simple battery, switch, and light circuit shown with the switch open and closed to illustrate when current flows" >}}
+{{< drg/image src="images/circuit-switch-open-closed.avif" alt="The same circuit twice: a battery, a switch and a bulb in one loop. With the switch open there is a gap and the bulb is off. With the switch closed, current flows around the loop and the bulb is on" caption="In a circuit diagram, the long line of the battery symbol is + and the circle with an X is a bulb. The arrows show the current, from + to −." >}}
 
 {{< drg/checklist title="Build and test sequence" subtitle="A simple way to show your counselor what is happening" >}}
 

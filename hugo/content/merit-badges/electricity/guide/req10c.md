@@ -25,7 +25,7 @@ Many beginner rheostats use a resistive material and a movable contact. As the c
 
 Even if your design is simple, your explanation should include the key point: **the adjustable contact changes the effective resistance in the circuit.**
 
-{{< drg/image src="images/rheostat-contact-path-change.avif" alt="Rheostat diagram showing a movable contact changing the resistive path and making a bulb brighter or dimmer" >}}
+{{< drg/image src="images/rheostat-slider-circuit.avif" alt="The same rheostat circuit twice. Current enters one end of a resistive strip and leaves through a slider to a bulb. With the slider near the start the path is short and the bulb is bright. With the slider far along the path is long and the bulb is dim" caption="One wire goes to an end of the strip and the other goes to the slider. The far end of the strip isn’t connected." >}}
 
 {{< drg/checklist title="How to prove it works" subtitle="Show the before-and-after effect clearly" >}}
 

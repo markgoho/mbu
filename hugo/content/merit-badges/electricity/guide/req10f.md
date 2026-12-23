@@ -25,7 +25,7 @@ In a **parallel circuit**, each light has its own branch path connected across t
 
 Each light gets the full battery voltage, so the bulbs usually shine brighter than they do in series. If one branch opens because one bulb fails or is removed, the other branch can still work.
 
-{{< drg/image src="images/series-parallel-two-bulb-comparison.avif" alt="Side-by-side series and parallel two-bulb circuits showing brightness and what happens when one bulb is removed" >}}
+{{< drg/image src="images/series-parallel-circuits.avif" alt="Four circuits, each with a battery, a closed switch and two bulbs. In series both bulbs are dim, and with one bulb removed the other goes dark. In parallel both bulbs are bright, and with one removed the other stays lit" caption="Dashed circles are empty sockets. In the parallel circuit, black dots mark where the current splits and joins again." >}}
 
 {{< drg/checklist title="What differences to discuss" subtitle="These are the observations your counselor will want" >}}
 
