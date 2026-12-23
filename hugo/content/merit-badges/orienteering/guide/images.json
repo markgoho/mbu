@@ -72,15 +72,6 @@
       "v": "9ff36f2f"
     },
     {
-      "id": "declination-diagram",
-      "file": "req4c.md",
-      "style": "diagram",
-      "description": "A clear diagram illustrating magnetic declination. The main image shows a compass rose with True North labeled at the top and Magnetic North offset approximately 12 degrees to the east, with the declination angle clearly marked with an arc and labeled 'Declination: 12° East.' A smaller inset in the lower right shows a simplified map of the United States with the agonic line (zero declination) drawn roughly through the Mississippi Valley, labeled areas showing 'West Declination' on the left side of the line and 'East Declination' on the right side. Clean lines, minimal clutter, educational focus.",
-      "width": 800,
-      "height": 447,
-      "v": "c7de5409"
-    },
-    {
       "id": "drawing-mn-lines",
       "file": "req4d.md",
       "description": "Close-up overhead photograph of hands drawing magnetic north-south lines on a USGS topographic map spread on a table. A clear plastic protractor is positioned at a starting point on the map edge. Several parallel red pencil lines have already been drawn across the map at a slight angle from the printed grid lines. A baseplate orienteering compass lies nearby for reference. The map shows contour lines, a stream, and trail markings visible between the red lines. Natural indoor lighting.",

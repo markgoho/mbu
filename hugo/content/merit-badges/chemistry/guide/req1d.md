@@ -27,8 +27,6 @@ These principles apply whether you are organizing a school chemistry lab or the 
 
 **5. Store flammable chemicals away from heat sources and ignition points.** This includes pilot lights, water heaters, furnaces, and electrical panels.
 
-{{< drg/image src="images/chemical-storage-cabinet.avif" alt="A properly organized chemical storage cabinet with clearly labeled sections for acids, bases, flammables, and oxidizers" >}}
-
 ### Chemical Storage at Home
 
 Your home contains more chemicals than you might think. Here is where to find them and how to store them safely:

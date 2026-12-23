@@ -31,13 +31,11 @@ There are several proven, safe ways to observe the Sun. Each method has its adva
 - Put the glasses on before looking up, and look away before removing them.
 - Do NOT use eclipse glasses with binoculars or a telescope — the concentrated light will melt through them.
 
-**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning.
+**Solar Telescope Filters** — These are special filters that fit over the front of a telescope's aperture (the big end). They reduce the Sun's light before it enters the telescope, making it safe to view through the eyepiece. Cap or remove the finder scope too, because it has no filter. Only use filters specifically designed for your telescope — generic filters can crack from heat and fail without warning.
 
-**Solar Projection** — This method does not require looking at the Sun at all. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it!) and project the image onto a white card or screen held a foot or so behind the eyepiece. You will see a clear image of the Sun's disk, including sunspots. This is the safest method and works great for groups because everyone can see the projected image at once.
+**Solar Projection** — This method does not require looking at the Sun at all. Point a telescope or one side of a pair of binoculars at the Sun (without looking through it or its finder scope!) and project the image onto a white card or screen held a foot or so behind the eyepiece. Cap the finder scope and the other side of the binoculars, and never leave the setup alone, so nobody can look into it. You will see a clear image of the Sun's disk, including sunspots. It works great for groups because everyone can see the projected image at once.
 
 **Pinhole Projection** — The simplest method of all. Poke a small hole in a piece of cardboard and hold it so sunlight passes through the hole onto a second piece of white paper. The hole acts like a tiny lens and projects a small image of the Sun. During a partial eclipse, you will see the Moon's shadow taking a bite out of the Sun's disk.
-
-{{< drg/image src="images/solar-observation-methods.avif" alt="A split illustration showing three safe solar observation methods: eclipse glasses, telescope with solar filter, and pinhole projection" >}}
 
 ### Observing Solar Eclipses
 
