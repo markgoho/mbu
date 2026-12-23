@@ -32,7 +32,7 @@ A helmet only works if it fits correctly. An improperly fitted helmet can shift 
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Replace your helmet after any crash — even if it looks fine. The foam liner may have cracked internally and will no longer protect you in a second impact. Also replace helmets that are more than five years old, as the materials break down over time.
+Replace your helmet after any crash — even if it looks fine. The foam liner may have cracked internally and will no longer protect you in a second impact. Also replace a helmet when any part shows wear, or when it has been used for more than three years, as the *Cycling* pamphlet advises.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/helmet-fit-2-v-1.avif" alt="A bicycle helmet from the side, sitting level. Two fingers fit between the eyebrow and the helmet's front edge, the side straps meet in a V just below the ear, and one finger fits under the chin strap" >}}

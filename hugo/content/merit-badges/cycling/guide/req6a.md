@@ -61,8 +61,8 @@ The box turn is your safest option on busy multi-lane roads. You never have to m
 
 When a right-turn-only lane appears and you need to go straight:
 
-1. Before the lane splits, merge left out of the right-turn-only lane.
-2. Signal your intention early.
+1. Well before the intersection, scan behind you and signal left.
+2. When there is a safe gap, move left out of the right-turn-only lane.
 3. Position yourself in the through-traffic lane.
 4. Proceed straight through the intersection.
 
