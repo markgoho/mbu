@@ -96,9 +96,7 @@ Olympic archers practice these 11 steps thousands of times until the sequence be
 
 {{< drg/requirement number="5d" req_path="5.recurve-bow-or-longbow.d" />}}
 
-There are two common methods for stringing a recurve or longbow:
-
-### The Bow Stringer (Recommended Method)
+### Use a Bow Stringer
 
 A **bow stringer** is a cord with a pocket on each end. It is the safest and most reliable way to string a bow, and USA Archery recommends it for all archers.
 
@@ -109,12 +107,8 @@ A **bow stringer** is a cord with a pocket on each end. It is the safest and mos
 5. Slide the top string loop into the upper limb tip's string groove while the limbs are flexed.
 6. Carefully release the tension by lowering the bow. Check that both string loops are seated securely.
 
-### The Step-Through Method (Less Recommended)
-
-Some archers use a step-through method where they step between the bow and the string, bracing the lower limb against their ankle and bending the upper limb with their hand to seat the string. While this works, it puts uneven stress on the limbs and carries a higher risk of the bow slipping and causing injury. Most instructors now teach the bow stringer method exclusively.
-
 {{< drg/safety-first >}}
-Always use a bow stringer. The step-through method can twist limbs out of alignment, damage the bow, or cause the limb to snap loose and strike you. A bow stringer costs very little and is the safe, recommended tool.
+Always use a bow stringer. You may see people step through the bow or push and pull it to string it. The merit badge pamphlet warns that those methods can cause permanent damage. The bow can also slip and hit you.
 {{< /drg/safety-first >}}
 
 ## Req 5e — Marking the Nocking Point
@@ -126,7 +120,7 @@ The **nocking point** is the exact spot on the bowstring where the arrow's nock 
 ### How to Set a Nocking Point
 
 1. **Attach a bow square** (also called a T-square) to the bowstring. The bow square has a clip that attaches to the string and a ruler that extends to the arrow rest.
-2. **Measure the position.** The nocking point is typically set so that the arrow, when nocked, sits about 1/8 to 1/4 inch above a line perpendicular to the string at the arrow rest. Your instructor will help you determine the exact position.
+2. **Measure the position.** Lay the arrow on the rest and find where it meets the string at a 90-degree angle. The merit badge pamphlet says to measure 3/8 inch up from the bottom of the arrow and mark that spot. Your bow's manual or your instructor may give a different height for your bow.
 3. **Mark the spot** using one of these methods:
    - **Crimp-on nock set:** A small brass ring that crimps onto the string above the arrow nock position. This is the most common and durable method.
    - **Dental floss or thread:** Wrap several layers of dental floss or nylon thread around the string at the correct position and secure with a drop of glue. This is lighter than a crimp-on.

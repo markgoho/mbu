@@ -21,7 +21,7 @@ Every arrow, regardless of its type or material, has the same basic components. 
 
 ### The Parts
 
-- **Point (or Tip):** The front end of the arrow that strikes the target. Points come in many styles — field points for target shooting, broadheads for hunting, and blunt tips for small game. The point screws or glues into the shaft.
+- **Point (or Tip):** The front end of the arrow that strikes the target. Points come in many styles — target points for the range, field points for field courses, broadheads for hunting, and blunt tips for small game. Scouting America ranges allow only target points. The point screws or glues into the shaft.
 
 - **Shaft:** The long, straight body of the arrow. This is the main structural component. Shafts are made from wood, aluminum, fiberglass, or carbon fiber (more on materials in Req 2c).
 
@@ -47,7 +47,7 @@ Arrows are designed for specific purposes. The type of arrow you use depends on 
 
 ### Target Arrows
 
-Target arrows are designed for accuracy on the range. They typically have field points (bullet-shaped tips) and are built for consistency — every arrow in a set should weigh the same and fly the same way. They are the most common arrows used in the Archery merit badge.
+Target arrows are designed for accuracy on the range. They have target points, which are smooth and don't cut the target the way a broadhead would, and are built for consistency — every arrow in a set should weigh the same and fly the same way. They are the most common arrows used in the Archery merit badge.
 
 ### Field Arrows
 

@@ -15,39 +15,40 @@ next_title: "Whistle Commands"
 
 Every organized archery range follows a set of safety rules designed to keep archers, spectators, and range staff safe. These rules are not suggestions — they are absolute requirements. Learn them, practice them, and follow them every single time you step onto a range.
 
-### 1. Always Keep Your Arrows in Your Quiver Until You Are Told to Shoot
+These are the five rules in the official Archery merit badge pamphlet.
 
-Arrows stay in the quiver until the range officer gives the command to shoot. No exceptions. You do not nock an arrow, you do not handle an arrow, and you do not pull an arrow from the quiver until you are on the shooting line and the range is officially open for shooting.
+### 1. Always Walk on the Range
 
-This rule prevents accidental releases and keeps the range orderly. When everyone follows it, there is never a question about whether it is safe to be downrange.
+Never run, even when you're excited to see your score. Someone who runs can trip onto arrows sticking out of the ground or a target.
 
-### 2. Always Aim at the Target — Never at Anything Else
+### 2. Keep Your Arrows in Your Quiver Until You Are Told to Shoot
 
-Your bow should only ever be pointed at the target. Never swing your bow to the side, aim above the backstop, or point your bow in any direction other than straight at the target in front of you. Even when adjusting your stance or practicing your form without an arrow, keep your bow oriented toward the target line.
+Arrows stay in the quiver until the range officer signals that you may shoot. Don't handle or nock one before then. That way, no one has an arrow on the string while people are downrange.
 
-{{< drg/safety-first >}}
-This rule applies even when you think there is no arrow on the string. Building the habit of always pointing toward the target means you will never accidentally send an arrow in the wrong direction.
-{{< /drg/safety-first >}}
+### 3. Only Release the Bowstring When an Arrow Is Nocked and Safely Pointed Toward the Target
 
-### 3. Never Shoot Straight Up into the Air
+This rule has two parts:
 
-An arrow shot upward will come back down — and you have no control over where it lands. Even at a slight upward angle, an arrow can sail over the backstop and travel hundreds of yards. Always shoot on a flat or slightly downward trajectory toward the target.
+- **An arrow must be nocked.** Letting go of the string with no arrow on it is called a dry fire. The energy that should go into the arrow goes into the bow instead, which can break it and hurt you.
+- **The arrow must point safely toward the target.** Never point it at a person, off to the side, or up into the air.
 
-### 4. Be Sure of What Is in Front of and Behind Your Target
+### 4. Leave Dropped Arrows on the Ground Until You Are Told to Retrieve Them
 
-Before you shoot, confirm that the area around and behind your target is clear. People, animals, or property behind the target could be struck by an arrow that misses or passes through. On a well-designed range, backstops handle this for you — but you should still develop the habit of checking.
+If an arrow falls, leave it, even if it looks close enough to reach. Leaning or stepping over the shooting line puts you in front of other archers. You'll pick it up when the range officer signals everyone to retrieve.
 
-### 5. Only Shoot from the Shooting Line
+### 5. If There Is an Emergency on the Range, Immediately Alert the Instructor
 
-The shooting line is a marked line on the ground where archers stand to shoot. You do not shoot from in front of it, behind it, or off to the side. Shooting from the same line ensures that all archers are at a consistent distance from the targets and that no one is accidentally downrange when arrows are flying.
+Tell the instructor right away if someone is hurt, if a person or an animal is downrange, or if equipment breaks. Don't wait for someone else to speak up.
 
 {{< drg/tip >}}
-A good way to remember these five rules is to think of them as layers of protection. Each rule covers a different type of risk — from when you handle arrows, to where you aim, to what is around you. Together, they create a complete safety system.
+To remember the rules, picture a turn on the range: **walk** up, wait with arrows in the **quiver**, **release** only at the target, leave what you **drop**, and **alert** the instructor if anything goes wrong.
 {{< /drg/tip >}}
 
 ## Why These Rules Work
 
-Notice that the five rules work together. If everyone keeps arrows in the quiver until told to shoot (Rule 1) and only shoots from the shooting line (Rule 5), then no one is handling arrows while others are downrange. If everyone aims only at the target (Rule 2) and checks what is behind it (Rule 4), stray arrows are virtually eliminated. And if no one shoots upward (Rule 3), arrows stay within the controlled range area.
+Your counselor will ask you to explain the rules, so know the reason behind each one. Rules 1 and 4 control how people move. Rules 2 and 3 control when an arrow can fly, and where. Rule 5 gets the whole range stopped quickly when something goes wrong.
+
+Two more habits help keep people safe: shoot only from the shooting line, and check that the area around and behind the target is clear before you shoot.
 
 {{< drg/image src="images/archery-shooting-line.avif" alt="Several Scouts standing at the shooting line on an archery range, each aiming recurve bows at colorful round targets downrange, with a range officer observing" >}}
 
@@ -56,8 +57,8 @@ If you see anyone — a person, a pet, or an animal — enter the range area whi
 
 - **Stop immediately.** Do not release your arrow.
 - **Let down your bow safely** by slowly easing the string back to its resting position.
-- **Call out "Hold!"** or alert the range officer right away.
-- **Keep your bow pointed at the target** and your arrow nocked until the range officer gives further instructions.
+- **Alert the range officer** right away.
+- **Put your arrow back in your quiver,** then follow the range officer's instructions.
 
 Never assume someone else will see the intruder. Speak up immediately.
 {{< /drg/be-prepared >}}

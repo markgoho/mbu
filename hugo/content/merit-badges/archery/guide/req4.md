@@ -120,27 +120,31 @@ The NFAA uses different target designs than World Archery. Here is how each one 
 
 ### NFAA Black-and-White Field Target
 
-The NFAA field target has a black circle with a white center spot. It is a simpler design than the WA target, but the scoring is straightforward:
+The NFAA field target has a black center spot, then two white rings, then two black rings on the outside. The scoring follows the colors:
 
 | Zone | Score |
 |------|-------|
-| White center spot (X-ring) | 5 points (also used for tiebreakers) |
-| Black outer ring | 5 points |
-| Area outside the rings | 0 points |
+| Black center spot | 5 points |
+| Two white rings | 4 points |
+| Two outer black rings | 3 points |
+| Off the scoring rings | 0 points |
 
-On the NFAA field target, any arrow in the black or the white center scores 5 points. The X-ring (white center) serves as a tiebreaker only — it does not score higher than the rest of the black ring.
+A smaller circle inside the black spot, the X-ring, is used to break ties. It's still worth 5 points.
 
 ### NFAA Blue Indoor Target
 
-The NFAA blue indoor target (also called the "blue face") has a blue target face with a white center. It uses a five-ring scoring system:
+The NFAA blue indoor target (also called the "blue face") is blue with a white center. It's 40 centimeters across, and a standard indoor round is shot from 20 yards. Score it from the center out:
 
 | Zone | Score |
 |------|-------|
-| Inner white ring (X-ring) | 5 points (tiebreaker) |
-| Outer white ring | 5 points |
-| Blue inner ring | 4 points |
-| Blue outer ring | 3 points |
-| Outside scoring area | 0 points |
+| White center | 5 points |
+| First blue ring | 4 points |
+| Second blue ring | 3 points |
+| Third blue ring | 2 points |
+| Outer blue ring | 1 point |
+| Off the scoring rings | 0 points |
+
+The X-ring inside the white center breaks ties here too.
 
 ### Key Difference from WA Scoring
 
