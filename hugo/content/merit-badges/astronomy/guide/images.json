@@ -51,15 +51,6 @@
       "v": "814f2c12"
     },
     {
-      "id": "solar-observation-methods",
-      "file": "req1d.md",
-      "style": "infographic",
-      "description": "A split illustration showing three safe solar observation methods side by side: (1) A person wearing eclipse glasses looking up at the Sun, (2) A telescope with a white solar filter cap on the front, (3) A pinhole projection setup with cardboard projecting a small image of the Sun onto white paper. Each method is clearly separated and labeled.",
-      "width": 800,
-      "height": 447,
-      "v": "c29374a0"
-    },
-    {
       "id": "bortle-scale-comparison",
       "file": "req2.md",
       "style": "comparison",

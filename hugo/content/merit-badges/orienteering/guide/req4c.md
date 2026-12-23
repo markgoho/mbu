@@ -22,11 +22,9 @@ The angle between these two directions, measured from your location, is **magnet
 
 ## East and West Declination
 
-- **East declination** means magnetic north is east of true north. Your compass needle points slightly right of where the map says north is. This occurs along the East Coast and across the eastern United States.
-- **West declination** means magnetic north is west of true north. Your compass needle points slightly left of true north. This is common on the West Coast.
-- **Zero declination (agonic line)** runs roughly through the Mississippi Valley, where true north and magnetic north happen to align. On this line, no correction is needed.
-
-{{< drg/image src="images/declination-diagram.avif" alt="Diagram illustrating magnetic declination showing true north and magnetic north offset by approximately 12 degrees, with an inset map of the United States showing the agonic line and areas of east and west declination" >}}
+- **East declination** means magnetic north is east of true north. Your compass needle points slightly right of where the map says north is. This is what you find in the western United States, about 11° in Los Angeles and 15° in Seattle.
+- **West declination** means magnetic north is west of true north. Your compass needle points slightly left of true north. This is what you find in the eastern United States, about 12° in New York and 6° in Atlanta.
+- **Zero declination (agonic line)** is where true north and magnetic north happen to line up. It now runs from Minnesota through Iowa, Missouri, and Arkansas to Louisiana, and it drifts west a little each year. On this line, no correction is needed.
 
 ## Why Declination Matters
 

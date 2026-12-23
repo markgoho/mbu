@@ -64,8 +64,6 @@ This range of color changes makes red cabbage one of the best natural pH indicat
 
 **Step 5:** Add a small amount of each test liquid to a separate cup and observe the color change.
 
-{{< drg/image src="images/cabbage-indicator-colors.avif" alt="Six clear cups showing red cabbage indicator at different pH levels, ranging from red (acidic) through purple (neutral) to green (basic)" >}}
-
 ### Suggested Liquids to Test
 
 Here are some common household liquids that give a good range of results:

@@ -47,15 +47,6 @@
       "v": "3c9d9cfc"
     },
     {
-      "id": "chemical-storage-cabinet",
-      "file": "req1d.md",
-      "style": "diagram",
-      "description": "A well-organized chemical storage cabinet shown in cross-section view with four clearly labeled compartments. Top shelf: 'ACIDS' section in red with glass bottles. Second shelf: 'BASES' section in blue with labeled containers. Third shelf: 'FLAMMABLES' section in yellow with a flame warning symbol. Bottom shelf: 'OXIDIZERS' section in purple with appropriate containers. Physical dividers separate each section. Labels are large and clear. A small fire extinguisher icon appears next to the cabinet. Clean, educational diagram style with color coding.",
-      "width": 800,
-      "height": 447,
-      "v": "524bf635"
-    },
-    {
       "id": "soap-molecule-diagram",
       "file": "req2a.md",
       "style": "diagram",
@@ -90,15 +81,6 @@
       "width": 800,
       "height": 447,
       "v": "7ad77531"
-    },
-    {
-      "id": "cabbage-indicator-colors",
-      "file": "req3b.md",
-      "style": "comparison",
-      "description": "Six clear glass cups in a row on a white surface, each containing red cabbage pH indicator liquid at different pH levels, creating a rainbow spectrum. From left to right: bright red/pink (pH 2, labeled 'Lemon Juice'), purple-pink (pH 4, labeled 'Vinegar'), blue-purple (pH 7, labeled 'Water'), blue-green (pH 8, labeled 'Baking Soda'), green (pH 10, labeled 'Soap Water'), yellow-green (pH 12, labeled 'Bleach'). A pH scale runs beneath the cups from 0 to 14. Clean, well-lit photo showing vivid colors.",
-      "width": 800,
-      "height": 447,
-      "v": "05b19409"
     },
     {
       "id": "fire-triangle-diagram",
