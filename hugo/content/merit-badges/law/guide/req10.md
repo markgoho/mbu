@@ -44,7 +44,7 @@ Law schools across the country run **legal clinics** where law students — supe
 - **LawHelp.org**: Helps people find free legal aid programs in their state.
 - **State and local bar association hotlines**: Many bar associations offer free legal information lines or lawyer referral services with reduced-fee initial consultations.
 - **Courthouse self-help centers**: Many courthouses have free walk-in help centers where staff can assist you with forms and procedures (though they cannot give legal advice).
-- **Nonprofit legal organizations**: Groups like the ACLU, NAACP Legal Defense Fund, and Legal Services Corporation provide free legal representation in specific types of cases.
+- **Nonprofit legal organizations**: Groups like the ACLU and the NAACP Legal Defense Fund take certain types of cases for free. The Legal Services Corporation pays for local legal aid offices and can help you find one.
 {{< /drg/checklist >}}
 
 ## If You Can Afford a Lawyer but Don't Know One
