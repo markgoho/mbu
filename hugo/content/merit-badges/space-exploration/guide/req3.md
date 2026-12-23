@@ -75,7 +75,7 @@ Fins keep the rocket flying straight. They help the rocket point nose-first by a
 
 Crooked fins can make a rocket spin, arc, or tumble. Matching fin shape and careful alignment matter more than flashy decoration.
 
-{{< drg/image src="images/model-rocket-fin-alignment.avif" alt="Diagram of a model rocket showing correct fin alignment and an incorrect crooked-fin example" >}}
+{{< drg/image src="images/rocket-fins-straight-or-crooked.avif" alt="Two model rockets. On the straight one, the fins line up with the body and, seen from below, are evenly spaced 120 degrees apart. It flies true. On the crooked one, the fins tilt and are unevenly spaced. It spins and veers" caption="For four fins, space them 90 degrees apart. Look along the body from the bottom to check before the glue sets." >}}
 
 ## Requirement 3d
 
