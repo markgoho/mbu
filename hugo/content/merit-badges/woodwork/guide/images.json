@@ -19,36 +19,13 @@
       "v": "bf5bbc63"
     },
     {
-      "id": "scout-safety-glasses-workshop",
+      "id": "safety-glasses-before-work",
       "file": "req1a.md",
-      "description": "Maya (14-year-old Black girl, tall, athletic, natural hair in two puffs) wearing clear ANSI-rated safety glasses and an N95 dust mask while standing at a sturdy wooden workbench in a woodworking workshop. She is wearing a clean tan Scout uniform shirt. Hand tools are neatly organized on a pegboard behind her. She looks focused and confident.",
-      "width": 800,
-      "height": 447,
-      "v": "f3f71a91"
-    },
-    {
-      "id": "organized-tool-wall",
-      "file": "req1a.md",
-      "description": "A neatly organized pegboard wall in a woodworking workshop with hand saws, bench chisels with wooden handles, wooden mallets, hand planes, combination squares, and marking gauges hanging in labeled positions. Each tool has a painted outline showing where it belongs. The wall is well-lit with warm natural light from a nearby window.",
-      "width": 800,
-      "height": 447,
-      "v": "3746d771"
-    },
-    {
-      "id": "workshop-first-aid-kit",
-      "file": "req1b.md",
-      "description": "A wall-mounted first aid kit cabinet in a woodworking workshop, with the white cabinet door open showing neatly organized supplies: adhesive bandages, sterile gauze pads, antiseptic wipes, fine-point tweezers, medical tape, an eye wash bottle, and disposable gloves. A workbench with hand tools is visible in the background. Clean, well-lit setting.",
-      "width": 800,
-      "height": 447,
-      "v": "0ed4c5af"
-    },
-    {
-      "id": "scout-dust-mask-sanding",
-      "file": "req1b.md",
-      "description": "James (13-year-old East Asian boy, average height, glasses, curious expression) wearing an N95 dust mask and safety glasses while hand-sanding a small wooden box project at a workbench. He is wearing a clean tan Scout uniform shirt. Fine dust particles are visible in a beam of warm sunlight streaming through a workshop window. A sheet of sandpaper is in his hands.",
-      "width": 800,
-      "height": 447,
-      "v": "bc485672"
+      "description": "Photorealistic photo of two teenage Scouts, Maya and Ethan, standing side by side behind a clean, sturdy workbench in a bright woodworking shop, before they start work. Maya is settling clear wraparound safety glasses in place, one hand on each temple arm, the lenses squarely over her eyes. Ethan stands beside her already wearing clear wraparound safety glasses, smiling. On the bench in front of them lie only one plain pine board and a pencil. No tools in anyone’s hands and no power tools in sight. Both wear plain solid-color T-shirts with no badges, patches, pockets or lettering of any kind. Hair tied back, no loose clothing. Softly blurred plain wall behind. No signs, no words, no labels, no numbers anywhere in the picture.",
+      "value": "Shows glasses going on before the first tool is picked up, for everyone at the bench",
+      "width": 1376,
+      "height": 768,
+      "v": "cd187d07"
     },
     {
       "id": "totin-chip-tool-safety",
@@ -107,12 +84,15 @@
       "v": "09b4032a"
     },
     {
-      "id": "chisel-sharpening-stone",
+      "id": "chisel-bevel-on-stone",
       "file": "req3b.md",
-      "description": "Close-up of hands holding a woodworking bench chisel flat against a combination water stone (one side coarse, one side fine) mounted in a stone holder on a workbench. The chisel is held at a consistent 25-degree bevel angle. Water glistens on the stone surface. A small puddle of grey slurry is visible. The hands are steady and positioned correctly for sharpening.",
-      "width": 800,
-      "height": 447,
-      "v": "36f235db"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Side view of a chisel on a sharpening stone. First, the bevel lies flat on the stone, the flat back faces up and the blade is 25 degrees from the stone. Then the chisel is turned over and its back lies flat on the stone with the bevel facing up",
+      "value": "Shows which face touches the stone in each step",
+      "width": 1120,
+      "height": 1010,
+      "v": "fa2538d8"
     },
     {
       "id": "sharpening-supplies-layout",
@@ -123,20 +103,15 @@
       "v": "d0ac6805"
     },
     {
-      "id": "squaring-lumber-plane",
+      "id": "checking-a-corner",
       "file": "req4.md",
-      "description": "Ethan (12-year-old white boy, red hair, freckles, shorter and wiry, eager expression) using a jack plane on a board clamped in a woodworking front vise on a sturdy workbench. Thin wood shavings are curling away from the plane as he pushes it forward. He is wearing a clean tan Scout uniform shirt and safety glasses. Natural workshop lighting from a window. His posture shows proper planing technique.",
-      "width": 800,
-      "height": 447,
-      "v": "7be7cfca"
-    },
-    {
-      "id": "scout-assembling-project",
-      "file": "req4.md",
-      "description": "Sofia (15-year-old Latina girl, medium build, long dark hair in a braid, calm and focused demeanor) carefully assembling a small wooden shelf project on a workbench. She is using a combination square to check that the corner joint is at exactly 90 degrees. A bottle of wood glue, a small claw hammer, and two bar clamps are nearby. She wears a clean tan Scout uniform shirt and safety glasses. Warm workshop lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "c7264345"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A try square set inside the corner of two boards. In a square corner the blade touches the upright board all the way up. In a corner that is not square, a gap opens between the blade and the board",
+      "value": "Shows what to look for when you check for square before the glue sets",
+      "width": 1200,
+      "height": 730,
+      "v": "a3693189"
     },
     {
       "id": "working-drawings-desk",
@@ -155,20 +130,26 @@
       "v": "887f937c"
     },
     {
-      "id": "coping-saw-curved-cut",
+      "id": "coping-saw-waste-side",
       "file": "req6.md",
-      "description": "Close-up of Kai's hands (16-year-old Pacific Islander/mixed-race boy, broad-shouldered) using a coping saw to cut a curved decorative line in a piece of light-colored wood clamped in a bench vise. The thin saw blade follows a pencil line along a gentle S-curve. Small wood shavings and dust fall below the cut. He wears safety glasses. Warm workshop lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "5d7024b3"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A board held upright in a vise with a curved pencil line. The saw cut runs beside the line in the shaded waste, and the blade is partway along",
+      "value": "Shows which side of the line to saw on",
+      "width": 1200,
+      "height": 830,
+      "v": "6ff2a76d"
     },
     {
-      "id": "mortise-tenon-joint",
+      "id": "mortise-and-tenon-parts",
       "file": "req6.md",
-      "description": "A beautifully fitted mortise and tenon joint in light-colored white oak, partially assembled to show the rectangular tenon projecting from one piece and the matching rectangular mortise hole in the other piece. The joint is ready to be pushed together. The surfaces are clean and precise with sharp edges. Shot on a clean workbench with shallow depth of field and warm lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "d703296d"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A mortise and tenon joint pulled apart. The tenon on the end of one piece lines up with a mortise of the same size in the other. An end view shades the shoulder, the flat face around the tenon",
+      "value": "Names the parts and shows that the two sizes match",
+      "width": 1450,
+      "height": 820,
+      "v": "7c58425a"
     },
     {
       "id": "wooden-toy-cars",

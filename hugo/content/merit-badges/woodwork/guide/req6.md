@@ -70,7 +70,7 @@ Mark your bevel angle with a sliding bevel gauge before cutting. Set the gauge t
 - A small shelf with an arched front rail
 - A bread board with curved handles cut into the ends
 
-{{< drg/image src="images/coping-saw-curved-cut.avif" alt="Close-up of hands using a coping saw to cut a curved line in a piece of light-colored wood clamped in a bench vise, with the thin blade following a pencil line, wood shavings below" >}}
+{{< drg/image src="images/coping-saw-waste-side.avif" alt="A board held upright in a vise with a curved pencil line. The saw cut runs beside the line in the shaded waste, and the blade is partway along" caption="Saw in the waste, close beside the line. Then smooth the edge back to the line." >}}
 
 ---
 
@@ -114,7 +114,7 @@ Mortise and tenon joints have been found in ancient Egyptian furniture dating ba
 - A box with dowel-joined corners
 - A wall-mounted coat rack with doweled hooks
 
-{{< drg/image src="images/mortise-tenon-joint.avif" alt="A beautifully fitted mortise and tenon joint in light oak, partially assembled to show the rectangular tenon projecting from one piece and the matching mortise in another, on a clean workbench" >}}
+{{< drg/image src="images/mortise-and-tenon-parts.avif" alt="A mortise and tenon joint pulled apart. The tenon on the end of one piece lines up with a mortise of the same size in the other. An end view shades the shoulder, the flat face around the tenon" caption="Dashed lines show where the tenon goes in. The shoulder stops against the other piece." >}}
 
 ---
 

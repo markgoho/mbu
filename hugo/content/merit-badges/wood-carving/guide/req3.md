@@ -86,7 +86,7 @@ Sharpening is not random rubbing. You are shaping two bevels so they meet in a c
 - **Test safely**: Look for a clean slicing feel on soft wood—never test by touching the edge directly.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/sharpening-knife-on-stone.avif" alt="Carving knife held at a steady bevel angle on a sharpening stone with arrows showing controlled stroke direction" >}}
+{{< drg/image src="images/knife-bevel-on-stone.avif" alt="Three views of a knife blade on a stone, looking along the blade. Correct: the bevel lies flat on the stone and the spine is raised. Too steep: only the edge touches. Too flat: the edge is off the stone" caption="You’re looking along the blade from its tip. Raise the spine until the bevel lies flat." >}}
 
 {{< drg/did-you-know >}}
 Many carving sessions include stropping before they include major sharpening. A few light passes on a strop can restore an edge before it becomes truly dull.

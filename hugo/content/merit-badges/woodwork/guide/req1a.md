@@ -46,7 +46,7 @@ Sawing, planing, and chiseling all send small chips and particles into the air. 
 - Always wear safety glasses or goggles — every time, no exceptions
 - Make sure bystanders are also wearing eye protection or standing at a safe distance
 
-{{< drg/image src="images/scout-safety-glasses-workshop.avif" alt="A Scout wearing clear safety glasses and a dust mask while working at a sturdy wooden workbench, with hand tools organized nearby" >}}
+{{< drg/image src="images/safety-glasses-before-work.avif" alt="Two Scouts at a workbench before any tool is picked up. One settles clear safety glasses into place with both hands, and the other already has a pair on" >}}
 
 ### Falling Objects
 
@@ -89,8 +89,6 @@ Fine sawdust is more than just messy — it can irritate your lungs and, with so
 {{< drg/tip >}}
 Before you start any project, take thirty seconds to scan your workspace. Is the floor clear? Are your tools laid out? Is your workpiece secure? This quick mental checklist can prevent most workshop accidents.
 {{< /drg/tip >}}
-
-{{< drg/image src="images/organized-tool-wall.avif" alt="A neatly organized pegboard wall in a woodworking workshop with hand saws, chisels, mallets, planes, and squares hanging in labeled positions, well-lit with natural light" >}}
 
 ## Anticipate, Prevent, Mitigate, Respond
 
