@@ -25,7 +25,17 @@ Before anything else, confirm three things with your counselor:
 That last part matters. This requirement does not give permission to keep an animal casually and then figure things out later.
 
 {{< drg/safety-first >}}
-Do not take an animal from the wild unless your counselor specifically approves the method and it is legal in your area. Wild capture can harm local populations and may put the animal in stressful or unsafe conditions.
+Do not take an animal from the wild unless your counselor specifically approves the method and it is legal in your area. Wild capture can harm local populations and may put the animal in stressful or unsafe conditions. Never use a venomous reptile for this requirement. Scouting America does not allow it.
+{{< /drg/safety-first >}}
+
+{{< drg/safety-first >}}
+Reptiles and amphibians can carry *Salmonella* even when they look healthy and clean. It can make people very sick.
+
+- Wash your hands with soap and water every time you touch the animal, its food, its water, or its home.
+- Keep the animal and its supplies out of the kitchen. Do not clean its tank or dishes in the kitchen sink.
+- Do not kiss it, hold it near your face, or eat or drink near it.
+- Do not let children under 5 touch it or its home. They can get very sick.
+- Do not buy a turtle with a shell shorter than 4 inches. Selling them as pets is against federal law.
 {{< /drg/safety-first >}}
 
 ## What You Need to Observe
@@ -91,7 +101,7 @@ The more specific your notes are, the easier it will be to explain the animal's 
 
 ## Finish Responsibly
 
-At the end of the study, the animal must remain with a responsible long-term owner or approved caretaker. That should be arranged before the project starts, not at the last minute.
+At the end of the study, the animal must remain with a responsible long-term owner or approved caretaker. That should be arranged before the project starts, not at the last minute. Never let a pet reptile or amphibian go in the wild. It can spread disease or harm native animals. If your animal was caught in the wild, ask your counselor and your state wildlife agency before you return it to the place where you caught it.
 
 {{< drg/be-prepared title="If the Animal Stops Eating or Acts Unusually" >}}
 - **Check the basics first**: temperature, humidity, water, and recent habitat changes.

@@ -37,6 +37,10 @@ Once the diopter is set, you generally do not need to adjust it again unless som
 After setting the diopter, make a mental note of the position (many diopter rings have +/- markings). If someone else uses your binoculars and changes the setting, you can reset it immediately without going through the whole process again.
 {{< /drg/tip >}}
 
+{{< drg/safety-first >}}
+Never point binoculars, a scope, or a monocular at or near the sun. Looking at the sun through them can injure your eyes in an instant. Take extra care when you follow a hawk or other bird across a bright sky. Keep the sun behind you.
+{{< /drg/safety-first >}}
+
 ### Step 3: Focus in the Field
 
 Once your diopter is set, focusing on a bird is simple: turn the center focus wheel until the image is sharp. With practice, you will be able to focus on a bird in under a second.

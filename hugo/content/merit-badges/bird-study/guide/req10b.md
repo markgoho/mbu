@@ -25,12 +25,12 @@ The **Whooping Crane** is the tallest bird in North America, standing nearly 5 f
 - Small population vulnerability — with so few individuals, every death matters. Storms, powerline collisions, and predators can all set back recovery.
 
 **What is being done:**
-- Captive breeding programs at the International Crane Foundation and Patuxent Wildlife Research Center.
+- Captive breeding programs at zoos and at centers such as the International Crane Foundation.
 - Winter habitat protection at Aransas National Wildlife Refuge in Texas.
 - Experimental reintroduction programs to establish new flocks.
 
-**What needs to happen for delisting:**
-- A self-sustaining wild population of at least 1,000 individuals across multiple flocks.
+**What needs to happen next:**
+- Enough breeding pairs in the wild for the crane to move from endangered to threatened. The federal recovery plan's main goal is 40 nesting pairs in the main flock and 25 pairs in each of two other flocks, held for 10 years. The plan sets no goal yet for taking the crane off the list.
 - Sufficient protected habitat along migration corridors and at breeding/wintering grounds.
 
 ### Red-cockaded Woodpecker (Threatened)

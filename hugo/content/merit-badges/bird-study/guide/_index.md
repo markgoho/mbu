@@ -86,7 +86,7 @@ Start by learning the songs of five common birds in your area. Once those sounds
 Competitive birding is a real thing. A "Big Day" is a race to identify as many species as possible in 24 hours. A "Big Year" stretches the challenge across an entire calendar year. These events inspire birders to explore new habitats and push their identification skills to the limit.
 
 {{< drg/did-you-know >}}
-The current Big Year record for North America is 840 species, set in 2023. That means someone identified more than two new bird species every single day for an entire year.
+Some Big Year birders have found more than 700 species in North America in one year. That is about two new species every day.
 {{< /drg/did-you-know >}}
 
 ---
