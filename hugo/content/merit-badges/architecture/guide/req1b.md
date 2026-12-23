@@ -74,7 +74,7 @@ Once you have picked your achievement, dig into the details. Here is a framework
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-When researching online, look for sources from architectural organizations, universities, museums, and educational sites. Wikipedia is a good starting point, but always check the references at the bottom of the article for more detailed and reliable sources.
+Get your parent or guardian's permission before you go online. The requirement asks for it. When researching online, look for sources from architectural organizations, universities, museums, and educational sites. Wikipedia is a good starting point, but always check the references at the bottom of the article for more detailed and reliable sources.
 {{< /drg/tip >}}
 
 {{< drg/external-link
@@ -100,8 +100,8 @@ Try organizing your presentation around three main points:
 {{< drg/be-prepared title="Making Your Research Come Alive" >}}
 Dry facts are hard to remember — stories stick. Find the human story behind your achievement.
 - **Who risked something?** The Eiffel Tower's designer bet his reputation on a structure most people hated.
-- **What went wrong?** The Sydney Opera House went wildly over budget and took 16 years to build instead of the planned 4.
-- **What surprised people?** The Crystal Palace was built from 300,000 panes of glass — a material no one thought could hold up a building.
+- **What went wrong?** The Sydney Opera House went wildly over budget and took 14 years to build instead of the planned 4.
+- **What surprised people?** The Crystal Palace was covered in about 300,000 panes of glass, held up by a thin iron frame.
 - A good story makes your counselor conversation memorable for both of you.
 {{< /drg/be-prepared >}}
 

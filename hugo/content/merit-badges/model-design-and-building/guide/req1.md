@@ -28,9 +28,11 @@ A hobby knife can slip. A razor saw can jump out of a cut. Sanding can send tiny
 
 The first rule is simple: use the right tool for the job. Do not force a dull knife to act like a sharp one. Do not use scissors where a saw or snips are needed. A tool used the wrong way makes more mistakes and causes more injuries.
 
-Set up your work so the material cannot slide around. Use a cutting mat, clamps, or a bench hook when needed. Keep your non-cutting hand out of the blade path. When possible, cut away from your body and make several light passes instead of one hard push. Light passes give you better control and reduce the chance that the blade will suddenly break through.
+Set up your work so the material cannot slide around. Use a cutting mat, clamps, or a bench hook when needed. Keep your non-cutting hand out of the blade path. Always cut away from your body and make several light passes instead of one hard push. Light passes give you better control and reduce the chance that the blade will suddenly break through.
 
-Protective equipment depends on the task. Safety glasses are a smart default any time you are cutting, drilling, sanding, snapping brittle material, or trimming wire. A dust mask or respirator may be needed if an adult has approved work that creates fine dust or fumes. Closed-toe shoes protect your feet from dropped tools and materials. Gloves are useful for some tasks, such as handling rough material, but they should not be worn around spinning tools unless the tool manual and supervising adult say they are safe there.
+Protective equipment depends on the task. Safety glasses are a smart default any time you are cutting, drilling, sanding, snapping brittle material, or trimming wire. Sand outdoors or with a fan pulling the dust away from you, and wear a dust mask. A dust mask does **not** stop fumes, so work that makes fumes needs fresh air or should not be done. Closed-toe shoes protect your feet from dropped tools and materials. Gloves are useful for some tasks, such as handling rough material, but never wear them around drills or other spinning tools. A glove can catch and pull your hand in. Tie back long hair and take off loose sleeves and jewelry too.
+
+Use power tools only with an adult watching closely. In Scouting, some are for adults only: circular saws, reciprocating saws, band saws, scroll saws, planers, and metal grinders. If your model needs one of those cuts, an adult makes it.
 
 Good housekeeping is part of personal safety too. A cluttered bench hides blades, tangles cords, and makes spills more likely. Put caps back on markers and glue bottles. Store knives with blades retracted or covered. Sweep up scraps before they become slipping hazards.
 
@@ -52,9 +54,11 @@ Start with file safety. Save your work often, name files clearly, and keep versi
 
 Next comes machine safety. Digital fabrication tools follow instructions exactly, even if the design is wrong. Before you print or cut, check scale, wall thickness, clearances, and material choice. Use preview tools to spot unsupported parts, collisions, or impossible cuts. Make sure the software settings match the real machine and material you are using.
 
-Digital tools also create physical hazards. A 3D printer has hot nozzles and heated beds. A laser cutter can start a fire if the material is wrong or the machine is left unattended. Moving gantries and belts can pinch fingers. Ventilation matters because some plastics, glues, and coatings release fumes when heated.
+Digital tools also create physical hazards. A 3D printer has hot nozzles and heated beds. Let hot parts cool before you touch them, and run a printer in a room with good airflow, with its cover closed if it has one. Printers that use liquid resin need more care: let a trained adult handle the resin, and never touch it before it is cured.
 
-Finally, practice responsible digital behavior. Use approved software, follow your maker space or school lab rules, and do not download random files just because they look useful. If you borrow a design element, understand its license and give credit when appropriate. For this badge, your main project must still be your own original design.
+A laser cutter can start a fire if the material is wrong or the machine is left unattended. A trained adult should run it, stay with it the whole time, and keep the lid closed while the beam is on. Never put vinyl or PVC in it, because those plastics give off poisonous gas. If you don't know what a plastic is, don't cut it. Moving gantries and belts can pinch fingers.
+
+Finally, practice responsible digital behavior. Get your parent or guardian's permission before you make an account or share a design online, and keep your full name, address, and school out of your files and posts. Use approved software, follow your maker space or school lab rules, and do not download random files just because they look useful. If you borrow a design element, understand its license and give credit when appropriate. For this badge, your main project must still be your own original design.
 
 {{< drg/be-prepared title="Before You Press Start" >}}
 When you are about to run a digital fabrication tool, pause and check these items:
@@ -72,13 +76,20 @@ When you are about to run a digital fabrication tool, pause and check these item
 
 Many modelmaking materials are useful because they dry fast, bond strongly, melt easily, or cut cleanly. Those same qualities can create hazards. Spray paint, solvent-based cement, resin, some cleaners, and certain plastics can be flammable, irritating, or unsafe to breathe.
 
-Read the label before you open the container. If a material says to use it outdoors or with strong ventilation, follow that instruction exactly. Keep flammable products away from open flames, heaters, sparks, and anything that gets hot. That includes soldering tools, heat guns, and even a laser cutter that is being used on the wrong material.
+Read the label before you open the container. If a material says to use it outdoors or with strong ventilation, follow that instruction exactly. Spray paint outdoors. Keep flammable products away from open flames, heaters, sparks, and anything that gets hot. That includes soldering tools, heat guns, and even a laser cutter that is being used on the wrong material.
 
 Only use the amount you need. Leaving a whole bottle open increases fumes and spill risk. Cap containers promptly and store them in their original containers so the safety information stays with them. Never mix chemicals unless the instructions specifically say it is safe.
 
-Protect your skin and eyes when required. Some adhesives bond skin almost instantly. Resins and hardeners can irritate skin or trigger allergic reactions. Paints and solvents can splash without warning. If hazardous materials get on your skin, in your eyes, or on your clothes, tell an adult immediately and follow the product instructions.
+Protect your skin and eyes. Wear goggles and nonlatex gloves with epoxy, resin, paint, and thinner. Some adhesives bond skin almost instantly. Resins and hardeners can irritate skin or trigger allergic reactions. Paints and solvents can splash without warning. If something goes wrong, tell an adult right away and act fast:
 
-Disposal matters too. Some scraps can go in ordinary trash, but liquids, resin waste, solvent-soaked rags, and used containers may need special handling. Ask before throwing them away.
+- **In the eyes:** rinse with gently running lukewarm water for 15 to 20 minutes.
+- **On the skin:** take off any clothing it touched and rinse the skin for at least 15 minutes.
+- **Breathed in:** get to fresh air.
+- **Fingers glued together:** don't pull them apart. Soak them in warm, soapy water and ease them loose.
+
+Then call Poison Control at 1-800-222-1222. Call 911 if the person collapses, has a seizure, has trouble breathing, or can't be woken.
+
+Disposal matters too. Some scraps can go in ordinary trash, but liquids, resin waste, solvent-soaked rags, and used containers may need special handling. Ask before throwing them away. Rags wet with oil-based stain or paint can heat up and catch fire by themselves if they are left in a pile. Have an adult spread them out flat outdoors to dry, away from buildings.
 
 {{< drg/did-you-know >}}
 A laser cutter can safely cut some materials, but cutting the wrong plastic can release dangerous gases and damage the machine. In many labs, material choice is a safety decision, not just a design decision.

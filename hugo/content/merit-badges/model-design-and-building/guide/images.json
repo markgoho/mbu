@@ -58,17 +58,6 @@
       "v": "b3a847a0"
     },
     {
-      "id": "passenger-vehicle-scale-model",
-      "file": "req4e.md",
-      "style": "annotated-photo",
-      "verb_family": "create",
-      "description": "A clean scaled passenger vehicle model displayed beside matching side, front, rear, and top-view drawings on a drafting table. Three short labels only: measured views, scaled drawing, final model. Bright studio setting with no extra text.",
-      "value": "Shows how multi-view measurements turn into a scaled vehicle model, a visual connection that is difficult to explain fully in text",
-      "width": 800,
-      "height": 447,
-      "v": "11568fac"
-    },
-    {
       "id": "fantasy-spacecraft-concept-sheet",
       "file": "req5.md",
       "style": "diagram",
