@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/scuba-diving/guide/req6/"
-prev_title: "Req 6 — Careers Below the Surface"
+prev_title: "Careers Below the Surface"
 next: "/merit-badges/scuba-diving/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

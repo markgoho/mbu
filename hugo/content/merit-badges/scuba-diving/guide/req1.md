@@ -27,17 +27,21 @@ Scuba first aid is about two things at once: **recognizing what kind of problem 
 
 ### Cold, heat, and hydration problems
 
-**Hypothermia** can happen faster than new divers expect because water pulls heat away from the body much faster than air. A diver may start by shivering, fumbling with gear, or speaking unclearly. The right first-aid response is to end the dive, get the diver dry, remove wet exposure clothing if possible, protect them from wind, and begin gradual warming.
+**Hypothermia** can happen faster than new divers expect because water pulls heat away from the body much faster than air. A diver may start by shivering, fumbling with gear, or speaking unclearly. The right first-aid response is to end the dive, get the diver dry, remove wet exposure clothing if possible, protect them from wind, and begin gradual warming. Give small sips of a warm drink with no caffeine only if they are alert and can swallow. Call 911 if they are confused or drowsy, stop shivering while still cold, or pass out.
 
-At the other extreme, divers can overheat before they even enter the water. Hauling gear, standing in the sun, and wearing a thick wetsuit on deck or on shore can lead to heat exhaustion, dehydration, and poor decisions. Warning signs include headache, dizziness, nausea, weakness, or unusually heavy sweating. Move the diver to shade, cool them, loosen gear, and help them rehydrate if they are awake and able to drink.
+At the other extreme, divers can overheat before they even enter the water. Hauling gear, standing in the sun, and wearing a thick wetsuit on deck or on shore can lead to heat exhaustion, dehydration, and poor decisions. Warning signs include headache, dizziness, nausea, weakness, or unusually heavy sweating. Move the diver to shade, take off the wetsuit, lay them down, and cool them with wet cloths and a fan. Give sips of water or a sports drink. Call 911 and stop giving drinks if they vomit, become confused, or do not improve.
+
+**Heatstroke** is an emergency. The key signs are confusion, strange behavior, or passing out in the heat, even if the diver is still sweating. Call 911, cool the diver as fast as you can with cold water, wet towels, or ice packs, and do not give them anything to drink.
 
 ### Breathing and pressure problems
 
-**Hyperventilation** means breathing too fast or too shallow. Anxiety can trigger it before a dive or on the surface. A diver may feel lightheaded, panicky, or tingly. Help them stop the activity, get into a calm position, and slow their breathing. A diver who cannot settle down should not continue with the dive.
+**Hyperventilation** means breathing too fast or too deeply. Anxiety can trigger it before a dive or on the surface. A diver may feel lightheaded, panicky, or tingly. Help them stop the activity, get into a calm position, and slow their breathing. A diver who cannot settle down should not continue with the dive.
 
-**Squeezes** happen when pressure changes are not equalized. The most common places are the ears, sinuses, and mask area. Pain is an early warning sign, not something to “push through.” A diver with squeeze symptoms should stop descending. If symptoms continue after the dive, they need medical evaluation.
+**Squeezes** happen when pressure changes are not equalized. The most common places are the ears, sinuses, and mask area. Pain is an early warning sign, not something to “push through.” A diver with squeeze symptoms should stop descending and end the dive. Never force your ears to clear, and never dive with a cold, allergies, or stuffy nose. If symptoms continue after the dive, they need medical evaluation.
 
-**Decompression illness** happens when dissolved gases form bubbles in the body after a dive. Signs can include joint pain, unusual tiredness, skin changes, numbness, confusion, or trouble breathing. That is not a “wait and see” problem. Keep the diver at rest, activate emergency help, give oxygen if trained personnel and equipment are available, and follow emergency guidance.
+**Decompression illness** is two problems with the same first aid. **Decompression sickness** happens when dissolved nitrogen forms bubbles in the body, often after a dive that was too deep, too long, or ended with a fast ascent. A **lung overexpansion injury** happens when a diver holds their breath while going up and the air in the lungs expands. Signs can include joint pain, unusual tiredness, skin changes, numbness, confusion, or trouble breathing. That is not a “wait and see” problem. Call 911 and get the diver to a hospital, even if they start to feel better. Watch their airway, breathing, and circulation. A trained person should give oxygen, as close to 100 percent as possible. The Divers Alert Network (DAN) emergency line, **919-684-9111**, can help find the right care, such as a recompression chamber. Do not take the diver back underwater.
+
+To prevent it, never hold your breath on scuba. Come up slowly, never faster than your training or dive computer allows. Make your safety stop, stay within your depth and time limits, and ask your instructor how long to wait before you fly. The pamphlet says to stop diving up to 18 hours before a flight.
 
 **Nitrogen narcosis** affects thinking and judgment at depth. A diver may act overconfident, slow, silly, or confused. The fix is not arguing underwater. It is ascending in a controlled way with the buddy and instructor or dive leader following training and the plan.
 
@@ -51,13 +55,21 @@ At the other extreme, divers can overheat before they even enter the water. Haul
 
 ### Fatigue, overexertion, and motion sickness
 
-Tired divers make bad choices. **Fatigue** can come from travel, poor sleep, dehydration, or several dives in a short period. **Overexertion** can happen while swimming against current, climbing a boat ladder in full gear, or struggling at the surface. First aid starts by stopping the work, helping the diver rest, breathing calmly, and getting out of the environment that is causing the stress.
+Tired divers make bad choices. **Fatigue** can come from travel, poor sleep, dehydration, or several dives in a short period. **Overexertion** can happen while swimming against current, climbing a boat ladder in full gear, or struggling at the surface. At the surface, make yourself float first, dropping your weights if you need to. Then stop moving, rest, and signal for help. Underwater, stop all activity, breathe deeply, and rest, holding on to something solid if that helps.
 
-**Motion sickness** may start before the dive and can leave a diver weak and distracted. A diver who feels miserable on a rocking boat is more likely to rush gear checks or forget simple steps. That is a safety issue, not just an inconvenience.
+**Motion sickness** may start before the dive and can leave a diver weak and distracted. A diver who feels miserable on a rocking boat is more likely to rush gear checks or forget simple steps. That is a safety issue, not just an inconvenience. To prevent it, avoid greasy food, and ask a doctor or pharmacist about medicine before the trip. On board, stay in fresh air near the center of the boat, away from the engine exhaust, and watch the horizon. A diver who gets sick should go to the downwind side with a buddy and be careful at the rail.
 
 ### Aquatic life injuries and minor wounds
 
-Most aquatic life injuries happen because someone touched, grabbed, stepped on, or crowded an animal. Good prevention starts with distance and buoyancy control. For stings, bites, or punctures, get the diver out of the water safely, rinse and protect the wound as appropriate, and seek medical help when symptoms are serious, unusual, or worsening.
+Most aquatic life injuries happen because someone touched, grabbed, stepped on, or crowded an animal. Good prevention starts with distance and buoyancy control. For stings and punctures:
+
+1. Get the diver out of the water, and check airway, breathing, and circulation.
+2. Control bleeding. Take out loose spines or stingers with tweezers, never with bare fingers. Leave a deep spine in place for a doctor.
+3. Soak the area in water as hot as the diver can stand without scalding, for 30 to 90 minutes.
+4. Rinse, dry, and cover the wound.
+5. Get medical care for a deep wound, a bad sting, or pain that does not stop.
+
+Trouble breathing, a swollen face or throat, or faintness can mean a severe allergic reaction. Use the diver's epinephrine auto-injector and call 911.
 
 Cuts and scrapes may sound minor, but salt water, boat decks, coral, and equipment edges can turn a small wound into a bigger problem. Clean the area, control bleeding, protect the wound, and watch for infection.
 
@@ -85,7 +97,7 @@ A diver can have a breathing emergency on a boat, dock, beach, or pool deck. Tha
 
 ### When CPR is used
 
-CPR is for a person who is **unresponsive** and **not breathing normally**. Depending on your training, you may also hear this described as a person who shows no signs of life. You do not start CPR on someone who is talking, coughing, or breathing normally, even if they are scared or weak.
+CPR is for a person who is **unresponsive** and **not breathing normally**. Gasping is not normal breathing. You do not start CPR on someone who is talking, coughing, or breathing normally, even if they are scared or weak.
 
 Recognizing the situation means slowing down and checking the basics:
 
@@ -107,7 +119,9 @@ When you demonstrate CPR on a training device, your counselor is looking for cal
 - recognize the emergency
 - call for help or direct someone else to do it
 - position your hands correctly
-- give steady compressions with proper depth and rhythm according to your training
+- push at least 2 inches deep in the center of the chest, 100 to 120 times a minute
+- give 2 rescue breaths after every 30 compressions, which matter most when someone nearly drowned
+- use an AED as soon as one arrives
 - use the training device the way you were taught
 
 You do not need to guess at technique. Use the exact method your instructor or counselor approved in training.
