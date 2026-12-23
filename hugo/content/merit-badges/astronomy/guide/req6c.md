@@ -45,14 +45,14 @@ This balance is not a coincidence — it is a natural outcome of the laws of phy
 
 There is one more concept that ties this together: **inertia**. Inertia is the tendency of a moving object to keep moving in a straight line at a constant speed unless a force acts on it. This is Newton's First Law of Motion.
 
-The Moon's inertia keeps it moving forward in a straight line. Gravity constantly bends that straight-line path into a curve. The combination of straight-line inertia and the curved pull of gravity produces the Moon's elliptical orbit.
+The Moon's inertia keeps it moving forward in a straight line. Gravity constantly bends that straight-line path into a curve. The combination of straight-line inertia and the inward pull of gravity produces the Moon's elliptical orbit.
 
 ### The Orbit Is Not a Perfect Circle
 
 The Moon's orbit is actually an **ellipse** (a slightly squished circle). At its closest point to Earth (**perigee**), the Moon is about 226,000 miles away. At its farthest point (**apogee**), it is about 252,000 miles away. This difference in distance is why the Moon appears slightly larger and brighter at perigee (sometimes called a "supermoon" in the media) and slightly smaller at apogee.
 
 {{< drg/tip >}}
-A great way to explain the Moon's orbit to your counselor is to use a ball on a string. If you swing the ball in a circle, the string provides the inward force (like gravity), while the ball's speed keeps it moving outward. If you let go of the string, the ball flies off in a straight line — just like the Moon would if gravity suddenly stopped.
+A great way to explain the Moon's orbit to your counselor is to use a ball on a string. If you swing the ball in a circle, the string provides the inward force (like gravity), while the ball's speed keeps it moving straight ahead. If you let go of the string, the ball flies off in a straight line — just like the Moon would if gravity suddenly stopped.
 {{< /drg/tip >}}
 
 ### Summary of Factors

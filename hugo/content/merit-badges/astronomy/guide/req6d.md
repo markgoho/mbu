@@ -15,7 +15,7 @@ Understanding the geometry of the Sun, Earth, and Moon is the key to understandi
 
 ### The Moon's Phases
 
-The Moon takes about 29.5 days to orbit Earth (this is called a **synodic period** or lunar month). As it orbits, the angle between the Sun, Earth, and Moon changes, and we see different amounts of the Moon's sunlit half. Here are the four primary phases:
+The Moon takes about 29.5 days to go through all of its phases (this is called a **synodic period** or lunar month). As it orbits, the angle between the Sun, Earth, and Moon changes, and we see different amounts of the Moon's sunlit half. Here are the four primary phases:
 
 **New Moon** — The Moon is between Earth and the Sun (Sun → Moon → Earth). The sunlit side faces away from us, so the Moon is invisible or nearly invisible. The Moon rises and sets with the Sun, so it is in the daytime sky and cannot be seen at night.
 
@@ -33,7 +33,7 @@ Between these four phases are the transitional phases: **waxing crescent** (betw
 
 ### Why We Do Not Get Eclipses Every Month
 
-If the Moon orbits Earth every 29.5 days, you might wonder: why do we not get a solar eclipse every new Moon and a lunar eclipse every full Moon? The answer is that the Moon's orbit is tilted about 5 degrees relative to Earth's orbit around the Sun. Most months, the Moon passes slightly above or below the Sun (at new Moon) or slightly above or below Earth's shadow (at full Moon).
+If the Moon passes between Earth and the Sun every 29.5 days, you might wonder: why do we not get a solar eclipse every new Moon and a lunar eclipse every full Moon? The answer is that the Moon's orbit is tilted about 5 degrees relative to Earth's orbit around the Sun. Most months, the Moon passes slightly above or below the Sun (at new Moon) or slightly above or below Earth's shadow (at full Moon).
 
 Eclipses only happen when the Moon crosses the plane of Earth's orbit (at points called **nodes**) at exactly the time of new Moon or full Moon. This alignment happens two to five times per year.
 

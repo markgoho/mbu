@@ -21,13 +21,13 @@ These are the planets you can see without any telescope or binoculars:
 
 **Venus** — The brightest planet and the third-brightest object in the sky (after the Sun and Moon). Venus is often called the "Morning Star" or "Evening Star" because it appears in the east before sunrise or in the west after sunset. It is unmistakable — far brighter than any star.
 
-**Mars** — Recognizable by its reddish-orange color, caused by iron oxide (rust) on its surface. Mars varies dramatically in brightness depending on where it is in its orbit relative to Earth. At its closest approach (called "opposition"), it can be almost as bright as Jupiter.
+**Mars** — Recognizable by its reddish-orange color, caused by iron oxide (rust) on its surface. Mars varies dramatically in brightness depending on where it is in its orbit relative to Earth. At its closest approach (called "opposition"), it can outshine Jupiter for a few weeks.
 
-**Jupiter** — The largest planet in the solar system and the second-brightest planet after Venus. Jupiter appears as a steady, brilliant white point of light. Through binoculars, you can see its four largest moons.
+**Jupiter** — The largest planet in the solar system and usually the second-brightest planet after Venus. Jupiter appears as a steady, brilliant white point of light. Through binoculars, you can see its four largest moons.
 
-**Saturn** — The farthest visible planet and the faintest of the five, but still brighter than most stars. Saturn has a warm, golden color. Through a telescope, its famous rings are visible.
+**Saturn** — The farthest visible planet and often the faintest of the five, but still brighter than most stars. Saturn has a warm, golden color. Through a telescope, its famous rings are visible.
 
-{{< drg/image src="images/venus-phases-from-earth.avif" alt="Five places of Venus on its orbit around the Sun and how it looks from Earth at each. 1, beyond the Sun: small and full. 2: gibbous. 3: half. 4, near Earth: a large crescent. 5, between Earth and the Sun: largest, and dark" caption="The Sun always lights half of Venus. What changes is how much of that half faces us, and how big Venus looks." >}}
+{{< drg/image src="images/venus-phases-from-earth.avif" alt="Five places of Venus on its orbit around the Sun and how it looks from Earth at each. 1, beyond the Sun: small and full. 2: gibbous. 3: half. 4, near Earth: a large crescent. 5, between Earth and the Sun: largest, and dark" caption="The Sun always lights half of Venus. What changes is how much of that half faces us, and how big Venus looks. At 1 and 5, Venus is too close to the Sun to look for safely." >}}
 
 ### Why Some Planets Show Phases
 

@@ -167,8 +167,8 @@ function zodiac(): Diagram {
     { bet: orange },
   );
   b += gem.svg + white(350, 694, "Gemini", 60);
-  b += white(gem.at("alp")[0] + 24, gem.at("alp")[1] + 6, "Castor", 46, "start");
-  b += white(gem.at("bet")[0] - 30, gem.at("bet")[1] + 60, "Pollux", 46);
+  b += white(gem.at("alp")[0] + 24, gem.at("alp")[1] - 12, "Castor", 46, "start");
+  b += white(gem.at("bet")[0] - 48, gem.at("bet")[1] + 60, "Pollux", 46);
   const sco = figure(
     SCORPIUS,
     ["bet del pi", "del sig alp tau eps mu zet eta the iot kap lam"],
@@ -501,6 +501,8 @@ function retrograde(): Diagram {
   b += rect(wall - 60, 90, 2, 1080, "#48597d");
   b += white(150, 320, "Earth", 50) + white(330, 230, "Mars", 50);
   b += white(1230, 60, "Mars in", 48) + white(1230, 114, "the sky", 48);
+  b += white(1274, seen[1]! + 15, "east", 46, "start");
+  b += white(1266, seen[3]! + 15, "west", 46, "end");
   // Columns keep the turn-back visible.
   const columns = [1190, 1230, 1270, 1310, 1350];
   let trail = "";
@@ -645,7 +647,7 @@ function telescopes(): Diagram {
   b += path_(`M250 ${y - 100} H300 M372 ${y - 100} H1100 V${y + 100} H250`, INK, 9);
   const flat = 336;
   const across = (s: number) => {
-    // The ray at (1070, y + 80s) heads for the focus 860 to the left.
+    // The ray at (1066, y + 80s) heads for the focus 860 to the left.
     const slope = (80 * s) / 860;
     // Mirror line: y' = x' about (flat, y).
     const dx = (y + slope * (flat - 210) - y) / (1 - slope);
@@ -654,9 +656,9 @@ function telescopes(): Diagram {
   for (const s of [-1, 1]) {
     const hit = across(s);
     const left = hit[0]! - 210;
-    b += ray([[60, y + s * 80], [1070, y + s * 80], hit, [flat, hit[1]! - left]]);
+    b += ray([[60, y + s * 80], [1066, y + s * 80], hit, [flat, hit[1]! - left]]);
   }
-  b += shape(`M1070 ${y - 92} Q1046 ${y} 1070 ${y + 92} H1090 V${y - 92} Z`, LENS);
+  b += shape(`M1062 ${y - 92} Q1094 ${y} 1062 ${y + 92} H1092 V${y - 92} Z`, LENS);
   b += `<path d="M${flat - 24} ${y - 24} L${flat + 24} ${y + 24}" stroke="${INK}" stroke-width="16"/><path d="M${flat - 22} ${y - 22} L${flat + 22} ${y + 22}" stroke="${LENS}" stroke-width="8"/>`;
   b += path_(`M300 ${y - 100} V${y - 128} M372 ${y - 100} V${y - 128}`, INK, 9);
   b += eyepiece(flat, y - 116, -90);
@@ -669,10 +671,10 @@ function telescopes(): Diagram {
   y = 1190;
   b += path_(`M330 ${y - 118} H800 V${y - 26} H880 M330 ${y + 118} H800 V${y + 26} H880`, INK, 9);
   for (const s of [-1, 1])
-    b += ray([[60, y + s * 90], [778, y + s * 90], [382, y + s * 30], [900, y]]);
+    b += ray([[60, y + s * 90], [762, y + s * 90], [372, y + s * 30], [900, y]]);
   b += shape(`M326 ${y - 116} h12 v232 h-12 Z`, LENS);
-  b += shape(`M782 ${y - 110} Q764 ${y - 66} 762 ${y - 24} H790 V${y - 110} Z`, LENS);
-  b += shape(`M782 ${y + 110} Q764 ${y + 66} 762 ${y + 24} H790 V${y + 110} Z`, LENS);
+  b += shape(`M756 ${y - 110} Q774 ${y - 66} 778 ${y - 24} H792 V${y - 110} Z`, LENS);
+  b += shape(`M756 ${y + 110} Q774 ${y + 66} 778 ${y + 24} H792 V${y + 110} Z`, LENS);
   b += shape(`M340 ${y - 38} H368 Q386 ${y} 368 ${y + 38} H340 Z`, LENS);
   b += eyepiece(880, y, 0);
   b += pointer(250, 1350, 330, y + 100) + label(40, 1386, "thin lens", 50, "start");

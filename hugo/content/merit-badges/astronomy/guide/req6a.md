@@ -35,9 +35,9 @@ Here are some of the most prominent maria you can identify and label on your ske
 
 ### The Bright Spots — Craters
 
-Craters are circular depressions created by the impact of asteroids and comets over billions of years. The Moon has no atmosphere to burn up incoming objects and no weather to erode craters, so impacts from billions of years ago still look fresh. Here are five prominent craters to identify:
+Craters are circular depressions created by the impact of asteroids and comets over billions of years. The Moon has no atmosphere to burn up incoming objects and no weather to erode craters, so impacts from billions of years ago can still be seen. Here are five prominent craters to identify:
 
-**Tycho** — Located in the Moon's southern highlands. It is relatively young (85 million years old) and has a dramatic system of bright rays — streaks of ejected material that radiate outward for hundreds of miles. Tycho's rays are especially visible during the full Moon.
+**Tycho** — Located in the Moon's southern highlands. It is relatively young (about 108 million years old) and has a dramatic system of bright rays — streaks of ejected material that radiate outward for hundreds of miles. Tycho's rays are especially visible during the full Moon.
 
 **Copernicus** — A large, prominent crater near the center of the Moon's visible face, on the southern edge of Mare Imbrium. It has terraced walls and a system of bright rays, though less extensive than Tycho's.
 

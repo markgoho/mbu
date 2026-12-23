@@ -33,7 +33,7 @@ Over the course of your week, you should notice two things:
 
 Because the Moon moves eastward in its orbit, it also rises about 50 minutes later each day. If you observe at the same time each night, the Moon will have risen 50 minutes later, which means it will be in a slightly different position.
 
-{{< drg/image src="images/moon-four-evenings.avif" alt="The Moon over a house and a tree at the same time on four evenings, facing west. It starts as a thin crescent low in the west and each night is higher, farther left and thicker, with the lit side toward the Sun below the horizon" caption="9 p.m. on June 6 to 9, 2027, in the central United States. The Moon is drawn much bigger than it looks. Your nights will differ, but the lit side always points toward the Sun." >}}
+{{< drg/image src="images/moon-four-evenings.avif" alt="The Moon over a house and a tree at the same time on four evenings, facing west. It starts as a thin crescent low in the west and each night is higher, farther left and thicker, with the lit side toward the Sun below the horizon" caption="9 p.m. on June 6 to 9, 2027, as seen near St. Louis. The Moon is drawn much bigger than it looks. Your nights will differ, but the lit side always points toward the Sun." >}}
 
 ### How to Make Your Sketches
 
@@ -67,7 +67,7 @@ If clouds block your view on one night, that is okay — just observe on the nex
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The Moon always shows the same face to Earth. This is called "tidal locking" — the Moon rotates on its axis at exactly the same rate it orbits Earth, so the same side always points toward us. The far side of the Moon was not seen by human eyes until 1959, when the Soviet Luna 3 spacecraft photographed it.
+The Moon always shows the same face to Earth. This is called "tidal locking" — the Moon rotates on its axis at exactly the same rate it orbits Earth, so the same side always points toward us. Nobody knew what the far side looked like until 1959, when the Soviet Luna 3 spacecraft photographed it. The Apollo 8 crew were the first people to see it themselves, in 1968.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link title="Moon Phase Calendar" url="https://www.timeanddate.com/moon/phases/" description="Interactive calendar showing Moon phases for any date and location, perfect for planning your observation week." >}}
