@@ -56,7 +56,7 @@ In an emergency stop, apply both brakes firmly and simultaneously. Shift your we
 - Practice in both dry and wet conditions — wet braking distances are much longer.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/emergency-stop-technique.avif" alt="Side view of a Scout demonstrating an emergency stop on a bicycle, weight shifted back, both brakes engaged" >}}
+{{< drg/image src="images/emergency-stop-position.avif" alt="A cyclist from the side in a hard stop, with hips moved back behind the saddle, arms reaching forward, pedals level and hands squeezing both brakes" >}}
 
 ### Riding in a Straight Line
 
@@ -106,6 +106,8 @@ On a bike with both front and rear gears, the front gears (chainrings) make big 
 ### Scanning
 
 Scanning means looking behind you while riding in a straight line. This is one of the hardest skills for new cyclists because turning your head tends to pull the handlebars and cause you to swerve.
+
+{{< drg/image src="images/cyclist-scanning-road.avif" alt="A Scout in a bright yellow jersey and a helmet looks over a shoulder while riding, with both hands on the handlebars" >}}
 
 {{< drg/checklist title="Scanning Technique" subtitle="Look behind without swerving" >}}
 - Keep a firm grip on the handlebars with your right hand and a light grip with your left.

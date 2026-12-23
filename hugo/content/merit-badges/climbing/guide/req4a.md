@@ -79,8 +79,6 @@ If you climb internationally or read older guidebooks, you may encounter other s
 
 For this merit badge, focus on the YDS and V-scale — they are the standard in North America.
 
-{{< drg/image src="images/yds-difficulty-comparison.avif" alt="Infographic showing the Yosemite Decimal System from Class 1 through 5.12 with illustrations of terrain and body position at each level" >}}
-
 {{< drg/external-link
     title="Mountain Project — Route Finder"
     url="https://www.mountainproject.com/"

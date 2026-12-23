@@ -24,8 +24,6 @@ The requirement mentions four key ideas: ride predictably, be conspicuous, think
 - Ride ready: Check your bike before you go: tires firm, brakes working, chain running smoothly, wheels held tight. Wear your helmet and carry the tools and supplies you need for this ride.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/cyclist-scanning-road.avif" alt="A Scout on a bicycle scanning the road ahead, hands near the brakes, wearing a bright jersey and helmet" >}}
-
 ### Common Cycling Hazards
 
 Understanding what can go wrong is the first step to making sure it doesn't. Here are the hazards you are most likely to encounter.
@@ -87,7 +85,7 @@ Your counselor wants you to think about hazards using four steps. Here is how th
 Studies show that wearing a properly fitted bicycle helmet reduces the risk of serious head injury by about 70%. That one piece of gear is the single most effective thing you can do to protect yourself while riding.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/intersection-awareness.avif" alt="Bird's-eye view illustration of a cyclist approaching an intersection, showing sight lines and potential hazard zones with turning cars" >}}
+{{< drg/image src="images/crossing-conflicts.avif" alt="A crossing from above. Your path goes straight ahead. Car 1 comes toward you and turns left across your path. Car 2 is beside you on your left and turns right across your path. Car 3 comes from the right and drives across your path" caption="Watch for three cars: 1, oncoming and turning left. 2, beside you and turning right (the right hook). 3, coming from the side street." >}}
 
 ### Explore More Resources
 
