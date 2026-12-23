@@ -33,7 +33,7 @@ Here are excellent examples of each color that you can find in the night sky:
 
 #### Red Stars
 
-**Betelgeuse** (in Orion) — A red supergiant at Orion's upper-left shoulder. Its reddish-orange color is easy to see with the naked eye. Betelgeuse is enormous — if placed at the center of our solar system, it would extend past the orbit of Jupiter. It is near the end of its life and will eventually explode as a supernova.
+**Betelgeuse** (in Orion) — A red supergiant at Orion's upper-left shoulder. Its reddish-orange color is easy to see with the naked eye. Betelgeuse is enormous — if placed at the center of our solar system, it would reach past the orbit of Mars. It is near the end of its life and will eventually explode as a supernova.
 
 **Antares** (in Scorpius) — The "heart of the Scorpion." Its name literally means "rival of Mars" (anti-Ares) because its red color resembles the Red Planet. Antares is another red supergiant, about 700 times the diameter of the Sun. Best seen in summer.
 
@@ -51,7 +51,7 @@ Here are excellent examples of each color that you can find in the night sky:
 
 **Capella** (in Auriga) — A brilliant golden-yellow star, the sixth-brightest in the night sky. It is actually a system of four stars, but the two dominant ones are both yellow giants similar in temperature to our Sun but much larger. Best seen in winter and spring.
 
-**Pollux** (in Gemini) — An orange-yellow giant star, the brighter of the two "twin" stars in Gemini. Its warm golden hue is easy to see. Best seen in winter.
+**Pollux** (in Gemini) — An orange giant star, the brighter of the two "twin" stars in Gemini. Compare it with Castor, the white twin beside it. Best seen in winter.
 
 **Alpha Centauri A** — The brightest component of the nearest star system to our Sun. It is a yellow star very similar to our Sun in temperature and color. However, it is only visible from the southern United States and points farther south.
 

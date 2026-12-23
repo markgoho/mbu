@@ -55,8 +55,8 @@ The Moon also follows the ecliptic closely, which is why the Moon, Sun, and plan
 
 Not all planets move at the same rate:
 
-- **Mercury** zips through the zodiac in about 3 months per orbit and changes position noticeably from week to week.
-- **Venus** takes about 7.5 months to cross the zodiac and is easy to track over weeks.
+- **Mercury** orbits the Sun in only 3 months, so it changes position noticeably from week to week. But from Earth it always looks close to the Sun, so it takes about a year to go once around the zodiac, as the Sun does.
+- **Venus** also stays near the Sun in our sky and takes about a year, on average, to go around the zodiac. It is easy to track over weeks.
 - **Mars** completes the zodiac in about 2 years and moves noticeably from month to month.
 - **Jupiter** takes about 12 years, moving roughly one constellation per year.
 - **Saturn** takes about 29 years, creeping through the zodiac so slowly that it takes 2–3 years to cross a single constellation.

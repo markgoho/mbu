@@ -67,7 +67,7 @@ The Sun also affects Earth's technology, especially during periods of high solar
 - **Aurora** — When charged particles from the Sun interact with Earth's magnetic field, they produce the Northern Lights (Aurora Borealis) and Southern Lights (Aurora Australis) — beautiful curtains of colored light in the polar skies. During strong solar storms, aurorae can be visible from much lower latitudes.
 
 {{< drg/tip >}}
-NASA's Space Weather Prediction Center (spaceweather.gov) tracks solar activity in real time. Check it before your observation sessions — a solar storm might mean aurora watching is possible from your location.
+NOAA's Space Weather Prediction Center (spaceweather.gov) tracks solar activity in real time. Check it before your observation sessions — a solar storm might mean aurora watching is possible from your location.
 {{< /drg/tip >}}
 
 {{< drg/external-link title="What Is the Sun Made Of?" url="https://youtu.be/LuT7RF8gWFA" description="Video explaining the Sun's composition and the nuclear fusion process that powers it." >}}

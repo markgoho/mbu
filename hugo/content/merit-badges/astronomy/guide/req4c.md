@@ -17,7 +17,7 @@ This requirement gets you doing real observational astronomy — recording what 
 
 Before you start sketching, it helps to understand what you are about to observe. The stars appear to move across the sky because Earth is rotating on its axis. We complete one full rotation every 24 hours, so the sky appears to spin at a rate of about 15 degrees per hour (360 degrees ÷ 24 hours).
 
-There is one star that barely moves at all — **Polaris, the North Star**. Polaris sits almost exactly above Earth's North Pole, so as Earth spins, Polaris stays nearly fixed while everything else appears to circle around it. That is what makes the Big Dipper and Cassiopeia perfect subjects for this activity — they circle Polaris and never set below the horizon from most of the United States.
+There is one star that barely moves at all — **Polaris, the North Star**. Polaris sits almost exactly above Earth's North Pole, so as Earth spins, Polaris stays nearly fixed while everything else appears to circle around it. That is what makes the Big Dipper and Cassiopeia perfect subjects for this activity — they circle Polaris all night. North of about 41° latitude (roughly New York City), the whole Big Dipper never sets. Farther south, part of it dips below the horizon for some of the night. Cassiopeia stays up all night from about 34° north.
 
 ### Finding Your Subjects
 
