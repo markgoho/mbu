@@ -32,7 +32,7 @@ Think of semaphore flags like the keys on a keyboard—the keyboard key has a le
 
 ## Nautical (Signal) Flags
 
-Nautical flags—also called the International Code of Signals—are a set of **40 distinct flags** (26 letter flags, 10 numeral pennants, and 4 substitute flags) where each flag has a **fixed, pre-agreed meaning**. Certain combinations of two or three flags form standardized messages that any vessel can look up in the International Code of Signals book.
+Nautical flags—also called the International Code of Signals—are a set of **40 distinct flags** (26 letter flags, 10 numeral pennants, 3 substitutes, and the code pennant) where each flag has a **fixed, pre-agreed meaning**. Certain combinations of two or three flags form standardized messages that any vessel can look up in the International Code of Signals book.
 
 **Key characteristics of nautical flags:**
 - Each flag has its own specific design, color pattern, and meaning
@@ -67,8 +67,8 @@ Nautical flags are also used in weather warning systems at ports and marinas:
 |---------|---------|
 | Small-craft advisory pennant | Winds 18–33 knots expected |
 | Gale warning (two pennants) | Winds 34–47 knots expected |
-| Storm warning (square red flag) | Winds 48–63 knots expected |
-| Hurricane warning (two square red flags) | Winds 64+ knots expected |
+| Storm warning (square red flag with a black center) | Winds 48–63 knots expected |
+| Hurricane warning (two square red flags with black centers) | Winds 64+ knots expected |
 
 ## The Core Difference
 
@@ -79,7 +79,7 @@ Nautical flags are also used in weather warning systems at ports and marinas:
 | Who must be present | Two trained people, both know the alphabet | Any vessel with the code book can decode |
 | Primary use | Real-time message spelling | Pre-coded messages, status, and warnings |
 
-{{< drg/image src="images/semaphore-vs-nautical-flags.avif" alt="Split comparison showing a person signaling with semaphore flags on one side and nautical flags hoisted on a ship mast on the other" >}}
+{{< drg/image src="images/semaphore-and-signal-flag.avif" alt="Left: a person holds two red and yellow flags low, one on each side, which spells N in semaphore. Right: the blue and white checked N signal flag on a mast, which means N or No" caption="The same letter in both systems. Semaphore flags all look alike; each signal flag has its own pattern." >}}
 
 {{< drg/tip >}}
 When your counselor asks for the difference, focus on the core: semaphore is a motion-based spelling system where the flag is just a visual aid, while nautical flags are a standing-message system where each flag design carries its own meaning.

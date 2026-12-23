@@ -31,15 +31,17 @@ It is also used in Scouting as a foundational communication skill—learning sem
 
 ## How Semaphore Is Used
 
-The sender holds a flag (or colored cloth, or even bare arms in a pinch) in each hand and moves both arms to the position for each letter. Letters are sent one at a time, with a brief "interval" or "rest" position (arms pointing straight down) between letters or between words.
+The sender holds a flag (or colored cloth, or even bare arms in a pinch) in each hand and moves both arms to the position for each letter. Letters are sent one at a time, with a short pause on each one. Between words, or between two of the same letter, the sender makes the "interval" or "rest" signal: both flags down in front, with the poles crossed.
 
 **Standard control signals include:**
 
 | Signal | Meaning |
 |--------|---------|
-| Arms straight down (rest) | Interval / letter space |
-| Both arms raised at 45° outward | Attention — "ready to receive" |
-| IMI (I-M-I sequence) | Repeat ("say again") |
+| Both flags waved up and down again and again | Attention |
+| C | Ready to receive; also, word received |
+| Flags down in front, poles crossed (rest) | End of a word, or space between double letters |
+| IMI (I-M-I sequence) | I missed the last word; send it again |
+| Eight E's | Mistake; I will start the word again |
 | AR | End of message |
 | R | Received / Roger |
 
