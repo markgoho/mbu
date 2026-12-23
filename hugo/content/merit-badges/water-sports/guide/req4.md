@@ -23,7 +23,7 @@ The Water Sports merit badge pamphlet explains that every ski boat should have a
 - **Slower**: Thumbs down or another agreed signal asking the driver to reduce speed.
 - **Turns**: Circle one raised finger, then point the way you want to go.
 - **Back to dock**: Pat your head or use the crew's agreed signal to end the run and return.
-- **Cut motor**: Signal clearly when the engine needs to stop for safety during pickup or boarding.
+- **Cut motor**: Move a flat hand across your throat to tell the driver to stop the engine.
 - **Skier in water**: Hold one ski upright if possible so nearby boats can spot you more easily.
 {{< /drg/checklist >}}
 

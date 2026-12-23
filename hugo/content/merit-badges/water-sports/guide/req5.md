@@ -95,14 +95,15 @@ If an obstacle, unsafe line, or loss of control makes continuing a bad idea, rel
 In general, you want to:
 
 - let go early rather than late
+- tuck your chin, and keep your arms and legs close to your body
+- fall backward or to the side, not forward
 - avoid twisting against the pull of the rope
 - fall away from the obstacle if possible
-- keep arms and legs from reaching wildly for the water
 - stay calm once you surface and signal your condition
 
 ### Dropping the handle and coasting to a stop
 
-This skill shows that you can end the pull smoothly instead of collapsing the second tension disappears. When you release the handle, stay balanced over your feet or board, keep knees bent, and ride the glide until you slow naturally.
+This skill shows that you can end the pull smoothly instead of collapsing the second tension disappears. When you release the handle, crouch down slowly and spread your arms for balance as you sink into the water. Then give the skier-safe signal. Glide parallel to the shore, never straight at it, and stay far from docks and floats.
 
 {{< drg/safety-first >}}
 Trying to dodge an obstacle while holding the handle too long can pull you into a harder fall. If the safe choice is to release, release decisively and let the crew recover you.
