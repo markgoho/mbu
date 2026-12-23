@@ -11,13 +11,13 @@ next_title: "How Soap Works"
 
 {{< drg/requirement number="2a" />}}
 
-When you get a cut or scrape, one of the first things someone tells you is "wash it with soap and water" or "put some rubbing alcohol on it." But have you ever stopped to think about *why* those two substances are used? The answer comes down to chemistry.
+When you get a cut or scrape, one of the first things someone tells you is "wash it with soap and water" or "put some rubbing alcohol on it." But have you ever stopped to think about *why* those two substances are used? The answer comes down to chemistry. It also explains why first aid advice has changed.
 
 ### Why Soap?
 
 Soap is a **surfactant** — a molecule that has two ends with very different properties. One end is **hydrophilic** (water-loving) and the other is **hydrophobic** (water-fearing, but oil-loving). This dual nature is what makes soap so effective.
 
-When you wash a wound with soap and water:
+When you wash your skin with soap and water:
 
 1. The hydrophobic tails of soap molecules attach to dirt, oil, and bacteria on your skin.
 2. The hydrophilic heads stay dissolved in the water.
@@ -36,18 +36,23 @@ Isopropyl alcohol (rubbing alcohol) works differently from soap. Instead of remo
 Alcohol is also effective against many viruses for the same reason — it breaks apart the lipid (fat) envelope that surrounds many viral particles.
 
 However, alcohol has some limitations:
-- It can sting and irritate damaged skin tissue
+- It stings and damages the healthy cells that a wound needs to heal
 - It evaporates quickly, so its germ-killing action is brief
 - It is less effective against certain types of bacteria that have tough, protective outer coats (called spores)
+
+{{< drg/safety-first >}}
+Don't put rubbing alcohol or hydrogen peroxide on a cut or scrape. The merit badge pamphlet says that current first aid is to clean a minor wound gently with running water and cover it with a clean bandage. It also says not to put soap directly in the wound. Wash your own hands with soap before you start.
+{{< /drg/safety-first >}}
+
 
 ### Forming a Hypothesis
 
 This requirement asks you to think about *why* soap and alcohol are used and then discuss how you might *test* your ideas. In science, a testable idea is called a **hypothesis**. Here is how to think about it:
 
-1. **Observe** — Soap and alcohol are both used to clean wounds, but they work differently.
+1. **Observe** — People have long used both soap and alcohol on cuts and scrapes, but they work differently.
 2. **Ask a question** — "Does soap remove more germs than alcohol kills?"
 3. **Form a hypothesis** — "I think soap removes more bacteria because it physically lifts them away, while alcohol only kills bacteria it directly contacts."
-4. **Design a test** — You could swab a surface, apply soap to one area and alcohol to another, and then culture the swabs to see which has fewer bacteria remaining.
+4. **Design a test** — You could plan to clean one part of a countertop with soap and another part with alcohol, then compare how many germs are left on each. You only need to discuss the test. Don't grow germs at home, and never test on a real wound.
 
 {{< drg/tip >}}
 When discussing hypotheses with your counselor, don't worry about being "right." The point of science is to make a prediction and then test it. A disproven hypothesis is still good science — it tells you something new. Come to your meeting with at least two hypotheses and ideas for how you would test each one.

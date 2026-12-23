@@ -32,18 +32,18 @@ Chemicals are everywhere — in your food, medicine, cleaning products, and the 
 
 ### 2. Food and Drug Administration (FDA)
 
-**Founded:** 1906 (as the Bureau of Chemistry), reorganized as the FDA in 1930
+**Founded:** Its modern work began in 1906, in an Agriculture Department office called the Bureau of Chemistry. It has been called the FDA since 1930.
 
-**History:** In the early 1900s, there were no rules about what could go into food or medicine. Companies sold "patent medicines" containing alcohol, cocaine, and heroin — marketed as cures for everything from headaches to cancer. Upton Sinclair's novel *The Jungle* (1906) exposed horrific conditions in the meatpacking industry. Public outrage led to the Pure Food and Drug Act of 1906, which created the agency that would become the FDA.
+**History:** In the early 1900s, there were no rules about what could go into food or medicine. Companies sold "patent medicines" containing alcohol, cocaine, and heroin — marketed as cures for everything from headaches to cancer. Upton Sinclair's novel *The Jungle* (1906) exposed horrific conditions in the meatpacking industry. Public outrage helped lead to the Pure Food and Drug Act of 1906. The Bureau of Chemistry, which later became the FDA, had the job of enforcing it.
 
 **Responsibilities:**
-- Ensures the safety of food, drugs, medical devices, cosmetics, and dietary supplements
+- Regulates most food, drugs, medical devices, cosmetics, and dietary supplements. It does not approve cosmetics before they are sold.
 - Reviews and approves new medications before they can be sold
 - Monitors food additives and packaging materials for safety
 - Regulates the labeling of food and pharmaceutical products
 - Oversees blood supply safety and vaccine development
 
-**How it affects you:** Every medicine you have ever taken was reviewed by the FDA for safety and effectiveness. The ingredient list and nutrition facts on food labels exist because of FDA requirements. When you read about PPE and SDS documents in Requirements 1a–1b, you saw how chemicals are classified — the FDA does similar classification work for drugs and food additives.
+**How it affects you:** New prescription medicines must be reviewed by the FDA for safety and effectiveness before they are sold. The ingredient list and nutrition facts on food labels exist because of FDA requirements. When you read about PPE and SDS documents in Requirements 1a–1b, you saw how chemicals are classified — the FDA does similar classification work for drugs and food additives.
 
 {{< drg/did-you-know >}}
 The 1937 sulfanilamide disaster — in which a drug dissolved in a toxic solvent killed over 100 people, including many children — led directly to the 1938 Federal Food, Drug, and Cosmetic Act. This law, for the first time, required drug companies to prove their products were safe before selling them. Before that, there was no pre-market safety testing requirement at all.
@@ -76,7 +76,7 @@ While you only need three, here are additional agencies involved in chemical reg
 ### How These Agencies Work Together
 
 These agencies often collaborate:
-- When a new pesticide is developed, the **EPA** evaluates its environmental impact, the **FDA** may assess residues on food, and **OSHA** sets rules for workers who manufacture or apply it.
+- When a new pesticide is developed, the **EPA** evaluates its risks and sets limits for how much can stay on food, and it sets safety rules for the farmworkers who use it. The **FDA** checks food against those limits, and **OSHA** sets rules for the factory that makes it.
 - When a chemical spill occurs during transport, the **DOT** investigates the shipping violation, the **EPA** manages the environmental cleanup, and **OSHA** ensures the cleanup workers are protected.
 
 {{< drg/tip >}}
