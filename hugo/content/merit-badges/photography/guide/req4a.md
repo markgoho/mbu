@@ -40,7 +40,7 @@ Try to notice what each version emphasizes. Does one show more background clutte
 - Pick the two photos that show the contrast most clearly.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/angle-comparison-subject.avif" alt="Comparison of the same subject photographed from a high angle and a low angle to show how perspective changes the image" >}}
+{{< drg/image src="images/angle-comparison-subject.avif" alt="Comparison of the same subject photographed from a high angle and a low angle to show how perspective changes the image" caption="Neither angle is wrong. Each one tells a different story." >}}
 
 {{< drg/tip >}}
 If you only zoom in and out, you change framing but not perspective in the same way. For this requirement, physically move to a different spot so the relationship between subject and background changes.

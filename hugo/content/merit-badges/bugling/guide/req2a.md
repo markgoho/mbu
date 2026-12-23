@@ -33,13 +33,13 @@ A trumpet has three valves that open and close different lengths of tubing to ch
 
 The answer is your **embouchure** (pronounced "AHM-buh-shur") — the way you shape your lips, jaw, and facial muscles around the mouthpiece. By tightening your lips, you make the air column vibrate faster, producing a higher pitch. By relaxing them, the vibration slows and the pitch drops.
 
-A standard bugle in the key of B-flat can produce five distinct notes, called the **harmonic series**:
+A standard bugle in the key of B-flat plays its calls with five notes from the **harmonic series**:
 
-1. **B-flat (low)** — The fundamental tone. Deep and full.
-2. **B-flat (mid)** — One octave higher. The most common starting note for calls.
-3. **F** — A fifth above the mid B-flat. Bright and strong.
-4. **B-flat (high)** — Two octaves above the fundamental. Clear and ringing.
-5. **D (high)** — The highest note most buglers reach. Sharp and piercing.
+1. **Low B-flat** (written C) — The lowest note used in calls. Deep and full.
+2. **Low F** (written G) — A fifth above low B-flat. "Taps" starts on this note.
+3. **High B-flat** (written C) — One octave above low B-flat. Clear and ringing.
+4. **D** (written E) — A third above high B-flat. Bright and strong.
+5. **High F** (written G) — The highest note in standard calls. Sharp and piercing.
 
 These five notes are all you need to play every standard bugle call. "Taps," for example, uses just four of them.
 
@@ -66,7 +66,7 @@ The bugle is the ancestor of the entire brass wind instrument family. All brass 
 
 The trumpet is the bugle's closest relative. In fact, a trumpet is essentially a bugle with three valves added to give the player access to a full chromatic scale (every note) instead of just the harmonic series. If you can play bugle, you already have the foundation to play trumpet — and vice versa.
 
-{{< drg/image src="images/brass-family-comparison.avif" alt="Illustrated comparison of brass instruments arranged from smallest to largest: bugle, trumpet, flugelhorn, French horn, trombone, tuba, with labels" >}}
+{{< drg/image src="images/five-bugle-notes.avif" alt="Five notes on a treble staff: C, G, C, E and G, with the pitches a B-flat bugle sounds under them: B-flat, F, B-flat, D and F" caption="Bugle music is written in C. A B-flat bugle sounds one step lower." >}}
 
 {{< drg/video
     title="The Physics of Music — Playing Fire, Ice and Jelly Trumpets"

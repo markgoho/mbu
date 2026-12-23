@@ -55,7 +55,7 @@ Gravure is used for extremely long runs where speed and consistency matter, such
 
 Clues to look for: very consistent high-volume packaging and image reproduction designed for mass production.
 
-{{< drg/image src="images/printing-processes-comparison-grid.avif" alt="Side-by-side chart showing offset lithography, screen printing, digital printing, relief printing, and gravure with simple process visuals and example products" >}}
+{{< drg/image src="images/where-the-ink-sits.avif" alt="Cutaway of four printing surfaces: relief has ink on raised parts, gravure has ink in pits, offset has ink and water on a flat plate, and screen printing pushes ink through a mesh" caption="Digital printing is not shown because it needs no plate or screen." >}}
 
 {{< drg/did-you-know >}}
 Some printing presses are so fast that they can produce tens of thousands of impressions in an hour. At that speed, even a tiny setup mistake can waste a huge amount of paper and ink.

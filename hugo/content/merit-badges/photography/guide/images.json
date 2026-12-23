@@ -35,15 +35,15 @@
       "v": "d3225fb4"
     },
     {
-      "id": "animal-photo-eye-level",
+      "id": "dog-photo-at-eye-level",
       "file": "req5d.md",
-      "style": "annotated-photo",
+      "style": "photo",
       "verb_family": "show",
-      "description": "Annotated realistic outdoor scene showing a Scout in appropriate clean casual outdoor clothing crouched low to photograph a calm dog from the dog's eye level. Short callouts indicate low shooting height, focus on the eye, and extra space in front of the dog's gaze. Natural light, minimal horizontal labels only, no branding or logos.",
-      "value": "Shows the physical shooting position and framing choices that make animal photos feel more engaging, which text alone cannot teach as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "5d8e4077"
+      "description": "Maya lies on her stomach on short grass in a sunny park, holding a plain camera with both hands to her eye, photographing a calm golden retriever that lies on the grass about six feet away and looks to the side. The camera lens is at the same height as the dog's eyes. Side view shows both. The dog's owner, a teenage friend (Sofia), sits on the grass beside the dog holding a loose leash. Plain clothes with no patches, no logos, no text.",
+      "value": "Shows how low to get so the camera is level with an animal’s eyes",
+      "width": 1376,
+      "height": 768,
+      "v": "a7cf674b"
     },
     {
       "id": "depth-of-field-comparison",

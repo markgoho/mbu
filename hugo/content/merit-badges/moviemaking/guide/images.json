@@ -25,15 +25,15 @@
       "v": "4aa2d84f"
     },
     {
-      "id": "moviemaking-tripod-pan-framing",
+      "id": "pan-turns-on-the-tripod",
       "file": "req2c.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Three-panel instructional diagram for beginner camera technique. Panel one: stable tripod setup on level ground with locked legs and camera mounted. Panel two: top-down view of a camera smoothly panning across a stage from start frame to end frame using a curved motion arrow. Panel three: well-framed interview shot with proper headroom and looking room. Use only short labels: tripod, start, end, headroom, looking room.",
-      "value": "Combines tripod stability, pan path, and framing targets into one visual teaching aid — exact motion and spacing cues that text alone cannot show clearly",
-      "width": 800,
-      "height": 447,
-      "v": "1835a2f8"
+      "drawn": true,
+      "description": "Camera on a tripod seen from above, turning from a start view on the left to an end view on the right while the tripod stays in place",
+      "value": "Shows that a pan turns the camera and does not move it",
+      "width": 1340,
+      "height": 990,
+      "v": "e6bc238a"
     },
     {
       "id": "moviemaking-zoom-lens-parts",

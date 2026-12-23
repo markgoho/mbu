@@ -19,13 +19,15 @@
       "v": "e1592332"
     },
     {
-      "id": "brass-family-comparison",
+      "id": "five-bugle-notes",
       "file": "req2a.md",
-      "style": "illustrated",
-      "description": "An illustrated educational comparison of six brass instruments arranged from smallest to largest: bugle, trumpet, flugelhorn, French horn, trombone, and tuba. Each instrument is drawn with precise linework and labeled with its name. The bugle is highlighted or circled to show it as the starting point of the family. Clean educational illustration style with consistent coloring.",
-      "width": 800,
-      "height": 447,
-      "v": "624b1030"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Five notes on a treble staff: C, G, C, E and G, with the pitches a B-flat bugle sounds under them: B-flat, F, B-flat, D and F",
+      "value": "Shows the only five notes standard bugle calls use",
+      "width": 1420,
+      "height": 650,
+      "v": "f85d599d"
     },
     {
       "id": "bugle-practice-outdoors",

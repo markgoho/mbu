@@ -82,7 +82,7 @@ Use one of these fixes:
 - **Return home:** bring the melody toward the starting note or tonic to create closure.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-composing-on-staff-paper.avif" alt="A Scout writing a short melody on staff paper with measures, phrase shape, and ending marked" >}}
+{{< drg/image src="images/four-measure-melody.avif" alt="Four measures of written music with the clef, time signature, bar line and ending labeled, and four beats marked under each measure" caption="Count the beats in every measure. Your own piece needs at least 12 measures." >}}
 
 {{< drg/external-link
     title="NAfME"

@@ -33,7 +33,7 @@ A halftone is the printer's trick for turning continuous tone into printable dot
 
 That is why a newspaper photo may look smooth from your chair but reveal a pattern of dots when you look closely. Halftones are a key bridge between original image data and the physical limits of printing.
 
-{{< drg/image src="images/line-continuous-halftone-comparison.avif" alt="Three-panel comparison showing line artwork, continuous tone photo shading, and halftone dots with a magnified inset" >}}
+{{< drg/image src="images/line-tone-halftone-ball.avif" alt="The same ball three ways: line art with only black and white, continuous tone with smooth grays, and halftone made of dots" caption="Step back from the halftone. The dots turn into gray." >}}
 
 {{< drg/did-you-know >}}
 A full-color printed image is often built from tiny dots of cyan, magenta, yellow, and black ink. From a normal viewing distance, your eyes blend those four colors into a much wider range.
@@ -67,7 +67,7 @@ The trade-off is that raster images depend on resolution. If you enlarge them to
 
 Vector images are built from points, lines, curves, and shapes described by math. A computer redraws them at whatever size you need. That makes them ideal for logos, lettering, diagrams, and line art.
 
-{{< drg/image src="images/vector-vs-raster-scaling-comparison.avif" alt="Side-by-side comparison showing a vector logo staying crisp when enlarged and a raster image becoming visibly pixelated" >}}
+{{< drg/image src="images/vector-and-raster-enlarged.avif" alt="A small star made larger two ways: the vector star keeps sharp edges and the raster star shows square pixels" caption="The pixels are much easier to see when the star gets bigger." >}}
 
 In graphic arts, many finished designs combine both systems. A flyer might include a vector logo, raster photos, and text arranged together in one layout file.
 
