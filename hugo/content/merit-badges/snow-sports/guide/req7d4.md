@@ -17,7 +17,7 @@ Snowshoes are durable but not indestructible. Proper care keeps them functional,
 ## After Each Use
 
 **Rinse and dry:**
-Shake off loose snow, then wipe down the frame, deck, and bindings. Let the snowshoes air dry completely before storing. Moisture left on metal frames can cause corrosion; moisture trapped in binding straps can cause cracking or mildew.
+Shake off loose snow, rinse off dirt and salt, then wipe down the frame, deck, and bindings. Let the snowshoes air dry completely before storing. Moisture left on metal frames can cause corrosion; moisture trapped in binding straps can cause cracking or mildew.
 
 **Inspect the bindings:**
 Check all straps and buckles for cracks, fraying, or worn ratchet teeth. A broken strap in the field is a significant problem — much easier to replace before the next outing.
@@ -33,7 +33,7 @@ Ice and packed snow can build up in crampon teeth over time. Brush or chip it ou
 
 ## Seasonal Storage
 
-**Clean thoroughly** before putting snowshoes away for the season.
+**Clean thoroughly** before putting snowshoes away for the season. Soak them in lukewarm water to remove dirt, salt, and oil, and dry them fully.
 
 **Store in a cool, dry location.** Avoid prolonged exposure to:
 - **UV light:** Breaks down nylon decks and plastic bindings over time.

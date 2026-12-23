@@ -24,7 +24,7 @@ Cross-country skiing gear is built around one defining feature: a **free heel**.
 
 ## Selecting Poles
 
-Nordic poles should reach from the ground to roughly your armpit for classic skiing, or to your chin/shoulder for skate skiing (skate requires slightly longer poles for the wider push angle).
+Nordic poles should reach from the ground to roughly your armpit for classic skiing, or to just above your upper lip for skate skiing.
 
 **Material:** Aluminum poles are durable and affordable. Carbon fiber poles are lighter and used by more serious skiers.
 

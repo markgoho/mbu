@@ -42,11 +42,11 @@ Ski patrol is the professional first-response team at most ski resorts. They car
 
 ### Steps to Report an Accident
 
-1. **Stay calm and assess safety.** Make sure you and the injured person are not in danger of being hit by other skiers. Mark the scene uphill with crossed skis or poles if you have them.
+1. **Stay calm and assess safety.** Make sure you and the injured person are not in danger of being hit by other skiers. Mark the scene at least 20 feet uphill with crossed skis, or with a snowboard laid bindings-down so it can't slide away.
 
-2. **Do not move a seriously injured person** unless they are in immediate danger. A fall hard enough to cause a loss of consciousness or spine injury requires ski patrol — not a well-meaning bystander.
+2. **Do not move a seriously injured person** unless they are in immediate danger. Don't take off their skis, board, boots, or helmet, because that could make the injury worse. A fall hard enough to cause a loss of consciousness or spine injury requires ski patrol — not a well-meaning bystander.
 
-3. **Send someone to get help — or go yourself.** At most resorts, ski patrol can be reached by:
+3. **Send someone to get help, and stay with the injured person.** If nobody is there to send, call ski patrol or 911. At most resorts, ski patrol can be reached by:
    - Flagging down a resort employee or lift operator (fastest at many resorts)
    - Calling the resort's ski patrol phone number (post it in your phone before you ski)
    - Dialing 911 in a true emergency — dispatchers can contact mountain rescue teams
@@ -60,10 +60,6 @@ Ski patrol is the professional first-response team at most ski resorts. They car
 5. **Stay with the injured person** (or leave a responsible person with them) until ski patrol arrives.
 
 6. **Follow patrol instructions.** Once patrol arrives, step back and let them work. Answer their questions clearly.
-
-{{< drg/did-you-know >}}
-National Ski Patrol volunteers and professionals respond to more than 600,000 incidents in the United States each year. Many are trained as Emergency Medical Technicians (EMTs) or Outdoor Emergency Care (OEC) technicians.
-{{< /drg/did-you-know >}}
 
 ## Official Resources
 

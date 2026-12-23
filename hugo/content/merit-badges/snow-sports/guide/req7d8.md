@@ -43,7 +43,7 @@ When a direct ascent is too steep or the snow too hard for kick-stepping, sidest
 ## Traveling Downhill
 
 **Direct descent (gentle terrain):**
-Walk directly down the fall line with a wide stance and slightly bent knees. Lean slightly back to weight the heel crampons for grip. Keep your weight over the entire snowshoe to prevent the toe from catching.
+Walk directly down the fall line with a wide stance and slightly bent knees. Lean slightly back to weight the heel crampons for grip. If your snowshoes have only toe crampons, keep your weight more forward instead, so the spikes grip.
 
 **Plunge stepping (steeper terrain):**
 Drive your heel into the slope aggressively with each step, essentially "punching" it in to create a platform. This engages the heel crampons maximally and creates a secure step. Keep knees bent and weight slightly back.
@@ -59,7 +59,8 @@ A traverse is moving across a slope diagonally rather than straight up or down.
 
 **Technique:**
 - Keep the uphill edges of your snowshoes pressed into the slope for grip.
-- Lean your upper body slightly uphill.
+- Kick each snowshoe into the hillside and stomp down to make a small, level shelf.
+- Keep more of your weight on the uphill snowshoe.
 - Take short, deliberate steps.
 - Use trekking poles planted uphill for stability.
 

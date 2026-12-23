@@ -16,6 +16,8 @@ Different snowboards are designed for different terrain and riding styles. Knowi
 
 ## The Four Types of Snowboards
 
+The *Snow Sports* pamphlet names the four types this way: **twin** (same shape at both ends, for tricks), **directional** (longer nose, stiffer tail, the most common type), **specialty** (made for one purpose, such as powder or rails), and **freecarving/Alpine** (stiff and narrow, for speed). Shops often use the names below. All-mountain boards are usually directional, freestyle boards are twins, and powder boards are one kind of specialty board.
+
 ### All-Mountain Boards
 
 The most versatile type. All-mountain boards handle groomed runs, powder, and light freestyle work without specializing in any one area. If you rent a board or buy one first board, it is almost certainly all-mountain. Medium flex — responsive but forgiving.

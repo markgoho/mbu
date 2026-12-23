@@ -12,7 +12,7 @@ next_title: "Equipment Selection"
 
 {{< drg/requirement number="7c1" />}}
 
-Snowboarding has a specific injury pattern different from skiing. Because both feet are attached to one board, falls tend to go in one of two predictable directions: forward (onto your hands, wrists, and face) or backward (onto your tailbone, hips, and head). Forward falls are the most common and create distinct injury risks worth understanding before you ever click into a board.
+Snowboarding has a specific injury pattern different from skiing. Because both feet are attached to one board, falls tend to go in one of two predictable directions: forward (onto your hands, wrists, and face) or backward (onto your tailbone, hips, and head). Each kind of fall causes its own injuries.
 
 ## Why Forward Falls Are Different in Snowboarding
 
@@ -33,7 +33,7 @@ When you fall onto an outstretched arm, the force can travel up the arm to the s
 **Facial injuries**
 A board edge or hard snow contact with the face can cause cuts, broken noses, and eye injuries.
 
-**How to reduce risk:** Wear a helmet with a fitted visor or chin guard on aggressive terrain. Goggles protect your eyes from edge contact.
+**How to reduce risk:** Goggles protect your eyes from edge contact.
 
 **Concussion**
 Forward falls can involve head contact with the snow if your momentum carries you over your outstretched arms.
@@ -42,15 +42,18 @@ Forward falls can involve head contact with the snow if your momentum carries yo
 
 ## How to Fall Safely Forward
 
-You cannot always prevent a fall, but you can train a safer falling response:
+You can't prevent every fall, but you can learn to fall more safely:
 
-1. **Tuck your chin** toward your chest to avoid face contact with the snow.
-2. **Bend your elbows** and try to land on your forearms and palms rather than straight, locked-out arms. This distributes force more broadly.
-3. **Roll** with the momentum rather than slamming to a stop — a rolling fall reduces peak impact force.
-4. **Wear wrist guards** — especially as a beginner, when falls are most frequent.
+1. **Get low.** Bend your knees as soon as you know you will fall, so you don't have far to go.
+2. **Don't put your hands out.** Keep them in closed fists, so you won't be tempted to catch yourself with an open hand.
+3. **Take the impact on bent knees**, not on straight legs or stiff arms.
+4. **Roll with the fall** so the force spreads out over your body.
+5. **Wear wrist guards**, a helmet, and stiff, supportive boots.
+
+If you fall backward, sit down and take the impact on your rear.
 
 {{< drg/tip >}}
-Falling on relaxed, bent arms is safer than trying to stop yourself with stiff, locked-out arms. Practice the relaxed-arm fall before you need it. Many snowboard lessons start with falling practice on flat or very gentle terrain for exactly this reason.
+Ask your instructor to start with falling practice on flat snow or a very gentle slope.
 {{< /drg/tip >}}
 
 ## Official Resources

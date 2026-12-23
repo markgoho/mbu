@@ -37,7 +37,7 @@ A topographic ("topo") map uses **contour lines** to represent the shape of the 
 | Lines form a "U" or "V" | Valley or ridge |
 
 **Orienting the map:**
-Before navigating, rotate the map so North on the map points toward magnetic North in the real world (using your compass). When the map is oriented correctly, terrain features in the real world should line up with the same features on the map.
+Before navigating, rotate the map so North on the map points to true North in the real world. Your compass points to magnetic North, so correct for declination (see below). When the map is oriented correctly, terrain features in the real world should line up with the same features on the map.
 
 ## Using a Compass
 

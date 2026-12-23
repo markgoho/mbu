@@ -12,7 +12,7 @@ next_title: "Fitness for Snow Sports"
 
 {{< drg/requirement number="3" />}}
 
-Every ski resort in North America uses the same trail-marking system, and most resorts worldwide use a similar one. Knowing these symbols before you get on the mountain is not just helpful — it is a safety requirement. Choosing a trail that is beyond your skill level puts you and others at risk.
+Ski areas across North America use the same trail-marking system. Other countries may mark trails differently. In Europe, runs are marked by color only, usually green, blue, red, and black, with red between blue and black. Check the trail map before you ski in another country. Knowing these symbols before you get on the mountain is not just helpful — it is a safety requirement. Choosing a trail that is beyond your skill level puts you and others at risk.
 
 ## The North American Trail Difficulty System
 

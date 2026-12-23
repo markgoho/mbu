@@ -21,7 +21,7 @@ The requirement uses the phrase "cope with an average variety of snow conditions
 - **Adapt your technique** to whatever snow you encounter — not just walk in a straight line on packed groomed trail
 - **Maintain control and composure** when snow changes (e.g., moving from packed trail to powder, or from flat to a slope)
 - **Make decisions** about your path and pace based on what is in front of you
-- **Apply terrain-appropriate technique** — using kick-stepping on climbs, plunge stepping on descents, and sideslipping on icy traverses when needed
+- **Apply terrain-appropriate technique** — using kick-stepping on climbs, plunge stepping on descents, and digging in your uphill edges on traverses
 
 You do not need to complete the hike perfectly or without effort. The demonstration is about showing you can handle different conditions thoughtfully, not that you have flawless form.
 

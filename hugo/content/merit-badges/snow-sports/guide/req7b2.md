@@ -39,7 +39,7 @@ Some Nordic centers have designated dog-friendly loops or times — check with t
 Snowmobile trails are packed but not groomed for skiing. More importantly, snowmobile traffic is dangerous for skiers: machines move fast, are loud, and may not be able to stop quickly. Snowmobile exhaust also pollutes the snow. Ski on trails designated for skiing; snowmobiles and skiers need separate terrain for safety.
 
 {{< drg/tip >}}
-When in doubt at any Nordic center, check the trail map for rules specific to that location. Rules may vary — for example, some centers allow classic skiing in snowshoe-only zones during low-traffic hours.
+When in doubt at any Nordic center, check the trail map for rules specific to that location. Rules can vary from place to place.
 {{< /drg/tip >}}
 
 ---

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/snow-sports/guide/req7d-10/"
-prev_title: "Req 7d10 — Map & Compass"
+prev_title: "Map & Compass"
 next: "/merit-badges/snow-sports/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
@@ -60,7 +60,7 @@ Free public avalanche forecasts, education resources, and the Avalanche Awarenes
 
 **United States Snowshoe Association (USSSA)**
 Promotes competitive and recreational snowshoeing. Hosts events and maintains a community of snowshoers across all ability levels.
-[snowshoeracing.com](https://www.snowshoeracing.com)
+[ussnowshoe.com](https://www.ussnowshoe.com)
 
 ---
 

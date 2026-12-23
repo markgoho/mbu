@@ -83,9 +83,22 @@ Start with features that match your current skill level. Do not attempt the larg
 **Respect gets respect.**
 Wait your turn. Terrain parks have a one-at-a-time rule: one person uses a feature at a time. Clear the landing zone quickly after your run so the next rider can go. Do not cut in line. Look out for other park users — including beginners who may not know where to stand.
 
+**Use a spotter and call your drop.**
+If you can't see the landing, have a spotter stand where you can see them. Arms circling overhead means the feature is clear. Arms crossed overhead means don't go. Call out "Dropping!" so everyone knows you are next. Never stop in a landing zone.
+
+### The Newer Version: Park SMART
+
+The three points above are the ones in the *Snow Sports* pamphlet. Ski areas now post a newer version called **Park SMART**. The letters stand for five points:
+
+- **S — Start small.** Work your way up and build your skills.
+- **M — Make a plan.** Every feature, every time.
+- **A — Always look.** Check before you drop.
+- **R — Respect.** Respect the features and the other users.
+- **T — Take it easy.** Know your limits and land on your feet.
+
 ### Why SMART Style Matters
 
-Terrain parks and halfpipes are the most injury-dense locations at any ski resort. Head and spine injuries from bad landings or collisions are serious and sometimes permanent. SMART Style exists to reduce these risks by establishing predictable, respectful behavior for everyone using freestyle terrain.
+Head and spine injuries from bad landings or collisions are serious and sometimes permanent. SMART Style exists to reduce these risks by establishing predictable, respectful behavior for everyone using freestyle terrain.
 
 ## Official Resources
 
@@ -105,13 +118,13 @@ Avalanches kill more than 25 people in the United States each year, and the vast
 
 Avalanches are most likely when:
 - **Slopes are steep** — Most fatal avalanches run on slopes between 30 and 45 degrees. Slopes in the 38–42 degree range are particularly dangerous.
-- **New snow** has fallen recently — Heavy snowfall in the 24–72 hours before loading creates unstable layers.
+- **New snow** has fallen recently — Heavy snow or rain in the past 24 hours is a warning sign. So is quick warming.
 - **Layers within the snowpack are unstable** — Weak layers (faceted snow, buried surface hoar) can collapse under additional load, triggering a slide on the slab above.
 - **You hear warning signs** — Cracking sounds in the snow as you travel, a "whumpf" sound (the sound of a weak layer collapsing), or visible avalanche debris nearby all indicate dangerous conditions. Take these seriously and retreat.
 
 ### Before You Go
 
-- Check the **avalanche forecast** at avalanche.org or your regional avalanche center. The forecast rates danger from 1 (Low) to 5 (Extreme). Above a rating of 3 (Considerable), backcountry travel requires heightened caution or should be avoided.
+- Check the **avalanche forecast** at avalanche.org or your regional avalanche center. The forecast rates danger from 1 (Low) to 5 (Extreme). If the rating is 3 (Considerable) or higher, stay out of avalanche terrain.
 - **Carry beacon, probe, and shovel** if traveling in avalanche terrain. These three tools — and the training to use them — are the minimum standard for backcountry travel. A beacon (transceiver) emits a signal that companions can use to locate you if buried. A probe confirms exact burial location. A shovel is required to dig you out.
 - **Travel with partners** and tell someone your route and expected return time.
 
@@ -126,9 +139,17 @@ Avalanches are most likely when:
 ### If Caught in an Avalanche
 
 - **Try to escape to the side** of the slide if possible.
-- **Discard poles** and fight to stay on the surface with a swimming motion.
+- **Get rid of your poles, skis, or board** if you can, and fight to stay on the surface with a swimming motion.
 - **Just before the snow stops moving**, cover your face with your arms and try to create an air pocket in front of your mouth and nose. Once snow settles, it sets like concrete — you will not be able to move.
 - **Stay calm** to conserve air. Wait for rescuers to find you by beacon signal.
+
+### If Someone Else Is Caught
+
+- Keep your eyes on the person, and remember the exact place you last saw them.
+- Make sure no more snow is about to slide. Then start searching right away with your beacons.
+- Pinpoint the person with a probe, and dig them out with a shovel. Clear the snow from their face first.
+- Have someone call 911 while others search. Don't leave the area to get help if you are the only one who can search.
+- Give first aid for shock, hypothermia, and any injuries.
 
 ### Individual Responsibility
 
@@ -141,7 +162,7 @@ Every backcountry traveler is responsible for:
 Even at ski resorts, avalanche control work (ski patrol triggering controlled slides) keeps in-bounds terrain safer — but closed signs must be respected. Ski area boundaries exist partly to keep you away from avalanche paths that have not been controlled.
 
 {{< drg/safety-first >}}
-An avalanche burial is a race against time. After 15 minutes buried, survival rates begin to drop sharply. This is why every member of a backcountry group must carry a beacon — and must know how to use it *before* they leave the trailhead.
+An avalanche burial is a race against time. Survival rates drop sharply after about 10 to 15 minutes. This is why every member of a backcountry group must carry a beacon — and must know how to use it *before* they leave the trailhead.
 {{< /drg/safety-first >}}
 
 ## Official Resources

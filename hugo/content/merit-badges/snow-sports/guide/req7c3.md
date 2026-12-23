@@ -26,7 +26,7 @@ Bindings connect your boots to your board. Properly adjusted bindings give you f
 **Adjusting strap bindings:**
 - **Binding stance position:** The binding is mounted at a specific angle (e.g., front foot +15°, rear foot 0° or -6°). Your stance angle is set when you mount the board; you adjust straps daily.
 - **Highback angle:** The rigid plastic back of the binding can be angled forward for more responsive heel-side turns. Most beginners set it neutral.
-- **Strap length:** Straps are sized at purchase; adjust the ratchet so two fingers fit under the strap at full tension.
+- **Strap length:** Straps are sized at purchase. Tighten the ratchets until the straps are firm but don't cut off circulation.
 
 ## Binding Methods Compared
 
@@ -35,6 +35,9 @@ Bindings connect your boots to your board. Properly adjusted bindings give you f
 | Strap bindings | Two adjustable straps over toe and ankle | Universal fit, most adjustable | Slower to strap in |
 | Rear-entry bindings | Highback drops down, you step in and pull highback up | Very fast to enter and exit | Less adjustable |
 | Step-on bindings | Boot clips directly into binding without straps | Fastest of all; clean feel | Requires specific compatible boots |
+| Plate bindings | Metal bails and a lever lock the toe and heel of a hard boot to a plate | Very firm hold for racing and carving | Need hard boots; not for beginners |
+
+The pamphlet names three types: strap, step-in (now often called step-on), and plate.
 
 ## Maintaining Bindings
 
@@ -50,6 +53,10 @@ A leash is a strap or cord that attaches your board to your boot or leg. It is r
 **Why leashes matter:** A snowboard without a rider attached is a runaway sled. On a slope, a free board accelerates quickly and can reach speeds capable of seriously injuring another person. This is why Your Responsibility Code requires safety devices to prevent runaway equipment — and a snowboard leash is that device.
 
 **How to attach:** Loop the leash around your front ankle or boot before clicking into your bindings. Confirm the leash is secure before heading onto a slope or chairlift.
+
+When you take your board off, lay it bindings-down in the snow so it can't slide away.
+
+**When not to use one:** The pamphlet doesn't recommend a leash in the backcountry where avalanches can happen, because you may need to get free of your board fast.
 
 ## Official Resources
 
