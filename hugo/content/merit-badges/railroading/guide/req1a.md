@@ -57,7 +57,7 @@ A loaded coal unit train can weigh more than 15,000 tons and stretch over a mile
 
 ## How to Present This to Your Counselor
 
-You will explain these concepts verbally — no written report is required unless your counselor asks for one. Practice saying out loud: *"A unit train carries one commodity from one place to another without switching cars, so it's faster and cheaper than a mixed freight train, which has to stop at yards to sort cars for different destinations."* That sentence covers the core idea.
+You will explain these concepts verbally — no written report is required. Practice saying out loud: *"A unit train carries one commodity from one place to another without switching cars, so it's faster and cheaper than a mixed freight train, which has to stop at yards to sort cars for different destinations."* That sentence covers the core idea.
 
 {{< drg/tip >}}
 Pick three train types that are meaningfully different from each other — for example, unit trains, manifest trains, and intermodal trains. Naming three varieties of unit trains (coal, grain, oil) only counts as one type if your counselor is strict about the distinction. Check with your counselor in advance.

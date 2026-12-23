@@ -81,7 +81,7 @@ The two official videos below can help you picture both the artist path and the 
 
 ## A Good Way to Present Your Findings
 
-You do not need a fancy slideshow unless your counselor asks for one. A clear discussion can be enough if it covers the required parts. One good structure is:
+You do not need a slideshow. The requirement asks for a discussion that covers the required parts. One good structure is:
 
 1. **Career chosen**
 2. **What the job involves**
