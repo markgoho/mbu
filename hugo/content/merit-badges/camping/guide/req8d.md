@@ -26,7 +26,7 @@ Review the fundamentals before you fire up the stove:
 
 {{< drg/checklist title="Camp Cooking Tips" subtitle="Make your meals successful" >}}
 - Start with enough water. Fill all pots and water bottles before you begin cooking. Running out of water mid-recipe is frustrating.
-- Use a windscreen around your stove. Wind steals heat and wastes fuel. A simple aluminum windscreen can cut your boil time in half.
+- Set up out of the wind, which steals heat and wastes fuel. Never put a windscreen around a stove that sits on its fuel canister. The canister can get too hot and explode.
 - Keep lids on pots. Covered pots boil faster and use less fuel.
 - Stir frequently. Camp stoves often create hot spots that burn food. Constant stirring prevents scorching.
 - Do not rush. Let the stove do the work. Turning the flame too high wastes fuel and burns food.
