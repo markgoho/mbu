@@ -34,10 +34,10 @@ Ask your Scoutmaster or patrol leader what signal would be most useful. If your 
 Remember from Requirement 2a — the bugle can play five notes from the harmonic series. Your composition must use only these notes. Think of them as five colors on your palette:
 
 - **Low B-flat** — Deep and attention-getting. Good for opening a call.
-- **Mid B-flat** — Steady and strong. The "home base" note.
-- **F** — Bright and energetic. Creates a natural upward lift.
-- **High B-flat** — Clear and ringing. Stands out above everything.
-- **High D** — Sharp and piercing. Use sparingly for dramatic effect.
+- **Low F** — Warm and steady. "Taps" starts here.
+- **High B-flat** — Clear and strong. The "home base" note.
+- **D** — Bright and energetic. Creates a natural upward lift.
+- **High F** — Sharp and piercing. Use sparingly for dramatic effect.
 
 Most traditional bugle calls stick to three or four of these notes. You do not need to use all five.
 
@@ -62,7 +62,7 @@ Rhythm matters as much as the notes. A call with all equal-length notes sounds f
 {{< drg/be-prepared title="What If I Can't Read Music?" >}}
 You do not need to read standard musical notation to compose a bugle call. Try these approaches:
 
-- **Number system**: Write the notes as numbers (1 = low B-flat, 2 = mid B-flat, 3 = F, 4 = high B-flat, 5 = high D) and mark long notes with a dash.
+- **Number system**: Write the notes as numbers (1 = low B-flat, 2 = low F, 3 = high B-flat, 4 = D, 5 = high F) and mark long notes with a dash.
 - **Record yourself**: Play different combinations on your bugle and record them with a phone. Listen back and pick the version you like best.
 - **Sing it first**: Hum or whistle a short melody using just the bugle's notes. Once you have a tune you like, figure out the notes on the instrument.
 {{< /drg/be-prepared >}}

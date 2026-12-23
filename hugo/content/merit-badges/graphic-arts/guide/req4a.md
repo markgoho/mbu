@@ -19,7 +19,7 @@ In offset lithography, the image is placed on a plate. Ink sticks to the image a
 
 This method is excellent for brochures, newsletters, flyers, and other paper products that need strong detail and repeatable quality. It is not the simplest process to set up, but it is one of the best for showing how professional print production works.
 
-{{< drg/image src="images/offset-lithography-transfer-diagram.avif" alt="Cutaway diagram showing plate cylinder, blanket cylinder, rollers, and paper path in offset lithography" >}}
+{{< drg/image src="images/offset-press-cylinders.avif" alt="Side view of an offset press: water and ink rollers touch the plate, the plate touches the blanket, and paper passes between the blanket and a pressure cylinder" caption="The plate never touches the paper. That is the offset." >}}
 
 ## Your Main Tasks
 

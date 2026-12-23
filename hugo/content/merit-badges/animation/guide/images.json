@@ -3,22 +3,26 @@
   "style_context": "Animation and digital art, featuring Scouts engaged in creative activities with drawing tools, computers, and animation equipment. Bright, colorful, and inspiring.",
   "images": [
     {
-      "id": "persistence-of-vision-frames",
+      "id": "six-frames-one-bounce",
       "file": "req1a.md",
       "style": "diagram",
-      "description": "An educational diagram showing six simple drawings of a bouncing ball in slightly different positions arranged in a horizontal sequence. Arrows between each frame show progression. The ball is squashed at the bottom position and stretched at the top, with faint dotted arc lines showing the path of motion. Clean white background with clear labels.",
-      "width": 800,
-      "height": 447,
-      "v": "de2be0ea"
+      "drawn": true,
+      "description": "Six numbered frames of a red ball that falls, touches the ground and bounces up, in a slightly different place each time",
+      "value": "Shows how small changes between frames make motion",
+      "width": 1300,
+      "height": 880,
+      "v": "837432fa"
     },
     {
-      "id": "squash-stretch-bounce",
+      "id": "squash-on-impact",
       "file": "req2.md",
       "style": "diagram",
-      "description": "A clear educational diagram showing the squash and stretch animation principle using a bouncing ball. The ball is shown in five positions along a bouncing arc: normal shape at the top, stretched vertically as it falls, squashed flat at the moment of ground impact, stretched again as it bounces up, and normal at the peak. Faint guide lines show the arc path. Clean white background.",
-      "width": 800,
-      "height": 447,
-      "v": "985eeaba"
+      "drawn": true,
+      "description": "Path of a bouncing ball that is round at the top, stretched along its path when it moves fast, and squashed flat when it hits the ground",
+      "value": "Shows when to squash and when to stretch",
+      "width": 1280,
+      "height": 840,
+      "v": "ec9ad1cb"
     },
     {
       "id": "animation-techniques-tools",

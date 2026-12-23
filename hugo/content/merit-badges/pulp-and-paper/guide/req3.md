@@ -93,7 +93,7 @@ Use this sequence when you talk about it:
 - **How does it happen?** In controlled chemical stages with washing and testing between steps.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/softwood-vs-hardwood-fibers.avif" alt="Side-by-side diagram showing longer softwood fibers and shorter hardwood fibers, plus simple notes about strength and smoothness" >}}
+{{< drg/image src="images/long-and-short-wood-fibers.avif" alt="Softwood fibers about 3 millimeters long beside hardwood fibers about 1 millimeter long" caption="Mills often mix the two to get strong, smooth paper." >}}
 
 Req 2 focused on growing and managing trees. This requirement showed what mills want from those trees once they arrive: usable fiber with the right properties. Next, you will follow that pulp all the way into finished paper and recycling.
 
