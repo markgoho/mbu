@@ -123,6 +123,8 @@ By the early 1990s, firefighters were carrying 28 items to remember at exactly t
 
 After the 1994 South Canyon Fire on Storm King Mountain, where 14 firefighters died running uphill ahead of a fire that blew up below them, LCES became doctrine across the federal wildland fire agencies. The South Canyon investigation found breakdowns in every one of the four elements.
 
+{{< drg/image src="images/lces-crew-map.avif" alt="Map of a crew working on a fireline. A lookout on a hill has a clear view of the fire and the crew, with a radio link to the crew. The crew's line starts at a road. Two escape routes lead from the crew to two safety zones, one of them in the cooled black." caption="The lookout needs an escape route and a safety zone too." >}}
+
 ### The four elements
 
 **L — Lookouts.** Someone whose actual job is watching the fire and the weather, positioned where they can see both the fire and the crew, with a way to communicate. A lookout must be experienced enough to recognize when behavior is changing and empowered to call it. One person cannot both swing a tool with their head down and watch a fire.

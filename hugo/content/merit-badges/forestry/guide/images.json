@@ -11,24 +11,24 @@
       "v": "10ca6682"
     },
     {
-      "id": "tree-identification-clues-comparison",
+      "id": "leaf-clues",
       "file": "req1.md",
-      "style": "illustrated",
-      "description": "Educational field-guide illustration comparing key tree identification clues. Show a broadleaf twig with opposite leaves and buds, a lobed oak leaf with an acorn, a pine twig with bundled needles and a cone, and several bark texture samples from smooth to deeply furrowed. Clean white background, natural colors, visual-first layout, only a few short horizontal labels for clue types.",
-      "value": "Side-by-side visual comparison of leaves, buds, cones, and bark textures — readers must see these identification differences to recognize species in the field",
-      "width": 800,
-      "height": 447,
-      "v": "10893ab8"
+      "drawn": true,
+      "description": "Six leaf clues: opposite leaves in pairs, alternate leaves one at a time, a compound leaf made of leaflets, needles in bundles, a toothed edge, and a lobed leaf.",
+      "value": "Puts names to the leaf details that field guides ask about first.",
+      "width": 1340,
+      "height": 1160,
+      "v": "d95e50a9"
     },
     {
-      "id": "tree-ring-patterns-comparison",
+      "id": "tree-ring-stories",
       "file": "req2b.md",
-      "style": "diagram",
-      "description": "Three circular wood cross-sections side by side on a clean neutral background. First cross-section shows consistently narrow rings from crowding. Second shows narrow inner rings and much wider outer rings after canopy release. Third shows uneven stressed growth with a visible scar zone and distorted rings. Crisp educational wood anatomy style with a few short labels only.",
-      "value": "Contrasting ring-width patterns and scar evidence across multiple wood cross-sections — growth-history clues are impossible to understand fully from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "7b2f3ec0"
+      "drawn": true,
+      "description": "Three tree cross-sections: narrow rings from slow growth, narrow rings followed by wide rings after the tree got more light, and a fire scar on one side with new wood growing over it.",
+      "value": "Lets a Scout match real rings on a stump to a cause.",
+      "width": 1460,
+      "height": 680,
+      "v": "3a8b6c95"
     },
     {
       "id": "tree-damage-types-grid",
@@ -41,34 +41,24 @@
       "v": "89c284e2"
     },
     {
-      "id": "forested-watershed-benefits-diagram",
+      "id": "forest-protects-stream",
       "file": "req3ab.md",
-      "style": "diagram",
-      "description": "Cross-section diagram of a forested hillside draining into a clear stream. Show rain intercepted by canopy, leaf litter slowing runoff, roots holding soil, water soaking into the ground, and a cool shaded stream with fish habitat and stable banks. Use a simple educational cutaway with a few short horizontal labels and arrows only where unambiguous.",
-      "value": "Cross-section view of rainfall, infiltration, roots, soil stability, and shaded stream habitat working together — these watershed relationships are spatial and hard to convey in text alone",
-      "width": 800,
-      "height": 447,
-      "v": "97e97023"
+      "drawn": true,
+      "description": "Side view of a forested slope beside a stream. Leaves slow the rain, litter on the ground soaks it up, roots hold the soil, clean groundwater seeps to the stream, and shade keeps the stream cool.",
+      "value": "Shows how each part of the forest helps the water below it.",
+      "width": 1400,
+      "height": 1200,
+      "v": "93fd924a"
     },
     {
-      "id": "forest-management-stand-structures",
+      "id": "stand-structures",
       "file": "req4.md",
-      "style": "diagram",
-      "description": "Side-by-side forest stand diagrams on one page. Left: even-aged stand with trees of similar height and age. Center: uneven-aged stand with seedlings, saplings, midstory, and mature trees in layers. Right: thinned stand with wider spacing between selected remaining trees and stumps from removed trees. Simple educational forest management illustration with minimal short labels.",
-      "value": "Visual comparison of stand age structure and spacing after thinning — readers need to see these different forest patterns, not just read definitions",
-      "width": 800,
-      "height": 447,
-      "v": "8b9182fc"
-    },
-    {
-      "id": "forest-threats-comparison",
-      "file": "req7.md",
-      "style": "comparison",
-      "description": "Six-panel educational comparison of major forest threats. Panel 1 severe wildfire with scorched trees. Panel 2 insect-killed stand with dead red-brown crowns. Panel 3 tree disease canker and dieback. Panel 4 heavy deer browse suppressing seedlings. Panel 5 erosion and exposed soil after improper harvest near a stream. Panel 6 fragmented forest cut by roads and development. Clear distinct scenes, overview style.",
-      "value": "Six contrasting threat patterns across wildfire, insects, disease, browse pressure, erosion, and fragmentation — the visual differences are essential for understanding how threats appear on the land",
-      "width": 800,
-      "height": 447,
-      "v": "a93cc97c"
+      "drawn": true,
+      "description": "Three forest stands seen from the side: even-aged with trees of one height, uneven-aged with young, middle and old trees mixed, and thinned with stumps and more space between the trees.",
+      "value": "Shows the stand types that are easy to mix up in words.",
+      "width": 1320,
+      "height": 1560,
+      "v": "c5ddc861"
     },
     {
       "id": "forestry-career-paths-grid",
@@ -79,6 +69,16 @@
       "width": 800,
       "height": 447,
       "v": "a976d818"
+    },
+    {
+      "id": "hazard-tree-signs",
+      "file": "req6a.md",
+      "drawn": true,
+      "description": "Tree beside a picnic table with five warning signs labeled: a dead top, a hanging limb, a deep crack in the trunk, decay at the base with shelf fungus, and lifted roots. The picnic table is labeled as the target.",
+      "value": "Shows where to look on a tree for each warning sign in the list.",
+      "width": 1300,
+      "height": 1360,
+      "v": "21702dbf"
     }
   ]
 }

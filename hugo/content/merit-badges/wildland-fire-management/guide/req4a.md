@@ -88,7 +88,7 @@ Here is the part of the badge where you have actual authority. You will build fi
 - **Drown, stir, and feel.** Pour water, stir the ashes and coals with a shovel, scrape the sticks, pour again, and then hold the back of your hand near the ash. If it is warm, it is not out. Repeat until it is cold. "Cold to the touch" is the standard, and it is the step most often skipped.
 - **Pack out unburned trash.** Foil and food scraps do not burn away and invite wildlife.
 
-{{< drg/image src="images/campfire-extinguish-sequence.avif" alt="Four-panel step sequence showing a Scout properly extinguishing a campfire in a stone fire ring: pouring water from a bucket over the coals, stirring the wet ashes with a shovel, scraping partially burned sticks to expose embers, and holding the back of a bare hand just above the cold ash to check for remaining heat" >}}
+{{< drg/image src="images/campfire-drown-stir-feel.avif" alt="Four steps to put out a campfire: drown it with water from a bucket, stir the ashes with a shovel, drown it again, and hold the back of a hand just above the ashes to feel for heat." caption="If it is warm at all, it is not out. Add water and stir again." >}}
 
 ### Everything else on the trip
 
