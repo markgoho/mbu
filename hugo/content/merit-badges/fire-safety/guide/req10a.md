@@ -28,7 +28,7 @@ A fire station visit is a window into what firefighters actually do. You'll see 
 
 **Bring an adult:**
 
-- A parent, merit badge counselor, or troop leader should accompany you.
+- Bring your parent or guardian, or go with your troop and at least two registered leaders. Do not go alone with one adult who is not your parent or guardian, even your counselor.
 - Adults make the experience feel official and give the firefighters confidence.
 
 **Prepare questions:**

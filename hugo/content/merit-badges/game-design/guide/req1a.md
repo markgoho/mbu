@@ -28,7 +28,7 @@ When the media are different, the design tradeoffs become easier to see. A digit
 - **Player format**: Solo, head-to-head, teams, cooperative group, or large multiplayer.
 - **Objective**: How do players win, score, survive, escape, or finish?
 - **Rules**: What actions are allowed, limited, or required?
-- **Resources**: What pieces, space, devices, cards, tokens, or time does the game need?
+- **Resources**: What do players control and use as they play, such as pieces, cards, money, health, or turns?
 - **Theme**: What setting, story, or mood wraps around the mechanics?
 - **Play experience**: How does it feel while playing — tense, funny, strategic, chaotic, calm?
 {{< /drg/checklist >}}

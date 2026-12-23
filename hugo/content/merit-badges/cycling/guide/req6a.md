@@ -23,7 +23,7 @@ All rides for Requirement 6 must be done using the Scouting America buddy system
 
 {{< drg/requirement number="6a.1" req_path="6.a.1" />}}
 
-Your counselor will ride with you (or observe you) on public streets to evaluate your road-riding skills. This is a practical test — you will need to demonstrate each skill listed below in real traffic conditions.
+Your counselor will ride with you (or observe you) on public streets to evaluate your road-riding skills. A parent or guardian must be there too, or, if other Scouts are riding, at least two registered leaders. This is a practical test — you will need to demonstrate each skill listed below in real traffic conditions.
 
 #### 6a.1.a — Left Turns
 

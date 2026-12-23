@@ -89,7 +89,7 @@ Strike a steel striker down the length of a ferrocerium rod (a mix of iron and s
 3. Strike at a 45° angle, directing sparks into the tinder bundle.
 4. Once a spark catches (glowing coal), blow gently to encourage flame.
 5. Gradually add small kindling as the flame grows.
-6. Once a small flame is established, test that you can extinguish it using one principle of the fire tetrahedron (usually removing oxygen by smothering, or removing heat by cooling with water/dirt).
+6. Once a small flame is established, test that you can extinguish it using one principle of the fire tetrahedron (usually removing oxygen by smothering, or removing heat by cooling with water).
 
 ## Requirement 8d: Charcoal Fire
 
@@ -125,7 +125,7 @@ Lean kindling against a large log or branch. Tinder goes under the lean-to. Refl
 
 - **Tinder:** Fine, dry material that catches flame easily (dry grass, fallen bark, feather sticks, cotton balls).
 - **Kindling:** Small sticks (pencil-thin to thumb-thick) that burn quickly and build heat.
-- **Fuel:** Larger wood (wrist-thick to arm-thick) that burns slowly and sustains the fire.
+- **Fuel:** Larger dead wood from the ground, no thicker than an adult's wrist, that burns slowly and sustains the fire.
 
 Gather only what you need for a small fire. Scatter what is left over.
 
