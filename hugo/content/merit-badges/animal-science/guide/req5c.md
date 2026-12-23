@@ -24,7 +24,7 @@ Artificial insemination allows a producer to breed a female animal using collect
 - Access to top genetics without owning the bull, stallion, or boar
 - One outstanding sire can produce thousands of offspring per year, accelerating genetic improvement
 - Reduces the cost and risk of keeping a live breeding male on the farm
-- Eliminates disease transmission that can occur during natural mating
+- Lowers the risk of spreading diseases that can pass between animals during natural mating
 
 {{< drg/did-you-know >}}
 Over 70% of dairy cows in the United States are bred through artificial insemination. Some elite dairy bulls have sired more than 500,000 offspring during their careers.

@@ -195,7 +195,7 @@ Radio is a builder's hobby. Start with simple projects:
 
 ### Attend Field Day
 
-**ARRL Field Day** (held the fourth weekend of June every year) is the largest amateur radio event in the country. Clubs set up temporary stations in parks and fields, operate for 24 hours, and welcome visitors. It's the perfect way to experience ham radio firsthand with no commitment.
+**ARRL Field Day** (held the fourth full weekend of June every year) is the largest amateur radio event in the country. Clubs set up temporary stations in parks and fields, operate for 24 hours, and welcome visitors. It's the perfect way to experience ham radio firsthand with no commitment.
 
 ## Try This Next
 

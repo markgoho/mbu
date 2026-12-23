@@ -247,7 +247,7 @@ Elevation comes from the GPS calculation (the vertical component of the 3D fix).
 
 - **Immediate access to 911** from almost anywhere with cellular coverage.
 - **E911 location data:** When you call 911, your phone automatically transmits your approximate location to the dispatch center (using GPS and cell tower triangulation).
-- **Wireless Emergency Alerts (WEA):** Your phone can receive tornado warnings, AMBER alerts, and presidential alerts pushed directly by FEMA — no app required.
+- **Wireless Emergency Alerts (WEA):** Your phone can receive tornado warnings, AMBER alerts, and national alerts sent through FEMA's system — no app required.
 - **Camera and flashlight** for documenting scenes and signaling.
 - **First aid information** (if downloaded or cached) available without a data connection.
 

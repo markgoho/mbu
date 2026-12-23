@@ -57,6 +57,8 @@ Ironically, horses went extinct in North America around 10,000 years ago and wer
 - **Communication** — The Pony Express carried mail 1,800 miles across the American West in just 10 days.
 - **Recreation** — Today, horses are used for riding, racing, showing, rodeo, polo, and therapeutic programs.
 
+Requirement 6b asks about **four** horse breeds, but Requirement 1 asks for only two. Pick two more breeds for this option.
+
 When discussing the breeds you chose in [Requirement 1](/merit-badges/animal-science/guide/req1/), focus on how each breed's physical traits match its special use. A Thoroughbred's long legs and lean build make it ideal for racing. A Quarter Horse's muscular hindquarters give it explosive speed for cattle work.
 
 {{< drg/did-you-know >}}
@@ -142,7 +144,7 @@ Colic is a general term for abdominal pain in horses. It is the number one kille
 - Elevated heart rate
 
 {{< drg/safety-first >}}
-If you suspect a horse has colic, call a veterinarian immediately. While waiting, walk the horse gently to prevent it from rolling (which can cause a twisted intestine). Do not give the horse food, and remove it from bedding it might try to eat. Colic can become life-threatening within hours.
+If you suspect a horse has colic, call a veterinarian immediately. A horse in pain may kick, fall, or roll on you, so stay clear and let an experienced adult handle it. The adult can ask the veterinarian whether to walk the horse. Do not give the horse food. Colic can become life-threatening within hours.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/horse-barn-paddock.avif" alt="A well-designed horse barn with an attached paddock, showing board fencing, a run-in shed for shade, and two horses grazing on green pasture" >}}

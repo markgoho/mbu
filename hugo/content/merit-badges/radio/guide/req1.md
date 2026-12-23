@@ -228,7 +228,7 @@ Electrical burns happen when current passes through body tissue. They can occur 
 
 If someone receives an electrical burn:
 
-1. **Ensure the scene is safe.** Do not touch the victim if they are still in contact with the electrical source. Disconnect power first, or use a dry, non-conductive object (like a wooden broom handle) to separate them from the source.
+1. **Ensure the scene is safe.** Do not touch the victim if they are still in contact with the electrical source. Turn off the power at the plug or the breaker first. If you cannot, stay back, call 911, and wait for help.
 2. **Call 911** for any electrical burn. Current can cause internal injuries that aren't visible on the surface.
 3. **Check breathing and pulse.** Electrical shock can cause cardiac arrest. Be prepared to perform CPR.
 4. **Cover visible burns** with a sterile, non-adhesive dressing. Do not apply ice, butter, or ointments.
@@ -266,11 +266,11 @@ Li-ion batteries can enter **thermal runaway** — a self-sustaining chain react
 
 ### If a Battery Catches Fire
 
-1. **Get away from the device.** Do not try to smother it with your hands.
-2. **Move the device away from flammable materials** if you can do so safely (use a metal tool, not your bare hands).
-3. **Let it burn out in a safe location** or douse it with water (water is acceptable for Li-ion fires — it cools the cells and slows the reaction).
-4. **Ventilate the area.** Li-ion fires produce toxic fumes.
-5. **Call the fire department** if the fire spreads or if you're indoors.
+1. **Get everyone out.** These fires grow very fast and can shoot out flames. Do not try to put the fire out.
+2. **Do not pick up or move the device.** Close the door behind you as you leave.
+3. **Call 911** from outside.
+4. **Stay out of the smoke.** Li-ion fires produce toxic fumes.
+5. **Stay out** until firefighters say it is safe. A damaged battery can catch fire again.
 
 ---
 

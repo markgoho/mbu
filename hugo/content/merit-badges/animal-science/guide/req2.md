@@ -57,6 +57,8 @@ Bovine respiratory disease costs the U.S. beef industry an estimated $900 millio
 
 **Newcastle disease** is a highly contagious viral disease that causes respiratory distress, greenish diarrhea, and nervous system problems (twisted necks, circling). It spreads through direct contact with infected birds or contaminated equipment. Vaccination is the primary prevention method. **Coccidiosis** is caused by a parasite that damages the intestinal lining, leading to bloody droppings, weight loss, and death in severe cases. It spreads through contaminated litter and is prevented with medicated feed and good sanitation.
 
+**Avian influenza (bird flu)** can kill many birds in a flock very quickly. Wild birds can carry it to farms, so farmers keep wild birds away from their flocks. It can also infect cows and people. Never touch a sick or dead bird. Stay back and tell an adult, who can report it to the state veterinarian or to the USDA at 1-866-536-7593.
+
 ### Goat Diseases
 
 **Caseous lymphadenitis (CL)** causes abscesses in the lymph nodes, particularly around the head and neck. The bacteria spread when abscesses rupture and contaminate the environment. Prevention includes isolating infected animals and vaccinating where available. **Caprine arthritis encephalitis (CAE)** is a viral disease that causes swollen joints, lameness, and progressive weight loss. It spreads primarily through infected colostrum from doe to kid. Prevention involves testing the herd and feeding pasteurized colostrum to newborn kids.

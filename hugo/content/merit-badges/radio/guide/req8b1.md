@@ -178,9 +178,9 @@ guide_nav:
 
 The FCC assigns maximum power levels based on station class and location:
 
-- **AM stations:** Range from 250 watts (Class D, daytime only) to 50,000 watts (Class A "clear channel" stations like WSB Atlanta or WGN Chicago). Many AM stations must reduce power or change antenna patterns at night to avoid interfering with distant stations.
+- **AM stations:** Range from 250 watts to 50,000 watts (Class A "clear channel" stations like WSB Atlanta or WGN Chicago). Many AM stations must reduce power or change antenna patterns at night to avoid interfering with distant stations.
 - **FM stations:** Full-power commercial FM stations typically operate at 6,000–100,000 watts ERP (effective radiated power). Non-commercial educational stations may operate at lower power.
-- **Low Power FM (LPFM):** 10–100 watts. Created by the FCC in 2000 to serve local communities — churches, schools, and community organizations.
+- **Low Power FM (LPFM):** 50–100 watts for a typical antenna height. Created by the FCC in 2000 to serve local communities — churches, schools, and community organizations.
 
 ## Frequencies
 
@@ -191,7 +191,7 @@ The FCC assigns maximum power levels based on station class and location:
 
 **LPFM (Low Power FM)** stations are a special class created to give local voices access to the airwaves:
 
-- Limited to **100 watts** (LP100) or **10 watts** (LP10)
+- Limited to **100 watts**, and less if the antenna is higher than about 100 feet
 - Must be **non-commercial** — no paid advertising
 - Coverage area is typically a radius of about 3.5 miles
 - Licensed to local non-profit organizations, educational institutions, and government entities

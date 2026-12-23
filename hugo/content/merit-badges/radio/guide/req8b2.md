@@ -180,7 +180,7 @@ A professional radio program is carefully timed. Every second is accounted for. 
 
 | Time | Segment | Duration |
 |------|---------|----------|
-| 0:00 | Station ID: "This is KBSA" | 0:10 |
+| 0:00 | Station ID: "KBSA, [City]" | 0:10 |
 | 0:10 | Welcome / show intro | 0:50 |
 | 1:00 | Song #1 | 3:30 |
 | 4:30 | DJ talk / song back-announce | 0:30 |
@@ -189,7 +189,7 @@ A professional radio program is carefully timed. Every second is accounted for. 
 | 9:30 | News update | 2:00 |
 | 11:30 | Weather | 0:30 |
 | 12:00 | Song #3 | 3:30 |
-| 15:30 | Station ID (FCC requires ID at or near the top of each hour and half-hour) | 0:10 |
+| 15:30 | Extra station ID | 0:10 |
 | 15:40 | DJ talk / topic segment | 1:20 |
 | 17:00 | Song #4 | 3:30 |
 | 20:30 | Commercial break (2 ads × 0:30) | 1:00 |
@@ -201,9 +201,9 @@ A professional radio program is carefully timed. Every second is accounted for. 
 
 ## Station Identification Rules
 
-The FCC requires broadcast stations to identify with their call sign and city of license **at the top of each hour** and **at a natural break closest to the top of each hour.** For your program, include a station ID at or near the beginning and at or near the 15-minute mark.
+The FCC requires broadcast stations to give their call letters, followed right away by their city, **when they start and end their broadcast day** and **once an hour, at a natural break as close to the hour as they can.** For your program, include a station ID at the beginning and at the end.
 
-A legal station ID sounds like: **"This is KBSA, [City, State]."**
+A legal station ID sounds like: **"This is KBSA, [City]."**
 
 ## Recording Tips
 
@@ -215,7 +215,7 @@ A legal station ID sounds like: **"This is KBSA, [City, State]."**
 - **Time each segment** with a stopwatch as you record. If your total is not exactly 30 minutes, re-record segments to adjust.
 
 {{< drg/tip >}}
-For music, use royalty-free tracks (search "royalty-free music" online) or describe the songs in your DJ segments without actually playing copyrighted recordings. Alternatively, if you or a friend play an instrument, record original music. Your counselor cares about the format and production quality, not the music licensing.
+Your program must include music. Use royalty-free tracks (search "royalty-free music" online). Or, if you or a friend play an instrument, record original music. Your counselor cares about the format and production quality, not the music licensing.
 {{< /drg/tip >}}
 
 ---

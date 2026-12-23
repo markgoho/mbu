@@ -217,7 +217,7 @@ Your diagram should clearly show the Earth's curved surface, the ionosphere as a
 
 {{< drg/requirement number="3b" />}}
 
-**WWV** (Fort Collins, Colorado) and **WWVH** (Kauai, Hawaii) are time-and-frequency stations operated by the National Institute of Standards and Technology (NIST). They broadcast continuously on 2.5, 5, 10, 15, and 20 MHz.
+**WWV** (Fort Collins, Colorado) and **WWVH** (Kauai, Hawaii) are time-and-frequency stations operated by the National Institute of Standards and Technology (NIST). They broadcast continuously. Both use 2.5, 5, 10, and 15 MHz, and WWV also uses 20 MHz.
 
 ### What They Broadcast
 

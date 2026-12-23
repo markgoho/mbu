@@ -184,8 +184,8 @@ guide_nav:
 | **Antenna** | Fixed, non-removable | Removable; external antennas allowed | Removable; external antennas allowed | Any type |
 | **Range** | 0.5–2 miles typical | 1–25+ miles (with repeaters/external antennas) | 3–10 miles typical | Local to worldwide |
 | **Repeaters** | Not allowed | Allowed | Not typically used | Widely used |
-| **Commercial use** | Allowed (limited) | Allowed | Not allowed | Not allowed |
-| **Users** | Families, hikers, events | Families, businesses, outdoor recreation | Truckers, hobbyists, rural communication | Hobbyists, emergency, experimentation |
+| **Business use** | Allowed | New licenses go only to individuals | Allowed | Not allowed |
+| **Users** | Families, hikers, events | Families, outdoor recreation | Truckers, hobbyists, rural communication | Hobbyists, emergency, experimentation |
 
 ## Key Differences
 
@@ -199,7 +199,7 @@ guide_nav:
 ### GMRS (General Mobile Radio Service)
 
 - **A step up from FRS** — more power, better antennas, and repeater access.
-- Requires an **FCC license** ($35, valid for 10 years, covers your entire immediate family, no exam).
+- Requires an **FCC license** ($35, valid for 10 years, no exam). The person who applies must be at least 18, and the license covers that person's family. It does not cover friends or other Scouts in your troop.
 - Up to 50 watts of power on some channels, and you can use **external antennas** mounted on vehicles or elevated locations.
 - **Repeater access** dramatically extends range — a GMRS repeater on a hilltop can give you 25+ miles of coverage.
 
@@ -207,6 +207,8 @@ guide_nav:
     title="FRS VS GMRS: A Radio Service Comparison Guide — BridgeCom Systems, Inc"
     url="https://www.youtube.com/watch?v=cuqPawftFhQ" >}}
 
+### How They Differ from Other Business Radios
+Stores, builders, and public safety agencies often use land mobile radios. The business or agency gets its own FCC license, and the license names the frequencies it may use. FRS users share their channels with everyone nearby and need no license.
 ### How They Differ from CB
 
 CB operates on completely different frequencies (HF band near 27 MHz), uses different modulation (AM or SSB), and has a distinct culture rooted in trucking and rural communication. CB has no license requirement but is limited to 4 watts AM.
