@@ -79,7 +79,7 @@ Use the same simple pattern for each device.
 - **Why it matters**: How does that help you in everyday life?
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/everyday-programmed-devices.avif" alt="Three labeled everyday objects such as a smartphone, smartwatch, and router with arrows showing input, processing, and output" >}}
+{{< drg/image src="images/three-devices-decide.avif" alt="Three devices with an input, a decision and an output. Thermostat: the room is 62 degrees, below 68, so the heat turns on. Smartwatch: the pulse is 160, above your limit, so the watch buzzes. Microwave: the door opens while it is running, so heating stops" caption="Use the same three steps for the devices you pick." >}}
 
 In Req 2, you looked backward at programming history. Here, you can see the result: programming is now woven into the tools people depend on every day.
 

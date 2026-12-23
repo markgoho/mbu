@@ -65,7 +65,7 @@ Your phone's cellular data connection (4G/5G) is significantly more secure than 
     url="https://www.cisa.gov/news-events/news/understanding-firewalls-home-and-small-office-use"
     description="Learn how firewalls protect your devices on networks, including tips relevant to public Wi-Fi security." >}}
 
-{{< drg/image src="images/public-wifi-risks.avif" alt="Comparison of safe VPN-protected connection vs unsafe public Wi-Fi with attacker intercepting data" >}}
+{{< drg/image src="images/public-wifi-with-vpn.avif" alt="Two pictures of a laptop on public Wi-Fi with a snoop on the same network. With no protection the snoop can read the message. With a VPN the message is scrambled until it reaches the VPN server" caption="HTTPS websites scramble what you send too. A VPN scrambles everything between your device and the VPN server." >}}
 
 {{< drg/next-page
     text="You now know why public Wi-Fi can be dangerous"

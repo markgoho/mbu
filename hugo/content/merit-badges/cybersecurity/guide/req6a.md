@@ -79,7 +79,7 @@ Connect each situation to a threat you learned about earlier. For example: "HTTP
     url="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:online-data-security/xcae6f4a7ff015e7d:data-encryption-technique"
     description="Interactive lessons on why encryption exists, how it works, and where it is used in everyday life." >}}
 
-{{< drg/image src="images/encryption-key-lock.avif" alt="Diagram comparing symmetric encryption (one shared key) and asymmetric encryption (public and private key pair)" >}}
+{{< drg/image src="images/one-key-or-two.avif" alt="Symmetric: one shared key locks the message and the same key opens it. Asymmetric: a public key locks the message and a different, private key opens it" caption="Anyone may have your public key. Never share your private key." >}}
 
 {{< drg/next-page
     text="Now you understand how encryption protects data"

@@ -137,7 +137,7 @@ If you notice your shoulders tightening, your wrist hurting, or your eyes blurri
 - **Return in better shape**: Short breaks often help you solve bugs faster anyway.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/ergonomic-coding-setup.avif" alt="A Scout seated at a desk with neutral wrists, feet supported, and the monitor at eye level" >}}
+{{< drg/image src="images/coding-desk-setup.avif" alt="Side view of a person at a desk. The top of the screen is at or just below eye level and 20 to 40 inches away. The back is supported, elbows bend about 90 degrees, wrists are straight, and feet are flat on the floor" caption="Set the chair height first, then the screen." >}}
 
 Before you move on, make sure you can explain both **prevention** and **first aid**. Your counselor is not just looking for vocabulary. They want to hear that you know how to code safely over time.
 
