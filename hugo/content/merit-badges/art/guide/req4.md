@@ -127,7 +127,7 @@ Oil paints are the medium of the Old Masters — Rembrandt, Vermeer, and Monet a
 - Work in a well-ventilated area
 
 {{< drg/safety-first >}}
-Traditional oil painting solvents like turpentine produce strong fumes. Use **odorless mineral spirits** instead, and always work with good ventilation. Wear old clothes or an apron — oil paint does not wash out of fabric easily. Never dispose of solvent-soaked rags in a closed container, as they can be a fire hazard. Spread them flat to dry before discarding.
+Traditional oil painting solvents like turpentine produce strong fumes. Use **odorless mineral spirits** instead, and always work with good ventilation. Wear old clothes or an apron — oil paint does not wash out of fabric easily. Rags with oil paint, linseed oil, or solvent on them can heat up and **catch fire by themselves**. Never leave them in a pile, a box, or an open wastebasket. Ask an adult to put them straight into a covered metal can that keeps air out, or to spread them out one by one outdoors, on something that can't burn, until they are dry. Then ask your city or county how to get rid of them.
 {{< /drg/safety-first >}}
 
 ### Tempera
