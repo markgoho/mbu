@@ -20,7 +20,7 @@ A short circuit can destroy a component in a fraction of a second. A soldering i
 Electric shock occurs when current flows through your body. The severity depends on the amount of current, the path it takes, and how long the exposure lasts. As little as 10 milliamps (0.01 amps) can cause painful muscle contractions. At 100 milliamps, the current can stop your heart.
 
 - **Never work on a live circuit.** Always unplug devices or disconnect power before opening them up.
-- **Capacitors store charge.** Large capacitors in televisions, monitors, and power supplies can hold a lethal charge for hours or even days after the device is unplugged. Never touch capacitor leads without properly discharging them first.
+- **Capacitors store charge.** Large capacitors in televisions, monitors, and power supplies can hold a lethal charge for hours or even days after the device is unplugged. Do not open these devices. Leave them to a trained adult.
 - **Use one hand when possible.** If current enters one hand and exits the other, it passes through your heart. Working with one hand behind your back (or in your pocket) is an old electrician's trick that reduces this risk.
 - **Keep your work area dry.** Water conducts electricity. Wet hands, damp floors, or spilled drinks near your workbench create a direct path for current to flow through your body.
 
@@ -90,9 +90,9 @@ Many components are **polarized** — they must be installed in the correct dire
 {{< drg/be-prepared title="What If Something Goes Wrong?" >}}
 Even with precautions, accidents can happen. Know what to do:
 
-- **Electrical shock:** Do NOT touch the person if they are still in contact with the electrical source. Disconnect the power first, or use a non-conductive object (wooden broom handle, dry towel) to separate them from the source. Call 911 immediately.
+- **Electrical shock:** Do NOT touch the person if they are still in contact with the electrical source. Turn off the power at the plug or the breaker, and call 911 right away. If you cannot turn off the power, stay back and wait for help. Once the power is off, check for breathing, and start CPR if the person is not breathing normally.
 - **Burn from soldering iron:** Run cool (not cold) water over the burn for at least 10 minutes. Do not apply ice or butter. Cover with a sterile bandage. Seek medical attention for severe burns.
-- **Electrical fire:** Use a Class C fire extinguisher. Never use water on an electrical fire — water conducts electricity and can make the fire worse or shock you.
+- **Electrical fire:** Get everyone out and call 911. If the fire is small, your way out is clear, and you know how, use a Class C fire extinguisher. Turn off the power if you can do it safely. Never use water on an electrical fire — water conducts electricity and can make the fire worse or shock you.
 - **Fume inhalation:** Move to fresh air immediately. If symptoms like dizziness, headache, or difficulty breathing persist, seek medical attention.
 {{< /drg/be-prepared >}}
 

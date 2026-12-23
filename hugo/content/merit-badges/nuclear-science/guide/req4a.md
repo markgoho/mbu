@@ -37,7 +37,7 @@ That means the nearby radiation is not pushing the leaves directly. It is changi
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Any radioactive source used for this activity must be provided and supervised by a qualified adult following approved procedures. Never try to improvise your own source or bring unknown glowing, antique, or industrial items to a meeting.
+Any radioactive source used for this activity must be provided and handled by an adult who follows approved procedures. Scouts do not handle it. Never try to improvise your own source or bring unknown glowing, antique, or industrial items to a meeting.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/electroscope-parts.avif" alt="Simple electroscope with ball, conducting rod, insulator, jar, and foil leaves labeled" >}}

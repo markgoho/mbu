@@ -37,7 +37,7 @@ The light-activated night light is one of the simplest control circuits you can 
 
 A digital circuit processes binary signals (1s and 0s) using logic gates. Beginner-friendly digital projects include:
 
-**LED binary counter** — Uses a 555 timer IC to generate clock pulses and a 4017 decade counter IC to light LEDs in sequence. This demonstrates how digital circuits count in a predictable, repeating pattern.
+**LED chaser** — Uses a 555 timer IC to generate clock pulses and a 4017 decade counter IC to light ten LEDs one after another. This demonstrates how digital circuits count in a predictable, repeating pattern.
 
 **Logic gate demonstrator** — Wire up AND, OR, and NOT gates using a basic logic IC (like the 7408 AND gate chip). Use switches for inputs and LEDs for outputs. You can physically see how different input combinations produce different outputs — exactly like the truth tables you studied in [Req 4a](/merit-badges/electronics/guide/req4a/).
 

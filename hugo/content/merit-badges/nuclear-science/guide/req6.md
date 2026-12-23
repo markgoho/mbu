@@ -17,7 +17,7 @@ You must choose exactly one option. Both choices lead to the same big idea: nucl
 ## Your Options
 
 - **[Req 6a — Fission and Chain Reactions](/merit-badges/nuclear-science/guide/req6a/)**: Learn the physics behind splitting heavy atoms, critical mass, and reactor control.
-- **[Req 6b — How Plants Make Electricity](/merit-badges/nuclear-science/guide/req6b/)**: Visit or research a plant and study how reactors fit into the larger power grid.
+- **[Req 6b — How Plants Make Electricity](/merit-badges/nuclear-science/guide/req6b/)**: Visit a plant or reactor, in person or online with your parent or guardian's permission, and study how reactors fit into the larger power grid.
 
 ## How to Choose
 

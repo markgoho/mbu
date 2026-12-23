@@ -33,10 +33,10 @@ Your counselor will want to hear that you understand the process, not just the n
 
 {{< drg/checklist title="Steps to mention" subtitle="A clear answer should include these parts" >}}
 - **Where the test is placed**: usually in a livable low level of the building, following kit directions.
-- **How long it stays in place**: depends on whether it is short-term or long-term.
-- **Why conditions matter**: doors, windows, HVAC use, and season can affect results.
-- **How results are read and interpreted**: use the reporting instructions that come with the approved test method.
-- **What happens next**: elevated results may lead to follow-up testing or mitigation.
+- **How long it stays in place**: 2 to 90 days for a short-term test, or more than 90 days for a long-term test.
+- **Why conditions matter**: doors, windows, HVAC use, and season can affect results. For a test shorter than four days, close windows and outside doors at least 12 hours before you start, and keep them closed during the test.
+- **How results are read and interpreted**: radon is measured in picocuries per liter of air (pCi/L). The Environmental Protection Agency (EPA) says to fix a home at 4 pCi/L or more, and to think about fixing it between 2 and 4 pCi/L. No level is known to be safe.
+- **What happens next**: if a short-term test shows 4 pCi/L or more, test again. Use a long-term test, or a second short-term test if you need an answer fast.
 {{< /drg/checklist >}}
 
 ## Health concerns and mitigation

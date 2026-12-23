@@ -48,7 +48,7 @@ When you explain the chamber to your counselor, say the words **supersaturated v
 {{< /drg/tip >}}
 
 {{< drg/safety-first >}}
-Cloud chambers often use very cold surfaces and flammable alcohol. Build and operate one only with adult supervision, good ventilation, and careful handling of dry ice or other cooling materials.
+Cloud chambers often use very cold surfaces and flammable alcohol. Adults must handle the radioactive materials and the dry ice. Dry ice can freeze skin, and it gives off carbon dioxide gas that can crowd out the air you breathe, so work in a room with good airflow. Keep flames and sparks away from the alcohol.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/cloud-chamber-three-tracks.avif" alt="Three cloud chamber tracks. Alpha: short, thick and straight. Beta: thin and crooked. Muon: thin, long and straight" caption="Fast beta particles can look nearly straight. Muons come from cosmic rays, so you can see tracks even with no radioactive source." >}}
