@@ -13,7 +13,7 @@ Athletics is more than running fast or throwing far — it is the foundation of 
 
 ### Then — The Birth of Athletic Competition
 
-The story of athletics begins in ancient Greece, where the first Olympic Games were held in 776 BC. Those early competitions featured foot races, discus throwing, javelin, and wrestling — events not so different from what you will find at a track meet today. For the Greeks, athletics was not just about winning. It was a way to honor the gods, build strong citizens, and unite rival city-states under a common tradition of fair competition.
+The story of athletics begins in ancient Greece, where the first Olympic Games were held in 776 BC. The first Games had one event: a foot race about 192 meters long. Wrestling, discus, javelin, and the long jump were added later — events not so different from what you will find at a track meet today. For the Greeks, athletics was not just about winning. It was a way to honor the gods, build strong citizens, and unite rival city-states under a common tradition of fair competition.
 
 - **Purpose:** Civic pride, military readiness, religious celebration
 - **Mindset:** The ideal of the well-rounded athlete — strong in body and mind

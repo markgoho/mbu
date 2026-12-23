@@ -48,7 +48,7 @@ Finish with movements that mimic what you will do in your activity. A basketball
 {{< drg/image src="images/dynamic-stretching.avif" alt="A group of young athletes on a track doing dynamic stretches (leg swings and walking lunges) as part of their warm-up routine" >}}
 
 {{< drg/safety-first >}}
-Skip the static stretching before exercise. Research shows that holding long stretches on cold muscles can actually decrease performance and increase injury risk. Save static stretches for your cool-down, when your muscles are warm and pliable.
+Skip the static stretching before exercise. Research shows that holding long stretches on cold muscles can make you a little weaker and slower for a short time. Save static stretches for your cool-down, when your muscles are warm and pliable.
 {{< /drg/safety-first >}}
 
 ### Why Cool Down?
@@ -56,7 +56,6 @@ Skip the static stretching before exercise. Research shows that holding long str
 After intense activity, your body needs a gradual transition back to rest. Stopping suddenly can cause:
 
 - **Blood pooling.** During exercise, blood rushes to your working muscles. Stopping abruptly can cause blood to pool in your legs, leading to dizziness or even fainting.
-- **Increased soreness.** A cool-down helps clear metabolic waste products (like lactic acid) from your muscles, reducing next-day soreness.
 - **Stiff muscles.** Without gentle stretching after exercise, your muscles may tighten up and reduce your flexibility over time.
 
 ### How to Cool Down

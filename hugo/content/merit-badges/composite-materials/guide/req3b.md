@@ -117,7 +117,7 @@ Just like with reinforcement materials, you need to obtain and read the SDS for 
 
 ### Toxicity (Sections 2, 11)
 - **Epoxy:** Resin is an irritant; hardener is a sensitizer and corrosive. Both are toxic if swallowed. Long-term exposure to uncured epoxy components can affect the liver and kidneys.
-- **Polyester:** Styrene monomer is the primary concern — classified as a possible carcinogen by IARC (Group 2B). MEKP catalyst is an oxidizer and corrosive — contact with eyes can cause permanent damage.
+- **Polyester:** Styrene monomer is the primary concern — classified as probably cancer-causing in humans by IARC, the World Health Organization's cancer agency (Group 2A). MEKP catalyst is an oxidizer and corrosive — contact with eyes can cause permanent damage.
 - **Nylon:** Low toxicity in solid form. Processing fumes at high temperatures can be irritating but are generally low-risk with basic ventilation.
 
 ### Disposal (Section 13)
@@ -125,8 +125,8 @@ Just like with reinforcement materials, you need to obtain and read the SDS for 
 - **Nylon:** Recyclable as industrial scrap. Solid waste is non-hazardous. No special disposal requirements for formed parts.
 
 ### Safe Handling (Sections 7, 8)
-- **Epoxy:** Nitrile gloves, safety glasses, organic vapor respirator. Avoid skin contact completely. Work in ventilated area.
-- **Polyester:** Nitrile gloves, safety glasses, organic vapor respirator (mandatory — styrene fumes). Store MEKP separately from resin. Never mix MEKP with acetone (explosive combination).
+- **Epoxy:** Nitrile gloves, chemical splash goggles, organic vapor respirator. Avoid skin contact completely. Work in ventilated area.
+- **Polyester:** Nitrile gloves, chemical splash goggles, organic vapor respirator (mandatory — styrene fumes). Store MEKP separately from resin. Never mix MEKP with acetone (explosive combination).
 - **Nylon:** Heat-resistant gloves when handling at processing temperature. Eye protection. Standard industrial ventilation for thermal processing.
 
 {{< drg/video

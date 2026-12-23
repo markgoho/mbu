@@ -89,25 +89,25 @@ Silent Scout signals let a patrol move, react, and coordinate without making a s
 
 ### The Standard Scout Silent Signals
 
-The badge pamphlet describes these core signals. Practice them until each motion is crisp and unambiguous:
+The badge pamphlet describes these signals. Practice them until each motion is crisp and unambiguous:
 
 | Signal | How to Make It | Meaning |
 |--------|---------------|---------|
 | **Scout Sign (Attention)** | Raise right hand with three fingers extended, palm forward | "Be silent and pay attention to me" |
-| **Gather / Come Here** | Raise arm straight up, circle hand | "Everyone come to me" |
-| **Line Up** | Extend arm horizontally, palm flat | "Form a line" |
-| **Half-Circle / Semicircle** | Swing arm in a wide arc | "Form a half-circle around me" |
-| **Single File** | Extend arm straight back, index finger pointing | "Fall into single-file line" |
-| **Follow Me** | Move extended arm forward in a sweeping motion | "Follow me in this direction" |
-| **Go That Way** | Point with extended arm in the direction of travel | "Move in that direction" |
-| **Hurry Up** | Rapid circles with hand raised | "Move faster / urgency" |
-| **Stop** | Raise arm with open palm facing outward | "Halt / stop where you are" |
-| **Get Down** | Lower hand palm-down, pushing toward ground | "Crouch down / take cover" |
-| **Disregard / Never Mind** | Wave both arms crossed overhead | "Cancel that signal / ignore last instruction" |
+| **Gather** | Hold one arm high above your head and move it in a circle | "Everyone come to me" |
+| **Line Up** | Hold both arms straight out to the sides at shoulder height | "Form lines in front of me" |
+| **Half-Circle / Semicircle** | Hold both arms out and partway up | "Form a half-circle around me" |
+| **Single File** | Hold one arm straight out to the side or straight in front | "Fall into single-file line" |
+| **Follow Me** | Make a pulling motion overhead as you move off | "Follow me in this direction" |
+| **Go That Way** | Hold your hand high and move it away from your body in one direction | "Move that way" or "Move farther out" |
+| **Hurry Up** | Pump your fist up and down over your head | "Move faster / urgency" |
+| **Stop** | Hold your hand still above your head | "Halt / stop where you are" |
+| **Get Down** | Hold your arm out with the palm out, then move it sharply toward the ground | "Crouch down / take cover" |
+| **Disregard / Never Mind** | Move your open hand from side to side across your face several times | "Cancel that signal / ignore last instruction" |
 
-{{< drg/image src="images/silent-scout-signals-reference.avif" alt="Six-panel illustration showing silent Scout signals for attention, gather, line up, follow me, stop, and get down" >}}
+{{< drg/image src="images/silent-scout-signals.avif" alt="Six silent signals. Attention: the Scout sign. Gather: one arm circles overhead. Line up: both arms straight out. Half circle: both arms out and partway up. Stop: an open hand held still overhead. Hurry: a fist pumped up and down" caption="Agree on the signals with your patrol before you use them." >}}
 
-You need to demonstrate six of these. Choose six that feel natural together—for example, Attention, Follow Me, Stop, Spread Out, Get Down, and Gather covers common patrol maneuver situations well.
+You need to demonstrate six of these. Choose six that feel natural together—for example, Attention, Follow Me, Stop, Line Up, Get Down, and Gather covers common patrol maneuver situations well.
 
 ### Demonstrating With Your Patrol
 

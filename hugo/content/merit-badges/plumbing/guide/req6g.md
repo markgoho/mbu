@@ -24,7 +24,7 @@ Thread tape helps threaded joints seal more effectively and can reduce friction 
 
 ## The key technique
 
-Wrap the tape in the same direction the fitting will turn when tightened. That way, the tape stays in place instead of bunching up or unraveling as you assemble the connection.
+Look at the threaded end of the pipe and wrap the tape **clockwise**. This is the same direction an ordinary fitting turns when you tighten it. That way, the tape stays in place instead of bunching up or unraveling as you assemble the connection.
 
 ## Good application habits
 
@@ -32,6 +32,8 @@ Wrap the tape in the same direction the fitting will turn when tightened. That w
 - Keep the wrap neat and even.
 - Use enough tape to cover the threads, but do not create a bulky mess.
 - Smooth it down so it follows the thread shape.
+
+Use this skill on water pipes only. Leave gas pipes to a professional.
 
 {{< drg/checklist title="Thread Tape Mistakes to Avoid" subtitle="These are the common ones" >}}
 

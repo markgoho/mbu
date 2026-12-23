@@ -18,6 +18,8 @@ This is one of the most recognizable plumbing skills. A good soldered joint depe
     title="Copper Pipe Soldering-How to Solder for Beginners Video (video)"
     url="https://youtu.be/TOtOpixWTXE?si=Jl_jeHOlvComjB_k" >}}
 
+**Use only lead-free solder.** Solder with lead in it gives off poisonous fumes, and the lead can get into drinking water. Check the label before you start.
+
 ## The basic process
 
 1. **Cut the copper cleanly.**
@@ -33,7 +35,7 @@ The key idea is that you usually heat the **joint**, not the solder directly. If
 {{< drg/image src="images/copper-joint-heating.avif" alt="A copper pipe pushed into a fitting. A torch flame heats the fitting from below. Solder touches the edge of the fitting, where the pipe goes in, on the side away from the flame." caption="The hot metal melts the solder and pulls it into the joint. Keep the solder out of the flame." >}}
 
 {{< drg/safety-first >}}
-A torch is never a casual tool. Clear the area of anything flammable, protect nearby surfaces, keep water or a fire extinguisher available, and work only under close adult supervision. Copper and fittings stay hot after the flame is removed, so treat every recently heated part like it can burn you.
+A torch is never a casual tool. Wear safety glasses and an apron, and work where there is fresh air. Clear the area of anything flammable, put a fireproof shield in front of any wall or wood, keep water or a fire extinguisher available, and work only under close adult supervision. Copper and fittings stay hot after the flame is removed, so treat every recently heated part like it can burn you. Keep flux off your skin, because it can burn you too. If you get burned, cool the burn right away under cool running water and tell the adult.
 {{< /drg/safety-first >}}
 
 {{< drg/checklist title="Signs of Good Soldering Prep" subtitle="Most joint problems start before heating" >}}

@@ -20,38 +20,39 @@ This requirement combines practical signaling skill with the Leave No Trace ethi
 
 ## Trail Sign Vocabulary
 
-You need at least six different signs. Here are the standard signs from Scouting tradition:
+You need at least six different signs. The first four are in the badge pamphlet. The others come from Dan Beard's *American Boys' Handybook of Camp-Lore and Woodcraft*, by one of the founders of Scouting in America.
 
-### Made from Sticks
-
-| Sign | How to Make It | Meaning |
-|------|---------------|---------|
-| **Arrow** | Two sticks forming a V-shape pointing in a direction, or a straight stick with a cross-stick | This is the way / Go this direction |
-| **Turn right / Turn left** | An arrow-shaped marker angled to the right or left | Trail turns in this direction |
-| **Short distance** | Short stick or small pile | A small distance ahead |
-| **Long distance** | Long stick or larger pile | A longer distance ahead |
-
-### Made from Stones
+### Scratched in the Ground or Made From Sticks
 
 | Sign | How to Make It | Meaning |
 |------|---------------|---------|
-| **Trail marker** | Small cairn (stack of 3 stones) | You are on the trail |
-| **Turn right** | Three stones, with the rightmost offset | Trail turns right |
-| **Turn left** | Three stones, with the leftmost offset | Trail turns left |
-| **Danger** | Three stones in a row | Warning / do not go this way |
+| **Arrow** | An arrow that points along the trail | This is the way |
+| **X** | Two crossed sticks | This is not the trail |
+| **Square with a number and an arrow** | Put the number of steps in the square | Go this many steps in this direction |
+| **Circle with a dot in it** | A ring of pebbles with one in the center also works | End of the trail, or "I have gone home" |
+| **Leaning stick with a short upright stick** | The free end of the leaning stick points the way | Camp is a short distance ahead |
+| **Leaning stick with a long upright stick** | The free end of the leaning stick points the way | Camp is a long distance ahead |
 
-### Made from Grass or Vegetation
+### Made From Stones
 
 | Sign | How to Make It | Meaning |
 |------|---------------|---------|
-| **This is the way** | Tied tuft of grass pointing in the direction of travel | Follow this way |
-| **Not this way** | Grass tied in a knot or crossed sticks | Wrong direction |
-| **Water nearby** | Grass tuft pointing toward water source | Water in this direction |
-| **End of trail / Camp** | Circular arrangement of stones or a cross formed from sticks | Destination is here |
+| **Stone on a stone** | Set a small stone on a larger one | This is the trail |
+| **Turn right** | The same, with a stone to the right | Turn right here |
+| **Turn left** | The same, with a stone to the left | Turn left here |
 
-You can also combine signs—for example, an arrow pointing right plus a "short distance" marker together means "turn right in a short while."
+### Made From Grass
 
-{{< drg/image src="images/trail-signs-reference-grid.avif" alt="Reference grid showing six traditional trail markers made from sticks, stones, and grass with simple labels" >}}
+| Sign | How to Make It | Meaning |
+|------|---------------|---------|
+| **Tied tuft** | Tie a bunch of grass together at the top | This is the trail |
+| **Tuft bent right or left** | Bend the tied top to one side | Turn that way |
+
+Groups have used different signs over the years, so give your followers a key.
+
+You can also combine signs—for example, the turn-right stones with a square marked 20 and an arrow mean "turn right and go 20 steps."
+
+{{< drg/image src="images/trail-signs.avif" alt="Seven trail signs. Sticks: an arrow for this is the way, an X for not this way, and a box with a 3 and an arrow for go 3 steps this way. Stones: a small stone on a large one for this is the trail, with a stone to the right for turn right or to the left for turn left. A ring of pebbles with one in the center for the end of the trail" caption="Take every sign apart when you finish." >}}
 
 ## Planning Your Trail
 

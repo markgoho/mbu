@@ -61,13 +61,18 @@ Composite materials cannot be poured down a drain, tossed in a regular trash can
 ### Liquid Resin and Hardener
 
 - **Never pour liquid resin down a drain.** It will contaminate water systems and can harden inside pipes.
-- **Fully cure leftover resin before disposal.** Mix small leftover amounts of resin and hardener together, spread thin on cardboard, and let it cure completely. Once fully hardened, most cured resins can go in regular trash (check your local regulations).
+- **Fully cure leftover resin before disposal.** Mix small leftover amounts of resin and hardener together, spread thin on cardboard, and let it cure and cool completely, outdoors and away from anything that burns. Once fully hardened, most cured resins can go in regular trash (check your local regulations).
 - **Large quantities** of uncured resin must be taken to a hazardous waste collection facility.
 
 ### Solvents
 
 - **Used solvents** (contaminated with resin residue) are hazardous waste. Collect them in a sealed metal container and bring them to a household hazardous waste drop-off.
+- **Rags soaked with solvent** can catch fire. Keep them in a closed metal safety container until you can take them to the same drop-off.
 - **Never evaporate solvents into the air** as a disposal method — this releases VOCs that contribute to smog and ground-level ozone.
+
+### Catalysts (Initiators)
+- **Never put MEKP or any other initiator in household trash.** Take leftovers to a hazardous waste drop-off, and follow the SDS.
+- **Clean up spills right away,** the way the SDS says. Some initiators can catch fire by themselves when they touch certain materials.
 
 ### Fiber Scraps and Dust
 
@@ -80,7 +85,7 @@ Composite materials cannot be poured down a drain, tossed in a regular trash can
 - **Used gloves, mixing cups, and brushes** with cured resin can go in regular trash. With uncured resin, let them cure first.
 
 {{< drg/did-you-know >}}
-Improperly disposed composite chemicals can contaminate groundwater for decades. A single gallon of uncured polyester resin poured on the ground can affect thousands of gallons of drinking water. Environmental responsibility is not just a rule — it is a real-world consequence.
+Improperly disposed composite chemicals can contaminate soil and groundwater. Environmental responsibility is not just a rule — it is a real-world consequence.
 {{< /drg/did-you-know >}}
 
 ## Health, Safety, and Environmental Awareness

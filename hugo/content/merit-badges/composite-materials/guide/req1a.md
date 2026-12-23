@@ -77,14 +77,19 @@ Your counselor will want to hear you use these four words — and understand wha
 - **Anticipate:** Before you start, identify what could go wrong. Is the ventilation adequate? Do you have the right gloves? Is the fire extinguisher accessible? Think through the job before you pick up a single tool.
 - **Mitigate:** Reduce the severity of hazards you cannot eliminate. You cannot make resin non-toxic, but you can work in a ventilated area, wear a respirator, and mix only small batches at a time.
 - **Prevent:** Take actions that stop hazards from occurring. Keep resin containers sealed when not in use. Wet-sand instead of dry-sand to keep dust out of the air. Never eat or drink in the work area.
-- **Respond:** Know what to do when something goes wrong. If resin contacts your skin, wash immediately with soap and water (not solvent, which drives chemicals deeper). If someone inhales excessive fumes, move them to fresh air. Know where the eyewash station and first aid kit are before you need them.
+- **Respond:** Know what to do when something goes wrong. Know where the water, eyewash, first aid kit, and fire extinguisher are before you need them.
+  - **On skin:** Take off any clothing with resin on it. Wash with soap and running water for at least 15 minutes (not solvent, which carries chemicals into the skin).
+  - **In an eye:** Start rinsing right away with room-temperature water and keep going for at least 15 to 20 minutes. Take out contact lenses. MEKP and epoxy hardener can burn the eye badly, so get medical care right after rinsing.
+  - **Breathed in:** Move the person to fresh air.
+  - **Swallowed:** Do not make them throw up.
+  - **Every time:** Call Poison Control at 1-800-222-1222 and have the SDS handy. Call 911 if the person collapses, has a seizure, has trouble breathing, or cannot be woken.
 
 {{< drg/be-prepared title="Resin Spill on Bare Skin" safety="true" >}}
 You are laying up fiberglass and a glob of mixed epoxy lands on your forearm above your glove.
 
-- **Do not** use acetone or solvent to wipe it off — solvents open your pores and push the chemicals deeper into your skin.
+- **Do not** use acetone or solvent to wipe it off — solvents help carry the chemicals into your skin.
 - **Do** wipe off the excess with a dry paper towel immediately.
-- **Then** wash the area thoroughly with soap and warm water.
+- **Then** wash the area with soap and running water for at least 15 minutes.
 - **If** redness, itching, or swelling develops, stop work and inform your counselor. Seek medical attention if symptoms persist or spread.
 - **Document** the exposure — your counselor needs to know, and an SDS (covered in [Req 1c](/merit-badges/composite-materials/guide/req1c/)) will tell medical providers exactly what chemicals were involved.
 {{< /drg/be-prepared >}}

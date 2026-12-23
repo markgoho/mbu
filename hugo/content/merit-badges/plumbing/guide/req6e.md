@@ -25,7 +25,7 @@ Make sure the replacement faucet matches the sink layout. Count the holes in the
 ## A simple replacement sequence
 
 1. Shut off the hot and cold supply valves.
-2. Open the old faucet to relieve pressure.
+2. Open the old faucet, both hot and cold, to be sure the water has stopped. If it keeps running, have the adult turn off the main valve.
 3. Put a towel or pan under the work area.
 4. Disconnect the supply lines.
 5. Remove mounting nuts and lift out the old faucet.

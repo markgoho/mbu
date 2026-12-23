@@ -28,7 +28,7 @@ First, plumbing delivers **clean water** for drinking, cooking, bathing, and was
 
 Second, plumbing removes **wastewater and sewage** safely. Toilets, sinks, tubs, showers, and appliances all create wastewater. If drains clog, leak, or are installed without the right slope, wastewater can back up into the house. That is unsanitary, unhealthy, and expensive to fix.
 
-Third, plumbing blocks **sewer gases** from entering living spaces. Traps hold water that forms a seal. Vents help the drains flow correctly and keep pressure balanced. If a trap dries out or a vent is missing, bad-smelling and potentially dangerous gases can get into the building.
+Third, plumbing blocks **sewer gases** from entering living spaces. Traps hold water that forms a seal. Vents help the drains flow correctly and keep pressure balanced. If a trap dries out or a vent is missing, sewer gas can get into the building. Sewer gas is poisonous, and it can also explode.
 
 Finally, plumbing helps prevent **water damage**. Even a small leak under a sink can rot wood, ruin drywall, and create mold. Mold grows best in damp, hidden places, which is exactly why leaks need quick attention.
 
@@ -87,6 +87,10 @@ Important repair precautions include:
 - **Use the right tool**: Wrong tools slip, round off nuts, and cause injuries.
 - **Keep the work area dry**: Water on tile, vinyl, or concrete turns a small repair into a slip hazard.
 - **Expect dirty water**: Put down towels or a bucket before opening traps or supply lines.
+- **Clean up sewage safely**: Wear gloves and goggles. Afterward, clean the area with bleach or disinfectant. Never mix bleach with drain cleaner or any other cleaner.
+- **Keep power tools away from water**: Wet floors and power tools can give you a deadly shock.
+- **Never plug a water heater's relief valve**: That valve keeps the tank from exploding. If it leaks, call a plumber.
+- **Ask about drain cleaner first**: If anyone has poured chemical cleaner down a drain, don't plunge it or open the trap. The cleaner can burn your skin and eyes.
 - **Watch for heat and flame**: Soldering requires fire-safe surroundings, ventilation, and adult supervision.
 - **Do not mix plumbing with guesswork**: If you do not know what a pipe, valve, or fitting does, stop and ask.
 

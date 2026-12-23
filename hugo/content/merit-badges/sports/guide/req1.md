@@ -58,7 +58,7 @@ When you talk with your counselor, use specific examples from the sports you cho
 {{< drg/be-prepared title="A teammate says, 'I'm fine,' but doesn't look fine" safety="true" >}}
 A lot of sports injuries get worse because someone tries to push through them.
 
-- **Pause the activity** and move the athlete out of immediate danger.
+- **Pause the activity.** If a head, neck, or back injury is possible, keep the athlete still. Move them only if the spot itself is dangerous.
 - **Look for warning signs** like limping, dizziness, confusion, unusual pain, or trouble moving normally.
 - **Tell a coach, trainer, parent, or other responsible adult right away.**
 - **Do not let pride make the decision.** Returning too soon can turn a manageable injury into weeks or months of recovery.
@@ -92,7 +92,7 @@ For many minor soft-tissue injuries, the first response is to stop the activity,
 - **Heat stroke** is a medical emergency. Signs can include confusion, altered behavior, collapse, and very high body temperature.
 
 {{< drg/safety-first >}}
-If you suspect heat stroke, call emergency services immediately. Move the person to a cooler place and begin active cooling while waiting for help.
+If you suspect heat stroke, call 911 immediately. Move the person to a cooler place and cool them as fast as you can. A tub of cold water up to the neck works best, with someone holding their head up. If you have no tub, pour cold water over them and use ice packs on the neck, armpits, and groin. Do not give them anything to drink.
 {{< /drg/safety-first >}}
 
 ### Bone, dental, and spine concerns
@@ -110,15 +110,18 @@ A concussion does not require someone to be knocked unconscious. Many concussion
 
 | Injury or problem | First response |
 |---|---|
-| Sprain or strain | Stop activity, protect the area, limit use, and tell an adult or trainer. |
+| Sprain or strain | Rest it, put a wrapped cold pack on it for up to 20 minutes, wrap it snugly, and raise it. Get medical care if the person cannot put weight on it or it looks out of shape. |
 | Muscle cramp | Stop, rest, gently stretch if appropriate, and rehydrate. |
-| Contusion or abrasion | Clean and protect the area; watch for worsening pain or swelling. |
-| Blister | Reduce friction, protect the skin, and keep the area clean and dry. |
+| Contusion (bruise) | Put a wrapped cold pack on it for up to 20 minutes. Watch for worsening pain or swelling. |
+| Abrasion (scrape) | Wash it with clean water, then cover it with a clean bandage. |
+| Blister | Stop the rubbing, do not pop it, and cover it with padding or a bandage. |
 | Dehydration | Rest, cool down, and drink fluids if the person is alert. |
-| Heat exhaustion | Move to shade or a cool area, loosen extra clothing, cool the body, and hydrate. |
-| Fracture | Immobilize and get medical help. |
-| Knocked-out tooth | Handle it carefully and get dental help quickly. |
-| Head, neck, back injury, or concussion | Remove from play and get trained adult or emergency help. |
+| Heat exhaustion | Move to shade or a cool area, loosen extra clothing, cool the body with wet cloths, and give sips of water. Call 911 if they get worse, throw up, become confused, or do not improve in 15 minutes. |
+| Fracture | Keep it still the way you found it and get medical help. Call 911 if bone shows or the person cannot be moved safely. |
+| Knocked-out tooth | Hold it by the white part, not the root. Rinse it gently if it is dirty. Put a permanent tooth back in the socket, or keep it in milk. Get to a dentist within 30 minutes. |
+| Neck or back injury | Call 911. Do not move the person. Tell them to keep still until help arrives. |
+| Concussion | Stop play and do not go back in that day. See a doctor before playing again. Call 911 for passing out, a worsening headache, repeated vomiting, a seizure, slurred speech, unequal pupils, or growing confusion. |
+| Collapse, no response, not breathing normally | Call 911, start CPR, and send someone for an AED. |
 
 {{< drg/checklist title="What your counselor wants to hear" subtitle="Show understanding, not memorized words" >}}
 

@@ -91,26 +91,27 @@ A topographic map uses symbols to represent the physical landscape in a compact,
 - Green for forests and vegetation
 - Brown contour lines showing elevation changes
 - Black for roads, trails, and structures
-- Red or purple for overprints like survey boundaries
+- Red for overprints like survey boundaries
 
 ### Ten Common Topographic Map Symbols
 
 | Symbol | What It Represents |
 |--------|------------------|
 | **Blue solid line** | Perennial stream (flows year-round) |
-| **Blue dashed line** | Intermittent stream (seasonal) |
+| **Blue line of dashes and dots** | Intermittent stream (seasonal) |
 | **Contour lines (brown)** | Lines of equal elevation—how steep the terrain is |
 | **Index contour (thicker brown)** | Every fifth contour line, labeled with elevation |
 | **Green shading** | Forest/woodland |
 | **Blue filled shape** | Lake or pond |
 | **Black rectangle or square** | Building |
-| **Double parallel black lines** | Paved road |
+| **Double parallel black lines** | Light-duty road |
 | **Dashed black line** | Trail |
-| **Triangle with dot** | Survey benchmark / mountain peak |
+| **BM and an × with a number** | Bench mark: a survey point with its elevation |
+| **Triangle** | Survey control point, often on a summit |
 
 Use a USGS topographic map (available free at [nationalmap.gov](https://nationalmap.gov)) or a printed topo map for this exercise. Having a real map open during your counselor discussion makes it more concrete and interesting.
 
-{{< drg/image src="images/topographic-map-symbols-legend-grid.avif" alt="Legend-style grid showing 10 common topographic map symbols including streams, contour lines, roads, trails, buildings, lakes, forests, and benchmark peaks" >}}
+{{< drg/image src="images/map-symbols.avif" alt="Ten map symbols: a solid blue line for a stream that flows all year, a blue line of dashes and dots for a stream that is dry part of the year, a blue shape for a lake, green for woodland, a thin brown contour line, a thick brown index contour marked 6000, a dashed black line for a trail, two black lines for a light duty road, a black square for a building, and BM with an x and 5280 for a bench mark" caption="Symbols from the US Geological Survey. Newer maps can look a little different, so check the map's own legend." >}}
 
 {{< drg/tip >}}
 If you've completed the [Orienteering merit badge](/merit-badges/orienteering/) or the [Hiking merit badge](/merit-badges/hiking/), you've already used topo maps—connect your experience there to what you're explaining here.

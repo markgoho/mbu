@@ -96,7 +96,7 @@ Your counselor wants to hear about the journey, not just the numbers. The Scout 
 {{< /drg/tip >}}
 
 {{< drg/safety-first >}}
-If you experience persistent pain, unusual fatigue, dizziness, or any other concerning symptoms during your program, stop exercising and consult your healthcare provider. Pushing through pain is not bravery — it is a recipe for serious injury. Rest and recovery are part of fitness.
+If you have pain that does not go away, unusual fatigue, or dizziness during your program, stop exercising and see your healthcare provider. **Call 911** for chest pain, trouble breathing, or fainting during exercise. In hot weather, work out in the cooler part of the day, rest in the shade, and drink water often. Stop if you feel sick, dizzy, or weak. Confusion or passing out in the heat may be heat stroke: call 911 and cool the person fast. Pushing through pain is not bravery — it is a recipe for serious injury. Rest and recovery are part of fitness.
 {{< /drg/safety-first >}}
 
 ### Explore More

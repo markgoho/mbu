@@ -21,6 +21,7 @@ A control description sheet is a grid with one row per control point and up to e
 |---|---|---|---|---|---|---|---|
 | 1 | 101 | | Boulder | | 3m | North side | |
 | 2 | 205 | Eastern | Re-entrant | Shallow | | Upper part | |
+| 3 | 117 | Southern | Knoll | | 2m | NW side | |
 | 4 | 47 | | Path | Path | Crossing | | Water |
 
 ### What Each Column Means
