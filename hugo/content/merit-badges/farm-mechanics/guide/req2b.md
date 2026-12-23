@@ -40,7 +40,7 @@ Hydraulic pumps are precision machines that cost hundreds or thousands of dollar
 
 The pump pushes oil through high-pressure hoses (they look like thick rubber tubes with metal fittings) to cylinders and motors. These hoses are rated for specific pressures — typically 1,500–3,000 PSI (pounds per square inch) on farm equipment.
 
-A ruptured hydraulic hose is dangerous. Pressurized oil can inject through skin and cause serious injuries requiring surgery. This is why you wear eye protection and gloves when working with hydraulic systems — and why you always relieve pressure before disconnecting a hose.
+A ruptured hydraulic hose is dangerous. Pressurized oil can inject through skin and cause serious injuries requiring surgery. Gloves will not stop it. This is why you always lower the load, shut off the engine, and relieve pressure before you work on a hose. Wear eye protection too.
 
 ### Cylinders
 
@@ -111,7 +111,7 @@ Hydraulic systems are reliable if maintained properly:
 - **Check fluid level regularly:** Low fluid levels introduce air, which makes the system spongy and unpredictable.
 - **Inspect hoses for leaks or cracks:** A small leak now becomes a blown hose later.
 - **Relieve pressure before disconnecting lines:** This protects both you and the equipment.
-- **Never leave equipment with raised buckets or booms unattended:** If a seal fails and pressure is lost, the boom can drop with no warning.
+- **Never leave a bucket or boom raised:** Lower it to the ground before you get off. If a seal fails, it can drop with no warning. Never work under one that is held up only by hydraulics.
 
 {{< drg/tip >}}
 If a hydraulic system is losing pressure or moving slowly, the first thing to check is the filter. A clogged filter restricts flow and makes the system seem weak. Many problems that seem expensive to fix are actually just a clogged filter.
@@ -134,14 +134,14 @@ This system is so effective that a single operator can load a truck with soil, g
 Hydraulic systems are powerful and can hurt you:
 
 - **Never disconnect a pressurized hose:** Always shut down the engine and operate the controls to relieve pressure before disconnecting.
-- **Pressurized fluid can penetrate skin:** A pinhole-sized leak can inject fluid through your skin at high velocity, causing serious injury. Always wear gloves and eye protection.
+- **Pressurized fluid can penetrate skin:** A pinhole-sized leak can inject fluid through your skin at high velocity, causing serious injury. Never feel for a leak with your hand, even in a glove. Hold a piece of cardboard near the hose and look for a wet spot.
 - **Never position your hands near pinch points:** Areas where cylinders extend and retract can crush fingers in an instant.
 
 {{< drg/be-prepared title="Hydraulic Fluid Injection Injury" safety="true" >}}
 While adjusting a hydraulic hose, pressurized fluid sprays and penetrates the skin on your hand, leaving only a small puncture mark but intense pain.
 
 - **Step 1:** Do NOT ignore it because it looks like a small wound.
-- **Step 2:** Seek medical help immediately — preferably at an emergency room or urgent care.
+- **Step 2:** Tell an adult and go to an emergency room immediately. Do not wait for it to hurt more.
 - **Step 3:** Tell the medical team that you have a pressurized fluid injection injury. This is a surgical emergency because the fluid can damage tissue deep under the skin, and infection can develop quickly.
 - **Step 4:** Even if the initial wound seems minor, pressurized injection injuries often require surgery to remove damaged tissue and prevent infection.
 {{< /drg/be-prepared >}}

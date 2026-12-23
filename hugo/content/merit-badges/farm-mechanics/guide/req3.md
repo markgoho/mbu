@@ -32,7 +32,7 @@ Many farm tools have wooden or plastic handles that wear out, crack, or break. R
 
 **The skill:**
 - Removing the old handle (driving it out of the socket or unscrewing it)
-- Fitting a new handle (sanding to size if needed)
+- Fitting a new handle (sanding to size if needed). Wear eye protection
 - Securing the handle (tightening fasteners or driving a wedge into a split to lock it in place)
 
 ### Option B: Organize a Tool & Fastener Storage System
@@ -56,9 +56,9 @@ Farms accumulate thousands of loose fasteners. A well-organized storage system s
 Chisels and punches develop mushroomed heads over time from being struck with a hammer. The enlarged head can splinter or break, creating metal shards.
 
 **The skill:**
-- Using a hand file to carefully grind down the mushroomed edges
+- Using a hand file to remove the mushroomed edges
 - Maintaining the shape of the tool
-- Creating a clean, square edge that is safe to strike
+- Restoring the head to its original shape so it is safe to strike
 
 ### Option D: Dress a Screwdriver Tip
 
@@ -96,7 +96,7 @@ Think about what tools you have access to and what skills interest you:
 3. Insert the handle into the socket, testing the fit.
 4. For wooden handles, drive a wedge into the end to lock the handle in place permanently.
 5. For bolted handles, insert bolts and tighten securely.
-6. Test the tool to ensure it is secure and balanced before using it.
+6. Check that the head cannot move. Test the tool with no one nearby, in case the head comes off.
 
 ### Option B: Organizing Fastener Storage
 
@@ -124,7 +124,7 @@ Think about what tools you have access to and what skills interest you:
 
 **What you will need:**
 - A chisel with a mushroomed head
-- A mill bastard hand file or a bench grinder
+- A mill bastard hand file with a handle on it. Don't use a grinding wheel. The requirement says hand file, and the pamphlet says never to grind a struck head
 - Clamping or holding method
 - Safety glasses
 
@@ -139,11 +139,14 @@ Think about what tools you have access to and what skills interest you:
 
 **Safety:** File away from your body. Keep your hands clear of the file's path.
 
+The same rules apply to Options C and D. Never use a file without a handle, because the pointed end can stab your palm. Clean the file with a file card or soft wire brush, and never bang it on metal. Throw away a screwdriver with a split handle.
+
+
 ### Option D: Dressing a Screwdriver Tip
 
 **What you will need:**
 - A screwdriver with a damaged or worn tip
-- A hand file or rotary tool
+- A hand file with a handle on it. Don't use a grinding wheel or a rotary tool
 - Clamping or holding method
 - Safety glasses
 
@@ -152,7 +155,7 @@ Think about what tools you have access to and what skills interest you:
 2. Put on safety glasses.
 3. Using a hand file, carefully file the tip to restore the original shape:
    - For a flat-head driver: create parallel sides and a flat bottom
-   - For a Phillips driver: this is harder by hand — seek help or use a small rotary tool if available
+   - Choose a flat-head driver for this option. Replace a worn Phillips driver
 4. Test the fit: the tip should slide into the screw head smoothly with no wiggle.
 5. The goal is a tight fit so you have full control and do not strip the screw head.
 

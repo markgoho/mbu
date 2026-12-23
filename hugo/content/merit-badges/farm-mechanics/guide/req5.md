@@ -11,7 +11,7 @@ next_title: "Maintenance Procedures"
 
 {{< drg/requirement number="5" />}}
 
-Implement dealers are goldmines of knowledge. They see dozens of pieces of equipment every year in all states of repair — from brand-new machines to ones that have been abused, neglected, or maintained religiously. A service manager or technician can tell you exactly what happens when maintenance is skipped and how much it costs to fix.
+Go with a parent, guardian, or another adult you both trust. Implement dealers are goldmines of knowledge. They see dozens of pieces of equipment every year in all states of repair — from brand-new machines to ones that have been abused, neglected, or maintained religiously. A service manager or technician can tell you exactly what happens when maintenance is skipped and how much it costs to fix.
 
 {{< drg/video
     title="Career Profiles: Agriculture Equipment Technician — Agriculture for Life"
@@ -105,6 +105,8 @@ After your visit, write a 1-2 page report covering:
 
 ## Typical Topics a Dealer Will Discuss
 
+The prices in this section and in the sample conversation are made-up examples. Ask your dealer for real ones, because the requirement asks about costs.
+
 ### Oil & Fluid Management
 
 - Changing oil on schedule is the single most important maintenance task
@@ -129,7 +131,7 @@ After your visit, write a 1-2 page report covering:
 
 - Clean hydraulic fluid is absolutely critical
 - Contamination (dirt, water, metal) destroys expensive cylinders and motors
-- One hour of unfiltered operation can destroy a system that took years to build
+- Even a little dirt can wear out a pump, so filters matter
 - Cost: $100 filter change vs. $5,000 pump replacement
 
 ### Belts & Hoses
