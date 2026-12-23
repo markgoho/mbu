@@ -11,15 +11,6 @@
       "v": "e9b4bceb"
     },
     {
-      "id": "electronics-branches-overview",
-      "file": "_index.md",
-      "style": "infographic",
-      "description": "Four-panel grid with equal-sized squares. Top-left: an audio amplifier board with a sine wave overlay representing analog electronics. Top-right: a logic gate IC chip on a circuit board representing digital electronics. Bottom-left: a laptop charger opened to show internal power conversion circuitry representing power electronics. Bottom-right: an Arduino microcontroller board with connected sensors representing embedded systems. Each panel has a single short horizontal label below it. Clean white background between panels. No text except the four labels.",
-      "width": 800,
-      "height": 447,
-      "v": "1a3e4965"
-    },
-    {
       "id": "electronics-safety-gear",
       "file": "req1.md",
       "description": "A neatly organized electronics workbench ready for safe work. Visible items arranged clearly: safety glasses with clear lenses, a soldering iron resting in its wire stand, a small desk fan positioned as a fume extractor, an anti-static wrist strap with its grounding cord, a silicone soldering mat, and a small first-aid kit. Bright overhead lighting. Clean, uncluttered workspace. No people. No text or branding.",
@@ -28,49 +19,44 @@
       "v": "df15c295"
     },
     {
-      "id": "esd-wrist-strap-use",
+      "id": "wrist-strap-ground-path",
       "file": "req1.md",
-      "style": "annotated-photo",
-      "description": "Close-up of two hands wearing a blue anti-static wrist strap on the left wrist, with the strap's alligator clip attached to a metal grounding point on the workbench edge. The hands are carefully holding a small circuit board by its edges, avoiding touching any components. Only two labels total: one pointing to the wrist strap, one pointing to the grounding clip. No additional text or annotations.",
-      "width": 800,
-      "height": 447,
-      "v": "ea26717b"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A hand holding a part on a circuit board. A strap around the wrist joins a coiled cord, the cord joins an anti-static mat under the board, and a wire joins the mat to ground.",
+      "value": "Shows the full path that carries static from your body to ground"
     },
     {
-      "id": "schematic-symbols-reference",
+      "id": "schematic-symbol-chart",
       "file": "req2.md",
       "style": "diagram",
-      "description": "A clean reference chart on white background showing ten standard electronic schematic symbols arranged in two rows of five. Row one: resistor (zigzag), capacitor (two parallel lines), polarized capacitor (one straight one curved line), NPN transistor (circle with three leads), battery (long and short parallel lines). Row two: ground (three decreasing horizontal lines), LED (diode triangle with arrows), diode (triangle with bar), switch (open gap with contact), integrated circuit (rectangle with numbered pins). Each symbol has its name printed horizontally below it. No arrows or connecting wires between symbols.",
-      "width": 800,
-      "height": 447,
-      "v": "934e7862"
+      "drawn": true,
+      "description": "Nine symbols. Resistor: a zigzag. Capacitors: two straight plates, or one straight and one curved with a plus sign by the straight one. Transistor: a circle with leads B, C and E and an arrow pointing out at E. Integrated circuit: a box with pins on two sides. Battery: a long thin line for plus and a short thick line for minus. Ground: three lines, each shorter than the last. LED: a diode with two arrows leaving it. Diode: a triangle pointing at a bar. Switch: an open arm between two contacts.",
+      "value": "Gives the standard shape of each symbol the page names"
     },
     {
-      "id": "simple-schematic-example",
+      "id": "led-hold-schematic",
       "file": "req2.md",
-      "style": "illustrated",
-      "description": "A hand-drawn style schematic diagram on white paper showing a simple electronic circuit. A battery symbol on the left connects through a resistor labeled R1 to an LED, then to the collector of an NPN transistor labeled Q1. A capacitor labeled C1 connects between the battery positive rail and ground. A small rectangular IC labeled U1 connects to the base of the transistor through another resistor labeled R2. All component labels and values are written in neat handwriting. Clean, educational illustration style with blue ink lines.",
-      "width": 800,
-      "height": 447,
-      "v": "3b16b7c0"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A schematic. The plus side of B1, a 9-volt battery, feeds two branches. In the first, switch S1 leads to a junction with C1, a 100 microfarad capacitor whose other side goes to battery minus, and with R1, 10 kilohms, which leads to the base of transistor Q1, a 2N2222. In the second, R2, 470 ohms, leads to LED D1 and then to the collector of Q1. The emitter of Q1 goes to battery minus.",
+      "value": "Shows a working circuit with every part the requirement names, labeled the way the checklist asks"
     },
     {
-      "id": "soldering-technique-steps",
-      "file": "req3.md",
-      "style": "annotated-photo",
-      "description": "Close-up photograph of a soldering iron tip touching both a component lead and a copper pad on a green circuit board simultaneously. A thin solder wire approaches the heated joint from the opposite side. The solder is beginning to flow and wet the pad. Only two labels: one identifying the iron tip contact point, one identifying where the solder wire feeds in. No additional annotations or text.",
-      "width": 800,
-      "height": 447,
-      "v": "830c37bd"
-    },
-    {
-      "id": "pcb-anatomy-labeled",
+      "id": "solder-joint-section",
       "file": "req3.md",
       "style": "diagram",
-      "description": "A top-down view of a green printed circuit board on white background with six horizontal labels on the right side, each connected by a thin line to the corresponding feature on the board. Features labeled: copper trace, through-hole, solder pad, via, silkscreen text, component mounting area. The board shows a realistic PCB layout with visible traces, pads, and white silkscreen markings. Clean diagram style, no unnecessary decoration. Only six labels total.",
-      "width": 800,
-      "height": 447,
-      "v": "2a7ca061"
+      "drawn": true,
+      "description": "Solder joints cut open from the side. Making the joint: the iron touches the pad and the lead together on one side, and the solder touches the joint from the other side. Good: the solder curves up from the pad to the lead like a small volcano. Cold: the solder is a round ball that sits on the pad without spreading.",
+      "value": "Shows where the iron and the solder touch, and how to judge the result"
+    },
+    {
+      "id": "circuit-board-parts",
+      "file": "req3.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A circuit board from above. Silkscreen: a white outline marked R1 between two holes. Through-hole pads: copper rings around holes. Trace: a copper path between pads. Via: a small plated hole at the end of a trace. Surface-mount pads: two copper rectangles with no holes.",
+      "value": "Puts each name from the page on the part it means"
     },
     {
       "id": "logic-gates-symbols",
@@ -82,38 +68,20 @@
       "v": "c183bb19"
     },
     {
-      "id": "binary-conversion-cheatsheet",
+      "id": "binary-place-values",
       "file": "req4b.md",
-      "style": "infographic",
-      "description": "A visual reference card with a horizontal row of eight boxes across the top, each containing a power of 2 from 128 down to 1 (128, 64, 32, 16, 8, 4, 2, 1). Below the row, two worked examples in clean boxes: one showing decimal 42 converted to binary 101010 with checkmarks under the matching powers, and one showing binary 110101 converted to decimal 53 by adding the checked powers. Clean horizontal layout, no diagonal or curved text. Light blue and white color scheme.",
-      "width": 800,
-      "height": 447,
-      "v": "4bd4e23a"
-    },
-    {
-      "id": "circuit-project-breadboard",
-      "file": "req4c.md",
-      "description": "A white breadboard on a wooden table with a neatly wired circuit project. A 555 timer IC chip is centered on the breadboard with red, blue, yellow, and green jumper wires connecting it to resistors, a small capacitor, and a glowing red LED. A 9V battery with a snap connector provides power. The wiring is tidy and organized. No hands visible. No text or branding.",
-      "width": 800,
-      "height": 447,
-      "v": "2f9cb119"
-    },
-    {
-      "id": "ohms-law-triangle",
-      "file": "req5a.md",
       "style": "diagram",
-      "description": "Three large boxes arranged in a horizontal row on white background. Left box contains a bold V, center box contains a bold I, right box contains a bold R. Below the row, three formula lines displayed horizontally: V = I times R, I = V divided by R, R = V divided by I. Clean, simple design with bold text. No triangles, circles, or diagonal elements. Blue boxes with white text.",
-      "width": 800,
-      "height": 447,
-      "v": "229f67bd"
+      "drawn": true,
+      "description": "The binary number 101010 under the place values 32, 16, 8, 4, 2 and 1. The places with a 1 are 32, 8 and 2, and they add up to 42.",
+      "value": "Shows the add-the-places method in one look"
     },
     {
-      "id": "multimeter-measurement-modes",
+      "id": "multimeter-hookups",
       "file": "req5b.md",
-      "description": "A yellow digital multimeter with its display screen showing a voltage reading, positioned on a workbench. The red and black test probes extend from the meter. One probe touches a point on a small circuit board. The rotary dial is visible showing measurement mode selections. Clean, well-lit workspace. No text overlays or branding.",
-      "width": 800,
-      "height": 447,
-      "v": "1b47be57"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Three ways to connect a meter. Voltage: the probes touch both sides of a lit bulb, with the power on. Current: the loop is opened and the meter sits in the gap, so the current flows through it. Resistance: the resistor is out of the circuit, with no power, and the probes touch its two ends.",
+      "value": "Shows how the hookup changes with what you measure"
     },
     {
       "id": "resistor-color-bands-example",
@@ -125,13 +93,12 @@
       "v": "013f722e"
     },
     {
-      "id": "through-hole-vs-smt-comparison",
+      "id": "through-hole-and-surface-mount",
       "file": "req5d.md",
-      "style": "comparison",
-      "description": "Split-frame comparison image. Left half labeled THROUGH HOLE: a large through-hole resistor with visible wire leads inserted into a green PCB, shown from the side to illustrate leads passing through the board. Right half labeled SURFACE MOUNT: a tiny SMT resistor sitting flat on the surface of a green PCB, with tweezers holding it for scale. The dramatic size difference between the two components is the focal point. Clean dividing line between halves.",
-      "width": 800,
-      "height": 447,
-      "v": "f8b30602"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two parts on circuit boards cut open from the side. Through hole: the resistor's leads go down through the board and are soldered underneath. Surface mount: a small block sits on two pads and is soldered at both ends on top of the board.",
+      "value": "Shows where the solder goes for each type"
     },
     {
       "id": "electronics-career-paths",

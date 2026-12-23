@@ -214,7 +214,7 @@ The difference between input and output frequencies is called the **offset** (ty
 
 Without repeaters, two handheld radios on VHF might only communicate 1–3 miles apart on flat terrain. Through a repeater, those same radios can communicate 30–50 miles or more. Repeaters are the backbone of local amateur radio communication.
 
-{{< drg/image src="images/amateur-repeater-range-extension.avif" alt="Diagram showing two handheld radios on opposite sides of hills communicating through a hilltop amateur radio repeater" >}}
+{{< drg/image src="images/repeater-over-a-hill.avif" alt="Two handheld radios on opposite sides of a hill, with a repeater tower on top. The hill blocks a direct signal. Radio A sends up to the repeater on 146.340 megahertz, and the repeater sends down to radio B on 146.940 megahertz." caption="To answer, radio B sends on 146.340 and radio A listens on 146.940." >}}
 
 {{< drg/external-link
     title="RepeaterBook — Find Repeaters Near You"

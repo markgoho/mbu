@@ -14,26 +14,12 @@
       "v": "64cb957f"
     },
     {
-      "id": "simple-energy-conversion-builds",
+      "id": "led-buzzer-energy-chain",
       "file": "req2.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "A four-panel educational diagram of simple Scout-safe energy projects, each shown as a small build with clear input and output arrows. Panel 1: a rubber-band car, showing human motion winding the band, stored elastic energy, and motion of the car. Panel 2: a small solar fan, showing sunlight turning into electricity and then spinning blades. Panel 3: a battery connected to an LED and small buzzer, showing chemical energy in the battery becoming electrical energy, then light and sound. Panel 4: a mini water wheel model, showing falling water turning the wheel and optionally a tiny generator. Keep the layout clean and visual-first with only brief labels for input and output energy forms. No branding or extra text.",
-      "value": "Shows four different build ideas with visible input-to-output energy pathways in one glance, making the conversion chains easier to compare than text alone",
-      "width": 800,
-      "height": 447,
-      "v": "5064411b"
-    },
-    {
-      "id": "school-energy-waste-audit",
-      "file": "req5.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "A realistic school hallway and entrance scene used for an energy-waste audit. Show bright daylight coming through windows while overhead lights are still on, an exterior door propped open while conditioned indoor air escapes, and a school pickup area visible outside with an idling vehicle waiting. Add only a few clear callouts highlighting each waste point: lights on in daylight, door open with heating or cooling escaping, and engine idling outside. The scene should feel like a practical walkthrough where a student is spotting waste in a real building. No logos, no school names, no branding.",
-      "value": "Shows several waste patterns in their real building context at once — the visual recognition of what to look for during an audit is more teachable in an annotated scene than in text alone",
-      "width": 800,
-      "height": 447,
-      "v": "ced9cb1e"
+      "drawn": true,
+      "description": "A circuit over its energy chain. Current flows from the battery's plus side through a closed switch, then splits: one path goes through a resistor and an LED, the other through a buzzer. The paths join and return to the battery's minus side. The chain reads: chemical energy in the battery, electrical energy in the wires, then light from the LED plus sound from the buzzer.",
+      "value": "Ties each part of a buildable circuit to a step in the energy chain"
     }
   ]
 }

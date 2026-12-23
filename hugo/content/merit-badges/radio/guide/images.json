@@ -3,74 +3,60 @@
   "style_context": "Radio communication, antennas, spectrum, wave propagation, amateur radio, broadcasting, and mobile wireless technology",
   "images": [
     {
-      "id": "radio-spectrum-services-map",
+      "id": "spectrum-log-chart",
       "file": "req2a.md",
       "style": "diagram",
-      "description": "Clean educational log-scale radio spectrum diagram from 300 kilohertz to 3 gigahertz. Show horizontal frequency axis with clearly separated MF, HF, VHF, and UHF regions in distinct colors. Place labeled service bands as simple blocks or brackets: AM broadcast, 160-meter amateur, 80-meter amateur, 40-meter amateur, 20-meter amateur, CB, FM broadcast, 2-meter amateur, public safety, 70-centimeter amateur, cellular, GPS, Wi-Fi, and Bluetooth. White background, visual-first layout, only short horizontal labels, no branding.",
-      "value": "Log-scale placement of major radio bands and services across a huge frequency range — spatial frequency relationships that text alone cannot convey clearly",
-      "width": 800,
-      "height": 447,
-      "v": "7d553a08"
+      "drawn": true,
+      "description": "A frequency scale from 300 kilohertz to 3,000 megahertz, where each step is ten times higher, split into MF, HF, VHF and UHF. Above it: AM radio in MF, CB radio near the top of HF, FM radio in VHF, and GPS and Wi-Fi in UHF. Below it, amateur bands: 160 meters in MF; 80, 40 and 20 meters in HF; 2 meters in VHF; 70 centimeters in UHF.",
+      "value": "Shows the services at their real places on a log scale, like the chart you will draw"
     },
     {
-      "id": "radio-propagation-modes",
+      "id": "three-signal-paths",
       "file": "req3.md",
       "style": "diagram",
-      "description": "Educational comparison diagram of three radio propagation modes over the curved Earth. Show ground wave hugging the Earth's surface, skywave reflecting from a labeled ionosphere layer back to a distant receiver, and line-of-sight traveling straight between two elevated antennas. Include simple transmitter and receiver towers, curved Earth, and one hill blocking a line-of-sight path. Clean white background, minimal short labels only, textbook style.",
-      "value": "Side-by-side visual of ground-wave, skywave, and line-of-sight paths over Earth curvature and the ionosphere — propagation geometry that text alone cannot show well",
-      "width": 800,
-      "height": 447,
-      "v": "8ede8cb4"
+      "drawn": true,
+      "description": "A radio tower on the curved Earth and three paths. Ground wave: follows the curve of the ground to a nearby radio. Line of sight: a straight dashed line to a radio with nothing in the way. Sky wave: goes up to the ionosphere and comes back down to a radio far around the curve.",
+      "value": "Shows all three paths from one tower so you can compare them"
     },
     {
-      "id": "radio-station-block-diagram",
+      "id": "station-signal-paths",
       "file": "req5.md",
       "style": "diagram",
-      "description": "Clear block diagram of a radio station signal path. Show microphone feeding a transceiver box that contains separate transmitter and receiver sections, then an amplifier, feedline, and antenna on the transmit path. Show the receive path from antenna back through feedline into the receiver section and then to a speaker. Use arrows for signal direction, simple labeled boxes, white background, no dense text, clean educational layout.",
-      "value": "Transmit and receive signal flow through a complete radio station with shared transceiver functions — system organization that text alone cannot present as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "c8d3c1f4"
+      "drawn": true,
+      "description": "A radio station as blocks. Sending: mic, transmitter, amplifier, switch, feedline, antenna. Receiving: antenna, feedline, switch, receiver, speaker. The transmitter and the receiver are both inside a box marked transceiver.",
+      "value": "Shows both directions with one antenna and one feedline"
     },
     {
-      "id": "smartphone-radio-systems",
+      "id": "phone-radio-links",
       "file": "req7.md",
       "style": "diagram",
-      "description": "Educational diagram of a modern smartphone surrounded by five wireless connections. Show one phone in the center connecting to a cell tower, home Wi-Fi router, Bluetooth earbuds, several GPS satellites in orbit, and an NFC payment terminal held close to the phone. Use clean curved connection lines and short labels: cellular, Wi-Fi, Bluetooth, GPS, NFC. White background, simple realistic icons, no branding.",
-      "value": "One device using multiple different radio systems at the same time with different destinations and ranges — simultaneous wireless roles that text alone cannot visualize clearly",
-      "width": 800,
-      "height": 447,
-      "v": "0f7aea95"
+      "drawn": true,
+      "description": "A phone and five radio links. GPS satellites: one-way, and the phone only listens. Cellular: two-way, miles to a tower. Wi-Fi: two-way, around a house. Bluetooth: two-way, across a room. NFC: two-way, an inch or two.",
+      "value": "Shows the range of each radio and that GPS only receives"
     },
     {
-      "id": "amateur-repeater-range-extension",
+      "id": "repeater-over-a-hill",
       "file": "req8a5.md",
       "style": "diagram",
-      "description": "Educational range-extension diagram showing two amateur radio operators with handheld transceivers on opposite sides of rolling hills and buildings. A hilltop repeater tower between them receives one signal and retransmits it farther. Show a faint short direct path blocked by terrain and strong paths from each handheld to the repeater and from repeater outward. Minimal labels: handheld, repeater, input, output. Clean daylight scene, no logos, visual-first layout.",
-      "value": "Terrain-blocked direct communication contrasted with successful repeater-assisted communication over longer distance — range extension that text alone cannot demonstrate as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "23b807a3"
+      "drawn": true,
+      "description": "Two handheld radios on opposite sides of a hill, with a repeater tower on top. The hill blocks a direct signal. Radio A sends up to the repeater on 146.340 megahertz, and the repeater sends down to radio B on 146.940 megahertz.",
+      "value": "Shows the two frequencies and why the hill no longer matters"
     },
     {
-      "id": "day-vs-night-medium-wave-propagation",
+      "id": "d-layer-day-and-night",
       "file": "req8c4.md",
-      "style": "comparison",
-      "description": "Two-panel educational comparison of medium-wave propagation. Left panel labeled daytime shows AM signal leaving a broadcast tower and being absorbed by a lower D layer before reaching higher ionosphere, leaving only a short ground-wave path. Right panel labeled nighttime shows the D layer gone and the signal reflecting from higher E and F layers back to distant receivers in multiple hops. Curved Earth, simple towers, white background, only short horizontal labels.",
-      "value": "Day-versus-night change in ionospheric behavior and AM signal paths — the reason distant stations appear after dark is much easier to grasp visually than in text alone",
-      "width": 800,
-      "height": 447,
-      "v": "9e0a7622"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two drawings of an AM radio tower. Day: the signal going up is soaked up in the D layer, so a radio hundreds of miles away hears nothing. Night: the D layer is gone, and the signal bounces off the E and F layers down to the far radio. A near radio hears the ground wave both times.",
+      "value": "Shows the one thing that changes between day and night"
     },
     {
-      "id": "tape-measure-yagi-layout",
+      "id": "tape-measure-antenna-plan",
       "file": "req8d3.md",
       "style": "diagram",
-      "description": "Clean labeled diagram of a tape-measure Yagi antenna for 2-meter ARDF. Show a PVC boom with three perpendicular tape-measure elements: long reflector at back, split driven element in the middle with coax attached at the center gap, and shorter director at front. Include measurement callouts for element spacing and a simple arrow showing strongest reception toward the director. White background, short horizontal labels, realistic proportions, no clutter.",
-      "value": "Physical arrangement, spacing, and front-to-back directionality of reflector, driven element, and director on a Yagi boom — build geometry that text alone cannot teach clearly",
-      "width": 800,
-      "height": 447,
-      "v": "3ed66dc8"
+      "drawn": true,
+      "description": "The antenna from above. The reflector, 41 3/8 inches, is at the back. The driven element, two halves of 17 3/4 inches with a gap between them, is 8 inches in front of it. The director, 35 1/8 inches, is 12 1/2 inches in front of that. The coax and a U-shaped hairpin wire both connect across the gap. The director end points at the signal.",
+      "value": "Gives every length and spacing on one plan, and shows where the coax and the hairpin go"
     }
   ]
 }

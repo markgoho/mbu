@@ -176,7 +176,7 @@ guide_nav:
 
 Your cell phone is the most sophisticated radio device most people will ever own. It contains multiple radio systems working simultaneously — cellular, Wi-Fi, Bluetooth, GPS, and NFC — all in a package that fits in your pocket. This requirement asks you to understand how cellular technology differs from other radio systems, what Airplane Mode does, how your phone knows the time and your location, its role in emergencies, and how wireless charging works.
 
-{{< drg/image src="images/smartphone-radio-systems.avif" alt="Diagram of a smartphone connecting to a cell tower, Wi-Fi router, Bluetooth earbuds, GPS satellites, and an NFC payment terminal" >}}
+{{< drg/image src="images/phone-radio-links.avif" alt="A phone and five radio links. GPS satellites: one-way, and the phone only listens. Cellular: two-way, miles to a tower. Wi-Fi: two-way, around a house. Bluetooth: two-way, across a room. NFC: two-way, an inch or two." >}}
 
 ---
 

@@ -37,7 +37,7 @@ Soldering joins two metal surfaces by melting a filler metal (solder) between th
 6. **Remove the solder, then the iron.** Pull the solder wire away first, then lift the iron away. The entire process should take 3-5 seconds.
 7. **Inspect the joint.** A good solder joint looks like a small, shiny, cone-shaped mound that fully wets both the lead and the pad. It should not be a dull blob sitting on top of the pad.
 
-{{< drg/image src="images/soldering-technique-steps.avif" alt="Step-by-step demonstration of soldering technique showing iron placement against the component lead and copper pad, with solder wire being fed into the heated joint" >}}
+{{< drg/image src="images/solder-joint-section.avif" alt="Solder joints cut open from the side. Making the joint: the iron touches the pad and the lead together on one side, and the solder touches the joint from the other side. Good: the solder curves up from the pad to the lead like a small volcano. Cold: the solder is a round ball that sits on the pad without spreading." >}}
 
 {{< drg/tip >}}
 The most common beginner mistake is heating the solder wire directly with the iron tip instead of heating the joint. This produces a "cold joint" — a dull, grainy blob that looks connected but has poor electrical contact. Always heat the joint first, then let the joint melt the solder.
@@ -103,7 +103,7 @@ A **printed circuit board** (PCB) is a flat board made of fiberglass or similar 
 
 Modern PCBs can have multiple layers of traces sandwiched inside the board, with tiny holes called **vias** connecting traces on different layers. Your smartphone's motherboard has dozens of layers packed into a board thinner than a credit card.
 
-{{< drg/image src="images/pcb-anatomy-labeled.avif" alt="A printed circuit board with labeled parts including copper traces, through-holes, solder pads, vias, silkscreen labels, and component mounting areas" >}}
+{{< drg/image src="images/circuit-board-parts.avif" alt="A circuit board from above. Silkscreen: a white outline marked R1 between two holes. Through-hole pads: copper rings around holes. Trace: a copper path between pads. Via: a small plated hole at the end of a trace. Surface-mount pads: two copper rectangles with no holes." caption="The trace that ends at the via carries on along another layer of the board." >}}
 
 ### PCB Soldering Precautions
 

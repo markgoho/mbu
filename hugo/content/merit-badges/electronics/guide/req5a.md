@@ -33,8 +33,6 @@ Ohm's law is expressed in three equivalent forms:
 
 All three say the same thing — they are just rearranged depending on which variable you need to find. Cover up the variable you are solving for, and the remaining two tell you what to do.
 
-{{< drg/image src="images/ohms-law-triangle.avif" alt="Ohm's law reference showing V, I, and R in labeled boxes with the three formula variations displayed beneath" >}}
-
 ## Solving Problems
 
 ### Example 1: Find the Current

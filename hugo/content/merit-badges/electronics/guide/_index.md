@@ -11,7 +11,7 @@ Every time you unlock your phone, flip a light switch, or hear music through a s
 
 The Electronics merit badge takes you from reading schematic diagrams all the way to building a working circuit with your own hands. Along the way, you will learn to solder, measure voltage and current, decode resistor color bands, and think in binary — the language that every computer on the planet speaks.
 
-{{< drg/image src="images/scout-electronics-workbench.avif" alt="A teenager in a clean Scout uniform examining a circuit board at an electronics workbench with a soldering iron, multimeter, and components visible" >}}
+{{< drg/image src="images/scout-electronics-workbench.avif" alt="Two Scouts work with a circuit board at a workbench with a soldering iron, a multimeter and small parts." >}}
 
 ## Then and Now
 
@@ -46,8 +46,6 @@ Power electronics control and convert electrical energy — changing AC wall pow
 ### Embedded Systems
 
 An embedded system is a small computer built into a larger device to perform a specific job. The controller in your microwave, the sensor system in a car's anti-lock brakes, and the chip inside a fitness tracker are all embedded systems. Arduino and Raspberry Pi boards have made embedded systems accessible to hobbyists and Scouts alike.
-
-{{< drg/image src="images/electronics-branches-overview.avif" alt="Four-panel grid showing analog electronics, digital electronics, power electronics, and embedded systems" >}}
 
 {{< drg/safety-first >}}
 Electronics involve electricity, hot tools, and chemicals. Before you start any project, always work in a well-ventilated area, wear safety glasses when soldering, and never work on a powered circuit. You will learn the full set of safety precautions in Requirement 1.

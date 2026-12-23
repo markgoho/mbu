@@ -224,7 +224,7 @@ Here's what each component does:
 5. Show the return path: antenna → feedline → transceiver (receiver section) → **speaker**.
 6. Label every box and every arrow showing signal flow direction.
 
-{{< drg/image src="images/radio-station-block-diagram.avif" alt="Block diagram showing microphone, transceiver, transmitter, amplifier, feedline, antenna, receiver, and speaker with signal flow arrows" >}}
+{{< drg/image src="images/station-signal-paths.avif" alt="A radio station as blocks. Sending: mic, transmitter, amplifier, switch, feedline, antenna. Receiving: antenna, feedline, switch, receiver, speaker. The transmitter and the receiver are both inside a box marked transceiver." caption="The switch is set to send. It connects the one feedline and antenna to one path at a time." >}}
 
 {{< drg/tip >}}
 A transceiver contains both a transmitter and a receiver, but you should still draw the transmitter and receiver as separate blocks inside the transceiver box. This shows your counselor that you understand the transceiver is two functions in one chassis.

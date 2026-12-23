@@ -53,8 +53,6 @@ An analog circuit processes continuously varying signals. Good beginner analog p
 
 **LED brightness controller** — A potentiometer (variable resistor) connected to a transistor controls LED brightness smoothly from off to full brightness. This demonstrates analog control of power.
 
-{{< drg/image src="images/circuit-project-breadboard.avif" alt="A breadboard circuit project with a 555 timer IC, LED, resistors, and capacitors wired up with colorful jumper wires" >}}
-
 ## Planning Your Project
 
 Regardless of which option you choose, follow this process:

@@ -39,13 +39,13 @@ Soldering irons operate between 600 and 800 degrees Fahrenheit. Burns are one of
 
 ### Fumes and Ventilation
 
-When solder melts, the flux core releases fumes that can irritate your eyes, nose, and lungs. Lead-based solder (still used in many hobby applications) also releases small amounts of lead vapor.
+When solder melts, the flux core releases fumes that can irritate your eyes, nose, and lungs. Lead-based solder is still used in many hobby projects. An iron is not hot enough to turn much lead into vapor, but lead gets on your hands, and from there into your mouth.
 
 - **Work in a ventilated area.** Open a window, use a fan to push fumes away from your face, or use a fume extractor.
 - **Wash your hands** after handling solder, especially lead-based solder. Never eat or drink at your electronics workbench.
 - **Consider lead-free solder** — it is slightly harder to work with, but it eliminates lead exposure.
 
-{{< drg/image src="images/electronics-safety-gear.avif" alt="A well-organized electronics workbench showing safety glasses, a soldering iron in its stand, a fume extractor fan, and anti-static wrist strap laid out neatly" >}}
+{{< drg/image src="images/electronics-safety-gear.avif" alt="An electronics workbench with safety glasses, a soldering iron in its stand, a small fan and an anti-static wrist strap." >}}
 
 ## Component Protection
 
@@ -96,7 +96,7 @@ Even with precautions, accidents can happen. Know what to do:
 - **Fume inhalation:** Move to fresh air immediately. If symptoms like dizziness, headache, or difficulty breathing persist, seek medical attention.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/esd-wrist-strap-use.avif" alt="Close-up of hands wearing an anti-static wrist strap clipped to a grounded workbench while handling a circuit board" >}}
+{{< drg/image src="images/wrist-strap-ground-path.avif" alt="A hand holding a part on a circuit board. A strap around the wrist joins a coiled cord, the cord joins an anti-static mat under the board, and a wire joins the mat to ground." caption="Use a strap made for this work, and never work on a circuit that has power." >}}
 
 {{< drg/external-link
     title="OSHA Electrical Safety Guidelines"
