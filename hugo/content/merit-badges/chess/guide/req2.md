@@ -60,8 +60,6 @@ These skills do not stay on the chessboard. Studies have linked regular chess pl
 - Greater patience and emotional control (learning to stay calm after making a mistake)
 - Enhanced planning and foresight
 
-{{< drg/image src="images/chess-benefits-thinking.avif" alt="Infographic showing four connected circles — Critical Thinking, Concentration, Decision Making, and Patience — arranged around a central chess knight piece" >}}
-
 ## Requirement 2c: Sportsmanship and Etiquette
 
 Chess has a strong tradition of mutual respect between opponents. Good sportsmanship is not optional — it is part of the game's culture. Here are the key etiquette rules every chess player should follow:

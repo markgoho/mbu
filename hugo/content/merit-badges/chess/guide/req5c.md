@@ -87,7 +87,7 @@ King and rook vs. king is a forced checkmate in at most 16 moves from any starti
 - Try the Lichess endgame practice tool (linked below) which plays the losing side perfectly and counts your moves.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/chess-rook-checkmate.avif" alt="Chess board diagram showing the final checkmate position with king and rook versus king, with the rook delivering checkmate along the 8th rank" >}}
+{{< drg/image src="images/chess-king-and-rook-mate.avif" alt="King and rook checkmate: White’s rook on a8 checks the king on f8, and White’s king on f6 covers e7, f7 and g7" caption="The rook covers the 8th rank. White’s king covers e7, f7 and g7." >}}
 
 {{< drg/external-link
     title="Lichess — Endgame Practice: Checkmate Patterns"

@@ -11,7 +11,7 @@ Sixty-four squares. Thirty-two pieces. A game so deep that after just three move
 
 Chess is sometimes called "the game of kings," but it belongs to everyone. You do not need expensive gear, perfect weather, or a particular playing field. All you need is a board, a set of pieces, and someone willing to sit across from you and think.
 
-{{< drg/image src="images/chess-overview-scene.avif" alt="A wooden chess set on an outdoor picnic table at a campsite, with pine trees in the background and warm afternoon sunlight casting long shadows across the board" >}}
+{{< drg/image src="images/chess-overview-scene.avif" alt="Three Scouts at a campsite picnic table, two playing chess and one watching" >}}
 
 ## Then and Now
 
@@ -39,7 +39,7 @@ After just four moves by each player, there are more than 288 billion possible b
 
 **You are about to join a tradition that stretches back fifteen centuries.** Whether you end up playing casual games with friends on a camping trip or entering your first tournament, the skills you build with this badge — critical thinking, patience, pattern recognition, and sportsmanship — will serve you in every part of your life.
 
-{{< drg/image src="images/chess-get-ready.avif" alt="Two teenagers sitting across from each other at a chess board in a community center, one mid-move, both concentrating intently, with a chess clock beside the board" >}}
+{{< drg/image src="images/chess-get-ready.avif" alt="Two Scouts sitting side by side at a chessboard in a library, one reaching for a piece" >}}
 
 ## Kinds of Chess
 

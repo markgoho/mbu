@@ -114,7 +114,7 @@ Unlike the other patterns, Noah's Ark Trap does not end in checkmate. It wins ma
 
 **Lesson**: Always check whether your pieces have retreat squares. Here, 8. Bd5 or 8. c3 keeps the bishop safe. Taking the pawn right away doesn't.
 
-{{< drg/image src="images/chess-scholars-mate.avif" alt="Chess board diagram showing the final position of Scholar's Mate with the queen delivering checkmate on f7 supported by the bishop" >}}
+{{< drg/image src="images/chess-scholars-mate-final.avif" alt="The final position of Scholar’s Mate: White’s queen on f7 gives checkmate, guarded by the bishop on c4" caption="The bishop on c4 guards the queen, so the king can’t take her." >}}
 
 ## Demonstration Summary
 

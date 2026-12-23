@@ -57,7 +57,7 @@ Arrows that miss the target can end up in the grass, dirt, or brush behind the t
 - **Walk the area behind and around the target** carefully. Arrows lying in grass can be hard to see and dangerous to step on.
 - **Check the ground in front of the target** for arrows that may have bounced or skipped off the surface.
 
-{{< drg/image src="images/arrow-retrieval-technique.avif" alt="Close-up of a Scout pulling an arrow from a target using proper technique, one hand bracing the target face and the other gripping the arrow shaft near the target" >}}
+{{< drg/image src="images/pulling-arrows-from-above.avif" alt="A view from above of one archer pulling an arrow. They stand to the side of it, with one palm flat on the target beside the arrow and the other hand gripping the shaft close to the target. Everyone else waits 6 feet back at the target line" caption="Seen from above. One archer pulls at a time. Everyone else waits 6 feet back, at the target line." >}}
 
 {{< drg/be-prepared title="What if an arrow breaks during retrieval?" safety="true" >}}
 Carbon and fiberglass arrows can crack, split, or shatter. If you hear a cracking sound or see any damage:

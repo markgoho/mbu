@@ -102,7 +102,7 @@ This option develops leadership and organizational skills. You are not just a pl
 - Award prizes or recognition at the end.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/chess-club-tournament.avif" alt="A small casual chess tournament in a community room with teenagers playing chess and a tournament bracket on a whiteboard in the background" >}}
+{{< drg/image src="images/chess-round-robin-room.avif" alt="Four Scouts playing two games of chess while a fifth Scout runs the round with a clipboard" >}}
 
 ### Sample 5-Player Round Robin Schedule
 

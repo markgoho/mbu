@@ -77,7 +77,7 @@ Many "lost" games are saved by players who refuse to resign and find creative dr
 | Fifty-Move Rule | 50 moves without pawn move or capture | Either player claims |
 | Insufficient Material | Neither side can force checkmate | Automatic |
 
-{{< drg/image src="images/chess-stalemate-position.avif" alt="Chess board diagram showing a classic stalemate position with the king trapped in the corner with no legal moves but not in check" >}}
+{{< drg/image src="images/chess-stalemate-corner.avif" alt="A stalemate: Black’s king on h8 isn’t in check, but White’s queen on f7 and king on g6 attack g8, g7 and h7" caption="Black to move. The king isn’t in check, but every square it could go to is attacked." >}}
 
 {{< drg/external-link
     title="Lichess — Practice Draw Scenarios"

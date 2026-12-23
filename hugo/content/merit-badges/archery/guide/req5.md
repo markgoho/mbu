@@ -53,7 +53,7 @@ Notice that Requirement 5 specifically says you must work under the supervision 
 
 Your merit badge counselor can help you find a qualified instructor, or your local Scout council can point you to a camp or club with the right staff.
 
-{{< drg/image src="images/bow-type-comparison.avif" alt="Side-by-side comparison of three bow types: a traditional longbow on the left, a recurve bow in the center, and a compound bow on the right, displayed vertically on a rack" >}}
+{{< drg/image src="images/bow-types-drawn.avif" alt="A longbow with one smooth curve, a recurve bow with tips that curve away from the archer, and a compound bow with a cam at each end and cables" caption="A longbow is one smooth curve. A recurve’s tips bend away from the archer. A compound bow has cams and cables." >}}
 
 ## Ready to Choose?
 

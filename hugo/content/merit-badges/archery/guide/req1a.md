@@ -49,7 +49,7 @@ You cannot set up a target in your backyard and start shooting without checking 
 Looking for a place to shoot? Check with your local Scout council, community parks department, or search for USA Archery-affiliated clubs in your area. Many clubs welcome beginners and have all the equipment you need.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/archery-range-overview.avif" alt="An overhead view of a well-organized outdoor archery range showing the shooting line, target line with backstop, and safety buffer zones clearly marked" >}}
+{{< drg/image src="images/archery-range-layout.avif" alt="An archery range from above: a backstop behind the targets, then the target line, the shooting line with archers on it, and the waiting line, with a safety zone of 30 to 50 feet on each side" caption="The backstop is a dirt bank, or at least 150 feet of open ground. Side safety zones are 30 to 50 feet wide. People who aren’t shooting stay behind the waiting line, at least 3 yards behind the shooting line." >}}
 
 ## Putting It Together
 

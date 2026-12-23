@@ -55,7 +55,7 @@ The Norwegian became World Champion in 2013 and held the title until he chose no
 
 **Key accomplishment**: Achieved the highest rating ever recorded and dominated all time formats simultaneously.
 
-{{< drg/image src="images/chess-famous-players.avif" alt="Six portrait-style illustrations of chess players in thoughtful poses, each seated at a chess board, arranged in two rows of three" >}}
+{{< drg/image src="images/chess-players-timeline.avif" alt="A chart of six players’ lifetimes and years as world champion: Steinitz 1886–1894, Capablanca 1921–1927, Fischer 1972–1975, Kasparov 1985–2000 and Carlsen 2013–2023. Judit Polgár was never world champion" caption="Judit Polgár was never world champion, but she beat several players who were." >}}
 
 ## How to Research Your Player
 

@@ -37,7 +37,7 @@ Every arrow, regardless of its type or material, has the same basic components. 
 When your counselor asks you to "point to" the parts, practice with a real arrow if you can. Hold the arrow horizontally and name each part from point to nock. Knowing the parts by touch — not just from a diagram — shows real understanding.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/arrow-parts-diagram.avif" alt="A detailed side view of a complete arrow with all major parts clearly visible: point, shaft, fletching/vanes, nock, and index fletching, laid on a clean surface" >}}
+{{< drg/image src="images/arrow-parts-labeled.avif" alt="An arrow with its parts labeled: point, shaft, crest, index fletching, fletching and nock" caption="The index fletching is the odd-colored one. The crest is optional." >}}
 
 ## Requirement 2b — Types of Arrows
 

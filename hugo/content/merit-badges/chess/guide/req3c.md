@@ -91,7 +91,7 @@ If none of these three options is possible, it is **checkmate**.
 
 Checkmate means the king is in check and there is **no legal way to escape**. The king cannot move to a safe square, no piece can block the attack, and no piece can capture the attacker. When this happens, the game is over — the side that delivered checkmate wins.
 
-{{< drg/image src="images/chess-checkmate-example.avif" alt="Chess board diagram showing a back-rank checkmate with a rook delivering checkmate to a king trapped by its own pawns" >}}
+{{< drg/image src="images/chess-back-rank-checkmate.avif" alt="A back-rank checkmate: a White rook on e8 checks the Black king on g8, which is shut in by its own pawns on f7, g7 and h7" caption="The rook checks along the 8th rank. Black’s own pawns block the way out." >}}
 
 {{< drg/be-prepared title="The Check-Check-Checkmate Confusion" >}}
 New players sometimes confuse these terms:

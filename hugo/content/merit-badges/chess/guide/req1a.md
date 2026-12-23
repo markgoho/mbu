@@ -76,8 +76,6 @@ The 2020s brought another explosion. The Netflix series *The Queen's Gambit*, ch
 | 1997 | Deep Blue defeats Kasparov |
 | 2020 | *The Queen's Gambit* sparks global chess boom |
 
-{{< drg/image src="images/chess-history-timeline.avif" alt="An infographic-style timeline showing key moments in chess history from ancient India through medieval Europe to modern day" >}}
-
 When you discuss chess history with your counselor, think about the big themes: how the game traveled across cultures, how each culture adapted it, and why it has endured for over 1,400 years. Now let's meet some of the players who made chess history.
 
 {{< drg/next-page

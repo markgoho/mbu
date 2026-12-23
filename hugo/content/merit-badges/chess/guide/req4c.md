@@ -99,7 +99,7 @@ The Sicilian Defense is Black's most popular response to 1. e4 and the most comm
 
 **Key idea**: Black trades a flank pawn (c5) for White's center pawn (d4), creating an asymmetric position. Black gets the semi-open c-file for counterplay, while White typically attacks on the kingside. These imbalances lead to exciting, dynamic games.
 
-{{< drg/image src="images/chess-four-openings.avif" alt="Four chess board diagrams showing positions after five moves of the Ruy Lopez, French Defense, Queen's Gambit Declined, and Sicilian Defense" >}}
+{{< drg/image src="images/chess-openings-after-five-moves.avif" alt="Four chessboards showing the positions after five moves of the Ruy Lopez, French Defense, Queen’s Gambit Declined and Sicilian Defense" caption="The position after five moves by each side." >}}
 
 ## Preparing for Your Counselor
 

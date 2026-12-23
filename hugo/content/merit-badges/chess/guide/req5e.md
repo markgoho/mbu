@@ -96,7 +96,7 @@ Recognizing these recurring checkmate patterns will help you solve problems fast
 | **Anastasia's mate** | A rook and knight combine on the edge of the board, with the king trapped by a pawn |
 | **Epaulette mate** | The queen checkmates a king that is flanked by its own pieces on both sides |
 
-{{< drg/image src="images/chess-mate-patterns.avif" alt="Four chess board diagrams showing common checkmate patterns: back-rank mate, smothered mate, Arabian mate, and queen-and-bishop mate" >}}
+{{< drg/image src="images/chess-five-mate-patterns.avif" alt="Five half boards showing the back-rank, smothered, Arabian, Anastasia’s and epaulette checkmates" >}}
 
 {{< drg/be-prepared title="At Your Counselor Meeting" >}}
 When your counselor gives you five problems:

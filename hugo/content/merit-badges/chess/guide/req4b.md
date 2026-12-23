@@ -43,7 +43,7 @@ The middle game is where chess becomes truly complex. Most pieces are developed,
 
 The transition from opening to middle game is not a fixed line. Generally, once both sides have completed their development and castled, the middle game has begun. The key difference: in the opening, you follow principles. In the middle game, you create your own plan based on the specific position.
 
-{{< drg/image src="images/chess-middlegame-position.avif" alt="Chess board diagram showing a complex middle game position with pieces actively deployed across the board" >}}
+{{< drg/image src="images/chess-middle-game.avif" alt="A middle game position from the Italian Game after eleven moves, with both kings castled and nearly all the pieces developed" caption="Both kings are castled, most pieces are out, and the fight is about to start." >}}
 
 ## The Endgame (Few pieces remaining)
 

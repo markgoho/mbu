@@ -84,7 +84,7 @@ Both positions demonstrate **zugzwang** — the compulsion to move that puts you
 
 The same position, the same pieces — but **who moves first** determines the result. This is what makes king-and-pawn endgames so fascinating.
 
-{{< drg/image src="images/chess-king-pawn-opposition.avif" alt="Chess board diagram showing the opposition position with White king on d4, White pawn on e3, and Black king on e6" >}}
+{{< drg/image src="images/chess-opposition-both-ways.avif" alt="Two boards from requirement 5d. White moves first with 1. Ke4 and wins; Black moves first with 1...Kd6 and draws. In both, the kings face each other with one square between them" caption="After 1. Ke4, Black must give way, and White wins. After 1...Kd6, White must give way, and Black draws." >}}
 
 ## Practice
 
