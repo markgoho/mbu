@@ -36,7 +36,7 @@ If the victim is close to the edge of a pool, dock, or shoreline:
 
 - **Lie flat on your stomach** at the edge to lower your center of gravity and avoid being pulled in.
 - **Extend your arm** toward the victim and tell them to grab your wrist (not your hand — wrist grips are harder to break).
-- **If they are slightly farther away,** sit on the edge, brace yourself, and extend your leg for them to grab.
+- **If they are slightly farther away,** hold on to something solid, such as a ladder or post, and extend your leg for them to grab.
 - **Pull them to safety** once they have a firm grip.
 
 ### Reaching with an Object

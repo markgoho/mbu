@@ -43,14 +43,16 @@ Survival floating (also called "drownproofing") is different from back floating.
 
 ### The Survival Float Technique
 
-1. **Start position:** Take a deep breath. Let yourself hang vertically in the water with your face submerged, arms relaxed in front of you, legs dangling.
+1. **Start position:** Take a breath, put your face in the water, and float facedown with your arms and legs relaxed. This is called the jellyfish float. The back of your neck may just break the surface.
 2. **Rest.** Stay in this position for several seconds. The air in your lungs keeps you near the surface.
-3. **When you need to breathe,** slowly raise your arms outward and bring one foot forward (like preparing to take a step).
-4. **Lift your head** just enough to get your mouth above water. Exhale and inhale quickly.
+3. **When you need to breathe,** start to breathe out slowly with your face still in the water. Spread your legs and bring your arms up near the surface.
+4. **Bring your legs together and push gently down with your arms.** This lifts your mouth just above the water. Take one quick breath.
 5. **Drop back down** into the resting position.
 6. **Repeat** for as long as needed.
 
 The key is spending as much time resting as possible and as little time lifting your head to breathe. Most of your time is spent relaxed and motionless.
+
+Use this float in warm water. In cold water, keep your head out and stay still, because a wet face and head lose heat fast. See Requirement 6d.
 
 {{< drg/did-you-know >}}
 Survival floating was developed in the 1940s by Fred Lanoue, a swim coach at Georgia Tech. He trained U.S. military personnel to survive in the water for hours using this technique. His program was called "drownproofing" and it changed water survival training worldwide.
@@ -106,8 +108,8 @@ Vigorous swimming chills you fastest, and treading water is nearly as bad. Survi
 If you fall into cold water unexpectedly:
 - **Do not panic.** Cold water triggers a gasp reflex — fight it and control your breathing.
 - **Get your head above water** and orient yourself.
-- **If shore is close (less than 50 yards),** swim for it immediately — you have about 10 minutes of useful muscle function before cold incapacitation.
-- **If shore is far away,** do not try to swim. Put on a life jacket if available, get into the HELP position, and wait for rescue.
+- **Swim only a short distance,** to shore, a boat, or something floating that you can climb onto or lean on. Get as much of your body out of the water as you can.
+- **If shore is far away,** do not try to swim. Keep your clothes on. Put on a life jacket if available, get into the HELP position, and wait for rescue.
 - **Stay with your boat** if it capsized. Even a swamped boat provides flotation and is easier for rescuers to spot than a person in the water.
 {{< /drg/be-prepared >}}
 
