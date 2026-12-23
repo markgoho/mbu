@@ -14,6 +14,8 @@ next_title: "4x4 Square Climbing Tower"
 
 The Single Lock Bridge rewards precision. It is a good choice for a team that likes neat alignment and careful construction because small errors in spacing or tension can make a narrow bridge feel much less solid.
 
+The bridge has two trestles. One is narrower at the top, so its legs fit between the legs of the other. The two trestles lock together in the middle of the gap, and a strong crosspiece called the transom sits on top where they meet. Two walkways rest on the transom.
+
 ### Skills this option builds
 
 - Careful measurement before tying

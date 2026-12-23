@@ -14,6 +14,10 @@ next_title: "Counselor-Approved Custom Structure"
 
 The Chippewa kitchen may be the most practical option in the whole list. Instead of building something mainly to prove you can, you build something that helps your patrol cook, organize gear, and work more efficiently in camp.
 
+{{< drg/safety-first >}}
+The cooking platform is made of wood. Cover it with burlap, canvas, or terry cloth, and then with 2 to 3 inches of mineral soil (dirt with no leaves or roots) before you put hot coals on it. Keep water close by, and don't leave coals alone.
+{{< /drg/safety-first >}}
+
 ### Why Scouts like this option
 
 - People actually use it during camp.

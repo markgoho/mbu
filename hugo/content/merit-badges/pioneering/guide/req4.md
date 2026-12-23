@@ -48,6 +48,18 @@ Synthetic rope is made from manufactured fibers such as nylon, polyester, or pol
 For many pioneering projects, Scouts and counselors like rope that grips well and holds a lashing firmly. That is why a textured rope, often manila or a similar material, is still common in instruction even when stronger synthetic ropes exist.
 {{< /drg/tip >}}
 
+### Which ropes the pamphlet recommends
+
+| Rope | Good for pioneering? |
+|---|---|
+| Manila | Yes. The best all-around rope. It is strong, easy to handle, and doesn't stretch much. |
+| Sisal | Not very good. It looks like manila, but it is weaker and keeps its kinks after it gets wet. |
+| Polypropylene | Good for anchors and heavy strain. It is about twice as strong as manila, but slippery, and sunlight weakens it. |
+| Nylon | Almost useless for lashing. It stretches about 20 percent, and some knots slip. |
+| Polyester | Handles well and stretches less than nylon, but costs more. |
+| Polyethylene | No. It holds kinks and doesn't knot or lash well. |
+| Cotton | Little use. Other ropes are stronger. |
+
 ## Breaking strength vs. safe working load
 
 These two ideas are related, but they are not the same.
@@ -80,6 +92,7 @@ A strong rope can become an unsafe rope if you treat it poorly.
 - **Coil it neatly** so it does not kink or tangle.
 - **Keep it dry** before storing, especially natural-fiber rope.
 - **Store it off the ground** and away from standing water.
+- **Look inside it.** Before a rope holds weight, open the strands along its length and check for wear and rot.
 - **Inspect it often** for fraying, cuts, mildew, hard spots, or melted fibers.
 - **Retire damaged rope** instead of hoping it will be fine one more time.
   {{< /drg/checklist >}}
