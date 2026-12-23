@@ -32,7 +32,7 @@ Waterproofing is chemistry in action. There are several approaches, and each wor
 
 **Wax-based treatments** fill the gaps between fabric fibers with wax, creating a physical barrier. They are durable but can reduce breathability and add weight.
 
-**Fluoropolymer treatments (DWR)** use fluorine-based compounds to lower the surface energy of the fabric so water beads up and rolls off. Most factory waterproofing on jackets and tents uses this technology.
+**Fluoropolymer treatments (DWR)** use fluorine-based compounds to lower the surface energy of the fabric so water beads up and rolls off. Many jackets and tents have used them. These compounds belong to a group called PFAS. They last a very long time in the environment, and some may harm health.
 
 **Oil-based treatments** (like linseed oil) saturate the fabric, making it water-resistant. Traditional but heavy and can change the fabric's feel.
 
@@ -64,7 +64,7 @@ Fire needs three things to burn — heat, fuel, and oxygen. This is called the *
 | **D** | Combustible metals | Magnesium, titanium, sodium | Yellow star |
 
 {{< drg/safety-first >}}
-Never use water on a Class B (grease/oil) fire — water can cause the burning oil to splatter and spread the fire explosively. Never use water on a Class C (electrical) fire — water conducts electricity and you could be electrocuted. If you ever see a fire you cannot safely extinguish, evacuate immediately and call 911.
+Never use water on a Class B (grease/oil) fire — water can cause the burning oil to splatter and spread the fire explosively. Never use water on a Class C (electrical) fire — water conducts electricity and you could be electrocuted. Turn off the power first if you can do it safely. Never use water on burning metal. If you ever see a fire you cannot safely extinguish, evacuate immediately and call 911.
 {{< /drg/safety-first >}}
 
 #### How Extinguishers Work
@@ -76,7 +76,7 @@ Never use water on a Class B (grease/oil) fire — water can cause the burning o
 | **Dry chemical (ABC)** | Class A, B, C | Coats the fuel with a powder that interrupts the chemical reaction |
 | **Class D powder** | Class D | Smothers the metal fire with a special powder that does not react with the burning metal |
 
-**Sand** works by smothering — it covers the fuel and cuts off the oxygen supply. **Baking soda** (sodium bicarbonate) works in two ways: it smothers the fire like sand, and when heated, it releases CO₂ gas, which further displaces oxygen.
+**Sand** works by smothering — it covers the fuel and cuts off the oxygen supply. The pamphlet lists dry sand for Class A and Class D fires. **Baking soda** (sodium bicarbonate) works in two ways: it smothers the fire like sand, and when heated, it releases CO₂ gas, which further displaces oxygen.
 
 {{< drg/image src="images/fire-triangle-diagram.avif" alt="The fire triangle showing heat, fuel, and oxygen, with arrows indicating how different extinguishers remove each element" >}}
 
@@ -98,16 +98,26 @@ When an atom absorbs heat energy, its electrons jump to a higher energy level (a
 
 | Element | Compound to Use | Flame Color |
 |---|---|---|
-| **Lithium** | Lithium chloride | Crimson red |
+| **Lithium** | Lithium supplement powder | Crimson red |
 | **Sodium** | Table salt (NaCl) | Bright yellow/orange |
-| **Potassium** | Salt substitute (KCl) | Light violet/lilac |
-| **Copper** | Copper sulfate | Blue-green |
+| **Potassium** | Cream of tartar | Light violet/lilac |
+| **Copper** | High-potency copper supplement powder | Green to blue-green |
 | **Calcium** | Calcium chloride (ice melt) | Orange-red |
-| **Strontium** | Strontium chloride | Bright red |
-| **Barium** | Barium chloride | Yellow-green |
+| **Strontium** | Strontium supplement powder | Bright red |
+| **Barium** | Skip this one. The pamphlet doesn't use it, and barium compounds can be harmful if swallowed. | Yellow-green |
+
+#### How to Do the Test
+
+The pamphlet uses lithium, sodium, potassium, copper, and strontium. They come from grocery and vitamin stores, and they are enough for the requirement.
+
+1. Put a little of each powder on its own labeled, heat-resistant plate.
+2. Hold a nichrome wire loop by its insulated handle and heat it in the torch flame until the orange glow fades.
+3. Pick up some powder with the loop, hold it in the flame, and record the color.
+4. Put the loop on the plate to cool. Clean it in the flame before the next element.
+
 
 {{< drg/safety-first >}}
-Flame tests require an open flame and must be done under adult supervision. Work in a well-ventilated area, away from flammable materials. Wear safety goggles and tie back long hair. Keep a fire extinguisher or bucket of sand nearby. Never leave the torch unattended.
+Your counselor, or a knowledgeable adult your counselor approved in advance, must supervise this. Have them check your work area and materials before you start. Work in a well-ventilated area, away from flammable materials. Wear safety goggles and gloves, and tie back long hair. Point the torch away from people. **Never add chemicals to a campfire**, and don't swallow the supplements. Keep a fire extinguisher or bucket of sand nearby. Never leave the torch unattended.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
@@ -131,6 +141,10 @@ Nylon is formed through a **condensation reaction** between two chemicals:
 - **Adipoyl chloride** or **sebacoyl chloride** (a diacid chloride)
 
 When these two liquids meet, they react at the interface (the boundary between the two layers) to form a thin film of nylon polymer. You can grab the film with tweezers or a glass rod and slowly pull it upward, drawing out a continuous strand of nylon fiber.
+
+{{< drg/safety-first >}}
+Your counselor, or a knowledgeable adult your counselor approved in advance, must supervise this. Before you ask for approval, read the SDS for every chemical and plan how to dispose of the waste. These chemicals can burn your skin and eyes, and the solvent can catch fire. Wear goggles and gloves, keep flames away, and work where there is plenty of fresh air. Don't stir the liquids. Don't touch the new nylon with bare hands, even after you rinse it.
+{{< /drg/safety-first >}}
 
 {{< drg/tip >}}
 Nylon synthesis kits are available online and contain pre-measured, safer amounts of the chemicals needed. Using a kit is the recommended approach. Ask your counselor or a chemistry teacher for help obtaining one. Some science museums and university chemistry departments also host demonstrations.

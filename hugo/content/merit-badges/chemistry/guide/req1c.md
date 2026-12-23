@@ -53,15 +53,15 @@ Before GHS pictograms were adopted worldwide starting in 2003, every country had
 
 ### Pictograms in Your Community
 
-Once you know what to look for, you will start noticing GHS pictograms everywhere:
+GHS pictograms are mainly for workplaces, so you will see them most on chemicals that workers use. Many products sold for homes in the United States use words instead, such as DANGER, WARNING, CAUTION, or POISON:
 
-- **At home** — Oven cleaner, drain cleaner, bleach, spray paint, nail polish remover, and lighter fluid all carry pictograms.
+- **At home** — Read the labels on oven cleaner, drain cleaner, bleach, spray paint, nail polish remover, and lighter fluid. Look for a warning word, a symbol, or both.
 - **At school** — Chemistry labs, art rooms (solvents, glazes), and custodial supply closets all have chemicals with pictograms on the labels.
-- **In your community** — Gas stations (fuel pumps), hardware stores (paints and adhesives), swimming pool supply shops (chlorine), and farms (pesticides and fertilizers) all use GHS-labeled products.
+- **In your community** — Gas stations (fuel pumps), hardware stores (paints and adhesives), swimming pool supply shops (chlorine), and farms (pesticides and fertilizers) all use hazardous products. Look for pictograms on the larger containers that workers handle.
 - **On the road** — Delivery trucks carrying hazardous materials display placards that are closely related to GHS pictograms.
 
 {{< drg/tip >}}
-Take a walk through your home and count how many products have GHS pictograms. Check under the kitchen sink, in the garage, in the bathroom, and in the laundry room. You might be surprised how many chemicals you interact with every day. Bring your list to your counselor meeting — it is a great conversation starter for this requirement.
+Take a walk through your home and count how many products have a pictogram or a warning word. Check under the kitchen sink, in the garage, in the bathroom, and in the laundry room. You might be surprised how many chemicals you interact with every day. Bring your list to your counselor meeting — it is a great conversation starter for this requirement.
 {{< /drg/tip >}}
 
 ### Signal Words

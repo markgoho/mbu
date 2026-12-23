@@ -85,7 +85,7 @@ Always put on your PPE before you open any chemical container, and keep it on un
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The concept of PPE in chemistry labs dates back to the early 1900s, but safety goggles did not become standard until the 1970s when OSHA was established. Before that, chemists routinely worked with dangerous chemicals wearing nothing more than a regular apron.
+The same chemical can be safe by one route and harmful by another. Rubbing alcohol is generally safe on unbroken skin but dangerous to swallow. Some flavorings in vaping liquids might be safe to eat but harmful to inhale.
 {{< /drg/did-you-know >}}
 
 {{< drg/video title="How to Dress in the Lab and the Use of PPE" url="https://youtu.be/i1D6zpSw_6Q" >}}

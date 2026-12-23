@@ -29,7 +29,8 @@ A good experiment needs a **control** — a sample that does not receive the tre
 - Active dry yeast: One packet (about 7 grams) from the grocery store.
 - Warm water: About 110°F (43°C) — warm to the touch but not hot.
 - Sugar: One tablespoon to feed the yeast.
-- Rubbing alcohol (70% isopropyl): Available at any pharmacy.
+- Rubbing alcohol (isopropyl): The pamphlet uses 99%. You can use 70%, but the effect is less obvious.
+- Safety goggles and gloves: Keep the alcohol out of your eyes and off your skin.
 - Clear cups or jars: At least three identical containers.
 - Measuring spoons: For consistent amounts.
 - Labels or tape: To mark your cups.
@@ -59,7 +60,7 @@ A good experiment needs a **control** — a sample that does not receive the tre
 
 ### Understanding Your Results
 
-The results demonstrate the same principle that makes rubbing alcohol effective for cleaning wounds:
+The results show why rubbing alcohol works as a disinfectant on surfaces and unbroken skin:
 
 - Alcohol **disrupts cell membranes**. Yeast (and bacteria) have membranes made of lipids. Alcohol dissolves these lipids, causing the cells to leak and die.
 - **Concentration matters.** A small amount of alcohol may only slow down microbial growth, while a larger amount kills the organisms outright.
@@ -80,7 +81,7 @@ When you meet with your counselor, be prepared to explain:
 - What your hypothesis was before the experiment
 - What you observed in each cup
 - Why concentration of alcohol affected the results
-- How this relates to using rubbing alcohol on cuts and scrapes
+- Why alcohol that kills yeast can also harm the healthy cells in a cut or scrape
 - Whether your hypothesis was confirmed or disproven
 
 {{< drg/external-link

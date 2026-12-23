@@ -17,7 +17,7 @@ This is your chance to see chemistry in action beyond the classroom. You will ch
 - **Option b:** Visit a company or plant that uses chemistry
 - **Option c:** Research chemistry careers
 
-Read through all three options and choose the one that works best for you.
+Read through all three options and choose the one that works best for you. Bring a parent or guardian on any visit, and don't meet or message an adult one-on-one.
 
 ---
 
@@ -57,7 +57,7 @@ Chemistry is the backbone of many industries. Companies that manufacture paints,
 - **Food manufacturing** — Companies that produce beverages, baked goods, or dairy products use chemistry for preservation, flavoring, and quality control.
 - **Pharmaceutical companies** — Drug manufacturers use chemistry at every stage, from drug discovery to quality testing.
 - **Paint or coatings manufacturers** — These companies formulate products using pigments, solvents, resins, and additives.
-- **Breweries or distilleries** — Fermentation is biochemistry in action, and quality control relies on analytical chemistry.
+- **Bakeries** — Yeast fermentation is biochemistry in action, and browning is the Maillard reaction.
 
 **Questions to ask employees:**
 - What chemical processes does this facility use?
@@ -103,7 +103,7 @@ For the career you choose, investigate:
 7. **Day-to-day work** — What does a typical workday look like?
 
 {{< drg/did-you-know >}}
-According to the Bureau of Labor Statistics, the median annual salary for chemists in the United States is over $80,000 — and those in pharmaceutical manufacturing or research can earn significantly more. Chemical engineers earn a median of over $105,000, making it one of the highest-paying engineering fields.
+The pamphlet says most chemists take about a quarter to a third of their college courses in chemistry. The rest include physics, math, and computer science. For current pay and job outlook, look up the career in the Bureau of Labor Statistics *Occupational Outlook Handbook*.
 {{< /drg/did-you-know >}}
 
 {{< drg/be-prepared title="Not Sure Which Career to Pick?" >}}
