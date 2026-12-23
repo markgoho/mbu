@@ -49,7 +49,7 @@ A clad coin is a sandwich: a core of pure copper between outer layers of copper-
 Knowing about clad construction helps you date coins at a glance. If a dime or quarter has a uniform silvery edge with no copper stripe, it was likely minted before 1965 and contains real silver. That is a good coin to set aside and show your counselor.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/coin-anatomy-labeled.avif" alt="A large detailed diagram of a quarter showing both obverse and reverse sides with labeled parts: obverse (portrait, date, mint mark, motto, designer initials), reverse (design, denomination, mottos), edge showing reeding grooves, and a cross-section cutaway showing the clad layers (copper core between copper-nickel outer layers)" >}}
+{{< drg/image src="images/coin-parts.avif" alt="Drawing of a made-up quarter. The front shows the rim, the date and the mint mark. The back shows the value. The edge has reeding, with a copper core between two layers of copper-nickel" caption="A made-up coin. Real designs put the date and mint mark in different places." >}}
 
 ## Ways to Organize a Collection
 

@@ -41,7 +41,7 @@ Here are features you will frequently find in green buildings. You need to ident
 Buildings account for nearly 40% of all energy used in the United States and about 30% of greenhouse gas emissions. Designing greener buildings is one of the most impactful ways to fight climate change.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/green-building-features.avif" alt="A cutaway diagram of a green building showing labeled sustainable features: solar panels on roof, green roof section, rainwater collection system, large windows for natural light, and high-performance insulation in walls" >}}
+{{< drg/image src="images/green-building-cutaway.avif" alt="Cutaway of a building with solar panels on a sloping roof, plants on a flat roof, thick wall insulation, large windows, and a tank that catches rain from the roof" caption="Five of the features in the list above, on one building." >}}
 
 ---
 

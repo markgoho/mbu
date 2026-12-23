@@ -54,7 +54,7 @@ When you present your five sites to your counselor, arrange them from oldest to 
 Create a simple timeline on paper or poster board showing your five sites. Mark each one with its approximate date, location, and one key discovery. A visual timeline makes it easy for your counselor (and your audience in Req 4b) to see how the sites relate to each other.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/world-map-sites.avif" alt="A stylized world map with five archaeological sites marked with pins and labels, showing locations across different continents" >}}
+{{< drg/image src="images/six-sites-map.avif" alt="Map of the Americas, Europe and Africa with six numbered sites: 1 Mesa Verde and 2 Cahokia and 3 Jamestown in the United States, 4 Lascaux in France, 5 Pompeii in Italy, and 6 Great Zimbabwe in southern Africa" caption="The six example sites on this page." >}}
 
 {{< drg/external-link
     title="UNESCO World Heritage List"

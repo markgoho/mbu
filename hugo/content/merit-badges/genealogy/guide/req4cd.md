@@ -45,7 +45,7 @@ Important evaluation questions include:
 
 A birth certificate created near the time of birth is often stronger evidence for a birth date than a much later death certificate. A census record may be useful, but the ages and spellings could still contain mistakes because the information was reported by whoever spoke to the census taker.
 
-{{< drg/image src="images/original-record-vs-index-comparison.avif" alt="Side-by-side comparison of a scanned historical record image and a typed index entry showing how handwriting, spellings, and household details can differ" >}}
+{{< drg/image src="images/census-page-and-index.avif" alt="A handwritten census page lists Sorensen, Wm., head, 42, then Clara, wife, 39; Otto, son, 10; and Ida, daughter, 8, each with a dash for the same last name. The typed index line below has only William Sorenson, age 42, 1920" caption="A made-up family. Open the original image whenever you can." >}}
 
 {{< drg/be-prepared title="You Found a Record — But Is It the Right Person?" >}}
 When a record seems promising but you are not fully sure:

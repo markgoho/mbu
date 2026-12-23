@@ -14,26 +14,26 @@
       "v": "f32ad9f6"
     },
     {
-      "id": "ergonomic-coding-setup",
+      "id": "coding-desk-setup",
       "file": "req1.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Clean educational diagram of a youth coder seated at a desk with neutral wrists, feet flat, back supported, elbows bent comfortably, and monitor at eye level, with brief labels for wrist position, chair height, screen height, and viewing distance, plain background, no branding or decorative text",
-      "value": "Correct body alignment, desk spacing, and screen placement shown at once — posture relationships are much clearer visually than in text",
-      "width": 800,
-      "height": 447,
-      "v": "5038d7e1"
+      "drawn": true,
+      "description": "Side view of a person at a desk. The top of the screen is at or just below eye level and 20 to 40 inches away. The back is supported, elbows bend about 90 degrees, wrists are straight, and feet are flat on the floor",
+      "value": "Shows body, chair and screen positions together.",
+      "width": 1300,
+      "height": 980,
+      "v": "03394787"
     },
     {
-      "id": "everyday-programmed-devices",
+      "id": "three-devices-decide",
       "file": "req3.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Three everyday devices shown side by side: smartphone, smartwatch, and home Wi-Fi router, each with simple arrows for input, processing, and output plus very short labels, clean white background, educational technical illustration, no branding",
-      "value": "Side-by-side input-processing-output pattern across familiar devices — the shared computing logic becomes obvious only when the devices are compared visually",
-      "width": 800,
-      "height": 447,
-      "v": "7ed2fc1c"
+      "drawn": true,
+      "description": "Three devices with an input, a decision and an output. Thermostat: the room is 62 degrees, below 68, so the heat turns on. Smartwatch: the pulse is 160, above your limit, so the watch buzzes. Microwave: the door opens while it is running, so heating stops",
+      "value": "Shows input, decision and output with real examples.",
+      "width": 1260,
+      "height": 900,
+      "v": "1a6ecea8"
     },
     {
       "id": "software-rights-comparison",
@@ -58,15 +58,15 @@
       "v": "e8abb439"
     },
     {
-      "id": "two-coding-environments-comparison",
+      "id": "one-program-two-languages",
       "file": "req5b.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Side-by-side educational comparison of two coding environments displaying similar beginner logic, one terminal or desktop editor view and one browser or web editor view, with brief labels for run button, console output, and debugging aids, no branding or product names",
-      "value": "Visual differences in interface, workflow, and debugging tools between two environments — these contrasts are hard to imagine from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "965f7edb"
+      "drawn": true,
+      "description": "The same program in Python and in JavaScript. Each one sets temp to 85, checks whether temp is more than 80, and prints Hot day",
+      "value": "Shows syntax differences in code that runs.",
+      "width": 1000,
+      "height": 898,
+      "v": "1ef4738f"
     },
     {
       "id": "scout-coding-hobby-goals",

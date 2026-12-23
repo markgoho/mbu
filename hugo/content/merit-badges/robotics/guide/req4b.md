@@ -73,7 +73,7 @@ Add a short written description under the sketch that explains how the parts wor
 If your first sketch looks crowded, that is useful information. It usually means the design is doing too much or needs better spacing. Redrawing is part of engineering, not a sign of failure.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/robotics-design-sketch.avif" alt="Robot design sketch showing sensor placement, subsystem layout, and two degrees of freedom" >}}
+{{< drg/image src="images/two-joint-arm-sketch.avif" alt="Sketch of a wheeled robot with an arm. Motor 1 turns the shoulder and motor 2 turns the elbow. A claw is on the end of the arm, a distance sensor is on the front, and the battery sits low between the wheels" caption="Two joints that each move separately give the arm two degrees of freedom." >}}
 
 Your plan is on paper. Next, turn those drawings into real parts and a working prototype.
 

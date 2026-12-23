@@ -72,7 +72,7 @@ Troubleshoot in this order:
     url="https://www.grc.nasa.gov/www/k-12/rocket/guided.htm"
     description="A useful example of how engineers break complex motion and force problems into understandable systems and testable models." >}}
 
-{{< drg/image src="images/simple-machines-device-model.avif" alt="A Scout-built working mechanical model using a lever and pulley system to lift a small load, with motion arrows and labeled parts" >}}
+{{< drg/image src="images/lever-and-pulley-model.avif" alt="A model that lifts a load. You push down on the end of a lever. The lever pulls a string down, the string runs over a pulley, and the load goes up" caption="The string is tied halfway along the lever, so your push is about half the load." >}}
 
 If you like shape and proportion more than moving parts, the industrial vehicle model lets you study a real object from every angle and turn it into a scaled design.
 

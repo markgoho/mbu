@@ -13,7 +13,7 @@ next_title: "Species Decline"
 
 ## Population and the Planet
 
-In 1800, about 1 billion people lived on Earth. By 1960, it was 3 billion. Today, the world's population is over 8 billion. The United Nations projects it will peak at around 10.4 billion near the end of this century before slowly declining.
+In 1800, about 1 billion people lived on Earth. By 1960, it was 3 billion. Today, the world's population is over 8 billion. The United Nations projects it will peak at around 10.3 billion in the mid-2080s and then slowly decline.
 
 More people means more demand for food, water, energy, housing, and materials. But population size alone does not tell the whole story — **how** people live matters just as much as **how many** people there are. A person in the United States consumes roughly 30 times more resources than a person in some developing nations.
 
@@ -81,7 +81,7 @@ Understanding the problem is the first step. Solutions include:
 For your counselor discussion, be ready to explain not just what these activities are, but *why* they put Earth at risk. Connect each activity to specific sustainability impacts — like how deforestation affects the carbon cycle, water cycle, and biodiversity all at once.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/population-growth-timeline.avif" alt="An illustrated timeline showing world population growth from 1800 to projected 2100, with icons representing key milestones and resource consumption alongside" >}}
+{{< drg/image src="images/world-population-curve.avif" alt="Line chart of world population: 1 billion in 1800, 3 billion in 1960 and 8 billion in 2022. A dotted line shows a forecast peak of 10.3 billion in the 2080s" caption="Billions of people. Forecast from the United Nations, 2024." >}}
 
 {{< drg/external-link
     title="World Population Dashboard — UNFPA"

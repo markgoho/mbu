@@ -65,7 +65,7 @@ Hydrology is the study of water — where it comes from, where it goes, and what
 
 Soil science examines the ground beneath your feet. Soil is far more than dirt — it is a living system teeming with organisms, minerals, and organic matter. Erosion, contamination, and land management are all part of this field. Requirement 5 digs into land pollution, including pesticides, erosion, and toxic waste sites.
 
-{{< drg/image src="images/soil-layers-cross-section.avif" alt="A cross-section illustration showing layers of soil with roots, earthworms, and rock beneath" >}}
+{{< drg/image src="images/soil-four-layers.avif" alt="Section through the ground with four layers. Topsoil is dark, with roots and worms. Subsoil is lighter, with fewer roots. Below it is broken rock, then solid bedrock" caption="Most living things in soil are in the top layer." >}}
 
 ### Conservation Biology
 

@@ -41,7 +41,7 @@ Do not guess from the commodity alone. Coal, salt, gypsum, limestone, and metal 
 If you cannot find a formal statement that says “surface” or “underground,” look for clues such as photos, aerial images, or descriptions of shafts, pits, benches, portals, or ramps.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/annotated-mining-map-example.avif" alt="Example map showing five marked mining sites with surface and underground icons plus highway, rail, and river connections" >}}
+{{< drg/image src="images/sample-mine-map.avif" alt="A sample map with five numbered mine sites, a city, a highway, a railroad and a river. Squares mark three surface mines and circles mark two underground mines. The key names the material at each site" caption="A made-up map. Yours will show real mines, cities, roads, railroads and rivers in your own area." >}}
 
 ## Why cities, roads, railroads, and rivers matter
 

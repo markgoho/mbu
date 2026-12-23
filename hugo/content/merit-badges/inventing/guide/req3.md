@@ -64,7 +64,7 @@ A patent is more than a certificate. It is a detailed legal and technical docume
 - **Drawings:** labeled images showing parts, structure, or steps
 - **Claims:** the most important legal section, stating exactly what the inventor says is protected
 
-{{< drg/image src="images/patent-document-components-diagram.avif" alt="Diagram showing the main components of a patent document in order" >}}
+{{< drg/image src="images/patent-parts-in-order.avif" alt="The parts of a printed United States patent in order: title and abstract, drawings, background, description and claims" caption="The claims come last, but they set what the patent protects." >}}
 
 The **claims** matter most because they define the boundaries of the patent. Two products may look similar, but what counts legally is whether one product falls inside the claims of the patent.
 

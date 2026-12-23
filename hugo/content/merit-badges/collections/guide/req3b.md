@@ -74,7 +74,7 @@ When you meet with your counselor, you will want to show your collection (or pho
     url="https://www.si.edu/spotlight/behind-the-scenes"
     description="Go behind the scenes at the Smithsonian to see how professionals display and preserve collections." >}}
 
-{{< drg/image src="images/display-labeling-example.avif" alt="Close-up of a neatly labeled collection display showing proper label format: item name, date, origin, and a brief description on a small printed card next to a mineral specimen" >}}
+{{< drg/image src="images/quartz-with-label.avif" alt="Quartz crystals on a stand beside a label: Quartz. Mount Ida, Arkansas. Found June 2025. Hard enough to scratch glass" caption="A good label has the name, the place, the date and one interesting fact." >}}
 
 {{< drg/next-page
     text="Your collection looks great on display"

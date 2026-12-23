@@ -41,7 +41,7 @@ Drafting paper comes in standard sizes defined by ANSI (American National Standa
 
 For this merit badge, **Size A (8.5 x 11) or Size B (11 x 17)** will work for most projects. Size B gives you more room for dimensions and notes, which is especially helpful for architectural drawings.
 
-{{< drg/image src="images/paper-sizes-comparison.avif" alt="Diagram showing five standard ANSI drawing paper sizes nested inside each other from smallest (A) to largest (E)" >}}
+{{< drg/image src="images/paper-sizes-to-scale.avif" alt="Five sheets of paper to scale, stacked at one corner. Each one is half the area of the next: A is 8.5 by 11 inches, B is 11 by 17, C is 17 by 22, D is 22 by 34, and E is 34 by 44" caption="Fold a B, C, D or E sheet in half and you get the next smaller size." >}}
 
 {{< drg/did-you-know >}}
 Professional architectural firms often print on D-size or E-size sheets — some as large as 34 by 44 inches. A full set of construction documents for a house can be 30 or more sheets, and a commercial building set can exceed 200 sheets.

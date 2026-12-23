@@ -106,7 +106,7 @@ A strong redesign usually improves several things at once:
 | Entrance is hard to read | Use paving emphasis, entry trees, lighting, or signage |
 | No place to pause | Add benches in shade near but not blocking circulation |
 
-{{< drg/image src="images/entry-redesign-before-after.avif" alt="Before-and-after site plan showing a narrow wet entry transformed with a wider walk, shelter, trees, and bioswale" >}}
+{{< drg/image src="images/entry-before-and-after.avif" alt="Two plans of a building entry. Before: a narrow, bent path with a puddle where water crosses it. After: a wide, straight path with a shelter and bench on one side, trees, and a planted bioswale that catches the water on the other side" caption="The planted strip beside the new path is a bioswale. It catches the water before it reaches people." >}}
 
 {{< drg/safety-first >}}
 When proposing changes, keep accessibility and visibility in mind. Do not place benches, shrubs, or signs where they narrow walking routes, block sightlines, or create hidden corners near an entry.

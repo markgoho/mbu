@@ -45,13 +45,15 @@
       "v": "a819255c"
     },
     {
-      "id": "green-building-features",
+      "id": "green-building-cutaway",
       "file": "req2.md",
       "style": "diagram",
-      "description": "A cutaway diagram illustration of a modern green building showing labeled sustainable features: solar panels on the roof, a section of green roof with growing plants, a rainwater collection barrel connected to downspouts, large south-facing windows for natural lighting, thick insulation visible in a cross-section of the wall, and a ground-source heat pump system underground. The illustration uses a clean, educational style with clear labels and arrows pointing to each feature. Light blue sky background.",
-      "width": 800,
-      "height": 447,
-      "v": "5933f20c"
+      "drawn": true,
+      "description": "Cutaway of a building with solar panels on a sloping roof, plants on a flat roof, thick wall insulation, large windows, and a tank that catches rain from the roof",
+      "value": "Shows where each green feature goes on a building.",
+      "width": 1300,
+      "height": 950,
+      "v": "8efa38ef"
     },
     {
       "id": "adaptive-reuse-example",
@@ -63,13 +65,15 @@
       "v": "f498bda5"
     },
     {
-      "id": "floor-plan-example",
+      "id": "bedroom-floor-plan",
       "file": "req4.md",
       "style": "diagram",
-      "description": "A clean, neatly hand-drawn floor plan on graph paper viewed from above on a desk. The floor plan shows a rectangular bedroom with double-line walls, a door with a quarter-circle swing arc, two windows shown as three parallel lines in the wall, a closet with a sliding door, and a built-in bookshelf along one wall. Dimension lines with measurements are marked along the walls. A title block in the bottom-right corner shows a name, date, room name (Bedroom), and scale (1/4 inch = 1 foot). A mechanical pencil and ruler lie beside the graph paper.",
-      "width": 800,
-      "height": 447,
-      "v": "ec3430e5"
+      "drawn": true,
+      "description": "Floor plan of a bedroom 14 feet by 12 feet on graph paper. It shows thick walls, a door with its swing, two windows and a closet. A box in the corner has places for the room name, scale, your name and the date",
+      "value": "A complete example with every label the requirement asks for.",
+      "width": 1280,
+      "height": 1200,
+      "v": "a9e2a2a9"
     },
     {
       "id": "architecture-careers",

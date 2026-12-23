@@ -28,49 +28,59 @@
       "v": "b3e87002"
     },
     {
-      "id": "paper-sizes-comparison",
+      "id": "paper-sizes-to-scale",
       "file": "req1a.md",
       "style": "diagram",
-      "description": "Clean diagram showing five standard ANSI drawing paper sizes nested inside each other from smallest to largest. The smallest rectangle is labeled 'A' with dimensions '8.5 x 11,' the next is labeled 'B' with '11 x 17,' then 'C' with '17 x 22,' then 'D' with '22 x 34,' and the largest 'E' with '34 x 44.' Each rectangle is a slightly different pastel color. White background, clean labels.",
-      "width": 800,
-      "height": 447,
-      "v": "ca1d7937"
+      "drawn": true,
+      "description": "Five sheets of paper to scale, stacked at one corner. Each one is half the area of the next: A is 8.5 by 11 inches, B is 11 by 17, C is 17 by 22, D is 22 by 34, and E is 34 by 44",
+      "value": "Shows how big each sheet is next to the others.",
+      "width": 890,
+      "height": 1140,
+      "v": "bc6ad2bb"
     },
     {
-      "id": "title-block-layout",
+      "id": "title-block-fields",
       "file": "req1b.md",
       "style": "diagram",
-      "description": "Clean engineering diagram of a standard title block rectangle subdivided into labeled cells. Cells are labeled in horizontal text: DRAWING TITLE (largest cell, top), SCALE, DATE, DRAWN BY, CHECKED BY, SHEET NUMBER, and DRAWING NUMBER. The block is positioned in the lower right corner of a drawing border. Thin black lines on white background, with each cell label clearly readable.",
-      "width": 800,
-      "height": 447,
-      "v": "43951f66"
+      "drawn": true,
+      "description": "A title block with boxes for title, drawn by, date, checked by, scale, drawing number and sheet",
+      "value": "A layout the Scout can copy.",
+      "width": 1300,
+      "height": 600,
+      "v": "86214dc6"
     },
     {
-      "id": "gothic-lettering-sample",
+      "id": "single-stroke-letters",
       "file": "req1b.md",
       "style": "diagram",
-      "description": "Sample of single-stroke vertical Gothic lettering showing the uppercase alphabet A through Z in one row, and numerals 0 through 9 in a row below. Light blue horizontal guidelines are visible above and below the letters showing the cap height and baseline. The letters are drawn in dark pencil on white paper, uniform in height, with clean single-stroke construction. Professional technical lettering style.",
-      "width": 800,
-      "height": 447,
-      "v": "5817da02"
+      "drawn": true,
+      "description": "The capital letters A to Z and the numbers 0 to 9 in single-stroke vertical Gothic lettering, between guidelines",
+      "value": "The full alphabet to copy, one stroke wide.",
+      "width": 1180,
+      "height": 850,
+      "v": "5c1d535b"
     },
     {
-      "id": "architects-scale-reading",
+      "id": "reading-quarter-inch-scale",
       "file": "req2.md",
       "style": "diagram",
-      "description": "A triangular architect's scale ruler shown from above with one edge facing the viewer. The visible scale edge is labeled '1/4' with graduated markings. A short dimension line below the scale shows a 3-inch span labeled '12 feet at 1/4 inch = 1 foot scale.' Clean white background, precise line art, educational reference style.",
-      "width": 800,
-      "height": 447,
-      "v": "f5ab5e4a"
+      "drawn": true,
+      "description": "The quarter-inch edge of an architect's scale beside a wall. One end of the wall is at 12 on the left. The other end is at the 6 inch mark, to the right of 0. The wall is 12 feet 6 inches long",
+      "value": "Shows how to read feet and inches, which is hard to describe in words.",
+      "width": 1300,
+      "height": 700,
+      "v": "632a7188"
     },
     {
-      "id": "orthographic-projection-views",
+      "id": "third-angle-views",
       "file": "req2.md",
       "style": "diagram",
-      "description": "Third-angle orthographic projection diagram showing three views of a simple L-shaped bracket. Top view centered above, front view in the center, and right side view to the right. Thin projection lines connect corresponding features between views. Each view is labeled in horizontal text: TOP VIEW, FRONT VIEW, RIGHT SIDE VIEW. Clean black lines on white background.",
-      "width": 800,
-      "height": 447,
-      "v": "4fb31de8"
+      "drawn": true,
+      "description": "Three views of an L-shaped bracket. The top view is above the front view and the right side view is to its right. Dashed lines join the matching edges. A picture of the part is beside them",
+      "value": "Shows where the views go and how their edges line up.",
+      "width": 1300,
+      "height": 920,
+      "v": "933e2b3d"
     },
     {
       "id": "cad-software-workspace",
@@ -81,13 +91,15 @@
       "v": "a75ecbba"
     },
     {
-      "id": "redlined-drawing-example",
+      "id": "redline-marks",
       "file": "req4.md",
-      "style": "annotated-photo",
-      "description": "A printed engineering drawing with red pen markups visible. Three revision clouds circle areas of the drawing. One cloud has a red note reading 'Change to 2.5' next to a dimension. Another has a red arrow pointing to a feature with the note 'Add fillet.' A red X marks a feature to be deleted. The drawing shows a simple mechanical part with dimensions. The red markups contrast clearly against the black-and-white drawing.",
-      "width": 800,
-      "height": 447,
-      "v": "31be4f8f"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A drawing of a plate 5.00 wide and 3.00 high, marked in red. A cloud surrounds 5.00, which is crossed out and changed to 6.00. A dashed red circle has the note: Add a second hole",
+      "value": "Shows three of the markups in the table on one drawing.",
+      "width": 1080,
+      "height": 850,
+      "v": "62da2724"
     },
     {
       "id": "revision-block-detail",
@@ -114,6 +126,17 @@
       "width": 800,
       "height": 447,
       "v": "75159f98"
+    },
+    {
+      "id": "three-drawing-types",
+      "file": "_index.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Three kinds of drawing. Architectural: a room from above. Electrical: a battery, switch, resistor and LED drawn as symbols. Mechanical: three views of one bracket beside a picture of it",
+      "value": "Shows how the three choices differ.",
+      "width": 1300,
+      "height": 1290,
+      "v": "ac402186"
     }
   ]
 }

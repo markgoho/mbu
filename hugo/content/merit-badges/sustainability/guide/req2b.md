@@ -82,7 +82,7 @@ In areas that rely on groundwater, pumping water faster than rain can replenish 
 Never drink water directly from a natural source — even if it looks clean. Rivers, lakes, and streams can contain bacteria, parasites, and chemical pollutants invisible to the eye. Always treat or filter water before drinking it in the outdoors.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/water-cycle-diagram.avif" alt="An illustrated cross-section showing the journey of water from a river through a treatment plant, to homes, then through wastewater treatment and back to the river" >}}
+{{< drg/image src="images/city-water-path.avif" alt="Water is taken from a river, cleaned at a water treatment plant and piped to homes. Used water goes to a wastewater treatment plant and then back to the river farther downstream" caption="Two different plants clean the water: one before you use it and one after." >}}
 
 {{< drg/external-link
     title="Water Science School — USGS"

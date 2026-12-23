@@ -29,7 +29,7 @@ A mount is a clear protective sleeve that holds the stamp without sticking direc
 - **Best use**: Hinges often suit ordinary used stamps. Mounts often suit mint or higher-value material.
 - **Appearance**: Mounts give a clean, framed display on album pages.
 
-{{< drg/image src="images/hinge-vs-mount-comparison.avif" alt="Side-by-side comparison of the same stamp mounted with a stamp hinge on one album page and inside a clear stamp mount on another, showing attachment method and protection difference" >}}
+{{< drg/image src="images/hinge-and-mount-side-view.avif" alt="Side views of two stamps on album pages. A hinge is a folded strip that sticks to the page and to the back of the stamp. A mount is a sleeve with a backing and a clear front, and the stamp sits inside it" caption="Both are shown from the side, with the gaps made larger." >}}
 
 {{< drg/video
     title="How to Trim Self-Adhesive Stamps for Mounts (video)"

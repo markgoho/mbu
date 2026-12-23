@@ -45,13 +45,15 @@
       "v": "bbd89db6"
     },
     {
-      "id": "display-labeling-example",
+      "id": "quartz-with-label",
       "file": "req3b.md",
       "style": "diagram",
-      "description": "Close-up educational diagram showing the anatomy of a proper collection display label. A sample label card is shown enlarged with labeled arrows pointing to each element: Item Name (in bold), Date/Era, Origin/Source, Condition Grade, and a brief Description. Next to the label is a small mineral specimen it describes. The diagram also shows label placement relative to the item — slightly in front and below, angled for easy reading. Clean white background with thin guide lines.",
-      "width": 800,
-      "height": 447,
-      "v": "8c7552ad"
+      "drawn": true,
+      "description": "Quartz crystals on a stand beside a label: Quartz. Mount Ida, Arkansas. Found June 2025. Hard enough to scratch glass",
+      "value": "A model label with the parts the page lists.",
+      "width": 1300,
+      "height": 700,
+      "v": "54c6583f"
     },
     {
       "id": "collector-show-floor",

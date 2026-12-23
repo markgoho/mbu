@@ -48,7 +48,7 @@ A useful pattern is:
 
 Then make a detailed sketch. Labels help a lot. Show moving parts, connection points, important dimensions if needed, and the main feature that solves the problem.
 
-{{< drg/image src="images/labeled-invention-sketch-example.avif" alt="Labeled sketch example of a simple invention showing major parts and callouts" >}}
+{{< drg/image src="images/cup-holder-sketch.avif" alt="Side view sketch of a cup holder for a camp chair. A clamp grips the chair arm, a screw tightens the clamp, and a ring holds a cup 3 inches wide" caption="Each label names a part or tells what it does." >}}
 
 {{< drg/tip >}}
 If your sketch feels weak, imagine a builder who has never met you. Could that person look at your drawing and understand what the invention is supposed to do? If not, add labels and arrows.

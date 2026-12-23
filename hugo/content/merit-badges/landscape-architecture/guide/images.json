@@ -33,14 +33,15 @@
       "v": "64a3e096"
     },
     {
-      "id": "entry-redesign-before-after",
+      "id": "entry-before-and-after",
       "file": "req4.md",
-      "style": "comparison",
-      "description": "A split-panel before-and-after educational site plan comparison of a public building entry area. Left panel shows problems: narrow walk, no shelter, runoff crossing the path, parking dominating the view. Right panel shows redesign improvements: wider direct walkway, covered waiting area with bench, entry trees, and a planted bioswale capturing runoff. Use only a few large horizontal labels such as BEFORE, AFTER, BIOSWALE, SHELTER, and WALK. Clean top-down site-plan style, not photorealistic.",
-      "value": "Before-and-after redesign comparison makes comfort, circulation, and drainage improvements visible at a glance — spatial changes are much clearer than a text list",
-      "width": 800,
-      "height": 447,
-      "v": "f1acf15a"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two plans of a building entry. Before: a narrow, bent path with a puddle where water crosses it. After: a wide, straight path with a shelter and bench on one side, trees, and a planted bioswale that catches the water on the other side",
+      "value": "Shows how one plan answers several problems at once.",
+      "width": 1300,
+      "height": 1000,
+      "v": "7ae6659c"
     },
     {
       "id": "career-pathway-overview",
@@ -53,14 +54,15 @@
       "v": "a2d23013"
     },
     {
-      "id": "stormwater-features-comparison",
+      "id": "four-stormwater-features",
       "file": "extended-learning.md",
-      "style": "illustrated",
-      "description": "A four-panel educational illustration comparing visible green infrastructure features in the same style: rain garden, bioswale, permeable pavement section, and planted detention area. Each panel uses one short horizontal label and clearly shows how water is captured, slowed, or filtered. Keep text minimal, emphasize cutaway or cross-section views where useful, and avoid arrows pointing to complex scenes.",
-      "value": "Shows four different stormwater-management features side by side with their visible forms and functions — readers can compare systems visually in a way text descriptions cannot match",
-      "width": 800,
-      "height": 447,
-      "v": "54230130"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four sections through the ground. A rain garden is a shallow bowl where water soaks in. A bioswale is a planted channel, seen from the side, that moves water downhill. Permeable paving lets water through gaps into gravel. A planted basin holds deep water and lets it out through a pipe",
+      "value": "Shows what each feature does with rain.",
+      "width": 1280,
+      "height": 940,
+      "v": "69fe102e"
     }
   ]
 }

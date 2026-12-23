@@ -96,7 +96,7 @@ When discussing these scenarios with your counselor, do not just describe what y
     url="https://www.scu.edu/ethics/focus-areas/technology-ethics/resources/an-introduction-to-cybersecurity-ethics/"
     description="A reading and case studies about the ethical issues cybersecurity professionals face. No background in ethics is needed." >}}
 
-{{< drg/image src="images/ethics-decision-flowchart.avif" alt="Cyber Ethics Decision Guide flowchart with three decision points: Do I have permission, Could this harm someone, Would I do this if someone were watching" >}}
+{{< drg/image src="images/ethics-three-questions.avif" alt="Three questions in a row. Do I have permission? If no, stop. Could it harm someone? If yes, stop. Would I do it if my family were watching? If no, stop. If you pass all three, go ahead. Not sure? Stop and ask an adult you trust" caption="One wrong answer is enough to stop." >}}
 
 {{< drg/next-page
     text="With a strong ethical foundation in place"

@@ -36,13 +36,15 @@
       "v": "6ca241b6"
     },
     {
-      "id": "simple-machines-diagram",
+      "id": "six-simple-machines",
       "file": "req6a.md",
       "style": "diagram",
-      "description": "A six-panel educational diagram showing the six simple machines. Each panel contains a clean illustration with labeled arrows showing force direction. Top row: Lever with fulcrum labeled, Inclined Plane with effort and load labeled, Wheel and Axle with rotation arrows. Bottom row: Pulley with rope and load, Screw with rotation arrow and linear motion arrow, Wedge with input force and splitting force arrows. White background, consistent blue and gray color scheme, bold labels.",
-      "width": 800,
-      "height": 447,
-      "v": "395abba9"
+      "drawn": true,
+      "description": "The six simple machines: lever, wheel and axle, pulley, inclined plane, wedge and screw. Each one has a red arrow for your push or pull and a white arrow for the way the load moves",
+      "value": "Shows where the effort goes in and where the load moves for each machine.",
+      "width": 1320,
+      "height": 940,
+      "v": "2403dd9e"
     },
     {
       "id": "smartphone-data-journey",
@@ -54,12 +56,15 @@
       "v": "70f87bc8"
     },
     {
-      "id": "materials-strength-test",
+      "id": "bend-test-setup",
       "file": "req6d.md",
-      "description": "A teenager in a clean Scout uniform conducting a materials strength experiment at a table. Three thin strips — one wood, one metal, one plastic — bridge a gap between two stacks of thick books. A small cup with coins hangs from a string attached to the center of the metal strip, which shows slight bending. A notebook with a data table and pencil sits beside the setup. The scene is well-lit with clean indoor lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "e5452aff"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A strip lies across two supports with a weight hung from its middle. A dashed line marks where the strip was, and a mark shows how far it has bent",
+      "value": "Shows the setup and what to measure, so the test is fair.",
+      "width": 1200,
+      "height": 720,
+      "v": "ae9b297d"
     },
     {
       "id": "traffic-flow-observation",

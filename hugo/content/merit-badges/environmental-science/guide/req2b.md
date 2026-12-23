@@ -107,7 +107,7 @@ The final piece of this requirement asks you to identify how human activities ha
 Human impact is not always negative. A restored wetland, a community garden, or a newly planted native tree is also a human impact — a positive one. Be sure to note both harmful and helpful effects.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/ecosystem-food-web.avif" alt="An illustrated food web diagram showing connections between sun, plants, insects, frogs, birds, and a hawk in a meadow ecosystem" >}}
+{{< drg/image src="images/meadow-food-web.avif" alt="A meadow food web. Sun to plants. Plants to insects, songbirds and mice. Insects to frogs and songbirds. Frogs, songbirds and mice to hawks" caption="Arrows show the way energy moves: from the sun to plants, then from each food to the animal that eats it. Decomposers such as fungi feed on all of them after they die." >}}
 
 {{< drg/external-link
     title="National Wildlife Federation — Ecosystem Guide"

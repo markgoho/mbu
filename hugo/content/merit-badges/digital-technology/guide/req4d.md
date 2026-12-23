@@ -56,7 +56,7 @@ QR codes also include **error correction** — even if part of the code is damag
 - **Product information**: Scan a QR code on food packaging to see nutritional details, sourcing information, or recipe ideas
 - **Wi-Fi sharing**: A QR code can store your network name and password, letting guests connect by scanning instead of typing
 
-{{< drg/image src="images/barcode-vs-qr-code.avif" alt="Comparison diagram showing a standard UPC barcode alongside a QR code with structural elements labeled" >}}
+{{< drg/image src="images/upc-and-qr-code.avif" alt="A UPC barcode, which is read across only and holds 12 digits, beside a QR code, which is read across and down and can hold a web address" caption="Both are real codes. Scan the QR code to open Merit Badge University." >}}
 
 ## RFID Tags
 

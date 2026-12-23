@@ -28,13 +28,15 @@
       "v": "2df25e2d"
     },
     {
-      "id": "water-cycle-diagram",
+      "id": "city-water-path",
       "file": "req2b.md",
       "style": "diagram",
-      "description": "An illustrated cross-section diagram showing the journey of water from source to home and back. On the left, a river flows into a water treatment plant with tanks and filters. Pipes lead to a neighborhood of houses. From the houses, drain pipes lead to a wastewater treatment facility, which then returns clean water to the river. Labels mark each stage. Clean, educational infographic style with blue water tones.",
-      "width": 800,
-      "height": 447,
-      "v": "44ca693a"
+      "drawn": true,
+      "description": "Water is taken from a river, cleaned at a water treatment plant and piped to homes. Used water goes to a wastewater treatment plant and then back to the river farther downstream",
+      "value": "Shows the path the page describes, with both treatment steps.",
+      "width": 1300,
+      "height": 1000,
+      "v": "1fc65e74"
     },
     {
       "id": "drought-vs-flood",
@@ -80,13 +82,15 @@
       "v": "c2630391"
     },
     {
-      "id": "plastic-recycling-numbers",
+      "id": "seven-plastic-codes",
       "file": "req6c.md",
-      "style": "infographic",
-      "description": "A clean educational illustration showing the seven plastic recycling symbols in a grid. Each cell shows the recycling triangle with the number (1-7), the plastic abbreviation (PET, HDPE, PVC, LDPE, PP, PS, Other), and a small icon of a common product made from that plastic (water bottle, milk jug, pipe, bag, yogurt cup, foam cup, mixed container). Clear labels and a green color scheme.",
-      "width": 800,
-      "height": 447,
-      "v": "039aac1a"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The seven plastic codes. 1 PET: drink bottles. 2 HDPE: milk jugs. 3 PVC: pipes. 4 LDPE: plastic bags. 5 PP: yogurt cups. 6 PS: foam cups. 7 Other: all other plastics",
+      "value": "A quick key for sorting plastics at home.",
+      "width": 960,
+      "height": 1040,
+      "v": "14ed70b2"
     },
     {
       "id": "product-lifecycle-circle",
@@ -98,13 +102,15 @@
       "v": "fd17fa5b"
     },
     {
-      "id": "population-growth-timeline",
+      "id": "world-population-curve",
       "file": "req7d.md",
-      "style": "infographic",
-      "description": "An illustrated timeline showing world population growth from 1800 to projected 2100. The timeline runs left to right with milestone markers: 1 billion (1800), 3 billion (1960), 8 billion (2023), projected peak near 10.4 billion (2080s). Below the timeline, small icons represent growing resource consumption: water drops, energy bolts, and food items increasing in size. Clean, data-visualization style.",
-      "width": 800,
-      "height": 447,
-      "v": "8ccedff7"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Line chart of world population: 1 billion in 1800, 3 billion in 1960 and 8 billion in 2022. A dotted line shows a forecast peak of 10.3 billion in the 2080s",
+      "value": "Shows how fast growth sped up and that it is expected to stop.",
+      "width": 1300,
+      "height": 900,
+      "v": "2d7a4825"
     },
     {
       "id": "wildlife-conservation",

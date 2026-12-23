@@ -51,7 +51,7 @@ If the benchmark is 100.00 feet and your first rod reading there is 4.25 feet, t
 Write your elevation notes in a simple table with columns for point name, backsight or reference reading, foresight reading, and calculated elevation. Organized notes make the math much easier to explain to your counselor.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/survey-level-and-rod-reading.avif" alt="Scout sighting through a level while another Scout holds a rod upright on a marked corner" >}}
+{{< drg/image src="images/level-and-rod-readings.avif" alt="A level stands between two rods. Its line of sight is flat. It meets the rod on the benchmark at 4.25 feet and the rod on corner 2 at 5.10 feet, so corner 2 is lower: 99.15 feet against 100.00 feet" caption="The bigger reading is on the lower ground." >}}
 
 ## Why elevation matters in real surveying
 

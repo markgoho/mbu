@@ -3,14 +3,15 @@
   "style_context": "Inventing process, prototype building, product improvement, patent diagrams, and collaborative design work",
   "images": [
     {
-      "id": "patent-document-components-diagram",
+      "id": "patent-parts-in-order",
       "file": "req3.md",
       "style": "diagram",
-      "description": "Clean educational patent document diagram shown as a simplified sample patent page with six clearly separated horizontal sections labeled with short words only: Title, Abstract, Background, Description, Drawings, Claims. Each section has a small visual cue showing its purpose, such as a short header block, paragraph area, line drawing area, and numbered claim lines. Minimal text, white background, crisp black and blue linework, no legal document branding or government seals.",
-      "value": "Visual layout of the main parts of a patent document in their relative positions — document structure that is much easier to understand visually than from a list",
-      "width": 800,
-      "height": 447,
-      "v": "8b35e449"
+      "drawn": true,
+      "description": "The parts of a printed United States patent in order: title and abstract, drawings, background, description and claims",
+      "value": "Lets a Scout find each part in a real patent.",
+      "width": 1260,
+      "height": 900,
+      "v": "344c6432"
     },
     {
       "id": "original-vs-improved-camping-product-sketch",
@@ -23,14 +24,15 @@
       "v": "8ac127d2"
     },
     {
-      "id": "labeled-invention-sketch-example",
+      "id": "cup-holder-sketch",
       "file": "req6.md",
       "style": "diagram",
-      "description": "Clean labeled invention sketch example of a simple troop gear organizer concept. The drawing shows a rectangular organizer with hanging hooks, a front pocket, side handles, and a fold-flat back panel. Use only short labels for the parts and a few arrows pointing to major features. White background, neat line drawing, educational product sketch style, no branding, no extra text blocks.",
-      "value": "A labeled example of how an invention sketch shows main shape, changed parts, and feature callouts — drawing conventions that are clearer by sight than explanation",
-      "width": 800,
-      "height": 447,
-      "v": "b2d4bc50"
+      "drawn": true,
+      "description": "Side view sketch of a cup holder for a camp chair. A clamp grips the chair arm, a screw tightens the clamp, and a ring holds a cup 3 inches wide",
+      "value": "Shows what labels and a size add to an invention sketch.",
+      "width": 1300,
+      "height": 860,
+      "v": "745df183"
     },
     {
       "id": "solo-vs-team-inventing-workflow",

@@ -36,7 +36,7 @@ Redlines are not punishment — they are a normal and expected part of the proce
 When presenting your drawings, give your counselor a **copy** — not your original. For paper drawings, make a photocopy or scan. For CAD drawings, export a PDF. This way, the counselor can mark up the copy freely while your original stays clean.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/redlined-drawing-example.avif" alt="An engineering drawing with red pen markups showing correction clouds, dimension changes, and annotation notes typical of a professional redline review" >}}
+{{< drg/image src="images/redline-marks.avif" alt="A drawing of a plate 5.00 wide and 3.00 high, marked in red. A cloud surrounds 5.00, which is crossed out and changed to 6.00. A dashed red circle has the note: Add a second hole" caption="The checker marks the change. The drafter makes it." >}}
 
 ### What Redline Markups Look Like
 

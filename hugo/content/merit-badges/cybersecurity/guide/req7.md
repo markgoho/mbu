@@ -97,7 +97,7 @@ No matter which four devices you discuss, these principles apply to all of them:
     url="https://www.ibm.com/think/topics/internet-of-things"
     description="A comprehensive overview of IoT technology, applications, and security considerations from IBM." >}}
 
-{{< drg/image src="images/iot-smart-home-network.avif" alt="Cutaway house showing IoT devices in different rooms connected by dotted lines to a central Wi-Fi router" >}}
+{{< drg/image src="images/one-router-many-devices.avif" alt="Outline of a house with one router in the middle. Dotted lines join it to a smart TV, a video doorbell, a game console, a smart speaker, a smart thermostat and a phone" caption="Every device joins the same router, so one weak device can put the others at risk." >}}
 
 {{< drg/next-page
     text="You understand the security challenges of our connected world"

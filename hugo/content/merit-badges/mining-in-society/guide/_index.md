@@ -47,7 +47,7 @@ Surface mining removes material from open pits, quarries, or strip mines when th
 
 Underground mining follows a deposit below the surface through shafts, ramps, and tunnels. It is often used when the resource is deep, narrow, or better protected underground than in a surface operation. Underground mines demand strong attention to ventilation, ground support, emergency planning, and worker communication.
 
-{{< drg/image src="images/underground-mine-sections.avif" alt="Cutaway diagram showing shaft, ramp, tunnels, ventilation, and refuge area inside an underground mine" >}}
+{{< drg/image src="images/mine-shaft-ramp-air.avif" alt="Section through an underground mine. Fresh air goes down a shaft and along two tunnels past the ore, then a fan pulls the used air up a second opening. A zigzag ramp joins the surface and both tunnels. A refuge room sits near the fresh air shaft" caption="Blue arrows show fresh air and the red arrow shows used air. Miners wait in the refuge room if they cannot get out." >}}
 
 ### Quarrying and Construction Materials
 

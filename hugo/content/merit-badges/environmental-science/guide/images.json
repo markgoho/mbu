@@ -11,13 +11,15 @@
       "v": "ea8c5457"
     },
     {
-      "id": "soil-layers-cross-section",
+      "id": "soil-four-layers",
       "file": "_index.md",
       "style": "diagram",
-      "description": "A detailed educational cross-section illustration of soil layers. The top shows green grass and small plants with visible root systems extending downward. Below the surface, layers are clearly visible: dark topsoil with earthworms and organic matter, lighter subsoil with embedded rocks and fewer roots, a layer of broken bedrock fragments, and solid bedrock at the bottom. A few mushrooms grow on the surface near a small fallen log. Clean, colorful scientific illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "38773368"
+      "drawn": true,
+      "description": "Section through the ground with four layers. Topsoil is dark, with roots and worms. Subsoil is lighter, with fewer roots. Below it is broken rock, then solid bedrock",
+      "value": "Shows and names the soil layers in order.",
+      "width": 1300,
+      "height": 960,
+      "v": "3da55910"
     },
     {
       "id": "environmental-science-branches",
@@ -37,13 +39,15 @@
       "v": "8053f780"
     },
     {
-      "id": "ecosystem-food-web",
+      "id": "meadow-food-web",
       "file": "req2b.md",
       "style": "diagram",
-      "description": "An illustrated educational food web diagram set in a meadow ecosystem. The sun is at the top sending energy arrows to green plants (grass, flowers, shrubs). Arrows show energy flow from plants to a grasshopper, a rabbit, and a mouse. From those, arrows lead to a frog, a songbird, and a fox. At the top of the web, a red-tailed hawk. At the bottom, mushrooms and bacteria break down dead organisms with arrows returning nutrients to the soil. Clean lines, labeled organisms, colorful scientific illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "5447b05a"
+      "drawn": true,
+      "description": "A meadow food web. Sun to plants. Plants to insects, songbirds and mice. Insects to frogs and songbirds. Frogs, songbirds and mice to hawks",
+      "value": "Shows several food chains joined, with every arrow in the right direction.",
+      "width": 1260,
+      "height": 1010,
+      "v": "b1ad239f"
     },
     {
       "id": "erosion-prevention",
@@ -71,13 +75,14 @@
       "v": "77d12961"
     },
     {
-      "id": "invasive-species-examples",
+      "id": "lanternflies-on-a-tree",
       "file": "req9.md",
-      "style": "comparison",
-      "description": "A split-scene educational illustration. On the left, thick kudzu vines completely covering and smothering several trees, the trees barely visible beneath the green blanket of leaves. On the right, a cluster of spotted lanternflies with their distinctive gray forewings and red-and-black hindwings gathered on the trunk of a tree of heaven. A small informational label identifies each species. Clean illustration style with slightly dramatic lighting to convey the threat these species pose.",
-      "width": 800,
+      "style": "photo",
+      "description": "Two Scouts look through a magnifying glass at spotted lanternflies on a tree trunk",
+      "value": "Shows what an invasive insect looks like in the field.",
+      "width": 391,
       "height": 447,
-      "v": "d9d5f320"
+      "v": "cf8d3391"
     },
     {
       "id": "scout-camp-site-assessment",
