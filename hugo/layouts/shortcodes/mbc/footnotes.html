@@ -1,0 +1,26 @@
+{{- /* Where this guide departs from the official wording: what the text
+  says, how the guide reads it, and why. Goes at the end of the page.
+  Inner: one per line,
+    number | path | official words | how we read it | why
+  "official words" is the part that is read differently, copied exactly.
+  The build checks it against the badge's synced data and warns when it is
+  no longer there: the requirement changed, so review the departure. */ -}}
+<section class="mbc-footnotes" aria-labelledby="fn-title">
+<h2 id="fn-title">Where this guide departs from the official wording</h2>
+<ol>
+{{- range split (trim .Inner "\n ") "\n" }}{{ with trim . " " }}
+  {{- $f := split . "|" }}
+  {{- if ne (len $f) 5 }}{{ errorf "mbc/footnotes: need 5 parts, got %d (%s): %s" (len $f) $.Page.RelPermalink . }}{{ end }}
+  {{- $n := index $f 0 | strings.TrimSpace }}
+  {{- $path := index $f 1 | strings.TrimSpace }}
+  {{- $quote := index $f 2 | strings.TrimSpace }}
+  {{- $r := partial "mbc/req-lookup.html" (dict "page" $.Page "path" $path) }}
+  {{- $text := $r.text | plainify | htmlUnescape }}
+  {{- if not (in $text $quote) }}{{ warnf "mbc/footnotes: %s requirement %s no longer says %q. Review this departure." $.Page.RelPermalink $path $quote }}{{ end }}
+  <li id="fn-{{ $n }}" value="{{ $n }}">
+    <p><strong>Requirement {{ $r.label }}.</strong> The official text says “{{ $quote }}”. <strong>We read it as:</strong> {{ index $f 3 | strings.TrimSpace | $.Page.RenderString }} <strong>Why:</strong> {{ index $f 4 | strings.TrimSpace | $.Page.RenderString }} <a href="#fnref-{{ $n }}" aria-label="Back to where footnote {{ $n }} is used">Back</a></p>
+  </li>
+{{- end }}{{ end }}
+</ol>
+<p>The official wording stands. If you’d rather hold a Scout to it as written, that’s your call.</p>
+</section>
