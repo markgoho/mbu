@@ -14,17 +14,6 @@
       "v": "bc145217"
     },
     {
-      "id": "truck-blind-spots-comparison",
-      "file": "req4.md",
-      "style": "comparison",
-      "verb_family": "describe",
-      "description": "Two-panel educational comparison image: left panel is a top-down tractor-trailer with large blind-spot zones shaded around front sides rear and passenger side, right panel shows safe car positions around the truck with clear open-space buffers and no decorative background",
-      "value": "Contrasts unsafe blind-spot zones with safe vehicle positions around a truck in a way that spatial text descriptions cannot teach as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "9b9e2733"
-    },
-    {
       "id": "palletized-freight-prep-diagram",
       "file": "req8.md",
       "style": "diagram",

@@ -29,8 +29,6 @@ To practice, try the "60-second story challenge." Pick a random moment from your
 The best stories in speeches are not about you being amazing. They are about you being human — making mistakes, facing fears, and learning something. Vulnerability builds trust with your audience far more than perfection ever will.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/campfire-storytelling.avif" alt="A group of Scouts sitting around a campfire at night, with one Scout standing and telling a story with animated gestures while the others listen intently" >}}
-
 ### C. Deep Dive: Overcoming the Fear for Good
 
 You have already spoken in front of people multiple times for this merit badge, so you know the fear is survivable. But how do you move beyond surviving to actually enjoying public speaking? The answer lies in understanding what your brain is doing — and retraining it.
