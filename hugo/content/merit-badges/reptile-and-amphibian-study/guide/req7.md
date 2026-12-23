@@ -36,11 +36,13 @@ Copperheads, cottonmouths, and rattlesnakes are pit vipers. They have heat-sensi
 
 - **Copperheads** are common in wooded and rocky habitats in much of the eastern and central United States.
 - **Cottonmouths** are associated with wetlands, swamps, slow water, and the Southeast.
-- **Rattlesnakes** occupy a wide range of habitats, from forests to deserts, depending on the species.
+- **Timber rattlesnakes** live in wooded hills and lowland forests of the eastern United States.
+- **Eastern diamondback rattlesnakes** live in pine woods and coastal lowlands of the Southeast. They are the largest venomous snakes in the country.
+- **Western diamondback rattlesnakes** live in deserts, grasslands, and rocky hills of the Southwest. They have a black-and-white banded tail.
 
 ### Coral snakes
 
-Coral snakes are slender, brightly banded, and belong to a different venomous group from pit vipers. In the United States they are found mainly in the Southeast and parts of the Southwest, depending on the species.
+Coral snakes are slender, brightly banded, and belong to a different venomous group from pit vipers. The eastern coral snakes live from North Carolina to Texas. The western kind lives in Arizona and southwest New Mexico. Several harmless snakes look very much like them, so do not trust a color rhyme. Leave any banded snake alone.
 
 ### Gila monster
 
@@ -75,17 +77,18 @@ Never try to handle, pin, poke, or photograph a venomous reptile at close range.
 The correct response is simple and serious:
 
 {{< drg/be-prepared title="Venomous Bite Response" safety="true" >}}
-- **Get help immediately**: call 911 or emergency services as soon as possible.
-- **Move away from the animal**: do not try to catch or kill it.
+- **Move away from the animal**: do not try to catch or kill it. Even a dead snake can bite. Take a photo only if you can do it from a safe distance.
+- **Call 911 right away**: do not wait for pain or swelling. A bite from a coral snake may not hurt much at first.
 - **Keep the person calm and as still as possible**: movement can speed venom spread.
 - **Remove rings, watches, or tight items** before swelling starts.
-- **Keep the bitten area still** and, if practical, at a comfortable level.
+- **Have the person lie down and keep the bitten area still.** Do not raise it above the heart.
+- **Wash the bite with soap and water** and cover it with a clean, dry dressing while you wait.
 - **Follow medical instructions quickly** and get professional care.
 {{< /drg/be-prepared >}}
 
 ## What Not To Do
 
-Do **not** cut the wound, suck out venom, apply ice, use a tourniquet, or rely on old myths. Those actions waste time and can make the injury worse.
+Do **not** cut the wound, suck out venom, apply ice, use a tourniquet, or rely on old myths. Do not give the person alcohol, aspirin, or other pain medicine. Do not let the person drive. Those actions waste time and can make the injury worse.
 
 {{< drg/tip >}}
 For counselor discussion, learn one safe identification clue and one habitat clue for each venomous species you choose. That is more useful than trying to memorize a giant list of tiny details.

@@ -33,7 +33,7 @@ The Passenger Pigeon may have been the most abundant bird that ever lived. A sin
 A species is **endangered** when it is in danger of extinction throughout all or a significant portion of its range. Without active conservation efforts, an endangered species could disappear. Under the U.S. Endangered Species Act (ESA), it is illegal to harm, harass, capture, or kill an endangered species.
 
 **Bird examples:**
-- **Whooping Crane** — Reduced to just 15 individuals in 1941, the Whooping Crane is slowly recovering through captive breeding and habitat protection, but remains one of North America's rarest birds.
+- **Whooping Crane** — Down to about 21 birds in the early 1940s, the Whooping Crane is slowly recovering through captive breeding and habitat protection, but remains one of North America's rarest birds.
 - **California Condor** — Down to 22 birds in 1982. An aggressive captive breeding program has increased the population to over 500, but they remain endangered.
 
 ### Threatened

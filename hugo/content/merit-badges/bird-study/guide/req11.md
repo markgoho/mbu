@@ -11,7 +11,7 @@ next_title: "Leave No Trace"
 
 {{< drg/requirement number="11" />}}
 
-A **non-native** (or **introduced**) bird is a species that did not originally live in North America but was brought here — intentionally or accidentally — by humans. Some introduced species have become **invasive**, meaning they spread aggressively, outcompete native species, and damage ecosystems. This requirement asks you to identify one and understand why non-native species can be harmful.
+A **non-native** (or **introduced**) bird is a species that did not originally live in North America but was brought here — intentionally or accidentally — by humans. Some introduced species have become **invasive**, meaning they spread aggressively, outcompete native species, and damage ecosystems. This requirement asks you to identify one and understand why non-native species can be harmful. The bird you choose must have been brought to North America **since 1800**.
 
 ## Major Non-Native Birds in North America
 
@@ -30,7 +30,7 @@ A **non-native** (or **introduced**) bird is a species that did not originally l
 
 **Origin:** Europe and western Asia
 
-**How it got here:** In 1890, a man named Eugene Schieffelin released 60 European Starlings into New York City's Central Park. He was part of a society that wanted to introduce every bird species mentioned in the works of Shakespeare to North America. (The starling appears in *Henry IV, Part 1.*) A second release of 40 birds followed in 1891. From those 100 birds, the North American starling population has exploded to over 200 million.
+**How it got here:** In 1890, a man named Eugene Schieffelin released 60 European Starlings into New York City's Central Park. He was part of a society that brought European birds to North America. A popular story says he wanted every bird named in Shakespeare's plays, but historians doubt it. A second release of 40 birds followed in 1891. The North American starling population grew to about 200 million at its peak. It has dropped a lot since then.
 
 **Ecological damage:**
 - **Cavity competition** — Starlings take over nesting cavities from woodpeckers, bluebirds, and other native cavity nesters.
@@ -38,10 +38,20 @@ A **non-native** (or **introduced**) bird is a species that did not originally l
 - **Flocking hazards** — Large starling roosts create noise, mess, and can pose health risks from accumulated droppings.
 
 {{< drg/did-you-know >}}
-All 200+ million European Starlings in North America descended from roughly 100 birds released in Central Park in 1890–1891. That is one of the most dramatic examples of an invasive species explosion in history.
+About 100 starlings were released in Central Park in 1890 and 1891. Starlings now live almost everywhere in North America except the Arctic.
 {{< /drg/did-you-know >}}
 
-### Rock Pigeon (*Columba livia*)
+### Eurasian Collared-Dove (*Streptopelia decaocto*)
+
+**Origin:** Europe and Asia
+
+**How it got here:** In the mid-1970s, some of these doves escaped from a pet shop in the Bahamas, and the owner let the rest go. They were nesting in Florida by 1982. They have since spread across most of the United States.
+
+**What scientists watch for:** These doves come to feeders and use the same food as native doves. Scientists are still studying how much harm they do.
+
+### Rock Pigeon (*Columba livia*) — Too Early for This Requirement
+
+The Rock Pigeon is not native, but it came to North America before 1800. **Do not choose it for this requirement.** It is still a good example of what a non-native bird can do.
 
 **Origin:** Europe, North Africa, and western Asia
 

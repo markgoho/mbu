@@ -40,7 +40,7 @@ This badge rewards patience. You do not usually find reptiles and amphibians by 
 Wetlands are some of the best places to start because they attract many amphibians and also plenty of reptiles. Frogs call there, salamanders breed there, and turtles bask nearby. Early spring evenings can be especially active.
 
 {{< drg/safety-first >}}
-Watch where you step around shorelines, muddy banks, and logs. Never reach under rocks or into holes where you cannot see, and never handle a wild animal unless your counselor has approved it and you know it is safe and legal to do so.
+Watch where you step around shorelines, muddy banks, and logs. Never reach under rocks or into holes where you cannot see, and never handle a wild animal unless your counselor has approved it and you know it is safe and legal to do so. Wash your hands with soap and water every time you touch a reptile, an amphibian, or its water. They can carry *Salmonella*.
 {{< /drg/safety-first >}}
 
 ### Woodland and Stream Study

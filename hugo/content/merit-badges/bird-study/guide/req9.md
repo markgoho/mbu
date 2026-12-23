@@ -18,6 +18,10 @@ For this requirement, you choose **one** project and build or design it. For eve
 
 Read through all five options and pick the one that fits your situation best.
 
+{{< drg/safety-first >}}
+If you build something, wear eye protection and have a trained adult with you. You may use handsaws and small electric drills. Only adults may use circular saws, band saws, and other power saws. Stay off ladders that put you 4 feet or more above the ground. Let an adult hang the box or feeder.
+{{< /drg/safety-first >}}
+
 ---
 
 ## Option A — Build a Bird Feeder
@@ -37,12 +41,12 @@ The type of feeder you build determines which birds visit. A platform feeder att
 ### Maintenance
 
 - Refill regularly — empty feeders teach birds to stop coming.
-- Clean the feeder every two weeks with a dilute bleach solution (1 part bleach to 9 parts water) to prevent disease.
+- Clean the feeder every two weeks with a dilute bleach solution (1 part bleach to 9 parts water) to prevent disease. Wear gloves and work outdoors. Never mix bleach with any other cleaner. Rinse the feeder well and let it dry before you fill it.
 - Remove old, wet, or moldy seed promptly.
 - Clear the area below the feeder of seed hulls to prevent mold growth.
 
 {{< drg/safety-first >}}
-If you notice sick-looking birds at your feeder (lethargic, puffed up, crusty eyes), take the feeder down for at least two weeks and clean it thoroughly. Feeders can spread diseases like avian conjunctivitis when birds congregate in one spot.
+Wash your hands with soap and water after you touch a feeder, a birdbath, or bird droppings. Never touch a sick or dead bird. It could carry bird flu or *Salmonella*. If you notice sick-looking birds at your feeder (lethargic, puffed up, crusty eyes), take the feeder down for at least two weeks and clean it thoroughly. Feeders can spread diseases like avian conjunctivitis when birds congregate in one spot.
 {{< /drg/safety-first >}}
 
 ---
@@ -110,8 +114,8 @@ Not all birds use nest boxes — only cavity-nesting species like bluebirds, wre
 | 1⅛ inches | House Wren, Black-capped Chickadee |
 | 1½ inches | Eastern Bluebird, Tree Swallow |
 | 2 inches | Hairy Woodpecker |
-| 3 inches | Wood Duck, American Kestrel |
-| Oval (3 x 4 inches) | Barn Owl |
+| 3 inches | American Kestrel, Eastern Screech-Owl |
+| Oval (4 inches wide, 3 inches high) | Wood Duck |
 
 ### Design Tips
 
