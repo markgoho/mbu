@@ -56,6 +56,10 @@ The calling script (also called the prompt book) is the stage manager's most imp
 2. Place each page in a three-ring binder
 3. Add blank facing pages for notes, blocking diagrams, and cue lists
 
+**Recording Stage Setups:**
+
+The requirement asks for stage setups as well as cues. For each scene, use a facing page to sketch where the scenery, furniture, and props go, and list who moves each one.
+
 **Recording Cues:**
 
 For each cue, note:

@@ -49,12 +49,12 @@ If you choose the technical path, here is what the work involves:
 Lighting instruments are mounted on metal pipes (called "battens" or "pipes") above and around the stage. Hanging involves clamping each instrument to the pipe and connecting its power cable to a dimmer circuit.
 
 {{< drg/safety-first >}}
-Working with stage lighting means working at height and with electricity. Never climb a ladder without a spotter. Always use safety cables on every instrument in case a clamp fails. Never touch a lighting instrument that has been on — they get extremely hot. Turn off circuits before making any electrical connections. Wear gloves when handling instruments.
+Working with stage lighting means working at height and with electricity. Scouting America lets only adults work on a ladder at 4 feet or higher, so let trained adults do the hanging. You can help from the ground: sort and check instruments, hand up gels, run cable, and stand on stage for focusing. Always use safety cables on every instrument in case a clamp fails. Never touch a lighting instrument that has been on — they get extremely hot. Turn off circuits before making any electrical connections. Wear gloves when handling instruments.
 {{< /drg/safety-first >}}
 
 **Focusing**
 
-Focusing means aiming each instrument at its assigned area of the stage and adjusting its beam. One person stands on a ladder at the instrument while another stands on stage as a "body" (a stand-in the designer uses to check the light's position). The designer calls out adjustments: "Pan left," "Tilt down," "Sharpen the edge."
+Focusing means aiming each instrument at its assigned area of the stage and adjusting its beam. A trained adult stands on a ladder at the instrument while another person stands on stage as a "body" (a stand-in the designer uses to check the light's position). The designer calls out adjustments: "Pan left," "Tilt down," "Sharpen the edge."
 
 **Coloring (Gelling)**
 

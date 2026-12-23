@@ -32,7 +32,7 @@ The most common piece of stage scenery is the **flat** — a lightweight frame c
 A standard flat is built from 1x3 lumber (pine or poplar) and assembled with butt joints, corner blocks, and keystones (small plywood reinforcing pieces). The frame is then covered with muslin that is stretched, stapled, and sealed with a base coat of paint.
 
 {{< drg/safety-first >}}
-Scene shops involve real power tools. Always wear safety glasses when cutting or drilling. Use hearing protection around loud saws. Never use a power tool without proper instruction and supervision. Keep your workspace clean — sawdust on the floor is a slip hazard, and scrap lumber can cause trips and falls. Wear closed-toe shoes at all times.
+Scene shops involve real power tools. Always wear safety glasses when cutting or drilling. Use hearing protection around loud saws. Never use a power tool without proper instruction and supervision. Scouting America lets only adults use circular, miter, and other power saws. Let an adult do any work on a ladder or scaffold at 4 feet or higher, too. Keep your workspace clean — sawdust on the floor is a slip hazard, and scrap lumber can cause trips and falls. Wear closed-toe shoes at all times.
 {{< /drg/safety-first >}}
 
 ### Scenic Painting
@@ -59,7 +59,7 @@ Here are the basic tools you will encounter in a scene shop:
 - Tape measure: For accurate measurements (measure twice, cut once).
 - Speed square: For marking straight lines and right angles.
 - Cordless drill/driver: The most-used tool in the shop — for driving screws.
-- Circular saw or miter saw: For cutting lumber to length (adult supervision required).
+- Circular saw or miter saw: For cutting lumber to length (adults only).
 - Staple gun: For attaching muslin to flat frames.
 - Clamps: For holding pieces together while glue dries or screws are driven.
 - Paintbrushes: Various sizes from 1-inch trim brushes to 4-inch wall brushes.
