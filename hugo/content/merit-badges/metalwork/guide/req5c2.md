@@ -29,7 +29,7 @@ That is why beginner castings are often simple objects such as:
 {{< drg/checklist title="Casting Sketch Checklist" subtitle="Review these before asking for approval" >}}
 - **Overall dimensions shown**: Length, width, and thickness are clear.
 - **Shape is realistic for a mold**: No hidden spaces that a simple mold cannot support.
-- **Pattern source considered**: One casting uses a counselor-provided pattern; one uses your own approved pattern.
+- **Pattern source considered**: One of your molds uses a pattern your counselor provides. The other uses your own pattern, approved by your counselor.
 - **Pouring thought ahead**: You can imagine where the metal might enter and where air might escape.
   {{< /drg/checklist >}}
 
