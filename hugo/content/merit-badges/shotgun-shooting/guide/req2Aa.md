@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-a"
 req_path: "2.A.a"
-prev: "/merit-badges/shotgun-shooting/guide/req2A/"
+prev: "/merit-badges/shotgun-shooting/guide/req2a/"
 prev_title: "Option A Overview"
-next: "/merit-badges/shotgun-shooting/guide/req2Ab/"
+next: "/merit-badges/shotgun-shooting/guide/req2ab/"
 next_title: "Safe Storage and Handling"
 ---
 
@@ -71,4 +71,4 @@ Be ready to identify all three groups of parts on an actual shotgun (or a diagra
 {{< drg/next-page
     text="You know the parts and action types. Next: how to store and handle a shotgun safely."
     teaser="Req 2A-b covers the rules for safe storage at home and proper handling on and off the range."
-    url="/merit-badges/shotgun-shooting/guide/req2Ab/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ab/" >}}

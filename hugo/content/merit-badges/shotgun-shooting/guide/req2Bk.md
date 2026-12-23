@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-k"
 req_path: "2.B.k"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bj/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bj/"
 prev_title: "Cleaning Safety Rules and Materials"
-next: "/merit-badges/shotgun-shooting/guide/req2Bl/"
+next: "/merit-badges/shotgun-shooting/guide/req2bl/"
 next_title: "Selecting a Muzzleloading Shotgun"
 ---
 
@@ -67,4 +67,4 @@ Demonstrate the entire process while narrating each step. Your counselor is look
 {{< drg/next-page
     text="Cleaning done. Next: how to choose a muzzleloading shotgun."
     teaser="Req 2B-l covers the factors to consider when selecting a muzzleloading shotgun."
-    url="/merit-badges/shotgun-shooting/guide/req2Bl/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bl/" >}}

@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-b"
 req_path: "2.A.b"
-prev: "/merit-badges/shotgun-shooting/guide/req2Aa/"
+prev: "/merit-badges/shotgun-shooting/guide/req2aa/"
 prev_title: "Principal Parts and Action Types"
-next: "/merit-badges/shotgun-shooting/guide/req2Ac/"
+next: "/merit-badges/shotgun-shooting/guide/req2ac/"
 next_title: "Parts of a Shotgun Shell"
 ---
 
@@ -39,4 +39,4 @@ Your counselor will ask you to physically demonstrate these rules on a range wit
 {{< drg/next-page
     text="Now that handling is covered, let's look inside the ammunition."
     teaser="Req 2A-c identifies the parts of a shotgun shell and explains what each component does when the trigger is pulled."
-    url="/merit-badges/shotgun-shooting/guide/req2Ac/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ac/" >}}

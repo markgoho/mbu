@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-a"
 req_path: "2.B.a"
-prev: "/merit-badges/shotgun-shooting/guide/req2B/"
+prev: "/merit-badges/shotgun-shooting/guide/req2b/"
 prev_title: "Option B Overview"
-next: "/merit-badges/shotgun-shooting/guide/req2Bb/"
+next: "/merit-badges/shotgun-shooting/guide/req2bb/"
 next_title: "Principal Parts and How They Work"
 ---
 
@@ -39,4 +39,4 @@ Be ready to describe the progression from matchlock to flintlock to percussion c
 {{< drg/next-page
     text="History covered. Now let's look at the gun itself."
     teaser="Req 2B-b identifies the principal parts of a muzzleloading shotgun and explains how they work together."
-    url="/merit-badges/shotgun-shooting/guide/req2Bb/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bb/" >}}

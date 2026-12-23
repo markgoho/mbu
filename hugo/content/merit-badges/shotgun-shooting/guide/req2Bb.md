@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-b"
 req_path: "2.B.b"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ba/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ba/"
 prev_title: "History of the Muzzleloading Shotgun"
-next: "/merit-badges/shotgun-shooting/guide/req2Bc/"
+next: "/merit-badges/shotgun-shooting/guide/req2bc/"
 next_title: "Safe Storage and Handling"
 ---
 
@@ -59,4 +59,4 @@ Be ready to point to each part on an actual muzzleloading shotgun (or diagram) a
 {{< drg/next-page
     text="Parts identified. Now: how to store and handle a muzzleloader safely."
     teaser="Req 2B-c covers the rules for safely storing and handling a muzzleloading shotgun—with some important differences from modern firearms."
-    url="/merit-badges/shotgun-shooting/guide/req2Bc/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bc/" >}}

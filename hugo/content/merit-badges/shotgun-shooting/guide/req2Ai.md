@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-i"
 req_path: "2.A.i"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ah/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ah/"
 prev_title: "Clean a Shotgun Properly"
-next: "/merit-badges/shotgun-shooting/guide/req2Aj/"
+next: "/merit-badges/shotgun-shooting/guide/req2aj/"
 next_title: "Shooting Moving Targets"
 ---
 
@@ -58,4 +58,4 @@ Your counselor wants a thoughtful discussion, not a shopping list. Be ready to e
 {{< drg/next-page
     text="Selection covered. Time for the final requirement: breaking clay targets."
     teaser="Req 2A-j is the scored shooting exercise—hit at least 5 out of 15 in each of two groups using the four fundamentals."
-    url="/merit-badges/shotgun-shooting/guide/req2Aj/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2aj/" >}}

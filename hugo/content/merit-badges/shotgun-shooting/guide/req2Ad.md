@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-d"
 req_path: "2.A.d"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ac/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ac/"
 prev_title: "Parts of a Shotgun Shell"
-next: "/merit-badges/shotgun-shooting/guide/req2Ae/"
+next: "/merit-badges/shotgun-shooting/guide/req2ae/"
 next_title: "Misfires, Hangfires, and Squib Fires"
 ---
 
@@ -50,4 +50,4 @@ Be ready to name at least four gauges, explain the gauge numbering system, and r
 {{< drg/next-page
     text="Gauges covered. What happens when you pull the trigger and nothing fires?"
     teaser="Req 2A-e explains misfires, hangfires, and squib fires—three types of firing failure and the correct response to each."
-    url="/merit-badges/shotgun-shooting/guide/req2Ae/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ae/" >}}

@@ -6,7 +6,7 @@ req_number: "2A"
 req_path: "2.A"
 prev: "/merit-badges/shotgun-shooting/guide/req2/"
 prev_title: "Pick Your Option"
-next: "/merit-badges/shotgun-shooting/guide/req2Aa/"
+next: "/merit-badges/shotgun-shooting/guide/req2aa/"
 next_title: "Principal Parts and Action Types"
 ---
 
@@ -16,16 +16,16 @@ Option A covers the modern shotgun from the ground up—how it works, how to han
 
 ## What You'll Complete
 
-- **[Req 2A-a — Principal Parts and Action Types](/merit-badges/shotgun-shooting/guide/req2Aa/)**: Identify the principal parts of a shotgun and explain how different action types work.
-- **[Req 2A-b — Safe Storage and Handling](/merit-badges/shotgun-shooting/guide/req2Ab/)**: Know and demonstrate the rules for safely storing and handling a shotgun.
-- **[Req 2A-c — Parts of a Shotgun Shell](/merit-badges/shotgun-shooting/guide/req2Ac/)**: Identify the components of a shotshell and explain what each does.
-- **[Req 2A-d — Shotgun Gauges](/merit-badges/shotgun-shooting/guide/req2Ad/)**: Learn the various gauges, their uses, and how to choose the right one.
-- **[Req 2A-e — Misfires, Hangfires, and Squib Fires](/merit-badges/shotgun-shooting/guide/req2Ae/)**: Understand firing failures and the correct response to each.
-- **[Req 2A-f — Range Procedures and Commands](/merit-badges/shotgun-shooting/guide/req2Af/)**: Demonstrate safe behavior and follow range commands throughout a session.
-- **[Req 2A-g — Cleaning Safety Rules and Materials](/merit-badges/shotgun-shooting/guide/req2Ag/)**: Learn the safety rules for cleaning and identify the materials you need.
-- **[Req 2A-h — Clean a Shotgun Properly](/merit-badges/shotgun-shooting/guide/req2Ah/)**: Demonstrate the full cleaning process.
-- **[Req 2A-i — Selecting a Shotgun](/merit-badges/shotgun-shooting/guide/req2Ai/)**: Discuss the factors that go into choosing a shotgun for a specific purpose.
-- **[Req 2A-j — Shooting Moving Targets](/merit-badges/shotgun-shooting/guide/req2Aj/)**: Shoot clay targets using the four fundamentals and meet the minimum score.
+- **[Req 2A-a — Principal Parts and Action Types](/merit-badges/shotgun-shooting/guide/req2aa/)**: Identify the principal parts of a shotgun and explain how different action types work.
+- **[Req 2A-b — Safe Storage and Handling](/merit-badges/shotgun-shooting/guide/req2ab/)**: Know and demonstrate the rules for safely storing and handling a shotgun.
+- **[Req 2A-c — Parts of a Shotgun Shell](/merit-badges/shotgun-shooting/guide/req2ac/)**: Identify the components of a shotshell and explain what each does.
+- **[Req 2A-d — Shotgun Gauges](/merit-badges/shotgun-shooting/guide/req2ad/)**: Learn the various gauges, their uses, and how to choose the right one.
+- **[Req 2A-e — Misfires, Hangfires, and Squib Fires](/merit-badges/shotgun-shooting/guide/req2ae/)**: Understand firing failures and the correct response to each.
+- **[Req 2A-f — Range Procedures and Commands](/merit-badges/shotgun-shooting/guide/req2af/)**: Demonstrate safe behavior and follow range commands throughout a session.
+- **[Req 2A-g — Cleaning Safety Rules and Materials](/merit-badges/shotgun-shooting/guide/req2ag/)**: Learn the safety rules for cleaning and identify the materials you need.
+- **[Req 2A-h — Clean a Shotgun Properly](/merit-badges/shotgun-shooting/guide/req2ah/)**: Demonstrate the full cleaning process.
+- **[Req 2A-i — Selecting a Shotgun](/merit-badges/shotgun-shooting/guide/req2ai/)**: Discuss the factors that go into choosing a shotgun for a specific purpose.
+- **[Req 2A-j — Shooting Moving Targets](/merit-badges/shotgun-shooting/guide/req2aj/)**: Shoot clay targets using the four fundamentals and meet the minimum score.
 
 ## Preparation Tips
 
@@ -36,4 +36,4 @@ If you have access to an unloaded, verified-safe shotgun at home with a parent's
 {{< drg/next-page
     text="Let's start with the foundation: the parts and action types of a shotgun."
     teaser="Req 2A-a identifies the principal parts of a shotgun and explains how break-action, pump, and semi-automatic actions work."
-    url="/merit-badges/shotgun-shooting/guide/req2Aa/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2aa/" >}}

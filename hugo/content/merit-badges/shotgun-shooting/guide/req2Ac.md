@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-c"
 req_path: "2.A.c"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ab/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ab/"
 prev_title: "Safe Storage and Handling"
-next: "/merit-badges/shotgun-shooting/guide/req2Ad/"
+next: "/merit-badges/shotgun-shooting/guide/req2ad/"
 next_title: "Shotgun Gauges"
 ---
 
@@ -61,4 +61,4 @@ Be ready to identify all parts on a cutaway shell or diagram and explain the fun
 {{< drg/next-page
     text="Now that you know what's inside a shell, let's look at the outside measurement that matters most."
     teaser="Req 2A-d covers the various shotgun gauges, what they mean, and how to choose the right one for a given purpose."
-    url="/merit-badges/shotgun-shooting/guide/req2Ad/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ad/" >}}

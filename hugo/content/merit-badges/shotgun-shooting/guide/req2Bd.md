@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-d"
 req_path: "2.B.d"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bc/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bc/"
 prev_title: "Safe Storage and Handling"
-next: "/merit-badges/shotgun-shooting/guide/req2Be/"
+next: "/merit-badges/shotgun-shooting/guide/req2be/"
 next_title: "Black Powder Storage Safety"
 ---
 
@@ -48,4 +48,4 @@ Be ready to name the common grades, identify which grade is used in shotguns (FF
 {{< drg/next-page
     text="Now that you know the grades, let's cover how to store black powder safely."
     teaser="Req 2B-e discusses the storage rules that prevent accidents with this sensitive propellant."
-    url="/merit-badges/shotgun-shooting/guide/req2Be/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2be/" >}}

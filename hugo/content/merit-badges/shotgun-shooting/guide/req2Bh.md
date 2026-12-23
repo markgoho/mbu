@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-h"
 req_path: "2.B.h"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bg/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bg/"
 prev_title: "Loading Procedures and Accessories"
-next: "/merit-badges/shotgun-shooting/guide/req2Bi/"
+next: "/merit-badges/shotgun-shooting/guide/req2bi/"
 next_title: "Range Procedures and Commands"
 ---
 
@@ -76,4 +76,4 @@ Know all three failure types, their causes specific to muzzleloaders, and the ex
 {{< drg/next-page
     text="Failure procedures covered. Time to demonstrate safe behavior on the range."
     teaser="Req 2B-i covers the range procedures and commands specific to muzzleloading shotgun sessions."
-    url="/merit-badges/shotgun-shooting/guide/req2Bi/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bi/" >}}

@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-i"
 req_path: "2.B.i"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bh/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bh/"
 prev_title: "Misfires, Hangfires, and Squib Fires"
-next: "/merit-badges/shotgun-shooting/guide/req2Bj/"
+next: "/merit-badges/shotgun-shooting/guide/req2bj/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
@@ -50,4 +50,4 @@ This requirement is demonstrated on the range. Show that you handle the muzzlelo
 {{< drg/next-page
     text="Range procedures covered. Now let's talk about caring for the gun after shooting."
     teaser="Req 2B-j explains the safety rules and materials for cleaning a muzzleloading shotgun—which requires more thorough cleaning than a modern gun."
-    url="/merit-badges/shotgun-shooting/guide/req2Bj/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bj/" >}}
