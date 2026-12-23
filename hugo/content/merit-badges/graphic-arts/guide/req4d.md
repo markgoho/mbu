@@ -25,6 +25,10 @@ That makes relief printing both simple in concept and demanding in practice. The
 
 The requirement asks you to create your layout in electronic form and send it to the press or printer. If the shop has no way to do that, you may print a paper copy of the layout and scan it. Ask your counselor before you start how your layout will become a raised plate or block in your shop.
 
+{{< drg/tip >}}
+**The official text looks like a mistake.** On scouting.org, the words after "Relief printing" are the same as in 4c, for electronic printing. A file sent straight to a printer isn't relief printing, so this page has you print from a raised surface. If your shop can't make a plate from a file, such as one that uses hand-set type, ask your counselor whether a layout on paper will do.
+{{< /drg/tip >}}
+
 ## Main Tasks for This Option
 
 {{< drg/checklist title="Relief Printing Workflow" subtitle="Think through the physical setup before beginning the run" >}}

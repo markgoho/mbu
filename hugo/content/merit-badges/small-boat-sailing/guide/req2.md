@@ -24,7 +24,7 @@ The test is also part of the bigger Safety Afloat system you studied in [Req 1](
 - **Know the sequence:** Ask your counselor or aquatics staff to review the full test before you begin.
 - **Use smooth strokes:** Splashing wastes energy.
 - **Pace the early part:** Do not burn yourself out trying to impress anyone in the first few lengths.
-- **Practice treading water when tired:** The finish still counts.
+- **Practice floating when tired:** The test ends with a rest: you float on your back, as still as you can.
 - **Be honest:** If you need more practice, say so and train for it.
 {{< /drg/checklist >}}
 
