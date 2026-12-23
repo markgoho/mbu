@@ -21,7 +21,7 @@ The Totin' Chip is a recognition that proves you understand the safe use, care, 
 - **Hand saws (bow saws, crosscut saws, coping saws)**
 - **Axes and hatchets**
 
-To earn it, you must demonstrate safe handling techniques and recite the Outdoor Code. Your Scoutmaster, assistant Scoutmaster, or another qualified leader will test you and sign off.
+To earn it, you must demonstrate safe handling techniques and agree to follow the Outdoor Code. Your Scoutmaster, assistant Scoutmaster, or another qualified leader will test you and sign off.
 
 {{< drg/did-you-know >}}
 The word "totin'" comes from "toting," which means to carry. Your Totin' Chip literally means you have earned the right to "tote" (carry and use) woods tools.
@@ -29,14 +29,17 @@ The word "totin'" comes from "toting," which means to carry. Your Totin' Chip li
 
 ## What You Need to Know
 
-### The Pledge
+### The Card
 
-When you earn your Totin' Chip, you agree to follow these rules:
+The Totin' Chip card says what you agree to:
 
-1. I will treat my knife, ax, and saw as I would a close friend — never misuse or abuse them.
-2. I will keep my knife, ax, and saw sharp, clean, and ready for use.
-3. I will follow the safety rules for each tool.
-4. I will follow the Outdoor Code.
+1. You have read and understand the woods tools rules in your handbook.
+2. You can show how to handle, care for, and use a pocketknife, ax, and saw.
+3. You will use them as tools, not playthings, and only when you can give them your full attention.
+4. You will respect all safety rules to protect others.
+5. You will not use or point a knife in a threatening way.
+6. You will not cut standing trees or shrubs without permission from the landowner and a good reason.
+7. You subscribe to the Outdoor Code.
 
 ### Safe Knife Use
 
@@ -60,7 +63,7 @@ When you earn your Totin' Chip, you agree to follow these rules:
 - Maintain a clear "ax yard" — at least two full arm-and-ax lengths in every direction.
 - Chop at a 45-degree angle, not straight down.
 - Never use an ax with a loose head.
-- When carrying an ax, grip it just below the head with the blade facing away from you.
+- Put the sheath on before you carry an ax. Grip it just below the head with the blade facing away from you.
 
 {{< drg/image src="images/totin-chip-tool-safety.avif" alt="Three woods tools laid out neatly on a rustic wooden table outdoors: a folding pocketknife (closed), a bow saw, and a hatchet with a leather sheath, with pine trees in the soft background" >}}
 
@@ -71,10 +74,10 @@ Talk to your Scoutmaster about scheduling a Totin' Chip training session. Many t
 1. Learning the safety rules for each tool category.
 2. Demonstrating proper use of a knife, saw, and ax under supervision.
 3. Showing how to clean, sharpen, and store each tool.
-4. Reciting the Outdoor Code.
+4. Agreeing to follow the Outdoor Code.
 
 {{< drg/tip >}}
-If you have already earned your Totin' Chip, check that your card is still current. Your Scoutmaster can clip a corner of your card for unsafe behavior — and if all four corners are clipped, you must re-earn it.
+If you have already earned your Totin' Chip, check that you still have your card. Many troops clip a corner of the card for unsafe behavior, and a Scout who loses all four corners must earn it again.
 {{< /drg/tip >}}
 
 {{< drg/be-prepared title="Lost or Expired Totin' Chip" >}}
@@ -82,7 +85,7 @@ If you have lost your Totin' Chip card or need to re-earn it:
 - **Step one**: Talk to your Scoutmaster about scheduling a review session.
 - **Step two**: Brush up on the safety rules for knives, saws, and axes.
 - **Step three**: Practice demonstrating safe handling techniques before your test.
-- **Step four**: Complete the demonstration and recite the Outdoor Code to receive a new card.
+- **Step four**: Complete the demonstration to receive a new card.
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link

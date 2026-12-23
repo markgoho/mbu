@@ -58,7 +58,7 @@ Woodturning uses a lathe — a machine that spins the wood while you shape it wi
 Joinery is the art of connecting pieces of wood without nails or screws. Traditional joints like dovetails, mortise and tenon, and finger joints rely on precise cutting and the natural strength of wood. A well-made joint can last for centuries.
 
 {{< drg/did-you-know >}}
-The oldest known wooden structure in the world is a well in the Czech Republic, built around 5,256 BC. Its builders used mortise and tenon joints — the same technique you can learn in this merit badge.
+The oldest known wooden structure is at Kalambo Falls in Zambia. It is at least 476,000 years old. Early humans cut a notch in one log so another log would fit across it.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/woodwork-joinery-closeup.avif" alt="A close-up photograph of beautifully crafted dovetail joints in light-colored hardwood, showing the precise interlocking fingers of the joint" >}}

@@ -43,13 +43,14 @@ Small cuts and scratches from sharp edges, rough wood, or tool slips are common.
 
 A deep cut from a saw, chisel, or plane requires immediate, decisive action.
 
-1. **Apply direct pressure** with a clean cloth, towel, or gauze. Press firmly and do not lift the cloth to check — this disrupts clot formation.
-2. **Elevate** the injured area above the heart if possible.
-3. If blood soaks through the first cloth, **add more material on top** — do not remove the original layer.
-4. **Call 911** or have someone drive to an emergency room if bleeding does not stop within 10 minutes, the wound is deep, or you can see bone or tendon.
+1. **Call 911** or have someone else call if blood is spurting, pooling, or soaking through cloth, or if you can see bone or tendon.
+2. **Apply direct pressure** with a clean cloth, towel, or gauze. Press hard and do not lift the cloth to check.
+3. **Elevate** the injured area above the heart if possible.
+4. If blood soaks through the first cloth, **add more material on top** — do not remove the original layer.
+5. **Get medical help** for any deep cut, even if the bleeding stops.
 
 {{< drg/safety-first >}}
-Never use a tourniquet for a woodworking cut unless you have been specifically trained in tourniquet use and the bleeding is life-threatening. Direct pressure is the correct first response for the vast majority of workshop injuries.
+Direct pressure stops most bleeding. If bleeding from an arm or leg is life-threatening, use a tourniquet if you have one, and call 911. Don't wait to see if the bleeding slows on its own. If you don't have a tourniquet, keep pressing hard until help arrives.
 {{< /drg/safety-first >}}
 
 ### Severe Bleeding and Shock
@@ -80,7 +81,8 @@ Your eyesight is irreplaceable. Woodworking produces flying chips, sawdust, and 
 - Choose glasses that meet ANSI Z87.1 safety standards (look for the Z87 marking on the lens or frame).
 - Use goggles (not just glasses) when working overhead or when debris could enter from the sides.
 - Keep an eye wash station or bottle in the shop for emergencies.
-- If something gets in your eye, do not rub it — flush with clean water and seek medical attention if irritation continues.
+- If something gets in your eye, do not rub it — blink or flush with clean water, and seek medical attention if irritation continues.
+- If something is stuck in the eye, do not try to take it out. Cover the eye without pressing on it and get medical help right away.
 {{< /drg/checklist >}}
 
 ## Protecting Your Hearing
