@@ -56,6 +56,8 @@ Do not lean dangerously over docks or enter unsafe water to get measurements. If
 
 **Turbidity** tells how cloudy the water is because of suspended particles. A Secchi disk helps you judge how deep you can still see a marked disk in the water. Lower visibility usually means higher turbidity.
 
+Lower the disk until it disappears and note the depth at the water's surface. Raise it until you see it again and note that depth. The average of the two is your reading.
+
 Turbidity can change because of:
 
 - muddy runoff after rain
@@ -83,7 +85,7 @@ The point is to make patterns visible. Did the surface warm fastest? Did cloudy 
 Write down unusual events in your notes. A heavy rain, strong wind, or cold front may explain a sudden change on your graph.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/secchi-disk-water-study.avif" alt="A Scout lowering a black-and-white Secchi disk from a dock while recording water-study notes on a clipboard" >}}
+{{< drg/image src="images/secchi-disk-from-dock.avif" alt="A person in a life jacket kneels on a dock and lowers a black-and-white disk into the water on a line with evenly spaced marks" caption="Kneel, and work on the shady side of the dock so glare does not hide the disk. The marks tell you the depth." >}}
 
 The next option leaves data logging behind and moves to a model of shoreline change.
 
