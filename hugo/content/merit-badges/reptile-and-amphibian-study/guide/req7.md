@@ -94,14 +94,6 @@ Do **not** cut the wound, suck out venom, apply ice, use a tourniquet, or rely o
 For counselor discussion, learn one safe identification clue and one habitat clue for each venomous species you choose. That is more useful than trying to memorize a giant list of tiny details.
 {{< /drg/tip >}}
 
-{{< drg/video
-    title="How Snakes Move! (They Don't Just Slither!) (video)"
-    url="https://www.youtube.com/watch?v=7-AKPFiIEEw" >}}
-
-{{< drg/video
-    title="How Do Snakes Move? (video)"
-    url="https://www.youtube.com/watch?v=aPV0HpPRH2A" >}}
-
 {{< drg/next-page
     text="You have the safety mindset and recognition basics needed to talk about venomous reptiles responsibly."
     teaser="Next, choose a longer observation project with either hands-on animal care or repeated study at a zoo, rescue, or nature center."

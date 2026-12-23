@@ -73,20 +73,12 @@
               "text": "Food poisoning",
               "resources": [
                 {
-                  "title": "Stomach Flu and Food Poisoning (video)",
-                  "url": "https://youtu.be/VKw0cpNLALI?si=c2nZIN0OgYjoKABA"
-                },
-                {
-                  "title": "Safe Food Handling (video)",
-                  "url": "https://www.youtube.com/watch?v=nf4R6XHCU4Q"
+                  "title": "Food Safety in Seconds (video)",
+                  "url": "https://youtu.be/iguM_pqetzo"
                 },
                 {
                   "title": "How To Know if You Have Food Poisoning (video)",
                   "url": "https://youtu.be/U7yq-GwbcgE"
-                },
-                {
-                  "title": "Food Safety in Seconds (video)",
-                  "url": "https://youtu.be/iguM_pqetzo"
                 }
               ]
             },
@@ -118,10 +110,6 @@
               "text": "Vehicle trapped in a blizzard",
               "resources": [
                 {
-                  "title": "How to Survive A Car Stranding in Winter (video)",
-                  "url": "https://youtu.be/QU-VXl7eqcg"
-                },
-                {
                   "title": "6 Critical Tips You Need To Know in Order To Survive Being Stranded in Your Car in Freezing Temperatures (website w/ video)",
                   "url": "https://readynutrition.com/resources/6-critical-tips-you-need-to-know-in-order-to-survive-being-stranded-in-your-car-in-freezing-temperatures_06012018/"
                 }
@@ -132,10 +120,6 @@
               "path": "1.b.8",
               "text": "Backcountry injury",
               "resources": [
-                {
-                  "title": "Backpacking First Aid (What To Carry + Foot Care, Snakes, Poison Plants, Hypothermia, etc) (video)",
-                  "url": "https://youtu.be/nxExCQiWa_U?si=oF8Tjni8vOmZT6hH%20"
-                },
                 {
                   "title": "Patient Assessment (video)",
                   "url": "https://youtu.be/hXQAmx2AYIk?si=BAUtTIDcUUVTWFu2"
@@ -189,14 +173,6 @@
               "text": "Fire or explosion in a public place",
               "resources": [
                 {
-                  "title": "How to Survive a Building Explosion (video)",
-                  "url": "https://youtu.be/uXG31J68dcY"
-                },
-                {
-                  "title": "How to Survive a Burning High-Rise (video)",
-                  "url": "https://youtu.be/P8Naa4pzDdo?si=PAoTGFJgturiTeSm"
-                },
-                {
                   "title": "How To Survive a Burning High-Rise (video)",
                   "url": "https://youtu.be/P8Naa4pzDdo"
                 }
@@ -207,10 +183,6 @@
               "path": "1.b.13",
               "text": "Violence in a public place",
               "resources": [
-                {
-                  "title": "A Navy SEAL Reveals How to Survive an Active Shooter (video)",
-                  "url": "https://youtu.be/5pgxzPoxv4w?si=jqbo9MdHYyjz6bLP"
-                },
                 {
                   "title": "How To Respond to an Active Shooter (video)",
                   "url": "https://www.youtube.com/watch?v=sshDd_AgRAA&t=6s"
@@ -252,10 +224,6 @@
               "path": "1.b.16",
               "text": "Earthquake",
               "resources": [
-                {
-                  "title": "10 Ways to Survive an Earthquake (video)",
-                  "url": "https://youtu.be/hWSu4l1RxLg?si=jO2xOSPR0uj-ZtE6"
-                },
                 {
                   "title": "10 Ways To Survive an Earthquake (video)",
                   "url": "https://youtu.be/hWSu4l1RxLg"
@@ -312,10 +280,6 @@
               "path": "1.b.20",
               "text": "Tornado",
               "resources": [
-                {
-                  "title": "How to Survive a Tornado (video)",
-                  "url": "https://youtu.be/donE6SxyHXw?si=cHfxJ0HuR3lLgw9S"
-                },
                 {
                   "title": "How To Prepare for a Tornado (website)",
                   "url": "https://www.homedepot.com/c/ab/how-to-prepare-for-a-tornado/9ba683603be9fa5395fab901359a067b"
@@ -398,7 +362,7 @@
           "resources": [
             {
               "title": "Checklist for Sheltering in Place (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklist%20for%20Sheltering%20in%20Place.pdf"
+              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Sheltering%20in%20Place%20Checklist%2001%202026.pdf"
             },
             {
               "title": "Checklist for Evacuation (PDF)",
@@ -407,10 +371,6 @@
             {
               "title": "Build a Kit (website)",
               "url": "https://www.ready.gov/kit"
-            },
-            {
-              "title": "Checklist for Sheltering in Place (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Family%20Emergency%20Sheltering%20in%20Place%20Checklist%2001%202026.pdf"
             },
             {
               "title": "Shelter in Place Drill Checklist (website)",
@@ -433,10 +393,6 @@
           "path": "3.a",
           "text": "Using a home safety checklist included in the Emergency Preparedness merit badge pamphlet or one approved by your counselor, inspect a home (or a similar building near where you live or at a camp) for safety hazards with the help of an adult. Present your completed checklist to and discuss your findings with your counselor.",
           "resources": [
-            {
-              "title": "Checklists Home Safety (PDF)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/E%20Prep%20Checklists%20Home%20Safety%20%231%20%23%202.docx.pdf"
-            },
             {
               "title": "Checklists Home Safety (PDF)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Emergency%20Preparedness/Home%20Safety%20Checklists%20%231%20%23%202%2001%202026.pdf"
@@ -468,13 +424,7 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Live household electric wire",
-          "resources": [
-            {
-              "title": "Rescue and First Aid for Electric Shock (video)",
-              "url": "https://youtu.be/O2VpgB8Xrzs?si=gEteTmTENwWE4AWh"
-            }
-          ]
+          "text": "Live household electric wire"
         },
         {
           "req_id": "b",
@@ -556,19 +506,11 @@
             },
             {
               "title": "Water Rescue Signaling (video)",
-              "url": "https://youtu.be/mQUXLU4bQkE?si=vlr7MfwEZ4DGzzpB"
+              "url": "https://youtu.be/mQUXLU4bQkE"
             },
             {
               "title": "How does an EPIRB work? (video)",
               "url": "https://youtu.be/xwbgU9envik"
-            },
-            {
-              "title": "PLB and EPIRB Emergency Beacons (video)",
-              "url": "https://youtu.be/CGLDG7n7g5U?si=AEWhOs7SVf-2zWCR"
-            },
-            {
-              "title": "Water Rescue Signaling (video)",
-              "url": "https://youtu.be/mQUXLU4bQkE"
             }
           ]
         }

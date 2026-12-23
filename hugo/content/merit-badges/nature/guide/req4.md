@@ -47,15 +47,7 @@ No matter which five you choose, bring a notebook, label what you observe right 
 Never put your hands or feet where you cannot see them, such as in holes, under logs, or under rocks. Never handle venomous animals. Go with a buddy, tell an adult where you will be, and stay out of deep or fast water. Before you collect anything, find out who owns or manages the land and what the rules are. Many parks and preserves do not let you take plants, animals, shells, or rocks at all. Good nature study protects both you and the habitat.
 {{< /drg/safety-first >}}
 
-{{< drg/video
-    title="Food Chains and Food Webs (video)"
-    url="https://youtu.be/JCl_yDf0Qok?si=E9r3jI_7n8iYE1Rb" >}}
-
-{{< drg/video
-    title="Food Chains in the Everglades (video)"
-    url="https://youtu.be/5Z8rKhXUYAg?si=CG1gOoYQ6n9s86LY" >}}
-
-Those videos are a good reminder that every field option in Req 4 connects back to the ecosystem relationships you already studied. Start with birds and build your observation skills from there.
+Every field option in Req 4 connects back to the ecosystem relationships you already studied. Start with birds and build your observation skills from there.
 
 {{< drg/next-page
     text="You have a plan for choosing five field-study areas that fit your location and interests."

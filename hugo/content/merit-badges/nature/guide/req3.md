@@ -58,11 +58,6 @@ That idea connects directly to Req 1 and Req 2. Plants support animals. Animals 
     title="Food Chains in the Everglades (video)"
     url="https://youtu.be/5Z8rKhXUYAg?si=CG1gOoYQ6n9s86LY" >}}
 
-{{< drg/external-link
-    title="How Do Animals Help Plants? (4 Symbiotic Interactions) (website)"
-    url="https://nature-mentor.com/how-do-animals-help-plants/"
-    description="Extra examples of ecosystem relationships that can help you explain how food chains connect to bigger ecological patterns." >}}
-
 {{< drg/tip >}}
 If your counselor asks follow-up questions, explain what would happen if one part of your chain vanished. That shows you understand the chain as a system, not just as a memorized list.
 {{< /drg/tip >}}

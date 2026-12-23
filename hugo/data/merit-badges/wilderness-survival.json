@@ -58,10 +58,6 @@
                   "url": "https://youtu.be/my6JB41apTw"
                 },
                 {
-                  "title": "Frostbite and Hypothermia (website)",
-                  "url": "https://health.mo.gov/living/healthcondiseases/hypothermia/index.php"
-                },
-                {
                   "title": "C.O.L.D. Guidelines for Staying Warm (website)",
                   "url": "https://www.scouting.org/health-and-safety/safety-moments/winter-activity/"
                 }
@@ -257,14 +253,6 @@
       "path": "3",
       "text": "Avoiding Panic. Describe ways to avoid panic and to maintain a high level of morale when lost, and explain why this is important.",
       "resources": [
-        {
-          "title": "Lost? Stop Panic & Think Clearly. (video)",
-          "url": "https://youtu.be/_mt0BtDDImU?si=8AyENe2MLMfV8jiD"
-        },
-        {
-          "title": "Box Breathing | The Breathing Exercise Used By Navy SEALs (video)",
-          "url": "https://youtu.be/UC6HUrneIWI?si=fr6RwZnn6RIBp8rA"
-        },
         {
           "title": "Lost? Stop Panic & Think Clearly. (video)",
           "url": "https://youtu.be/_mt0BtDDImU"
@@ -467,16 +455,12 @@
               "url": "https://youtu.be/X8j5NC7Bqq4"
             },
             {
-              "title": "Surface to Air Visual and Body Signals (website)",
-              "url": "http://www.cap-es.net/zips/gnd2airsignals.PDF"
+              "title": "Master the Art of Wilderness Rescue Signals (video)",
+              "url": "https://youtu.be/KTl1mdJ59sc"
             },
             {
               "title": "Distress Signals for Water Emergencies (video)",
               "url": "https://youtu.be/0Y4pG_mN7Ek"
-            },
-            {
-              "title": "Master the Art of Wilderness Rescue Signals (video)",
-              "url": "https://youtu.be/KTl1mdJ59sc"
             }
           ]
         },

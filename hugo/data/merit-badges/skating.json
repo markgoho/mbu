@@ -123,10 +123,6 @@
               "text": "Describe how to store ice skates for long periods of time, such as seasonal storage.",
               "resources": [
                 {
-                  "title": "How Do I Store My Skates Correctly? (video)",
-                  "url": "https://youtu.be/xCibThdzynI"
-                },
-                {
                   "title": "Care for Your Ice Skates (website)",
                   "url": "https://www.skatepro.ca/en/a65.htm"
                 }
@@ -139,10 +135,6 @@
               "resources": [
                 {
                   "title": "Snowplow Stop (video)",
-                  "url": "https://youtu.be/rhQY1_bTjVs"
-                },
-                {
-                  "title": "Snowplow Stop (video)",
                   "url": "https://youtu.be/rhQY1_bTjVs&t=10"
                 }
               ]
@@ -152,10 +144,6 @@
               "path": "2.a.7",
               "text": "After skating forward, glide forward on two feet, then on one foot, first right and then left.",
               "resources": [
-                {
-                  "title": "Forward Stroking (video)",
-                  "url": "https://youtu.be/-7QqRz2EZAM"
-                },
                 {
                   "title": "Forward Stroking (video)",
                   "url": "https://youtu.be/-7QqRz2EZAM&t=10"
@@ -178,10 +166,6 @@
               "path": "2.a.9",
               "text": "Glide backward on two feet for at least two times the skater's height.",
               "resources": [
-                {
-                  "title": "Skate Backward (video)",
-                  "url": "https://youtu.be/dZsfWfYxqzw"
-                },
                 {
                   "title": "Skate Backward (video)",
                   "url": "https://youtu.be/dZsfWfYxqzw&t=10"
@@ -209,10 +193,6 @@
               "path": "2.a.12",
               "text": "Perform forward crossovers in a figure-eight pattern.",
               "resources": [
-                {
-                  "title": "How To Do Back Crossovers in a Figure 8 (video)",
-                  "url": "https://youtu.be/krBVgF52z8M"
-                },
                 {
                   "title": "How To Do Front Crossovers in a Figure 8 (video)",
                   "url": "https://youtu.be/kiixg2aczH4&t=16"

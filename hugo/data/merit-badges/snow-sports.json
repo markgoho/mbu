@@ -19,14 +19,6 @@
           "text": "Explain to your counselor the hazards you are most likely to encounter while participating in snow sport activities, and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
           "resources": [
             {
-              "title": "How to Ski Safely (video)",
-              "url": "https://youtu.be/AKxY8Xm-Gg0?si=EK3y5wxrfgJTmAk9"
-            },
-            {
-              "title": "How to Prevent Injuries (website)",
-              "url": "https://centerforspineandortho.com/common-skiing-and-snowboarding-injuries-and-how-to-prevent-them/ "
-            },
-            {
               "title": "How To Ski Safely (video)",
               "url": "https://youtu.be/AKxY8Xm-Gg0"
             },
@@ -425,10 +417,6 @@
               "resources": [
                 {
                   "title": "Basic Moves on Cross-Country Skis (video)",
-                  "url": "https://youtu.be/ctrIUq9kCJI?si=QoPaYBG0365ZvZF1"
-                },
-                {
-                  "title": "Basic Moves on Cross-Country Skis (video)",
                   "url": "https://youtu.be/ctrIUq9kCJI"
                 }
               ]
@@ -710,24 +698,16 @@
               "text": "Demonstrate the most efficient ways to break trail, climb uphill, travel downhill, and traverse a slope.",
               "resources": [
                 {
-                  "title": "How to Break Trail (video)",
-                  "url": "https://youtu.be/9gLm2viPkT4?si=GIe05Kq-w67IMEe_"
-                },
-                {
-                  "title": "How to Snowshoe on Hills (video)",
-                  "url": "https://youtu.be/Mr1uR6ENxBY?si=3Y1zY3mtDaQJfdlb"
-                },
-                {
-                  "title": "How To Sidestep (video)",
-                  "url": "https://youtu.be/zWabuDZBcVQ"
-                },
-                {
                   "title": "How To Break Trail (video)",
                   "url": "https://youtu.be/9gLm2viPkT4"
                 },
                 {
                   "title": "How To Snowshoe on Hills (video)",
                   "url": "https://youtu.be/Mr1uR6ENxBY"
+                },
+                {
+                  "title": "How To Sidestep (video)",
+                  "url": "https://youtu.be/zWabuDZBcVQ"
                 }
               ]
             },
@@ -736,10 +716,6 @@
               "path": "7.d.9",
               "text": "Demonstrate your ability, on a 2-mile snowshoe hike, to cope with an average variety of snow conditions. Note: Adaptive snowshoers may complete a 1-mile hike with prior approval from their counselor.",
               "resources": [
-                {
-                  "title": "How to Travel Cross-Country on Snowshoes (video)",
-                  "url": "https://youtu.be/3U37kHrGlvo?si=FozGoulaHs_9Ssqi"
-                },
                 {
                   "title": "How To Travel Cross-Country on Snowshoes (video)",
                   "url": "https://youtu.be/3U37kHrGlvo"

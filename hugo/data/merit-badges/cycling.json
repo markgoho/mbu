@@ -193,10 +193,6 @@
       "text": "Using the Scouting America buddy system, complete all of the requirements for ONE of the following options: Road Biking OR Trail or Mixed Surface Biking.",
       "resources": [
         {
-          "title": "Barriers to Abuse (PDF)",
-          "url": "https://www.scouting.org/wp-content/uploads/2024/09/Youth-Safety-Infographic-Barriers-to-Abuse-1536x1363.png"
-        },
-        {
           "title": "The Buddy System in Scouting: Why No Scout Should Go It Alone (website)",
           "url": "https://www.scoutshop.org/blog/the-buddy-system-in-scouting-why-it-matters-more-than-ever.html"
         }
@@ -460,19 +456,11 @@
               "resources": [
                 {
                   "title": "Sharing Our Trails (website)",
-                  "url": "https://trailetiquette.org/"
+                  "url": "https://treadlightly.org/tips/sharing-our-trails/"
                 },
                 {
                   "title": "Trail Manners (website)",
                   "url": "https://www.tfnu.org/trail-etiquette/"
-                },
-                {
-                  "title": "Tread Lightly (website)",
-                  "url": "https://treadlightly.org/learn/recreation-tips/sharing-our-trails/"
-                },
-                {
-                  "title": "Sharing Our Trails (website)",
-                  "url": "https://treadlightly.org/tips/sharing-our-trails/"
                 }
               ]
             },

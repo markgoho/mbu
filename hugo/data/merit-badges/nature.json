@@ -37,14 +37,6 @@
         {
           "title": "How Do Animals Help Plants? (4 Symbiotic Interactions) (website)",
           "url": "https://nature-mentor.com/how-do-animals-help-plants/"
-        },
-        {
-          "title": "Why Animals Need Plants (video)",
-          "url": "https://www.pbs.org/video/why-animals-need-plants-y469zr"
-        },
-        {
-          "title": "11 Plants That Use Animals to Do Their Dirty Work (website)",
-          "url": "https://completegardening.com/11-plants-that-use-animals-to-do-their-dirty-work/"
         }
       ]
     },
@@ -60,10 +52,6 @@
         {
           "title": "Food Chains in the Everglades (video)",
           "url": "https://youtu.be/5Z8rKhXUYAg?si=CG1gOoYQ6n9s86LY"
-        },
-        {
-          "title": "How Do Animals Help Plants? (4 Symbiotic Interactions) (website)",
-          "url": "https://nature-mentor.com/how-do-animals-help-plants/"
         }
       ]
     },
@@ -425,17 +413,7 @@
       "subrequirement_mode": {
         "type": "select",
         "count": 5
-      },
-      "resources": [
-        {
-          "title": "Food Chains and Food Webs (video)",
-          "url": "https://youtu.be/JCl_yDf0Qok?si=E9r3jI_7n8iYE1Rb"
-        },
-        {
-          "title": "Food Chains in the Everglades (video)",
-          "url": "https://youtu.be/5Z8rKhXUYAg?si=CG1gOoYQ6n9s86LY"
-        }
-      ]
+      }
     },
     {
       "req_id": "5",
@@ -490,21 +468,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "The Outdoor Code Explained (video)",
-          "url": "https://www.youtube.com/watch?v=XoOSgw6sOPA"
-        },
-        {
-          "title": "What is Leave No Trace? (video)",
-          "url": "https://www.youtube.com/watch?v=Rpq01rO9ZR0"
-        },
-        {
-          "title": "Leave No Trace Basics (video)",
-          "url": "https://vimeo.com/1115216743/63b20c0b33?share=copy"
-        }
-      ]
+      }
     },
     {
       "req_id": "7",
@@ -527,14 +491,6 @@
             {
               "title": "10+ Outdoor & Nature Job Ideas With NO Degree! (video)",
               "url": "https://youtu.be/Q-3KseGxoOw?si=qn8G2GE_wnzwTI6B"
-            },
-            {
-              "title": "Ecological Succession (video)",
-              "url": "https://www.youtube.com/watch?v=IrIvMt6HWlA"
-            },
-            {
-              "title": "Ecological Succession: Change Is Good (video)",
-              "url": "https://www.youtube.com/watch?v=jZKIHe2LDP8"
             }
           ]
         },
@@ -550,10 +506,6 @@
             {
               "title": "15 Hobbies for Animal and Nature Lovers (website)",
               "url": "https://wildlifeinformer.com/hobbies-for-animal-and-nature-lovers/"
-            },
-            {
-              "title": "Ecological Succession-Primary and Secondary (video)",
-              "url": "https://youtu.be/8ceDE01iWLE?si=kzFlf4WEsd2ArppS"
             }
           ]
         }

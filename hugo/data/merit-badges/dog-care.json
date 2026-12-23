@@ -118,13 +118,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "Basic Dog Anatomy (video)",
-          "url": "https://youtu.be/ydzIvqvSKdk?si=uJiETon8SHdKagVg"
-        }
-      ]
+      }
     },
     {
       "req_id": "4",
@@ -149,10 +143,6 @@
         {
           "title": "How To Teach Your Dog the Basics (video)",
           "url": "https://youtu.be/lUzcA9qa_P8"
-        },
-        {
-          "title": "How to Keep Track of Pet Care (video)",
-          "url": "https://youtu.be/rS4dprT0rg0?si=wZQbDaOU29oFYKDa"
         }
       ]
     },
@@ -238,17 +228,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "10 Most Basic Commands Every Dog Owner Should Know (video)",
-          "url": "https://www.youtube.com/watch?v=eHbcb2EQC88"
-        },
-        {
-          "title": "How to Teach Your Dog the Basics (video)",
-          "url": "https://www.youtube.com/watch?v=lUzcA9qa_P8"
-        }
-      ]
+      }
     },
     {
       "req_id": "7",
@@ -263,10 +243,6 @@
             {
               "title": "How to Be Safe When Handling a Sick or Injured Dog (video)",
               "url": "https://www.youtube.com/watch?v=7JP3IFdClU8"
-            },
-            {
-              "title": "Puppy Vaccinations 101: What, When, and Why (video)",
-              "url": "https://www.youtube.com/watch?v=BnVVSciMymE"
             }
           ]
         },
@@ -278,10 +254,6 @@
             {
               "title": "How Do I Safely Muzzle a Pet in an Emergency? (video)",
               "url": "https://www.youtube.com/watch?v=E7_77X7hAqQ"
-            },
-            {
-              "title": "How to Treat Fleas, Ticks & Worms in Dogs (video)",
-              "url": "https://www.youtube.com/watch?v=NdykIsBmmao"
             }
           ]
         },
@@ -293,10 +265,6 @@
             {
               "title": "First Aid for Dog Bites (video)",
               "url": "https://www.youtube.com/watch?v=J5AeWWQ3eN0"
-            },
-            {
-              "title": "Dental Health Important for Your Pet Dogs (video)",
-              "url": "https://www.youtube.com/watch?v=Qm92tNqrNAU"
             }
           ]
         },
@@ -308,10 +276,6 @@
             {
               "title": "Pet First Aid: How to Bandage Your Pet's Paw in Case of Emergency (video)",
               "url": "https://www.youtube.com/watch?v=s7ZvhxUv8HU"
-            },
-            {
-              "title": "Everything You Need to Know About Dog Grooming (video)",
-              "url": "https://www.youtube.com/watch?v=73abRtKHDfI"
             }
           ]
         },
@@ -323,14 +287,6 @@
             {
               "title": "What to Do to Help a Dog Hit by a Car (video)",
               "url": "https://www.youtube.com/watch?v=Zidt9dhMEZ4"
-            },
-            {
-              "title": "Hot Weather Tips for Dogs! (video)",
-              "url": "https://www.youtube.com/shorts/JsnPl3mvgG4"
-            },
-            {
-              "title": "Winter Weather - Pet Safety Tips (video)",
-              "url": "https://www.youtube.com/watch?v=P7nVESKP_sA"
             }
           ]
         },
@@ -346,14 +302,6 @@
             {
               "title": "What to Put in a Dog First Aid Kit for Hiking (video)",
               "url": "https://www.youtube.com/watch?v=7sszmRkdOyM"
-            },
-            {
-              "title": "Spaying and Neutering Pets: Myths Debunked & Health Benefits Explained (video)",
-              "url": "https://www.youtube.com/watch?v=H9r9J3zlGZI"
-            },
-            {
-              "title": "To Neuter or Not? (video)",
-              "url": "https://youtu.be/SaQRnYbco5M?si=8BgNtVlMOUSq_8Dd"
             }
           ]
         },
@@ -414,21 +362,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Know the laws and ordinances involving dogs that are in force in your community. Discuss these laws and ordinances with your counselor.",
-      "resources": [
-        {
-          "title": "Michigan's Animal Control Laws (video)",
-          "url": "https://www.youtube.com/watch?v=Hr7n_5GCiUk"
-        },
-        {
-          "title": "Small Animal Hospital Virtual Tour (video)",
-          "url": "https://www.youtube.com/watch?v=O_R3raXyB8s"
-        },
-        {
-          "title": "What is an Animal Shelter (video)",
-          "url": "https://www.youtube.com/watch?v=_CIC1OXl2u0"
-        }
-      ]
+      "text": "Know the laws and ordinances involving dogs that are in force in your community. Discuss these laws and ordinances with your counselor."
     },
     {
       "req_id": "10",
@@ -440,10 +374,6 @@
           "path": "10.a",
           "text": "Identify three career opportunities that would use skills and knowledge in working with dogs. Pick one and research the training, education, certification requirements, experience, and expenses associated with entering the field. Research the prospects for employment, starting salary, advancement opportunities and career goals associated with this career. Discuss what you learned with your counselor and whether you might be interested in this career.",
           "resources": [
-            {
-              "title": "What Is the Difference Between Dog Training Certification Programs? | Animal Care Jobs (video)",
-              "url": "https://www.youtube.com/watch?v=aDYaE4d_H94"
-            },
             {
               "title": "Is Vet School Right for You? (video)",
               "url": "https://youtu.be/Nn3IE61JM00"
@@ -481,13 +411,7 @@
       "subrequirement_mode": {
         "type": "select",
         "count": 1
-      },
-      "resources": [
-        {
-          "title": "Michigan's Animal Control Laws (video)",
-          "url": "https://www.youtube.com/watch?v=Hr7n_5GCiUk"
-        }
-      ]
+      }
     }
   ]
 }

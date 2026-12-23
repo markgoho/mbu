@@ -221,22 +221,6 @@
           "text": "Make a cloud chamber. Show how it can be used to see the tracks caused by radiation. Adults must handle radioactive materials and dry ice. Explain what is happening.",
           "resources": [
             {
-              "title": "How to Build a Cloud Chamber! (video)",
-              "url": "https://youtu.be/pewTySxfTQk?si=0aPyTx0YDHrocIAv"
-            },
-            {
-              "title": "Working Cloud Chamber | Exploratorium (video)",
-              "url": "https://youtu.be/jh7SzrNWGhI?si=C4cCRtQruDkCGpAv"
-            },
-            {
-              "title": "Visualize Radioactive Decay in a Cloud Chamber (PDF)",
-              "url": "https://www.ans.org/file/17977/1/Visualizing%20Radiation%20Poster%202024.pdf%20"
-            },
-            {
-              "title": "Visualize Radioactive Decay in a Cloud Chamber (PDF)",
-              "url": "https://www.ans.org/file/17977/1/Visualizing%20Radiation%20Poster%202024.pdf "
-            },
-            {
               "title": "How To Build a Cloud Chamber! (video)",
               "url": "https://youtu.be/pewTySxfTQk"
             },
@@ -339,10 +323,6 @@
         {
           "title": "Nuclear Energy (website)",
           "url": "https://www.ans.org/nuclear/energy/"
-        },
-        {
-          "title": "Nuclear Energy (website)",
-          "url": "https://www.ans.org/nuclear/energy/ "
         }
       ],
       "subrequirements": [
@@ -351,18 +331,6 @@
           "path": "6.a",
           "text": "Make a drawing showing how nuclear fission happens. Observe a mousetrap reactor (setup by an adult) and use it to explain how a chain reaction could be started. Explain how a chain reaction could be stopped or controlled in a nuclear reactor. Explain what is meant by a \"critical mass.\"",
           "resources": [
-            {
-              "title": "What Really Happened the First Time We Split a Heavy Atom in Half (video)",
-              "url": "https://youtu.be/O2pyRDQgVjk?si=xYh6mItbfRQoaWqN"
-            },
-            {
-              "title": "What is Critical Mass | Nuclear Chain Reaction| Fission Chain Reaction| Critical Mass Of Uranium (video)",
-              "url": "https://youtu.be/czjAtx8GjjA?si=l0xUwP2x5pJyQB85"
-            },
-            {
-              "title": "Mousetrap Fission (video)",
-              "url": "https://youtu.be/vjqIJW_Qr3c?si=VFFlUgoPcuDMwqWh"
-            },
             {
               "title": "What Really Happened the First Time We Split a Heavy Atom in Half (video)",
               "url": "https://youtu.be/O2pyRDQgVjk"
@@ -384,15 +352,11 @@
           "resources": [
             {
               "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",
-              "url": "https://youtu.be/6K5gy3RLcKc?si=sJl0OAEvTIGX7Pq-"
+              "url": "https://youtu.be/6K5gy3RLcKc"
             },
             {
               "title": "Energy Consumption & Efficiency Data | Energy Information Agency (website)",
               "url": "https://www.eia.gov/consumption/"
-            },
-            {
-              "title": "What Is Nuclear Energy? Shrink Down to an Atom and Find Out (video)",
-              "url": "https://youtu.be/6K5gy3RLcKc"
             }
           ]
         }

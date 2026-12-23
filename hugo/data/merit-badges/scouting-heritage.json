@@ -15,10 +15,6 @@
       "resources": [
         {
           "title": "Baden Powell - Father of Scouting, Origins of Scouting (video)",
-          "url": "https://www.youtube.com/watch?v=tn9S4qB-fdw&list=PLeqxtqwBBzS-Z290oRp20bqnDqXZkSb3j&index=1"
-        },
-        {
-          "title": "Baden Powell - Father of Scouting, Origins of Scouting (video)",
           "url": "https://youtu.be/tn9S4qB-fdw"
         }
       ]
@@ -47,13 +43,7 @@
             {
               "req_id": "2",
               "path": "2.a.2",
-              "text": "William D. Boyce",
-              "resources": [
-                {
-                  "title": "William D. Boyce - BSA Founder (video)",
-                  "url": "https://www.youtube.com/watch?v=Ulhu9fefMo4&list=PLeqxtqwBBzS-Z290oRp20bqnDqXZkSb3j&index=3"
-                }
-              ]
+              "text": "William D. Boyce"
             },
             {
               "req_id": "3",
@@ -104,10 +94,6 @@
               "path": "2.a.7",
               "text": "Frederick Russell Burnham",
               "resources": [
-                {
-                  "title": "Artifact of the Week - History of Neckerchiefs and Frederick Russell Burnham (video)",
-                  "url": "https://youtu.be/fg91BoeZde8"
-                },
                 {
                   "title": "Frederick Russell Burnham and B–P's Campaign Hat (video)",
                   "url": "https://youtu.be/YeCxTplW-Fc"
@@ -180,14 +166,6 @@
               "resources": [
                 {
                   "title": "NSM History of the Scout Handbook (video)",
-                  "url": "https://www.youtube.com/watch?v=X2njF0Sv5q8&t=2s"
-                },
-                {
-                  "title": "Artifact of the Week - First Scout Handbook (video)",
-                  "url": "https://www.youtube.com/watch?v=JaGjYXkcyLU&t=2s"
-                },
-                {
-                  "title": "NSM History of the Scout Handbook (video)",
                   "url": "https://youtu.be/X2njF0Sv5q8"
                 },
                 {
@@ -201,14 +179,6 @@
               "path": "2.b.4",
               "text": "Scout Life magazine (formerly Boys' Life)",
               "resources": [
-                {
-                  "title": "Artifact of the Week - Boys' Life to Scout Life (video)",
-                  "url": "https://www.youtube.com/watch?v=R55NMMY21TM"
-                },
-                {
-                  "title": "The Story of Boys' Life / Scout Life (video)",
-                  "url": "https://www.youtube.com/watch?v=OIyZwBnlF5c"
-                },
                 {
                   "title": "Artifact of the Week—Boys' Life to Scout Life (video)",
                   "url": "https://youtu.be/R55NMMY21TM"
@@ -235,30 +205,6 @@
       "path": "3",
       "text": "Discuss with your counselor how Scouting's programs have developed over time and been adapted to fit different age groups and interests (Cub Scouting, Scouts BSA, Exploring, Venturing).",
       "resources": [
-        {
-          "title": "Legacy Video Scouting History Timeline (video)",
-          "url": "https://youtu.be/p8DUnLSK3Zo?si=ImcKI8FOY2CrZYue"
-        },
-        {
-          "title": "Artifact of the Week - Development of Cub Scouting (video)",
-          "url": "https://youtu.be/p8DUnLSK3Zo?si=xIdh_FcI2SZ8JQ4a"
-        },
-        {
-          "title": "Artifact of the Week - Sea Scouts (video)",
-          "url": "https://youtu.be/FxKOogN-oiU?si=dqO2hetBuV0FoTXg"
-        },
-        {
-          "title": "History of Exploring (website)",
-          "url": "https://www.scouting.org/commissioners/exploring-a-bit-of-a-background/"
-        },
-        {
-          "title": "20 Facts About Venturing (website)",
-          "url": "https://blog.scoutingmagazine.org/2018/02/09/20-facts-about-venturing-on-the-programs-20th-birthday/"
-        },
-        {
-          "title": "Legacy Video Scouting History Timeline (video)",
-          "url": "https://youtu.be/KavSY2fFb-4?si=BmKsD_8QHVTJ-pGd"
-        },
         {
           "title": "Scouting History Timeline (video)",
           "url": "https://youtu.be/33Qn5-chofk"

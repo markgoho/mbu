@@ -37,18 +37,6 @@
       "text": "Explain the growth and development of your collection.",
       "resources": [
         {
-          "title": "The Invention of Collecting (video)",
-          "url": "https://youtu.be/G09aIKMBNhE?si=L6cgpArtfAHD3KjX"
-        },
-        {
-          "title": "246 Cool Things to Collect (Collection Ideas) (website)",
-          "url": "https://icebreakerideas.com/things-to-collect/"
-        },
-        {
-          "title": "Meet Reece, King of the Fans | My Kid's Obsession (video)",
-          "url": "https://youtu.be/FtaG6XgemUY"
-        },
-        {
           "title": "Collecting Tips 101: Tip #4 Do Your Research (video)",
           "url": "https://youtu.be/dPnsVmEk3Y4?si=iNIEfkPYFgNyptS9"
         },
@@ -174,25 +162,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "Collecting Tips 101: Tip #4 Do Your Research (video)",
-          "url": "https://youtu.be/dPnsVmEk3Y4?si=iNIEfkPYFgNyptS9"
-        },
-        {
-          "title": "Collecting Tips 101: Tip #86 Be Unique (video)",
-          "url": "https://youtu.be/rGLfkhaTts4?si=Fo0axri8RXK2S4P8"
-        },
-        {
-          "title": "Collecting Tips 101: Tip #2 Budget Your Money (video)",
-          "url": "https://youtu.be/cOleElanH6w?si=VHZW9zBn0hCuBhvj"
-        },
-        {
-          "title": "Collecting Tips 101: Tip #27 Leave Room to Grow (video)",
-          "url": "https://youtu.be/fB7j8OZk4f0?si=Xot--xUEe_KhfoLT"
-        }
-      ]
+      }
     },
     {
       "req_id": "4",
@@ -215,26 +185,6 @@
           "text": "How investing and speculation would apply to your collection",
           "resources": [
             {
-              "title": "20 Best Ways to Store & Preserve Vintage Collectibles for Long-Term Value (website)",
-              "url": "https://www.homeaswemakeit.com/20-best-ways-to-store-preserve-vintage-collectibles-for-long-term-value/"
-            },
-            {
-              "title": "Collecting Tips 101: Tip #61 You Shalt Dust? (General Cleaning) (video)",
-              "url": "https://youtu.be/1_QFgGbywAc?si=w8wSCQq4ZRex1n0d"
-            },
-            {
-              "title": "Collecting Tips 101: Tip #25 Where to Keep a Collection (video)",
-              "url": "https://youtu.be/e-5c_DcByWU?si=vKBIDpOrCG5_bkGZ"
-            },
-            {
-              "title": "Collecting Tips 101: Tip #20 Stay Away From Sunlight (video)",
-              "url": "https://youtu.be/Ck5yO9gg1uc?si=eYQvVoeUNfuN26sE"
-            },
-            {
-              "title": "3 Ways to Store and Organize Your Squishmallows (video)",
-              "url": "https://www.youtube.com/shorts/C2-ZPL3jRHU"
-            },
-            {
               "title": "Find Investments to Meet Your Financial Goals (website)",
               "url": "https://www.forbes.com/advisor/investing/how-to-invest-in-collectibles/"
             },
@@ -247,31 +197,13 @@
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "What you would look for in purchasing other collections similar to yours",
-          "resources": [
-            {
-              "title": "5 TIPS to Display your Collection LIKE A PRO --- Props, Statues, Star Wars & more (video)",
-              "url": "https://youtu.be/VRehA_4XJcY?si=jt-ATiVtwR9iFq_I"
-            },
-            {
-              "title": "How To Display Your Collection Like a PRO (As a Broke College Student) (video)",
-              "url": "https://youtu.be/vveS2xB97b8?si=VoqVo1IMUEBQTVlk"
-            },
-            {
-              "title": "How to Display Squishmellows (video)",
-              "url": "https://youtu.be/xfFWEpkfTl8"
-            }
-          ]
+          "text": "What you would look for in purchasing other collections similar to yours"
         },
         {
           "req_id": "c",
           "path": "4.c",
           "text": "What you would expect in return value if you decided to sell all or part of the collection",
           "resources": [
-            {
-              "title": "Museums (website)",
-              "url": "https://whichmuseum.com/"
-            },
             {
               "title": "What's it Worth - Free Antiques & Collectables Price Guide (website)",
               "url": "https://www.worldcollectorsnet.com/category/whats-it-worth/"
@@ -294,14 +226,6 @@
           "text": "Discuss with your counselor at least 10 terms commonly used to describe your collection and be prepared to discuss the definition of each.",
           "resources": [
             {
-              "title": "Find Investments to Meet Your Financial Goals (website)",
-              "url": "https://www.forbes.com/advisor/investing/how-to-invest-in-collectibles/"
-            },
-            {
-              "title": "Collecting Tips 101: Tip #48 Predicting Rare Games (video)",
-              "url": "https://youtu.be/j2YLShzE-PU?si=xpubBGs4hFKCMln0"
-            },
-            {
               "title": "Nomenclature for Museum Cataloging (website)",
               "url": "https://page.nomenclature.info/apropos-about.app?lang=en"
             }
@@ -317,10 +241,6 @@
           "path": "5.c",
           "text": "Explain the monetary value of your collection and where you learned about those values.",
           "resources": [
-            {
-              "title": "What's it Worth - Free Antiques & Collectables Price Guide (website)",
-              "url": "https://www.worldcollectorsnet.com/category/whats-it-worth/"
-            },
             {
               "title": "How to Find Out What It's Worth (website)",
               "url": "https://www.liveabout.com/how-to-find-the-value-of-an-item-780265"
@@ -361,17 +281,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "5 Smart Tips for Collecting Pokemon Cards on a Budget (video)",
-          "url": "https://youtu.be/ZSZXXjrWMf0"
-        },
-        {
-          "title": "Contemplatiing Collectible Investments (website)",
-          "url": "https://www.investopedia.com/articles/basics/06/contemplatingcollectibles.asp"
-        }
-      ]
+      }
     },
     {
       "req_id": "6",

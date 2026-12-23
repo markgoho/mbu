@@ -30,10 +30,6 @@
           "text": "Show that you know first aid for, and the prevention of, injuries or illnesses that could occur while welding, including electrical shock, eye injuries, burns, fume inhalation, dizziness, skin irritation, and exposure to hazardous chemicals, including filler metals and welding gases.",
           "resources": [
             {
-              "title": "How to Treat Welding Burns (website)",
-              "url": "https://weldingheadquarters.com/how-to-treat-welding-burns/?utm_source=chatgpt.com"
-            },
-            {
               "title": "How To Treat Welding Burns (website)",
               "url": "https://weldingheadquarters.com/how-to-treat-welding-burns/"
             }
@@ -54,10 +50,6 @@
           "path": "2.a",
           "text": "With your counselor, discuss general safety precautions and safety data sheets (SDS) related to welding. Explain the importance of the SDS.",
           "resources": [
-            {
-              "title": "Safety Data Sheets Training Video (video)",
-              "url": "https://youtu.be/_yWF-w3CwmU?si=RygDv1LH-6pEBP-L"
-            },
             {
               "title": "Safety Data Sheets (video)",
               "url": "https://youtu.be/_yWF-w3CwmU"
@@ -154,10 +146,6 @@
           "text": "Using a metal scribe or soapstone, sketch your initial onto a metal plate, and weld a bead on the plate following the pattern of your initial.",
           "resources": [
             {
-              "title": "Welding letters and numbers for a casting form (video)",
-              "url": "https://youtu.be/UBbdcviujmM?si=NwNeRUjFrwt8rFOU "
-            },
-            {
               "title": "Welding Letters and Numbers for a Casting Form (video)",
               "url": "https://youtu.be/UBbdcviujmM"
             }
@@ -168,10 +156,6 @@
           "path": "6.b",
           "text": "Cover a small plate (approximately 3\" x 3\" x 1/4\") with weld beads side by side.",
           "resources": [
-            {
-              "title": "The First Lesson of Welding | Learning to Run Beads (video)",
-              "url": "https://youtu.be/g7qgPldYDuY?si=qzhUPLUcxtXtNABM"
-            },
             {
               "title": "The First Lesson of Welding | Learning To Run Beads (video)",
               "url": "https://youtu.be/g7qgPldYDuY"
@@ -184,10 +168,6 @@
           "text": "Tack two plates together in a square groove butt joint.",
           "resources": [
             {
-              "title": "How to Weld a Butt Joint (video)",
-              "url": "https://youtu.be/3-ebx3hWu0Q?si=kV-5_qfTM5SZ3BC7"
-            },
-            {
               "title": "How To Weld a Butt Joint (video)",
               "url": "https://youtu.be/3-ebx3hWu0Q"
             }
@@ -198,10 +178,6 @@
           "path": "6.d",
           "text": "Weld the two plates together from 6(c) on both sides.",
           "resources": [
-            {
-              "title": "How to Weld a Butt Joint (video)",
-              "url": "https://youtu.be/3-ebx3hWu0Q?si=kV-5_qfTM5SZ3BC7"
-            },
             {
               "title": "How To Weld a Butt Joint (video)",
               "url": "https://youtu.be/3-ebx3hWu0Q"

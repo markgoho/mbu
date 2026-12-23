@@ -83,22 +83,6 @@ Observe wild snakes from a safe distance and never try to pick one up. Even nonv
 
 Because [Req 7](/merit-badges/reptile-and-amphibian-study/guide/req7/) focuses on venomous species, this is a good time to practice watching snakes carefully without getting too close.
 
-{{< drg/video
-    title="Reptile vs Amphibian (video)"
-    url="https://www.youtube.com/watch?v=GKM_mDDPJh0" >}}
-
-{{< drg/video
-    title="Lifecycle of an Amphibian (Frog) (video)"
-    url="https://youtu.be/sZnvgGmvuVs?si=3d5-sxPLy1jJbJz_" >}}
-
-{{< drg/video
-    title="How Lizards Reproduce (Video)"
-    url="https://www.youtube.com/watch?v=ACEpFX2Dnmk" >}}
-
-{{< drg/video
-    title="What Are Oviparous and Viviparous Snakes? (video)"
-    url="https://youtu.be/KFCfL99rHpw?si=rCqWcKm5S4LBA7zW" >}}
-
 {{< drg/next-page
     text="You now understand how a snake turns muscles, ribs, and belly scales into movement."
     teaser="Next, learn which venomous reptiles live in the United States and what to do if someone is bitten."

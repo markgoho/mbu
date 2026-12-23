@@ -35,10 +35,6 @@ A hobby becomes easier to stick with when you find other people doing it well. N
     url="https://wildlifeinformer.com/hobbies-for-animal-and-nature-lovers/"
     description="A broad list of nature-related hobbies that may help you choose one worth researching more deeply." >}}
 
-{{< drg/video
-    title="Ecological Succession-Primary and Secondary (video)"
-    url="https://youtu.be/8ceDE01iWLE?si=kzFlf4WEsd2ArppS" >}}
-
 ### Set goals you can really reach
 
 Your short-term goal might be simple: keep a weekly nature journal for one month, join one guided bird walk, or photograph ten local wildflowers. A long-term goal might be bigger: become skilled enough to help with a Christmas Bird Count, grow a pollinator garden, or build a serious regional plant catalog.

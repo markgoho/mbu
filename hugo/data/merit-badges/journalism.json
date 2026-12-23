@@ -55,13 +55,7 @@
               "req_id": "2",
               "path": "2.a.2",
               "text": "Visit the office of a newspaper, magazine, or internet news site. Ask for a tour of the various divisions (editorial, business, and printing). During your tour, talk to an executive from the business side about management's relations with reporters, editors, and photographers, and what makes a \"good\" newspaper, magazine, or internet news site. Note: If there are no opportunities for in-person visits in your community, a virtual visit is acceptable with the news site of your choice, provided your counselor approves this option in advance. (You can request a virtual visit with Scout Life magazine)",
-              "is_option": true,
-              "resources": [
-                {
-                  "title": "Scout Life magazine",
-                  "url": "https://scoutlife.org/contact-us/journalismvisit/"
-                }
-              ]
+              "is_option": true
             }
           ],
           "subrequirement_mode": {

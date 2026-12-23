@@ -62,10 +62,6 @@
           "text": "International relations and cooperation",
           "resources": [
             {
-              "title": "What Role Does International Cooperation Play in Space Exploration? (video)",
-              "url": "https://youtu.be/TS27Br2-XgY?si=W1CeXgcrzOZ-Trgm"
-            },
-            {
               "title": "The Power of International Collaboration in Space Exploration (video)",
               "url": "https://youtu.be/HvH8fmT9r6U"
             }
@@ -97,16 +93,16 @@
       "text": "Build, launch, and recover a model rocket under the supervision of an experienced or qualified person approved by your counselor. Make a second launch to accomplish a specific objective. Identify and explain the following rocket parts: Safety Note: All scouting activities involving rocket launches should follow the Scouting rocket safety guidelines Alternative Requirement: If local laws prohibit launching model rockets, do the following activity: Make a model of a NASA rocket. Explain the functions of the parts. Give the history of the rocket.",
       "resources": [
         {
+          "title": "(website)",
+          "url": "https://www.scouting.org/health-and-safety/safety-moments/rocket-safety/"
+        },
+        {
           "title": "NASA Rocket Parts—Beginner's Guide (website)",
           "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/bgmr.html"
         },
         {
           "title": "National Association of Rocketry Educational video on model rocketry (website)",
           "url": "https://www.nar.org/content.aspx?page_id=22&club_id=114127&module_id=669619"
-        },
-        {
-          "title": "(website)",
-          "url": "https://www.scouting.org/health-and-safety/safety-moments/rocket-safety/"
         }
       ],
       "subrequirements": [
@@ -206,14 +202,6 @@
           "path": "4.c",
           "text": "How satellites stay in orbit",
           "resources": [
-            {
-              "title": "How Do Satellites Get & Stay in Orbit? (video)",
-              "url": "https://youtu.be/IC1JQu9xGHQ?si=qcvDJm44-la-3nsI"
-            },
-            {
-              "title": "How Satellites Orbit (video)",
-              "url": "https://youtu.be/5PCY0rTllPg?si=gNhEm9nAfygodC3Q"
-            },
             {
               "title": "How Do Satellites Get & Stay in Orbit? (video)",
               "url": "https://youtu.be/IC1JQu9xGHQ"

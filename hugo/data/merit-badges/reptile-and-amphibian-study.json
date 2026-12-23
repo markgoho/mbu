@@ -37,14 +37,6 @@
         {
           "title": "Find Amphibian and Reptile Species in Your Area (website)",
           "url": "https://geonarrative.usgs.gov/amphibianreptileexplorer/"
-        },
-        {
-          "title": "Reptiles of the United States (website)",
-          "url": "https://www.inaturalist.org/places/united-states#taxon=26036"
-        },
-        {
-          "title": "Amphibians of the United States (website)",
-          "url": "https://www.inaturalist.org/places/united-states#taxon=20978"
         }
       ]
     },
@@ -112,13 +104,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "Find Amphibian and Reptile Species in Your Area (website)",
-          "url": "https://geonarrative.usgs.gov/amphibianreptileexplorer/"
-        }
-      ]
+      }
     },
     {
       "req_id": "4",
@@ -163,22 +149,6 @@
         {
           "title": "What Are Oviparous and Viviparous Snakes? (video)",
           "url": "https://youtu.be/KFCfL99rHpw"
-        },
-        {
-          "title": "Ecological Roles of Reptiles and Amphibians (website with videos)",
-          "url": "https://www.online-field-guide.com/ecological-roles-of-reptiles-and-amphibians/"
-        },
-        {
-          "title": "Dying for Protection: Amphibians and Reptiles (video)",
-          "url": "https://youtu.be/dQpHqkAvNnc?si=2E6kp1GO8McIHRsI"
-        },
-        {
-          "title": "Search for Endangered Species in Your Area | U.S. Fish & Wildlife Service (website)",
-          "url": "https://ecos.fws.gov/ecp0/reports/ad-hoc-species-report?kingdom=V&kingdom=I&status=E&status=T&status=EmE&status=EmT&status=EXPE&status=EXPN&status=SAE&status=SAT&mapstatus=3&fcrithab=on&fstatus=on&fspecrule=on&finvpop=on&fgroup=on&header=Listed+Animals"
-        },
-        {
-          "title": "Feeding Our Amphibians (video)",
-          "url": "https://www.youtube.com/watch?v=baY4dzLSWlY"
         }
       ]
     },
@@ -194,26 +164,6 @@
         {
           "title": "How Do Snakes Move? (video)",
           "url": "https://www.youtube.com/watch?v=aPV0HpPRH2A"
-        },
-        {
-          "title": "True Facts: How Snakes Move (video)",
-          "url": "https://www.youtube.com/watch?v=zFNnx4UgkNI"
-        },
-        {
-          "title": "Reptile vs Amphibian (video)",
-          "url": "https://www.youtube.com/watch?v=GKM_mDDPJh0"
-        },
-        {
-          "title": "Lifecycle of an Amphibian (Frog) (video)",
-          "url": "https://youtu.be/sZnvgGmvuVs?si=3d5-sxPLy1jJbJz_"
-        },
-        {
-          "title": "How Lizards Reproduce (Video)",
-          "url": "https://www.youtube.com/watch?v=ACEpFX2Dnmk"
-        },
-        {
-          "title": "What Are Oviparous and Viviparous Snakes? (video)",
-          "url": "https://youtu.be/KFCfL99rHpw?si=rCqWcKm5S4LBA7zW"
         }
       ]
     },
@@ -225,14 +175,6 @@
         {
           "title": "The Most VENOMOUS Snakes in the US (video)",
           "url": "https://youtu.be/guMzO7vzMT0?si=3thQ8FQdwoEHXV75"
-        },
-        {
-          "title": "How Snakes Move! (They Don't Just Slither!) (video)",
-          "url": "https://www.youtube.com/watch?v=7-AKPFiIEEw"
-        },
-        {
-          "title": "How Do Snakes Move? (video)",
-          "url": "https://www.youtube.com/watch?v=aPV0HpPRH2A"
         }
       ]
     },
@@ -261,13 +203,7 @@
       "subrequirement_mode": {
         "type": "select",
         "count": 1
-      },
-      "resources": [
-        {
-          "title": "The Most VENOMOUS Snakes in the US (video)",
-          "url": "https://youtu.be/guMzO7vzMT0?si=3thQ8FQdwoEHXV75"
-        }
-      ]
+      }
     },
     {
       "req_id": "9",
@@ -282,10 +218,6 @@
             {
               "title": "Frog Sounds: Why They Make Them (Examples) (video)",
               "url": "https://youtu.be/74-vaZv54s8?si=7ClcX_Akwhjh0A_T"
-            },
-            {
-              "title": "Pet Journaling: Track Your Pet's Needs and Your Time Efficiently (website)",
-              "url": "https://fluent-time-management.com/pet-journaling-track-your-pets-needs-and-your-time-efficiently/"
             }
           ]
         },
@@ -323,10 +255,6 @@
         {
           "title": "Debunking Common Reptile and Amphibian Myths & Misconceptions (video)",
           "url": "https://www.youtube.com/watch?v=Nz6VQSlr9mI"
-        },
-        {
-          "title": "Busting 15 Crazy Reptile Myths in 15 Minutes (video)",
-          "url": "https://www.youtube.com/watch?v=i7FR8h4Ky44"
         }
       ]
     }

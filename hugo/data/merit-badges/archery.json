@@ -200,18 +200,6 @@
             },
             {
               "title": "Arm Guard (photo)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/arm%20guard.tif"
-            },
-            {
-              "title": "Finger Tab on Hand (photo)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/finger_tab_on_hand.tif"
-            },
-            {
-              "title": "Quiver (photo)",
-              "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/quiver.tif"
-            },
-            {
-              "title": "Arm Guard (photo)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/arm%20guard.png"
             },
             {
@@ -317,10 +305,6 @@
               "path": "5.recurve-bow-or-longbow.a",
               "text": "Name and point to the parts of the recurve or longbow you are shooting.",
               "resources": [
-                {
-                  "title": "Recurve Bow Measurement Chart (photo)",
-                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/recurve_bow_size.tif"
-                },
                 {
                   "title": "Recurve Bow Measurement Chart (photo)",
                   "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Archery/recurve_bow_size.png"

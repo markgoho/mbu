@@ -19,10 +19,6 @@
           "text": "Explain to your counselor the most likely hazards associated with gardening and what you should do to anticipate, help prevent, mitigate, and respond to these hazards.",
           "resources": [
             {
-              "title": "How to Be Safe in the Garden (video)",
-              "url": "https://youtu.be/XWNaWVOar3Q?si=5bJv6elbMcRZ92oX"
-            },
-            {
               "title": "Garden Safety Tips (video)",
               "url": "https://youtu.be/SgddPiUf61A"
             }
@@ -55,10 +51,6 @@
           "text": "Grow six vegetables, three from seeds and three from seedlings, through harvest.",
           "resources": [
             {
-              "title": "Seed Starting 101 (video)",
-              "url": "https://youtu.be/bRWac1OpxPY?si=h96A-L4r9Yb5Qcy3"
-            },
-            {
               "title": "How To Start Seeds at Home (video)",
               "url": "https://youtube.com/shorts/7lZjUM__0lg"
             },
@@ -77,10 +69,6 @@
           "path": "2.b",
           "text": "Grow six flowers, three from seeds and three from seedlings, through flowering.",
           "resources": [
-            {
-              "title": "How to Start Seeds Indoors (video)",
-              "url": "https://youtu.be/kcLMLyTAKmo?si=Suj-BOnu6B6-ELxu"
-            },
             {
               "title": "How To Plant Flowers (video)",
               "url": "https://youtu.be/P82I3knYoqY"
@@ -127,18 +115,6 @@
           "resources": [
             {
               "title": "Lettuce (video)",
-              "url": "https://youtu.be/kzX-0rUbkOo?si=9hpUmjCR-dFy9sTi"
-            },
-            {
-              "title": "Tomatoes (video)",
-              "url": "https://youtu.be/niTBMlWtW5w?si=gksvt0kr-ZljJtEh"
-            },
-            {
-              "title": "Cucumbers (video)",
-              "url": "https://youtu.be/MVXr7HEMQMU?si=2fpKBoE4NAxMTNdx"
-            },
-            {
-              "title": "Lettuce (video)",
               "url": "https://youtu.be/kzX-0rUbkOo"
             },
             {
@@ -156,18 +132,6 @@
           "path": "3.c",
           "text": "Three fruits",
           "resources": [
-            {
-              "title": "Grapes (video)",
-              "url": "https://youtu.be/NLS15CrmEYU?si=6Sl4-RSS8dd2d0BS"
-            },
-            {
-              "title": "Apples (video)",
-              "url": "https://youtu.be/0yEPKXlYQqQ?si=MLy5YBr_XZ34hQEN"
-            },
-            {
-              "title": "Oranges (video)",
-              "url": "https://youtu.be/DkxhGscNC18?si=iny8kROTvx7-PKkq&t=1"
-            },
             {
               "title": "Are Green Grapes Good for You? See 6 Reasons (video)",
               "url": "https://youtu.be/SIDYB6e0Kxc"
@@ -205,10 +169,6 @@
       "resources": [
         {
           "title": "Eyes on Agriculture (video)",
-          "url": "https://youtu.be/zMB6lTyXdnE?si=LtY7M54LNZpkafpn"
-        },
-        {
-          "title": "Eyes on Agriculture (video)",
           "url": "https://youtu.be/zMB6lTyXdnE"
         }
       ]
@@ -234,14 +194,6 @@
       "text": "Identify five garden pests (insects, diseased plants). Recommend two solutions for each pest. At least one of the two solutions must be an organic method.",
       "resources": [
         {
-          "title": "5 Organic Methods to Control Pests in Your Garden, Finally a Way to Fight Back! (video)",
-          "url": "https://youtu.be/JXEtmKRnMZk?si=itMLTvAvBfDXA8w4"
-        },
-        {
-          "title": "7 Pests You Probably Have in Your Garden (and What to Do) (video)",
-          "url": "https://youtu.be/em5t8bScq9s?si=kj3Qye8wAYMEvWhA"
-        },
-        {
           "title": "Be a Bug Detective (video)",
           "url": "https://youtu.be/6RcI869zno4"
         },
@@ -261,10 +213,6 @@
           "path": "8.a",
           "text": "Build a compost bin and maintain it for 90 days.",
           "resources": [
-            {
-              "title": "5 Minute Compost Bin (video)",
-              "url": "https://youtu.be/B43nL_xGs5Q?si=mLxGeUVlKRMG2T9n"
-            },
             {
               "title": "Build a Compost Bin That Turns Yard Waste Into Soil (video)",
               "url": "https://youtu.be/V2eKYvKgTOI"
@@ -287,14 +235,6 @@
           "path": "8.c",
           "text": "Build a hydroponic garden containing three vegetables or herbs, or three ornamental plants. Maintain this garden through harvest or flowering, or for 90 days.",
           "resources": [
-            {
-              "title": "Hydroponics Bucket Grower for UNDER $40! (video)",
-              "url": "https://youtu.be/JZCNd4THUhs?si=9vDD-oMODBjJM8-z"
-            },
-            {
-              "title": "How To Build Your Own Hydroponics System (video)",
-              "url": "https://youtu.be/Z_3ccmK6NVM?si=e0HLkGdP-M1otv22"
-            },
             {
               "title": "How To Grow an Indoor Hydroponic Garden (video)",
               "url": "https://youtu.be/LJuh6VGEfPc"
@@ -322,10 +262,6 @@
           "text": "Prepare a honey super for use on a hive or colony. Remove a filled honey super from the hive or colony and prepare the honey for sale.",
           "resources": [
             {
-              "title": "Setting Up Your Honey Super (video)",
-              "url": "https://youtu.be/TGdH4vtR3JM?si=o8S51hqQASjVsbxc"
-            },
-            {
               "title": "Adding a Second Super (video)",
               "url": "https://youtu.be/q9jT2z0a5pA"
             },
@@ -340,10 +276,6 @@
           "path": "8.f",
           "text": "Grow a garden of your own using soil from seed or plantings to harvest or for 90 days, whichever is earlier. This can be an outdoor garden or indoors using appropriate containers, and should include at least three types of plants approved by your counselor.",
           "resources": [
-            {
-              "title": "Start a Garden | Step-by-Step | Gardening Tips (video)",
-              "url": "https://youtu.be/EPmV8iqZIps?si=OsN9RZoNPdfpWJxb"
-            },
             {
               "title": "The Secret to a Garden That Produces All Summer Long (video)",
               "url": "https://youtu.be/zpkz8ckO6Pc"
