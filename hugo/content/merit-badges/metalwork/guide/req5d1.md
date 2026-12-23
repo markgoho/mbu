@@ -27,7 +27,7 @@ Blacksmithing tools are designed to heat, hold, support, strike, and shape steel
 - **Hardy tools or bottom tools** — fit into the anvil and provide special shaping functions
 - **Wire brush** — removes scale from hot metal surfaces
 
-{{< drg/image src="images/blacksmith-tool-station.avif" alt="A blacksmith shop setup with forge, anvil, hammer, tongs, vise, and wire brush labeled by function" >}}
+{{< drg/image src="images/anvil-parts-and-tools.avif" alt="An anvil with its horn, face, edge and hardy hole labeled. Below it are a cross-peen hammer with a wedge-shaped peen, tongs holding a hot bar, and a wire brush" caption="Hardy tools drop into the square hardy hole." >}}
 
 ### What Makes Blacksmith Tools Different
 

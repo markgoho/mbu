@@ -37,7 +37,7 @@ These let you practice tapers, bends, twists, and joints without creating more c
 A forge project that looks easy on paper may involve several heats and several stages. Sketch the final object clearly, but also imagine the sequence of operations needed to get there.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/blacksmith-project-sketches.avif" alt="Two blacksmith project sketches such as a wall hook and a fire poker with dimensions, bend locations, and a decorative twist marked clearly" >}}
+{{< drg/image src="images/wall-hook-sketch.avif" alt="A wall hook drawn from the side and from the front. It is 5 inches high and reaches out 2 inches. The top is flattened to half an inch wide with two screw holes, below it is a 1-inch twist, and the rest is quarter-inch square bar with a tapered tip" >}}
 
 Your counselor's approval matters because a good forge project needs to fit both your skill level and the available tools.
 

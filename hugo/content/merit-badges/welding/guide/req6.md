@@ -53,7 +53,7 @@ This is one of the classic beginner welding exercises because it teaches bead sp
     title="The First Lesson of Welding | Learning to Run Beads (video)"
     url="https://youtu.be/g7qgPldYDuY?si=qzhUPLUcxtXtNABM" >}}
 
-{{< drg/image src="images/practice-bead-plate.avif" alt="Small steel practice plate covered with evenly spaced weld beads and labeled examples of consistent spacing versus common beginner mistakes" >}}
+{{< drg/image src="images/practice-bead-spacing.avif" alt="Practice beads cut through and seen from above. Good beads overlap the one before evenly. Beads too far apart leave gaps. Beads too close pile up into a ridge" caption="Overlap each bead by about a third of the one before it." >}}
 
 ## Requirement 6c
 

@@ -22,7 +22,7 @@ Brass and copper are excellent teaching metals because they respond clearly to h
 
 The key observation is the **yield point**—the moment where the metal stops springing back and actually begins to change shape. Before work-hardening, the metal reaches that point more easily. As you peen the bend line, it should take more effort to push it further.
 
-{{< drg/image src="images/work-hardening-bend-line-sequence.avif" alt="A three-panel sequence showing flat sheet metal, a 45-degree bend, and peening concentrated along the bend line" >}}
+{{< drg/image src="images/peening-a-bend-line.avif" alt="Three steps seen edge-on: a flat strip, the strip bent to 45 degrees, and the ball end of a hammer striking the bend on an anvil. From above, a row of dents runs along the bend line" caption="Use the ball end of the hammer. The metal is cold for this step." >}}
 
 {{< drg/tip >}}
 When your counselor asks what changed, do not just say "it got harder." Say where it got harder: mainly along the bend line and the area you worked most.

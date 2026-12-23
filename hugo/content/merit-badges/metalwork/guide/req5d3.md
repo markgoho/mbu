@@ -42,7 +42,7 @@ The edge of the anvil gives you a more defined corner than the horn. That makes 
 Scale flies off hot steel during forging. Protect your eyes, control your hammer, and keep bystanders clear of the striking zone.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/blacksmith-four-core-exercises.avif" alt="A four-panel instructional layout showing drawing a taper, making a U-bend on the horn, twisting square steel, and making an L-bend on the anvil edge" >}}
+{{< drg/image src="images/four-forging-moves.avif" alt="Four forging moves on hot steel. Taper: the hot end lies on the anvil’s face, and a slightly tilted hammer strikes it from above. U-bend: the bar wraps around the horn, seen from its end. Twist: the bar stands in a vise and a wrench turns the top. L-bend: the end hangs past the anvil’s edge and is hammered down" caption="Orange shows the hot part. Dashed lines show the finished L-bend." >}}
 
 When you can explain what each exercise teaches, you are ready to apply those moves in finished work.
 

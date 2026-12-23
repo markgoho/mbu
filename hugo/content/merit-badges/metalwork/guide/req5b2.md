@@ -34,7 +34,7 @@ If a project has a soldered joint, sketch where that seam will be. If it has a s
 
 Good beginner silversmith projects often include pendants, simple trays, small dishes, decorative plates, bookmarks, or small boxes. Pick objects that let you demonstrate the required skills without creating so many parts that accuracy becomes hard to maintain.
 
-{{< drg/image src="images/silversmith-sketch-with-components.avif" alt="A silversmith project sketch showing a small pendant and a shallow dish with dimensions, sawed section, solder seam, and sunken area labeled" >}}
+{{< drg/image src="images/pendant-and-dish-sketch.avif" alt="Two project sketches. A pendant 1 inch wide and 1½ inches high has a sawed crescent cutout ¾ inch high and a quarter-inch ring soldered to its top. A dish 3 inches across has a sunken area 2 inches across and half an inch deep, with a 1-inch foot ring soldered underneath" >}}
 
 The best sketch is the one that leads to a successful build. Once your counselor approves your design, the next step is careful execution.
 

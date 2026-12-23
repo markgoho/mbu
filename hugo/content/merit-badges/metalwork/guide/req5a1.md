@@ -28,7 +28,7 @@ Sheet metalworking tools fall into a few main jobs: measuring and marking, cutti
 - **Rivet set and drill or punch** — prepare and secure riveted joints
 - **Soldering or brazing equipment** — joins parts permanently with heat and filler metal
 
-{{< drg/image src="images/tinsmith-basic-tools-layout.avif" alt="A neatly arranged set of tinsmith tools labeled by function: layout, cutting, bending, shaping, supporting, and joining" >}}
+{{< drg/image src="images/sheet-metal-tools.avif" alt="Nine sheet metal tools with their names: scribe, combination square, tin snips, hand seamer, mallet, ball-peen hammer, stake, file and rivet set" caption="The cup in the rivet set shapes the rivet’s second head. The first head rests on the block below." >}}
 
 ### Match the Tool to the Job
 

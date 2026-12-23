@@ -61,7 +61,7 @@ Every welding process can hurt you fast if you get casual. Heat, sparks, ultravi
 
 Most welders also spend time cutting, fitting, cleaning, and preparing metal. A weld can only be as good as the joint you prepared. That is why this badge includes both welding processes and metal-cutting methods: good fabrication starts before the weld begins.
 
-{{< drg/image src="images/welding-processes-overview.avif" alt="Side-by-side comparison of stick, MIG, TIG, and oxy-fuel setups with the major parts labeled" >}}
+{{< drg/image src="images/four-welding-processes.avif" alt="Close views of four welding processes. Stick: a coated rod in a holder makes an arc. MIG: a wire and gas come out of the gun. TIG: a tungsten makes the arc and a separate filler rod adds metal. Oxy-fuel: a torch flame melts the metal and a filler rod adds more" caption="The yellow star is the electric arc. Pale blue around it is the gas that shields the weld. Oxy-fuel has a flame and no arc." >}}
 
 ## Next Steps
 

@@ -26,6 +26,8 @@ A decorative twist proves you can isolate a heated section, control alignment, a
 
 A hammer-riveted joint adds mechanical joining to your forging work. It shows that your project is not only shaped well, but assembled thoughtfully.
 
+{{< drg/image src="images/hammer-riveted-joint.avif" alt="Three cutaway steps of a riveted joint. The holes in two bars line up. A rivet goes through them, with its round head in a hollow in the block below. A ball-peen hammer rounds the other end into a new head" caption="This view is sliced through the middle. The two heads hold the bars together." >}}
+
 ## Requirement 5d4c
 
 {{< drg/inherited-requirement number="5d4c" req_path="5.d.4.c" />}}
@@ -35,8 +37,6 @@ Forged steel can rust quickly if it is left unfinished. Depending on your counse
 {{< drg/tip >}}
 A forge project often improves when you stop and reheat instead of forcing cold or underheated steel to move. Patience usually creates cleaner work than hurry.
 {{< /drg/tip >}}
-
-{{< drg/image src="images/finished-forged-objects-sequence.avif" alt="A sequence showing two forged blacksmith projects progressing from heated stock to shaped work to final finished objects with a decorative twist and hammer-riveted joint" >}}
 
 When you finish this requirement, you will have worked through one full branch of traditional metalworking from tools to planning to final craftsmanship. That is a real accomplishment.
 

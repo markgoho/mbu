@@ -47,8 +47,6 @@ A glove is not magic armor. Thin fabric gloves can burn, melt, snag, or give you
 
 Heat changes everything in metalworking. A torch flame, forge, soldering iron, or recently heated project can cause burns long after the bright color is gone. Dark steel may still be dangerously hot. Flux and coatings may smoke. Nearby tools can also heat up enough to burn you.
 
-{{< drg/image src="images/heat-zones-on-a-metalwork-bench.avif" alt="A metalworking bench showing a clearly marked hot zone, tool zone, and scrap zone around a freshly heated workpiece" >}}
-
 {{< drg/safety-first >}}
 Never cool metal by guessing. Use the shop method your counselor teaches. Some pieces should air-cool, some may be quenched, and some should be left alone. Wrong cooling can injure you and ruin the workpiece.
 {{< /drg/safety-first >}}

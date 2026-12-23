@@ -33,7 +33,7 @@ That is why beginner castings are often simple objects such as:
 - **Pouring thought ahead**: You can imagine where the metal might enter and where air might escape.
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/casting-object-sketches.avif" alt="Two simple casting sketches such as a medallion and a small decorative hook, each with dimensions and suggested gate and vent positions marked" >}}
+{{< drg/image src="images/medallion-casting-sketch.avif" alt="A sketch of a medallion in its mold. The medallion is 2 inches across and a quarter inch thick. Metal enters through a funnel-shaped gate at the top, and air leaves through two thin vents beside it" caption="Air rises as the metal fills the mold, so the vents start near the top of the shape." >}}
 
 A strong sketch proves you are thinking like a founder instead of just drawing an object. The next step is building the molds and bringing molten pewter into that planned space.
 

@@ -46,8 +46,6 @@ Some sheet metals need extra protection after fabrication. If your metal is not 
 
 This is an important real-world lesson: a project is not truly finished just because it holds together. A good finish helps it survive handling, weather, and time.
 
-{{< drg/image src="images/sheet-metal-joining-sequence.avif" alt="A step-by-step sequence showing a sheet metal edge being cut, deburred, bent, fitted, riveted, and then finished for corrosion protection" >}}
-
 {{< drg/safety-first >}}
 Freshly cut sheet metal is sharp enough to slice skin badly. Deburr edges early, handle parts carefully, and never slide your fingers along a cut edge to “check” it.
 {{< /drg/safety-first >}}
