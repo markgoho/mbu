@@ -41,6 +41,10 @@ A small sailboat feels peaceful right up until something changes fast. Wind shif
 
 **Sun, heat, and dehydration.** Hours on reflective water can make sunburn and heat stress build faster than you expect.
 
+**Overhead power lines.** A metal mast that touches a power line can kill. Look up before you raise the mast, before you move the boat on its trailer, and when you take it out of the water. Know how tall your mast is. Sail under power lines only in a marked channel where the chart shows plenty of room. If the mast hits a line, stay in the boat, touch nothing metal, and do **not** jump into the water. Leave only after the boat has moved away from the line.
+
+**Lightning.** The mast is the tallest thing on open water. Head in at the first thunder or lightning. Go into a building or hard-topped vehicle, and wait until 30 minutes after the last thunder or lightning.
+
 **Collision and grounding.** Shallows, docks, swimmers, paddlers, moored boats, and other traffic all demand attention.
 
 {{< drg/safety-first >}}
@@ -78,19 +82,19 @@ This requirement is about recognizing trouble early and responding before a smal
 - **Cold-water shock:** gasping, panic, fast breathing, poor control in the first moments after immersion.
 - **Hypothermia:** shivering, clumsiness, slurred speech, confusion, unusual tiredness.
 - **Dehydration:** thirst, headache, dizziness, dark urine, weakness.
-- **Heat-related illness:** cramps, nausea, heavy sweating, weakness, confusion, or in severe cases hot skin and altered thinking.
+- **Heat-related illness:** cramps, nausea, heavy sweating, weakness, dizziness, and headache. Confusion, strange behavior, or passing out in the heat means heatstroke, with or without sweating.
 - **Sunburn:** red, hot, painful skin; later blistering in severe cases.
 - **Sprains and strains:** pain, swelling, reduced motion, weakness, or pain during use.
 
 ### First aid that fits these conditions
 
-For **blisters**, reduce friction, cover the area, and avoid making the rubbing worse.
+For **blisters**, reduce friction, leave the blister unbroken, and cover it.
 
-For **cold-water shock**, focus first on flotation, calm breathing, and reaching safety. For **hypothermia**, remove wet clothing, insulate the person, warm the core gently, and get medical help for moderate or severe cases.
+For **cold-water shock**, focus first on flotation, calm breathing, and reaching safety. For **hypothermia**, remove wet clothing, insulate the person, and warm the core gently. Give small sips of a warm drink with no caffeine only if the person is alert and can swallow. Call 911 if they are confused or drowsy, stop shivering while still cold, or pass out.
 
-For **dehydration** and milder **heat illness**, move the person to shade, cool them down, and give fluids if they are awake and alert. Severe heat illness is an emergency.
+For **dehydration** and milder **heat illness**, move the person to shade, cool them down, and give fluids if they are awake and alert. Call 911 and stop giving drinks if the person vomits, becomes confused, or does not improve. **Heatstroke** is an emergency. Call 911, cool the person as fast as you can with cold water, wet towels, or ice packs, and do not give them anything to drink.
 
-For **sunburn**, get out of direct sun, cool the skin, and avoid more exposure. For **sprains and strains**, rest the injury, cool it, and stop activity until the person can be assessed.
+For **sunburn**, get out of direct sun, cool the skin, and avoid more exposure. For **sprains and strains**, rest the injury, and use a cold pack wrapped in a thin towel for up to 20 minutes at a time. Get medical care if the pain is bad or the bone could be broken.
 
 {{< drg/tip >}}
 A sailor who is getting quiet, clumsy, or slow to answer may not just be “tired.” On the water, those can be early signs that cold, heat, dehydration, or stress is taking over.
@@ -115,23 +119,23 @@ A trained adult age 21 or older supervises the activity and accepts responsibili
 
 ### 2. Personal health review
 
-Leaders need to know about medical issues, medication needs, or physical limits that matter on the water.
+Everyone turns in a health history. Leaders need to know about medical issues, medication needs, or physical limits that matter on the water.
 
 ### 3. Swimming ability
 
-Sailing includes capsize and overboard risk. Everyone must have honest swimming classification for the activity.
+Sailing includes capsize and overboard risk. The swimmer test is taken every year. Someone who has not passed it may ride in a sailboat only with a group and a skilled adult at the helm.
 
 ### 4. Life jackets
 
-Correctly fitted life jackets belong on sailors when the activity requires them. On small boats, that is a major layer of protection, not an optional extra.
+Everyone wears a correctly fitted, U.S. Coast Guard-approved life jacket the whole time they are sailing. On small boats, that is a major layer of protection, not an optional extra.
 
 ### 5. Buddy system
 
-Each sailor has a buddy, and the group keeps track of every person.
+Each sailor has a buddy, and the group keeps track of every person. Buddies ride in the same boat or stay near each other.
 
 ### 6. Skill proficiency
 
-People build up to conditions they can handle. Beginners do not start in strong wind just because the schedule says it is sailing day.
+People build up to conditions they can handle. At least one person aboard must be able to tack, reach, and run well enough to bring the boat back. Beginners do not start in strong wind just because the schedule says it is sailing day.
 
 ### 7. Planning
 
