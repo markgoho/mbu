@@ -46,7 +46,7 @@ A good in-the-round project has:
 
 **Lay out the design.** Mark important lines and shapes on the wood before cutting.
 
-**Rough out the form.** Remove the biggest extra wood first. This is where your [basic cuts and push cuts](/merit-badges/wood-carving/guide/req4/) do much of the work.
+**Rough out the form.** Remove the biggest extra wood first. This is where your [basic cuts](/merit-badges/wood-carving/guide/req4/) do much of the work.
 
 **Refine the shape.** Start rounding, slimming, or separating major forms.
 
