@@ -11,6 +11,10 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="9b" />}}
 
+{{< drg/tip >}}
+**The official text looks like a mistake.** Requirement 9 is called "Careers and Hobbies" and gives you a choice, but on scouting.org the words of 9b repeat the career requirement in 9a. Similar badges, such as Mammal Study, make the second choice a hobby or healthy lifestyle, so this page covers a hobby. Ask your counselor before you start which one they expect for 9b. If you'd rather research a career, use [Req 9a](/merit-badges/insect-study/guide/req9a/).
+{{< /drg/tip >}}
+
 A hobby is one of the best outcomes of a merit badge because it keeps going after the requirement is done. Insect study can grow into several hobbies, and they do not all require the same level of cost or commitment.
 
 Some possible hobby paths include:
