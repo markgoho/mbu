@@ -20,7 +20,7 @@ A shove-it rotates the board 180° horizontally (around the vertical axis) witho
 
 **Backside pop shove-it (beginner-friendly):**
 1. Start from ollie position.
-2. Pop the tail and simultaneously scoop the tail outward with your back foot (back foot pushes the tail forward and away).
+2. Pop the tail and, in the same motion, scoop it with your back foot so the tail swings behind you.
 3. The board rotates 180° horizontally under you.
 4. Land with both feet on the bolts.
 
@@ -31,14 +31,14 @@ The shove-it is often one of the first flip-category tricks beginners learn beca
 A kickflip adds a vertical flip (the board rolls once over its long axis) to the ollie.
 
 1. Pop the tail as in an ollie.
-2. The front foot slides up and kicks outward at a slight angle off the toe-side edge, flicking the board into a flip.
-3. The board rotates once (nose over tail from rider's perspective).
+2. The front foot slides up the board and diagonally toward the heel side. Your toes flick off the heel-side edge near the nose, which starts the flip.
+3. The board rolls over once, side over side, like a log rolling.
 4. Catch it with your feet as it completes the flip.
 5. Land with both feet on the bolts.
 
 ### Heelflip
 
-Similar to a kickflip but flips the opposite direction — the board rolls from the heel side. The front foot slides and kicks off the heel-side edge.
+Similar to a kickflip but flips the opposite direction — the front foot slides diagonally toward the toe side, and your heel is the last part to leave the toe-side edge.
 
 {{< drg/tip >}}
 For your counselor demonstration, pick the trick you land most consistently. A clean, repeated shove-it demonstrates the category as well as a more advanced kickflip. Consistency matters more than difficulty.

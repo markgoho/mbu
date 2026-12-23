@@ -16,7 +16,7 @@ Air tricks involve the skater leaving the skating surface — most often launchi
 
 ### Common Air and Grab Tricks
 
-**Frontside air:** Approach the lip of a ramp riding frontside (your toes toward the wall). Launch above the lip, grab the toe-side edge of the board (most commonly a melon grab or frontside grab), and land back in the transition.
+**Frontside air:** Approach the lip of a ramp riding frontside (your toes toward the wall). Grab the toe-side edge between your feet with your back hand, launch above the lip, turn toward your back, and land back in the transition.
 
 **Indy grab:** In the air, reach down with your back hand and grab the toe-side edge of the board between the trucks. One of the most classic and versatile grab tricks.
 
@@ -24,7 +24,7 @@ Air tricks involve the skater leaving the skating surface — most often launchi
 
 **Mute grab:** Reach with the front hand across to grab the toe-side edge between the trucks. Requires more flexibility than the Indy.
 
-**Method air:** A classic vert trick — the board is grabbed on the heel-side edge with the back hand while the knees are bent up and back, creating a distinctive silhouette.
+**Method air:** A classic vert trick — the board is grabbed on the heel-side edge with the front hand while the knees are bent up and back, creating a distinctive silhouette.
 
 ### Executing an Air and Grab
 

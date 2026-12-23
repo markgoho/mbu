@@ -24,19 +24,20 @@ In-line skating gear falls into two categories: equipment that is **required** t
 
 **Elbow pads.** Protect the elbow joint and the bony point of the elbow (the olecranon) from direct impact. Many falls in in-line skating result in elbow contact with the pavement.
 
+**Padded gloves.** Scouting's safety rules list padded gloves along with wrist supports for all street or pavement skating. They protect your palms and fingers. Some wrist guards are built into a glove.
+
 ### Recommended Equipment
 
 **Padded shorts.** Provide hip and tailbone protection for beginning skaters who fall frequently. The coccyx (tailbone) is highly vulnerable to impact in backward falls.
 
-**Mouth guard.** Recommended for aggressive skating or when skating at speed; protects teeth and reduces concussion risk from jaw impacts.
+**Mouth guard.** Recommended for aggressive skating or when skating at speed; protects your teeth.
 
 **Reflective clothing or vest.** Important for skating in low-light conditions or near roads. Motorists need to see you — bright colors by day, reflective by night.
-
-**Padded gloves.** Provide hand protection in addition to wrist guards; useful for aggressive skating and tricks.
 
 {{< drg/checklist title="Gear Checklist" subtitle="Complete before every in-line skating session" >}}
 - Helmet — correctly fitted and buckled
 - Wrist guards — snug fit, hard plate facing palm side
+- Padded gloves — worn with the wrist guards, or built into them
 - Knee pads — centered over kneecap
 - Elbow pads — centered over elbow joint
 - Skates — wheels tight, brake intact, closures secure

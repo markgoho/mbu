@@ -12,12 +12,12 @@ next_title: "Backward Glide"
 
 {{< drg/requirement number="2a8" />}}
 
-The T position is the standard ready stance for ice skaters — heels together, toes pointing outward so the feet form a T shape. Starting from this position teaches you to initiate forward movement correctly using the inside edge, not the toe pick.
+The T position is a starting stance. Your front foot points straight ahead, and your back foot is turned out behind it, so your feet form a T shape. Starting from this position teaches you to initiate forward movement correctly using the inside edge, not the toe pick.
 
 ### Setting Up the T Position
 
-1. Stand still on the ice with your heels touching.
-2. Rotate both feet so your toes point outward — your feet should form roughly a 90° angle with the back heel of one foot touching the middle of the other foot's arch (a "T" shape when viewed from above).
+1. Stand still on the ice with your front foot pointing straight ahead, the way you want to go.
+2. Turn your back foot outward, about 90°, and set the inside middle of that foot (the instep) against the heel of your front foot. From above, your feet make a "T".
 3. Bend your knees slightly and keep your weight centered.
 
 ### Stroking Forward from the T

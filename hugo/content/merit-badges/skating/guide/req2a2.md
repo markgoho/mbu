@@ -26,15 +26,17 @@ Outdoor ice skating on ponds, lakes, and rivers is a tradition with real risks t
 | 8–12 inches | Snowmobile or ATV |
 | 12+ inches | Small vehicle |
 
-Check thickness by drilling or chiseling test holes every 150 feet across the area you plan to use. Do not rely on one measurement — ice thickness varies across a body of water.
+These numbers are only for new, clear ice. White ice is about half as strong, so double them. No ice is ever 100 percent safe. Stay off ice that has thawed and frozen again.
+
+An adult should check the thickness by drilling or chiseling test holes, starting near shore and checking often across the area you plan to use. Do not rely on one measurement — ice thickness varies across a body of water.
 
 **Check for hazards below the surface.** Springs, inlets, outlets, and currents beneath the ice weaken it. Avoid areas near running water, docks, bridge pilings, or spots where people or animals have been walking (they may have broken through and refrozen).
 
-**Never skate alone.** Always skate in groups with a buddy system, within sight of shore, and let someone onshore know your plan and expected return time.
+**Never skate alone.** Go only with a responsible adult. Skate with a buddy, within sight of shore, and let someone onshore know your plan and expected return time.
 
 **Carry rescue equipment.** Before anyone skates, have these items at the ice's edge: a throw rope or ring buoy, a long branch or ladder, and a first-aid kit. Cell phones should be waterproofed in a pocket close to your body (warmth keeps batteries alive in cold).
 
-**Dress appropriately.** Wear insulating layers and a life jacket under an outer layer if ice is marginal. Ice picks (a pair of pointed handles on a lanyard worn around the neck) can help a person self-rescue by stabbing the ice edge to pull themselves out.
+**Dress appropriately.** Wear warm layers, and wear a life jacket under your outer layer any time you go out on natural ice. A life jacket doesn't make thin ice safe: if the ice isn't thick enough, stay off. Ice picks (a pair of pointed handles on a lanyard worn around the neck) can help a person self-rescue by stabbing the ice edge to pull themselves out.
 
 **Plan your escape.** Know where the nearest warm shelter, vehicle, or building is before you skate. Hypothermia can set in faster than people expect.
 
@@ -54,12 +56,24 @@ When someone falls through the ice, the instinct to run toward them is wrong —
 
 {{< drg/image src="images/ice-rescue-from-shore.avif" alt="Two ways to help someone who fell through the ice, both from shore. Reach: the rescuer lies flat on shore and slides a ladder across the ice to the person in the hole. Throw: the rescuer stands on shore and holds a rope tied to a ring buoy that the person in the water has grabbed" caption="Call 911 first. Then reach, or throw. The rescuer never leaves the shore." >}}
 
-**Don't go.** If reaching and throwing don't work, stay on shore, keep talking to the person, and point the rescue crew to the exact spot. Going out on the ice is for trained rescuers with ice rescue gear. You may read about making a human chain on the ice. It puts more people on ice that has already broken.
+**Don't go.** If reaching and throwing don't work, stay on shore, keep talking to the person, and point the rescue crew to the exact spot. Going out on the ice is for trained rescuers with ice rescue gear.
 
-**After the rescue.** Treat for hypothermia immediately — get the victim to a warm, dry environment, remove wet clothing, and wrap in blankets. Call 911 or activate emergency services. Even someone who seems fine after a cold-water immersion should be evaluated medically.
+**If you fall in.** Turn back toward the way you came. Keep your winter clothes on, because they trap air and help you float. Put your arms on the unbroken ice, kick until your body is level, and work your way forward onto the ice. Don't stand up. Roll away from the hole until you reach thick ice.
+
+### What the Pamphlet Says About a Human Chain
+
+Your counselor may ask about this, so know both sides.
+
+**What the *Skating* pamphlet teaches.** When no other rescue technique is available, it says a human chain may be necessary. Several rescuers lie flat on the ice in a line. Each one holds tightly to the skates or ankles of the person ahead, with the lightest person closest to the victim. When that person has hold of the victim, the person nearest shore pulls everyone back. The pamphlet also describes pushing a small flat-bottom boat across the ice to the person.
+
+**Why this guide says to stay on shore.** A chain puts several more people on ice that has already broken. The Red Cross tells young people to "reach or throw, don't go." The U.S. Army Corps of Engineers says only professionally trained ice rescuers should leave the shore. Minnesota's Department of Natural Resources says a person who isn't a professional shouldn't go out unless every other basic technique has been ruled out.
+
+If your counselor asks, describe the chain, say it is the pamphlet's last resort, and explain why you would call 911 and reach or throw from shore.
+
+**After the rescue.** Treat for hypothermia immediately — get the victim to a warm, dry environment, remove wet clothing, and wrap in blankets. Handle them gently. If nobody has called 911 yet, call now. Even someone who seems fine after a cold-water immersion should be evaluated medically.
 
 {{< drg/did-you-know >}}
-Cold water drains body heat 25 times faster than cold air at the same temperature. A person in 32°F water can lose consciousness within minutes and will experience severe hypothermia within 15–30 minutes.
+Rescuers remember cold water with the numbers 1-10-1. You have about **1 minute** to get your breathing under control after the shock of the cold. You have about **10 minutes** before your arms and legs get too weak to help you. You may have **1 hour** or more before the cold makes you pass out. The times are only a guide, and the last one counts on a life jacket to keep your face above water. Without one, most people drown long before hypothermia sets in.
 {{< /drg/did-you-know >}}
 
 ## Official Resources
@@ -71,12 +85,12 @@ Cold water drains body heat 25 times faster than cold air at the same temperatur
 {{< drg/external-link
     title="Ice Safety (website)"
     url="https://dnr.wisconsin.gov/Education/OutdoorSkills/IceSafety"
-    description="Wisconsin DNR's ice safety guide with thickness charts, hazard identification tips, and self-rescue techniques — a thorough reference for outdoor ice preparation discussions." >}}
+    description="Wisconsin DNR's ice safety guide with tips on spotting weak ice, what to carry, and self-rescue steps — a thorough reference for outdoor ice preparation discussions." >}}
 
 {{< drg/external-link
     title="What If Someone Else Falls In? (website)"
     url="https://www.dnr.state.mn.us/safety/ice/saving.html"
-    description="Minnesota DNR's steps for helping someone who fell through the ice: call 911, reach, throw, and why you shouldn't go out yourself." >}}
+    description="Minnesota DNR's steps for helping someone who fell through the ice: call 911, reach, throw, and why going out on the ice comes last." >}}
 
 {{< drg/video
     title="Test Ice Thickness (video)"

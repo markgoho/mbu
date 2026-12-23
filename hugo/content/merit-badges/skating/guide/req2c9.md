@@ -16,16 +16,16 @@ A swizzle (also called a "fishbowl" or "scissor") is a two-foot propulsion techn
 
 ### How to Perform a Forward Swizzle
 
-1. Start in a shoulder-width parallel stance, both knees bent.
-2. **Spread:** Push both feet outward simultaneously by pressing through the inside edges. Your feet trace two arcs moving apart.
-3. **Squeeze:** Before your feet are too far apart (roughly hip to shoulder width), pull them back inward by pressing through the outside edges. The inward squeeze propels you forward.
-4. **Repeat:** Without stopping, begin the next outward spread immediately. Each swizzle flows directly into the next — this is what "linked" means.
+1. Start with your heels together and your toes pointing out, knees bent.
+2. **Push out:** Tilt both skates onto their inside edges and push outward with your heels. Your feet move apart and you roll forward.
+3. **Pull in:** When your feet are a little wider than your shoulders, turn your toes inward and draw your feet back together.
+4. **Repeat:** As your toes come close together, turn them out again and push. Each swizzle flows directly into the next — this is what "linked" means.
 
 The path your wheels trace looks like a series of connected lens shapes (like the eye icon) on the pavement.
 
 ### What "Linked" Means
 
-Linked swizzles have no pauses between each cycle. As the inward squeeze of one swizzle completes, the outward spread of the next begins. If you stop and reset between each swizzle, they are not linked.
+Linked swizzles have no pauses between each cycle. As your feet come together at the end of one swizzle, the outward push of the next begins. If you stop and reset between each swizzle, they are not linked.
 
 ### Why This Skill Matters
 

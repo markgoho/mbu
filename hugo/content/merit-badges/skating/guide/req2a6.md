@@ -19,7 +19,7 @@ This is your first performance requirement. Your counselor needs to see you skat
 Before you can stop effectively, you need to move forward with basic technique:
 
 - **Bend your knees.** A slight bend in the knees lowers your center of gravity, improves balance, and makes every movement more stable. Standing straight up is the most common beginner mistake.
-- **Lean slightly forward** from the ankles — not the waist — so your weight is over the balls of your feet, not your heels.
+- **Keep your back upright.** Don't lean forward from the waist. The pamphlet teaches you to put your weight over the heel of the new skating foot as you step onto it.
 - **Push with the inside edge.** Each stroke pushes off to the side using the inside edge of the blade. Alternate feet, letting the free foot glide while the other pushes.
 
 ### Two-Foot Snowplow Stop

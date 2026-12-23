@@ -16,16 +16,16 @@ The backward swizzle uses the same outward-and-inward arc motion as the forward 
 
 ### How to Perform a Backward Swizzle
 
-1. Stand facing forward, both feet parallel and shoulder-width apart.
-2. **Spread outward:** Push both heels outward simultaneously by pressing through the outside edges. Your feet move apart.
-3. **Squeeze inward:** Pull both toes back inward — the inner edge of the inward squeeze propels you backward.
-4. **Link immediately:** As the inward squeeze completes, begin the next outward heel push before your feet are fully together. This keeps the motion continuous.
+1. Start with your toes close together and your heels apart (pigeon-toed), knees bent.
+2. **Push out:** Press on the inside edges of your front wheels and push both feet outward. This push is what moves you backward.
+3. **Pull in:** When your feet are a little wider than your shoulders, turn your heels inward and draw them together.
+4. **Link immediately:** Turn your toes in again and start the next push. This keeps the motion continuous.
 
 Your feet trace two lens shapes on the pavement — same as forward swizzles, but your body is moving backward.
 
 ### Key Differences from Forward Swizzles
 
-In forward swizzles, you push out from the inside edge and pull in from the outside edge. In backward swizzles, the sequence reverses: **push heels out** (outside edge) and **pull toes in** (inside edge creates the propulsion).
+Both kinds push outward on the inside edges. In a forward swizzle you start with your **heels** together and your toes lead the way out. In a backward swizzle you start with your **toes** together and your heels lead the way out.
 
 ### Navigating Backward
 

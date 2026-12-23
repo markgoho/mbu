@@ -25,7 +25,7 @@ Gliding on a single in-line skate is similar to the same skill on roller skates 
 
 ### Balance on an In-Line Skate
 
-In-line skates are narrower (front-to-back) than quad skates and have less lateral stability than ice skates. This makes side-to-side balance more demanding:
+In-line skates are narrower (side to side) than quad skates and have less lateral stability than ice skates. This makes side-to-side balance more demanding:
 
 - **Center over the wheel row.** Your weight should be centered directly over the wheel row — neither tilted to the inside edge (would send you sideways) nor the outside edge.
 - **Use your arms as stabilizers.** Arms held slightly out and forward help fine-tune balance.

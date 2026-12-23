@@ -20,12 +20,14 @@ A roller skating spin rotates you in a complete circle (or more) on your skates 
 
 ### Basic Two-Foot Spin
 
-1. Start from a near-stationary position or slow movement.
-2. Shift your weight to the balls of your feet slightly.
-3. Begin rotating your upper body in the direction of the spin.
-4. Let your lower body follow — both feet pivot on their wheel centers.
-5. Use your arms to control spin speed: arms out = slower spin, arms pulled in = faster spin.
-6. Complete one full revolution and continue immediately into a second revolution for the "consecutive" requirement.
+The pamphlet teaches the heel-and-toe spin. These steps turn you to the left. Switch left and right to spin the other way.
+
+1. Stand upright with your skates 3 to 4 inches apart and your arms straight out to the sides. Look ahead, not down.
+2. Without lifting any wheels, press on the front wheels of your left skate and the back wheels of your right skate.
+3. Turn your upper body and arms slowly to the right to wind up. Keep your skates still.
+4. Snap your arms and upper body to the left. Your legs and skates follow.
+5. Stay upright, and draw your arms in slowly to spin faster.
+6. Go straight from the first full turn into the second one.
 
 The spin does not need to be fast or performance-quality — two clear full rotations on skates satisfies the requirement.
 
@@ -33,11 +35,13 @@ The spin does not need to be fast or performance-quality — two clear full rota
 
 This option tests your ability to perform athletic movements — lifting off the floor — while in roller skates. You must cover at least 10 feet using this pattern.
 
-- **Hop:** Jump off one foot and land on the same foot. The key is a clean takeoff and controlled landing with knee bend to absorb impact.
-- **Skip:** A step-hop pattern alternating feet: step right, hop on right, step left, hop on left. Like a basic skip, but in skates.
-- **Jump:** A two-foot takeoff landing on two feet. Bend your knees on landing to absorb the impact — landing stiff-legged in skates causes falls.
+The pamphlet describes three parts:
 
-Perform this sequence continuously for 10 feet. You do not need to perform hop, skip, and jump as three separate isolated actions — weave them together into a flowing 10-foot movement.
+- **Hop:** Hop on one foot, a short distance above the floor.
+- **Skip:** Also called a bunny hop. Push the toe of one skate into the floor and hop onto the other skate.
+- **Jump:** Often called a waltz jump. Take off from one foot, turn your body in the air, and land on the other foot facing the opposite way. Bend your knees as you land.
+
+Do the three parts in a row and cover at least 10 feet. Learn each one by itself first.
 
 {{< drg/safety-first >}}
 Jumping in roller skates is unpredictable until you have practiced it at low height. Start with tiny hops just clearing the floor before attempting bigger jumps. Wrist guards are especially important for this skill.

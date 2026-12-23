@@ -18,10 +18,10 @@ This requirement has two parts: backward skating on two skates for 40 feet, then
 
 Use the same backward C-cut (scull) motion described in other skating options:
 
-1. Stand with feet parallel, shoulder-width apart.
-2. Push both heels outward simultaneously while pressing the outside wheels.
-3. Pull both toes inward to return to parallel — this inward arc propels you backward.
-4. Repeat rhythmically: out and in, out and in.
+1. Start with your toes close together and your heels apart (pigeon-toed), knees bent.
+2. Press on the inside wheels of both skates and push your feet apart, heels leading. This outward push is what moves you backward.
+3. When your feet are about shoulder-width apart, turn your heels inward and draw your feet back together.
+4. Turn your toes in again and repeat in a smooth, steady pattern: push out, pull in, push out, pull in.
 5. Look over your shoulder every few strokes to navigate.
 
 For 40 feet, you will complete about 8–12 C-cut cycles. Focus on rhythm and consistent push, not speed.

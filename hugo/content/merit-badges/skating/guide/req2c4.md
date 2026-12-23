@@ -28,7 +28,7 @@ Each wheel has two bearings. Over time, bearings collect dirt and moisture, incr
 
 ### Step 3: Inspect and Replace the Heel Brake
 
-The heel brake is a sacrificial rubber block designed to wear down through use. Check the brake pad thickness before every session — most heel brakes have a wear indicator line. When the pad is worn to the indicator (or worn unevenly), replace it. Skating with a worn-out brake dramatically increases stopping distance.
+The heel brake is a sacrificial rubber block designed to wear down through use. Check the brake pad thickness before every session — many heel brakes have a wear line. Replace the pad when it reaches that line, or when it is worn to one-half inch or less. Skating with a worn-out brake dramatically increases stopping distance.
 
 ### Step 4: Care for the Boot and Liner
 
