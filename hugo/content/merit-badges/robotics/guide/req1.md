@@ -31,11 +31,11 @@ A robotics workspace can look harmless right up until something spins, slips, sp
 
 **Sharp edges and tools** show up everywhere in robotics. Cut metal, plastic zip ties, hobby knives, drills, wire strippers, and broken parts can all cause cuts or punctures.
 
-**Electrical and battery hazards** are common too. Reversed polarity, damaged wires, exposed terminals, short circuits, and overcharged batteries can heat up parts quickly. Rechargeable battery packs deserve special respect because they can deliver a lot of current in a very short time.
+**Electrical and battery hazards** are common too. Reversed polarity, damaged wires, exposed terminals, short circuits, and overcharged batteries can heat up parts quickly. Rechargeable battery packs deserve special respect because they can deliver a lot of current in a very short time. Lithium packs can burst into flames if they are crushed, shorted, or overcharged. Use only the charger made for the pack, charge it on a surface that cannot burn, and stay with it while it charges.
 
-**Heat hazards** come from soldering irons, motors under load, resistors, batteries, glue guns, and friction in moving parts. Something does not have to glow red to burn you.
+**Heat hazards** come from soldering irons, motors under load, resistors, batteries, glue guns, and friction in moving parts. Something does not have to glow red to burn you. Solder only with an adult who knows how, in fresh air, with safety glasses on. Many solders contain lead, so don't eat or drink there, and wash your hands when you finish.
 
-**Flying debris** can come from drilling, grinding, cutting, or a part that snaps loose during testing. Even a tiny chip can injure an eye.
+**Flying debris** can come from drilling, grinding, cutting, or a part that snaps loose during testing. Even a tiny chip can injure an eye. In Scouting, power saws and metal grinders are for adults only.
 
 **Trip hazards** appear when chargers, wires, tools, and parts spread across the floor. Competition pits get crowded fast, so neat workspaces matter.
 
@@ -81,23 +81,23 @@ Most robotics injuries are minor, but minor injuries still need quick, correct c
 
 ### Cuts
 
-Cuts usually come from sheet metal, snapped plastic, knives, or tools slipping. For a small cut, wash your hands if possible, apply direct pressure with clean gauze or a cloth, rinse the wound, and cover it with a clean bandage. If bleeding does not stop, if the cut is deep, or if something is stuck in the wound, get adult help right away.
+Cuts usually come from sheet metal, snapped plastic, knives, or tools slipping. For a small cut, wash your hands if possible, apply direct pressure with clean gauze or a cloth, rinse the wound, and cover it with a clean bandage. If blood is spurting or soaking through, keep pressing hard and have someone call 911. If bleeding does not stop, if the cut is deep, or if something is stuck in the wound, get adult help right away.
 
 ### Eye injuries
 
-Eye injuries are more serious because even a small particle can scratch the surface of the eye. If dust or debris gets into an eye, do **not** rub it. Blink several times or rinse gently with clean water. If something is embedded in the eye, cover both eyes loosely and get medical help immediately. Never try to remove an object stuck in the eye.
+Eye injuries are more serious because even a small particle can scratch the surface of the eye. If dust or debris gets into an eye, do **not** rub it. Blink several times or rinse gently with clean water. If something is embedded in the eye, cover both eyes loosely and get medical help immediately. Never try to remove an object stuck in the eye. If a **chemical** gets in the eye, rinse it right away with gently running lukewarm water for 15 to 20 minutes, and have someone call Poison Control at 1-800-222-1222.
 
 ### Burns
 
-A **heat burn** can come from a soldering iron, hot motor, or heated metal part. Cool the burned area under cool running water for several minutes. Do not put ice directly on the burn. Cover it lightly with a clean, dry dressing.
+A **heat burn** can come from a soldering iron, hot motor, or heated metal part. Cool the burned area right away under clean, cool running water for 5 to 20 minutes. Take off rings or watches near it before it swells. Do not put ice directly on the burn. Cover it lightly with a clean, dry dressing.
 
-A **chemical burn** can happen if a battery leaks or a chemical cleaner splashes. Flush the area with plenty of water right away and tell an adult immediately. Battery chemicals are not something to “wait and see” about.
+A **chemical burn** can happen if a battery leaks or a chemical cleaner splashes. Take off any clothing the chemical touched, rinse the skin with running water for at least 15 minutes, and tell an adult immediately. Call Poison Control at 1-800-222-1222. Battery chemicals are not something to “wait and see” about.
 
 {{< drg/be-prepared title="Battery leak in the pit" safety="true" >}}
 If you notice a swollen, smoking, or leaking battery:
 
-- **Do not touch the leaking material with bare hands.**
-- **Shut down power and clear people away from the area.**
+- **Do not touch the battery or anything leaking from it, and don't breathe the smoke.**
+- **Clear people away from the area.** If it is smoking or burning, get everyone out and call 911.
 - **Alert an adult, mentor, or event safety volunteer immediately.**
 - **Follow the battery maker's disposal and handling rules.**
 {{< /drg/be-prepared >}}
