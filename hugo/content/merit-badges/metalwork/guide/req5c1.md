@@ -32,7 +32,7 @@ Three common mold types you might name are:
 - **Permanent mold** — a reusable mold, often metal, used for repeated castings
 - **Investment mold** — made from a wax pattern and refractory material; often used for fine detail
 
-You may also hear about green-sand molds, shell molds, or die-casting molds depending on the process.
+The pamphlet's project uses a fourth type, a **rubber mold** made of silicone, which can be used many times. You may also hear about green-sand molds, shell molds, or die-casting molds depending on the process.
 
 {{< drg/image src="images/two-piece-mold-parts-labeled.avif" alt="A clear cutaway diagram of a two-piece mold with cope, drag, cavity, pouring gate, runner, and vent labeled" >}}
 

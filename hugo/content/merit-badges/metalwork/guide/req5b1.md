@@ -25,6 +25,8 @@ Silversmithing tools are smaller than many blacksmithing or sheet-metal tools, b
 - **Soldering torch** — provides controlled heat for soldering
 - **Tweezers or solder pick** — position small hot parts safely
 - **Flux brush** — applies flux to support clean solder flow
+- **Planishing hammer** — smooths out the dents left by other hammers
+- **Pickle pot and wood or copper tongs** — hold the acid bath that cleans metal after soldering
 - **Polishing materials** — smooth and brighten the final surface
 
 {{< drg/image src="images/silversmith-tools.avif" alt="Six silversmith tools with their names: jeweler’s saw, bench pin, chasing hammer, dapping block, tweezers and flux brush" caption="The bench pin is seen from above. Its V-shaped gap leaves room for the saw blade while the wood holds the metal." >}}
