@@ -14,18 +14,6 @@
       "text": "Discuss the prevention of and treatment for the health concerns that could occur while backpacking, including hypothermia, heat reactions, frostbite, dehydration, insect stings, tick bites, snakebite, and blisters.",
       "resources": [
         {
-          "title": "Backpacking First Aid (What to Carry + Foot Care, Snakes, Poison Plants, Hypothermia, etc.) (video)",
-          "url": "https://youtu.be/nxExCQiWa_U?si=E-FC1vbHZYI0vxhb"
-        },
-        {
-          "title": "Preventing and Treating Blisters (video)",
-          "url": "https://youtu.be/lIvLRG31MZI?si=Y7vTYYNYNzcl_MV2"
-        },
-        {
-          "title": "Preventing and Treating Frostbite (video)",
-          "url": "https://youtu.be/GHN8008brQw?si=MVUMbLRpSWLSkOZP"
-        },
-        {
           "title": "Outdoor Emergency Plan (website)",
           "url": "https://www.nps.gov/articles/gtgemergencyplan.htm"
         },
@@ -96,10 +84,6 @@
           "path": "3.b",
           "text": "Describe how a trek crew should be organized.",
           "resources": [
-            {
-              "title": "Crew Positions (website)",
-              "url": "https://www.philmontscoutranch.org/treks/trek-resources/crew-positions/"
-            },
             {
               "title": "Philmont Crew Positions (website)",
               "url": "https://www.philmontscoutranch.org/resources/crew-positions-dynamics-leadership/"
@@ -323,10 +307,6 @@
           "text": "Write a plan that includes a schedule for a patrol/crew backpacking hike of at least 2 miles.",
           "resources": [
             {
-              "title": "How to Plan Your First Backpacking Trip (video)",
-              "url": "https://youtu.be/O1vtZSKr0pE?si=Uq1SBhiCqqT3OT_M"
-            },
-            {
               "title": "How To Plan Your First Backpacking Trip (video)",
               "url": "https://youtu.be/O1vtZSKr0pE"
             },
@@ -411,17 +391,7 @@
         {
           "req_id": "b",
           "path": "11.b",
-          "text": "Following the Leave No Trace Seven Principles and the Outdoor Code, take the trek as planned in requirement 11(a) that is at least five full days, covering at least 30 miles and utilizing at least three different campsites. While on trek, complete at least one service project approved by your counselor.",
-          "resources": [
-            {
-              "title": "What is Leave No trace? (video)",
-              "url": "https://youtu.be/Rpq01rO9ZR0?si=hjjnThExBUjG0aIW"
-            },
-            {
-              "title": "7 Principles - Leave No Trace (website)",
-              "url": "https://lnt.org/why/7-principles/"
-            }
-          ]
+          "text": "Following the Leave No Trace Seven Principles and the Outdoor Code, take the trek as planned in requirement 11(a) that is at least five full days, covering at least 30 miles and utilizing at least three different campsites. While on trek, complete at least one service project approved by your counselor."
         },
         {
           "req_id": "c",

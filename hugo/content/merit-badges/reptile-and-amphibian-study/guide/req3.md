@@ -119,11 +119,6 @@ Snakes move by pushing against the ground with muscles, ribs, and belly scales. 
     title="How Are Snakes Different From Lizards? (video)"
     url="https://youtu.be/MMFcutNSKZk?si=u6Ux_2x9TxmepTJp" >}}
 
-{{< drg/external-link
-    title="Find Amphibian and Reptile Species in Your Area (website)"
-    url="https://geonarrative.usgs.gov/amphibianreptileexplorer/"
-    description="Compare likely local species so the differences you just learned become easier to spot in the field." >}}
-
 In [Req 1](/merit-badges/reptile-and-amphibian-study/guide/req1/), you learned to look for markings and habitat clues. This page adds the bigger comparison skills that keep common mix-ups from tripping you up.
 
 {{< drg/next-page

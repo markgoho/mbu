@@ -57,10 +57,6 @@ These official videos show each splice directly, which is the best way to see ho
     title="How to Create a Short Splice (video)"
     url="https://youtu.be/8HZbsRtxgw0?si=gQq1qdxcJrRcY2lQ" >}}
 
-{{< drg/video
-    title="How to Prepare and Preserve Lashing Ropes and Pioneering Spars (video)"
-    url="https://youtu.be/2GfbsP7G5YE?si=VuSeeyD_YzDOVzEO" >}}
-
 {{< drg/be-prepared title="You find a rope with a damaged end before camp" >}}
 
 - **Inspect how far the damage goes** before deciding what to do.

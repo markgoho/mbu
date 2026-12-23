@@ -46,11 +46,7 @@ Bring records that include:
 - habitat conditions such as light, humidity, and temperature
 - questions you asked and what you learned
 
-{{< drg/video
-    title="The Most VENOMOUS Snakes in the US (video)"
-    url="https://youtu.be/guMzO7vzMT0?si=3thQ8FQdwoEHXV75" >}}
-
-Even though this official resource is about venomous snakes rather than captive care, it is a useful reminder that some reptiles must only be handled or housed by experts. For this badge, choose safe, approved animals and settings.
+Some reptiles, venomous snakes above all, must only be handled or housed by experts. For this badge, choose safe, approved animals and settings.
 
 {{< drg/safety-first >}}
 Never collect a wild animal on your own just because you want something to observe. Follow your counselor's approval, local laws, and the welfare needs of the species first.

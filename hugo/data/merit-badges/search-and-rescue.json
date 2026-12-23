@@ -545,13 +545,7 @@
             {
               "req_id": "1",
               "path": "6.e.1",
-              "text": "Evaluating search urgency",
-              "resources": [
-                {
-                  "title": "Urban Search Urgency Evaluation Form (PDF)",
-                  "url": "https://www.criminaljustice.ny.gov/missing/docs/search-urgency-chart.pdf"
-                }
-              ]
+              "text": "Evaluating search urgency"
             },
             {
               "req_id": "2",

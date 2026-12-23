@@ -60,12 +60,6 @@ This official video is the core resource for the requirement because it shows ho
     title="Anchoring Pioneering Projects (video)"
     url="https://youtu.be/_z-GzDAjVZM?si=qyEvV1jFW0nCHHT8" >}}
 
-The rope-making video is also useful here because anchors depend on understanding rope tension, twist, and load path.
-
-{{< drg/video
-    title="Making a Rope from Twine (video)"
-    url="https://youtu.be/1yb5fqq4dxU?si=Zkl9MOFSFyIRwdwD" >}}
-
 In [Req 8](/merit-badges/pioneering/guide/req8/), you will look at trestles, pole placement, and X braces—the structural pieces that make a project resist movement before the anchors even engage.
 
 {{< drg/next-page

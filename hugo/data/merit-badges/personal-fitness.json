@@ -31,10 +31,6 @@
           "resources": [
             {
               "title": "Being Mentally, Emotionally, and Socially Fit (video)",
-              "url": "https://www.pbs.org/video/wellness-mind-frame-7um7lc/"
-            },
-            {
-              "title": "Being Mentally, Emotionally, and Socially Fit (video)",
               "url": "https://youtu.be/pfCWNkQEsLA"
             }
           ]
@@ -306,13 +302,7 @@
         {
           "req_id": "d",
           "path": "5.d",
-          "text": "Based on your diet log, identify at least two improvement goals related to diet and nutrition.",
-          "resources": [
-            {
-              "title": "Food Groups and MyPlate (video)",
-              "url": "https://youtu.be/L7QOUiQCb5E?si=aSUG980t0c5bQt0p"
-            }
-          ]
+          "text": "Based on your diet log, identify at least two improvement goals related to diet and nutrition."
         }
       ],
       "subrequirement_mode": {
@@ -405,10 +395,6 @@
           "text": "A plan for achieving your two improvement goals related to diet and nutrition",
           "resources": [
             {
-              "title": "The MyPlate Quiz (website)",
-              "url": "https://www.myplate.gov/form/myplate-quiz#question_1"
-            },
-            {
               "title": "Pick Your Plate Game (website)",
               "url": "https://ssec.si.edu/pick-your-plate"
             }
@@ -431,15 +417,11 @@
           "resources": [
             {
               "title": "Home Exercise Hacks (playlist)",
-              "url": "https://youtube.com/playlist?list=PLhh_lxc4bmz8TPeX-dOu-I2K3O2x3_weX&si=4issEYVe10iMDjtZ"
+              "url": "https://youtube.com/playlist?list=PLhh_lxc4bmz8TPeX-dOu-I2K3O2x3_weX"
             },
             {
               "title": "How to Make Your Own Exercise Equipment (video)",
               "url": "https://youtu.be/IAmnLlwNloU"
-            },
-            {
-              "title": "Home Exercise Hacks (playlist)",
-              "url": "https://youtube.com/playlist?list=PLhh_lxc4bmz8TPeX-dOu-I2K3O2x3_weX"
             }
           ]
         },

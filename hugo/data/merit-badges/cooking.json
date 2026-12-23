@@ -38,10 +38,6 @@
           "text": "Show that you know first aid for and how to prevent injuries or illnesses that could occur while preparing meals and eating, including burns and scalds, cuts, choking, and allergic reactions.",
           "resources": [
             {
-              "title": "Treating Burns and Cuts (video)",
-              "url": "https://www.youtube.com/watch?v=tm0mRPy2VH4"
-            },
-            {
               "title": "Food Allergy with Anaphylaxis (video)",
               "url": "https://youtu.be/veHAMX6vukY"
             },
@@ -101,21 +97,7 @@
         {
           "req_id": "a",
           "path": "2.a",
-          "text": "Using the MyPlate food guide or the current USDA nutrition model, give five examples for EACH of the following food groups, the recommended number of daily servings, and the recommended serving size: (1) Fruits (2) Vegetables (3) Grains (4) Proteins (5) Dairy",
-          "resources": [
-            {
-              "title": "MyPlate Food Groups (website)",
-              "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
-            },
-            {
-              "title": "6 Campfire Cooking Mistakes to Avoid *Do This Instead* (video)",
-              "url": "https://youtu.be/mJvu1d-Y10I?si=tRd5StGLFOf7OlQX"
-            },
-            {
-              "title": "5 Mistakes EVERY New Camper Makes COOKING (video)",
-              "url": "https://youtu.be/qBdJOYEvA0A?si=s7XfLMxdfBIC59xv"
-            }
-          ]
+          "text": "Using the MyPlate food guide or the current USDA nutrition model, give five examples for EACH of the following food groups, the recommended number of daily servings, and the recommended serving size: (1) Fruits (2) Vegetables (3) Grains (4) Proteins (5) Dairy"
         },
         {
           "req_id": "b",
@@ -125,35 +107,13 @@
             {
               "title": "Tips for Limiting Sugar in Your Diet (video)",
               "url": "https://youtu.be/rvEVY6SCEUg?si=rzAoy8sQR3eLK4QI"
-            },
-            {
-              "title": "Treating Burns and Cuts (video)",
-              "url": "https://www.youtube.com/watch?v=tm0mRPy2VH4"
-            },
-            {
-              "title": "Food Allergy with Anaphylaxis (video)",
-              "url": "https://www.youtube.com/watch?v=veHAMX6vukY"
-            },
-            {
-              "title": "What to Do When an Adult is Choking (Responsive) (video)",
-              "url": "https://youtu.be/8R3RWC-xx1I?si=SzH8cXYSs0BrEKwR"
             }
           ]
         },
         {
           "req_id": "c",
           "path": "2.c",
-          "text": "Track your daily level of activity and your daily caloric need based on your activity for five days. Then, based on the MyPlate food guide, discuss with your counselor an appropriate meal plan for yourself for one day.",
-          "resources": [
-            {
-              "title": "MyPlate Food Plan (website)",
-              "url": "https://www.myplate.gov/myplate-plan"
-            },
-            {
-              "title": "Basic Food Safety: Avoiding Cross Contamination (video)",
-              "url": "https://youtu.be/yiNTqUU-h6w?si=vlMbmOnZnVFqYRTW"
-            }
-          ]
+          "text": "Track your daily level of activity and your daily caloric need based on your activity for five days. Then, based on the MyPlate food guide, discuss with your counselor an appropriate meal plan for yourself for one day."
         },
         {
           "req_id": "d",
@@ -163,14 +123,6 @@
             {
               "title": "Healthy Eating Tip Sheets (website)",
               "url": "https://www.myplate.gov/myplate-tip-sheets"
-            },
-            {
-              "title": "Food Allergy Awareness (video)",
-              "url": "https://youtu.be/ZCiPJoIajV4?si=2Oqv-3UIA2XCgJ8m"
-            },
-            {
-              "title": "What's a Food Allergy—and What's Not? (video)",
-              "url": "https://youtu.be/8GxhiuN_bY0?si=5mU948QM9RzjOBw4"
             }
           ]
         },
@@ -182,10 +134,6 @@
             {
               "title": "How to Read Food Labels (video)",
               "url": "https://youtu.be/76g2wabvA-w?si=gUuXZXKcrK7HY4vZ"
-            },
-            {
-              "title": "10 Rules for Reading a Food Label (video)",
-              "url": "https://youtu.be/R-o-83k8dP0?si=67Y3d8V1j407TPAn"
             }
           ]
         }
@@ -215,10 +163,6 @@
             {
               "title": "Dutch Oven Basics for Beginners (video)",
               "url": "https://youtu.be/9uP1mauAtuI?si=tD0sbJHF2nxcapP8"
-            },
-            {
-              "title": "MyPlate Food Groups (website)",
-              "url": "https://www.myplate.gov/eat-healthy/what-is-myplate"
             }
           ]
         },
@@ -230,10 +174,6 @@
             {
               "title": "Camp Stove vs Campfires (website)",
               "url": "https://hotashstove.com/blogs/news/camping-stoves-vs-campfires"
-            },
-            {
-              "title": "Tips for Limiting Sugar in Your Diet (video)",
-              "url": "https://youtu.be/rvEVY6SCEUg?si=rzAoy8sQR3eLK4QI"
             }
           ]
         },
@@ -245,10 +185,6 @@
             {
               "title": "Timing Your Meals (video)",
               "url": "https://youtu.be/ED4Cm-xz-_k?si=sk-7jnMuLwLqFJyp"
-            },
-            {
-              "title": "MyPlate Food Plan (website)",
-              "url": "https://www.myplate.gov/myplate-plan"
             }
           ]
         },
@@ -260,10 +196,6 @@
             {
               "title": "How Your Sense of Smell Helps You Savor Flavor (video)",
               "url": "https://youtu.be/3NFTa9kTVRU?si=GXdAHD3F6vfyveN8"
-            },
-            {
-              "title": "Healthy Eating Tip Sheets (website)",
-              "url": "https://www.myplate.gov/myplate-tip-sheets"
             }
           ]
         }
@@ -286,66 +218,22 @@
         {
           "req_id": "a",
           "path": "4.a",
-          "text": "Using the MyPlate food guide or the current USDA nutrition model, plan menus for three full days of meals (three breakfasts, three lunches, and three dinners) plus one dessert. Your menus should include enough to feed yourself and at least one adult, keeping in mind any special needs (such as food allergies) and how you keep your foods safe and free from cross-contamination. List the equipment and utensils needed to prepare and serve these meals.",
-          "resources": [
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            },
-            {
-              "title": "Types of Cooking Techniques, Cooking Methods (video)",
-              "url": "https://youtu.be/GE7FJU_9JsA?si=pahlJikaqGxsi8yK"
-            },
-            {
-              "title": "6 Tips to Master Foil Packet Cooking (video)",
-              "url": "https://youtu.be/HoZElsSBEPk?si=iBtzoe7NaEvwVTfa"
-            },
-            {
-              "title": "Dutch Oven Basics for Beginners (video)",
-              "url": "https://youtu.be/9uP1mauAtuI?si=tD0sbJHF2nxcapP8"
-            }
-          ]
+          "text": "Using the MyPlate food guide or the current USDA nutrition model, plan menus for three full days of meals (three breakfasts, three lunches, and three dinners) plus one dessert. Your menus should include enough to feed yourself and at least one adult, keeping in mind any special needs (such as food allergies) and how you keep your foods safe and free from cross-contamination. List the equipment and utensils needed to prepare and serve these meals."
         },
         {
           "req_id": "b",
           "path": "4.b",
-          "text": "Find recipes for each meal. Create a shopping list for your meals showing the amount of food needed to prepare for the number of people you will serve. Determine the cost for each meal.",
-          "resources": [
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            },
-            {
-              "title": "Camp Stove vs Campfires (website)",
-              "url": "https://hotashstove.com/blogs/news/camping-stoves-vs-campfires"
-            }
-          ]
+          "text": "Find recipes for each meal. Create a shopping list for your meals showing the amount of food needed to prepare for the number of people you will serve. Determine the cost for each meal."
         },
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Share and discuss your meal plan and shopping list with your counselor.",
-          "resources": [
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            },
-            {
-              "title": "Timing Your Meals (video)",
-              "url": "https://youtu.be/ED4Cm-xz-_k?si=sk-7jnMuLwLqFJyp"
-            }
-          ]
+          "text": "Share and discuss your meal plan and shopping list with your counselor."
         },
         {
           "req_id": "d",
           "path": "4.d",
-          "text": "Using at least five of the 10 cooking methods from requirement 3, prepare and serve yourself and at least one adult (parent, family member, guardian, or other responsible adult) one breakfast, one lunch, one dinner, and one dessert from the meals you planned.",
-          "resources": [
-            {
-              "title": "How Your Sense of Smell Helps You Savor Flavor (video)",
-              "url": "https://youtu.be/3NFTa9kTVRU?si=GXdAHD3F6vfyveN8"
-            }
-          ]
+          "text": "Using at least five of the 10 cooking methods from requirement 3, prepare and serve yourself and at least one adult (parent, family member, guardian, or other responsible adult) one breakfast, one lunch, one dinner, and one dessert from the meals you planned."
         },
         {
           "req_id": "e",
@@ -379,14 +267,6 @@
           "text": "Using the MyPlate food guide or the current USDA nutrition model, plan a menu that includes four meals, one snack, and one dessert for your patrol (or a similar size group of up to eight youth, including you) on a camping trip. These four meals must include two breakfasts, one lunch, and one dinner. Additionally, you must plan one snack and one dessert. Your menus should include enough food for each person, keeping in mind any special needs (such as food allergies) and how you keep your foods safe and free from cross-contamination. List the equipment and utensils needed to prepare and serve these meals.",
           "resources": [
             {
-              "title": "MyPlate Tools (website)",
-              "url": "https://www.myplate.gov/resources/tools"
-            },
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            },
-            {
               "title": "Meal Planner (XLS)",
               "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Cooking/Blank_Menu_Template.xlsx"
             }
@@ -395,28 +275,12 @@
         {
           "req_id": "b",
           "path": "5.b",
-          "text": "Find or create recipes for the four meals, the snack, and the dessert you have planned. Adjust menu items in the recipes for the number to be served. Create a shopping list and budget to determine the per-person cost.",
-          "resources": [
-            {
-              "title": "MyPlate Tools (website)",
-              "url": "https://www.myplate.gov/resources/tools"
-            },
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            }
-          ]
+          "text": "Find or create recipes for the four meals, the snack, and the dessert you have planned. Adjust menu items in the recipes for the number to be served. Create a shopping list and budget to determine the per-person cost."
         },
         {
           "req_id": "c",
           "path": "5.c",
-          "text": "Share and discuss your menu plans and shopping list with your counselor.",
-          "resources": [
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            }
-          ]
+          "text": "Share and discuss your menu plans and shopping list with your counselor."
         },
         {
           "req_id": "d",
@@ -444,13 +308,7 @@
         {
           "req_id": "e",
           "path": "5.e",
-          "text": "In the outdoors, using your menu plans and recipes for this requirement, prepare one snack and one dessert. Serve both of these to your patrol or a group of youth.",
-          "resources": [
-            {
-              "title": "Timing Your Meals (video)",
-              "url": "https://youtu.be/ED4Cm-xz-_k?si=sk-7jnMuLwLqFJyp"
-            }
-          ]
+          "text": "In the outdoors, using your menu plans and recipes for this requirement, prepare one snack and one dessert. Serve both of these to your patrol or a group of youth."
         },
         {
           "req_id": "f",
@@ -486,13 +344,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "The Five Tastes (video)",
-          "url": "https://youtu.be/MZn2PMUWO-Y?si=DlM3rdYtgJGpJ5hB"
-        }
-      ]
+      }
     },
     {
       "req_id": "6",
@@ -505,14 +357,6 @@
           "text": "Using the MyPlate food guide or the current USDA nutrition model, plan a day of meals for trail hiking or backpacking that includes one breakfast, one lunch, one dinner, and one snack. These meals must consider weight, not require refrigeration and are to be consumed by three to five people (including you). List the equipment and utensils needed to prepare and serve these meals.",
           "resources": [
             {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
-            },
-            {
-              "title": "MyPlate Tools (website)",
-              "url": "https://www.myplate.gov/resources/tools"
-            },
-            {
               "title": "Repackaging Food for Backpacking (video)",
               "url": "https://youtu.be/r7hQE1zp0uk"
             }
@@ -521,13 +365,7 @@
         {
           "req_id": "b",
           "path": "6.b",
-          "text": "Create a shopping list for your meals, showing the amount of food needed to prepare and serve each meal, and the cost for each meal.",
-          "resources": [
-            {
-              "title": "MyPlate Tools (website)",
-              "url": "https://www.myplate.gov/resources/tools"
-            }
-          ]
+          "text": "Create a shopping list for your meals, showing the amount of food needed to prepare and serve each meal, and the cost for each meal."
         },
         {
           "req_id": "c",
@@ -548,18 +386,6 @@
             {
               "title": "Lighting a Liquid Fuel Stove (video)",
               "url": "https://youtu.be/2XRqdVIqimY?si=ZyyBNl0sWqmn5gKI"
-            },
-            {
-              "title": "How to Use a Propane Stove (video)",
-              "url": "https://youtu.be/6il0aDjwSGI?si=IMrR6Ycu03lWzTtU"
-            },
-            {
-              "title": "6 Tips to Master Foil Packet Cooking (video)",
-              "url": "https://youtu.be/HoZElsSBEPk?si=iBtzoe7NaEvwVTfa"
-            },
-            {
-              "title": "Dutch Oven Basics for Beginners (video)",
-              "url": "https://youtu.be/9uP1mauAtuI?si=tD0sbJHF2nxcapP8"
             }
           ]
         },
@@ -605,10 +431,6 @@
             {
               "title": "How to Become a Chocolatier (video)",
               "url": "https://youtu.be/wIfmCuKRIk8?si=DlJe74iFtNVcdWxk"
-            },
-            {
-              "title": "MyPlate Kitchen (website)",
-              "url": "https://www.myplate.gov/myplate-kitchen"
             }
           ]
         },

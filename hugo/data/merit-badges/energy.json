@@ -162,10 +162,6 @@
           "url": "https://youtu.be/YolBP0-vkBU"
         },
         {
-          "title": "Do-It-Yourself Home Energy Assessments (website)",
-          "url": "https://www.energy.gov/energysaver/do-it-yourself-home-energy-assessments"
-        },
-        {
           "title": "Do It Yourself Home Energy Audit Form (PDF)",
           "url": "https://www.seattle.gov/Documents/Departments/OSE/GreenHomeGuide-FYIenergyaudit.pdf"
         }
@@ -257,8 +253,8 @@
           "text": "The energy resources that supply the United States with most of its energy",
           "resources": [
             {
-              "title": "U.S. Energy Consumption by Source and Sector, 2024 (website)",
-              "url": "https://www.eia.gov/totalenergy/data/monthly/pdf/flow/total_energy_spaghettichart_2024.pdf"
+              "title": "U.S. Energy Consumption by Source and Sector (website)",
+              "url": "https://www.eia.gov/energyexplained/us-energy-facts/"
             },
             {
               "title": "Everything You Need to Know About the Energy Flowcharts (video)",
@@ -267,10 +263,6 @@
             {
               "title": "Monthly Energy Review (website)",
               "url": "https://www.eia.gov/totalenergy/data/monthly/"
-            },
-            {
-              "title": "U.S. Energy Consumption by Source and Sector (website)",
-              "url": "https://www.eia.gov/energyexplained/us-energy-facts/"
             }
           ]
         },

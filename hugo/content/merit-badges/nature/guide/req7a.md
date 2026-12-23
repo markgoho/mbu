@@ -51,14 +51,6 @@ Also look at the day-to-day work. Does the person spend time outdoors? In labs? 
     title="10+ Outdoor & Nature Job Ideas With NO Degree! (video)"
     url="https://youtu.be/Q-3KseGxoOw?si=qn8G2GE_wnzwTI6B" >}}
 
-{{< drg/video
-    title="Ecological Succession (video)"
-    url="https://www.youtube.com/watch?v=IrIvMt6HWlA" >}}
-
-{{< drg/video
-    title="Ecological Succession: Change Is Good (video)"
-    url="https://www.youtube.com/watch?v=jZKIHe2LDP8" >}}
-
 ### Turn information into a judgment
 
 The requirement does not stop at research. You also need to discuss whether you might be interested in the field. That means comparing the real demands of the job with your own strengths.

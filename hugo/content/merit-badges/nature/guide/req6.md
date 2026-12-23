@@ -71,19 +71,6 @@ If disturbance stops, shrubs may thicken, trees may spread, shade may increase, 
 Pick one site you can describe clearly rather than trying to sound dramatic. A school meadow, pond edge, old field, or neighborhood woodlot can all work if you observe it carefully.
 {{< /drg/tip >}}
 
-{{< drg/video
-    title="The Outdoor Code Explained (video)"
-    url="https://www.youtube.com/watch?v=XoOSgw6sOPA" >}}
-
-{{< drg/video
-    title="What is Leave No Trace? (video)"
-    url="https://www.youtube.com/watch?v=Rpq01rO9ZR0" >}}
-
-{{< drg/external-link
-    title="Leave No Trace Basics (video)"
-    url="https://vimeo.com/1115216743/63b20c0b33?share=copy"
-    description="A reminder to read changing landscapes without damaging the habitats you are trying to understand." >}}
-
 Succession helps you see nature as a moving story, not a frozen picture. The final badge requirement asks how this knowledge could shape your future through a career or hobby.
 
 {{< drg/next-page

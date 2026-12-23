@@ -54,11 +54,7 @@ This official trestle video helps you visualize how the support frame is assembl
     title="Making a Trestle (video)"
     url="https://youtu.be/YATmim1eIrQ?si=XFpV4wfQRaEE5l_6" >}}
 
-The anchoring video connects directly to this requirement because a strong trestle and a strong anchor system must work together.
-
-{{< drg/video
-    title="Anchoring Pioneering Projects (video)"
-    url="https://youtu.be/_z-GzDAjVZM?si=qyEvV1jFW0nCHHT8" >}}
+A strong trestle and a strong anchor system must work together. You can watch the anchoring video again on the [Req 7](/merit-badges/pioneering/guide/req7/) page.
 
 {{< drg/image src="images/trestle-lashings-and-loads.avif" alt="A trestle with two legs, a crosspiece near the top, a crosspiece near the bottom and an X brace between them. The crosspieces are on the front of the legs. The braces are on the back, except for one end that is on the front. Square lashings join each pole to the legs. A diagonal lashing joins the two braces where they cross. Arrows show the load going down the legs and a sideways push" caption="The load goes down the legs. The X brace stops a sideways push from folding the frame." >}}
 

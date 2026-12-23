@@ -58,20 +58,6 @@ These different strategies shape where the animals can live. Amphibians are ofte
 
 That is one reason amphibians are often more vulnerable when wetlands disappear or drought hits at the wrong time.
 
-{{< drg/external-link
-    title="Ecological Roles of Reptiles and Amphibians (website with videos)"
-    url="https://www.online-field-guide.com/ecological-roles-of-reptiles-and-amphibians/"
-    description="Use this overview to connect life cycles with habitat needs and conservation challenges." >}}
-
-{{< drg/video
-    title="Dying for Protection: Amphibians and Reptiles (video)"
-    url="https://youtu.be/dQpHqkAvNnc?si=2E6kp1GO8McIHRsI" >}}
-
-{{< drg/external-link
-    title="Search for Endangered Species in Your Area | U.S. Fish & Wildlife Service (website)"
-    url="https://ecos.fws.gov/ecp0/reports/ad-hoc-species-report?kingdom=V&kingdom=I&status=E&status=T&status=EmE&status=EmT&status=EXPE&status=EXPN&status=SAE&status=SAT&mapstatus=3&fcrithab=on&fstatus=on&fspecrule=on&finvpop=on&fgroup=on&header=Listed+Animals"
-    description="Find protected species and consider how breeding strategy and habitat needs can affect survival." >}}
-
 ## A Simple Way to Explain It to Your Counselor
 
 You can summarize the comparison like this: amphibians usually need water more directly for reproduction and often change form as they grow, while reptiles are usually better adapted for reproduction on land and hatch or are born looking like small adults.
@@ -79,10 +65,6 @@ You can summarize the comparison like this: amphibians usually need water more d
 {{< drg/tip >}}
 When you discuss this requirement, use one real example of each. Saying “a frog lays jelly-like eggs in water and produces tadpoles, while a turtle lays shelled eggs on land and hatchlings look like tiny turtles” makes your comparison much stronger.
 {{< /drg/tip >}}
-
-{{< drg/video
-    title="Feeding Our Amphibians (video)"
-    url="https://www.youtube.com/watch?v=baY4dzLSWlY" >}}
 
 {{< drg/next-page
     text="You can now compare the two groups by eggs, habitat needs, and what the young look like."

@@ -159,10 +159,6 @@
           "text": "Show a control description sheet and explain the information provided.",
           "resources": [
             {
-              "title": "Key Terms (website)",
-              "url": "https://orienteering-sport.com/control-descriptions"
-            },
-            {
               "title": "Control Descriptions (website)",
               "url": "https://backwoodsok.org/control-descriptions-and-map-symbols-explained"
             }
@@ -234,13 +230,7 @@
     {
       "req_id": "9",
       "path": "9",
-      "text": "Act as an official during an orienteering event. This may be during the running of the course you set up for requirement 8.",
-      "resources": [
-        {
-          "title": "How to Setup a Compass Course (video)",
-          "url": "https://youtu.be/IfSaBKaau4k?si=e-jJhIclbeNvXswp"
-        }
-      ]
+      "text": "Act as an official during an orienteering event. This may be during the running of the course you set up for requirement 8."
     },
     {
       "req_id": "10",

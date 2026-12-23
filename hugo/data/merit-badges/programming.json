@@ -19,14 +19,6 @@
           "text": "View the Personal Safety Awareness \"Digital Safety\" video (with your parent or guardian's permission).",
           "resources": [
             {
-              "title": "Personal Safety Awareness \"Digital Safety\" video",
-              "url": "https://www.scouting.org/training/youth-protection/scouts-bsa/"
-            },
-            {
-              "title": "Scouting America Social Media Guidelines (website)",
-              "url": "https://scoutingwire.org/social-media-guidelines/"
-            },
-            {
               "title": "Scouting Digital Safety Video (video)",
               "url": "https://filestore.scouting.org/filestore/YPSAT/YT%20Mod1%20Final%20Master%20Small.mp4"
             }
@@ -62,8 +54,8 @@
       "text": "History. Discuss with your counselor the history of programming and the evolution of programming languages, including at least three milestones related to the advancement or development of programming over time.",
       "resources": [
         {
-          "title": "5 Minute Video of Programming Language History (video)",
-          "url": "https://youtu.be/K5yv7dY17EA?si=yYdqNCZwa0w0SzJs"
+          "title": "5 Minutes of Programming Language History (video)",
+          "url": "https://youtu.be/K5yv7dY17EA"
         },
         {
           "title": "Example With Code Examples and Pictures (PDF)",
@@ -76,10 +68,6 @@
         {
           "title": "Computer History Museum Timeline With Pictures (website)",
           "url": "https://www.computerhistory.org/timeline/software-languages/"
-        },
-        {
-          "title": "5 Minutes of Programming Language History (video)",
-          "url": "https://youtu.be/K5yv7dY17EA"
         },
         {
           "title": "History Handout (PDF)",

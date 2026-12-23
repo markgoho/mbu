@@ -55,10 +55,6 @@ These two official videos give you both the specific West Country method and a u
     title="How to Tie a Sailmaker's Whipping (video)"
     url="https://youtu.be/bzTduzweDdE?si=UByC4CSpmRy9G3FI" >}}
 
-{{< drg/video
-    title="Safe Pioneering (video)"
-    url="https://youtu.be/hWDLLkUPFCI?si=8JSQve7lVV65fKp9" >}}
-
 ## Requirement 2b
 
 {{< drg/requirement number="2b" />}}
@@ -103,11 +99,6 @@ The rolling hitch is useful when you want to grip another rope or a spar and res
 A clove hitch is fast, but it is not magical. Under the wrong load or on a slick surface, it can slip. In pioneering, the knot works because it is matched to the right job and backed up by good lashing technique.
 {{< /drg/did-you-know >}}
 
-{{< drg/external-link
-    title="Pioneering Safety Checklist (PDF)"
-    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Pioneering/Pioneering_Safety_Checklist.pdf"
-    description="Review the checklist before practicing knots under tension so your work area stays organized and safe." >}}
-
 {{< drg/video
     title="How to Tie a Rope Tackle (video)"
     url="https://youtu.be/fZC2iXF0V3g?si=Nl9Z-88jPw1wTzlq" >}}
@@ -133,15 +124,6 @@ A clove hitch is fast, but it is not magical. Under the wrong load or on a slick
     url="https://youtu.be/O0vGxZ5KQ-s?si=Jim_m6GbDLg30g1l" >}}
 
 The sunburn and rope-burn resources from [Req 1](/merit-badges/pioneering/guide/req1/) still matter here because this is the stage where Scouts often handle rope repeatedly and work in the open.
-
-{{< drg/video
-    title="Sunburn (video)"
-    url="https://www.youtube.com/watch?v=DCNUwuNTtGg" >}}
-
-{{< drg/external-link
-    title="First Aid for Rope Burns (website)"
-    url="https://www.firstaidforfree.com/first-aid-for-rope-burn/"
-    description="Keep this handy if your practice session involves repeated tensioning and rough rope handling." >}}
 
 ## Requirement 2c
 

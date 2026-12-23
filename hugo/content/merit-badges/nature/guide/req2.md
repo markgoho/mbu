@@ -49,16 +49,6 @@ That idea leads straight into food chains in Req 3. If pollinators disappear, se
     url="https://nature-mentor.com/how-do-animals-help-plants/"
     description="Examples of pollination, seed dispersal, and other plant-animal partnerships you can use in your explanation." >}}
 
-{{< drg/external-link
-    title="Why Animals Need Plants (video)"
-    url="https://www.pbs.org/video/why-animals-need-plants-y469zr"
-    description="A quick review of the back-and-forth relationship between plants and animals in ecosystems." >}}
-
-{{< drg/external-link
-    title="11 Plants That Use Animals to Do Their Dirty Work (website)"
-    url="https://completegardening.com/11-plants-that-use-animals-to-do-their-dirty-work/"
-    description="Shows how some plants rely on animals in surprising ways, especially for reproduction and seed movement." >}}
-
 {{< drg/be-prepared title="Choosing a protected animal to discuss" >}}
 - **Start local.** Check your state wildlife agency or conservation department.
 - **Find its habitat.** Forest, stream, grassland, wetland, coast, or desert?

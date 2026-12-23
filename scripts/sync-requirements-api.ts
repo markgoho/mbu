@@ -556,7 +556,7 @@ function normalizeApiRequirementRow({
   return {
     id: requirementRow["id"],
     text: normalizedText,
-    ...(resources.length > 0 && { resources }),
+    ...(resources.length > 0 && { resources: cleanResources(resources) }),
     ...(listNumber !== "" && { listNumber }),
     ...(requirementNumber !== "" && { requirementNumber }),
     sortOrder: parseSortOrder({ value: requirementRow["sortOrder"] }),
@@ -994,14 +994,6 @@ function alignWithExistingRequirements({
       }
     }
 
-    const mergedResources = mergeResources({
-      existingResources: existingRequirement?.["resources"],
-      nextResources: alignedRequirement["resources"],
-    });
-    if (mergedResources !== undefined) {
-      alignedRequirement["resources"] = mergedResources;
-    }
-
     if (alignedRequirement["subrequirements"] !== undefined) {
       alignedRequirement["subrequirements"] = alignWithExistingRequirements({
         requirements: alignedRequirement["subrequirements"],
@@ -1011,37 +1003,6 @@ function alignWithExistingRequirements({
 
     return alignedRequirement;
   });
-}
-
-function mergeResourceBaselineIntoRequirements({
-  requirements,
-  resourceBaseline,
-}: {
-  requirements: Requirement[];
-  resourceBaseline?: Requirement[];
-}): void {
-  if (resourceBaseline === undefined) {
-    return;
-  }
-
-  for (const [siblingIndex, requirement] of requirements.entries()) {
-    const baselineRequirement = resourceBaseline[siblingIndex];
-    const mergedResources = mergeResources({
-      existingResources: baselineRequirement?.["resources"],
-      nextResources: requirement["resources"],
-    });
-
-    if (mergedResources !== undefined) {
-      requirement["resources"] = mergedResources;
-    }
-
-    if (requirement["subrequirements"] !== undefined) {
-      mergeResourceBaselineIntoRequirements({
-        requirements: requirement["subrequirements"],
-        resourceBaseline: baselineRequirement?.["subrequirements"],
-      });
-    }
-  }
 }
 
 function rebuildPaths({
@@ -1180,20 +1141,6 @@ function getAlignmentBaseline({
   }
 
   return existingBadgeData?.["requirements"];
-}
-
-function getResourceBaseline({
-  existingBadgeData,
-  committedBadgeData,
-}: {
-  existingBadgeData?: BadgeData;
-  committedBadgeData?: BadgeData;
-}): Requirement[] | undefined {
-  if (existingBadgeData?.["requirements"] !== undefined) {
-    return existingBadgeData["requirements"];
-  }
-
-  return committedBadgeData?.["requirements"];
 }
 
 function getLastUpdatedBaseline({
@@ -1339,7 +1286,7 @@ async function main(): Promise<void> {
   });
   console.log(`   Built ${builtRequirements.length} top-level requirements`);
 
-  console.log("\n🔗 Step 5: Preserving committed paths and resources...\n");
+  console.log("\n🔗 Step 5: Preserving committed paths...\n");
   const alignedRequirements = alignWithExistingRequirements({
     requirements: builtRequirements,
     existingRequirements: getAlignmentBaseline({
@@ -1350,13 +1297,6 @@ async function main(): Promise<void> {
   const requirements = rebuildPaths({
     requirements: alignedRequirements,
     parentPath: "",
-  });
-  mergeResourceBaselineIntoRequirements({
-    requirements,
-    resourceBaseline: getResourceBaseline({
-      existingBadgeData,
-      committedBadgeData,
-    }),
   });
   correctTyposInRequirements({ requirements });
   applyRequirementOverrides({

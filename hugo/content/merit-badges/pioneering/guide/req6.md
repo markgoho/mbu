@@ -49,20 +49,6 @@ This official video is the best starting point because it shows the overall proc
     title="Making a Rope from Twine (video)"
     url="https://youtu.be/1yb5fqq4dxU?si=Zkl9MOFSFyIRwdwD" >}}
 
-These splice videos also help because they show how rope structure matters after the rope is made.
-
-{{< drg/video
-    title="How to Create a Back Splice (video)"
-    url="https://youtu.be/s65PbgZZSgE?si=OkKgfp8pSZRqQ3ts" >}}
-
-{{< drg/video
-    title="How to Create an Eye Splice (video)"
-    url="https://youtu.be/ZHffzAX3-tk?si=mIKK34hC692CWIrc" >}}
-
-{{< drg/video
-    title="How to Create a Short Splice (video)"
-    url="https://youtu.be/8HZbsRtxgw0?si=gQq1qdxcJrRcY2lQ" >}}
-
 In [Req 7](/merit-badges/pioneering/guide/req7/), you will apply the same mechanical thinking to anchors, where small setup choices make a huge difference in safety.
 
 {{< drg/next-page

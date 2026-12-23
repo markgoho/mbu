@@ -114,14 +114,6 @@
       "text": "Demonstrate the proper use of two different types of fishing equipment.",
       "resources": [
         {
-          "title": "Types of Fishing Reels and How to Use Them for Beginners - Spinning vs. Spincast vs. Baitcasting (video)",
-          "url": "https://youtu.be/C7CWIywYmxk?si=RaRV3MXTIuB5dEf0"
-        },
-        {
-          "title": "Cane Pole Fishing (video)",
-          "url": "https://youtu.be/E49ZEmiLEPo?si=nEQKsinBVH62ArCc"
-        },
-        {
           "title": "How to Cast and Use a Spincast Push Button Rod and Reel - Fishing Reels for Beginners (video)",
           "url": "https://youtu.be/cHxF6aZSrIw"
         },
@@ -140,18 +132,6 @@
       "path": "4",
       "text": "Demonstrate how to tie the following knots: improved clinch knot, Palomar knot, uni knot, uni to uni knot, and arbor knot. Explain how and when each knot is used.",
       "resources": [
-        {
-          "title": "How to Cast and Use a Spincast Push Button Rod and Reel - Fishing Reels for Beginners (video)",
-          "url": "https://youtu.be/cHxF6aZSrIw"
-        },
-        {
-          "title": "Fishing 101 Made Easy with Simple Spinning Reel Casting (video)",
-          "url": "https://youtu.be/mZSIvpKVA4c"
-        },
-        {
-          "title": "How to Use a Baitcaster For Beginners! (video)",
-          "url": "https://youtu.be/n6XApOOpfA8"
-        },
         {
           "title": "Improved Clinch Knot (website)",
           "url": "https://www.animatedknots.com/improved-clinch-knot"
@@ -184,30 +164,6 @@
       "text": "Name and identify five basic artificial lures and five natural baits and explain how to fish with them. Explain why baitfish are not to be released.",
       "resources": [
         {
-          "title": "Improved Clinch Knot (website)",
-          "url": "https://www.animatedknots.com/improved-clinch-knot"
-        },
-        {
-          "title": "Palomar Knot (website)",
-          "url": "https://www.animatedknots.com/palomar-knot"
-        },
-        {
-          "title": "Uni Knot (website)",
-          "url": "https://www.animatedknots.com/uni-knot"
-        },
-        {
-          "title": "Uni-to-Uni / Double Uni Knot (website)",
-          "url": "https://www.wired2fish.com/fishing-knots/how-to-tie-a-double-uni-knot?"
-        },
-        {
-          "title": "Arbor Knot (website)",
-          "url": "https://www.animatedknots.com/arbor-knot"
-        },
-        {
-          "title": "Animated Knots (website)",
-          "url": "https://www.animatedknots.com/"
-        },
-        {
           "title": "Most Common Types of Fishing Lures (website)",
           "url": "https://fishingbooker.com/blog/most-common-types-of-fishing-lures-all-you-need-to-know/"
         },
@@ -218,10 +174,6 @@
         {
           "title": "What Are the Different Types Of Fishing Lures? (website)",
           "url": "https://sportfishingbuddy.com/fishing-lure-types-chart/"
-        },
-        {
-          "title": "Why Shouldn't Bait Fish Be Released Back Into the Water? (website)",
-          "url": "https://farmerandthefishnyc.com/why-are-bait-fish-not-to-be-released/"
         },
         {
           "title": "Motivations and Risks of Illegal Baitfish Release (video)",
@@ -267,29 +219,7 @@
       ],
       "subrequirement_mode": {
         "type": "all"
-      },
-      "resources": [
-        {
-          "title": "Most Common Types of Fishing Lures (website)",
-          "url": "https://fishingbooker.com/blog/most-common-types-of-fishing-lures-all-you-need-to-know/"
-        },
-        {
-          "title": "Fishing Lures for Beginners (video)",
-          "url": "https://youtu.be/SamrdgVjpQk?si=ePU9bupYp0gi6Jvp"
-        },
-        {
-          "title": "What Are the Different Types Of Fishing Lures? (website)",
-          "url": "https://sportfishingbuddy.com/fishing-lure-types-chart/"
-        },
-        {
-          "title": "Why Shouldn't Bait Fish Be Released Back Into the Water? (website)",
-          "url": "https://farmerandthefishnyc.com/why-are-bait-fish-not-to-be-released/"
-        },
-        {
-          "title": "Motivations and Risks of Illegal Baitfish Release (video)",
-          "url": "https://www.youtube.com/watch?v=nmOdusje6tY"
-        }
-      ]
+      }
     },
     {
       "req_id": "7",
@@ -308,10 +238,6 @@
       "text": "Explain what good outdoor sportsmanlike behavior is and how it relates to anglers. Tell how the Leave No Trace Seven Principles and the Outdoor Code relate to a fishing sports enthusiast, including the aspects of littering, trespassing, courteous behavior, and obeying fishing regulations.",
       "resources": [
         {
-          "title": "Fishing Licenses, Rules, Regulations (website)",
-          "url": "https://fishpiers.com/fishing-license-requirements-by-state-all-50-states/"
-        },
-        {
           "title": "Understanding Basic Fishing Rules and Etiquette (video)",
           "url": "https://youtu.be/54ImytCqbzI?si=hueVbET92MOl-dIg"
         }
@@ -322,10 +248,6 @@
       "path": "9",
       "text": "Catch one fish and identify it.",
       "resources": [
-        {
-          "title": "Understanding Basic Fishing Rules and Etiquette (video)",
-          "url": "https://youtu.be/54ImytCqbzI?si=hueVbET92MOl-dIg"
-        },
         {
           "title": "Fish Identification Apps (app)",
           "url": "https://freeappsforme.com/fish-identification-apps/"
@@ -346,28 +268,12 @@
       "text": "If regulations and health concerns permit, clean and cook a fish you have caught. If you are unable to catch a fish for eating, acquire a fish, clean the fish you acquired, and cook the fish you acquired. Note: It is not required that you eat the fish.",
       "resources": [
         {
-          "title": "Fish Identification Apps (website)",
-          "url": "https://freeappsforme.com/fish-identification-apps/"
-        },
-        {
-          "title": "FishBase Identification (website)",
-          "url": "https://www.fishbase.us/"
-        },
-        {
-          "title": "How to Identify Common Freshwater Fish (video)",
-          "url": "https://youtu.be/mZ4M-AP6-iQ"
-        },
-        {
           "title": "How To Clean and Care for Your Catch (video)",
           "url": "https://youtu.be/uBDYqh8p2fU"
         },
         {
           "title": "How To Fillet a Fish (video)",
           "url": "https://www.youtube.com/shorts/hca5xiZbulY"
-        },
-        {
-          "title": "How to Clean a Fish Before Cooking (short video)",
-          "url": "https://www.youtube.com/shorts/u19fJ10kAVo?feature=share"
         },
         {
           "title": "How To Cook a Fish (video)",

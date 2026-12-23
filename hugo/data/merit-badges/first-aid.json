@@ -165,17 +165,7 @@
             {
               "req_id": "1",
               "path": "2.b.1",
-              "text": "Assemble a personal first-aid kit for hiking and backpacking. Demonstrate the proper use of each item in your first-aid kit to your counselor.",
-              "resources": [
-                {
-                  "title": "Personal, Family, and Troop First Aid Kit Checklist (PDF)",
-                  "url": "https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/First%20Aid/Personal%20Family%20Troop%20First%20Aid%20Kit%20Checklist.pdf"
-                },
-                {
-                  "title": "First Aid KIt Checklists (website)",
-                  "url": "https://scoutlife.org/video-audio/4937/first-aid-kit-buying-guide/"
-                }
-              ]
+              "text": "Assemble a personal first-aid kit for hiking and backpacking. Demonstrate the proper use of each item in your first-aid kit to your counselor."
             },
             {
               "req_id": "2",
@@ -1177,10 +1167,6 @@
               "url": "https://www.scouting.org/health-and-safety/safety-moments/winter-activity/"
             },
             {
-              "title": "Frostbite and Hypothermia (website)",
-              "url": "https://health.mo.gov/living/healthcondiseases/hypothermia/index.php"
-            },
-            {
               "title": "How To Recognize and Avoid Hypothermia (video)",
               "url": "https://youtu.be/aDAqWLpHXXU"
             }
@@ -1208,14 +1194,6 @@
             {
               "title": "Overcoming Social Anxiety (video)",
               "url": "https://youtu.be/BmX6GXDvlLM"
-            },
-            {
-              "title": "Power of Self-Confidence (video)",
-              "url": "https://www.youtube.com/watch?v=gTd6Lq1M9Tc"
-            },
-            {
-              "title": "Getting Ready for Tryouts (video)",
-              "url": "https://youtu.be/a_dVK2EEWKE"
             },
             {
               "title": "Getting Ready for Tryouts (video)",

@@ -46,10 +46,6 @@
           "text": "Describe the main steps in making raw fiber into yarn, and yarn into fabric.",
           "resources": [
             {
-              "title": "From Cotton to Yarn (video)",
-              "url": "https://youtu.be/vFaNiTlHeCY"
-            },
-            {
               "title": "Weaving Process (video)",
               "url": "https://youtu.be/NIt9SGk55b4"
             },
@@ -141,16 +137,12 @@
           "text": "Waterproof a fabric.",
           "resources": [
             {
-              "title": "A Simple DIY Way to Waterproof Anything (video)",
-              "url": "https://youtu.be/y83uXupu5tY"
+              "title": "How to Waterproof a Tent (video)",
+              "url": "https://youtu.be/XiLeIv7y0KE"
             },
             {
               "title": "DIY Seam Seal (video)",
               "url": "https://youtu.be/UlHfbltn6hI"
-            },
-            {
-              "title": "How to Waterproof a Tent (video)",
-              "url": "https://youtu.be/XiLeIv7y0KE"
             }
           ]
         },
@@ -199,18 +191,6 @@
       "text": "Explain to your counselor, either verbally or in a written report, five career possibilities in the textile industry. Tell your counselor about two positions that interest you the most and the education, cost of training, and specific duties those positions require.",
       "resources": [
         {
-          "title": "Careers in the Fashion & Textiles Industry (video)",
-          "url": "https://youtu.be/uumtJp43Kfg?si=lOoILqksN5TWYQjK"
-        },
-        {
-          "title": "Want To Work in the Textiles Industry? (video)",
-          "url": "https://youtu.be/Z-WValUr6z8"
-        },
-        {
-          "title": "Textile Engineering Careers (video)",
-          "url": "https://www.youtube.com/shorts/rClr3NSF-CM?feature=share"
-        },
-        {
           "title": "Day in the Life of a Textile Engineer (video)",
           "url": "https://youtu.be/Ify9Fo2IhB4"
         },
@@ -221,6 +201,10 @@
         {
           "title": "Textile Engineering Careers (video)",
           "url": "https://www.youtube.com/shorts/rClr3NSF-CM"
+        },
+        {
+          "title": "Want To Work in the Textiles Industry? (video)",
+          "url": "https://youtu.be/Z-WValUr6z8"
         }
       ]
     }

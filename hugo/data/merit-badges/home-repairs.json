@@ -22,14 +22,6 @@
           "text": "Explain to your counselor the most likely hazards you may encounter while working on home repairs and what you should do to anticipate, mitigate, prevent, and respond to these hazards. Describe the appropriate safety gear and clothing that should be used when working on home repairs.",
           "resources": [
             {
-              "title": "Avoid These 9 Worst DIY Injuries/Accidents From Common Tools! (video)",
-              "url": "https://youtu.be/AjlWEb-xbhk?si=771ghgOjwxKPkH4K"
-            },
-            {
-              "title": "DIY Home Maintenance | Ladder Safety (video)",
-              "url": "https://youtu.be/JL0hj-VAeBg?si=k6vPGJ6xmjspfCrr"
-            },
-            {
               "title": "What Is PPE and Why Is It Important (website w/ video)",
               "url": "https://www.homedepot.com/c/ab/what-is-ppe-and-why-is-it-important"
             },
@@ -66,10 +58,6 @@
           "text": "Maintain or recondition a yard tool and show that you know how to clean up and properly store this equipment.",
           "resources": [
             {
-              "title": "How to Clean & Sharpen Your Garden Tools (video)",
-              "url": "https://www.youtube.com/watch?v=YzpKDkIOkJM"
-            },
-            {
               "title": "How To Remove Rust From Tools (video)",
               "url": "https://youtu.be/6EMseAAMpRY"
             }
@@ -81,10 +69,6 @@
           "text": "Weatherstrip a window or door.",
           "resources": [
             {
-              "title": "How to Install Weatherstripping (video)",
-              "url": "https://www.youtube.com/watch?v=E3JK2zMR53c"
-            },
-            {
               "title": "Front Door Weather Stripping (video)",
               "url": "https://youtu.be/OWjBi-QF10w"
             }
@@ -95,10 +79,6 @@
           "path": "2.c",
           "text": "Caulk cracks or joints open to the weather.",
           "resources": [
-            {
-              "title": "The Secrets to Great Exterior Caulking (Windows, Doors, Trims)! (video)",
-              "url": "https://www.youtube.com/watch?v=lS0wiWLFzMw"
-            },
             {
               "title": "What Most People Forget to Caulk Before Painting Their House (video)",
               "url": "https://www.stesso.com/watch/what-most-people-forget-to-caulk-before-painting-their-house-v40873806"
@@ -115,14 +95,6 @@
           "text": "Repair a break in a concrete or asphalt surface.",
           "resources": [
             {
-              "title": "How to Fill Asphalt Gaps and Cracks (video)",
-              "url": "https://youtu.be/aI3ayjrVJl0?si=UictxFsIutZfuokV"
-            },
-            {
-              "title": "Repairing a Neglected Driveway Crack (video)",
-              "url": "https://youtu.be/xk2lT9D_0wY?si=iclrw2XUIzZ0b5Di"
-            },
-            {
               "title": "How To Fix Cracks in Concrete (website w/ video)",
               "url": "https://www.homedepot.com/c/ah/how-to-fix-cracks-in-concrete/9ba683603be9fa5395fab90147c3431e"
             }
@@ -133,10 +105,6 @@
           "path": "2.e",
           "text": "Repair or replace the screen in a window or door.",
           "resources": [
-            {
-              "title": "How to Repair a Window Screen (video)",
-              "url": "https://youtu.be/t7emMleueHg"
-            },
             {
               "title": "How to Replace a Screen in a Frame (website)",
               "url": "https://www.homedepot.com/c/ah/how-to-replace-a-screen-in-a-wooden-frame/9ba683603be9fa5395fab90130d654a"
@@ -175,10 +143,6 @@
           "text": "Install or build equipment for storing tools.",
           "resources": [
             {
-              "title": "80 Tool Storarge Ideas (video)",
-              "url": "https://www.youtube.com/watch?v=txhES7lKfCI"
-            },
-            {
               "title": "Easy Scrap Wood Yard Tool Organizer (video)",
               "url": "https://www.youtube.com/shorts/L0CgzmPzOeI"
             },
@@ -191,23 +155,13 @@
         {
           "req_id": "b",
           "path": "3.b",
-          "text": "Build a workbench.",
-          "resources": [
-            {
-              "title": "DIY Simple Workbench (video)",
-              "url": "https://www.youtube.com/watch?v=TRp4FaT24BA"
-            }
-          ]
+          "text": "Build a workbench."
         },
         {
           "req_id": "c",
           "path": "3.c",
           "text": "Repair a piece of furniture.",
           "resources": [
-            {
-              "title": "Sofa Leg Frame Repair (video)",
-              "url": "https://www.youtube.com/watch?v=X_3jmub6U0g"
-            },
             {
               "title": "Fix Split Furniture with Wood Glue (video)",
               "url": "https://youtu.be/66rQe_aB1v0"
@@ -224,33 +178,27 @@
           "text": "Paint or varnish a piece of furniture, a door, or trim on a house.",
           "resources": [
             {
-              "title": "Refurbishing a Table (video)",
-              "url": "https://youtube.com/shorts/bIis1JZHoKI"
-            },
-            {
-              "title": "3 BIG Door Painting Mistakes DIYers Don't Know They're Making (video)",
-              "url": "https://youtu.be/cKOgJmwtigA?si=boGzDnTPu5HUT2KE"
-            },
-            {
               "title": "How To Paint Interior Doors (video)",
               "url": "https://youtu.be/2hry1JemFoc"
             },
             {
               "title": "How To Paint an Exterior Door (video)",
               "url": "https://youtu.be/w2ZR7hDqGcc"
+            },
+            {
+              "title": "Refurbishing a Table (video)",
+              "url": "https://youtube.com/shorts/bIis1JZHoKI"
+            },
+            {
+              "title": "3 BIG Door Painting Mistakes DIYers Don't Know They're Making (video)",
+              "url": "https://youtu.be/cKOgJmwtigA?si=boGzDnTPu5HUT2KE"
             }
           ]
         },
         {
           "req_id": "e",
           "path": "3.e",
-          "text": "Repair a sagging door or gate.",
-          "resources": [
-            {
-              "title": "How to Fix a Sagging Door That's Rubbing or Won't Close!!! (video)",
-              "url": "https://www.youtube.com/watch?v=ZcDj6g2UODw"
-            }
-          ]
+          "text": "Repair a sagging door or gate."
         },
         {
           "req_id": "f",
@@ -318,13 +266,7 @@
         {
           "req_id": "c",
           "path": "4.c",
-          "text": "Install a single-pole light switch.",
-          "resources": [
-            {
-              "title": "How to Replace a Light Switch (video)",
-              "url": "https://www.youtube.com/watch?v=HreHB638a2g"
-            }
-          ]
+          "text": "Install a single-pole light switch."
         },
         {
           "req_id": "d",
@@ -332,16 +274,12 @@
           "text": "Replace an electrical wall outlet.",
           "resources": [
             {
-              "title": "How to Replace Outlets, Light Switches and GFCI Plugs (video)",
-              "url": "https://youtu.be/drsaKC6_gYw?si=xfZ534IbYV6IsYgI"
+              "title": "How To Replace an Electrical Outlet (website w/ video)",
+              "url": "https://www.homedepot.com/c/ah/how-to-replace-an-electrical-outlet/9ba683603be9fa5395fab908943e20a"
             },
             {
               "title": "How To Change an Outlet (video)",
               "url": "https://youtu.be/OC-b-00d-R0?si=uLx_WNclhiSbWhrx"
-            },
-            {
-              "title": "How To Replace an Electrical Outlet (website w/ video)",
-              "url": "https://www.homedepot.com/c/ah/how-to-replace-an-electrical-outlet/9ba683603be9fa5395fab908943e20a"
             }
           ]
         }
@@ -357,6 +295,10 @@
       "text": "Under the supervision of your parent, guardian, or counselor, locate and know how to turn off the main water source, including well pumps, and do TWO of the following:",
       "resources": [
         {
+          "title": "How To Turn Off the Water to Your House (website)",
+          "url": "https://www.homedepot.com/c/ah/how-to-turn-off-the-water-to-your-house/9ba683603be9fa5395fab9017ab28c8a"
+        },
+        {
           "title": "Two Methods to Turn Off Your Homes Water Supply (video)",
           "url": "https://youtu.be/aDkaq8RKFAc"
         },
@@ -367,10 +309,6 @@
         {
           "title": "How To Shut Off the Water Main to Your Home (video)",
           "url": "https://youtu.be/4RhYOAygA7I"
-        },
-        {
-          "title": "How To Turn Off the Water to Your House (website)",
-          "url": "https://www.homedepot.com/c/ah/how-to-turn-off-the-water-to-your-house/9ba683603be9fa5395fab9017ab28c8a"
         }
       ],
       "subrequirements": [
@@ -402,14 +340,6 @@
           "text": "Repair a flush toilet.",
           "resources": [
             {
-              "title": "How to Fix a Running Toilet: The Two Most Common Causes (video)",
-              "url": "https://www.youtube.com/watch?v=NQ2AXvqgfPM"
-            },
-            {
-              "title": "Fix a Running Toilet...Fill Valve Replacement (video)",
-              "url": "https://www.youtube.com/watch?v=7K6pcLYrJJs"
-            },
-            {
               "title": "How To Fix Common Toilet Issues (video)",
               "url": "https://youtu.be/j6GZbC09VXw"
             },
@@ -436,10 +366,6 @@
           "text": "Clean or replace a sprinkler head.",
           "resources": [
             {
-              "title": "Replace a Sprinkler Head in 5 Minutes (video)",
-              "url": "https://www.youtube.com/watch?v=Fu9rKGWbbMw"
-            },
-            {
               "title": "How To Clean a Sprinkler Head (video)",
               "url": "https://youtu.be/K6qXBbpL8VE"
             }
@@ -461,10 +387,6 @@
           "path": "6.a",
           "text": "Paint a wall or ceiling.",
           "resources": [
-            {
-              "title": "How to Paint a Wall (video)",
-              "url": "https://www.youtube.com/watch?v=ftDSnccAx_Q"
-            },
             {
               "title": "How To Paint a Room (video)",
               "url": "https://youtu.be/8JCoJvYPKBE"
@@ -552,17 +474,7 @@
         {
           "req_id": "h",
           "path": "6.h",
-          "text": "Fix a drawer slide or fix/replace cabinet pulls.",
-          "resources": [
-            {
-              "title": "How to Repair and Replace Broken Plastic Drawer Guides (video)",
-              "url": "https://youtu.be/52B3gGZ_AtE?si=h9gz40ON9llrkClY"
-            },
-            {
-              "title": "How to Repair a Drawer Slide (video)",
-              "url": "https://youtu.be/7Mp60UHj0Yw?si=gsV2wsY2K5NHg-G5"
-            }
-          ]
+          "text": "Fix a drawer slide or fix/replace cabinet pulls."
         }
       ],
       "subrequirement_mode": {
