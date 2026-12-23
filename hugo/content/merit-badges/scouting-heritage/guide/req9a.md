@@ -48,6 +48,8 @@ The requirement asks you to investigate specific details about one career:
 
 ## Research Methods
 
+Get your parent or guardian's permission first. Bring them or another trusted adult to any interview or visit.
+
 - **Internet search:** The Scouting America careers page (see Official Resources) is an excellent starting point for professional Scouter positions.
 - **Interview:** Ask your District Executive, Scout Executive, or camp director about their career path. Most professional Scouters are happy to talk about their work.
 - **Site visit:** Visit your council service center or a Scout camp to see where professionals work.

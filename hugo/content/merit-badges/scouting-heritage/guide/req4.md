@@ -20,10 +20,10 @@ Requirement 4 moves you from reading and discussion into hands-on experience. Yo
 Attend a Scouting America National Jamboree, World Scout Jamboree, or a national high-adventure base (Philmont, Northern Tier, Florida Sea Base, or Summit Bechtel Reserve). Keep a day-by-day journal and report what you did, saw, and learned. This option requires significant advance planning and travel but pairs naturally with a trip you may already have scheduled.
 
 ### [Option B — National Scouting Museum Visit](/merit-badges/scouting-heritage/guide/req4b/)
-Write to or visit the National Scouting Museum and report on its role in Scouting. The museum has collections at Philmont Scout Ranch in New Mexico and at Summit Bechtel Reserve in West Virginia. If you cannot visit in person, a virtual tour and online research can fulfill the requirement.
+Write to or visit the National Scouting Museum and report on its role in Scouting. The museum has collections at Philmont Scout Ranch in New Mexico and at Summit Bechtel Reserve in West Virginia. If you cannot visit in person, write to the museum. The virtual tour can help you prepare, but ask your counselor before you count on it alone.
 
 ### [Option C — Local Scouting History Visit](/merit-badges/scouting-heritage/guide/req4c/)
-Visit a local museum with a Scouting exhibit, or meet with a recognized Scouting historian or memorabilia collector in your council. This is often the most accessible option because it does not require long-distance travel — just a connection to someone who knows your council's history.
+Visit a local museum with a Scouting exhibit, or meet with a recognized Scouting historian or memorabilia collector in your council. To meet with a person, you need your parent or guardian's permission and your counselor's approval first. This is often the most accessible option because it does not require long-distance travel — just a connection to someone who knows your council's history.
 
 ## How to Choose
 

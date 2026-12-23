@@ -15,7 +15,7 @@ A museum case can look quiet at first glance, but it is full of clues. The shape
 
 ## What to Look For
 
-Pick two exhibitions or collection areas if possible. As you move through them, slow down and ask the same questions each time:
+Pick at least two exhibitions. The requirement asks you to discuss two. As you move through them, slow down and ask the same questions each time:
 
 - Which nation or region is this object connected to?
 - What material is it made from?

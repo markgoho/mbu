@@ -26,7 +26,7 @@ Daniel Carter Beard (1850-1941) was an illustrator, author, outdoorsman, and one
 - **His influence on Scouting:** Beard championed the rugged outdoor character of American Scouting. He believed that camping, pioneering, and wilderness skills were essential to building strong young men. His emphasis on the American frontier tradition helped distinguish American Scouting from its British roots.
 
 {{< drg/did-you-know >}}
-Beard was 60 years old when the BSA was founded, and he remained active in Scouting until his death at age 91. He was one of the first recipients of the Silver Buffalo Award, Scouting's highest honor for volunteer service.
+Beard was 59 years old when the BSA was founded, and he remained active in Scouting until his death in 1941, just before his 91st birthday. He was one of the first recipients of the Silver Buffalo Award, Scouting's highest honor for volunteer service.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Summary

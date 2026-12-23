@@ -30,7 +30,7 @@ Language is far more than a tool for communication — it is a window into how a
 
 For example, the Inuit languages of Alaska and northern Canada have dozens of words for different types of snow and ice, reflecting the critical importance of understanding frozen landscapes for survival. The Japanese concept of *wabi-sabi* — finding beauty in imperfection and impermanence — has no direct English translation because it reflects a philosophical outlook deeply rooted in Japanese culture. The Spanish word *sobremesa* describes the time spent lingering at the table after a meal, talking and enjoying each other's company. English does not have a word for this because the concept is not as culturally central — but many Hispanic families practice it every day.
 
-In the United States, language diversity is staggering. More than 350 languages are spoken across the country. Spanish is spoken by over 40 million people. Chinese (in its many dialects), Tagalog, Vietnamese, Arabic, French, Korean, and German each have millions of speakers. And there are approximately 170 Native American languages still spoken, though many are endangered — some by only a handful of elderly speakers.
+In the United States, language diversity is staggering. More than 350 languages are spoken across the country. Spanish is spoken by over 40 million people. Chinese (in its many dialects), Tagalog, Vietnamese, Arabic, French, Korean, and German each have about a million speakers or more. And there are approximately 170 Native American languages still spoken, though many are endangered — some by only a handful of elderly speakers.
 
 Learning even a few words in another language is a powerful act of respect. When you greet someone in their native language, you are saying, "I see you. Your culture matters." You do not need to become fluent — even learning to say "hello," "thank you," and "please" in another language opens doors and builds goodwill.
 
@@ -56,7 +56,7 @@ The Scout Law says a Scout is friendly, courteous, and kind. Being a cultural al
 
 Take your cultural learning beyond the badge with these hands-on experiences.
 
-{{< drg/experience-card title="Attend a Powwow" details="Location: Nationwide (check powwows.com for events near you) | Highlights: Experience Native American dance, drumming, regalia, and food at one of thousands of public powwows held across the country each year. Most are free and open to all visitors." >}}
+{{< drg/experience-card title="Attend a Powwow" details="Location: Nationwide (check powwows.com for events near you) | Highlights: Experience Native American dance, drumming, regalia, and food at one of the many public powwows held across the country each year. Most are free and open to all visitors." >}}
 
 {{< drg/experience-card title="Visit the Smithsonian National Museum of African American History and Culture" details="Location: Washington, D.C. | Highlights: Explore the full sweep of the African American experience through immersive exhibits spanning slavery, the civil rights movement, and contemporary culture." >}}
 
@@ -78,4 +78,4 @@ These organizations are dedicated to cultural understanding, preservation, and e
 
 {{< drg/org-card name="Asian Americans Advancing Justice" description="A national affiliation of five organizations advancing the civil and human rights of Asian Americans and Pacific Islanders through advocacy, education, and litigation." url="https://www.advancingjustice-aajc.org/" >}}
 
-{{< drg/org-card name="National Council of La Raza (UnidosUS)" description="The largest national Hispanic civil rights and advocacy organization in the United States, working on issues from education to immigration to health." url="https://www.unidosus.org/" >}}
+{{< drg/org-card name="UnidosUS (once called the National Council of La Raza)" description="The largest national Hispanic civil rights and advocacy organization in the United States, working on issues from education to immigration to health." url="https://www.unidosus.org/" >}}
