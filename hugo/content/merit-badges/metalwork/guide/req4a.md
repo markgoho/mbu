@@ -36,6 +36,7 @@ Your counselor will be most interested in whether you compared real factors inst
 - **Job outlook**: Is demand steady, growing, or highly competitive?
 - **Starting pay**: What might a beginner realistically earn?
 - **Advancement**: Can someone become a supervisor, specialist, shop owner, or instructor?
+- **Career goals**: What could you work toward over time in this job?
   {{< /drg/checklist >}}
 
 ### How to Compare Careers Fairly

@@ -32,12 +32,14 @@ The safest Scouts learn to name the hazard before they start the job. In metalwo
 - **Know what is hot**: Ask before touching any tool, workpiece, or surface near heat.
 - **Keep your area clear**: Clean up scrap, sharp offcuts, and clutter before they become hazards.
 - **Ventilate the space**: Use the shop's ventilation system and avoid breathing fumes directly.
-- **Work only with approval**: Get your counselor's okay before changing tools, heat levels, or materials.
+- **Work only with approval**: Get your counselor's okay before changing tools, heat levels, or materials. Always work with an adult right there with you.
+- **Use a brush, not your hands**: Sweep up metal chips and slivers, and never run your hand over metal that was just cut or drilled.
+- **Treat every cut right away**: Even a small cut can get infected. For a burn, cool it with cool running water for at least 5 minutes and tell an adult.
   {{< /drg/checklist >}}
 
 ### Personal Protective Equipment
 
-The right protective gear depends on the process. Safety glasses are the baseline. When forging or chipping scale, a face shield may be added. Hearing protection can matter during repeated hammering or power-tool use. Heat-resistant gloves may help when moving hot material, but gloves are not universal—some rotating tools and some fine-detail work are safer without loose hand coverings. That is why you should follow your counselor's shop rules instead of making assumptions.
+The right protective gear depends on the process. The pamphlet's basic gear for all four options is safety glasses or goggles, leather gloves, and a shop apron. For molten metal or forging, add long pants and boots, with the pant legs down over the tops of the boots. Don't wear shorts or sandals. When forging or chipping scale, a face shield may be added. Hearing protection can matter during repeated hammering or power-tool use. Heat-resistant gloves may help when moving hot material, but gloves are not universal—take them off for a drill press or other spinning tool, which can grab a glove and pull your hand in. That is why you should follow your counselor's shop rules instead of making assumptions.
 
 {{< drg/tip >}}
 A glove is not magic armor. Thin fabric gloves can burn, melt, snag, or give you false confidence. Use the protective gear that matches the job, not the gear that simply feels toughest.
@@ -53,16 +55,16 @@ Never cool metal by guessing. Use the shop method your counselor teaches. Some p
 
 ### Air Quality and Clean Materials
 
-Not every danger is easy to see. Heating metal, solder, flux, or surface coatings can release fumes. Grinding and polishing can create fine dust. Good ventilation matters, and so does using the right material. For example, some coatings and plated metals should not be heated in the same way as clean base metal. Ask before heating anything with an unknown coating.
+Not every danger is easy to see. Heating metal, solder, flux, or surface coatings can release fumes. Grinding and polishing can create fine dust. Good ventilation matters, and so does using the right material. For example, some coatings and plated metals should not be heated in the same way as clean base metal. Ask before heating anything with an unknown coating. Never put galvanized (zinc-coated) steel in a forge. The hot zinc gives off fumes that can make you sick. Use only lead-free solder and lead-free pewter, because lead is poisonous.
 
 ### Process-Specific Rules for Requirement 5
 
 Requirement 5 asks you to choose one option, and each option adds its own safety concerns:
 
-- **Sheet Metal / Tinsmith**: razor-sharp edges, snips, punches, rivets, soldering heat, and handling flat stock safely
-- **Silversmith**: fine saw blades, small hot parts, flux and solder fumes, polishing compounds, and close-up hand work
-- **Founder**: molds, molten lead-free pewter, spills, moisture hazards near molten metal, and careful pouring technique
-- **Blacksmith**: forge heat, hot scale, striking tools, moving long stock, and safe hammering around an anvil
+- **Sheet Metal / Tinsmith**: Remove the burrs before you do more work on a piece. Put scraps in a scrap box right away. Wear gloves and goggles with acid flux, and have good ventilation when you solder.
+- **Silversmith**: You may use pickle, an acid bath that cleans metal. Wear eye protection, an apron, and rubber gloves, and use wood or copper tongs. Work where there is good ventilation and don't breathe the fumes. **Always add acid to water, never water to acid.** Keep the tank labeled and its lid tight.
+- **Founder**: Keep a fire extinguisher close and a sheet of metal under the pot and the pouring area. **Never put damp metal in the melting pot.** The water turns to steam and throws molten metal out. Don't leave the ladle handle sticking out past the bench. Keep your head away from the pot, don't eat while casting, and wash your hands afterward.
+- **Blacksmith**: Keep a fire extinguisher close. Let hot metal cool in an out-of-the-way place. If you drop a piece, pick it up with tongs, because steel that isn't glowing can still be 1,000°F.
 
 One of the most important discussions with your counselor is not just "what could go wrong?" but "how do we prevent it before the tool ever touches the metal?"
 

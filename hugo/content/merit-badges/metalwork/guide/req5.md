@@ -20,7 +20,7 @@ You must complete exactly **one** of the four options below. Each option leads y
 
 - **[Req 5a — Sheet Metal Mechanic/Tinsmith](/merit-badges/metalwork/guide/req5a/)**: Work with thin sheet metal using snips, stakes, and forming tools to cut, bend, edge, solder or braze two objects — one of which must include a riveted component. You will gain practical fabrication skills used in HVAC, automotive, and architectural metalwork.
 - **[Req 5b — Silversmith](/merit-badges/metalwork/guide/req5b/)**: Work with copper sheet (or silver if you have prior experience) to saw, sink, solder, and polish two objects. You will gain the careful hand-tool skills and finishing eye that define jewelry and decorative metalwork.
-- **[Req 5c — Founder](/merit-badges/metalwork/guide/req5c/)**: Design and build two sand molds, then cast two objects in lead-free pewter. You will gain experience with pattern-making, mold assembly, and pouring molten metal — the oldest metalworking tradition.
+- **[Req 5c — Founder](/merit-badges/metalwork/guide/req5c/)**: Make two molds, then cast two objects in lead-free pewter: one in a mold your counselor provides and one in a mold you made. You will gain experience with pattern-making, mold assembly, and pouring molten metal — the oldest metalworking tradition.
 - **[Req 5d — Blacksmith](/merit-badges/metalwork/guide/req5d/)**: Use an anvil and forge to hot-forge two objects from low-carbon steel, using draws, bends, twists, and a hammer-riveted joint. You will gain a feel for how heat changes steel and how forged shapes develop under the hammer.
 
 ## How to Choose
