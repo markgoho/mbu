@@ -3,15 +3,22 @@
   "style_context": "Scuba training, underwater buoyancy control, coral reef diving, dive instruction, and aquatic ecosystems",
   "images": [
     {
-      "id": "scuba-overview-training-to-ocean",
+      "id": "scuba-pool-training-group",
       "file": "_index.md",
-      "style": "illustrated",
-      "verb_family": "describe",
-      "description": "Educational split-scene illustration showing the progression from scuba training to open-water diving. Left side: a teenager learning scuba skills in a clear pool with instructor nearby, practicing calm breathing and buoyancy with mask, regulator, tank, and BCD visible. Right side: the same diver in clear open water above a healthy coral reef with fish, hovering with good trim and distance from the reef. No visible logos, no branding, no text in the image.",
-      "value": "Shows the transition from controlled pool training to real open-water reef diving in one side-by-side visual, helping readers grasp how scuba skills transfer between environments",
-      "width": 800,
-      "height": 447,
-      "v": "73a4c4b5"
+      "description": "Two Scouts in scuba gear kneel in the shallow end of a pool while one instructor shows them a skill and another adult diver watches beside them.",
+      "value": "Shows that the first scuba skills are learned in shallow water with instructors",
+      "width": 1376,
+      "height": 768,
+      "v": "3d41b139"
+    },
+    {
+      "id": "reef-divers-off-the-coral",
+      "file": "req5.md",
+      "description": "Two divers float level a few feet above a coral reef with a third diver behind them. Their knees are bent, their fins are up, their hands are held in, and nothing touches the coral.",
+      "value": "Shows the level body position and the gap that keep fins off the coral",
+      "width": 1376,
+      "height": 768,
+      "v": "344181f4"
     }
   ]
 }

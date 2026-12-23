@@ -11,7 +11,7 @@ Scuba diving lets you do something humans were never built to do on our own: bre
 
 A good diver stays curious and disciplined. You notice small problems early, follow the plan, and never treat safety like an extra. That mindset will matter in every requirement that follows.
 
-{{< drg/image src="images/scuba-overview-training-to-ocean.avif" alt="Split scene showing a Scout learning scuba skills in a pool on one side and exploring a clear open-water reef on the other" >}}
+{{< drg/image src="images/scuba-pool-training-group.avif" alt="Two Scouts in scuba gear kneel in the shallow end of a pool while one instructor shows them a skill and another adult diver watches beside them." >}}
 
 ## Then and Now
 

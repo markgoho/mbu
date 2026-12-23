@@ -75,8 +75,6 @@ This knot attaches fishing line to the reel spool.
     title="How to Tie the Improved Clinch Knot (Fishermans Knot) — Fishing with Nat"
     url="https://www.youtube.com/watch?v=2YO7JWNdVC0" >}}
 
-{{< drg/image src="images/fishing-knots-reference-board.avif" alt="Reference board showing the finished shapes of the improved clinch, Palomar, uni, uni to uni, and arbor knots" >}}
-
 ### Tips for Stronger Knots
 
 No matter which knot you tie, the same quality habits matter.

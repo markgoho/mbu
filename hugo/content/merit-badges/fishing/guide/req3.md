@@ -55,8 +55,6 @@ That thumb control is what keeps the line from exploding into a backlash.
 When you practice with a baitcaster, start with a heavier practice plug and short casts. Accuracy and control matter more than distance in the beginning.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/spinning-vs-baitcaster-casting-hand-position.avif" alt="Side-by-side comparison of proper spinning and baitcasting casting hand positions and reel controls" >}}
-
 ### Demonstrating Retrieval and Fish Control
 
 Proper use is not just about casting. It also includes what happens after the lure lands.

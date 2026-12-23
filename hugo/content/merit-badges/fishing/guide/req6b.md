@@ -46,7 +46,9 @@ Use pliers or a hook remover. Barbless hooks or pinched barbs can make release e
 
 #### Revive the Fish if Needed
 
-If the fish seems exhausted, hold it upright in the water and allow water to move gently past its gills until it can swim away on its own.
+{{< drg/image src="images/fish-release-drawn.avif" alt="Three steps, all with the fish under water. 1: a bare hand supports the belly while pliers take the hook out of the lip. 2: one hand is under the belly and one holds the tail, with the fish level and its head facing the current. 3: the fish swims away." caption="Wet your hands before you touch the fish. Keep your fingers away from its gills and eyes." >}}
+
+If the fish seems exhausted, hold it level in the water, belly down. In a river, face it into the current. In a pond or lake, face it toward deep water. Wait until it swims away on its own.
 
 {{< drg/safety-first >}}
 Do not throw a fish back into the water like a rock. Lower it gently or release it while supporting it in the water. A rough release can injure the fish even after a careful landing.
@@ -61,8 +63,6 @@ Do not throw a fish back into the water like a rock. Lower it gently or release 
 - **Remove the hook carefully:** Avoid tearing tissue.
 - **Support and release gently:** Let the fish regain strength if needed.
 {{< /drg/checklist >}}
-
-{{< drg/image src="images/catch-and-release-handling-sequence.avif" alt="Four-panel sequence showing safe catch-and-release handling from landing to release" >}}
 
 ### Why Technique Matters
 
