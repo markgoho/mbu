@@ -52,7 +52,7 @@ Not entering the water does not mean doing nothing. There is always something yo
 
 **5. Provide information to responders.** When emergency services arrive, tell them: how many victims, where they were last seen, what the water conditions are, and what has already been tried.
 
-{{< drg/image src="images/shore-based-rescue.avif" alt="A Scout on a dock calling 911 on a phone while pointing toward the water, another Scout extending a pole from the shore" >}}
+{{< drg/image src="images/shore-based-rescue.avif" alt="One Scout on a dock talks on a phone and points at the water. Another kneels beside them and holds a long tree branch out over the water" >}}
 
 ### The Emotional Challenge
 

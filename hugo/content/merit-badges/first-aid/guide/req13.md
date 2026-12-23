@@ -204,7 +204,7 @@ The FAST acronym is the standard public recognition tool:
 
 **Other stroke signs:** Sudden severe headache with no known cause ("the worst headache of my life" — a classic sign of hemorrhagic stroke); sudden vision loss or double vision in one or both eyes; sudden loss of coordination or balance; sudden confusion.
 
-{{< drg/image src="images/stroke-fast-checks.avif" alt="Four-panel FAST stroke recognition image showing face droop, arm drift, slurred speech, and urgent time to call emergency services" >}}
+{{< drg/image src="images/stroke-face-and-arm-signs.avif" alt="Two signs of a stroke. A face with one half smiling while the other half sags: eyelid, cheek and corner of the mouth. A person holding out both arms while one drifts down" caption="One of these signs is enough to call 911. So is slurred or garbled speech." >}}
 
 **First aid:**
 1. Call 911 immediately — stroke is a time-critical emergency. Note what time symptoms started.

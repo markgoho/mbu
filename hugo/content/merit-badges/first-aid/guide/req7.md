@@ -124,6 +124,8 @@ CPR is performed when a person is in **cardiac arrest** — meaning their heart 
 - 30 chest compressions followed by 2 rescue breaths (tilt the head, lift the chin, seal the mouth, breathe in over 1 second, watch for chest rise).
 - Continue the 30:2 cycle.
 
+{{< drg/image src="images/cpr-hands-and-push.avif" alt="Two drawings. First, a bare chest with the breastbone outlined and a mark for the heel of the hand on its lower half, just above the bottom tip. Second, a rescuer kneeling beside a person who is on their back, with shoulders over the hands and both arms straight. Arrows say to push down at least 2 inches and let the chest rise all the way" caption="Put the heel of one hand on the lower half of the breastbone, then the other hand on top. Push 100 to 120 times a minute." >}}
+
 **For infants (under 1 year):** Push on the center of the chest, just below the nipple line; compress about 1.5 inches; 30:2 ratio. The pamphlet shows two or three fingers. The Red Cross now teaches both thumbs side by side, or one hand if you can't push deep enough. Use the method your certified instructor teaches.
 
 **For children (1 year through puberty):** Use one or two hands depending on the child's size; compress about 2 inches; 30:2 ratio.

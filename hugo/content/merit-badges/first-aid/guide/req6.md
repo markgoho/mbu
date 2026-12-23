@@ -110,6 +110,10 @@ Many Scouts with diabetes carry juice boxes or glucose tablets specifically for 
 - Do NOT put anything in their mouth — the "swallowing their tongue" belief is a myth
 - Do NOT give water or food until fully conscious
 
+**How to roll someone into the recovery position:** Kneel beside them. Stretch the arm farthest from you up past their head. Bend the leg nearest you. Support the head and neck, hold the hip and shoulder, and roll them away from you onto their side. Keep checking their breathing until help arrives. If you suspect a spinal injury, don't move them unless you have to.
+
+{{< drg/image src="images/recovery-position-from-above.avif" alt="A person lying on their side, seen from above. Their head rests on the lower arm, which stretches out past the head. The top hand is on the ground in front of the chest, and the top knee is bent in front of the body" caption="Seen from above. The bent knee and the top hand stop them from rolling onto their face. The head tips back a little so the airway stays open." >}}
+
 **When to call 911:**
 - Seizure lasts more than 5 minutes
 - No return to consciousness between seizures

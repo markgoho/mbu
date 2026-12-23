@@ -45,10 +45,12 @@ The feetfirst surface dive is the safer of the two methods. You enter vertically
 2. **Press both arms downward** powerfully against the water — this pushes your body upward.
 3. **As your body rises,** squeeze your legs together and straighten them below you.
 4. **Let your body sink** feetfirst. Keep your arms at your sides to reduce drag.
-5. **Once submerged**, use a sweeping arm motion (like a breaststroke pull) to push yourself deeper.
+5. **As your face goes under**, turn your palms out and sweep your arms up. Pushing the water up drives you deeper. Keep your hands under water.
 6. **When you reach the desired depth**, tuck your body and roll forward to swim horizontally along the bottom.
 7. **Search with your hands** if visibility is low. Feel along the bottom.
 8. **Grab the weight (or victim)** and push off the bottom toward the surface.
+
+{{< drg/image src="images/feetfirst-surface-dive-steps.avif" alt="Four stages of a feetfirst surface dive. 1: treading water with the head up. 2: hands press down and the body rises out of the water. 3: the body sinks upright, feet together, arms at the sides. 4: under the surface, still feet down, the arms sweep up" caption="The feet lead all the way down. Near the bottom, tuck and level off." >}}
 
 {{< drg/tip >}}
 When practicing the feetfirst surface dive, focus on the initial press-down with your arms. The higher you push your body out of the water, the more momentum you have on the way down. Think of it like a piston — push the water down, your body goes up, then gravity takes over.
@@ -67,7 +69,7 @@ The headfirst surface dive (also called a pike dive) gets you to the bottom fast
 6. **Level off** at the bottom and search.
 7. **Grab the weight (or victim)** and swim toward the surface.
 
-{{< drg/image src="images/surface-dives-comparison.avif" alt="Side-by-side illustrations showing the feetfirst surface dive and headfirst pike dive with body positions at each stage" >}}
+{{< drg/image src="images/headfirst-surface-dive-steps.avif" alt="Four stages of a pike dive. 1: gliding facedown at the surface. 2: the body bends at the waist, head and arms pointing down, legs still at the surface. 3: the legs lift out of the water. 4: the body is straight and vertical, head down, legs in the air" caption="The weight of your legs above the water pushes you down." >}}
 
 ### Comparing the Two Dives
 
