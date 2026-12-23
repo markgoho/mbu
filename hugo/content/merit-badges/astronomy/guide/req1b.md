@@ -102,7 +102,7 @@ Your eyes are your most important astronomical instruments, and protecting them 
 {{< drg/external-link title="How to Safely Observe the Sun" url="https://eclipse.aas.org/eye-safety" description="The American Astronomical Society's guide to safe solar viewing, including recommended filters and techniques." >}}
 
 {{< drg/did-you-know >}}
-After Galileo spent years observing the Sun through his early telescope, he went nearly blind. Scientists now believe his vision loss was caused by solar retinal damage. Today, we know much better — proper solar filters make Sun observation completely safe.
+You may read that Galileo went blind from looking at the Sun through his telescope. That is a myth. He made most of his sunspot drawings by letting the telescope throw the Sun's image onto paper, and he lost his sight about 25 years later, in his 70s, from eye disease. The danger is still real: never look at the Sun through a telescope or binoculars without a proper solar filter on the front.
 {{< /drg/did-you-know >}}
 
 Ready to learn what to wear for your nighttime observations? Let's talk about clothing and precautions.
