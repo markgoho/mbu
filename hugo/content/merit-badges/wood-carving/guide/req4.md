@@ -62,7 +62,7 @@ The cut is usually made by forming two angled cuts that meet. The depth and spac
 
 This cut becomes especially valuable in relief carving and in decorative detail on carving-in-the-round projects. Even simple neckerchief slides look more finished when line work is neat.
 
-{{< drg/image src="images/carving-v-cut-sequence.avif" alt="Step-by-step diagram showing two angled knife cuts meeting to form a clean V-shaped groove in wood" >}}
+{{< drg/image src="images/v-cut-two-angles.avif" alt="End view of a V-cut in three steps. The first cut leans one way, the second leans the other way and meets it at the bottom, and a wedge of wood lifts out to leave a V-shaped groove" caption="You’re looking at the end of the wood. The two cuts lean opposite ways and meet at the bottom." >}}
 
 ## Requirement 4d
 

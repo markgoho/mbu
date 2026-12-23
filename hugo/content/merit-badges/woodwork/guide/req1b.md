@@ -71,8 +71,6 @@ Severe bleeding can lead to shock — a life-threatening condition where the bod
 5. Do not give them food or water.
 6. Stay with them and keep them calm until help arrives.
 
-{{< drg/image src="images/workshop-first-aid-kit.avif" alt="A well-stocked first aid kit mounted on a woodworking workshop wall, with the cabinet open showing bandages, gauze, antiseptic, tweezers, and eye wash, with a workbench visible in the background" >}}
-
 ## Protecting Your Eyes
 
 Your eyesight is irreplaceable. Woodworking produces flying chips, sawdust, and splashing finishes that can all damage your eyes.
@@ -119,8 +117,6 @@ Fine wood dust is invisible to the naked eye, but it settles deep in your lungs.
 - Applying finishes, stains, or chemical strippers (use a respirator with chemical cartridges, not just a dust mask)
 
 A basic N95 dust mask filters out most wood dust particles. For finishing work with chemical fumes, you need a half-face respirator with organic vapor cartridges.
-
-{{< drg/image src="images/scout-dust-mask-sanding.avif" alt="A Scout wearing an N95 dust mask and safety glasses while hand-sanding a wooden project at a workbench, fine dust particles visible in a beam of sunlight" >}}
 
 {{< drg/external-link
     title="CDC — Wood Dust Health Effects"

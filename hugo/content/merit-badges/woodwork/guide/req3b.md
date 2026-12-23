@@ -70,6 +70,8 @@ Most bench chisels have a bevel angle of 25 degrees. Hold the chisel bevel-down 
 
 With the bevel flat on the stone, push the blade forward along the stone in smooth, even strokes. Apply moderate pressure on the forward stroke and light pressure on the return. Work through progressively finer grits.
 
+{{< drg/image src="images/chisel-bevel-on-stone.avif" alt="Side view of a chisel on a sharpening stone. First, the bevel lies flat on the stone, the flat back faces up and the blade is 25 degrees from the stone. Then the chisel is turned over and its back lies flat on the stone with the bevel facing up" caption="Sharpen the bevel first. Then turn the chisel over and rub its back flat on the stone to take off the burr." >}}
+
 ### Step 4: Remove the Burr
 
 Sharpening creates a tiny curl of metal (a "burr" or "wire edge") on the flat side. Flip the blade over, lay it flat on the stone, and take a few light strokes to remove it.
@@ -80,8 +82,6 @@ A sharp edge will:
 - Slice cleanly through a piece of paper or the edge of a sheet of newsprint
 - Shave hair off your arm (be careful)
 - Catch on your thumbnail when you lightly drag it across the edge
-
-{{< drg/image src="images/chisel-sharpening-stone.avif" alt="Close-up of hands sharpening a woodworking chisel on a combination water stone at a workbench, with the chisel held at a consistent bevel angle, water glistening on the stone surface" >}}
 
 ## How to Sharpen a Hand Plane Blade
 

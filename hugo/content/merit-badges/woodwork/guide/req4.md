@@ -45,8 +45,6 @@ Graph paper with ¼-inch squares makes drawing to scale easy. Let each square eq
 6. **Mark the thickness** — Set the marking gauge to your desired thickness and scribe a line around all four sides.
 7. **Plane to thickness** — Flip the board and plane the second face down to the scribed lines.
 
-{{< drg/image src="images/squaring-lumber-plane.avif" alt="A Scout using a jack plane on a board clamped in a woodworking vise on a sturdy workbench, with thin wood shavings curling away from the plane, natural workshop lighting" >}}
-
 ## Cutting to Size
 
 With your lumber squared, transfer measurements from your working drawings to the wood:
@@ -78,7 +76,7 @@ With all parts cut and drilled, dry-fit everything first — assemble without gl
 {{< drg/checklist title="Assembly Checklist" subtitle="Before committing to glue or nails" >}}
 - All parts are cut to correct length: Check measurements against your working drawings.
 - Joints fit snugly: Parts should come together without forcing or large gaps.
-- The project sits flat and square: Check with a combination square and on a known-flat surface.
+- The project sits flat and square: Check with a combination square or try square and on a known-flat surface.
 - You have all needed supplies ready: Glue, nails, clamps, damp cloth for glue squeeze-out.
 {{< /drg/checklist >}}
 
@@ -90,7 +88,7 @@ When you are satisfied with the dry fit:
 4. Wipe away any glue that squeezes out with a damp cloth — dried glue does not accept stain.
 5. If using nails, drive them carefully and set the heads below the surface with a nail set.
 
-{{< drg/image src="images/scout-assembling-project.avif" alt="A Scout carefully assembling a wooden shelf project on a workbench, using a combination square to check that the corner is at 90 degrees, with wood glue, a small hammer, and clamps nearby" >}}
+{{< drg/image src="images/checking-a-corner.avif" alt="A try square set inside the corner of two boards. In a square corner the blade touches the upright board all the way up. In a corner that is not square, a gap opens between the blade and the board" caption="Set a try square inside the corner, with its thick part flat on one board. Look for light along the blade." >}}
 
 ## Project Ideas
 

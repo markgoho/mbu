@@ -55,7 +55,7 @@ The pamphlet's chip carving section emphasizes a few useful beginner ideas:
 - keep the board smooth before laying out the design
 - turn the board as needed so each cut is made from a controlled position
 
-{{< drg/image src="images/chip-carving-triangle-sequence.avif" alt="Three-step diagram showing the three angled cuts that release one clean triangular chip from a flat board" >}}
+{{< drg/image src="images/triangle-chip-three-cuts.avif" alt="Three views from above, each with one more side of a triangle cut. A side view shows the chip lifting out and leaving a pit whose walls slope to one low point" caption="Slant the blade toward the middle for every cut, and turn the board so that you make each one from the same position." >}}
 
 {{< drg/did-you-know >}}
 Chip carving patterns can look complicated from a distance, but many are built from just a few repeated triangle cuts.

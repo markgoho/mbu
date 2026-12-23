@@ -91,7 +91,7 @@ Splinters are common because carving and sanding both expose rough fibers. A sma
 
 Do not dig around aggressively for a deep splinter. That can damage more tissue and increase the chance of infection. Get adult help instead.
 
-{{< drg/image src="images/splinter-removal-tweezers.avif" alt="Close-up of correct splinter removal with clean tweezers pulling in the same direction as the splinter" >}}
+{{< drg/image src="images/splinter-pull-direction.avif" alt="A slice through skin with a splinter lying at a slant. Tweezers hold the end that sticks out and pull it back along the same slanted line" caption="Grip the end that sticks out and pull at the angle it went in, so it doesn’t snap." >}}
 
 ### When first aid becomes "get help now"
 
