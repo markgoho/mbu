@@ -20,13 +20,13 @@ Chairlifts carry skiers suspended on a moving cable, with open seats swinging on
 
 **Loading:**
 1. Wait in the designated loading area and watch the chair ahead of you.
-2. When the attendant signals, shuffle into position and look over your shoulder for the approaching chair.
+2. When the attendant signals, shuffle into position. Hold your poles in your inside hand, and look over your outside shoulder for the approaching chair.
 3. Sit down smoothly as the chair reaches you; do not jump onto it.
 4. Lower the safety bar after all riders are seated.
 5. Keep ski tips up and pointing forward so they do not catch on any obstacle.
 
 **Riding:**
-Stay seated with skis dangling or resting on the footrest (if present). Keep the safety bar lowered. Hold on but do not lean forward or rock.
+Stay seated with skis dangling or resting on the footrest (if present). Keep the safety bar lowered. Hold on, and don't lean forward, bounce, or swing the chair.
 
 **Unloading:**
 1. Raise the safety bar when you near the top.
@@ -48,9 +48,9 @@ Gondolas are enclosed cabins on a cable — think of a glass box that rides the 
 
 Surface lifts pull skiers up the mountain while they remain on the snow surface.
 
-**T-Bar:** A horizontal bar attached to a cable pulls two skiers at once. Let the bar press against the back of your thighs — do not sit on it. Keep your skis in the tracks and lean back slightly. At the top, let the bar go and ski off to the side.
+**T-Bar:** A horizontal bar attached to a cable pulls two skiers at once. Let the bar press against the back of your thighs — do not sit on it. Bend your knees a little, stay upright, and don't lean back. Keep your skis in the tracks. At the top, let the bar go and ski off to the side.
 
-**Rope Tow:** Grab the rope with both gloved hands and grip firmly. Keep your weight centered and let the rope do the work. Release smoothly at the top.
+**Rope Tow:** Let the rope slide through your gloved hands at first, and then slowly tighten your grip. If you grab hard right away, it can pull you off your feet. Keep your weight centered and let the rope do the work. Release smoothly at the top.
 
 {{< drg/safety-first >}}
 Never try to get back on a moving lift if you fall during loading. Move safely out of the way and let the lift operator know. There is always a STOP button near the loading area — the operator can use it if someone is in danger.

@@ -28,9 +28,9 @@ You have completed the safety, first aid, fitness, and equipment requirements th
 
 **Choose Alpine Skiing (7a)** if you have access to a ski resort with chairlifts and groomed runs, and you want to develop the most widely recognized ski skills.
 
-**Choose Nordic Skiing (7b)** if you are interested in backcountry travel, have access to cross-country trails, or want a snow sport that combines fitness with navigation. Note: 7b has 11 sub-requirements and you must complete 10 of them.
+**Choose Nordic Skiing (7b)** if you are interested in backcountry travel, have access to cross-country trails, or want a snow sport that combines fitness with navigation. Note: 7b has 11 parts, and you must do all of them.
 
-**Choose Snowboarding (7c)** if you already skateboard or surf, prefer a single-board feel, or are drawn to freestyle terrain. Note: 7c also has 11 sub-requirements with a minimum of 10 required.
+**Choose Snowboarding (7c)** if you already skateboard or surf, prefer a single-board feel, or are drawn to freestyle terrain. Note: 7c also has 11 parts, and you must do all of them.
 
 **Choose Snowshoeing (7d)** if you want the most accessible option — snowshoeing requires no special technique to start and can be done anywhere there is snow. It is also ideal if ski resort access is limited.
 

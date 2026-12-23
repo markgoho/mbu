@@ -16,11 +16,11 @@ Getting fit for snow sports is not just about performance — it is about injury
 
 ## Why Fitness Matters on Snow
 
-**Strength** keeps you in control. Ski and snowboard turns require powerful leg and core muscles to maintain position through each turn. Fatigue is the leading contributor to afternoon ski injuries — most slope accidents happen in the final two hours of a ski day when legs are worn out.
+**Strength** keeps you in control. Ski and snowboard turns require powerful leg and core muscles to maintain position through each turn. Tired legs make it harder to stay in control late in the day.
 
-**Endurance** lets you stay active all day and still ski safely at the end of the day. Cardiovascular fitness reduces the feeling of altitude (at higher elevation, the air has less oxygen), and aerobic conditioning delays the onset of muscle fatigue.
+**Endurance** lets you stay active all day and still ski safely at the end of the day. Aerobic exercise helps your muscles last longer before they tire.
 
-**Flexibility** protects your joints. Flexible hamstrings, hip flexors, and calves allow you to respond to unexpected terrain without pulling a muscle. Stretching also helps prevent the knee injuries (especially ACL tears) that are among the most common serious injuries in Alpine skiing.
+**Flexibility** protects your joints. Flexible hamstrings, hip flexors, and calves allow you to respond to unexpected terrain without pulling a muscle. Before you go out, jog for a few minutes to warm up. Then stretch your calves, hamstrings, quads, and lower back, and hold each stretch for at least 30 seconds.
 
 ## Exercises for Each Option
 

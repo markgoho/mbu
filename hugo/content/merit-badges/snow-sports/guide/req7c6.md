@@ -16,7 +16,7 @@ Waxing a snowboard is similar to waxing Alpine skis. The goal is to protect the 
 
 ## Why Wax?
 
-The base of a snowboard is made from sintered or extruded polyethylene. An unwaxed or dry base looks dull or white and glides poorly because it has lost its moisture content. Wax penetrates the base material and restores glide. Waxing also:
+The base of a snowboard is made from sintered or extruded polyethylene. An unwaxed or dry base looks dull or white and glides poorly because it has dried out and needs wax. Wax penetrates the base material and restores glide. Waxing also:
 - **Protects the base** from oxidation and damage
 - **Fills microscopic scratches** with lubricant
 - **Reduces base friction** so you move faster with less effort
@@ -31,6 +31,10 @@ The base of a snowboard is made from sintered or extruded polyethylene. An unwax
 6. **Let it cool completely** — at least 15–30 minutes.
 7. **Scrape** — use your plastic scraper at a 45-degree angle and scrape from nose to tail, removing all the excess wax. You are leaving a very thin layer — excess wax actually slows you down.
 8. **Brush** — use a nylon or horsehair brush to polish the base and open the structure of the base material. This step significantly improves glide.
+
+{{< drg/safety-first >}}
+A wax iron and melted wax can burn you. Work with an adult in a room with good airflow. If the wax smokes, the iron is too hot. Unplug the iron when you finish.
+{{< /drg/safety-first >}}
 
 ## Quick Rub-On Wax
 

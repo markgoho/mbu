@@ -20,7 +20,7 @@ Snow sports clothing is built around three layers that work together. Wearing a 
 
 ### Layer 1 — Base Layer (Next to Your Skin)
 
-**Purpose:** Pull moisture away from your skin (wicking). Wet skin loses heat up to 25 times faster than dry skin.
+**Purpose:** Pull moisture away from your skin (wicking). Wet skin loses heat much faster than dry skin.
 
 **What to wear:** Synthetic fabrics (polyester, nylon) or wool. Avoid cotton — it absorbs moisture and stays wet.
 
@@ -44,7 +44,7 @@ Snow sports clothing is built around three layers that work together. Wearing a 
 
 ## Essential Accessories
 
-**Helmet** — Required for all skiing and snowboarding. A properly fitting helmet must sit level on your head with the front edge just above your eyebrows. Shake your head — it should not shift. Replace any helmet after a significant impact, even if there is no visible damage.
+**Helmet** — Scouting America requires a helmet for downhill skiing and snowboarding. For cross-country skiing and snowshoeing, wear a warm hat. A properly fitting helmet must sit level on your head with the front edge just above your eyebrows. Shake your head — it should not shift. Replace any helmet after a significant impact, even if there is no visible damage.
 
 **Goggles** — Protect your eyes from UV radiation, wind, and blowing snow. Different lens tints are optimized for different light conditions: darker lenses for bright sun, lighter or amber/rose lenses for flat light and cloudy days.
 
@@ -54,7 +54,7 @@ Snow sports clothing is built around three layers that work together. Wearing a 
 
 **Neck gaiter or balaclava** — Covers exposed neck, chin, and face. More effective than a scarf, which can snag on equipment.
 
-**Sunscreen and lip balm (SPF 30+)** — UV radiation is stronger at altitude and doubles when it reflects off snow. Apply before you go out, not after.
+**Sunscreen and lip balm (SPF 30+)** — UV radiation is stronger at altitude, and snow reflects it back up at you. Apply before you go out, not after.
 
 ## Equipment Overview by Option
 

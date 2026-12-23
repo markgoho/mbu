@@ -33,7 +33,7 @@ Keep your board flat or slightly nose-up. Do not swing the board around. Rest yo
 **Unloading:**
 1. Raise the safety bar approaching the top.
 2. As the chair reaches the ramp, place your board on the surface and stand.
-3. Skate forward on your front foot, using your rear foot for balance, and clear the unloading area quickly.
+3. Put your free rear foot on the stomp pad right away. Don't let it drag in the snow. Glide down the ramp and clear the unloading area quickly.
 4. Stop to one side and strap in your rear binding before heading to the run.
 
 ## Gondola

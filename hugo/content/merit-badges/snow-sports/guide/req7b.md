@@ -12,7 +12,7 @@ next_title: "Equipment Selection"
 
 {{< drg/requirement number="7" req_path="7.b" option="Cross-Country (Nordic) Skiing" />}}
 
-You have chosen cross-country (Nordic) skiing. This option covers equipment, trail rules, waxing, navigation, skiing technique, and a 4-mile tour. There are 11 sub-requirements and you must complete at least 10 of them.
+You have chosen cross-country (Nordic) skiing. This option covers equipment, trail rules, waxing, navigation, skiing technique, and a 4-mile tour. There are 11 parts, and you must do all of them.
 
 Work through the requirements below in order — the knowledge requirements (7b1 through 7b7) can be prepared before you hit the trails; the skills requirements (7b8 through 7b11) are demonstrated on snow.
 
@@ -31,7 +31,7 @@ Work through the requirements below in order — the knowledge requirements (7b1
 - **[Req 7b11 — Steep Hills & Difficult Conditions](/merit-badges/snow-sports/guide/req7b-11/)**: Demonstrate traverses, kick turns uphill and downhill, sidesteps, and pole drag.
 
 {{< drg/tip >}}
-You need to complete at least 10 of these 11 requirements. Review all 11 and plan which one you might skip if needed — most Scouts find the full 4-mile tour (7b10) the most time-intensive to prepare for.
+You need to complete all 11 of these requirements. Read all 11 before you start, and plan ahead for the 4-mile tour (7b10), which takes the most time.
 {{< /drg/tip >}}
 
 {{< drg/next-page

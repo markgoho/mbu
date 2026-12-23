@@ -16,7 +16,7 @@ Choosing the right snowboard setup for your size, ability, and riding style make
 
 ## Selecting a Snowboard
 
-**Length:** A basic starting point is a board that reaches between your chin and nose when stood upright on the ground. Heavier or more aggressive riders can go longer; lighter, more casual riders can go shorter. Shorter boards are easier to turn and better for beginners and terrain parks. Longer boards are faster and more stable at speed.
+**Length:** Your weight matters most. Choose a board made for your weight range. A basic starting point is a board that reaches between your chin and nose when stood upright on the ground. Heavier or more aggressive riders can go longer; lighter, more casual riders can go shorter. Shorter boards are easier to turn and better for beginners and terrain parks. Longer boards are faster and more stable at speed.
 
 **Width:** Your boots should not overhang the board edge by more than a small amount (1–2 cm maximum). Too much overhang causes boot drag in turns. If you have wide feet or large boot sizes (US men's 11+), you may need a "wide" board.
 

@@ -19,7 +19,7 @@ Snowshoes are not all the same. Different designs are built for different terrai
 ### Recreational / Flat-Terrain Snowshoes
 
 The most common type. Designed for walking on relatively flat, groomed, or rolling terrain — parks, golf courses, fields, and easy forest trails. Features:
-- Wide deck for maximum flotation
+- Rounded tail, for short hikes on gentle ground
 - Simple strapping system — easy to put on and take off
 - Small or no crampons — adequate for packed or light powder but not icy slopes
 - Available at the lowest price point and most rental programs
@@ -35,7 +35,7 @@ Designed for moderate off-trail terrain, rolling hills, and ungroomed winter hik
 ### Mountaineering Snowshoes
 
 Designed for technical backcountry terrain — steep slopes, hard-packed or icy conditions, and long alpine approaches. Features:
-- Compact and highly aggressive crampons (often with large teeth for icy terrain)
+- Very aggressive crampons (often with large teeth for icy terrain)
 - Very durable frame — often aluminum with reinforced deck
 - Compatible with mountaineering boots
 - May include bindings designed for double boots and gaiters

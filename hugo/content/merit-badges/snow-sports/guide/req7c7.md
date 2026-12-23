@@ -32,7 +32,7 @@ Sideslipping teaches you the feel of edge engagement and gives you a way to desc
 
 On a gentle slope with both feet strapped in:
 - **Flat board (straight run):** Let the board run flat to build speed and feel the glide.
-- **Heel-side edge:** Flex your ankles and knees back to engage the heel edge — this slows you down and turns you toward your heel side (toe side of the hill).
+- **Heel-side edge:** Flex your ankles and knees back to engage the heel edge — this slows you down and turns you toward your heel side.
 - **Toe-side edge:** Flex your ankles forward to engage the toe edge — turns you toward your toe side.
 - **Falling leaf:** Sideslip slightly forward (down the fall line) by shifting weight to the nose, then shift back to the tail to slide slightly backward — like a leaf falling. Good for introducing directional movement without full turns.
 
