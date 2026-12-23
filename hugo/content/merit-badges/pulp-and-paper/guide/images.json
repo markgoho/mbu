@@ -91,17 +91,6 @@
       "v": "807956ae"
     },
     {
-      "id": "recycling-sort-line",
-      "file": "req7d.md",
-      "style": "annotated-photo",
-      "verb_family": "describe",
-      "description": "Wide annotated photo inside a paper recycling sorting facility showing conveyors, separate cardboard and mixed-paper streams, a contamination removal area, and compressed bales ready for shipment, with short operational callouts only, realistic industrial setting, no logos",
-      "value": "Shows the actual layout and movement of materials through a sorting line — the flow from mixed input to separated bales is much clearer visually than in text",
-      "width": 800,
-      "height": 447,
-      "v": "6125d7b4"
-    },
-    {
       "id": "paper-rd-lab",
       "file": "req7e.md",
       "style": "annotated-photo",

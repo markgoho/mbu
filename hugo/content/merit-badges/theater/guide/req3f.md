@@ -51,8 +51,6 @@ Painting scenery is very different from painting a bedroom wall. Scenic painters
 Scenic painting is always done on a large scale. Stand back frequently to check your work from a distance — what looks messy up close often looks perfect from the audience's perspective. A detail that looks great from three feet away might be invisible from the back row.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scene-shop-building.avif" alt="Teenagers in a scene shop building a flat, one holding lumber while another uses a drill, with partially completed scenery pieces visible around them" >}}
-
 ### Tools of the Trade
 
 Here are the basic tools you will encounter in a scene shop:

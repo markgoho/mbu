@@ -61,8 +61,6 @@ Animation is becoming the language of online communication:
 - **Augmented reality (AR) filters** that place animated characters and effects into your real-world surroundings through your phone's camera.
 - **Personalized animated content** that creates short videos or stories tailored to your interests, assembled by AI in seconds.
 
-{{< drg/image src="images/future-animation-applications.avif" alt="A futuristic collage showing animation in different fields: a doctor viewing an animated 3D organ hologram, a student interacting with an animated dinosaur through a tablet, a gamer wearing a VR headset in a vividly animated world, and an architect walking through an animated building model" >}}
-
 ### Architecture and Engineering
 
 Animated simulations will play an even larger role in building the physical world:
