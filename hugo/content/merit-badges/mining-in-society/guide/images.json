@@ -23,26 +23,26 @@
       "v": "b75c91ad"
     },
     {
-      "id": "underground-mine-sections",
+      "id": "mine-shaft-ramp-air",
       "file": "_index.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Educational underground mine cutaway diagram showing surface at top and below-ground shaft, ramp, tunnels, ventilation flow, refuge chamber area, and haul route. Clear horizontal labels in boxes, simplified structure, strong contrast between surface and underground sections, no clutter, no branding.",
-      "value": "Shows how shafts, ramps, tunnels, ventilation, and refuge areas fit together underground — a cross-sectional relationship impossible to explain as clearly with text alone",
-      "width": 800,
-      "height": 447,
-      "v": "12bd547b"
+      "drawn": true,
+      "description": "Section through an underground mine. Fresh air goes down a shaft and along two tunnels past the ore, then a fan pulls the used air up a second opening. A zigzag ramp joins the surface and both tunnels. A refuge room sits near the fresh air shaft",
+      "value": "Shows how shaft, ramp, tunnels, air flow and refuge fit together below ground.",
+      "width": 1300,
+      "height": 960,
+      "v": "ecb00214"
     },
     {
-      "id": "annotated-mining-map-example",
+      "id": "sample-mine-map",
       "file": "req2.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Simple state-style map example for a mining badge guide with five marked mining sites, major city dots, one highway, one railroad, one river, and icons distinguishing surface and underground mines. Use a clean self-structuring layout with legend and short horizontal labels only. The goal is to teach what information belongs on the map, not represent a real state.",
-      "value": "Shows how to organize mine locations together with transportation routes and operation types on one map — a visual planning structure that text alone cannot model as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "ea2b3a1f"
+      "drawn": true,
+      "description": "A sample map with five numbered mine sites, a city, a highway, a railroad and a river. Squares mark three surface mines and circles mark two underground mines. The key names the material at each site",
+      "value": "A model of the map the requirement asks for, with every feature it lists.",
+      "width": 1300,
+      "height": 1130,
+      "v": "92b9c695"
     },
     {
       "id": "miner-ppe-labeled",
