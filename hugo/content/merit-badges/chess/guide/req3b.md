@@ -61,7 +61,7 @@ Here is what the board should look like when set up correctly, from White's pers
    a  b  c  d  e  f  g  h
 ```
 
-{{< drg/image src="images/chess-board-setup.avif" alt="A correctly set up chessboard showing all 32 pieces in their starting positions, with file and rank labels visible" >}}
+{{< drg/image src="images/chess-starting-position.avif" alt="A chessboard with all 32 pieces in their starting positions. The light square h1 and the two queens on d1 and d8 are highlighted" caption="Light square on the right (h1). Each queen on her own color (d1, d8)." >}}
 
 {{< drg/checklist title="Setup Verification" subtitle="Check these before every game" >}}
 - Light square in the bottom-right corner ("light on right").

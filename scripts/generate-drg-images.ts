@@ -15,6 +15,8 @@ type ImageStyle =
 type VerbFamily = "show" | "describe" | "identify" | "create";
 
 interface DrgImage {
+  /** Drawn by generate-guide-diagrams.ts, so never sent to the model. */
+  drawn?: boolean;
   id: string;
   file: string;
   style?: ImageStyle;
@@ -441,6 +443,9 @@ async function main() {
 
   console.log(`Badge: ${manifest.badge}`);
   console.log(`Manifest: ${manifest.images.length} images defined`);
+
+  // Drawn diagrams come from generate-guide-diagrams.ts.
+  manifest.images = manifest.images.filter(image => !image.drawn);
 
   let imagesToGenerate: DrgImage[];
 

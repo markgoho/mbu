@@ -26,7 +26,7 @@ Archery is sometimes called "meditation in motion," and for good reason. At its 
 Try this exercise: before your next practice session, close your eyes and mentally walk through all 11 Steps of Shooting without touching a bow. Visualize every detail — the feel of the grip, the tension of the string, the sight picture, the release. Mental rehearsal is one of the most effective training tools in archery.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/archer-mental-focus.avif" alt="A Scout at full draw on a calm archery range, eyes focused intently on the target, demonstrating the concentration and stillness of a well-executed shot" >}}
+{{< drg/image src="images/archer-at-full-draw.avif" alt="A Scout holding still at full draw with a recurve bow, eyes fixed along the arrow" >}}
 
 ### C. Deep Dive: Tuning Your Bow for Better Accuracy
 
@@ -75,7 +75,7 @@ Ready to take your archery off the range? Here are some real-world experiences w
 
 {{< drg/experience-card title="Try Archery at a Scout Camp" details="Location: Your local Scout council camp | What to do: Many Scout camps have archery ranges with certified instructors, and some offer advanced shooting opportunities beyond the merit badge" >}}
 
-{{< drg/image src="images/3d-archery-foam-target.avif" alt="A Scout on a wooded 3-D archery course, aiming a recurve bow at a foam elk target partially concealed by trees, with dappled sunlight filtering through the canopy" >}}
+{{< drg/image src="images/scout-aiming-foam-elk.avif" alt="A Scout, seen from the side, at full draw on a woodland course, with a foam elk down the lane and a second Scout waiting behind her" >}}
 
 ### F. Organizations
 

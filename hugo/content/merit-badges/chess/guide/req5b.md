@@ -94,7 +94,7 @@ You need to explain five of these fourteen tactics. For each one:
 Practice by solving tactical puzzles on Lichess or Chess.com. The more puzzles you solve, the more naturally you will spot these patterns in your own games.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/chess-tactics-fork-pin.avif" alt="Comparison diagram showing a knight fork on the left (knight attacking king and rook simultaneously) and a bishop pin on the right (bishop pinning a knight to the king)" >}}
+{{< drg/image src="images/chess-fork-and-pin.avif" alt="Two boards. Fork: a White knight on c7 attacks the king on e8 and the rook on a8. Pin: a White bishop on b5 pins the knight on c6 to the king on e8" caption="Fork: the knight attacks the king and the rook. Pin: the knight can’t move, because its king is behind it." >}}
 
 {{< drg/external-link
     title="Lichess Tactics Trainer"

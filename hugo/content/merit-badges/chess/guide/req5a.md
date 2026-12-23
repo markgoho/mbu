@@ -21,6 +21,8 @@ A weakness in chess is any feature of your opponent's position that is difficult
 - **Weak pawns**: Isolated pawns (no friendly pawns on adjacent files), doubled pawns (two pawns of the same color on the same file), and backward pawns (behind their neighbors and unable to advance safely) are all targets.
 - **Weak king position**: A king with few or no pawn cover is a strategic liability, even if no immediate tactical threat exists.
 
+{{< drg/image src="images/chess-isolated-pawn.avif" alt="A board where White’s pawn on d4 is isolated, with no White pawns on the c- or e-file to defend it" caption="White’s d-pawn is isolated: no White pawn on the c- or e-file can defend it." >}}
+
 The art of strategy is identifying these weaknesses, maneuvering your pieces to attack them, and forcing your opponent to make uncomfortable choices.
 
 ## Force
@@ -85,8 +87,6 @@ You need to explain four of these seven elements. Pick the four you understand b
 - **Give a concrete example** — a position type or game scenario that illustrates it.
 - **Connect it to your own games** — can you remember a time when pawn structure or tempo affected one of your games?
 {{< /drg/be-prepared >}}
-
-{{< drg/image src="images/chess-strategy-elements.avif" alt="Infographic showing seven hexagonal tiles in a honeycomb pattern, each labeled with a strategic chess element: Weaknesses, Force, King Safety, Pawn Structure, Space, Tempo, and Clock Management" >}}
 
 {{< drg/external-link
     title="Lichess — Strategic Concepts"

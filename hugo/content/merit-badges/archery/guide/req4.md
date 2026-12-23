@@ -79,7 +79,7 @@ Field archery takes place on a walking course through varied terrain — typical
 3-D archery targets are made of self-healing foam. When you pull an arrow out, the foam closes back up. A well-made 3-D target can take thousands of shots before it needs to be replaced.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/archery-formats-comparison.avif" alt="A split scene showing three types of archery: target archery with a colorful round target on a flat range, field archery with a paper target in the woods, and a 3-D foam deer target on a wooded trail" >}}
+{{< drg/image src="images/three-archery-formats.avif" alt="Three archery formats side by side: five-color targets on a flat field, a black-and-white target on a woodland trail, and a foam deer in the woods" >}}
 
 ## Requirement 4c — World Archery Five-Color Target Scoring
 
@@ -101,6 +101,8 @@ The World Archery (WA) target is the one you see at the Olympics and most organi
 | **Black** | Outer ring | 3 points |
 | **White** | Inner ring | 2 points |
 | **White** | Outer ring | 1 point |
+
+{{< drg/image src="images/world-archery-target-face.avif" alt="The World Archery five-color target face with a score in each ring: yellow 10 and 9, red 8 and 7, blue 6 and 5, black 4 and 3, white 2 and 1" >}}
 
 ### Scoring Rules
 
@@ -145,6 +147,8 @@ The NFAA blue indoor target (also called the "blue face") is blue with a white c
 | Off the scoring rings | 0 points |
 
 The X-ring inside the white center breaks ties here too.
+
+{{< drg/image src="images/nfaa-target-faces.avif" alt="Two NFAA target faces with a score in each ring. Field: black center 5, two white rings 4, two outer black rings 3. Blue indoor: white center 5, then blue rings 4, 3, 2 and 1" >}}
 
 ### Key Difference from WA Scoring
 

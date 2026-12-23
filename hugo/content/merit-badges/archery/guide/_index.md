@@ -31,8 +31,6 @@ Today, archery is a global competitive sport featured in the Olympic Games and p
 
 **Get Ready!** Archery is a sport you can enjoy for a lifetime, whether you are 12 or 72. All you need is a bow, some arrows, a safe place to shoot, and the willingness to learn. Let's get started!
 
-{{< drg/image src="images/scout-archery-range.avif" alt="A Scout standing at an outdoor archery range with a recurve bow, targets visible downrange, sunny day with trees in the background" >}}
-
 ---
 
 ## Kinds of Archery
@@ -55,7 +53,7 @@ Field archery takes you off the flat, open range and into the woods. Archers wal
 
 In 3-D archery, you shoot at life-sized foam animal targets placed along a wooded course. Each target has scoring rings on its side, and archers must judge the distance without any markers. It is the closest thing to a real hunting scenario without any animals involved, and it is a lot of fun.
 
-{{< drg/image src="images/3d-archery-course.avif" alt="A foam deer target on a wooded 3-D archery course, surrounded by trees and natural terrain" >}}
+{{< drg/image src="images/3d-archery-course.avif" alt="Two Scouts with bows walk up to a foam deer target with arrows in it on a wooded 3-D archery course" >}}
 
 ### Bowhunting
 

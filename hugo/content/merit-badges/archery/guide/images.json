@@ -3,14 +3,6 @@
   "style_context": "Archery — a precision sport involving bows and arrows, practiced on outdoor and indoor ranges. Scouts shooting recurve bows, compound bows, and longbows at targets. Equipment includes arrows, quivers, arm guards, and finger tabs.",
   "images": [
     {
-      "id": "scout-archery-range",
-      "file": "_index.md",
-      "description": "A Scout standing at an outdoor archery range with a recurve bow, targets visible downrange. Sunny day with trees in the background. The Scout wears a clean Scout uniform and is in a ready stance facing the targets.",
-      "width": 800,
-      "height": 447,
-      "v": "f7b3176c"
-    },
-    {
       "id": "3d-archery-course",
       "file": "_index.md",
       "description": "A foam deer target on a wooded 3-D archery course, surrounded by trees and natural terrain. Dappled sunlight filters through the canopy. The target is positioned in a natural clearing with a trail leading toward it.",
@@ -19,77 +11,102 @@
       "v": "f5a6c181"
     },
     {
-      "id": "archery-range-overview",
+      "id": "archery-range-layout",
       "file": "req1a.md",
-      "description": "An overhead view of a well-organized outdoor archery range showing the shooting line marked on the ground, target line with straw bale backstops, and open safety buffer zones. Green grass with clearly defined lanes.",
-      "width": 800,
-      "height": 447,
-      "v": "7492ee6b"
+      "style": "diagram",
+      "drawn": true,
+      "description": "An archery range from above: a backstop behind the targets, then the target line, the shooting line with archers on it, and the waiting line, with a safety zone of 30 to 50 feet on each side",
+      "value": "Shows how the lines and safety zones fit together",
+      "width": 1720,
+      "height": 1070,
+      "v": "e22fe8fd"
     },
     {
-      "id": "archery-shooting-line",
+      "id": "archers-on-shooting-line",
       "file": "req1b.md",
-      "description": "Several Scouts standing at the shooting line on an archery range, each aiming recurve bows at colorful round targets downrange. A range officer stands behind them observing. Clean Scout uniforms, outdoor setting.",
-      "width": 800,
-      "height": 447,
-      "v": "fcc9a49d"
+      "description": "Photograph taken from behind the shooting line on an outdoor archery range, looking straight downrange. Three Scouts stand in a row along one painted white line on the grass, evenly spaced, seen from behind. Each aims a recurve bow straight ahead, away from the camera, at their own five-color round target far downrange. The targets stand in a row parallel to the line with a tall earth bank behind them. Two adult range officers stand behind the line, near the camera, watching. The ground between the line and the targets is empty. Every archer stands side-on to the target with both feet at the line, and the bow, arrow and eyes all point straight at the targets, away from every person. Nobody is in front of the shooting line. Anatomy, bowstrings and arrows are correct: one arrow per bow, the string drawn back to the chin, arrow resting on the bow.",
+      "width": 1376,
+      "height": 768,
+      "v": "cff907e9"
     },
     {
-      "id": "range-officer-whistle",
+      "id": "range-officer-behind-line",
       "file": "req1c.md",
-      "description": "A range officer standing behind the shooting line holding a whistle, wearing a safety vest. Archers are visible at the shooting line in the background with targets downrange. Outdoor archery range setting.",
-      "width": 800,
-      "height": 447,
-      "v": "616ea0db"
+      "description": "Photograph on an outdoor archery range. In the foreground an adult range officer in an orange safety vest, seen from the side, stands well behind the shooting line and blows a whistle. Beyond her, exactly three Scouts (Maya, Sofia and James) stand on a white shooting line, spaced six feet apart so that nothing overlaps. Each holds one recurve bow low at their side in one hand. The other hand is empty. No arrows are on the strings; all arrows are in ground quivers beside them. The Scouts look downrange at a distant row of five-color targets. No backpacks. Shirts are plain tan with no lettering, name strips or patches.",
+      "width": 1376,
+      "height": 768,
+      "v": "16c469e1"
     },
     {
-      "id": "arrow-retrieval-technique",
+      "id": "pulling-arrows-from-above",
       "file": "req1d.md",
-      "description": "Close-up of a Scout pulling an arrow from a round target using proper technique. One hand braces flat against the target face near the arrow, the other hand grips the arrow shaft close to the target. The Scout wears a clean uniform.",
-      "width": 800,
-      "height": 447,
-      "v": "bcf27f96"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A view from above of one archer pulling an arrow. They stand to the side of it, with one palm flat on the target beside the arrow and the other hand gripping the shaft close to the target. Everyone else waits 6 feet back at the target line",
+      "value": "Shows where the body, both hands and everyone else should be",
+      "width": 1600,
+      "height": 840,
+      "v": "c5144dfe"
     },
     {
-      "id": "scout-researching-laws",
-      "file": "req1e.md",
-      "description": "A Scout sitting at a desk with a laptop open, researching archery laws. The Scout wears a clean uniform and has a notebook with handwritten notes beside the laptop. A printed regulation document is visible on the desk.",
-      "width": 800,
-      "height": 447,
-      "v": "0aa435c8"
-    },
-    {
-      "id": "arrow-parts-diagram",
+      "id": "arrow-parts-labeled",
       "file": "req2.md",
-      "description": "A detailed side view of a complete arrow laid on a clean wooden surface. The arrow shows all major parts clearly visible: the metal field point at the front, the aluminum shaft in the middle, three colorful plastic vanes near the back, and the plastic nock at the end.",
-      "width": 800,
-      "height": 447,
-      "v": "e3942e38"
+      "style": "diagram",
+      "drawn": true,
+      "description": "An arrow with its parts labeled: point, shaft, crest, index fletching, fletching and nock",
+      "value": "Labels each part where it is on the arrow",
+      "width": 1600,
+      "height": 600,
+      "v": "0c102f7a"
     },
     {
-      "id": "archery-accessories",
+      "id": "archery-accessories-laid-out",
       "file": "req3.md",
-      "description": "A neat arrangement of archery accessories laid out on a wooden table for inspection: a leather finger tab, a black arm guard with straps, a three-finger shooting glove, and a hip quiver with several arrows. Clean, well-lit setting.",
-      "width": 800,
-      "height": 447,
-      "v": "29fcac46"
+      "description": "Photograph from above of four archery accessories laid out neatly with space between them on a plain wooden table: a flat leather finger tab, a black arm guard with elastic straps, a brown leather three-finger shooting glove, and a brown leather hip quiver lying on its side. Six arrows sit inside the quiver, all facing the same way: their points are hidden deep inside the quiver, and only the colorful fletching and nocks stick out of its open end. No arrow points are visible anywhere. No other objects.",
+      "width": 1376,
+      "height": 768,
+      "v": "9c5f0999"
     },
     {
-      "id": "archery-formats-comparison",
+      "id": "three-archery-formats",
       "file": "req4.md",
-      "style": "comparison",
-      "description": "A split scene showing three types of archery side by side: on the left, a colorful five-ring target on a flat open range for target archery; in the center, a paper target mounted on a foam bale in a wooded field course; on the right, a 3-D foam deer target on a wooded trail.",
-      "width": 800,
-      "height": 447,
-      "v": "cae0e938"
+      "description": "Three photographs side by side in equal vertical panels, with no people and no text. Left panel: a flat, mown archery field with a row of round targets with yellow, red, blue, black and white rings on stands. Middle panel: a walking trail through hilly woods with one square paper target on a bale. The paper target shows only plain black and white rings: a solid black center spot, then white rings, then black outer rings, with no animal picture. Right panel: a life-size foam deer target standing beside a woodland trail. No arrows and no bows.",
+      "width": 1376,
+      "height": 768,
+      "v": "975ba2dc"
     },
     {
-      "id": "bow-type-comparison",
+      "id": "world-archery-target-face",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "The World Archery five-color target face with a score in each ring: yellow 10 and 9, red 8 and 7, blue 6 and 5, black 4 and 3, white 2 and 1",
+      "value": "Shows the score in each ring, where it is on the target",
+      "width": 900,
+      "height": 900,
+      "v": "7b50adc3"
+    },
+    {
+      "id": "nfaa-target-faces",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two NFAA target faces with a score in each ring. Field: black center 5, two white rings 4, two outer black rings 3. Blue indoor: white center 5, then blue rings 4, 3, 2 and 1",
+      "value": "Shows how the two NFAA faces differ, with the score in each ring",
+      "width": 1600,
+      "height": 870,
+      "v": "c6cfee9f"
+    },
+    {
+      "id": "bow-types-drawn",
       "file": "req5.md",
-      "description": "Three bow types displayed side by side vertically on a wooden rack: a traditional longbow on the left, a recurve bow in the center, and a modern compound bow with cams and cables on the right. Clean indoor setting with neutral background.",
-      "width": 800,
-      "height": 447,
-      "v": "d98dae30"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A longbow with one smooth curve, a recurve bow with tips that curve away from the archer, and a compound bow with a cam at each end and cables",
+      "value": "Shows the difference in shape between the three bows",
+      "width": 1600,
+      "height": 880,
+      "v": "4e707d80"
     },
     {
       "id": "recurve-archer-full-draw",
@@ -108,20 +125,20 @@
       "v": "1e572b51"
     },
     {
-      "id": "archer-mental-focus",
+      "id": "archer-at-full-draw",
       "file": "extended-learning.md",
-      "description": "A Scout at full draw on a calm, quiet archery range with eyes focused intently on the target. The scene conveys concentration and stillness. Late afternoon golden light, outdoor range with trees in the background, clean Scout uniform.",
-      "width": 800,
-      "height": 447,
-      "v": "95f7e85c"
+      "description": "Close side-view photograph of one Scout (Kai) at full draw with a recurve bow, from the waist up, facing the right edge of the picture. He wears a plain dark green T-shirt. Calm late afternoon light and soft trees in the background. No targets and no other people are visible. The string touches his chin and nose, the arrow is level, and his eyes look along the arrow. Every shirt is completely plain: no name strip, no lettering, no words, no patches and no emblems anywhere on it.",
+      "width": 1376,
+      "height": 768,
+      "v": "c7477378"
     },
     {
-      "id": "3d-archery-foam-target",
+      "id": "scout-aiming-foam-elk",
       "file": "extended-learning.md",
-      "description": "A Scout on a wooded 3-D archery course, aiming a recurve bow at a foam elk target partially concealed by trees. Dappled sunlight filters through the forest canopy. The Scout wears a clean uniform and stands on a natural trail.",
-      "width": 800,
-      "height": 447,
-      "v": "63058794"
+      "description": "Photograph on a woodland 3-D archery course, seen from the side. On the left, one Scout (Maya) stands side-on at full draw with a recurve bow, aiming toward the right. Far away on the right side of the picture, about 20 yards from her and directly in line with her arrow, a life-size foam elk target stands broadside in a clearing. The arrow points exactly at the elk's body. Clear open space lies between them. A second Scout (James) stands at the far left edge, well behind her, watching. Nobody else is there. Every shirt is completely plain: no name strip, no lettering, no words, no patches and no emblems anywhere on it.",
+      "width": 1376,
+      "height": 768,
+      "v": "089b7e90"
     }
   ]
 }

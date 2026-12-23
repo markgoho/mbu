@@ -19,31 +19,15 @@
       "v": "371cce10"
     },
     {
-      "id": "chess-history-timeline",
-      "file": "req1a.md",
-      "style": "infographic",
-      "description": "A horizontal timeline infographic showing key chess history milestones: an ancient Indian Chaturanga piece (600 CE), a medieval European knight playing chess (1000 CE), a crowned chess queen piece (1475), a formal tournament scene (1851), a computer screen (1997), and a modern smartphone with chess app (2020s), each milestone connected by an elegant timeline line with dates below",
-      "width": 800,
-      "height": 447,
-      "v": "834308f6"
-    },
-    {
-      "id": "chess-famous-players",
+      "id": "chess-players-timeline",
       "file": "req1b.md",
-      "style": "illustrated",
-      "description": "Six illustrated portrait vignettes arranged in two rows of three, each showing a different person in thoughtful pose at a chess board in a different era and setting: one at an ornate 19th-century desk, one in a tropical garden pavilion, one in a stark 1970s hotel room, one gesturing energetically at a modern analysis screen, one at a formal tournament table, and one studying on a laptop in a cozy room",
-      "width": 800,
-      "height": 447,
-      "v": "e87a98ad"
-    },
-    {
-      "id": "chess-benefits-thinking",
-      "file": "req2.md",
-      "style": "infographic",
-      "description": "Four circular icons arranged in a diamond pattern around a central white chess knight piece on a clean background: a brain icon at top, a target icon at right, a branching path icon at bottom, and a clock icon at left, with thin connecting lines between them, minimal clean design with no text labels",
-      "width": 800,
-      "height": 447,
-      "v": "b351ac1c"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A chart of six players’ lifetimes and years as world champion: Steinitz 1886–1894, Capablanca 1921–1927, Fischer 1972–1975, Kasparov 1985–2000 and Carlsen 2013–2023. Judit Polgár was never world champion",
+      "value": "Shows which players overlapped and how long each held the title",
+      "width": 1420,
+      "height": 830,
+      "v": "bf80933a"
     },
     {
       "id": "chess-piece-lineup",
@@ -55,111 +39,136 @@
       "v": "61ba4b70"
     },
     {
-      "id": "chess-board-setup",
+      "id": "chess-starting-position",
       "file": "req3b.md",
       "style": "diagram",
-      "description": "An overhead view of a correctly set up chessboard showing all 32 pieces in their starting positions, with file letters (a through h) along the bottom and rank numbers (1 through 8) along the left side, the bottom-right square clearly shown as a light-colored square, clean flat design with high contrast between light and dark squares",
-      "width": 800,
-      "height": 447,
-      "v": "b5a53a8a"
+      "drawn": true,
+      "description": "A chessboard with all 32 pieces in their starting positions. The light square h1 and the two queens on d1 and d8 are highlighted",
+      "value": "The full setup at a glance, with the two things players most often get wrong highlighted",
+      "width": 960,
+      "height": 908,
+      "v": "1c34c3d3"
     },
     {
-      "id": "chess-checkmate-example",
+      "id": "chess-back-rank-checkmate",
       "file": "req3c.md",
       "style": "diagram",
-      "description": "A chess board diagram showing a simple back-rank checkmate position: a White rook on the 8th rank delivering checkmate to the Black king trapped on the 8th rank by its own pawns on the 7th rank, with small red X marks on the king's blocked escape squares and a green arrow showing the rook's attacking line",
-      "width": 800,
-      "height": 447,
-      "v": "778ae4b7"
+      "drawn": true,
+      "description": "A back-rank checkmate: a White rook on e8 checks the Black king on g8, which is shut in by its own pawns on f7, g7 and h7",
+      "value": "Shows the check and the blocked escape squares together",
+      "width": 960,
+      "height": 908,
+      "v": "7a20207c"
     },
     {
-      "id": "chess-stalemate-position",
+      "id": "chess-stalemate-corner",
       "file": "req3d.md",
       "style": "diagram",
-      "description": "A clean chess board diagram viewed from above showing three pieces: a white king piece, a white queen piece, and a black king piece trapped in the corner of the board with no available moves, labeled Stalemate at the top in bold text",
-      "width": 800,
-      "height": 447,
-      "v": "b28ccd24"
+      "drawn": true,
+      "description": "A stalemate: Black’s king on h8 isn’t in check, but White’s queen on f7 and king on g6 attack g8, g7 and h7",
+      "value": "Shows every escape square covered while the king itself is not attacked",
+      "width": 960,
+      "height": 908,
+      "v": "7287f7dd"
     },
     {
-      "id": "chess-score-sheet",
+      "id": "chess-score-sheet-example",
       "file": "req4a.md",
-      "description": "A close-up photograph of a chess tournament score sheet on a wooden table, partially filled in with neat algebraic notation in blue pen, showing about 20 moves for both White and Black columns, a chess clock slightly out of focus in the background, warm indoor lighting",
-      "width": 800,
-      "height": 447,
-      "v": "eb2a2f86"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A score sheet with a four-move game written in it: 1. e4 e5, 2. Bc4 Nc6, 3. Qh5 Nf6, 4. Qxf7 checkmate",
+      "value": "Shows where each move goes on a real score sheet, using the game above it",
+      "width": 1040,
+      "height": 840,
+      "v": "2d2e865e"
     },
     {
-      "id": "chess-middlegame-position",
+      "id": "chess-middle-game",
       "file": "req4b.md",
       "style": "diagram",
-      "description": "An overhead chess board diagram showing a complex middle game position with pieces actively deployed: White pieces controlling the center with pawns on d4 and e4, both sides castled, knights and bishops actively placed, rooks on semi-open files, showing the dynamic tension of a typical middle game with no obvious advantage for either side",
-      "width": 800,
-      "height": 447,
-      "v": "e25bd1a3"
+      "drawn": true,
+      "description": "A middle game position from the Italian Game after eleven moves, with both kings castled and nearly all the pieces developed",
+      "value": "Shows what a board looks like when the opening is over",
+      "width": 960,
+      "height": 908,
+      "v": "9577beb7"
     },
     {
-      "id": "chess-four-openings",
+      "id": "chess-openings-after-five-moves",
       "file": "req4c.md",
       "style": "diagram",
-      "description": "Four chess boards in a two-by-two grid layout, each showing a different famous opening position with chess pieces arranged on the board, each board labeled with its opening name: Ruy Lopez, French Defense, Queens Gambit, and Sicilian Defense",
-      "width": 800,
-      "height": 447,
-      "v": "b05500d0"
+      "drawn": true,
+      "description": "Four chessboards showing the positions after five moves of the Ruy Lopez, French Defense, Queen’s Gambit Declined and Sicilian Defense",
+      "value": "Lets a Scout check their own board after playing each opening",
+      "width": 1640,
+      "height": 1768,
+      "v": "c3443020"
     },
     {
-      "id": "chess-scholars-mate",
+      "id": "chess-scholars-mate-final",
       "file": "req4d.md",
       "style": "diagram",
-      "description": "A chess board diagram showing a quick checkmate: a white queen piece near the enemy king on the edge of the board, supported by a white bishop piece on a diagonal, with the black king piece trapped and unable to escape, labeled Scholars Mate",
-      "width": 800,
-      "height": 447,
-      "v": "8a3dec78"
+      "drawn": true,
+      "description": "The final position of Scholar’s Mate: White’s queen on f7 gives checkmate, guarded by the bishop on c4",
+      "value": "Shows why the king can’t capture the queen",
+      "width": 960,
+      "height": 908,
+      "v": "32241bcd"
     },
     {
-      "id": "chess-strategy-elements",
+      "id": "chess-isolated-pawn",
       "file": "req5a.md",
-      "style": "infographic",
-      "description": "Seven hexagonal tiles arranged in a honeycomb pattern, each containing a small icon and label for one strategic chess element: Weaknesses (cracked shield icon), Force (chess pieces icon), King Safety (crown with shield), Pawn Structure (three pawns in formation), Space (expanding arrows), Tempo (clock with arrow), Clock Management (chess clock), using a cohesive color scheme with each hexagon a slightly different shade",
-      "width": 800,
-      "height": 447,
-      "v": "659b7eca"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A board where White’s pawn on d4 is isolated, with no White pawns on the c- or e-file to defend it",
+      "value": "Shows a weak pawn that a definition alone makes hard to picture",
+      "width": 960,
+      "height": 908,
+      "v": "836a179a"
     },
     {
-      "id": "chess-tactics-fork-pin",
+      "id": "chess-fork-and-pin",
       "file": "req5b.md",
-      "style": "comparison",
-      "description": "Split-frame comparison showing two chess tactics side by side: LEFT shows a knight fork with a white knight in the center attacking both a black king and black rook simultaneously with red arrows pointing to both targets, labeled Fork; RIGHT shows a pin with a white bishop on a diagonal pinning a black knight to the black king behind it with a red line through all three pieces, labeled Pin",
-      "width": 800,
-      "height": 447,
-      "v": "7d6600c2"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two boards. Fork: a White knight on c7 attacks the king on e8 and the rook on a8. Pin: a White bishop on b5 pins the knight on c6 to the king on e8",
+      "value": "Shows the lines of attack that define each tactic",
+      "width": 1640,
+      "height": 884,
+      "v": "815eeb76"
     },
     {
-      "id": "chess-rook-checkmate",
+      "id": "chess-king-and-rook-mate",
       "file": "req5c.md",
       "style": "diagram",
-      "description": "A chess board diagram showing the final position of a king and rook checkmate: White king on f6 and White rook on a8 delivering checkmate, Black king on e8 trapped on the back rank, with the rook's attack line highlighted along the 8th rank and the White king controlling e7, f7 escape squares",
-      "width": 800,
-      "height": 447,
-      "v": "fa8732a0"
+      "drawn": true,
+      "description": "King and rook checkmate: White’s rook on a8 checks the king on f8, and White’s king on f6 covers e7, f7 and g7",
+      "value": "Shows how the king and rook share the work",
+      "width": 960,
+      "height": 908,
+      "v": "fba8cb7e"
     },
     {
-      "id": "chess-king-pawn-opposition",
+      "id": "chess-opposition-both-ways",
       "file": "req5d.md",
       "style": "diagram",
-      "description": "A chess board diagram showing the opposition position from Req 5d: White king on d4, White pawn on e3, Black king on e6, with a dotted line between the two kings indicating the opposition relationship, and a text label reading Opposition between e5 and e4 squares, clean minimal design",
-      "width": 800,
-      "height": 447,
-      "v": "8edcb09e"
+      "drawn": true,
+      "description": "Two boards from requirement 5d. White moves first with 1. Ke4 and wins; Black moves first with 1...Kd6 and draws. In both, the kings face each other with one square between them",
+      "value": "Shows the same idea working for each side",
+      "width": 1640,
+      "height": 884,
+      "v": "45edb96d"
     },
     {
-      "id": "chess-mate-patterns",
+      "id": "chess-five-mate-patterns",
       "file": "req5e.md",
       "style": "diagram",
-      "description": "Four small chess board diagrams in a 2x2 grid showing common checkmate patterns: top-left shows a back-rank mate with rook on the 8th rank labeled Back Rank Mate, top-right shows a smothered mate with knight delivering check to a king surrounded by its own pieces labeled Smothered Mate, bottom-left shows an Arabian mate with rook and knight cooperating labeled Arabian Mate, bottom-right shows a queen checkmate supported by a bishop labeled Queen and Bishop Mate",
-      "width": 800,
-      "height": 447,
-      "v": "b24e4e60"
+      "drawn": true,
+      "description": "Five half boards showing the back-rank, smothered, Arabian, Anastasia’s and epaulette checkmates",
+      "value": "The shapes have to be seen to be recognized",
+      "width": 1640,
+      "height": 1602,
+      "v": "7ad44063"
     },
     {
       "id": "chess-tournament-scene",
@@ -170,12 +179,12 @@
       "v": "d37279b1"
     },
     {
-      "id": "chess-club-tournament",
+      "id": "chess-round-robin-room",
       "file": "req7.md",
-      "description": "A small casual chess tournament scene in a community room or scout meeting space, five teenagers at tables with chess boards, a hand-drawn tournament bracket on a whiteboard in the background showing player names and round pairings, relaxed but focused atmosphere, scout-like setting with folding chairs and tables",
-      "width": 800,
-      "height": 447,
-      "v": "9960e7cf"
+      "description": "Photograph of a small, friendly chess tournament in a community room. Exactly five Scouts. At the front table, Maya sits on the left and James sits on the right, facing each other across one chessboard, both clearly visible with nobody missing. At a second table behind them, Sofia sits on the left and Ethan on the right, facing each other across another chessboard. Kai stands behind the tables with a clipboard, watching. Every chair at a table is occupied. Each board has a digital chess clock beside it. The white pieces are nearest one player and the black pieces nearest the opponent. The walls are plain, with no whiteboard, posters, signs or writing. No backpacks. Every shirt is completely plain: no name strip, no lettering, no words, no patches and no emblems anywhere on it.",
+      "width": 1376,
+      "height": 768,
+      "v": "e41f07d6"
     }
   ]
 }

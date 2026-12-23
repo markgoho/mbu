@@ -118,7 +118,7 @@ Here is a short game (Scholar's Mate — you will study this in [Req 4d](/merit-
 
 Read it aloud: "One, pawn to e4, pawn to e5. Two, bishop to c4, knight to c6. Three, queen to h5, knight to f6 — blunder. Four, queen takes f7, checkmate."
 
-{{< drg/image src="images/chess-score-sheet.avif" alt="Close-up photograph of a chess tournament score sheet partially filled out with algebraic notation, a pen resting on the paper" >}}
+{{< drg/image src="images/chess-score-sheet-example.avif" alt="A score sheet with a four-move game written in it: 1. e4 e5, 2. Bc4 Nc6, 3. Qh5 Nf6, 4. Qxf7 checkmate" >}}
 
 {{< drg/checklist title="Notation Skills to Demonstrate" subtitle="Your counselor will want to see you can do all of these" >}}
 - Name any square on the board by its coordinates.

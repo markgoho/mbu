@@ -66,7 +66,7 @@ A quiver holds your arrows safely and keeps them accessible. Quivers come in sev
 - **Care:** Check for worn stitching, broken clips, or bent supports. Clean fabric quivers periodically.
 - **Storage:** Store upright or hanging. Remove arrows before long-term storage.
 
-{{< drg/image src="images/archery-accessories.avif" alt="A neat arrangement of archery accessories on a table: a leather finger tab, an arm guard, a shooting glove, and a hip quiver with arrows, all laid out for inspection" >}}
+{{< drg/image src="images/archery-accessories-laid-out.avif" alt="A finger tab, an arm guard, a three-finger shooting glove and a hip quiver laid out on a table, with the arrows point-down in the quiver" >}}
 
 ## Requirement 3b — Key Archery Terms
 

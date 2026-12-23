@@ -58,8 +58,6 @@ Here is a practical approach for researching your local and state archery laws:
 - Call your county sheriff's office or local police non-emergency line: They can clarify what is and is not allowed in your neighborhood.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/scout-researching-laws.avif" alt="A Scout sitting at a desk with a laptop open, researching archery laws, with notes and a printed regulation document visible" >}}
-
 {{< drg/did-you-know >}}
 In some states, crossbows are classified differently from traditional bows and compound bows. A law that applies to crossbows may not apply to recurve bows, and vice versa. Always check which type of bow a regulation covers.
 {{< /drg/did-you-know >}}

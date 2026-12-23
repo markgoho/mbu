@@ -59,7 +59,7 @@ Understanding the whistles makes more sense when you see how they fit into the r
 3. When all archers have finished, **three blasts** → Everyone walks forward to pull arrows from the targets.
 4. Once arrows are retrieved and everyone is back behind the line, the cycle repeats.
 
-{{< drg/image src="images/range-officer-whistle.avif" alt="A range officer standing behind the shooting line holding a whistle, with archers visible at the shooting line in the background, targets downrange" >}}
+{{< drg/image src="images/range-officer-behind-line.avif" alt="A range officer blowing a whistle behind the shooting line while Scouts wait with their bows lowered and arrows in their quivers" >}}
 
 This cycle of shoot–retrieve–shoot continues throughout a practice session or competition. If at any point something goes wrong, **five or more blasts** stops everything.
 

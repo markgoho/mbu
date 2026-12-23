@@ -50,7 +50,7 @@ Your counselor will ask you to explain the rules, so know the reason behind each
 
 Two more habits help keep people safe: shoot only from the shooting line, and check that the area around and behind the target is clear before you shoot.
 
-{{< drg/image src="images/archery-shooting-line.avif" alt="Several Scouts standing at the shooting line on an archery range, each aiming recurve bows at colorful round targets downrange, with a range officer observing" >}}
+{{< drg/image src="images/archers-on-shooting-line.avif" alt="Three Scouts on one shooting line, seen from behind, each aiming downrange at a target while two adults watch from behind the line" >}}
 
 {{< drg/be-prepared title="What if someone walks onto the range while you are shooting?" safety="true" >}}
 If you see anyone — a person, a pet, or an animal — enter the range area while shooting is active:
