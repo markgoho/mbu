@@ -49,7 +49,7 @@ Beginning genealogists sometimes pay attention only to direct ancestors. But sib
 
 By creating a group record for siblings, you begin to see family history as a network instead of a straight line.
 
-{{< drg/image src="images/family-group-record-layout.avif" alt="Example family group record showing parents at the top and several children listed below with dates and places, demonstrating one family unit in detail" >}}
+{{< drg/image src="images/family-group-form.avif" alt="A family group record. The father, Otto, and the mother, Ruth, each have rows for birth, marriage or death with a date and place. Their children Helen, Carl and June are listed below with birth dates and places" caption="A made-up family. The empty boxes are facts still to be found. A full form also has the death of each child." >}}
 
 
 {{< drg/download

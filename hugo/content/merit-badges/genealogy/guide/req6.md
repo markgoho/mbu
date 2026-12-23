@@ -37,7 +37,7 @@ A paper chart is simple, visual, and easy to bring to a counselor. It can also h
 
 Software can make it easier to add notes, sources, and more generations later. But a digital chart is only as good as the information you put into it. Do not let neat-looking software fool you into thinking unverified information is automatically correct.
 
-{{< drg/image src="images/pedigree-chart-blank-and-filled.avif" alt="Side-by-side comparison of a blank pedigree chart and the same chart partly filled with names across three generations to show how empty spaces reveal research goals" >}}
+{{< drg/image src="images/pedigree-three-generations.avif" alt="A pedigree chart that starts with you, then your father and mother, then four grandparents. One grandfather has a dashed box with a question mark because his name is not known" caption="The dashed box shows what to look for next." >}}
 
 {{< drg/video
     title="How to make a family tree"

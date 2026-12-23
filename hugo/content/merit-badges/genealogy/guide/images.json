@@ -22,34 +22,37 @@
       "v": "507c7957"
     },
     {
-      "id": "original-record-vs-index-comparison",
+      "id": "census-page-and-index",
       "file": "req4cd.md",
-      "style": "comparison",
-      "description": "Educational split-frame comparison. Left side shows a scanned historical census-style record with old handwriting, lined columns, and several household entries. Right side shows a clean typed index entry summarizing the same household with a few subtle spelling differences and fewer details. Make the contrast obvious: original image contains richer context, while the index is simplified. No logos, no extra branding.",
-      "value": "Shows the visual difference between an original handwritten record and a simplified index entry, including lost context and spelling variation — evidence comparison that requires seeing both formats",
-      "width": 800,
-      "height": 447,
-      "v": "fb143690"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A handwritten census page lists Sorensen, Wm., head, 42, then Clara, wife, 39; Otto, son, 10; and Ida, daughter, 8, each with a dash for the same last name. The typed index line below has only William Sorenson, age 42, 1920",
+      "value": "Shows what an index changes and leaves out.",
+      "width": 1200,
+      "height": 960,
+      "v": "a555a289"
     },
     {
-      "id": "pedigree-chart-blank-and-filled",
+      "id": "pedigree-three-generations",
       "file": "req6.md",
-      "style": "comparison",
-      "description": "Side-by-side educational comparison of the same three-generation pedigree chart. Left panel shows a blank chart with empty boxes and connecting lines. Right panel shows the chart partly filled with names in several boxes while a few boxes remain blank to represent missing ancestors. Clean white background, orderly layout, minimal text, emphasis on how empty spaces reveal research gaps.",
-      "value": "Shows how a pedigree chart changes from blank form to partly completed research tool, with visible gaps that become future research targets — progress and missing information best understood visually",
-      "width": 800,
-      "height": 447,
-      "v": "d8e7865a"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A pedigree chart that starts with you, then your father and mother, then four grandparents. One grandfather has a dashed box with a question mark because his name is not known",
+      "value": "Shows how the chart branches and how a gap becomes a goal.",
+      "width": 1300,
+      "height": 780,
+      "v": "880168eb"
     },
     {
-      "id": "family-group-record-layout",
+      "id": "family-group-form",
       "file": "req7.md",
       "style": "diagram",
-      "description": "Clean educational family group record worksheet layout. Two parents are grouped at the top with spaces for key dates and places, and several children are listed in birth order below in structured rows. Include simple section labels for parents, children, dates, and places only. Flat overhead worksheet view, white background, crisp lines, no clutter.",
-      "value": "Shows how a family group record organizes one family unit with parents at the top and children listed below in birth order — worksheet structure that is clearer in a visual layout than in prose",
-      "width": 800,
-      "height": 447,
-      "v": "1f31cc64"
+      "drawn": true,
+      "description": "A family group record. The father, Otto, and the mother, Ruth, each have rows for birth, marriage or death with a date and place. Their children Helen, Carl and June are listed below with birth dates and places",
+      "value": "Shows one family on one form, with siblings together.",
+      "width": 1300,
+      "height": 1190,
+      "v": "7e3bc533"
     },
     {
       "id": "genealogy-workflow-then-and-now",
