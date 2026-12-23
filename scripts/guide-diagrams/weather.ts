@@ -89,7 +89,7 @@ function clouds(): Diagram {
     rect(60, 1252, 200, 34, "#b9c1c5", `rx="17"`) +
     halo(150, 1326, "stratus", 46);
   for (let i = 0; i < 4; i++) b += cloud(350 + i * 62, 1206, 0.4, "#d3d9dc");
-  b += halo(446, 1290, "stratocumulus", 46);
+  b += halo(446, 1326, "stratocumulus", 46);
   b += cloud(690, 1196, 0.46) + halo(690, 1268, "cumulus", 46);
   b += rect(790, 1000, 230, 210, "#7c878d", `rx="30"`);
   for (let i = 0; i < 6; i++)
