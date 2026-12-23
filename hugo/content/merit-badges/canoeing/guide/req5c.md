@@ -15,7 +15,7 @@ A life jacket keeps you afloat, but it is not the only safety equipment your can
 
 ## Sound Signal Device
 
-A **whistle** is the simplest, most reliable sound signal. It works when your voice cannot carry over wind, waves, or distance. Three sharp blasts on a whistle is the universal distress signal on the water. Unlike your voice, a whistle does not get hoarse or drowned out by wind.
+A **whistle** is the simplest, most reliable sound signal. It works when your voice cannot carry over wind, waves, or distance. Three sharp blasts is a common call for help on rivers and lakes. In coastal areas and harbors, use five. Agree on your signals before you launch. Unlike your voice, a whistle does not get hoarse or drowned out by wind.
 
 Clip a whistle to your life jacket where you can reach it without looking. Pealess whistles (like the Fox 40) work even when wet and have no moving parts to fail.
 
@@ -41,7 +41,7 @@ A **hand-operated bilge pump** is a step up from a bailer. It moves water out of
 
 ## Rescue Sling
 
-A **rescue sling** (also called a stirrup) is a loop of webbing or rope that hangs over the side of a canoe. A swimmer in the water can step into the sling and use it as a foothold to climb back into the canoe. Without a sling, reboarding a canoe from deep water is much harder — especially for tired or cold swimmers.
+A **rescue sling** (also called a stirrup) is a loop of webbing or rope that is tied to a thwart and hangs over the side of a canoe. A swimmer in the water can step into the sling and use it as a foothold to climb back into the canoe. Without a sling, reboarding a canoe from deep water is much harder — especially for tired or cold swimmers.
 
 ## Ropes
 

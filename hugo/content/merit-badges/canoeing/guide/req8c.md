@@ -15,7 +15,7 @@ A swamped canoe — one that is full of water but still floating — is heavy an
 
 ## Moving a Swamped Canoe
 
-A canoe full of water weighs hundreds of pounds more than an empty one, but it still floats because the hull material itself is buoyant. Moving it requires patience and teamwork — brute force will just exhaust you.
+A canoe full of water weighs hundreds of pounds more than an empty one, but it still floats because of its foam, air tanks, or hull material. Moving it requires patience and teamwork — brute force will just exhaust you.
 
 ### Swimming and Pushing
 
@@ -39,7 +39,7 @@ Once you reach water that is about knee- to waist-deep, you can drain the canoe.
 
 ### The Roll-Out Method
 
-1. **Position the canoe broadside** to you in shallow water (perpendicular to the shore is fine).
+1. **Stand beside the canoe** in shallow water and take out any gear that is in the way.
 2. **Roll the canoe onto its side** by lifting the near gunwale up and pushing the far gunwale down. Most of the water will pour out over the far side.
 3. **Continue rolling** the canoe completely upside down to drain the rest.
 4. **Flip the canoe back upright.** It should now be mostly empty — use a bailer or sponge to remove any remaining water.
@@ -65,7 +65,7 @@ Once the canoe is emptied and floating in shallow water, reentry is straightforw
 {{< drg/image src="images/swamped-canoe-emptying.avif" alt="Two Scouts in waist-deep water rolling a swamped canoe on its side to drain water, life jackets on, shallow lake bottom visible" >}}
 
 {{< drg/did-you-know >}}
-A standard 17-foot canoe can hold over 700 pounds of water when fully swamped. That is roughly the weight of three adult paddlers. No wonder it is hard to move — but the canoe itself still floats because the hull material displaces more water than it weighs.
+One gallon of water weighs more than 8 pounds, so a canoe full of water can weigh many hundreds of pounds. No wonder it is hard to move. Most of that weight goes away as soon as you roll the canoe and let the water pour out.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

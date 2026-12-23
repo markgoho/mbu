@@ -90,7 +90,7 @@ A well-coordinated pivot can spin a 17-foot canoe 180° in about three stroke cy
 **What you do:** While paddling forward, stop the canoe within two boat lengths using the backstroke.
 
 **How it works:**
-- **Both paddlers simultaneously switch to backstrokes** — planting the blade in front and pushing water forward.
+- **Both paddlers simultaneously switch to backstrokes** — planting the blade near the hip and pushing water forward toward the bow.
 - **Lean forward slightly** as the canoe decelerates to maintain balance.
 - **Keep strokes in unison** so the canoe stops straight rather than spinning.
 

@@ -25,37 +25,37 @@ This final skills requirement brings everything together. You are no longer just
 
 {{< drg/requirement number="8a" />}}
 
-Paddling straight sounds easy until the kayak starts drifting off course with every stronger stroke. Holding a line means using balanced forward strokes, steady posture, and awareness of how wind, trim, and body position affect tracking.
+Paddling straight sounds easy until the kayak starts drifting off course with every stronger stroke. Holding a line means using balanced forward strokes, steady posture, and awareness of how wind, trim, and body position affect tracking. Look at a target on shore, not at your bow. When the bow starts to drift, add a stern draw at the end of a forward stroke. You need to hold the line for 15 to 20 boat lengths.
 
 ## Requirement 8b
 
 {{< drg/requirement number="8b" />}}
 
-This maneuver shows that you can turn the kayak efficiently without needing lots of forward space. Strong sweeps, edging when taught appropriately, and clean body position all help the kayak rotate in place.
+This maneuver shows that you can turn the kayak efficiently without needing lots of forward space. Do a forward sweep on one side, then a reverse sweep on the other, and repeat. Turn a half circle each way and stay within two boat lengths.
 
 ## Requirement 8c
 
 {{< drg/requirement number="8c" />}}
 
-Sideways motion is mostly about draw stroke control. The kayak should slide, not accidentally turn or surge ahead. This is a useful skill for docking, grouping up, or making small corrections in tight spaces.
+Sideways motion is mostly about draw stroke control. Use draws on the side you want to move toward, for 10 feet each way. If the kayak starts to spin, move the blade a little forward or back. The kayak should slide, not accidentally turn or surge ahead. This is a useful skill for docking, grouping up, or making small corrections in tight spaces.
 
 ## Requirement 8d
 
 {{< drg/requirement number="8d" />}}
 
-A quick, controlled stop shows good judgment as much as good technique. You need to recognize momentum, use reverse strokes efficiently, and stay balanced as the boat slows.
+A quick, controlled stop shows good judgment as much as good technique. Use short reverse strokes, switching from side to side so the kayak does not spin. You have one boat length to stop.
 
 ## Requirement 8e
 
 {{< drg/requirement number="8e" />}}
 
-Turning while still moving ahead is a more realistic paddling skill than turning from a dead stop. It shows you can blend strokes instead of treating each maneuver as a separate event.
+Turning while still moving ahead is a more realistic paddling skill than turning from a dead stop. To turn left, do a forward sweep on the right. To turn right, sweep on the left. A forward sweep keeps your speed, but a reverse sweep slows you down. Turn 90 degrees each way.
 
 ## Requirement 8f
 
 {{< drg/requirement number="8f" />}}
 
-Paddling backward tests awareness and control. The boat may want to wander. Smooth reverse strokes and quick correction help you keep it moving where you want.
+Paddling backward tests awareness and control. The boat may want to wander. Smooth reverse strokes and quick correction help you keep it moving where you want for three to four boat lengths. Look over your shoulder every few strokes.
 
 ## Requirement 8g
 

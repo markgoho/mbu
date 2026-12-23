@@ -32,7 +32,7 @@ The forward stroke is your main engine. A good one moves the kayak ahead efficie
 
 {{< drg/requirement number="7b" />}}
 
-The backstroke moves the boat backward and helps with stopping or repositioning. It is especially useful in tight spaces, near docks, or when correcting position before another maneuver. Keep it controlled so the blade does not dive too deep or throw off your balance.
+The backstroke moves the boat backward and helps with stopping or repositioning. It is especially useful in tight spaces, near docks, or when correcting position before another maneuver. Put the blade in near your hip and push the back face forward until it reaches your ankles. Look over your shoulder every few strokes so you do not hit anything.
 
 ## Requirement 7c
 
@@ -44,19 +44,19 @@ A forward sweep turns the kayak by making a wide arcing stroke from front to bac
 
 {{< drg/requirement number="7d" />}}
 
-The reverse sweep works in the opposite direction, helping turn the kayak by using an arc from back toward front. Together, the forward and reverse sweeps give you strong turning tools without having to stop completely.
+The reverse sweep works in the opposite direction, helping turn the kayak by using an arc from back toward front. It turns the bow **toward** the side you are paddling on, and it slows the kayak down. Together, the forward and reverse sweeps give you strong turning tools without having to stop completely.
 
 ## Requirement 7e
 
 {{< drg/requirement number="7e" />}}
 
-The draw stroke moves the kayak sideways. You place the blade out from the boat and draw water toward the hull. This is useful for moving toward a dock, lining up next to another kayak, or making small positioning changes.
+The draw stroke moves the kayak sideways. Turn your body to face the side. Put the blade in away from the boat, with the power face toward you and the shaft nearly straight up and down. Pull the boat toward the blade. Before the blade touches the kayak, turn it sideways and slice it back out. This is useful for moving toward a dock, lining up next to another kayak, or making small positioning changes.
 
 ## Requirement 7f
 
 {{< drg/requirement number="7f" />}}
 
-The stern draw is a steering stroke used near the rear of the kayak while the boat is moving. It helps the kayak keep tracking where you want or make small heading changes without a full sweep stroke.
+The stern draw is a steering stroke used near the rear of the kayak while the boat is moving. Put the blade in out to the side, a little behind your hip, and pull it in toward the stern. It helps the kayak keep tracking where you want or make small heading changes without a full sweep stroke.
 
 {{< drg/image src="images/kayak-strokes-drawn.avif" alt="Six strokes on the right side of a kayak, seen from above with the bow at the top. Forward: the blade moves from the feet to the hip, and the boat goes ahead. Back: hip to feet, and the boat backs up. Draw: with the paddle nearly upright, from out at the side in to the hull, and the boat moves right. Forward sweep: a wide arc from the feet to the stern, and the bow turns left. Reverse sweep: the same arc from the stern to the feet, and the bow turns right. Stern draw: from out behind the hip in to the stern, and the stern moves right." caption="The solid blade is where the stroke starts. The dashed blade is where it ends." >}}
 

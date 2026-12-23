@@ -23,9 +23,19 @@ Cold-water shock (discussed in [Requirement 1b](/merit-badges/canoeing/guide/req
 According to US Coast Guard statistics, drowning is the leading cause of death in boating accidents — and the vast majority of drowning victims were not wearing a life jacket. A PFD only works if you are wearing it.
 {{< /drg/safety-first >}}
 
-## US Coast Guard PFD Types
+## What the Label Tells You
 
-Life jackets are classified by the US Coast Guard into types based on the conditions they are designed for:
+Life jacket labels have changed. New labels show a **performance level**, which is how hard the jacket pushes you up, measured in newtons. Pictures on the label show whether it can turn an unconscious person face up and what it must not be used for.
+
+- **Level 70** is about the same as the old Type III. It is the level to look for when canoeing.
+- **Level 50** has less flotation. The Canoeing pamphlet says it was not yet approved for boating, so check the label.
+- **Level 100** and higher have more flotation and are bulkier. They are made for rougher water or slower rescues.
+
+Always check the label for U.S. Coast Guard approval and for warnings. Some jackets are not allowed for whitewater.
+
+## The Older Types
+
+Many life jackets still have older labels that show a "Type." You may still use one if it is Coast Guard approved, in good condition, and has a label you can read. These are the older types:
 
 ### Type I — Offshore Life Jacket
 Designed for open, rough water far from shore. Provides the most buoyancy and is designed to turn an unconscious person face-up. Bulky and uncomfortable for paddling — **not ideal for canoeing.**
@@ -40,7 +50,7 @@ Designed for calm water where quick rescue is likely. Comfortable and allows goo
 Designed for specific activities. Some Type V PFDs are approved for paddlesports and combine comfort with good flotation. They must be worn to count as a legal PFD (unlike other types, which technically just need to be aboard — though in Scouting, all PFDs must be worn).
 
 {{< drg/tip >}}
-For canoeing, look for a Type III or paddlesport-specific Type V PFD. These are designed with arm mobility in mind — a critical feature when you are making hundreds of paddle strokes per hour. Avoid bulky offshore PFDs that restrict your shoulders.
+For canoeing, look for a Level 70, Type III, or paddlesport-specific Type V PFD. These are designed with arm mobility in mind — a critical feature when you are making hundreds of paddle strokes per hour. Avoid bulky offshore PFDs that restrict your shoulders.
 {{< /drg/tip >}}
 
 ## Key Characteristics for Canoeing PFDs

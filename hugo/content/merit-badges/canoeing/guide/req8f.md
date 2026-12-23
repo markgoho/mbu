@@ -39,7 +39,7 @@ The most common mistake is throwing too hard. A throw bag is not a baseball — 
 
 The swimmer should:
 1. **Grab the rope** (not the bag — the bag is hard to grip when wet).
-2. **Roll onto their back** facing upstream (if in current) and hold the rope to their chest.
+2. **Roll onto their back** with the rope over one shoulder and hold it to their chest with both hands. In current, the head points upstream and the feet point downstream, with the rope over the shoulder that is farther from the rescuer. Never wrap the rope around a hand or arm.
 3. **Let the rescuer pendulum them to shore.** The current swings them in an arc toward the bank.
 4. On calm water, the rescuer simply pulls them in hand-over-hand.
 

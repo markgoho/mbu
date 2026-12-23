@@ -67,7 +67,7 @@ Clear communication makes this rescue work smoothly:
 - **Rescue canoe:** "You are in. We are going to let go now."
 
 {{< drg/did-you-know >}}
-The canoe-over-canoe rescue has been taught to paddlers for over a century. It works with any size canoe, requires no special equipment, and can be performed by two people in moderate conditions. It is one of the most reliable rescue techniques in paddlesports.
+The canoe-over-canoe rescue needs no special equipment. Kayakers use almost the same rescue, and they call it a T-rescue too.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
