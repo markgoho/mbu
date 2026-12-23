@@ -47,17 +47,6 @@
       "v": "5c2cca29"
     },
     {
-      "id": "heavy-rail-vs-light-rail",
-      "file": "req2.md",
-      "style": "comparison",
-      "verb_family": "identify",
-      "description": "Side-by-side comparison of two rail transit systems: left panel shows a heavy-rail subway train at a high-platform grade-separated station in a tunnel or elevated structure, right panel shows a light rail vehicle running in a city street with overhead wires and pedestrian-scale stops; similar viewing angle for easy contrast, no logos",
-      "value": "Shows the environment, platform style, and street-running difference between heavy rail and light rail, distinctions that are easier to recognize visually than from definitions alone",
-      "width": 800,
-      "height": 447,
-      "v": "54639e40"
-    },
-    {
       "id": "railroad-company-departments",
       "file": "req3a.md",
       "style": "diagram",
@@ -67,27 +56,6 @@
       "width": 800,
       "height": 447,
       "v": "3f15c06e"
-    },
-    {
-      "id": "railroad-right-of-way-boundary",
-      "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Educational diagram of a railroad corridor in cross-section with track, ballast shoulder, drainage ditch, fence line, and a clearly marked right-of-way boundary; one person stands safely outside the boundary while a train passes on the track, with a shaded hazard zone around the train overhang area; minimal labels only",
-      "value": "Shows the safe boundary and the train overhang hazard zone in relation to the track, spatial safety information that text alone cannot make instantly clear",
-      "width": 800,
-      "height": 447,
-      "v": "eb493fc3"
-    },
-    {
-      "id": "crossing-signal-with-flashing-lights",
-      "file": "req5.md",
-      "verb_family": "identify",
-      "description": "Real grade crossing warning assembly viewed from the road approach, showing the white crossbuck mounted above two alternating red flashing lights on a mast, with the roadway and nearest rail visible in the frame; clean daylight photo, the signal hardware large and easy to study, no readable brand text emphasized",
-      "value": "Shows the real-world appearance and arrangement of a crossing mast with crossbuck and flashing lights, helping readers recognize what the device actually looks like before they see one on the road",
-      "width": 800,
-      "height": 447,
-      "v": "3f16b223"
     },
     {
       "id": "rxr-pavement-marking-and-stop-bar",
@@ -121,16 +89,6 @@
       "width": 800,
       "height": 447,
       "v": "ddc402cc"
-    },
-    {
-      "id": "eotd-fred-rear-device",
-      "file": "req6.md",
-      "verb_family": "identify",
-      "description": "Close-up rear view of the last freight car with an end-of-train device attached to the rear coupler area, the red flashing light illuminated and the compact equipment box clearly visible against the car end hardware; realistic daylight rail scene, no logos emphasized",
-      "value": "Shows the actual size, placement, and visible flashing light of an EOTD on the rear of a freight train, details that are hard to picture accurately from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "8d26fdae"
     },
     {
       "id": "model-layout-track-plan",

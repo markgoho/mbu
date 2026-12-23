@@ -67,8 +67,6 @@ When you visit, ask whether the company uses paper dispatch sheets, mobile apps,
 
 The pamphlet's safety section makes the driver's first priority very clear: safety comes before speed, convenience, or schedule pressure. A professional driver has to protect the truck, the cargo, and everyone else on the road.
 
-{{< drg/image src="images/truck-blind-spots-comparison.avif" alt="Comparison image showing a tractor-trailer from above with large blind-spot zones highlighted and a second panel showing safe car positions around the truck" >}}
-
 Here are five strong safe-driving rules you can discuss with your counselor:
 
 1. **Scan constantly for hazards** ahead, beside the truck, and behind it.

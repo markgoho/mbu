@@ -73,8 +73,6 @@ The requirement asks you to **list** nine tips. You should be able to say them a
 Your counselor will likely ask you to say all nine without looking. Read the list several times, then cover it and recite from memory. Group them in your mind: "stay off / cross smart / speed and multiple tracks / platforms and items / bridges."
 {{< /drg/tip >}}
 
-{{< drg/image src="images/railroad-right-of-way-boundary.avif" alt="Diagram of a railroad corridor showing the right-of-way boundary, train overhang hazard zone, and a person standing safely outside it" >}}
-
 ---
 
 ## Requirement 4c

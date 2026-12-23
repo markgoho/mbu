@@ -34,17 +34,6 @@
       "width": 800,
       "height": 447,
       "v": "b7c43b7e"
-    },
-    {
-      "id": "car-and-truck-blind-spots",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Top-down comparison diagram of a passenger car and a large truck in adjacent lanes, shaded blind-spot zones around each vehicle clearly visible with simple horizontal labels, lane-change context with another smaller vehicle near the blind spot, clean road markings, minimal text, no branding or logos",
-      "value": "Lets the reader compare the size and location of blind spots around a car versus a truck at a glance — comparative visibility zones that are hard to picture accurately from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "d218e4af"
     }
   ]
 }

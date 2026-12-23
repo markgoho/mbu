@@ -107,8 +107,6 @@ A driver may signal, glance only at the mirror, and start moving into a lane whe
     title="Lane Changes (video)"
     url="https://youtu.be/H0EA2RD-w2c" >}}
 
-{{< drg/image src="images/car-and-truck-blind-spots.avif" alt="Top-down comparison diagram showing blind-spot zones around a passenger car and a large truck during a lane change" >}}
-
 Traffic safety is personal, but it is also community work. In the next requirement, you will choose how to engage your community directly: interview a professional, write a pledge, or organize an event.
 
 {{< drg/next-page
