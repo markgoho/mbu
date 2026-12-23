@@ -48,8 +48,6 @@ Never mix different types of coolant unless the manufacturer specifically says i
 Coolant has a sweet taste and smell that attracts pets and wildlife, but it is highly toxic — even a small amount can be fatal. Clean up any spills immediately and store coolant containers with tight, sealed lids in a secure location.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/coolant-types.avif" alt="Three different bottles of antifreeze/coolant (green, orange, and yellow) sitting on a workbench next to a vehicle with an open hood, showing the coolant reservoir" >}}
-
 {{< drg/video title="Role of Antifreeze/Coolant" url="https://youtu.be/E6UieoMzvxM?si=5IYkQMMWHf8N-LIf" >}}
 
 ---

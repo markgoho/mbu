@@ -50,7 +50,7 @@ Incorrect toe is the most common alignment problem and causes rapid, feathered t
 If your vehicle's steering wheel is off-center when driving straight, or if the vehicle pulls noticeably to one side, those are signs that the alignment may be off. Hitting a pothole, a curb, or any significant road hazard can knock the alignment out of specification.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/alignment-angles-diagram.avif" alt="A clear three-panel diagram showing camber (front view of tire tilting), caster (side view of steering axis angle), and toe (top-down view of tire pointing direction), each with labeled arrows" >}}
+{{< drg/image src="images/wheel-alignment-angles.avif" alt="Three views. Camber, from the front: the tops of both tires lean in, which is negative camber. Caster, from the side: the top of the steering axis leans toward the back of the car, which is positive caster. Toe, from above: the fronts of the tires point toward each other, which is toe-in." caption="The angles are drawn much larger than real ones." >}}
 
 {{< drg/video title="Understanding Wheel Alignment" url="https://youtu.be/Zs2-mdUFnrs?si=k39aCmmH8CFBnW2f" >}}
 

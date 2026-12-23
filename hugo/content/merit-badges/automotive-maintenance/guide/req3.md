@@ -39,7 +39,7 @@ If the engine temperature gauge suddenly climbs toward the red zone:
 
 {{< drg/video title="Understanding the Car Gauges" url="https://youtu.be/EDZbQdvM-dI?feature=shared" >}}
 
-{{< drg/image src="images/instrument-cluster-labeled.avif" alt="A modern vehicle instrument cluster with labeled callouts pointing to each gauge: fuel gauge, speedometer, tachometer, oil pressure, and engine temperature" >}}
+{{< drg/image src="images/dashboard-gauges.avif" alt="Five gauges: a tachometer marked 0 to 8 in thousands of rpm with a red zone at the high end, a speedometer in miles per hour, and smaller gauges for fuel, engine temperature and oil pressure. The temperature and oil pressure needles are in the middle." >}}
 
 ---
 
@@ -103,8 +103,6 @@ Many vehicles use an **oil life monitoring system** that calculates when the eng
 {{< drg/did-you-know >}}
 Oil life monitors have largely replaced the old "change your oil every 3,000 miles" rule. Modern synthetic oils and advanced engines can often go 7,500 to 10,000 miles between changes under normal conditions. Following the oil life monitor instead of an arbitrary mileage interval saves money and reduces waste.
 {{< /drg/did-you-know >}}
-
-{{< drg/image src="images/driver-info-center.avif" alt="A close-up of a vehicle's driver information center screen showing a maintenance reminder message and trip computer data, with the instrument cluster gauges visible around it" >}}
 
 {{< drg/external-link title="NHTSA — Dashboard Symbols Guide" url="https://www.nhtsa.gov/equipment/car-dashboard-light-guide" description="Official guide to understanding warning lights and symbols on your vehicle's dashboard." >}}
 

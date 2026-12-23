@@ -49,7 +49,7 @@ The vehicle manufacturer's tire placard (sticker) on the driver's door jamb show
 Always follow the vehicle manufacturer's recommended inflation pressure — not the "Max Pressure" printed on the tire sidewall. The number on the tire is the maximum the tire can handle, not the ideal pressure for your vehicle. The door jamb sticker gives you the pressure that was calculated for your car's weight, handling, and ride quality.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/tire-sidewall-reading.avif" alt="Close-up of a tire sidewall with callout arrows labeling each part of the tire size code (P215/65R16 98T) and the DOT date code" >}}
+{{< drg/image src="images/tire-size-code.avif" alt="The code P215/65R16 98T with each part explained. P: passenger car. 215: width in millimeters. 65: the sidewall height is 65 percent of the width. R: radial. 16: the wheel is 16 inches across. 98: load index. T: speed rating. Below it, the DOT code ends in 2423: week 24 of 2023." >}}
 
 {{< drg/video title="How to Read a Tire" url="https://youtu.be/bW5XKi8RvR0?si=bUxYodfbQYrUuRzq" >}}
 
@@ -94,7 +94,7 @@ The spare tire is the one most people forget about — until they need it. Check
 Under-inflated tires are dangerous. They increase braking distances, reduce handling, generate excessive heat, and can lead to tire failure (blowouts) — especially at highway speeds. Over-inflated tires reduce the contact patch with the road, decreasing traction and causing uneven wear.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/checking-tire-pressure.avif" alt="A Scout kneeling beside a vehicle tire, pressing a tire pressure gauge onto the valve stem with the door jamb sticker visible in the background" >}}
+{{< drg/image src="images/checking-tire-pressure.avif" alt="A Scout kneels beside a car and presses a pencil-type tire pressure gauge straight onto the valve stem of the tire." >}}
 
 {{< drg/video title="How to Properly Check and Fill Tires" url="https://youtu.be/0Q-Eb7aUyt4?si=aIug5NNg5ISPI_RW" >}}
 

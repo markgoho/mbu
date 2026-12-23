@@ -34,7 +34,7 @@ The **API (American Petroleum Institute)** service code tells you what type of e
 - **Bottom half:** Whether the oil is "Resource Conserving" (designed to improve fuel economy)
 
 **For gasoline engines**, categories are designated with "S" (for "Spark ignition"):
-- The current standard is **API SP** (introduced in 2020). Each new category supersedes the previous ones.
+- The newest standard is **API SQ**, on oil bottles since March 2025. It replaces **API SP**, which dates from 2020. A newer category can be used where an older one is called for.
 - Using an oil that meets the latest API standard ensures compatibility with modern engine technology.
 
 **For diesel engines**, categories use "C" (for "Compression ignition"):
@@ -61,7 +61,7 @@ Most modern engine oils are **multi-grade**, meaning they work well across a ran
 Synthetic oil is not actually "made" from oil at all — it is engineered in a lab from chemical compounds. Because its molecules are uniform in size and shape, synthetic oil flows better in cold weather, resists breakdown at high temperatures, and lasts longer than conventional oil. Most new vehicles are designed to use synthetic or synthetic-blend oil.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/oil-bottle-labels.avif" alt="Close-up of an engine oil bottle showing the API donut certification mark and the SAE viscosity grade label, with callout arrows explaining each part" >}}
+{{< drg/image src="images/api-oil-symbol.avif" alt="The round API symbol from an oil bottle. The top half reads API SERVICE SQ, the quality grade. The center reads SAE 5W-30, the thickness grade. The bottom half reads RESOURCE CONSERVING, which means it helps save fuel." >}}
 
 {{< drg/video title="API Motor Oil Ratings Explained" url="https://youtu.be/zOm_qlge9sE?si=Cmjw88X-dBXCAZC-" >}}
 

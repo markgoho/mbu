@@ -98,6 +98,8 @@ Never change a tire on a highway unless there is absolutely no other option. If 
 
 {{< drg/video title="How to Change a Flat Tire" url="https://youtu.be/owHHcbrytvU?si=NvpQkfFmzJBbYzT9" >}}
 
+{{< drg/image src="images/tire-change-setup.avif" alt="Left: a car on level ground with a flat front tire. The jack sits under the body just behind the flat, and wheel chocks are against both sides of a rear tire. Right: a wheel with five lug nuts, numbered 1 to 5 so that each one is across the wheel from the one before." caption="Never put any part of your body under a car that is held up only by a jack. The jack point for your car is in the owner's manual." >}}
+
 {{< drg/image src="images/changing-tire.avif" alt="A Scout kneeling beside a vehicle on jack stands, removing a wheel with a lug wrench while an adult mentor watches, on a flat driveway surface with wheel chocks visible" >}}
 
 ---
@@ -113,7 +115,7 @@ Never work under a vehicle supported only by a jack. Always use jack stands. Ens
 {{< drg/checklist title="Oil Change Procedure" subtitle="Step-by-step" >}}
 - Gather supplies: correct oil type and amount (check owner's manual), new oil filter, drain pan, wrench for the drain plug, oil filter wrench, funnel, gloves, and rags.
 - Run the engine for a few minutes to warm the oil, then turn it off.
-- Raise the vehicle on jack stands (if needed for access).
+- If you need more room, park on a flat, hard surface, chock the wheels that stay on the ground, raise the vehicle with a jack, and set it down on jack stands.
 - Place the drain pan under the oil drain plug (located on the bottom of the oil pan).
 - Remove the drain plug with a wrench and let the oil drain completely (5–10 minutes).
 - While the oil drains, remove the old oil filter using the oil filter wrench. Some oil will spill — keep the drain pan positioned.
