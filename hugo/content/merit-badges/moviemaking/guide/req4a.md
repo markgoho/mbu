@@ -50,7 +50,7 @@ Your counselor wants more than a short description. Try to gather information in
 
 ## Use more than one source
 
-One website rarely tells the whole story. A smart research mix might include an official labor resource, a film-industry organization, and a conversation with someone who has done the work. Comparing sources helps you notice where the job is stable, where it is competitive, and what skills matter most.
+One website rarely tells the whole story. A smart research mix might include an official labor resource, a film-industry organization, and a conversation with someone who has done the work. Comparing sources helps you notice where the job is stable, where it is competitive, and what skills matter most. Get your parent or guardian's permission before you search online, interview someone, or visit a workplace, and have an adult your family approves with you for an interview or visit.
 
 {{< drg/tip >}}
 If you interview a professional, ask what surprised them most when they entered the field. That question often reveals more useful truth than a polished job description.

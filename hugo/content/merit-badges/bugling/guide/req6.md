@@ -77,9 +77,6 @@ Even at an indoor troop meeting, you can serve as bugler. Sound "Assembly" to ca
 
 Special ceremonies are where bugling really shines. An Eagle Court of Honor, a flag retirement ceremony, or a memorial service all become more powerful with a live bugler. If you know one of these events is coming up, volunteer early and practice the appropriate calls.
 
-{{< drg/did-you-know >}}
-The troop bugler position is one of the oldest Scout leadership roles. Baden-Powell included it in the original patrol structure, and early Scout troops considered the bugler as essential as the patrol leader.
-{{< /drg/did-you-know >}}
 
 ## Staying Motivated for Three Months
 

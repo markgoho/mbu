@@ -133,7 +133,7 @@ The most famous bugle call in America. "Taps" is slow, solemn, and hauntingly be
 
 ### To the Colors
 
-"To the Colors" is played during the flag-raising ceremony, signaling everyone to face the flag and salute. It is one of the more challenging calls, with a broad range and sweeping melody.
+"To the Colors" is played while the flag is raised and while it is lowered, signaling everyone to face the flag and salute. It is one of the more challenging calls, with a broad range and sweeping melody.
 
 {{< drg/video
     title="To the Colors"

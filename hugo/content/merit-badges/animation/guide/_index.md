@@ -17,7 +17,7 @@ The Animation merit badge takes you behind the scenes. You will learn how animat
 
 Animation stretches back further than most people realize. In the 1830s, inventors created spinning devices like the **zoetrope** and the **phenakistoscope** — simple toys that used slits and spinning discs to trick the eye into seeing motion. By the early 1900s, artists like **Winsor McCay** were hand-drawing thousands of individual pictures to create short films. His 1914 film *Gertie the Dinosaur* amazed audiences who had never seen a drawing come alive on screen.
 
-The real revolution came in 1928, when **Walt Disney** introduced *Steamboat Willie* — one of the first cartoons with synchronized sound. Disney's studio went on to pioneer full-length animated films, starting with *Snow White and the Seven Dwarfs* in 1937. For decades, every frame of animation was drawn and painted by hand on transparent sheets called **cels**, then photographed one frame at a time.
+The real revolution came in 1928, when **Walt Disney** introduced *Steamboat Willie* — one of the first cartoons with synchronized sound. Disney's studio went on to make full-length hand-drawn films, starting with *Snow White and the Seven Dwarfs* in 1937. For decades, every frame of animation was drawn and painted by hand on transparent sheets called **cels**, then photographed one frame at a time.
 
 - **Tools:** Pencil, paper, ink, paint, transparent cels, cameras
 - **Speed:** A single second of animation required 12 to 24 individual drawings

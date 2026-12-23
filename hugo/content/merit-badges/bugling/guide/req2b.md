@@ -45,7 +45,7 @@ Most traditional bugle calls stick to three or four of these notes. You do not n
 
 ### Keep It Short
 
-The best bugle calls are 8 to 16 notes long. They need to be short enough to remember and recognize instantly. "Taps" is only 24 notes. "Mess Call" is about 28. Your call can be even shorter.
+The best bugle calls are 8 to 16 notes long. They need to be short enough to remember and recognize instantly. "Taps" is only 24 notes. Your call can be even shorter.
 
 ### Make It Distinctive
 
@@ -53,7 +53,7 @@ Your call should sound different from the standard calls your troop already uses
 
 ### Use Repetition
 
-Repeat a short musical phrase to make your call memorable. Most bugle calls use an A-B-A pattern — a phrase, a contrasting phrase, then the first phrase again. This gives the call structure and makes it stick in the listener's ear.
+Repeat a short musical phrase to make your call memorable. One easy plan is an A-B-A pattern — a phrase, a contrasting phrase, then the first phrase again. This gives the call structure and makes it stick in the listener's ear.
 
 ### Think About Rhythm
 

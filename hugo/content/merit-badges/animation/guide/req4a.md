@@ -78,7 +78,7 @@ Animation is not just used in movies and TV. Many businesses use animation every
 - **Architecture firms** create animated walkthroughs of buildings before they are constructed.
 - **News organizations** use animated graphics to explain weather, data, and breaking stories.
 
-If there is a business near you that uses animation in any of these ways, that counts for this requirement too.
+If there is a business near you that uses animation in any of these ways, that counts for this requirement too. Get your parent or guardian's permission and bring an adult with you when you visit.
 
 {{< drg/tip >}}
 If you do a virtual tour, take notes as you watch. Write down at least three specific things you learned — the name of a tool they use, a step in their pipeline, or something that surprised you. Your counselor will want to hear specifics, not just "it was cool."

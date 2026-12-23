@@ -48,7 +48,7 @@ This requirement names six important areas. Make sure your notes cover each one.
 
 ## Use More Than One Source if You Can
 
-An internet search can give you basic facts, but a conversation with a real person adds texture. If possible, combine sources.
+An internet search can give you basic facts, but a conversation with a real person adds texture. If possible, combine sources. Get your parent or guardian's permission before you search online, interview someone, or visit a workplace, and bring an adult they approve to an interview or visit.
 
 For example, you might:
 

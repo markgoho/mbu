@@ -33,7 +33,7 @@ The bugle played a critical role in the American military from the Revolutionary
 
 Some of the most famous bugle calls in American history were composed during this era:
 
-- **"Taps"** was written in 1862 during the Civil War by Union General Daniel Butterfield, who wanted a more dignified call to signal "lights out" than the standard one borrowed from the French. He hummed the melody to his brigade bugler, Oliver Willcox Norton, who played it that night. Within months, both Union and Confederate units had adopted it.
+- **"Taps"** dates from July 1862, during the Civil War. Union General Daniel Butterfield wanted a better call to signal "lights out" than the standard one. He reworked an older call and had his brigade bugler, Oliver Willcox Norton, try it until it sounded right. Norton played it that night. Within months, both Union and Confederate units had adopted it.
 - **"Reveille"** became the standard wake-up call for American troops, adapted from a French military signal.
 - **"Assembly"** gathered soldiers to form ranks — the equivalent of a modern announcement over a loudspeaker.
 
@@ -43,7 +43,7 @@ Some of the most famous bugle calls in American history were composed during thi
 
 ## The Bugle in Scouting
 
-When Lord Baden-Powell founded the Scouting movement in 1907, he borrowed heavily from military traditions — including the bugle. Scout troops used bugle calls to organize camp life, and the role of troop bugler became an honored position. In the United States, the Bugling merit badge has been offered by the Boy Scouts of America (now Scouting America) since the earliest days of the program.
+Robert Baden-Powell was an army officer before he held his first Scout camp in 1907. At that camp he called the boys together with a kudu horn, an animal horn from Africa. Scout troops soon used bugle calls to organize camp life, and the role of troop bugler became an honored position. In the United States, the Bugling merit badge has been offered by the Boy Scouts of America (now Scouting America) since the earliest days of the program.
 
 At Scout camps, the bugle still serves the same purpose it served on the battlefield: communicating clearly to a large group without electricity, speakers, or technology.
 

@@ -25,7 +25,7 @@ The strongest short features for this badge usually have:
 - a small number of performers
 - a running time that stays focused
 
-If your idea needs costumes, stunts, large crowds, or hard-to-control locations, simplify it.
+If your idea needs costumes, large crowds, or hard-to-control locations, simplify it. Leave out stunts, fire, real weapons, and anything that looks like a weapon in a public place, where someone could think it is real.
 
 ## Design shots around the story beat
 

@@ -28,13 +28,13 @@ DCI has divisions for different age groups and experience levels. World Class co
 
 The rehearsal demands are intense — corps rehearse 10–14 hours a day during summer tour — but members describe it as a life-changing experience. You learn discipline, teamwork, and musical excellence at a level most people never encounter. If competitive marching performance appeals to you, start by attending a DCI show to see what it is all about.
 
-Even if competitive drum corps is not your goal, many local community drum and bugle corps exist purely for fun. They march in parades, perform at civic events, and welcome beginners. Search for corps in your area through the DCA (Drum Corps Associates) website.
+Even if competitive drum corps is not your goal, many local community drum and bugle corps exist purely for fun. They march in parades, perform at civic events, and welcome beginners. Look for them under the All-Age Class on the DCI website. (That class took over from an older group, Drum Corps Associates, in 2024.)
 
 ## D. The Bugle in Ceremony and Service
 
 Your bugling skills can serve your community in meaningful ways beyond Scout camp. "Taps" is played at military funerals, Veterans Day ceremonies, Memorial Day services, and other commemorative events across the country. The demand for live buglers at these events far exceeds the supply — many ceremonies rely on electronic recordings because no live bugler is available.
 
-The organization Taps for Veterans (formerly Bugles Across America) connects volunteer buglers with families and organizations that need a live performance of "Taps" at funerals and memorial events. Volunteers commit to being available for ceremonies in their area. If you can play "Taps" cleanly and reliably, you meet the requirements. It is one of the most personally rewarding forms of community service a musician can perform — standing at a graveside or memorial, playing the 24 notes that honor a veteran's service.
+Two groups, Taps for Veterans and Bugles Across America, connect volunteer buglers with families and organizations that need a live performance of "Taps" at funerals and memorial events. Volunteers commit to being available for ceremonies in their area. You must be able to play "Taps" cleanly and reliably, and Bugles Across America asks for an audition. Ask your parent or guardian before you sign up. It is one of the most personally rewarding forms of community service a musician can perform — standing at a graveside or memorial, playing the 24 notes that honor a veteran's service.
 
 Beyond funerals, many communities welcome a bugler at patriotic events: Fourth of July ceremonies, Veterans Day observances, flag retirement ceremonies, and civic gatherings. Contact your local VFW post, American Legion hall, or town government to offer your services. You may be surprised how many invitations follow.
 
@@ -80,7 +80,7 @@ Beyond funerals, many communities welcome a bugler at patriotic events: Fourth o
 {{< drg/external-link
     title="Drum Corps Associates (DCA)"
     url="https://www.dcacorps.org/"
-    description="The all-age drum and bugle corps organization. DCA corps have no upper age limit, making them accessible to anyone who wants to march and perform, from teenagers to retirees." >}}
+    description="The older all-age drum corps organization. Its corps now compete in DCI's All-Age Class." >}}
 
 {{< drg/external-link
     title="International Trumpet Guild (ITG)"
