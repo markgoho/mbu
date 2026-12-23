@@ -73,8 +73,8 @@ Your counselor will want to hear you explain the specific laws that apply where 
 
 {{< drg/external-link
     title="Your State Fish & Wildlife Agency"
-    url="https://www.fishwildlife.org/afwa-inspires/member-pages"
-    description="Find your state's fish and wildlife agency through the Association of Fish & Wildlife Agencies. Each state agency publishes its archery and hunting regulations online." >}}
+    url="https://www.fishwildlife.org/landing/membership/member-list"
+    description="Find your state's fish and wildlife agency in the Association of Fish & Wildlife Agencies member list, then look on its site for archery and hunting regulations." >}}
 
 {{< drg/next-page
     text="You have researched the laws that apply to archery in your area."

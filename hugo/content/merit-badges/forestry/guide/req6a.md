@@ -71,8 +71,8 @@ Never climb, push, shake, cut, or pull on a tree you think may be hazardous. A d
 
 {{< drg/external-link
     title="USDA Forest Service — Hazard Trees"
-    url="https://www.fs.usda.gov/managing-land/fire/ibp/hazard-trees"
-    description="Background on why hazardous trees matter for safety and how agencies think about tree risk in developed or frequently used areas." >}}
+    url="https://www.fs.usda.gov/visit/know-before-you-go/hazard-trees"
+    description="What makes a tree a hazard and how to stay safe around trees that could fall." >}}
 
 {{< drg/next-page
     text="You know how to inventory a site for hazard trees and communicate findings responsibly."

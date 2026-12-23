@@ -57,7 +57,7 @@ A good discussion with your counselor should explain not only **what** the dange
 
 {{< drg/external-link
     title="MSHA — Stay Out, Stay Alive"
-    url="https://www.msha.gov/safety-and-health/safety-topics/accidents-injuries-illness/stay-out-stay-alive"
+    url="https://www.msha.gov/stay-out-stay-alive"
     description="A mine-safety message focused on keeping the public away from abandoned mine hazards." >}}
 
 Now that you understand the serious risks around abandoned sites, you are ready for a different kind of learning: choosing one mining experience that lets you explore the field in a guided, focused way.

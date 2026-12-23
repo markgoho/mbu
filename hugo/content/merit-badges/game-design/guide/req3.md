@@ -82,8 +82,8 @@ Use the inspiration as a design direction, not as content to copy.
     description="An official overview of what copyright protects and what it does not protect." >}}
 
 {{< drg/external-link
-    title="USPTO — Basic Facts About Trademarks"
-    url="https://www.uspto.gov/trademarks/basics/basic-facts-about-trademarks"
+    title="USPTO — Trademark Basics"
+    url="https://www.uspto.gov/trademarks/basics"
     description="A beginner-friendly guide from the U.S. Patent and Trademark Office on how trademarks work." >}}
 
 In the next requirement, you will stop talking about existing designs and start changing one yourself by testing rule changes in action.

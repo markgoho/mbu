@@ -68,9 +68,9 @@ The whistle command system used in archery is standardized by USA Archery and is
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="USA Archery — Getting Started"
-    url="https://www.usarchery.org/participate"
-    description="Learn more about range procedures and how to get involved in organized archery through USA Archery." >}}
+    title="Archery 360 — What to Expect at Your First Archery Lesson"
+    url="https://archery360.com/2019/12/04/what-to-expect-at-your-first-archery-lesson/"
+    description="A short preview of a first lesson: safety rules, archery form, and shooting at close range." >}}
 
 {{< drg/next-page
     text="You know the whistle commands that control the range."

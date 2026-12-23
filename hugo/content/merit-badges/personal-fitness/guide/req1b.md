@@ -73,9 +73,9 @@ And here is the powerful part: physical exercise directly boosts all three. A 30
     url="https://www.pbs.org/video/wellness-mind-frame-7um7lc/" >}}
 
 {{< drg/external-link
-    title="MentalHealth.gov — For Young People"
-    url="https://www.mentalhealth.gov/"
-    description="Learn about mental health, warning signs, and how to get help if you or someone you know is struggling." >}}
+    title="National Institute of Mental Health — Child and Adolescent Mental Health"
+    url="https://www.nimh.nih.gov/health/topics/child-and-adolescent-mental-health"
+    description="Learn about mental health, warning signs, and where to get help. In a crisis, call or text 988." >}}
 
 {{< drg/next-page
     text="You have explored mental, emotional, and social fitness"

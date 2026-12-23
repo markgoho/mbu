@@ -113,6 +113,6 @@ These organizations offer resources, programs, and opportunities to continue dev
     url="https://www.mymoney.gov/" >}}
 
 {{< drg/org-card
-    name="Scouting America — Eagle Scout Service"
+    name="Scouting America — Eagle Scout Service Project Workbook"
     description="As you continue your Scouting journey toward Eagle, the skills from Personal Management will help you plan and execute your Eagle Scout service project. Connect with your council for mentorship and resources."
-    url="https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/eagle-scout-resources/" >}}
+    url="https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/eagle-scout-workbook/" >}}

@@ -25,9 +25,9 @@ Lean startups also emphasize the concept of the **feedback loop**. After every c
 Some of the most successful companies in history started as something completely different. YouTube began as a video dating site. Slack started as an internal communication tool for a video game company that never launched. Twitter emerged from a failed podcasting platform called Odeo. In each case, the founders paid attention to what users actually wanted and pivoted accordingly.
 
 {{< drg/external-link
-    title="The Lean Startup by Eric Ries"
-    url="https://theleanstartup.com/"
-    description="The official site for the lean startup methodology, with articles, case studies, and resources for entrepreneurs at every level." >}}
+    title="U.S. Small Business Administration — Plan Your Business"
+    url="https://www.sba.gov/counseling/plan-your-business/"
+    description="Explains the difference between a traditional business plan and a lean startup plan, with examples of each." >}}
 
 ### C. Financial Literacy Beyond the Basics
 
@@ -44,9 +44,9 @@ In [Req 5c](/merit-badges/entrepreneurship/guide/req5c/), you learned about star
 **Tax basics for young entrepreneurs.** If you earn more than $400 in self-employment income in a year, you are required to file a federal tax return. Self-employment taxes include both the employer and employee portions of Social Security and Medicare taxes (roughly 15.3%). Many young entrepreneurs are surprised by this. Keep records of all income and expenses from day one — it makes tax time much less stressful.
 
 {{< drg/external-link
-    title="IRS Tax Tips for Students"
-    url="https://www.irs.gov/newsroom/tips-for-students-with-summer-jobs"
-    description="IRS guidance on tax obligations for young workers and self-employed individuals, including when and how to file." >}}
+    title="IRS — Tax Tips for Teens With Jobs"
+    url="https://www.irs.gov/newsroom/its-summertime-and-these-tips-can-help-make-livin-easy-for-teens-with-jobs"
+    description="An archived IRS article on taxes and summer jobs. Check IRS.gov for current rules and amounts." >}}
 
 ### D. Building a Brand That Lasts
 

@@ -78,9 +78,9 @@ Sometimes, no matter how you adjust, your expenses are simply higher than your i
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Consumer Financial Protection Bureau — Spending Tracker"
-    url="https://www.consumerfinance.gov/consumer-tools/spending-tracker/"
-    description="A free tool from the U.S. government to help track spending and identify areas where you can cut back." >}}
+    title="Consumer Financial Protection Bureau — Spending Tracker (PDF)"
+    url="https://files.consumerfinance.gov/f/documents/cfpb_well-being_spending-tracker.pdf"
+    description="A free worksheet from the U.S. government for tracking spending by category and finding places to cut back." >}}
 
 {{< drg/next-page
     text="Your budget is balanced and ready to go"

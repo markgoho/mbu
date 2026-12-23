@@ -77,7 +77,7 @@ A short interview with a plant worker, packaging designer, printer, recycling co
 
 {{< drg/external-link
     title="US Forest Service — Forest Products Laboratory"
-    url="https://www.fpl.fs.usda.gov/"
+    url="https://research.fs.usda.gov/fpl"
     description="Research center focused on wood science, materials, and forest-product innovation." >}}
 
 {{< drg/external-link

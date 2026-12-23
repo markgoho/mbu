@@ -67,7 +67,7 @@ Be ready to explain:
 - what you would keep doing even after the requirement is done
 {{< /drg/be-prepared >}}
 
-{{< drg/external-link title="Energy Saver" url="https://www.energy.gov/energysaver/energy-saver" description="Practical guidance from the Department of Energy on home energy use, bills, appliances, insulation, and everyday ways to save energy." >}}
+{{< drg/external-link title="Energy Saver Guide (PDF)" url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" description="Practical guidance from the Department of Energy on home energy use, bills, appliances, insulation, and everyday ways to save energy." >}}
 
 You have looked closely at your own household. Next, you will zoom out and look for waste in your school or community, where the biggest patterns can be even easier to spot.
 

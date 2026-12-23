@@ -124,9 +124,9 @@ Some seeds can stay alive for surprisingly long periods under the right conditio
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Iowa State University Extension — Testing Vegetable Seeds for Germination"
-    url="https://yardandgarden.extension.iastate.edu/how-to/test-germination-saved-seed"
-    description="A straightforward guide to running a home germination test and interpreting the results." >}}
+    title="Iowa State University Extension — Storing Seeds and Testing Germination"
+    url="https://yardandgarden.extension.iastate.edu/how-to/how-store-seeds-and-test-germination-rates"
+    description="How to run a home germination test, how to store seeds, and how long vegetable seeds usually last." >}}
 
 You have now tested seed like a gardener and a scientist. Next, step outside your own plot and learn from professionals, educators, and growers in the wider gardening world.
 

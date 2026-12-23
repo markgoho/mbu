@@ -87,9 +87,9 @@ Do not try to memorize these as isolated definitions. Link each one to a real ob
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Energy.gov — Electricity Basics"
-    url="https://www.energy.gov/articles/how-electricity-delivered-you"
-    description="A practical overview of electrical generation, transmission, substations, transformers, and delivery to homes." >}}
+    title="U.S. Department of Energy — Electricity Production and Distribution"
+    url="https://afdc.energy.gov/fuels/electricity-production"
+    description="How electricity is generated and how it reaches homes, from a DOE site about electric vehicles." >}}
 
 {{< drg/next-page
     text="You now have the basic language needed to explain circuits, devices, and power systems clearly."

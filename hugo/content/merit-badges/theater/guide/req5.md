@@ -125,7 +125,7 @@ All of these terms describe pieces of the same puzzle. The stage type determines
 
 ### Explore More Resources
 
-{{< drg/external-link title="TheatreLinks — Glossary of Theater Terms" url="https://www.theatrelinks.com/theater-glossary/" description="A comprehensive glossary of hundreds of theater terms with clear definitions and illustrations." >}}
+{{< drg/external-link title="Theatrecrafts — Glossary of Technical Theatre Terms" url="https://theatrecrafts.com/pages/home/glossary-of-technical-theatre-terms/" description="A searchable glossary with more than 2,900 technical theater terms." >}}
 
 {{< drg/external-link title="USITT — Resources for Students" url="https://www.usitt.org/" description="The United States Institute for Theatre Technology provides learning resources for students interested in all aspects of theater technology and design." >}}
 

@@ -122,9 +122,9 @@ Other helpful habits include:
     url="https://www.youtube.com/watch?v=j3ff4aeItl0" >}}
 
 {{< drg/external-link
-    title="5 Tips to Reduce Eye Strain (website)"
-    url="https://www.uab.edu/news/health-medicine/new-uab-eye-care-clinic-helps-improve-vision-in-the-workplace"
-    description="UAB Eye Care shares practical steps for setting up your screen, reducing glare, and giving your eyes regular breaks." >}}
+    title="Computer Vision Syndrome (website)"
+    url="https://www.aoa.org/healthy-eyes/eye-and-vision-conditions/computer-vision-syndrome"
+    description="The American Optometric Association explains digital eyestrain, screen setup, and the 20-20-20 rule for resting your eyes." >}}
 
 {{< drg/be-prepared title="You are on a roll and do not want to stop" >}}
 If you notice your shoulders tightening, your wrist hurting, or your eyes blurring, treat that as part of the project — not an interruption.

@@ -69,9 +69,9 @@ Do your fit check before the boat leaves the dock, not once you are already drif
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="US Coast Guard — Choosing the Right Life Jacket"
-    url="https://www.uscgboating.org/recreational-boaters/life-jacket-wear-types.php"
-    description="Official guidance on life jacket types, sizing, and fit for recreational boaters." >}}
+    title="BoatUS Foundation — Life Jackets"
+    url="https://boatus.org/study-guide/boating-equipment/personal-flotation-devices-pfds/"
+    description="Life jacket types, what the label tells you, and when to wear one." >}}
 
 Now that you know how to protect yourself, it is time to choose which rowing path you want to complete first: practical boat-handling skills or the team-racing option.
 

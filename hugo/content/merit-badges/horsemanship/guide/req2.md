@@ -96,9 +96,9 @@ Study on a real horse whenever possible, but ask permission before pointing near
 You can also sketch a horse shape in a notebook and label it from memory. Then compare your attempt to the official sheet. That shows you quickly which parts you know and which ones you still mix up.
 
 {{< drg/external-link
-    title="University of Minnesota Extension — Horse Anatomy Basics"
-    url="https://extension.umn.edu/horse-care-and-management/basic-horse-care"
-    description="Overview information that helps connect anatomy with daily horse care and observation." >}}
+    title="Mississippi State 4-H — Your 4-H Horse"
+    url="https://4h.extension.msstate.edu/resources/publications/your-4-h-horse-care-management-and-horsemanship"
+    description="A 4-H manual with a section on the parts of a horse, plus breeds, colors, markings, and care." >}}
 
 In the next requirement, you will compare breeds. Knowing anatomy first makes that easier because many breed features are really differences in body shape, movement, and build.
 

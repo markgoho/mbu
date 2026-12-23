@@ -83,9 +83,9 @@ You do not need to memorize every detail. Your counselor wants to see that you u
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    url="https://www.bnsf.com/about-bnsf/our-railroad/maps.html"
-    title="BNSF System Map"
-    description="Official interactive route map — good for research if you choose BNSF." >}}
+    url="https://www.bnsf.com/bnsf-resources/pdf/ship-with-bnsf/maps-and-shipping-locations/bnsf-intermodal-map-high-level.pdf"
+    title="BNSF Intermodal Map (PDF)"
+    description="Official map of BNSF intermodal routes and facilities and its connections to other railroads. A good start if you choose BNSF." >}}
 
 {{< drg/external-link
     url="https://www.up.com/customers/track-record/tr2023/by-the-numbers/index.htm"

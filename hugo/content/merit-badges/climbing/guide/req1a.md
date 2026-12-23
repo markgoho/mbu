@@ -85,8 +85,8 @@ Anticipating hazards means thinking ahead. Before every climb, ask yourself: Wha
 
 {{< drg/external-link
     title="American Alpine Club — Accidents in North American Climbing"
-    url="https://americanalpineclub.org/annual-report"
-    description="Annual reports analyzing real climbing accidents and the lessons they teach." >}}
+    url="https://americanalpineclub.org/publications/accidents/"
+    description="Reports that analyze real climbing accidents and the lessons they teach." >}}
 
 {{< drg/next-page
     text="Now that you know the hazards"

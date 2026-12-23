@@ -88,9 +88,9 @@ You can be a member of both at the same time, and both count toward your aviatio
     description="Learn about CAP's cadet program, find a squadron near you, and apply for membership." >}}
 
 {{< drg/external-link
-    title="Exploring — Find a Post"
-    url="https://www.exploring.org/join/"
-    description="Search for Aviation Exploring posts and other career-focused Exploring programs in your area." >}}
+    title="Exploring — Aviation Careers"
+    url="https://www.exploring.org/aviation/"
+    description="About Aviation Career Exploring, a hands-on program for young people from 6th grade to age 20." >}}
 
 {{< drg/next-page
     text="You have identified organizations that can kickstart your aviation journey"

@@ -80,9 +80,9 @@ NBA legend Steph Curry makes about 90% of his free throws and has led the league
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="NBA Jr. — Youth Basketball Skills"
-    url="https://jr.nba.com/basketball-skills/"
-    description="Free basketball drills, skills tutorials, and training resources for young players." >}}
+    title="Jr. NBA — Shooting Form (video)"
+    url="https://jr.nba.com/video/practice-the-shooting-proper-form/"
+    description="NBA coach Rick Carlisle shows how to practice the same shooting stroke every time." >}}
 
 {{< drg/next-page
     text="You have covered all the shooting positions on the court."

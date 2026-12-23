@@ -90,9 +90,9 @@ When you groom, use both your eyes and your hands. Your hands often notice heat,
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="University of Minnesota Extension — Horse Grooming Basics"
-    url="https://extension.umn.edu/horse-care-and-management/basic-horse-care"
-    description="Basic horse-care guidance that reinforces grooming, observation, and routine stable habits." >}}
+    title="Extension Horses — How to Groom a Horse"
+    url="https://horses.extension.org/how-to-groom-a-horse/"
+    description="Grooming safety, the tools you need, and how to use them." >}}
 
 Daily care also includes feeding correctly. In the next requirement, you will learn why the right amount and type of feed depend on the horse's size, workload, and breed.
 

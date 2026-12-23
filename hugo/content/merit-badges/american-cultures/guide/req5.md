@@ -100,9 +100,9 @@ If a participant says something that could be hurtful or stereotyping:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Learning for Justice — Facilitating Critical Conversations"
-    url="https://www.learningforjustice.org/professional-development/facilitating-critical-conversations"
-    description="Practical strategies for leading productive conversations about culture, identity, and justice — useful for anyone facilitating a group discussion." >}}
+    title="Let's Talk! Facilitating Critical Conversations"
+    url="https://www.splcenter.org/resources/reports/lets-talk/"
+    description="A Southern Poverty Law Center guide written for teachers. Its strategies for talking openly about inequality and discrimination can help anyone leading a group discussion." >}}
 
 ### Putting It All Together
 

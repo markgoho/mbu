@@ -108,9 +108,9 @@ If you choose this option, try to go beyond just listing aids. Learn how specifi
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="AbleData — Assistive Technology Database"
-    url="https://abledata.acl.gov/"
-    description="A comprehensive database of assistive technology products maintained by the U.S. Administration for Community Living. Search by disability type or activity to find specific devices." >}}
+    title="ATIA — What Is Assistive Technology?"
+    url="https://www.atia.org/home/at-resources/what-is-at/"
+    description="The Assistive Technology Industry Association explains what assistive technology is, with examples, and how people choose the right tools." >}}
 
 ---
 

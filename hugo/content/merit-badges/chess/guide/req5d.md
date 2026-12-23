@@ -96,9 +96,9 @@ The same position, the same pieces — but **who moves first** determines the re
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Lichess — King and Pawn Endgame Practice"
-    url="https://lichess.org/practice/pawn-endgames/opposition/MlMNMVad/R8R0cqLK"
-    description="Interactive exercises on opposition and king-and-pawn endgames, with the computer playing optimal defense." >}}
+    title="Lichess — Practice: Opposition"
+    url="https://lichess.org/practice/pawn-endgames/practicestnamopposition/A4ujYOer"
+    description="Interactive exercises on opposition, the key idea in king-and-pawn endgames." >}}
 
 One more endgame skill to go: solving direct-mate puzzles that test your ability to find forcing sequences.
 

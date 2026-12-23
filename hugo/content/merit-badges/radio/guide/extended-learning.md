@@ -228,9 +228,9 @@ Radio is a builder's hobby. Start with simple projects:
     description="A collection of software-defined radio receivers you can tune from your web browser — listen to amateur radio, shortwave, and more without any equipment." >}}
 
 {{< drg/external-link
-    title="Radio Scouting — K2BSA"
-    url="https://www.scouting.org/hobbies-and-stuff/radio-scouting/"
-    description="Scouting America's radio program, including the K2BSA station, Jamboree on the Air (JOTA), and resources for Scout radio activities." >}}
+    title="Jamboree on the Air and Jamboree on the Internet"
+    url="https://www.scouting.org/international/jota-joti/"
+    description="Scouting America's page about JOTA-JOTI, the yearly event where Scouts connect by amateur radio and online." >}}
 
 {{< drg/external-link
     title="NIST — WWV/WWVH Time & Frequency Stations"

@@ -86,9 +86,9 @@ A strong answer compares the tradeoffs: stretch, grip, durability, cost, and res
 {{< drg/image src="images/sailing-knots-and-line-types.avif" alt="Annotated training board showing key sailing knots plus examples of sheet, halyard, and dock line materials" >}}
 
 {{< drg/external-link
-    title="BoatUS Study Guide — Lines and Knots"
-    url="https://www.boatus.org/study-guide/navigation/lines-and-knots"
-    description="Practical background on common boating knots and line use that supports marlinespike seamanship practice." >}}
+    title="Animated Knots — Boating Knots"
+    url="https://www.animatedknots.com/boating-knots"
+    description="Step-by-step animations of common boating knots that support marlinespike seamanship practice." >}}
 
 Now that your ropework is in place, the next step is learning how to care for the boat and gear between outings.
 

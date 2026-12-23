@@ -64,9 +64,9 @@ In many boating accidents, victims are found farther from their boat than rescue
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="US Coast Guard — Cold Water Survival"
-    url="https://www.uscgboating.org/recreational-boaters/cold-water-survival.php"
-    description="Official boating-safety guidance on immersion, flotation, and surviving unexpected time in the water." >}}
+    title="National Weather Service — Cold Water Safety"
+    url="https://www.weather.gov/safety/coldwater"
+    description="Why cold water is dangerous even on a warm day, and how to prepare for it." >}}
 
 The next rescue skill adds another layer: using the boat to reach and tow a swimmer while keeping both of you as safe as possible.
 

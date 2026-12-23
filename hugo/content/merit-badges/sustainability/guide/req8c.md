@@ -89,9 +89,9 @@ For your counselor discussion, be ready to explain not just what the five change
 {{< drg/image src="images/family-sustainability-chart.avif" alt="A family gathered around a kitchen table reviewing a colorful sustainability tracking chart posted on the refrigerator, with reusable bags and a compost bin visible" >}}
 
 {{< drg/external-link
-    title="Sustainability Tips for Families — National Wildlife Federation"
-    url="https://www.nwf.org/Home/Educational-Resources/Conservation-Strategies"
-    description="Practical sustainability tips for families, including activity guides and conservation challenges." >}}
+    title="What You Can Do to Reduce Plastic Waste — EPA"
+    url="https://www.epa.gov/plastics/what-you-can-do-reduce-plastic-waste"
+    description="Practical tips a family can try at home, from reusable bags to low-waste lunches." >}}
 
 {{< drg/video
     title="Sustainability in Your Life"

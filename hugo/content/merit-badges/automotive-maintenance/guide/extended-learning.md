@@ -85,4 +85,4 @@ These organizations support automotive education, safety, and career development
 
 {{< drg/org-card name="National Institute for Automotive Service Excellence (ASE)" description="The gold standard for automotive technician certification. Offers exams in over 40 specialty areas and is recognized by employers nationwide." url="https://www.ase.com/" >}}
 
-{{< drg/org-card name="Hagerty Drivers Foundation" description="Dedicated to saving automotive culture through youth education, car preservation, and community events. Offers programs that teach young people to work on and appreciate cars." url="https://www.hagerty.com/drivers-foundation" >}}
+{{< drg/org-card name="Hagerty Drivers Foundation" description="Works to save and celebrate America’s automotive heritage, including through the National Historic Vehicle Register and events where you can see historic cars." url="https://www.driversfoundation.org/" >}}

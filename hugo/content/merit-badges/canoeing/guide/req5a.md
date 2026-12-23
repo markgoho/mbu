@@ -57,9 +57,9 @@ When selecting a life jacket for canoeing, look for these features:
 {{< drg/image src="images/pfd-types-comparison.avif" alt="Four life jackets side by side on a dock: Type I (bulky offshore), Type II (near-shore vest), Type III (paddlesport), and Type V (special use) — each labeled with type number and best use case" >}}
 
 {{< drg/external-link
-    title="US Coast Guard — Life Jacket Information"
-    url="https://www.uscgboating.org/recreational-boaters/life-jacket-wear-types.php"
-    description="Official USCG guide to life jacket types, selection, and regulations." >}}
+    title="BoatUS Foundation — Life Jackets"
+    url="https://boatus.org/study-guide/boating-equipment/personal-flotation-devices-pfds/"
+    description="Life jacket types, what the label tells you, and when to wear one." >}}
 
 Now that you know what to look for in a life jacket, let's make sure it fits properly.
 

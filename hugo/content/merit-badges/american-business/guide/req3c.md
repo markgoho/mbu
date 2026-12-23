@@ -95,9 +95,9 @@ Ethics in business does not happen by accident. Companies that consistently beha
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Business Ethics — Ethics & Compliance Initiative"
-    url="https://www.ethics.org/resources/"
-    description="The Ethics & Compliance Initiative offers research and resources on building ethical business cultures." >}}
+    title="Business Ethics — Markkula Center for Applied Ethics"
+    url="https://www.scu.edu/ethics/focus-areas/business-ethics/"
+    description="Santa Clara University resources on ethical leadership and building an ethical culture in a business." >}}
 
 ---
 

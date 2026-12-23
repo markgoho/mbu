@@ -73,9 +73,9 @@ This is also a good time to look for cracks, wind knots, or abrasions. A damaged
 Learning both methods is useful because not every line and leader come with loops. A well-rounded fly angler can rig either way and understand the tradeoffs.
 
 {{< drg/external-link
-    title="RIO Products — Loop to Loop Connection"
-    url="https://farbank.com/blogs/rio/how-to-make-a-loop-to-loop-connection"
-    description="A practical explanation of loop-to-loop rigging and why it is popular for modern fly-fishing setups." >}}
+    title="Orvis Learning Center — Loop-to-Loop Connection"
+    url="https://howtoflyfish.orvis.com/fly-fishing-knots/loop-loop-connection-animation"
+    description="An animation showing how to attach a loop leader to the loop on the end of a fly line." >}}
 
 {{< drg/video
     title="Nail Knot Tutorial - Attach your leader to your fly line with this method! — Mad River Outfitters"

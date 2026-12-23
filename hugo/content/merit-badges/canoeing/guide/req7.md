@@ -131,9 +131,9 @@ Despite your best technique, the canoe may rock or feel unstable during a positi
 {{< drg/image src="images/canoe-kneeling-position.avif" alt="A Scout demonstrating the proper kneeling position in a canoe — knees wide on the hull bottom, backside resting against the seat edge, paddle in hand, low center of gravity" >}}
 
 {{< drg/external-link
-    title="American Canoe Association — Getting Started"
-    url="https://americancanoe.org/learn-to-canoe/"
-    description="ACA resources for new paddlers covering launching, landing, and basic canoe handling." >}}
+    title="American Canoe Association — Beginner's Guide (PDF)"
+    url="https://americancanoe.org/download/5030/sei-educational-resources/23960/beginners_guide_aca.pdf"
+    description="Tips for new paddlers, including what to have with you before you launch and basic paddling skills." >}}
 
 You can now carry, launch, paddle, land, and switch positions in your canoe. Next comes a critical set of skills — what to do when things go sideways (literally).
 

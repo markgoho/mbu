@@ -34,7 +34,7 @@ Electrical hazards, rooftop work, battery safety, and weather exposure are commo
 A good solar explanation includes both the panel and the surrounding system. A high-quality panel still needs good placement, clean connections, and sometimes storage to deliver the most usable energy.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="U.S. Department of Energy — Solar Energy Basics" url="https://www.energy.gov/eere/solar/solar-energy-basics" description="DOE overview of how solar works, where it can be used, and what affects performance." >}}
+{{< drg/external-link title="U.S. Department of Energy — How Does Solar Energy Work?" url="https://www.energy.gov/cmei/systems/how-does-solar-energy-work" description="DOE introduction to photovoltaics and concentrating solar-thermal power." >}}
 
 You have explored systems that harvest sunlight. Next, move to the ocean and see why capturing energy from tides, waves, or temperature differences is promising but difficult.
 

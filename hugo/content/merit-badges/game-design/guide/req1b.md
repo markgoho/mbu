@@ -86,9 +86,9 @@ When you talk with your counselor, it is okay if one game contains more than one
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Edutopia — What Students Learn From Game Design"
-    url="https://www.edutopia.org/article/what-students-learn-game-design/"
-    description="A classroom-focused article showing how games create motivation, problem-solving, and creative engagement." >}}
+    title="Edutopia — The Benefits of Constructionist Gaming"
+    url="https://www.edutopia.org/article/benefits-constructionist-gaming"
+    description="An article for teachers on how playing and making games builds systems thinking." >}}
 
 In [Req 1a](/merit-badges/game-design/guide/req1a/), you compared whole games. Next you will zoom in on the language designers use to describe how those games are built.
 

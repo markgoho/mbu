@@ -76,9 +76,9 @@ Your counselor might push your thinking with questions like "Would that single-c
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="PBS — The Story of Us: Immigration"
-    url="https://www.pbs.org/topic/immigration/"
-    description="Explore how immigration has shaped American communities, culture, and identity through documentaries and educational resources." >}}
+    title="PBS LearningMedia — Ellis Island"
+    url="https://www.pbslearningmedia.org/resource/ellis-island-video/new-york-documentary-film/"
+    description="A video clip from New York: A Documentary Film about the immigration station at Ellis Island." >}}
 
 ### Presenting Your Ideas
 

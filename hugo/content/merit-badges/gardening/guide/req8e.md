@@ -75,9 +75,9 @@ If you choose this option, take especially careful notes because the process may
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="USDA ARS — Honey Bees and Pollination"
-    url="https://www.ars.usda.gov/oc/br/honeybees/"
-    description="Background on managed honey bees, pollination, and the agricultural importance of bee colonies." >}}
+    title="USDA — Honey Bees"
+    url="https://www.usda.gov/about-usda/general-information/initiatives-and-highlighted-programs/peoples-garden/importance-pollinators/honey-bees"
+    description="A USDA page about honey bees and their importance as pollinators." >}}
 
 You have now seen the most hive-focused project option. Next, return to the broadest and most traditional gardening project in the set: growing a soil-based garden of your own.
 

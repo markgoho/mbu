@@ -123,9 +123,9 @@ When you explain this to your counselor, use a game you actually play. It's much
     description="A short video explainer contrasting casual gaming with organized esports competition." >}}
 
 {{< drg/external-link
-    title="Video Gaming and Esports (website)"
-    url="https://hwb.gov.wales/keeping-safe-online/views-from-the-experts/video-gaming-and-esports-the-differences-and-distinctions-in-detail"
-    description="A detailed breakdown of the distinctions between recreational gaming and organized esports." >}}
+    title="What Are Esports? (website)"
+    url="https://und.edu/blog/what-are-esports.html"
+    description="A University of North Dakota introduction to esports: how organized competition works, the types of games, and major tournaments." >}}
 
 {{< drg/external-link
     title="PlayVS Game Title Overview (website)"

@@ -73,9 +73,9 @@ Think of a breeding program like a road map. Without a destination (breeding goa
 {{< drg/image src="images/breeding-selection-process.avif" alt="A Scout looking at a bulletin board showing cattle performance records, EPD charts, and pedigree information, with a mentor pointing out key data points" >}}
 
 {{< drg/external-link
-    title="American Angus Association — Understanding EPDs"
-    url="https://www.angus.org/performance/epds"
-    description="A clear explanation of Expected Progeny Differences and how beef producers use them to make breeding decisions." >}}
+    title="American Angus Association — EPD Definitions"
+    url="https://www.angus.org/tools-resources/national-cattle-evaluation/epd-value-definitions"
+    description="Defines each Expected Progeny Difference and shows how to compare two bulls using their numbers." >}}
 
 ---
 

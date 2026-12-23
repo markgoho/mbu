@@ -145,9 +145,9 @@ Your counselor reviews many project plans. Here is how to make yours excellent:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Scouting America — Service Project Planning"
-    url="https://www.scouting.org/resources/guide-to-advancement/service-projects/"
-    description="Scouting America's guide to planning and executing service projects, with templates and checklists." >}}
+    title="Scouting America — Eagle Scout Service Project Workbook"
+    url="https://www.scouting.org/programs/scouts-bsa/advancement-and-awards/eagle-scout-workbook/"
+    description="The official workbook for planning an Eagle Scout project. Its planning pages are a useful model for any service project." >}}
 
 {{< drg/next-page
     text="You have mastered the art of project planning"

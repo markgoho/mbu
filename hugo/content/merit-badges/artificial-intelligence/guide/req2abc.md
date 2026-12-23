@@ -137,7 +137,7 @@ AI tutoring tools can explain concepts step by step, work through practice probl
 Using AI tools to help you learn is encouraged — but using AI to do your homework for you is not. There is a big difference between asking an AI to explain a concept and asking it to write your essay. Your counselor will want to hear your thoughts on where that line is.
 {{< /drg/safety-first >}}
 
-{{< drg/external-link title="AI4ALL — Open Learning" url="https://ai-4-all.org/resources/" description="Free AI education resources designed for students. Explore lessons, activities, and real-world AI examples." >}}
+{{< drg/external-link title="Code.org — Artificial Intelligence" url="https://code.org/en-US/artificial-intelligence" description="Free AI lessons and activities for students, including AI for Oceans and Dance Party: AI Edition." >}}
 
 {{< drg/external-link title="Google AI Experiments" url="https://experiments.withgoogle.com/collection/ai" description="A collection of interactive AI experiments you can try right in your browser — including Quick, Draw! where AI tries to guess your doodles." >}}
 

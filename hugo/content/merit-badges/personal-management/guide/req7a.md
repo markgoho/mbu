@@ -63,9 +63,9 @@ When you borrow money, always ask: "What is the total amount I will pay over the
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Consumer Financial Protection Bureau — Understanding Loan Costs"
-    url="https://www.consumerfinance.gov/consumer-tools/loans/"
-    description="The CFPB's guide to understanding loans, comparing offers, and avoiding costly mistakes when borrowing money." >}}
+    title="Consumer Financial Protection Bureau — Interest Rate vs. APR"
+    url="https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/"
+    description="Explains the two numbers that show the price of borrowing money and what lenders must tell you." >}}
 
 {{< drg/next-page
     text="You understand how loans and interest work"

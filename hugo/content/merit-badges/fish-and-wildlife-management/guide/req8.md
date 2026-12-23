@@ -84,9 +84,9 @@ Use this framework to structure your research:
 ## Finding Career Information
 
 {{< drg/external-link
-    title="The Wildlife Society — Careers in Wildlife"
-    url="https://wildlife.org/careers/"
-    description="Professional organization for wildlife biologists. Their careers section includes job listings, salary surveys, student membership, and guidance on entering the profession." >}}
+    title="The Wildlife Society — Career Development"
+    url="https://wildlife.org/career-development/"
+    description="Professional organization for wildlife biologists. This page has its job board, certification information, and training." >}}
 
 {{< drg/external-link
     title="American Fisheries Society — Careers"

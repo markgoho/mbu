@@ -129,8 +129,8 @@ If one stroke feels much harder than the others:
 
 {{< drg/external-link
     title="USA Swimming — Learn to Swim"
-    url="https://www.usaswimming.org/parents-resources/learn-to-swim"
-    description="Resources from USA Swimming on stroke technique, finding lessons, and improving your skills." >}}
+    url="https://www.usaswimming.org/swimmers-parents/learn-the-basics/learn-to-swim"
+    description="Why learning to swim matters and how to choose a swim lesson provider." >}}
 
 {{< drg/image src="images/swimming-strokes-demo.avif" alt="A Scout demonstrating the front crawl stroke in a pool, showing proper arm extension and body rotation with a lane line visible" >}}
 

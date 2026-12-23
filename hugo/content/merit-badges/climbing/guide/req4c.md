@@ -92,9 +92,9 @@ Professional mountain guides use a structured risk assessment method called the 
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="American Alpine Club — Know Before You Go"
-    url="https://americanalpineclub.org/safety-resources"
-    description="Safety resources for climbers, including accident reports that highlight real-world consequences of poor site evaluation." >}}
+    title="American Alpine Club — Human Factors Behind Climbing Accidents"
+    url="https://americanalpineclub.org/publications/accidents/know-the-ropes-human-factors-behind-climbing-accidents/"
+    description="Looks at the common patterns and poor choices behind hundreds of real climbing accidents." >}}
 
 {{< drg/next-page
     text="You can evaluate whether a site is safe"

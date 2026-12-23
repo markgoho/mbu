@@ -85,9 +85,9 @@ Showing your counselor that you have thought about both the exciting possibiliti
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="MIT Technology Review — 10 Breakthrough Technologies"
-    url="https://www.technologyreview.com/lists/technologies/"
-    description="MIT's annual list of emerging technologies that are poised to change the world, updated yearly with expert analysis." >}}
+    title="MIT Technology Review — 10 Breakthrough Technologies 2026"
+    url="https://www.technologyreview.com/2026/01/12/1130697/10-breakthrough-technologies-2026/"
+    description="MIT Technology Review's 2026 list of emerging technologies it expects to matter most." >}}
 
 You have traveled from ENIAC to quantum computing. Now it is time to understand the fundamental building block of all digital technology — how information becomes data.
 

@@ -105,9 +105,9 @@ Never activate a PLB just because you are delayed or uncomfortable. It is for re
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="NOAA — Personal Locator Beacons"
-    url="https://www.sarsat.noaa.gov/emergency-beacons/personal-locator-beacons/"
-    description="How PLBs work, when to register them, and how they fit into the rescue-alert system." >}}
+    title="NOAA — Emergency Distress Beacons"
+    url="https://www.sarsat.noaa.gov/emergency-406-beacons/"
+    description="How personal locator beacons and other 406 MHz beacons work, and why to register yours." >}}
 
 {{< drg/external-link
     title="Air Force Rescue Coordination Center"

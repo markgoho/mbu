@@ -94,9 +94,9 @@ A single product can involve all four types of IP. Consider a smartphone: the ph
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="USPTO — Intellectual Property Basics"
-    url="https://www.uspto.gov/ip-policy/ip-learning-resources"
-    description="The U.S. Patent and Trademark Office's educational resources explaining all four types of intellectual property with examples and interactive content." >}}
+    title="USPTO — Introduction to Intellectual Property (PDF)"
+    url="https://www.uspto.gov/sites/default/files/documents/Introduction%20to%20Intellectual%20Property.pdf"
+    description="Slides from the U.S. Patent and Trademark Office comparing patents, trademarks, copyrights, and trade secrets." >}}
 
 Now that you understand IP protections, let's look at a specific ethical question that comes up constantly in the digital world.
 

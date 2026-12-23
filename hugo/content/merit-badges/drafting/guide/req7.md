@@ -130,9 +130,9 @@ The shift from paper to digital has not just changed how drawings are made — i
 - **Cloud collaboration** allows teams in different cities or countries to work on the same model simultaneously
 
 {{< drg/external-link
-    title="History of Technical Drawing — Engineering.com"
-    url="https://www.engineering.com/story/a-brief-history-of-technical-drawing"
-    description="An illustrated history of drafting from ancient engineering to modern CAD, covering tools, media, and methods." >}}
+    title="A Brief Overview of the History of CAD — Shapr3D"
+    url="https://www.shapr3d.com/history-of-cad/brief-overview-of-the-history-of-cad"
+    description="Traces drafting from early hand-drawing practice to computer-aided design." >}}
 
 {{< drg/external-link
     title="Smithsonian — Tools of the Draftsman"

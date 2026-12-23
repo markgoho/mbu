@@ -86,9 +86,9 @@ Run the CHECK system out loud with your partner. "Carabiners — locked. Harness
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Petzl — Partner Check Before Climbing"
-    url="https://www.petzl.com/US/en/Sport/Partner-check-before-climbing"
-    description="Illustrated guide to pre-climb partner checks from Petzl, with detailed photos of what to inspect." >}}
+    title="Petzl — Partner Check"
+    url="https://www.petzl.com/us/en/sport/tech-tips/basic-techniques/partner-check/PARTNER-CHECK_SPO_a77w0000000PBmDAAW.html"
+    description="What climber and belayer check on each other before every climb: belay system, harness, knot, and rope." >}}
 
 {{< drg/next-page
     text="The CHECK system is your pre-climb routine"

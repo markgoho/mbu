@@ -96,7 +96,7 @@ Think about what excites you most. Do you like being in front of people? Try act
 
 ### Explore More Resources
 
-{{< drg/external-link title="OSHA — Theater Safety" url="https://www.osha.gov/performing-arts" description="The federal Occupational Safety and Health Administration's guidelines for performing arts workplaces." >}}
+{{< drg/external-link title="OSHA — Theater Safety Alliance" url="https://www.osha.gov/alliances/usitt-iatse/usitt-iatse" description="OSHA's safety partnership with two theater organizations, with links to their safety resources." >}}
 
 {{< drg/image src="images/theater-crew-teamwork.avif" alt="A team of teenage crew members working together backstage, one holding a clipboard, another adjusting a light, all wearing black crew shirts" >}}
 

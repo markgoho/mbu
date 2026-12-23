@@ -93,9 +93,9 @@ Everyone loses at chess. Even World Champions lose. The key is how you respond:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="USCF Sportsmanship Guidelines"
-    url="https://new.uschess.org/sites/default/files/media/documents/us-chess-lets-play-fair-2022.pdf"
-    description="The US Chess Federation's official guide to fair play and sportsmanship for tournament players." >}}
+    title="US Chess Code of Ethics (PDF)"
+    url="https://new.uschess.org/sites/default/files/media/documents/2025-code-of-ethics.pdf"
+    description="The official standards of conduct for players, directors, and others at US Chess events." >}}
 
 You now understand why chess matters — as a strategy game, a brain trainer, and a social activity built on respect. Time to learn the pieces themselves.
 

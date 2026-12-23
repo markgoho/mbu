@@ -95,9 +95,9 @@ If your troop has a summer camp session during your three months, this is the pe
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="BSA Troop Positions of Responsibility"
-    url="https://www.scouting.org/resources/guide-to-advancement/the-mechanics-of-advancement/"
-    description="Scouting America's guide to troop positions, including how service roles like bugler contribute to advancement." >}}
+    title="Guide to Advancement — Positions of Responsibility (PDF)"
+    url="https://filestore.scouting.org/filestore/pdf/gta-section-4.pdf"
+    description="Section 4.2.3.4 explains how serving in a position of responsibility counts toward rank advancement." >}}
 
 ---
 

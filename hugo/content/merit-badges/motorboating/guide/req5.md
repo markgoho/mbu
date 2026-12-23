@@ -171,9 +171,9 @@ Boating knots are small skills with big consequences. A knot that slips at the w
 {{< drg/image src="images/boating-knots-reference-board.avif" alt="Practice board displaying five boating knots: cleating hitch, bowline, clove hitch, anchor bend, and sheet bend" >}}
 
 {{< drg/external-link
-    title="BoatUS Foundation — Knot Guide"
-    url="https://www.boatus.org/study-guide/navigation/lines-and-knots"
-    description="A beginner-friendly guide to practical boating knots and when to use them." >}}
+    title="Animated Knots — Boating Knots"
+    url="https://www.animatedknots.com/boating-knots"
+    description="Step-by-step animations of practical boating knots, with help choosing the right one." >}}
 
 You have reached the part of the badge where safe habits, seamanship, and boat handling all meet. Extended Learning will show you where these skills can lead next — from advanced training to marine careers and real boating communities.
 

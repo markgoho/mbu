@@ -122,7 +122,7 @@ This is one of the most actively debated questions in AI ethics, and governments
 For your discussion with your counselor, come prepared with an opinion. It is okay to say "I'm not sure" — but try to explain your reasoning. For example: "I think AI should be allowed to help doctors, but a human doctor should always make the final decision about treatment, because the AI can't explain its reasoning to the patient."
 {{< /drg/tip >}}
 
-{{< drg/external-link title="AI4ALL — Ethics Resources" url="https://ai-4-all.org/resources/" description="Educational resources about AI ethics designed for students, including lesson plans and discussion activities." >}}
+{{< drg/external-link title="MIT RAISE — AI Resources" url="https://raise.mit.edu/resources/" description="Free AI literacy materials from MIT, including lessons that cover ethics and the effects of AI on society." >}}
 
 {{< drg/external-link title="Code.org — How AI Works: Ethics" url="https://code.org/curriculum/how-ai-works" description="Free video lessons covering AI bias, fairness, and responsible use — built for middle and high school students." >}}
 

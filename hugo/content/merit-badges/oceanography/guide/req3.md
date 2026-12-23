@@ -69,9 +69,9 @@ If someone says "tidal wave," ask what caused it. If the cause is an earthquake,
 **Surf** is the zone near shore where waves break. It is what you see at the beach when incoming wave energy hits shallow water and topples over.
 
 {{< drg/external-link
-    title="Weather Explained: What's the Difference Between Seas and Swell? (video)"
-    url="https://www.skynews.com.au/australia-news/weather-explained-whats-the-difference-between-seas-and-swell/video/836f58b40244e1a18c28b015033f9792"
-    description="A quick visual explanation of why locally driven seas look different from organized swell." >}}
+    title="Marine Definitions (website)"
+    url="https://www.weather.gov/hfo/marinedef"
+    description="National Weather Service definitions of seas, swell, wind waves, and fetch." >}}
 
 {{< drg/external-link
     title="Difference Between Swell and Surf (website)"

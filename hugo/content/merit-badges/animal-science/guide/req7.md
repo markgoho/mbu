@@ -101,9 +101,9 @@ You do not have to wait until college to build experience in animal science. Her
 {{< drg/image src="images/animal-science-careers.avif" alt="A collage showing three animal science careers: a veterinarian examining a horse, a nutritionist analyzing feed samples in a lab, and a ranch manager checking cattle in a pasture" >}}
 
 {{< drg/external-link
-    title="American Society of Animal Science — Careers"
-    url="https://www.asas.org/taking-stock/blog-post/taking-stock/careers-in-animal-science"
-    description="Career information and resources from the professional society for animal scientists." >}}
+    title="American Society of Animal Science — What Is Animal Science?"
+    url="https://www.asas.org/services/student-resources/what-is-animal-science"
+    description="Explains the field and lists career opportunities, job titles, and types of employers." >}}
 
 ---
 

@@ -87,9 +87,9 @@ When you watch horses move, compare what you see at the walk and the trot. It is
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="University of Kentucky — Evaluating Horse Conformation"
-    url="https://afs.ca.uky.edu/horse/horse-selection-evaluating-conformation"
-    description="A practical overview of how horse build affects balance, movement, and long-term usefulness." >}}
+    title="University of Minnesota Extension — Conformation of the Horse"
+    url="https://extension.umn.edu/agriculture/animals-and-livestock/horse/conformation-of-the-horse"
+    description="How the shape of a horse's neck, shoulders, legs, and hindquarters affects its athletic ability." >}}
 
 Feet support every part of a horse's movement, so it makes sense that the next requirement focuses on hoof care and why some horses wear shoes.
 

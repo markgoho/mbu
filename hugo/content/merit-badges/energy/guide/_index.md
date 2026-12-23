@@ -65,7 +65,7 @@ Nuclear energy is stored in the nucleus of atoms. In nuclear power plants, split
 Energy can do useful work, but it can also hurt you. Heat can burn, moving machines can pinch, fuels can catch fire, and electricity can shock. As you work through this badge, keep safety in mind whenever you are building, measuring, or inspecting a real system.
 {{< /drg/safety-first >}}
 
-{{< drg/external-link title="Energy Literacy" url="https://www.energy.gov/eere/education/energy-literacy-essential-principles-and-fundamental-concepts-energy-education" description="A U.S. Department of Energy resource that explains the big ideas behind energy, systems, and trade-offs in clear language." >}}
+{{< drg/external-link title="Energy Literacy (PDF)" url="https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf" description="A U.S. Department of Energy resource that explains the big ideas behind energy, systems, and trade-offs in clear language." >}}
 
 You have the big picture. Next, you will start with a simple but powerful step: reading how other people talk about energy and learning how to ask better questions.
 

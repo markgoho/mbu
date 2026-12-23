@@ -116,9 +116,9 @@ Once your two weeks are up, compare your nightly average to the CDC range for yo
 ## Official Resources
 
 {{< drg/external-link
-    title="Teen Sleep Diary (PDF)"
-    url="https://thesleepcharity.org.uk/wp-content/uploads/The-Sleep-Charity-Teens-Sleep-Diary.pdf"
-    description="A printable sleep diary designed specifically for teens tracking their own sleep patterns." >}}
+    title="Teen Sleep Hub Resources (website)"
+    url="https://teensleephub.org.uk/resources/"
+    description="Includes a sleep diary for teens to log their sleep each day, plus tips on routines and screen time." >}}
 
 ## Requirement 3e
 

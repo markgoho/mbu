@@ -105,9 +105,9 @@ If you can, talk to someone who actually works in the career you chose. A 15-min
     description="Detailed career information from the U.S. government including job duties, education requirements, salary data, and job outlook for architects." >}}
 
 {{< drg/external-link
-    title="American Institute of Architects — Career Resources"
-    url="https://www.aia.org/career-resources"
-    description="The AIA offers resources for students and young professionals interested in architecture careers, including mentorship programs and educational guidance." >}}
+    title="American Institute of Architects — K-12 Initiatives"
+    url="https://www.aia.org/resource-center/k-12-initiatives"
+    description="Architecture and design resources for students from kindergarten through high school." >}}
 
 ## Preparing for Your Counselor Discussion
 

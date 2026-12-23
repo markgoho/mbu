@@ -92,7 +92,7 @@ Even the best boots won't help if you don't take care of your feet. Foot care is
 
 {{< drg/external-link title="REI: How to Prevent and Treat Blisters" url="https://www.rei.com/learn/expert-advice/blisters.html" description="A comprehensive guide on keeping your feet healthy on the trail, including taping techniques and sock selection." >}}
 
-{{< drg/external-link title="American Hiking Society — Hiking 101" url="https://americanhiking.org/resources/hiking-101/" description="A beginner's guide to hiking basics from America's leading hiking advocacy organization." >}}
+{{< drg/external-link title="American Hiking Society — Hiking Resources" url="https://americanhiking.org/hiking-resources/" description="Tips for your next hike, including the 10 essentials, packing a backpack, and trail etiquette." >}}
 
 By mastering these practices, you aren't just checking off a requirement—you are becoming a more competent outdoorsman. When you take care of the trail and your gear, you set yourself up for a lifetime of adventure.
 

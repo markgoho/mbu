@@ -146,7 +146,7 @@ As AI continues to improve, detecting deepfakes will become harder. That means t
 
 {{< drg/external-link title="Cyberbullying Research Center" url="https://cyberbullying.org/" description="Research-based resources for preventing and responding to cyberbullying, including deepfake-related harassment." >}}
 
-{{< drg/external-link title="Common Sense Media — How to Spot a Deepfake" url="https://www.commonsensemedia.org/articles/how-to-spot-a-deepfake" description="A practical, youth-friendly guide to identifying AI-manipulated media." >}}
+{{< drg/external-link title="MIT Media Lab — Detect Fakes" url="https://www.media.mit.edu/projects/detect-fakes/overview/" description="A research project on spotting AI-made media. It links to an experiment where you can test how well you identify AI-generated images." >}}
 
 {{< drg/next-page
     text="You now understand one of AI's most dangerous misuses and how to protect yourself."

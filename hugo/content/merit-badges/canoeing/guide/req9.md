@@ -160,9 +160,9 @@ If your J-stroke is not keeping the canoe straight:
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="American Canoe Association — Paddling Strokes"
-    url="https://americancanoe.org/learn-to-canoe/"
-    description="ACA's guide to fundamental canoeing strokes and tandem techniques." >}}
+    title="American Canoe Association — Beginner's Guide (PDF)"
+    url="https://americancanoe.org/download/5030/sei-educational-resources/23960/beginners_guide_aca.pdf"
+    description="Includes articles on the strokes you need to know and on tandem canoeing." >}}
 
 You have mastered the strokes, the maneuvers, and the rescues. You are a canoeist. But there is always more to explore — read on for ways to take your paddling further.
 

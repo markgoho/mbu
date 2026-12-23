@@ -105,9 +105,9 @@ If you find yourself unable to pay your full credit card balance:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Federal Reserve — Credit Card Repayment Calculator"
-    url="https://www.federalreserve.gov/creditcardcalculator/"
-    description="See exactly how long it will take to pay off a credit card balance at different payment amounts. A powerful visual tool for understanding minimum payments." >}}
+    title="Credit Card Calculator — Calculator.net"
+    url="https://www.calculator.net/credit-card-calculator.html"
+    description="See how long it takes to pay off a credit card balance at different payment amounts, and how much interest you pay." >}}
 
 {{< drg/next-page
     text="You understand how cards work and their hidden costs"

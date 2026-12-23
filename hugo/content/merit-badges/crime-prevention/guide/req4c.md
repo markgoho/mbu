@@ -103,9 +103,9 @@ Here's how an EDGE lesson on exterior lighting might look:
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Teaching EDGE — Scouting America"
-    url="https://www.scouting.org/training/youth/edge/"
-    description="Scouting America's guide to the EDGE teaching method, with additional tips and examples." >}}
+    title="Youth Led Leadership — Scouting America (PDF)"
+    url="https://www.scouting.org/wp-content/uploads/2025/11/RT-Youth-Led-Leadership.pdf"
+    description="A short handout on youth leadership that shows where the EDGE method fits in." >}}
 
 {{< drg/image src="images/edge-method-teaching.avif" alt="A teenager standing in front of a small group of seated Scouts, pointing at a poster or whiteboard showing a simple home security diagram during an EDGE method presentation" >}}
 

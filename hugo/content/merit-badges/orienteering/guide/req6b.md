@@ -75,9 +75,9 @@ Before the race starts, study your control descriptions. Pre-reading them lets y
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Control Descriptions — Key Terms and Concepts"
-    url="https://orienteering-sport.com/control-descriptions"
-    description="A detailed walkthrough of the IOF control description system with examples and explanations." >}}
+    title="IOF Control Descriptions — Dartford Orienteers"
+    url="https://www.dfok.co.uk/info/iof-control-descriptions"
+    description="A one-image chart of the IOF control description symbols from a British orienteering club. Open the image in a new tab to enlarge it." >}}
 
 {{< drg/next-page
     text="You can now read a control description sheet and understand what information each column provides"

@@ -71,5 +71,3 @@ Ready to push your skating further? These experiences are worth exploring.
 {{< drg/org-card name="International Inline Skating Association (IISA)" description="Promotes in-line skating worldwide, provides safety certification programs, and supports recreational and competitive skaters globally." url="https://www.iisa.org/" >}}
 
 {{< drg/org-card name="Skateistan" description="An international non-profit that uses skateboarding to empower youth in Afghanistan, Cambodia, South Africa, and beyond through skate education programs." url="https://skateistan.org/" >}}
-
-{{< drg/org-card name="Skate Like a Girl" description="A non-profit organization creating inclusive skating spaces and programming for women, girls, and transgender skaters in the Pacific Northwest and beyond." url="https://www.skatelikeagirl.com/" >}}

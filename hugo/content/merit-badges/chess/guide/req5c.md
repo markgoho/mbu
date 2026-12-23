@@ -90,9 +90,9 @@ King and rook vs. king is a forced checkmate in at most 16 moves from any starti
 {{< drg/image src="images/chess-king-and-rook-mate.avif" alt="King and rook checkmate: White’s rook on a8 checks the king on f8, and White’s king on f6 covers e7, f7 and g7" caption="The rook covers the 8th rank. White’s king covers e7, f7 and g7." >}}
 
 {{< drg/external-link
-    title="Lichess — Endgame Practice: Checkmate Patterns"
-    url="https://lichess.org/practice/checkmate-patterns/piece-checkmates-ii/WOgEJMRp/Rg4JhUcP"
-    description="Practice king + queen, king + rook, and king + two rooks vs. king with interactive feedback on every move." >}}
+    title="Lichess — Practice: Piece Checkmates"
+    url="https://lichess.org/practice/checkmates/piece-checkmates-i/BJy6fEDf"
+    description="Practice the basic checkmates, such as with a queen or rooks, against the computer." >}}
 
 Now let's study a more subtle endgame skill: king and pawn endings where promotion and opposition decide everything.
 

@@ -117,7 +117,7 @@ These organizations offer resources, programs, and connections for anyone intere
 
 {{< drg/external-link
     title="Give Kids A Smile"
-    url="https://www.ada.org/about/community-involvement/give-kids-a-smile"
+    url="https://www.adafoundation.org/give-kids-a-smile"
     description="An ADA Foundation program providing free dental care to underserved children. Look for local events where you can volunteer or receive care." >}}
 
 {{< drg/image src="images/dental-technology-future.avif" alt="A modern dental office showing advanced technology: a wall-mounted screen displaying a 3D tooth scan, a CAD/CAM milling unit, and a dental professional reviewing results on a tablet" >}}

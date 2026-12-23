@@ -90,9 +90,9 @@ Modern canoes are made from a variety of materials, each with tradeoffs:
 | **Wood/Canvas** | Medium–Heavy | Low–Medium | High | Traditional craft, beauty |
 
 {{< drg/external-link
-    title="American Canoe Association — Canoeing Basics"
-    url="https://americancanoe.org/learn-to-canoe/"
-    description="ACA resources for beginning canoeists, including boat selection and paddling fundamentals." >}}
+    title="American Canoe Association — Beginner's Guide (PDF)"
+    url="https://americancanoe.org/download/5030/sei-educational-resources/23960/beginners_guide_aca.pdf"
+    description="Tips for new paddlers on choosing a boat, gear, safety, and basic strokes." >}}
 
 Now that you know your canoe, let's get to know your paddle — the tool that makes it all work.
 

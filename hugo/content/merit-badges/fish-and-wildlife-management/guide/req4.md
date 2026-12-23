@@ -104,9 +104,9 @@ When you present this to your counselor, they'll expect state-specific examples,
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Association of Fish and Wildlife Agencies — State Agency Contacts"
-    url="https://www.fishwildlife.org/afwa-members"
-    description="Direct links to every state fish and wildlife agency — your first stop for finding state-specific management practices to describe to your counselor." >}}
+    title="Association of Fish and Wildlife Agencies — State Agencies"
+    url="https://www.fishwildlife.org/landing/membership/member-list"
+    description="A list of state fish and wildlife agencies. Start here to find state-specific management practices to describe to your counselor." >}}
 
 With the management theory behind you, it's time to get your hands dirty. The next three requirements ask you to pick one hands-on project, one observation or research activity, and one fish study technique — and actually do them.
 

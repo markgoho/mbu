@@ -98,9 +98,9 @@ Technology breaks. Posters fall down. Props get left at home. If your visual aid
     description="A popular resource on clean, effective slide design that helps your message stand out instead of drowning in bullet points." >}}
 
 {{< drg/external-link
-    title="Toastmasters: Body Language"
-    url="https://www.toastmasters.org/resources/body-language"
-    description="Quick tips from Toastmasters on how to use your body to reinforce your spoken message." >}}
+    title="Toastmasters: Mastering Body Language"
+    url="https://www.toastmasters.org/magazine/magazine-issues/2018/june2018/body-language"
+    description="Five techniques for using your body to support your spoken message." >}}
 
 {{< drg/next-page
     text="You now know how to combine words, body language, and visuals into a powerful talk."

@@ -60,9 +60,9 @@ For example:
 - eggs may need stable conditions and minimal disturbance
 
 {{< drg/external-link
-    title="Pet Journaling: Track Your Pet's Needs and Your Time Efficiently (website)"
-    url="https://fluent-time-management.com/pet-journaling-track-your-pets-needs-and-your-time-efficiently/"
-    description="Use the journaling ideas here to keep detailed care notes, feeding records, and behavior observations over time." >}}
+    title="Reptile Health Records (website)"
+    url="https://www.furrycritter.com/pages/articles/reptiles/health_records.htm"
+    description="Why written records matter for a reptile and what to write down, such as feeding and shedding." >}}
 
 ## What Good Records Look Like
 

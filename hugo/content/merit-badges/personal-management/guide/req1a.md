@@ -62,9 +62,9 @@ When you meet with your counselor for this requirement, be prepared to explain:
 4. **Approximately** how much it costs (a rough range is fine for now)
 
 {{< drg/external-link
-    title="Consumer Reports — Buying Guides"
-    url="https://www.consumerreports.org/cro/buying-guide"
-    description="Browse buying guides for major purchases to help you understand features, price ranges, and what to look for." >}}
+    title="Consumer Reports — Products A–Z"
+    url="https://www.consumerreports.org/cro/a-to-z-index/products/index.htm"
+    description="An index of the products Consumer Reports covers. Find your item, then look for its buying advice. Some ratings need a membership, and many libraries offer access." >}}
 
 {{< drg/next-page
     text="Now that you have chosen your major purchase"

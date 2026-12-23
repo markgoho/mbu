@@ -80,9 +80,9 @@ Many "lost" games are saved by players who refuse to resign and find creative dr
 {{< drg/image src="images/chess-stalemate-corner.avif" alt="A stalemate: Black’s king on h8 isn’t in check, but White’s queen on f7 and king on g6 attack g8, g7 and h7" caption="Black to move. The king isn’t in check, but every square it could go to is attacked." >}}
 
 {{< drg/external-link
-    title="Lichess — Practice Draw Scenarios"
-    url="https://lichess.org/practice/basic-endgames/stalemate/UFRnjnMb/hyHKGR20"
-    description="Interactive exercises where you practice identifying and avoiding stalemate in simple endgame positions." >}}
+    title="Lichess — Learn Chess by Playing"
+    url="https://lichess.org/learn"
+    description="Short interactive lessons on the rules and basic ideas of chess, including stalemate." >}}
 
 You now know every rule of chess — how the pieces move, the special moves, and all the ways a game can end. Next, you will learn the language of chess: algebraic notation.
 

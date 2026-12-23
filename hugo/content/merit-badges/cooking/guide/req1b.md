@@ -141,9 +141,9 @@ As a cook, you are responsible for knowing about the food allergies of everyone 
 - When in doubt, leave it out.
 
 {{< drg/external-link
-    title="American Red Cross — First Aid Steps"
-    url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html"
-    description="The Red Cross provides step-by-step first aid guides for burns, cuts, choking, and allergic reactions." >}}
+    title="American Red Cross — Learn First Aid"
+    url="https://www.redcross.org/take-a-class/resources/learn-first-aid"
+    description="Red Cross first aid pages on common emergencies, including burns and choking." >}}
 
 {{< drg/video
     title="Treating Burns and Cuts"

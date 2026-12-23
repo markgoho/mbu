@@ -104,7 +104,7 @@ The final part of this requirement is demonstrating how you would call to invite
 Practice the phone call with a family member before you perform it for your counselor. You will feel much more natural if you have rehearsed it once or twice.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="NPR — How to Interview Someone" url="https://training.npr.org/2018/05/22/lets-learn-how-to-interview-anyone/" description="Tips from professional journalists on how to prepare for and conduct a great interview." >}}
+{{< drg/external-link title="NPR — How to Prepare for an Interview" url="https://www.npr.org/sections/npr-training/2025/05/29/g-s1-67220/before-the-first-question-how-to-prepare-for-an-audio-interview" description="An NPR checklist for getting ready before you ask your first question." >}}
 
 {{< drg/image src="images/scout-phone-invitation.avif" alt="A Scout holding a phone and looking at a notepad with event details written on it, preparing to make a professional invitation call" >}}
 

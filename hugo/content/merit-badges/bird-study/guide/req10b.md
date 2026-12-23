@@ -105,9 +105,9 @@ Your counselor will want to hear a thoughtful discussion, not just a list of fac
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="American Bird Conservancy — Threatened Birds"
-    url="https://abcbirds.org/threatened-birds/"
-    description="Profiles of threatened and endangered bird species in the Americas, with conservation status and recovery efforts." >}}
+    title="American Bird Conservancy — Bird Library"
+    url="https://abcbirds.org/birds/"
+    description="Profiles of birds of the Americas, with the conservation issues they face." >}}
 
 ---
 

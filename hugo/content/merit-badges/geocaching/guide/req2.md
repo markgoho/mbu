@@ -126,8 +126,8 @@ Your GPS arrow points straight into a patch of brush beside a trail, but pushing
     description="A helpful starting point for understanding how the geocaching community expects seekers to find, log, and replace caches." >}}
 
 {{< drg/external-link
-    title="Outdoor Code"
-    url="https://www.outdoorcode.org/"
+    title="Outdoor Code — Scouting America"
+    url="https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/"
     description="A Scout-focused reminder that outdoor fun and outdoor responsibility always go together." >}}
 
 The best geocachers do not treat ethics as extra rules. They treat them as part of the game. In [Req 3](/merit-badges/geocaching/guide/req3/), you will learn the words and ratings geocachers use to describe what they are doing and what they find.

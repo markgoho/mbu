@@ -77,8 +77,8 @@ Pick a country you would actually like to visit or learn more about. If you alre
     description="Profiles of every country, including geography, resources, economy, and trade partners. The CIA ended the Factbook in February 2026, so check a newer source for current figures." >}}
 
 {{< drg/external-link
-    title="National Geographic — Countries"
-    url="https://www.nationalgeographic.com/geography/countries/"
+    title="National Geographic Kids — Countries"
+    url="https://kids.nationalgeographic.com/geography/countries"
     description="Engaging country profiles with maps, photos, and cultural information that bring geography to life." >}}
 
 {{< drg/image src="images/scout-researching-country.avif" alt="A Scout at a library table with an atlas open to a world map, surrounded by books and a laptop showing country data" >}}

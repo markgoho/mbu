@@ -136,9 +136,9 @@ If you choose to raise chickens from hatching, start with a reliable incubator a
 {{< drg/image src="images/poultry-house-interior.avif" alt="Interior of a well-designed layer house showing hens on roosts, nest boxes along the wall, tube feeders suspended from the ceiling, and nipple waterers, with good lighting and clean litter on the floor" >}}
 
 {{< drg/external-link
-    title="University of Georgia Extension — Poultry Science"
-    url="https://extension.uga.edu/topic-areas/poultry-science.html"
-    description="Comprehensive poultry resources from one of the top poultry science programs in the country, covering layers, broilers, and backyard flocks." >}}
+    title="University of Georgia Extension — Poultry and Eggs"
+    url="https://extension.uga.edu/topic-areas/animal-production/poultry-eggs.html"
+    description="Extension programs, experts, and websites for commercial and small-flock poultry producers." >}}
 
 ---
 

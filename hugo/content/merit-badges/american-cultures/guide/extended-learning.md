@@ -79,5 +79,3 @@ These organizations are dedicated to cultural understanding, preservation, and e
 {{< drg/org-card name="Asian Americans Advancing Justice" description="A national affiliation of five organizations advancing the civil and human rights of Asian Americans and Pacific Islanders through advocacy, education, and litigation." url="https://www.advancingjustice-aajc.org/" >}}
 
 {{< drg/org-card name="National Council of La Raza (UnidosUS)" description="The largest national Hispanic civil rights and advocacy organization in the United States, working on issues from education to immigration to health." url="https://www.unidosus.org/" >}}
-
-{{< drg/org-card name="Interfaith Youth Core (IFYC)" description="Builds interfaith cooperation on college campuses and in communities, helping young people from different religious and non-religious backgrounds work together on shared concerns." url="https://ifyc.org/" >}}

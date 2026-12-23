@@ -160,7 +160,7 @@ If you need inspiration, here are some school tasks that work well as AI instruc
 
 {{< drg/external-link title="Code.org — Generative AI in the Classroom" url="https://code.org/curriculum/generative-ai" description="A free curriculum exploring how generative AI works and how to use it responsibly for learning." >}}
 
-{{< drg/external-link title="Common Sense Education — AI Literacy for Students" url="https://www.commonsense.org/education/collections/ai-literacy-for-students" description="Resources and lesson plans for understanding and using AI tools responsibly in school settings." >}}
+{{< drg/external-link title="Common Sense Education — AI Literacy Lessons" url="https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-k-12" description="Quick lessons, 20 minutes or less, that introduce AI and its social and ethical effects. There are sets for grades 6–8 and 9–12." >}}
 
 {{< drg/next-page
     text="You have demonstrated that you can write clear, effective instructions for AI."

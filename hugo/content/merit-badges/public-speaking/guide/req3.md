@@ -96,9 +96,9 @@ The irony of impromptu speaking is that the best way to get good at it is to pra
 ### Explore More Resources
 
 {{< drg/external-link
-    title="Toastmasters: Table Topics"
-    url="https://www.toastmasters.org/membership/club-meeting-roles/table-topicsmaster"
-    description="Learn about the Toastmasters Table Topics exercise — the gold standard for practicing impromptu speaking in a supportive environment." >}}
+    title="Toastmasters: A Table Topics Workout"
+    url="https://www.toastmasters.org/magazine/articles/table-topics-workout"
+    description="About Table Topics, the Toastmasters exercise for practicing impromptu speaking." >}}
 
 {{< drg/external-link
     title="National Speech and Debate Association"

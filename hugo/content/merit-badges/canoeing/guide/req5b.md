@@ -85,9 +85,9 @@ Never wear a life jacket with unfastened buckles or an open zipper. Every closur
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="US Coast Guard — Choosing the Right Life Jacket"
-    url="https://www.uscgboating.org/recreational-boaters/life-jacket-wear-types.php"
-    description="USCG guidelines for selecting and fitting life jackets by activity and body size." >}}
+    title="BoatUS Foundation — Life Jacket Types"
+    url="https://boatus.org/study-guide/boating-equipment/personal-flotation-devices-pfds/"
+    description="Compares life jacket types and the boating activities and water conditions each one suits." >}}
 
 Your life jacket is on and fitted. Now let's look at the other safety and rescue equipment that should be in your canoe every time you paddle.
 

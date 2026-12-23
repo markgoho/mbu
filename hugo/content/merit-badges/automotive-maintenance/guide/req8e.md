@@ -107,6 +107,6 @@ If your battery dies, you will lose much more than just the ability to start the
 
 {{< drg/video title="Fundamentals of Automotive Electrical Systems" url="https://youtu.be/17DdpIJ6IsI?si=TsLAiKVhMLMmEeh_" >}}
 
-{{< drg/external-link title="U.S. Department of Energy — EV Charging" url="https://afdc.energy.gov/fuels/electricity-charging" description="Comprehensive guide to EV charging levels, station types, and finding public chargers near you." >}}
+{{< drg/external-link title="U.S. Department of Energy — EV Charging Stations" url="https://afdc.energy.gov/fuels/electricity-stations" description="Comprehensive guide to EV charging levels, station types, and finding public chargers near you." >}}
 
 {{< drg/next-page text="You now understand EV range, charging, and why a reliable electrical system is the backbone of every modern vehicle." teaser="Let's explore the drive train — how power gets from the engine to the wheels." url="/merit-badges/automotive-maintenance/guide/req9a/" >}}

@@ -141,9 +141,9 @@ No matter which option you choose, planning ahead is essential.
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="American Institute of Architects — Find an Architect"
-    url="https://www.aia.org/find-an-architect"
-    description="The AIA's directory helps you find architects in your area. Many AIA members enjoy mentoring young people and may be happy to help with your merit badge." >}}
+    title="American Institute of Architects — Find a Chapter"
+    url="https://www.aia.org/community/chapters"
+    description="Find the AIA chapter near you. A local chapter is a good place to ask about architects who might meet with a Scout." >}}
 
 ---
 

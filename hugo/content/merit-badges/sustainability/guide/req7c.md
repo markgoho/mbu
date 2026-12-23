@@ -113,9 +113,9 @@ For your counselor discussion, choose a product you use every day and trace its 
 {{< drg/image src="images/product-lifecycle-circle.avif" alt="A circular diagram showing the five stages of a product life cycle — Design, Sourcing, Production, Use, Disposal/Reuse — with icons for each stage and arrows connecting them in a loop" >}}
 
 {{< drg/external-link
-    title="Life Cycle Assessment — EPA"
-    url="https://www.epa.gov/design-environment/learn-about-life-cycle-assessment"
-    description="The EPA's introduction to Life Cycle Assessment, a scientific method for evaluating the environmental impact of a product from cradle to grave." >}}
+    title="Sustainable Materials Management — EPA"
+    url="https://www.epa.gov/smm/sustainable-materials-management-basics"
+    description="Explains why the EPA looks at the environmental effects of materials across their whole life cycle." >}}
 
 {{< drg/video
     title="Product Life Cycle Assessment"

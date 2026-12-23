@@ -57,7 +57,7 @@ The secret to a great hike report is capturing the details while they are still 
 Carry a small notebook and a pencil in a zip-lock bag in your hip pocket or the brain of your pack. During rest stops, jot down "quick hits"—short phrases about the weather, a cool plant, or how your legs are feeling. If you take photos, use them as "digital notes" to help you remember the sequence of events when you sit down to write the full report at home.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="Lewis and Clark Journals — National Archives" url="https://www.archives.gov/nhprc/projects/publishing/lewis-clark" description="Explore the real journals of Lewis and Clark to see how great explorers documented their adventures — the same tradition your hike reports continue." >}}
+{{< drg/external-link title="Lewis and Clark Expedition — National Archives" url="https://www.archives.gov/education/lessons/lewis-clark" description="Background and original documents from the Lewis and Clark expedition, whose members kept careful records of their journey. Your hike reports continue that tradition." >}}
 
 Try to write your final report within 24 to 48 hours of returning home. Your muscles might be a little sore, but your memory will be sharp!
 

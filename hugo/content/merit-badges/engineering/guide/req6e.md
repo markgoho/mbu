@@ -91,8 +91,8 @@ For heat-related experiments, use caution with hot water and heated surfaces. Ne
 {{< drg/image src="images/energy-conversion-experiment.avif" alt="A teenager in a Scout uniform conducting an energy conversion experiment at a table, showing a rubber-band-powered car on a test track with a notebook recording results nearby" >}}
 
 {{< drg/external-link
-    title="U.S. Department of Energy — Energy 101"
-    url="https://www.energy.gov/eere/education/energy-literacy-essential-principles-and-fundamental-concepts-energy-education"
+    title="U.S. Department of Energy — Energy Literacy (PDF)"
+    url="https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf"
     description="The DOE's comprehensive guide to energy literacy, covering fundamental concepts of energy, energy sources, and energy use in daily life." >}}
 
 {{< drg/next-page

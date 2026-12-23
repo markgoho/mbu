@@ -96,9 +96,9 @@ You are laying up fiberglass and a glob of mixed epoxy lands on your forearm abo
     url="https://youtu.be/tXmTLRSMZSM" >}}
 
 {{< drg/external-link
-    title="OSHA — Composite Materials Safety Guidelines"
-    url="https://www.osha.gov/composite-materials"
-    description="Federal safety standards and best practices for working with composite materials in various settings." >}}
+    title="OSHA — Advanced Composites"
+    url="https://www.osha.gov/otm/section-3-health-hazards/chapter-1"
+    description="A technical manual chapter on how composites are made, the hazards involved, and how workers are protected." >}}
 
 Now that you know the hazards and the gear that protects you, the next step is understanding how to handle, store, and dispose of the chemicals you will be working with.
 

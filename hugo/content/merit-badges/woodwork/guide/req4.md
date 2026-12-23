@@ -111,9 +111,9 @@ You measured carefully, but a part is slightly too long or the edge is not perfe
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Woodworkers Guild of America — Beginner Projects"
-    url="https://www.wwgoa.com/video-category/projects/"
-    description="Video tutorials for beginner-friendly woodworking projects with step-by-step instructions." >}}
+    title="WoodWorkers Guild of America — Project Videos"
+    url="https://www.wwgoa.com/videos/woodworking-projects"
+    description="Woodworking project videos. Some are free, and others need a paid membership." >}}
 
 ---
 

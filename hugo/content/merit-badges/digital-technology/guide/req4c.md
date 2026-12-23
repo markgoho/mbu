@@ -105,9 +105,9 @@ An email arrives claiming to be from your bank, warning that your account has be
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="CISA — Cybersecurity Resources for Students"
-    url="https://www.cisa.gov/audiences/students"
-    description="The U.S. Cybersecurity and Infrastructure Security Agency's resources specifically designed for students, with tips, games, and learning materials about online safety." >}}
+    title="National Cybersecurity Alliance — Online Safety and Privacy"
+    url="https://www.staysafeonline.org/resources/online-safety-and-privacy"
+    description="Articles and videos on protecting your accounts, devices, and personal information." >}}
 
 You know how to protect your devices. Now let's explore a different kind of digital technology you encounter every day — the codes and tags embedded in the products around you.
 

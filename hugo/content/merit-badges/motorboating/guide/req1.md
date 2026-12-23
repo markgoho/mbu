@@ -143,9 +143,9 @@ Build a boating first-aid mindset around three questions: Is this getting worse?
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="American Red Cross — First Aid Steps"
-    url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html"
-    description="Trusted first-aid guidance for common injuries and illnesses, including when to seek more advanced care." >}}
+    title="American Red Cross — Learn First Aid"
+    url="https://www.redcross.org/take-a-class/resources/learn-first-aid"
+    description="Trusted first aid pages on common injuries and illnesses." >}}
 
 ## Requirement 1c
 

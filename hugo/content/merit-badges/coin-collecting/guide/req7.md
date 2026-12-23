@@ -116,7 +116,7 @@ Coin shows (also called coin bourses) are events where dealers set up tables to 
 
 ### 2. Attend a Coin Club Meeting
 
-Local coin clubs meet regularly (usually monthly) and welcome visitors, including Scouts working on this badge. Meetings often feature guest speakers, show-and-tell presentations, and educational programs. The **American Numismatic Association** maintains a [list of local clubs](https://www.money.org/club-and-association-directory) on their website.
+Local coin clubs meet regularly (usually monthly) and welcome visitors, including Scouts working on this badge. Meetings often feature guest speakers, show-and-tell presentations, and educational programs. The **American Numismatic Association** maintains a [list of local clubs](https://www.money.org/club-directory/) on their website.
 
 ### 3. Tour a U.S. Mint Facility or Museum
 
@@ -138,7 +138,7 @@ With your parent or guardian's permission, visit an online numismatic exhibit ap
 
 {{< drg/external-link
     title="ANA Club Directory"
-    url="https://www.money.org/club-and-association-directory"
+    url="https://www.money.org/club-directory/"
     description="Find a coin club near you through the American Numismatic Association's searchable directory." >}}
 
 {{< drg/external-link

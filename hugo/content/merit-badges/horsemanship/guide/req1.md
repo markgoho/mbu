@@ -112,9 +112,9 @@ When you visit a barn, quietly notice the exits, extinguisher locations, and whe
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="National Ag Safety Database — Barn Fire Prevention"
-    url="https://nasdonline.org/1225/d001023/fire-prevention-and-control-on-horse-farms.html"
-    description="Practical barn fire prevention steps, including wiring, hay storage, and emergency planning." >}}
+    title="Penn State Extension — Fire Safety in Horse Stables"
+    url="https://extension.psu.edu/fire-safety-in-horse-stables"
+    description="How barn fires behave and how to prevent them, including hay storage and building materials." >}}
 
 In the next requirement, you will learn the parts of a horse's body. That matters for more than vocabulary. When you can name body parts accurately, you can give clearer instructions, notice injuries sooner, and understand how a horse moves.
 

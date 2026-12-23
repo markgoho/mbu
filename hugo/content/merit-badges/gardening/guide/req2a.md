@@ -120,9 +120,9 @@ Your counselor does not just want proof that a vegetable existed. They want to h
 Those observations prepare you well for [Req 4](/merit-badges/gardening/guide/req4/), where you will test germination scientifically, and for [Req 7](/merit-badges/gardening/guide/req7/), where you will identify pests and solutions.
 
 {{< drg/external-link
-    title="University of Minnesota Extension — Growing Vegetables"
-    url="https://extension.umn.edu/planting-and-growing-guides/growing-vegetables"
-    description="Reliable growing guides for common vegetables, including planting depth, spacing, and harvest timing." >}}
+    title="University of Minnesota Extension — Planting the Vegetable Garden"
+    url="https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden"
+    description="When to start seeds indoors, when to plant outside, and how to prepare the soil. Dates are for Minnesota, so adjust for your climate." >}}
 
 Growing vegetables teaches you how food crops respond to your care. Next, you will apply many of the same ideas to flowers, where your goal is not harvest but strong growth and blooming.
 

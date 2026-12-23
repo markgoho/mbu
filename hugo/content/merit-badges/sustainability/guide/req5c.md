@@ -131,8 +131,8 @@ Create a simple chart listing your five ideas, their benefits, their risks, and 
 {{< drg/image src="images/energy-saving-home.avif" alt="A Scout adjusting a programmable thermostat on a wall, with an LED bulb overhead and a window with natural light streaming in" >}}
 
 {{< drg/external-link
-    title="Energy Saver Guide — U.S. Department of Energy"
-    url="https://www.energy.gov/energysaver/energy-saver"
+    title="Energy Saver Guide — U.S. Department of Energy (PDF)"
+    url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf"
     description="Comprehensive tips for saving energy at home, from heating and cooling to appliances and lighting." >}}
 
 {{< drg/video

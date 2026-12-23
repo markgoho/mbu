@@ -80,9 +80,9 @@ Art can make people feel joy, peace, confusion, sadness, awe, curiosity, or even
     description="Explore thousands of artworks from museums around the world. Zoom in on brushstrokes, take virtual museum tours, and discover art from every era and culture." >}}
 
 {{< drg/external-link
-    title="The Art Story — What Is Art?"
-    url="https://www.theartstory.org/definition/art/"
-    description="A clear, well-organized overview of how the definition of art has evolved over centuries." >}}
+    title="What Is Art? — Pima Community College"
+    url="https://pimaopen.pressbooks.pub/art105/chapter/chapter-1/"
+    description="An open textbook chapter on how ideas about art developed, from imitation to communication to the modern art world." >}}
 
 {{< drg/next-page
     text="Now that you can define art, explain why it matters, and reflect on what it means to you"

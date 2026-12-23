@@ -58,9 +58,9 @@ When discussing the Declaration with your counselor, connect its ideas to today.
     description="Read the full text of the Declaration, learn about the signers, and explore the story behind the document." >}}
 
 {{< drg/external-link
-    title="National Constitution Center — Declaration of Independence"
-    url="https://constitutioncenter.org/the-constitution/historic-document-library/detail/declaration-of-independence"
-    description="Expert analysis of the Declaration's key passages and their meaning in American history." >}}
+    title="National Constitution Center — Annotated Declaration"
+    url="https://constitutioncenter.org/declaration/annotated-declaration"
+    description="A Yale law professor explains the meaning of key passages in the Declaration of Independence." >}}
 
 {{< drg/next-page
     text="Now that you know why the Declaration matters"

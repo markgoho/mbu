@@ -129,9 +129,9 @@ These are the most common mistakes Scouts make on this requirement — and how t
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="How to Draw a Floor Plan — Architectural Digest"
-    url="https://www.architecturaldigest.com/story/how-to-draw-floor-plan"
-    description="A step-by-step guide to creating floor plans, with tips on measuring rooms and using standard architectural symbols." >}}
+    title="Intro to Architectural Drafting (PDF)"
+    url="https://casn.berkeley.edu/wp-content/uploads/resource_files/intro_arch_drafting.pdf"
+    description="A beginner handout on drawing floor plans to ¼-inch scale, with the tools and standard architectural symbols." >}}
 
 {{< drg/image src="images/floor-plan-example.avif" alt="A clean, neatly drawn floor plan on graph paper showing a bedroom with labeled walls, a door with swing arc, two windows, a closet, and a title block in the corner with name, date, room name, and scale" >}}
 

@@ -93,9 +93,9 @@ Some modern furniture makers combine hand-cut joinery with CNC-routed components
 Here are ways to keep building your woodworking skills beyond the merit badge:
 
 {{< drg/external-link
-    title="Local Maker Spaces"
-    url="https://www.makerspaces.com/makerspace-directory/"
-    description="Find a maker space near you with shared woodworking tools, CNC machines, and laser cutters. Many offer classes and open shop hours for members." >}}
+    title="Make: Makerspace Directory"
+    url="https://makerspace.com/"
+    description="Find a makerspace near you. Many have shared tools, classes, and open shop hours." >}}
 
 {{< drg/external-link
     title="Habitat for Humanity"

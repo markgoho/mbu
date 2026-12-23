@@ -64,9 +64,9 @@ If you have any chronic condition — asthma, diabetes, a heart condition, a rec
     description="Information about the Annual Health and Medical Record required for Scouting events, including the forms and instructions." >}}
 
 {{< drg/external-link
-    title="KidsHealth — Going to the Doctor"
-    url="https://kidshealth.org/en/teens/checkups.html"
-    description="A teen-friendly guide to what happens during a physical exam and why it matters." >}}
+    title="KidsHealth — Sports Physicals"
+    url="https://www.nemours.org/kidshealth/teens/articles/sports-physicals.html"
+    description="A teen-friendly guide to what happens during a sports physical and why you still need a regular checkup." >}}
 
 {{< drg/next-page
     text="Now that you understand the value of a physical exam"

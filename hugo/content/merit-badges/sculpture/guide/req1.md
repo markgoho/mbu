@@ -59,9 +59,9 @@ The pamphlet also recommends disposable gloves and work clothing made from mater
 Premixed clay is often safer for beginners than mixing dry materials from scratch because it reduces exposure to loose dust. That is a practical example of safety planning: the safest choice is sometimes the one that creates less risk before you even start.
 
 {{< drg/external-link
-    title="The Essential Rules of Clay Safety: What You Need to Know (website)"
-    url="https://artabys.com/the-essential-rules-of-clay-safety-what-you-need-to-know/"
-    description="A Scout-friendly overview of clay dust, ventilation, cleanup, and studio habits that support the safety points in this requirement." >}}
+    title="Arts Safety: Ceramics (website)"
+    url="https://www.ehs.utah.edu/guidelines/arts-safety-ceramics/"
+    description="University of Utah guidance on hazards and precautions for clay, glazes, and kilns, including clay dust." >}}
 
 {{< drg/tip >}}
 When you explain this requirement to your counselor, organize your answer by hazard: sharp tools, dust and fumes, heat, and general cleanup. That makes it easier to show that you understand the reason behind each precaution.

@@ -25,9 +25,9 @@ Railroads are in the middle of the most significant technological transformation
 **Autonomous and remote-control switching:** Remote control locomotives (RCL) are already widely used in classification yards, where a ground operator controls the locomotive with a belt pack while walking alongside cars being switched. The next step — fully autonomous switching using computer vision and GPS — is in testing at several major yards. This will reshape how rail yards operate over the next decade.
 
 {{< drg/external-link
-    title="Association of American Railroads — Technology"
-    url="https://www.aar.org/issue/railroad-technology-innovation/"
-    description="The AAR tracks the major technology initiatives reshaping freight railroading in the United States, from PTC to precision scheduled railroading." >}}
+    title="Association of American Railroads — Rail Technology"
+    url="https://www.aar.org/freight-rail-tech/"
+    description="How freight railroads test and use new technology, from machine vision inspection to predictive analytics." >}}
 
 ## B. The Art and Engineering of Model Railroading
 
@@ -132,9 +132,9 @@ These organizations can help you continue your railroading journey beyond the me
     description="One of the oldest railroad historical societies in North America (est. 1921), publishing Railroad History and maintaining a directory of regional historical societies." >}}
 
 {{< drg/external-link
-    title="Friends of the 844"
-    url="https://www.up.com/found/steam/index.htm"
-    description="Union Pacific's steam program — locomotive No. 844 has never been retired and is one of the last Class I steam locomotives still in regular operation. UP posts excursion schedules on this page." >}}
+    title="Union Pacific Steam"
+    url="https://www.up.com/about-us/history/steam"
+    description="Home of the Living Legend No. 844 and Big Boy No. 4014, the world’s largest operating steam locomotive. The page includes the steam schedule and a locomotive tracker." >}}
 
 {{< drg/next-page
     text="You have completed the full Railroading merit badge Digital Resource Guide."

@@ -83,8 +83,8 @@ These activities can deepen your understanding of sustainability beyond the badg
 
 {{< drg/external-link
     title="Community Solar or Wind Farm Visit"
-    url="https://www.energy.gov/eere/solar/community-solar"
-    description="Visit a renewable energy installation to see how clean energy is generated at scale. Many solar and wind farms welcome educational group visits." >}}
+    url="https://www.energy.gov/cmei/systems/community-solar-basics"
+    description="Visit a renewable energy installation to see how clean energy is generated at scale. This Department of Energy page explains community solar and how to find projects." >}}
 
 {{< drg/external-link
     title="Water Treatment Plant Tour"
@@ -93,8 +93,8 @@ These activities can deepen your understanding of sustainability beyond the badg
 
 {{< drg/external-link
     title="Sustainable Farm or Community Garden"
-    url="https://www.localharvest.org/"
-    description="Visit a farm practicing regenerative agriculture or volunteer at a community garden. LocalHarvest helps you find farms, CSAs, and farmers markets near you." >}}
+    url="https://www.usdalocalfoodportal.com/"
+    description="Visit a farm practicing regenerative agriculture or volunteer at a community garden. The USDA Local Food Portal helps you find farms, CSAs, and farmers markets near you." >}}
 
 {{< drg/external-link
     title="Sustainability-Themed Service Project"

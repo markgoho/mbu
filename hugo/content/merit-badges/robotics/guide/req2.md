@@ -69,9 +69,9 @@ All three types may use motors, batteries, controllers, and sensors. The biggest
     url="https://youtu.be/kdYJyGQwtL4" >}}
 
 {{< drg/external-link
-    title="What Is the Difference Between Autonomous and Teleoperated Robots? (video)"
-    url="https://milvus.io/ai-quick-reference/what-is-the-difference-between-autonomous-and-teleoperated-robots"
-    description="A short comparison that helps you explain where the human is in the control loop and where the software takes over." >}}
+    title="That Awesome Robot Demo Could Have a Human in the Loop (website)"
+    url="https://spectrum.ieee.org/robot-teleoperation-autonomy"
+    description="IEEE Spectrum explains how to tell whether a robot is acting on its own or a person is controlling it from a distance." >}}
 
 {{< drg/tip >}}
 If you need an easy example for your counselor, compare a toy RC car, a bomb squad robot, and a robot vacuum. They all move, but they rely on humans very differently.

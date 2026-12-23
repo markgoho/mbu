@@ -117,9 +117,9 @@ This option develops leadership and organizational skills. You are not just a pl
 The first player listed has White. Everyone plays each opponent once, sits out once, and gets White twice and Black twice.
 
 {{< drg/external-link
-    title="US Chess — How to Run a Tournament"
-    url="https://new.uschess.org/how-run-chess-tournament"
-    description="The US Chess Federation's guide to organizing chess events, from casual meetups to rated tournaments." >}}
+    title="US Chess — Tournament Organizer Info"
+    url="https://new.uschess.org/tournament-organizer-info"
+    description="Links to rules, forms, and other information that US Chess tournament organizers use." >}}
 
 ## Game Review: The Most Important Step
 

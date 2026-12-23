@@ -110,7 +110,7 @@ Hand signals are your turn signals. Make them clearly and hold them long enough 
 
 {{< drg/video title="Rules of the Road" url="https://youtu.be/-Jp0SSAeCiY" >}}
 
-{{< drg/external-link title="League of American Bicyclists — State Bike Laws" url="https://bikeleague.org/legislationpolicy/" description="Look up the specific bicycle laws in your state so you can discuss them with your counselor." >}}
+{{< drg/external-link title="League of American Bicyclists — State Bike Laws" url="https://bikeleague.org/bike-laws/state-bike-laws/" description="Highlights 13 areas of state bicycle law so you can discuss them with your counselor." >}}
 
 {{< drg/next-page
     text="Now that you understand the rules of the road for cyclists"

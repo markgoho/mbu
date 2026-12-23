@@ -72,9 +72,9 @@ The longest field goal in NFL history is 66 yards, kicked by Justin Tucker of th
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="US Soccer — Training Center"
-    url="https://www.ussoccer.com/coaching-education"
-    description="Resources, drills, and coaching education from the national governing body for soccer." >}}
+    title="US Youth Soccer — Skills School Manual (PDF)"
+    url="https://www.usyouthsoccer.org/wp-content/uploads/sites/160/2023/09/2017-Skills-School-Manual.pdf"
+    description="A coaching manual with key points for each major soccer technique, including passing and shooting." >}}
 
 {{< drg/next-page
     text="You have mastered the fundamentals of kicking for accuracy and distance."
