@@ -36,7 +36,7 @@ Video works the same way, except it is a rapid sequence of images (typically 30 
 All of this data — voice, text, images, video — reaches the cell tower via **radio waves**. Your phone transmits on specific frequencies assigned by the FCC. Modern phones use **4G LTE** or **5G** networks, which can transmit data at speeds fast enough to stream high-definition video in real time.
 
 {{< drg/did-you-know >}}
-A single fiber-optic cable thinner than a human hair can carry over 100 terabits of data per second — enough to transmit the entire contents of the Library of Congress in about one second. These cables crisscross the ocean floor, connecting continents at the speed of light.
+A single fiber-optic cable thinner than a human hair can carry over 100 terabits of data per second. These cables crisscross the ocean floor, connecting continents at the speed of light.
 {{< /drg/did-you-know >}}
 
 ## Designed for People: Ease of Use

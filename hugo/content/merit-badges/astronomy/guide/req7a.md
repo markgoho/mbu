@@ -46,7 +46,7 @@ The Sun is classified as a **G-type main-sequence star** (also called a "yellow 
 - **Luminosity:** The Sun is brighter than about 85% of stars in the Milky Way, most of which are small, dim red dwarf stars.
 
 {{< drg/did-you-know >}}
-If the Sun were the size of a basketball, Earth would be the size of a pinhead about 93 feet away. Jupiter would be about the size of a marble 490 feet away. The nearest star, Proxima Centauri, would be another basketball about 4,800 miles away.
+If the Sun were the size of a basketball, Earth would be the size of a pinhead about 93 feet away. Jupiter would be about the size of a marble 490 feet away. The nearest star, Proxima Centauri, would be about the size of a golf ball, more than 4,000 miles away.
 {{< /drg/did-you-know >}}
 
 ### Effects on Earth's Weather

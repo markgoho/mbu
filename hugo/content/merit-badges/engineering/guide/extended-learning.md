@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/engineering/guide/req9/"
-prev_title: "Req 9 — Exploring Engineering Careers"
+prev_title: "Exploring Engineering Careers"
 ---
 
 ## A. Beyond the Badge
@@ -104,7 +104,7 @@ Many universities hold annual engineering open houses or STEM days where departm
 
 ### Volunteer for a Habitat for Humanity Build
 
-Habitat for Humanity builds affordable housing with volunteer labor. Working on a build site teaches you practical construction skills — framing, roofing, drywall, painting — while seeing engineering principles in action. You will understand why walls are framed the way they are, how plumbing and electrical systems are routed, and why building codes exist.
+Habitat for Humanity builds affordable housing with volunteer labor. You must be at least 16 to work on a Habitat construction site, and no one under 18 may use power tools or work on a roof. Ask your local Habitat about jobs for younger volunteers. Jobs such as painting teach you practical skills while you see engineering principles in action. You will understand why walls are framed the way they are, how plumbing and electrical systems are routed, and why building codes exist.
 
 ## F. Organizations
 

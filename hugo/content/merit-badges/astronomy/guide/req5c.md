@@ -42,7 +42,7 @@ The same thing happens with planets:
 {{< drg/image src="images/mars-moves-backward.avif" alt="Earth on an inner orbit passes Mars on an outer orbit at five numbered times. The line from Earth to Mars swings up from time 1 to 2, down through 3 to 4, then up again to 5, so in the sky Mars goes forward, backward, then forward" caption="Positions are about 35 days apart. Mars never really backs up. Earth, on the faster inner track, passes it at 3. The dots on the right are spread sideways only so you can read them." >}}
 
 {{< drg/did-you-know >}}
-Retrograde motion confused astronomers for over 1,500 years. The ancient Greek astronomer Ptolemy needed over 80 epicycles (circles on circles) to predict planetary positions in his Earth-centered model. Copernicus's Sun-centered model explained the same observations simply and elegantly — planets only appear to go backward because we are passing them.
+Retrograde motion confused astronomers for over 1,500 years. The ancient Greek astronomer Ptolemy needed dozens of circles, many of them riding on other circles (epicycles), to predict planetary positions in his Earth-centered model. Copernicus's Sun-centered model explained the same observations simply and elegantly — planets only appear to go backward because we are passing them.
 {{< /drg/did-you-know >}}
 
 ### The Ecliptic — The Planetary Highway
