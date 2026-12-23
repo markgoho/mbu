@@ -14,7 +14,7 @@ next_title: "Sound Signals and Silent Scout Signals"
 
 ## What Is Braille?
 
-**Braille** is a tactile writing system—a system you read with your fingertips instead of your eyes. It was created by **Louis Braille**, a French teenager who lost his sight at age three in a workshop accident. In 1824, at age 15, he adapted a military communication system called "night writing" (developed by Charles Barbier for soldiers to read orders in the dark) into what became the standard tactile alphabet used worldwide today.
+**Braille** is a tactile writing system—a system you read with your fingertips instead of your eyes. It was created by **Louis Braille**, a French teenager who lost his sight after an accident in his father's workshop when he was three. In 1824, at age 15, he adapted a military communication system called "night writing" (developed by Charles Barbier for soldiers to read orders in the dark) into what became the standard tactile alphabet used worldwide today.
 
 Barbier's original system used 12 raised dots arranged in two columns of six. Louis Braille recognized that the cell was too tall to feel with one fingertip, so he reduced it to **six dots arranged in a two-wide, three-tall grid**—the standard braille cell still used today.
 
@@ -40,7 +40,7 @@ A letter is represented by which of these six positions have a raised dot. Becau
 
 ### Why Braille Matters
 
-Without braille, a person with sight impairment would have no independent access to written material—no books, no menus, no labels, no instructions. Braille gives:
+Audiobooks and screen readers can speak words aloud, but braille lets a person who can't see print read and write for themselves. Braille gives:
 
 - **Independence**: the ability to read privately, at your own pace, without assistance
 - **Literacy**: access to the same written information sighted people take for granted

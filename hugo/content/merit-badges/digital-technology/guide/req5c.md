@@ -32,17 +32,21 @@ When you visit a website using HTTPS:
 Identifying a secure connection is straightforward:
 
 1. **Look at the URL**: It should start with `https://` (not just `http://`)
-2. **Look for the lock icon**: Most browsers display a padlock icon in the address bar next to secure URLs
-3. **Click the lock**: Clicking the padlock icon reveals details about the security certificate — who issued it, who it was issued to, and when it expires
+2. **Look at the icon beside the address**: Many browsers show a padlock. Chrome shows a small settings icon instead.
+3. **Click that icon**: It reveals details about the connection and the security certificate — who issued it, who it was issued to, and when it expires
+
+{{< drg/safety-first >}}
+HTTPS does not mean a site is honest. It means your connection is private and that you reached the address shown. Most scam sites use HTTPS too, so read the address carefully every time.
+{{< /drg/safety-first >}}
 
 ## What Is a Security Certificate?
 
-A **security certificate** (also called an **SSL/TLS certificate**) is a digital document that proves a website is who it claims to be. Think of it like a driver's license for websites — it is issued by a trusted authority and confirms the website's identity.
+A **security certificate** (also called an **SSL/TLS certificate**) is a digital document that proves you are connected to the address in your browser's address bar. A trusted authority issues it after checking that the website's owner controls that address.
 
 A certificate contains:
 - **The domain name** the certificate was issued for (e.g., `www.google.com`)
-- **The organization** that owns the website
-- **The Certificate Authority (CA)** that issued it — a trusted organization like Let's Encrypt, DigiCert, or Comodo that verifies website identities
+- **The organization** that owns the website (only on some certificates)
+- **The Certificate Authority (CA)** that issued it — a trusted organization like Let's Encrypt, DigiCert, or Sectigo
 - **The expiration date** — certificates are valid for a limited time and must be renewed
 - **The public encryption key** used to establish the secure connection
 
@@ -53,7 +57,7 @@ Not all certificates are equally trustworthy. Here is what to check:
 ### Signs of a Trustworthy Certificate
 
 {{< drg/checklist title="Certificate Trust Checklist" subtitle="Verify these before entering sensitive information" >}}
-- The padlock icon appears with no warnings or errors
+- The address starts with https:// and there are no warnings or errors
 - The certificate has not expired (check the valid dates)
 - The domain name on the certificate matches the website you intended to visit
 - The certificate was issued by a recognized Certificate Authority (CA)
@@ -64,7 +68,8 @@ Not all certificates are equally trustworthy. Here is what to check:
 
 - **"Not Secure" warning**: Your browser explicitly warns you the site is not using HTTPS — avoid entering passwords or personal information
 - **Certificate error page**: Your browser blocks the page and shows a warning like "Your connection is not private." This can mean the certificate is expired, the domain does not match, or the certificate was issued by an untrusted authority.
-- **Mismatched domain**: The certificate says `secure-banking.example.com` but you are visiting `secure-bankng.example.com` (notice the typo) — this is a common phishing technique
+- **Mismatched domain**: The certificate was issued for a different address from the one you are visiting. Your browser warns you about this.
+- **Look-alike address**: You wanted `secure-banking.example.com` but you are on `secure-bankng.example.com` (notice the typo). This is a common phishing trick. The fake site can have a valid certificate for its own address, so your browser may show no warning.
 
 {{< drg/safety-first >}}
 Never enter passwords, credit card numbers, or personal information on a website that does not use HTTPS or shows certificate warnings. Even if the site looks legitimate, the lack of encryption means your data could be intercepted. When in doubt, close the tab and navigate to the site by typing the URL directly.
@@ -88,10 +93,10 @@ The encryption used by HTTPS is so strong that even with the fastest supercomput
 
 ## Try It Yourself
 
-To prepare for this requirement, practice viewing a certificate:
+With your parent or guardian's permission, practice viewing a certificate:
 
 1. Open your browser and navigate to any HTTPS website (try `https://www.google.com`)
-2. Click the **padlock icon** in the address bar
+2. Click the **padlock or settings icon** beside the address
 3. Look for an option like "Certificate" or "Connection is secure" and click it
 4. Review the certificate details: who issued it, who it was issued to, and the expiration date
 5. Try visiting a site with a known bad certificate (your school IT department may be able to demonstrate this) and notice how your browser warns you

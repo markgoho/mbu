@@ -21,7 +21,7 @@ There is no required college major for aspiring lawyers. Some choose political s
 
 ### Step 2: Take the LSAT
 
-The **Law School Admission Test (LSAT)** is a standardized test that measures reading comprehension, logical reasoning, and analytical thinking. Most law schools require it as part of the application process. A strong LSAT score can open doors to top law schools and scholarship opportunities.
+The **Law School Admission Test (LSAT)** is a standardized test that measures reading comprehension and logical reasoning and includes a writing sample. Most law schools ask for it or another admission test. A strong LSAT score can open doors to top law schools and scholarship opportunities.
 
 ### Step 3: Complete Law School (3 years)
 
@@ -29,7 +29,7 @@ Law school is a graduate program that takes three years of full-time study. Stud
 
 ### Step 4: Pass the Bar Exam
 
-After graduating from law school, you must pass the **bar exam** in the state where you want to practice. The bar exam is an intense two- or three-day test covering both state-specific and general legal knowledge. It is one of the most challenging professional exams in the country. Pass rates vary by state but typically range from 50% to 80%.
+After graduating from law school, you must pass the **bar exam** in the state where you want to practice. The bar exam takes about two days in most states, and it is changing: some states began using a new, shorter national exam in July 2026. It is one of the most challenging professional exams in the country. Pass rates vary by state but typically range from 50% to 80%.
 
 ### Step 5: Character and Fitness Review
 
@@ -49,7 +49,7 @@ Judges are the referees of the legal system. They interpret the law, manage tria
 
 ### Federal Judges
 
-All federal judges — including Supreme Court Justices — are **nominated by the President** and **confirmed by the U.S. Senate**. Once confirmed, federal judges serve for life (or until they retire or are impeached), which is meant to protect them from political pressure.
+Supreme Court Justices and the judges of the federal courts of appeals and district courts are **nominated by the President** and **confirmed by the U.S. Senate**. Once confirmed, these judges serve for life (or until they retire or are impeached), which is meant to protect them from political pressure.
 
 ### State Judges
 
@@ -71,7 +71,7 @@ This requirement asks about **your state** specifically. Before your counselor m
 
 {{< drg/be-prepared title="Know Your State's Details" >}}
 Your counselor will expect you to know two things specific to your state:
-1. **Lawyer requirements** — While the general process (college → law school → bar exam) is the same everywhere, look up your state's specific bar exam and any unique requirements.
+1. **Lawyer requirements** — While the general process (college → law school → bar exam) is similar in most states, a few allow other paths. Look up your state's specific bar exam and any unique requirements.
 2. **Judge selection** — Find out which method your state uses. Does it elect judges or appoint them? Are elections partisan or nonpartisan? Do some courts use different methods than others?
 
 A great resource is your state bar association's website or your state court system's website.

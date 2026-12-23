@@ -32,11 +32,11 @@ Energy is the ability to do work — to make something move, change temperature,
 
 Choose an experiment that clearly demonstrates energy converting from one form to another. Here are options ranked by complexity:
 
-### Simple: Rubber Band Car (Chemical → Mechanical)
+### Simple: Rubber Band Car (Mechanical → Heat)
 
 A rubber band stores **elastic potential energy** (a form of mechanical energy) when twisted. When released, it converts to **kinetic energy** (motion). Build a simple car from a cardboard tube, wooden skewers for axles, bottle caps for wheels, and a rubber band for power. Wind the rubber band by rolling the car backward, then release.
 
-**Energy chain**: Chemical energy (in the rubber's molecular bonds) → Elastic potential energy (twisted rubber band) → Kinetic/mechanical energy (car moves forward) → Heat energy (friction slows the car)
+**Energy chain**: Mechanical energy (your hand winds the band) → Elastic potential energy (twisted rubber band) → Kinetic/mechanical energy (car moves forward) → Heat energy (friction slows the car)
 
 ### Moderate: Solar Water Heater (Solar → Heat)
 
@@ -46,15 +46,15 @@ Line a small box with aluminum foil and place a sealed black container of water 
 
 ### Moderate: Mousetrap Car (Mechanical → Mechanical)
 
-Build a car powered by a mousetrap. The spring stores **elastic potential energy**. When triggered, the spring arm pulls a string attached to the rear axle, converting stored energy into rotational motion.
+Build a car powered by a mousetrap. Have an adult help you set it, because the bar can snap hard enough to break a finger. Wear safety glasses. The spring stores **elastic potential energy**. When triggered, the spring arm pulls a string attached to the rear axle, converting stored energy into rotational motion.
 
 **Energy chain**: Mechanical energy (compressed spring) → Mechanical energy (car moves) → Heat energy (friction)
 
 ### Advanced: Thermoelectric Generator (Heat → Electrical)
 
-A Peltier module (available online for a few dollars) generates a small electrical current when one side is heated and the other is cooled. Place one side on a cup of hot water and the other on a cup of ice water, then connect an LED light.
+A Peltier module (available online for a few dollars) generates a small electrical current when one side is heated and the other is cooled. Place one side on a cup of hot water and the other on a cup of ice water, then measure the voltage with a multimeter. One small module may not make enough voltage to light an LED.
 
-**Energy chain**: Heat energy (hot water) → Electrical energy (Peltier effect) → Light energy (LED glows)
+**Energy chain**: Heat energy (hot water) → Electrical energy. Making electricity from a temperature difference is called the **Seebeck effect**. The Peltier effect is the reverse: electricity moves heat, so one side gets cold.
 
 {{< drg/did-you-know >}}
 A car engine is only about 20–25% efficient — meaning 75–80% of the chemical energy in gasoline is lost as waste heat rather than being converted into motion. That is why your car's engine gets so hot and needs a cooling system. Engineers are constantly working to improve this number.

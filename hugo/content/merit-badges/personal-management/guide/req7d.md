@@ -24,7 +24,7 @@ Your credit report includes:
 - **Personal information:** Name, address, Social Security number, date of birth
 - **Credit accounts:** Every credit card, loan, and mortgage you have ever had — when it was opened, the credit limit or loan amount, and your payment history
 - **Payment history:** Whether you paid on time, were late, or missed payments entirely
-- **Public records:** Bankruptcies, tax liens, or court judgments related to debt
+- **Public records:** Bankruptcies
 - **Inquiries:** A record of who has looked at your credit report (lenders checking before approving a loan, for example)
 
 ### Your Credit Score
@@ -66,7 +66,7 @@ Your daily financial decisions directly shape your credit report. Here is how re
 - Declaring bankruptcy
 
 {{< drg/did-you-know >}}
-A single late payment can lower your credit score by 60 to 100 points and stay on your credit report for seven years. That one missed payment could cost you thousands of dollars in higher interest rates on future loans.
+A payment that is 30 days or more late can lower your credit score and stay on your credit report for seven years. That one missed payment could cost you thousands of dollars in higher interest rates on future loans.
 {{< /drg/did-you-know >}}
 
 ### Why Your Credit Score Matters
@@ -81,7 +81,7 @@ Your credit score affects much more than just whether you can get a loan:
 
 ### Checking Your Own Credit Report
 
-Federal law entitles everyone to one free credit report per year from each of the three bureaus. You can access them at AnnualCreditReport.com — the only truly free, government-authorized source.
+Federal law entitles everyone to one free credit report per year from each of the three bureaus, and the bureaus now let you check each one free every week. You can access them at AnnualCreditReport.com — the only truly free, government-authorized source.
 
 {{< drg/tip >}}
 Even if you do not have credit yet, it is a good idea to check your credit report once you turn 18. Identity theft can affect anyone, and checking your report helps you catch unauthorized accounts early. Some parents check their children's credit reports to make sure no one has opened accounts in their child's name.

@@ -25,7 +25,7 @@ Even though most stargazing happens at night, you may set up during warm evening
 - Give small sips of water if the person is conscious and not vomiting.
 - If symptoms do not improve within 15 minutes, call for emergency help.
 
-**Heat Stroke** — A life-threatening emergency. The body's cooling system has failed. Signs include hot, red, dry skin (no sweating), a high body temperature (above 103°F), confusion, and loss of consciousness.
+**Heat Stroke** — A life-threatening emergency. The body's cooling system has failed. Signs include confusion, slurred speech, passing out, seizures, a very high body temperature, and hot skin that may be dry **or** sweaty.
 
 - **Call 911 immediately.**
 - Move the person to the coolest area available.
@@ -33,7 +33,7 @@ Even though most stargazing happens at night, you may set up during warm evening
 - Do NOT give them anything to drink.
 
 {{< drg/safety-first >}}
-Heat stroke is a medical emergency. If someone stops sweating, becomes confused, or has hot and dry skin after being in the heat, call 911 right away. Do not wait to see if they get better on their own.
+Heat stroke is a medical emergency. If someone becomes confused, acts strangely, or passes out in the heat, call 911 right away, even if they are still sweating. Do not wait to see if they get better on their own.
 {{< /drg/safety-first >}}
 
 ### Cold Reactions
@@ -78,7 +78,9 @@ Outdoor observation sites are home to insects and other creatures that may bite 
 
 **Bee, Wasp, and Hornet Stings** — If stung, scrape the stinger out with a flat edge (like a credit card) rather than squeezing it. Wash the area with soap and water. Apply a cold pack to reduce swelling.
 
-**Spider and Snake Bites** — Stay calm. Note what the creature looked like if possible. Clean the wound and seek medical attention, especially if you suspect a venomous species.
+**Snake Bites** — Move away from the snake and **call 911**. Do not try to catch it or kill it. Keep the person still and calm, take off rings and watches before swelling starts, wash the bite with soap and water, and cover it with a clean, dry bandage. Do not cut the bite, suck out venom, use ice, or tie on a tourniquet.
+
+**Spider Bites** — Wash the bite with soap and water and use a cold pack. Call Poison Control at 1-800-222-1222 if it could be a black widow or brown recluse. Call 911 for trouble breathing or severe symptoms.
 
 {{< drg/safety-first >}}
 If someone shows signs of a severe allergic reaction after a bite or sting — swelling of the face or throat, difficulty breathing, rapid heartbeat, or hives — this is anaphylaxis, a life-threatening emergency. Call 911 and use an epinephrine auto-injector (EpiPen) if one is available.

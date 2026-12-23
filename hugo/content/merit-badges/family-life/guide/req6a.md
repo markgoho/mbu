@@ -54,7 +54,7 @@ Before you start, agree on a few basic rules:
 - Listen to understand, not just to respond.
 - No phones or screens during the meeting.
 - Disagreements are okay, but disrespect is not.
-- What is said in the meeting stays in the family.
+- Keep private family matters private. This never covers safety: if anyone is being hurt or is in danger, tell a trusted adult outside the family.
 {{< /drg/checklist >}}
 
 {{< drg/image src="images/family-meeting-table.avif" alt="A family sitting around a kitchen table with a handwritten agenda visible, everyone attentive and engaged in conversation" >}}

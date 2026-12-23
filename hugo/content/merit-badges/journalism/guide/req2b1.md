@@ -13,6 +13,8 @@ next_title: "Visiting a Station"
 
 Broadcast coverage is like a timed puzzle. Each outlet has only so many minutes, so editors and producers constantly decide which stories deserve the most time and what format will communicate them best.
 
+You need your parent or guardian's permission before you view the national news source online.
+
 ## Build Your Comparison Log
 
 For each source, list:

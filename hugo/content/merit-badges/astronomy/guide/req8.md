@@ -42,7 +42,7 @@ A planetarium projects a realistic night sky onto a domed ceiling, letting you l
 
 {{< drg/requirement number="8b" />}}
 
-This option is for Scouts who want to go deeper into observing. You will plan a session targeting at least 10 objects you have not yet observed for this badge.
+This option is for Scouts who want to go deeper into observing. You will plan a session targeting at least 10 objects beyond the ones you found for Requirement 4. Talk with your counselor about what you hope to see before you go out, and go over your log together afterward.
 
 **Great objects to target:**
 
@@ -63,6 +63,10 @@ Before your session, make a written target list of 12–15 objects. This gives y
 {{< drg/requirement number="8c" />}}
 
 A star party is an event where you invite others to observe the sky with you. Hosting one means you are the guide — sharing your knowledge and excitement about astronomy.
+
+{{< drg/safety-first >}}
+Leave green laser pointers to adult leaders or club members. Pointing a laser at an aircraft is a federal crime because it can blind the pilot, and a laser can damage the eyes of people nearby. If you show the Sun in the daytime, use only safe solar filters on the front of the telescope, and have an adult stay with it the whole time.
+{{< /drg/safety-first >}}
 
 {{< drg/checklist title="Star Party Planning" subtitle="Steps to a successful event" >}}
 - Choose a date near new Moon for the darkest skies.
@@ -101,7 +105,7 @@ Local astronomy clubs regularly host public star parties where experienced membe
 
 {{< drg/requirement number="8e" />}}
 
-This option combines astronomy with photography. You will document the movement of a celestial object over time and create a visual display.
+This option combines astronomy with photography. You will document the movement of a celestial object over time and create a visual display. Label each picture with its date and time, show every position on a star chart or map, and show your display at school or at a troop meeting. Never point a camera, phone, or telescope at the Sun without a solar filter on the front.
 
 **Suggested projects:**
 - **Moon movement:** Photograph the Moon at the same time several nights in a row to show its changing phase and position.

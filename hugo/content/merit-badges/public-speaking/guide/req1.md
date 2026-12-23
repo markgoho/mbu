@@ -48,7 +48,7 @@ Almost everyone feels nervous before speaking. That is completely normal — eve
 
 {{< drg/checklist title="Nerves Management Toolkit" subtitle="Techniques to calm yourself before speaking" >}}
 - Breathe deeply: Take three slow, deep breaths before you stand up. Inhale for four counts, hold for four, exhale for four.
-- Power pose: Stand tall with your shoulders back for two minutes before your talk. Research suggests this can boost your confidence.
+- Power pose: Stand tall with your shoulders back for two minutes before your talk. Some speakers find it helps them feel more confident.
 - Prepare thoroughly: The number one cure for nervousness is knowing your material cold. Practice until you can deliver your talk without reading it.
 - Arrive early: Get comfortable in the room before others arrive. Stand where you will speak. It will feel less unfamiliar when it is time to start.
 - Focus on the message: Shift your attention from "everyone is watching me" to "I have something worth sharing." That mental flip changes everything.
@@ -56,7 +56,7 @@ Almost everyone feels nervous before speaking. That is completely normal — eve
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-Famous performers like Adele, Harrison Ford, and even Abraham Lincoln all experienced intense stage fright. Lincoln's hands reportedly trembled during his first speeches — but he kept speaking, and he became one of the greatest orators in American history.
+Many famous performers have had stage fright. The nerves often do not go away. They learned to speak or perform well anyway, and so can you.
 {{< /drg/did-you-know >}}
 
 ### Practice Makes Comfortable

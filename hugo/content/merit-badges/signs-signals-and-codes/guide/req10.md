@@ -38,7 +38,7 @@ A Caesar cipher is also called a ROT-3 cipher (rotate by 3). The internet still 
 
 ### Renaissance to Early Modern
 
-**Leon Battista Alberti's Cipher Disk (1467)** — Italian architect Leon Battista Alberti invented the polyalphabetic cipher and a mechanical cipher disk to implement it. Instead of a single fixed shift, the disk rotated to use a different substitution for each letter of the message. This was a major advance over Caesar—and was still being used in modified forms 400 years later.
+**Leon Battista Alberti's Cipher Disk (1467)** — Italian architect Leon Battista Alberti invented the polyalphabetic cipher and a mechanical cipher disk to implement it. Instead of a single fixed shift, the writer turned the disk every few words to change the substitution. This was a major advance over Caesar—and was still being used in modified forms 400 years later.
 
 **The Pigpen Cipher (18th century)** — Used by Freemasons and later popularized widely, the pigpen cipher replaces letters with geometric shapes based on a grid. Each letter is drawn as the grid segment around it, with or without a dot. It's visually unusual and memorable, which is why it's still used in puzzles and escape rooms today.
 
@@ -56,13 +56,13 @@ The Native American Code Talkers of WWII used a completely different approach: r
 
 ### Modern Cryptography
 
-Today's cryptography is mathematical rather than mechanical. **Public-key encryption** (developed in the 1970s) uses pairs of mathematically linked keys—a public key that anyone can use to encrypt a message, and a private key that only the recipient holds for decryption. This is how your browser creates a secure HTTPS connection, how your bank protects your login, and how every email, text, and password on the internet is kept private.
+Today's cryptography is mathematical rather than mechanical. **Public-key encryption** (developed in the 1970s) uses pairs of mathematically linked keys—a public key that anyone can use to encrypt a message, and a private key that only the recipient holds for decryption. This is how your browser creates a secure HTTPS connection, and how your bank protects your login. Not everything online is protected this way: many emails and text messages can still be read by the companies that carry them.
 
 Breaking modern encryption requires computational power that doesn't exist—cracking a 256-bit key by brute force would take longer than the current age of the universe.
 
 ## Designing Your Own Code
 
-You need to create a code, write a 25-word message using it, share the message with a friend or Scout, then show your counselor both the message and the key.
+You need to create a code, write a message of up to 25 words using it, share the message with a friend or Scout, then show your counselor both the message and the key.
 
 ### Simple Starting Points
 

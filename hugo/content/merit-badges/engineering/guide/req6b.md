@@ -70,7 +70,7 @@ Electricity use varies by season and habit:
 Some utility companies charge different rates depending on the time of day — this is called **time-of-use pricing**. Electricity costs more during **peak hours** (typically 2–7 PM on weekdays when demand is highest) and less during **off-peak hours** (nights and weekends).
 
 {{< drg/did-you-know >}}
-The average American home uses about 886 kWh of electricity per month — roughly the same amount of energy contained in 75 pounds of coal. In some states, the average is much higher (Louisiana averages over 1,100 kWh) and in others much lower (Hawaii averages about 500 kWh).
+The average American home bought about 899 kWh of electricity per month in 2022. A coal power plant would burn about 1,000 pounds of coal to make that much. In some states, the average is much higher (Louisiana averaged over 1,200 kWh) and in others much lower (Hawaii averaged about 515 kWh).
 {{< /drg/did-you-know >}}
 
 ## Step 4: Five Ways to Conserve Electricity
@@ -81,13 +81,13 @@ Here are proven strategies — pick five that apply to your home and explain why
 
 2. **Unplug "vampire" devices** — Many electronics draw power even when turned off (TVs, game consoles, chargers). This phantom load can account for 5–10% of your electricity bill. Use a power strip and switch it off when devices are not in use.
 
-3. **Use a programmable thermostat** — Heating and cooling typically account for about half of a home's electricity use. Setting the thermostat back 7–10 degrees for 8 hours a day can save up to 10% annually.
+3. **Use a programmable thermostat** — Heating and air conditioning make up about 31% of the electricity used in American homes. Setting the thermostat back 7–10 degrees for 8 hours a day can save up to 10% annually.
 
 4. **Wash clothes in cold water** — About 90% of the energy a washing machine uses goes to heating the water. Modern detergents work just as well in cold water.
 
 5. **Air-dry dishes and clothes** — Skip the dryer's heated drying cycle in the dishwasher. Hang clothes on a line or drying rack instead of using the clothes dryer, which is one of the most energy-hungry appliances in any home.
 
-6. **Upgrade old appliances** — ENERGY STAR certified appliances use 10–50% less energy than standard models. A new ENERGY STAR refrigerator uses about half the electricity of one made 15 years ago.
+6. **Upgrade old appliances** — ENERGY STAR certified appliances use 10–50% less energy than standard models.
 
 7. **Use natural light** — Open curtains and blinds during the day instead of turning on lights. Position desks and reading areas near windows.
 

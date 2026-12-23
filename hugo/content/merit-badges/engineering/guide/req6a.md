@@ -41,7 +41,7 @@ Archimedes reportedly said, "Give me a lever long enough and a fulcrum on which 
 
 ## Building Your Model
 
-Your model should clearly show how at least two simple machines work together to transform motion. Here are project ideas:
+Your model should clearly show how basic mechanical elements, such as levers and inclined planes, produce motion. Using two or more together gives you more to explain. Here are project ideas:
 
 ### Rube Goldberg Machine
 A chain reaction device where each step triggers the next — a ball rolls down a ramp (inclined plane), hits a lever that releases a marble, which falls through a pulley system. This is a fun way to demonstrate multiple simple machines working in sequence.
@@ -56,7 +56,7 @@ Using a construction set (like LEGO Technic or K'NEX), build a gear train that s
 Combine a pulley system with a lever arm and a wheel-and-axle winding mechanism. This demonstrates three simple machines working together to lift and move objects.
 
 {{< drg/checklist title="Model Building Steps" subtitle="Follow this process" >}}
-- Choose which simple machines your model will demonstrate (at least two).
+- Choose which simple machines your model will demonstrate.
 - Gather materials — construction set pieces, craft sticks, cardboard, string, rubber bands, or household items.
 - Sketch your design before building.
 - Build the model and test it.

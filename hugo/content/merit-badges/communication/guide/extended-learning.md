@@ -96,7 +96,7 @@ These organizations can help you continue developing your communication skills l
 
 {{< drg/org-card name="Toastmasters International" description="The world's largest organization dedicated to helping people become better speakers and leaders. Many clubs welcome youth participants." url="https://www.toastmasters.org/" >}}
 
-{{< drg/org-card name="National Forensic League (NSDA)" description="The honor society for high school speech and debate. Offers competitions, resources, and a supportive community for young speakers." url="https://www.speechanddebate.org/" >}}
+{{< drg/org-card name="National Speech & Debate Association" description="The honor society for high school speech and debate. Offers competitions, resources, and a supportive community for young speakers." url="https://www.speechanddebate.org/" >}}
 
 {{< drg/org-card name="Student Press Law Center" description="Supports and defends the First Amendment rights of student journalists. Offers resources for students interested in journalism and media." url="https://splc.org/" >}}
 

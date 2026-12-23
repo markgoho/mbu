@@ -38,7 +38,7 @@ Good speeches are built on good information. You need facts, stories, examples, 
 - **Find a "wow" moment.** Look for one surprising fact or story that will grab your audience's attention. This is your hook.
 
 {{< drg/did-you-know >}}
-Professional speechwriters often spend ten hours researching for every one hour of speaking time. For an eight-minute speech, that means a few solid hours of research is not unusual — and it shows in the quality of the final product.
+A good speech takes much longer to prepare than to give. For an eight-minute speech, a few solid hours of research is not unusual — and it shows in the quality of the final product.
 {{< /drg/did-you-know >}}
 
 ### Step 3: Build Your Outline

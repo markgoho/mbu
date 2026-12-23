@@ -36,7 +36,7 @@ A **credit card** lets you borrow money from the card issuer (usually a bank) ev
 
 **Pros:**
 - Builds credit history (important for [Requirement 7d](/merit-badges/personal-management/guide/req7d/))
-- Strong fraud protection — you are not liable for unauthorized charges
+- Strong fraud protection — by law you owe no more than $50 for unauthorized charges, and most card companies charge you nothing
 - Rewards programs (cash back, points, miles)
 - Can handle emergencies when you do not have cash available
 
@@ -73,12 +73,12 @@ Here is why making only the minimum payment is a terrible idea:
 
 | Payment Strategy | Time to Pay Off | Total Interest Paid | Total Cost |
 |---|---|---|---|
-| Minimum payment only ($25/month) | 5 years, 2 months | $566 | $1,566 |
-| $50/month | 2 years | $208 | $1,208 |
-| $100/month | 11 months | $97 | $1,097 |
+| Minimum payment only ($25/month) | 5 years, 7 months | $662 | $1,662 |
+| $50/month | 2 years, 1 month | $227 | $1,227 |
+| $100/month | 1 year | $103 | $1,103 |
 | Pay in full | 1 month | $0 | $1,000 |
 
-By paying only the minimum, you pay $566 in interest — more than half the original purchase price. That $1,000 item actually costs you $1,566.
+By paying only the minimum, you pay $662 in interest — about two-thirds of the original purchase price. That $1,000 item actually costs you $1,662.
 
 {{< drg/did-you-know >}}
 Credit card companies are required by law to print a "minimum payment warning" on every statement, showing how long it will take to pay off your balance if you only make minimum payments. Look for this box on any credit card statement — the numbers are often shocking.

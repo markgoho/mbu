@@ -60,7 +60,7 @@ Biotechnology law deals with the legal and ethical issues around biological rese
 
 Environmental law protects the natural world — air, water, land, and wildlife — from pollution and destruction. Major federal environmental laws include the Clean Air Act, the Clean Water Act, and the Endangered Species Act.
 
-**Why it matters:** Without environmental laws, companies could dump waste into rivers, pollute the air without limits, and destroy wildlife habitats without consequence. These laws set standards for pollution control, require environmental impact assessments before major projects, and hold polluters accountable. Environmental law connects directly to the Scout Outdoor Code: "I will be clean in my outdoor manners" and "I will be conservation-minded."
+**Why it matters:** Without environmental laws, companies could dump waste into rivers, pollute the air without limits, and destroy wildlife habitats without consequence. These laws set standards for pollution control, require environmental impact assessments before major projects, and hold polluters accountable. Environmental law connects directly to the Scout Outdoor Code: "be clean in my outdoor manners" and "be conservation-minded."
 
 {{< drg/did-you-know >}}
 The Environmental Protection Agency was created in 1970 after a massive oil spill off the coast of Santa Barbara, California, and the Cuyahoga River in Ohio literally caught fire due to industrial pollution. These events shocked the nation and led to a wave of environmental legislation.
@@ -80,7 +80,7 @@ Family law covers legal matters involving family relationships — marriage, div
 
 Immigration law governs who can enter, live, and work in the United States. It covers visas, green cards, citizenship, asylum, deportation, and border security. Immigration law is primarily federal — meaning the national government, not individual states, makes the rules.
 
-**Why it matters:** The United States has always been a nation of immigrants, and immigration law shapes who gets the opportunity to become part of American society. It balances national security with humanitarian responsibilities, economic needs, and family reunification. Immigration cases can be life-changing for the people involved, affecting where they live, whether families stay together, and whether someone fleeing danger can find safety.
+**Why it matters:** Many people in the United States are immigrants or have ancestors who were, and immigration law shapes who gets the opportunity to become part of American society. It balances national security with humanitarian responsibilities, economic needs, and family reunification. Immigration cases can be life-changing for the people involved, affecting where they live, whether families stay together, and whether someone fleeing danger can find safety.
 
 ---
 
@@ -116,7 +116,7 @@ International law governs relationships between countries. It includes treaties,
 
 Privacy law protects your right to control your personal information — who collects it, how it is used, and who can see it. Key U.S. privacy laws include HIPAA (health records), FERPA (school records), COPPA (children's online data), and various state-level data privacy laws.
 
-**Why it matters:** In the digital age, your personal data is collected constantly — by apps, websites, stores, schools, and government agencies. Privacy law sets limits on what organizations can do with your information. It protects your medical records from being shared without permission, your school grades from being made public, and your online activity from being sold to advertisers without your knowledge. As technology advances, privacy law is becoming one of the most important areas of legal practice.
+**Why it matters:** In the digital age, your personal data is collected constantly — by apps, websites, stores, schools, and government agencies. Privacy law sets limits on what organizations can do with your information. It limits who can share your medical records and your school grades. Some states also let people tell companies not to sell their personal data. As technology advances, privacy law is becoming one of the most important areas of legal practice.
 
 ---
 

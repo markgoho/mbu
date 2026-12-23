@@ -30,7 +30,7 @@ Today, public speaking is not just for politicians and preachers. YouTube creato
 - **Mindset:** Anyone can learn to speak well, and the opportunities to practice are everywhere
 
 {{< drg/did-you-know >}}
-The fear of public speaking is called glossophobia, and surveys consistently show that more people fear it than fear heights, spiders, or even death. Jerry Seinfeld once joked, "At a funeral, the average person would rather be in the casket than doing the eulogy." The good news? It is a skill, not a talent — and you can learn it.
+The fear of public speaking is called glossophobia, and it is very common. Jerry Seinfeld once joked, "At a funeral, the average person would rather be in the casket than doing the eulogy." The good news? It is a skill, not a talent — and you can learn it.
 {{< /drg/did-you-know >}}
 
 ---
@@ -72,7 +72,7 @@ Impromptu speaking means talking without preparation. Your teacher calls on you 
 Humans have been telling stories around fires for thousands of years, and it is still one of the most powerful forms of communication. A well-told story grabs attention, creates emotion, and makes your message stick. Whether you are sharing a personal experience or narrating a historical event, storytelling is a public speaking superpower.
 
 {{< drg/did-you-know >}}
-Studies show that people remember stories up to 22 times better than facts alone. When you wrap a fact inside a story, your audience's brain releases oxytocin — a chemical that increases trust and empathy. That is why the best speakers are great storytellers.
+Think of a speech or lesson you still remember. Chances are it had a story in it. A fact wrapped inside a story is easier to picture, and that makes it easier to remember.
 {{< /drg/did-you-know >}}
 
 ### Parliamentary Speaking

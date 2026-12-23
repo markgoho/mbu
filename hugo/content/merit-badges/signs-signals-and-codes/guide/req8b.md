@@ -28,20 +28,22 @@ On a real job site, only one person acts as the designated signal person at a ti
 
 | Signal | How to Make It | Meaning | Why it matters |
 |--------|---------------|---------|---------------|
-| **Hoist** | Extend arm upward, index finger pointing up, rotate in small horizontal circles | Raise the load | Unmistakable upward motion—operator lifts the load |
+| **Hoist** | Hold your upper arm out to the side with the forearm and index finger straight up, and make small circles with your hand | Raise the load | Unmistakable upward motion—operator lifts the load |
 | **Lower** | Extend arm downward, index finger pointing down, rotate in small horizontal circles | Lower the load | Mirror of hoist—opposite direction, no ambiguity possible |
-| **Stop** | Extend arm horizontally, palm down, hold firm | Stop all movement immediately | A firm, held horizontal arm is impossible to confuse with a motion signal |
-| **Emergency stop** | Extend both arms horizontally, palms down, hold firm | Emergency—stop everything now | Both arms adds urgency; operator must stop immediately |
-| **Boom up** | Point thumb upward, fingers closed, move fist upward | Raise the crane boom | Distinct from "hoist"—affects the boom angle, not the load directly |
+| **Stop** | Extend one arm straight out to the side, palm down, and swing it back and forth | Stop all movement | A wide swing is easy to see from the cab |
+| **Emergency stop** | Extend both arms straight out to the sides, palms down, and swing them back and forth | Emergency—stop everything now | Both arms add urgency; the operator must stop immediately |
+| **Boom up** | Extend one arm straight out to the side, fingers closed, thumb pointing up | Raise the crane boom | Distinct from "hoist"—affects the boom angle, not the load directly |
 
 Additional commonly used signals include:
 
 | Signal | How to Make It | Meaning |
 |--------|---------------|---------|
-| **Boom down** | Point thumb downward, move fist downward | Lower the crane boom |
+| **Boom down** | Extend one arm straight out to the side, fingers closed, thumb pointing down | Lower the crane boom |
 | **Swing** | Extend arm horizontally, point in direction of swing | Rotate the crane in that direction |
-| **Travel** | Grasp wrists at waist, rotate fists around each other | Move the crane forward/travel |
+| **Travel (crane on crawler tracks)** | Rotate your fists around each other in front of your body | Drive the crane: rolling away from you means forward, toward you means backward |
 | **Dog everything / hold** | Clasp hands together at waist | Stop work; secure the load in place |
+
+These are the OSHA signals for cranes in construction. Other work sites can use different ones: the badge pamphlet shows "stop" as one arm held out without moving. Tell your counselor which set you are using.
 
 ## Demonstrating Your Five Signals
 

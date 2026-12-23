@@ -79,7 +79,7 @@ Here are some practical tips for executing your project well:
 - **Take "after" photos.** The comparison will make you proud.
 
 {{< drg/safety-first >}}
-If your project involves tools, chemicals (like paint or cleaning products), electrical work, or anything at heights, always have an adult present. Never take shortcuts with safety to save time. A Scout is careful and thoughtful — especially at home.
+If your project involves tools, chemicals (like paint or cleaning products), electrical work, or anything at heights, always have an adult present. Never mix cleaning products: bleach mixed with ammonia or an acid makes a poisonous gas. Before you dig for a fence, a post, or a tree, have an adult contact **811** a few days ahead so buried gas and power lines can be marked. It is free. Never take shortcuts with safety to save time. A Scout is careful and thoughtful — especially at home.
 {{< /drg/safety-first >}}
 
 ### Discussing the Results

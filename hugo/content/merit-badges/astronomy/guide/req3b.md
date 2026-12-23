@@ -60,7 +60,7 @@ Visible light is only a tiny sliver of the electromagnetic spectrum. The univers
 **Ultraviolet Telescopes** — UV light comes from very hot objects like young stars and active galaxies. Like X-rays, most UV light is absorbed by Earth's atmosphere, so UV telescopes are usually space-based. The Hubble Space Telescope can observe in ultraviolet, visible, and near-infrared light, making it one of the most versatile observatories ever launched.
 
 {{< drg/did-you-know >}}
-If you could see the sky in radio waves, the brightest object would not be the Sun — it would be the center of the Milky Way and powerful radio galaxies millions of light-years away. Every part of the electromagnetic spectrum reveals a completely different universe.
+If you could see the sky in radio waves, the Sun would usually be the brightest object. The next brightest would be Cassiopeia A, the wreck of an exploded star about 10,000 light-years away. Every part of the electromagnetic spectrum reveals a completely different universe.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link title="Telescopes: Crash Course Astronomy" url="https://youtu.be/mYhy7eaazIk" description="Crash Course video explaining how different types of telescopes work and what they reveal about the universe." >}}

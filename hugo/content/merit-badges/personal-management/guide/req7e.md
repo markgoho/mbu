@@ -42,7 +42,7 @@ List all your debts from smallest balance to largest. Make minimum payments on e
 {{< drg/image src="images/debt-payoff-strategies.avif" alt="A side-by-side illustration showing the Debt Avalanche and the Debt Snowball debt payoff strategies, with arrows showing payment flow" >}}
 
 {{< drg/did-you-know >}}
-Research from Harvard Business School found that the Debt Snowball method — paying off the smallest debts first — is more effective in practice than the mathematically optimal Debt Avalanche. Why? Because the psychological boost from quick wins keeps people motivated to continue paying off debt. Sometimes the best strategy is the one you will actually stick with.
+The Debt Avalanche costs the least, but some people do better with the Debt Snowball. Why? Because the psychological boost from quick wins can keep them motivated to continue paying off debt. Sometimes the best strategy is the one you will actually stick with.
 {{< /drg/did-you-know >}}
 
 ### Other Strategies for Reducing Debt

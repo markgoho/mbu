@@ -25,7 +25,7 @@ This requirement covers two complementary signal systems: sound signals that wor
 You need to describe six real, currently-used sound signals. Here are eight good examples to choose from—pick six and be prepared to describe each one clearly:
 
 **1. Fog Horn / Ship's Horn**
-Ships sound fog horns in reduced visibility as required by international maritime regulations. One prolonged blast (4–6 seconds) means "I am under way on a power vessel." Multiple blasts communicate other status messages. The sound carries far over water even when visibility is near zero.
+Ships sound fog horns in reduced visibility as required by international maritime regulations. One prolonged blast (4–6 seconds) at least every two minutes means "I am a power vessel moving through the water." Multiple blasts communicate other status messages. The sound carries far over water even when visibility is near zero.
 
 **2. Train Horn / Locomotive Whistle**
 Trains sound specific patterns at road crossings: two long, one short, one long (- - · -). These patterns are standardized by regulation and warn pedestrians and drivers at crossings where a visual signal alone isn't reliable.
@@ -34,7 +34,7 @@ Trains sound specific patterns at road crossings: two long, one short, one long 
 Police, fire, and ambulance vehicles use distinctive electronic sirens to clear traffic. Different patterns (wail, yelp, pierce) have different meanings to trained drivers. Air-horn blasts may accompany the siren at intersections.
 
 **4. Tornado/Civil Defense Siren**
-Outdoor warning sirens sound a steady rising-and-falling tone to alert people of severe weather or other public emergencies. One long steady tone may mean "all clear."
+Outdoor warning sirens tell people who are outside to get indoors and find out more. In many places a long, steady tone means a tornado or other severe weather. Tones differ from town to town, so learn what yours mean. Most places never sound an "all clear," so stay inside until local officials or the National Weather Service say the danger is over.
 
 **5. Smoke Alarm / Carbon Monoxide Alarm**
 Smoke detectors emit a piercing beep pattern (typically three beeps, pause, three beeps) standardized nationally. Carbon monoxide alarms use a different pattern to distinguish the danger. These are one of the most common life-saving sound signals in everyday life.

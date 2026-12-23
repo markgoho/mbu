@@ -86,7 +86,7 @@ Build your own apps, games, or websites. Start with free resources like Scratch,
 
 ### Robotics and Electronics
 
-Build and program robots using platforms like Arduino, Raspberry Pi, or LEGO Mindstorms. This combines programming with hands-on building — perfect for Scouts who like working with their hands and their minds.
+Build and program robots using platforms like Arduino, Raspberry Pi, or a robotics kit. This combines programming with hands-on building — perfect for Scouts who like working with their hands and their minds.
 
 ### Digital Photography and Videography
 

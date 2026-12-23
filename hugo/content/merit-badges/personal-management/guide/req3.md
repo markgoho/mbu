@@ -53,7 +53,7 @@ Studies show that people get more lasting happiness from *experiences* (like a c
 
 Never grocery shop on an empty stomach — you have probably heard this advice. But do you know why it works? When you are hungry, your brain is wired to seek out food aggressively. Everything looks appealing. Snack aisle items that you would normally walk past suddenly end up in your cart.
 
-This is an example of how your physical state affects your financial decisions. You are not making a logical choice about nutrition or value — your body is making an emotional, survival-driven choice. The fix is simple: eat before you shop. Studies show that shoppers who eat a meal before grocery shopping spend 20 to 30 percent less.
+This is an example of how your physical state affects your financial decisions. You are not making a logical choice about nutrition or value — your body is making an emotional, survival-driven choice. The fix is simple: eat before you shop.
 
 ### Option E: Advertising and Reality
 

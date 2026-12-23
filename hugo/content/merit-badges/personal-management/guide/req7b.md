@@ -35,7 +35,7 @@ The biggest distinction in borrowing is whether the loan is **secured** or **uns
 
 {{< drg/image src="images/types-of-borrowing.avif" alt="An illustrated chart showing different types of loans arranged by interest rate from lowest to highest: mortgage, auto loan, student loan, personal loan, credit card, payday loan" >}}
 
-**Personal loan:** An unsecured loan from a bank or credit union for general purposes — home repairs, medical bills, or consolidating other debts. Interest rates are moderate (typically 6–15%), and terms range from 1 to 7 years.
+**Personal loan:** An unsecured loan from a bank or credit union for general purposes — home repairs, medical bills, or consolidating other debts. Interest rates vary widely and depend on your credit history, and terms range from 1 to 7 years.
 
 **Home equity loan / HELOC:** If a homeowner has paid off part of their mortgage, they can borrow against the equity (the portion of the home they own outright). These are secured by the home and offer relatively low rates, but the borrower risks losing their home if they cannot repay.
 

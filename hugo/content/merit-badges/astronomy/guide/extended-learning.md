@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/astronomy/guide/req9/"
-prev_title: "Req 9 — Astronomy Careers or Hobbies"
+prev_title: "Astronomy Careers or Hobbies"
 ---
 
 ### A. Introduction
@@ -50,11 +50,11 @@ The **Hubble Space Telescope**, launched in 1990, orbits 340 miles above Earth. 
 
 The **James Webb Space Telescope (JWST)**, launched on Christmas Day 2021, is the most powerful space telescope ever built. It orbits nearly a million miles from Earth at a point called L2, where it is shielded from the Sun, Earth, and Moon's heat. Webb's 21-foot gold-coated mirror (over 6 times the collecting area of Hubble) observes primarily in infrared light, allowing it to peer through cosmic dust clouds that block visible light, study the atmospheres of planets orbiting other stars, and see galaxies that formed less than 300 million years after the Big Bang.
 
-Together, Hubble and Webb have helped determine the age of the universe (13.8 billion years), confirmed the accelerating expansion of the universe, discovered thousands of exoplanets, and revealed the earliest galaxies ever seen. Their discoveries are freely available — you can browse and download full-resolution images at hubblesite.org and webbtelescope.org.
+Together, Hubble and Webb have helped determine the age of the universe (13.8 billion years), confirmed the accelerating expansion of the universe, studied the air around planets that orbit other stars, and revealed the earliest galaxies ever seen. Their discoveries are freely available — you can browse and download full-resolution images at hubblesite.org and webbtelescope.org.
 
 ### E. Real-World Experiences
 
-{{< drg/experience-card title="Dark Sky Parks" details="Location: Nationwide | Highlights: International Dark-Sky Association certified parks with some of the darkest skies in the country — Cherry Springs (PA), Big Bend (TX), Death Valley (CA), and over 200 others worldwide" >}}
+{{< drg/experience-card title="Dark Sky Parks" details="Location: Nationwide | Highlights: DarkSky International certified parks with some of the darkest skies in the country — Cherry Springs (PA), Big Bend (TX), Death Valley (CA), and over 200 others worldwide" >}}
 
 {{< drg/experience-card title="Star Parties and Astronomy Festivals" details="Events: Texas Star Party, Winter Star Party (FL), Stellafane (VT), Oregon Star Party | Highlights: Multi-day gatherings with hundreds of telescopes, expert speakers, and the darkest skies you may ever experience" >}}
 
@@ -62,13 +62,13 @@ Together, Hubble and Webb have helped determine the age of the universe (13.8 bi
 
 {{< drg/experience-card title="Major Observatories with Public Programs" details="Notable sites: Griffith Observatory (Los Angeles), McDonald Observatory (TX), Lowell Observatory (Flagstaff, AZ), Kitt Peak (AZ) | Highlights: Tour professional telescopes and attend evening observation programs" >}}
 
-{{< drg/experience-card title="Meteor Shower Watching" details="Best showers: Perseids (August), Geminids (December), Lyrids (April) | Highlights: No equipment needed — just a dark sky, a blanket, and patience. Peak rates of 60–120+ meteors per hour" >}}
+{{< drg/experience-card title="Meteor Shower Watching" details="Best showers: Perseids (August), Geminids (December), Lyrids (April) | Highlights: No equipment needed — just a dark sky, a blanket, and patience. Under dark skies the Perseids and Geminids can show 60 or more meteors per hour at their peak, and the Lyrids about 10 to 20" >}}
 
 ### F. Organizations
 
 {{< drg/org-card name="Astronomical League" description="The largest federation of amateur astronomy clubs in the United States, offering observing programs, awards, and a network of local clubs." url="https://www.astroleague.org/" >}}
 
-{{< drg/org-card name="International Dark-Sky Association" description="Works to protect the night sky from light pollution through education, advocacy, and dark-sky place designations." url="https://www.darksky.org/" >}}
+{{< drg/org-card name="DarkSky International" description="Works to protect the night sky from light pollution through education, advocacy, and dark-sky place designations." url="https://www.darksky.org/" >}}
 
 {{< drg/org-card name="American Association of Variable Star Observers (AAVSO)" description="Coordinates citizen science observations of variable stars, enabling amateurs to contribute to real astronomical research." url="https://www.aavso.org/" >}}
 

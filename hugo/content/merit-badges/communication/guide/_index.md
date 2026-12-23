@@ -47,7 +47,7 @@ Communication takes many forms. Understanding the different types will help you 
 Verbal communication is any time you use spoken words to share a message. This includes conversations with friends, phone calls, speeches, presentations, and group discussions. Your tone of voice, pace, and word choice all affect how your message is received.
 
 {{< drg/did-you-know >}}
-Research shows that the average person speaks about 16,000 words per day. That is roughly 50 pages of text — every single day!
+A 2025 study found that people speak about 13,000 words per day on average. That is roughly 50 double-spaced pages — every single day!
 {{< /drg/did-you-know >}}
 
 ### Written Communication

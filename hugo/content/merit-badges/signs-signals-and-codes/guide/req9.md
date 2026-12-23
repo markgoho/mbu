@@ -56,7 +56,7 @@ Traffic signs use three systems to communicate: **shape**, **color**, and **symb
 | **Rectangle (vertical)** | Regulatory |
 | **Rectangle (horizontal)** | Guide / informational |
 | **Pentagon** | School zone |
-| **Circle** | Railroad crossing |
+| **Circle** | Railroad crossing ahead |
 
 ### Ten Traffic Signs to Know
 
@@ -65,13 +65,13 @@ Traffic signs use three systems to communicate: **shape**, **color**, and **symb
 | **Stop** | Red octagon, white text | Come to a complete stop before the stop line |
 | **Yield** | Red and white inverted triangle | Give right-of-way to crossing traffic |
 | **Speed Limit** | White rectangle, black numerals | Maximum speed in miles per hour |
-| **Do Not Enter** | Red circle, white horizontal bar | Do not enter this road from this direction |
+| **Do Not Enter** | White square with a red circle and a white horizontal bar | Do not enter this road from this direction |
 | **No U-Turn** | White rectangle, U with red slash | U-turns prohibited |
 | **Railroad Crossing (round yellow)** | Yellow circle, black X and R-R | Railroad crossing ahead |
 | **School Zone** | Yellow-green pentagon | Reduced speed ahead near school |
 | **Slippery When Wet** | Yellow diamond, car with squiggly lines | Road surface becomes slick in wet conditions |
 | **Pedestrian Crossing** | Yellow or fluorescent yellow-green diamond, walking figure | Pedestrians may cross here |
-| **Dead End** | White rectangle, black text | Road ends; no through traffic |
+| **Dead End** | Yellow diamond, black text | Road ends; no through traffic |
 
 For your counselor meeting, bring photos, printed images, or a drawing of your 10 signs. Point to each one and explain its meaning and what action a driver should take.
 

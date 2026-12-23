@@ -28,7 +28,7 @@ Packets travel independently through the network. Two packets from the same emai
 
 ### Fiber-Optic Cables
 
-**Fiber-optic cables** transmit data as pulses of light through thin strands of glass or plastic. Light travels incredibly fast — close to 186,000 miles per second — making fiber the fastest method of internet data transfer.
+**Fiber-optic cables** transmit data as pulses of light through thin strands of glass or plastic. Light travels through glass at about 124,000 miles per second, and one fiber can carry many signals at once, making fiber the fastest method of internet data transfer.
 
 - **Speed**: Up to 100 Gbps on modern fiber connections (consumer fiber plans typically offer 1–5 Gbps)
 - **How it works**: A laser or LED at one end converts electrical data signals into light pulses. These pulses bounce along the inside of the glass fiber through a process called **total internal reflection**. At the other end, a photodetector converts the light back into electrical signals.
@@ -50,7 +50,7 @@ Traditional copper cables carry data as electrical signals. Two main types:
 **Wi-Fi** uses radio waves to transmit data between a router and your devices over short distances (typically within a building).
 
 - **Speed**: Wi-Fi 6 supports up to 9.6 Gbps in theory; real-world speeds are typically 100–500 Mbps
-- **How it works**: Your router converts wired internet data into radio signals. Your device's Wi-Fi antenna receives these signals and converts them back. The latest standard, Wi-Fi 6E, uses a wider range of radio frequencies to reduce congestion.
+- **How it works**: Your router converts wired internet data into radio signals. Your device's Wi-Fi antenna receives these signals and converts them back. Newer standards, Wi-Fi 6E and Wi-Fi 7, use a wider range of radio frequencies to reduce congestion.
 - **Range**: Typically 50–100 feet indoors, depending on walls and interference
 
 ### Cellular Networks (4G/5G)

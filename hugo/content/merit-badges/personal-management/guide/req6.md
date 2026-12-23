@@ -56,7 +56,7 @@ Your driving record directly affects your premium. Speeding tickets and accident
 - **CHIP:** Children's Health Insurance Program, covering kids in families that earn too much for Medicaid but cannot afford private insurance
 
 {{< drg/did-you-know >}}
-The most expensive health insurance claim ever paid was over $5 million for a premature infant who spent months in the neonatal intensive care unit. Without insurance, that family would have faced financial ruin. This is why health insurance exists — to protect against costs that no family could afford on their own.
+A long hospital stay can cost more than most families earn in many years. This is why health insurance exists — to protect against costs that no family could afford on their own.
 {{< /drg/did-you-know >}}
 
 ### Requirement 6c: Homeowner's and Renter's Insurance

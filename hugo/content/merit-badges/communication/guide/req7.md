@@ -39,7 +39,7 @@ Most published letters are 150–300 words. Editors receive hundreds of letters 
 - Your main point: State your opinion or information in the first sentence or two.
 - Supporting evidence: Give 2–3 reasons, facts, or personal experiences to back up your point.
 - A call to action: What do you want readers to do or think about?
-- Your name and contact info: Most publications require your full name, city, and a phone number or email for verification.
+- Your name and contact info: Most publications require your full name, city, and a phone number or email for verification, and they may print your name and city. Get your parent or guardian's permission before you send these, and ask if you can use their phone number or email.
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
@@ -73,7 +73,7 @@ Your site must include:
 - At least **one link** to another helpful website or blog.
 
 {{< drg/safety-first >}}
-If you plan to publish your site online, show it to your parent or guardian and your counselor first. Never post personal information like your home address, phone number, or school name. Use first names only and avoid sharing photos that reveal your location.
+Before you publish anything online, show it to your parent or guardian and your counselor and get permission from **both**. Never post personal information like your home address, phone number, or school name. Use first names only and avoid sharing photos that reveal your location.
 {{< /drg/safety-first >}}
 
 ---
@@ -95,7 +95,7 @@ Pick a real need for a group you belong to:
 
 ### Design Principles
 
-You do not need expensive software. Google Docs, Canva, Microsoft Publisher, or even a word processor can produce great results. Keep these design principles in mind:
+You do not need expensive software. Google Docs, Canva, or any word processor can produce great results. Keep these design principles in mind:
 
 - **Readability** — Use clear, legible fonts. Body text should be 10–12 point. Avoid using more than two different fonts.
 - **White space** — Do not cram everything together. Leave room for the eye to rest.

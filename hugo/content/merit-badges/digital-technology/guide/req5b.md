@@ -11,7 +11,7 @@ next_title: "HTTPS & Security Certificates"
 
 {{< drg/requirement number="5b" />}}
 
-Billions of webpages exist on the internet, and search engines are the tools that help you find the right one in seconds. But getting useful results requires more than typing a few words and clicking the first link. This requirement teaches you how to search effectively — a skill you will use for the rest of your life.
+Billions of webpages exist on the internet, and search engines are the tools that help you find the right one in seconds. But getting useful results requires more than typing a few words and clicking the first link. This requirement teaches you how to search effectively — a skill you will use for the rest of your life. Get your parent or guardian's permission before you search.
 
 ## How Search Engines Work
 
@@ -49,7 +49,7 @@ Putting a phrase in quotes forces the search engine to find pages with those exa
 If your results include topics you do not want, use a minus sign to filter them out:
 
 - `"court of honor" -military` — excludes military results
-- `"campfire program" -summer camp -commercial` — filters out summer camp business results
+- `"campfire program" -"summer camp"` — filters out pages that mention summer camp. Put a phrase in quotation marks after the minus sign, or only the first word is excluded.
 
 ### Look Beyond the First Page
 

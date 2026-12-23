@@ -22,7 +22,9 @@ Pick someone you admire — someone whose story would be interesting to an audie
 - Significant life experiences (military service, travel, overcoming challenges)
 - An important role in your community (teacher, coach, volunteer leader, first responder)
 
-This could be a family member, a teacher, a Scoutmaster, a neighbor, or a community leader. The only requirement is that you know them well enough to arrange a conversation.
+This could be a family member, a teacher, a Scoutmaster, a neighbor, or a community leader. Pick someone you know fairly well, or someone you like or respect because of their position, talent, or career.
+
+Get your parent or guardian's permission first. If you meet anyone outside your family, bring your parent, guardian, or another trusted adult, or have them on the call. Never meet alone.
 
 ## Conducting the Interview
 

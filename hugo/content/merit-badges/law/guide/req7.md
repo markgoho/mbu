@@ -39,6 +39,8 @@ There are over 1.3 million licensed attorneys in the United States. Only a small
 
 ## Setting Up Your Visit
 
+Get your parent or guardian's permission first, and bring them or another trusted adult to the visit or have them on the call. Never meet the lawyer alone.
+
 ### How to Find a Lawyer
 
 - **Ask your merit badge counselor** — they may know a lawyer willing to meet with Scouts

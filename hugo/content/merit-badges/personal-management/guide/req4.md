@@ -43,7 +43,7 @@ Here is the key relationship: **higher potential returns come with higher risk.*
 
 | Investment Type | Typical Risk | Typical Return |
 |---|---|---|
-| Savings account | Very low | 1–5% per year |
+| Savings account | Very low | Under 1% to about 5% per year |
 | Government bonds | Low | 3–5% per year |
 | Mutual funds (diversified) | Medium | 7–10% per year (historically) |
 | Individual stocks | High | Varies widely |

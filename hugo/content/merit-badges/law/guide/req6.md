@@ -19,7 +19,7 @@ Choose **one** of the two options below. Both give you a hands-on look at how th
 
 ## Option A: Attend a Court Session
 
-Watching a real court proceeding is one of the most eye-opening parts of this merit badge. Courtrooms are open to the public, and you do not need a reservation or invitation — just walk in, sit quietly, and observe.
+Watching a real court proceeding is one of the most eye-opening parts of this merit badge. Courtrooms are open to the public, and you usually do not need a reservation or invitation. A few are closed, including many cases about children, so call first. Go with a parent, guardian, or another trusted adult.
 
 ### How to Find a Court Session
 
@@ -50,7 +50,7 @@ After your visit, write about what you observed. Focus on:
 - How the experience changed your understanding of the legal system
 
 {{< drg/safety-first >}}
-When visiting a courthouse, follow all security procedures. You may need to pass through a metal detector. Leave pocket knives, multitools, and any prohibited items at home or in the car. Dress respectfully — you are visiting a place where serious decisions are made. Turn off your phone and do not take photos or recordings unless you have specific permission.
+When visiting a courthouse, follow all security procedures. You may need to pass through a metal detector. Leave pocket knives, multitools, and any prohibited items at home or in the car. Dress respectfully — you are visiting a place where serious decisions are made. Ask the clerk about phones before you go, because some courthouses do not allow them inside. If yours does, turn it off, and do not take photos or recordings unless you have specific permission.
 {{< /drg/safety-first >}}
 
 ---

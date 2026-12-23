@@ -25,7 +25,7 @@ The Personal Safety Awareness "Digital Safety" video covers critical topics that
 - **Digital footprint** — understanding that what you post today can affect you tomorrow
 
 {{< drg/safety-first >}}
-Watch this video with your parent or guardian as required. This is not just a rule — having a trusted adult present gives you someone to discuss the scenarios with and ask questions. If anything in the video raises concerns about something you have experienced online, talk to your parent, guardian, or another trusted adult immediately.
+You need your parent or guardian's permission to view this video. It is a good idea to watch it together, so you have someone to discuss the scenarios with and ask questions. If anything in the video raises concerns about something you have experienced online, talk to your parent, guardian, or another trusted adult immediately.
 {{< /drg/safety-first >}}
 
 ## Where to Find the Video
@@ -51,10 +51,10 @@ Before posting anything online, apply the "billboard test": would you be comfort
 
 ### Your Digital Footprint
 
-Every website you visit, every post you make, every photo you share creates a trail of data called your **digital footprint**. Unlike footprints in sand, digital footprints do not wash away. College admissions officers, future employers, and scholarship committees routinely search applicants' online presence. A post that seems funny at 12 years old might look very different when you are applying to college at 17.
+Every website you visit, every post you make, every photo you share creates a trail of data called your **digital footprint**. Unlike footprints in sand, digital footprints do not wash away. Some college admissions officers, employers, and scholarship committees look at what applicants have posted online. A post that seems funny at 12 years old might look very different when you are applying to college at 17.
 
 {{< drg/did-you-know >}}
-A 2023 survey found that 70% of employers screen candidates' social media profiles during the hiring process. Posts from years ago — even ones you have forgotten about — can influence whether you get a job offer.
+In a 2018 CareerBuilder survey, 70% of employers said they use social media to research people who apply for jobs. Posts from years ago — even ones you have forgotten about — can influence whether you get a job offer.
 {{< /drg/did-you-know >}}
 
 ### Cyberbullying and Online Pressure

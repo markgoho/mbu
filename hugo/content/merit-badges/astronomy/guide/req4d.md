@@ -17,7 +17,7 @@ On a truly dark night, far from city lights, a pale band of light stretches acro
 
 The Milky Way is the galaxy we live in. A galaxy is a vast collection of stars, gas, dust, and dark matter held together by gravity. Our galaxy contains an estimated 100 to 400 billion stars, and our Sun is just one of them.
 
-The Milky Way is a **barred spiral galaxy** — it has a central bar-shaped core surrounded by sweeping spiral arms that wrap around like a pinwheel. If you could see it from above, it would look like a giant cosmic hurricane made of stars. But we are inside it, roughly two-thirds of the way out from the center, embedded in one of the spiral arms. So instead of seeing a pinwheel, we see the galaxy edge-on — that is why it appears as a band of light stretching across the sky.
+The Milky Way is a **barred spiral galaxy** — it has a central bar-shaped core surrounded by sweeping spiral arms that wrap around like a pinwheel. If you could see it from above, it would look like a giant cosmic hurricane made of stars. But we are inside it, roughly halfway out from the center, embedded in one of the spiral arms. So instead of seeing a pinwheel, we see the galaxy edge-on — that is why it appears as a band of light stretching across the sky.
 
 Think of it this way: imagine standing inside a huge, flat, round room packed with millions of candles. If you look toward the walls, you see an overwhelming glow of candlelight in every direction along the floor. If you look straight up at the ceiling, you see far fewer candles. That is exactly what happens with the Milky Way — when you look along the plane of the galaxy, you see the combined glow of billions of distant stars. When you look above or below the plane, you see fewer stars and more empty space.
 
@@ -49,7 +49,7 @@ The Milky Way is visible year-round, but the most spectacular part — the galac
 - **Moon matters:** Avoid nights near the full Moon, which brightens the sky and washes out the Milky Way.
 
 {{< drg/tip >}}
-If you have never seen the Milky Way, make it a goal to visit a dark-sky site. National parks, state forests, and dark-sky preserves often have excellent conditions. The International Dark-Sky Association maintains a list of certified Dark Sky Parks at darksky.org.
+If you have never seen the Milky Way, make it a goal to visit a dark-sky site. National parks, state forests, and dark-sky preserves often have excellent conditions. The DarkSky International maintains a list of certified Dark Sky Parks at darksky.org.
 {{< /drg/tip >}}
 
 ### Our Place in the Galaxy

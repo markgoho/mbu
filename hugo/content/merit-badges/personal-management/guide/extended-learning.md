@@ -49,7 +49,7 @@ The core principles of personal management — spending less than you earn, savi
 
 In [Requirement 3](/merit-badges/personal-management/guide/req3/), you explored how emotions affect spending. Let's go deeper into the psychological habits that separate people who build wealth from those who struggle financially.
 
-**Delayed gratification** is the ability to resist the temptation of an immediate reward in favor of a later, larger reward. In the famous "marshmallow experiment," researchers gave children a choice: eat one marshmallow now, or wait 15 minutes and get two marshmallows. Children who waited tended to have better life outcomes decades later — better grades, higher incomes, and healthier relationships. Every time you choose to save instead of spend, you are exercising this same muscle.
+**Delayed gratification** is the ability to resist the temptation of an immediate reward in favor of a later, larger reward. In the famous "marshmallow experiment," researchers gave children a choice: eat one marshmallow now, or wait 15 minutes and get two marshmallows. Early studies said children who waited did better later in life, but newer research found a much smaller link once family background was counted. Waiting is a skill you can practice. Every time you choose to save instead of spend, you are exercising this same muscle.
 
 **Lifestyle inflation** is the tendency to increase your spending as your income grows. When someone gets a raise, they often immediately upgrade their car, apartment, or wardrobe. The result? They earn more but save no more. The antidote is to save a fixed percentage of every raise before adjusting your lifestyle. If you get a $200/month raise, save $100 of it and enjoy $100.
 

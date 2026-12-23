@@ -75,10 +75,10 @@ The good news is that light pollution is the most reversible form of pollution. 
 - **Use shielded outdoor lights** at home. Fully shielded fixtures point light downward where it is needed instead of up into the sky.
 - **Turn off unnecessary lights** at night. If you do not need a light on, turn it off.
 - **Use warm-colored LEDs.** Blue-white LEDs scatter more in the atmosphere and create worse skyglow than warm amber lights.
-- **Support dark-sky initiatives.** The International Dark-Sky Association certifies "Dark Sky Parks" and "Dark Sky Communities" that commit to reducing light pollution.
+- **Support dark-sky initiatives.** The DarkSky International certifies "Dark Sky Parks" and "Dark Sky Communities" that commit to reducing light pollution.
 - **Educate others.** Many people do not realize light pollution is a problem. Share what you have learned.
 
-{{< drg/external-link title="International Dark-Sky Association" url="https://www.darksky.org/" description="The leading organization working to protect the night sky through education, policy, and dark-sky place designations." >}}
+{{< drg/external-link title="DarkSky International" url="https://www.darksky.org/" description="The leading organization working to protect the night sky through education, policy, and dark-sky place designations." >}}
 
 {{< drg/external-link title="Dark Sky Map" url="https://www.lightpollutionmap.info/" description="Interactive map showing light pollution levels worldwide. Find the darkest skies near you for your best observing sessions." >}}
 

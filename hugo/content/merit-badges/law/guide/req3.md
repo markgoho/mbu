@@ -33,7 +33,7 @@ In a criminal case:
 - A person is accused of assault after a fight
 
 {{< drg/did-you-know >}}
-Crimes are classified by severity. A **felony** is a serious crime (like robbery or arson) that can carry more than one year in prison. A **misdemeanor** is a less serious offense (like petty theft or trespassing) that typically carries less than one year in jail.
+Crimes are classified by severity. A **felony** is a serious crime (like robbery or arson) that can carry more than one year in prison. A **misdemeanor** is a less serious offense (like petty theft or trespassing) that typically carries up to one year in jail.
 {{< /drg/did-you-know >}}
 
 ## What Is Civil Law?
@@ -64,7 +64,7 @@ Here is a quick way to remember the difference: In criminal law, the government 
 - **Purpose**: Criminal — punish the offender and protect society. Civil — compensate the injured party and resolve disputes.
 - **Standard of proof**: Criminal — beyond a reasonable doubt. Civil — preponderance of the evidence.
 - **Possible outcomes**: Criminal — fines, probation, imprisonment. Civil — monetary damages, court orders (injunctions).
-- **Right to an attorney**: Criminal — yes, the government must provide one if you cannot afford it. Civil — no guaranteed free attorney.
+- **Right to an attorney**: Criminal — yes, if you could go to jail and cannot afford a lawyer, the government must provide one. Civil — no guaranteed free attorney.
 - **Jury size**: Criminal — typically 12 jurors. Civil — often 6 jurors (varies by state).
 {{< /drg/checklist >}}
 

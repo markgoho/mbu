@@ -18,14 +18,14 @@ Personal Management is one of the most practical merit badges you can earn. It t
 
 ### Then
 
-The idea of teaching young people about money management goes way back. Benjamin Franklin published *Poor Richard's Almanack* in 1732, filling it with advice like "a penny saved is a penny earned." When Scouting America introduced merit badges in 1911, Personal Management was among the earliest — recognizing that being "prepared" means more than knowing how to tie knots. In those days, most families tracked spending with handwritten ledgers, and young people learned about money by helping run the family store or farm.
+The idea of teaching young people about money management goes way back. Benjamin Franklin began publishing *Poor Richard's Almanack* in 1732 and filled it with advice about hard work and saving. For generations after that, many families tracked spending with handwritten ledgers, and young people learned about money by helping run the family store or farm.
 
 ### Now
 
 Today, money moves at the speed of a tap. You can buy something online in seconds, transfer money between accounts with an app, and even invest in the stock market from your phone. That speed makes personal management skills more important than ever. It is easy to spend without thinking when you never see physical cash leave your hands. This badge teaches you to be intentional — to pause, plan, and make smart decisions about your money, your time, and your future.
 
 {{< drg/did-you-know >}}
-The Personal Management merit badge has been an Eagle-required badge since 1972. Scouting leaders recognized over 50 years ago that financial and time management skills are just as essential as outdoor skills for a Scout's success in life.
+The Personal Management merit badge began in 1972. Scouting leaders recognized over 50 years ago that financial and time management skills are just as essential as outdoor skills for a Scout's success in life.
 {{< /drg/did-you-know >}}
 
 {{< drg/be-prepared title="Get Ready!" >}}

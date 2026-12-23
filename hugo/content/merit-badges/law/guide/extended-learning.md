@@ -35,8 +35,8 @@ Understanding how courts are organized helps you see how the legal system fits t
 **Federal Courts** handle cases involving federal law, the Constitution, disputes between states, and cases involving the U.S. government. The federal system has three levels:
 
 1. **U.S. District Courts** — The trial courts where federal cases begin. There are 94 district courts across the country.
-2. **U.S. Courts of Appeals** — Also called circuit courts, these handle appeals from district courts. There are 13 circuits, each covering a group of states.
-3. **The U.S. Supreme Court** — The highest court in the land. It has nine justices and is the final word on what the Constitution means. The Supreme Court hears only about 70–80 cases per year out of the thousands of petitions it receives.
+2. **U.S. Courts of Appeals** — Also called circuit courts, these handle appeals from district courts. There are 13. Twelve each cover a region, and one, the Federal Circuit, hears special cases such as patents from the whole country.
+3. **The U.S. Supreme Court** — The highest court in the land. It has nine justices and is the final word on what the Constitution means. The Supreme Court usually hears fewer than 100 cases per year out of the thousands of petitions it receives.
 
 **State Courts** handle the vast majority of legal cases — over 95% of all cases in the United States are decided in state courts. Each state organizes its courts differently, but most have a similar three-tier structure: trial courts, appellate courts, and a state supreme court.
 
@@ -57,7 +57,7 @@ As a young person, it is important to know your constitutional rights during int
 **The Sixth Amendment** guarantees your right to an attorney. If you are arrested and cannot afford a lawyer, one will be appointed for you.
 
 {{< drg/safety-first >}}
-If you are stopped by police, stay calm and be respectful. Keep your hands visible. You have the right to ask if you are free to leave. If you are not under arrest, you may calmly walk away. If you are detained or arrested, clearly state: "I want to speak with a lawyer." You do not have to consent to a search, but do not physically resist. Remember: you can always assert your rights politely, and anything you say can be used in court.
+If you are stopped by police, stay calm and be respectful. Keep your hands visible. Never run, argue, or reach for anything without saying so first. Ask, "Am I free to leave?" Walk away calmly **only if the officer says yes**. If the answer is no, stay where you are. Some states require you to give your name. If you are detained or arrested, say: "I want my parent and a lawyer," and "I am going to remain silent." You do not have to consent to a search, but do not physically resist, even if you think the officer is wrong. You and your parents can make a complaint later. Anything you say can be used in court. Laws vary by state, so talk about yours with your parent or guardian and your counselor.
 {{< /drg/safety-first >}}
 
 Understanding your rights is not about being confrontational — it is about being informed. Knowing what the law says helps you stay safe and make good decisions.

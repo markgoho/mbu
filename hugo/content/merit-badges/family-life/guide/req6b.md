@@ -55,7 +55,7 @@ This is one of the most important conversations you can have with your family. T
 **Financial pitfalls** — spending beyond your means, accumulating debt, or falling for online scams — can start in the teen years. Learning to manage money now protects you later.
 
 {{< drg/safety-first >}}
-If you or someone you know is in crisis, help is available 24/7. The 988 Suicide & Crisis Lifeline can be reached by calling or texting **988**. The Crisis Text Line is available by texting **HOME** to 741741. You are never alone.
+If you or someone you know is in crisis, help is available 24/7. The 988 Suicide & Crisis Lifeline can be reached by calling or texting **988**. The Crisis Text Line is available by texting **HOME** to 741741. If someone is hurting you or touching you in a way that is wrong, it is not your fault. Tell a trusted adult, and keep telling until someone helps. You can also call the Childhelp hotline at **1-800-422-4453**, or text **GO** to that number. If anyone is in danger now, call **911**.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="A Friend Asks You to Try Something You Know Is Wrong" >}}

@@ -20,7 +20,7 @@ The biggest difference between families that thrive and families that struggle o
 
 **Timing matters** more than most people realize. Bringing up a sensitive topic when someone is tired, hungry, or stressed almost guarantees a bad outcome. Wait for a calm moment. Say, "Can we talk about something when you have a minute?" This shows respect for the other person's state of mind and increases the chances of a productive conversation.
 
-**Nonverbal communication** accounts for more than half of what we actually communicate. Eye contact, facial expressions, posture, and tone of voice all carry meaning. Crossed arms, eye-rolling, and sighing send messages just as clearly as words do — sometimes more clearly. Being aware of your own body language helps you communicate more effectively.
+**Nonverbal communication** matters as much as your words. Eye contact, facial expressions, posture, and tone of voice all carry meaning. Crossed arms, eye-rolling, and sighing send messages just as clearly as words do — sometimes more clearly. Being aware of your own body language helps you communicate more effectively.
 
 {{< drg/tip >}}
 Practice active listening with a friend or sibling this week. Have them tell you about something for two minutes while you listen without interrupting. Then summarize what they said before responding. Notice how it changes the quality of the conversation.

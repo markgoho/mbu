@@ -46,7 +46,7 @@ A caption does real journalism work. It identifies people, explains what is happ
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Do not put yourself or others at risk to get a better angle. Stay out of restricted areas, respect privacy rules, and follow directions from event staff and your parent or guardian.
+Do not put yourself or others at risk to get a better angle. Stay out of restricted areas, and respect privacy rules. Ask before you take a close-up of someone, and ask a parent before you photograph or name a child. Get your parent or guardian's permission before you post any photos, and follow directions from event staff and your parent or guardian.
 {{< /drg/safety-first >}}
 
 Your brief synopsis should connect the whole set of images. Think of it as the short written bridge that helps viewers understand the event before they start reading the captions.

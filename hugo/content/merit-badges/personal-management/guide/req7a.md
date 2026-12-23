@@ -52,9 +52,9 @@ The total cost of a loan depends on three factors: the amount borrowed, the inte
 **A $10,000 car loan at 6% APR:**
 - **3-year term:** Monthly payment of $304, total interest paid = $950
 - **5-year term:** Monthly payment of $193, total interest paid = $1,600
-- **7-year term:** Monthly payment of $146, total interest paid = $2,260
+- **7-year term:** Monthly payment of $146, total interest paid = $2,270
 
-Notice the trade-off: a longer term means lower monthly payments but much more interest paid overall. The 7-year loan costs you $1,310 more in interest than the 3-year loan — that is money you are paying just for the convenience of smaller monthly payments.
+Notice the trade-off: a longer term means lower monthly payments but much more interest paid overall. The 7-year loan costs you $1,320 more in interest than the 3-year loan — that is money you are paying just for the convenience of smaller monthly payments.
 
 {{< drg/tip >}}
 When you borrow money, always ask: "What is the total amount I will pay over the life of this loan?" Lenders often focus on the low monthly payment to make a loan seem affordable, but the total cost tells the real story.

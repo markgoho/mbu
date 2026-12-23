@@ -15,7 +15,7 @@ In Requirement 1, you introduced yourself using just your words. Now it is time 
 
 ### What Is Body Language?
 
-Body language is everything you communicate without words — your posture, your gestures, your facial expressions, and your eye contact. Research suggests that a huge portion of communication is nonverbal. Even if your words are perfect, slouching, fidgeting, or staring at the floor can undermine your entire message.
+Body language is everything you communicate without words — your posture, your gestures, your facial expressions, and your eye contact. Even if your words are perfect, slouching, fidgeting, or staring at the floor can undermine your entire message.
 
 Here are the key body language skills to practice:
 
@@ -64,7 +64,7 @@ If you use a prop that could be dangerous (a pocketknife, a chemical, a flame), 
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-The average TED Talk uses fewer than 40 words per slide. Many of the most-watched TED Talks use slides with only a single image and no text at all. The speaker tells the story; the slide sets the mood.
+Many TED speakers use slides with only a single image and no text at all. The speaker tells the story; the slide sets the mood.
 {{< /drg/did-you-know >}}
 
 ### Putting It All Together
