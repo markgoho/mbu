@@ -12,7 +12,7 @@ next_title: "Flat Ground Tricks"
 
 {{< drg/requirement number="2d14" />}}
 
-You must choose exactly 3 trick categories from the five listed below and demonstrate at least one trick from each chosen category. Read through all five options and decide which three play to your current skills.
+You need to demonstrate three tricks. The five types they can come from are listed below. One trick from each of three different types is the clearest way to meet the requirement. If you would rather show two tricks of the same type, ask your counselor first.
 
 ## Your Options
 
@@ -20,7 +20,7 @@ You must choose exactly 3 trick categories from the five listed below and demons
 - **[Req 2d14b — Flip & Shove-It Tricks](/merit-badges/skating/guide/req2d-14b/)**: Tricks in which the board rotates beneath the rider — kickflips, heelflips, shove-its, and variations.
 - **[Req 2d14c — Grind & Slide Tricks](/merit-badges/skating/guide/req2d-14c/)**: Tricks where the trucks or board slides along a rail, ledge, or coping — 50-50 grinds, nosegrinds, boardslides, and more.
 - **[Req 2d14d — Air & Grab Tricks](/merit-badges/skating/guide/req2d-14d/)**: Tricks performed in the air, usually off a ramp or transition, where the skater grabs part of the board during the airborne phase.
-- **[Req 2d14e — Footplant Tricks](/merit-badges/skating/guide/req2d-14e/)**: Tricks where the skater briefly touches one foot to a surface (ramp lip, ground) during an aerial maneuver.
+- **[Req 2d14e — Footplant Tricks](/merit-badges/skating/guide/req2d-14e/)**: Tricks where the skater plants one foot on a surface, such as the ground or the lip of a ramp, and pushes off it.
 
 ## Choosing Your Three
 
@@ -33,7 +33,7 @@ Consider your current skill set and where you will be practicing:
 **Most beginners** tend to find flat ground tricks (A) and shove-it tricks (B) the most accessible starting point, combined with one ramp-based trick category.
 
 {{< drg/tip >}}
-Your counselor does not expect competition-quality execution — they need to see that you can clearly demonstrate a recognizable trick from each chosen category. Focus on clean, repeatable tricks rather than impressive but inconsistent ones.
+Your counselor does not expect competition-quality execution — they need to see that you can clearly demonstrate three recognizable tricks. Focus on clean, repeatable tricks rather than impressive but inconsistent ones.
 {{< /drg/tip >}}
 
 {{< drg/next-page

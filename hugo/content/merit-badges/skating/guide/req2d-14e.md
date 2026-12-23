@@ -17,7 +17,7 @@ Footplant tricks involve the skater briefly removing one foot from the board, pl
 ### Common Footplant Tricks
 
 **Boneless:** A classic, creative trick. While riding toward a curb or the lip of a ramp:
-1. Reach down with your front hand and grab the board's toe-side edge.
+1. Reach down with your back hand and grab the board's toe-side edge between your feet.
 2. Plant your front foot on the ground (or the lip surface).
 3. Use the planted foot to spring upward, jumping the board into the air.
 4. Return your front foot to the board while airborne.
@@ -25,9 +25,9 @@ Footplant tricks involve the skater briefly removing one foot from the board, pl
 
 The boneless has a distinctive, old-school feel and is one of the most iconic footplant tricks in skateboarding history.
 
-**Andrecht (ramp version):** On a ramp, the skater plants a foot on the coping at the lip while grabbing the board. Named after Simi Valley skater Dave Andrecht.
+**No-comply:** Pop the tail while your front foot steps off and plants on the ground. Hop off that foot, guide the board with your back leg, and land with both feet on the board.
 
-**Slob plant / mute plant:** A footplant combined with a mute grab, where the rider grabs the board while planting a foot on the lip.
+**Fastplant (ramp version):** On a ramp, grab the board, take your back foot off, and plant it on the lip. Push off, put the foot back on the board, and ride down.
 
 ### What Makes a Footplant Recognizable
 

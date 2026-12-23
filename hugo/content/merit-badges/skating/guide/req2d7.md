@@ -20,7 +20,7 @@ This hands-on requirement asks you to assemble a complete skateboard from compon
 - Grip tape
 - 2 trucks
 - 4 wheels
-- 8 bearings (+ 8 bearing spacers if included)
+- 8 bearings (+ 4 bearing spacers, one per wheel, if included)
 - 8 hardware bolts and 8 nuts
 - Skate tool (or hardware wrench and screwdriver)
 

@@ -12,30 +12,25 @@ next_title: "Spins or Hop-Skip-Jump"
 
 {{< drg/requirement number="2b10" />}}
 
-A shuttle skate is a continuous circuit around the rink that includes two intentional bends — meaning you crouch down low (bending at the knees and hips) at two designated points during the lap without stopping your forward momentum. This tests your ability to stay low, maintain balance, and change body position while in motion.
+A shuttle skate is one lap around the rink in which you bend down twice to pick up or put down an object, without stopping. It tests whether you can change speed and body position and still keep your balance.
 
-### What "Bending" Means
+### How It Works
 
-A "bend" in this context is a controlled crouch: knees bent significantly, hips lowered, and upper body leaning slightly forward. The goal is a smooth, deliberate dip in body position — not a full squat that halts your momentum. Think of the position speed skaters use when rounding the corners of a track.
+The *Skating* pamphlet shows a course with four blocks, or similar objects, set on the floor, one near each corner. Four containers sit the same distance apart, away from the blocks. The skater goes around the rink, bending to pick up an object and put it in the next container.
 
-The two bends can be at any two points your counselor designates — typically at the near and far ends of the rink, or at two marked spots on the floor.
+The requirement asks for **two bends in one lap**. Ask your counselor how they will set up the objects and what they want you to do at each bend.
 
 ### How to Execute
 
-1. Begin skating at a comfortable pace — not maximum speed, but genuinely moving.
-2. Approach the first designated bend point.
-3. Gradually lower your center of gravity by bending both knees deeply and pushing your hips back slightly. Keep your upper body balanced over your feet — not leaning too far forward.
-4. Hold the low position for the length of the bend zone (typically 3–5 feet), then rise smoothly back to upright.
-5. Continue around the rink without stopping.
-6. Repeat the bend at the second designated point.
-7. Complete the full lap and cross the finish point.
-
-### Why This Matters
-
-The shuttle skate tests two things: your aerobic endurance (can you sustain a full rink lap without stopping?) and your dynamic balance (can you change body height without losing control?). Bending while skating shifts your center of gravity and requires deliberate compensation — it is exactly the kind of skill that reveals whether a skater is truly comfortable on wheels.
+1. Begin skating at a comfortable, controlled pace.
+2. As you near the object, slow down but keep rolling.
+3. Bend your knees deeply and lower your hips, then reach down. Don't bend only from the waist, because that pulls you forward onto your toes.
+4. Pick up or put down the object, then rise smoothly.
+5. Keep skating to the second spot and bend again.
+6. Finish the lap without stopping.
 
 {{< drg/tip >}}
-Practice bending without cones or pressure first. As you skate forward, simply try lowering and raising your body height smoothly several times in a row. Once that feels natural, do it at a specific marker.
+Practice without an object first. Roll forward and touch your knees, then your toes, and rise again. Once that feels steady, add a block or a beanbag.
 {{< /drg/tip >}}
 
 ## Official Resources

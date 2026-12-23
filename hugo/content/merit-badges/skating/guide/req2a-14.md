@@ -16,31 +16,27 @@ The hockey stop is one of the most dramatic and satisfying techniques in ice ska
 
 ### How to Perform a Hockey Stop
 
-1. **Build real speed.** The hockey stop works best with momentum behind it — approach your stopping point with strong forward skating speed.
+1. **Build some speed.** Stroke forward, then glide on two feet with your feet close together. Practice slowly at first.
 2. **Turn both feet sharply sideways.** In one quick motion, rotate both feet 90° so they are perpendicular to your direction of travel. If you were skating left to right, your feet now point toward or away from the boards.
-3. **Dig in both inside edges.** As you turn, press both inside edges hard into the ice. Your knees bend sharply as you sink into the stop.
-4. **Let your body follow the turn.** Your hips and shoulders rotate with your feet — do not try to keep your torso facing forward while your feet turn sideways.
+3. **Dig in your edges.** As you turn, lean back slightly. Your front skate presses on its inside edge and your back skate presses on its outside edge. Bend your knees more deeply to stop faster.
+4. **Keep your shoulders facing forward at first.** Your feet and hips turn while your shoulders still face the way you are traveling. By the end of the stop, your upper body lines up with your feet.
 5. **The ice shavings fly.** Done correctly, the grinding edges throw a spray of ice in front of you and you come to a complete halt within one to two body lengths.
 
 ### Which Side to Stop On?
 
-Skaters typically stop on a preferred side (most commonly stopping to the left, or "heel side," for right-handed skaters). Your counselor does not require you to stop on both sides, but practicing both will make you a more versatile skater.
+Most skaters find one side easier. The requirement does not ask you to stop on both sides, but practicing both will make you a more versatile skater.
 
 ### Common Mistakes
 
-**Turning only the lower body.** If your upper body fights the rotation, you will spin out or fall. Rotate everything together.
+**Swinging the shoulders first.** If your whole body whips around at once, you can spin instead of stopping. Turn your feet and hips under you.
 
 **Not committing to the edge pressure.** A tentative hockey stop is an incomplete stop. You need to trust the edges and commit to the full weight shift.
 
-**Trying it at slow speed.** Counterintuitively, hockey stops are easier with more speed. At very slow speeds, the edge scrape just makes you stumble — you need momentum for the edges to bite cleanly.
+**Going too fast too soon.** You need some glide for the skates to skid, but learn the motion at an easy speed first.
 
 {{< drg/safety-first >}}
 Practice hockey stops at moderate speed and increase gradually. Attempting at maximum speed before the technique is solid often leads to a hard fall. Build up incrementally.
 {{< /drg/safety-first >}}
-
-{{< drg/did-you-know >}}
-The ice spray in a perfect hockey stop comes from the blade scraping a thin layer of ice crystals from the surface. The heat from friction briefly melts the ice surface, and the rapid scraping launches those near-liquid crystals forward in a dramatic fan.
-{{< /drg/did-you-know >}}
 
 ## Official Resources
 

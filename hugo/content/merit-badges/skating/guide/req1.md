@@ -54,7 +54,7 @@ Learn to fall safely before you try speed or advanced skills. Bend your knees wh
 - Wrist guards: Prevent the most common skating injury — wrist fractures from falls
 - Knee pads: Absorb impact and protect the knee joint and kneecap
 - Elbow pads: Protect the elbow joint and surrounding skin from abrasion
-- Mouth guard: Recommended for hockey and aggressive skating to protect teeth and reduce concussion risk
+- Mouth guard: Recommended for hockey and aggressive skating to protect teeth
 - High-visibility clothing: Critical for outdoor skaters sharing space with vehicles
 {{< /drg/checklist >}}
 
@@ -77,21 +77,21 @@ Your counselor needs to see that you can describe the signs, symptoms, and corre
 
 **Hypothermia** (dangerous drop in core body temperature)
 - *Signs:* Intense shivering, confusion, slurred speech, loss of coordination, pale or blue skin; in severe cases, shivering stops and the person becomes unresponsive.
-- *First aid:* Move to a warm environment. Remove wet clothing. Warm the core first (chest, neck, groin, armpits) with blankets or body heat. Give warm (not hot) beverages if the person is conscious and can swallow. Seek emergency medical help for moderate or severe hypothermia.
+- *First aid:* Move to a warm environment. Remove wet clothing. Warm the core first (chest, neck, groin, armpits) with blankets or body heat. Give warm (not hot) beverages if the person is conscious and can swallow. Handle the person gently and never give alcohol or caffeine. Call 911 if they are confused, very sleepy, stiff, breathing slowly, or have stopped shivering.
 
 **Frostbite** (freezing of skin and underlying tissue)
 - *Signs:* Waxy, grayish-yellow or white skin; numbness; skin feels hard to the touch; blistering may appear after rewarming.
-- *First aid:* Get to a warm environment. Do not rub the affected area. Rewarm in warm water (99–104°F) only if there is no risk of refreezing. Do not break blisters. Seek medical attention.
+- *First aid:* Get to a warm environment. Do not rub the affected area. Rewarm in warm water, no hotter than 104°F, only if there is no risk of refreezing. Do not break blisters. Seek medical attention.
 
 **Lacerations** (cuts through the skin)
-- *First aid:* Apply direct pressure with a clean cloth to control bleeding. Elevate the injured area if possible. Once bleeding is controlled, clean the wound and cover with a sterile dressing. Deep or gaping lacerations may require stitches — seek medical care.
+- *First aid:* Apply steady, direct pressure with a clean cloth to control bleeding. If blood is spurting, pouring out, or will not stop, call 911 and keep pressing. For life-threatening bleeding from an arm or leg, use a tourniquet if you have one. Once minor bleeding is controlled, clean the wound and cover with a sterile dressing. Deep or gaping lacerations may require stitches — seek medical care.
 
 **Abrasions** ("road rash" — skin scraped away)
 - *First aid:* Rinse thoroughly with clean water to remove debris. Apply antibiotic ointment and cover with a non-stick dressing. Keep clean and dry until healed.
 
 **Fractures** (broken bones)
 - *Signs:* Pain, swelling, deformity, tenderness, and an inability or unwillingness to use the injured limb.
-- *First aid:* Immobilize the injury in the position found using a splint. Do not try to straighten the limb. Apply ice wrapped in cloth to reduce swelling. Seek medical attention for all suspected fractures.
+- *First aid:* Immobilize the injury in the position found using a splint. Do not try to straighten the limb. Apply ice wrapped in cloth to reduce swelling. Seek medical attention for all suspected fractures. Call 911 if bone shows through the skin, the person can't be moved safely, or the head, neck, or back may be hurt.
 
 **Sprains and Strains**
 - *Sprain:* Ligament injury at a joint (most common at the ankle).
@@ -99,7 +99,7 @@ Your counselor needs to see that you can describe the signs, symptoms, and corre
 - *First aid:* Use the RICE method — Rest, Ice (wrapped in cloth, 20 minutes on, 20 minutes off), Compression (elastic bandage), Elevation. Seek medical care if the Scout cannot bear weight or if pain and swelling are severe.
 
 {{< drg/tip >}}
-Ankle sprains are the most common skating injury across all disciplines. If a skater twists their ankle, stop immediately. Continuing to skate on a sprained ankle can turn a mild injury into a severe one.
+If a skater twists their ankle, stop immediately. Continuing to skate on a sprained ankle can turn a mild injury into a severe one.
 {{< /drg/tip >}}
 
 **Concussions** (mild traumatic brain injury)
@@ -107,7 +107,7 @@ Ankle sprains are the most common skating injury across all disciplines. If a sk
 - *First aid:* Remove the skater from activity immediately. Do not leave them alone. Seek medical evaluation — a concussion requires a doctor's clearance before returning to skating. When in doubt, sit it out.
 
 {{< drg/safety-first >}}
-Any skater who loses consciousness, even briefly, or displays confusion, unequal pupils, repeated vomiting, or worsening headache after a head impact needs emergency medical evaluation immediately. These may be signs of a serious brain injury.
+Any skater who loses consciousness, even briefly, or displays confusion, unequal pupils, repeated vomiting, or worsening headache after a head impact needs emergency medical care. Call 911. These may be signs of a serious brain injury.
 {{< /drg/safety-first >}}
 
 **Blisters** (fluid-filled bubbles from friction)
@@ -120,11 +120,11 @@ Any skater who loses consciousness, even briefly, or displays confusion, unequal
 |-----------|-------|-----------|
 | **Heat cramps** | Muscle cramps during activity in heat | Rest, cool environment, drink water or sports drink |
 | **Heat exhaustion** | Heavy sweating, weakness, cool/pale/moist skin, fast/weak pulse, nausea | Move to cool area, loosen clothing, apply cool cloths, drink water; seek medical help if no improvement |
-| **Heat stroke** | Hot/red/dry or moist skin, fast/strong pulse, possible unconsciousness | Call 911. This is a life-threatening emergency. Cool the person rapidly (ice bath, cool water immersion). Do not give fluids to an unconscious person. |
+| **Heat stroke** | Hot/red/dry or moist skin, fast/strong pulse, possible unconsciousness | Call 911. This is a life-threatening emergency. Cool the person rapidly (ice bath, cold water immersion). Give nothing to drink. |
 
 **Shock** (inadequate blood flow to the body's organs)
 - *Signs:* Pale, cool, clammy skin; rapid/weak pulse; rapid breathing; weakness, dizziness, confusion; nausea.
-- *First aid:* Have the person lie down with legs elevated (unless a head, neck, spine, or leg injury is suspected). Keep them warm and calm. Do not give food or water. Treat the underlying cause (control bleeding). Call 911 — shock is a life-threatening emergency.
+- *First aid:* Call 911 — shock is a life-threatening emergency. Have the person lie flat. Raise their feet about 6 to 12 inches only if they have no injury. Keep them warm and calm, and control any bleeding. Do not give food or water. The merit badge pamphlet says to give water to a person who is awake, but the Red Cross now says not to, because they could vomit and choke.
 
 ## Official Resources
 

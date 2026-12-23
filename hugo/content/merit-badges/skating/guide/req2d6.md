@@ -17,7 +17,7 @@ Before you build a board in Requirement 2d7, you need to know every part and wha
 ### The Complete Skateboard
 
 **Deck**
-The wooden platform you stand on. Most street decks are 7–8.5 inches wide and made from 7–9 plies of Canadian maple glued together with alternating grain direction for strength and flex. The nose is the front (usually narrower or more pointed); the tail is the rear (usually wider or more square). The concave is the slight cup across the width — it lets your feet feel the edges and helps with board control. Decks are typically coated with grip tape on top.
+The wooden platform you stand on. Most street decks are 7–8.5 inches wide and made from 7–9 plies of Canadian maple glued together with alternating grain direction for strength and flex. The nose is the front end and the tail is the back end. On many boards they look almost the same, but the nose is often slightly longer. The concave is the slight cup across the width — it lets your feet feel the edges and helps with board control. Decks are typically coated with grip tape on top.
 
 **Grip Tape**
 A sandpaper-like adhesive layer applied to the top of the deck. Grip tape provides traction for your shoes, helping you keep your feet on the board during tricks.
@@ -34,7 +34,7 @@ Two metal axle assemblies mounted on the underside of the deck (one under the no
 Four polyurethane wheels (one on each end of each truck axle). Measured in diameter (50–60mm for street; 55–65mm for park/vert) and hardness (durometer rating — 78A–101A; softer = more grip and smoother ride; harder = faster and better for tricks on smooth surfaces).
 
 **Bearings**
-Two per wheel, eight total. Ball bearings inside the wheel hub allow wheels to spin. Rated ABEC-1 through ABEC-9 (higher = more precision) or by the industry's own "Bones Reds" style standard.
+Two per wheel, eight total. Ball bearings inside the wheel hub allow wheels to spin. Rated ABEC-1 through ABEC-9 (higher = more precision). Many skateboard bearing makers don't use ABEC ratings at all.
 
 **Hardware**
 Eight bolts and eight nuts (four per truck) that mount the trucks to the deck. Standard hardware is 7/8" for most setups; longer hardware (1"–1.25") accommodates risers.

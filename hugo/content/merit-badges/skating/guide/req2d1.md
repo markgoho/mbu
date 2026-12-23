@@ -28,7 +28,7 @@ The 1970s also brought the empty pool era. A severe drought in California left t
 
 ### Street Skating and the Modern Era (1980s–1990s)
 
-The early 1980s introduced the concave deck — a slight cupping of the board's width — which allowed skaters to grip the board with their feet and perform aerial tricks. Rodney Mullen invented the flatground ollie in 1982, a gravity-defying move in which the board leaves the ground with the skater's feet on it without grabbing. The ollie became the foundation for virtually every modern skateboard trick.
+The early 1980s introduced the concave deck — a slight cupping of the board's width — which allowed skaters to grip the board with their feet and perform aerial tricks. Alan "Ollie" Gelfand had invented the ollie in bowls in the late 1970s. In 1982 Rodney Mullen showed how to do it on flat ground, a move in which the board leaves the ground with the skater's feet on it without grabbing. The ollie became the foundation for virtually every modern skateboard trick.
 
 Street skating exploded in the late 1980s as skaters moved from vert ramps onto urban environments — stairs, rails, ledges, and gaps. The 1990s saw the rise of technical street skating, with complex flip tricks, grinds, and slides becoming the dominant style.
 

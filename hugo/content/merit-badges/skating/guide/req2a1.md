@@ -22,7 +22,7 @@ Before you step onto the ice, you need to understand the rules that keep every s
 
 **No horseplay.** Racing other skaters, playing tag, or pushing and shoving creates sudden speed changes and unpredictable directions — the most common recipe for a collision.
 
-**Fall and get up quickly.** If you fall, get off the ice surface as fast as you can. Lying still leaves you at risk of being skated over, and other skaters cannot always see you in time to stop.
+**Fall and get up quickly.** If you feel yourself falling, bend your knees and get low, and don't grab another skater. Keep your fingers off the ice as much as you can, because cut fingers are a common injury. Then get up as fast as you can. Lying still leaves you at risk of being skated over, and other skaters cannot always see you in time to stop.
 
 **No hockey sticks, pucks, or equipment during public sessions.** These items create projectile hazards and are only permitted during designated hockey sessions.
 
@@ -38,7 +38,7 @@ Before you step onto the ice, you need to understand the rules that keep every s
 
 **No skating across the center ice during public sessions.** Many rinks reserve center ice for figure skaters practicing jumps and spins. Check your rink's rules.
 
-**Keep the ice surface clear when resting.** Sit in the penalty box or on a bench near the boards, not in the skating area.
+**Keep the ice surface clear when resting.** Rest on a bench off the ice, not in the skating area.
 
 **Respect the Zamboni schedule.** Flooding (resurfacing) happens between sessions. Clear the ice promptly when instructed and do not step onto the fresh ice until the rink supervisor allows it.
 
@@ -48,7 +48,10 @@ When your counselor asks you to explain these guidelines, organize your answer a
 
 ## Official Resources
 
-*No official resources are listed in the requirements for this subrequirement. The guidelines above reflect standard rink policies across Scouting America's skating guidance.*
+{{< drg/external-link
+    title="Safe Skating Rules (website)"
+    url="https://cdn3.sportngin.com/attachments/document/39da-1736379/Getting_Started.pdf"
+    description="The official resource for this requirement, with safe skating rules for beginners." >}}
 
 {{< drg/next-page
     text="You can explain the safety and courtesy guidelines for ice skating."

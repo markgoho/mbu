@@ -18,8 +18,8 @@ Forward crossovers are how skaters maintain and build speed while turning. Inste
 
 When turning to the **right**, your body leans into the right curve:
 
-1. **Left foot crosses over the right.** Pick the left foot up and set it down across and in front of the right foot, pushing through the outside edge of the left blade.
-2. **Right foot steps under.** The right foot simultaneously steps out to the right to become the new outside foot.
+1. **Left foot crosses over the right.** Pick the left foot up and set it down across and in front of the right foot, landing on the inside edge of the left blade.
+2. **Right foot pushes under.** Your right foot, on its outside edge, pushes behind and under you. Then lift it and bring it around beside your left foot, back on the inside of the circle.
 3. **Alternate.** Keep crossing left over right in a smooth, rhythmic rhythm as you travel around the circle.
 
 The crossing motion provides continuous forward push — each cross-step generates power that keeps your speed up through the curve.
@@ -38,12 +38,12 @@ Your counselor will assess whether your crossovers show reasonable rhythm and ed
 ### Building the Skill
 
 If crossovers are new to you:
-1. First practice the lean and glide through a circle without crossing — just step wide on the outside foot.
-2. Then add the cross: step the inside foot over the outside foot in a slow, deliberate motion.
+1. First practice the lean and glide through a circle without crossing — push off with the outside foot and glide on the inside foot.
+2. Then add the cross: step the outside foot across in front of the inside foot in a slow, deliberate motion.
 3. Gradually speed up the rhythm until the two steps blend into a smooth crossing pattern.
 
 {{< drg/tip >}}
-Think of crossovers as "over and under" — the inside foot goes OVER, the outside foot goes UNDER. This simple memory cue helps keep the footwork straight when learning.
+Think of crossovers as "over and under" — the outside foot goes OVER, the inside foot goes UNDER. This simple memory cue helps keep the footwork straight when learning.
 {{< /drg/tip >}}
 
 ## Official Resources

@@ -38,7 +38,7 @@ Roller rinks have clear safety rules that protect everyone on the floor. Your co
 
 **Respect the center floor.** Many rinks reserve the center area for advanced skating, couples skating, or special sessions. Check the rink's rules for center use.
 
-**Leave the floor during Zamboni or waxing breaks.** Clear the floor when staff signal for it and wait for the official signal before returning.
+**Leave the floor when it is being cleaned.** Clear the floor when staff signal for it and wait for the official signal before returning.
 
 ## Official Resources
 

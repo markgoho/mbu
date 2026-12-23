@@ -12,27 +12,27 @@ next_title: "Dribble or Hockey Ball"
 
 {{< drg/requirement number="2b12" />}}
 
-A stepover is a footwork pattern in which you step one foot completely over the other while skating, crossing your legs. It is a building block for dance skating moves and demonstrates balance and coordination on wheels.
+In a stepover, you roll up to a low bar and step over it, one skate at a time. The *Skating* pamphlet shows two people holding a bar low across the skater's path while the skater slowly steps over it. It is not the same as a crossover.
 
 ### How to Perform a Stepover
 
-1. Skate forward at a comfortable speed.
-2. While gliding, pick up one foot and step it across and in front of the other foot, setting it down on the far side. Your legs will briefly cross.
-3. Then bring the back foot through and forward to return to a normal stride position.
-4. The sequence: skate normally → step one foot across → uncross and continue.
-
-You can perform the stepover as a single action or repeat it several times in sequence as you travel down the floor.
+1. Have two helpers hold a light bar or pole loosely, just above the floor. They should let go if you touch it.
+2. Skate forward slowly and glide on two feet as you get close.
+3. Shift your weight onto one skate and bend that knee.
+4. Lift the other skate high enough for all its wheels to clear the bar, and set it down on the far side.
+5. Shift your weight onto that front skate, then lift the back skate over the bar.
+6. Glide away on two feet.
 
 ### Key Points
 
-**Lift high enough.** The stepping foot needs enough clearance to pass over the standing foot without catching the wheels. Lift from the knee, not just the ankle.
+**Lift high enough.** Lift from the knee, not just the ankle, so the wheels and the toe stop clear the bar.
 
-**Stay balanced on the standing foot.** While stepping, you are briefly on a single skate. This requires the one-foot balance you practiced in Req 2b5. If your one-foot glide is solid, the stepover will follow.
+**Stay balanced on the standing foot.** For a moment you are on one skate. Use the one-foot balance you practiced in Req 2b5.
 
-**Do it smoothly.** A stepover is most impressive (and easiest to evaluate) when it is done with fluid, continuous movement — not as a hesitant foot-shuffle.
+**Go slowly.** The pamphlet's skater steps over slowly. Speed makes it harder to place your foot.
 
 {{< drg/tip >}}
-Practice the stepover motion standing still, holding a wall if needed, before adding it to a moving skate. Walking your feet through the cross-and-uncross pattern on a stationary surface builds the muscle memory first.
+Start with a chalk line or a strip of tape on the floor. When you can step over it smoothly, try a bar held low.
 {{< /drg/tip >}}
 
 ## Official Resources

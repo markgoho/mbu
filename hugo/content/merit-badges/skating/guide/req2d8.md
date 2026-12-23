@@ -28,7 +28,7 @@ A well-maintained skateboard is safer and more responsive. Your counselor wants 
 - Tighter kingpin = stiffer trucks = more stable at speed but less turning response
 - Looser kingpin = more responsive turning but more wobble at high speed
 
-Adjust with a skate tool (3/8" socket on the kingpin nut). Changes of a quarter-turn at a time let you feel the difference before adjusting further. Beginners typically benefit from slightly tighter trucks; advanced skaters often prefer looser for trick responsiveness.
+Adjust with a skate tool. The kingpin nut usually takes the biggest socket, 9/16". Changes of a quarter-turn at a time let you feel the difference before adjusting further. Beginners typically benefit from slightly tighter trucks; advanced skaters often prefer looser for trick responsiveness.
 
 **Wheel nuts.** If a wheel is wobbling more than normal or not spinning freely, check the axle nut tightness. Tighten if loose; loosen slightly if the bearing is being compressed.
 

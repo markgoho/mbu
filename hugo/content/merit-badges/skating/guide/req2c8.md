@@ -17,8 +17,8 @@ The forward crossover on in-line skates uses the same mechanics as in ice and ro
 ### How to Perform a Forward Crossover (Turning Left)
 
 1. Begin skating in a gentle left-curving arc. Lean your whole body into the curve.
-2. **Cross the right foot over the left.** Pick up your right skate and step it to the left side of (and slightly in front of) your left skate. Push through the outside wheels of the right skate.
-3. **Step the left foot out and under.** As the right foot lands, step the left foot out to the left to create the outside edge of the new arc.
+2. **Cross the right foot over the left.** Pick up your right skate and step it to the left side of (and slightly in front of) your left skate. Set it down on its inside edge.
+3. **Push the left foot under.** As the right foot lands, push your left skate, on its outside edge, behind and under you. Then lift it and bring it back to the left, on the inside of the curve.
 4. **Repeat.** Right over, left out, right over, left out — keep the rhythm going around the curve.
 
 For a right-hand turn, reverse: left crosses over, right steps out.

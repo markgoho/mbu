@@ -19,7 +19,7 @@ This final Option B requirement combines skating skill with ball-handling coordi
 1. Start at one end of a 40-foot distance (marked by a cone or natural boundary).
 2. Begin skating forward at a controlled speed — not maximum speed, but real momentum.
 3. Bounce-dribble the basketball continuously with one hand while skating.
-4. Reach the 40-foot mark and return to the start without stopping the skate or the dribble.
+4. Reach the 40-foot mark, turn around, and dribble back to the start.
 
 **Tips:**
 - Skate with a slightly lower stance to keep your center of gravity down — reaching for a dribble from upright causes wobble.

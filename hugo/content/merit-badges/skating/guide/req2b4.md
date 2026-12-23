@@ -14,7 +14,7 @@ next_title: "One-Foot Glide"
 
 This is your first performance requirement for Option B. You need to demonstrate:
 1. Smooth, linked forward strokes for at least 100 feet going around the rink in both the normal direction and the reverse direction.
-2. At least one proper stopping technique.
+2. Proper techniques for stopping. The requirement says "techniques," so be ready to show more than one.
 
 ### Forward Stroking Technique
 
@@ -28,7 +28,7 @@ This is your first performance requirement for Option B. You need to demonstrate
 
 ### Stopping Techniques
 
-**Toe stop drag.** Lift the toe of one foot slightly and drag the toe stop (rubber bumper at the front) along the floor. Gradually increase the drag pressure until you stop. This is the most common beginner stop.
+**Toe stop drag.** Put your weight on your front skate. Trail the other foot behind you, lift its heel, and drag the toe stop (rubber bumper at the front) along the floor. Gradually increase the drag pressure until you stop. This is the most common beginner stop.
 
 **T-stop.** Bring the stopping foot behind the gliding foot, perpendicular to it, in a T shape. Press down on the wheels of the trailing foot to create friction. Requires more balance than the toe stop drag.
 

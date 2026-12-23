@@ -18,9 +18,9 @@ Flat ground tricks are performed on level pavement without ramps, rails, or obst
 
 Any trick performed on flat pavement counts. Common examples:
 
-**Manual (one-foot wheelie):** Balance on the back two wheels while rolling — nose lifted, tail not touching the ground. Hold for distance. A nose manual does the reverse (nose wheels only).
+**Manual (a wheelie on a skateboard):** Balance on the back two wheels while rolling — nose lifted, tail not touching the ground. Hold for distance. A nose manual does the reverse (nose wheels only).
 
-**180 ollie:** An ollie in which you rotate your body and board 180° during the airborne phase. You land riding in the opposite direction (fakie). Both frontside 180 (rotating toward your toes) and backside 180 (rotating toward your heels) count.
+**180 ollie:** An ollie in which you rotate your body and board 180° during the airborne phase. You land riding in the opposite direction (fakie). In a frontside 180, you turn so your chest faces forward halfway around. In a backside 180, your back faces forward halfway around. Both count.
 
 **Casper (advanced):** A trick where the board flips to grip-tape-down and balances on your foot briefly before being flipped back. More advanced — include if it is in your repertoire.
 
