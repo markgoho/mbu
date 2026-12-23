@@ -30,13 +30,13 @@ You need to demonstrate two methods, so it helps to understand the strengths of 
 
 ### Boiling
 
-Boiling is one of the most dependable field methods. Bring water to a rolling boil, then follow current backcountry guidance for how long to keep it there, especially if you are at high elevation. Boiling kills disease-causing organisms through heat.
+Boiling is one of the most dependable field methods. Bring clear water to a rolling boil and keep it there for 1 minute, or for 3 minutes above 6,500 feet. The heat kills bacteria, viruses, and parasites.
 
 **Best for:** uncertain water sources, cold-weather trips, and situations where you can use a stove or fire safely.
 
 ### Filtration or purification treatment
 
-Portable filters remove many harmful organisms, while chemical treatments or purifier systems work by killing or inactivating them. Some tools do one job better than the other, so Scouts should know what their device is designed to handle.
+Portable filters remove bacteria and parasites, but most don't remove viruses, while chemical treatments or purifier systems work by killing or inactivating them. Some tools do one job better than the other, so Scouts should know what their device is designed to handle.
 
 **Best for:** lighter packs, faster processing, and situations where fuel is limited.
 
@@ -51,8 +51,6 @@ Portable filters remove many harmful organisms, while chemical treatments or pur
 {{< drg/safety-first >}}
 Never assume that clear, cold, or fast-moving water is automatically safe. Also, do not treat water in a container that previously held fuel or chemicals. A good purification method cannot fix chemical contamination from the wrong bottle.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/camp-water-treatment-methods.avif" alt="Scout comparing boiling water on a stove and pumping through a backpacking filter with labeled pros and limits" >}}
 
 ## Washing dishes and utensils safely
 

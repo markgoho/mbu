@@ -51,8 +51,6 @@ Tools tell you a lot about a career. A pharmacist may rely on dispensing systems
 
 Look for both physical tools and digital tools. In health care, computers, imaging systems, electronic records, and decision-support software are often just as important as stethoscopes or syringes.
 
-{{< drg/image src="images/health-care-workplace-observation-grid.avif" alt="Six-panel observation grid showing a clinic exam room, pharmacy counter, ambulance equipment area, lab bench, electronic health record screen viewed over a shoulder, and front desk check-in station, helping Scouts notice the tools and work zones during a workplace visit" >}}
-
 {{< drg/checklist title="What to Observe During Your Visit" subtitle="Watch for these details while you are there" >}}
 
 - **Work setting:** hospital, clinic, ambulance, lab, pharmacy, school, or private office

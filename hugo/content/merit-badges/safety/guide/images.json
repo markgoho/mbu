@@ -14,15 +14,15 @@
       "v": "5bdb5e37"
     },
     {
-      "id": "public-safety-scan",
-      "file": "_index.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Annotated photo of a teenager in a clean Scout uniform entering a public building lobby before an event and quietly scanning the space. Use only a few short callouts to mark exit signs, stairwell location, security desk, and the main crowd flow path. Realistic indoor lighting, clear wayfinding features, no logos or branded text.",
-      "value": "Shows what an effective public-place safety scan looks like by pointing out exits, stairs, and crowd flow in one real scene — situational awareness text alone cannot teach as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "111962b1"
+      "id": "home-escape-routes",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A floor plan with a first way out of every room through the front door and a second way out through a window, all ending at one tree",
+      "value": "Shows a finished plan with two exits from every room",
+      "width": 1580,
+      "height": 890,
+      "v": "f1f381cb"
     },
     {
       "id": "social-media-oversharing-risks",

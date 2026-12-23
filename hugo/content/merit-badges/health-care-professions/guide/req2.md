@@ -49,7 +49,7 @@ A hospital room at 2 a.m., an ambulance at a car crash, a pharmacy counter, and 
 
 **EMTs and paramedics** care for patients before they reach a hospital. They assess the scene, protect the airway, control bleeding, support breathing, monitor vital signs, and transport patients safely. Paramedics usually have broader training and can perform more advanced procedures than EMTs.
 
-{{< drg/image src="images/group-2-care-settings.avif" alt="Three-panel comparison showing a registered nurse checking a hospital patient, a pharmacist counseling at a pharmacy counter, and a paramedic treating a patient beside an ambulance, highlighting how Group 2 roles work in very different care settings" >}}
+{{< drg/image src="images/nurse-pharmacist-paramedic-at-work.avif" alt="Three workplaces side by side: a nurse checks a patient in a hospital bed, a pharmacist talks with a customer at a counter, and paramedics care for a patient on a stretcher beside an ambulance" >}}
 
 {{< drg/safety-first >}}
 Emergency scenes can be chaotic and dangerous. EMTs and paramedics must protect themselves first, watch for traffic, fire, unstable structures, or hazardous materials, and work inside clear protocols. Safety is part of patient care, not separate from it.

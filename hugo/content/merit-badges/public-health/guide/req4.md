@@ -61,8 +61,6 @@ Vector control prevents disease, lowers medical costs, protects outdoor recreati
 Do not handle wild rodents, nests, or dead animals with bare hands. If you find a serious infestation or a pest-control issue involving chemicals, get an adult involved and follow local guidance. The goal is safer conditions, not risky heroics.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/vector-control-home-camp-community.avif" alt="Three-panel diagram showing mosquito control at home, tick prevention on trail, and community rodent-control sanitation work" >}}
-
 {{< drg/external-link title="CDC — Tick Bite Prevention" url="https://www.cdc.gov/ticks/prevention/index.html" description="Useful guidance for one of the clearest examples of how individuals can lower vector-related disease risk." >}}
 
 After learning how communities control risk, you are ready to compare two real-world public health systems and choose which one to investigate.

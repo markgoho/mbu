@@ -165,6 +165,8 @@ Bring examples to your counselor discussion. Saying "we found a loose rug at the
 
 A good fire-escape plan gives every sleeping area **two ways out** if possible. That might mean a bedroom door and a window, or a hallway route and another nearby exit. Draw the layout clearly so someone can understand it fast.
 
+{{< drg/image src="images/home-escape-routes.avif" alt="A one-floor plan with two bedrooms, a bath, a kitchen and a living room. Solid lines go from every room through the hall and out the front door. Dashed lines go out a window in every room and around the house. All of them end at a tree marked Meet here, well away from the house" caption="Two ways out of every room, and one meeting place." >}}
+
 ### Choose one outdoor meeting place
 
 Families waste precious time when people scatter outside and then start looking for each other. Pick one meeting place everyone knows, such as:

@@ -19,7 +19,7 @@ Look for events or facilities where volunteers are welcomed and where your role 
 
 The best opportunity is not necessarily the most dramatic one. A simple job done well — greeting families, helping people find the right table, restocking supplies, setting up chairs, or guiding visitors — can still teach you a lot about how health care events operate.
 
-{{< drg/image src="images/community-health-event-flow.avif" alt="Bird's-eye diagram of a community health fair with labeled stations for check-in, waiting area, screening tables, privacy area, volunteer help desk, and exit, showing how visitor flow and teamwork keep the event organized" >}}
+{{< drg/image src="images/health-fair-visitor-flow.avif" alt="A health fair from above. Arrows lead from the entrance to check-in, a waiting area with chairs, screening tables, a curtained privacy area and the exit. A help desk stands to one side" caption="Volunteers often greet people, work the help desk or guide visitors from one station to the next." >}}
 
 {{< drg/checklist title="Before You Volunteer" subtitle="Handle the basics first" >}}
 
