@@ -13,11 +13,11 @@ Every Scout troop meeting, campout, and jamboree you have ever attended is part 
 
 ### Then — A Campfire on Brownsea Island
 
-In 1907, a retired British Army officer named Robert Baden-Powell invited 20 boys from different backgrounds to camp on Brownsea Island in Poole Harbour, England. He taught them tracking, observation, first aid, and teamwork — organized into small groups he called "patrols." That experimental camp became the spark for the worldwide Scouting movement. Within just a few years, Scouting had crossed the Atlantic and taken root in the United States, growing from a handful of troops into one of the largest youth organizations in American history.
+In 1907, a British Army officer named Robert Baden-Powell invited 20 boys from different backgrounds to camp on Brownsea Island in Poole Harbour, England. He taught them tracking, observation, first aid, and teamwork — organized into small groups he called "patrols." That experimental camp became the spark for the worldwide Scouting movement. Within just a few years, Scouting had crossed the Atlantic and taken root in the United States, growing from a handful of troops into one of the largest youth organizations in American history.
 
 ### Now — A Living Tradition
 
-Today, Scouting America serves millions of young people through Cub Scouting, Scouts BSA, Venturing, Sea Scouts, and Exploring. The core ideas Baden-Powell tested on Brownsea Island — the patrol method, learning by doing, service to others, and the outdoor program — remain at the heart of every Scouting experience. When you tie a bowline, cook over a campfire, or lead a service project, you are practicing skills that connect you to Scouts across generations and around the world.
+Today, Scouting America (called the Boy Scouts of America, or BSA, until February 2025) serves about a million young people through Cub Scouting, Scouts BSA, Venturing, Sea Scouts, and Exploring. The core ideas Baden-Powell tested on Brownsea Island — the patrol method, learning by doing, service to others, and the outdoor program — remain at the heart of every Scouting experience. When you tie a bowline, cook over a campfire, or lead a service project, you are practicing skills that connect you to Scouts across generations and around the world.
 
 ---
 
