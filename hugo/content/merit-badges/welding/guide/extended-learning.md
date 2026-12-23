@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/welding/guide/req7/"
-prev_title: "Req 7 — Careers and the American Welding Society"
+prev_title: "Careers and the American Welding Society"
 next: "/merit-badges/welding/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

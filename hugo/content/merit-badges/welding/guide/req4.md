@@ -24,7 +24,7 @@ Mechanical cutting removes or separates metal by force, abrasion, or machine act
 - Abrasive cutoff wheels
 - Snips
 - Nibblers
-- Drill-and-cut combinations or machining tools in a fabrication setting
+- Grinding, chipping, and milling
 
 Mechanical methods are often chosen when the shop wants cleaner dimensions, less heat distortion, or a process that works well on thin stock and repeated cuts.
 
@@ -32,7 +32,7 @@ Mechanical methods are often chosen when the shop wants cleaner dimensions, less
 
 Thermal cutting uses heat to separate metal. The welding pamphlet specifically identifies oxy-fuel cutting and plasma arc cutting as two widely used thermal methods. Other thermal methods exist in industry, but these are the ones most connected to the badge.
 
-In the pamphlet's explanation of oxy-fuel cutting, a torch heats metal to kindling temperature and then a stream of oxygen oxidizes the metal. The burned metal is removed from the kerf, which is the narrow cut zone.
+In the pamphlet's explanation of oxy-fuel cutting, a torch heats metal to kindling temperature and then a stream of oxygen oxidizes the metal. The burned metal is removed from the kerf, which is the narrow cut zone. This works on iron and steel, but not on metals such as aluminum. Plasma cutting works on any metal that carries electricity.
 
 ### One process to know well: oxy-fuel cutting
 

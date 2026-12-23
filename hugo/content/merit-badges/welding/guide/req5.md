@@ -85,12 +85,15 @@ Pick the process your counselor wants you to use for the hands-on welds in Req 6
 - **Stick** uses cables, holder, work clamp, and the correct electrode selection.
 - **MIG** adds wire feed, shielding gas, regulator/flowmeter, and polarity settings.
 - **TIG** adds tungsten setup, shielding gas, and often a foot pedal or fingertip control.
+- **Oxy-fuel** uses two cylinders, two regulators, two hoses, flashback arrestors, and a torch with the right tip. It has no work clamp or cables.
 
 ### What to include in your setup discussion
 
 #### Gas regulators
 
 If your chosen process uses shielding gas, the regulator and flow control must be attached correctly and handled with care. Gas cylinders should be upright and secured. You should know which gas the process uses and why.
+
+Keep the regulator free of oil and grease. Stand so the cylinder valve is between you and the regulator, and open the valve slowly. For oxy-fuel, never set the acetylene above 15 psi.
 
 #### Work clamps and cables
 
