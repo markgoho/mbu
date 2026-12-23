@@ -78,7 +78,7 @@ Thumbnail sketches are small, rough drawings that map out the key moments of you
 - Sketch the key poses: Draw the starting position, the major actions, and the ending position.
 - Number your thumbnails: Put them in order so you have a clear sequence.
 - Add notes: Write timing ideas ("hold this pose for 5 frames") or action notes ("arms swing up here").
-- Show your plan to your counselor: Get approval before you start creating.
+- Show your plan to your counselor if you can: The requirement asks for approval of your two techniques, not of each plan. Still, early advice can save you work.
 {{< /drg/checklist >}}
 
 ### Layout Drawings
@@ -91,7 +91,7 @@ Keep your first animations simple. A 3-second animation of a ball bouncing is a 
 
 ## Step 2: Create Your Animation
 
-With your plan approved, it is time to bring your drawings to life. Here are some universal tips that apply to any technique:
+With your plan ready, it is time to bring your drawings to life. Here are some universal tips that apply to any technique:
 
 - **Work clean:** Keep your camera steady (use a tripod or prop), maintain consistent lighting, and make small, deliberate movements between frames.
 - **Be consistent:** Each frame should change only slightly from the one before it. Big jumps between frames create jerky, confusing movement.
