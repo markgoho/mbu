@@ -98,7 +98,7 @@ function belayCycle(): Diagram {
       [135, 520],
       "M275 470 L135 520 Q105 600 100 740",
       arrow("M125 200 L160 300") +
-        arrow("M225 555 L150 585") +
+        arrow("M300 540 L215 568") +
         label(150, 385, "Guide", 44, "end") +
         label(150, 435, "hand", 44, "end") +
         pointer(95, 345, 205, 332) +
