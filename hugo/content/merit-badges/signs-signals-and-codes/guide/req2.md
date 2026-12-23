@@ -28,19 +28,17 @@ Rescue aircraft scan large areas quickly, so your signal must be visible from th
 
 ### Ground-to-Air Symbols
 
-International ground-to-air signals use body positions and patterns you can form on the ground with rocks, logs, or trampled vegetation. The standard signals include:
+Lay these symbols out on open ground with bright cloth, rocks, logs, or trampled snow or grass. The badge pamphlet shows five standard signals:
 
 | Symbol | Meaning |
 |--------|---------|
 | **V** | Require assistance |
 | **X** | Require medical assistance |
-| **→** | Traveling in this direction |
-| **F** | Need food and water |
-| **LL** | All is well |
+| **→** | Going in this direction |
 | **N** | No / Negative |
 | **Y** | Yes / Affirmative |
 
-{{< drg/image src="images/ground-to-air-signals-reference.avif" alt="Instructional diagram showing seven large ground-to-air rescue symbols at realistic scale: V, X, arrow, F, LL, N, and Y" >}}
+{{< drg/image src="images/ground-to-air-signals.avif" alt="Five symbols laid out on the ground in orange cloth. V: need help. X: need medical help. N: no. Y: yes. An arrow: going this way" caption="Make each symbol 10 feet long or more, in a color that stands out from the ground." >}}
 
 Make these symbols large—at least 10 feet across—and use high-contrast materials against the ground. Dark rocks on snow, or bright cloth on dark soil, work well.
 
@@ -49,19 +47,19 @@ Make these symbols large—at least 10 feet across—and use high-contrast mater
 A signal mirror is one of the most effective long-range daylight signals. Even on a partly cloudy day, a mirror flash can be seen up to 10 miles away by aircraft. Use a dedicated signal mirror with a sighting hole if possible, or improvise with any reflective surface.
 
 **How to use a signal mirror:**
-1. Hold the mirror near your eye.
-2. Extend your other arm and create a "V" with two fingers aimed at the aircraft.
-3. Tilt the mirror until the reflected sun lands in the "V."
-4. Flash slowly three times—the universal distress signal.
+1. Hold the mirror near your face.
+2. Stretch out your other hand and tilt the mirror until the reflected light fills your palm.
+3. Make a "V" with the lighted fingers. Sight across the top of the mirror and through the "V" to the aircraft.
+4. Drop your empty hand out of the way so that the flash reaches the aircraft. Repeat often to keep your aim.
 
-{{< drg/image src="images/signal-mirror-aiming-technique.avif" alt="Close instructional view of a hiker aiming a signal mirror with the mirror near one eye and two fingers forming a V toward an aircraft" >}}
+{{< drg/image src="images/signal-mirror-aim.avif" alt="A person holds a mirror by one eye and stretches out the other hand with two fingers in a V. Sunlight bounces off the mirror onto the fingers, and the line of sight runs over the mirror and between the fingers to an aircraft" caption="Light your fingers first, then look over the mirror and through the V. Drop the hand to let the flash through." >}}
 
 ### Fire and Smoke
 
-Three fires or three smoke columns in a triangle pattern is an internationally recognized distress signal. During daylight, black smoke (from burning rubber or plastic if available) stands out against a bright sky. At night, flames are visible from miles away.
+Three fires or three smoke columns in a triangle pattern is an internationally recognized distress signal. Space the fires about 50 yards apart. Smoke shows best in daylight and flames show best at night. Light a fire only where you can keep it contained.
 
 {{< drg/tip >}}
-Green leaves, grass, or rubber material creates dark smoke. Dry grass or cloth creates light smoke. Choose based on the sky color and terrain behind you.
+Wet green leaves, evergreen boughs, or moss on a hot fire make a dense column of smoke. Never burn rubber or plastic: the smoke is poisonous.
 {{< /drg/tip >}}
 
 ### Whistle
@@ -89,7 +87,7 @@ You don't need to be an artist—clear, labeled diagrams communicate better than
 
 {{< drg/checklist title="Before Your Counselor Meeting" >}}
 - [ ] Can explain why emergency signaling matters when electronics fail
-- [ ] Can describe and sketch the six main ground-to-air symbols
+- [ ] Can describe and sketch the five ground-to-air symbols
 - [ ] Know how to use a signal mirror
 - [ ] Know the three-fire distress signal
 - [ ] Know the whistle distress signal (three blasts)

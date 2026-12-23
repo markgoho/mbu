@@ -34,7 +34,7 @@ Each braille cell is a rectangle of six dot positions arranged like this:
 
 A letter is represented by which of these six positions have a raised dot. Because any combination of six dots can be raised or flat, the system can represent 64 possible characters—more than enough for the full alphabet, punctuation, and numbers.
 
-{{< drg/image src="images/braille-cell-reading-technique.avif" alt="Instructional diagram showing the six numbered dot positions of a braille cell and fingertips moving lightly across a line of braille" >}}
+{{< drg/image src="images/braille-cell-dots.avif" alt="A braille cell has two columns of three dots. The left column is dots 1, 2 and 3 from the top and the right column is dots 4, 5 and 6. The letter F has raised dots 1, 2 and 4" caption="Read down the left side, then down the right." >}}
 
 **The reading technique:** A braille reader lightly passes the pads of their fingertips (usually the index fingers of both hands) horizontally across the line of cells. The touch should be light and moving—pressing down hard actually reduces sensitivity. Experienced readers can read at over 100 words per minute this way.
 
@@ -74,7 +74,9 @@ You can complete 5a either by sight (reading a braille chart and visually identi
 | I | 2, 4 |
 | J | 2, 4, 5 |
 
-Letters K–T add dot 3 to the corresponding A–J pattern. Letters U–Z use the bottom row of the cell in various ways.
+Letters K–T add dot 3 to the corresponding A–J pattern. U, V, X, Y, and Z add dots 3 and 6 to the patterns for A–E. W is the exception (dots 2, 4, 5, 6): the French alphabet did not use a W when Louis Braille made the code.
+
+{{< drg/image src="images/braille-alphabet.avif" alt="The braille alphabet from A to Z. Large black dots are raised and small gray dots are flat" caption="Large dots are raised. Small dots only mark the empty places in the cell." >}}
 
 {{< drg/tip >}}
 You can find printable braille alphabet charts online, or download a free braille translation app to generate braille text for any message. Many libraries and Lighthouse for the Blind organizations provide braille materials on request.
