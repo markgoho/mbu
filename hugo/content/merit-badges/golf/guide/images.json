@@ -3,16 +3,6 @@
   "style_context": "Traditional golf and disc golf techniques, course safety, shared-course etiquette, and beginner skill instruction",
   "images": [
     {
-      "id": "lightning-safety-shelter-decision",
-      "file": "req1.md",
-      "style": "photo",
-      "description": "Photorealistic split-scene safety photograph on a real golf course as a thunderstorm approaches. Show the same fairway and same group of golfers in one continuous realistic scene with a clear educational contrast: the safe action is golfers moving quickly toward a substantial clubhouse and a fully enclosed vehicle in the parking area, while two unsafe shelter choices are visibly present and unmistakably wrong — one person lingering under an isolated tree and one person near an open golf cart. The unsafe choices should be visually de-emphasized and clearly read as bad decisions without relying on illustration style. Real camera look, realistic people, realistic grass, realistic clouds, realistic clubhouse and vehicle. No painted, drawn, cartoon, poster, infographic, or illustrated look. No branding or visible text in the scene.",
-      "value": "Shows safe versus unsafe lightning shelter choices on an exposed course — a visual decision that text alone cannot teach as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "be621d59"
-    },
-    {
       "id": "golf-course-terms-map",
       "file": "req2a1.md",
       "style": "diagram",

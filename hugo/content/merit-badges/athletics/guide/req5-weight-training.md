@@ -56,8 +56,6 @@ For this requirement, you perform 2 sets of 15 repetitions for each exercise. He
 The number on the bar does not matter as much as your form. A Scout who bench presses 65 pounds with perfect technique is training more effectively than one who heaves 100 pounds with terrible form. Master the movement first, then add weight.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/weight-training-bench.avif" alt="A Scout performing a bench press with a spotter standing behind the bench, both in a well-lit gym with proper form clearly visible" >}}
-
 ### Training Plan for Weight Training
 
 {{< drg/checklist title="Weight Training Schedule" subtitle="Three sessions per week" >}}

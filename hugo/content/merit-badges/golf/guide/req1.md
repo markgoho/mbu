@@ -37,8 +37,6 @@ If you hear thunder, do not wait to see lightning again. Leave open fairways, ri
 
 Lightning is the most serious weather threat on a golf course because players are often in wide-open spaces. If someone is struck, call 911 immediately. A lightning victim does **not** carry an electrical charge, so it is safe to touch them. Check breathing and responsiveness first. If the person is not breathing and you are trained, begin CPR and use an AED if one is available.
 
-{{< drg/image src="images/lightning-safety-shelter-decision.avif" alt="Comparison showing golfers moving to a substantial building or fully enclosed vehicle while unsafe lightning shelter choices like an isolated tree and open cart are crossed out" >}}
-
 ### Heat Reactions
 
 Heat exhaustion can build slowly during a long round. Warning signs include heavy sweating, weakness, dizziness, headache, nausea, and pale or clammy skin. Move the person to shade, loosen tight clothing, cool them with wet cloths, and give small sips of water if they are awake and not vomiting. Heat stroke is an emergency: the person may be confused, stop sweating, or have hot, dry skin. Call 911 right away.

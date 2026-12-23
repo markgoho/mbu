@@ -44,17 +44,17 @@ If you hear cracking sounds underfoot, do not jump — lie flat immediately to s
 
 ### How to Make an Ice Rescue
 
-When someone falls through the ice, the instinct to run toward them is wrong — the same weak ice that failed for them can fail for you. Use the **Reach-Throw-Go** method and always put your own safety first.
+When someone falls through the ice, the instinct to run toward them is wrong — the same weak ice that failed for them can fail for you. Many would-be rescuers have become victims themselves. Call 911, then reach or throw from shore.
 
-**Reach.** Stay on solid ice near shore. Lie flat to distribute your weight. Extend a rope, branch, belt, ladder, jumper cables, or any long object to the victim. Have them kick to the ice surface and pull them out horizontally.
+**Call.** Have someone call 911 right away, before you try anything else. Shout to the person to turn back toward the way they came, hold on to the edge of the ice, and kick.
 
-**Throw.** If you cannot reach them directly, throw a rope, ring buoy, or tied-together clothing items to the victim. Have them wrap it under their arms and pull.
+**Reach.** Stay on shore. Lie down and brace yourself so you can't be pulled in. Hold out a ladder, long branch, pole, or anything else that reaches. Have the person hold on and kick until their body is flat, then pull them onto the ice and all the way to shore.
 
-**Go (with caution).** As a last resort, form a human chain — rescuers lie flat and grip each other's ankles, extending the chain toward the victim. Never stand when approaching a victim on weak ice.
+**Throw.** If you cannot reach them, throw a rope or a ring buoy tied to a rope. Have them put the loop or the buoy around their body and hold on while you pull from shore.
+
+**Don't go.** If reaching and throwing don't work, stay on shore, keep talking to the person, and point the rescue crew to the exact spot. Going out on the ice is for trained rescuers with ice rescue gear. You may read about making a human chain on the ice. It puts more people on ice that has already broken.
 
 **After the rescue.** Treat for hypothermia immediately — get the victim to a warm, dry environment, remove wet clothing, and wrap in blankets. Call 911 or activate emergency services. Even someone who seems fine after a cold-water immersion should be evaluated medically.
-
-{{< drg/image src="images/ice-rescue-reach-throw-go.avif" alt="Top-down diagram showing Reach, Throw, and Go rescue zones on a frozen lake with a rescuer and victim positions labeled" >}}
 
 {{< drg/did-you-know >}}
 Cold water drains body heat 25 times faster than cold air at the same temperature. A person in 32°F water can lose consciousness within minutes and will experience severe hypothermia within 15–30 minutes.
@@ -70,6 +70,11 @@ Cold water drains body heat 25 times faster than cold air at the same temperatur
     title="Ice Safety (website)"
     url="https://dnr.wisconsin.gov/Education/OutdoorSkills/IceSafety"
     description="Wisconsin DNR's ice safety guide with thickness charts, hazard identification tips, and self-rescue techniques — a thorough reference for outdoor ice preparation discussions." >}}
+
+{{< drg/external-link
+    title="What If Someone Else Falls In? (website)"
+    url="https://www.dnr.state.mn.us/safety/ice/saving.html"
+    description="Minnesota DNR's steps for helping someone who fell through the ice: call 911, reach, throw, and why you shouldn't go out yourself." >}}
 
 {{< drg/video
     title="Test Ice Thickness (video)"
