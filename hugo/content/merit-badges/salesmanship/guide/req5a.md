@@ -43,6 +43,14 @@ Know these details before talking to anyone:
 - **Payment**: Cash, check, app, or another approved method?
   {{< /drg/checklist >}}
 
+### Sell safely
+
+- Get your parent's or guardian's permission, and follow your unit's and council's rules for the sale. Your unit leaders handle any council approval the fundraiser needs.
+- Sell with a buddy and an adult. Never go door-to-door alone.
+- Never go inside a customer's home, and stop before dark.
+- Do not carry large amounts of cash. Hand money to an adult often.
+- Do not give customers your address, phone number, or other personal details.
+
 ### Short conversations still need skill
 
 Fundraiser sales often happen quickly outside a store, after a meeting, or at a community event. You may have only a few seconds to connect. A strong fundraiser pitch is brief and clear:

@@ -35,7 +35,7 @@ For a Scout, qualifications might include:
 - school classes such as business, marketing, speech, economics, or computer applications
 - merit badges that show related strengths
 
-Related merit badges might include Communication, Entrepreneurship, American Business, Public Speaking if your program offers it, and of course Salesmanship.
+Related merit badges might include Communication, Entrepreneurship, American Business, Public Speaking, and of course Salesmanship.
 
 ### Keep the statement specific
 

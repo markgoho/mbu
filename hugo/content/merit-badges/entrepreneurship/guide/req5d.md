@@ -70,7 +70,7 @@ For example:
 *"Delivery Assistant — Responsible for delivering completed orders to customers within a 5-mile radius on Saturdays between 10 AM and 2 PM. Must have a bicycle or access to a car (with a parent driver). Must be reliable, punctual, and comfortable interacting with customers. Compensation: $5 per delivery."*
 
 {{< drg/did-you-know >}}
-Jeff Bezos wrote Amazon's first job listing in 1994. It said the company needed someone who could "help pioneer commerce on the internet." The first employee, Shel Kaphan, answered the ad and helped build the original Amazon website. Even the world's largest companies started with one person writing a role description — just like you are doing now.
+Jeff Bezos wrote Amazon's first job listing in 1994. It said the company needed someone who could "help pioneer commerce on the internet." The first employee, Shel Kaphan, helped build the original Amazon website. Even the world's largest companies started with one person writing a role description — just like you are doing now.
 {{< /drg/did-you-know >}}
 
 ### Working with Friends and Family
@@ -79,7 +79,7 @@ Many young entrepreneurs recruit friends or siblings as helpers. This can work w
 
 - **What exactly will each person do?** Write it down so there are no misunderstandings.
 - **How will decisions be made?** In a partnership, who has the final say? In a boss-helper arrangement, is that clear to both parties?
-- **How and when will they be paid?** Agree on compensation before any work begins.
+- **How and when will they be paid?** Agree on compensation before any work begins. If you hire someone, federal and state labor laws can apply, including rules on pay and the age of workers. Ask a parent or guardian to help you check.
 - **What happens if someone wants out?** Have a plan for transitions.
 
 {{< drg/be-prepared title="When a Friend Becomes an Employee" >}}

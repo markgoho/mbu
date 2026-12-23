@@ -28,7 +28,7 @@ Here are four proven brainstorming techniques:
 **Trend-watching.** Pay attention to what is popular right now. Sustainability is a growing trend — could you start a business that upcycles old materials? Remote work is widespread — could you offer a service that helps home offices?
 
 {{< drg/did-you-know >}}
-James Dyson went through 5,127 failed prototypes over 15 years before perfecting his bagless vacuum cleaner. Brainstorming is not about getting the perfect idea on the first try — it is about generating enough ideas that one of them sticks.
+James Dyson built 5,127 prototypes over about five years before his bagless vacuum cleaner worked the way he wanted. Brainstorming is not about getting the perfect idea on the first try — it is about generating enough ideas that one of them sticks.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/brainstorming-ideas-board.avif" alt="A corkboard covered with sticky notes and index cards, with four notes circled in red marker" >}}

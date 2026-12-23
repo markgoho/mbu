@@ -12,7 +12,7 @@ next_title: "Write About Your Future"
 
 {{< drg/requirement number="4b" />}}
 
-Group projects can be frustrating, but they are also realistic. In school, work, and Scouting, you will often need to build something with other people who think, plan, and work differently than you do. This requirement asks you to look honestly at how you helped a team project move forward.
+Group projects can be frustrating, but they are also realistic. In school, work, and Scouting, you will often need to build something with other people who think, plan, and work differently than you do. This requirement asks you to look honestly at how you helped a team project move forward. Pick a school project from the past semester.
 
 The key phrase is **positive contributions**. Your counselor wants to hear what you added, not just that you were present.
 

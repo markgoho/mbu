@@ -74,7 +74,7 @@ That is how interests become skills. A Scout who likes history may start visitin
 
 {{< drg/experience-card
   title="Shadow an adult for part of a workday"
-  details="With parent, guardian, and workplace approval, observing real work can show you how communication, training, and problem-solving look outside school."
+  details="Get approval from your parent or guardian and the workplace, and have a trusted adult with you. Observing real work can show you how communication, training, and problem-solving look outside school."
 >}}
 
 {{< drg/experience-card

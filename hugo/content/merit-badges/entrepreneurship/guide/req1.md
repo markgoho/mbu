@@ -25,7 +25,7 @@ But entrepreneurship is more than just "starting a business." It involves:
 - **Creating value** — providing something that people are willing to pay for
 
 {{< drg/did-you-know >}}
-The word "entrepreneur" comes from the French word *entreprendre*, which means "to undertake." It entered the English language in the early 1800s, originally describing someone who organizes and manages a business venture.
+The word "entrepreneur" comes from the French word *entreprendre*, which means "to undertake."
 {{< /drg/did-you-know >}}
 
 ### How Do Entrepreneurs Impact the U.S. Economy?
@@ -50,9 +50,9 @@ When you explain entrepreneurship to your counselor, use your own words — not 
 
 You interact with the results of entrepreneurship every day. The grocery store where your family shops, the app you use to check the weather, the barber who cuts your hair — behind each of those is someone who took a risk and started something. Some entrepreneurs you might recognize:
 
-- **Sara Blakely** started Spanx with $5,000 in savings and no business training. She is now a billionaire.
+- **Sara Blakely** started Spanx with $5,000 in savings and no business training. It grew into a company known around the world.
 - **Daymond John** began selling hand-sewn hats on the streets of Queens, New York. That hustle grew into the FUBU clothing brand.
-- **Moziah Bridges** started his bow-tie business, Mo's Bows, at age nine. By fourteen, he had a deal with a major retailer.
+- **Moziah Bridges** started his bow-tie business, Mo's Bows, at age nine. At fifteen, he signed a deal to make bow ties with NBA team logos.
 
 These stories are not about luck. They are about seeing an opportunity, putting in the work, and not giving up when things got hard.
 

@@ -24,7 +24,7 @@ Think broadly. The requirement does not say “museum only.” It says education
 - a museum or historical society
 - a zoo, aquarium, or nature center
 - a local government building with tours or exhibits
-- a community college observatory open house
+- a planetarium or public observatory
 - an archive, art center, or cultural center
 - a science or industry museum
 - a battlefield, historic home, or national park visitor center
@@ -37,7 +37,7 @@ The best choice is a place where you can learn actively, not just walk through p
 
 ## Start With a Strong List
 
-Before you visit one place, make a list of several. Your counselor will likely want to see that you looked at the learning opportunities around you.
+Before you visit one place, make a list of several. Get your parent's or guardian's permission for the visit, and plan who will go with you. Your counselor will likely want to see that you looked at the learning opportunities around you.
 
 A useful list includes:
 

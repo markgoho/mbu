@@ -11,9 +11,9 @@ next_title: "Interviewing an Entrepreneur"
 
 {{< drg/requirement number="2" />}}
 
-Nobody starts a business with just one skill. An entrepreneur who invents a brilliant product but cannot explain it to customers will struggle. Someone who can sell anything but cannot track expenses will run out of money. This requirement asks you to understand ten interconnected skills — and you probably already use most of them in Scouting.
+Nobody starts a business with just one skill. An entrepreneur who invents a brilliant product but cannot explain it to customers will struggle. Someone who can sell anything but cannot track expenses will run out of money. This requirement asks you to understand a set of connected skills — and you probably already use most of them in Scouting.
 
-### The Ten Skills, Explained
+### The Skills, Explained
 
 #### Communication
 
@@ -46,7 +46,7 @@ Entrepreneurs make dozens of decisions every day — some small (which social me
 You do not need advanced calculus, but you absolutely need to handle basic math. Entrepreneurs calculate costs, set prices, track revenue, estimate profits, manage budgets, and figure out whether they can afford to hire help. If you cannot do these calculations, you will not know whether your business is making money or losing it.
 
 {{< drg/did-you-know >}}
-According to a U.S. Bank study, 82% of small businesses that fail cite cash flow problems as a factor. Many of those problems stem from basic math errors — underestimating costs, overestimating revenue, or failing to track expenses.
+A business can have plenty of customers and still run out of money. That happens when the owner guesses too low on costs, too high on sales, or does not keep track of what is spent.
 {{< /drg/did-you-know >}}
 
 #### Adaptability

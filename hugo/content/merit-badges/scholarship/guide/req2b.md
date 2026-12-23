@@ -24,6 +24,8 @@ The goal is not to impress the professionals with perfect questions. The goal is
 
 This requirement specifically says to get approval from both your counselor and your parent or guardian before you do the interviews. Do that step first. It keeps everyone informed about who you plan to contact and how the interviews will happen.
 
+Have a parent, guardian, or another trusted adult with you for each interview, in person or on the call. Never meet the person alone.
+
 Once you have approval, look for adults with established careers outside your school. Good choices might include a nurse, mechanic, engineer, chef, firefighter, business owner, accountant, park ranger, electrician, graphic designer, police officer, scientist, or tradesperson.
 
 ## What to Ask

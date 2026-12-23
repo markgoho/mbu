@@ -40,7 +40,7 @@ Here is how to research whether your target customers actually exist in your are
 1. **Talk to people.** Ask friends, family, neighbors, and classmates if they would buy your product and what they would pay.
 2. **Observe.** Visit local shops, browse online marketplaces, and see who is buying similar products.
 3. **Count.** Estimate how many potential customers are within your reach. A lawn care business in a neighborhood of 200 homes has a clear, measurable market.
-4. **Survey.** Create a simple survey (Google Forms is free) and share it with your target audience.
+4. **Survey.** Create a simple survey (Google Forms is free) and share it with people you know. Ask a parent or guardian before you post it online or talk to people you do not know.
 
 ### Analyzing Your Competitors
 
@@ -57,7 +57,7 @@ For each competitor, document:
 | **Weaknesses** | Where they fall short — slow delivery, limited options, poor customer service |
 
 {{< drg/did-you-know >}}
-When Netflix started in 1997, its founder Reed Hastings studied Blockbuster's weaknesses — late fees, limited selection, and the inconvenience of driving to a store. He built Netflix specifically to address those pain points. Understanding your competitors' weaknesses is how you find your competitive advantage.
+Reed Hastings and Marc Randolph founded Netflix in 1997 to rent and sell DVDs by mail. Video stores like Blockbuster charged late fees and made customers drive to a store. Netflix later offered a monthly plan with no late fees. A competitor's weakness can become your advantage.
 {{< /drg/did-you-know >}}
 
 **Where to find competitors:**
