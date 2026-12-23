@@ -41,8 +41,6 @@ The International Space Station is the most complex engineering project ever bui
 
 **You are about to think like an engineer.** That means looking at everyday objects and asking "How does this actually work?" and "How could I make it better?" By the end of this badge, you will understand the engineering design process, know what different types of engineers do, and have built something of your own. These problem-solving skills will serve you in every part of your life — from planning a campout to choosing a career.
 
-{{< drg/image src="images/engineering-get-ready.avif" alt="Three teenagers in Scout uniforms collaborating at a table covered with sketches, a laptop showing a CAD model, and a simple mechanical prototype made of cardboard and wooden dowels" >}}
-
 ## Kinds of Engineering
 
 ### Mechanical Engineering

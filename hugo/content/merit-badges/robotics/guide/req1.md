@@ -65,8 +65,6 @@ Depending on the task, you may also need:
 
 Notice that the “right gear” depends on the job. That is the point of good safety thinking. You do not wear extra gear just to look prepared. You choose what actually reduces the risk in front of you.
 
-{{< drg/image src="images/robotics-ppe-bench.avif" alt="Scout at a robotics workbench with safety glasses, secured hair, and an organized tool layout" >}}
-
 {{< drg/video
     title="Hazards and Robot Safety (video)"
     url="https://youtu.be/7v3cylLL9hw?list=PLHGEvyG5wuthXQZzTc-mLwFrP5F6_1Lce" >}}

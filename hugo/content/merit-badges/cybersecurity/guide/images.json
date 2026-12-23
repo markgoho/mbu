@@ -12,15 +12,6 @@
       "v": "a23abeb1"
     },
     {
-      "id": "cybersecurity-domains-overview",
-      "file": "_index.md",
-      "style": "illustrated",
-      "description": "Five icons arranged in a circle on a dark blue background, each inside a colored circle and connected by thin lines. The five icons represent: a shield with network nodes (cyan), a smartphone with a checkmark (green), a locked document (gold), a person silhouette with a gear (orange), and a house with a lock (purple). Only one word beneath each icon as a label. Simple flat design, no photographs. ABSOLUTELY NO headers, titles, branding, borders, or decorative text.",
-      "width": 800,
-      "height": 447,
-      "v": "3d3b9d86"
-    },
-    {
       "id": "scout-watching-safety-video",
       "file": "req1a.md",
       "description": "A teenager and an adult sitting together at a desk looking at a laptop screen in a bright, warmly lit living room. The teen wears a casual shirt, and both have engaged, attentive expressions suggesting a meaningful conversation. The laptop screen glows with soft light. A notepad and pen sit on the desk nearby. Natural window light fills the room. Warm, authentic scene.",
@@ -65,15 +56,6 @@
       "v": "013fa7f1"
     },
     {
-      "id": "systems-to-protect-layers",
-      "file": "req3a.md",
-      "style": "illustrated",
-      "description": "Three concentric rings on a dark background. The innermost ring is cyan with small icons of a phone, laptop, and game controller. The middle ring is green with icons of a server rack, shopping cart, and database cylinder. The outermost ring is red-orange with icons of a hospital building, electrical tower, and water tower. Each ring has only a short two-word label. Simple flat illustration with bold colors. ABSOLUTELY NO headers, titles, banners, branding, borders, paragraphs, or decorative text beyond the three ring labels.",
-      "width": 800,
-      "height": 447,
-      "v": "04b142bf"
-    },
-    {
       "id": "cia-triad-diagram",
       "file": "req3b.md",
       "style": "diagram",
@@ -90,15 +72,6 @@
       "width": 800,
       "height": 447,
       "v": "df0dd2de"
-    },
-    {
-      "id": "malware-types-comparison",
-      "file": "req4b.md",
-      "style": "comparison",
-      "description": "A six-column comparison chart showing different malware types side by side. Each column has a distinctive colored icon at the top: Virus (red bug icon), Worm (green segmented worm), Trojan (brown wooden horse), Backdoor (dark purple open door with keyhole), Spyware (gray eye with magnifying glass), Ransomware (orange padlock with dollar sign). Below each icon are three short descriptive bullet points about how it spreads, what it does, and a real-world example. Clean grid layout on white background, each column has a subtle colored header bar matching its icon.",
-      "width": 800,
-      "height": 447,
-      "v": "49757082"
     },
     {
       "id": "public-wifi-risks",
@@ -127,15 +100,6 @@
       "v": "20d56d2e"
     },
     {
-      "id": "defense-technologies-layers",
-      "file": "req5a.md",
-      "style": "diagram",
-      "description": "A layered defense diagram showing cybersecurity protection technologies from outermost to innermost. Arranged as nested rounded rectangles or concentric barriers. Outermost layer: 'Firewall' represented as a solid wall with a gate. Next layer: 'IDS/IPS' shown as surveillance cameras on the wall. Next layer: 'VPN' depicted as an encrypted tunnel. Next layer: 'Antivirus' shown as a shield scanning documents. Innermost layer: 'Access Controls' depicted as a locked door with a key card reader. Each layer is labeled clearly. Clean educational diagram on white background with blue tones.",
-      "width": 800,
-      "height": 447,
-      "v": "7bef823d"
-    },
-    {
       "id": "update-notification-screen",
       "file": "req5b.md",
       "style": "illustrated",
@@ -145,15 +109,6 @@
       "v": "1916c8d8"
     },
     {
-      "id": "system-security-hands-on",
-      "file": "req5c.md",
-      "style": "illustrated",
-      "description": "A teenager sitting at a computer desk viewed from a three-quarter angle. Three floating translucent panels surround them: one shows a password manager interface with a list of saved accounts and a generate password button, another shows a smartphone with an authenticator app displaying a six-digit code, and the third shows a terminal window with green text displaying running system processes. The teen looks engaged and confident. Soft ambient lighting, modern desk setup with monitor and keyboard. Illustrated style with clean lines.",
-      "width": 800,
-      "height": 447,
-      "v": "3504f4f6"
-    },
-    {
       "id": "encryption-key-lock",
       "file": "req6a.md",
       "style": "diagram",
@@ -161,15 +116,6 @@
       "width": 800,
       "height": 447,
       "v": "c7d71f26"
-    },
-    {
-      "id": "browser-padlock-detail",
-      "file": "req6b.md",
-      "style": "illustrated",
-      "description": "A close-up illustration of a web browser address bar showing a padlock icon next to the URL 'https://merit-badge.university'. Below the address bar, an expanded dropdown panel shows certificate information in a clean UI: 'Connection is secure', the certificate issuer name, validity dates, and encryption type (TLS 1.3, AES-256). The illustration uses a modern browser chrome design with rounded corners. Clean, flat illustration style with a light gray background and blue accent colors for security elements.",
-      "width": 800,
-      "height": 447,
-      "v": "e6348496"
     },
     {
       "id": "cipher-wheel-activity",
@@ -196,15 +142,6 @@
       "width": 800,
       "height": 447,
       "v": "1d4964cc"
-    },
-    {
-      "id": "cybersecurity-career-paths",
-      "file": "req9.md",
-      "style": "illustrated",
-      "description": "A stylized tree growing upward from a single trunk at the bottom, branching into five distinct paths. Each branch ends in a small icon: a magnifying glass (analyst), a lock pick (tester), a fingerprint (forensics), a gear (engineer), and a star (executive). The tree is rendered in a flat illustration style with bold colors: blue, red, green, orange, and gold branches. Clean white background. ABSOLUTELY NO text, words, labels, titles, headers, branding, or logos anywhere in the image. Icons and tree shape only.",
-      "width": 800,
-      "height": 447,
-      "v": "5fa4d364"
     }
   ]
 }

@@ -3,16 +3,6 @@
   "style_context": "Inventing process, prototype building, product improvement, patent diagrams, and collaborative design work",
   "images": [
     {
-      "id": "historical-to-modern-inventing-comparison",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Split-frame educational comparison. Left panel: an inventor in a simple historical workshop using hand tools, gears, wood parts, and paper sketches on a bench. Right panel: a modern inventor using cardboard mockups, a laptop with a plain unlabeled design screen, and a desktop 3-D printer in a clean maker space. No logos or branding anywhere. The focus is on how tools and environments changed while problem-solving stayed the same.",
-      "value": "Side-by-side visual contrast between historical and modern inventing environments — comparison of tools and process that text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "83dcbf34"
-    },
-    {
       "id": "patent-document-components-diagram",
       "file": "req3.md",
       "style": "diagram",
@@ -41,26 +31,6 @@
       "width": 800,
       "height": 447,
       "v": "b2d4bc50"
-    },
-    {
-      "id": "cardboard-model-to-prototype-materials-comparison",
-      "file": "req6.md",
-      "style": "comparison",
-      "description": "Split-frame educational comparison. Left panel shows a rough cardboard and tape scale model of a simple invention on a table. Right panel shows the same concept represented as prototype materials laid out clearly: wood pieces, bolts, webbing strap, foam padding, screws, and a hand tool. The design shape is visibly the same in both panels. No logos, no brand marks, no dense text.",
-      "value": "Visual difference between a quick form-testing model and the real materials needed for a working prototype — comparison that text alone cannot show as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "777c2038"
-    },
-    {
-      "id": "prototype-evaluation-scorecard-visual",
-      "file": "req7.md",
-      "style": "illustrated",
-      "description": "Visual-first educational scorecard board with one prototype object in the center and five large surrounding icon panels labeled only with the short words Cost, Usefulness, Marketability, Appearance, and Function. Each panel uses a simple icon rather than detailed text: coins, checkmark, shopping tag, eye, and gear. Minimal text only for the five category names. Clean flat illustration style on white background.",
-      "value": "One-glance visual framework for the five prototype evaluation categories around a single invention — organization of evaluation criteria that is easier to remember visually",
-      "width": 800,
-      "height": 447,
-      "v": "3122e3b9"
     },
     {
       "id": "solo-vs-team-inventing-workflow",

@@ -36,8 +36,6 @@ The requirement already gives you a useful scorecard.
 - **Function:** Does it work reliably, or only sometimes?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/prototype-evaluation-scorecard-visual.avif" alt="Visual scorecard showing the five prototype evaluation categories around a central prototype" >}}
-
 You do not need every category to be amazing. But you do need to think honestly about each one.
 
 ### Compare your original vision with reality

@@ -47,8 +47,6 @@ When discussing this with your counselor, consider these questions:
 Bring a timeline or a few "before and after" examples to your counselor meeting. Showing your earliest acquisitions alongside your most recent ones makes the growth visible and concrete.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/collection-growth-timeline.avif" alt="An infographic showing the growth of a collection over time, with a horizontal timeline marking milestones: first item, first trade, first show attended, 50th item, first rare find" >}}
-
 ## Tracking Growth Over Time
 
 Keeping a simple log helps you remember and explain your collection's journey. You do not need anything fancy — a notebook, a spreadsheet, or even a note on your phone works. Record:

@@ -76,8 +76,6 @@ For Requirement 5b, you need to identify an organization that helps protect arch
 - Your state may have a **state archaeological society** made up of professional and avocational (amateur) archaeologists who work together to study and protect local sites.
 - **Local historical societies** and **tribal historic preservation offices** also play important roles in protecting sites in your community.
 
-{{< drg/image src="images/protected-site-sign.avif" alt="A National Park Service sign at the entrance to an archaeological site, showing official protection notices with desert landscape and ruins visible in the background" >}}
-
 {{< drg/external-link
     title="National Park Service — Archeological Resources Protection Act"
     url="https://www.nps.gov/subjects/archeology/archeological-resources-protection-act.htm"

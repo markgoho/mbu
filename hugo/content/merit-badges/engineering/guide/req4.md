@@ -115,8 +115,6 @@ When you ask to see reports (Req 4d), you might see several types:
 
 Do not worry if you do not understand every detail in the reports. The goal is to see that engineering involves careful documentation — not just building things, but recording *why* design decisions were made so others can understand and build on them.
 
-{{< drg/image src="images/scout-visiting-engineer-office.avif" alt="A teenager in a Scout uniform sitting across a desk from a professional engineer who is pointing at a computer screen displaying a CAD drawing, with engineering drawings and models visible in the office" >}}
-
 {{< drg/image src="images/engineering-tools-workspace.avif" alt="A clean engineering workspace showing a variety of tools — a laptop with CAD software, calipers, a 3D-printed prototype part, engineering drawings, and a calculator — arranged on a professional desk" >}}
 
 {{< drg/external-link

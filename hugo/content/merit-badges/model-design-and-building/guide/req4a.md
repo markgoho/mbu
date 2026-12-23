@@ -66,8 +66,6 @@ A clean sequence makes this option easier:
     url="https://collection.cooperhewitt.org/"
     description="A rich source of design drawings and presentation ideas that can help you see how professionals communicate form and proportion." >}}
 
-{{< drg/image src="images/architectural-house-model.avif" alt="A Scout-built 1:48 house model beside matching floor plan and elevation drawings, with clean window openings and simple landscaping" >}}
-
 If you want to focus less on appearance and more on what keeps a building standing, the structural model takes you inside the skeleton of construction.
 
 {{< drg/next-page

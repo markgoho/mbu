@@ -41,8 +41,6 @@ Building on the success of the State Quarters, this program featured 56 designs 
 
 **Purpose:** The America the Beautiful Quarters celebrated the natural and historic treasures of the National Park System and other federal lands. Each quarter showcased a different site, from the Grand Canyon to Yellowstone to the Tuskegee Airmen National Historic Site. The program encouraged Americans to explore and appreciate the country's public lands.
 
-{{< drg/image src="images/quarter-programs-timeline.avif" alt="An infographic timeline showing the evolution of the quarter: a standard Washington quarter (1965-1998), then the 50 State Quarters era (1999-2009) with a sample state design, the America the Beautiful era (2010-2021) with a national park design, and the American Women era (2022-2025) with a notable woman design, with years and program names clearly labeled" >}}
-
 ## The American Women Quarters Program (2022–2025)
 
 The most recent program features notable American women on the reverse — women who have made significant contributions to the country in a wide range of fields. The program runs from 2022 through 2025, with up to five new designs released each year. The obverse features an updated portrait of Washington by **Laura Gardin Fraser** — a design originally submitted for the 1932 quarter but passed over at that time.

@@ -45,8 +45,6 @@ The 2005 nickels changed both sides of the coin — something rarely done:
 
 4. **Ocean in View** (second half of 2005) — The reverse shows the Pacific Ocean as seen from the expedition's campsite, inspired by William Clark's journal entry: "Ocian in view! O! the joy!" Designed by **Joe Fitzgerald** (initials "JF"). The obverse uses the same new Fitzgerald portrait of Jefferson.
 
-{{< drg/image src="images/nickel-westward-journey.avif" alt="Four nickels arranged in sequence showing the 2004-2005 Westward Journey designs: Peace Medal reverse, Keelboat reverse, American Bison reverse with new Jefferson obverse, and Ocean in View reverse, each labeled with year and design name" >}}
-
 ## The Return to Monticello (2006–Present)
 
 In 2006, Monticello returned to the reverse, but the obverse got a permanent update. The new **forward-facing portrait** of Jefferson, designed by **Jamie Franki** based on the Rembrandt Peale painting of 1800, replaced the classic left-facing profile. This was the first time a regular U.S. circulating coin depicted a president facing forward instead of in profile.

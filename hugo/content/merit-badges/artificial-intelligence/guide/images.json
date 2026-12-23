@@ -27,14 +27,6 @@
       "v": "f23d03fe"
     },
     {
-      "id": "ai-vocabulary-notebook",
-      "file": "req1.md",
-      "description": "Close-up of a Scout's notebook open on a table with handwritten AI vocabulary terms and definitions, colorful highlighters and pens beside it. Clean, studious setting.",
-      "width": 800,
-      "height": 447,
-      "v": "061b33bd"
-    },
-    {
       "id": "smartphone-ai-apps",
       "file": "req2abc.md",
       "description": "A Scout's hands holding a smartphone showing a navigation map app, with other everyday AI-powered devices visible in the background — a smart speaker, a laptop with a recommendation screen.",
@@ -49,22 +41,6 @@
       "width": 800,
       "height": 447,
       "v": "ea7c6d32"
-    },
-    {
-      "id": "scouts-ai-game",
-      "file": "req2d.md",
-      "description": "Two Scouts and a counselor sitting at a table playing a card-based game, with scenario cards spread out. They are laughing and discussing — friendly, engaging atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "996f3ca1"
-    },
-    {
-      "id": "ai-timeline-poster",
-      "file": "req2e.md",
-      "description": "A Scout working on a large poster board timeline laid out on a table, with printed photos and handwritten dates being glued on. Markers, scissors, and reference materials nearby.",
-      "width": 800,
-      "height": 447,
-      "v": "16b1e602"
     },
     {
       "id": "factory-robot-arm",
@@ -100,28 +76,12 @@
       "v": "aaf33546"
     },
     {
-      "id": "scales-of-justice-ai",
-      "file": "req4a.md",
-      "description": "A thoughtful Scout sitting at a desk with a laptop open, chin resting on hand, looking contemplative. On the screen is a news article about AI. Warm study lamp lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "73230f08"
-    },
-    {
       "id": "ethical-dilemma-discussion",
       "file": "req4b.md",
       "description": "A small group of Scouts sitting in a circle having an animated discussion, with scenario cards visible on the floor between them. A counselor listens attentively. Indoor meeting room setting.",
       "width": 800,
       "height": 447,
       "v": "c6ecd4c7"
-    },
-    {
-      "id": "scout-writing-guidelines",
-      "file": "req4c.md",
-      "description": "A Scout writing in a journal at a desk, focused and deliberate. A printed list or poster about AI ethics is visible on the wall behind them.",
-      "width": 800,
-      "height": 447,
-      "v": "80737e1c"
     },
     {
       "id": "turing-test-concept",
@@ -203,14 +163,6 @@
       "width": 800,
       "height": 447,
       "v": "21d50a60"
-    },
-    {
-      "id": "scouts-coding-together",
-      "file": "extended-learning.md",
-      "description": "Two Scouts working together on a coding project at a computer, one pointing at the screen while the other types. A visual programming interface (like Scratch or similar) is visible.",
-      "width": 800,
-      "height": 447,
-      "v": "1a436813"
     }
   ]
 }

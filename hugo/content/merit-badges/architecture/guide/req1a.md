@@ -49,7 +49,7 @@ Mid-Century Modern buildings embrace simplicity and connection to nature. Look f
 
 Contemporary architecture uses the latest materials and technology. Glass curtain walls, unusual shapes, cantilevered sections, and green roofs are common features. If a building looks like nothing else around it, it may be contemporary.
 
-{{< drg/image src="images/architectural-styles-guide.avif" alt="A visual guide showing six different architectural styles side by side: Colonial, Victorian, Craftsman, Art Deco, Mid-Century Modern, and Contemporary, with labels and key features highlighted" >}}
+{{< drg/image src="images/architectural-styles-guide.avif" alt="Three Scouts at an outdoor board that shows six building styles from left to right: Colonial, Victorian, Craftsman, Art Deco, Mid-Century Modern and Contemporary" >}}
 
 {{< drg/did-you-know >}}
 Many buildings are not pure examples of one style — they mix elements from different eras. A Victorian house might have a Colonial-era addition, or a Mid-Century Modern school might have a contemporary wing. Architects call this "eclectic" design.
@@ -83,8 +83,6 @@ Start with the basic outline — the overall shape of the building. Then add maj
     title="Architectural Styles Visual Guide — ThoughtCo"
     url="https://www.thoughtco.com/architecture-4133010"
     description="An illustrated guide to major architectural styles throughout history, with photos and key features to help you identify buildings in your community." >}}
-
-{{< drg/image src="images/scout-sketching-building.avif" alt="A Scout sitting on a park bench sketching a historic building in their sketchbook, with the building visible in the background" >}}
 
 ## Beyond the Basics
 

@@ -114,8 +114,6 @@ Human impact is not always negative. A restored wetland, a community garden, or 
     url="https://www.nwf.org/Educational-Resources/Wildlife-Guide"
     description="Wildlife and habitat guides from the National Wildlife Federation to help identify species in your area." >}}
 
-{{< drg/image src="images/scout-examining-log.avif" alt="A Scout using a magnifying glass to examine insects on a decomposing log in a forest, with mushrooms growing on the bark" >}}
-
 ---
 
 You have mapped the living, nonliving, and formerly living parts of your ecosystem and traced the connections between them. Next, we shift from ecology to pollution.

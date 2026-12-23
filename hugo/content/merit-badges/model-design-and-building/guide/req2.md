@@ -93,7 +93,7 @@ Designers often build more than one kind of model for the same idea. A rough foa
     url="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
     description="Shows how real designers and engineers use models and simulations to study shape, motion, and performance." >}}
 
-{{< drg/image src="images/model-types-comparison-board.avif" alt="Five small labeled example models showing architectural, structural, process, mechanical, and industrial model types side by side" >}}
+{{< drg/image src="images/model-types-comparison-board.avif" alt="Five small models: a house with its rooms open (architectural), a framed building corner (structural), a plumbing system (process), a device with gears and pulleys (mechanical) and a car (industrial)" >}}
 
 You now know what kinds of models exist and what tools support them. The next step is choosing your own project and planning it carefully enough that the build can succeed.
 

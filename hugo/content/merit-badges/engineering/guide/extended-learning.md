@@ -153,4 +153,3 @@ Founded by inventor Dean Kamen, FIRST runs robotics programs for students of all
     url="https://www.firstinspires.org/"
     description="Robotics programs for students ages 4–18 — combining engineering, teamwork, and competition to inspire the next generation of innovators." >}}
 
-{{< drg/image src="images/extended-learning-engineering-future.avif" alt="A teenager in a Scout uniform at a maker space, working alongside a 3D printer that is producing a small mechanical part, with a laptop showing a CAD model and printed prototypes on the workbench" >}}

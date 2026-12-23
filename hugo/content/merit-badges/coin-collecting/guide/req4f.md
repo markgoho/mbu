@@ -37,8 +37,6 @@ Learning from the SBA dollar's failure, the Mint made the Sacagawea dollar visua
 
 The Sacagawea dollar solved the confusion problem but never caught on for everyday use. The dollar bill remained far more popular, and most Sacagawea dollars ended up in vending machines, transit systems, or collector albums.
 
-{{< drg/image src="images/dollar-coins-three-series.avif" alt="Three U.S. dollar coins arranged side by side: the Susan B. Anthony dollar (silver-colored with eleven-sided border), the Sacagawea dollar (golden color, smooth edge), and a Presidential dollar (golden, with edge lettering), each labeled with series name and years" >}}
-
 ## Presidential Dollar Coins (2007–2016, 2020)
 
 Modeled on the success of the 50 State Quarters, the Presidential Dollar program issued four coins per year honoring U.S. presidents in the order they served. The series ran from 2007 (George Washington) through 2016 (Ronald Reagan), with a final coin in 2020 for George H.W. Bush.

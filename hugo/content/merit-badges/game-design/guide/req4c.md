@@ -30,8 +30,6 @@ Look for signs like these:
 
 ### Repeat the Process Three Times
 
-{{< drg/image src="images/three-playtest-results-comparison.avif" alt="Three-column comparison of the same game under different rule changes, showing different player behavior such as teamwork, rushed play, and confusion." >}}
-
 The requirement asks you to repeat the process with three different changes. That means you need separate notes for each test. Treat them like three mini-experiments, not one giant blur.
 
 A simple format works well:

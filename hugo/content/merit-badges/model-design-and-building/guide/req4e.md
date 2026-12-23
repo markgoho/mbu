@@ -63,7 +63,7 @@ Pay extra attention to these areas:
     url="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/"
     description="Even though it focuses on aircraft, it is a strong example of how real designers study shape, drag, and multiple-view geometry when creating vehicles." >}}
 
-{{< drg/image src="images/passenger-vehicle-scale-model.avif" alt="A measured passenger vehicle shown with side, front, rear, and top-view drawings beside a clean scaled model" >}}
+{{< drg/image src="images/passenger-vehicle-scale-model.avif" alt="A blue model car on a wooden base beside a drawing sheet with side, end and top views at 1:16 scale" >}}
 
 You have now reviewed all five build choices. The next requirement shifts from real-world models to something more imaginative: a fantasy spacecraft built with believable design logic.
 

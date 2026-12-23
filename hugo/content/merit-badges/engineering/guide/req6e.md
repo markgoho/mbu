@@ -88,8 +88,6 @@ Every device in your home is an energy converter. The engineering challenge is a
 For heat-related experiments, use caution with hot water and heated surfaces. Never use open flames without adult supervision. If using a Peltier module or any electrical components, use only low-voltage battery-powered setups. Do not connect experiments to household electrical outlets.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/energy-conversion-experiment.avif" alt="A teenager in a Scout uniform conducting an energy conversion experiment at a table, showing a rubber-band-powered car on a test track with a notebook recording results nearby" >}}
-
 {{< drg/external-link
     title="U.S. Department of Energy — Energy Literacy (PDF)"
     url="https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf"

@@ -46,8 +46,6 @@ If your intended audience would not enjoy the kind of fun you are offering, the 
 
 ### Be Specific About the Experience
 
-{{< drg/image src="images/core-appeal-player-motivation-grid.avif" alt="Six-panel grid showing different player motivations such as challenge, competition, cooperation, story, creativity, and humor." >}}
-
 Try to finish this sentence: “Players will want to play my game because…”
 
 Then keep going until the sentence includes real details. A strong answer might mention fast decisions, clever teamwork, dramatic reversals, or satisfying combos. A weak answer usually stays generic, like “because it is fun.”

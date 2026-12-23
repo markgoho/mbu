@@ -53,8 +53,6 @@ Here is a quick comparison:
 | **Legal** | Works under permits and follows laws | May violate federal and state laws |
 | **Result** | Knowledge shared with the public | Objects go into private collections |
 
-{{< drg/image src="images/archaeology-vs-collecting.avif" alt="A split-scene illustration: on the left, an archaeologist carefully documenting an artifact in a gridded excavation unit with notes and cameras; on the right, a treasure hunter with a metal detector pulling an object from the ground with no documentation" >}}
-
 {{< drg/external-link
     title="Society for American Archaeology — What Is Archaeology?"
     url="https://www.saa.org/about-archaeology"

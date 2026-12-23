@@ -70,8 +70,6 @@ The best way to deepen your understanding of AI is to experiment with it. These 
 
 Ready to test your skills against other students? These competitions are designed for middle and high school students:
 
-{{< drg/image src="images/scouts-coding-together.avif" alt="Two Scouts working together on a coding project at a computer, one pointing at the screen while the other types. A visual programming interface (like Scratch or similar) is visible." >}}
-
 {{< drg/experience-card title="Technovation Girls" details="Ages: 10-18 | A global technology entrepreneurship competition where girls and non-binary students identify a problem in their community and build a mobile app (often using AI) to solve it" >}}
 
 {{< drg/experience-card title="AI4ALL Summer Programs" details="Ages: High school | Intensive summer programs at top universities that teach AI fundamentals with a focus on diversity and social impact" >}}

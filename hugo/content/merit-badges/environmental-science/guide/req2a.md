@@ -97,8 +97,6 @@ A good field notebook is your most important tool. Write down what you observe a
     title="Observe Nature with iNaturalist"
     url="https://www.youtube.com/watch?v=Mb_i-WoUKt0" >}}
 
-{{< drg/image src="images/scout-field-notebook.avif" alt="A Scout sitting cross-legged in a meadow with binoculars around their neck, writing observations in a field notebook with wildflowers and trees in the background" >}}
-
 {{< drg/external-link
     title="iNaturalist — Citizen Science App"
     url="https://www.inaturalist.org/"

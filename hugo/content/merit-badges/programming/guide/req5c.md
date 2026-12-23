@@ -62,8 +62,6 @@ Choose a version you can actually finish.
 If you are not sure what to say during your final demonstration, compare one exact feature across the three projects — such as input handling, if/else logic, or output formatting. That makes your explanation concrete.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/three-project-summary-board.avif" alt="A Scout reviewing three finished programming projects with notes comparing language, environment, debugging, and output" >}}
-
 After three projects, you have done something real: you have written code in multiple contexts and learned how to talk about it clearly. The next requirement asks what you might do with that knowledge beyond the badge.
 
 {{< drg/next-page

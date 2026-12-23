@@ -35,8 +35,6 @@ Identifying a secure connection is straightforward:
 2. **Look for the lock icon**: Most browsers display a padlock icon in the address bar next to secure URLs
 3. **Click the lock**: Clicking the padlock icon reveals details about the security certificate — who issued it, who it was issued to, and when it expires
 
-{{< drg/image src="images/https-browser-indicators.avif" alt="Browser address bar showing HTTPS security indicators with callouts pointing to the padlock icon, https prefix, and certificate details" >}}
-
 ## What Is a Security Certificate?
 
 A **security certificate** (also called an **SSL/TLS certificate**) is a digital document that proves a website is who it claims to be. Think of it like a driver's license for websites — it is issued by a trusted authority and confirms the website's identity.

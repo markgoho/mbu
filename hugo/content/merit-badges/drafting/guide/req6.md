@@ -74,8 +74,6 @@ Using either vertical or slant Gothic lettering (the same style you used for you
 - Text is dark enough to read clearly and photocopy well.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/scout-lettering-project.avif" alt="A Scout carefully hand-lettering Gothic text on a formatted drawing sheet at a desk, with guidelines visible and a mechanical pencil in hand" >}}
-
 {{< drg/tip >}}
 If your hand cramps during lettering, take a break every few lines. Grip the pencil lightly — a death grip causes fatigue and inconsistent strokes. Rest your hand on the sheet and move your whole forearm, not just your fingers.
 {{< /drg/tip >}}

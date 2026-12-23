@@ -37,14 +37,6 @@
       "v": "8053f780"
     },
     {
-      "id": "scout-field-notebook",
-      "file": "req2a.md",
-      "description": "A Scout BSA member (around 12 years old, wearing a clean tan uniform shirt) sitting cross-legged in a wildflower meadow with binoculars hanging from their neck. They are writing detailed observations in a spiral-bound field notebook. The meadow has diverse wildflowers in purple, yellow, and white. A butterfly rests on a nearby flower. Mature trees form a backdrop. Clear blue sky with a few white clouds. The Scout's expression shows careful concentration.",
-      "width": 800,
-      "height": 447,
-      "v": "00a5af80"
-    },
-    {
       "id": "ecosystem-food-web",
       "file": "req2b.md",
       "style": "diagram",
@@ -52,23 +44,6 @@
       "width": 800,
       "height": 447,
       "v": "5447b05a"
-    },
-    {
-      "id": "scout-examining-log",
-      "file": "req2b.md",
-      "description": "A Scout BSA member (around 13 years old, wearing a clean tan uniform shirt) crouching and using a magnifying glass to examine insects and fungi on a large decomposing log in a forest. Orange and white shelf mushrooms grow on the bark. Small beetles are visible on the log surface. The Scout is focused and excited. Leaf litter covers the forest floor. Dappled sunlight creates a warm atmosphere. The scene illustrates decomposition and formerly living components of an ecosystem.",
-      "width": 800,
-      "height": 447,
-      "v": "2b6caf93"
-    },
-    {
-      "id": "water-treatment-facility",
-      "file": "req4.md",
-      "style": "diagram",
-      "description": "An aerial-perspective illustration of a modern water treatment facility with large circular settling ponds and rectangular filter beds. The facility is surrounded by green trees and grass. A river flows alongside the facility. Clean water exits through an outflow pipe back toward the river. Blue sky with white clouds above. The illustration is clear and educational, showing the basic layout of how water is processed. Small labels or numbered markers indicate treatment stages.",
-      "width": 800,
-      "height": 447,
-      "v": "2eac950a"
     },
     {
       "id": "erosion-prevention",
@@ -88,36 +63,12 @@
       "v": "6aa4ed8b"
     },
     {
-      "id": "scout-habitat-restoration",
-      "file": "req6.md",
-      "description": "Three Scouts BSA members (ages 12-15, wearing work clothes since they are doing manual labor) planting native seedlings along a stream bank at a habitat restoration site. A natural resource professional in a green vest and wide-brimmed hat guides them. One Scout digs a hole, another holds a young tree, and a third waters a recently planted seedling. The stream bank shows signs of restoration — erosion control fabric, young plantings, and healthy soil. A sign reading 'Habitat Restoration Area' is visible.",
-      "width": 800,
-      "height": 447,
-      "v": "489e3a9a"
-    },
-    {
-      "id": "reduce-reuse-recycle",
-      "file": "req7.md",
-      "description": "A Scout BSA member (around 13 years old, wearing a clean tan uniform shirt) standing next to a table with items organized into three groups. One group shows reduce items (reusable water bottle, cloth bag). Another shows reuse items (glass jar with craft supplies, repurposed cardboard box). The third shows recycle items (aluminum cans, paper, plastic bottles). Small handwritten labels identify each group. The Scout is gesturing toward the items, explaining the concept. Bright, indoor setting like a Scout meeting room.",
-      "width": 800,
-      "height": 447,
-      "v": "e846e5d2"
-    },
-    {
       "id": "pollinator-garden",
       "file": "req8.md",
       "description": "A vibrant pollinator garden in full bloom showing diverse native flowering plants. A large bumblebee is pollinating a purple coneflower (Echinacea) in the foreground. A monarch butterfly rests on orange milkweed nearby. A ruby-throated hummingbird hovers at a red trumpet vine in the background. Yellow black-eyed Susans, lavender bee balm, and white asters fill the middle ground. A small wooden bee hotel is visible at the edge of the garden. Warm summer sunlight bathes the scene.",
       "width": 800,
       "height": 447,
       "v": "77d12961"
-    },
-    {
-      "id": "scout-pollinator-observation",
-      "file": "req8.md",
-      "description": "A Scout BSA member (around 12 years old, wearing a clean tan uniform shirt) sitting very still on a low stool near a flower bed in a garden, watching a large honeybee visiting a bright yellow sunflower. The Scout has a notebook and pencil in hand, recording observations. Several types of pollinators are visible — a small butterfly on a nearby flower, a fly on another bloom. The Scout's expression is one of patient, careful observation. Late morning light creates warm tones.",
-      "width": 800,
-      "height": 447,
-      "v": "11e01886"
     },
     {
       "id": "invasive-species-examples",

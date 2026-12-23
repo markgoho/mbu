@@ -101,7 +101,7 @@ This option develops your communication skills alongside your technical knowledg
     url="https://cias.utsa.edu/k-12/cybersecurity-games/"
     description="Free cybersecurity games and activities designed for K-12 students, perfect for troop presentations or competitions." >}}
 
-{{< drg/image src="images/scouts-cyber-competition.avif" alt="Four teenagers gathered around laptops in a CTF-style cybersecurity competition with a scoreboard in the background" >}}
+{{< drg/image src="images/scouts-cyber-competition.avif" alt="Five teenagers work together around laptops at a cybersecurity contest, with a scoreboard on the wall behind them" >}}
 
 {{< drg/next-page
     text="You have put your cybersecurity skills to the test"

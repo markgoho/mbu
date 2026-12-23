@@ -95,8 +95,6 @@ Pick one career that genuinely interests you and be prepared to explain:
 - Why it interests you: A genuine, personal reason.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/careers-in-collecting-montage.avif" alt="A montage showing four collecting career scenes: a museum curator arranging an exhibit, an appraiser examining an item with a loupe, an auctioneer at a podium, and a conservator carefully cleaning a historical artifact" >}}
-
 {{< drg/external-link
     title="Bureau of Labor Statistics — Archivists, Curators, and Museum Workers"
     url="https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm"

@@ -31,8 +31,6 @@ What has not changed is the heart of the work. Inventors still begin with a prob
 - **Now:** inventors work in homes, schools, maker spaces, labs, and companies of every size
 - **Big impact:** inventions can improve safety, save time, reduce waste, help people with disabilities, and make outdoor adventures better
 
-{{< drg/image src="images/historical-to-modern-inventing-comparison.avif" alt="Side-by-side comparison of a historical inventor workshop and a modern inventor maker space" >}}
-
 ## Get Ready!
 
 Pay attention during this badge. The next great idea probably will not arrive with dramatic music. It will show up when a tent stake bends, a camp gadget breaks, or a job takes twice as long as it should. Inventors notice those moments and decide to do something about them.

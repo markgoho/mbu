@@ -61,8 +61,6 @@ If your counselor asks how GPS changed surveying, answer in two parts: it change
 If you need a short answer, say this: GPS uses signals from satellites to help a receiver determine position on Earth. Surveyors use more precise versions of that idea to measure and control location accurately.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/gps-receiver-on-survey-pole.avif" alt="Survey-grade GPS receiver mounted on a pole in an open area with clear sky" >}}
-
 You now understand one of the biggest tools shaping modern surveying. Next, you will turn that knowledge toward people by exploring careers that depend on these skills.
 
 {{< drg/next-page

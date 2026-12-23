@@ -107,8 +107,6 @@ Your counselor will want to hear:
 - Prepare to discuss your findings and sources with your counselor.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/disassembled-appliance-investigation.avif" alt="A teenager in a Scout uniform at a workbench carefully examining the disassembled internal components of a small appliance, with parts laid out in organized groups, a notebook with sketches, and basic tools nearby" >}}
-
 {{< drg/safety-first >}}
 Never disassemble an item that is plugged in or connected to a power source. Unplug electrical devices and remove batteries before opening them. Some items contain capacitors that store electrical charge even after being unplugged — if you encounter large capacitors (common in microwaves, TVs, and monitors), do not touch them. Stick to battery-operated or simple mechanical items for the safest experience.
 {{< /drg/safety-first >}}

@@ -78,8 +78,6 @@ Beyond legal requirements, P.E. registration carries practical benefits:
 - **Independence** — Only P.E.s can start their own engineering consulting firms and offer services directly to the public
 - **Professional recognition** — The P.E. license is recognized across all 50 states through reciprocity agreements
 
-{{< drg/image src="images/pe-stamp-and-documents.avif" alt="A clean illustration showing a Professional Engineer's seal/stamp on engineering drawings, with a blueprint and technical specifications visible in the background" >}}
-
 {{< drg/external-link
     title="National Society of Professional Engineers — What Is a P.E.?"
     url="https://www.nspe.org/resources/licensure/what-pe"

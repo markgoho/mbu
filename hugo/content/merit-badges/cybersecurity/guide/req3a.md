@@ -77,8 +77,6 @@ Make it personal. Instead of saying "hospitals need protection," say "If the hos
     url="https://www.cyberdefensemagazine.com/cybersecurity-in-critical-infrastructure-protecting-power-grids-and-smart-grids/"
     description="A detailed look at how cybersecurity protects the power grids and smart grids that keep our lights on." >}}
 
-{{< drg/image src="images/systems-to-protect-layers.avif" alt="Three concentric layers of computer systems: Personal Devices, Business Systems, and Critical Infrastructure" >}}
-
 {{< drg/next-page
     text="Now you understand what needs protecting"
     teaser="learn the three fundamental principles that guide all cybersecurity — the CIA Triad."

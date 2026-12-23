@@ -74,8 +74,6 @@ Only run the dishwasher and washing machine when they are full. A half-empty dis
 If your family does not have access to water bills, you can still complete this requirement. Estimate your usage by timing showers, counting toilet flushes, and tracking how often you run appliances for a week. Then multiply to estimate monthly and yearly totals.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-checking-faucet.avif" alt="A Scout inspecting a kitchen faucet with a parent, with a water bill and notebook on the counter beside them" >}}
-
 {{< drg/external-link
     title="WaterSense — U.S. EPA"
     url="https://www.epa.gov/watersense"

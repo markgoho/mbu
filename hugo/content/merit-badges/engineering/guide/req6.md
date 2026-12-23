@@ -40,8 +40,6 @@ Enter a science or engineering fair or participate on an engineering competition
 Pick two options that excite you — you will put more effort into activities you genuinely find interesting. Consider pairing a hands-on building activity (like 6a, 6d, or 6e) with a research-based one (like 6b, 6c, or 6f) for a well-rounded experience.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/engineering-activities-overview.avif" alt="A split-scene showing different engineering activities — one side shows a teenager building a mechanical model with gears and levers, the other shows a teenager conducting a materials strength experiment with wood, metal, and plastic samples" >}}
-
 {{< drg/next-page
     text="Ready to dive into your first activity?"
     teaser="Start with Transforming Motion — or jump to whichever option interests you most."

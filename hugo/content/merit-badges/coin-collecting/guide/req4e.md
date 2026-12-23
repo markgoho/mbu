@@ -34,8 +34,6 @@ The Kennedy half dollar is still legal tender and still produced, but it does no
 - **Size and weight:** At 30.6mm in diameter, the half dollar is significantly larger and heavier than a quarter, making it impractical for everyday pocket change.
 - **Low production:** The Mint now produces Kennedy halves primarily for collector rolls and bags rather than for general circulation.
 
-{{< drg/image src="images/kennedy-half-dollar-detail.avif" alt="A detailed close-up of a Kennedy half dollar showing both obverse and reverse with labeled callouts pointing to: Kennedy's portrait, GR initials on neck truncation, the heraldic eagle, FG initials between tail feathers, the ring of 50 stars, and the edge showing either silver or clad composition" >}}
-
 ## How to Find One
 
 Since the half dollar does not circulate widely, you may need to be a bit resourceful:

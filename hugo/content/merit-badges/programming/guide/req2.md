@@ -95,8 +95,6 @@ When you discuss history with your counselor, connect each milestone to a real e
     url="https://www.computerhistory.org/timeline/software-languages/"
     description="This visual timeline is useful for spotting turning points, famous languages, and how quickly software tools changed over time." >}}
 
-{{< drg/image src="images/programming-history-timeline.avif" alt="A visual timeline from punch cards and early computers to laptops, web apps, and modern coding languages" >}}
-
 Before you leave this page, make sure you can explain not only **what** changed, but **why** those changes mattered to real programmers.
 
 {{< drg/next-page

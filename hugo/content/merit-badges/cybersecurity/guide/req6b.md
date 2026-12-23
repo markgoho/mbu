@@ -80,8 +80,6 @@ Show your counselor the following:
     url="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:online-data-security/xcae6f4a7ff015e7d:data-encryption-technique"
     description="Learn how HTTPS works and why it matters for protecting your online activity." >}}
 
-{{< drg/image src="images/browser-padlock-detail.avif" alt="Browser address bar showing padlock icon and HTTPS URL with expanded certificate information panel" >}}
-
 {{< drg/next-page
     text="You know how to check for encrypted connections"
     teaser="now get hands-on with cryptography — ciphers, hashing, or encrypted messaging."

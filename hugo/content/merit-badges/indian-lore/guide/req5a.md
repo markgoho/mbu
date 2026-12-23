@@ -26,8 +26,6 @@ Pick two exhibitions or collection areas if possible. As you move through them, 
 
 If you are identifying 10 artifacts, variety helps. A stronger set might include clothing, tools, containers, art, and transportation items rather than ten objects that all serve the same purpose.
 
-{{< drg/image src="images/museum-artifact-observation-grid.avif" alt="Study grid showing four Indigenous artifacts with visible differences in shape, material, and use." >}}
-
 {{< drg/checklist title="Museum note-taking guide" subtitle="Use this structure for each artifact you record" >}}
 - **Artifact name or short description**
 - **Nation or tribe**

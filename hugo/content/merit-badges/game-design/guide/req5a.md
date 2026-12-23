@@ -36,8 +36,6 @@ For example, a strong statement might say that your game is a fast cooperative c
 
 ### Choose a Medium You Can Actually Build
 
-{{< drg/image src="images/vision-statement-design-planner.avif" alt="Illustrated game design notebook planner showing sections for vision statement, medium, player format, objective, theme, setting, story, and characters." >}}
-
 You are going to prototype this game later. That means your best idea is not always the biggest idea. A paper card game, simple board game, or playground game may be much easier to prototype and test than a huge open-world video game concept.
 
 Pick a medium that matches your time, tools, and players.

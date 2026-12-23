@@ -88,8 +88,6 @@ One well-made item that lasts 10 years is more sustainable than three cheap vers
 For your discussion with your counselor, create a chart or table that shows each of the five ways and maps out the financial impact, time, maintenance, health, storage, and waste generation aspects. This organized approach demonstrates thorough thinking and makes the conversation more productive.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/stuff-impact-infographic.avif" alt="An illustrated infographic showing the lifecycle of consumer goods — from resource extraction through manufacturing, shipping, use, and disposal in a landfill" >}}
-
 {{< drg/external-link
     title="The Story of Stuff — Free Resources"
     url="https://www.storyofstuff.org/"

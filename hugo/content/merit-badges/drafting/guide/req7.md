@@ -98,8 +98,6 @@ The history of drafting tools stretches back thousands of years. Here are some s
 
 **Tools becoming obsolete:** Ruling pens, lettering guides, drafting machines (pantograph-style devices mounted to drawing boards), and large-format light tables have been largely replaced by CAD.
 
-{{< drg/image src="images/drafting-tools-evolution.avif" alt="Split comparison showing a vintage drafting setup with wooden board, T-square, and vellum versus a modern CAD workstation with 3D model and 3D printer" >}}
-
 #### Sub-requirement 7b(2): Drawing Media Through History
 
 {{< drg/requirement number="7b2" />}}

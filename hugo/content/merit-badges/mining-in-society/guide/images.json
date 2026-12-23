@@ -34,17 +34,6 @@
       "v": "12bd547b"
     },
     {
-      "id": "minerals-to-products-grid",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Educational identification grid with paired panels linking raw minerals to common products: gypsum to drywall, quartz-rich silica sand to glass, copper mineral to electrical wire, graphite to battery or pencil core, limestone to cement or concrete, phosphate rock to fertilizer. Use realistic object drawings or simple photo-like renderings arranged in a neat grid with very short horizontal labels only.",
-      "value": "Shows side-by-side visual matches between raw minerals and finished products — recognition and comparison that text lists alone do not teach as effectively",
-      "width": 800,
-      "height": 447,
-      "v": "ed952e58"
-    },
-    {
       "id": "annotated-mining-map-example",
       "file": "req2.md",
       "style": "diagram",

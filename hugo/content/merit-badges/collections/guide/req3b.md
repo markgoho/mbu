@@ -69,8 +69,6 @@ When you meet with your counselor, you will want to show your collection (or pho
 - Have a backup: If your collection is too large to transport, prepare clear photographs.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/display-case-setup.avif" alt="A well-organized collection display case showing mineral specimens in a shadow box with printed labels, proper lighting, and a felt-lined interior" >}}
-
 {{< drg/external-link
     title="Smithsonian — How to Create a Museum-Quality Display"
     url="https://www.si.edu/spotlight/behind-the-scenes"

@@ -82,8 +82,6 @@ It can be difficult to part with things, even when you know you do not need them
 - **Think about who could use it more.** Your old bike collecting dust in the garage could be someone else's primary transportation.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-sorting-belongings.avif" alt="A Scout sorting personal items into labeled boxes — Donate, Recycle, Keep — in a tidy bedroom with a shelf and closet visible" >}}
-
 {{< drg/external-link
     title="Earth911 Recycling Search"
     url="https://earth911.com/"

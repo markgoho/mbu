@@ -97,8 +97,6 @@ When you discuss your sketch with your counselor, be ready to explain these conn
 | Green spaces | Natural cooling | Air filtration | Habitat preservation | Higher property values |
 | Local shops | Less transportation energy | Less delivery pollution | Less packaging waste | Money stays local |
 
-{{< drg/image src="images/sustainable-community-sketch.avif" alt="A bird's-eye view illustration of a sustainable community showing mixed housing, a walkable town center, bike lanes, solar panels on rooftops, green spaces, and a bus line" >}}
-
 {{< drg/external-link
     title="Smart Growth Principles — U.S. EPA"
     url="https://www.epa.gov/smartgrowth/about-smart-growth"

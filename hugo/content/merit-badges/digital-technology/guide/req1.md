@@ -85,8 +85,6 @@ After watching the video, be ready to discuss:
 - What steps should you take if you encounter cyberbullying or a suspicious message?
 - How does your digital footprint affect your future?
 
-{{< drg/image src="images/digital-safety-awareness.avif" alt="A teenager in a Scout uniform sitting at a desk with a parent beside them, both looking at a laptop screen together" >}}
-
 Your digital safety foundation is set. Time to look at where all this technology came from — and where it is headed.
 
 {{< drg/next-page

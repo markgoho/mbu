@@ -82,8 +82,6 @@ The most expensive typo in philately history is the "Inverted Jenny" — a 1918 
 - Practice: Explain each term out loud to a friend or family member.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/collector-terms-flashcards.avif" alt="A set of flashcards spread on a table, each showing a collector term on front and definition on back, with small illustrations — a coin showing obverse/reverse, a stamp showing perforations, a card showing centering" >}}
-
 {{< drg/external-link
     title="PCGS — Coin Glossary"
     url="https://www.pcgs.com/glossary"

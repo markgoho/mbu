@@ -27,8 +27,6 @@ Use a magnifier to inspect:
 
 A hand lens with moderate magnification is often enough for everyday use. The goal is not to make the stamp look gigantic. The goal is to make the important details clear.
 
-{{< drg/image src="images/stamp-under-magnifier.avif" alt="Close-up of a collector using a hand magnifier over a stamp, with the magnified view clearly showing clipped perforations, a faint postmark, and fine engraved lines" >}}
-
 {{< drg/tip >}}
 Hold the magnifier close to your eye and move the stamp toward it until the image becomes sharp. That usually works better than waving the lens around over the stamp.
 {{< /drg/tip >}}

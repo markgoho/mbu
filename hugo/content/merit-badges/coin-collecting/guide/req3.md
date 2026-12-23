@@ -33,8 +33,6 @@ Coin albums are the most popular storage method for beginners. A standard coin f
 
 **Cost:** Basic folders run $5–$10 each. Higher-end albums with clear slides cost $25–$50.
 
-{{< drg/image src="images/coin-album-open.avif" alt="An open coin album showing a page of Lincoln cents organized by year, with some slots filled and others empty, a clear plastic slide partially lifted to reveal a coin underneath" >}}
-
 ### 2. Individual Holders (Flips and Capsules)
 
 For coins that deserve individual attention, collectors use two main types of holders:

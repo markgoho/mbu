@@ -66,8 +66,6 @@ Electrical schematics are where CAD truly outshines hand drawing. Schematic capt
 
 ## Choosing CAD Software
 
-{{< drg/image src="images/cad-vs-manual-tools.avif" alt="Split comparison of traditional manual drafting tools on a drawing board versus a modern CAD workstation with the same drawing displayed digitally" >}}
-
 You have several options for CAD software, ranging from free to professional-grade. Here are the most accessible choices for a Scout working on this badge:
 
 ### Free Options

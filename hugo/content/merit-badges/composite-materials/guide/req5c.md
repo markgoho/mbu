@@ -79,8 +79,6 @@ When you sit down with your counselor to evaluate your projects, treat it as a l
 
 A Scout who builds an imperfect part but can explain exactly why each defect occurred and how to prevent it next time has learned far more than someone who followed instructions perfectly without understanding the process.
 
-{{< drg/image src="images/composite-part-evaluation.avif" alt="A teenager and an adult examining a finished fiberglass composite part together at a workbench" >}}
-
 {{< drg/video
     title="A Simple Composite Material to Make at Home"
     url="https://youtu.be/vxKlbik4QjM" >}}

@@ -119,8 +119,6 @@ If you notice unsustainable practices during the campout, you do not have to jus
 - **Talking to adult leaders** — If you notice a systemic issue (like a camp that lacks recycling), bring it to the attention of leadership in a constructive way.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scouts-campsite-observation.avif" alt="A Scout writing notes in a notebook while observing a well-organized campsite with a fire ring, proper food storage, and a trail leading into the forest" >}}
-
 {{< drg/external-link
     title="Leave No Trace Seven Principles"
     url="https://lnt.org/why/7-principles/"

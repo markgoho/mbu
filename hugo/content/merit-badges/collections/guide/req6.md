@@ -84,8 +84,6 @@ Be prepared to discuss:
 Your collection might take an unexpected turn. You might discover a sub-area you never knew existed at a show. A family member might give you a box of items in a completely different category. A friend might introduce you to a new hobby entirely. The best collectors stay curious and flexible. Having a plan does not mean being locked in — it means having a starting direction.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/collection-roadmap.avif" alt="An illustrated roadmap or path diagram showing a collector's journey from beginner to advanced, with milestone markers for first item, first set completed, first show attended, first specialty identified, and expert status" >}}
-
 {{< drg/external-link
     title="American Philatelic Society — Getting Started"
     url="https://stamps.org/learn/getting-started"

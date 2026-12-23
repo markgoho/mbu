@@ -43,8 +43,6 @@ Today, architects also use **3D printing** to create physical scale models in ho
 
 Despite all this technology, most architects still start with pencil sketches. There is something about the speed and freedom of drawing by hand that helps ideas flow in ways that clicking a mouse cannot replicate.
 
-{{< drg/image src="images/architect-tools-evolution.avif" alt="A visual timeline showing architecture tools from left to right: hand drafting tools (T-square, compass, pencil), a CAD workstation from the 1990s, and a modern setup with BIM software on a large monitor and a 3D-printed building model on the desk" >}}
-
 ### D. Deep Dive: Architecture You Can Visit
 
 Some buildings are worth a special trip. These architectural landmarks across the United States offer tours, exhibits, or open public access so you can experience great architecture firsthand.

@@ -45,8 +45,6 @@ The reverse shows the **Liberty Bell** superimposed on the **Moon** — a striki
 
 The obverse retains Frank Gasparro's Eisenhower portrait with the dual date. The Eisenhower dollar was the last large-format dollar coin (38.1mm diameter), making the Bicentennial dollar a substantial and impressive coin to hold.
 
-{{< drg/image src="images/bicentennial-coins-trio.avif" alt="Three Bicentennial coins displayed showing their special reverse designs: the quarter with Colonial Drummer and 13 stars, the half dollar with Independence Hall, and the dollar with Liberty Bell superimposed on the Moon, each labeled with denomination and designer" >}}
-
 ## Special Collector Editions
 
 In addition to the regular copper-nickel clad versions struck for circulation, the Mint also produced special **40% silver** versions of all three Bicentennial coins. These were sold in collector sets and are distinguished by their "S" mint mark (San Francisco). The silver versions have a slightly different luster and feel compared to the clad versions.

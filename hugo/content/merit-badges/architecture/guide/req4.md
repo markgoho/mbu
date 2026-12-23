@@ -70,8 +70,6 @@ Measure any cabinets, counters, built-in shelves, or other features that are per
 Be careful when measuring near heavy furniture. Do not move large items like bookshelves or dressers by yourself — they can tip over. If you cannot reach behind a piece of furniture, estimate that dimension and note it as approximate on your drawing.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/scout-measuring-room.avif" alt="A Scout using a tape measure to measure the width of a room wall, with a notepad and pencil on the floor nearby, working carefully in a well-lit room" >}}
-
 ## Step 4: Draw Your Floor Plan
 
 Now transfer your measurements to paper using the 1/4 inch = 1 foot scale.

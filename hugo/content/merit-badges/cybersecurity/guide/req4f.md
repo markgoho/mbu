@@ -104,7 +104,7 @@ Your attack surface audit is something worth updating periodically — maybe eve
     url="https://cyber.org/find-curricula/connected-devices-keys-cybersecurity"
     description="A lesson module from Cyber.org about managing the security of your connected devices." >}}
 
-{{< drg/image src="images/attack-surface-map.avif" alt="Infographic showing a teenager with radiating connections to their digital attack surface: devices, accounts, and networks" >}}
+{{< drg/image src="images/attack-surface-map.avif" alt="A person in the center with lines to the devices and services around them: phones, a laptop, a tablet, a game console, a Wi-Fi router and cloud storage" >}}
 
 {{< drg/next-page
     text="Now that you have mapped your attack surface"

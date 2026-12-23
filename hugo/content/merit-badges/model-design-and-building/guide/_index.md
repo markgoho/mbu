@@ -62,8 +62,6 @@ Movie effects artists still build physical miniatures for some films because rea
     url="https://collection.cooperhewitt.org/"
     description="Explore design drawings, objects, and models to see how professionals communicate ideas visually." >}}
 
-{{< drg/image src="images/model-design-overview-collage.avif" alt="A Scout reviewing hand sketches, a foam-board house model, and a laptop 3D model on the same worktable" >}}
-
 You have seen what models are for. Next, start with the rule that matters before every cut, print, and assembly step: work safely.
 
 {{< drg/next-page

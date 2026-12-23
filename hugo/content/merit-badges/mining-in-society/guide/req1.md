@@ -40,8 +40,6 @@ When you write your product for each mineral, be specific. “Electronics” is 
 If you get stuck, walk through a room and ask what each object is made from. Walls, windows, pipes, lightbulbs, batteries, ceramics, and concrete all point back to mined materials.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/minerals-to-products-grid.avif" alt="Grid showing raw minerals matched to common finished products such as gypsum to drywall and copper to wire" >}}
-
 ## Requirement 1b: Mining and the things that are grown
 
 {{< drg/requirement number="1b" />}}

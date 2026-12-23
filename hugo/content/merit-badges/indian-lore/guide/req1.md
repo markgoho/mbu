@@ -39,8 +39,6 @@ The Subarctic stretches across cold northern forests. Travel often depended on c
 
 This rainy coastal region is known for cedar forests, salmon-rich rivers, and ocean travel. Large plank houses, carved poles, canoes, and rich artistic traditions all reflect abundant wood and access to the sea. Wealth and ceremony often played major roles in community life here.
 
-{{< drg/image src="images/cultural-regions-homes-grid.avif" alt="Four-panel comparison of Indigenous homes and environments from the Arctic, Northwest Coast, Southwest, and Plains." >}}
-
 ### Plateau
 
 The Plateau lies inland between mountain ranges in the Northwest. River fishing, especially for salmon, was extremely important, along with seasonal gathering and trade. People adapted to a landscape of river valleys, dry uplands, and mountain corridors.

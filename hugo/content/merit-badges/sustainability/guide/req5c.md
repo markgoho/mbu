@@ -128,8 +128,6 @@ The requirement says "implement if possible," so carry out each idea that you ca
 Create a simple chart listing your five ideas, their benefits, their risks, and whether you implemented them. This gives you a clear, organized way to present the information to your counselor.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/energy-saving-home.avif" alt="A Scout adjusting a programmable thermostat on a wall, with an LED bulb overhead and a window with natural light streaming in" >}}
-
 {{< drg/external-link
     title="Energy Saver Guide — U.S. Department of Energy (PDF)"
     url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf"

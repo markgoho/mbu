@@ -53,8 +53,6 @@ Watch how players behave under the default rules:
 - Are some players more engaged than others?
 - Does the game feel fair?
 
-{{< drg/image src="images/baseline-game-observation-notes.avif" alt="Annotated playtest scene showing players in a baseline game session while an observer records notes about pace, choices, fairness, and reactions." >}}
-
 These observations will become very helpful in [Req 4b](/merit-badges/game-design/guide/req4b/) and [Req 4c](/merit-badges/game-design/guide/req4c/).
 
 {{< drg/tip >}}

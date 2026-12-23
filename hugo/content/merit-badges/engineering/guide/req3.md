@@ -102,8 +102,6 @@ Every major construction project has environmental implications. When civil engi
 When you explain the relationship to your counselor, use a specific real-world example. Instead of saying "mechanical and electrical engineers both work on machines," say "a wind turbine needs mechanical engineers to design the blades and gearbox, and electrical engineers to design the generator and grid connection system." Concrete examples are always more convincing.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/engineering-disciplines-diagram.avif" alt="A clean diagram showing six engineering fields — mechanical, civil, electrical, chemical, aerospace, and biomedical — arranged in a hexagonal grid with icons representing each field and lines connecting related disciplines" >}}
-
 {{< drg/external-link
     title="Bureau of Labor Statistics — Engineers"
     url="https://www.bls.gov/ooh/architecture-and-engineering/home.htm"

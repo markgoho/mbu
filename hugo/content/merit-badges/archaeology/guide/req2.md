@@ -92,8 +92,6 @@ Archaeology belongs to everyone. The final step in the process is sharing what w
 Be ready to explain this key idea: **skipping any step weakens the entire process.** If you skip background research, you might not know what questions to ask. If you skip careful documentation during fieldwork, the context is lost. If you skip information sharing, the knowledge benefits no one. Each step depends on the steps before it.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/lab-analysis.avif" alt="An archaeologist in a laboratory examining pottery fragments under a magnifying lamp, with labeled artifact bags and a laptop database visible on the workbench" >}}
-
 {{< drg/external-link
     title="Archaeological Institute of America — How Archaeology Works"
     url="https://www.archaeological.org/programs/educators/introduction-to-archaeology/"

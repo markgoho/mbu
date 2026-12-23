@@ -161,8 +161,6 @@ These declines have real economic consequences. Farmers who once relied on wild 
 
 {{< drg/image src="images/pollinator-garden.avif" alt="A vibrant garden with diverse flowering plants and several pollinators — a bumblebee on purple coneflower, a monarch butterfly on milkweed, and a hummingbird at a trumpet vine" >}}
 
-{{< drg/image src="images/scout-pollinator-observation.avif" alt="A Scout sitting quietly near a flower bed with a notebook, watching a bee on a sunflower, with other flowering plants around" >}}
-
 ---
 
 From the helpful creatures that pollinate our crops, we shift to the harmful ones that invade our ecosystems.

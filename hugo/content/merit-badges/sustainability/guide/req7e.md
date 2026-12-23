@@ -92,7 +92,7 @@ Biodiversity is not a luxury — it is the foundation of the ecosystems that pro
 For your counselor discussion, pick a specific example of species decline that resonates with you — monarch butterflies, coral reefs, polar bears, or a species native to your region. Research the causes, the current status, and what is being done. Specific examples are more compelling than general statements.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/wildlife-conservation.avif" alt="A diverse group of Scouts observing wildlife at a nature reserve, using binoculars and field guides, with birds and a deer visible in the background" >}}
+{{< drg/image src="images/wildlife-conservation.avif" alt="Three Scouts on a wetland boardwalk in fall, two with binoculars and one with a bird guide, watching a heron at the water's edge" >}}
 
 {{< drg/external-link
     title="IUCN Red List of Threatened Species"
