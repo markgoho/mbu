@@ -63,7 +63,7 @@ Every career path has costs associated with getting there. Research the specific
 The budgeting and savings skills from [Requirements 1 and 2](/merit-badges/personal-management/guide/req1a/) apply directly here:
 
 - **Start saving now:** Even small amounts add up over years, thanks to compound interest from [Requirement 4](/merit-badges/personal-management/guide/req4/)
-- **Research scholarships:** Billions of dollars in scholarships go unclaimed every year. Start searching early.
+- **Research scholarships:** Start searching early. Real scholarships do not charge you a fee to apply, so be careful of any that do.
 - **Consider financial aid:** Complete the FAFSA (Free Application for Federal Student Aid) to see what federal aid you qualify for.
 - **Look at all school options:** Community college for the first two years, then transferring to a four-year university, can save tens of thousands of dollars.
 - **Work-study and part-time jobs:** Many students work during college to offset costs.

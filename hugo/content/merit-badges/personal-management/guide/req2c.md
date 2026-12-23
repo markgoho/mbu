@@ -87,7 +87,7 @@ Three months is a long time. Here are strategies to keep going:
 - **Remember the goal:** You are not just checking a box. You are building a skill that will benefit you for decades.
 
 {{< drg/did-you-know >}}
-Research shows that people who track their spending save an average of 15 to 20 percent more than people who do not. Simply being aware of where money goes changes your behavior — even without trying to cut back.
+Many people spend less once they start writing it down. Being aware of where money goes can change your behavior, even without trying to cut back.
 {{< /drg/did-you-know >}}
 
 ### Presenting Your Records
