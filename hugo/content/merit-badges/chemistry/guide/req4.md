@@ -78,7 +78,7 @@ Never use water on a Class B (grease/oil) fire — water can cause the burning o
 
 **Sand** works by smothering — it covers the fuel and cuts off the oxygen supply. **Baking soda** (sodium bicarbonate) works in two ways: it smothers the fire like sand, and when heated, it releases CO₂ gas, which further displaces oxygen.
 
-{{< drg/image src="images/fire-triangle-diagram.avif" alt="The fire triangle showing heat, fuel, and oxygen, with arrows indicating how different extinguishers remove each element" >}}
+{{< drg/image src="images/fire-triangle-take-away.avif" alt="A triangle of three bars around a flame. Heat: take it away by cooling with water. Oxygen: take it away with sand, baking soda or carbon dioxide. Fuel: take it away by moving what can burn" caption="Take away any one side and the fire goes out. Never use water on burning grease, electrical equipment or metal." >}}
 
 {{< drg/video title="How to Distinguish Between the Different Classes of Fire" url="https://www.youtube.com/watch?v=B8PrA_AOa6w" >}}
 

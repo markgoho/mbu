@@ -42,8 +42,6 @@ Every SDS is organized into exactly 16 sections. You do not need to memorize all
 15. **Regulatory information** — Laws and regulations
 16. **Other information** — Anything else you should know
 
-{{< drg/image src="images/sds-document-sections.avif" alt="A Safety Data Sheet document with key sections highlighted and labeled, showing Section 2 (Hazards) and Section 8 (PPE) prominently" >}}
-
 ### Comparing Three Common Chemicals
 
 For this requirement, you need to obtain and compare the SDS for three substances: **sucrose** (table sugar), **isopropyl alcohol** (rubbing alcohol), and a **waterproofing spray**. Here is what to look for as you compare them:

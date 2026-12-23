@@ -26,7 +26,7 @@ Real progress began in the late 1700s and accelerated through the 1800s:
 
 From that point, aviation advanced at an astonishing pace. Within 66 years of the Wright brothers' first flight, humans walked on the Moon.
 
-{{< drg/image src="images/wright-brothers-flight.avif" alt="An illustration of the Wright Flyer in the air at Kitty Hawk with sand dunes in the background, rendered in a historical style" >}}
+{{< drg/image src="images/wright-flyer-first-flight-1903.avif" alt="The 1903 photograph of the first flight: the Wright Flyer, a biplane, is a few feet above the sand with Orville Wright lying on the lower wing, and Wilbur Wright stands at the right after running beside it" caption="The first flight, December 17, 1903. Orville is flying and Wilbur is on the right. Photo by John T. Daniels, Library of Congress." >}}
 
 ### Three Notable Moments in Aviation History
 

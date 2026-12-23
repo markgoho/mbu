@@ -66,8 +66,6 @@ Chemistry is the backbone of many industries. Companies that manufacture paints,
 - What education or training did you need for your job?
 - What is the most interesting part of working here?
 
-{{< drg/image src="images/chemistry-careers-collage.avif" alt="A collage showing four chemistry career settings: a research lab, a water treatment plant, a pharmaceutical facility, and a food testing lab" >}}
-
 ---
 
 ### Option C: Research Chemistry Careers

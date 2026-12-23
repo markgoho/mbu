@@ -51,7 +51,7 @@ The **rudder** is a hinged panel on the trailing edge of the vertical stabilizer
 
 The rudder is mainly used to coordinate turns (keeping the airplane from slipping sideways) and to keep the airplane straight during takeoff and landing. It is **not** the primary way to turn — that job belongs to the ailerons.
 
-{{< drg/image src="images/control-surfaces-labeled.avif" alt="A three-quarter view of a single-engine airplane with each control surface clearly labeled: ailerons on the wings, elevator on the horizontal tail, and rudder on the vertical tail, with arrows showing the direction each surface moves" >}}
+{{< drg/image src="images/control-surfaces-two-views.avif" alt="An airplane from above, nose up: ailerons are on the back edge of the wings near the tips, flaps are on the back edge next to the body, and the elevator is the back edge of the small tail wing. A side view of the tail shows the rudder as the back edge of the upright fin" >}}
 
 ### Secondary Control Surfaces
 
