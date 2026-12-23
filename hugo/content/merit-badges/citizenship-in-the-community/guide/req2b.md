@@ -69,7 +69,7 @@ If you choose to chart your state government instead, the structure generally mi
 - **State Supreme Court Justices** — Elected or appointed, varies by state.
 - **Lower court judges** — Elected or appointed, varies by state.
 
-{{< drg/image src="images/government-org-chart.avif" alt="A clean, colorful organizational chart showing the structure of a typical city government with the mayor at the top, city council beside them, and department heads below" >}}
+{{< drg/image src="images/two-city-government-charts.avif" alt="Two org charts. Mayor-council: voters elect a mayor and a city council, and the mayor appoints department heads. Council-manager: voters elect a council, the council appoints a city manager, and the manager appoints department heads." caption="An arrow points to the office that is chosen. Solid boxes are elected and dashed boxes are appointed. Your own city may differ, so check its website." >}}
 
 ## How to Create Your Chart
 

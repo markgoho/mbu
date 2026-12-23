@@ -35,7 +35,7 @@ If you already use a planner, calendar app, or checklist system for school or Sc
 
 Problems are guaranteed. Your supplier raises prices. A customer complains. Your website crashes on launch day. Entrepreneurs who survive are the ones who see problems as puzzles to solve, not reasons to quit. Good problem solving means gathering information, considering multiple solutions, and choosing the best option — even under pressure.
 
-{{< drg/image src="images/entrepreneur-problem-solving.avif" alt="A teenager in a clean Scout uniform standing at a whiteboard with sticky notes arranged in a decision-making framework, brainstorming solutions to a business challenge" >}}
+{{< drg/image src="images/entrepreneur-problem-solving-plain.avif" alt="A teenager in a clean Scout uniform standing at a whiteboard with sticky notes arranged in a decision-making framework, brainstorming solutions to a business challenge" >}}
 
 #### Decision Making
 
@@ -68,8 +68,6 @@ Even solo entrepreneurs rely on others — suppliers, mentors, family members, a
 #### Leadership
 
 Leadership ties all the other skills together. An entrepreneur leads by setting the vision, making tough decisions, motivating the team, and taking responsibility when things go wrong. Leadership is not about giving orders — it is about inspiring others to work toward a common goal and modeling the behavior you expect.
-
-{{< drg/image src="images/entrepreneur-skills-wheel.avif" alt="A circular diagram showing ten entrepreneur skills arranged around a central hub, with icons representing each skill: a speech bubble for communication, a calendar for planning, a folder for organization, a puzzle piece for problem solving, a compass for decision making, a calculator for basic math, arrows bending for adaptability, a gear for technical skills, two people for social skills, hands joined for teamwork, and a flag for leadership" >}}
 
 {{< drg/checklist title="Skills Self-Assessment" subtitle="Rate yourself honestly on each skill before meeting with your counselor" >}}
 - Communication: Can you clearly explain an idea to someone who knows nothing about it?

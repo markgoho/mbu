@@ -118,8 +118,6 @@ Pick two countries that genuinely interest you. Maybe you have family ties to an
     url="https://web.archive.org/web/20260119042144/https://www.cia.gov/the-world-factbook/countries/"
     description="Profiles of every country, including government type, legal system, and citizenship laws. The CIA ended the Factbook in February 2026, so check a newer source for anything that may have changed." >}}
 
-{{< drg/image src="images/world-citizenship-comparison.avif" alt="An illustrated side-by-side comparison showing three different passports with icons representing rights like voting, speech, and travel around them" >}}
-
 ---
 
 You now understand how citizenship works at home and abroad. Next, you will look at how current events shape the relationships between nations.

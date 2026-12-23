@@ -84,7 +84,7 @@ When you discuss your topic, be prepared to:
 - Explain *how* the past influenced what is happening today
 - Share your own opinion about whether America has made progress on this issue
 
-{{< drg/image src="images/scout-reading-news.avif" alt="A Scout sitting in a library reading a newspaper, with historical books and a laptop on the table nearby" >}}
+{{< drg/image src="images/scout-reading-news-plain.avif" alt="A Scout sitting in a library reading a newspaper, with historical books and a laptop on the table nearby" >}}
 
 ---
 

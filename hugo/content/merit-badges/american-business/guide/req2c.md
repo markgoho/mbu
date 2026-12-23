@@ -80,8 +80,6 @@ Like any business, corporations can borrow money from banks and other financial 
 
 Corporate loans typically have lower interest rates than personal loans because the corporation has assets (buildings, equipment, inventory) that can serve as collateral.
 
-{{< drg/image src="images/raising-capital-paths.avif" alt="A visual diagram showing different paths for raising capital — a sole proprietor with personal savings, partners pooling resources, and a corporation with stock certificates, bonds, and bank documents" >}}
-
 {{< drg/tip >}}
 A quick way to remember the difference between stocks and bonds: when you buy **stock**, you become an **owner**. When you buy a **bond**, you become a **lender**. Owners share in the profits (and the risks). Lenders get their money back with interest.
 {{< /drg/tip >}}

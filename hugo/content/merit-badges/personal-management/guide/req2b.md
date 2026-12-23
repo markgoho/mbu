@@ -41,7 +41,7 @@ Here are practical strategies to bring your budget into balance:
 Start by cutting expenses before trying to increase income. It is usually faster and easier to stop spending $5 a week on snacks than to earn an extra $5 a week. Every dollar you do not spend is a dollar you do not have to earn.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-balancing-budget.avif" alt="A Scout looking at a notebook with two columns comparing income and expenses, using a pencil to make adjustments, with a balanced scale illustration in the margin" >}}
+{{< drg/image src="images/scout-balancing-budget-plain.avif" alt="A Scout looking at a notebook with two columns comparing income and expenses, using a pencil to make adjustments, with a balanced scale illustration in the margin" >}}
 
 ### When Income Exceeds Expenses
 

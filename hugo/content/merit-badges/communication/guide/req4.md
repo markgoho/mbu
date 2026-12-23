@@ -61,8 +61,6 @@ Active listening is the most important skill you will use during the interview. 
 - **Taking notes** — Write down key phrases, interesting stories, and details you want to remember.
 - **Asking follow-up questions** — Go deeper. "You mentioned that you traveled to Japan for work. What was that experience like?"
 
-{{< drg/image src="images/scout-interviewing-leader.avif" alt="A Scout sitting across a table from a community leader, taking notes in a notebook during an interview, with both people engaged in conversation" >}}
-
 ## Crafting the Introduction
 
 After the interview, you will write a short introduction — as if this person were about to walk on stage as a guest speaker. A good introduction:

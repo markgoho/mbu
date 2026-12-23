@@ -37,8 +37,6 @@ A good station is more than polished anchors and good lighting. It serves the au
 
 Possible questions include:
 
-{{< drg/image src="images/broadcast-station-roles-map.avif" alt="Top-down map of a station showing assignment desk, producers, studio, control room, and field crew with arrows for how information moves" >}}
-
 - How do you decide which stories deserve the most airtime?
 - What happens when breaking news changes the entire rundown?
 - How do management and journalists work together without hurting editorial fairness?

@@ -37,8 +37,6 @@ This requirement covers two different newsroom paths. You will choose exactly on
 | A | Reading, writing, websites, magazines | Comparing fairness and depth across written coverage | Understanding how editors shape stories |
 | B | Audio, video, live news, fast pacing | Tracking timing and presentation choices | Understanding how broadcast teams package stories |
 
-{{< drg/image src="images/media-platforms-overview.avif" alt="Four-panel overview showing how the same story appears in print, magazine, online, and broadcast formats" >}}
-
 {{< drg/tip >}}
 If you already enjoy school announcements, video editing, podcasting, or speaking aloud, Option B may feel natural. If you enjoy reading articles closely, writing, or spotting differences in word choice and detail, start with Option A.
 {{< /drg/tip >}}

@@ -35,8 +35,6 @@ Today, the Constitution is not a dusty museum piece. It is a working document th
 
 **Get Ready!** You are about to explore the ideas and documents that hold an entire nation together. Along the way, you will discover that citizenship is not something you just have — it is something you do.
 
-{{< drg/image src="images/scout-capitol-overview.avif" alt="A Scout standing on the National Mall in Washington D.C. looking toward the U.S. Capitol building on a clear day, with the Washington Monument visible in the distance" >}}
-
 ---
 
 ## Kinds of National Citizenship
@@ -66,8 +64,6 @@ You do not have to wait until you are 18 to be an active citizen. Writing a lett
 ### Constitutional Citizenship
 
 Constitutional citizens understand and defend the principles that the nation was built on. They know their rights, they respect the rights of others, and they stand up when those rights are threatened. This kind of citizenship requires knowledge — which is exactly what this merit badge will give you.
-
-{{< drg/image src="images/founding-documents-display.avif" alt="The Declaration of Independence, Constitution, and Bill of Rights displayed under glass at the National Archives in Washington D.C." >}}
 
 ### Cultural Citizenship
 

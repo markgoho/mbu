@@ -31,7 +31,7 @@ Here are four proven brainstorming techniques:
 James Dyson went through 5,127 failed prototypes over 15 years before perfecting his bagless vacuum cleaner. Brainstorming is not about getting the perfect idea on the first try — it is about generating enough ideas that one of them sticks.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/brainstorming-ideas-board.avif" alt="A corkboard covered with colorful sticky notes and index cards showing various handwritten business ideas, with three notes circled in red marker as top picks" >}}
+{{< drg/image src="images/brainstorming-ideas-board.avif" alt="A corkboard covered with sticky notes and index cards, with four notes circled in red marker" >}}
 
 ### Narrowing Down to Three
 

@@ -92,8 +92,6 @@ Your counselor wants to see that you listened carefully, thought critically, and
     url="https://www.justice.gov/agencies/chart/grid"
     description="A list of the offices and agencies in the Department of Justice, including its law enforcement agencies, and what each one does." >}}
 
-{{< drg/image src="images/scout-interview-community.avif" alt="A Scout with a notebook talking to a community member outside a local business" >}}
-
 ---
 
 {{< drg/next-page

@@ -87,8 +87,6 @@ Here are some questions to ask yourself as you consume the news:
 - **Are multiple sides presented?** Good journalism shows different perspectives on an issue.
 - **Can I find this story from other sources?** If only one outlet is reporting it, proceed with caution.
 
-{{< drg/image src="images/news-sources-collage.avif" alt="A collage showing different ways to consume news — a newspaper, a TV screen showing a news broadcast, and a smartphone displaying a news app — arranged on a coffee table" >}}
-
 ### Explore More
 
 {{< drg/external-link

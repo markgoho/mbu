@@ -21,8 +21,6 @@ next_title: "What Labor Unions Do"
 
 This requirement takes your learning off the page and into the real world. You will make contact with an actual labor organization — a union, a labor council, or an employee group — and learn from the people who do this work every day. This is one of the most valuable parts of the merit badge because you get to hear firsthand perspectives that you cannot find in a textbook.
 
-{{< drg/image src="images/scout-visiting-union-hall.avif" alt="A Scout in clean uniform shaking hands with a union representative in an office, with labor posters and a meeting table visible in the background" >}}
-
 ### Types of Organizations You Can Contact
 
 You have several options for this requirement. Here is what each type of organization is:

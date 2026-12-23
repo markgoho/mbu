@@ -122,8 +122,6 @@ The requirement emphasizes delivering your speech "in a conversational way." Thi
 - **Vary your pace and volume.** Speed up when you are excited. Slow down for important points. Get quieter when you want the audience to lean in. These changes keep your delivery dynamic.
 - **Pause with purpose.** A well-placed pause after a key point gives the audience time to absorb it — and makes you look confident.
 
-{{< drg/image src="images/scout-delivering-speech.avif" alt="A Scout standing at the front of a room delivering a speech to an attentive audience of peers and adults, using natural hand gestures and making eye contact, with a simple outline on a notecard" >}}
-
 ### Explore More Resources
 
 {{< drg/external-link

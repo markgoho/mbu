@@ -48,8 +48,6 @@ What works for a five-year-old doesn't work for a fifteen-year-old. Effective pa
 In the 1960s, developmental psychologist Diana Baumrind described three parenting styles: authoritative, authoritarian, and permissive. In 1983, Eleanor Maccoby and John Martin expanded them to four, adding uninvolved. Decades of research have consistently shown that "authoritative" parenting — high warmth combined with clear expectations — produces the best outcomes for children's well-being and success.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/parent-teaching-moment.avif" alt="A parent and Scout sitting on a porch step together, having a calm conversation with body language showing mutual respect and attentiveness" >}}
-
 ### Roles and Responsibilities of a Parent or Guardian
 
 Being a parent or guardian involves many roles. Think of it as wearing multiple hats throughout the day:

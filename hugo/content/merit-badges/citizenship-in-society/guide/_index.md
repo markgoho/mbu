@@ -79,8 +79,6 @@ The internet is a community too — and it is one where words can spread faster 
 If you see cyberbullying or harassment online, do not engage with the bully. Instead, take a screenshot, report the behavior to the platform, and tell a trusted adult. Supporting the person being targeted — even with a private message saying "I saw that, and it's not okay" — can make a real difference.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/scouts-community-service.avif" alt="Scouts of diverse backgrounds working together on a community service project, painting a community mural" >}}
-
 ---
 
 This merit badge is a journey of understanding — of yourself and of the people around you. It starts with learning some important terms and ends with a plan for how you will lead with inclusion in every part of your life. Let's get started.

@@ -56,8 +56,6 @@ Obligations are things that are not required by law but are expected of good cit
 - **Respect others** — Treat people fairly, even when you disagree.
 - **Speak up** — When you see something wrong, say something.
 
-{{< drg/image src="images/rights-duties-obligations.avif" alt="A Scout studying a poster-sized diagram showing the three pillars of citizenship: rights, duties, and obligations, in a classroom setting" >}}
-
 ## Demonstrating Good Citizenship
 
 Your counselor will ask you to explain how you can demonstrate good citizenship in specific settings. Here are some ideas to get you thinking — but the best answers will come from your own experience.
@@ -118,8 +116,6 @@ This requirement is a discussion, not a test. Your counselor wants to see that y
     title="USA.gov — Civic Engagement"
     url="https://www.usa.gov/voter-registration"
     description="Learn about civic participation, voter registration, and how the U.S. government works." >}}
-
-{{< drg/image src="images/scout-good-citizen.avif" alt="A Scout in a clean uniform shaking hands with an elderly neighbor while helping carry groceries on a residential sidewalk" >}}
 
 ---
 

@@ -59,7 +59,7 @@ A bill must pass both the House and the Senate in identical form before it can b
 - Settle disputes between states
 - Interpret what the Constitution means in specific situations
 
-{{< drg/image src="images/three-branches-overview.avif" alt="An illustrated diagram showing the three branches of government — the Capitol building for Legislative, the White House for Executive, and the Supreme Court building for Judicial — connected by arrows representing checks and balances" >}}
+{{< drg/image src="images/branches-check-each-other.avif" alt="Triangle of Congress, President and Courts with arrows both ways. Congress overrides vetoes and impeaches; the Senate confirms judges. The President vetoes bills, picks judges and pardons. Courts strike down laws and illegal orders." caption="Each arrow is a check: a way for one branch to limit another. These are the main ones, not the only ones." >}}
 
 ## Requirement 3b: Separation of Powers
 

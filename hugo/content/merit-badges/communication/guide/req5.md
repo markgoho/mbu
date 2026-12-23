@@ -90,8 +90,6 @@ The First Amendment to the U.S. Constitution protects the right of citizens to p
 
 {{< drg/external-link title="National Civic League" url="https://www.nationalcivicleague.org/" description="Resources about civic engagement and how communities work together to solve problems." >}}
 
-{{< drg/image src="images/scout-writing-report.avif" alt="A Scout sitting at a desk reviewing their notes and writing a report, with a printed meeting agenda visible beside the notebook" >}}
-
 {{< drg/next-page
     text="You have practiced listening to multiple perspectives and reporting on them objectively"
     teaser="now it is your turn to be the teacher. Learn how to plan and deliver a lesson that helps someone else learn a new skill."

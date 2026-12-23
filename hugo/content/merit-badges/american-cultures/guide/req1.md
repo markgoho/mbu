@@ -80,7 +80,7 @@ Before visiting a place of worship, contact them to ask about visitor policies. 
 - How does the institution connect people within the group?
 - What role does it play in the surrounding neighborhood?
 
-{{< drg/image src="images/visiting-cultural-institution.avif" alt="A Scout respectfully observing the interior architecture and decorations of a cultural institution, taking notes in a small notebook" >}}
+{{< drg/image src="images/visiting-cultural-institution-plain.avif" alt="A Scout respectfully observing the interior architecture and decorations of a cultural institution, taking notes in a small notebook" >}}
 
 ---
 

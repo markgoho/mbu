@@ -92,8 +92,6 @@ Good interviews come from good preparation. Write out your questions in advance 
 - **Listen more than you talk.** This is about learning from their experience.
 - **Thank them.** Send a handwritten thank-you note or email after the interview.
 
-{{< drg/image src="images/scout-interviewing-leader.avif" alt="A Scout in uniform sitting across from a business professional in an office, taking notes during an interview conversation, both looking engaged" >}}
-
 {{< drg/be-prepared title="Getting the Interview" >}}
 Approaching a business leader can feel intimidating. Here is how to set up the interview:
 

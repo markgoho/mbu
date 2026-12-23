@@ -65,8 +65,6 @@ Good management is what turns a great idea into a functioning business. It invol
 
 **Key activities:** Planning, organizing, leading teams, hiring, setting goals, solving problems
 
-{{< drg/image src="images/five-areas-business-team.avif" alt="A diverse group of young professionals collaborating around a table with charts, laptops, and marketing materials, representing the five areas of business working together" >}}
-
 ## How the Five Areas Work Together
 
 Imagine you are running a lemonade stand. Here is how all five areas come into play:

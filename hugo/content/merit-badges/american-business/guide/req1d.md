@@ -74,7 +74,7 @@ Sometimes unions and employers cannot reach an agreement. Here is what can happe
 The best outcomes happen when both sides approach the table with respect and a willingness to compromise.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/workers-negotiating-table.avif" alt="Union representatives and business managers sitting across a conference table engaged in collaborative negotiation, with documents and charts between them" >}}
+{{< drg/image src="images/workers-negotiating-table.avif" alt="A Scout and three adults talking across a conference table with papers and charts between them" >}}
 
 ## Major Labor Unions Today
 

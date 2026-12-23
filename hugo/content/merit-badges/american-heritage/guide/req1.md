@@ -71,8 +71,6 @@ The Declaration of Independence is not just a historical curiosity. It is a livi
 
 The ideas in this passage are not just about 1776. They are about what kind of country America aspires to be — and that conversation is still happening today.
 
-{{< drg/image src="images/declaration-closeup.avif" alt="A Scout reading a printed copy of the Declaration of Independence at a desk, with a notebook and pencil nearby for rewriting" >}}
-
 {{< drg/external-link
     title="The Declaration of Independence — Full Text"
     url="https://www.archives.gov/founding-docs/declaration-transcript"

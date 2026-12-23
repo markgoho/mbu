@@ -56,8 +56,6 @@ For each competitor, document:
 | **Strengths** | What they do well — reputation, convenience, variety |
 | **Weaknesses** | Where they fall short — slow delivery, limited options, poor customer service |
 
-{{< drg/image src="images/competitor-analysis-notebook.avif" alt="A notebook page showing a handwritten competitor analysis grid with three columns for different businesses, rows for strengths, weaknesses, pricing, and customer reviews" >}}
-
 {{< drg/did-you-know >}}
 When Netflix started in 1997, its founder Reed Hastings studied Blockbuster's weaknesses — late fees, limited selection, and the inconvenience of driving to a store. He built Netflix specifically to address those pain points. Understanding your competitors' weaknesses is how you find your competitive advantage.
 {{< /drg/did-you-know >}}

@@ -69,8 +69,6 @@ Norway's long coastline gives it access to rich fishing grounds and offshore oil
 Pick a country you would actually like to visit or learn more about. If you already know someone from another country — a friend, a neighbor, an exchange student — consider researching their home nation. It will make your counselor discussion more personal and engaging.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/geography-economy-map.avif" alt="An illustrated map showing a country's key geographic features with labels showing how each feature connects to the economy" >}}
-
 {{< drg/external-link
     title="CIA World Factbook — Country Profiles (archived January 2026)"
     url="https://web.archive.org/web/20260119042144/https://www.cia.gov/the-world-factbook/countries/"

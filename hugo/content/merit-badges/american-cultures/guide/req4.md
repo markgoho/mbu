@@ -23,7 +23,7 @@ Think broadly. "Contributions to our country" does not just mean presidents and 
 Choose people whose stories genuinely interest you — not just the first names that come to mind. Your counselor has probably heard about the same famous figures many times. Dig a little deeper and find someone whose story surprises you. Your enthusiasm will come through in your presentation.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/contributions-research.avif" alt="A Scout at a library table with books and a laptop open, researching notable Americans from different backgrounds, with sticky notes and a notebook nearby" >}}
+{{< drg/image src="images/contributions-research-plain.avif" alt="A Scout at a library table with books and a laptop open, researching notable Americans from different backgrounds, with sticky notes and a notebook nearby" >}}
 
 ### Where to Look
 

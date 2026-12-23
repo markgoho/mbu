@@ -73,8 +73,6 @@ Walking in with a plan makes the difference between a great interview and an awk
 - How has it changed from your original vision?
 - What advice would you give to a young person thinking about starting a business?
 
-{{< drg/image src="images/scout-interviewing-entrepreneur.avif" alt="A teenager in a clean Scout uniform sitting across a desk from a small business owner in a bakery or shop, with a notebook open and taking notes, warm natural lighting" >}}
-
 {{< drg/checklist title="Interview Preparation Checklist" subtitle="Complete these steps before your interview" >}}
 - Identify and contact the entrepreneur at least one week in advance.
 - Confirm the date, time, and location (or video call link).

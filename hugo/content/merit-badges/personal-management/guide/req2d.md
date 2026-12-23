@@ -31,8 +31,6 @@ For each area, calculate the difference:
 
 A positive variance in income means you earned more than expected. A positive variance in expenses means you spent more than planned (not great). A positive variance in savings means you saved more than planned (awesome).
 
-{{< drg/image src="images/scout-reviewing-budget.avif" alt="A Scout and a merit badge counselor sitting together reviewing budget records spread on a table, with the counselor pointing at a section of the records while the Scout takes notes" >}}
-
 ### Common Patterns You Might Discover
 
 {{< drg/did-you-know >}}

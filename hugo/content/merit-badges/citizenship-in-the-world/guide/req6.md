@@ -110,8 +110,6 @@ If you do not have a passport yet, here is what to know:
     url="https://www.state.gov/about-us-bureau-of-global-public-affairs/"
     description="Learn about the State Department office responsible for communicating U.S. foreign policy to the world." >}}
 
-{{< drg/image src="images/passport-visa-illustration.avif" alt="An illustrated open passport with visa stamps from various countries, alongside a boarding pass and a small world map" >}}
-
 ---
 
 You now understand the machinery of diplomacy — from ambassadors to passports. For your final requirement, you get to explore the world firsthand.

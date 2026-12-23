@@ -54,8 +54,6 @@ The most successful businesses over the long run are those that earn profit **wh
 When you explain the role of profit to your counselor, go beyond the simple definition. Talk about profit as a motivator, a survival tool, a signal of value, and a responsibility. Show that you understand both why businesses need profit and how they should earn it.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/profit-reinvestment-cycle.avif" alt="A circular diagram showing how profit flows: business earns revenue, pays expenses, uses remaining profit to reinvest in the business, which creates more value and more revenue" >}}
-
 ## Profit vs. Revenue — A Common Confusion
 
 Many people confuse revenue with profit. They are not the same thing:

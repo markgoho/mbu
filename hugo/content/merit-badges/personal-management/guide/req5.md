@@ -15,8 +15,6 @@ next_title: "Understanding Insurance"
 
 In [Requirement 4](/merit-badges/personal-management/guide/req4/), you learned the principles of investing — risk, return, diversification, and compound interest. Now it is time to meet the specific tools. Think of these six investment types as different tools in a toolbox. Each one has a purpose, and smart investors use a combination of them.
 
-{{< drg/image src="images/investment-types-overview.avif" alt="An illustrated lineup of six icons representing different investment types: a stock certificate, a basket of mixed investments for mutual funds, an umbrella for insurance, a locked safe for CDs, a piggy bank for savings, and an eagle for U.S. savings bonds" >}}
-
 ### Requirement 5a: Common Stocks
 
 When you buy a **stock**, you are buying a tiny piece of ownership in a company. If the company does well and grows, your piece becomes more valuable. If the company struggles, your piece loses value.

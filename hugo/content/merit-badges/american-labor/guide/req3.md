@@ -17,7 +17,7 @@ Requirement 3 is the vocabulary-building requirement. It asks you to understand 
 
 Let's break down each concept so you can walk into that discussion with confidence.
 
-{{< drg/image src="images/collective-bargaining-table.avif" alt="An illustrated scene of union representatives and management sitting across from each other at a long table with documents, representing a collective bargaining session" >}}
+{{< drg/image src="images/collective-bargaining-table.avif" alt="Scouts and adults at a long table with Union and Management name cards, acting out a bargaining session" >}}
 
 ### What Is a Labor Union?
 

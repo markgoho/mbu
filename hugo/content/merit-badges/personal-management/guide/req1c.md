@@ -37,7 +37,7 @@ When reading online reviews, pay attention to reviews from people who have owned
 - **Brand reputation:** Does this company stand behind its products?
 - **Safety ratings:** Especially important for cars, appliances, and electronics
 
-{{< drg/image src="images/scout-comparison-shopping.avif" alt="A Scout at a library table with a laptop open showing product comparison charts, with a notepad where they are writing down prices from different sources" >}}
+{{< drg/image src="images/scout-comparison-shopping-plain.avif" alt="A Scout at a library table with a laptop open showing product comparison charts, with a notepad where they are writing down prices from different sources" >}}
 
 ### Comparison Shopping
 

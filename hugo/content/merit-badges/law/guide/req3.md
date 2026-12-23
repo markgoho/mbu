@@ -89,7 +89,7 @@ Then be ready to explain the key differences — who brings the case, the standa
     url="https://www.uscourts.gov/about-federal-courts/types-cases"
     description="The federal courts explain the different types of cases they handle, including criminal and civil matters." >}}
 
-{{< drg/image src="images/courtroom-split-view.avif" alt="A courtroom scene split down the middle — one side representing a criminal case, the other a civil case" >}}
+{{< drg/image src="images/courtroom-split-view.avif" alt="A courtroom seen from the back: a judge at the bench, a lawyer at a podium, people in the jury box on the right and three Scouts watching from the benches" >}}
 
 ---
 

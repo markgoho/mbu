@@ -63,7 +63,7 @@ Customers visit a website or app, browse products digitally, and place orders th
 - **Trust building.** Without a physical presence, it can be harder to build customer trust, especially for new or unknown brands.
 - **Technology dependence.** Website crashes, cybersecurity threats, and platform changes can disrupt business overnight.
 
-{{< drg/image src="images/brick-mortar-vs-online.avif" alt="A side-by-side split image: on the left, a welcoming small-town bookstore with customers browsing shelves; on the right, a person shopping on a laptop at home with packages being delivered" >}}
+{{< drg/image src="images/brick-mortar-vs-online-plain.avif" alt="A side-by-side split image: on the left, a welcoming small-town bookstore with customers browsing shelves; on the right, a person shopping on a laptop at home with packages being delivered" >}}
 
 ## Side-by-Side Comparison
 

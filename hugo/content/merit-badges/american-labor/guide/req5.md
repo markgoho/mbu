@@ -25,7 +25,7 @@ next_title: "Globalization"
 
 Before you pick your project, it helps to understand the broad sweep of labor history. The American labor movement is one of the most important social movements in the country's history. It transformed working conditions, created the middle class, and established rights that most workers take for granted today.
 
-{{< drg/image src="images/labor-history-timeline.avif" alt="An illustrated horizontal timeline showing key labor milestones from the 1770s to the present, with small icons representing events like early craftsmen, factory workers, picket lines, and modern workers" >}}
+{{< drg/image src="images/labor-milestones-by-year.avif" alt="Timeline: 1786 Philadelphia printers strike, 1869 Knights of Labor founded, 1886 AFL founded, 1911 Triangle factory fire, 1935 Wagner Act, 1938 minimum wage and overtime pay, 1955 AFL and CIO join, 1970 OSHA" caption="Eight events from the sections below, spaced by year. Look how close together the big laws of the 1930s are." >}}
 
 Here are some of the major eras and events you should know about:
 

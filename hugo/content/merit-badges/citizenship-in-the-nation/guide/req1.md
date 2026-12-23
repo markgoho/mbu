@@ -42,7 +42,7 @@ The Constitution reflects several core principles that the founders believed wer
 
 **Federalism** — Power is shared between the national government and the state governments. Some things — like national defense and foreign policy — are handled by the federal government. Others — like education and local law enforcement — are primarily managed by the states.
 
-{{< drg/image src="images/constitution-parchment.avif" alt="A close-up view of the opening lines of the U.S. Constitution with We the People prominently visible, displayed under protective glass" >}}
+{{< drg/image src="images/constitution-page-one-original.avif" alt="The first page of the handwritten U.S. Constitution, which starts with We the People in large letters" caption="The real first page of the Constitution, from 1787. You can see it at the National Archives in Washington, D.C. Photo: National Archives." >}}
 
 {{< drg/tip >}}
 A great way to remember the principles of the Constitution is to think of the acronym **PLSCF**: Popular sovereignty, Limited government, Separation of powers, Checks and balances, Federalism. Try making up your own mnemonic to remember them!

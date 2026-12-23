@@ -15,7 +15,7 @@ next_title: "Debating Labor Issues"
 
 Pick up your phone and look at where it was made. Check the label on your shirt. Think about the last time you called a customer service number and spoke with someone in another country. These everyday experiences are all products of globalization — and they have a profound effect on American workers.
 
-{{< drg/image src="images/global-supply-chain.avif" alt="An illustrated world map showing shipping routes and trade connections between continents, with icons representing factories, cargo ships, and workers in different regions" >}}
+{{< drg/image src="images/global-supply-chain-plain.avif" alt="An illustrated world map showing shipping routes and trade connections between continents, with icons representing factories, cargo ships, and workers in different regions" >}}
 
 ### What Is Globalization?
 

@@ -53,7 +53,7 @@ Public speaking no longer means standing behind a podium in a room full of chair
 
 The fundamental skills — clear thinking, strong structure, audience awareness, and confident delivery — are exactly the same whether you are in a conference hall or a bedroom recording studio. The medium changes, but the principles you learned in this merit badge apply everywhere.
 
-{{< drg/image src="images/digital-speaking-setup.avif" alt="A Scout sitting at a desk with a laptop, ring light, and microphone, recording a video presentation with a bookshelf and clean background behind them" >}}
+{{< drg/image src="images/digital-speaking-setup-plain.avif" alt="A Scout sitting at a desk with a laptop, ring light, and microphone, recording a video presentation with a bookshelf and clean background behind them" >}}
 
 ### E. Real-World Speaking Experiences
 
