@@ -23,6 +23,8 @@ A bad paint job is easy to spot: drips, brush marks, missed edges, dust stuck in
 
 ## Prep Is the Real Project
 
+**Check for lead paint first.** If your home was built before 1978, or you aren't sure when it was built, don't scrape or sand old paint. The paint may contain lead, and the dust is poisonous. Choose a different project, or work on something you know has no old paint.
+
 Before finishing a surface, you often need to:
 
 - Clean away dust, grease, or old residue
@@ -42,7 +44,7 @@ Paint covers the surface with color and protection. Varnish or a clear finish pr
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Use finishes only with proper ventilation and follow all label directions. Keep rags, solvents, and finish containers away from flames or heat sources, and ask your supervising adult how cleanup materials should be handled safely.
+Use finishes only with proper ventilation and follow all label directions. Keep rags, solvents, and finish containers away from flames or heat sources, and never leave used rags in a pile. Rags with oil-based finish can heat up and catch fire by themselves. Have an adult spread them flat outdoors to dry, then throw them away the way the label says.
 {{< /drg/safety-first >}}
 
 Painting and varnishing teach patience. If you rush drying time or slap on thick coats, the result often looks worse than before you started.

@@ -30,10 +30,6 @@ Skateboard tricks require precise timing and coordination between multiple body 
 
 Skateboarding is one of the most demanding sports for perseverance. Learning most tricks takes days, weeks, or even months of repeated attempts. Every skateboarder fails constantly — and keeps trying. This builds genuine grit and a healthy relationship with failure. The feeling of finally landing a trick after dozens of attempts is a direct, tangible reward for persistent effort.
 
-{{< drg/did-you-know >}}
-Sports psychologists who study skateboarding note that skateboarders develop a uniquely strong "growth mindset" — the understanding that failure is part of the learning process. The try-fail-try-again cycle is so central to skateboarding that it becomes a core personality trait for many skaters.
-{{< /drg/did-you-know >}}
-
 ### Creativity
 
 Skateboarding has no fixed scoring system in most of its forms (competition formats like park do have judges, but most skateboarding is free-form). This open-endedness encourages skaters to find their own style, invent new tricks, and see urban environments as canvases for creative expression. Every ledge, stair, and bank becomes an opportunity for creative problem-solving: how can I skate this?

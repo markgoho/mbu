@@ -35,7 +35,7 @@ Justinian's Code is one of the most influential legal works in history. It becam
 
 ### The Magna Carta (1215 CE)
 
-In England, King John was taxing his nobles heavily and punishing anyone who challenged him. In 1215, a group of rebellious barons forced the king to sign a document called the **Magna Carta** (Latin for "Great Charter"). It established a groundbreaking idea: **the king is not above the law.**
+In England, King John was taxing his nobles heavily and punishing anyone who challenged him. In 1215, a group of rebellious barons forced the king to put his seal on a document called the **Magna Carta** (Latin for "Great Charter"). It established a groundbreaking idea: **the king is not above the law.**
 
 Key principles from the Magna Carta include:
 - No one can be imprisoned without a legal process (the seed of **habeas corpus**)
@@ -122,9 +122,7 @@ Your counselor is not looking for a long lecture. Focus on the big ideas and wha
     url="https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks"
     description="Read about the most important Supreme Court decisions in U.S. history." >}}
 
-{{< drg/image src="images/magna-carta-document.avif" alt="A stylized illustration of an aged parchment document with a wax seal, representing the Magna Carta, with a quill pen resting beside it" >}}
-
-{{< drg/image src="images/jury-deliberation.avif" alt="A diverse group of jurors seated around a table in a jury deliberation room, engaged in thoughtful discussion" >}}
+{{< drg/image src="images/magna-carta-1215-original.avif" alt="A 1215 Magna Carta: a wide sheet of parchment filled with tiny lines of handwritten Latin" caption="One of the four surviving copies from 1215, at the British Library. It is in Latin, with many words shortened to save space." >}}
 
 ---
 

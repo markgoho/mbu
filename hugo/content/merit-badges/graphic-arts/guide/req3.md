@@ -62,7 +62,7 @@ You can build hierarchy by changing size, weight, color, contrast, position, and
 
 If you crowd everything into the center, the design feels confusing. If you group related items and leave room between sections, the design feels organized and intentional.
 
-{{< drg/image src="images/flyer-layout-hierarchy-wireframe.avif" alt="Flyer wireframe showing headline, image, details, body text, and call to action arranged with strong visual hierarchy and white space" >}}
+{{< drg/image src="images/flyer-reading-order.avif" alt="Flyer with five parts numbered in reading order: headline, picture, when and where, details, and what to do" caption="Bigger and bolder parts get read first." >}}
 
 ## Matching the Printing Process to the Design
 

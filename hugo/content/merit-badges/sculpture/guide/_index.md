@@ -11,8 +11,6 @@ Sculpture is art you can walk around, look over, and sometimes even touch. Inste
 
 What makes sculpture special is that it connects seeing and making. You learn to observe a face, a fruit, a gallery wall, or a public monument more carefully because you begin thinking like the person who built it. That habit of close looking carries into every requirement in this badge.
 
-{{< drg/image src="images/sculpture-overview-materials.avif" alt="A Scout's worktable with clay, plaster, carving tools, and a small figure maquette showing sculpture as a hands-on art form" >}}
-
 ## Then and Now
 
 ### Then

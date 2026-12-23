@@ -42,8 +42,6 @@ Speakers are placed carefully around the theater so sound reaches every seat eve
 
 The mixing desk (or mixing board) is the nerve center of the sound system. Each microphone and sound source has its own channel with controls for volume, tone, and effects. The sound operator monitors all channels simultaneously during the show.
 
-{{< drg/image src="images/sound-mixing-desk.avif" alt="A sound mixing desk in a theater booth with faders, knobs, and meters, a pair of headphones resting on it, the stage visible in the background" >}}
-
 ### The Technical Process
 
 **Installing**
@@ -110,6 +108,6 @@ Feedback happens when a microphone picks up its own sound from a speaker, creati
 
 {{< drg/external-link title="Theatrical Sound Designers and Composers Association" url="https://www.tsdca.org/" description="The professional organization for theatrical sound designers, with resources on techniques and career paths in theater sound." >}}
 
-{{< drg/image src="images/mic-check-backstage.avif" alt="A sound technician backstage helping an actor adjust a wireless microphone pack attached to their costume, both looking focused" >}}
+{{< drg/image src="images/mic-check-backstage.avif" alt="A Scout backstage taping a wireless microphone wire to the back of an actor's neck, with the transmitter pack clipped at the actor's waist" >}}
 
 {{< drg/next-page text="Sound brings the audience into the world of the play" teaser="Now learn about the person who holds the entire production together — the stage manager." url="/merit-badges/theater/guide/req3i/" >}}

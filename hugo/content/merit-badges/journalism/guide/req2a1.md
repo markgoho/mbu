@@ -50,8 +50,6 @@ Accuracy starts with names, dates, numbers, and quotes, but it goes farther. A s
 - **How does the platform shape the story?** Is it short because of space, speed, or audience expectations?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/story-comparison-notes-grid.avif" alt="Comparison worksheet showing four sources side by side with headline angle, length, sources, context, and tone" >}}
-
 ## Why the Sources May Differ
 
 A local outlet may spend more time on local names, practical impact, and community reaction. A national outlet may widen the lens and connect the event to politics, economics, or national trends. A magazine may slow down and explain causes or consequences. A social media feed may prioritize speed, emotion, or shareability — sometimes at the cost of context.

@@ -23,7 +23,18 @@ If your family used 750 kWh during a billing cycle and the energy rate was 15 ce
 
 750 × $0.15 = $112.50
 
-If you are reading a meter directly, you are usually comparing the current reading to the previous reading. The difference tells you how much energy was used during that period.
+### Reading the meter yourself
+
+The requirement asks how much electricity your home has used **since the bill**, so you need to read the meter.
+
+1. Find the meter reading on your last bill. It is the reading at the end of the billing period.
+2. Read your meter today. A digital meter shows the number.
+3. Subtract the reading on the bill from today's reading. That is how many kWh you have used since the bill.
+4. Multiply by the price per kWh. If the bill doesn't list a price, divide the bill total by the kWh used to get a close estimate.
+
+For example, if the bill says 16,602 and the meter says 17,592, your home has used 990 kWh. At 11 cents per kWh, that costs 990 × $0.11 = $108.90.
+
+**Dial meters:** Read the dials from left to right. When a pointer is between two numbers, write down the number it just passed, which is the smaller one. (Between 9 and 0, write 9.) Dials next to each other turn in opposite directions.
 
 ### Helpful reminder
 

@@ -20,12 +20,14 @@
       "v": "0edbd6b0"
     },
     {
-      "id": "scout-introduction-speech",
+      "id": "scout-introduction-speech-plain",
       "file": "req1.md",
       "description": "A Scout (age 13, clean tan BSA uniform) standing at the front of a troop meeting room, making eye contact and smiling warmly while giving a short speech. About 8-10 fellow Scouts in uniform sit in a semicircle of folding chairs, looking attentive and supportive. A troop flag is visible in the background. The room has neutral walls and fluorescent lighting. The speaker stands naturally with relaxed posture and open hand gesture.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "15af59c6"
+      "v": "e18f13a5"
     },
     {
       "id": "practice-mirror",
@@ -42,14 +44,6 @@
       "width": 800,
       "height": 447,
       "v": "91c8bf4b"
-    },
-    {
-      "id": "visual-aid-poster",
-      "file": "req2.md",
-      "description": "Close-up of a Scout (age 14) pointing at a hand-drawn poster on an easel. The poster shows a colorful, neatly organized diagram with large text, arrows, and simple illustrations about wildlife habitats. The Scout's hand points clearly at one section. In the blurred background, 4-5 attentive peers are visible. The poster demonstrates good visual aid design: bold colors, minimal text, clear layout. Bright, well-lit classroom.",
-      "width": 800,
-      "height": 447,
-      "v": "5e91239b"
     },
     {
       "id": "scout-impromptu-speaking",
@@ -76,14 +70,6 @@
       "v": "5a3c6aa5"
     },
     {
-      "id": "scout-delivering-speech",
-      "file": "req4.md",
-      "description": "A Scout (age 15, clean tan BSA uniform) standing at the front of a room delivering a speech to an audience of about 20 people — a mix of Scouts, parents, and adult leaders. The speaker uses natural hand gestures and makes eye contact with the audience. A small notecard is held loosely in one hand. The audience is attentive with several people smiling. A simple podium or music stand is nearby but the speaker stands beside it, not behind it. Well-lit community hall.",
-      "width": 800,
-      "height": 447,
-      "v": "d5de8d30"
-    },
-    {
       "id": "scout-leading-meeting",
       "file": "req5.md",
       "description": "A Scout (age 15, clean tan BSA uniform) standing at the head of a rectangular folding table, leading a patrol leaders' council meeting. Six other Scouts in uniform sit around the table with notebooks and pencils. Two Scouts have their hands raised to speak. An agenda written on a whiteboard is visible behind the standing Scout. The room has a professional but friendly feel — fluorescent lights, neutral walls, a troop flag in the corner.",
@@ -100,12 +86,14 @@
       "v": "0fe9632a"
     },
     {
-      "id": "digital-speaking-setup",
+      "id": "digital-speaking-setup-plain",
       "file": "extended-learning.md",
       "description": "A Scout (age 14) sitting at a clean desk with a laptop, a small ring light clipped to the monitor, and a desk microphone. The Scout is recording a video presentation, looking directly at the camera lens with a confident smile. Behind them is a tidy bookshelf and a neutral-colored wall. The laptop screen shows a video recording interface. The setup is simple and achievable — the kind of workspace a real teenager would have. Bright, well-lit room.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "9787ffab"
+      "v": "4c137ea0"
     }
   ]
 }

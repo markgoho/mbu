@@ -32,7 +32,7 @@ This is the basic, reliable method for most skaters.
 4. Bring the second foot up behind.
 5. Resume skating.
 
-The step method works for curbs up to about 4 inches in height.
+Leave extra room for your heel brake when you step off, so it doesn't catch the edge.
 
 ## Method 2: The Jump
 

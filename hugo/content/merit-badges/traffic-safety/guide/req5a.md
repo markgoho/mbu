@@ -47,7 +47,7 @@ Interstates are designed for higher speeds, so they need strong safety features.
 Many of the safest road features are ones drivers barely notice when everything goes right. A shoulder, median, or well-timed ramp merge may feel ordinary, but those details quietly prevent serious crashes every day.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/safer-road-design-elements.avif" alt="Overhead roadway safety diagram showing a median, shoulders, turn lane, crosswalk, and interstate-style entrance ramp" >}}
+{{< drg/image src="images/divided-road-safety-parts.avif" alt="Divided road from above, with labels on the paved shoulder, edge line, median, turn lane and crosswalk" caption="The median keeps the two directions apart. The turn lane takes a waiting car out of the through lanes. The shoulder leaves room to recover or pull over." >}}
 
 In the other option, you will study the messages roads send through signs, signals, and markings. Whether you choose this path or not, remember the big lesson: good design helps ordinary people make safer decisions.
 

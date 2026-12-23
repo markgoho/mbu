@@ -16,22 +16,24 @@ Ice racing — whether informal at the rink or competitive speed skating — cre
 
 ### Safety Considerations for Ice Races
 
-**Equipment and protective gear.** Helmets are mandatory in any race situation. Speed skaters at the competitive level also wear cut-resistant gloves (blades can slice skin if a skater falls in front of you), shin guards, and neck protectors. Even in informal races, full head protection is non-negotiable.
+**Set up a safe course.** The pamphlet says to race on an oval, not straight down the rink toward a solid wall. Put the finish line about one-third of the way along one of the long sides, so skaters have plenty of ice to slow down. Agree on the rules first, such as no pushing.
+
+**Equipment and protective gear.** Everyone should wear a helmet, and gloves to protect hands and fingers from other skaters' blades. Short-track racers also wear cut-resistant suits and gloves, shin guards, and neck protectors.
 
 **Know the race format.** Different race formats have different safety rules:
 - *Individual time trials* are the lowest-contact format — you skate the course alone.
 - *Mass-start races* involve multiple skaters on the ice simultaneously, creating the highest collision risk. Passing rules and lane discipline are critical.
-- *Relay races* require coordinated tag-passing, often at high speed, creating timing hazards.
+- *Relay races* have skaters joining and leaving the race at high speed, so everyone must know who goes when.
 
-**Track awareness and corners.** Racing speeds mean braking distance is much longer than in public skating. Approach corners prepared for the extra centrifugal force. In indoor speed skating, the track corners are banked; on natural ice, they are not — adjust accordingly.
+**Track awareness and corners.** Racing speeds mean braking distance is much longer than in public skating. The ice is flat in the corners, so you must lean and control your speed to stay on your line.
 
-**Falling safely at speed.** If you fall during a race, tuck and protect your head. Try to slide to the inside of the track rather than into the path of oncoming skaters.
+**If you fall.** Keep your hands and fingers away from other skaters' blades. Get back on your feet right away so nobody runs into you.
 
-**Drafting and passing etiquette.** Cutting off another skater or making sudden lateral moves at speed can cause chain collisions. Racers should pass on the outside and signal their intent whenever possible.
+**Drafting and passing etiquette.** Cutting off another skater or making sudden lateral moves at speed can cause chain collisions. Pass only when you have room.
 
 **Pre-race warm-up.** Cold muscles do not absorb impacts or respond to sudden direction changes as well as warm muscles. A thorough warm-up on the ice before racing reduces injury risk.
 
-**Know the emergency stop signal.** Race officials use a specific signal (often a waving flag or whistle) to stop the race for a safety incident. Know what it looks like and obey immediately.
+**Know the stop signal.** Before the race, agree on the signal that means everyone stops, and obey it immediately.
 
 {{< drg/tip >}}
 When your counselor asks about race safety, organize your answer around three themes: gear, behavior on the ice, and what to do if something goes wrong. That structure covers all the key points.

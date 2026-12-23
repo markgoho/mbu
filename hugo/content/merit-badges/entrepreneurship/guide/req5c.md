@@ -83,8 +83,6 @@ But calculating your true cost requires attention to detail. Here is an example 
 
 If you charge $25.00 per dozen, your profit per dozen is $17.00. But you also need to account for your time. If each order takes two hours to bake, decorate, and deliver, you are effectively paying yourself $8.50 per hour.
 
-{{< drg/image src="images/pricing-profit-example.avif" alt="A simple infographic showing the profit equation: a row of three boxes with Price minus Cost equals Profit, using green for profit and red for cost" >}}
-
 {{< drg/tip >}}
 When setting your price, research what competitors charge for similar products or services. Price too high and customers will go elsewhere. Price too low and you will not cover your costs — or worse, customers might assume your product is low quality. A good starting point is to calculate your cost, then add a markup of 50–100%.
 {{< /drg/tip >}}

@@ -49,15 +49,17 @@ The first automatic block signal systems were installed in the United States in 
   - **Red (stop):** The block ahead is occupied or a switch is misaligned. Stop before the signal.
 - **Where you see it:** On main lines across North America, at yard throats, and at interlockings where tracks converge.
 
-### Signal Type 2: Semaphore Signal (Position-Light)
+### Signal Type 2: Semaphore Signal
 
-- **Appearance:** A horizontal arm mounted on a post that physically moves to different angles to convey meaning. Older semaphore signals are rare on Class I railroads today but remain in service on some heritage and commuter lines.
+- **Appearance:** An arm mounted on a post that physically moves to different angles to convey meaning. A colored light repeats the message at night.
 - **How it works:** A motor or relay moves the arm to one of three positions.
+
+{{< drg/image src="images/semaphore-three-positions.avif" alt="Three semaphore signals. Arm level with a red light means stop. Arm raised 45 degrees with a yellow light means approach. Arm straight up with a green light means clear." caption="An upper-quadrant semaphore. If something breaks, the weight of the arm pulls it down to level, which means stop." >}}
 - **Basic meanings (upper-quadrant semaphore):**
-  - **Arm up (45° above horizontal):** Clear—proceed.
-  - **Arm horizontal:** Caution/approach.
-  - **Arm down (45° below horizontal):** Stop.
-- **Where you see it:** Commuter rail lines in the Northeast (Metra, some LIRR territory), preserved steam railroads, and some European-style systems.
+  - **Arm straight up:** Clear—proceed.
+  - **Arm raised 45°:** Approach—be ready to stop at the next signal.
+  - **Arm horizontal (level):** Stop.
+- **Where you see it:** Mostly on heritage railroads and in museums. Light signals have replaced almost all semaphores on U.S. main lines.
 
 {{< drg/tip >}}
 For your counselor, describe each signal type by its physical appearance first ("it has three round lenses stacked vertically"), then its color or position meanings. You do not need to memorize every aspect of a full signal rulebook—the requirement asks for two basic signal types.
@@ -65,7 +67,7 @@ For your counselor, describe each signal type by its physical appearance first (
 
 {{< drg/checklist title="Signal Review" subtitle="Be able to describe both types and explain the logic" >}}
 - **Color-light signal:** Multiple colored lenses—green (clear), yellow (approach), red (stop).
-- **Semaphore/position signal:** Arm angle conveys meaning—up (clear), horizontal (caution), down (stop).
+- **Semaphore signal:** Arm angle conveys meaning—straight up (clear), raised 45° (approach), level (stop).
 - **How both operate:** Track circuits detect train position; block occupancy changes the signal state.
 - **Why yellow matters:** Yellow buys the engineer reaction distance. Without it, a red would appear too late to stop safely.
 {{< /drg/checklist >}}
@@ -80,7 +82,7 @@ For your counselor, describe each signal type by its physical appearance first (
 
 {{< drg/requirement number="6b" />}}
 
-Train horn signals are a standardized communication system described in FRA regulations (49 CFR Part 222). Engineers sound the horn to alert pedestrians and drivers at crossings, communicate with crew members, and signal movement intentions. The patterns use long blasts (—) and short blasts (•).
+Train horn signals are a standard system. FRA regulations (49 CFR Part 222) set the signal for public crossings, and each railroad's operating rules list the others. Engineers sound the horn to alert pedestrians and drivers at crossings, communicate with crew members, and signal movement intentions. The patterns use long blasts (—) and short blasts (•).
 
 {{< drg/safety-first >}}
 The horn is not a substitute for crossing signals or your own observation. Trains may be delayed in sounding the horn, or you may be too far away to hear it clearly. Always look before crossing tracks, regardless of whether you hear a horn.
@@ -90,7 +92,7 @@ The horn is not a substitute for crossing signals or your own observation. Train
 
 **Pattern: — — • —** (long, long, short, long)
 
-This is the most important horn signal to know. Federal regulations require this signal to begin between ¼ mile and the crossing and to be repeated or prolonged until the engine occupies the crossing.
+This is the most important horn signal to know. Federal regulations require this signal to begin 15 to 20 seconds before the train reaches the crossing, no more than ¼ mile away, and to be repeated or prolonged until the engine occupies the crossing.
 
 - **Meaning:** A train is approaching a public highway-rail grade crossing. This signal warns all road users that a train is about to pass through the intersection.
 - **Who it is for:** Drivers and pedestrians near the crossing.
@@ -100,7 +102,7 @@ This is the most important horn signal to know. Federal regulations require this
 
 **Pattern: •** (one short blast)
 
-- **Meaning:** The engineer is commanding the train to stop, or is acknowledging a stop signal from a crew member. Also used when a train is standing and beginning a move in reverse at slow speed.
+- **Meaning:** The train is stopped or stopping, and its brakes are applied. (Backing up has its own signal: three short blasts, • • •.)
 - **Who it is for:** Crew members on the ground or in another car, and anyone nearby in a yard.
 - **What to do when you hear it:** If you are anywhere near railroad property, move away from the tracks and clear the area.
 
@@ -118,7 +120,7 @@ The — — • — crossing signal is so well-established that railroad fans ca
 
 {{< drg/checklist title="Three Horn Signals" subtitle="Know the pattern and what it means" >}}
 - **— — • —** (long long short long): Approaching a public grade crossing — wait clear of tracks.
-- **•** (one short): Stop. Also: reversing at slow speed in a yard.
+- **•** (one short): Stopped, brakes applied. Three short (• • •) means backing up.
 - **— —** (two long): Proceeding forward from a stop.
 {{< /drg/checklist >}}
 

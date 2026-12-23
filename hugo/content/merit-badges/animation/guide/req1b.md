@@ -43,8 +43,6 @@ Walt Disney transformed animation from a novelty into a major art form:
 
 Other studios emerged during this era too. **Warner Bros.** gave us Bugs Bunny and Daffy Duck. **Hanna-Barbera** created Tom and Jerry. In Japan, **Osamu Tezuka** — known as the "God of Manga" — pioneered the style that would become **anime**, producing *Astro Boy* in 1963.
 
-{{< drg/image src="images/animation-timeline.avif" alt="An illustrated timeline spanning from the 1830s to the present day, showing key milestones in animation history: a zoetrope in the 1830s, a hand-drawn film frame from the early 1900s, Mickey Mouse in the 1930s, a Pixar 3D character in the 1990s, and a modern digital tablet with animation software today" >}}
-
 ## The Computer Revolution (1970s–2000s)
 
 Computers began entering animation studios in the 1970s, slowly at first:

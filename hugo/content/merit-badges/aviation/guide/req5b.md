@@ -45,7 +45,7 @@ If you fly for personal transportation — to visit family, attend events, or go
 
 **5. Required for professional aviation careers**
 
-Every professional pilot certificate beyond private pilot requires an instrument rating. If you dream of becoming a commercial pilot or airline captain, the instrument rating is a mandatory stepping stone.
+Airline pilots must be instrument rated. A commercial airplane pilot without the rating can't carry paying passengers at night or on trips longer than 50 nautical miles, so nearly everyone who flies for a living earns it.
 
 ### What Does It Take?
 

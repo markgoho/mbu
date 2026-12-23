@@ -55,7 +55,7 @@ To complete 2a, you need to plan a specific trip between two cities at least 500
 **Sample trips over 500 miles:**
 - Chicago, IL → New York City, NY — Train 48 (Lake Shore Limited), ~960 miles
 - Los Angeles, CA → Seattle, WA — Train 14 (Coast Starlight), ~1,380 miles
-- Washington, D.C. → Chicago, IL — Train 29 (Capitol Limited), ~780 miles
+- Washington, D.C. → Chicago, IL — Floridian (took over from the Capitol Limited in 2024; check the schedule, because the change is temporary), ~780 miles
 - New Orleans, LA → New York City, NY — Train 20 (Crescent), ~1,380 miles
 
 {{< drg/tip >}}

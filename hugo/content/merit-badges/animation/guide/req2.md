@@ -29,6 +29,8 @@ This is the most important principle. When an object moves, it changes shape sli
 
 **Why it matters:** Without squash and stretch, a bouncing ball looks like a rigid marble clicking against the ground. With it, the ball feels alive and springy.
 
+{{< drg/image src="images/squash-on-impact.avif" alt="Path of a bouncing ball that is round at the top, stretched along its path when it moves fast, and squashed flat when it hits the ground" caption="The ball changes shape, but it never gets bigger or smaller." >}}
+
 ### 2. Anticipation
 
 Before a character does something, they prepare for it. A pitcher winds up before throwing. A character crouches before jumping. A person leans back before running forward. Anticipation tells the audience, "Something is about to happen — pay attention."
@@ -57,8 +59,6 @@ Most animators use a combination of both. Key poses provide structure; straight-
 When a character stops moving, not everything stops at the same time. Hair keeps swinging. A cape continues to flow. Arms overshoot and swing back. **Follow through** is the continuation of movement after the main action stops. **Overlapping action** means different parts of a character move at different rates.
 
 **Why it matters:** If everything stops at exactly the same frame, the character looks like a robot. Follow through and overlapping action make movement feel natural and organic.
-
-{{< drg/image src="images/squash-stretch-bounce.avif" alt="A diagram showing a ball bouncing, with the ball squashed flat at the moment of impact with the ground and stretched tall at the peak of its arc, with faint guide lines showing the path of motion" >}}
 
 ### 6. Slow In and Slow Out
 

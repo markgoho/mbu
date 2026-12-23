@@ -17,7 +17,7 @@ This requirement gets you doing real observational astronomy — recording what 
 
 Before you start sketching, it helps to understand what you are about to observe. The stars appear to move across the sky because Earth is rotating on its axis. We complete one full rotation every 24 hours, so the sky appears to spin at a rate of about 15 degrees per hour (360 degrees ÷ 24 hours).
 
-There is one star that barely moves at all — **Polaris, the North Star**. Polaris sits almost exactly above Earth's North Pole, so as Earth spins, Polaris stays nearly fixed while everything else appears to circle around it. That is what makes the Big Dipper and Cassiopeia perfect subjects for this activity — they circle Polaris and never set below the horizon from most of the United States.
+There is one star that barely moves at all — **Polaris, the North Star**. Polaris sits almost exactly above Earth's North Pole, so as Earth spins, Polaris stays nearly fixed while everything else appears to circle around it. That is what makes the Big Dipper and Cassiopeia perfect subjects for this activity — they circle Polaris all night. North of about 41° latitude (roughly New York City), the whole Big Dipper never sets. Farther south, part of it dips below the horizon for some of the night. Cassiopeia stays up all night from about 34° north.
 
 ### Finding Your Subjects
 
@@ -51,7 +51,7 @@ Here is a step-by-step approach for creating accurate, useful sketches:
 8. Repeat the same process from the same position, facing north.
 9. You will notice that the constellation has rotated around Polaris — the handle or W will be pointing in a different direction, and the constellation may be higher or lower relative to the horizon.
 
-{{< drg/image src="images/big-dipper-sketches.avif" alt="Two side-by-side astronomical sketches showing the Big Dipper at different orientations around Polaris, with horizon landmarks, dates, and times labeled" >}}
+{{< drg/image src="images/big-dipper-turns-around-polaris.avif" alt="Two views facing north over the same tree and house. At 8 p.m. the Big Dipper is to the right of Polaris with its handle down. At 11 p.m. it has swung counterclockwise and is high above Polaris. In both, a dashed line from the end of the bowl points to Polaris" caption="March 1 at 40° north. In three hours the Dipper turns 45° around Polaris, and the two stars at the end of its bowl keep pointing there." >}}
 
 ### What You Should Observe
 

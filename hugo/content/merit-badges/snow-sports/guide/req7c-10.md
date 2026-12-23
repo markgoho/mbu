@@ -29,7 +29,7 @@ As the slope flattens, keep the board moving — on very flat sections, keep you
 
 **Hard pack / ice:** Edges must work. Press your edge firmly and carve cleanly — sliding an edge on hard snow provides much less control. If your edges are dull, the board will wash out.
 
-**Powder:** Stay balanced evenly on both feet (not favoring the heel edge). Ride slightly faster than normal — speed helps you float. Turns are longer and more sweeping in powder.
+**Powder:** Stay balanced evenly on both feet (not favoring the heel edge). Ride slightly faster than normal — speed helps you float. Turns are longer and more sweeping in powder. Stay away from the deep, loose snow around tree trunks, called a **tree well**. A rider who falls in headfirst can be trapped and suffocate. Always ride deep snow with a partner you can see.
 
 **Variable / crud:** Loose legs are critical. Let your ankles and knees absorb the irregular texture. Do not fight it with stiff legs — the board needs to bounce and flex independently.
 

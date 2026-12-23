@@ -34,7 +34,7 @@ The Sun has several distinct layers:
 - **Chromosphere** — A thin layer above the photosphere, visible as a reddish glow during total solar eclipses.
 - **Corona** — The Sun's outer atmosphere, extending millions of miles into space. It is visible as a ghostly white halo during total solar eclipses. Strangely, the corona is far hotter than the photosphere — over 1 million °F — and scientists are still working to fully explain why.
 
-{{< drg/image src="images/sun-cross-section.avif" alt="A cross-section diagram of the Sun showing its core, radiative zone, convective zone, photosphere, chromosphere, and corona with labels and approximate temperatures" >}}
+{{< drg/image src="images/sun-layers-cut-open.avif" alt="The Sun cut open. From the center: core at 27 million °F, radiative zone, convective zone with churning loops, the photosphere at 10,000 °F, the thin chromosphere, and the corona at over 1 million °F" caption="The photosphere and chromosphere are drawn thicker than they are, so you can see them." >}}
 
 ### The Sun Among the Stars
 
@@ -67,7 +67,7 @@ The Sun also affects Earth's technology, especially during periods of high solar
 - **Aurora** — When charged particles from the Sun interact with Earth's magnetic field, they produce the Northern Lights (Aurora Borealis) and Southern Lights (Aurora Australis) — beautiful curtains of colored light in the polar skies. During strong solar storms, aurorae can be visible from much lower latitudes.
 
 {{< drg/tip >}}
-NASA's Space Weather Prediction Center (spaceweather.gov) tracks solar activity in real time. Check it before your observation sessions — a solar storm might mean aurora watching is possible from your location.
+NOAA's Space Weather Prediction Center (spaceweather.gov) tracks solar activity in real time. Check it before your observation sessions — a solar storm might mean aurora watching is possible from your location.
 {{< /drg/tip >}}
 
 {{< drg/external-link title="What Is the Sun Made Of?" url="https://youtu.be/LuT7RF8gWFA" description="Video explaining the Sun's composition and the nuclear fusion process that powers it." >}}

@@ -23,6 +23,8 @@ A loose railing or shifting stair tread is not just annoying. It is a direct saf
 
 ## What Makes This Repair Important
 
+A loose handrail can often be tightened, but if the main post (the newel post) is loose, the pamphlet says to call a professional. An adult should do any work at 4 feet or higher.
+
 Unlike a cosmetic problem, a loose step or railing can cause a fall. That means your repair should focus on solid attachment, not just appearance.
 
 Look for:

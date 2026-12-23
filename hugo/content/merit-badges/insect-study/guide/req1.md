@@ -23,6 +23,8 @@ The two biggest risks are **bites or stings** and **accidental disturbance of ne
 
 To **anticipate hazards**, scan the area before you start. Look for ant mounds, lines of ants crossing a log, flowering shrubs full of bee activity, or hive boxes in an apiary. Listen, too. A louder buzz often means you are too close to a concentrated group of bees.
 
+{{< drg/image src="images/hive-flight-path.avif" alt="Beehive seen from above. The bees fly out from the entrance in front. People stand behind and beside the hive, out of the flight path." caption="Ask the beekeeper before you go near a hive, and never stand in front of the entrance." >}}
+
 To **help prevent trouble**, keep these habits in mind:
 
 {{< drg/checklist title="Safe habits around ants and bees" subtitle="Simple choices prevent most problems" >}}

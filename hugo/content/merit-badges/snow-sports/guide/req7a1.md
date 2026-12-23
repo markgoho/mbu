@@ -28,6 +28,10 @@ Alpine skis are waxed on the base — the smooth plastic surface that contacts t
 6. **Scrape** — Use a plastic ski scraper to remove the excess wax. Scrape from tip to tail. The goal is a very thin, even layer; excess wax slows you down.
 7. **Brush** — Use a nylon or horsehair brush to polish the base and open the structure. This step dramatically improves glide.
 
+{{< drg/safety-first >}}
+A wax iron and melted wax can burn you. Work with an adult in a room with good airflow. If the wax smokes, the iron is too hot. Unplug the iron when you finish.
+{{< /drg/safety-first >}}
+
 ### Rub-On Wax (Quick Method)
 
 For a quick wax, rub-on or paste wax can be applied by hand and polished with a cork. It is less durable than hot wax but fine for a day of casual skiing.
@@ -48,7 +52,7 @@ Release bindings serve two critical functions: they hold your boot securely duri
 - Step in at the toe first, then press the heel down firmly until you hear a click.
 - Check that the boot is fully engaged before skiing.
 - To release, press the heel bail lever with your pole or a boot.
-- Regularly test the release: step in, simulate a rotational fall, and confirm the binding releases cleanly.
+- Don't twist or fall on purpose to test the release. Have a technician test it.
 
 **Maintaining your bindings:**
 - Keep pivot points and moving parts clean and lightly lubricated.

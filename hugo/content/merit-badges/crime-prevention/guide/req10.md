@@ -119,8 +119,6 @@ After your interview, prepare to share what you learned with your merit badge co
     url="https://www.discoverpolicing.org/"
     description="Career exploration resource for law enforcement careers, including job descriptions, salary information, and how to get started." >}}
 
-{{< drg/image src="images/scout-interviewing-officer.avif" alt="A teenager in Scout uniform sitting across a desk from a community police officer in a police station office, with a notebook open and a conversation in progress" >}}
-
 {{< drg/next-page
     text="With your interview experience fresh in your mind"
     teaser="Explore the wide range of careers in crime prevention and find one that interests you."

@@ -41,7 +41,8 @@ Your home contains more chemicals than you might think. Here is where to find th
 {{< drg/be-prepared title="Chemical Spill at Home" safety="true" >}}
 If a household chemical spills:
 
-- **Open windows** for ventilation if fumes are present.
+- **Get out into fresh air** if there are strong fumes, if someone feels sick, or if bleach was mixed with another cleaner. Then call from outside. Call 911 if someone collapses or has trouble breathing.
+- **Keep flames away and open windows** if the spill is small and it is safe to stay.
 - **Do not mix** the spilled chemical with other cleaning products.
 - **Wear gloves** and use paper towels or absorbent material to clean up the spill.
 - **Check the product label** for specific cleanup instructions.
@@ -79,7 +80,7 @@ Improper chemical storage and disposal can have devastating environmental effect
 - **Soil pollution** — Spilled chemicals can make soil toxic for decades, preventing plant growth and harming wildlife.
 
 {{< drg/safety-first >}}
-Never pour chemicals down the drain, into storm drains, or onto the ground. Many communities have **Household Hazardous Waste** collection days where you can drop off old paint, pesticides, batteries, and other chemicals for safe disposal. Check your local government website for dates and locations.
+Never pour chemicals into storm drains or onto the ground. Don't pour them down a sink unless the label or SDS says you can. Many communities have **Household Hazardous Waste** collection days where you can drop off old paint, pesticides, batteries, and other chemicals for safe disposal. Check your local government website for dates and locations.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}

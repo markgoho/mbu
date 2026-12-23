@@ -19,22 +19,15 @@
       "v": "e1592332"
     },
     {
-      "id": "bugle-evolution-timeline",
-      "file": "req1.md",
-      "style": "illustrated",
-      "description": "An educational timeline illustration showing the evolution of the bugle through history. Four instruments arranged left to right: an ancient animal horn (ram's horn/shofar), a Roman cornu (large curved bronze horn), a medieval European hunting horn, and a modern military brass bugle. Each instrument is labeled with its name and approximate era. Clean linework with educational coloring on a neutral background.",
-      "width": 800,
-      "height": 447,
-      "v": "c51042a8"
-    },
-    {
-      "id": "brass-family-comparison",
+      "id": "five-bugle-notes",
       "file": "req2a.md",
-      "style": "illustrated",
-      "description": "An illustrated educational comparison of six brass instruments arranged from smallest to largest: bugle, trumpet, flugelhorn, French horn, trombone, and tuba. Each instrument is drawn with precise linework and labeled with its name. The bugle is highlighted or circled to show it as the starting point of the family. Clean educational illustration style with consistent coloring.",
-      "width": 800,
-      "height": 447,
-      "v": "624b1030"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Five notes on a treble staff: C, G, C, E and G, with the pitches a B-flat bugle sounds under them: B-flat, F, B-flat, D and F",
+      "value": "Shows the only five notes standard bugle calls use",
+      "width": 1420,
+      "height": 650,
+      "v": "f85d599d"
     },
     {
       "id": "bugle-practice-outdoors",
@@ -43,14 +36,6 @@
       "width": 800,
       "height": 447,
       "v": "ac9edc68"
-    },
-    {
-      "id": "retreat-ceremony-flag",
-      "file": "req4.md",
-      "description": "A group of Scouts standing at attention in clean uniforms, facing an American flag being lowered during a sunset retreat ceremony at a Scout camp. One Scout stands apart playing the bugle. The sky shows warm sunset colors of orange and pink. The scene is dignified and solemn.",
-      "width": 800,
-      "height": 447,
-      "v": "dd48c446"
     },
     {
       "id": "bugle-cleaning-supplies",
@@ -67,14 +52,6 @@
       "width": 800,
       "height": 447,
       "v": "104f98de"
-    },
-    {
-      "id": "taps-memorial-ceremony",
-      "file": "extended-learning.md",
-      "description": "A lone bugler in a clean Scout uniform playing Taps at a veterans memorial or cemetery. Small American flags are placed at gravesites or near the memorial in the background. The atmosphere is solemn and respectful. Soft, diffused lighting creates a contemplative mood. The bugler stands at attention with the instrument raised.",
-      "width": 800,
-      "height": 447,
-      "v": "8797f118"
     }
   ]
 }

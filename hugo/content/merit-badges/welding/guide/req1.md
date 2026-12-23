@@ -30,7 +30,7 @@ The most common welding hazards are not mysterious. They are the predictable res
 
 ### Burns and hot metal
 
-Fresh welds, nearby base metal, slag, and spatter can stay hot enough to burn you long after the bright part of the job is over. Gloves protect your hands, but only if they are dry and in good condition. Pliers, chipping tools, and clear communication also matter so nobody grabs the wrong piece.
+Fresh welds, nearby base metal, slag, and spatter can stay hot enough to burn you long after the bright part of the job is over. Gloves protect your hands from sparks and spatter, but they aren't made for picking up hot metal. Use pliers for that. Pliers, chipping tools, and clear communication also matter so nobody grabs the wrong piece.
 
 Ways to prevent or lessen burn hazards:
 
@@ -73,17 +73,20 @@ Ways to prevent or lessen fume hazards:
 
 - Use local exhaust or good shop ventilation.
 - Keep your head out of the fume plume.
-- Remove paint, oil, solvent, and coatings when instructed.
+- Remove paint, oil, and coatings from the metal before you weld, the way your counselor tells you to.
+- Never weld on or near metal that is wet with solvent. Arc light can turn the vapor from chlorinated degreasers into phosgene, a poison gas.
+- Don't weld galvanized (zinc-coated) steel for this badge unless your counselor has checked the ventilation. The zinc coating gives off fumes that can make you sick.
 - Learn what materials are being welded and check the SDS when chemicals or consumables are involved.
 
 ### Fire and explosion hazards
 
-Sparks can travel far beyond the weld table. Paper, sawdust, oily rags, aerosol cans, solvents, and fuel containers do not belong in a welding area. Tanks, drums, or sealed containers can become deadly if heated without the right procedure.
+Sparks can travel far beyond the weld table. Paper, sawdust, oily rags, aerosol cans, solvents, and fuel containers do not belong in a welding area. Tanks, drums, or sealed containers can explode if heated. Gas cylinders are under very high pressure, so never heat, weld on, or strike an arc on one.
 
 Ways to prevent or lessen fire hazards:
 
-- Remove combustibles from the area before welding.
-- Keep a fire extinguisher nearby and know how to use it.
+- Move anything that can burn at least 35 feet away. Spatter can fly that far.
+- Keep a class ABC fire extinguisher within reach, and know how to use it.
+- Have someone act as fire watcher, and keep checking for fire for 30 minutes after the last weld.
 - Check behind and below the work area where sparks might land.
 - Never weld on unknown containers, even if they look empty.
 
@@ -114,19 +117,19 @@ This requirement is about staying calm and taking the correct first step. You ar
 
 **Prevention:** Keep equipment dry, inspect cables, avoid touching live parts, and stand on dry surfaces.
 
-**First aid:** Shut off power before touching the person if they may still be in contact with current. Call for help immediately. If the person is unresponsive and you are trained in CPR, begin care once the scene is safe. Electrical injuries can be more serious than they look, so medical evaluation matters.
+**First aid:** Shut off power before touching the person if they may still be in contact with current. Call 911 right away. Once the power is off, check the person's breathing. If the person is unresponsive and not breathing normally, start CPR and send someone for an AED. If you aren't trained in CPR, do hands-only CPR: push hard and fast in the center of the chest. Anyone with an electrical burn needs medical care, even if the burn looks small.
 
 ### Eye injuries
 
 **Prevention:** Wear safety glasses and a proper helmet, and use welding screens around the area.
 
-**First aid:** If something is in the eye, do not rub it. If it is dust or a small particle, gentle flushing may help. If the injury involves a burn, severe pain, vision change, or a particle stuck in the eye, cover the eye lightly and get medical help. Arc flash injuries may not hurt right away, so delayed pain still counts as an emergency worth reporting.
+**First aid:** If something is in the eye, do not rub it. For dust or a small particle, blink so tears can wash it out. If that doesn't work, wash your hands and flush the eye gently with clean water. If a particle is stuck in the eye, don't try to take it out. Cover the eye without pressing on it, and get medical help right away. If a chemical splashes in the eye, flush it with running water for at least 15 minutes and get medical help right away. If your eyes hurt, feel sunburned, or don't see well after welding, tell an adult and see a doctor right away, even if hours have passed.
 
 ### Burns
 
 **Prevention:** Use gloves, sleeves, correct tools, and careful hot-metal handling.
 
-**First aid:** Cool minor burns with cool running water, not ice, for several minutes. Remove jewelry near the burn if it is not stuck. Cover with a clean, dry dressing. Do not pop blisters or apply grease, butter, or ointments unless a medical professional directs it. Large, deep, electrical, or facial burns need prompt medical care.
+**First aid:** Cool the burn with cool running water, not ice, for at least 5 minutes, or until the pain eases. Don't pull off clothing that is stuck to the burn. Remove jewelry near the burn if it is not stuck. Cover with a clean, dry dressing. Do not pop blisters or apply grease, butter, or ointments unless a medical professional directs it. Call 911 for burns that are large, deep, charred, or white, for burns on the face, and for any electrical burn.
 
 {{< drg/external-link
     title="How to Treat Welding Burns (website)"
@@ -137,17 +140,23 @@ This requirement is about staying calm and taking the correct first step. You ar
 
 **Prevention:** Ventilate the area, avoid breathing the plume, and stop work if the air does not feel right.
 
-**First aid:** Move the person to fresh air right away. Loosen tight clothing if needed and keep them at rest. If breathing is difficult, symptoms are severe, or the person does not improve quickly, get emergency help. Dizziness in a shop can also mean heat stress, dehydration, or dangerous air quality, so treat it seriously.
+**First aid:** Move the person to fresh air right away. Loosen tight clothing if needed and keep them at rest. Call 911 if the person has trouble breathing, has chest pain, or passes out. Get medical care for anyone who was overcome by fumes, and tell the medical team what was being welded. Dizziness in a shop can also mean heat stress, dehydration, or dangerous air quality, so treat it seriously.
 
 ### Skin irritation and chemical exposure
 
 **Prevention:** Wear gloves and protective clothing, wash after handling consumables, and read the SDS for materials in use.
 
-**First aid:** Brush off dry material if appropriate, then rinse exposed skin with plenty of water. Remove contaminated clothing. If a chemical is involved, the SDS often tells you the immediate first-aid step and what symptoms to watch for.
+**First aid:** Brush off any dry chemical, away from the eyes. Take off clothing and jewelry that have the chemical on them. Then rinse the skin with cool running water for at least 15 minutes. Get medical help for a chemical burn. If a chemical is involved, the SDS often tells you the immediate first-aid step and what symptoms to watch for.
 
 ### Filler metals and welding gases
 
-Filler metals, coatings, shielding gases, and cleaning chemicals can all add risk. Some hazards come from what is on the metal, not just the metal itself. That is why you will study SDS and protective gear in [Req 2](/merit-badges/welding/guide/req2/).
+Filler metals, coatings, shielding gases, and cleaning chemicals can all add risk. Some hazards come from what is on the metal, not just the metal itself.
+
+**Prevention:** Read the warning label and SDS for each filler metal. Shut cylinder valves when you finish. Never weld in a small, closed space, because shielding gas can push out the air you need to breathe.
+
+**First aid:** If someone feels sick or faint near gas or fumes, get them to fresh air, but only if you can do it without breathing the gas yourself. Call 911 if they are having trouble breathing or have passed out.
+
+You will study SDS and protective gear in [Req 2](/merit-badges/welding/guide/req2/).
 
 {{< drg/be-prepared title="If a beginner suddenly feels dizzy while welding" safety="true" >}}
 

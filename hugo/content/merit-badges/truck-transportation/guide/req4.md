@@ -77,6 +77,8 @@ Here are five strong safe-driving rules you can discuss with your counselor:
 
 The pamphlet also highlights two more major safety ideas: never exceed the speed limit and stay out of blind-spot situations whenever possible. Safe trucking depends on alertness, preparation, and predictability.
 
+{{< drg/image src="images/truck-no-zones-overhead.avif" alt="Diagram of a tractor-trailer from above on a four-lane road with four striped no-zones: 20 feet in front, 30 feet behind, one lane on the left beside the cab and trailer, and two lanes on the right" caption="The four no-zones around a truck. A driver in the cab can't see a car in any striped area, and the right side is the largest." >}}
+
 {{< drg/be-prepared title="Questions to ask the driver" >}}
 - What road conditions worry you most?
 - How do you manage fatigue?

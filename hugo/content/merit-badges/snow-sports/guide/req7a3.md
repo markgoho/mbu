@@ -43,12 +43,12 @@ Lightweight skis for backcountry travel. Paired with AT bindings that allow the 
 ## How to Carry Skis and Poles
 
 **Method 1 — Shoulder carry**
-Clamp both skis together, bases facing outward. Rest them on one shoulder with tips pointing forward and slightly up. Grip the bindings to steady the skis. Keep tips elevated so you do not accidentally hit someone ahead of you.
+Put both skis together, base against base, so the brakes hook together. Rest them on one shoulder with tips pointing forward and slightly up. Grip the bindings to steady the skis. Hold your poles in the other hand for balance. Don't carry skis this way indoors, because the ends can hit someone when you turn.
 
 **Method 2 — Under-arm carry**
 Hold both skis together, bases inward, clamped horizontally under one arm. Keep tips pointing forward. Watch your tips and tails — they extend farther than you think and can knock into people nearby.
 
-**Carrying poles:** Hold both poles in your free hand, tips pointing down. Before entering a lift line or the lodge, loop both pole straps over one wrist to free your hands.
+**Carrying poles:** Hold both poles in your free hand, tips pointing down. On a chairlift, hold both poles in your inside hand.
 
 {{< drg/tip >}}
 When walking in ski boots on hard surfaces, take small steps and watch for ice patches. Ski boots are stiff and slippery — many injuries happen in parking lots and on lodge steps, not on the slope.

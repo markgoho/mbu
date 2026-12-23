@@ -96,7 +96,7 @@ That is normal. Try these fixes:
 If you make paper at home, use scissors and blenders with adult awareness and follow your household rules. Never put metal, plastic, or unknown scraps into a blender. Keep cords, wet hands, and outlets separated.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/hand-papermaking-steps.avif" alt="Four-panel diagram showing soaked scraps, blended pulp slurry, sheet lifting on a screen, and pressed handmade paper drying flat" >}}
+{{< drg/image src="images/hand-papermaking-four-steps.avif" alt="Four steps of making paper by hand: soak paper scraps, blend them with the lid on, lift the screen and let it drain, and press the sheet between towels" caption="Lift the screen level so the sheet comes out even." >}}
 
 In Req 3, you learned how pulp is produced. Here, you followed the rest of the path into finished paper and recycled fiber. Next, you will see how chemistry and surface treatment change what paper can do.
 

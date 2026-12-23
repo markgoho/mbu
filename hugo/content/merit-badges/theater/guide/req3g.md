@@ -38,7 +38,7 @@ Stage lights (called "instruments") come in several types, each designed for a s
 Before electric lights were invented in the late 1800s, theaters used candles, oil lamps, and gas lamps to light the stage. The term "limelight" comes from an actual technique where a block of lime (calcium oxide) was heated until it glowed white-hot, producing an intensely bright light used to spotlight performers.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/lighting-instruments.avif" alt="Various stage lighting instruments hanging from a lighting pipe above a stage, including an ellipsoidal, a fresnel, and LED fixtures, with colored gel frames visible" >}}
+{{< drg/image src="images/stage-light-beams.avif" alt="Beams from four kinds of stage light compared, from a narrow hard-edged spot to a wide soft wash" caption="The white loops are safety cables. Every light needs one." >}}
 
 ### The Hands-On Work
 
@@ -90,7 +90,5 @@ If you take the design path, you will create a **light plot** — a scale drawin
 {{< drg/external-link title="USITT — Lighting Design" url="https://www.usitt.org/" description="Resources for student and professional lighting designers from the United States Institute for Theatre Technology." >}}
 
 {{< drg/external-link title="ETC Training" url="https://www.etcconnect.com/Training/" description="ETC is a leading manufacturer of stage lighting equipment. Its training page has video tutorials, webinars, and materials for students." >}}
-
-{{< drg/image src="images/lighting-board-operator.avif" alt="A teenager sitting at a computerized lighting control board in a darkened theater booth, the stage visible through a window with colorful lighting on the set" >}}
 
 {{< drg/next-page text="Light creates the mood and focus of a production" teaser="Sound design adds another invisible layer — the music, effects, and audio that bring the show to life." url="/merit-badges/theater/guide/req3h/" >}}

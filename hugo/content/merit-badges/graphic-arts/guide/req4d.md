@@ -19,7 +19,7 @@ In relief printing, the image stands higher than the non-printing areas. Ink is 
 
 That makes relief printing both simple in concept and demanding in practice. The design has to be prepared carefully, the plate or form must be assembled correctly, and pressure has to be controlled so the print is clear without being crushed.
 
-{{< drg/image src="images/relief-printing-form-and-impression.avif" alt="Comparison showing a raised relief printing form before printing and the finished impression after pressure transfers ink to paper" >}}
+{{< drg/image src="images/relief-block-and-print.avif" alt="A printing block with a raised backward letter R beside the print, where the R reads forward" caption="Carve or set your design backward so the print reads the right way." >}}
 
 ## Main Tasks for This Option
 

@@ -59,7 +59,7 @@ When you talk with your counselor, be ready to describe:
 - **What happened with water only** — Did the oil come off? Did the powder stick? How did your hands feel?
 - **What happened with soap and water** — How quickly did the oil come off? Was the powder removed? How did your hands feel afterward?
 - **Why the difference?** — Explain the concept of polarity and micelles in your own words.
-- **Real-world connection** — How does this relate to cleaning a wound? Oil, dirt, and bacteria on your skin behave just like the cooking oil and powder in this experiment.
+- **Real-world connection** — Why do you wash your hands with soap before you give first aid? Oil, dirt, and bacteria on your skin behave much like the cooking oil and powder in this experiment.
 
 {{< drg/did-you-know >}}
 Dish soap is designed to be even more effective at cutting through grease than hand soap. That is why wildlife rescue teams use dish soap to clean oil off birds and sea otters after oil spills — it is gentle enough for feathers and fur but powerful enough to dissolve crude oil.

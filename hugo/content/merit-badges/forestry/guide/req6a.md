@@ -29,6 +29,8 @@ Common warning signs include:
 
 Species matters too. Some species tend to shed branches more readily, decay faster after injury, or break under snow or wind more easily than others.
 
+{{< drg/image src="images/hazard-tree-signs.avif" alt="Tree beside a picnic table with five warning signs labeled: a dead top, a hanging limb, a deep crack in the trunk, decay at the base with shelf fungus, and lifted roots. The picnic table is labeled as the target." caption="Look from a distance. Never stand, sit or camp under a tree with these signs." >}}
+
 ## How to Inventory Safely
 
 Pick a specific area and move through it slowly. You are not diagnosing every tree in the landscape. You are looking for obvious issues near places used by people. Record:

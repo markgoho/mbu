@@ -92,7 +92,7 @@ For your counselor discussion, aim to explain at least **three consumer protecti
     url="https://www.cpsc.gov/"
     description="Search product recalls, report unsafe products, and learn about safety standards." >}}
 
-{{< drg/image src="images/consumer-protection-scene.avif" alt="A Scout examining a product label in a store while a magnifying glass highlights safety certification marks" >}}
+{{< drg/image src="images/consumer-protection-scene-plain.avif" alt="A Scout examining a product label in a store while a magnifying glass highlights safety certification marks" >}}
 
 ---
 

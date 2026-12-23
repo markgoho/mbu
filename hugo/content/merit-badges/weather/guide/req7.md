@@ -74,7 +74,7 @@ Your diagram does not have to be artistic. It does need to be clear. A strong wa
     title="Easy Water Cycle Drawing (video)"
     url="https://youtu.be/l4h_z1Hy-lE?si=WnRWlOT2aHIX5TGI" >}}
 
-{{< drg/image src="images/water-cycle-labeled-diagram.avif" alt="Labeled water cycle diagram showing evaporation, condensation, precipitation, runoff, and groundwater" >}}
+{{< drg/image src="images/water-cycle-hills-to-sea.avif" alt="The water cycle from hills to ocean. Water evaporates from the ocean, condenses into clouds, and falls on the hills. It runs off into a stream or soaks into the ground. Trees give off water by transpiration. The stream and the groundwater both flow down to the ocean" caption="The Sun powers the cycle. Groundwater moves very slowly, sometimes for hundreds of years." >}}
 
 ## How to explain it aloud
 

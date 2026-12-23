@@ -45,7 +45,7 @@ Windstorms are not a test of toughness. When conditions outrun your plan or your
 
 In season, boats need regular inspection and care. Check hull condition, seats, slides if present, riggers, oarlocks, lines, and any fittings that loosen over time. Clean dirt, sand, and plant matter out before they cause wear.
 
-For winter or long storage, clean the boat thoroughly, dry it well, relieve unnecessary stress on the hull, and store it where moisture, freezing, and impact are less likely to damage it. A boat stored badly often needs repairs before it ever touches spring water.
+For winter or long storage, clean the boat thoroughly, dry it well, relieve unnecessary stress on the hull, and store it where moisture, freezing, and impact are less likely to damage it. Keep shells and other light craft upside down on racks, out of the sun and wind, with enough support that they do not sag. A boat stored badly often needs repairs before it ever touches spring water.
 
 ## Requirement 9d
 

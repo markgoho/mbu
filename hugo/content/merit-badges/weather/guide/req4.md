@@ -81,7 +81,7 @@ For your counselor, your cross sections should show more than two arrows and a l
 | **Where precipitation tends to form** | Near or just ahead of the front | Ahead of the front over a broader area |
 | **How weather changes** | Faster and more dramatic | Slower and more gradual |
 
-{{< drg/image src="images/cold-vs-warm-front-cross-sections.avif" alt="Side-by-side cross sections of a cold front and a warm front showing air movement, clouds, and precipitation" >}}
+{{< drg/image src="images/cold-and-warm-front-side-views.avif" alt="Two side views. Cold front: a steep wedge of cold air pushes to the right under warm air, which lifts fast into tall storm clouds with a narrow band of rain. Warm front: warm air slides up a gentle slope over cold air, making thin high clouds far ahead and wide rain clouds behind them" caption="Both fronts move to the right. The slopes are drawn much steeper than they are: a real warm front rises about 1 mile in 200." >}}
 
 {{< drg/tip >}}
 When you draw your fronts, use color or shading if your counselor allows it. That makes it easier to show cold air staying lower and warm air rising above it.

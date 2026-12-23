@@ -57,8 +57,6 @@ Each species in a field guide has an account that typically includes:
 - **Voice** — A written description of the bird's songs and calls.
 - **Range map** — A color-coded map showing where the bird lives during different seasons.
 
-{{< drg/image src="images/field-guide-spread.avif" alt="An open bird field guide showing a bird illustration with labeled field marks on the left page and a range map with species description on the right page" >}}
-
 ## Reading Range Maps
 
 Range maps are one of the most useful tools in your field guide. They show you where a bird can be found — and when. Most range maps use a standard color code:
@@ -124,7 +122,7 @@ While printed field guides remain essential tools, digital alternatives are powe
     url="https://merlin.allaboutbirds.org/"
     description="Free bird identification app from the Cornell Lab of Ornithology. Identifies birds by photo, sound, or description." >}}
 
-{{< drg/image src="images/range-map-example.avif" alt="A sample range map of the Red-tailed Hawk showing breeding range, wintering range, and year-round range across North America" >}}
+{{< drg/image src="images/practice-range-map.avif" alt="Practice range map of North America for a made-up bird. Area 1, in the north, is orange: summer only. Area 2, across the middle, is purple: all year. Area 3, in the south, is blue: winter only." caption="A made-up bird for practice. Find where you live. When would you see it there?" >}}
 
 ---
 

@@ -46,8 +46,6 @@ Every business faces challenges. The entrepreneurs who survive are not the ones 
 | Quality complaints | Rushing to fill orders, inconsistent process | Slow down, create a quality checklist, and follow it every time |
 | Time conflicts | School, sports, Scouting, family obligations | Set realistic business hours; learn to say "not this week" |
 
-{{< drg/image src="images/problem-solving-flowchart.avif" alt="A simple flowchart showing three steps for handling a business problem: Identify the Problem at the top, then Evaluate Options in the middle, then Choose and Act at the bottom, with a feedback arrow looping back to the top" >}}
-
 ### Overcoming Failures
 
 Failure is not the opposite of success — it is part of the path to success. The question is not whether you will fail at something, but how you will respond.

@@ -16,7 +16,7 @@ Ice skate blades are sharp and can cause cuts or damage a bag if handled careles
 
 ### At the Rink
 
-**Carry skates by the laces or use a skate bag.** Hold the skates with blades facing away from your body. If carrying a pair together, hold them with blades side by side, pointing down and away from you and anyone nearby.
+**Cover the blades, and use a skate bag if you have one.** Put blade guards on any time the skates are off the ice. If you carry them in your hands, hold them by the boots with the covered blades pointing away from you and anyone nearby. Don't swing them, and don't sling them over your shoulder by the laces. That can cut someone and damage the skates.
 
 **Use blade guards when walking off the ice.** Plastic or rubber blade guards protect the blades (and people) when walking on hard floors. Put guards on before stepping off the ice and remove them before stepping back on. Never skate with guards on — they slip unexpectedly and cause falls.
 
@@ -36,7 +36,10 @@ Many rinks sell inexpensive terry-cloth blade towels near the pro shop or rental
 
 ## Official Resources
 
-*No official resources are listed in the requirements for this subrequirement.*
+{{< drg/external-link
+    title="How To Carry Ice Skates (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/how_to_carry_ice_skates.pdf"
+    description="Scouting America's one-page guide to blade guards, skate bags, and packing." >}}
 
 {{< drg/next-page
     text="You know how to carry ice skates safely at the rink and during travel."

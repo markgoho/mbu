@@ -16,9 +16,9 @@ Your stance determines which foot is at the front of the board. This affects eve
 
 ### Regular vs. Goofy Stance
 
-**Regular stance:** Left foot forward, right foot at the tail. The majority of skateboarders ride regular.
+**Regular stance:** Left foot forward, right foot at the tail.
 
-**Goofy stance:** Right foot forward, left foot at the tail. Roughly one in three skateboarders rides goofy.
+**Goofy stance:** Right foot forward, left foot at the tail. Plenty of skateboarders ride goofy.
 
 Neither stance is better or worse — they are simply mirror images of each other. All tricks can be performed from either stance.
 

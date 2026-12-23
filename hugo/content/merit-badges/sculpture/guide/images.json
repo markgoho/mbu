@@ -3,16 +3,6 @@
   "style_context": "Sculpture materials, modeling, carving, mold making, gallery observation, public art, and three-dimensional form",
   "images": [
     {
-      "id": "sculpture-overview-materials",
-      "file": "_index.md",
-      "style": "annotated-photo",
-      "description": "Realistic worktable in an art classroom with a clean Scout uniform shirt visible on the student at the table, showing a small clay maquette, a plaster sample, simple carving tools, modeling tools, and a reference sketch arranged neatly. Add only a few short callouts such as clay model, plaster sample, carving tools, and maquette. No logos, no branding, no title text.",
-      "value": "Shows the major sculpture materials and tool categories together around one small project — the relationship between materials, tools, and three-dimensional planning is easier to understand visually than from a list",
-      "width": 800,
-      "height": 447,
-      "v": "a0d082ce"
-    },
-    {
       "id": "sculpture-head-proportions",
       "file": "req2a.md",
       "style": "illustrated",
@@ -24,26 +14,15 @@
       "v": "6fdc280d"
     },
     {
-      "id": "sculpture-fruit-mold-sequence",
+      "id": "two-part-fruit-mold",
       "file": "req2b.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Three-panel step-by-step diagram showing a pear as the original object, a plaster mold half capturing its shape, and a finished cast copy removed from the mold. Include only short labels such as original, mold, and cast, plus one simple arrow between panels. Clean white background, minimal text, no branding.",
-      "value": "Shows how a positive object becomes a negative mold and then a positive cast again — that transformation is much easier to understand visually than through explanation alone",
-      "width": 800,
-      "height": 447,
-      "v": "217cea86"
-    },
-    {
-      "id": "sculpture-gallery-observation",
-      "file": "req2c.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Realistic museum gallery scene with a Scout in a clean uniform taking notes in a sketchbook while looking at a pedestal sculpture. Keep the room simple, with one wall label and a clear path through the gallery. Add only a few short callouts such as sculpture, wall label, notes, and viewing path. No logos, no branding, no title text.",
-      "value": "Shows how artwork, labels, note-taking, and visitor movement relate inside a gallery space — the full observation experience is more concrete visually than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "d1b05b44"
+      "drawn": true,
+      "description": "Three steps of a two-part plaster mold: plaster over a pear half set in clay, plaster over the other half, and the closed mold filled through an opening",
+      "value": "Shows a cutaway of the mold that no photo can show",
+      "width": 1560,
+      "height": 600,
+      "v": "16799401"
     },
     {
       "id": "sculpture-public-art-context",
@@ -55,6 +34,17 @@
       "width": 800,
       "height": 447,
       "v": "05fb3b3b"
+    },
+    {
+      "id": "gouge-cut-away-from-hands",
+      "file": "req1.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Wood block clamped to a bench, with both gloved hands on a gouge behind its sharp edge and the cut going away from the hands",
+      "value": "Shows safe hand positions for carving",
+      "width": 1390,
+      "height": 880,
+      "v": "69fbc3b2"
     }
   ]
 }

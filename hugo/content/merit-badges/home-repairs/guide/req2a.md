@@ -34,6 +34,8 @@ Choose a tool with one or two clear problems, not a tool that is badly cracked, 
 
 ### 1. Clean the Tool First
 
+If the tool has a motor, unplug it or take out the battery. For a gas engine, have an adult disconnect the spark plug wire.
+
 Brush off dirt, grass, and dried mud. A putty knife or stiff brush works well for packed-on debris. If needed, wash the tool and dry it completely so new rust does not form.
 
 ### 2. Remove Rust and Buildup
@@ -46,7 +48,7 @@ Check all fasteners and moving parts. Tighten what needs tightening. If a handle
 
 ### 4. Sharpen if Appropriate
 
-Some yard tools, such as shovels, hoes, and pruning tools, work better with a clean, maintained edge. Sharpen only if the tool is designed for it and you know the correct angle.
+Some yard tools, such as shovels, hoes, and pruning tools, work better with a clean, maintained edge. Clamp the tool so it can't move. Keep the same angle the factory put on the edge, and move the file or stone away from the cutting edge. Leave saws and other toothed blades to a professional.
 
 ### 5. Protect and Store
 

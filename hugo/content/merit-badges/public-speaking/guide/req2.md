@@ -67,8 +67,6 @@ If you use a prop that could be dangerous (a pocketknife, a chemical, a flame), 
 The average TED Talk uses fewer than 40 words per slide. Many of the most-watched TED Talks use slides with only a single image and no text at all. The speaker tells the story; the slide sets the mood.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/visual-aid-poster.avif" alt="A Scout pointing at a colorful hand-drawn poster on an easel showing a simple diagram, while speaking to a small group of attentive peers" >}}
-
 ### Putting It All Together
 
 For this requirement, you get to choose your topic. Pick something you genuinely care about — it is much easier to speak with energy and confidence about something that excites you. Here are a few ideas to get you thinking:

@@ -115,7 +115,7 @@ If you ever witness shoplifting in progress, **do not confront the shoplifter.**
     url="https://nrf.com/research/the-impact-of-retail-theft-violence-2025"
     description="A 2025 survey report on what retailers are seeing and how they are responding." >}}
 
-{{< drg/image src="images/retail-loss-prevention-techniques.avif" alt="Interior of a retail store showing visible security measures — a convex mirror in the corner, a security camera on the ceiling, an EAS gate at the exit, and an attentive employee on the sales floor" >}}
+{{< drg/image src="images/retail-loss-prevention-techniques.avif" alt="Interior of a retail store showing visible security measures — a convex mirror in the corner, a security camera on the ceiling, a security tag on a jacket, and an attentive employee on the sales floor" >}}
 
 {{< drg/next-page
     text="Now that you understand how retail crime affects communities"

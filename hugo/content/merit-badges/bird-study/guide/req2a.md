@@ -56,7 +56,7 @@ Bill shape is one of the most important clues for identifying a bird's diet and 
 What looks like a bird's knee bending backward is actually its ankle. A bird's true knee is hidden up near its body, tucked under the feathers. The long, visible section of "leg" is really the tarsus — the equivalent of the top of your foot.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/perched-bird-labeled.avif" alt="Detailed side-view diagram of a perched songbird with all major external parts labeled: crown, forehead, nape, eye ring, lore, chin, throat, upper mandible, lower mandible, breast, belly, flanks, back, rump, wing bars, tail, tarsus, toes" >}}
+{{< drg/image src="images/songbird-parts.avif" alt="Perched songbird with 18 parts labeled: crown, forehead, nape, eye ring, lore, chin, throat, upper mandible, lower mandible, breast, belly, flank, back, rump, wing bars, tail, tarsus and toes." caption="A made-up bird that has every part in the requirement. Many real birds have no wing bars or eye ring." >}}
 
 ## Tips for Your Sketch
 

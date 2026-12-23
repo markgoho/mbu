@@ -65,7 +65,7 @@ When bridling, keep control of the horse calmly, protect the ears, and guide the
     url="https://youtu.be/sI7A5aTFUnE" >}}
 
 {{< drg/safety-first >}}
-Always check the girth or cinch again before mounting. A loose saddle can shift dangerously when you put weight in the stirrup.
+Wear an ASTM-approved equestrian helmet and boots with a heel. Never mount inside a barn or near fences, trees, or anything overhead, because the horse could step sideways into it. Always check the girth or cinch again before mounting. A loose saddle can shift dangerously when you put weight in the stirrup.
 {{< /drg/safety-first >}}
 
 ## Requirement 9c
@@ -74,7 +74,7 @@ Always check the girth or cinch again before mounting. A loose saddle can shift 
 
 Mounting should be smooth and balanced so you do not jab the horse in the side, yank the saddle, or surprise the horse with uneven pressure. Many riders use a mounting block because it is easier on both horse and rider.
 
-For a basic left-side mount, gather the reins, place the left foot in the stirrup, rise with control, swing the right leg over without kicking the horse, and settle quietly into the saddle. For dismounting, halt squarely, remove both feet from the stirrups, swing the right leg back over, and lower yourself down under control.
+For a basic left-side mount, gather the reins, place the left foot in the stirrup, rise with control, swing the right leg over without kicking the horse, and settle quietly into the saddle. For dismounting, halt squarely and hold the reins in your left hand on the horse's neck. In an English saddle, take your right foot out of its stirrup, swing that leg back over without touching the horse, take your left foot out of its stirrup, and slide down. In a Western saddle, swing your right leg over, step down onto your right foot, and then take your left foot out. If the horse is too tall for you to step down, lean on the saddle, free your left foot, and slide down so your foot can't get caught. Your instructor may teach another method.
 
 {{< drg/video
     title="Using a Mounting Block and Adjusting Tack (video)"

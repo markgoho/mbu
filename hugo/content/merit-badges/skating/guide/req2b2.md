@@ -23,7 +23,8 @@ A quad roller skate looks simple but is an engineered piece of equipment with se
 | **Plate** | The metal or nylon chassis mounted to the boot sole that holds all rolling components |
 | **Trucks** | The pair of axle assemblies (front and rear) that hold the wheels; allow the skate to tilt side to side for turning |
 | **Pivot pin** | The pin that allows each truck to pivot, enabling smooth turns |
-| **Cushions / bushings** | Rubber or urethane inserts around the pivot pin that control how easily the trucks tilt; softer cushions = easier turning, harder cushions = more stability |
+| **Kingpin** | The large bolt that holds each truck and its cushions to the plate |
+| **Cushions / bushings** | Rubber or urethane inserts around the kingpin that control how easily the trucks tilt; softer cushions = easier turning, harder cushions = more stability |
 | **Wheels** | Four polyurethane wheels (two per truck); hardness (durometer) affects grip vs. speed |
 | **Bearings** | Precision ball bearings inside each wheel hub that allow wheels to spin smoothly; rated by the ABEC scale |
 | **Axle nuts** | Hold wheels onto the axles; must be checked regularly for tightness |

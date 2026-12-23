@@ -14,26 +14,37 @@
       "v": "bc145217"
     },
     {
-      "id": "palletized-freight-prep-diagram",
+      "id": "pallet-load-ready",
       "file": "req8.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Labeled diagram of a properly prepared palletized freight shipment with stacked cartons on a pallet, corner protection, shrink wrap, shipping label placement, and simple measurement callouts for length width height and total weight",
-      "value": "Shows how a shipment should be physically built and labeled on a pallet, including protective elements and measurement points that are hard to picture from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "25416bd4"
+      "drawn": true,
+      "description": "Cartons stacked on a wood pallet with edge guards on the corners, stretch wrap around the load, a shipping label on the front and openings for the forks",
+      "value": "Shows how a finished pallet load looks before pickup",
+      "width": 1100,
+      "height": 850,
+      "v": "280ec961"
     },
     {
-      "id": "bill-of-lading-labeled-example",
+      "id": "bill-of-lading-boxes",
       "file": "req9.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean sample bill of lading document layout with major fields visually highlighted, including shipper, consignee, destination, shipment description, weight, freight charges, and driver receipt copy, using large readable field blocks and minimal text",
-      "value": "Shows where the most important bill-of-lading fields appear on the document, something a verbal definition alone cannot make instantly recognizable",
-      "width": 800,
-      "height": 447,
-      "v": "5278de4b"
+      "drawn": true,
+      "description": "Simple bill of lading with boxes for the shipper, consignee, goods, weight and freight charges, and signature lines for the shipper and driver",
+      "value": "Shows where each fact on the page's list goes on the form",
+      "width": 1000,
+      "height": 1210,
+      "v": "10d48410"
+    },
+    {
+      "id": "truck-no-zones-overhead",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Diagram of a tractor-trailer from above on a four-lane road with four striped no-zones: 20 feet in front, 30 feet behind, one lane on the left beside the cab and trailer, and two lanes on the right",
+      "value": "Shows the blind spots the safety rules and driver questions refer to",
+      "width": 1100,
+      "height": 1420,
+      "v": "8bcfed5b"
     }
   ]
 }

@@ -70,8 +70,6 @@ This cycle of selection, mating, evaluation, and re-selection is how herds and f
 Think of a breeding program like a road map. Without a destination (breeding goals), you will just wander. With clear goals and good data, every generation moves you closer to where you want to be.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/breeding-selection-process.avif" alt="A Scout looking at a bulletin board showing cattle performance records, EPD charts, and pedigree information, with a mentor pointing out key data points" >}}
-
 {{< drg/external-link
     title="American Angus Association — EPD Definitions"
     url="https://www.angus.org/tools-resources/national-cattle-evaluation/epd-value-definitions"

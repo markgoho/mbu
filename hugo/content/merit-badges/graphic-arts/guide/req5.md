@@ -35,6 +35,8 @@ Cutting usually means slicing a large printed sheet into smaller pieces. A singl
 
 Trimming is the final cleanup cut that removes excess paper and brings the printed piece to its exact finished size. It helps sharpen the final appearance and can remove bleed areas that extend beyond the trim line.
 
+{{< drg/image src="images/pad-drill-cut-trim.avif" alt="Four finishing jobs: a pad glued along the top edge, a stack with three holes drilled near the left edge, a sheet cut into four cards, and a page with trim lines inside its colored edges" caption="The dashed lines show where the blade cuts." >}}
+
 {{< drg/external-link
     title="Finishing in Printing (website)"
     url="https://www.colorvisionprinting.com/blog/finishing-in-printing-what-are-the-most-requested-options"

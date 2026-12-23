@@ -54,8 +54,6 @@ Telescopes gather far more light than binoculars and can magnify objects much mo
 - Nebulae — glowing clouds of gas where stars are born
 - Galaxies millions of light-years away
 
-{{< drg/image src="images/binoculars-telescope-comparison.avif" alt="A Scout looking through binoculars on the left and another Scout looking through a telescope on the right, both under a starry sky" >}}
-
 **How to use a telescope:**
 1. **Set up on level ground.** A wobbly telescope is frustrating to use.
 2. **Start with the lowest magnification eyepiece** (the one with the highest number, like 25mm). Low magnification gives you a wider field of view, making it easier to find objects.

@@ -39,7 +39,7 @@ Do not wade just because other anglers are doing it. Water depth, current speed,
 
 Fly fishing often means long stretches outdoors with little shade. Hot days can cause dehydration, sunburn, heat exhaustion, and heatstroke. Cold rain, wind, or icy water can lead to hypothermia even when the air temperature does not seem extreme.
 
-Check the forecast before you leave. Pack layers, water, snacks, sun protection, and rain gear. If thunder is nearby, stop fishing immediately and move away from open water and rods.
+Check the forecast before you leave. Pack layers, water, snacks, sun protection, and rain gear. If you hear thunder, stop fishing right away, put the rod down, and get out of the water. Go to a building or a hard-topped vehicle, and stay there until 30 minutes after the last thunder.
 
 ### Insects, Plants, and Wildlife
 
@@ -51,7 +51,7 @@ Reduce the risk by knowing local conditions, using insect repellent when appropr
 
 A peaceful stream can also be far from roads, cell coverage, or medical help. A minor injury in town may become a serious problem when you are far away and alone.
 
-That is why you should tell someone where you are going, fish with a buddy when possible, and carry basic first-aid supplies. Think about how you would get help before you need it.
+That is why you should tell someone where you are going, always fish with a buddy, and carry basic first-aid supplies. Think about how you would get help before you need it.
 
 ## How to Anticipate, Prevent, Mitigate, and Respond
 

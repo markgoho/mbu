@@ -51,7 +51,7 @@ Several forces can alter ring patterns:
 
 A good explanation connects ring evidence to site evidence. For example, if a log from a lower moist slope has wider rings than a stump on a rocky ridge, that difference may reflect better water supply and deeper soil. If a tree has narrow early rings followed by much wider later rings, it may have spent years shaded by older trees and then been “released” when the canopy opened.
 
-{{< drg/image src="images/tree-ring-patterns-comparison.avif" alt="Three wood cross-sections comparing narrow rings, release growth, and scarred stressed growth" >}}
+{{< drg/image src="images/tree-ring-stories.avif" alt="Three tree cross-sections: narrow rings from slow growth, narrow rings followed by wide rings after the tree got more light, and a fire scar on one side with new wood growing over it." >}}
 
 {{< drg/tip >}}
 Photograph the whole site before you photograph the rings. A close-up of the stump is useful, but a wider view of the slope, stream, opening, or surrounding stand makes your explanation much stronger.

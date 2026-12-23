@@ -16,13 +16,15 @@ In-line skating often happens outdoors — on bike paths, sidewalks, and paved t
 
 ### Safety Rules
 
-**Always wear full protective gear.** Helmet, wrist guards, knee pads, and elbow pads are required every time. No exceptions, regardless of skill level or distance.
+**Always wear full protective gear.** For any street or pavement skating, Scouting requires a properly fitted helmet, padded gloves, wrist supports, elbow pads, and knee pads. No exceptions, regardless of skill level or distance.
 
 **Skate on the right side of shared paths.** Follow the same rules as cyclists: stay right, pass on the left. On sidewalks, yield to pedestrians.
 
 **Control your speed.** In-line skates can reach surprising speeds quickly, especially downhill. Stay at a speed where you can stop within a safe distance. Beginners should skate slowly enough to stop using the heel brake comfortably.
 
-**Never skate in traffic.** In-line skates are not street vehicles. Skate on designated paths, bike lanes, or low-traffic areas only. Avoid roads with fast-moving vehicles.
+**Never skate in traffic.** At a Scouting activity you may skate on a street only if it has been blocked off to traffic. Skate on paths and paved areas away from cars, and never hitch a ride on a vehicle.
+
+**Leave the headphones at home.** You need to hear cars, bikes, and people calling out.
 
 **Skate with a buddy.** Especially on outdoor terrain, skating with a partner means help is close by if you are injured. Let someone know your route and expected return time.
 
@@ -42,7 +44,10 @@ In-line skating often happens outdoors — on bike paths, sidewalks, and paved t
 
 ## Official Resources
 
-*No official resources are listed in the requirements for this subrequirement.*
+{{< drg/external-link
+    title="In-Line Skating Safety Rules and Etiquette (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/safety_rules_and_etiquette%20-%20inline_skating.pdf"
+    description="Scouting America's one-page list of the safety rules and etiquette from the pamphlet." >}}
 
 {{< drg/next-page
     text="You can explain in-line skating safety rules and courtesy guidelines."

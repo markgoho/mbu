@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/skating/guide/req2d-14e/"
-prev_title: "Req 2d14e — Footplant Tricks"
+prev_title: "Footplant Tricks"
 next: "/merit-badges/skating/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
@@ -56,7 +56,7 @@ Ready to push your skating further? These experiences are worth exploring.
 
 {{< drg/experience-card title="Local Roller Derby League" details="Age: Often 18+ for full contact, but junior leagues exist | What it is: A full-contact team sport on quad roller skates | Why it matters: Roller derby has a strong community culture and is a fantastic way to develop roller skating skills in a competitive team environment" >}}
 
-{{< drg/experience-card title="Inline Marathon Racing" details="Distance: Full marathon (26.2 miles) | Events: Inline races accompany many major road marathons | Why it matters: Training for an inline marathon builds elite-level endurance and technique; it is an achievable goal for dedicated in-line skaters of any age" >}}
+{{< drg/experience-card title="Inline Marathon Racing" details="Distance: Full marathon (26.2 miles) | Events: Look for races through in-line skating clubs | Why it matters: Training for a long race builds endurance and technique. Check each race's age rules before you sign up" >}}
 
 {{< drg/experience-card title="Your Local Skate Park" details="Location: Find parks at skateparks.com | What it is: Purpose-built parks with bowls, ramps, ledges, and street sections | Why it matters: Consistent practice at a good skate park accelerates skateboarding skill development faster than any other resource" >}}
 

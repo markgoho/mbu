@@ -18,10 +18,10 @@ Requirement 2a9 asked you to glide backward (coasting). This requirement goes fu
 
 The C-cut moves both feet outward and inward in a synchronized motion to push you backward.
 
-1. Start in a balanced two-foot stance with feet parallel.
-2. Push both heels outward simultaneously — your feet will spread wider apart — while pressing through the outside edges.
-3. Then bring both feet back to parallel by pulling your toes inward. This inward motion is the propulsive push.
-4. Repeat in a smooth, rhythmic pattern: push out, pull in, push out, pull in.
+1. Start with your toes close together and your heels apart (pigeon-toed), knees bent.
+2. Press on the inside edges of both skates and push your feet apart, heels leading. This outward push is what moves you backward.
+3. When your feet are about shoulder-width apart, turn your heels inward and draw your feet back together.
+4. Turn your toes in again and repeat in a smooth, steady pattern: push out, pull in, push out, pull in.
 5. Your skates trace two half-circle paths on the ice — like two letter C shapes facing each other.
 
 Each cycle propels you backward a few feet. String them together smoothly to cover your 20 feet.
@@ -29,7 +29,7 @@ Each cycle propels you backward a few feet. String them together smoothly to cov
 ### Tips for Consistent Backward Propulsion
 
 - **Stay low.** Keep your knees bent throughout the cycle. Straightening up mid-stroke interrupts the flow and slows you down.
-- **Push through the full arc.** Many beginners only push halfway — they spread their feet but do not pull back fully. Make each C-cut complete.
+- **Push through the full arc.** Many beginners only push halfway — they spread their feet but do not bring them back together. Make each C-cut complete.
 - **Keep weight balanced between both feet.** If one foot is doing more work than the other, your path will curve rather than go straight.
 - **Look over your shoulders regularly.** Check for other skaters behind you every few strokes.
 

@@ -30,7 +30,7 @@ Hydroponics surprises many people the first time they see it. Plants are growing
 
 A hydroponic system gives roots access to water, oxygen, and dissolved nutrients without relying on ordinary soil. Some systems suspend roots directly in nutrient solution. Others use media such as clay pellets, rockwool, or perlite to hold the plant upright.
 
-{{< drg/image src="images/simple-hydroponic-bucket-parts.avif" alt="Cutaway diagram of a simple bucket hydroponic system with plant basket, support media, roots, nutrient solution, air stone, airline tube, and bucket lid labeled" >}}
+{{< drg/image src="images/bucket-hydroponics.avif" alt="Hydroponic bucket cut open. A leafy plant sits in a net pot of clay pellets in the lid, with its roots in nutrient water. An air pump on a stand, above the water, pushes air through a tube to an air stone at the bottom." caption="Keep the pump above the water so water cannot run back into it. If it must sit lower, put a check valve in the tube." >}}
 
 The three big ideas are:
 

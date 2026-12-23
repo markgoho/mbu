@@ -32,7 +32,7 @@ When your counselor asks what changed, do not just say "it got harder." Say wher
 
 {{< drg/inherited-requirement number="3b" req_path="3.b" />}}
 
-This step gives you the comparison that makes the lesson stick. After annealing, the same metal should become easier to move again. If 3a taught you that working metal can increase resistance, 3b shows that controlled heating can reduce that resistance.
+This step gives you the comparison that makes the lesson stick. Anneal the piece the way [Req 2d](/merit-badges/metalwork/guide/req2/) describes for nonferrous metal: heat it to cherry red, let the color fade, and quench it. Hold it with tongs or locking pliers, and have an adult light the torch. Then try to straighten the bend by hand. After annealing, the same metal should become easier to move again. If 3a taught you that working metal can increase resistance, 3b shows that controlled heating can reduce that resistance.
 
 The most important part is your observation. Did the bend move more easily? Did it feel smoother? Did the metal resist less before yielding? Those are the details your counselor wants to hear.
 
@@ -47,6 +47,26 @@ Do not guess at annealing temperature or cooling method. Follow the exact proced
 This part of the requirement moves from nonferrous sheet metal into steel heat treatment. When steel is heated carefully, thin oxide colors can appear on the surface. These **temper colors** help metalworkers judge temperature ranges during heat treatment.
 
 A **center punch** is a practical shop tool used to make a small dent in metal before drilling. That tiny mark helps keep a drill bit from skating across the surface. Making one yourself teaches a powerful lesson: the tool's usefulness depends on how its hardness and toughness are balanced.
+
+### Make the Temper Color Index
+
+1. File or sand one side of a flat piece of steel, about 5 to 6 inches long, until it shines.
+2. Grip one end in locking pliers. Have an adult light the propane torch.
+3. Hold the steel still over the flame, with the light blue cone touching it about 2 inches from the pliers.
+4. Watch the colors spread along the bar: straw, bronze, purple, then blue.
+5. When the straw color is about 1/16 inch from the far end, dunk the steel straight up and down in a bucket of water.
+6. Dry it and rub on a little oil to stop rust.
+
+### Make and Temper the Center Punch
+
+1. Cut a piece of medium- or high-carbon steel with a hacksaw. File a short point on one end.
+2. **Harden it.** Hold it with tongs and heat it to a bright cherry red (about 1,350°F). Dunk it straight up and down in water right away. Don't swirl it.
+3. Check it with an old file. If the file can't scratch it, it is hard. **Don't drop it or hit it now, because it can shatter.**
+4. Sand the last 3 to 4 inches until they shine.
+5. **Temper it.** Heat the shaft the way you heated your index. When the color you want is about 1/16 inch from the point, quench it. The pamphlet's chart gives purple (540°F) for a center punch.
+6. Cool it, dry it, and rub on a little oil.
+
+Wear safety glasses, leather gloves, and an apron, and work with an adult the whole time.
 
 ### Why Tempering Matters
 

@@ -57,8 +57,6 @@ Different pollinators are matched to different flowers. A long-tongued insect ma
 - **Human systems**: Farms, gardens, and orchards benefit directly from healthy pollinator populations.
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/insect-food-web-and-pollination-flow.avif" alt="Two-part educational diagram showing insects as prey and predators in a food web alongside a pollination sequence of insect carrying pollen between flowers to fruit development" >}}
-
 Req 6 ties closely to Req 7 and Req 8. Once you see insects as part of food webs and plant reproduction, it becomes easier to understand why colony collapse disorder, pesticides, habitat loss, and migration problems matter so much.
 
 {{< drg/next-page

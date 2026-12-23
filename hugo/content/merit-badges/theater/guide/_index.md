@@ -36,7 +36,7 @@ Today, theater is everywhere. Broadway in New York City is the heart of American
 
 **Get Ready!** Whether you dream of standing in the spotlight, designing a dazzling set, or writing a story that moves people to tears, theater has a place for you. Every role matters — from the lead actor to the person running the sound board. Let's raise the curtain and get started!
 
-{{< drg/image src="images/theater-stage-spotlight.avif" alt="A brightly lit theater stage with red curtains drawn back, viewed from the audience, with a single spotlight shining center stage" >}}
+{{< drg/image src="images/theater-stage-spotlight.avif" alt="A theater stage seen from the audience, framed by a wide arch and red curtains, with four young actors rehearsing on a living-room set" >}}
 
 ---
 

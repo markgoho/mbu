@@ -21,7 +21,7 @@ PPE is gear you wear to protect your body from injury. In an automotive shop, th
 - Safety glasses or goggles: Protect your eyes from flying debris, chemical splashes, and brake dust. Regular eyeglasses are not a substitute — they do not have side shields.
 - Nitrile or mechanic's gloves: Shield your hands from chemicals like brake fluid, coolant, and used oil. Nitrile gloves are chemical-resistant and disposable. Heavier mechanic's gloves add cut and abrasion protection.
 - Closed-toe shoes or boots: Protect your feet from dropped tools and heavy parts. Steel-toe boots are ideal. Never wear sandals or sneakers in the shop.
-- Hearing protection: Power tools like impact wrenches and grinders can damage your hearing over time. Foam earplugs or earmuffs are inexpensive insurance.
+- Hearing protection: Power tools like impact wrenches and grinders can damage your hearing over time. Foam earplugs or earmuffs are inexpensive insurance. Scouting America's rules say only adults may use metal grinders, so stand clear when one is running.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
@@ -34,7 +34,7 @@ What you wear matters more than you might think.
 
 - **Fitted clothing** — Loose shirts, dangling sleeves, and untucked shirttails can get caught in belts, pulleys, and fans. Wear fitted clothes or roll up your sleeves.
 - **Long pants** — Protect your legs from hot surfaces, sharp edges, and chemical splashes. Jeans or heavy work pants are ideal.
-- **No synthetic fabrics near sparks** — If you are grinding or welding, polyester and nylon can melt onto your skin. Wear cotton or flame-resistant fabrics for those tasks.
+- **No synthetic fabrics near sparks** — If you are near grinding or welding, polyester and nylon can melt onto your skin. Wear cotton or flame-resistant fabrics. Only adults may grind metal or weld, except that Scouts may weld for the Welding merit badge.
 
 {{< drg/tip >}}
 Keep a dedicated set of "shop clothes" that you don't mind getting stained. Old jeans and a fitted cotton t-shirt are perfect. Change out of them when you are done so you don't track grease and chemicals into your home.

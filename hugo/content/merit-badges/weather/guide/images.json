@@ -3,48 +3,34 @@
   "style_context": "Weather observation, atmospheric science, storms, cloud identification, and community weather safety",
   "images": [
     {
-      "id": "weather-tools-overview",
-      "file": "_index.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational diagram collage showing a weather radar display, satellite view of cloud bands, a weather balloon rising through the atmosphere, and layered clouds over a small campsite, with minimal short labels only for the tools and no branding or logos",
-      "value": "Shows the main observing tools and how they connect sky observation with modern forecasting systems — a visual relationship that text alone cannot convey quickly",
-      "width": 800,
-      "height": 447,
-      "v": "8df17d33"
-    },
-    {
-      "id": "cold-vs-warm-front-cross-sections",
+      "id": "cold-and-warm-front-side-views",
       "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Side-by-side educational cross sections of a cold front and a warm front, showing cold and warm air masses, steep versus gentle frontal slope, cloud types in each system, arrows for air movement, and the location of precipitation, with simple horizontal labels and no dense text",
-      "value": "Shows the contrasting shapes, cloud placement, and precipitation zones of warm and cold fronts — spatial relationships that are difficult to understand from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "69b7db31"
+      "description": "Two side views. Cold front: a steep wedge of cold air pushes to the right under warm air, which lifts fast into tall storm clouds with a narrow band of rain. Warm front: warm air slides up a gentle slope over cold air, making thin high clouds far ahead and wide rain clouds behind them",
+      "value": "Shows the difference the drawings must show",
+      "drawn": true,
+      "width": 1400,
+      "height": 1224,
+      "v": "bdab58d9"
     },
     {
-      "id": "cloud-family-chart",
+      "id": "cloud-types-by-height",
       "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Vertical atmosphere chart dividing clouds into upper, middle, low, and towering categories with simple illustrations of cirrus, cirrostratus, altostratus, stratus, nimbostratus, cumulus, and cumulonimbus, each clearly separated and lightly labeled with short cloud names only",
-      "value": "Lets the reader compare cloud families by height and shape at a glance — side-by-side identification that text descriptions alone make harder",
-      "width": 800,
-      "height": 447,
-      "v": "ef5868c9"
+      "description": "Clouds by height. High, above 20,000 feet: cirrus, cirrocumulus and cirrostratus. Middle, 6,500 to 20,000 feet: altocumulus and altostratus. Low, below 6,500 feet: stratus, stratocumulus, cumulus and nimbostratus. A cumulonimbus rises from the low level into the high level",
+      "value": "Sorts the cloud names by level",
+      "drawn": true,
+      "width": 1400,
+      "height": 1390,
+      "v": "0d929ecb"
     },
     {
-      "id": "water-cycle-labeled-diagram",
+      "id": "water-cycle-hills-to-sea",
       "file": "req7.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clear water cycle diagram showing ocean, lake, trees, clouds, mountains, stream, and underground water with simple horizontal labels for evaporation, transpiration, condensation, precipitation, runoff, streamflow, and groundwater, using arrows and clean spacing with minimal text",
-      "value": "Shows the full loop of water moving through sky, land, plants, and underground pathways — a connected system that is much easier to grasp visually than from a paragraph",
-      "width": 800,
-      "height": 447,
-      "v": "df6b235e"
+      "description": "The water cycle from hills to ocean. Water evaporates from the ocean, condenses into clouds, and falls on the hills. It runs off into a stream or soaks into the ground. Trees give off water by transpiration. The stream and the groundwater both flow down to the ocean",
+      "value": "Shows every process the requirement names",
+      "drawn": true,
+      "width": 1400,
+      "height": 1100,
+      "v": "9786fb5e"
     },
     {
       "id": "urban-heat-island-vs-tree-cover",

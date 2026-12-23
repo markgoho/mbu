@@ -58,8 +58,6 @@ Do not just say, "R&D makes better paper." Give a concrete example. For instance
 Pick one development story and follow it from problem to solution. That makes your counselor discussion much stronger than a list of scattered facts.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/paper-rd-lab.avif" alt="Lab technician testing paper samples for strength, absorbency, and coating performance with labeled instruments and sample sheets" >}}
-
 Whether you choose a site visit or the R&D path, Req 7 is about seeing the industry as a real working system. Next, you will look at the people inside that system by exploring careers.
 
 {{< drg/next-page

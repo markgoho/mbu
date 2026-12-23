@@ -17,7 +17,7 @@ Snowshoeing is one of the most accessible outdoor winter activities available. I
 ## Physical Benefits
 
 **Cardiovascular fitness**
-Snowshoeing at a moderate pace burns 400–600 calories per hour — comparable to running at the same pace on a treadmill, but in beautiful outdoor terrain. The aerobic demand is significant because you are lifting your legs against the weight of the snowshoes and through snow resistance with every step.
+Snowshoeing can burn up to 600 calories an hour, and more on hard terrain. The aerobic demand is significant because you are lifting your legs against the weight of the snowshoes and through snow resistance with every step.
 
 **Strength and endurance**
 Walking in snow engages more muscles than pavement walking. Climbing with snowshoes works the calves, quads, glutes, and hip flexors actively. Your core muscles stay engaged continuously for balance.

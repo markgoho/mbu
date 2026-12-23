@@ -81,7 +81,7 @@ The recommended tire pressure is usually found on a sticker inside the driver's 
     title="How to Check Your Tires (video)"
     url="https://youtu.be/2Tcvmp4Cqao" >}}
 
-{{< drg/image src="images/tire-pressure-tread-check.avif" alt="Annotated photo of a Scout checking tire pressure with a gauge and measuring tire tread depth on a parked car" >}}
+{{< drg/image src="images/penny-tread-test.avif" alt="Two drawings of a penny standing upside down in a tire groove. With good tread, rubber hides the top of Lincoln's head. On a worn tire, the whole head shows." caption="Put a penny in a groove with Lincoln's head down. If you can see all of the head, the tread is about 2/32 inch deep or less and the tire needs to be replaced. Check several grooves across the tire." >}}
 
 ## Requirement 3d
 

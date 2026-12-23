@@ -57,7 +57,7 @@ Intermediate cuttings are treatments made **before** the final harvest stage in 
 
 The basic idea is simple: if too many trees are competing for limited light, water, and nutrients, the stand may stagnate. Removing some trees at the right time can increase growth, improve tree quality, and reduce stress.
 
-{{< drg/image src="images/forest-management-stand-structures.avif" alt="Side-by-side diagram of even-aged, uneven-aged, and thinned forest stands" >}}
+{{< drg/image src="images/stand-structures.avif" alt="Three forest stands seen from the side: even-aged with trees of one height, uneven-aged with young, middle and old trees mixed, and thinned with stumps and more space between the trees." >}}
 
 ## Requirement 4e: Fire as Management Tool
 

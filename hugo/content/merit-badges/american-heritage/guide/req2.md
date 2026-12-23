@@ -148,8 +148,6 @@ The requirement gives you three main questions, but you can add your own:
 After all three interviews, look for patterns. Did your interviewees agree on anything? Where did they disagree? The differences are just as interesting as the similarities.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-interviewing-veteran.avif" alt="A Scout sitting across from a veteran in a living room, holding a notebook and listening attentively during an interview" >}}
-
 ---
 
 You have explored how leaders, citizens, organizations, and veterans have shaped America. Now let's look at how the past connects to the present.

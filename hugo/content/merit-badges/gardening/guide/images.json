@@ -43,44 +43,43 @@
       "v": "090ef148"
     },
     {
-      "id": "common-garden-pests-identification-grid",
+      "id": "garden-pests-grid",
       "file": "req7.md",
-      "style": "illustrated",
-      "description": "Educational identification grid with five equal panels showing common garden problems: aphids clustered on tender stems, a tomato hornworm on a tomato stem, a slug on a chewed leafy green, powdery mildew coating a leaf surface, and tomato leaf spot with dark lesions and yellowing. Each panel includes the pest or disease and one obvious symptom. Clean field-guide style, realistic colors, simple horizontal labels only, no clutter.",
-      "value": "Shows five pests and diseases side by side with their signature visible symptoms — pattern recognition that helps with real-world identification faster than written descriptions alone",
-      "width": 800,
-      "height": 447,
-      "v": "dd245673"
+      "description": "Five garden problems side by side: aphids on a stem, a hornworm eating a plant, a slug on a chewed leaf, powdery mildew on a leaf, and leaf spot on a tomato leaf",
+      "value": "Lets a Scout compare the look of five common problems.",
+      "width": 1400,
+      "height": 2270,
+      "v": "6fff44ac"
     },
     {
-      "id": "compost-browns-greens-layers",
+      "id": "compost-layers",
       "file": "req8a.md",
-      "style": "diagram",
-      "description": "Clear cross-section diagram of a backyard compost bin. Visible alternating layers of browns such as dry leaves and shredded paper, greens such as fruit scraps and grass clippings, small air spaces, moisture throughout, and darker finished compost forming at the bottom. Simple labeled arrows for airflow and decomposition direction. Bin walls visible for context. Educational visual with short labels only.",
-      "value": "Shows the internal structure of a healthy compost pile — layered materials, airflow, moisture, and breakdown zones that are hard to picture from description alone",
-      "width": 800,
-      "height": 447,
-      "v": "14a4889a"
+      "drawn": true,
+      "description": "Compost bin cut open to show browns and greens in turn, with browns on top and finished compost at the bottom. Air comes in through gaps in the sides.",
+      "value": "Shows the order of the layers and where air gets in.",
+      "width": 1200,
+      "height": 980,
+      "v": "3f9ec602"
     },
     {
-      "id": "simple-hydroponic-bucket-parts",
+      "id": "bucket-hydroponics",
       "file": "req8c.md",
-      "style": "diagram",
-      "description": "Cutaway diagram of a simple bucket hydroponic system. Labeled parts include bucket lid, net pot, support media, plant stem and leaves above, roots suspended below, nutrient solution level, air stone, airline tube, and air pump connection. Clean isolated layout on plain background with short horizontal labels. Technical but easy to understand for beginners.",
-      "value": "Shows how the parts of a basic hydroponic system fit together around the root zone — spatial relationships and hidden components that text alone cannot reveal clearly",
-      "width": 800,
-      "height": 447,
-      "v": "b9482dfd"
+      "drawn": true,
+      "description": "Hydroponic bucket cut open. A leafy plant sits in a net pot of clay pellets in the lid, with its roots in nutrient water. An air pump on a stand, above the water, pushes air through a tube to an air stone at the bottom.",
+      "value": "Shows how the parts connect and which way the air goes.",
+      "width": 1260,
+      "height": 1160,
+      "v": "f999a54b"
     },
     {
-      "id": "water-garden-plant-zones",
+      "id": "water-garden-zones",
       "file": "req8d.md",
-      "style": "diagram",
-      "description": "Cross-section diagram of a small container water garden. Surface floating plants at the top, submerged oxygenating plants below the water line, and marginal plants rooted in shallow shelf zones around the edge. Visible container walls, water depth, planting shelf heights, and root placement. Clean botanical diagram with short labels for floating, submerged, and marginal zones.",
-      "value": "Shows the vertical planting zones in a water garden and where each plant type belongs — depth relationships that are much easier to learn visually",
-      "width": 800,
-      "height": 447,
-      "v": "c8013469"
+      "drawn": true,
+      "description": "Water garden tub cut open: duckweed floats on the surface, hornwort floats underwater, and pickerelweed grows in a pot on a shelf at the edge.",
+      "value": "Shows where each type of water plant grows.",
+      "width": 1530,
+      "height": 1090,
+      "v": "89274001"
     },
     {
       "id": "honey-super-frame-layout",
@@ -111,16 +110,6 @@
       "width": 800,
       "height": 447,
       "v": "33dbc642"
-    },
-    {
-      "id": "native-plant-food-web-connections",
-      "file": "extended-learning.md",
-      "style": "illustrated",
-      "description": "Educational habitat illustration of a native plant garden connected to wildlife. Native flowering plants in bloom with bees visiting flowers, caterpillars on leaves, songbirds feeding nearby, and seedheads supporting later-season wildlife. The scene visually links plants to insects and birds in one small habitat. Clean ecological storytelling image with minimal labels and no decorative branding.",
-      "value": "Shows the living connections between native plants, pollinators, caterpillars, birds, and seeds in one habitat web — ecosystem relationships that text alone cannot make as immediate",
-      "width": 800,
-      "height": 447,
-      "v": "e32cc8f9"
     }
   ]
 }

@@ -24,7 +24,7 @@ You need to find a cabinetmaker or finish carpenter willing to spend some time w
 - **Look for woodworking guilds or clubs** in your area — members are usually happy to talk with a young person interested in the craft.
 
 {{< drg/tip >}}
-When you reach out, introduce yourself as a Scout working on the Woodwork merit badge. Explain that you need to interview a professional woodworker about their career. Most craftspeople are proud of their work and happy to share their experience. Ask if you can visit their shop — seeing their workspace in person is much more valuable than a phone call.
+When you reach out, introduce yourself as a Scout working on the Woodwork merit badge. Explain that you need to interview a professional woodworker about their career. Most craftspeople are proud of their work and happy to share their experience. Ask if you can visit their shop. Have a parent or guardian help you set it up, and bring an adult with you.
 {{< /drg/tip >}}
 
 ## Career Paths in Woodworking
@@ -68,6 +68,8 @@ When you meet with a cabinetmaker or finish carpenter, use these questions as a 
 - Did you go through a formal apprenticeship? How long was it?
 - What does a typical workday look like for you?
 - What are your usual work hours? Do you work weekends?
+- What are the working conditions like? Is the job noisy, dusty, or hard on your body?
+- What jobs could a person move up to?
 - What is the pay range for someone starting out versus someone with experience?
 - Are woodworkers in this area part of a union? What are the benefits of union membership?
 - What do you enjoy most about your work?
@@ -84,7 +86,7 @@ Most professional woodworkers learn through some combination of formal education
 
 ### Pay Rates
 
-According to the U.S. Bureau of Labor Statistics, median annual wages for woodworkers and cabinetmakers range from approximately $35,000 to $55,000, with experienced specialists and shop owners earning more. Finish carpenters with union membership often earn at the higher end of this range.
+The U.S. Department of Labor's O*NET site lists a median wage of about $46,700 a year for cabinetmakers and bench carpenters, and about $60,600 a year for carpenters. (Half of workers earn more than the median and half earn less.) Pay changes a lot from place to place, so ask about your own area.
 
 ### Union Organization
 

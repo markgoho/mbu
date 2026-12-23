@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/electricity/guide/req11/"
-prev_title: "Req 11 — Electricity Careers"
+prev_title: "Electricity Careers"
 ---
 
 ## A. Congratulations

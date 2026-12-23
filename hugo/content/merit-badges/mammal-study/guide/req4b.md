@@ -51,8 +51,6 @@ Watch for clues like these:
 - cold weather can increase daytime basking or feeding activity
 - human presence can make mammals freeze, flee, or become more secretive
 
-{{< drg/image src="images/wildlife-photo-notes-example.avif" alt="Sample wildlife photo with callouts for date, time, weather, distance, habitat conditions, and behavior notes" >}}
-
 ## Official Resources
 
 These official resources focus on practical wildlife photography habits.

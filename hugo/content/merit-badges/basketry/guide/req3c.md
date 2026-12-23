@@ -19,7 +19,7 @@ A campstool (or camp stool) is a lightweight, portable seat used outdoors. The s
 
 For this merit badge requirement, you are weaving the seat — not building the frame from scratch. Your counselor may provide a pre-made frame, or you may work with a kit that includes both the frame and the weaving materials.
 
-{{< drg/image src="images/campstool-frame-diagram.avif" alt="A campstool wooden frame (X-frame style) with labeled parts — legs, seat rails, pivot bolt — showing where the woven seat will go" >}}
+{{< drg/image src="images/campstool-seat-warp-weft.avif" alt="Campstool seat seen from above: warp strips run from the front rail to the back rail, and weft strips weave across them from side to side, starting at the front" caption="Put on all the warp first. Then weave the weft over one and under one." >}}
 
 ### Planning Your Campstool Seat
 
@@ -74,8 +74,6 @@ A campstool seat must support the weight of a person. If the weave is loose, the
 The weft strips run side-to-side, weaving over and under the warp strips. Start at the front of the seat and work toward the back. Use a plain weave (over one, under one) or a twill weave (over two, under two, offset by one each row).
 
 Push each weft strip firmly against the previous one using a packing tool. A loose weave will stretch under weight — you want the surface tight and even.
-
-{{< drg/image src="images/campstool-seat-weaving.avif" alt="Close-up of hands weaving flat reed through the warp strips on a campstool frame, showing the tight over-under pattern" >}}
 
 #### 5. Secure the Edges
 

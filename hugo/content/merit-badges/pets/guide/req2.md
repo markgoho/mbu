@@ -61,8 +61,6 @@ Even if your pet is not a hamster, notice how the video connects feeding, housin
 
 Your pet's home should support normal behavior, not just contain the animal. Birds need room to perch and move. Rabbits need space to stretch and safe materials to chew. Reptiles may need heat gradients and UV lighting. Dogs need secure fencing or leash control, shelter, and safe places to rest.
 
-{{< drg/image src="images/pet-housing-needs-grid.avif" alt="Comparison grid showing proper housing basics for a dog, bird, fish, and reptile" >}}
-
 When you write about housing, mention the details that matter most for your kind of pet:
 
 - space size

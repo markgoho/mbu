@@ -39,7 +39,7 @@ This is the step where separate pieces become one finished article. Good assembl
 
 Pieces must line up correctly before you start. Hole spacing should be consistent. Thread or lace should match the scale of the project. Tension should be firm enough to hold the pieces together but not so tight that the leather puckers.
 
-{{< drg/image src="images/saddle-stitch-layer-alignment.avif" alt="Close-up step diagram of two leather pieces aligned edge to edge with evenly spaced holes and a saddle stitch passing through both layers" >}}
+{{< drg/image src="images/saddle-stitch-side-view.avif" alt="Side view of two layers of leather sewn with a saddle stitch: one thread with a needle on each end, and both ends pass through every hole" caption="It is one thread, shown in two colors. If one stitch breaks, the other side still holds." >}}
 
 {{< drg/checklist title="Assembly checkpoints" subtitle="Check these before calling the seam finished" >}}
 - Edges line up the way you planned.

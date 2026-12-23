@@ -49,7 +49,7 @@ A well-organized rehearsal schedule keeps your production on track. Plan backwar
 - Final days: Polish, add any technical elements (lights, sound, props), and do at least one full dress rehearsal.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/director-giving-notes.avif" alt="A teenage director sitting in the front row of an auditorium, notebook in hand, giving notes to actors standing on stage" >}}
+{{< drg/image src="images/director-giving-notes.avif" alt="A teenage director sitting in the front row of an auditorium with a notebook, giving notes to three actors who stand in front of the stage with their scripts" >}}
 
 ### Blocking: Putting Actors in Motion
 
@@ -100,6 +100,6 @@ What if someone shows up on performance day still shaky on their lines or blocki
 
 {{< drg/external-link title="Stage Directions Magazine" url="https://www.stage-directions.com/" description="Practical articles on directing, stage management, and technical theater for community and school productions." >}}
 
-{{< drg/image src="images/blocking-diagram.avif" alt="A hand-drawn blocking diagram on graph paper showing a stage layout with arrows indicating actor movements, character initials, and furniture placement" >}}
+{{< drg/image src="images/stage-areas-and-a-cross.avif" alt="Stage seen from above, split into nine areas from upstage right to downstage left, with an arrow showing an actor crossing downstage right" caption="Left and right are the actor’s, facing the audience. In a script, this cross is written X DSR." >}}
 
 {{< drg/next-page text="Directing brings actors to life on stage" teaser="Now explore how set design creates the world they inhabit." url="/merit-badges/theater/guide/req3c/" >}}

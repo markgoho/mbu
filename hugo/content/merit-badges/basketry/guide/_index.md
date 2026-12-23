@@ -33,8 +33,6 @@ Today, basketry is both a respected art form and a hands-on craft. Contemporary 
 
 **Get Ready!** You are about to learn a craft that connects you to makers across centuries and cultures. All you need is some reed, a little water, and the willingness to weave. Let's get started!
 
-{{< drg/image src="images/scout-weaving-basket.avif" alt="A Scout sitting at a picnic table outdoors weaving a reed basket, with supplies like a bucket of water and reed bundles nearby" >}}
-
 ---
 
 ## Kinds of Basketry
@@ -44,8 +42,6 @@ Before you start weaving, it helps to know that not all baskets are built the sa
 ### Plaited Baskets
 
 Plaited baskets are made by weaving flat strips over and under each other at right angles — like a checkerboard pattern. Think of how you might weave strips of paper together in a craft project. The materials are usually flat reed, splint, or palm leaves. Plaited baskets tend to have a clean, geometric look.
-
-{{< drg/image src="images/plaited-basket-closeup.avif" alt="Close-up of a plaited basket showing the over-under checkerboard weave pattern with flat reed strips" >}}
 
 ### Coiled Baskets
 
@@ -62,8 +58,6 @@ Wicker baskets use round, flexible materials — like willow branches or round r
 ### Ribbed Baskets
 
 Ribbed baskets (sometimes called "rib baskets" or "melon baskets") start with a frame of intersecting hoops or ribs, and the weaver fills in the spaces between the ribs. They have a distinctive rounded, boat-like shape. The classic egg basket — wide on the sides and narrow at the top — is a well-known example.
-
-{{< drg/image src="images/four-basket-types.avif" alt="Four baskets arranged in a row showing plaited, coiled, wicker, and ribbed styles, each labeled" >}}
 
 {{< drg/tip >}}
 A quick way to tell the four types apart: look at the structure. Plaited baskets have flat strips in a grid. Coiled baskets spiral outward from the center. Wicker baskets have spokes with weavers going in and out. Ribbed baskets have a hoop frame filled in between the ribs.

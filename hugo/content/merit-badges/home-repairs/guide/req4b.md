@@ -25,7 +25,9 @@ Good habits include:
 
 - Unplugging the item first and keeping it unplugged
 - Taking note of how the old part is connected before removing it
-- Matching replacement parts correctly
+- Using a new cord with the same length, gauge, and type as the old one, and never just taping a damaged cord
+- Putting each wire on the same color of terminal screw as before
+- Wrapping each bare wire clockwise around its screw, so tightening the screw pulls the wire in
 - Tightening connections securely without damaging terminals
 
 {{< drg/tip >}}

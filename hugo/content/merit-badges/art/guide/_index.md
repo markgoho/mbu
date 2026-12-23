@@ -11,8 +11,6 @@ Art is everywhere. It is on the walls of museums, on the screens of your phone, 
 
 Whether you have been drawing since you could hold a crayon or you have never picked up a paintbrush, this badge will give you the tools and confidence to create. You will learn the language that artists use, try your hand at multiple media, and discover how art connects to almost every career and community you can imagine.
 
-{{< drg/image src="images/scout-art-studio.avif" alt="A Scout standing at an easel in a bright, organized art studio, looking at a canvas with paint supplies on a nearby table" >}}
-
 ## Then and Now
 
 ### Then — The First Artists

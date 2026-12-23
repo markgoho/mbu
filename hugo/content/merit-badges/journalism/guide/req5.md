@@ -29,8 +29,6 @@ Editors and producers shape coverage behind the scenes. They assign stories, imp
 
 Other related roles include fact-checker, audience engagement editor, data journalist, documentary producer, public media host, and communications specialist.
 
-{{< drg/image src="images/journalism-careers-pathways.avif" alt="Diagram showing journalism skills branching into reporter, photojournalist, and editor or producer career paths" >}}
-
 ## How to Research One Career Well
 
 Pick one career and build a clear profile of it. Try to answer each part of the requirement with evidence from reliable sources:

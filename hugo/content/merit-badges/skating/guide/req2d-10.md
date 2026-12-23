@@ -38,8 +38,8 @@ Cruising is simply riding in a balanced, upright position at comfortable speed w
 
 Carving is steering the skateboard in smooth, flowing arcs — like a surfer carving a wave. It uses truck lean (pressure through the toes or heels) to change direction.
 
-- **Toeside carve (heelside turn):** Press your toes down — the board will tilt and turn in the direction your toes point (away from you).
-- **Heelside carve (toeside turn):** Press down through your heels — the board tilts and turns toward you.
+- **Toeside carve:** Press your toes down — the board tilts and turns toward your toes, the way your chest is facing.
+- **Heelside carve:** Press down through your heels — the board tilts and turns toward your heels, behind your back.
 
 Keep your knees bent and fluid during carves. The key is body lean — your whole body lean into the turn, not just ankle pressure.
 

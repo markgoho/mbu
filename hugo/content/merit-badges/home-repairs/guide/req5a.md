@@ -31,7 +31,7 @@ Depending on the situation and your supervising adult’s guidance, you may star
 - Reassembling and testing for leaks afterward
 
 {{< drg/safety-first >}}
-Avoid mixing drain chemicals, and do not open a trap if chemical cleaner has recently been poured into the drain. Wear gloves and eye protection, and keep a container or towels ready before loosening any plumbing connection.
+Never mix drain chemicals. If anyone has used a chemical cleaner, don't plunge, use a snake, or open the trap. The cleaner can splash and burn you. The pamphlet says to run water and wait a day or so first. Wear gloves and eye protection, and keep a container or towels ready before loosening any plumbing connection.
 {{< /drg/safety-first >}}
 
 This requirement teaches you to prepare before loosening anything. Water always comes out faster than many beginners expect.

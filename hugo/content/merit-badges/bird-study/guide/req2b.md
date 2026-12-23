@@ -45,7 +45,7 @@ The **alula** (sometimes called the "bastard wing") is a small group of feathers
 The alula works on the same aerodynamic principle as the leading-edge slats on a commercial airplane wing. Both prevent stalling at low speeds by controlling airflow. Engineers did not invent this — birds had it first, and they have had it for over 100 million years.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/extended-wing-labeled.avif" alt="Detailed diagram of a bird wing fully extended showing all six feather types labeled: primaries, secondaries, tertials, greater coverts, lesser coverts, and alula" >}}
+{{< drg/image src="images/spread-wing-feathers.avif" alt="Spread bird wing seen from above with six feather groups in different colors: primaries at the tip, secondaries, tertials near the body, greater coverts, lesser coverts, and the alula at the bend of the wing." >}}
 
 ## Tips for Your Wing Sketch
 

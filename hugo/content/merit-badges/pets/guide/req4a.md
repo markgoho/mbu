@@ -50,8 +50,6 @@ If your pet becomes frightened easily, part of good care may be deciding not to 
 Never force a pet through obvious panic, overheating, heavy stress, or unsafe handling. A show is optional. Your pet's welfare is not. If the environment is too intense, remove the animal and reassess with an adult and your counselor.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/pet-show-prep-kit.avif" alt="Labeled pet show prep kit with carrier, water bowl, brush, treats, cleanup supplies, and paperwork" >}}
-
 ## Practice the Human Part Too
 
 You are part of the performance. A calm handler helps create a calm pet.

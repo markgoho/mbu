@@ -15,7 +15,7 @@ next_title: "Careers in Labor Relations"
 
 When you think about a business, it is easy to imagine just two groups — workers and bosses. But the reality is much more complex. Every business exists within a web of people and groups, each with their own goals. Understanding these different perspectives is the key to understanding why labor negotiations involve so much compromise.
 
-{{< drg/image src="images/stakeholder-web.avif" alt="An illustrated diagram showing a business at the center with lines connecting to different stakeholder groups: owners, stockholders, customers, employees, union representatives, community members, and public officials" >}}
+{{< drg/image src="images/stakeholder-web-plain.avif" alt="An illustrated diagram showing a business at the center with lines connecting to different stakeholder groups: owners, stockholders, customers, employees, union representatives, community members, and public officials" >}}
 
 ### Who Are the Stakeholders?
 

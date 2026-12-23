@@ -12,7 +12,7 @@ next_title: "Forward-Fall Injuries"
 
 {{< drg/requirement number="7" req_path="7.c" option="Snowboarding" />}}
 
-You have chosen snowboarding. Like the Nordic option, this section has 11 sub-requirements of which you must complete at least 10.
+You have chosen snowboarding. Like the Nordic option, this section has 11 parts, and you must do all of them.
 
 Snowboarding has a different feel from skiing — your feet are both fixed to a single board, which means your whole body rotates together on turns. That takes some getting used to, but once you find your edge, snowboarding is fluid and rewarding.
 

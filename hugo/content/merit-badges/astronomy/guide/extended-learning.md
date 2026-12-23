@@ -52,8 +52,6 @@ The **James Webb Space Telescope (JWST)**, launched on Christmas Day 2021, is th
 
 Together, Hubble and Webb have helped determine the age of the universe (13.8 billion years), confirmed the accelerating expansion of the universe, discovered thousands of exoplanets, and revealed the earliest galaxies ever seen. Their discoveries are freely available — you can browse and download full-resolution images at hubblesite.org and webbtelescope.org.
 
-{{< drg/image src="images/space-telescopes-comparison.avif" alt="A side-by-side comparison of the Hubble and James Webb Space Telescopes showing their relative sizes and key features" >}}
-
 ### E. Real-World Experiences
 
 {{< drg/experience-card title="Dark Sky Parks" details="Location: Nationwide | Highlights: International Dark-Sky Association certified parks with some of the darkest skies in the country — Cherry Springs (PA), Big Bend (TX), Death Valley (CA), and over 200 others worldwide" >}}

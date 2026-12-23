@@ -52,8 +52,6 @@ Think of it as a continuum:
 
 Conservation aims to catch species before they reach the right side of that line and push them back toward the left. The Endangered Species Act is specifically designed to intervene at the "threatened" and "endangered" stages.
 
-{{< drg/image src="images/conservation-continuum.avif" alt="Infographic showing the conservation status continuum from Healthy to Extinct, with ESA protection zone marked" >}}
-
 ## Key Differences at a Glance
 
 | Status | Definition | Can It Be Reversed? | Legal Protection? |

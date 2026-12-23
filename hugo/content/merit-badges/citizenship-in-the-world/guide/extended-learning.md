@@ -69,8 +69,6 @@ Many middle schools and high schools have Model UN clubs. If yours does not, you
 Model UN experience looks great on college applications — but more importantly, it is genuinely fun. If you enjoyed the research and discussion parts of this merit badge, you will love Model UN.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/model-un-conference.avif" alt="Students in business attire seated at desks with country nameplates, participating in a Model United Nations conference" >}}
-
 ### E. Real-World Experiences
 
 {{< drg/experience-card title="Visit a United Nations Office" details="Location: New York City (UN Headquarters), Geneva, Vienna, or Nairobi | Highlights: Guided tours of the General Assembly Hall, Security Council chamber, and exhibits on global issues" >}}

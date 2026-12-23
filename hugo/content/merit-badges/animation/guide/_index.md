@@ -35,8 +35,6 @@ Today, animators still draw — but they also sculpt digital 3D models, program 
 
 **Get Ready!** Whether you love drawing, enjoy working with technology, or just want to understand how your favorite shows and games are made, this merit badge has something for you. By the end, you will have created real animations with your own hands — and you will never watch a cartoon the same way again.
 
-{{< drg/image src="images/scout-animation-desk.avif" alt="A Scout sitting at a desk with a drawing tablet and laptop, sketching an animated character that appears to leap off the screen" >}}
-
 ---
 
 ## Kinds of Animation
@@ -66,8 +64,6 @@ This is hand-drawn animation's modern cousin. Artists draw on tablets using soft
 ### Motion Graphics
 
 Motion graphics bring text, shapes, logos, and data to life. Think of a title sequence in a movie, an animated infographic on the news, or the countdown timer on a sports broadcast. Motion graphics focus on graphic design elements rather than characters.
-
-{{< drg/image src="images/kinds-of-animation-collage.avif" alt="A split-panel collage showing five animation styles side by side: a hand-drawn pencil sketch of a character, a clay stop-motion figure on a miniature set, a colorful 2D digital character on a tablet screen, a 3D CGI robot model with wireframe visible, and a motion graphics title card with animated text" >}}
 
 ### Experimental and Mixed Media
 

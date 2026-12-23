@@ -33,7 +33,7 @@ Do not approach wildlife too closely, bait animals for a photo, or disturb nests
 
 Instead of chasing the animal, choose a good spot and wait. Animals often return to a comfortable behavior if you stay calm and predictable. That usually produces a better photograph and a safer experience.
 
-{{< drg/image src="images/animal-photo-eye-level.avif" alt="Annotated photo showing a Scout crouching to photograph a dog from the dog's eye level" >}}
+{{< drg/image src="images/dog-photo-at-eye-level.avif" alt="A Scout lying on the grass with a camera level with the eyes of a calm dog, while a friend holds the leash" caption="Get low so your lens is level with the animal’s eyes." >}}
 
 When you show this photo, talk about how you balanced patience, distance, and timing.
 

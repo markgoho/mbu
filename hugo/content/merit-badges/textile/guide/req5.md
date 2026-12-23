@@ -87,8 +87,6 @@ A textile that lasts longer and can be repaired may create less impact over time
 A garment's environmental impact does not end when you buy it. Repeated hot washing, tumble drying, and early replacement can add a surprising amount to its total footprint.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/textile-ecological-tradeoffs.avif" alt="Visual comparison of ecological tradeoffs across plant, animal, cellulosic, and synthetic textile fibers" >}}
-
 Once you understand materials and impact, the badge ends by asking you to look ahead at the people who build careers around textiles every day.
 
 {{< drg/next-page

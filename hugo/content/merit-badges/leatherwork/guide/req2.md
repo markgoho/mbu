@@ -56,7 +56,7 @@ When leatherworkers talk about hides, they are usually comparing both the animal
 
 Leatherworkers also care about the location on the hide. The backbone area is often firmer and more even, while the belly area stretches more and can behave less predictably.
 
-{{< drg/image src="images/hide-sections-firmness-guide.avif" alt="Diagram of a full hide showing back, shoulder, side, and belly sections with simple labels for firmer and stretchier areas" >}}
+{{< drg/image src="images/hide-back-shoulder-belly.avif" alt="Half a hide with the backbone along the top: the shoulder near the neck, the back behind it, and the belly along the lower edge" caption="Cut belts and straps from the back. Belly leather stretches." >}}
 
 {{< drg/video
     title="Picking the Best Part of the Leather Hide (video)"

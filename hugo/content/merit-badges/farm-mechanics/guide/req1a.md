@@ -30,7 +30,7 @@ Eye protection is non-negotiable. When you are grinding, drilling, prying, or wo
 - **Welding helmet:** If you are cutting or welding metal, a welding helmet protects your eyes from the intense light and flying sparks.
 
 {{< drg/safety-first >}}
-If a speck of metal or dust gets in your eye, resist the urge to rub it. Flush your eye with clean water for at least 15 minutes and seek medical help if the irritation continues. Permanent eye damage can happen in seconds if debris is embedded in the cornea.
+If a speck of metal or dust gets in your eye, don't rub it. Rinse out loose dust with clean water. Get medical help if it still hurts or your sight is blurry. **If something is stuck in the eye, leave it there.** Don't rinse it, touch it, or press on it. Cover both eyes loosely and get medical help right away. Permanent eye damage can happen in seconds if debris is embedded in the cornea.
 {{< /drg/safety-first >}}
 
 ### Hands & Arms
@@ -97,13 +97,13 @@ Before you start any task:
 
 **Changing oil and filters:** Wear gloves (the old oil is dirty) and safety glasses. Old oil can splash — a splash guard and a towel help catch drips.
 
-**Grinding or cutting metal:** Safety glasses and a face shield (mandatory), no gloves at a bench grinder, apron if you have hot sparks, hearing protection if the grinder is loud.
+**Grinding or cutting metal:** Scouting America's rules say only adults may use metal grinders and power saws. If you are watching nearby, wear eye and hearing protection too. The person doing the work needs safety glasses and a face shield (mandatory), no gloves at a bench grinder, apron if you have hot sparks, hearing protection if the grinder is loud.
 
 **Working with hydraulic hoses:** Gloves, safety glasses, and ideally a towel to catch any spillage. Hydraulic fluid is toxic if ingested and can cause skin irritation.
 
 **Operating a power tool like a drill press:** Safety glasses with side shields, closed-toe shoes, no gloves, no loose clothing, no jewelry. Clamp the work. Never hold it by hand. Tie back long hair. Loose sleeves and necklaces can catch on spinning bits.
 
-**Welding:** Welding helmet (to protect eyes from arc light), leather apron, heat-resistant gloves, closed-toe boots, long-sleeved shirt.
+**Welding:** Only adults may weld, except Scouts working on the Welding merit badge. Never look at the arc without a welding helmet. The welder wears a welding helmet (to protect eyes from arc light), leather apron, heat-resistant gloves, closed-toe boots, long-sleeved shirt.
 
 {{< drg/be-prepared title="You Get Hydraulic Fluid Splashed on Your Arm" safety="true" >}}
 You are tightening a hydraulic connection and hydraulic fluid squirts onto your skin. What do you do?

@@ -46,7 +46,7 @@ Do not taste unknown plants, and avoid handling anything that could be poisonous
 Fifteen species is easier if you spread the work across two or three outings in different habitats. A wetland edge, a sunny field, and a woodland trail can produce very different plant lists.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/wild-plant-identification-clues.avif" alt="Wild plant study diagram showing leaf arrangement, flower shape, bark, and habitat notes in a field notebook" >}}
+{{< drg/image src="images/leaf-arrangement-and-edge.avif" alt="Six leaf clues: opposite leaves in pairs, alternate leaves one at a time, whorled leaves in a ring, a smooth edge, a toothed edge, and a lobed leaf." >}}
 
 Once you can identify plants in the field, the next step is to organize plant evidence by either collecting labeled specimens or creating a photo catalog.
 

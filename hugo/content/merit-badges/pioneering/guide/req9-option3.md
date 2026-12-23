@@ -24,7 +24,8 @@ This option is a natural extension of [Req 8](/merit-badges/pioneering/guide/req
 
 ### What to focus on
 
-- Build matching trestle geometry on both sides.
+- Build one trestle for the middle of the bridge. Two walkways meet on its top crosspiece.
+- Lash on the handrails. They make triangles that help stop racking.
 - Keep the deck level enough for safe use.
 - Use braces and anchors so the supports resist sideways movement.
 

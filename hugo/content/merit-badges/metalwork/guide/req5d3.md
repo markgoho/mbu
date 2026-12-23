@@ -14,23 +14,25 @@ next_title: "Forging Your Two Objects"
 
 These exercises are the forge equivalent of scales in music. They teach the basic moves that show up later in your finished projects. Do not treat them as throwaway practice. Each one teaches control over where the metal moves.
 
+Use low-carbon steel at least 1/4 inch thick. Never use galvanized steel. Heat the steel to an orange color and keep it between about 1,400°F and 1,800°F while you work. If it gets much hotter, it can burn. Never hit the bare anvil with your hammer.
+
 ## Requirement 5d3a
 
 {{< drg/inherited-requirement number="5d3a" req_path="5.d.3.a" />}}
 
-Drawing out means making the metal longer and narrower by concentrating blows where you want the material to spread. A taper teaches you how repeated hammering can move thickness into length.
+Drawing out means making the metal longer and narrower by concentrating blows where you want the material to spread. A taper teaches you how repeated hammering can move thickness into length. Tilt the hammer, hit the hot end once, turn the bar a quarter turn, and hit it again. Keep going until the end comes to a point.
 
 ## Requirement 5d3b
 
 {{< drg/requirement number="5d3b" />}}
 
-The horn supports curved shaping. A U-bend teaches you how to wrap hot metal around a rounded surface without collapsing the shape or kinking the stock.
+The horn supports curved shaping. A U-bend teaches you how to wrap hot metal around a rounded surface without collapsing the shape or kinking the stock. Strike the hot part that sticks out past the horn with soft, angled blows. Hitting straight down on the horn flattens the bar.
 
 ## Requirement 5d3c
 
 {{< drg/inherited-requirement number="5d3c" req_path="5.d.3.c" />}}
 
-A twist teaches heat control and alignment. If the heated section is not even, the twist may distort or wander. If the bar is not held squarely, the pattern may look uneven.
+Heat the bar to an even orange where you want the twist. Clamp one end in the vise, grip the other side of the hot part with tongs or a twisting wrench, and turn. A twist teaches heat control and alignment. If the heated section is not even, the twist may distort or wander. If the bar is not held squarely, the pattern may look uneven.
 
 ## Requirement 5d3d
 

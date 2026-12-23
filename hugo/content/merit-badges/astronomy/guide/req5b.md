@@ -68,8 +68,6 @@ Planets are not always visible because they orbit the Sun at different speeds:
 - **Jupiter** orbits in about 12 years, so it is visible in the evening sky for roughly 6–8 months at a time, shifting to a new constellation each year.
 - **Saturn** orbits in about 29 years, so like Jupiter it is visible for extended periods and moves slowly through the zodiac.
 
-{{< drg/image src="images/planet-visibility-timeline.avif" alt="A colorful timeline chart showing the approximate evening visibility windows of all five naked-eye planets across 12 months" >}}
-
 {{< drg/did-you-know >}}
 Venus is so bright that it has been reported as a UFO more times than any other natural object. Its peak brightness (magnitude -4.6) makes it visible even in broad daylight if you know exactly where to look.
 {{< /drg/did-you-know >}}

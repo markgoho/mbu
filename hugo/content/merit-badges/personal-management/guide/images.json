@@ -27,20 +27,24 @@
       "v": "874a3a60"
     },
     {
-      "id": "scout-savings-plan",
+      "id": "scout-savings-plan-plain",
       "file": "req1b.md",
       "description": "A Scout (age 13) writing in a notebook at a desk, creating a savings plan. The notebook shows a hand-drawn chart with weekly savings targets and a goal amount circled at the top. A calculator and piggy bank are visible on the desk. Clean Scout uniform, indoor setting with warm lighting.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "1889ff91"
+      "v": "a7dc7407"
     },
     {
-      "id": "scout-comparison-shopping",
+      "id": "scout-comparison-shopping-plain",
       "file": "req1c.md",
       "description": "A Scout (age 14) at a library table with a laptop open showing product comparison charts. The Scout has a notepad where they are writing down prices from different sources. A few printouts with product reviews are spread on the table. Clean Scout uniform, library setting with bookshelves in the background.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "04c8079e"
+      "v": "cecc5985"
     },
     {
       "id": "scout-creating-budget",
@@ -51,12 +55,14 @@
       "v": "4a3a797f"
     },
     {
-      "id": "scout-balancing-budget",
+      "id": "scout-balancing-budget-plain",
       "file": "req2b.md",
       "description": "A Scout (age 14) looking at a notebook with two columns side by side comparing income and expenses totals. The Scout is using a pencil to make adjustments to the numbers. A small illustration of a balanced scale is drawn in the notebook margin. Clean Scout uniform, desk setting.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "c4a94332"
+      "v": "aeac7169"
     },
     {
       "id": "scout-tracking-expenses",
@@ -65,14 +71,6 @@
       "width": 800,
       "height": 447,
       "v": "83e7a3f0"
-    },
-    {
-      "id": "scout-reviewing-budget",
-      "file": "req2d.md",
-      "description": "A Scout (age 14) in a clean Scout uniform and an adult merit badge counselor sitting together at a table, reviewing budget records spread out between them. The counselor is pointing at a section of the records while the Scout takes notes. Indoor meeting room or library setting.",
-      "width": 800,
-      "height": 447,
-      "v": "85eb5e6d"
     },
     {
       "id": "scout-thinking-about-money",
@@ -92,15 +90,6 @@
       "v": "3ff5cd5f"
     },
     {
-      "id": "investment-types-overview",
-      "file": "req5.md",
-      "style": "infographic",
-      "description": "Six illustrated icons arranged in a grid representing different investment types. A stock certificate for stocks, a basket filled with mixed items for mutual funds, a protective umbrella for life insurance, a locked vault for CDs, a classic piggy bank for savings accounts, and an eagle perched on a bond for U.S. savings bonds. Clean, colorful educational illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "a439ee67"
-    },
-    {
       "id": "insurance-protection-shield",
       "file": "req6.md",
       "style": "infographic",
@@ -108,14 +97,6 @@
       "width": 800,
       "height": 447,
       "v": "ebbf45d0"
-    },
-    {
-      "id": "scout-understanding-loans",
-      "file": "req7a.md",
-      "description": "A Scout (age 14) at a desk reading a document labeled Loan Agreement with a magnifying glass focused on the interest rate section. A calculator and notepad are on the desk. The Scout looks curious and engaged. Clean Scout uniform, indoor study setting with warm lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "f736d573"
     },
     {
       "id": "types-of-borrowing",
@@ -136,14 +117,6 @@
       "v": "edd18d4a"
     },
     {
-      "id": "scout-credit-report",
-      "file": "req7d.md",
-      "description": "A Scout (age 14) in a clean Scout uniform looking at a document labeled Credit Report. The document shows visible sections for Payment History, Accounts, and Credit Score. The Scout has a thoughtful, analytical expression. Indoor desk setting with good lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "bd231292"
-    },
-    {
       "id": "debt-payoff-strategies",
       "file": "req7e.md",
       "style": "comparison",
@@ -159,14 +132,6 @@
       "width": 800,
       "height": 447,
       "v": "cb0b625e"
-    },
-    {
-      "id": "scout-project-planning",
-      "file": "req9.md",
-      "description": "A Scout (age 14) standing in front of a large whiteboard covered with colorful sticky notes arranged in columns, a hand-drawn timeline, and a project plan outline. The Scout holds a marker and is adding a new sticky note. Clean Scout uniform, meeting room or classroom setting.",
-      "width": 800,
-      "height": 447,
-      "v": "97cf4baf"
     },
     {
       "id": "scout-career-exploration",

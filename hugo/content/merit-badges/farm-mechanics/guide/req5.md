@@ -90,9 +90,9 @@ Write down the key points the technician shares:
 - Safety tips
 - Industry trends
 
-## Write Your Report
+## Prepare Your Report
 
-After your visit, write a 1-2 page report covering:
+The requirement asks you to report what you learn to your counselor. It doesn't have to be in writing, but notes help. Be ready to cover:
 
 1. **Dealer visited:** Name, location, equipment brands serviced
 2. **Person interviewed:** Name and title (service manager, technician, etc.)

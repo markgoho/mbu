@@ -47,12 +47,14 @@ For descending, reverse the process: sidestep down by stepping the downhill ski 
 
 ## Pole Drag
 
-On a descent that is too steep to control purely with edging, trail both poles behind you dragging the tips in the snow. This creates friction and reduces speed. Do not rely on pole drag as your only speed control — it is a supplement to edging and technique, not a substitute.
+On a steep hill, or on fast snow or ice, dragging your poles can slow you down. Don't rely on pole drag as your only speed control. It adds to edging and technique, but doesn't replace them.
 
 **How to pole drag:**
-- Hold poles normally but allow both tips to trail behind you on the snow surface.
-- Increase or decrease drag by applying more or less downward pressure.
-- Combine with a traverse or wedge to manage speed on very steep terrain.
+
+1. Take your hands out of the pole straps.
+2. Hold both poles together at one side of your body, baskets down.
+3. Push down on the shafts with one hand while you pull up on the grips with the other. The baskets drag in the snow.
+4. Combine this with a traverse or wedge on very steep terrain.
 
 ## Putting It Together
 

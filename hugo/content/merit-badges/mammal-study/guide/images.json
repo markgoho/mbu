@@ -12,17 +12,6 @@
       "width": 800,
       "height": 447,
       "v": "a37f2d15"
-    },
-    {
-      "id": "wildlife-photo-notes-example",
-      "file": "req4b.md",
-      "style": "annotated-photo",
-      "verb_family": "describe",
-      "description": "Annotated wildlife field-record example built around one realistic photo of a white-tailed deer standing at the edge of cover near water in early evening light. Add a few clean callouts pointing to observation details such as date and time, weather, approximate distance, nearby water, dense cover, and feeding behavior. Keep labels very short, large, and sparse so they remain readable; no paragraphs, no branding, no logos.",
-      "value": "Shows how observation notes connect to one real wildlife image and habitat scene — a concrete field-record format that is harder to grasp from a checklist alone",
-      "width": 800,
-      "height": 447,
-      "v": "610e63d7"
     }
   ]
 }

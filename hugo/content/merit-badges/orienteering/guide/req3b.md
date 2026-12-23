@@ -42,7 +42,7 @@ Sometimes you see something in the landscape — a hilltop, a building, a distin
 
 This is useful for identifying features on a map ("that hill is at 230° from me") and for triangulating your position when you are unsure where you are.
 
-{{< drg/image src="images/compass-bearing-steps.avif" alt="Three-step diagram showing how to take a compass bearing: placing compass on map connecting two points, rotating the bezel to align orienting lines with grid lines, and holding the compass level with the needle aligned inside the orienting arrow while sighting a landmark" >}}
+{{< drg/image src="images/map-bearing-three-steps.avif" alt="Three steps. 1: the edge of the baseplate lies on the line from A to B on a map. 2: the dial is turned until its N points to map north, and the index line reads 60 degrees. 3: two hands hold the compass flat, and the person turns until the red end of the needle is inside the orienting arrow" caption="Ignore the needle in steps 1 and 2. Correct the bearing for declination before step 3, unless your map has magnetic north lines or your compass is already set for declination." >}}
 
 ## Following a Bearing Accurately
 

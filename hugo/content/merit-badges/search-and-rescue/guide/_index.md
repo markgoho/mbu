@@ -9,6 +9,10 @@ next_title: "Field Injuries and Conditions"
 
 A lost hiker, a missing child, a flood evacuation, or a capsized boat can turn an ordinary day into a race against time. Search and rescue is the work of finding people, protecting rescuers, and bringing order to a confusing situation with planning, observation, and teamwork. This merit badge helps you think like a prepared Scout who can avoid becoming lost and can also understand how trained teams respond when something goes wrong.
 
+{{< drg/safety-first >}}
+This badge doesn't make you a trained searcher. If someone is missing, don't go looking on your own. Tell a Scout leader, parent, or other responsible adult right away. If no adult is there, call 911.
+{{< /drg/safety-first >}}
+
 
 ## Then and Now
 

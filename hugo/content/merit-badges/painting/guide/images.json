@@ -3,15 +3,15 @@
   "style_context": "House painting, surface preparation, primers and topcoats, color selection, and safe paint disposal",
   "images": [
     {
-      "id": "paint-sheen-board",
+      "id": "five-paint-sheens",
       "file": "req2.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational sample board showing the same paint color applied in five side-by-side finish strips labeled flat, eggshell, satin, semi-gloss, and gloss, lit from one side so the reflected light clearly changes across the finishes, simple horizontal labels only, no branding",
-      "value": "Side-by-side sheen comparison under the same light shows how reflectivity changes surface appearance in a way text alone cannot make obvious",
-      "width": 800,
-      "height": 447,
-      "v": "8cd7e6fb"
+      "drawn": true,
+      "description": "The same paint color in five sheens, from flat with no reflection to gloss with a sharp reflection",
+      "value": "Shows how the same color looks at each sheen",
+      "width": 1230,
+      "height": 940,
+      "v": "804457ed"
     },
     {
       "id": "surface-prep-sequence",
@@ -25,26 +25,26 @@
       "v": "ac92438e"
     },
     {
-      "id": "color-wheel-project-board",
+      "id": "color-pairs-on-the-wheel",
       "file": "req4.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Clean tabletop design board with a simple color wheel, two painted wood sample swatches in an analogous pairing and two in a complementary pairing, plus a small unfinished stool sketch beside the swatches to show how the colors could be applied to a real project, minimal horizontal labels only, no branding",
-      "value": "Connects color-wheel relationships to real painted sample swatches and a small project plan, helping the reader see harmony choices that are hard to picture from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "db6d76d6"
+      "drawn": true,
+      "description": "Color wheel with two example pairs: blue and orange are opposites, and blue and blue-green are neighbors",
+      "value": "Shows two ways to choose a second color",
+      "width": 1460,
+      "height": 940,
+      "v": "3e4479b5"
     },
     {
-      "id": "responsible-paint-disposal-flow",
+      "id": "leftover-paint-where-it-goes",
       "file": "req7.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Simple educational flow diagram showing leftover paint handled responsibly: a sealed labeled paint can, a crossed-out storm drain, a separate keep-for-reuse branch, and an approved recycling or drop-off destination, with arrows between steps and very short horizontal labels only, no branding",
-      "value": "Flow layout makes the safe disposal decision path visible at a glance, especially the contrast between approved handling and crossed-out unsafe dumping",
-      "width": 800,
-      "height": 447,
-      "v": "e27328d1"
+      "drawn": true,
+      "description": "Leftover latex paint mixed with cat litter and put in the trash once dry, oil-based paint taken to a hazardous waste drop-off, and a drain crossed out",
+      "value": "Shows that the two kinds of paint go to different places",
+      "width": 1440,
+      "height": 1130,
+      "v": "52baeb59"
     }
   ]
 }

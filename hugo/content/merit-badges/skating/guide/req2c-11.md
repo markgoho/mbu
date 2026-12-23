@@ -18,8 +18,8 @@ A lunge turn is a dynamic direction change executed from significant speed — y
 
 1. **Build strong speed.** The lunge turn is most effective with momentum — approach the object at a real skating pace.
 2. **Initiate the lunge.** As you near the object, step one foot well forward and to the inside of the turn (the foot that will be closest to the object). This is your lead foot; your knee bends deeply as you commit weight to it.
-3. **Trail the outside foot.** The outside foot stays behind and to the outside of the turn, either lifted or lightly touching the pavement.
-4. **Use your weight and edges to steer.** The lead foot's inside edge bites into the pavement and arcs you around the object. Your low center of gravity allows a sharper turn.
+3. **Trail the outside foot.** The outside foot stays behind and to the outside of the turn. Keep it on the pavement with just enough weight to press lightly.
+4. **Use your weight and edges to steer.** Let both skates tip toward the inside of the turn. For a left turn, that means both skates lean onto their left edges, and they arc you around the object. Your low center of gravity allows a sharper turn.
 5. **Rise out of the lunge.** After clearing the object, push up from the deep knee bend and resume normal skating.
 
 ### Why "From a Strong Pace" Matters

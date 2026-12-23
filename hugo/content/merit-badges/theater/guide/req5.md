@@ -31,7 +31,7 @@ In arena staging (also called "theater in the round"), the audience sits on all 
 
 A thrust stage extends out into the audience, with seating on three sides. The back of the stage connects to a backstage area (sometimes with a proscenium arch behind it). Thrust stages are the oldest form of staging — Shakespeare's Globe Theatre used a thrust. They give the audience a closer connection to the actors than a proscenium while still allowing some scenic elements at the back.
 
-{{< drg/image src="images/stage-types-diagram.avif" alt="A simple diagram showing three stage types side by side — proscenium, thrust, and arena — with the audience area shaded and the stage clearly labeled in each" >}}
+{{< drg/image src="images/three-stage-types.avif" alt="Three stages seen from above: proscenium with the audience on one side, thrust with the audience on three sides, and arena with the audience all around" caption="Look at where the audience sits." >}}
 
 ### Stage Directions
 
@@ -77,7 +77,7 @@ A cyclorama (usually called a "cyc," pronounced "sike") is a large, smooth, curv
 
 A stage brace is a device used to hold up flat scenery pieces. It is an adjustable metal or wooden support that attaches to the back of a flat at the top and anchors to the stage floor with a stage weight or stage screw. Without braces, flats would fall over.
 
-{{< drg/image src="images/fly-system-diagram.avif" alt="A cutaway side-view diagram of a theater showing the fly system above the stage with labeled battens, counterweights, and pulleys, with the stage and audience below" >}}
+{{< drg/image src="images/counterweight-fly-system.avif" alt="Side view of a counterweight fly system: lines run from a hanging pipe up over pulleys and down to a weighted arbor, with a hand line through a rope lock" caption="When the arbor goes down, the batten goes up. Only trained crew run the fly system." >}}
 
 ### Lighting Equipment
 
@@ -129,6 +129,6 @@ All of these terms describe pieces of the same puzzle. The stage type determines
 
 {{< drg/external-link title="USITT — Resources for Students" url="https://www.usitt.org/" description="The United States Institute for Theatre Technology provides learning resources for students interested in all aspects of theater technology and design." >}}
 
-{{< drg/image src="images/labeled-theater-diagram.avif" alt="A detailed cross-section diagram of a proscenium theater with key areas labeled including the proscenium arch, fly loft, cyclorama, wings, apron, and audience seating" >}}
+{{< drg/image src="images/theater-side-view.avif" alt="Cutaway side view of a theater with the audience, orchestra pit, apron, proscenium arch, curtain, stage, fly loft and cyc labeled" caption="Scenery hangs out of sight in the fly loft above the stage." >}}
 
 {{< drg/next-page text="You now speak the language of theater" teaser="Explore ways to take your theater skills even further beyond the requirements of this badge." url="/merit-badges/theater/guide/extended-learning/" >}}

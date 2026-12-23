@@ -18,7 +18,7 @@ You need to identify ten car types and explain what each one does. "Using models
 
 Here is a solid set of ten that covers both freight and passenger rail. Learn the silhouette and function of each.
 
-{{< drg/image src="images/railroad-car-types-reference.avif" alt="Reference sheet with labeled side-view silhouettes of ten common freight and passenger car types" >}}
+{{< drg/image src="images/ten-railroad-cars.avif" alt="Side views of ten railroad cars: boxcar, flatcar, gondola, hopper, tank car, well car with two stacked containers, autorack, centerbeam, reefer and coach" caption="Look at the shape first: a hopper has sloped ends and chutes below, and a gondola has a flat floor." >}}
 
 ### Freight Cars
 
@@ -50,7 +50,7 @@ Once you have your ten solid, you might also be able to identify:
 - **Maintenance-of-way (MOW) equipment** (ballast tampers, rail grinders — technically not revenue cars but often seen on tracks)
 
 {{< drg/did-you-know >}}
-The autorack car was invented in the 1960s when Ford and General Motors pushed railroads to carry new cars more efficiently. Before autoracks, vehicles were driven onto flatcars one at a time — slow, labor-intensive, and exposed to the elements. Today a single three-level autorack can carry 15 full-size pickup trucks.
+The autorack car was invented in the 1960s when Ford and General Motors pushed railroads to carry new cars more efficiently. Before autoracks, vehicles were driven onto flatcars one at a time — slow, labor-intensive, and exposed to the elements. Today a three-level autorack holds about 15 sedans. Pickup trucks and SUVs are taller, so they ride in two-level cars that hold about 10.
 {{< /drg/did-you-know >}}
 
 {{< drg/video

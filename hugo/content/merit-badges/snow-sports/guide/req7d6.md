@@ -60,13 +60,13 @@ Snow covers trails, blazes, and landmarks. Navigation requires a map and compass
 Steep backcountry terrain — especially slopes of 30–45 degrees — can avalanche. Snowshoers in avalanche terrain should carry beacon, probe, and shovel and know how to use them. Check the local avalanche forecast before any backcountry trip.
 
 **Falling through ice:**
-Crossing frozen ponds or streams is tempting but dangerous. Ice thickness varies and is impossible to judge from the surface in all conditions. Avoid crossing frozen water unless you know for certain it is safe.
+Crossing frozen ponds or streams is tempting but dangerous. Ice thickness varies and is impossible to judge from the surface in all conditions. Stay off frozen ponds, lakes, and streams.
 
 **Post-holing:**
 Without snowshoes, or with undersized snowshoes, you "post-hole" — break through the snow crust up to your knee or hip with every step. In deep backcountry snow this can be exhausting and dangerous if it slows you to the point where you cannot return before dark.
 
 **Remote emergencies:**
-An injury far from a trailhead in cold weather is a serious situation. There may be no cell service, no patrol, and no shelter. Solo backcountry travel is high risk. Always tell someone your plan and expected return time.
+An injury far from a trailhead in cold weather is a serious situation. There may be no cell service, no patrol, and no shelter. Never go alone. Always tell someone your plan and expected return time.
 
 {{< drg/safety-first >}}
 Backcountry snowshoeing is rewarding but requires more preparation than a groomed trail outing. Never head into the backcountry without a map, compass, first aid kit, emergency shelter, and a plan communicated to someone who will act if you do not return on time.

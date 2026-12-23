@@ -87,7 +87,7 @@ Busy backgrounds, cut-off body parts, and too much empty space can weaken the sh
     title="Frame it Right Essential Framing (short video)"
     url="https://www.youtube.com/shorts/DAwz2Wnrr90?feature=share" >}}
 
-{{< drg/image src="images/moviemaking-tripod-pan-framing.avif" alt="Three-panel diagram showing tripod setup, smooth pan movement, and proper interview framing" >}}
+{{< drg/image src="images/pan-turns-on-the-tripod.avif" alt="Camera on a tripod seen from above, turning from a start view on the left to an end view on the right while the tripod stays in place" caption="Pick your start and end frames before you record." >}}
 
 {{< drg/video
     title="Filmmaking 101: 5 Camera Angles (video)"

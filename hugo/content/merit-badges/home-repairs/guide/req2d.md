@@ -36,13 +36,15 @@ These two videos show an important difference between a quick filler job and a m
 
 ### 1. Clear Loose Material
 
-Sweep out dirt, pebbles, weeds, and crumbling fragments. Patch material sticks poorly to a dirty or unstable crack.
+Wear eye protection and gloves. Sweep out dirt, pebbles, weeds, and crumbling fragments. Patch material sticks poorly to a dirty or unstable crack.
 
-### 2. Dry and Prepare the Area
+### 2. Prepare the Area
 
-Many products require a clean, dry surface. Read the instructions before you begin because some compounds have very specific temperature and weather requirements.
+Concrete and asphalt are different here. The pamphlet says to patch **concrete while it is still wet** from rinsing, and to patch **asphalt only when it is completely dry**. Some products are different, so follow the label. Read the instructions before you begin because some compounds have very specific temperature and weather requirements.
 
 ### 3. Use the Correct Patch Material
+
+Keep wet cement off your skin, because it can burn you. Wear waterproof gloves, and rinse any splashes off right away. If cement gets in your eye, rinse it for 15 minutes and get medical help.
 
 Match the product to the surface and the size of the break. A narrow crack filler is different from a compound used to rebuild a chunked-out edge or depression.
 

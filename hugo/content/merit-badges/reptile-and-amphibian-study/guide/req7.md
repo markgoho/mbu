@@ -50,6 +50,11 @@ The Gila monster is the only widely recognized venomous lizard native to the Uni
     title="The Most VENOMOUS Snakes in the US (video)"
     url="https://youtu.be/guMzO7vzMT0?si=3thQ8FQdwoEHXV75" >}}
 
+{{< drg/external-link
+    title="Venomous Snakes at Work (website)"
+    url="https://www.cdc.gov/niosh/outdoor-workers/about/venomous-snakes.html"
+    description="CDC descriptions of rattlesnakes, copperheads, cottonmouths, and coral snakes, with where each one lives and first aid for a bite." >}}
+
 ## What to Notice Without Getting Close
 
 A Scout should never try to prove bravery around a venomous animal. Instead, look for safe, visible clues:

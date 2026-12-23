@@ -35,7 +35,7 @@ All optical telescopes collect visible light — the same light your eyes can se
 - **Weaknesses:** More expensive than reflectors of the same aperture. The secondary mirror blocks some incoming light. Can take longer to cool down to ambient temperature.
 - **Best for:** Observers who want portability and versatility, and those interested in astrophotography.
 
-{{< drg/image src="images/three-telescope-types.avif" alt="A diagram showing side-by-side cross-sections of a refractor, reflector, and compound telescope with light paths traced through each" >}}
+{{< drg/image src="images/telescope-light-paths.avif" alt="Light paths in three telescopes. Refractor: a front lens bends light to the eyepiece at the back. Reflector: a curved mirror at the back sends light to a small flat mirror, which turns it out the side to the eyepiece. Compound: light passes a thin front lens, bounces off a curved back mirror and a small front mirror, and goes out through a hole in the back" caption="Red lines are light. The compound telescope folds the path, so the tube is short." >}}
 
 ### What They Have in Common
 

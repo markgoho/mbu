@@ -29,8 +29,6 @@ People sometimes use these words almost interchangeably, but both involve weavin
 
 Keep strand widths consistent. Anchor one end before you begin. Pull with even tension after each move. Stop occasionally to straighten the pattern instead of hoping it fixes itself later.
 
-{{< drg/image src="images/four-strand-braid-sequence.avif" alt="Four-panel illustrated sequence of a four-strand leather braid showing strand order changes and the emerging round braid pattern" >}}
-
 {{< drg/checklist title="Braiding habits that help" subtitle="Use these while you work" >}}
 - Start with strands that are cut evenly.
 - Keep the work anchored or clipped in place.

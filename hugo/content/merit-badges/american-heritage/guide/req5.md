@@ -132,7 +132,7 @@ For each of your five songs, be ready to tell your counselor:
 "The Battle Hymn of the Republic," written by Julia Ward Howe in 1861, was set to the tune of "John Brown's Body," a marching song already popular with Union soldiers. Howe wrote her new lyrics after visiting an army camp near Washington, D.C.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/scout-listening-music.avif" alt="A Scout wearing headphones in a library, surrounded by books and a laptop, listening to historical music recordings and taking notes" >}}
+{{< drg/image src="images/scout-listening-music-plain.avif" alt="A Scout wearing headphones in a library, surrounded by books and a laptop, listening to historical music recordings and taking notes" >}}
 
 ---
 

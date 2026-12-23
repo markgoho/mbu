@@ -90,7 +90,7 @@ Choose the organization that interests you most and dig in. The requirement spec
 - How it brings the community together
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/scout-volunteering-food-bank.avif" alt="A Scout in a clean uniform sorting canned goods at a community food bank alongside other volunteers of different ages" >}}
+{{< drg/image src="images/scout-volunteering-food-bank-plain.avif" alt="A Scout in a clean uniform sorting canned goods at a community food bank alongside other volunteers of different ages" >}}
 
 ## Requirement 7c: Volunteer Eight Hours
 

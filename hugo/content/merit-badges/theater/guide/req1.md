@@ -64,8 +64,6 @@ Staging includes everything you see and hear beyond the actors themselves:
 - **Costumes** — Did the costumes tell you something about the characters?
 - **Sound** — Was there music or sound effects? Did they add to the experience?
 
-{{< drg/image src="images/audience-watching-play.avif" alt="Teenagers sitting in theater seats watching a play, leaning forward with engaged expressions, stage visible in the background with warm lighting" >}}
-
 ### Writing a Play Review
 
 A good review is not just "I liked it" or "It was boring." It is a thoughtful response that shows you understood what the play was trying to do and how well it did it.
@@ -107,7 +105,5 @@ Reading a play is a different skill than watching one. When you read, you have t
 {{< drg/external-link title="TDF — Theatre Development Fund" url="https://www.tdf.org/" description="A nonprofit that makes theater accessible and affordable, with discount ticket programs and educational resources." >}}
 
 {{< drg/external-link title="Playscripts, Inc." url="https://www.playscripts.com/" description="Browse thousands of plays for reading or production, with synopses and samples to help you choose." >}}
-
-{{< drg/image src="images/scout-writing-review.avif" alt="A Scout sitting in a library with an open play script and a notebook, writing a review with a pencil, bookshelves visible in the background" >}}
 
 {{< drg/next-page text="Now that you have experienced plays as an audience member" teaser="It is time to step into the playwright's shoes and write your own one-act play." url="/merit-badges/theater/guide/req2/" >}}

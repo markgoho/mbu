@@ -32,14 +32,14 @@ Snow crystal structure changes with temperature:
 1. **Clean the ski base** first — remove old wax residue with a plastic scraper.
 2. **Apply glide wax** to tip and tail sections using a hot wax iron, then scrape and brush.
 3. **Apply kick wax** in thin layers to the kick zone. Rub it in with a cork tool to smooth and press it into the base. Apply two to three layers.
-4. **Test it** on a short section of trail. Adjust if you are slipping (need more or softer wax) or if snow is balling up under the foot (too much or too soft a wax — scrape some off or apply harder wax over it).
+4. **Test it** on a short section of trail. Adjust if you are slipping (need more or softer wax) or if snow is balling up under the foot (too much or too soft a wax — scrape it off and start again with a harder wax).
 
 ## No-Wax Skis
 
 Many recreational skiers use **no-wax (waxless) skis** with a textured fish-scale base in the kick zone. These require no kick wax — the mechanical texture provides grip. You still apply glide wax to the tip and tail glide zones for best performance, but the kick zone handles itself. No-wax skis are ideal for touring in variable conditions where matching wax to rapidly changing snow is impractical.
 
 {{< drg/tip >}}
-A good rule of thumb: when in doubt, use a slightly softer (warmer-temperature) kick wax than you think you need. It is easier to fix slipping snow by adding softer wax than to deal with ice balls formed by wax that is too soft.
+A good rule of thumb: when in doubt, start with the harder (colder-temperature) kick wax. If you slip, you can add softer wax on top. Putting hard wax over soft wax doesn't work well.
 {{< /drg/tip >}}
 
 ## Official Resources

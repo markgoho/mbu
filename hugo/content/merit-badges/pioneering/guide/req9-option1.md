@@ -14,6 +14,14 @@ next_title: "Single A-Frame Bridge"
 
 A monkey bridge is one of the classic pioneering projects because it looks exciting and teaches a lot at once. It combines elevated supports, strong anchoring, hand lines, foot lines, and real moving loads as people cross.
 
+{{< drg/safety-first >}}
+- Only one person is on the bridge at a time.
+- No bouncing, swinging, or racing.
+- People who are waiting stay off the ropes between the anchors and the A-frames.
+- Everyone stays off while ropes are being tightened or adjusted.
+- Tighten the foot rope by hand with three or four Scouts. Don't use a block and tackle, because it can strain the anchors and lashings too much.
+{{< /drg/safety-first >}}
+
 ## What makes this option challenging
 
 This bridge teaches how a structure behaves when the load is not static. The force changes with each person's movement, so alignment, anchors, and inspection matter more than looks.

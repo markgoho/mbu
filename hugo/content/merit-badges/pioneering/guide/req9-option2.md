@@ -14,6 +14,8 @@ next_title: "Single Trestle Bridge"
 
 The Single A-Frame Bridge keeps the bridge idea but simplifies the support system compared with the double A-frame monkey bridge. That makes it a solid choice for a team that wants a major structure without the extra complexity of a larger bridge setup.
 
+One A-frame stands in the middle of the creek or gap. Two 10-foot walkways meet on its crosspiece, and stakes hold their outer ends to the banks. Guy lines keep the A-frame from tipping.
+
 ### What you learn here
 
 - How A-frame supports spread force into the ground

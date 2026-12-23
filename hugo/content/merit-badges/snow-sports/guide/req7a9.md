@@ -18,7 +18,7 @@ A mountain is never one single kind of terrain or snow. This requirement asks yo
 
 **Groomed (packed powder)** — The easiest surface. Machine-groomed corduroy provides consistent, predictable grip. This is where most beginners build confidence.
 
-**Powder** — Fresh, untracked snow. Deep powder requires you to keep weight balanced over both skis (not just the downhill ski) to stay on the surface. It feels very different from groomed runs — softer, slower, and more forgiving for falls but harder to turn in.
+**Powder** — Fresh, untracked snow. Deep powder requires you to keep weight balanced over both skis (not just the downhill ski) to stay on the surface. It feels very different from groomed runs — softer and slower, but harder to turn in. Stay away from the deep, loose snow around tree trunks, called a **tree well**. A skier who falls in headfirst can be trapped and suffocate. Always ski deep snow with a partner you can see.
 
 **Ice or hard pack** — Compacted snow with little or no give. Edges must be sharp and pressure applied confidently. Turns are shorter and more precise. Most beginners find icy conditions challenging; expect more sliding and less grip.
 

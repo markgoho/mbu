@@ -17,8 +17,8 @@ A forward crossover lets you maintain and build speed while turning. Instead of 
 ### How to Perform a Forward Crossover (Turning Left)
 
 1. **Begin skating in a left-curving arc.** Lean gently into the left turn.
-2. **The right foot crosses over.** Pick up the right foot and set it down to the left of (and slightly in front of) the left foot, pushing through the outside wheels. Your right leg crosses over your left.
-3. **The left foot steps under and out.** As the right foot sets down, the left foot steps out to the left to become the new outside foot.
+2. **The right foot crosses over.** Pick up the right foot and set it down to the left of (and slightly in front of) the left foot, landing on the inside wheels. Your right leg crosses over your left.
+3. **The left foot pushes under.** As the right foot sets down, the left foot pushes behind and under you. Then lift it and bring it back to the left, on the inside of the circle.
 4. **Repeat.** Continue the over-and-under rhythm: right crosses over, left steps out, right crosses over, left steps out.
 5. **Lean into the turn.** Your whole body should be leaning slightly into the circle, not upright. The lean and the cross create the turning force.
 

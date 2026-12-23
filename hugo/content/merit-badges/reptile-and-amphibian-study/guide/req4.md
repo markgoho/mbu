@@ -92,7 +92,7 @@ A strong answer for this requirement connects all four ideas:
 Choose species you can actually talk about with confidence. A list of common local species with real habitat and diet notes is better than a list of rare animals you barely know.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/wetland-food-web-reptile-amphibian.avif" alt="Wetland food web diagram showing insects, frogs, salamanders, snakes, turtles, birds, and mammals" >}}
+{{< drg/image src="images/wetland-who-eats-whom.avif" alt="Wetland food web with arrows from food to eater. Algae and plants feed tadpoles and insects. Insects feed frogs and salamanders. Tadpoles feed turtles. Frogs and salamanders feed water snakes. Raccoons eat frogs and turtles. Herons eat water snakes and salamanders." caption="Each arrow points from the food to the animal that eats it." >}}
 
 {{< drg/next-page
     text="You have connected reptile and amphibian species to real habitats, food webs, and conservation laws."

@@ -15,7 +15,7 @@ Before you pick up a single beaker or light a single burner, you need to know ho
 
 ### What Is a Safety Data Sheet?
 
-An SDS is a detailed document that tells you everything you need to know about a chemical substance — what it is, what dangers it poses, how to handle it safely, and what to do if something goes wrong. Every chemical sold for commercial or industrial use is required to have one. You can usually find an SDS by searching the product name plus "SDS" online.
+An SDS is a detailed document that tells you everything you need to know about a chemical substance — what it is, what dangers it poses, how to handle it safely, and what to do if something goes wrong. In the United States, makers and importers of hazardous chemicals must provide one. You can usually find an SDS by searching the product name plus "SDS" online.
 
 {{< drg/did-you-know >}}
 Safety Data Sheets follow an international standard called the Globally Harmonized System (GHS). This means an SDS for rubbing alcohol looks the same whether it was written in the United States, Japan, or Germany — same 16 sections, same order, same pictograms.
@@ -49,8 +49,8 @@ For this requirement, you need to obtain and compare the SDS for three substance
 #### Sucrose (Table Sugar)
 
 Sugar is about as safe as chemicals get. Its SDS will show:
-- **Hazards:** Very low. Sugar is not toxic, not flammable under normal conditions, and not corrosive. The main hazard is dust — fine sugar dust in the air can irritate eyes and lungs.
-- **Handling:** No special precautions beyond basic hygiene (wash hands after handling).
+- **Hazards:** Very low. Sugar is not toxic, not flammable under normal conditions, and not corrosive. The main hazard is dust. Fine sugar dust can irritate your eyes and lungs, and a thick cloud of it can explode. In 2008, a sugar dust explosion at a Georgia refinery killed 14 workers.
+- **Handling:** Wash your hands afterward. Don't make clouds of sugar dust near a flame.
 - **Disposal:** Can be disposed of as regular waste or dissolved in water.
 
 #### Isopropyl Alcohol (Rubbing Alcohol)

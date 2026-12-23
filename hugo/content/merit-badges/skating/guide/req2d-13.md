@@ -34,10 +34,10 @@ Coping is the metal or concrete pipe that runs along the top lip of a halfpipe, 
 
 ### The Mental Challenge
 
-The difficulty of dropping in is entirely mental. Physically, it is not a complex motion — it is simply leaning forward. But standing at the lip of a ramp with a significant drop in front of you triggers a strong protective lean-back instinct. The only way through it is to commit. Half-committed drop-ins (leaning back at the last second) cause the back wheels to slip off the coping and a fast fall.
+Much of the difficulty of dropping in is mental. The motion is simple: you lean forward. But standing at the lip of a ramp with a significant drop in front of you triggers a strong protective lean-back instinct. The only way through it is to commit. Half-committed drop-ins (leaning back at the last second) cause the back wheels to slip off the coping and a fast fall.
 
 {{< drg/safety-first >}}
-Practice dropping in on the smallest ramp available first. A 2-foot mini ramp provides the same mechanics as a larger ramp with far less consequence for mistakes. Work up gradually.
+Wear your helmet, wrist guards, elbow pads, and knee pads, and have an experienced adult there. Check that the ramp below you is empty before you go. Practice dropping in on the smallest ramp available first. A 2-foot mini ramp provides the same mechanics as a larger ramp with far less consequence for mistakes. Work up gradually.
 {{< /drg/safety-first >}}
 
 ## Official Resources

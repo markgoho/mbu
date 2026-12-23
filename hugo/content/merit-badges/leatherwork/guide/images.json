@@ -3,14 +3,15 @@
   "style_context": "Leathercraft tools, materials, construction techniques, hide structure, and finished leather care",
   "images": [
     {
-      "id": "hide-sections-firmness-guide",
+      "id": "hide-back-shoulder-belly",
       "file": "req2.md",
       "style": "diagram",
-      "description": "Clean educational diagram of a full leather hide laid flat, showing the major sections: back, shoulder, side, and belly. Simple horizontal labels identify each section. The back area is shown as firmer and more even, while the belly area is shown as stretchier and less predictable. Minimal color palette, top-down view, no branding, no decorative background.",
-      "value": "Shows the spatial layout of hide sections and how firmness changes across the hide — a positional relationship text alone cannot make instantly clear",
-      "width": 800,
-      "height": 447,
-      "v": "5bde15fa"
+      "drawn": true,
+      "description": "Half a hide with the backbone along the top: the shoulder near the neck, the back behind it, and the belly along the lower edge",
+      "value": "Shows where each kind of leather comes from on the hide",
+      "width": 1560,
+      "height": 740,
+      "v": "200c457c"
     },
     {
       "id": "pattern-transfer-layout-sequence",
@@ -43,24 +44,26 @@
       "v": "9fed48a2"
     },
     {
-      "id": "saddle-stitch-layer-alignment",
+      "id": "saddle-stitch-side-view",
       "file": "req3f.md",
       "style": "diagram",
-      "description": "Clear instructional diagram of two leather layers aligned edge to edge with evenly spaced stitch holes and a saddle stitch passing through both layers. Show the front and cross-section relationship simply, with short labels for layers, holes, and stitch path. Focus on alignment and thread path, not decorative detail. Clean educational layout with horizontal labels only.",
-      "value": "Shows how aligned layers, matching holes, and the saddle stitch path relate in space — construction geometry that is much clearer visually than in prose",
-      "width": 800,
-      "height": 447,
-      "v": "47768600"
+      "drawn": true,
+      "description": "Side view of two layers of leather sewn with a saddle stitch: one thread with a needle on each end, and both ends pass through every hole",
+      "value": "Shows the hidden path of the thread through the leather",
+      "width": 1450,
+      "height": 650,
+      "v": "8347ca1d"
     },
     {
-      "id": "snap-rivet-alignment-checkpoints",
+      "id": "rivet-length-and-setter",
       "file": "req3g.md",
       "style": "diagram",
-      "description": "Educational diagram comparing correct and incorrect hardware setup for leather snaps and rivets. Show one correctly centered snap and rivet with straight setter alignment and proper hole placement, beside misaligned examples with off-center holes or angled setting. Minimal labels, simple top and side views, clean workbench style, no brand markings.",
-      "value": "Shows alignment errors and correct hardware positioning side by side — precise placement problems that text alone is hard to visualize",
-      "width": 800,
-      "height": 447,
-      "v": "e0fd1235"
+      "drawn": true,
+      "description": "Rivet posts that are the right length, too short and too long, above a setter held straight and a setter held at a tilt",
+      "value": "Shows the two checks that keep a rivet from bending or falling out",
+      "width": 1470,
+      "height": 1000,
+      "v": "2a870b43"
     },
     {
       "id": "edge-finishing-before-after",
@@ -71,16 +74,6 @@
       "width": 800,
       "height": 447,
       "v": "22b245b8"
-    },
-    {
-      "id": "four-strand-braid-sequence",
-      "file": "req4.md",
-      "style": "illustrated",
-      "description": "Four-panel instructional illustration of a four-strand leather braid sequence. Each panel shows the strand order changing step by step, with distinct strand colors and the braid gradually forming into a neat round pattern. Horizontal labels or numbered panel markers only, uncluttered background, focused on hand positions and strand movement.",
-      "value": "Shows strand order changes across repeated braid steps — motion and pattern development that are difficult to follow from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "8dec02ce"
     },
     {
       "id": "leather-vs-synthetic-aging-comparison",

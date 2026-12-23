@@ -47,7 +47,7 @@ After pollination, the ovary develops into a **fruit** that contains **seeds**. 
 To make your drawing easier, pick a large, simple flower like a lily, tulip, or daffodil. Carefully pull the flower apart and lay the pieces on a sheet of paper in order: sepals, petals, stamens, pistil. Then draw what you see and label each part.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/flowering-plant-parts-diagram.avif" alt="Dissected flowering plant with roots, stem, leaf, petals, sepals, stamens, pistil, fruit, and seeds clearly labeled" >}}
+{{< drg/image src="images/flower-in-section.avif" alt="Flowering plant with roots, stem, leaf, fruit and flower labeled, beside a flower cut in half with labels for the stigma, style, ovary, ovule, anther, filament, petal and sepal." >}}
 
 ## Drawing Tips
 

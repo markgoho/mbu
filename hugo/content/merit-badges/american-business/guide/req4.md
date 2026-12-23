@@ -128,7 +128,7 @@ Before ERISA, workers sometimes lost their entire retirement savings when compan
 When choosing your two topics, pick the ones you find most interesting or that you can relate to. If you have a part-time job, the FLSA and OSHA are directly relevant to you. If you have family members who have used medical leave or have retirement plans, FMLA and ERISA might be more relatable.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/worker-protections-collage.avif" alt="A collage of four workplace scenes: a teenager checking their pay stub, a construction worker wearing safety equipment, a parent holding a newborn at home, and a retiree reviewing financial documents" >}}
+{{< drg/image src="images/worker-protections-collage-plain.avif" alt="A collage of four workplace scenes: a teenager checking their pay stub, a construction worker wearing safety equipment, a parent holding a newborn at home, and a retiree reviewing financial documents" >}}
 
 {{< drg/checklist title="Discussion Prep" subtitle="For each topic you choose, be ready to explain" >}}
 - What the law is called and when it was passed

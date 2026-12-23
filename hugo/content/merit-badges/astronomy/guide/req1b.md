@@ -55,8 +55,6 @@ Cold is the more common threat for astronomers. Standing or sitting still on a c
 - Do not use direct heat like a campfire or heating pad.
 - Seek medical attention for severe cases.
 
-{{< drg/image src="images/first-aid-cold-weather.avif" alt="A Scout helping another Scout wrap up in an emergency blanket on a cold observing night with a telescope nearby" >}}
-
 ### Dehydration
 
 Dehydration happens when your body loses more fluids than it takes in. You may not feel thirsty on a cool night, but your body is still losing water through breathing and perspiration.
@@ -104,7 +102,7 @@ Your eyes are your most important astronomical instruments, and protecting them 
 {{< drg/external-link title="How to Safely Observe the Sun" url="https://eclipse.aas.org/eye-safety" description="The American Astronomical Society's guide to safe solar viewing, including recommended filters and techniques." >}}
 
 {{< drg/did-you-know >}}
-After Galileo spent years observing the Sun through his early telescope, he went nearly blind. Scientists now believe his vision loss was caused by solar retinal damage. Today, we know much better — proper solar filters make Sun observation completely safe.
+You may read that Galileo went blind from looking at the Sun through his telescope. That is a myth. He made most of his sunspot drawings by letting the telescope throw the Sun's image onto paper, and he lost his sight about 25 years later, in his 70s, from eye disease. The danger is still real: never look at the Sun through a telescope or binoculars without a proper solar filter on the front.
 {{< /drg/did-you-know >}}
 
 Ready to learn what to wear for your nighttime observations? Let's talk about clothing and precautions.

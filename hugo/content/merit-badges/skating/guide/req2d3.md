@@ -32,23 +32,28 @@ Skate parks operate on an informal but important set of rules that protect every
 
 **First to the obstacle goes first.** Among skaters waiting their turn, the skater who arrives at the feature first takes the next run.
 
-**Longer runs yield to shorter entries.** A skater completing a long full-park run has right-of-way over someone about to enter for a single-obstacle trick.
-
 ### Communication Signals and Warnings
 
 **"I've got it" / "I'm going."** Before dropping in or starting a run at a busy park, a quick verbal signal lets nearby skaters know you are going. This is especially important at bowl lips and ramp decks where multiple skaters are queued.
 
-**"Ball!"** If a board rolls into a shared area, immediately shout "Ball!" (or "Board!") to alert skaters to the rolling hazard.
+**"Board!"** If your board rolls away from you, immediately shout "Board!" to warn everyone near it.
 
 **Make eye contact before crossing.** At busy parks with intersecting lines, make eye contact with oncoming skaters before crossing their path. A nod or hand signal confirms they have seen you.
 
-**Shout "CLEAR!" for falls.** If a skater falls into a shared area, the first person to see it shouts "Clear!" to stop incoming skaters.
+**Stop others when someone falls.** If a skater is down where others could hit them, shout "Stop!" or "Skater down!" and wave people off. Don't shout "Clear!", because that can sound as if it is safe to go.
+
+**"Passing on your left!"** On a path, call out before you pass someone from behind. Pass on the left, leave plenty of space, and wait if the path is narrow or crowded.
 
 {{< drg/tip >}}
 These rules are rarely written down at parks — they are understood through observation and experience. When you visit a new skate park, spend 10–15 minutes watching how others navigate the space before you start skating. You will quickly learn the flow of that specific park.
 {{< /drg/tip >}}
 
 ## Official Resources
+
+{{< drg/external-link
+    title="Passing Another Skateboarder (PDF)"
+    url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Skating/passing_another_skateboarder.pdf"
+    description="Scouting America's one-page steps for passing safely from behind." >}}
 
 {{< drg/video
     title="Skate Park Safety Rules (video)"

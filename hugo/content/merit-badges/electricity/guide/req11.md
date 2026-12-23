@@ -39,7 +39,8 @@ Pick one career and organize your research around these questions:
 - **Education needed:** high school diploma, certificate, associate degree, or bachelor's degree?
 - **Certification or licensing:** state license, OSHA training, or specialty credentials?
 - **Experience and expenses:** tools, tuition, books, fees, transportation, or unpaid training time?
-- **Job outlook and advancement:** entry-level pay, long-term growth, and leadership opportunities?
+- **Job outlook and advancement:** chances of finding a job, starting salary, and ways to move up?
+- **Career goals:** what could you work toward in this career, and does it interest you?
   {{< /drg/checklist >}}
 
 ## Questions Worth Asking Yourself

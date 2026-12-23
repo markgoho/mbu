@@ -14,26 +14,26 @@
       "v": "f6a21ba8"
     },
     {
-      "id": "softwood-vs-hardwood-fibers",
+      "id": "long-and-short-wood-fibers",
       "file": "req3.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Side-by-side educational diagram comparing long softwood fibers and shorter hardwood fibers under simplified magnified view, with brief labels for pine or spruce on one side and birch or poplar on the other, plus minimal callouts for strength and smoothness, clean science-textbook style, no dense text",
-      "value": "Shows the actual difference in fiber length and how that connects to paper properties — readers can understand the material trade-off only by seeing the fibers side by side",
-      "width": 800,
-      "height": 447,
-      "v": "30b33b2b"
+      "drawn": true,
+      "description": "Softwood fibers about 3 millimeters long beside hardwood fibers about 1 millimeter long",
+      "value": "Shows the true length difference to scale",
+      "width": 1250,
+      "height": 760,
+      "v": "a0e4a3e6"
     },
     {
-      "id": "hand-papermaking-steps",
+      "id": "hand-papermaking-four-steps",
       "file": "req4.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Four-panel step-by-step diagram of handmade papermaking: torn scrap paper soaking in water, blended pulp slurry in a tub, screen lifting a thin wet sheet, and pressed sheet drying flat between towels, each panel clearly separated with very short step labels only, clean instructional layout, no branding",
-      "value": "Sequential visual of the physical papermaking process from scraps to finished sheet — the order and hand motions are much clearer in panels than in a paragraph",
-      "width": 800,
-      "height": 447,
-      "v": "d98436e4"
+      "drawn": true,
+      "description": "Four steps of making paper by hand: soak paper scraps, blend them with the lid on, lift the screen and let it drain, and press the sheet between towels",
+      "value": "Shows the tools and order for a home batch",
+      "width": 1310,
+      "height": 1150,
+      "v": "00b8aba6"
     },
     {
       "id": "coated-vs-uncoated-paper",
@@ -47,17 +47,6 @@
       "v": "7ea12565"
     },
     {
-      "id": "paper-products-sort-table",
-      "file": "req6.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Top-down annotated photo of a table with ten real household paper products grouped into four clusters: writing papers, packaging board, absorbent tissue products, and specialty paper items, with short callout labels pointing to cereal carton, notebook, paper towel, shipping box, tissue box, coffee filter, envelope, sticky notes, paper bag, and paper plate, clean indoor lighting, no logos or brand names",
-      "value": "Shows category differences among real household paper products at one glance — grouping by function and material type is easier to understand visually than from a list",
-      "width": 800,
-      "height": 447,
-      "v": "88f8d92d"
-    },
-    {
       "id": "pulp-mill-flow",
       "file": "req7a.md",
       "style": "diagram",
@@ -69,17 +58,6 @@
       "v": "9e7168eb"
     },
     {
-      "id": "paper-mill-sample-analysis",
-      "file": "req7b.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Annotated photo of a Scout in a clean tan uniform shirt examining a paper sample on a clipboard after a mill visit, with simple callouts for smoothness, thickness, brightness, stiffness, and likely end use, neutral industrial visitor setting in the background, no logos or organizational text",
-      "value": "Connects visible paper traits to product purpose in a single real sample — the relationship between touch-and-see features and end use is much easier to teach visually",
-      "width": 800,
-      "height": 447,
-      "v": "d7bf1ab1"
-    },
-    {
       "id": "corrugated-box-layers",
       "file": "req7c.md",
       "style": "diagram",
@@ -89,17 +67,6 @@
       "width": 800,
       "height": 447,
       "v": "807956ae"
-    },
-    {
-      "id": "paper-rd-lab",
-      "file": "req7e.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Annotated lab scene showing a technician testing paper samples with simple equipment for strength, absorbency, and coating performance, including short callouts for sample sheet, test fixture, absorbency test area, and recorded results, clean modern materials-testing lab, no branding or visible company names",
-      "value": "Shows that paper R&D relies on measurable sample testing rather than guesswork — the lab setup and side-by-side tests make the innovation process concrete in a way text cannot",
-      "width": 800,
-      "height": 447,
-      "v": "428afadf"
     }
   ]
 }

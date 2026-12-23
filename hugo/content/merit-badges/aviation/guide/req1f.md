@@ -17,7 +17,7 @@ You know that lift is the force that holds an airplane in the sky. But how does 
 
 An **airfoil** is the cross-sectional shape of a wing when you slice through it from front to back. If you could cut a wing in half and look at the cut edge, you would see a teardrop-like shape: rounded and thick at the front (the **leading edge**), thinner toward the back (the **trailing edge**), and slightly curved on top.
 
-That curve is critical. The top surface of an airfoil is more curved than the bottom surface. This difference in shape is what makes flight possible.
+On most airplanes, the top surface is more curved than the bottom. That shape makes lift efficiently, but it isn't the whole story. Many aerobatic airplanes have wings with the same curve on both sides, and they fly well because the wing meets the air at an angle. You'll read about that angle below.
 
 {{< drg/image src="images/airfoil-lift-airflow.avif" alt="Air flowing from left to right past a wing cut from front to back, its front edge tilted up a little. The lines bunch together over the curved top, where the air is faster and the pressure lower. Below, the air is slower and the pressure higher. Behind the wing the air heads down, and an arrow shows lift pointing up" caption="Lines close together mean fast air. The rounded front is the leading edge and the sharp back is the trailing edge." >}}
 

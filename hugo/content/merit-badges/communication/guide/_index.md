@@ -42,8 +42,6 @@ Today, you can send a message to someone on the other side of the planet in less
 
 Communication takes many forms. Understanding the different types will help you choose the right method for the right moment.
 
-{{< drg/image src="images/communication-methods-collage.avif" alt="A collage showing different forms of communication: a person speaking at a podium, someone writing a letter, a group video call on a laptop, and a Scout reading a book" >}}
-
 ### Verbal Communication
 
 Verbal communication is any time you use spoken words to share a message. This includes conversations with friends, phone calls, speeches, presentations, and group discussions. Your tone of voice, pace, and word choice all affect how your message is received.

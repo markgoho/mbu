@@ -53,7 +53,7 @@ When you create your illustration, show the exact thing that vibrates first.
 
 A strong illustration does not need to be fancy. It just needs to be clear. Arrows, labels, and a simple cutaway drawing can explain more than an elaborate picture with no notes.
 
-{{< drg/image src="images/instrument-families-vibration-diagram.avif" alt="Five instrument families side by side with the first vibrating part labeled for violin, clarinet, trumpet, snare drum, and piano" >}}
+{{< drg/image src="images/what-vibrates-first.avif" alt="The part that vibrates first on five instruments, shown in red: a string, a reed, buzzing lips at a mouthpiece, a drumhead and a piano string struck by a hammer" caption="The red part starts the sound." >}}
 
 ## Sound Waves, Pitch, and Volume
 

@@ -64,8 +64,6 @@ A training video has one job: help the audience learn to do something correctly.
 
 Some moviemakers use film to explore mood, memory, or a creative idea. These projects may rely less on dialogue and more on image, sound, or editing. Even unusual projects still benefit from the same basics you will learn in Req 1 and Req 2.
 
-{{< drg/image src="images/moviemaking-types-collage.avif" alt="Four-panel collage comparing narrative, documentary, event, and training video setups in moviemaking" >}}
-
 ## Next Steps
 
 You are about to learn the basic language every filmmaker uses. Once you understand how shots, movement, rhythm, and lens choice shape a scene, the rest of the badge makes much more sense.

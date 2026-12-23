@@ -11,7 +11,7 @@ next_title: "Magnetic North-South Lines"
 
 {{< drg/requirement number="4c" />}}
 
-Here is a fact that surprises most beginners: your compass does not point to the North Pole. It points to the Earth's *magnetic* north pole, which is located in a different place — currently in the Canadian Arctic, roughly 500 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
+Here is a fact that surprises most beginners: your compass does not point to the North Pole. It lines up with Earth's magnetic field where you stand, and that is usually a little east or west of true north. Even the *magnetic* north pole is in a different place — currently in the Arctic Ocean, roughly 300 miles from the geographic (true) North Pole. The angular difference between true north and magnetic north is called **declination**, and ignoring it is the fastest way to get lost.
 
 ## True North vs. Magnetic North
 
@@ -26,6 +26,8 @@ The angle between these two directions, measured from your location, is **magnet
 - **West declination** means magnetic north is west of true north. Your compass needle points slightly left of true north. This is what you find in the eastern United States, about 12° in New York and 6° in Atlanta.
 - **Zero declination (agonic line)** is where true north and magnetic north happen to line up. It now runs from Minnesota through Iowa, Missouri, and Arkansas to Louisiana, and it drifts west a little each year. On this line, no correction is needed.
 
+{{< drg/image src="images/declination-us-map-2026.avif" alt="A map of the 48 states with lines of equal declination. A red zero line runs from Minnesota to Louisiana. West of it the lines read 5, 10 and 15 degrees east, marked subtract. East of it they read 5, 10 and 15 degrees west, marked add. Below, a compass needle in Los Angeles points 11 degrees right of true north, and one in New York points 12 degrees left" caption="Declination in December 2026, from the World Magnetic Model. Subtract or add to turn a map bearing into a compass bearing. The lines move, so look up your own place." >}}
+
 ## Why Declination Matters
 
 A bearing taken from a map uses true north. A bearing read from your compass uses magnetic north. If the declination in your area is 10° east and you ignore it, every bearing you follow will be off by 10°. That sounds small, but over distance the error compounds rapidly.
@@ -36,7 +38,7 @@ A 10° error over 1 kilometer puts you roughly 175 meters off target — that is
 
 ## How to Correct for Declination
 
-There are two approaches:
+There are three approaches. Use only one at a time, or you will correct twice and be just as far off:
 
 ### Method 1: Adjust the Bearing Mathematically
 
@@ -49,7 +51,7 @@ A common mnemonic: **"East is least (subtract), West is best (add)."** This refe
 
 ### Method 2: Set the Declination on Your Compass
 
-Many orienteering compasses have an adjustable declination correction — a small screw or mechanism that offsets the orienting arrow by the declination value. Once set, all your readings are automatically corrected and you never need to do the math in the field. This is the preferred method for most orienteers.
+Many orienteering compasses have an adjustable declination correction — a small screw or mechanism that offsets the orienting arrow by the declination value. Once set, all your readings are automatically corrected and you never need to do the math in the field. On an orienteering map, or any map with magnetic north lines, set it back to 0.
 
 ### Method 3: Draw Magnetic North Lines on Your Map
 

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/woodwork/guide/req7/"
-prev_title: "Req 7 — Woodworking Careers"
+prev_title: "Woodworking Careers"
 ---
 
 ## A. Congratulations

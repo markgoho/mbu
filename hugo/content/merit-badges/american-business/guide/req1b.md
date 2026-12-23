@@ -45,7 +45,7 @@ Henry Ford did not invent the automobile, but in 1913 he perfected the **assembl
 Before Henry Ford's assembly line, building a single car took over twelve hours. The assembly line cut that time to about ninety-three minutes. The price of a Model T dropped from $850 in 1908 to $260 by 1925 — putting car ownership within reach of the average American worker.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/industrial-revolution-factory.avif" alt="A historical scene showing an early American factory with water wheels, spinning machines, and workers — capturing the energy of the Industrial Revolution" >}}
+{{< drg/image src="images/industrial-revolution-factory.avif" alt="Workers beside long rows of spinning machines in a brick textile mill, with belts running up to wheels on the ceiling" >}}
 
 ## Three Influential Business Leaders
 

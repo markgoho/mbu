@@ -66,7 +66,7 @@ Biochemistry is where chemistry meets biology. It studies the chemical processes
 Environmental chemistry looks at how chemicals move through air, water, and soil — and what happens when pollutants enter those systems. Environmental chemists work on cleaning up contaminated sites, developing greener products, and understanding climate change.
 
 {{< drg/safety-first >}}
-Chemistry involves working with chemicals, heat sources, and sometimes sharp tools. Throughout this badge, you will learn proper safety procedures — from reading Safety Data Sheets to wearing the right protective equipment. Always follow your merit badge counselor's instructions and never experiment unsupervised.
+Chemistry involves working with chemicals, heat sources, and sometimes sharp tools. Throughout this badge, you will learn proper safety procedures — from reading Safety Data Sheets to wearing the right protective equipment. Always follow your merit badge counselor's instructions and never experiment alone. Requirements 4c and 4d must be supervised by your counselor or by a knowledgeable adult your counselor approved in advance.
 {{< /drg/safety-first >}}
 
 ---

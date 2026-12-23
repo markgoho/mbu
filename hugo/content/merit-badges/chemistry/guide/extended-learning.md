@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/chemistry/guide/req8/"
-prev_title: "Req 8 — Career Exploration"
+prev_title: "Career Exploration"
 ---
 
 ### A. Introduction
@@ -16,11 +16,11 @@ Your kitchen is one of the best chemistry labs you will ever have access to — 
 
 **Making butter** is a fascinating demonstration of an emulsion breaking down. Heavy cream is an emulsion — tiny fat droplets suspended in water. When you shake cream vigorously in a jar for 10–15 minutes, the fat globules collide and stick together, separating from the liquid (buttermilk). You have just performed a physical change that reverses the emulsification process used in dairy production.
 
-**Rock candy** demonstrates crystallization — the process by which dissolved molecules arrange themselves into a solid, repeating lattice structure. Dissolve as much sugar as possible in boiling water to create a supersaturated solution, then suspend a string in the liquid and wait several days. Sugar crystals will slowly grow on the string as the water evaporates and the solution can no longer hold all the dissolved sugar. The crystal shape you see is a direct result of the molecular geometry of sucrose.
+**Rock candy** demonstrates crystallization — the process by which dissolved molecules arrange themselves into a solid, repeating lattice structure. With an adult's help, dissolve as much sugar as possible in boiling water, which can cause bad burns, to create a supersaturated solution, then suspend a string in the liquid and wait several days. Sugar crystals will slowly grow on the string as the water evaporates and the solution can no longer hold all the dissolved sugar. The crystal shape you see is a direct result of the molecular geometry of sucrose.
 
-**Elephant toothpaste** is a dramatic demonstration of catalysis — the use of a substance (catalyst) to speed up a chemical reaction. By mixing hydrogen peroxide with yeast (which contains the enzyme catalase), you trigger the rapid decomposition of hydrogen peroxide into water and oxygen gas. The oxygen gets trapped in dish soap, creating a massive, foamy eruption. The yeast itself is not consumed in the reaction — it simply lowers the activation energy needed for the reaction to occur.
+**Elephant toothpaste** is a dramatic demonstration of catalysis — the use of a substance (catalyst) to speed up a chemical reaction. Do it with an adult, wear goggles and gloves, and use only the 3% hydrogen peroxide sold in drugstores. Stronger peroxide can burn you. By mixing hydrogen peroxide with yeast (which contains the enzyme catalase), you trigger the rapid decomposition of hydrogen peroxide into water and oxygen gas. The oxygen gets trapped in dish soap, creating a massive, foamy eruption. The yeast itself is not consumed in the reaction — it simply lowers the activation energy needed for the reaction to occur.
 
-**Homemade slime** teaches polymer chemistry. When you mix white glue (polyvinyl acetate) with borax solution, the borax ions create cross-links between the long polymer chains in the glue, turning a liquid into a stretchy, semi-solid material. Adjusting the ratio of glue to borax changes the slime's properties — more borax makes it stiffer, less makes it runnier — demonstrating how molecular structure determines material properties.
+**Homemade slime** teaches polymer chemistry. Have an adult mix the borax, don't taste it, and wash your hands afterward. When you mix white glue (polyvinyl acetate) with borax solution, the borax ions create cross-links between the long polymer chains in the glue, turning a liquid into a stretchy, semi-solid material. Adjusting the ratio of glue to borax changes the slime's properties — more borax makes it stiffer, less makes it runnier — demonstrating how molecular structure determines material properties.
 
 {{< drg/tip >}}
 Keep a lab notebook for your kitchen experiments. Record your hypothesis, procedure, observations, and conclusions for each experiment. This habit will serve you well if you take chemistry in high school or college.
@@ -62,7 +62,7 @@ Every crime scene tells a chemical story. Forensic chemists use the same princip
 
 {{< drg/experience-card title="University Open Houses" details="Events: Many universities host chemistry department open houses | Focus: Lab tours, demonstrations, and conversations with professors and students | Check local university websites for dates" >}}
 
-{{< drg/experience-card title="Museum of Science and Industry (Chicago)" details="Location: Chicago, IL | Highlights: Hands-on chemistry exhibits, including a working coal mine, submarine tour, and science storms exhibit | Website: msichicago.org" >}}
+{{< drg/experience-card title="Griffin Museum of Science and Industry (Chicago)" details="Location: Chicago, IL | Highlights: Hands-on chemistry exhibits, including a working coal mine, submarine tour, and science storms exhibit | Website: griffinmsi.org" >}}
 
 {{< drg/experience-card title="Household Hazardous Waste Collection Day" details="Events: Most communities hold 1-2 collection days per year | Focus: See proper chemical disposal in action, learn what chemicals your neighbors are discarding, and talk with environmental professionals | Check your local government website for dates" >}}
 

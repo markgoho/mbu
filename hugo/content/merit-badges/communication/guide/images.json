@@ -11,28 +11,14 @@
       "v": "2444b6c3"
     },
     {
-      "id": "communication-methods-collage",
-      "file": "_index.md",
-      "description": "A collage showing different forms of communication: a person speaking at a podium, someone writing a letter, a group video call on a laptop, and a Scout reading a book",
-      "width": 800,
-      "height": 447,
-      "v": "1fe926a3"
-    },
-    {
-      "id": "scout-communication-log",
+      "id": "scout-communication-log-plain",
       "file": "req1.md",
       "description": "A Scout sitting at a desk writing in a notebook, with a phone, headphones, and an open book nearby, tracking communication activities throughout the day",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "faf383d6"
-    },
-    {
-      "id": "communication-methods-brainstorm",
-      "file": "req1.md",
-      "description": "A whiteboard covered with colorful sticky notes listing different communication methods organized by category, with a Scout's hand adding a new note",
-      "width": 800,
-      "height": 447,
-      "v": "df14f0c3"
+      "v": "9a0e3dc9"
     },
     {
       "id": "scout-creative-presentation",
@@ -61,14 +47,6 @@
       "v": "7ccf0785"
     },
     {
-      "id": "scout-interviewing-leader",
-      "file": "req4.md",
-      "description": "A Scout sitting across a table from a community leader, taking notes in a notebook during an interview, with both people engaged in friendly conversation",
-      "width": 800,
-      "height": 447,
-      "v": "59be6ebc"
-    },
-    {
       "id": "scout-phone-invitation",
       "file": "req4.md",
       "description": "A Scout holding a phone to their ear and looking at a notepad with event details written on it, preparing to make a professional invitation call",
@@ -85,30 +63,6 @@
       "v": "c4fa2eb1"
     },
     {
-      "id": "scout-writing-report",
-      "file": "req5.md",
-      "description": "A Scout sitting at a desk reviewing handwritten notes and writing a report, with a printed meeting agenda visible beside the notebook",
-      "width": 800,
-      "height": 447,
-      "v": "fb249db0"
-    },
-    {
-      "id": "scout-teaching-knots",
-      "file": "req6.md",
-      "description": "A Scout demonstrating how to tie a knot to a younger Scout, with a poster showing knot diagrams propped up behind them on an easel outdoors",
-      "width": 800,
-      "height": 447,
-      "v": "a29229c0"
-    },
-    {
-      "id": "scout-building-website",
-      "file": "req7.md",
-      "description": "A Scout working on a laptop, designing a website with a colorful troop page visible on the screen, with notes and photos spread on the desk beside them",
-      "width": 800,
-      "height": 447,
-      "v": "05f80314"
-    },
-    {
       "id": "scout-mc-campfire",
       "file": "req8.md",
       "description": "A Scout standing confidently near a campfire at dusk, addressing a group of Scouts seated in a semicircle, holding script notes",
@@ -123,15 +77,6 @@
       "width": 800,
       "height": 447,
       "v": "ddca8275"
-    },
-    {
-      "id": "communication-careers-montage",
-      "file": "req9.md",
-      "style": "infographic",
-      "description": "A four-panel illustration showing different communication careers: a journalist with a microphone, a web designer at a computer, a public speaker at a conference podium, and a video producer behind a camera",
-      "width": 800,
-      "height": 447,
-      "v": "1e778ba5"
     },
     {
       "id": "scouts-conflict-resolution",

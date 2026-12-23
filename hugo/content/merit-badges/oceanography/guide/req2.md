@@ -46,7 +46,7 @@ One common package of instruments is called a **CTD**, which stands for conducti
     title="Temperature and Salinity (video)"
     url="https://youtu.be/jKWc5oy0NCQ?si=2B4crDCxvuYbGQce" >}}
 
-{{< drg/image src="images/ctd-ocean-profile.avif" alt="Diagram of a CTD instrument being lowered from a research ship with conductivity, temperature, and depth sensors labeled" >}}
+{{< drg/image src="images/ctd-and-temperature-profile.avif" alt="A ship lowers a frame on a cable. The frame holds water bottles above a set of sensors. Beside it, a graph shows temperature against depth: warm at the top, cooling fast in the middle, then cold and steady below" caption="A common pattern in warm oceans. Near the poles, the water is cold from top to bottom. The layer that cools fast is called the thermocline." >}}
 
 ## Currents and Circulation
 

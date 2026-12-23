@@ -29,8 +29,6 @@ For a long time, people described America as a "melting pot" — a place where a
 
 **Get Ready!** You are about to become a cultural explorer. Keep your eyes open, your questions respectful, and your mind ready to learn. The people and traditions you discover may surprise you — and they will definitely expand how you see the world.
 
-{{< drg/image src="images/cultural-mosaic-overview.avif" alt="A diverse group of Scouts looking at a colorful mosaic mural depicting various cultural symbols and traditions from around the world" >}}
-
 ---
 
 ## Kinds of Cultural Groups

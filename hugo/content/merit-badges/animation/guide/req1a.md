@@ -44,7 +44,7 @@ Your counselor wants to hear your own words, not a memorized definition. Here is
 3. **Give examples.** Where do you see animation in daily life? (Movies, games, apps, weather maps, medical imaging.)
 4. **Share what excites you.** What aspect of animation interests you the most?
 
-{{< drg/image src="images/persistence-of-vision-frames.avif" alt="A sequence of six simple drawings showing a ball in slightly different positions, with arrows between each frame indicating the progression, demonstrating how individual still frames create the illusion of movement" >}}
+{{< drg/image src="images/six-frames-one-bounce.avif" alt="Six numbered frames of a red ball that falls, touches the ground and bounces up, in a slightly different place each time" caption="Seen one after another, the still frames look like one bouncing ball." >}}
 
 {{< drg/video title="What Is Animation? — Scouting Resource Video" url="https://youtu.be/frP_5YQ0GfY?si=W1Bd6rnb4ksWo5p7" >}}
 

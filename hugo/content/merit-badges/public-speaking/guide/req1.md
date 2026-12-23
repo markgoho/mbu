@@ -40,7 +40,7 @@ A three- to five-minute talk needs structure, or it will feel like rambling. Her
 
 **Closing (30 seconds)** — End with something memorable. Circle back to your opening, share what you are looking forward to, or leave the audience with a thought. A strong closing makes people remember you.
 
-{{< drg/image src="images/scout-introduction-speech.avif" alt="A Scout standing in front of a small group of fellow Scouts at a troop meeting, making eye contact and smiling while giving a short speech" >}}
+{{< drg/image src="images/scout-introduction-speech-plain.avif" alt="A Scout standing in front of a small group of fellow Scouts at a troop meeting, making eye contact and smiling while giving a short speech" >}}
 
 ### Handling Nervousness
 

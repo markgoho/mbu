@@ -167,6 +167,10 @@ A home repair project can feel harmless right up until something slips, shatters
 
 **Dust, fumes, and chemicals** can irritate your lungs, skin, and eyes. Paint, solvents, adhesives, cleaners, and even drywall dust need ventilation and careful handling. Open windows when possible, read labels before use, and never mix cleaning chemicals.
 
+**Lead and asbestos** are poisons hidden in some older homes. Homes built before 1978 often have lead paint. Old floor tiles, pipe insulation, shingles, and textured paint can contain asbestos, which causes lung disease. Don't scrape, sand, drill, or pull up these materials. Have a trained professional check them first.
+
+**Fire** can start when sparks reach paint thinner, gasoline, or their fumes. Keep these liquids tightly closed and away from heat, flames, and power tools. Keep a charged fire extinguisher nearby.
+
 **Strains and crush injuries** happen when lifting heavy items, moving furniture, or trying to force a part into place. Bend your knees, lift with your legs, and ask for help before a load becomes awkward or unsafe.
 
 {{< drg/checklist title="Hazard Scan Before You Start" subtitle="Ask these questions before touching a tool" >}}
@@ -187,7 +191,7 @@ To **anticipate** hazards, slow down and inspect the area before you start. Look
 
 To **mitigate and prevent** hazards, set up the job correctly. That may mean clamping a workpiece, shutting off water, placing a drop cloth, opening a window, or moving pets and younger children out of the work area.
 
-To **respond** well when something goes wrong, stop the work first. Turn off the tool, step back from the hazard, and tell the supervising adult what happened. A cut may need cleaning and pressure. A broken outlet cover may mean the breaker stays off until the repair is finished. A tipped ladder means the project pauses until the setup is made safe again.
+To **respond** well when something goes wrong, stop the work first. Turn off the tool, step back from the hazard, and tell the supervising adult what happened. Press hard on a bad cut with a clean cloth, and call 911 if the bleeding is heavy. If someone is being shocked, **don't touch them**. Shut off the power at the breaker, then call 911. Flush chemicals out of an eye with running water for at least 15 minutes and get medical help. A broken outlet cover may mean the breaker stays off until the repair is finished. A tipped ladder means the project pauses until the setup is made safe again.
 
 {{< drg/video
     title="Avoid These 9 Worst DIY Injuries/Accidents From Common Tools! (video)"
@@ -210,7 +214,9 @@ Good safety gear does not make you invincible, but it gives you a margin of prot
     title="DIY Home Maintenance | Ladder Safety (video)"
     url="https://youtu.be/JL0hj-VAeBg?si=k6vPGJ6xmjspfCrr" >}}
 
-Ladder safety deserves special attention because ladders show up in many home repair tasks. Notice how proper angle, level footing, and not overreaching matter more than speed.
+Ladder safety deserves special attention because ladders show up in many home repair tasks. Notice how proper angle, level footing, and not overreaching matter more than speed. Set the base of a leaning ladder one foot out from the wall for every four feet of height. Face the ladder and keep both hands free to climb. Never use a metal ladder for electrical work.
+
+Scouting America also sets a height limit. All work at 4 feet or higher is for adults only. Use a ladder or step stool only below that height, with an adult watching, and leave higher jobs to the adult.
 
 {{< drg/tip >}}
 Lay out your safety gear before you bring out the main tools. If your glasses, gloves, or mask are already in place, you are far less likely to “just start for a minute” without them.
@@ -225,7 +231,7 @@ Safe repairers build habits, not just knowledge. You do not want to make one goo
 ### Ten Safe Practices Every Home Repairer Should Use
 
 1. **Read the whole task before starting.** Know the steps, tools, and materials before you begin.
-2. **Use the right tool for the job.** A screwdriver is not a chisel, and a butter knife is not a scraper.
+2. **Use the right tool for the job.** A screwdriver is not a chisel, and a butter knife is not a scraper. Know which tools you may use, too. Scouts may use small power tools such as drills, screwdrivers, and palm sanders with an adult supervising. Belt sanders and other large sanders are for Scouts who are 14 or older, or 13 and done with eighth grade. Circular, reciprocating, band, and scroll saws, metal grinders, and pressure washers are for adults only.
 3. **Inspect tools before use.** Check cords, handles, blades, and moving parts for damage.
 4. **Keep the work area clean.** Clutter causes trips, spills, and lost parts.
 5. **Wear the right protective gear.** Match your clothing and safety equipment to the specific hazard.

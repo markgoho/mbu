@@ -49,7 +49,7 @@ The **remote pilot certificate** (also called Part 107 certification) is the FAA
 - **Minimum age:** 16 years old
 - **How to get it:** Pass the Part 107 Knowledge Test (a 60-question multiple-choice exam at an FAA testing center) and pass a TSA background check
 - **Privileges:** Fly drones commercially — aerial photography for hire, real estate marketing, inspections, surveying, agriculture, and more
-- **Limitations:** Must keep the drone within visual line of sight; must fly below 400 feet AGL; must fly during daytime (or civil twilight with anti-collision lighting); cannot fly over people without a waiver
+- **Limitations:** Must keep the drone within visual line of sight; generally must stay at or below 400 feet above the ground. Flying at night takes night training and anti-collision lights. Flying over people is allowed only with drones that meet FAA safety rules for it, or with a waiver
 
 **Important distinction:** Recreational (hobby) drone pilots only need the free TRUST certification you learned about in Requirement 2. But if you want to make money flying drones — even selling a single aerial photo — you need the Part 107 remote pilot certificate.
 
@@ -61,7 +61,7 @@ The **private pilot certificate** is the most common certificate for people who 
 - **Minimum age:** 17 years old
 - **Flight hours required:** 40 hours minimum (national average is about 60–70 hours)
 - **Exams:** Written knowledge test (multiple choice) and a practical test (check ride) with an FAA examiner
-- **Medical certificate:** Requires at least a Third Class medical certificate from an Aviation Medical Examiner
+- **Medical certificate:** At least a Third Class medical certificate from an Aviation Medical Examiner. Some pilots who have held one before can fly smaller airplanes under a simpler program called **BasicMed**
 - **Privileges:** Fly any single-engine airplane you are rated for; carry passengers; fly at night; fly in controlled airspace; fly cross-country to any airport
 - **Limitations:** Cannot fly for compensation or hire; cannot fly in instrument meteorological conditions (clouds, low visibility) without an instrument rating
 

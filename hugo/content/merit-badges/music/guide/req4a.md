@@ -74,7 +74,7 @@ Here is how to recover without losing the room:
 
 This option shares skills with [Req 3c](/merit-badges/music/guide/req3c/). In both cases, steady tempo, calm leadership, and expressive communication matter more than flashy difficulty.
 
-{{< drg/image src="images/scout-leading-group-song.avif" alt="A Scout leading a small group in singing with labeled beat pattern and cutoff gesture" >}}
+{{< drg/image src="images/beat-patterns-in-4-and-3.avif" alt="Paths of the right hand for two beat patterns: four beats go down, left, right, up, and three beats go down, right, up" caption="This is your right hand as you see it. Beat 1 always goes down." >}}
 
 {{< drg/external-link
     title="Kennedy Center Education"

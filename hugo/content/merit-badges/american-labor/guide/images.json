@@ -27,20 +27,14 @@
       "v": "2d8c251a"
     },
     {
-      "id": "worker-concerns-brainstorm",
+      "id": "worker-concerns-brainstorm-plain",
       "file": "req1.md",
       "description": "A Scout in a clean uniform sitting at a desk with an open notebook and a laptop, researching worker concerns. Behind them on the wall are colorful sticky notes with words like 'Wages,' 'Safety,' 'Benefits,' 'Hours,' and 'Job Security.' The Scout is writing thoughtfully. Bright, modern illustration style with warm lighting.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "0e194f57"
-    },
-    {
-      "id": "scout-visiting-union-hall",
-      "file": "req2.md",
-      "description": "A Scout in a clean uniform shaking hands with a friendly union representative in an office setting. The office has a meeting table, labor posters on the walls, and a bulletin board with union notices. Both figures are smiling and engaged. Warm, welcoming illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "f61b7526"
+      "v": "bb283e8e"
     },
     {
       "id": "collective-bargaining-table",
@@ -68,39 +62,47 @@
       "v": "e15f4ef9"
     },
     {
-      "id": "labor-history-timeline",
+      "id": "labor-milestones-by-year",
       "file": "req5.md",
-      "style": "infographic",
-      "description": "An illustrated horizontal timeline stretching across the image, showing key labor milestones from the 1770s to the present. Small icons mark each era: colonial craftsmen, factory smokestacks, picket signs, a gavel for labor laws, and modern workers at computers. The timeline flows left to right with dates marked below. Educational, infographic style with warm colors.",
-      "width": 800,
-      "height": 447,
-      "v": "81d4a961"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Timeline: 1786 Philadelphia printers strike, 1869 Knights of Labor founded, 1886 AFL founded, 1911 Triangle factory fire, 1935 Wagner Act, 1938 minimum wage and overtime pay, 1955 AFL and CIO join, 1970 OSHA",
+      "value": "Puts the events on the page in order and shows the gaps between them",
+      "width": 1140,
+      "height": 1570,
+      "v": "df4524f3"
     },
     {
-      "id": "global-supply-chain",
+      "id": "global-supply-chain-plain",
       "file": "req6.md",
       "style": "infographic",
       "description": "An illustrated world map showing global trade and supply chain connections. Dotted lines and arrows connect continents, with small icons along the routes: factories in Asia, cargo ships on the ocean, trucks in North America, and retail stores. Workers of different nationalities are shown at various points along the chain. Clean, colorful infographic illustration style.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "7d5af59b"
+      "v": "b8addee6"
     },
     {
-      "id": "debate-podium",
+      "id": "debate-podium-plain",
       "file": "req7.md",
       "description": "A Scout in a clean uniform standing at a simple wooden podium holding note cards, as if preparing to present arguments. On the left side of the podium is a small sign reading 'Management' and on the right a sign reading 'Labor.' The Scout looks confident and prepared. Bright, encouraging illustration style.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "476751ab"
+      "v": "ccb7e110"
     },
     {
-      "id": "stakeholder-web",
+      "id": "stakeholder-web-plain",
       "file": "req8.md",
       "style": "infographic",
       "description": "An illustrated diagram showing a business building at the center with lines radiating outward to different stakeholder groups arranged in a circle: business owners in suits, stockholders with charts, customers shopping, employees at work, a union representative, community members, and a public official at a desk. Each group is depicted with a small icon and label. Clean, infographic-style illustration.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "178b60ee"
+      "v": "0d3cd2de"
     },
     {
       "id": "career-paths-labor",

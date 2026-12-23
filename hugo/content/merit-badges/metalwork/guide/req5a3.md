@@ -23,8 +23,12 @@ A strong sequence usually looks like this:
 3. remove burrs and sharp edges
 4. form bends and hems in the right order
 5. fit parts together before joining
-6. solder, braze, or rivet as required
+6. solder or braze the joints, and rivet where you planned to
 7. clean and protect the finished piece
+
+Use 24- or 26-gauge sheet metal. The work must include cutting, bending, edging, and either soldering or brazing. Edging means folding a hem along a cut edge so it isn't sharp. Choose a metal that suits the job. A cup or plate, for example, needs a food-safe metal such as tin-plated steel and lead-free solder.
+
+Clean the metal and brush on flux before you solder. Wear gloves and goggles with acid flux, and work where there is good ventilation.
 
 If you jump ahead, you can trap yourself. For example, a seam made too early may block a later bend. A bend made first may make a cut line harder to reach.
 

@@ -17,9 +17,9 @@ Red cabbage might not look like a chemistry tool, but it contains a natural pigm
 
 pH is a scale that measures how acidic or basic (alkaline) a solution is. The scale runs from 0 to 14:
 
-- **0–6:** Acidic (the lower the number, the stronger the acid)
+- **Below 7:** Acidic (the lower the number, the stronger the acid)
 - **7:** Neutral (pure water)
-- **8–14:** Basic/alkaline (the higher the number, the stronger the base)
+- **Above 7:** Basic/alkaline (the higher the number, the stronger the base)
 
 The "p" in pH stands for the German word *Potenz* (power), and "H" stands for hydrogen. pH actually measures the concentration of hydrogen ions (H⁺) in a solution. More hydrogen ions = more acidic.
 
@@ -56,7 +56,7 @@ This range of color changes makes red cabbage one of the best natural pH indicat
 
 **Step 1:** Chop the red cabbage into small pieces and place them in a pot.
 
-**Step 2:** Pour boiling water over the cabbage and let it steep for 15–20 minutes. The water should turn a deep purple-blue color.
+**Step 2:** With an adult's help, pour boiling water over the cabbage and let it steep for 15–20 minutes. The water should turn a deep purple-blue color.
 
 **Step 3:** Strain out the cabbage pieces. The purple liquid is your pH indicator. Let it cool to room temperature.
 
@@ -103,7 +103,7 @@ pH is not just a lab concept — it matters in the real world:
 - **Your stomach** has a pH of 1.5–3.5 — acidic enough to dissolve metal
 
 {{< drg/safety-first >}}
-Some household chemicals are corrosive — especially drain cleaners, oven cleaners, and concentrated bleach. Do not test these without adult supervision. Wear gloves when handling strong acids or bases, and never mix unknown chemicals together.
+Don't test drain cleaner, oven cleaner, or bleach. They can burn your skin and eyes, and bleach mixed with an acid or ammonia makes a toxic gas. Get your counselor's approval for any liquid that isn't a food. Don't mix the test cups together, and don't drink from them.
 {{< /drg/safety-first >}}
 
 {{< drg/video title="Why Is Red Cabbage a pH Indicator?" url="https://youtu.be/4AElaDIhMyA" >}}

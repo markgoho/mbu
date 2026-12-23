@@ -51,6 +51,8 @@ The pamphlet notes that, by law, SDS documents use 16 sections. You do not need 
 11. **Toxicological information** — health effects.
 16. **Other information** — such as revision date.
 
+Sections 12 through 15 cover the environment, disposal, transport, and other rules.
+
 {{< drg/checklist title="How to use an SDS in a welding shop" subtitle="Four questions to ask before using a material" >}}
 
 - **What are the hazards?** Look for fumes, skin irritation, flammability, or toxic ingredients.
@@ -75,22 +77,27 @@ Dressing properly for welding is not about looking like a welder. It is about bl
 
 ### Head and eye protection
 
-Your welding helmet protects your eyes and face from light, heat, and flying particles. Under the helmet, you still wear safety glasses. That way you stay protected when the helmet is raised and when you chip, brush, or grind slag.
+Your welding helmet protects your eyes and face from light, heat, and flying particles. The lens must be dark enough for your process and amperage. For example, the pamphlet's chart calls for at least shade 10 for MIG welding from 60 to 160 amps. Start with the darkest shade the chart suggests, then go one shade lighter at a time, but never below the minimum. Under the helmet, you still wear safety glasses with side shields. That way you stay protected when the helmet is raised and when you chip, brush, or grind slag.
+
+### Hearing
+
+The pamphlet says to wear hearing protection at all times when you weld. Earplugs or earmuffs protect you from the noise of grinding and cutting too.
 
 ### Hands and upper body
 
-Welding gloves should match the process and give enough protection without making you clumsy. Your shirt or jacket should be made from sturdy, nonmelting material and cover your arms fully. Sleeves should stay down. Synthetic fabrics can melt onto your skin, which is why cotton, leather, or purpose-built welding gear is preferred.
+Welding gloves should match the process and give enough protection without making you clumsy. Your shirt or jacket should be made from sturdy, nonmelting material and cover your arms fully. Sleeves should stay down. Synthetic fabrics can melt onto your skin, which is why wool, heavy cotton, leather, or purpose-built welding gear is preferred. Button the collar and cuffs, and close or tape any pockets.
 
 ### Legs and feet
 
-Wear long pants without cuffs that can trap sparks. Leather work boots or other sturdy closed-toe footwear are standard. High tops help keep sparks and slag out. Sandals, sneakers with mesh, and anything open at the ankle are bad choices.
+Wear long pants without cuffs that can trap sparks. Leather work boots or other sturdy closed-toe footwear are standard. High tops help keep sparks and slag out. Wear your pants outside your boots, not tucked in. Sandals, sneakers with mesh, and anything open at the ankle are bad choices.
 
 ### What "properly dressed" really means
 
 A counselor is usually looking for a complete, practical setup:
 
 - Helmet in good condition
-- Safety glasses underneath
+- Safety glasses with side shields underneath
+- Hearing protection
 - Welding gloves
 - Long sleeves
 - Long pants
@@ -119,11 +126,13 @@ Inspect equipment before and after use. Look for damaged cords, loose connection
 
 ### Storage habits that prevent problems
 
-Store equipment where it stays dry, protected, and easy to inspect. Coil cables neatly instead of twisting them sharply. Put helmets where the lens will not be scratched. Keep consumables organized so the right rod, wire, or filler material is easy to identify later. Store cylinders upright and secured according to shop rules.
+Store equipment where it stays dry, protected, and easy to inspect. Coil cables neatly instead of twisting them sharply. Put helmets where the lens will not be scratched. Keep consumables organized so the right rod, wire, or filler material is easy to identify later.
+
+Store gas cylinders upright, secured so they can't fall, with the valves closed. Keep oxygen away from fuel gas and anything that can burn. Never let oil or grease touch oxygen equipment, because it can catch fire by itself. Don't store cylinders in a vehicle or any closed box.
 
 ### PPE care matters too
 
-Gloves, jackets, sleeves, and footwear do not protect well if they are soaked, torn, oil-covered, or packed with metal dust. Let PPE dry fully after use. Replace worn gear before it fails in the middle of a job.
+Gloves, jackets, sleeves, and footwear do not protect well if they are soaked, torn, oil-covered, or packed with metal dust. Let PPE dry fully after use. Keep leather away from high heat, which shrinks it, and store it where air can move around it. Replace worn gear before it fails in the middle of a job.
 
 {{< drg/be-prepared title="Before putting equipment away" >}}
 

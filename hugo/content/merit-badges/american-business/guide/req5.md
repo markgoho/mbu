@@ -66,8 +66,6 @@ For each of the five primary areas, try to answer the key questions below. You d
 - How does the business make important decisions?
 - What challenges does management face?
 
-{{< drg/image src="images/scout-researching-business.avif" alt="A Scout sitting at a desk with a notebook and laptop, researching a business — with notes organized into five sections labeled Accounting, Finance, Economics, Marketing, and Management" >}}
-
 ## How to Do Your Research
 
 Here are some practical ways to gather information:

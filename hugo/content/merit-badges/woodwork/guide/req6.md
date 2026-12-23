@@ -13,6 +13,8 @@ next_title: "Woodworking Careers"
 
 This requirement pushes your skills further. You will choose two of the five options below, each involving a different advanced technique. Read through all five before deciding — pick the two that excite you the most or that stretch your abilities in new directions.
 
+Options A, B, and C each need **working drawings** that you make before you build. If you use a power tool, work with a responsible adult who knows the tool.
+
 ---
 
 ## Option A: Beveled or Rounded Edges
@@ -27,7 +29,7 @@ A **bevel** is an angled cut along an edge — instead of a sharp 90-degree corn
 - **Hand plane with a tilted fence** for consistent bevel angles
 - **Spokeshave** for rounded edges and curves
 - **Rasp and file** for shaping curves, followed by sanding
-- **Router with a roundover bit** (if power tools are available)
+- **Router with a roundover bit** (if power tools are available and an adult is supervising)
 
 ### Project Ideas
 
@@ -54,7 +56,7 @@ Mark your bevel angle with a sliding bevel gauge before cutting. Set the gauge t
 - **Bow saw** — For larger, gentler curves in thicker stock
 - **Chisels and gouges** — For incised (carved) designs
 - **Rasp, file, and sandpaper** — For smoothing curves after cutting
-- **Scroll saw** (if power tools are available) — For intricate curved cuts
+- **Scroll saw** — For intricate curved cuts. Scouting America's rules say only adults may use one, so make your own cuts with a coping saw
 
 ### How to Cut a Curve
 
@@ -151,7 +153,7 @@ When chiseling hinge mortises, always chisel toward the center of the mortise, n
 
 {{< drg/requirement number="6e" />}}
 
-This option combines your woodworking skills with service to others. Many organizations coordinate toy-building drives, and your skills can bring real joy to children who need it.
+This option combines your woodworking skills with service to others. You can help make wooden toys for children, or you can help with a woodworking project for a charitable organization. Get your counselor's approval for the project before you start.
 
 ### Toy-Building Tips
 

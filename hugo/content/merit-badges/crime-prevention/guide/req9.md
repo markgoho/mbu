@@ -191,8 +191,6 @@ This is not a scare tactic — it is the law. If someone sends you an explicit i
     url="https://www.cisa.gov/audiences/individuals-and-families"
     description="The Cybersecurity and Infrastructure Security Agency's resources for individuals and families on staying safe online." >}}
 
-{{< drg/image src="images/online-safety-practices.avif" alt="Infographic showing six online security best practices including strong passwords, two-factor authentication, software updates, privacy settings, verifying links, and reporting suspicious activity" >}}
-
 {{< drg/next-page
     text="Now that you're equipped to navigate the digital world safely"
     teaser="Meet someone who fights crime for a living — prepare for your law enforcement interview."

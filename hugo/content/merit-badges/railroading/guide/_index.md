@@ -20,7 +20,7 @@ On May 10, 1869, a golden spike was driven at Promontory Summit, Utah, completin
 
 ### Now
 
-Steam is long gone, but the railroad is far from a relic. Seven Class I freight railroads — including BNSF, Union Pacific, CSX, and Norfolk Southern — operate a combined network of roughly 140,000 miles and move everything from grain and coal to automobiles and intermodal containers stacked two-high. Passenger rail through Amtrak connects 500+ cities, while urban transit agencies run light rail, subways, and commuter trains in every major metro area. Precision scheduled railroading (PSR), positive train control (PTC), and battery-electric locomotives are reshaping operations for the 21st century.
+Steam is long gone, but the railroad is far from a relic. Six Class I freight railroads — including BNSF, Union Pacific, CSX, and Norfolk Southern — operate a combined network of roughly 140,000 miles and move everything from grain and coal to automobiles and intermodal containers stacked two-high. Passenger rail through Amtrak connects 500+ cities, while urban transit agencies run light rail, subways, and commuter trains in every major metro area. Precision scheduled railroading (PSR), positive train control (PTC), and battery-electric locomotives are reshaping operations for the 21st century.
 
 {{< drg/did-you-know >}}
 A single freight train can carry the same load as roughly 300 trucks, burning far less fuel per ton. A fully loaded intermodal stack train stretching a mile long can move one ton of freight more than 470 miles on a single gallon of diesel.
@@ -40,7 +40,7 @@ Railroading is not one thing — it's a family of related industries and activit
 
 ### Freight Rail
 
-Freight railroads are private businesses that own and operate their own track. They haul bulk commodities (coal, grain, chemicals, lumber), intermodal containers, automotive shipments, and much more. Class I railroads are the giants — each earns more than $500 million annually and operates thousands of miles of track. Regional and shortline railroads fill in the gaps, connecting smaller communities to the Class I network.
+Freight railroads are private businesses that own and operate their own track. They haul bulk commodities (coal, grain, chemicals, lumber), intermodal containers, automotive shipments, and much more. Class I railroads are the giants — each earns more than about $1 billion a year and operates thousands of miles of track. Regional and shortline railroads fill in the gaps, connecting smaller communities to the Class I network.
 
 ### Passenger Rail
 

@@ -25,7 +25,7 @@ Major challenges include habitat loss, pesticide use, extreme weather, drought, 
 
 Scouts can help in practical ways. Planting native milkweed and nectar flowers, reducing unnecessary pesticide use, joining community science projects, and protecting natural areas all make a difference. Even a small pollinator garden can become part of a much larger migration network.
 
-{{< drg/image src="images/monarch-migration-route-and-stopover-habitat.avif" alt="Map-style illustrated diagram showing monarch migration routes from northern breeding areas to Mexico and the California coast, with stopover habitat examples such as milkweed patches and nectar gardens along the route" >}}
+{{< drg/image src="images/monarch-fall-routes.avif" alt="Map of the fall monarch migration. Most monarchs east of the Rocky Mountains fly through Texas to the mountains of central Mexico. Most monarchs west of the Rockies fly to the California coast." caption="The main fall routes. Some western monarchs also fly to Mexico." >}}
 
 {{< drg/external-link
     title="Monarch Migration (website)"

@@ -47,8 +47,6 @@ An isopach map shows thickness variation of a rock unit. Thickness changes can r
 
 Core samples are cylinders of rock brought up intact. Cutting samples are small rock fragments produced while drilling. Both let geologists examine the actual rock instead of only indirect data.
 
-{{< drg/image src="images/subsurface-exploration-tools-overview.avif" alt="Grid showing reflection seismic, electric well logs, stratigraphic correlation, geologic map, structure map, and core or cutting samples" >}}
-
 {{< drg/checklist title="What Each Tool Answers" subtitle="Think of exploration as a set of geology questions" >}}
 - **What structures are underground?** Reflection seismic, structure maps
 - **What rock is present in the well?** Well logs, cores, cuttings

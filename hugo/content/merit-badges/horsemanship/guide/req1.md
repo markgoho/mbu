@@ -32,7 +32,7 @@ Most horses are safest when you approach at the shoulder, speaking calmly so the
 
 ### Dress and Work for Safety
 
-Wear closed-toe boots with a hard sole and a heel so your foot is less likely to slide through a stirrup. Tie back long hair, avoid loose strings that can catch on tack, and keep tools, brushes, and lead ropes picked up instead of scattered across the aisle.
+Wear an equestrian helmet that meets the ASTM standard, with the strap fastened, any time you ride or work around a horse. A bike helmet or other sports helmet won't protect you the same way. Wear closed-toe boots with a hard sole and a heel so your foot is less likely to slide through a stirrup. Don't wear sneakers or other light, flexible shoes. Tie back long hair, avoid loose strings that can catch on tack, and keep tools, brushes, and lead ropes picked up instead of scattered across the aisle.
 
 {{< drg/safety-first >}}
 Never wrap a lead rope around your hand, wrist, or waist. If a horse pulls back, that rope can tighten instantly and cause serious injury. Fold the extra rope in loose loops instead.
@@ -57,7 +57,7 @@ Barn safety is not only about the horse in front of you. It is also about how th
 {{< drg/checklist title="Daily Handling Habits" subtitle="Simple habits that prevent many horse injuries" >}}
 - **Announce yourself:** Speak before you touch or enter a stall.
 - **Give space:** Stay out of kicking range when possible and never crowd a horse into a corner.
-- **Use safe gear:** Wear boots, use a properly fitted halter, and check snaps and lead ropes.
+- **Use safe gear:** Wear a helmet and boots, use a properly fitted halter, and check snaps and lead ropes.
 - **Stay organized:** Keep aisles clear of buckets, tack, and loose equipment.
 - **Stay calm:** Quick, angry, or noisy handling often makes the horse more reactive.
 {{< /drg/checklist >}}
@@ -79,11 +79,11 @@ A barn fire is especially dangerous because hay, bedding, dust, wood, and old wi
 
 ### Reduce the Chance of Fire Starting
 
-Good barn fire safety begins long before an emergency. Store hay so it stays dry and well ventilated. Wet hay can heat up as it cures and, in the worst cases, ignite. Keep electrical wiring updated and protected from chewing animals, moisture, and dust. Use light fixtures designed for barns, not exposed household bulbs where they can break.
+Good barn fire safety begins long before an emergency. Store hay and bedding in a separate building from the horses if possible, and keep it dry and well ventilated. Wet hay can heat up as it cures and, in the worst cases, ignite. Keep electrical wiring updated and protected from chewing animals, moisture, and dust. Use light fixtures designed for barns, not exposed household bulbs where they can break.
 
 ### Control Heat and Spark Sources
 
-Do not smoke in or near the barn. Be careful with heaters, especially portable ones. Keep vehicles, tractors, and fuel away from loose hay and bedding. Sweep up dust and cobwebs, because fine dry material burns more easily than many people realize.
+Do not smoke in or near the barn. Be careful with heaters, especially portable ones. Keep vehicles, tractors, fuel, and paint away from the horses and from hay and bedding. Pile manure away from the barn, because it builds up heat. Sweep up dust and cobwebs, because fine dry material burns more easily than many people realize.
 
 {{< drg/video
     title="Barn Fire Safety (video)"
@@ -94,7 +94,7 @@ Do not smoke in or near the barn. Be careful with heaters, especially portable o
 Every barn should have clear exits, accessible halters and lead ropes, and a plan for where horses go if they must be moved outside. Fire extinguishers should be visible and checked regularly. People who work in the barn should know who calls 911, who opens gates, and where animals are taken.
 
 {{< drg/safety-first >}}
-If there is smoke or fire, alert an adult and call 911 immediately. Do not run into a smoky barn alone to rescue a horse unless trained adults are directing the evacuation. Fire can trap people faster than they expect.
+If there is smoke or fire, alert an adult and call 911 immediately. Never go into a burning or smoky barn to rescue a horse or anything else. Leave that to firefighters. Fire can trap people in minutes.
 {{< /drg/safety-first >}}
 
 ### Think Beyond the Barn Walls

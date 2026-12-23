@@ -26,8 +26,6 @@ The reed you used for your merit badge projects was commercially prepared — cu
 If you want to try foraging your own basket materials, start with something accessible. Grapevines, honeysuckle vines, and cattail leaves can often be found in parks and backyards. Always get permission before harvesting on someone else's land, and never take more than you need.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/natural-basket-materials.avif" alt="A collection of natural basketry materials arranged on a wooden table — willow rods, sweetgrass braid, pine needle bundle, and flat reed" >}}
-
 ### C. Deep Dive: Basketry Traditions Around the World
 
 Basketry is a universal craft — every culture on Earth has its own basket-making traditions. Understanding these traditions deepens your appreciation for what you are doing and connects your work to a global community of makers.

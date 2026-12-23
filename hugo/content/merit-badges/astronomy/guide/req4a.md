@@ -35,7 +35,7 @@ You need to identify at least four zodiac constellations. Here are some of the e
 
 **Sagittarius** (the Archer) — Its brightest stars form a shape that looks more like a teapot than an archer. When you look toward Sagittarius, you are looking toward the center of the Milky Way. Best seen in summer evenings.
 
-{{< drg/image src="images/constellation-chart-zodiac.avif" alt="A star chart showing several zodiac constellations (Leo, Scorpius, Taurus, Gemini) with their star patterns connected by lines and labeled" >}}
+{{< drg/image src="images/zodiac-four-constellations.avif" alt="Star charts of Leo with Regulus, Taurus with Aldebaran and the Pleiades, Gemini with Castor and Pollux, and Scorpius with Antares, with lines joining the stars of each pattern" caption="Plotted from a star catalog. Bigger dots are brighter stars, north is up, and east is on the left, as it is when you face south and look up." >}}
 
 ### Non-Zodiac Constellations Worth Knowing
 

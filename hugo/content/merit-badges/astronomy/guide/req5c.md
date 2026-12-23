@@ -39,7 +39,7 @@ The same thing happens with planets:
 
 - **For inferior planets (Mercury, Venus):** These planets orbit faster than Earth and periodically overtake us. When Mercury or Venus is on the near side of the Sun and moving "past" Earth, it appears to move retrograde briefly.
 
-{{< drg/image src="images/retrograde-motion-diagram.avif" alt="A diagram showing Earth passing Mars in their orbits around the Sun, with numbered positions and corresponding apparent positions of Mars against the background stars showing a retrograde loop" >}}
+{{< drg/image src="images/mars-moves-backward.avif" alt="Earth on an inner orbit passes Mars on an outer orbit at five numbered times. The line from Earth to Mars swings up from time 1 to 2, down through 3 to 4, then up again to 5, so in the sky Mars goes forward, backward, then forward" caption="Positions are about 35 days apart. Mars never really backs up. Earth, on the faster inner track, passes it at 3. The dots on the right are spread sideways only so you can read them." >}}
 
 {{< drg/did-you-know >}}
 Retrograde motion confused astronomers for over 1,500 years. The ancient Greek astronomer Ptolemy needed over 80 epicycles (circles on circles) to predict planetary positions in his Earth-centered model. Copernicus's Sun-centered model explained the same observations simply and elegantly — planets only appear to go backward because we are passing them.
@@ -55,8 +55,8 @@ The Moon also follows the ecliptic closely, which is why the Moon, Sun, and plan
 
 Not all planets move at the same rate:
 
-- **Mercury** zips through the zodiac in about 3 months per orbit and changes position noticeably from week to week.
-- **Venus** takes about 7.5 months to cross the zodiac and is easy to track over weeks.
+- **Mercury** orbits the Sun in only 3 months, so it changes position noticeably from week to week. But from Earth it always looks close to the Sun, so it takes about a year to go once around the zodiac, as the Sun does.
+- **Venus** also stays near the Sun in our sky and takes about a year, on average, to go around the zodiac. It is easy to track over weeks.
 - **Mars** completes the zodiac in about 2 years and moves noticeably from month to month.
 - **Jupiter** takes about 12 years, moving roughly one constellation per year.
 - **Saturn** takes about 29 years, creeping through the zodiac so slowly that it takes 2–3 years to cross a single constellation.

@@ -3,14 +3,6 @@
   "style_context": "Scouting America merit badge guide about visual art — drawing, painting, sculpture, and design. Illustrations should be warm, inviting, and age-appropriate for Scouts ages 11–17. Use a bright, clean illustration style.",
   "images": [
     {
-      "id": "scout-art-studio",
-      "file": "_index.md",
-      "description": "A Scout (age 13-14, wearing a clean Scout uniform shirt) standing confidently at a wooden easel in a bright, organized art studio. The Scout holds a paintbrush and looks at a canvas with a colorful landscape in progress. A well-organized table nearby holds tubes of paint, brushes in jars, a palette, and a cup of water. Natural light streams through a large window. The studio has white walls with a few framed artworks hanging on them.",
-      "width": 800,
-      "height": 447,
-      "v": "fd40dd61"
-    },
-    {
       "id": "pencil-sketching-still-life",
       "file": "_index.md",
       "description": "Close-up view of a Scout's hands holding a pencil, sketching a still-life arrangement on a spiral-bound sketchpad. The still life consists of a red apple, a ceramic vase with dried flowers, and a small wooden box arranged on a draped cloth. The sketch is partially complete, showing confident pencil lines and light shading. A few other pencils and an eraser sit on the table beside the sketchpad.",
@@ -27,31 +19,37 @@
       "v": "609a5fff"
     },
     {
-      "id": "elements-of-art-overview",
+      "id": "seven-elements-of-art",
       "file": "req2.md",
-      "style": "infographic",
-      "description": "A clean, educational infographic-style illustration divided into seven sections, each labeled and demonstrating one element of art: LINE (various types of lines — straight, curved, zigzag, thick, thin), VALUE (a gradient strip from white to black), SHAPE (geometric and organic shapes — circles, triangles, leaves, clouds), FORM (a shaded sphere showing 3D depth), SPACE (a simple one-point perspective drawing of a road), COLOR (a color wheel with primary, secondary, and tertiary colors), TEXTURE (close-up patches showing rough, smooth, bumpy, and woven surfaces). The overall design is colorful and well-organized on a light background.",
-      "width": 800,
-      "height": 447,
-      "v": "3cfa432e"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Seven small drawings, one each for line, shape, form, space, value, color and texture",
+      "value": "One simple example of each element to compare",
+      "width": 1520,
+      "height": 920,
+      "v": "0bdbdc63"
     },
     {
-      "id": "positive-negative-space",
+      "id": "vase-or-two-faces",
       "file": "req2.md",
-      "style": "comparison",
-      "description": "A split-panel educational illustration demonstrating positive and negative space. On the left, a solid black vase or chalice shape centered on a white background, with 'Positive Space' labeled. On the right, the same image but with the white background highlighted to show that the negative space between the vase edges creates the silhouette of two face profiles looking at each other, with 'Negative Space' labeled. Clean, high-contrast design on a neutral background.",
-      "width": 800,
-      "height": 447,
-      "v": "0bc05b72"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The same outline shown twice: once with a dark vase on white, and once with two red faces looking at each other",
+      "value": "Shows positive and negative space sharing one edge",
+      "width": 1450,
+      "height": 820,
+      "v": "ba409ce8"
     },
     {
-      "id": "principles-of-design-grid",
+      "id": "six-principles-of-design",
       "file": "req3.md",
-      "style": "infographic",
-      "description": "A six-panel grid illustration, each panel demonstrating one principle of design with a simple, clear visual example and a label beneath. RHYTHM: repeating colorful arches in a row. BALANCE: a symmetrical butterfly with matching wing patterns. PROPORTION: a large oak tree beside a small house showing size relationships. VARIETY: a collection of autumn leaves in different shapes, sizes, and colors. EMPHASIS: one bright red circle standing out among several gray circles. UNITY: a harmonious landscape scene where all elements (sky, mountains, trees, river) share a cohesive color palette. Clean, modern illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "8a3781cc"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Six small designs that each show one principle of design",
+      "value": "One simple example of each principle to compare",
+      "width": 1440,
+      "height": 920,
+      "v": "a5623d25"
     },
     {
       "id": "emphasis-example",
@@ -110,20 +108,23 @@
       "v": "d9f72e9b"
     },
     {
-      "id": "filled-sketchbook-pages",
-      "file": "extended-learning.md",
-      "description": "An open sketchbook photographed from above, showing two facing pages filled with a variety of sketches in pencil and ink. The left page has quick gesture drawings of people in different poses, a detailed study of a hand, and a small landscape doodle. The right page has observational drawings of everyday objects — a coffee mug, a pair of shoes, a house key — along with some loose contour drawings and handwritten notes. The sketches range from rough and loose to carefully detailed, showing the natural variety of a working sketchbook.",
-      "width": 800,
-      "height": 447,
-      "v": "1c0ec94e"
-    },
-    {
       "id": "plein-air-painting-park",
       "file": "extended-learning.md",
       "description": "A Scout (age 14-15, wearing casual outdoor clothes and a sun hat) sitting on a portable folding stool in a green park, painting a landscape scene on a small portable easel. A compact watercolor set is open on a small table beside the Scout, along with a cup of water and a few brushes. The Scout is surrounded by mature trees, dappled sunlight, and a winding path. The mood is peaceful and focused. The painting in progress on the easel roughly matches the park scene in front of the Scout.",
       "width": 800,
       "height": 447,
       "v": "e273f896"
+    },
+    {
+      "id": "color-wheel-twelve-hues",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Color wheel with 12 named colors: yellow, red and blue are evenly spaced, with orange, violet and green between them and a mixed color on each side",
+      "value": "Shows how primary, secondary and tertiary colors sit around the wheel",
+      "width": 1240,
+      "height": 1240,
+      "v": "1b05c161"
     }
   ]
 }

@@ -86,8 +86,6 @@ If the base is mainly for science, you may need labs and sample storage. If it i
 - **Purpose**: What work makes the base worth building?
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/lunar-or-mars-base-cutaway.avif" alt="Cutaway diagram of an off-world space base showing habitat modules, power systems, life support, and robotic construction equipment" >}}
-
 A good drawing or model should make your choices visible. Label major systems so your counselor can see how the base solves the problems of that location.
 
 {{< drg/next-page
