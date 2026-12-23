@@ -17,6 +17,8 @@ This requirement covers three ways to tell the story of a public event:
 - **Req 4b:** write broadcast-style stories and a critical review
 - **Req 4c:** tell the event story through photographs, captions, and a synopsis
 
+Tell your parent or guardian which event you picked, and go with them or another trusted adult.
+
 ## Your Three Choices
 
 **[Req 4a — Two Written Styles](/merit-badges/journalism/guide/req4a/)**: Practice structure by writing one article in inverted pyramid style and one in chronological style about the same event.

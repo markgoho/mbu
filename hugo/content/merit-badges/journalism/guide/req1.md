@@ -17,7 +17,7 @@ A free press means journalists can gather information, ask hard questions, and p
 
 The First Amendment says that Congress may not make laws abridging freedom of speech or of the press. In plain language, that means the government cannot punish people just because officials dislike their opinions or reporting. Journalists can investigate, criticize, and publish even when the story is uncomfortable for powerful people.
 
-That protection is not a license to say anything at all. Journalists still have to obey laws about defamation, respect some privacy rights, and report honestly. The First Amendment protects responsible reporting, not careless falsehoods.
+That protection is not a license to say anything at all. Journalists still have to obey laws about defamation, respect some privacy rights, and report honestly. The First Amendment protects a lot of speech, but it does not protect every false statement that harms someone.
 
 {{< drg/checklist title="How Press Freedom Helps the Public" subtitle="Why this protection matters in everyday life" >}}
 
@@ -55,7 +55,7 @@ When you write, label opinion clearly. Words like *best*, *terrible*, *boring*, 
 
 ### Slander
 
-**Slander** is spoken defamation. A false statement said on a broadcast, podcast, or public speech can count as slander.
+**Slander** is spoken defamation, such as a false statement made in a speech or a conversation. Broadcasts are a special case: many states treat a false statement on radio or TV as libel.
 
 ### Fair Comment and Criticism
 

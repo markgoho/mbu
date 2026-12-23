@@ -13,6 +13,8 @@ next_title: "Cover a Scouting Event"
 
 This option lets you learn journalism by studying someone who practiced it at a high level. An autobiography can show not only what a journalist accomplished, but also how they made decisions, handled pressure, and thought about truth, fairness, and risk.
 
+Before you start, get your parent or guardian's permission and your counselor's approval for the book. It must be an **autobiography**, which means the journalist wrote it about their own life.
+
 ## What to Look for While You Read
 
 Do not only collect dates and achievements. Pay attention to turning points.

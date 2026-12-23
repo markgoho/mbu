@@ -13,6 +13,8 @@ next_title: "Broadcast Newsroom Skills"
 
 This requirement helps you see that journalism is both a public service and an organization that has to operate every day. Reporters gather information, but editors shape coverage, business teams keep the operation running, and production staff make sure the final product reaches readers.
 
+Go with your parent, guardian, or another trusted adult. If you cannot visit in person near you, a virtual visit counts, but your counselor must approve it **before** you do it.
+
 ## What to Notice on the Tour
 
 ### Editorial

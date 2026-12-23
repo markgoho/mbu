@@ -13,6 +13,8 @@ next_title: "Writing & Publishing"
 
 Teaching is one of the highest forms of communication. When you teach someone a skill, you have to understand the subject deeply, organize your thoughts clearly, and adjust your approach based on how your learner responds. If you can teach something well, you truly understand it.
 
+Get your counselor's approval for your idea before you start. If your lesson uses fire, a knife, a stove, or a car jack, have an adult who knows the skill there with you.
+
 ## Choosing What to Teach
 
 Pick something you know well and feel confident explaining. The best subjects are specific and hands-on. Here are some ideas:
@@ -35,7 +37,7 @@ Every good lesson follows a structure. Before you start teaching, write out a pl
 What will your learner be able to do after your lesson? Write this as a clear, measurable statement:
 
 - "After this lesson, you will be able to tie a bowline knot without help."
-- "After this lesson, you will be able to identify three edible wild plants."
+- "After this lesson, you will be able to name three trees by their leaves."
 
 ### 2. Materials Needed
 
