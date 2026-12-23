@@ -43,7 +43,7 @@ Here are the core hand tools you will use for this merit badge and how to care f
 
 **Care and storage:**
 - Retract the blade before setting the plane down.
-- Never place a plane sole-down on a metal bench — lay it on its side.
+- Keep the blade from touching a hard surface. Rest the plane on its side, or on its sole with the blade pulled in.
 - Wipe the sole and blade with oil to prevent rust.
 - Store in a dry location, preferably in a plane till or on a shelf with the blade retracted.
 

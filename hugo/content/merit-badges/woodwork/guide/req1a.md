@@ -65,6 +65,18 @@ Power tools like routers, planers, and table saws produce noise levels that can 
 - Wear hearing protection (earmuffs or earplugs) when using power tools
 - Limit exposure time to loud machinery
 
+### Power Tools and Electricity
+
+If you use a power tool, a responsible adult must be there the whole time. A spinning bit or blade can catch clothing or hair, and a bad cord can shock you.
+
+**How to prevent injuries:**
+
+- Tie back long hair. Take off jewelry, loose clothing, and gloves before you use a tool that spins
+- Unplug the tool before you change a bit, a blade, or a setting
+- Never remove a guard
+- Plug the tool into a grounded outlet, and never use it in a wet or damp place
+- Keep the cord away from the blade
+
 ### Dust and Fumes
 
 Fine sawdust is more than just messy — it can irritate your lungs and, with some wood species, cause allergic reactions. Finishes, stains, and glues release chemical fumes.
@@ -83,7 +95,7 @@ Fine sawdust is more than just messy — it can irritate your lungs and, with so
 - Maintain a clean workspace: Sawdust, scraps, and clutter cause trips and hide hazards.
 - Secure your workpiece: Use clamps, a vise, or a bench hook — never hold the piece with one hand while cutting with the other.
 - Focus on your work: Never use tools when you are tired, distracted, or rushing.
-- Work alone cautiously: If working alone, make sure someone knows where you are and what you are doing.
+- Don't work alone: Have a responsible adult who knows the tools with you while you work.
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}

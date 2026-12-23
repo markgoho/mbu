@@ -13,6 +13,8 @@ next_title: "Woodworking Careers"
 
 This requirement pushes your skills further. You will choose two of the five options below, each involving a different advanced technique. Read through all five before deciding — pick the two that excite you the most or that stretch your abilities in new directions.
 
+Options A, B, and C each need **working drawings** that you make before you build. If you use a power tool, work with a responsible adult who knows the tool.
+
 ---
 
 ## Option A: Beveled or Rounded Edges
@@ -151,7 +153,7 @@ When chiseling hinge mortises, always chisel toward the center of the mortise, n
 
 {{< drg/requirement number="6e" />}}
 
-This option combines your woodworking skills with service to others. Many organizations coordinate toy-building drives, and your skills can bring real joy to children who need it.
+This option combines your woodworking skills with service to others. You can help make wooden toys for children, or you can help with a woodworking project for a charitable organization. Get your counselor's approval for the project before you start.
 
 ### Toy-Building Tips
 

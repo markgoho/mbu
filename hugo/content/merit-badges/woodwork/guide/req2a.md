@@ -33,6 +33,8 @@ When trees reach maturity, professional loggers harvest them using several metho
 - **Clear-cutting** removes all trees in a defined area. It is used for plantation-grown softwoods and is followed by replanting.
 - **Shelterwood cutting** removes trees in stages over several years, allowing natural seedlings to grow under the shelter of remaining trees.
 
+- **Seed tree cutting** removes nearly all the trees but leaves a few scattered ones to drop seeds for the next forest. It is used for some southern pines.
+
 After felling, logs are "bucked" (cut to manageable lengths), loaded onto trucks, and transported to a sawmill.
 
 {{< drg/image src="images/logging-truck-forest.avif" alt="A loaded logging truck carrying large timber logs on a forest road, with tall evergreen trees lining both sides and morning mist in the air" >}}
@@ -92,6 +94,8 @@ Lumber is graded by quality. Hardwood and softwood use different grading systems
 ### Softwood Grades
 
 Softwood is typically graded as Select (A through D, with A being nearly perfect) or Common (#1 through #5, with #1 being the best).
+
+Lumber that has to hold up a building, such as studs and rafters, is **stress-graded** for the load it can carry. The best of these grades is Select Structural, then No. 1, No. 2, and No. 3. Look for the grade stamp on the board. It also shows the kind of wood and how dry it was: S-DRY means less than 19 percent moisture.
 
 ## Sizing Lumber
 

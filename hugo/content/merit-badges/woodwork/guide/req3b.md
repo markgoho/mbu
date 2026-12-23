@@ -80,8 +80,9 @@ Sharpening creates a tiny curl of metal (a "burr" or "wire edge") on the flat si
 
 A sharp edge will:
 - Slice cleanly through a piece of paper or the edge of a sheet of newsprint
-- Shave hair off your arm (be careful)
-- Catch on your thumbnail when you lightly drag it across the edge
+- Take a thin, clean shaving from the end of a piece of scrap pine
+
+Never test an edge on your skin.
 
 ## How to Sharpen a Hand Plane Blade
 
