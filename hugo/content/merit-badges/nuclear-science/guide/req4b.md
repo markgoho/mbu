@@ -51,7 +51,7 @@ When you explain the chamber to your counselor, say the words **supersaturated v
 Cloud chambers often use very cold surfaces and flammable alcohol. Build and operate one only with adult supervision, good ventilation, and careful handling of dry ice or other cooling materials.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/cloud-chamber-track-types.avif" alt="Example cloud chamber view with several different particle track styles labeled in simple terms" >}}
+{{< drg/image src="images/cloud-chamber-three-tracks.avif" alt="Three cloud chamber tracks. Alpha: short, thick and straight. Beta: thin and crooked. Muon: thin, long and straight" caption="Fast beta particles can look nearly straight. Muons come from cosmic rays, so you can see tracks even with no radioactive source." >}}
 
 If you want to model radioactive decay with data instead of vapor trails, the next experiment is a great fit.
 

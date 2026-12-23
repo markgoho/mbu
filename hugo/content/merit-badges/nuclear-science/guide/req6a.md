@@ -59,7 +59,7 @@ A reactor is designed so the chain reaction stays controlled instead of racing o
 Only an adult should set up a mousetrap reactor demonstration. The model itself is not radioactive, but it can snap fingers, launch objects unexpectedly, and become unsafe if people stand too close.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/fission-chain-reaction-diagram.avif" alt="Step-by-step diagram showing neutron hitting uranium nucleus, split products, released neutrons, and controlled reactor rods" >}}
+{{< drg/image src="images/fission-chain-three-neutrons.avif" alt="A neutron hits a uranium-235 nucleus, which splits into two smaller nuclei and gives off energy and three neutrons. One neutron hits another uranium-235 nucleus and the chain goes on. One is absorbed by a control rod. One escapes" caption="A split gives off two or three neutrons. In a steady reactor, on average just one of them causes another split." >}}
 
 If you want to move from the physics of fission to the big system that powers homes and cities, the plant-focused option is next.
 

@@ -44,7 +44,7 @@ Ask what shielding is built into the room, where the operator stands during an e
 Never enter or move around an X-ray room during a procedure unless the staff directly tell you where to stand. Medical imaging spaces are controlled environments, and patient privacy matters as much as radiation safety.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/xray-room-layout.avif" alt="Simple top-down floor plan of an X-ray room showing machine, patient table, operator shielded area, and beam direction" >}}
+{{< drg/image src="images/xray-room-safe-operator.avif" alt="An X-ray room from above. The beam goes from the X-ray unit through the patient to a detector on the wall. The operator stands behind a barrier with a leaded glass window, out of the beam. The walls are shielded, and the door has a warning sign" caption="One example. The door stays closed during an exposure. The room you visit will be laid out in its own way, so draw what you see there." >}}
 
 You have now explored radiation protection from three different angles. Next, you will choose a path into nuclear energy.
 

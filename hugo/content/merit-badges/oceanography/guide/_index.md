@@ -11,8 +11,6 @@ The ocean covers more than 70 percent of Earth, shapes weather on every continen
 
 This badge is fun because it makes you look at the ocean as one giant connected system. Even if you live far from the coast, the ocean still affects your climate, your food, and the air you breathe.
 
-{{< drg/image src="images/oceanography-overview-collage.avif" alt="Cross-section scene showing waves, a research ship, coral reef life, and deep-sea terrain in one connected ocean system" >}}
-
 ## Then and Now
 
 ### Then

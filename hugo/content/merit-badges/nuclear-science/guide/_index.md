@@ -51,8 +51,6 @@ Particle accelerators let scientists push particles to high energies and study w
 
 Nuclear science is not only about reactors. It includes medicine, industry, food science, environmental monitoring, and space exploration. One reason this badge is interesting is that the same basic ideas can help both a doctor in a hospital and a scientist studying cosmic rays.
 
-{{< drg/image src="images/nuclear-science-overview-collage.avif" alt="Collage showing a reactor control room, a medical scanner, a particle accelerator tunnel, and a cloud chamber track" >}}
-
 Ready to start with the most important foundation in the whole badge? Begin with what radiation is, where you meet it in everyday life, and how to think about it clearly.
 
 {{< drg/next-page

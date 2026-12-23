@@ -100,7 +100,7 @@ Two atoms of carbon can behave almost identically in chemistry while having diff
     url="https://isotopes.ans.org/"
     description="Lets you explore real isotope data and compare proton, neutron, and mass-number patterns before you build your model." >}}
 
-{{< drg/image src="images/isotope-model-example.avif" alt="Three side-by-side isotope models of the same element with protons, neutrons, electrons, and isotope notation labeled" >}}
+{{< drg/image src="images/hydrogen-three-isotopes.avif" alt="Three hydrogen atoms, each with one proton and one electron. Hydrogen-1 has no neutrons, hydrogen-2 has one, and hydrogen-3 has two. The notation under each shows the mass number, 1, 2 or 3, above the atomic number, 1" caption="The top number is protons plus neutrons. The bottom number is protons, and it never changes for hydrogen. Not to scale: a real nucleus is far too small to see at this size." >}}
 
 Once you are comfortable with atoms and isotopes, you are ready to look at machines that hurl particles at incredible speeds to learn even more.
 
