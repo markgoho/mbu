@@ -45,14 +45,17 @@ Rain is the most common weather challenge for backpackers. It can range from a g
 Lightning is one of the most dangerous weather hazards in the backcountry, especially above the tree line or near water.
 
 {{< drg/safety-first >}}
-If you hear thunder, you are within striking range. The "30-30 rule" is your guide: if the time between a lightning flash and thunder is less than 30 seconds, seek shelter immediately. Wait at least 30 minutes after the last thunder before resuming your hike.
+If you hear thunder, you are within striking range. Do not wait and count the seconds. Go right away to a building with walls and wiring or plumbing, or to a hard-topped vehicle. Stay there until 30 minutes after the last thunder. A tent or tarp does not protect you.
 {{< /drg/safety-first >}}
 
-**Where to go during a lightning storm:**
+**If you cannot reach a building or vehicle:** No place outside is safe, but you can lower your risk.
 - Get below the tree line and into a dense forest of uniform-height trees (not a single isolated tree)
 - Move away from ridgetops, peaks, open meadows, and water
 - Avoid metal objects — drop trekking poles and remove your metal-frame pack
-- If you are caught in the open, crouch low on the balls of your feet with your feet together, head tucked, and hands over your ears. Do not lie flat — minimize your contact with the ground
+- Spread your crew out at least 100 feet apart, so one strike does not hurt everyone
+- Never lie flat on the ground
+- As a last resort, if your hair stands on end or your skin tingles, squat on the balls of your feet with your head down and your ears covered
+- If someone is struck, call 911 and be ready to give CPR. The person is safe to touch
 
 **Where NOT to shelter:**
 - Under isolated or the tallest trees
@@ -76,7 +79,7 @@ The temperature drops 20 degrees overnight and you wake up shivering in your sle
 
 - **Step 1**: Put on all available insulating layers, including your hat and gloves.
 - **Step 2**: Eat a high-calorie snack — your body burns calories to produce heat.
-- **Step 3**: Boil water and fill a water bottle to use as a hot-water bottle inside your sleeping bag.
+- **Step 3**: Heat water on your stove, outside and away from the tent. Fill a leakproof bottle, wrap it in a sock so it cannot burn you, and put it inside your sleeping bag.
 - **Step 4**: If your sleeping bag is not warm enough, layer an emergency blanket over it or inside it for extra insulation.
 - **Step 5**: In the morning, reassess whether conditions are safe to continue or if your crew should adjust the plan.
 {{< /drg/be-prepared >}}

@@ -42,11 +42,11 @@ Liquid fuel stoves use a refillable bottle of white gas (naphtha). They require 
 
 ### Alcohol Stoves (Denatured Alcohol)
 
-Alcohol stoves are simple — often just a small metal cup that holds denatured alcohol or methanol. Many ultralight hikers make their own from aluminum cans.
+Alcohol stoves are simple — often just a small metal cup that holds denatured alcohol or methanol. You need to know about them, but Scouting America does not recommend liquid alcohol as a fuel, and it prohibits homemade stoves, such as those made from cans.
 
 - **Advantages:** Extremely lightweight and compact, no moving parts (nothing to break), fuel is cheap and available at hardware stores, silent operation
 - **Disadvantages:** Low heat output (slow boil times), poor wind resistance, no flame control (once lit, it burns until the fuel is gone), not suitable for cooking complex meals, poor performance in cold weather
-- **Best for:** Ultralight solo backpacking, boiling water for freeze-dried meals
+- **Best for:** Adult ultralight hikers who only boil water. For a Scout trek, pick another stove
 
 {{< drg/image src="images/three-stove-types.avif" alt="Three backpacking stoves arranged on a flat rock: a canister stove with fuel canister, a liquid fuel stove with fuel bottle, and a small alcohol stove with a fuel container" >}}
 
@@ -72,16 +72,19 @@ Backpacking stoves produce open flames and use flammable fuels. Treat every stov
 
 **General stove safety rules:**
 
+- Use a stove only with an adult who knows that stove and fuel, and only where stoves are allowed
 - Always set up your stove on a flat, stable, non-flammable surface (bare ground, rock, or a fire-resistant pad)
 - Keep flammable materials (dry leaves, clothing, tent fabric) at least three feet away
 - Never leave a burning stove unattended
 - Let the stove cool completely before packing it
-- Have water nearby to extinguish an accidental fire
+- Never put a windscreen around a stove that sits on its fuel canister. The canister can get too hot and explode
+- Keep your head and body to one side of the stove when you light it
+- Never pour water on burning liquid fuel, because it spreads the fire. Keep a fire extinguisher rated B or ABC in camp when you can
 
 **Liquid fuel safety:**
 
-- Store fuel bottles upright and tightly sealed when not in use
-- Refill fuel bottles away from any flame or heat source — spilled white gas is extremely flammable
+- Store fuel bottles upright and tightly sealed when not in use, at least 20 feet from tents and buildings, and away from stoves and campfires
+- Let the stove cool completely before you refill it, and refill away from any flame or heat source — spilled white gas is extremely flammable
 - Wipe up any spilled fuel immediately and let the area air-dry before lighting the stove
 - Familiarize yourself with the priming process before your trek — practice at home in a safe outdoor area
 - Check all connections and O-rings for leaks before each use
@@ -114,9 +117,10 @@ A backpacker on a strenuous multi-day trek burns 3,000 to 5,000 calories per day
 1. Scrape all food residue from pots and bowls (eat every last bit — waste is weight you carried for nothing)
 2. Heat water and add a small amount of biodegradable soap
 3. Scrub with a small sponge or bandana
-4. Strain the gray water through a fine mesh or bandana
-5. Pack out the food particles (add them to your trash bag)
-6. Scatter the strained gray water over a wide area at least 200 feet from water sources
+4. Rinse in cold water with a few drops of bleach or a sanitizing tablet, then in clear hot water, and let everything air dry
+5. Strain the gray water through a fine mesh or bandana
+6. Pack out the food particles (add them to your trash bag)
+7. Scatter the strained gray water over a wide area at least 200 feet from water sources
 
 **Food storage:**
 
@@ -124,7 +128,7 @@ In bear country, you must protect your food from wildlife. Improperly stored foo
 
 {{< drg/checklist title="Food Storage Methods" subtitle="Keep your food safe from wildlife" >}}
 - Bear canister: A hard-sided, screw-top container that bears cannot open. Required in many wilderness areas. Store at least 200 feet from your tent.
-- Bear hang (PCT method): Hang your food bag from a tree branch at least 10 feet off the ground, 4 feet from the trunk, and 200 feet from your sleeping area.
+- Bear bag: Bears in many areas have learned to get these down, so use a canister when you can. Hang the bag from a tree branch at least 12 feet off the ground, 4 feet from the trunk, and 200 feet from your sleeping area.
 - Bear pole or bear box: Some established backcountry campsites provide metal poles or boxes for food storage. Use them when available.
 - Odor-proof bags: Reduce food smells but should be used inside a bear canister or hung — they are not bear-proof by themselves.
 {{< /drg/checklist >}}

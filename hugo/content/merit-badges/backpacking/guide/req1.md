@@ -27,8 +27,10 @@ Hypothermia happens when your body loses heat faster than it can produce it, and
 - Get the person out of the wind and rain
 - Remove wet clothing and replace with dry layers
 - Wrap them in a sleeping bag or emergency blanket
-- Give warm (not hot) liquids if they are alert and can swallow
-- In severe cases, use skin-to-skin contact inside a sleeping bag
+- Give small sips of a warm (not hot) drink with no caffeine if they are alert and can swallow
+- Put bottles of warm water, wrapped in cloth, in their armpits and groin
+- Warm them slowly, because warming too fast can cause a dangerous heart rhythm
+- **Call 911** if they are confused or drowsy, stop shivering while still cold, or pass out. Be ready to give CPR
 
 {{< drg/safety-first >}}
 Hypothermia sneaks up on you. A person with hypothermia may not realize they are in trouble because the cold affects their thinking. Watch your hiking partners closely — if someone stops shivering, stumbles, or seems confused, act immediately.
@@ -39,8 +41,8 @@ Hypothermia sneaks up on you. A person with hypothermia may not realize they are
 On the other end of the thermometer, heat can be just as dangerous. There are three levels of heat illness:
 
 - **Heat cramps** — painful muscle cramps caused by losing salt through sweat. Move to shade, drink water with electrolytes, and gently stretch the affected muscles.
-- **Heat exhaustion** — heavy sweating, weakness, nausea, dizziness, and cool/clammy skin. Stop hiking, move to shade, loosen clothing, and drink cool water. Apply cool, wet cloths to the skin.
-- **Heat stroke** — the most dangerous stage. The body stops sweating, skin becomes hot and red, and the person may become confused or unconscious. This is a life-threatening emergency. Cool the person as quickly as possible and get emergency medical help.
+- **Heat exhaustion** — heavy sweating, weakness, nausea, dizziness, and cool/clammy skin. Stop hiking, move to shade, loosen clothing, and drink cool water. Apply cool, wet cloths to the skin. Call 911 and stop giving drinks if the person does not improve, vomits, or becomes confused.
+- **Heat stroke** — the most dangerous stage. The key sign is confusion, strange behavior, or passing out in the heat. The skin may be hot and dry, or the person may still be sweating. This is a life-threatening emergency. **Call 911**, then cool the person as fast as you can with cold water, wet cloths, fanning, or ice packs on the neck, armpits, and groin. Do not give them anything to drink.
 
 **Prevention:**
 - Hike during the cooler parts of the day (early morning and late afternoon)
@@ -63,7 +65,7 @@ Frostbite occurs when skin and underlying tissue freeze, usually affecting finge
 **Treatment:**
 - Get to shelter and warmth
 - Do **not** rub the affected area — this damages frozen tissue
-- Warm the area gradually by immersing in warm (not hot) water, around 104°F
+- Warm the area gradually by immersing in warm (not hot) water, 99–104°F, or against warm skin. Call 911 or get to a doctor if the skin is hard, numb, or blistered
 - Do not rewarm if there is a chance of refreezing — refreezing causes far worse damage
 
 ### Dehydration
@@ -95,9 +97,9 @@ Bees, wasps, and hornets are common in the backcountry. For most people, a sting
 - Check your food and drink before eating — insects are attracted to sweet foods
 
 **Treatment:**
-- Remove the stinger by scraping it out with a flat edge (do not squeeze with tweezers)
-- Clean the area and apply a cold compress to reduce swelling
-- If the person has a known allergy and carries an epinephrine auto-injector, help them use it and call for emergency help immediately
+- Remove the stinger as fast as you can. Speed matters more than method: scrape it out or use tweezers
+- Clean the area and apply a cold pack wrapped in a cloth to reduce swelling
+- Trouble breathing, a swollen face or throat, widespread hives, or faintness means anaphylaxis, even in someone with no known allergy. Help them use their epinephrine auto-injector right away and call 911
 
 ### Tick Bites
 
@@ -105,17 +107,17 @@ Ticks can carry serious diseases including Lyme disease and Rocky Mountain spott
 
 **Prevention:**
 - Wear long pants tucked into your socks and light-colored clothing so ticks are easier to spot
-- Apply insect repellent with DEET or permethrin to clothing
+- Use insect repellent with DEET on your skin. Treat clothing and gear with permethrin before the trip, and never put permethrin on skin
 - Do a full-body tick check every evening and after hiking through brush
 
 **Treatment:**
 - Use fine-tipped tweezers to grasp the tick as close to the skin as possible
 - Pull straight out with steady, even pressure — do not twist or jerk
 - Clean the bite area with soap and water or antiseptic
-- Save the tick in a sealed bag in case symptoms develop later
+- See a doctor if a rash, fever, or flu-like illness shows up in the next few weeks
 
 {{< drg/did-you-know >}}
-A tick must be attached for 36 to 48 hours to transmit Lyme disease. That is why daily tick checks are so effective — finding and removing ticks quickly dramatically reduces your risk.
+The sooner you remove a tick, the lower your risk of getting sick. Take it off as soon as you find it. That is why a tick check every day works so well.
 {{< /drg/did-you-know >}}
 
 ### Snakebite
@@ -129,11 +131,12 @@ Most snakes are not venomous and want nothing to do with you. However, in some r
 - Give snakes a wide berth if you see one — they strike only when threatened
 
 **Treatment:**
-- Stay calm and move away from the snake
-- Keep the bitten limb below heart level and immobilize it
+- Move away from the snake, and do not try to catch it
+- **Call 911 for any snakebite**, even if you are not sure the snake was venomous
+- Keep the person calm and still, with the bite lower than the heart. Do not let them walk unless there is no other choice
 - Remove rings, watches, or tight clothing near the bite before swelling starts
-- Get to medical help as quickly as possible
-- Do **not** cut the bite, suck out venom, or apply a tourniquet — these old-fashioned remedies do more harm than good
+- Wash the bite with soap and water and cover it
+- Do **not** cut the bite, suck out venom, apply ice, or apply a tourniquet — these old-fashioned remedies do more harm than good
 
 {{< drg/image src="images/first-aid-kit-trail.avif" alt="An open backpacking first-aid kit laid out on a flat rock showing bandages, moleskin, tweezers, and antiseptic wipes" >}}
 
@@ -148,8 +151,8 @@ Blisters are the most common injury on the trail — and one of the most prevent
 - Keep your feet dry — change socks at rest stops if they are damp
 
 **Treatment:**
-- If the blister is small and not painful, leave it intact and protect it with moleskin or a bandage
-- If the blister is large and painful, clean the area, sterilize a needle, drain the fluid from the edge, and cover with antibiotic ointment and a bandage
+- Leave the blister unbroken and protect it with moleskin or a bandage
+- If it breaks by itself, wash it with soap and water, put on antibiotic ointment, and cover it with a clean bandage. If it looks infected, or you have diabetes, see a doctor
 - Cut a piece of moleskin with a hole in the center (like a donut) to relieve pressure on the blister
 
 {{< drg/be-prepared title="Hotspot on the Trail" >}}
