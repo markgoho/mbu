@@ -77,8 +77,6 @@ Government spending is the other side of the tax coin. The federal, state, and l
 - Public sector workers may face layoffs or pay freezes.
 - Less money circulates, which can slow economic activity.
 
-{{< drg/image src="images/economic-levers-diagram.avif" alt="A clear, simple illustration showing three levers labeled Interest Rates, Taxes, and Government Spending, each connected by arrows to icons representing businesses, consumers, and the government" >}}
-
 ## How They Work Together
 
 These three forces do not operate independently — they interact with each other. For example:

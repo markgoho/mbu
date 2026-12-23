@@ -15,7 +15,7 @@ Whether you dream of becoming a lawyer, a police officer, a judge, or simply wan
 
 ### Then — Rules of the Ancient World
 
-Humans have been making laws for thousands of years. Around 1754 BCE, King Hammurabi of Babylon carved 282 laws into a stone pillar and placed it in public so everyone could see the rules. Centuries later, Roman Emperor Justinian organized Roman law into one massive legal code that influenced legal systems across Europe. In 1215, English nobles forced King John to sign the Magna Carta, a document that established a revolutionary idea: even the king must follow the law.
+Humans have been making laws for thousands of years. Around 1754 BCE, King Hammurabi of Babylon carved 282 laws into a stone pillar and placed it in public so everyone could see the rules. Centuries later, Roman Emperor Justinian organized Roman law into one massive legal code that influenced legal systems across Europe. In 1215, English nobles forced King John to seal the Magna Carta, a document that established a revolutionary idea: even the king must follow the law.
 
 - **Purpose:** Maintain order, resolve disputes, protect property, and limit the power of rulers
 - **Mindset:** The law is written, public, and applies to everyone — even those in charge
@@ -31,7 +31,7 @@ Today, the law is a vast and evolving system. The U.S. Constitution is the supre
 
 **Get Ready!** The legal system might sound intimidating, but it is designed for you — to protect you, to give you a voice, and to keep your community running smoothly. Let's dig in and discover how it all works.
 
-{{< drg/image src="images/scout-courthouse-steps.avif" alt="A Scout standing at the base of a courthouse with tall columns, looking up with curiosity and interest" >}}
+{{< drg/image src="images/scout-courthouse-steps-plain.avif" alt="A Scout standing at the base of a courthouse with tall columns, looking up with curiosity and interest" >}}
 
 ---
 

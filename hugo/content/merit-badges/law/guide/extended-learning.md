@@ -90,4 +90,3 @@ These organizations offer resources, programs, and opportunities for young peopl
 
 {{< drg/org-card name="Legal Services Corporation" description="The nation's largest funder of civil legal aid for low-income Americans. Their website connects people to free legal help across all 50 states." url="https://www.lsc.gov/" >}}
 
-{{< drg/image src="images/national-archives-rotunda.avif" alt="The rotunda of the National Archives in Washington, D.C., with visitors viewing the display cases containing the founding documents" >}}

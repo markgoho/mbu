@@ -101,8 +101,6 @@ No matter which career interests you, here are steps you can take right now:
 Many National Park Service sites offer volunteer and internship programs for young people. The NPS Youth Programs page is a great place to start.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/park-ranger-speaking.avif" alt="A National Park Service ranger in uniform giving a presentation to a group of visitors at a historic site, with a historic building in the background" >}}
-
 ---
 
 Congratulations — you have worked through all six requirements. Let's wrap up with some ways to go even further.

@@ -17,7 +17,7 @@ When people go to work every day, they bring more than their skills — they bri
 
 This requirement asks you to research and describe at least eight concerns. The list in the requirement gives you plenty of options, but you should go beyond just copying definitions. Think about *why* each concern matters to real people.
 
-{{< drg/image src="images/worker-concerns-brainstorm.avif" alt="A Scout sitting at a desk with an open notebook, researching worker concerns on a laptop, with sticky notes on the wall behind them listing topics like wages, safety, and benefits" >}}
+{{< drg/image src="images/worker-concerns-brainstorm-plain.avif" alt="A Scout sitting at a desk with an open notebook, researching worker concerns on a laptop, with sticky notes on the wall behind them listing topics like wages, safety, and benefits" >}}
 
 ### Major Concerns of American Workers
 

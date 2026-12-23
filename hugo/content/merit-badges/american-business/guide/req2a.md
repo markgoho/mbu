@@ -71,7 +71,7 @@ Cash flows are divided into three categories:
 
 **How it helps leaders decide:** The cash flow statement shows whether the business can actually pay its bills right now — not in theory, but in reality. A business with strong profits but weak cash flow is in danger. Leaders use this statement to time purchases, manage debt, and ensure they always have enough cash on hand.
 
-{{< drg/image src="images/financial-statements-desk.avif" alt="A business professional reviewing printed financial statements at a desk with a calculator, coffee cup, and laptop showing charts and graphs" >}}
+{{< drg/image src="images/financial-statements-desk-plain.avif" alt="A business professional reviewing printed financial statements at a desk with a calculator, coffee cup, and laptop showing charts and graphs" >}}
 
 ## Why All Three Matter Together
 

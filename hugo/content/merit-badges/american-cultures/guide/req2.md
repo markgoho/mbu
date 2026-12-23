@@ -17,7 +17,7 @@ This requirement is a thought experiment — and it is one of the most creative 
 
 Start with one of the three cultural groups you selected for this merit badge. Think about what you already know about this group's traditions, values, food, music, architecture, and social customs. Now picture a city or country where **only** this group has ever existed. No outside influence. No contact with other cultures.
 
-{{< drg/image src="images/single-culture-city.avif" alt="A Scout sitting at a desk with thought bubbles above their head, imagining a city skyline with architecture reflecting a single cultural tradition" >}}
+{{< drg/image src="images/single-culture-city-plain.avif" alt="A Scout at a desk imagining two cities: rows of plain gray towers, and a colorful market street with many styles of building" >}}
 
 ### What to Think About
 

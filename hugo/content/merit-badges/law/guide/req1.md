@@ -83,8 +83,6 @@ Practice saying your definition out loud before your meeting. Keep it clear and 
     url="https://www.uscourts.gov/about-federal-courts/types-cases"
     description="Learn about the types of cases handled in federal courts and how the court system works." >}}
 
-{{< drg/image src="images/law-sources-diagram.avif" alt="An illustrated diagram showing the five sources of law branching out from a central gavel icon" >}}
-
 ---
 
 {{< drg/next-page
