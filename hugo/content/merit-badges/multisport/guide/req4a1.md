@@ -1,7 +1,7 @@
 ---
 title: "Triathlon Swim Skills"
 layout: "guide"
-group_title: "4. Triathlon Path"
+group_title: "4. Multisport Skills"
 req_number: "4a1"
 req_path: "4.a.1"
 prev: "/merit-badges/multisport/guide/req4a/"

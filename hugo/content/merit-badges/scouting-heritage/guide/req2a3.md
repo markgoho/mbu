@@ -1,7 +1,7 @@
 ---
 title: "Waite Phillips"
 layout: "guide"
-group_title: "2. Scouting Pioneers"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2a3"
 req_path: "2.a.3"
 prev: "/merit-badges/scouting-heritage/guide/req2a2/"

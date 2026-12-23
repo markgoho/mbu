@@ -1,7 +1,7 @@
 ---
 title: "Social vs. Solitary Insects"
 layout: guide
-group_title: "5. Social Insect Basics"
+group_title: "5. Social Insects"
 req_number: "5a"
 prev: "/merit-badges/insect-study/guide/req4/"
 prev_title: "Observe, Record, and Interpret"

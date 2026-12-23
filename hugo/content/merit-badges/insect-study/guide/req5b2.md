@@ -1,7 +1,7 @@
 ---
 title: "Reading a Bee Hive"
 layout: guide
-group_title: "5. Choosing a Colony Study"
+group_title: "5. Social Insects"
 req_number: "5b2"
 prev: "/merit-badges/insect-study/guide/req5b1/"
 prev_title: "Inside an Ant Colony"

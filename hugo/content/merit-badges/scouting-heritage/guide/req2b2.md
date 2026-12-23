@@ -1,7 +1,7 @@
 ---
 title: "First World Scout Jamboree"
 layout: "guide"
-group_title: "2. Scouting Milestones"
+group_title: "2. Scouting Pioneers & Milestones"
 req_number: "2b2"
 req_path: "2.b.2"
 prev: "/merit-badges/scouting-heritage/guide/req2b1/"

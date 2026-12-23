@@ -1,7 +1,7 @@
 ---
 title: "Duathlon Run Skills"
 layout: "guide"
-group_title: "4. Duathlon Path"
+group_title: "4. Multisport Skills"
 req_number: "4b2"
 req_path: "4.b.2"
 prev: "/merit-badges/multisport/guide/req4b1/"

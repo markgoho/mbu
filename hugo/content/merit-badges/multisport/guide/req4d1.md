@@ -1,7 +1,7 @@
 ---
 title: "Aquabike Swim Skills"
 layout: "guide"
-group_title: "4. Aquabike Path"
+group_title: "4. Multisport Skills"
 req_number: "4d1"
 req_path: "4.d.1"
 prev: "/merit-badges/multisport/guide/req4d/"

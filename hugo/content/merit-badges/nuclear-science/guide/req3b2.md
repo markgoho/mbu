@@ -1,7 +1,7 @@
 ---
 title: "Compare Major Accelerators"
 layout: "guide"
-group_title: "3. Exploring Accelerator Research"
+group_title: "3. Particle Accelerators"
 req_number: "3b2"
 req_path: "3.b.2"
 prev: "/merit-badges/nuclear-science/guide/req3b1/"

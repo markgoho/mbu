@@ -1,7 +1,7 @@
 ---
 title: "Pick Your Colony Project"
 layout: guide
-group_title: "5. Choosing a Colony Study"
+group_title: "5. Social Insects"
 req_number: "5b"
 prev: "/merit-badges/insect-study/guide/req5a/"
 prev_title: "Social vs. Solitary Insects"

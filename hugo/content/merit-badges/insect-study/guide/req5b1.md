@@ -1,7 +1,7 @@
 ---
 title: "Inside an Ant Colony"
 layout: guide
-group_title: "5. Choosing a Colony Study"
+group_title: "5. Social Insects"
 req_number: "5b1"
 prev: "/merit-badges/insect-study/guide/req5b/"
 prev_title: "Pick Your Colony Project"
