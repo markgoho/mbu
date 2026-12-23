@@ -22,14 +22,14 @@ Falls are the most obvious hazard in climbing. A top-rope fall is usually just a
 **How to respond:** If you fall, keep your legs slightly bent and ready to absorb impact against the wall. Do not grab the rope — let the belay system do its job. After a fall, pause, breathe, and check yourself for injuries before continuing.
 
 {{< drg/safety-first >}}
-Never climb without a belay unless you are bouldering with proper crash pads and spotters. Even experienced climbers use protection. The rope and belayer are your primary safety system — treat them with absolute seriousness.
+Never climb without a belay unless you are bouldering with crash pads and spotters. When you boulder, keep your feet no higher than your own shoulders, and never above 6 feet. Even experienced climbers use protection. The rope and belayer are your primary safety system — treat them with absolute seriousness.
 {{< /drg/safety-first >}}
 
 ## Rockfall
 
 Loose rock is a constant danger on outdoor climbs. Rocks can be dislodged by climbers above you, by weather, or by animals. Helmets exist specifically for this reason.
 
-**How to anticipate and prevent:** Always wear a helmet outdoors. Test handholds before committing your weight. Avoid climbing directly below other parties. Choose routes known for solid rock when possible.
+**How to anticipate and prevent:** Always wear a climbing helmet, on the ground near the wall too. Test handholds before committing your weight. Avoid climbing directly below other parties. Choose routes known for solid rock when possible.
 
 **How to respond:** If you hear "ROCK!" — do not look up. Press close to the wall, tuck your head, and let your helmet protect you. If you accidentally knock a rock loose, immediately shout "ROCK!" to warn everyone below.
 
@@ -45,16 +45,16 @@ Weather can change fast, especially in the mountains. Rain makes rock dangerousl
 
 **How to anticipate and prevent:** Check the weather forecast before every climbing day. Know the signs of approaching storms — darkening skies, sudden temperature drops, distant thunder. Have a plan to retreat if conditions deteriorate.
 
-**How to respond:** If lightning threatens, descend immediately. Get off ridges and exposed rock. Avoid being the tallest object. If you cannot descend, crouch on an insulating pad (your rope) away from the cliff edge.
+**How to respond:** At the first thunder, come down right away and go to a building with plumbing or wiring, or a metal-topped car with the windows up. No place outside is safe in a thunderstorm. If you cannot get to one, get off ridges and high ground, and stay away from cliffs, overhangs, lone trees, water, and metal. That lowers the risk, but it does not make you safe.
 
 {{< drg/be-prepared title="Caught in a Storm" safety="true" >}}
 You are halfway up a route when the sky darkens and you hear distant thunder. What do you do?
 
 - **Communicate** with your belayer immediately — "I'm coming down."
 - **Descend or lower off** rather than pushing to finish the route.
-- **Move away from the cliff** once on the ground. Rock faces attract lightning.
-- **Seek shelter** in a low area away from tall trees and metal objects.
-- **Wait at least 30 minutes** after the last thunder before climbing again.
+- **Leave the cliff** as soon as you are on the ground. Do not shelter against the rock or under an overhang.
+- **Go to a safe place:** a building with plumbing or wiring, or a metal-topped car with the windows up.
+- **Stay there at least 30 minutes** after the last thunder before climbing again.
 {{< /drg/be-prepared >}}
 
 ## Environmental Hazards

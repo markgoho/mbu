@@ -42,12 +42,17 @@ These signals form a call-and-response sequence between the climber and belayer:
 | **Belayer** | "Belay on." | "Yes, I have you. The system is active." |
 | **Climber** | "Climbing." | "I am about to start moving up." |
 | **Belayer** | "Climb on." | "Go ahead, I am managing the rope." |
-| **Climber** | "Slack!" | "Give me more rope — it is too tight." |
-| **Climber** | "Up rope!" or "Take!" | "Pull the rope tighter — too much slack." |
-| **Climber** | "Falling!" | "I am falling — catch me!" |
-| **Climber** | "Lower!" or "Take!" | "I am done — lower me to the ground." |
+| **Climber** | "Slack." | "Give me some rope." |
+| **Climber** | "Up rope." | "Take in the loose rope." |
+| **Climber** | "Falling!" | "I am falling — brake the rope!" |
+| **Climber** | "Tension." | "Hold the rope tight." |
+| **Belayer** | "Got you." | "I am holding the rope tight." |
+| **Climber** | "Ready to lower." | "I am ready to be lowered." |
+| **Belayer** | "Lowering." | "I am letting you down." |
 | **Climber** | "Off belay." | "I am safe and no longer need the belay." |
 | **Belayer** | "Belay off." | "The belay system is deactivated." |
+
+Many climbers say "Take!" for "Tension." Agree on your words with your partner before you leave the ground.
 
 {{< drg/tip >}}
 Use your partner's name before the signal when there are multiple climbing parties nearby. "Alex, on belay?" is much clearer than a generic "On belay?" echoing off the cliff. This prevents dangerous confusion between teams.
@@ -55,17 +60,20 @@ Use your partner's name before the signal when there are multiple climbing parti
 
 ## Requirement 5b: Rappelling Signals
 
-Rappelling uses a similar system. The rappeller controls their own descent, but a belayer (or backup belayer) manages a safety line below.
+Rappelling uses a similar system. The rappeller controls their own descent, but a belayer is always ready to stop them, with a backup belayer to help.
 
 | Who Says It | Signal | Meaning |
 |---|---|---|
-| **Rappeller** | "On rappel?" | "Is the belay ready for my descent?" |
-| **Belayer** | "Rappel on." | "The fireman's belay is ready. Descend when ready." |
-| **Rappeller** | "Rappelling!" | "I am beginning my descent." |
-| **Rappeller** | "Off rappel." | "I am down and disconnected from the rope." |
-| **Belayer** | "Belay off." | "The safety line is released." |
+| **Rappeller** | "On belay?" | "Is the belay ready?" |
+| **Belayer** | "Belay on." | "Your belay is ready." |
+| **Rappeller** | "Rappelling." | "I am ready to start down." |
+| **Belayer** | "Rappel on." | "Go ahead." |
+| **Rappeller** | "Falling!" | "I am falling — brake the rope!" |
+| **Rappeller** | "Off belay." | "I am done rappelling and in a safe place." |
+| **Belayer** | "Belay off." | "I am no longer belaying you." |
+| **Rappeller** | "Off rappel." or "Off rope." | "The rope is clear and ready for the next person." |
 
-If the rappeller needs the belayer to lock the rope (stop their descent), the belayer can pull the rope taut from below — this is called a **fireman's belay**. The rappeller shouts "Stop!" if they need to pause.
+The belayer may hold a separate belay rope tied to the rappeller's harness. Or the belayer may stand at the bottom and hold the rappel rope, ready to pull down on it. That is called a **fireman's belay**. You will learn both in [Req 10](/merit-badges/climbing/guide/req10/).
 
 ## Requirement 5c: Belayer Signals
 
@@ -75,9 +83,13 @@ The belayer is the silent partner through most of the climb, responding to the c
 |---|---|---|
 | **Belayer** | "Belay on." | Response confirming the belay is active |
 | **Belayer** | "Climb on." | Response confirming the climber can begin |
+| **Belayer** | "Rappel on." | Response confirming the rappeller can start down |
+| **Belayer** | "Got you." | Response to "Tension" |
+| **Belayer** | "Lowering." | Response to "Ready to lower" |
 | **Belayer** | "Belay off." | The belay is no longer active |
 | **Belayer** | "Watch me!" | "I see something — pay attention" (used for rockfall, etc.) |
 | **Anyone** | "ROCK!" | "Something is falling — protect yourself!" |
+| **Anyone** | "Rope!" | "A rope is being thrown down." |
 
 The "ROCK!" signal deserves special emphasis. It is the one signal that everyone at the crag must know and respond to instantly. When you hear "ROCK!" — do not look up. Press against the wall, tuck your head, and let your helmet do its job.
 
@@ -87,15 +99,15 @@ Bouldering has no rope system, so signals are simpler — but spotting communica
 
 | Who Says It | Signal | Meaning |
 |---|---|---|
-| **Boulderer** | "Spot me." | "I am about to start. Be ready." |
-| **Spotter** | "Spotting." | "I am in position and paying attention." |
-| **Boulderer** | "Falling!" | "I am coming off — guide me to the pad." |
-| **Spotter** | "Watch your left/right." | "Move your pad — the fall line is shifting." |
-| **Anyone** | "Clear!" | "Move crash pads, I am jumping down." |
+| **Boulderer** | "Spotters ready?" | "I am ready to start. Are you?" |
+| **Spotters** | "Ready." | "We are ready to protect you." |
+| **Boulderer** | "Climbing!" | "I will start as soon as you say so." |
+| **Spotters** | "Climb on!" | "Go ahead." |
+| **Boulderer** | "Falling!" | "I am about to fall." |
 
 ### The Spotter's Role
 
-A spotter does not catch a falling boulderer — that would injure both people. Instead, the spotter:
+Have two or three spotters for every climb, even a low one. A spotter does not catch a falling boulderer — that would injure both people. Instead, each spotter:
 
 - Stands with arms up, hands open, ready to redirect the climber's upper body
 - Guides the climber's hips and shoulders so they land feet-first on the crash pad

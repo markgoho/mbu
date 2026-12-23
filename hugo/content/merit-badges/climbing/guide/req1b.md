@@ -91,7 +91,7 @@ Tight climbing shoes, new hiking boots, and repeated friction from rope handling
 
 **Prevention:** Break in new footwear before a climbing trip. Wear moisture-wicking socks. Apply moleskin or athletic tape to hot spots before blisters form.
 
-**First aid:** If a blister is small and intact, cover it with moleskin or a bandage and leave it alone. If a large blister is painful and likely to rupture on its own, sterilize a needle, drain from the edge, and cover with antibiotic ointment and a bandage.
+**First aid:** Leave a blister unbroken, even a big one. Build up layers of moleskin around and over it to take the pressure off. If it breaks by itself, treat it like a small cut: clean it and cover it with a bandage.
 
 ## Snakebite
 
@@ -109,7 +109,7 @@ Most venomous snakebites in the U.S. are "dry bites" — the snake strikes defen
 
 A blow to the head from rockfall, a fall, or swinging into the wall can cause a concussion — a brain injury that requires careful monitoring.
 
-**Prevention:** Wear a climbing helmet on every outdoor climb and rappel. Helmets protect against both falling objects and impacts during falls.
+**Prevention:** Wear a climbing helmet on every climb and rappel, indoors too. Helmets protect against both falling objects and impacts during falls.
 
 **First aid:** If someone takes a hit to the head, check for confusion, dizziness, headache, nausea, or vision problems. Do not let them continue climbing. Monitor them closely — symptoms can develop over hours. If they lose consciousness, vomit, or become increasingly confused, call 911.
 

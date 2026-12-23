@@ -47,10 +47,10 @@ Lead climbing raises the stakes. The climber carries the rope up and clips it in
 
 ### Bouldering
 
-Bouldering strips climbing down to its essentials: no rope, no harness, just you and a short wall (usually under 20 feet). Climbers use thick crash pads on the ground and rely on spotters — people standing below ready to guide a falling climber onto the pad. Bouldering builds strength, balance, and creative problem-solving because routes (called "problems") often require unusual body positions.
+Bouldering strips climbing down to its essentials: no rope, no harness, just you and a low wall. In Scouting, your feet stay no higher than your own shoulders, and never above 6 feet. To go higher, you need a rope and a belay. Climbers use thick crash pads on the ground and rely on spotters — people standing below ready to guide a falling climber onto the pad. Bouldering builds strength, balance, and creative problem-solving because routes (called "problems") often require unusual body positions.
 
 {{< drg/safety-first >}}
-Even though bouldering heights are low, injuries can still happen. Always use crash pads, have a trained spotter, and never boulder alone. Ankle sprains and wrist fractures are the most common bouldering injuries, usually from awkward landings.
+Even though bouldering heights are low, injuries can still happen. Always use crash pads, have two or three spotters, and never boulder alone. Ankle sprains and wrist fractures are the most common bouldering injuries, usually from awkward landings.
 {{< /drg/safety-first >}}
 
 ### Sport Climbing
@@ -64,8 +64,6 @@ Traditional climbers place their own removable protection — cams, nuts, and he
 ### Indoor Climbing
 
 Indoor climbing gyms offer manufactured walls with artificial holds bolted to plywood panels. Routes are color-coded by difficulty and regularly reset by route-setters. Gyms provide a controlled environment for learning — consistent temperatures, no weather worries, and trained staff nearby. Many Scouts will complete their climbing requirements at an indoor facility.
-
-{{< drg/image src="images/indoor-climbing-gym.avif" alt="Interior of a modern climbing gym with colorful holds on angled walls, teenagers climbing and belaying, crash pads on the floor" >}}
 
 ## Start Your Ascent
 

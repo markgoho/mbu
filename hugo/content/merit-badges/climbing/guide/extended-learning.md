@@ -44,8 +44,6 @@ Climbing has a strong culture of self-governance and environmental ethics that g
 
 **First ascent ethics** apply if you are ever the first to climb a new route or boulder problem. The first ascensionist traditionally names the route and proposes a grade, but the community refines both over time. Chipping holds (altering natural rock to create new holds) is universally condemned in the modern climbing community. The rock sets the challenge — the climber adapts, not the other way around.
 
-{{< drg/image src="images/extended-learning-outdoor-climbing.avif" alt="A group of teenagers at an outdoor crag, one climbing a route while others belay and watch, with crash pads at the base of a nearby boulder" >}}
-
 ## E. Real-World Experiences
 
 {{< drg/be-prepared title="Visit an Indoor Climbing Gym" >}}

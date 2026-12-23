@@ -3,14 +3,6 @@
   "style_context": "Rock climbing, rappelling, belaying, and bouldering in both outdoor crag settings and indoor climbing gym environments. Equipment includes dynamic ropes, harnesses, helmets, carabiners, belay devices, and climbing shoes. Subjects are diverse teenagers ages 11-17 in clean, appropriate climbing attire.",
   "images": [
     {
-      "id": "indoor-climbing-gym",
-      "file": "_index.md",
-      "description": "Interior of a modern indoor climbing gym with tall walls covered in colorful plastic holds of various shapes and sizes. Several diverse teenagers are visible: two climbing on different colored routes, one belaying at the base, and one chalking hands near a bouldering wall with thick crash pads on the floor. Bright LED lighting, clean facility, high ceilings. Climbers wearing clean athletic clothing and climbing shoes.",
-      "width": 800,
-      "height": 447,
-      "v": "5087a491"
-    },
-    {
       "id": "climbing-first-aid-kit",
       "file": "req1b.md",
       "description": "A compact climbing-specific first aid kit laid open on a flat rock surface at the base of a crag. Contents clearly visible and arranged: elastic bandage, moleskin sheets, antiseptic wipes, sterile gauze pads, athletic tape roll, a compact SAM splint, a silver emergency blanket still folded, and electrolyte packets. The kit bag is red with a white cross. Natural outdoor lighting, rocky ground visible in background.",
@@ -36,14 +28,14 @@
       "v": "b539dd49"
     },
     {
-      "id": "top-rope-lead-bouldering",
+      "id": "top-rope-lead-boulder-spotters",
       "file": "req4b.md",
       "drawn": true,
       "description": "Three panels: top rope with an anchor above, lead with the rope clipped below the climber, bouldering with a pad and a spotter",
       "value": "Shows where the rope runs in each style and why a lead fall is longer",
       "width": 1440,
       "height": 1030,
-      "v": "afdd414c"
+      "v": "c1e4389e"
     },
     {
       "id": "emergency-plan-crag",
@@ -92,14 +84,6 @@
       "width": 960,
       "height": 1000,
       "v": "29f68774"
-    },
-    {
-      "id": "extended-learning-outdoor-climbing",
-      "file": "extended-learning.md",
-      "description": "A group of four diverse teenagers at a beautiful outdoor granite crag on a sunny day. One climber is partway up a moderate route on a top-rope belay, showing good technique with hips close to the wall. At the base, one Scout belays attentively while two others watch and prepare gear. Nearby, crash pads are laid out at the base of a short boulder problem. Pine trees frame the scene, blue sky above, natural rock features visible. Everyone wearing clean athletic clothing, helmets, and climbing shoes. Backpacks and rope bags organized neatly at the base.",
-      "width": 800,
-      "height": 447,
-      "v": "404de3d4"
     },
     {
       "id": "belay-pull-brake-under-slide",

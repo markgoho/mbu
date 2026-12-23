@@ -59,7 +59,7 @@ The **water knot** (also called a ring bend or overhand retrace) joins the two e
 
 **Key features:**
 - Specifically designed for flat webbing — do not use it to join ropes
-- Must be tied tightly with tails of at least 3 inches on each side
+- Must be tied tightly with a tail of at least 6 inches on each side
 - **Critical:** The water knot can slowly work itself loose over time. Check it before every use and retighten if the tails have shortened.
 
 {{< drg/did-you-know >}}

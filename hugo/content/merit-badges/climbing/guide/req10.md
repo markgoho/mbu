@@ -29,7 +29,7 @@ Belaying serves three critical functions:
 2. **Controlling descent** — The belayer smoothly lowers the climber to the ground after completing a route. A jerky or too-fast lower can cause injury.
 3. **Managing slack** — The belayer feeds rope out as the climber moves up and takes in slack to minimize fall distance. Too much slack means a longer fall; too little means the climber gets pulled off the wall.
 
-**When is belaying necessary?** Any time someone is roped climbing or rappelling. The only climbing situation without a belayer is bouldering, which uses spotters and crash pads instead. For this merit badge, you will belay during both climbing (10b–c) and rappelling (10d–e).
+**When is belaying necessary?** Any time someone is roped climbing or rappelling. The only climbing without a belayer is bouldering, which uses spotters and crash pads instead. In Scouting, you may boulder only while your feet are no higher than your own shoulders, and never above 6 feet. Any higher, and you must be on belay. For this merit badge, you will belay during both climbing (10b–c) and rappelling (10d–e).
 
 {{< drg/safety-first >}}
 The belayer's brake hand must **never** leave the rope. This is the fundamental rule of belaying. If you need to scratch your nose, adjust your glasses, or wave at someone — do it with your guide hand, never your brake hand. Letting go of the brake strand, even for a second, means the system has no backup if the climber falls at that exact moment.
@@ -85,16 +85,21 @@ A backup belayer stands behind the primary belayer and holds the brake strand of
 
 ## Requirement 10d: Belaying a Rappeller
 
-Belaying a rappeller uses a technique called a **fireman's belay**. The belayer stands at the bottom of the rappel, holding the rope ends that hang below the rappeller. If the rappeller loses control, the belayer pulls the ropes taut — this locks the rappeller's device and stops the descent.
+There are two ways to belay a rappeller:
 
-**Key differences from climb belaying:**
-- The belayer is below, not at the base of the climb
-- The belayer pulls down on the rope to brake (not up through a device)
+- **Independent belay:** The rappeller is tied to a separate belay rope. As they go down, you let that rope out through a belay device. If they lose control, you brake the belay rope.
+- **Fireman's belay:** You stand at the bottom and hold the rappel rope, the same rope the rappeller is sliding down. If they lose control, you pull down hard on it. That tightens the rope in their device and stops them.
+
+Your instructor will tell you which one to use. You might use both at once.
+
+**Key differences from belaying a climber:**
+- With an independent belay, you let rope out instead of taking it in
+- With a fireman's belay, you pull down on the rappel rope, and you do not use a belay device
 - The rappeller controls their own speed; the belayer is the emergency backup
 
 ## Requirement 10e: Backup Belaying a Rappel
 
-The backup belayer for a rappel assists the fireman's belayer in the same way as for climbing — standing behind and holding the rope below the primary belayer's hands. This adds a second layer of safety for the rappeller.
+The backup belayer for a rappel helps the main belayer in the same way as for climbing — standing behind and holding the same rope, on the brake-hand side. This adds a second layer of safety for the rappeller.
 
 ## Weight Difference Considerations
 
@@ -112,7 +117,7 @@ Your climber is 30 feet up on a top-rope route. Suddenly they slip and shout "Fa
 - **Lock the brake hand** immediately — pull the rope down and back into the full brake position.
 - **Brace yourself** — bend your knees and plant your feet. If the climber is heavier than you, prepare to be pulled forward.
 - The rope stretches and the device friction slows the climber. They stop within a foot or two.
-- **Hold the brake position** until the climber communicates. "I'm good — take!" means keep the rope taut. "Slack!" means they want to continue climbing.
+- **Hold the brake position** until the climber communicates. "Tension" means keep the rope tight. "Slack" means they want to continue climbing.
 - **Do not let go** until the climber is safely on the ground or has signaled "Off belay."
 {{< /drg/be-prepared >}}
 

@@ -17,11 +17,11 @@ This requirement has three parts:
 - **12b** — Using a carabiner and a rappel device, attach a rappel rope to your harness
 - **12c** — Rappel down three different rock faces or rappel routes, using verbal signals and demonstrating good technique
 
-Walking to the edge of a cliff with nothing but a rope and a small metal device between you and the ground below — rappelling feels intimidating at first. Your brain is telling you not to lean backward over a drop. But once you trust the system, rappelling becomes one of the most exhilarating skills in climbing. The rope, the device, the belayer below, and your braking hand all work together to give you complete control of your descent.
+Walking to the edge of a cliff with nothing but a rope and a small metal device between you and the ground below — rappelling feels intimidating at first. Your brain is telling you not to lean backward over a drop. But once you trust the system, rappelling becomes one of the most exhilarating skills in climbing. The rope, the device, your belayer, and your braking hand all work together to give you complete control of your descent.
 
 ## Requirement 12a: Tying In for Rappelling
 
-The tie-in process for rappelling is identical to climbing. Use a figure eight follow-through knot threaded through both tie-in points on your harness. This belay rope — managed by someone at the bottom using a fireman's belay — is your safety backup during the rappel.
+The tie-in process for rappelling is identical to climbing. Use a figure eight follow-through knot threaded through both tie-in points on your harness. This belay rope is separate from the rope you rappel on. A belayer lets it out as you go down and can stop you if you lose control.
 
 Review the tie-in steps in [Req 11a](/merit-badges/climbing/guide/req11/) if you need a refresher. The same knot, the same harness points, the same partner check.
 
@@ -43,7 +43,9 @@ Before you weight the rappel system, pull hard on the rope to test friction. Mak
 
 ### The Belay Rope
 
-In addition to the rappel rope running through your device, your belayer manages a separate belay rope (or the other end of the same rope) using a fireman's belay from below. This is your backup — if you lose control, the belayer pulls the rope taut and stops your descent.
+Two ropes do two different jobs. The **rappel rope** runs through your device, and you slide down it. The **belay rope** is tied to your harness, and your belayer runs it through a belay device. If you lose control, the belayer brakes the belay rope and stops you.
+
+Some places use a **fireman's belay** instead, or as well. That belayer stands at the bottom and holds the *rappel rope*, not the rope tied to your harness. Pulling down on it stops you. You still need to show your counselor how to tie in for 12a.
 
 ## Requirement 12c: Rappelling Technique
 
@@ -81,12 +83,14 @@ When you first lean back, your instinct will be to grab the rope above the devic
 
 Use the rappelling signals from [Req 5](/merit-badges/climbing/guide/req5/):
 
-1. You: **"On rappel?"**
-2. Belayer: **"Rappel on."**
-3. You: **"Rappelling!"**
-4. (Descend the route)
-5. You: **"Off rappel."**
-6. Belayer: **"Belay off."**
+1. You: **"On belay?"**
+2. Belayer: **"Belay on."**
+3. You: **"Rappelling."**
+4. Belayer: **"Rappel on."**
+5. (Descend the route)
+6. You: **"Off belay."**
+7. Belayer: **"Belay off."**
+8. You, once the rope is out of your device: **"Off rappel."**
 
 {{< drg/image src="images/rappel-position.avif" alt="A rappeller from the side, sitting in the harness with torso upright, legs reaching to the rock and feet flat on it. The rappeller wears a helmet and gloves. The guide hand holds the rope above the device. The brake hand holds the rope below the device, behind the hip" >}}
 
@@ -103,7 +107,7 @@ Halfway down the wall, your feet slip off the rock and you start spinning. Your 
 
 - **Pull the rope firmly behind your hip** — this is the maximum braking position. You will stop.
 - **Regain your stance.** Use your free hand to push off the wall gently and plant your feet.
-- **Pause and breathe.** There is no rush. Your belayer below has the fireman's belay if you need it.
+- **Pause and breathe.** There is no rush. Your belayer is ready to hold you if you need it.
 - **Resume slowly.** Smaller steps, more friction in the brake hand.
 - **Communicate.** Let your belayer know: "I slipped — I'm okay. Continuing down."
 {{< /drg/be-prepared >}}

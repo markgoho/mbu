@@ -73,7 +73,7 @@ A helmet that sits on the back of your head does not protect your forehead — t
 
 ### When to Wear It
 
-Wear a helmet for all outdoor climbing, rappelling, and belaying. Indoor climbing gyms generally do not require helmets because there is no rockfall risk, but some programs and counselors may require them. When in doubt, wear the helmet.
+Wear a climbing helmet whenever you climb, rappel, or belay, and any time you stand where something could fall on you. Do this on rock, on a tower, and in a gym. Some gyms do not make you wear one, but you can still hit your head on the wall or be hit by dropped gear. Ask the gym if you can bring your own. A bike helmet does not count.
 
 {{< drg/did-you-know >}}
 Climbing helmets are tested to withstand a 5-kilogram (11-pound) weight dropped from 2 meters (about 6.5 feet). That simulates a fist-sized rock falling from a short distance. Real rockfall can be much more severe, which is why avoiding rockfall zones is as important as wearing a helmet.
