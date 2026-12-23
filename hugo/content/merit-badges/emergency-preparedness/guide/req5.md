@@ -21,7 +21,7 @@ When you are lost, stranded, or injured, being found is everything. Signaling is
 
 ---
 
-### Requirement 5a: Signaling Rescue Aircraft
+### Requirement 5a: Signaling Rescue Aircraft and Drones
 
 From the air, you are very small. A person standing in a forest or on a mountainside is almost invisible to a pilot flying overhead. Your signals need to be big, bright, and different from the natural surroundings.
 
@@ -29,7 +29,7 @@ From the air, you are very small. A person standing in a forest or on a mountain
 
 **1. Signal Fire (or Smoke)**
 
-Build a fire in an open area. During the day, add green branches or damp leaves to create thick white smoke — this contrasts against the ground and is visible for miles. At night, a bright fire is the most visible signal from the air.
+Build a fire in an open area. During the day, add green branches or damp leaves to create thick white smoke — this contrasts against the ground and is visible for miles. At night, a bright fire is the most visible signal from the air. Three fires in a triangle mean distress. Clear the ground around each fire, and don't light one if the area is so dry that it could start a wildfire.
 
 **2. Ground-to-Air Signals**
 
@@ -56,6 +56,9 @@ The universal distress signal is any signal repeated three times — three fires
 {{< /drg/tip >}}
 
 {{< drg/video title="Ground to Air Signals" url="https://youtu.be/JgNVuxOMOF8" >}}
+
+The same signals work for a rescue drone, because its camera looks down like a pilot does. If you hear an aircraft or drone, move to a safe open spot. Lie on your back with your arms and legs spread to look bigger. Learn the body signals in the pamphlet, too.
+
 
 {{< drg/image src="images/ground-to-air-signals.avif" alt="Overhead view of large ground-to-air signal symbols made from rocks on a sandy clearing" >}}
 
@@ -91,13 +94,17 @@ Being stranded on the water presents unique challenges. You may be low in the wa
 
 **Methods for attracting water searchers:**
 
+**Stay with the boat:** If it capsizes, hang on to it or climb onto it, unless it is on fire. Do not swim for shore. Rescuers can see a boat far more easily than one swimmer. Keep your life jacket on.
+
+**Radio or phone:** If a radio works, say "Mayday" three times, then give your location and problem. Or call 911 from a phone kept in a waterproof bag.
+
 **Distress flag:** An orange distress flag is the standard visual signal on the water. If you do not have one, wave any brightly colored cloth or clothing.
 
 **Signal mirror:** Extremely effective on the water because the flat, reflective surface of the water already catches light. Aim the mirror at any vessel or aircraft you see.
 
-**Whistle or horn:** Sound carries well over water. Three blasts means distress. Keep signaling at regular intervals.
+**Whistle or horn:** Sound carries well over water. Sound it rapidly, again and again. At night, flash SOS with a light: three short, three long, three short.
 
-**Flares:** If your boat carries flares (required on many vessels), fire them high and in the direction of any vessels you see. Use them sparingly — you may have limited supply.
+**Flares:** If your boat carries flares (required on many vessels), an adult should fire them up into the sky, never at a boat or a person. Save them for when you can see or hear a boat or aircraft.
 
 **Dye marker:** Sea dye creates a large, brightly colored patch on the water surface that is visible from aircraft. It can last for hours in calm water.
 

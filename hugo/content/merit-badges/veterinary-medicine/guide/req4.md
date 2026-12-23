@@ -70,8 +70,6 @@ A strong answer compares the technician's role across settings. Do not just say,
 The pamphlet notes that veterinary technicians now work not only in clinics, but also in research, schools, zoos, diagnostic labs, military and government services, food-inspection programs, and humane societies.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/veterinary-technician-task-board.avif" alt="Diagram collage showing a veterinary technician taking vital signs, preparing lab samples, monitoring anesthesia, and guiding a pet owner" >}}
-
 Understanding the technician role helps you see how animal care happens as a team. Next, you will shift from careers and training to one of the most human parts of the profession: the bond between people and animals.
 
 {{< drg/next-page

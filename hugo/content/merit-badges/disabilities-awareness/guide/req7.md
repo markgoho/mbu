@@ -41,8 +41,6 @@ Special education teachers work with students who have learning disabilities, in
 
 **Education:** Bachelor's degree in special education (4 years), plus state teaching certification
 
-{{< drg/image src="images/disability-professionals-collage.avif" alt="Split image showing a physical therapist helping a young person with exercises on parallel bars, and a special education teacher working one-on-one with a student using adaptive materials" >}}
-
 ### Rehabilitation Counselor
 
 Rehabilitation counselors help people with disabilities develop plans for employment, education, and independent living. They connect clients with services, assist with job searches, and advocate for workplace accommodations. They often work for state vocational rehabilitation agencies.
@@ -107,8 +105,6 @@ If you visited an agency for [Req 2](/merit-badges/disabilities-awareness/guide/
     title="Bureau of Labor Statistics — Occupational Outlook Handbook"
     url="https://www.bls.gov/ooh/"
     description="Detailed profiles of hundreds of occupations, including education requirements, median pay, and projected job growth. Search for professions like 'occupational therapist' or 'speech-language pathologist.'" >}}
-
-{{< drg/image src="images/career-exploration-scout.avif" alt="A Scout visiting a prosthetics workshop, observing a prosthetist showing a prosthetic hand while taking notes in a notebook" >}}
 
 ---
 

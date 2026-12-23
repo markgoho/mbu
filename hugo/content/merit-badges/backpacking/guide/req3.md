@@ -24,16 +24,16 @@ This requirement covers four topics about organizing and leading a safe backpack
 
 The size of your crew affects everything — safety, environmental impact, group dynamics, and logistics. Too few people and you lack support in an emergency. Too many and you damage the trail, overwhelm campsites, and move at the pace of your slowest member.
 
-**Recommended crew size: 4 to 10 people.**
+**Many crews have 4 to 12 people.**
 
 - **Minimum of 4**: If one person gets injured, one person stays with them while two go for help. With fewer than four, this buddy-system approach breaks down.
-- **Maximum of 8–10**: Larger groups are harder to manage, move more slowly, and have a bigger impact on campsites and trails. Many wilderness areas have permit limits of 8–12 people per group.
+- **Maximum**: The land manager sets this limit, so ask before you plan. Larger groups are harder to manage, move more slowly, and have a bigger impact on campsites and trails.
 
 {{< drg/tip >}}
 Check the regulations for your specific trail or wilderness area before your trip. Some places limit group size to as few as 6 people, and popular trails may require advance permits.
 {{< /drg/tip >}}
 
-For Scouting activities, BSA policy requires a minimum of four people (two of whom must be adults) for any backcountry trek. Your crew should be large enough to handle emergencies but small enough to travel efficiently and minimize your footprint.
+Philmont Scout Ranch recommends 7 to 12 people, including adults. Every Scouting activity needs at least two registered adult leaders age 21 or older. Your crew should be large enough to handle emergencies but small enough to travel efficiently and minimize your footprint.
 
 ### Requirement 3b: Crew Organization
 

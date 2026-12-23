@@ -69,17 +69,6 @@
       "v": "274d16ee"
     },
     {
-      "id": "lces-fireline-diagram",
-      "file": "req6b.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Simple overhead terrain diagram of a forested hillside on a plain light background. Near the bottom, an orange fire edge burns upslope. Above it, a thin cleared strip of bare soil runs across the slope with four small crew figures on it. A single figure stands on a high rocky point at the upper left with a clear view of both the fire and the crew, connected to the crew by a thin dashed line. Two bold arrows lead from the crew away from the fire toward a large gray cleared open area at the upper right. Four short horizontal labels only: LOOKOUT, CREW, ESCAPE ROUTES, SAFETY ZONE. Muted greens and grays with orange fire. No other text.",
-      "value": "Shows the spatial relationship LCES depends on — lookout positioned to see both fire and crew, two escape routes, and a safety zone at a survivable distance — which is a geometry problem text cannot draw",
-      "width": 800,
-      "height": 447,
-      "v": "472e7bf1"
-    },
-    {
       "id": "wildland-hand-tools-comparison",
       "file": "req8.md",
       "style": "diagram",

@@ -58,7 +58,7 @@ Get the person's attention before speaking — a light wave, a gentle tap on the
 
 Identify yourself when you approach — do not assume they recognize your voice. If you are guiding someone, offer your arm (do not grab theirs) and let them grip your elbow. Describe the environment: "There are three steps going down," or "The door is about five feet to your left." Use specific language — "The water bottle is on the table to your right" is useful; "It's over there" is not.
 
-{{< drg/image src="images/guiding-technique.avif" alt="A Scout offering their elbow to a person with a white cane, demonstrating the proper sighted guide technique on a sidewalk" >}}
+{{< drg/image src="images/human-guide-grip.avif" alt="Side view of two people walking. The person with a white cane walks half a step behind the guide and holds the guide's arm just above the elbow. The guide's arm hangs relaxed" caption="Ask first. Then offer your arm and let the person take it. You never hold or push them." >}}
 
 ### Intellectual and Developmental Disabilities
 

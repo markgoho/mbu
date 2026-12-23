@@ -126,8 +126,6 @@ Halfway through your three-month program, your times stop improving. You are wor
 - **Talk to your counselor.** They may see patterns in your log that you have missed.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/scout-reviewing-log.avif" alt="A Scout sitting on bleachers reviewing a training log notebook with a counselor, with a track visible in the background" >}}
-
 ### Cross-Reference: Requirement 5
 
 Your training program connects directly to [Requirement 5](/merit-badges/athletics/guide/req5/), where you will choose four athletic options and show improvement over three months. Consider selecting your Req 3 activity from the Req 5 options so your training program does double duty.

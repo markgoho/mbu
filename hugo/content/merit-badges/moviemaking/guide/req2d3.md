@@ -55,8 +55,6 @@ Ask someone who does not already know the skill to watch your rough cut.
 - **Which step needed a slower shot or clearer explanation?**
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/moviemaking-scout-skill-vignette.avif" alt="Overhead training video setup showing Scout hands demonstrating a knot for instruction" >}}
-
 ## Keep safety and accuracy first
 
 If the skill has a safety element, state it clearly and demonstrate it correctly. Never sacrifice accuracy just to make the shot look dramatic.

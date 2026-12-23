@@ -23,7 +23,7 @@ Home swimming pools are the number one location for drowning among children unde
 - Keep rescue equipment (a reaching pole and a ring buoy) beside the pool at all times.
 
 {{< drg/safety-first >}}
-According to the CDC, about 75% of drowning deaths in children ages 1–4 happen in residential swimming pools. A fence with a self-latching gate reduces the risk of childhood drowning by more than 50%.
+The Red Cross says that 87% of drowning deaths in children under 5 happen in home pools or hot tubs. A fence on all four sides, which also separates the pool from the house, cuts a child's risk of drowning by 83% compared with a three-sided fence around the yard.
 {{< /drg/safety-first >}}
 
 ### Drop-Offs
@@ -57,12 +57,12 @@ If you are swept into a river current:
 
 ### Rip Currents
 
-A rip current is a narrow, powerful channel of water flowing away from shore at a beach. Rip currents form when waves push water onto the beach and it needs a path back out to sea. They can pull swimmers hundreds of yards from shore in less than a minute.
+A rip current is a narrow, powerful channel of water flowing away from shore at a beach. Rip currents form when waves push water onto the beach and it needs a path back out to sea. Most flow at 1 to 2 feet per second, but the strongest reach 8 feet per second. No one can swim against that for long.
 
 **How to avoid it:**
 - Learn to spot rip currents: look for a channel of choppy, discolored water flowing seaward, a break in the wave pattern, or a line of foam or debris moving out.
 - Swim at beaches with lifeguards and ask about conditions before entering the water.
-- If caught in a rip current, do NOT swim directly back to shore. Swim **parallel to the beach** until you are out of the current, then swim in at an angle.
+- If caught in a rip current, do NOT swim directly back to shore. Swim **parallel to the beach** until you are out of the current, then swim in at an angle. If you can't get out of it, float or tread water, and wave and call for help.
 
 {{< drg/did-you-know >}}
 Rip currents account for more than 80% of beach rescues performed by surf lifeguards. The United States Lifesaving Association estimates that over 100 people die in rip currents each year in the U.S. alone.

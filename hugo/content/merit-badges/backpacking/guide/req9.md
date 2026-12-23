@@ -61,7 +61,7 @@ A common hiking pace with a loaded pack is about 2 miles per hour on flat terrai
 Before anyone shoulders a pack, the crew leader should conduct a thorough inspection. This is your last chance to catch problems before you are on the trail.
 
 {{< drg/checklist title="Pre-Hike Inspection" subtitle="Check every item before departure" >}}
-- Every crew member has the Ten Essentials (see Requirement 2a).
+- Every crew member has the Scout Basic Essentials (see Requirement 2a).
 - First-aid kit is fully stocked and accessible.
 - Every crew member has adequate water and a treatment method.
 - Food supply matches the planned menu and trip duration.

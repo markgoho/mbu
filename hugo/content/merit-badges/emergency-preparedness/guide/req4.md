@@ -34,13 +34,13 @@ Electricity can kill instantly. A person who is touching or near a live wire may
 **How to help safely:**
 
 1. **Do not touch the person** while they are in contact with the wire.
-2. **Disconnect the power** if possible — unplug the appliance, flip the breaker, or turn off the main power switch.
-3. **If you cannot disconnect the power**, use a dry, non-conductive object (wooden broom handle, rubber-soled shoe, thick rope, dry towel) to push or pull the person away from the wire or push the wire away from the person.
-4. **Stay dry.** Water conducts electricity. Do not stand in water or on wet ground near a live wire.
-5. **Call 911** and begin first aid once the person is clear of the electrical source.
+2. **Shout for someone to call 911, and disconnect the power.** Pull the plug, holding it only where it is well insulated, or turn off the breaker or main switch.
+3. **If you cannot disconnect the power**, push the household wire away with a dry wooden stick, such as a broom handle. Wear dry, heavy gloves if you have them. Do not touch the wire, the person, or anything grounded, such as a water pipe.
+4. **Stay dry.** Water conducts electricity. Never try this if the floor or ground is wet.
+5. **Once the person is clear,** check for breathing. Start CPR if they are not breathing. They need medical care even if they look fine.
 
 {{< drg/safety-first >}}
-Downed power lines outside your home carry thousands of volts — far more than household current. Never approach a downed power line. Stay at least 35 feet away and call 911 immediately. If a downed line is on a car, stay in the car until emergency crews arrive.
+The broom-handle method is only for household wires. Outdoor power lines carry thousands of volts, and dry wood will not protect you. Never try to rescue someone who is touching one. Never approach a downed power line. Stay at least 35 feet away and call 911 immediately. If a downed line is on a car, stay in the car until emergency crews arrive.
 {{< /drg/safety-first >}}
 
 {{< drg/video title="Rescue and First Aid for Electric Shock" url="https://youtu.be/O2VpgB8Xrzs?si=gEteTmTENwWE4AWh" >}}
@@ -76,8 +76,8 @@ When a person's clothes catch fire, panic is their worst enemy. People instincti
 
 1. **Stop the person from running.** Shout "STOP!" and physically block them if you can do so safely.
 2. **Get them to drop** to the ground. This takes the upright flame pattern away from their face.
-3. **Roll** them on the ground to smother the flames. If a blanket, coat, or rug is nearby, throw it over them to cut off the fire's oxygen supply.
-4. **Cool the burn** with cool (not cold) water once the fire is out.
+3. **Roll** them on the ground to smother the flames. If a blanket, coat, or rug is nearby, wrap it around them to smother the flames. Don't waste time looking for one.
+4. **Cool the burn** under cool running water once the fire is out, for at least 5 minutes and up to 20. Don't use ice.
 5. **Call 911** for any significant burns. Do not remove burned clothing that is stuck to the skin.
 
 **If YOUR clothes catch fire:**
@@ -99,7 +99,7 @@ Drowning is one of the leading causes of accidental death. A drowning person is 
 
 **Throw:** Toss a flotation device — a life ring, throw bag, cooler, or even a sealed empty jug — to the person. Aim beyond them so the rope or the current carries it to them.
 
-**Row:** If a boat is available, row or paddle out to the person. Approach carefully and extend something for them to grab. Do not let them climb into the boat — they can capsize it. Have them hold on while you tow them to safety.
+**Row:** If a boat is available, row or paddle out to the person. Approach carefully and extend something for them to grab. Have them hold the back of a rowboat or the end of a canoe, not the side, because they could tip it over. Wear a life jacket. Once they are calm, tow them to shore.
 
 **Don't Go:** Do not swim out to a drowning person unless you are a trained lifeguard with proper equipment. A panicking person will push you underwater.
 

@@ -44,40 +44,6 @@
       "v": "ad00dabe"
     },
     {
-      "id": "fitness-wheel-diagram",
-      "file": "req1d.md",
-      "style": "diagram",
-      "description": "An illustrated wheel diagram showing four interconnected dimensions of personal fitness. Four colored segments arranged in a circle: Physical (blue, with a running figure), Mental (green, with a brain icon), Emotional/Social (orange, with connected people icons), and Spiritual (purple, with a sunrise/compass icon). Arrows connect all segments to show they support each other. Clean infographic style.",
-      "width": 800,
-      "height": 447,
-      "v": "dff2efce"
-    },
-    {
-      "id": "scout-oath-fitness-connection",
-      "file": "req1e.md",
-      "style": "illustrated",
-      "description": "A Scout standing at attention outdoors giving the Scout sign (three-finger salute) with a determined expression. Subtle illustrated icons radiate outward from the Scout: a heart (physically strong), a lightbulb (mentally awake), and a compass (morally straight). The Scout wears a full Class A uniform. Background is a bright outdoor field.",
-      "width": 800,
-      "height": 447,
-      "v": "678a9686"
-    },
-    {
-      "id": "doctor-checkup-teen",
-      "file": "req2a.md",
-      "description": "A friendly healthcare provider (wearing a white coat with a stethoscope) checking the blood pressure of a teenage patient in a bright, modern clinic examination room. Both are smiling. The room has a height chart on the wall and medical equipment visible. The mood is professional but approachable.",
-      "width": 800,
-      "height": 447,
-      "v": "7955b729"
-    },
-    {
-      "id": "dental-checkup-tools",
-      "file": "req2b.md",
-      "description": "A close-up view of clean dental tools (mirror, explorer, scaler) arranged neatly on a blue dental tray. In the soft-focus background, a friendly dentist in scrubs gives a thumbs-up to a teenage patient sitting in a dental chair. The scene is bright, clean, and reassuring.",
-      "width": 800,
-      "height": 447,
-      "v": "517e06d1"
-    },
-    {
       "id": "scout-exercise-variety",
       "file": "req3a.md",
       "style": "infographic",
@@ -85,24 +51,6 @@
       "width": 800,
       "height": 447,
       "v": "e5be0fbc"
-    },
-    {
-      "id": "healthy-choices-infographic",
-      "file": "req3b.md",
-      "style": "infographic",
-      "description": "A split-panel illustrated infographic. Left side shows positive choices with green background: a Scout drinking water, eating an apple, and jogging. Right side shows avoided substances with red background and X marks: a cigarette, a vape pen, an alcohol bottle, and a pill bottle. The divide is clear and the message is visual and direct. Clean infographic style.",
-      "width": 800,
-      "height": 447,
-      "v": "22d9117f"
-    },
-    {
-      "id": "vaccine-shield-diagram",
-      "file": "req3c.md",
-      "style": "illustrated",
-      "description": "An illustrated shield (like a Scout emblem) with small icons inside representing diseases vaccines protect against: a syringe, a microscope, virus particles, and a checkmark. A Scout stands confidently behind the shield with arms crossed. The background is light blue with subtle medical cross patterns. The mood is empowering and protective.",
-      "width": 800,
-      "height": 447,
-      "v": "1d73d1d1"
     },
     {
       "id": "myplate-scout-meal",
@@ -114,22 +62,26 @@
       "v": "a191fdbb"
     },
     {
-      "id": "growth-chart-example",
+      "id": "bmi-for-age-range",
       "file": "req3e.md",
-      "style": "infographic",
-      "description": "A simplified, friendly illustration of a BMI-for-age growth chart on a clipboard. The chart shows colored zones (green for healthy range, yellow for edges) with a highlighted point in the green zone. A pencil and ruler sit beside the clipboard. The style is clean and educational, not clinical. No real patient data shown.",
-      "width": 800,
-      "height": 447,
-      "v": "a9338fee"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two charts of BMI by age from 11 to 18. For boys the healthy range runs from about 15 to 20 at age 11 and from about 18 to 26 at age 18. For girls it runs from about 14 to 21 at age 11 and from about 18 to 26 at age 18",
+      "value": "Real CDC percentiles that show why a teen's BMI is read against age and sex",
+      "width": 1040,
+      "height": 1240,
+      "v": "7c8e48a4"
     },
     {
-      "id": "sleep-cycle-diagram",
+      "id": "sleep-stages-night",
       "file": "req3f.md",
       "style": "diagram",
-      "description": "An illustrated circular diagram showing the stages of sleep in a clock-like format. Icons at different stages show: a muscle icon for physical repair (deep sleep), a brain icon for memory consolidation (REM sleep), and a growth arrow for hormone release. The center shows a peacefully sleeping teen. Soft purple and blue color palette with stars.",
-      "width": 800,
-      "height": 447,
-      "v": "5ce7b19b"
+      "drawn": true,
+      "description": "Chart of one night's sleep from 10 p.m. to 7 a.m. Sleep moves between light, deep and REM stages about every 90 minutes. The deep blocks are longest before 1 a.m. and the REM blocks get longer toward morning",
+      "value": "Shows how sleep stages change through the night and what a short night costs",
+      "width": 1240,
+      "height": 650,
+      "v": "059a8490"
     },
     {
       "id": "family-outdoor-activity",
@@ -140,13 +92,15 @@
       "v": "ae7db1f5"
     },
     {
-      "id": "fitness-test-exercises",
+      "id": "fitness-test-form",
       "file": "req4.md",
       "style": "diagram",
-      "description": "Four illustrated panels showing proper exercise form with clean lines: (1) a figure doing a sit-up with knees bent, (2) a figure holding a perfect plank with straight body line, (3) a figure at the bottom of a push-up with elbows at 45 degrees, (4) a figure doing a pull-up with chin above the bar. Light guide arrows show correct body alignment. Sports anatomy illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "3e40c74d"
+      "drawn": true,
+      "description": "Four fitness tests: a sit-up with knees bent, arms crossed on the chest and a partner holding the feet; a plank on the forearms with a straight body; a push-up with hands under the shoulders; a pull-up with the chin above the bar",
+      "value": "Shows what a counted repetition looks like in each test",
+      "width": 1200,
+      "height": 940,
+      "v": "87e35c81"
     },
     {
       "id": "scout-recording-results",
@@ -157,13 +111,15 @@
       "v": "ea3b6a1c"
     },
     {
-      "id": "strength-exercises-grid",
+      "id": "exercise-form-grid",
       "file": "req6.md",
-      "style": "infographic",
-      "description": "A six-panel grid illustration showing proper form for key strength exercises: push-ups, bodyweight squats, forward lunges, front plank, bent-over rows with a loaded backpack, and farmer's carries with water jugs. Each panel has the exercise name below it. Clean, instructional illustration style with a Scout-age figure demonstrating each move.",
-      "width": 800,
-      "height": 447,
-      "v": "e7de211c"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Six exercises: push-up with a straight body and hands under the shoulders; squat with heels down and arms forward; forward lunge with the front shin upright; front plank on the forearms; bent-over row pulling a loaded backpack to the ribs; farmer's carry standing tall with a water jug in each hand",
+      "value": "Shows body position for each exercise, which the page only names",
+      "width": 1200,
+      "height": 1410,
+      "v": "273b18cf"
     },
     {
       "id": "scout-workout-log",
@@ -172,23 +128,6 @@
       "width": 800,
       "height": 447,
       "v": "edd9a040"
-    },
-    {
-      "id": "fitness-careers-collage",
-      "file": "req8.md",
-      "description": "A three-panel collage showing fitness professionals at work: (1) a personal trainer coaching a client through a squat in a gym, (2) a physical therapist helping a young patient with a leg exercise in a clinic, (3) a dietitian reviewing a colorful meal plan chart with a teenager. All professionals are diverse and approachable. Bright, professional settings.",
-      "width": 800,
-      "height": 447,
-      "v": "e17f1c9a"
-    },
-    {
-      "id": "year-round-fitness-calendar",
-      "file": "extended-learning.md",
-      "style": "infographic",
-      "description": "An illustrated four-quadrant seasonal calendar showing different fitness activities: Summer (top-left, yellow) shows a Scout swimming in a lake; Fall (top-right, orange) shows a Scout hiking through autumn leaves; Winter (bottom-left, blue) shows a Scout doing indoor exercises in a gym; Spring (bottom-right, green) shows a Scout running on a trail with blooming flowers. Each quadrant has its season labeled.",
-      "width": 800,
-      "height": 447,
-      "v": "247a493a"
     }
   ]
 }

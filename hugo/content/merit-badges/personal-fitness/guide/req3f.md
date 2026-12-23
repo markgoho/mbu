@@ -33,7 +33,7 @@ During deep sleep, your body releases growth hormone — the same hormone respon
 
 **Body composition.** Lack of sleep disrupts the hormones that control hunger. It increases ghrelin (the hormone that makes you feel hungry) and decreases leptin (the hormone that makes you feel full). The result: you eat more, crave junkier foods, and store more fat.
 
-{{< drg/image src="images/sleep-cycle-diagram.avif" alt="A friendly illustrated diagram showing the stages of sleep with icons for muscle repair, memory consolidation, and hormone release" >}}
+{{< drg/image src="images/sleep-stages-night.avif" alt="Chart of one night's sleep from 10 p.m. to 7 a.m. Sleep moves between light, deep and REM stages about every 90 minutes. The deep blocks are longest before 1 a.m. and the REM blocks get longer toward morning" caption="One example night. Muscles repair and growth hormone is released mostly in deep sleep, early on. REM sleep comes mostly toward morning, so a short night cuts it off." >}}
 
 ### Building Better Sleep Habits
 

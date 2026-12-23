@@ -38,8 +38,6 @@ When preparing to discuss rules with your counselor, focus on these areas for ea
 - Starting and stopping: How does play begin, pause, and end?
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/referee-signals.avif" alt="A referee on an athletics track making an official hand signal, with runners at the starting line in the background" >}}
-
 ### Examples Across Sports
 
 Here are brief overviews of rules for several common athletics activities. Use these as a starting point for your own research into the two sports you have chosen.

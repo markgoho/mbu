@@ -37,8 +37,6 @@ Companion-animal veterinarians care for pets that live closely with people, so t
 
 In small-animal practice, the veterinarian often sees one patient at a time and explains choices directly to a family. In equine medicine, the veterinarian may work around a much larger animal, in a less controlled environment, and with owners who depend on the horse for sport, work, breeding, or recreation. That means good communication matters just as much as medical skill.
 
-{{< drg/image src="images/vet-small-animal-and-equine-compare.avif" alt="Split comparison showing a veterinarian examining a dog in a clinic and another veterinarian examining a horse at a barn" >}}
-
 {{< drg/checklist title="Roles You Could Mention" subtitle="Key jobs in companion and equine practice" >}}
 - **Preventive care**: Vaccines, wellness exams, parasite control, dental care, and nutrition advice.
 - **Diagnosis and treatment**: Finding the cause of limping, coughing, skin disease, colic, infections, or injuries.
