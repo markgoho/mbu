@@ -56,7 +56,10 @@ Ways to protect the system from freezing include:
 - Disconnect and drain garden hoses before freezing weather.
 - Shut off and winterize exterior hose bibs if needed.
 - Keep some heat in vulnerable indoor spaces.
-- In severe cold, let a faucet drip slightly if local guidance recommends it.
+- In very cold weather, let cold water drip from a faucet, and open the cabinet doors under sinks to let warm air in.
+- If the house will be empty with the heat off, have an adult drain the pipes and the water heater.
+
+**If a pipe freezes, never thaw it with a torch or any open flame.** The heat can start a fire inside the wall. Turn off the water to that pipe and open its faucet. Then warm the pipe with a hair dryer, and keep the dryer moving and away from water.
 
 {{< drg/tip >}}
 When drawing the supply system, use one color for cold water and another for hot water. That makes it much easier to explain the layout to your counselor.

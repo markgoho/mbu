@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/plumbing/guide/req7/"
-prev_title: "Req 7 — Exploring Plumbing Careers"
+prev_title: "Exploring Plumbing Careers"
 next: "/merit-badges/plumbing/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

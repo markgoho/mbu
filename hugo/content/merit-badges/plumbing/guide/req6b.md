@@ -18,6 +18,8 @@ This requirement is all about preparation. Solvent welding looks simple from a d
     title="How To Cut, Prime & Cement PVC Pipe & Fittings Like A PRO (How To Bond PVC) Solvent Weld PVC (video)"
     url="https://youtu.be/gSNlq7QK8lc?si=DhCkTPDDKnnF_d0R" >}}
 
+You need to make **at least three** welded connections. They must include a coupling, a tee, and an elbow.
+
 ## Step 1: Cut the pipe square
 
 A crooked cut makes it harder for the pipe to seat evenly in the fitting. Use the correct cutter or saw for the material, then check that the cut is straight.
@@ -42,7 +44,7 @@ Insert the pipe fully, give it a slight twist if recommended, and hold it in pla
 
 - **A clean square cut**
 - **Deburred pipe ends**
-- **Correct fitting identification**: coupling, tee, and elbow
+- **At least three connections**, including a coupling, a tee, and an elbow
 - **Proper sequence** of prep and assembly
 - **A neat finished setup** that looks aligned and intentional
   {{< /drg/checklist >}}
