@@ -152,7 +152,7 @@ Federal rules for a motorboat under 26 feet include:
 - **Ventilation:** For closed spaces with a gasoline engine or tank.
 - **Registration:** The certificate aboard and the numbers on the hull.
 
-Your state may add more, so check both lists.
+Your state may add more, so check both lists. Carry an anchor with its line and a first-aid kit too, even where the law does not require them.
 
 ### “Explain and show” means more than naming
 
