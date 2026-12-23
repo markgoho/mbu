@@ -59,8 +59,6 @@ Nature study often takes you near water, uneven ground, insects, poison ivy, or 
 
 This badge is not only about what nature is. It is also about how people treat it. Outdoor ethics, habitat protection, and careful observation all help you become a better steward of the natural world.
 
-{{< drg/image src="images/scout-nature-study-essentials.avif" alt="Scout kneeling beside a pond with notebook, hand lens, and field guide while observing plants and animals" >}}
-
 ## Next Steps
 
 You are ready to begin with one of the most important ideas in nature study: plants and animals depend on each other in ways that are easy to miss until you start looking closely.

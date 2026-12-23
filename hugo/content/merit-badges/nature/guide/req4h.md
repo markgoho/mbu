@@ -70,8 +70,6 @@ If you cannot identify a rock to a very specific name, begin with what you can o
 Use small bags or paper envelopes and label them immediately. Soil and rock samples become confusing fast when several look similar after you get home.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/soil-and-rock-comparison-board.avif" alt="Field study board showing labeled samples of sandy soil, clay soil, humus-rich soil, and five local rocks with texture notes" >}}
-
 You have now finished the menu of field-study options. The next requirement turns from observation to outdoor ethics and how Scouts should behave in natural areas.
 
 {{< drg/next-page

@@ -81,7 +81,7 @@ If you choose the sign option, look for egg masses in shallow water, turtle nest
 Audio recordings help. If you can legally and safely record a frog call on your phone, compare it later with a trusted source and note the date, temperature, and habitat.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/frog-call-and-egg-mass-guide.avif" alt="Educational diagram showing a calling frog in wetland habitat and examples of frog egg masses and snake shed clues" >}}
+{{< drg/image src="images/pond-egg-and-shed-clues.avif" alt="Four clues: frog eggs in a clump, toad eggs in long strings, salamander eggs inside a clear ball of jelly, and a thin, empty snake shed." caption="These are common patterns. Some species lay their eggs in other ways. Look, and leave eggs where they are." >}}
 
 This option sharpens your field senses. Next, move even smaller and study the busy world of insects and spiders.
 
