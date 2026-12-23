@@ -21,7 +21,7 @@ Your tongue can detect five basic tastes:
 2. **Salty** — table salt, soy sauce, cured meats, cheese. Salt enhances other flavors and is essential in almost every savory dish.
 3. **Sour** — lemon juice, vinegar, yogurt, pickles. Sourness adds brightness and can balance sweetness.
 4. **Bitter** — dark chocolate, coffee, kale, grapefruit. Bitterness is often an acquired taste but adds complexity to food.
-5. **Umami** — a savory, meaty depth found in mushrooms, aged cheese, soy sauce, tomatoes, and grilled meats. Umami was officially recognized as the fifth taste in 2002.
+5. **Umami** — a savory, meaty depth found in mushrooms, aged cheese, soy sauce, tomatoes, and grilled meats.
 
 Great meals balance these flavors. A bowl of chili might have sweetness (from tomatoes), saltiness (from seasoning), sourness (from a squeeze of lime), bitterness (from chili peppers), and umami (from the beef and tomato paste). That balance is what makes it satisfying.
 
@@ -53,7 +53,7 @@ When planning a meal, think about texture variety. If your main course is soft (
 
 ### Smell: The Hidden Superpower
 
-Here is a fact that surprises most people: up to 80% of what you experience as "flavor" is actually coming from your sense of smell, not your taste buds. Your nose detects thousands of different molecules in food, and your brain combines that information with what your tongue tastes to create the full flavor experience.
+Here is a fact that surprises most people: much of what you experience as "flavor" actually comes from your sense of smell, not your taste buds. Your nose detects thousands of different molecules in food, and your brain combines that information with what your tongue tastes to create the full flavor experience.
 
 This is why food tastes bland when you have a stuffy nose. Your taste buds still work, but without smell, you lose most of the complexity.
 

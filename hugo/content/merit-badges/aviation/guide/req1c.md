@@ -44,8 +44,6 @@ Because the rotor generates lift independently of forward motion, rotary-wing ai
 
 **Examples:** Bell 206, Black Hawk (UH-60), CH-47 Chinook, Robinson R22
 
-{{< drg/image src="images/fixed-vs-rotary-comparison.avif" alt="A side-by-side comparison showing a fixed-wing Cessna in level flight on the left and a helicopter hovering on the right, with arrows indicating the direction of airflow over their respective wings" >}}
-
 ### So Which Is Better?
 
 Neither — they are built for different jobs. That is the key insight your counselor is looking for. Aviation is about picking the right tool for the mission.

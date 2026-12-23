@@ -32,7 +32,7 @@ This cycle repeats thousands of times per minute across multiple cylinders, spin
 The Wright brothers' 1903 Flyer was powered by a custom-built four-cylinder piston engine that produced only 12 horsepower — about the same as a riding lawn mower. A modern Cessna 172 engine produces about 180 horsepower.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/piston-engine-diagram.avif" alt="A simplified cutaway diagram of a four-cylinder aircraft piston engine showing the pistons, crankshaft, and propeller connection, with labels for each major component" >}}
+{{< drg/image src="images/flat-four-piston-engine.avif" alt="A flat four-cylinder engine cut open and seen from above, with two cylinders on each side of a crankshaft that runs straight to the propeller. In each cylinder a piston is joined to the crankshaft by a connecting rod, and a spark plug sits at the outer end" caption="Cessna and Piper trainers use flat engines like this one, so the pistons move side to side instead of up and down." >}}
 
 ### Turbine Engines (Turboprops)
 

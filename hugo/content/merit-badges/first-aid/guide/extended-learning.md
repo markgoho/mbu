@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/first-aid/guide/req15d/"
-prev_title: "Req 15d — EMS as a Lifestyle"
+prev_title: "EMS as a Lifestyle"
 ---
 
 ## A
@@ -67,7 +67,7 @@ If you want to build on what you've learned in this badge, these experiences are
 {{< drg/checklist title="First Aid Experiences Worth Pursuing" subtitle="From Scouting and beyond" >}}
 
 - **Take a CPR/AED class with a training mannequin.** Reading about it is one thing; chest compressions on a real mannequin with feedback is another.
-- **Attend a Wilderness First Aid course.** 20 hours, genuinely life-changing for any outdoor enthusiast.
+- **Attend a Wilderness First Aid course.** About two days, genuinely life-changing for any outdoor enthusiast.
 - **Become a volunteer for a local community health event.** First aid tables at 5K races, fairs, and sporting events let you practice triage and patient interaction in low-stakes settings.
 - **Shadow an EMT or paramedic for a ride-along.** Many agencies allow community members to observe on the ambulance. Ask your local EMS agency.
 - **Take a Stop the Bleed course.** A 90-minute course specifically focused on hemorrhage control — the single most time-critical first aid skill for traumatic emergencies.

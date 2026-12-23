@@ -36,18 +36,20 @@ The airway is a short, narrow tube between the outside world and the lungs. It d
 
 ### First Aid for a Conscious Adult or Child (Over 1 Year)
 
-1. **Ask:** "Are you choking?" If they cannot answer, act.
-2. **Give 5 firm back blows:** Stand to the side, support the chest with one hand, and deliver 5 firm blows between the shoulder blades with the heel of your other hand.
+1. **Ask:** "Are you choking? Can I help?" If they can't speak, cough, or breathe, have someone call 911 and act.
+2. **Give 5 firm back blows:** Stand to the side and slightly behind. Put one arm across the chest, bend the person forward at the waist, and deliver 5 firm blows between the shoulder blades with the heel of your other hand.
 3. **Give 5 abdominal thrusts (Heimlich maneuver):** Stand behind the person, make a fist, place it above the navel and below the breastbone. Grab your fist with the other hand. Give 5 quick, inward-and-upward thrusts.
-4. **Alternate 5 back blows and 5 abdominal thrusts** until the object is expelled or the person becomes unconscious.
+4. **Alternate 5 back blows and 5 abdominal thrusts** until they can cough, speak, or breathe, or they become unconscious.
 
 If the person becomes **unconscious**, lower them to the ground, call 911, and begin CPR. Look in the mouth before each breath — if you see the object, remove it.
 
 ### Special Situations
 
 - **Pregnant or obese individual:** Use chest thrusts instead of abdominal thrusts.
-- **Infant (under 1 year):** Do NOT use abdominal thrusts. Use 5 back blows and 5 chest thrusts (two fingers on the center of the chest).
+- **Infant (under 1 year):** Do NOT use abdominal thrusts. Hold the baby face-down along your forearm with the head lower than the body and give 5 back blows. Then turn the baby face-up and give 5 chest thrusts on the center of the chest, just below the nipple line.
 - **Self-treatment:** Thrust your own abdomen against the back of a chair or use your own hands for abdominal thrusts.
+
+**Prevention:** Cut food into small pieces, chew it well, and don't talk, laugh, or run with food in your mouth. Keep small objects away from children under 5.
 
 {{< drg/safety-first >}}
 Do not perform abdominal thrusts on a conscious choking victim who can still cough effectively — forceful coughing is more effective than Heimlich and you risk injuring the victim.
@@ -81,7 +83,7 @@ Do not perform abdominal thrusts on a conscious choking victim who can still cou
 2. Have them sit upright and lean forward slightly — this position opens the airways.
 3. Stay calm and reassuring — anxiety worsens bronchospasm.
 4. Remove the trigger if identifiable (move away from smoke, cold air, the allergen).
-5. If symptoms don't improve within 15 minutes of using the inhaler, or if this is a severe attack from the start, call 911.
+5. Call 911 right away for a severe attack. Also call if the inhaler doesn't help. If symptoms continue 10 to 15 minutes after the first dose and EMS hasn't arrived, help them take a second dose.
 
 **When to call 911:** Blue lips or fingertips (cyanosis), no relief after rescue inhaler, too breathless to speak, silent chest (no wheeze — means no airflow at all).
 
@@ -115,17 +117,19 @@ Do not perform abdominal thrusts on a conscious choking victim who can still cou
 - **GI:** Nausea, vomiting, abdominal cramps
 - **Mental status:** Anxiety, confusion, loss of consciousness
 
-### First Aid: Epinephrine First
+### First Aid: Epinephrine and 911
 
-**Epinephrine (EpiPen) is the only effective treatment for anaphylaxis.** Antihistamines, inhalers, and other medications are not fast enough — they do not reverse the life-threatening effects.
+**Epinephrine is the treatment that stops anaphylaxis.** It comes in an auto-injector (such as an EpiPen) or a nasal spray, prescribed for that person. Antihistamines, inhalers, and other medications are not fast enough — they do not reverse the life-threatening effects.
 
-1. **Administer epinephrine auto-injector (EpiPen)** into the outer thigh (can be given through clothing). This is the FIRST action, not a last resort.
-2. **Call 911** immediately.
-3. Lay the person flat with legs elevated (unless breathing is easier sitting up).
-4. If a second dose is available and symptoms return or persist after 5–15 minutes, administer it.
+1. **Get the epinephrine and call 911.** If someone is with you, do both at once. If you're alone, help with the medicine first, then call.
+2. **Help the person use their own epinephrine right away.** Don't wait to see if they get better. An auto-injector goes into the outside middle of the thigh. Give it for them only if you're trained and your state allows it, and follow the device's instructions.
+3. Let them sit in the position that makes breathing easiest. Have them lie down if they show signs of shock.
+4. If a second dose is available and symptoms are still there or come back after 5 to 10 minutes, help them take it.
 5. Do NOT give epinephrine and then consider the emergency over — anaphylaxis can have a **biphasic reaction** where symptoms return hours later. Hospital monitoring is essential.
 
-**If no epinephrine is available:** Call 911 immediately. You can give an oral antihistamine as a bridging measure, but it will not stop anaphylaxis — it only may slow the progression slightly. Prioritize getting to emergency services.
+**If no epinephrine is available:** Call 911 immediately and tell them so. Don't count on an antihistamine; it won't stop anaphylaxis. Be ready to start CPR.
+
+**Prevention:** Know your allergies and stay away from the triggers. Read food labels and ask what's in shared meals. Carry your epinephrine with you, not back at camp, and tell your leaders where it is.
 
 {{< drg/did-you-know >}}
 A person can have severe anaphylaxis to a food they've eaten dozens of times before with no reaction — the immune system can sensitize over repeated exposures and then overreact suddenly. Past tolerance does not guarantee future safety.
@@ -173,7 +177,7 @@ Carbon monoxide (CO) is an odorless, colorless gas produced by incomplete combus
 
 **First aid:** Move to fresh air immediately. Call 911. Begin CPR if unconscious and not breathing. CO poisoning requires hyperbaric oxygen treatment in severe cases.
 
-**Prevention:** Carbon monoxide detectors in sleeping areas; never run generators, grills, or camp stoves inside a tent or enclosed space.
+**Prevention:** Smoke alarms and carbon monoxide detectors near sleeping areas; stay low and get out if there's smoke; use strong chemicals only with fresh air moving through; never run generators, grills, or camp stoves inside a tent or enclosed space.
 
 {{< drg/safety-first >}}
 Never use a camp stove, charcoal grill, or gas generator inside a tent, cabin, or vehicle — even with a window cracked open. Carbon monoxide builds up fast in enclosed spaces. Every year, Scouts and outdoor recreationists die from CO poisoning that was entirely preventable.
@@ -218,12 +222,13 @@ Never use a camp stove, charcoal grill, or gas generator inside a tent, cabin, o
 ### First Aid
 
 - **Immediate descent** is the definitive treatment for HAPE and HACE — descend 1,000–2,000 feet minimum.
+- Call for emergency help for HAPE or HACE, and never leave the person alone.
 - For mild AMS: Stop ascending and rest at the same altitude until symptoms resolve; hydrate; ibuprofen for headache.
 - Portable hyperbaric chambers (Gamow bags) can simulate descent if available.
 - Supplemental oxygen helps.
 - **Do not ascend further with any symptoms of altitude illness.**
 
-**Prevention:** "Climb high, sleep low" — the golden rule of altitude acclimatization. Ascend no more than 1,000 feet per day above 8,000 feet. Allow rest days. Avoid alcohol and sedatives at altitude.
+**Prevention:** "Climb high, sleep low" — the golden rule of altitude acclimatization. Once you're above about 10,000 feet, sleep no more than 1,000 feet higher each night. Allow rest days. Avoid alcohol and sedatives at altitude.
 
 {{< drg/video
     title="High Altitude Illness Treatment and Prevention"

@@ -23,7 +23,7 @@ If you are swimming toward a victim and they go under before you arrive, here is
 
 1. **Mark the spot.** Pick a landmark on shore — a tree, a sign, a dock post — and line it up with the spot where the victim was last seen. If possible, pick two landmarks (one on each side) to create a cross-reference.
 2. **Swim to the last-seen location as fast as possible.** Use a strong crawl stroke.
-3. **Upon arrival, perform a surface dive** to search the bottom.
+3. **Upon arrival, perform a surface dive** to search the bottom. Take only one or two deep breaths first. More than that is hyperventilating, and you could black out under water.
 4. **Search the immediate area.** Start at the last-known position and work outward.
 5. **If you do not find them on the first dive, surface, breathe, and dive again.** Stop after a reasonable search of the immediate area, before you are exhausted. Save enough energy to get back to shore.
 6. **Call for help.** Make sure 911 has been called. Professional divers and equipment may be needed.
@@ -87,7 +87,7 @@ The headfirst surface dive (also called a pike dive) gets you to the bottom fast
 The requirement asks you to recover a 10-pound weight from 8–10 feet of water. Here is how to succeed:
 
 {{< drg/checklist title="Weight Recovery Tips" subtitle="Set yourself up for success" >}}
-- Equalize the pressure in your ears on the way down by pinching your nose and gently blowing (Valsalva maneuver). Ear pain will stop your dive short.
+- Equalize the pressure in your ears on the way down by pinching your nose and gently blowing (Valsalva maneuver). If your ears hurt, don't go any deeper.
 - Exhale slowly on the way up — never hold your breath tightly during ascent.
 - Grab the weight securely with both hands before pushing off the bottom.
 - Push off the bottom with your feet for an extra boost toward the surface.

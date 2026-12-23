@@ -58,8 +58,6 @@ On a kiln-yard visit, stay with the host or instructor, follow marked paths, and
 Bring a notebook and sketch one kiln you see. Label the door, shelves, fuel source, or controls. That will make your counselor discussion much easier later.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/kiln-yard-types.avif" alt="An outdoor kiln yard showing electric, gas, wood or soda, and raku kilns with a safe observation area marked for visitors" >}}
-
 If you decide a kiln-yard visit is not the best fit, the next option shifts from firing equipment to pottery as art seen in person.
 
 {{< drg/next-page

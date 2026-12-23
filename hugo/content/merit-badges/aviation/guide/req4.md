@@ -33,13 +33,15 @@ Visiting a general aviation airport (not just a big commercial terminal) is a gr
 **How runways are numbered:**
 Runways are numbered based on their magnetic heading, rounded to the nearest 10 degrees, with the last digit dropped. For example:
 - A runway pointing due north (360°) is numbered **36**.
-- A runway pointing due east (090°) is numbered **09**.
+- A runway pointing due east (090°) is numbered **9** (U.S. runways leave off the zero).
 - A runway pointing due south (180°) is numbered **18**.
 
 Every runway has two numbers — one for each direction. Runway 36 and Runway 18 are the same strip of pavement, just approached from opposite ends.
 
+{{< drg/image src="images/runway-numbers-by-heading.avif" alt="Two crossing runways seen from above with north at the top. The south end of one is painted 36 and its north end 18. The west end of the other is painted 9 and its east end 27. A pilot landing toward the north on heading 360 degrees uses runway 36; one landing toward the east on heading 090 uses runway 9" caption="The number is painted at the end where you start, and tells you the way you are heading." >}}
+
 **How the "active" runway is determined:**
-Pilots take off and land into the wind whenever possible, because headwind increases the aircraft's airspeed relative to the ground, which means shorter takeoff rolls and slower landing speeds. The active runway is the one that points most directly into the current wind direction. At towered airports, controllers designate the active runway. At non-towered airports, pilots choose based on the wind.
+Pilots take off and land into the wind whenever possible, because a headwind gives the wings the airspeed they need at a lower speed over the ground. That means a shorter takeoff roll and a shorter landing. The active runway is the one that points most directly into the current wind direction. At towered airports, controllers designate the active runway. At non-towered airports, pilots choose based on the wind.
 
 {{< drg/did-you-know >}}
 Large airports with multiple runways sometimes use letters to distinguish parallel runways. At Los Angeles International Airport (LAX), you will find Runways 24L (left), 24R (right), and even 25L and 25R. The letters tell pilots which of the parallel strips to aim for.
@@ -76,8 +78,6 @@ Military bases with aviation units — Air Force bases, Naval Air Stations, Army
 - How military aviation supports civilian needs (search and rescue, disaster relief, medical evacuation)
 - How military air traffic control coordinates with civilian ATC
 - Career paths for military aviators and support personnel
-
-{{< drg/image src="images/airport-runway-aerial.avif" alt="An aerial view of a small general aviation airport showing two intersecting runways with visible numbers painted on the pavement, taxiways, hangars, and parked aircraft" >}}
 
 ### Option D: Visit an Aviation Museum or Air Show
 

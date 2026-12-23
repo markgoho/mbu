@@ -59,14 +59,6 @@
       "v": "699f9bf1"
     },
     {
-      "id": "theater-crew-teamwork",
-      "file": "req3.md",
-      "description": "A team of five teenage crew members working together backstage. They all wear black crew T-shirts. One holds a clipboard with a checklist, another is adjusting a light on a stand, a third is organizing props on a table, and two others are carrying a flat piece of scenery. The mood is collaborative and focused.",
-      "width": 800,
-      "height": 447,
-      "v": "015a6ec4"
-    },
-    {
       "id": "actor-rehearsal-stage",
       "file": "req3a.md",
       "description": "A teenage actor standing center stage during a rehearsal, holding a script in one hand and gesturing expressively with the other. The actor's face shows deep emotion — mid-monologue. A director sits in the front row of the audience, watching intently and taking notes. The stage is bare except for a few rehearsal chairs. Work lights illuminate the scene from above.",
@@ -147,14 +139,6 @@
       "width": 800,
       "height": 447,
       "v": "2747be86"
-    },
-    {
-      "id": "scene-shop-building",
-      "file": "req3f.md",
-      "description": "Three teenagers working in a scene shop building a flat. One holds a piece of lumber steady while another drives screws with a cordless drill. A third measures a board with a tape measure and pencil. They all wear safety glasses. Partially completed scenery pieces lean against the walls in the background, and sawdust lightly covers the floor. The shop is well-lit with fluorescent lights.",
-      "width": 800,
-      "height": 447,
-      "v": "71979ba8"
     },
     {
       "id": "scenic-painting",

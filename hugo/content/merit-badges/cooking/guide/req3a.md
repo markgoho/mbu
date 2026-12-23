@@ -52,7 +52,7 @@ Pan frying uses a moderate amount of oil or fat in a skillet over medium to medi
 - **Example foods:** Pancakes, eggs, grilled cheese, chicken cutlets, hamburgers
 
 {{< drg/tip >}}
-Test if your oil is ready by dropping a tiny piece of food or a drop of water into the pan. If it sizzles immediately, you are good to go. If it just sits there quietly, the oil needs more time to heat up.
+Test if your oil is ready by carefully dropping a tiny piece of food into the pan. Never use water: it makes hot oil spatter and can burn you. If it sizzles immediately, you are good to go. If it just sits there quietly, the oil needs more time to heat up.
 {{< /drg/tip >}}
 
 #### 5. Simmering

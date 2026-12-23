@@ -17,11 +17,11 @@ Safe Swim Defense is Scouting America's official framework for keeping everyone 
 
 The eight points of Safe Swim Defense are:
 
-1. **Qualified Supervision** — A responsible adult who understands water safety must be in charge.
-2. **Personal Health Review** — Swimmers should be in good health and free from conditions that could impair them in the water.
+1. **Qualified Supervision** — An adult age 21 or older who is trained in Safe Swim Defense must be in charge.
+2. **Personal Health Review** — Everyone gives a complete health history, and tells the adult in charge about any recent illness or injury. The supervision is then fitted to any health risk.
 3. **Safe Area** — The swimming area must be inspected for hazards before anyone enters the water.
-4. **Response Personnel** — Trained rescue personnel must be present and ready to act.
-5. **Lookout** — A designated lookout watches swimmers from a fixed position at all times.
+4. **Response Personnel** — Trained rescuers watch and are ready to act. There are at least two, and at least one for every 10 people in the water.
+5. **Lookout** — A lookout with a clear view of the whole area watches the swim and the weather at all times.
 6. **Ability Groups** — Swimmers are divided by skill level (nonswimmer, beginner, swimmer) and assigned to appropriate areas.
 7. **Buddy System** — Every swimmer has a buddy. They enter the water together, stay together, and leave together.
 8. **Discipline** — Everyone follows the rules. No exceptions. Horseplay, diving in shallow water, and ignoring boundaries are not tolerated.
@@ -59,12 +59,12 @@ A drop-off is a sudden change in water depth — the bottom goes from waist-deep
 Cold water saps your energy and can cause hypothermia faster than most people realize. Water does not need to be icy to be dangerous — even 70°F water can cause hypothermia over time. Safe Swim Defense addresses this through the **safe area** inspection, which includes checking water temperature, and through **qualified supervision** to recognize signs of cold stress.
 
 {{< drg/did-you-know >}}
-Your body loses heat 25 times faster in water than in air at the same temperature. A 60°F day might feel comfortable on land, but 60°F water can cause hypothermia in as little as 30 to 40 minutes.
+Your body loses heat 25 times faster in water than in air at the same temperature. The pamphlet says the longest safe time in 70°F water is about 20 minutes, and that open-water swimming should be avoided at 65°F or lower.
 {{< /drg/did-you-know >}}
 
 ### Murky Water
 
-If you cannot see the bottom, you cannot see hazards — or a struggling swimmer. Murky water makes it nearly impossible for a **lookout** to spot someone in trouble. Safe Swim Defense requires the **safe area** to have adequate visibility. If visibility is poor, swimming should be restricted or canceled.
+If you cannot see the bottom, you cannot see hazards — or a struggling swimmer. Murky water makes it nearly impossible for a **lookout** to spot someone in trouble. Safe Swim Defense requires the **safe area** to have adequate visibility. If you can't see your own feet while treading water, the water is too murky for diving or underwater swimming, and it can be no more than 8 feet deep.
 
 ### River Currents
 

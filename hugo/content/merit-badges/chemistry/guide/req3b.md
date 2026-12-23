@@ -64,6 +64,8 @@ This range of color changes makes red cabbage one of the best natural pH indicat
 
 **Step 5:** Add a small amount of each test liquid to a separate cup and observe the color change.
 
+{{< drg/image src="images/cabbage-indicator-five-liquids.avif" alt="Five cups of red cabbage indicator from acidic to basic: white vinegar, pH 2 to 3, turns pink-red; milk, pH 6.5, stays purple; water, pH 7, is blue-violet; baking soda, pH 8 to 9, turns blue-green; laundry detergent, pH 10 to 11, turns green" caption="Your colors may differ a little. Use a separate cup for every liquid, and never mix them together." >}}
+
 ### Suggested Liquids to Test
 
 Here are some common household liquids that give a good range of results:

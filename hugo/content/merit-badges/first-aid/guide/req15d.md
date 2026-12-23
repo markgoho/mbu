@@ -20,13 +20,13 @@ Not everyone who earns First Aid merit badge will become an EMT or paramedic. Bu
 
 Scouts who love backcountry hiking, backpacking, climbing, or paddling have a natural entry into wilderness medicine. Wilderness medicine applies emergency care principles to remote settings where professional help may be hours or days away.
 
-**Wilderness First Aid (WFA):** A 20-hour course focused on backcountry emergency care basics. Appropriate for campers, hikers, and outdoor educators.
+**Wilderness First Aid (WFA):** A course of about two days focused on backcountry emergency care basics. Appropriate for campers, hikers, and outdoor educators.
 
 **Wilderness First Responder (WFR, pronounced "woofer"):** The gold-standard backcountry certification. 70–80 hours of training. Required or strongly preferred for many outdoor leadership and guide positions (NOLS guides, Outward Bound instructors, ski patrol, mountain rescue teams).
 
-**Organizations:** NOLS Wilderness Medicine, Wilderness Medical Associates (WMA), Wilderness Medicine Institute (WMI).
+**Organizations:** NOLS Wilderness Medicine, Wilderness Medical Associates (WMA).
 
-**Cost:** WFA courses typically run $150–$250. WFR courses run $600–$900 depending on provider.
+**Cost:** Prices vary a lot. Look up a course near you, and count travel, lodging, and books.
 
 ### Volunteer EMS
 

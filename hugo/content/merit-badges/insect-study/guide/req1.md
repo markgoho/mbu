@@ -34,8 +34,6 @@ To **help prevent trouble**, keep these habits in mind:
 - **Skip scented products**: Strong perfumes, lotions, or hair sprays can attract attention from some insects.
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/ant-bee-hazard-scan-comparison.avif" alt="Comparison showing unsafe versus safe field behavior around ants and bees, including kneeling in an ant mound versus scanning the ground first and standing in a hive flight path versus observing from the side" >}}
-
 Mitigation means reducing danger once you notice it. If you find active ants where your group planned to sit, move the activity. If bees are foraging on a patch of flowers, give that area space. If someone in the group has a known allergy, make sure leaders know it before the outing begins and know where that person's medicine is stored.
 
 Responding well matters just as much as preventing the problem. If you are bitten or stung, leave the area first so you are not stung again. Wash the spot if you can. A cold pack can help with pain and swelling. If a honey bee stinger is left in the skin, remove it quickly by scraping sideways with a fingernail, plastic card, or similar flat object. Then keep watching for signs that the reaction is becoming more serious.

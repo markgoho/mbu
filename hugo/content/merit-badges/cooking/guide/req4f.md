@@ -41,7 +41,7 @@ Now turn the lens on yourself. Be honest about what you think, separate from wha
 Here are adjustments that many Scouts discover through this process:
 
 - **"I needed more salt."** Underseasoning is the most common beginner mistake. Season in layers — a little while cooking, then taste and adjust at the end.
-- **"The meat was overcooked."** Use a food thermometer instead of guessing. Pull meat off the heat a few degrees before the target temperature — it will continue cooking from residual heat (called "carryover cooking").
+- **"The meat was overcooked."** Use a food thermometer instead of guessing. Take the meat off the heat as soon as the thermometer reaches the safe temperature: 165°F for poultry, 160°F for ground meat, and 145°F for steaks, chops, and roasts, which then rest for 3 minutes. Never serve it below that.
 - **"Everything was ready at different times."** Revisit your timing plan from [Req 3c](/merit-badges/cooking/guide/req3c/). Add buffer time for dishes that took longer than expected.
 - **"I ran out of a key ingredient."** Double-check your shopping list against your recipes before you start cooking.
 - **"The kitchen was a mess."** Clean as you go. Wash dishes, wipe surfaces, and put away ingredients between steps.

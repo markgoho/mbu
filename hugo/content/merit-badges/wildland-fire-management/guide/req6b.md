@@ -133,8 +133,6 @@ After the 1994 South Canyon Fire on Storm King Mountain, where 14 firefighters d
 
 **S — Safety Zones.** Areas where a firefighter can survive **without a fire shelter**. That definition is the important part. A safety zone works by distance from the flames, because radiant heat is what injures people; guidance ties the required size to the height of the surrounding flames and adjusts for slope and wind. Good candidates include large areas of the black that have cooled, wide rock fields, large water bodies, big meadows, and large open areas like parking lots. A road is usually *not* a safety zone, and a small clearing in heavy timber definitely is not.
 
-{{< drg/image src="images/lces-fireline-diagram.avif" alt="Diagram of a hillside fireline showing a lookout posted on a high point with sight lines to both the fire and the crew, radio communication links between lookout, crew boss, and division supervisor, two marked escape routes leading away from the line, and a safety zone in a large cooled black area" >}}
-
 ### Why LCES is checked continuously
 
 Gleason's insight was that LCES is not a form you complete at the start of a shift — it is a loop. The lookout moves as the crew moves. The escape route lengthens as line is built. A safety zone that was adequate in the morning may be inadequate at 3 p.m. when flame lengths triple. Firefighters are trained to re-establish LCES every time the situation changes and to refuse or renegotiate an assignment when it cannot be established at all.

@@ -27,17 +27,19 @@ A rowing rescue bridges the gap between shore-based methods (reach and throw) an
 While you are observing (in person or on video), watch for these key elements:
 
 **Approach:**
-- The rescuer approaches from downwind or downcurrent so the boat drifts toward the victim, not away.
+- Everyone in the boat wears a life jacket.
+- The rescuer usually comes in heading into the wind or current. That makes it easier to slow down and stop, and keeps the boat from being pushed over the victim.
 - The approach is controlled — coming in too fast risks hitting the victim with the bow.
 - The rescuer keeps eyes on the victim at all times.
 
 **Contact:**
 - The rescuer extends an oar, paddle, or rescue device from the boat — never reaches over the side with bare hands toward an active victim.
-- The rescuer positions the boat so the victim can grab the stern (back) or gunwale (side) without capsizing the craft.
+- The rescuer keeps an active victim from grabbing the side of a small boat, which could capsize it. The end of the boat is steadier.
+- In a motorboat, the engine is off before the final approach, so the propeller can't hurt anyone.
 - Communication is constant: "Grab the end of the paddle. Hold on. I'm going to pull you in."
 
 **Recovery:**
-- For a canoe or kayak, the victim holds onto the side while the rescuer paddles to shore. Pulling the victim into a small boat risks capsizing.
+- For a canoe or kayak, a calm victim holds onto the end of the boat while the rescuer paddles to shore. Pulling the victim into a small boat risks capsizing.
 - For a rowboat, the victim may be pulled over the stern (the flattest, most stable point).
 - For a stand up paddleboard, the victim holds the tail while the rescuer paddles prone (lying down) to shore.
 
@@ -48,7 +50,8 @@ While you are observing (in person or on video), watch for these key elements:
 When you observe the rowing rescue, pay attention to these details — your counselor will want to discuss them:
 
 {{< drg/checklist title="Observation Checklist" subtitle="Key elements to evaluate" >}}
-- Did the rescuer approach from the correct direction (downwind/downcurrent)?
+- Did the rescuer allow for wind and current on the approach?
+- Was everyone in the boat wearing a life jacket?
 - Was the approach speed appropriate — controlled, not too fast?
 - Did the rescuer maintain visual contact with the victim throughout?
 - Did the rescuer use equipment (paddle, oar) to make initial contact, or did they reach with bare hands?
@@ -60,7 +63,7 @@ When you observe the rowing rescue, pay attention to these details — your coun
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-When discussing the rescue with your counselor, be specific. Instead of saying "it was good," say things like: "The rescuer approached from downwind, which was smart because the boat drifted toward the victim naturally." Concrete observations show real understanding.
+When discussing the rescue with your counselor, be specific. Instead of saying "it was good," say things like: "The rescuer headed into the wind, which was smart because the boat slowed down and didn't get blown onto the victim." Concrete observations show real understanding.
 {{< /drg/tip >}}
 
 ### Watercraft Strengths and Limitations

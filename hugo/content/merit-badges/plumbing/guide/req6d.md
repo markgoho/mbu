@@ -51,8 +51,6 @@ A torch is never a casual tool. Clear the area of anything flammable, protect ne
 - **Best response**: Stop, let the parts cool safely, and review the prep steps with your supervising adult rather than trying to force a bad joint.  
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/copper-soldering-workstation.avif" alt="Safe copper soldering setup with cleaned pipe, flux brush, torch, heat shield, and adult supervision near the work area" >}}
-
 Soldering teaches careful preparation and heat control. The next option shifts back to service work in tight spaces by replacing a faucet.
 
 {{< drg/next-page

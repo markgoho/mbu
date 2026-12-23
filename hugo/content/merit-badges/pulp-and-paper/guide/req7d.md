@@ -70,8 +70,6 @@ If possible, explain the facility as part of a chain: collection, sorting, shipm
 Recycling sites can have moving conveyors, loaders, sharp edges, dust, and noisy equipment. Stay with the guide, do not climb on stacked bales, and wear any required safety gear.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/recycling-sort-line.avif" alt="Interior of a paper-sorting facility showing conveyors, separated cardboard and mixed paper streams, and compressed paper bales ready for shipment" >}}
-
 This option shows what happens after consumers use paper products. The final option steps away from site visits and into innovation — how new paper products and processes are developed.
 
 {{< drg/next-page

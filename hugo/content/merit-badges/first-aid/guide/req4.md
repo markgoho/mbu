@@ -5,7 +5,7 @@ group_title: "4. Bleeding Wounds"
 req_number: "4"
 req_path: "4"
 prev: "/merit-badges/first-aid/guide/req3/"
-prev_title: "Burns, Bites & Skin Injuries"
+prev_title: "Wounds Without External Bleeding"
 next: "/merit-badges/first-aid/guide/req5/"
 next_title: "Choking, Asthma & Altitude"
 ---
@@ -39,8 +39,9 @@ Uncontrolled bleeding is one of the most preventable causes of death in traumati
 {{< drg/image src="images/nosebleed-correct-lean.avif" alt="Side-by-side comparison of the wrong head-back posture and the correct slight-forward lean while pinching the soft part of the nose" >}}
 
 **When to seek care:**
-- Bleeding doesn't stop after 20–30 minutes of direct pressure
-- Caused by a head injury
+- Bleeding doesn't stop after 15 minutes of pinching (call 911)
+- It came with a head, neck, or back injury (call 911)
+- The bleeding is heavy or gushing (call 911)
 - The patient is on blood-thinning medication
 - Accompanied by significant trauma to the face
 - Blood is draining down the throat in large amounts (possible posterior bleed)
@@ -99,11 +100,16 @@ A deep cut on an extremity — especially one that severs a major vein or artery
 - Signs of shock developing in the victim (pale, cool skin; rapid weak pulse; confusion)
 
 **First aid:**
-1. **Apply firm, direct pressure** immediately with the cleanest material available. Do not remove dressings to check — if they soak through, add more on top.
-2. **Maintain pressure** — 10–15 minutes minimum without releasing.
-3. **Wound packing:** For deep wounds that don't respond to surface pressure, pack gauze firmly into the wound cavity and apply pressure over the packed gauze. This technique stops bleeding from deeper vessels.
-4. **Elevate the limb** above heart level if no fracture is suspected.
-5. **Call 911** for any bleeding that isn't quickly controlled.
+1. **Call 911**, or have someone else call while you start. Put on gloves.
+2. **Apply firm, direct pressure** immediately with the cleanest material available. Do not remove dressings to check — if they soak through, add more on top.
+3. **Keep pressing** until the bleeding stops, a tourniquet is on, or EMS takes over.
+4. **Use a tourniquet** if the bleeding is life-threatening and you have one and know how to use it (see 4d).
+5. **Wound packing (if you're trained):** If there is no tourniquet, pack gauze firmly into the wound cavity and apply pressure over the packed gauze. This technique stops bleeding from deeper vessels.
+6. **Care for shock** (see [Req 1f](../req1/)).
+
+If a large object is stuck in the wound, leave it in and press around it.
+
+**Prevention:** Cut away from yourself, stay clear of anyone using a knife, saw, or ax, wear gloves and other protective gear, and sheathe sharp tools when you aren't using them.
 
 **Hemostatic dressings:** Modern first aid kits may include hemostatic agents (like QuikClot) — gauze or granules impregnated with a clotting agent. These are significantly more effective than standard gauze for severe limb bleeding and are now carried by trained wilderness first responders.
 
@@ -132,13 +138,15 @@ Use a tourniquet when:
 - You are treating **multiple casualties** and cannot maintain pressure on all wounds
 
 **Do NOT use a tourniquet:**
-- As a first response before trying direct pressure (unless bleeding is catastrophically severe, like amputation)
+- For bleeding that direct pressure is controlling
 - On neck, chest, or abdominal wounds (only for extremities)
 - Over a joint (knee or elbow)
 
 Place it 2 to 3 inches above the wound, between the wound and the heart. If that spot is a joint, move it above the joint.
 
 {{< drg/image src="images/tourniquet-above-wound.avif" alt="Two examples. On the arm, the wound is on the forearm and the tourniquet is 2 to 3 inches closer to the heart, below the elbow. On the leg, the wound is just below the knee and the tourniquet is above the knee. The elbow and knee are crossed out" caption="The tourniquet always goes between the wound and the heart." >}}
+
+Books don't all agree on timing. The pamphlet calls a tourniquet a last resort, after direct pressure has failed. The Red Cross now teaches direct pressure right away, plus a tourniquet for any life-threatening bleeding from an arm or leg. Both agree on this: once a tourniquet is on, **don't loosen it or take it off**. That's a job for medical professionals.
 
 ### Benefits
 
@@ -163,7 +171,7 @@ When applying a tourniquet, write the time of application on the patient's skin 
 Your counselor will have you demonstrate placing a commercial tourniquet (like a CAT tourniquet) on an arm or leg without tightening it. Know the steps:
 
 1. Position 2–3 inches above the wound (proximal to the injury).
-2. Route the strap through the buckle and back through again.
+2. Route the strap through the buckle, the way the maker's instructions show.
 3. Leave the strap loose. In a real emergency, you'd pull it as tight as possible. **Don't tighten it for this demonstration.**
 4. Point to the windlass rod and explain that you'd twist it until the bleeding stops. **Don't twist it on a person.**
 5. Lock the rod in the clip.

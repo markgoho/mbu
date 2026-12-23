@@ -57,17 +57,6 @@
       "v": "59135758"
     },
     {
-      "id": "moviemaking-scout-skill-vignette",
-      "file": "req2d3.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Close-up training-video setup showing Scout hands demonstrating a knot on a tabletop while a phone or small camera records from an overhead tripod arm. Clean background, bright even lighting, and the finished knot visible beside the in-progress step. Minimal callouts only: overhead view, hands, knot, final result. No brand names or extra text.",
-      "value": "Shows the overhead angle, hand position, and finished result that make an instructional video easy for beginners to follow — practical viewing geometry that text alone cannot provide",
-      "width": 800,
-      "height": 447,
-      "v": "287e4da7"
-    },
-    {
       "id": "moviemaking-zoom-lens-parts",
       "file": "req3b.md",
       "style": "diagram",

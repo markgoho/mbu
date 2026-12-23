@@ -35,7 +35,7 @@ Once you have removed a victim from the water and placed them on a firm, flat su
 **3. Open the airway.**
 - Place one hand on the victim's forehead and two fingers under the chin.
 - Tilt the head back gently and lift the chin to open the airway.
-- If you suspect a spinal injury, use a jaw-thrust maneuver instead (push the jaw forward without tilting the head).
+- If you suspect a spinal injury, use a jaw-thrust maneuver instead if you are trained (push the jaw forward without tilting the head). If that doesn't open the airway, tilt the head. Breathing comes before the spine.
 
 **4. Check for breathing.**
 - Place your ear near the victim's mouth and nose.
@@ -48,7 +48,7 @@ Once you have removed a victim from the water and placed them on a firm, flat su
 
 | Finding | Action |
 |---|---|
-| Responsive, breathing normally | Recovery position, monitor, wait for EMS |
+| Responsive, breathing normally | Keep them still and warm, monitor, get medical care |
 | Not responsive, breathing normally | Recovery position, monitor closely |
 | Not responsive, not breathing but has pulse | Rescue breathing only |
 | Not responsive, not breathing, no pulse | Full CPR (compressions + breaths) |
@@ -74,13 +74,13 @@ This requirement must be completed with a certified CPR/AED instructor using a m
 - Let the chest fully recoil between compressions — do not lean on it.
 
 **Breaths:**
-- After 30 compressions, give 2 rescue breaths.
+- For a drowning victim, start with 2 rescue breaths. Then give 2 breaths after every 30 compressions.
 - Tilt the head back, lift the chin, pinch the nose closed.
 - Create a seal over the victim's mouth and blow for about 1 second.
 - Watch for the chest to rise. If it does not, re-tilt the head and try again.
 - Each breath should be just enough to make the chest rise — do not over-inflate.
 
-**The cycle:** 30 compressions, 2 breaths. Repeat continuously until:
+**The cycle for drowning:** 2 breaths first, then 30 compressions and 2 breaths, over and over. Repeat until:
 - The victim starts breathing on their own
 - An AED arrives and is ready to use
 - Professional medical help takes over
@@ -106,7 +106,7 @@ An AED (automated external defibrillator) is a device that can analyze a heart's
 Drowning victims have unique needs compared to other cardiac arrest patients:
 
 - **Start with rescue breaths.** In drowning, the heart stopped because of lack of oxygen (unlike a heart attack, where the heart's electrical system fails). Getting air into the lungs is especially important.
-- **Expect water.** The victim may have water in their airway. You may hear gurgling during rescue breaths. Do not try to drain the water — chest compressions will help clear it.
+- **Expect water.** The victim may have water in their airway. You may hear gurgling during rescue breaths. Do not try to drain the water — just keep going. If the victim vomits, quickly roll them onto their side, clear the mouth, and continue.
 - **Hypothermia.** A cold-water drowning victim may appear dead but can sometimes be revived even after prolonged submersion. The cold water slows the body's metabolism and protects the brain. Keep doing CPR until professional help arrives.
 
 {{< drg/did-you-know >}}

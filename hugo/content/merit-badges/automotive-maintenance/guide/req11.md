@@ -100,8 +100,6 @@ Never change a tire on a highway unless there is absolutely no other option. If 
 
 {{< drg/image src="images/tire-change-setup.avif" alt="Left: a car on level ground with a flat front tire. The jack sits under the body just behind the flat, and wheel chocks are against both sides of a rear tire. Right: a wheel with five lug nuts, numbered 1 to 5 so that each one is across the wheel from the one before." caption="Never put any part of your body under a car that is held up only by a jack. The jack point for your car is in the owner's manual." >}}
 
-{{< drg/image src="images/changing-tire.avif" alt="A Scout kneeling beside a vehicle on jack stands, removing a wheel with a lug wrench while an adult mentor watches, on a flat driveway surface with wheel chocks visible" >}}
-
 ---
 
 ### Option D: Oil & Filter Change

@@ -17,7 +17,7 @@ As a cook, you are not just making food taste good — you are responsible for t
 
 A food allergy is an immune system reaction. When someone with a food allergy eats even a tiny amount of the triggering food, their body treats it as an invader and launches an attack. Reactions can range from uncomfortable (hives, stomach cramps) to life-threatening (anaphylaxis).
 
-**The Big Nine Allergens** account for about 90% of all food allergy reactions in the United States:
+**The Big Nine Allergens** cause most serious food allergy reactions in the United States:
 
 1. **Milk** — one of the most common allergies in young children
 2. **Eggs** — both the white and the yolk can trigger reactions

@@ -29,8 +29,6 @@ Common warning signs include:
 
 Species matters too. Some species tend to shed branches more readily, decay faster after injury, or break under snow or wind more easily than others.
 
-{{< drg/image src="images/hazard-tree-warning-signs.avif" alt="Annotated hazard tree near a campsite showing dead limb, trunk crack, root issues, and decay" >}}
-
 ## How to Inventory Safely
 
 Pick a specific area and move through it slowly. You are not diagnosing every tree in the landscape. You are looking for obvious issues near places used by people. Record:

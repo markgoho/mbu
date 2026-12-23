@@ -96,8 +96,6 @@ Keep used coolant in a sealed, labeled container until you can dispose of it. Ne
 Modern "long-life" coolants (OAT and HOAT formulations) can last up to 150,000 miles or 10 years in some vehicles. Older green IAT coolant typically needed to be changed every 2 years or 30,000 miles. Always follow your specific vehicle's maintenance schedule rather than assuming all coolants last the same.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/coolant-flush-drain.avif" alt="A drain pan catching old greenish coolant from a radiator petcock, with a gloved hand operating the valve and the underside of the vehicle visible above" >}}
-
 {{< drg/video title="Flushing and Filling Your Coolant System" url="https://youtu.be/XdyZDw7jOP0?si=erJ4Yd2RGSk2-DGB" >}}
 
 {{< drg/external-link title="Earth911 — Recycling Mystery: Antifreeze" url="https://earth911.com/eco-tech/recycling-mystery-antifreeze/" description="What antifreeze is and how it is recycled." >}}

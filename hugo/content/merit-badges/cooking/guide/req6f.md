@@ -59,10 +59,11 @@ Wildlife will find your food if you do not protect it. Animals have a much stron
 **Bear Canister**
 - A rigid, animal-proof container that you carry in your pack.
 - Required in many wilderness areas (check regulations).
-- Store at least 100 feet from your sleeping area on the ground — not hung from a tree (bears can get to hung canisters).
+- Set it on the ground at least 200 feet from your sleeping area. Do not hang it from a tree, and keep it away from cliffs and water where a bear could knock it in.
 
 **Bear Bag (PCT Method or Counterbalance)**
 - A stuff sack hung from a tree branch using a rope system.
+- Hang it at least 200 feet from your sleeping area.
 - The bag should hang at least 12 feet off the ground, 6 feet from the tree trunk, and 5 feet below the branch.
 - This method takes practice — learn it before your trip.
 
