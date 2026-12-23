@@ -17,7 +17,7 @@ The Bugling merit badge connects you to a tradition that stretches from ancient 
 
 Long before radios or cell phones, commanders needed a way to send orders across a noisy battlefield. Drums worked for marching, but a piercing brass signal could cut through the chaos of combat. Ancient Roman armies used a curved horn called the *cornu*. Medieval armies carried hunting horns. By the 1700s, the modern bugle had taken shape — a simple, valveless brass tube coiled into a compact loop.
 
-During the American Civil War, buglers were essential. A single teenager with a bugle could communicate orders to thousands of troops spread across miles of terrain. Calls like "Charge," "Retreat," and "Taps" were literally a matter of life and death. Every regiment had its own bugler, and many were boys not much older than you.
+During the American Civil War, buglers were essential. A single bugler could pass an order to a whole camp or a long line of soldiers. Calls like "Charge," "Retreat," and "Taps" were literally a matter of life and death. Every regiment had its own bugler, and many were boys not much older than you.
 
 - **Purpose:** Battlefield communication, signaling troop movements, regulating daily camp life
 - **Mindset:** The bugler's call was an order — miss it, and you missed the message
@@ -46,7 +46,7 @@ The bugle may look simple, but it shows up in many different settings. Here are 
 Military bugling is the original form. Buglers serve at military installations, playing the daily sequence of calls that structure life on post — from "Reveille" at dawn to "Taps" at night. Military buglers also play at ceremonies, funerals, and official events. The U.S. Army even maintains a ceremonial bugle unit at Arlington National Cemetery, where "Taps" is sounded for every burial.
 
 {{< drg/did-you-know >}}
-There are so many funerals at Arlington National Cemetery that buglers sometimes play "Taps" more than 30 times in a single day.
+Arlington National Cemetery holds about 24 to 27 funeral services every weekday, so its buglers sound "Taps" many times a day.
 {{< /drg/did-you-know >}}
 
 ### Scout Camp Bugling

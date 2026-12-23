@@ -32,6 +32,10 @@ For example:
 - **Your reaction:** What kept your attention? What surprised you? What would you hear differently the second time?
 {{< /drg/checklist >}}
 
+{{< drg/safety-first >}}
+Protect your hearing. If you have to raise your voice to talk to someone an arm's length away, the sound is loud enough to damage your ears over time. Turn it down, move away from the speakers, or wear earplugs.
+{{< /drg/safety-first >}}
+
 ## Live Performance vs. Recording
 
 A live performance gives you details that a recording cannot. You can see how the musicians communicate, how the audience reacts, and how the room affects the sound. A recording gives you the chance to replay a section and listen more closely.

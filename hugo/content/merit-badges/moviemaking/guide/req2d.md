@@ -30,6 +30,12 @@ You must choose exactly one option from this requirement. Each path asks you to 
 - **What you will gain**: Req 2d1 builds documentary-style awareness, Req 2d2 strengthens creative storytelling, and Req 2d3 develops communication and instructional filming.
 {{< /drg/checklist >}}
 
+Whichever option you pick, you must **show the finished program** to a pack or to your troop, patrol, or class.
+
+{{< drg/safety-first >}}
+Get permission before you film. Ask each person, and for anyone under 18 ask a parent or guardian. Ask again before you post the video online, and leave out last names, addresses, and schools. Never film in a restroom, shower, changing area, or anywhere else people expect privacy. Use music you made yourself or music you have permission to use.
+{{< /drg/safety-first >}}
+
 {{< drg/tip >}}
 If this is your first complete project, the training vignette in Req 2d3 is often the easiest to keep clear and short. If you enjoy creative writing, Req 2d2 may be the most fun. If you want a real event with natural emotion, Req 2d1 is a strong choice.
 {{< /drg/tip >}}

@@ -42,6 +42,8 @@ A decorated instrument can be wonderful, but the first goal is sound. Your build
 
 {{< drg/safety-first >}}
 If your build uses cutting tools, heated materials, wire, or stretched parts under tension, slow down and use proper supervision. Sharp edges, splinters, and snapping materials can turn a fun project into an injury fast.
+
+Never make a flute or whistle from a hollow wild plant stem. Children have died after putting whistles made from water hemlock or poison hemlock in their mouths. Use bamboo or tubing from a store instead.
 {{< /drg/safety-first >}}
 
 ## Learn Enough to Demonstrate It Honestly

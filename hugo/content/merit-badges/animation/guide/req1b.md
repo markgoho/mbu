@@ -38,10 +38,10 @@ Once motion picture cameras were invented in the 1890s, it was only a matter of 
 Walt Disney transformed animation from a novelty into a major art form:
 
 - **Steamboat Willie (1928):** One of the first cartoons with synchronized sound. Mickey Mouse whistled and the audience was hooked.
-- **Snow White and the Seven Dwarfs (1937):** The first full-length animated feature film. Critics predicted it would fail. It became the highest-grossing film of its time.
+- **Snow White and the Seven Dwarfs (1937):** The first full-length feature made with hand-drawn cels. (A few longer films made with cutouts came earlier, such as Lotte Reiniger's *The Adventures of Prince Achmed* in 1926.) Critics predicted it would fail. It was a huge hit.
 - **The multiplane camera:** Disney's team invented a camera that shot through layers of painted glass, creating a sense of depth. Backgrounds could scroll at different speeds, making forests and castles feel three-dimensional.
 
-Other studios emerged during this era too. **Warner Bros.** gave us Bugs Bunny and Daffy Duck. **Hanna-Barbera** created Tom and Jerry. In Japan, **Osamu Tezuka** — known as the "God of Manga" — pioneered the style that would become **anime**, producing *Astro Boy* in 1963.
+Other studios emerged during this era too. **Warner Bros.** gave us Bugs Bunny and Daffy Duck. **William Hanna and Joseph Barbera** created Tom and Jerry at the MGM studio in 1940, years before they opened their own company, Hanna-Barbera. In Japan, **Osamu Tezuka** — known as the "God of Manga" — pioneered the style that would become **anime**, producing *Astro Boy* in 1963.
 
 ## The Computer Revolution (1970s–2000s)
 

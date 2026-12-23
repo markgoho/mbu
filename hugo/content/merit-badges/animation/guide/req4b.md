@@ -42,7 +42,7 @@ Animation has the power to make difficult subjects click. Future classrooms migh
 - **Virtual field trips** with fully animated historical environments — walk through ancient Rome, explore the ocean floor, or visit the surface of Mars.
 
 {{< drg/did-you-know >}}
-Flight simulators — which are essentially sophisticated animations running in real time — have been used to train pilots since the 1930s. Today's simulators are so realistic that pilots can earn certifications without ever leaving the ground.
+Flight simulators have helped train pilots since the 1930s. The early ones had instruments but no moving picture of the outside world. Today's simulators use real-time computer animation to show the runway, the weather, and other aircraft.
 {{< /drg/did-you-know >}}
 
 ### Gaming and Entertainment

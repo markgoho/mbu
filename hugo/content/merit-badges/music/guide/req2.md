@@ -34,6 +34,8 @@ Percussion instruments make sound when they are struck, shaken, or scraped. Drum
 
 ### Keyboard
 
+The merit badge pamphlet sorts instruments a little differently: percussion, wind, stringed, keyboard, and electronic. It puts woodwinds and brass together as wind instruments, and gives electronic instruments, such as synthesizers, their own group. Either set of five is fine as long as you can explain it.
+
 Keyboard is often treated as its own general group in school music because the keyboard layout controls many different sound-making systems. A piano uses strings. An organ uses moving air. A synthesizer uses electronics. The keys are the common feature.
 
 {{< drg/did-you-know >}}

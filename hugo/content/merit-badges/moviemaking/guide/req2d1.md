@@ -41,6 +41,8 @@ Arrive early. Walk the space. Notice where the flags, podium, and award area wil
 
 Your treatment for this project should explain the story of the event: who is being honored, what the ceremony includes, and what emotional beats you want the audience to feel. Your storyboard can focus on predictable moments like opening remarks, the first award presentation, reaction shots, and the closing.
 
+Ask the leader in charge ahead of time whether you may film, and ask how to handle families who do not want their Scout on video.
+
 ## Sound matters as much as the picture
 
 A beautiful shot is not helpful if the audience cannot hear the speaker. Try to film from a spot with a clear line to the podium and less room noise. If you cannot get close, test the sound beforehand and keep handling noise to a minimum.

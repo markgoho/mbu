@@ -13,7 +13,7 @@ next_title: "Extended Learning"
 
 ## Career Paths in Animation
 
-Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. You need to learn about **three** and go deep on **one**.
+Animation is a massive industry with roles for artists, technicians, storytellers, and everything in between. Below are several career paths to explore. You need to learn about **three** and go deep on **one**. The salary ranges are rough guesses, so check them against the U.S. Bureau of Labor Statistics page linked below. It gives a median pay of $102,030 a year for special effects artists and animators in May 2025, and it expects little or no job growth from 2025 to 2035.
 
 ### Character Animator
 

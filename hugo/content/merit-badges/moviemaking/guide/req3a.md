@@ -14,6 +14,8 @@ next_title: "Understand the Zoom Lens"
 
 A working set can look calm one second and extremely busy the next. That is because many people are doing specialized jobs at the same time. Watching a production in person helps you understand that moviemaking is not one talent — it is teamwork organized around time, safety, and communication.
 
+Before you go, get your parent or guardian's permission and your counselor's approval. The requirement asks for both.
+
 ## What to watch for on a visit
 
 When you visit, pay attention to how the crew prepares before cameras roll. You may see lights being adjusted, sound checked, marks placed on the floor, or equipment moved quietly into position. Those steps are part of production, even though the audience never sees them.
