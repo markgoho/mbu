@@ -145,8 +145,6 @@ For your report, answer these four questions:
 
 {{< drg/image src="images/erosion-prevention.avif" alt="A hillside showing erosion control techniques — terracing, planted ground cover, and a riparian buffer along a stream at the bottom" >}}
 
-{{< drg/image src="images/scout-soil-sample.avif" alt="A Scout kneeling on a riverbank collecting a soil sample in a small container, with visible erosion patterns on the bank" >}}
-
 ---
 
 From the land beneath us, we turn our attention to the species that depend on healthy ecosystems.

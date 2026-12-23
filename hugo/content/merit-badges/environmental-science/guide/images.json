@@ -62,14 +62,6 @@
       "v": "2b6caf93"
     },
     {
-      "id": "air-quality-monitoring",
-      "file": "req3.md",
-      "description": "A Scout BSA member (around 14 years old, wearing a clean tan uniform shirt) holding two index cards side by side to compare them outdoors. One card is clean and white, the other has visible dark particles stuck to its surface (a petroleum jelly particulate matter test). In the background, a suburban road with a few cars and trees lines one side. The Scout is examining the cards with a magnifying glass, looking fascinated by what they have collected.",
-      "width": 800,
-      "height": 447,
-      "v": "46ebfcab"
-    },
-    {
       "id": "water-treatment-facility",
       "file": "req4.md",
       "style": "diagram",
@@ -86,14 +78,6 @@
       "width": 800,
       "height": 447,
       "v": "67764b87"
-    },
-    {
-      "id": "scout-soil-sample",
-      "file": "req5.md",
-      "description": "A Scout BSA member (around 13 years old, wearing work clothes — a t-shirt and jeans, not a Scout uniform since they are doing fieldwork) kneeling on a riverbank and carefully collecting a soil sample in a small clear container. The riverbank shows visible erosion — exposed roots, undercut soil layers, and sediment in the water. The Scout has a small field kit bag beside them. The scene shows a natural stream with trees along the opposite bank.",
-      "width": 800,
-      "height": 447,
-      "v": "814c6968"
     },
     {
       "id": "bald-eagle-recovery",

@@ -23,16 +23,6 @@
       "v": "35cfedc1"
     },
     {
-      "id": "geocaching-hazard-scan",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "description": "Photorealistic geocaching scene on the edge of a wooded trail. A Scout in a clean Scout uniform is pausing before searching near a trail-side hiding area. Visible hazards include exposed roots, loose rocks, a steep drop-off edge, and a patch of poison ivy nearby. Use only five callouts total with short horizontal labels pointing to: roots, loose rocks, poison ivy, drop-off, and safe standing zone. Labels must be brief and clearly placed. No extra text, no branding.",
-      "value": "Shows multiple real trail hazards and a safe position in one glance, teaching the quick site scan a geocacher should perform before searching — hazard recognition depends on seeing the scene",
-      "width": 800,
-      "height": 447,
-      "v": "17b3b800"
-    },
-    {
       "id": "buried-vs-hidden-cache-comparison",
       "file": "req2.md",
       "style": "comparison",

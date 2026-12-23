@@ -30,15 +30,6 @@
       "v": "b7dfc3f5"
     },
     {
-      "id": "ppe-composite-worker",
-      "file": "req1a.md",
-      "style": "annotated-photo",
-      "description": "An annotated photo of personal protective equipment for composites work laid out neatly on a workbench. Items arranged from left to right: safety glasses with side shields, a half-face respirator with pink P100 cartridges, a pair of purple nitrile gloves, and a folded long-sleeve work shirt. Each item has a clean annotated label: 'Safety Glasses', 'Respirator with Cartridges', 'Nitrile Gloves', 'Long Sleeves'. Behind the PPE, white fiberglass fabric is visible on the bench. Bright workshop lighting, clean white background.",
-      "width": 800,
-      "height": 447,
-      "v": "36a00afb"
-    },
-    {
       "id": "composite-materials-storage",
       "file": "req1b.md",
       "style": "diagram",
@@ -102,15 +93,6 @@
       "v": "6cf4db8d"
     },
     {
-      "id": "composites-facility-tour",
-      "file": "req4.md",
-      "style": "photo",
-      "description": "A teenager wearing safety glasses and closed-toe shoes standing in a clean composites manufacturing workshop, observing a technician performing a hand lay-up process on a fiberglass mold. The workshop has industrial lighting, rolls of fiberglass fabric on a storage rack, a vacuum pump visible on a shelf, and a ventilation duct overhead. The teenager is watching attentively from a safe distance while the technician, wearing full PPE including respirator and gloves, works with wet fiberglass on a boat hull mold.",
-      "width": 800,
-      "height": 447,
-      "v": "8f23839d"
-    },
-    {
       "id": "hand-layup-process",
       "file": "req5a.md",
       "style": "annotated-photo",
@@ -136,15 +118,6 @@
       "width": 800,
       "height": 447,
       "v": "fe68bb33"
-    },
-    {
-      "id": "composites-hobby-montage",
-      "file": "req6.md",
-      "style": "infographic",
-      "description": "A four-quadrant montage showing composites hobbies. Top-left: a custom fiberglass surfboard being sanded smooth on sawhorses in a garage, labeled 'Custom Surfboards'. Top-right: a small carbon fiber RC aircraft wing being assembled on a workbench with tools and a radio controller nearby, labeled 'RC Aircraft Building'. Bottom-left: a fiberglass kayak hull under construction with layers of cloth visible, sitting upside down on supports in a workshop, labeled 'Boat Building'. Bottom-right: pieces of lightweight composite cosplay armor (a chest plate and shoulder pieces) in metallic silver paint drying on newspaper, labeled 'Cosplay & Props'. Center connecting badge: 'Composites Hobbies'. Clean white background with rounded corners on each quadrant image.",
-      "width": 800,
-      "height": 447,
-      "v": "ed4f5726"
     }
   ]
 }

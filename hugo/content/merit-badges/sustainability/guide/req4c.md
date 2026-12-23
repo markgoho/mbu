@@ -104,8 +104,6 @@ Be honest in your assessment — the goal is not a perfect score but an understa
 Walk through your home with a parent or guardian to complete your assessment. Check the thermostat settings, look at window types, examine the water heater temperature, and peek in the attic for insulation. Your energy bill may also list your home's energy usage compared to similar homes in your area — many utilities include this information.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/home-energy-audit.avif" alt="A Scout with a parent examining insulation in an attic space, with a clipboard and flashlight, inspecting the home's energy efficiency" >}}
-
 {{< drg/external-link
     title="Home Energy Score FAQ — U.S. Department of Energy (PDF)"
     url="https://www.energy.gov/sites/prod/files/2015/02/f19/HES_FAQ_Homeowners_013015.pdf"

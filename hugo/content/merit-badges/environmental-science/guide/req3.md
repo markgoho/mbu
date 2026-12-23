@@ -146,8 +146,6 @@ The EPA sets the standards. State and local agencies monitor air quality, issue 
     title="Air Pollution 101 — National Geographic"
     url="https://www.youtube.com/watch?v=e6rglsLy1Ys" >}}
 
-{{< drg/image src="images/air-quality-monitoring.avif" alt="A Scout holding up a sticky card air quality test near a roadside, comparing it against a clean card, with trees and a road in the background" >}}
-
 ---
 
 From the air above us, we move to the water around us.

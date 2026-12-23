@@ -104,14 +104,6 @@
       "v": "3201a05e"
     },
     {
-      "id": "home-energy-audit",
-      "file": "req4c.md",
-      "description": "A Scout BSA member with a parent examining insulation in a home attic. The Scout holds a flashlight and a clipboard, peering at fiberglass insulation between rafters. The parent points at a section of insulation. Both are dressed in casual work clothes appropriate for attic access. The scene conveys a hands-on home energy audit. Warm, slightly dim attic lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "db23d23f"
-    },
-    {
       "id": "energy-sources-comparison",
       "file": "req5a.md",
       "style": "comparison",
