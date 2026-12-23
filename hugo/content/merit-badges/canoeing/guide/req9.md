@@ -53,7 +53,7 @@ An alternative steering stroke for the stern. After a forward stroke, rotate you
 The J-stroke and the thumb-down rudder stroke achieve the same result — keeping the canoe straight from the stern. Try both during practice and use whichever feels more natural to you. Your counselor may ask you to demonstrate either one.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/canoe-paddle-strokes.avif" alt="A top-down diagram showing the six core paddle strokes around a canoe: forward stroke, back stroke, draw, pushaway, forward sweep, and reverse sweep — each with an arrow indicating the blade path through the water" >}}
+{{< drg/image src="images/canoe-strokes-drawn.avif" alt="Nine views from above, bow at the top, with one paddler stroking on the right side. Forward: blade moves front to back. Back: back to front. J-stroke, stern: straight back, then away from the canoe. Draw: from out at the side in to the canoe. Pushaway: from the canoe out. Forward sweep: a quarter circle, from the bow out to the side for the bow paddler, and from the side in to the stern for the stern paddler. Reverse sweep: the same quarter circles the other way." caption="The solid blade is where the stroke starts. The dashed blade is where it ends." >}}
 
 ---
 
@@ -150,7 +150,7 @@ If your J-stroke is not keeping the canoe straight:
 - **Communicate.** The bow and stern need to coordinate their strokes — especially when transitioning from a right turn into a left turn (or vice versa).
 - This maneuver demonstrates your overall canoe control — it is the final exam of tandem skills.
 
-{{< drg/image src="images/figure-eight-course.avif" alt="A top-down diagram of a figure-eight course with two markers (buoys), showing the canoe's path around them with arrows indicating direction, stroke labels at key points in the turns" >}}
+{{< drg/image src="images/figure-eight-drawn.avif" alt="A figure-eight course from above around two buoys, 3 to 4 boat lengths apart. The canoe starts at the first buoy, crosses the middle, goes around the second buoy, crosses back, and goes around the first buoy the other way." caption="Follow the numbers. You turn left around one buoy and right around the other." >}}
 
 ## Tips for All Maneuvers
 

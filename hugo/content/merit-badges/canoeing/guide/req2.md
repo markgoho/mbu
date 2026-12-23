@@ -46,8 +46,6 @@ If you are not a strong swimmer yet, here are some ways to build up:
 - **Practice floating.** Lie back, fill your lungs, and let the water hold you up. Try it when you are already tired from a swim, because that is when you will need it.
 - **Stay relaxed.** Tension wastes energy. Breathe rhythmically, keep your body streamlined, and let the water support you.
 
-{{< drg/image src="images/swimmer-test-diagram.avif" alt="A diagram of a pool showing the 75-yard swim portion in one color and the 25-yard backstroke return in another, with a treading water zone marked at the end" >}}
-
 {{< drg/external-link
     title="Swimming Merit Badge"
     url="/merit-badges/swimming/"

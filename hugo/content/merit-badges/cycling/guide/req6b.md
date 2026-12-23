@@ -59,7 +59,7 @@ Trail riding demands a different set of skills than road riding. Your counselor 
 Practice bike-body separation in a flat, open area. Set up cones and practice weaving through them while keeping your upper body as still as possible. This single skill will dramatically improve your trail riding.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/mtb-ready-position.avif" alt="A Scout on a mountain bike demonstrating the ready (attack) position on a dirt trail, knees bent, elbows out, eyes forward" >}}
+{{< drg/image src="images/ready-position-side-view.avif" alt="A mountain biker from the side, standing on level pedals with hips above them, elbows and knees bent, one finger on each brake and eyes looking ahead" >}}
 
 #### 6b.1.b — Shifting on Climbs and Obstacles
 
@@ -152,8 +152,6 @@ Never attempt to ride over an obstacle you have not assessed first. If you canno
 **Gravel:** Reduce speed before entering gravel — don't brake on loose surfaces. Keep a light, relaxed grip on the handlebars and let the front wheel find its own path. Avoid sudden turns or hard braking.
 
 **Roots:** Cross roots as close to perpendicular as possible, just like railroad tracks. Wet roots are extremely slippery — reduce speed and avoid braking or turning while on them. Unweight your front wheel as you cross.
-
-{{< drg/image src="images/trail-obstacle-technique.avif" alt="A Scout on a mountain bike crossing a section of trail with exposed tree roots, demonstrating proper body position" >}}
 
 ---
 

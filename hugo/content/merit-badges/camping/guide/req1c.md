@@ -67,8 +67,6 @@ Check the color of your urine — it is the easiest way to monitor hydration. Pa
 
 **First aid:** The best treatment is descent. Move to a lower elevation. Rest, drink fluids, and take over-the-counter pain relievers for headache. If symptoms are severe (confusion, difficulty walking, persistent vomiting), descend immediately and seek emergency medical care.
 
-{{< drg/image src="images/first-aid-kit-camping.avif" alt="An open first-aid kit laid out on a camp table showing organized supplies including bandages, antiseptic, moleskin, and tweezers" >}}
-
 ### Insect Stings
 
 **What it is:** Stings from bees, wasps, hornets, and yellow jackets cause immediate pain, redness, and swelling. For most people, stings are painful but not dangerous. For people with allergies, a sting can cause a life-threatening allergic reaction called anaphylaxis.

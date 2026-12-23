@@ -51,7 +51,7 @@ Bouldering is climbing without ropes on short walls or boulders, typically under
 
 **Risks:** Even at low heights, awkward falls cause injuries. Ankle sprains and wrist fractures are the most common. Always use crash pads, keep the landing zone clear of rocks and gear, and have at least one attentive spotter.
 
-{{< drg/image src="images/three-climbing-styles.avif" alt="Three-panel comparison of top-rope climbing, lead climbing, and bouldering showing rope systems and protection differences" >}}
+{{< drg/image src="images/top-rope-lead-bouldering.avif" alt="Three ways to climb. Top rope: the rope runs from the belayer up through an anchor at the top and down to the climber. Lead: the rope runs from the belayer up through two clips to a climber who is above the last clip, and an arrow shows a long fall. Bouldering: a climber low on a rock with no rope, a pad below and a spotter with arms up" caption="A lead climber falls past the last clip: at least twice the distance climbed above it." >}}
 
 ## Comparing the Three Styles
 

@@ -19,7 +19,7 @@ The basic idea is simple: when current moves through a wire, it creates a magnet
 
 A simple electromagnet usually has four parts:
 
-{{< drg/image src="images/electromagnet-coil-around-nail.avif" alt="Simple electromagnet with a battery, coiled wire around an iron nail, and paper clips attracted to the tip" >}}
+{{< drg/image src="images/electromagnet-around-nail.avif" alt="An electromagnet: insulated wire runs from the plus end of a battery, wraps many times around an iron nail, and returns to the minus end. Paper clips hang from the nail’s point" caption="The arrows show the current, from + to −. Connect the battery only for a few seconds at a time, because the wire gets hot." >}}
 
 - **Battery:** pushes current through the circuit.
 - **Wire:** carries the current.

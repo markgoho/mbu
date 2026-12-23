@@ -11,233 +11,138 @@ next_title: "Avoiding Panic & Maintaining Morale"
 
 {{< drg/requirement number="2" />}}
 
-The seven priorities of survival are a framework for decision-making when everything has gone wrong. They tell you what to focus on first, second, and so on—in order. They're ranked by how quickly each threat can kill you. In a true wilderness emergency, these priorities might save your life because they keep you from wasting energy on less urgent problems.
+When something goes wrong in the wilderness, it is easy to feel that you must do everything at once. The seven priorities tell you what to do first and what can wait. Here they are, in the order the *Wilderness Survival* merit badge pamphlet gives them:
 
-## The Rule of Threes
+1. **STOP** (Stop, Think, Observe, Plan)
+2. **Provide first aid**
+3. **Seek shelter**
+4. **Build a fire**
+5. **Signal for help**
+6. **Drink water**
+7. **Don't worry about food**
 
-Before diving into the seven priorities, understand the Rule of Threes: you can survive approximately three weeks without food, three days without water, but only three hours without shelter in harsh conditions—and only three *minutes* without a good decision. What kills people fastest in wilderness emergencies isn't starvation or thirst. It's panic, bad decisions, and exposure.
-
-## Priority 1: Shelter & Protection from Elements
-
-**Survival time without it: 3 hours (in harsh conditions)**
-
-Hypothermia, heatstroke, and sun exposure kill fastest. Your first priority is getting out of the weather. This means protection from wind, rain, cold, or extreme heat—whatever conditions you're facing.
-
-### Why It's First
-
-Your body is constantly losing heat (or gaining it, in hot environments). In cold, wet, windy conditions, hypothermia can set in in hours. Even in moderate weather, exposure kills. A shelter—even a simple one—dramatically extends your survival time.
-
-### What Counts as Shelter
-
-Shelter can be as simple as:
-- Getting behind a windbreak (fallen log, rock outcropping)
-- Putting on additional clothing layers
-- Building a lean-to or debris shelter
-- Huddling in a cave or under dense trees
-- Using a space blanket or emergency bivvy
-
-You don't need a fancy tent. You need protection from wind, and insulation from the ground if it's cold.
-
-### Shelter in Different Conditions
-
-**Cold:** Insulation from ground is critical. Build a thick bed of pine needles, leaves, or branches. Get out of wind. Layers of clothing matter more than a fire.
-
-**Hot:** Shade is your shelter. Reflect heat away by wearing light colors. Avoid the ground in extreme heat—use rocks as a platform to sleep on.
-
-**Wet:** Waterproof shelter is essential. Even light rain in cool weather leads to hypothermia. Keep dry clothes dry.
-
-**Windy:** Wind is deadly. Break the wind with a shelter, terrain feature, or dense trees.
+Your counselor will ask why each one is important, so learn the reasons as well as the order.
 
 {{< drg/video
     title="Seven Priorities of Survival"
     url="https://www.youtube.com/watch?v=eckfD4gfgj0" >}}
 
-## Priority 2: Signaling & Rescue
+## Priority 1: STOP
 
-**Survival time without it: Variable (hours to days)**
+**Why it's important:** Fear makes people rush. They walk farther from the trail, get hurt, or wear themselves out. Stopping gives you time to think, and it keeps you near the place where rescuers will look.
 
-Once you're sheltered, your next priority is getting help. Signaling rescuers to find you beats trying to hike out in an emergency situation. Most lost people are found within the first 24 hours if someone knows they're missing.
+If there is danger right now, such as an approaching bear, a tipped boat, or a life-threatening injury, take care of that first. Then use the letters:
 
-### Why It's Second
+- **S — Stop.** Sit down. Take slow breaths. Drink some water and eat a snack. You have time.
+- **T — Think.** What really happened? Look at your map. What was the last landmark you were sure of? Don't go anywhere yet.
+- **O — Observe.** Is anyone hurt? How is the weather? How much daylight is left? What is in your packs and pockets? What is around you that you could use?
+- **P — Plan.** Decide with your group what to do next, based on what you saw. A careful plan is better than a fast one.
 
-Without signaling, rescuers don't know where to look. Even if you're adequately sheltered and hydrated, being lost for days causes stress and poor decision-making. Getting found quickly relieves those pressures.
+Did you leave a trip plan with someone? Then a search will start when you don't come home on time. Most people are found within 24 hours.
 
-### What Counts as Signaling
+## Priority 2: Provide First Aid
 
-- Whistle (three blasts is universal distress)
-- Signal mirror (visible for miles on a clear day)
-- Bright clothing or cloth tied to a visible location
-- Fire with green branches to create smoke
-- Ground-to-air signals (large X, SOS, or arrow made with rocks or logs)
-- Staying put where rescuers expect you (your trip plan location)
+**Why it's important:** Some injuries can kill in minutes, faster than cold or thirst. Smaller ones get worse if you ignore them, and you will need everyone as strong as possible.
 
-### How to Signal Effectively
+- **Treat life-threatening problems right away.** These include heavy bleeding, trouble breathing, a severe allergic reaction, shock, heatstroke, and hypothermia.
+- **For heavy bleeding, press hard and steadily** on the wound with a clean cloth or dressing.
+- **Then check everyone carefully.** People who are scared may not notice that they are hurt.
+- **Take care of small problems too.** Clean cuts, cover blisters, and wrap sprains.
+- **Call 911** or use an emergency beacon if you can.
 
-**Stay put.** Don't wander. Your trip plan tells rescuers where to start looking. If you leave that area, it's harder to find you.
+[Requirement 1a](/merit-badges/wilderness-survival/guide/req1a/) covers first aid for the injuries and illnesses you are most likely to see.
 
-**Make noise and light.** Blow your whistle every 10 minutes. Build a signal fire at night. Wear bright colors or hold something reflective.
+## Priority 3: Seek Shelter
 
-**Use a mirror or reflective object.** On a clear day, a signal mirror is visible for miles. No mirror? Use a phone, watch face, or any shiny object.
+**Why it's important:** Your body has to stay close to its normal temperature. Cold, wind, rain, and strong sun can all make you dangerously cold or hot in a few hours. Shelter slows that down.
 
-## Priority 3: Assessing Injuries & First Aid
+Your clothing is your first shelter. Put on dry layers and rain gear before you get chilled. Then look for or build something that fits the conditions:
 
-**Survival time without it: Hours to days (depending on injury)**
+- **Cold:** Block the wind, and put thick padding between you and the ground.
+- **Wet:** Keep the rain off, and keep your dry clothes dry.
+- **Hot:** Find shade, rest during the hottest hours, and check for snakes before you sit down.
+- **Windy:** Get to the calm side of a boulder, a hill, or a thick stand of living trees.
 
-Once you're sheltered and signaling, assess your injuries. Treat life-threatening wounds, stop bleeding, and immobilize fractures. Infection and bleeding can kill you if not managed.
+Keep it small. A small shelter takes less work and is easier to keep warm. Stay away from dead trees and branches that could fall, and from low spots that could flood. [Requirement 5d](/merit-badges/wilderness-survival/guide/req5d/) shows you how to build one.
 
-### Why It's Third
+## Priority 4: Build a Fire
 
-You can survive hours or days with moderate injuries if they're properly treated. But untreated wounds become infected, and severe bleeding is rapidly fatal. Attend to serious injuries before you attempt other survival tasks.
+**Why it's important:** One fire does many jobs.
 
-### Critical Injuries That Need Immediate Treatment
+- Keeps you warm and dries your clothes
+- Boils water and melts snow
+- Makes smoke by day and light by night, so rescuers can see you
+- Lifts your spirits
 
-- Heavy bleeding (apply pressure, elevate, use a tourniquet if necessary)
-- Airway obstruction (clear the airway, position on side to prevent choking)
-- Severe fractures (immobilize to prevent further damage)
-- Shock (lie flat with legs elevated, keep warm)
+Gather three or four times as much wood as you think you need before you light it. Clear the ground around it, keep it outside your shelter, and never leave it alone. In hot, dry weather, a fire may be more of a danger than a help. [Requirement 6](/merit-badges/wilderness-survival/guide/req6/) covers how to light one without matches.
 
-### Infection Prevention
+## Priority 5: Signal for Help
 
-Keep wounds clean. Wash with water if available, apply antibiotic ointment, and cover with a bandage to keep dirt out. In the wilderness, infection is often more dangerous than the original wound.
+**Why it's important:** Searchers can walk or fly close by and still miss you. Signals help them find you sooner, and being found is what ends the emergency.
 
-## Priority 4: Water
+- **Whistle:** Three blasts mean "I need help." It carries farther than your voice and takes less energy.
+- **Mirror or anything shiny:** On a sunny day, a flash can be seen from far away.
+- **Bright colors:** Spread out a tent, tarp, or clothing where it can be seen from above.
+- **Smoke or firelight:** Three fires in a row or a triangle is a distress signal.
+- **Ground-to-air signals:** Make large shapes in an open area. **V** means "require assistance" and **X** means "require medical assistance."
 
-**Survival time without it: 3 days (less in hot conditions)**
+Set up your signals early, so they are ready when someone comes by. Then stay near them. [Requirements 7a](/merit-badges/wilderness-survival/guide/req7a/), [7b](/merit-badges/wilderness-survival/guide/req7b/), and [7c](/merit-badges/wilderness-survival/guide/req7c/) cover signals in detail.
 
-Dehydration clouds judgment, weakens you, and kills. Once you have shelter, are signaling, and have addressed injuries, focus on water. You need clean drinking water.
+## Priority 6: Drink Water
 
-### Why It's Fourth
+**Why it's important:** You can live for days without food. In hot weather without water, you may have only hours. Even a small shortage of water can make you tired, dizzy, and slow to think. You lose water in cold weather, too, even when you don't feel thirsty.
 
-You can last weeks without food but only days without water. Dehydration impairs decision-making and physical performance. A Scout who's mildly dehydrated makes poor choices; severe dehydration is fatal.
+- **Drink the water you have.** Don't save it until you are in trouble. Keep looking for more.
+- **Look for** streams, lakes, rain, dew, melted snow, and pools in rocks.
+- **Treat it first** by boiling, filtering, or using tablets. See [Requirement 8](/merit-badges/wilderness-survival/guide/req8/).
+- **If you can't treat it** and you have nothing else to drink, drink it anyway. In a real emergency, dehydration is the bigger danger.
+- **Never drink salt water.** It dries you out faster.
 
-### Finding Water
+## Priority 7: Don't Worry About Food
 
-- Streams, springs, and lakes are obvious but need treatment
-- Morning dew collected on cloth
-- Rainwater (collect in a container)
-- Digging in dry stream beds often finds water
-- Trees and plants with water-filled leaves
+**Why it's important:** Knowing that food can wait keeps you from wasting energy and taking risks. You can live for days or even weeks without eating, and you will probably be found long before that.
 
-### Treating Water
+- Eat the food you brought, and share it.
+- Leave wild plants, mushrooms, and animals alone. A mistake could make you very sick.
+- Spend your energy on shelter, fire, signals, and water.
 
-Boil it for 1 minute (3 minutes above 6,500 feet). Or use water purification tablets, a filter, or bleach (8-16 drops per gallon). Even questionable-looking water treated properly is better than no water.
+[Requirement 9](/merit-badges/wilderness-survival/guide/req9/) explains why eating wild food is usually unwise.
 
-### Rationing Water
+## Using the Priorities Together
 
-In a survival situation, don't ration water too much (which leads to severe dehydration). Drink when thirsty, but also drink consistently. Sipping regularly is better than binge-drinking later.
+The order is a guide, not a rule for every minute. You may do two jobs at once, and some conditions change what comes next. In a desert at noon, shade and water matter more than a fire. If a plane flies over while you are gathering wood, signal now.
 
-## Priority 5: Fire
+**Here's an example.** You and two friends are on a day hike. One friend slips and cuts a leg, it starts to rain, and you realize you have lost the trail.
 
-**Survival time without it: Hours to days (in harsh conditions)**
+1. **STOP.** Everyone sits down. You breathe, look at the map, and check the packs. Your parents have your trip plan.
+2. **First aid.** You press on the cut until the bleeding stops, clean it, and cover it.
+3. **Shelter.** Everyone puts on rain gear and dry layers. You pitch a tarp low, in a safe spot out of the wind, and pile up dry leaves to sit on.
+4. **Fire.** You find dry twigs near the base of a tree and build a small fire in a cleared spot outside the shelter.
+5. **Signal.** You blow three blasts on the whistle every few minutes and spread a bright poncho in an open area close by.
+6. **Water.** You drink what you have and boil more from a nearby stream.
+7. **Food.** You share your trail mix. Nobody goes looking for berries.
 
-Fire provides warmth, comfort, and psychological relief. It also purifies water and signals rescuers at night. Once water is handled, focus on fire.
+{{< drg/be-prepared title="You Think You're Lost" safety="true" >}}
+You are walking alone back to camp when the trail fades out. Nothing looks familiar.
 
-### Why It's Fifth
-
-Fire matters more in cold conditions than hot ones. In extreme cold, it's life-saving. In moderate conditions, it's helpful for morale and water treatment. In hot environments, skip the fire and focus on shade.
-
-### Fire's Multiple Roles
-
-- Warmth (critical in cold conditions)
-- Water purification (boiling)
-- Signaling (smoke by day, light by night)
-- Psychological comfort (humans feel safer near fire)
-- Cooking and food preparation
-
-### Fire-Starting Methods
-
-Without matches, you need alternatives:
-- Flint and steel (produce sparks)
-- Ferro rod (produces sparks)
-- Bow drill or hand drill (friction)
-- Magnifying glass and sunlight (creates focus point)
-
-Tinder (dry grass, bark, leaves) catches sparks. Kindling (small twigs) builds heat. Fuel (larger wood) keeps the fire going.
-
-## Priority 6: Food
-
-**Survival time without it: 3 weeks**
-
-Once you have shelter, signaling, first aid, water, and fire, you can finally think about food. Most wilderness survival situations last less than three weeks, so food is a lower priority than the others. However, you need calories to maintain strength and mental clarity.
-
-### Why It's Sixth
-
-Food is important, but you can survive weeks without it. In a short-term emergency (1-3 days), food is a lower priority. In a longer situation, calories become more important.
-
-### Food in Survival Situations
-
-- Nuts and seeds (if you can identify safe ones)
-- Insects (protein-rich, found everywhere)
-- Fish and small animals (if you have tools to trap or catch them)
-- Edible plants (only if you're certain of identification)
-- Any emergency rations you brought with you
-
-### Avoiding Food Poisoning
-
-Don't eat anything unless you're absolutely certain it's safe. Many plants and fungi are poisonous. Contaminated food causes illness, which you can't afford in a survival situation. Mild hunger for a few days is far better than severe food poisoning.
-
-## Priority 7: Hygiene & Morale
-
-**Survival time without it: Days to weeks (in terms of morale and infection risk)**
-
-The final priority is maintaining hygiene and mental health. Keeping clean prevents infection. Maintaining morale keeps you focused and reduces panic.
-
-### Why It's Seventh
-
-Long-term survival depends on morale. Someone who loses hope makes reckless decisions. Someone who doesn't wash wounds risks infection. These matter after immediate survival needs are met.
-
-### Hygiene Practices
-
-- Wash hands before eating or handling food
-- Clean wounds daily
-- Use the bathroom away from water sources and camp
-- Keep your living area clean (reduces insects and disease)
-- Change out of wet clothes
-
-### Maintaining Morale
-
-- Keep a routine (helps maintain mental structure)
-- Remind yourself that rescuers are looking
-- Engage in simple activities (whittling, organizing camp)
-- Stay focused on the priorities—don't worry about things outside your control
-- Talk to other survivors (isolation is psychologically damaging)
-
-{{< drg/did-you-know >}}
-Survivorship studies show that people who survive wilderness emergencies often share one trait: they stay calm and make deliberate decisions. The seven priorities give you a framework for those decisions.
-{{< /drg/did-you-know >}}
-
-## Putting the Priorities Into Action
-
-Here's how they work in practice:
-
-**Scenario:** You're hiking and take a bad fall. You're injured, it's getting dark, and you're miles from the trailhead.
-
-1. **Shelter first:** Find shelter before dark. Build something waterproof and insulated. Don't waste energy hiking further.
-2. **Signal:** Make noise. Blow your whistle. Build a signal fire if you can.
-3. **First aid:** Treat your injuries. Wash wounds, apply ointment, immobilize any fractures.
-4. **Water:** Find water nearby. Boil or treat it.
-5. **Fire:** Build a fire for warmth and signaling if weather is cold.
-6. **Food:** You brought emergency rations—eat them sparingly.
-7. **Hygiene/morale:** Clean your wounds daily. Stay organized and focused.
-
-By morning, rescuers find you. You survived because you followed the priorities, not because you got lucky.
-
-{{< drg/be-prepared title="You're Lost and Disoriented" safety="true" >}}
-You took a wrong turn on a trail and realize you're lost. Panic is setting in.
-
-- **Stop moving:** Getting more lost makes things worse.
-- **Take a breath:** Literally. Breathe slowly and deeply. Panic kills faster than anything else.
-- **Assess shelter:** Are you in a safe location? If not, move to higher ground or a safer spot.
-- **Signal:** Blow your whistle. Make noise. Let rescuers know you're here.
-- **Follow the priorities:** Shelter, signal, water, fire. Don't skip ahead to food.
-- **Wait:** Your trip plan will bring rescuers to this area. Stay put.
+- **Stop.** Don't walk on in the hope that it will look right soon.
+- **Think.** When did you last see a trail marker? Look at your map.
+- **Observe.** Check yourself for injuries. How much daylight is left? What do you have with you?
+- **Plan.** Stay where you are, unless you are in danger there.
+- **Get warm and dry.** Put on extra layers and find shelter close by.
+- **Signal.** Blow three blasts on your whistle, wait and listen, then repeat.
+- **Drink your water.** Don't worry about food.
 {{< /drg/be-prepared >}}
 
 {{< drg/tip >}}
-Memorize the seven priorities. In a real emergency, you won't have time to think—you'll act on what you've internalized. The priorities are ranked by what kills fastest, not by what matters most psychologically.
+Practice the list out loud until you can say it in order: STOP, first aid, shelter, fire, signal, water, food. Then try to give one reason for each. That is just what your counselor will ask for.
 {{< /drg/tip >}}
 
+{{< drg/did-you-know >}}
+STOP is first because your brain is your best survival tool, and you always have it with you. A person who stops and thinks can often find a trail, a shelter, or a forgotten jacket that a frightened person would walk right past.
+{{< /drg/did-you-know >}}
+
 {{< drg/next-page
-    text="Knowing the priorities is one thing; avoiding panic when they're needed is another"
-    teaser="Learn how to stay calm and maintain morale in a crisis."
+    text="Knowing the priorities is one thing; staying calm enough to use them is another"
+    teaser="Learn how to avoid panic and keep up morale in a crisis."
     url="/merit-badges/wilderness-survival/guide/req3/" >}}

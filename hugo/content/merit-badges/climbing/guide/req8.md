@@ -97,7 +97,7 @@ Climbing and rappelling gloves are not regular work gloves. Look for:
 - Secure closure (usually Velcro) so they do not slip off
 - Reinforced fingers if you plan to belay for extended sessions
 
-{{< drg/image src="images/climbing-ppe-fitting.avif" alt="Three-panel diagram showing proper fitting of climbing harness, helmet, and rappelling gloves with labeled adjustment points" >}}
+{{< drg/image src="images/helmet-and-harness-fit.avif" alt="A helmet from the side, sitting level, with one finger between its front edge and the eyebrow and one finger under the chin strap. A harness from the front, with its belt above the hip bones, a belay loop that joins the belt to the leg loops, and snug leg loops" caption="If your harness needs its buckles doubled back, check them before every climb." >}}
 
 ## A Note on Equipment Standards
 

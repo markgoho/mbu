@@ -131,8 +131,6 @@ Food allergies are a serious and potentially life-threatening concern. An allerg
 As a cook, you are responsible for knowing about the food allergies of everyone you are serving. The "Big Nine" allergens — milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, and sesame — account for most serious food allergy reactions. Always ask before you cook.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/allergy-awareness-cooking.avif" alt="A Scout checking ingredient labels while another Scout points to a written list of allergies posted on a clipboard near the cooking area" >}}
-
 **Prevention:**
 
 - Always ask guests and fellow Scouts about food allergies before planning a menu.

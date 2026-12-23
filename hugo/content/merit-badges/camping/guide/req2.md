@@ -66,8 +66,6 @@ Let's break it down:
 
 {{< drg/external-link title="The Outdoor Code — Scouting America" url="https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/" description="The official Scouting America page for the Outdoor Code, including teaching resources and activities." >}}
 
-{{< drg/image src="images/leave-no-trace-campsite.avif" alt="A pristine campsite in a forest clearing — no trash, no fire scars, no trampled vegetation — showing what a well-managed camp looks like" >}}
-
 ### Writing Your Plan
 
 This requirement asks you to create a personal and group plan for implementing these principles on your next outing. Here is a framework to help you think through it:

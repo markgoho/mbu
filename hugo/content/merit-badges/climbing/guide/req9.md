@@ -67,8 +67,6 @@ The final check focuses specifically on knots:
 - **Stopper knot on the rope end:** If the rope is shorter than twice the route height, tie a stopper knot in the free end so the belayer cannot accidentally feed all the rope through the device during a lower
 - **Any knots in the anchor system:** Properly tied, dressed, and loaded correctly
 
-{{< drg/image src="images/check-system-diagram.avif" alt="Infographic showing the five elements of the CHECK system: Carabiners, Harness, Environment, Connections, and Knots" >}}
-
 ## Make It a Habit
 
 The CHECK system is not a formality. It is a structured way to catch the mistakes that experience alone does not prevent. Even professional climbing guides run through a safety check before every pitch. Make it a habit from your very first climb, and it will protect you for the rest of your climbing life.

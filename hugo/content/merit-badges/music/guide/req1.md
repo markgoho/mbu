@@ -88,8 +88,8 @@ The videos below can help you listen for good tone and clear demonstration on di
     url="https://youtu.be/XbppMuZF3_8?si=c9BYdNXj6_VO4WEY" >}}
 
 {{< drg/video
-    title="Instrument Demonstration for Beginning Band — U.S. Army Field Band"
-    url="https://www.youtube.com/watch?v=ys1hYoTSuk8" >}}
+    title="Instrument: Clarinet — Philharmonia Orchestra"
+    url="https://www.youtube.com/watch?v=nENXs6n_ITI" >}}
 
 {{< drg/be-prepared title="If You Get Nervous" >}}
 Performance nerves are normal. Use a simple reset:

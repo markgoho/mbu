@@ -49,7 +49,7 @@ Here is how:
 Rangers and land managers love working with Scouts. They have more work than they can handle, and enthusiastic young volunteers are always welcome. Do not be shy about reaching out — you will almost certainly get a positive response.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scouts-trail-maintenance.avif" alt="A group of Scouts performing trail maintenance in a forest, using hand tools to clear brush and repair a water bar on a hiking trail" >}}
+{{< drg/image src="images/scouts-trail-maintenance.avif" alt="Three Scouts in work gloves clear a trail with loppers, a bow saw and a rake while an adult watches" >}}
 
 ### Planning Your Project
 

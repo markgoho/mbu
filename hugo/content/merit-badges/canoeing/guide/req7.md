@@ -49,6 +49,8 @@ When carrying a canoe with two people, the taller person should take the stern (
 
 Never step into a canoe that has one end on the shore and the other end floating. This is called *bridging*. The canoe is tippy that way, and it can be damaged.
 
+{{< drg/image src="images/canoe-shore-launch-drawn.avif" alt="Two canoes from the side. Top, correct: the whole canoe floats while a paddler kneels at the water’s edge and holds the bow. Bottom, wrong: one end rests on the shore and the other end floats." caption="The bow paddler holds the bow while the stern paddler gets in. All of the canoe floats." >}}
+
 ## Launching from a Dock
 
 1. **Bring the canoe alongside the dock** and put the paddles and gear in it.
@@ -60,8 +62,6 @@ Never step into a canoe that has one end on the shore and the other end floating
 {{< drg/safety-first >}}
 Never jump into a canoe. Always step into the centerline of the hull with a low center of gravity, keeping three points of contact (two hands on the gunwales, one foot in the boat) at all times. A canoe is most stable when your weight is directly over the keel line.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/canoe-shore-launch.avif" alt="Two Scouts launching a canoe from a sandy lakeshore — one holding the stern steady while the other carefully steps into the bow, both wearing life jackets" >}}
 
 ## Requirement 7b: Landing and Storing the Canoe
 

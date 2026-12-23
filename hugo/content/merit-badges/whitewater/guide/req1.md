@@ -299,8 +299,6 @@ A life jacket does not just help weak swimmers. In whitewater, even a strong swi
 
 A helmet protects you from rocks, paddles, and the boat itself. The Whitewater pamphlet notes that properly fitted helmets must be worn when paddling rivers with Class II rapids or higher. That makes sense because even a simple flip can swing your head into something hard.
 
-{{< drg/image src="images/whitewater-pfd-helmet-fit.avif" alt="Scout wearing a properly fitted whitewater helmet and life jacket with labeled fit points and whistle placement" >}}
-
 {{< drg/did-you-know >}}
 On a cold river, the first danger after an unexpected swim may be the gasp reflex from cold-water shock, not poor swimming skill. A life jacket helps protect you during those first critical seconds when breathing and judgment can both go sideways.
 {{< /drg/did-you-know >}}

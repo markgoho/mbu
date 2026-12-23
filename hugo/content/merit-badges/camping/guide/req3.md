@@ -110,7 +110,7 @@ This requirement asks you to create a written plan for an overnight trek. The re
 
 {{< drg/external-link title="Scouting America Planning Worksheet" url="https://filestore.scouting.org/filestore/boyscouts/pdf/512-505-2016-Scout-Planning-Worksheet.pdf" description="An official planning worksheet to help you organize your overnight trek details." >}}
 
-{{< drg/image src="images/scout-using-compass-trail.avif" alt="A Scout standing on a trail holding a compass flat in their palm, looking ahead at a mountain ridge with a topo map visible in their other hand" >}}
+{{< drg/image src="images/compass-held-level.avif" alt="Two Scouts on a trail. The one in front holds a baseplate compass flat in both hands at chest height, close to the body, and looks down at it" caption="Hold the compass flat and close to your chest. Turn your whole body, not just the compass." >}}
 
 {{< drg/next-page
     text="You have learned how to plan a trek and navigate to your campsite."

@@ -27,6 +27,8 @@ From the pamphlet's river-signal section:
 - **Run river left** Face upstream after you have run the drop and point your paddle at about a 45-degree angle toward river left.
 - **Run river right** Face upstream after you have run the drop and point your paddle at about a 45-degree angle toward river right.
 
+{{< drg/image src="images/river-signals-drawn.avif" alt="Six river signals. Stop: a paddle held level overhead, moved up and down. Help: a paddle waved overhead with three long whistle blasts. Are you OK: one hand taps the helmet with the elbow out. Come ahead: a paddle held straight up. Go river left and go river right: the paddle points 45 degrees to the side to take, as you see it from upstream." caption="You are upstream, looking down the river at the person who signals. Go the way the paddle points." >}}
+
 ### Why the signals matter
 
 These signals let the lead paddler warn the group, confirm a swimmer's condition, or direct the next boat toward the safe route. A clean signal can prevent a second paddler from making the same mistake as the first. It can also speed up a rescue because nobody wastes time guessing what is being asked.

@@ -49,8 +49,6 @@ A well-organized pack shows your Scoutmaster that you think ahead. Here is a gen
 Do a test pack at home the day before your trip. Lay everything out on the floor, check it against your list, and then pack it. This is when you discover that you forgot to buy batteries or that your rain jacket has a broken zipper. Finding these problems at home is much better than finding them on the trail.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-pack-inspection.avif" alt="A Scout standing with a loaded backpack in front of a Scoutmaster who is reviewing the contents, with gear items visible including a sleeping bag, mess kit, and water bottle" >}}
-
 ### Common Mistakes
 
 Things that will trip you up during inspection:

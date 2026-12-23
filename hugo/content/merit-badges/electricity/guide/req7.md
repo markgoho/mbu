@@ -29,7 +29,7 @@ Include:
 
 If a switch controls a specific ceiling light or lamp outlet, show that connection with a simple line or note.
 
-{{< drg/image src="images/room-wiring-floor-plan-example.avif" alt="Top-down room wiring diagram showing outlets, switch, ceiling light, and the breaker protecting them" >}}
+{{< drg/image src="images/room-wiring-plan.avif" alt="A room seen from above with a door, a window, four outlets, a wall switch and a ceiling light. A dashed line joins the switch to the light. Each device has a tag with breaker number 12, and a key explains the symbols" caption="In this room, breaker 12 protects everything. Yours may have more than one breaker, so check each device." >}}
 
 ## How to Build It Step by Step
 

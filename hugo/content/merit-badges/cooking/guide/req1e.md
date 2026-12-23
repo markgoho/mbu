@@ -97,8 +97,6 @@ At camp, label reading becomes even more important because you are cooking for a
     title="10 Rules for Reading a Food Label"
     url="https://youtu.be/R-o-83k8dP0?si=67Y3d8V1j407TPAn" >}}
 
-{{< drg/image src="images/camp-label-check.avif" alt="Scouts at a camp kitchen table checking food packages and marking allergens with a permanent marker, with a posted allergy list visible on a clipboard" >}}
-
 {{< drg/next-page
     text="You can now read food labels and identify hidden allergens."
     teaser="Next up: nutrition — learn about the five food groups and how to build a balanced plate."

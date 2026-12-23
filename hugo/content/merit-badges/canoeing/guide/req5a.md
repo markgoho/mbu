@@ -54,8 +54,6 @@ When selecting a life jacket for canoeing, look for these features:
 - **US Coast Guard approval** — Look for the USCG approval label inside. Non-approved flotation vests (pool toys, water ski vests without approval) are not acceptable.
 - **Pockets** — A nice bonus for carrying a whistle, sunscreen, or snack bar within easy reach.
 
-{{< drg/image src="images/pfd-types-comparison.avif" alt="Four life jackets side by side on a dock: Type I (bulky offshore), Type II (near-shore vest), Type III (paddlesport), and Type V (special use) — each labeled with type number and best use case" >}}
-
 {{< drg/external-link
     title="BoatUS Foundation — Life Jackets"
     url="https://boatus.org/study-guide/boating-equipment/personal-flotation-devices-pfds/"

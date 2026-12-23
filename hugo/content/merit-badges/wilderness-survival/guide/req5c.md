@@ -6,7 +6,7 @@ req_number: "5c"
 prev: "/merit-badges/wilderness-survival/guide/req5b/"
 prev_title: "Outdoor Clothing"
 next: "/merit-badges/wilderness-survival/guide/req5d/"
-next_title: "Building Survival Shelters"
+next_title: "Survival Shelters"
 ---
 
 {{< drg/requirement number="5c" />}}
@@ -15,7 +15,7 @@ Most Scout camping trips won't encounter bears or raccoons, but many will. Both 
 
 ## Understanding Bear Behavior
 
-Bears are not aggressive predators looking for humans to attack. They are intelligent animals motivated by food. A bear that visits your camp is looking for an easy meal, not a fight. The vast majority of dangerous bear encounters happen because campers mismanaged food or surprised a bear.
+Most bears want to stay away from people. A bear that visits your camp is usually looking for an easy meal, not a fight. You can avoid most trouble by keeping your food away from bears and by not surprising them.
 
 ### What Bears Want
 
@@ -31,7 +31,7 @@ Bears are calorie-seeking machines. In spring and fall, they actively forage to 
 
 ### Types of Bear Encounters
 
-**Surprise encounters:** You encounter a bear on the trail and startle it. These are rare and usually harmless if you react correctly.
+**Surprise encounters:** You startle a bear on the trail. It may feel it has to defend itself, its cubs, or its food. Making noise as you hike helps prevent this.
 
 **Camp raids:** A bear smells food and investigates. This is preventable through proper food storage.
 
@@ -41,44 +41,43 @@ Bears are calorie-seeking machines. In spring and fall, they actively forage to 
 
 ### Food Storage is Priority One
 
-Every Bear Country regulation starts with the same rule: store food so bears can't access it.
+Store food so that bears can't get it. Check the rules before your trip, because some parks require a bear canister or a metal food locker and don't allow hanging.
 
 **Bear canister or bear bag:**
-- Use a bear canister (hard, lockable container) if available. Bears cannot break into them.
-- If no canister, hang a bear bag from a rope between two trees, at least 12 feet high and 6 feet from each tree trunk.
+- Use a food locker or a bear canister (a hard container that locks) if you can. It works only when it is closed and locked.
+- Set a canister on flat ground, away from water and cliffs. Don't tie a rope or anything else to it, because that helps a bear carry it off.
+- Where hanging is allowed, hang a bear bag from a rope at least 12 feet above the ground and 6 feet from any tree trunk.
 - Never store food in your tent. Not ever.
 
-**What to hang:**
-- All food and food packaging
+**What to store (anything with a smell):**
+- All food, drinks, and food packaging
 - Garbage
 - Cookware and utensils (they retain food smells)
-- Toiletries (sunscreen, toothpaste, deodorant, soap)
-- Trash and recycling
+- Toiletries (sunscreen, bug spray, lip balm, toothpaste, deodorant, soap)
+- Clothes with food spilled on them
 - Pet food
 
-**Hang it high:** The rope should be at least 12 feet above ground. A bear can stand on hind legs and reach higher than you'd think.
-
-**Distance matters:** The bag should be at least 100 feet from your sleeping area. If a bear finds it, you want distance between yourself and the problem.
+**Distance matters:** Store food at least **200 feet** from where you sleep. That is about 80 adult steps. If a bear finds your food, you want to be far away from it.
 
 {{< drg/safety-first >}}
-Never keep food in your tent. Not a little bit. Not "just for breakfast." Tent fabric provides zero protection. A bear will tear through a tent to reach food. Sleeping near food is one of the most dangerous camping mistakes possible.
+Never keep food in your tent. Not a little bit. Not "just for breakfast." Keep out anything else that smells, too. A tent won't stop a bear. Before bed, change out of the clothes you cooked in.
 {{< /drg/safety-first >}}
 
 ### Camp Management
 
 **Cook away from camp:**
-- Set up a cooking area at least 100 feet downwind from your sleeping site.
+- Cook and eat at least **200 feet** from where you sleep, and downwind of your tents.
 - Cook your meals before dark.
 - Clean up immediately after eating.
 
 **Clean up thoroughly:**
-- Wash dishes right away. Use a small amount of water and scatter the dishwater at least 100 feet from camp.
+- Wash dishes right away. Strain out food bits and pack them out. Scatter the dishwater at least **200 feet** from your camp and from any stream or lake.
 - Wipe down tables and cooking surfaces.
 - Never leave food scraps on the ground.
 - Store cooking pots and utensils with food.
 
 **Garbage is food to bears:**
-- Pack out all trash. If you can't carry it out, hang it.
+- Pack out all trash. Until you leave, store it the same way as your food.
 - Burn only wood in fires, not trash with food residue.
 - Never bury garbage—bears will dig it up.
 
@@ -86,45 +85,67 @@ Never keep food in your tent. Not a little bit. Not "just for breakfast." Tent f
 
 ### While Hiking
 
-**Make noise:** Bears want to avoid you. Most bear encounters happen when Scouts surprise bears on the trail. Make noise—talk, use a bear bell, or clap occasionally. A startled bear is more likely to be aggressive.
+**Make noise:** Bears want to avoid you. Most bear encounters happen when Scouts surprise bears on the trail. Talk, call out, or clap, most of all near streams, in thick brush, and around blind corners. Stay together as a group.
 
-**Stay alert:** Keep your eyes and ears open. If you see fresh bear signs (scat, claw marks, overturned logs), you're in active bear territory. Make extra noise and consider turning back if there are cubs.
+**Stay alert:** Keep your eyes and ears open. If you see fresh bear signs (scat, claw marks, overturned logs), you're in active bear territory. Make extra noise. Never get between a mother and her cubs. If you see cubs, leave the way you came.
 
-**Never approach bears:** Even from a distance, never approach a bear for a photo or to watch it. Maintain 100+ yards distance. If a bear notices you, leave calmly and quickly.
+**Never approach bears:** Even from a distance, never approach a bear for a photo or to watch it. Stay at least 100 yards away. That is the length of a football field. If a bear notices you, back away slowly. Don't run.
 
 {{< drg/video
     title="Preventing and Managing Bear Encounters"
     url="https://youtu.be/SHZ-prhA7E0" >}}
 
-### If You Encounter a Bear
+### If You Meet a Bear on the Trail
 
-**Surprise encounter (bear on trail):**
-1. **Stay calm.** Most bears will leave if given the opportunity.
-2. **Don't run.** Running triggers chase response. Walk backward slowly.
-3. **Make yourself look big.** Raise your arms, stand tall.
-4. **Make noise:** Speak in a calm, firm voice. Let the bear know you're human.
-5. **Give the bear an escape route.** Move off the trail slowly.
-6. **Use bear spray if it approaches.** Only after it's clear the bear is aggressive.
+1. **Stop and stay calm.** Gather your group and pick up any small children.
+2. **Never run.** You can't outrun a bear, and running can make it chase you. Don't climb a tree, either. Bears can climb.
+3. **Talk in a low, calm voice** and slowly wave your arms, so the bear can tell you are human. Don't scream or make sudden moves.
+4. **Keep your pack on.** Don't drop it or throw food. A pack protects your back.
+5. **Back away slowly, moving sideways,** and keep the bear in sight. If it follows you, stop and stand your ground.
+6. **Leave the bear a way out.** Then leave the area or take a detour.
 
-**Bear at camp:**
-1. **Don't run toward it.** Calmly move inside or to a vehicle.
-2. **Make noise.** Yell, clap, use an air horn.
-3. **Let it take the food.** A food-motivated bear that's undeterred by noise is after the food, not you. Let it have it and leave.
-4. **Report it.** Tell park rangers immediately. A habituated bear is a danger to other Scouts.
+### If a Bear Comes into Camp
+
+A bear that gets food from people will come back for more, and the next group could be in danger. So don't feed it, don't leave food out for it, and don't let it get your food if you can **safely** prevent it.
+
+1. **Get everyone together** and tell the adult leaders. Never run.
+2. **Get to a safe place.** Go into a building or a hard-sided vehicle if one is close. A tent is not a safe place.
+3. **From a distance, act as a group.** Stand tall, wave your arms, and make noise by yelling or banging pots.
+4. **Leave the bear a way out.** Don't surround it.
+5. **Never fight a bear for food it already has,** and don't go near it to get your things back. Move away.
+6. **Report it to rangers right away,** even if it took nothing. If someone is in danger, call 911.
+
+### If a Bear Attacks
+
+Attacks are rare. What to do depends on the kind of bear and what it is doing.
+
+- **Black bear:** Don't play dead. Get to a building or car if you can. If you can't, **fight back** with anything you have, and aim for the face.
+- **Grizzly or brown bear:** **Play dead.** Keep your pack on. Lie flat on your stomach, spread your legs, and clasp your hands behind your neck. Stay still until the bear has left. If the attack goes on and on, fight back.
+- **Any bear that follows you like prey or attacks you in a tent:** Don't play dead. **Fight back.**
 
 **Bear spray:**
-- Only use bear spray if the bear is acting aggressively and approaching.
-- Know how to use it before you need it (practice at home with a training spray).
-- Spray downwind when the bear is 20-30 feet away.
-- Bear spray is 90% effective at stopping an aggressive bear.
+- Ask the park whether it is allowed and advised where you are going. Buy a kind made for bears, with an EPA registration number.
+- Carry it where you can grab it fast. An adult leader should carry it and know how to use it.
+- Use it only on a bear that is charging or acting aggressively. Follow the directions on the can.
+- Never spray it on people, tents, or gear. It does not work like bug spray.
+
+{{< drg/external-link
+    title="Staying Safe Around Bears"
+    url="https://www.nps.gov/subjects/bears/safety.htm"
+    description="The National Park Service's steps for meeting a bear, attacks, and bear spray." >}}
+
+{{< drg/external-link
+    title="Bear Safety: Storing Food"
+    url="https://www.nps.gov/subjects/bears/storingfood.htm"
+    description="How to use food lockers and bear canisters, and what counts as food." >}}
 
 {{< drg/tip >}}
-The best bear encounter is one you prevent. Proper food storage and camp management prevent 99% of bear problems. A bear that never learns your camp has food is a bear that will never raid it.
+The best bear problem is one you prevent. A bear that never gets food from a camp has no reason to come back.
 {{< /drg/tip >}}
 
 ## Understanding Raccoon Behavior
 
-Raccoons are smarter and bolder than most people realize. They have excellent problem-solving skills and incredible dexterity. A raccoon can open latches, unlock containers, and undo zippers. They are also less afraid of humans than bears and will raid camps at night when Scouts are sleeping.
+Raccoons are smarter and bolder than most people realize. They have excellent problem-solving skills and incredible dexterity. A raccoon can open latches, unlock containers, and undo zippers. Many are used to people and will raid a camp at night while Scouts are sleeping.
 
 ### What Raccoons Want
 
@@ -141,7 +162,7 @@ Unlike bears, raccoons often visit in groups. A raccoon raid can be chaos—tras
 
 **Trash management:**
 - Never leave trash on the ground or in an open container.
-- Store trash in a sealed bin or hang it like food (though raccoons are excellent climbers, so hanging is harder).
+- Store trash the same way you store food. Raccoons are excellent climbers, so a hard, locked container works best.
 - Raccoons have incredible dexterity—a bungee cord won't stop them. Use a sealed, lockable container.
 
 **Food storage:**
@@ -156,11 +177,13 @@ Unlike bears, raccoons often visit in groups. A raccoon raid can be chaos—tras
 - If cooking at night (not recommended), clean up immediately.
 
 **Keep distance:**
-- Store food and garbage at least 100 feet from your sleeping area.
-- Raccoons are emboldened by close food sources and will raid right next to tents.
+- Store food and garbage at least **200 feet** from where you sleep, the same as for bears.
+- Raccoons will come right up to a tent that smells of food.
 
 {{< drg/safety-first >}}
-Raccoons can carry rabies. Never attempt to catch, pet, or hand-feed a raccoon. If a raccoon is acting strangely (stumbling, overly aggressive, disoriented), it may have rabies—leave the area and report it to rangers.
+Raccoons can carry rabies. Never attempt to catch, pet, or hand-feed a raccoon. If a raccoon is acting strangely (stumbling, overly aggressive, disoriented), it may have rabies—leave the area and report it to rangers. A raccoon can have rabies and look healthy.
+
+**If a raccoon bites or scratches you,** wash the wound with soap and lots of water for 15 minutes. Then get medical care right away, even if the wound is small.
 {{< /drg/safety-first >}}
 
 ### If Raccoons Raid Your Camp
@@ -169,7 +192,7 @@ Raccoons can carry rabies. Never attempt to catch, pet, or hand-feed a raccoon. 
 1. **Make noise.** Yell, clap, blow a whistle.
 2. **Use a flashlight.** Shine it at the raccoons.
 3. **Don't approach.** Stand your ground but don't move toward them.
-4. **Let them leave.** Raccoons are not aggressive toward humans—they want food. Let them take it if necessary.
+4. **Give them a way out.** A cornered raccoon may bite. Never try to pull food away from one.
 
 **After a raid:**
 1. **Assess damage.** Check what was destroyed or stolen.
@@ -185,9 +208,9 @@ Raccoons can carry rabies. Never attempt to catch, pet, or hand-feed a raccoon. 
 
 Bear and raccoon behavior vary by region. Research before you go:
 
-**Black bears (most common):** Found in forests across the US. Shy, generally non-aggressive. Food storage is critical.
+**Black bears (most common):** Found in many parts of North America. They can be black, brown, cinnamon, or even blond, so color won't tell you which bear you see.
 
-**Grizzly bears (high-altitude West):** More aggressive than black bears. Encounter protocols are different (don't run, use bear spray, play dead if attacked). Only encountered at elevation above 8,000 feet in specific areas.
+**Grizzly and brown bears:** Found in Alaska, western Canada, and parts of Montana, Wyoming, Idaho, and Washington, from river valleys and coasts up to high mountains. Look for a hump at the shoulders and a face that curves inward.
 
 **Raccoons (everywhere):** Present in most US habitats. Same prevention strategies everywhere.
 
@@ -201,33 +224,29 @@ A raccoon's sense of touch is so sensitive that it can feel the difference betwe
 **Before Your Trip:**
 - Research what bears/raccoons live in your area
 - Get current information from park rangers
-- Bring bear spray if in grizzly country
+- Ask if bear spray is allowed and advised
 
 **Setting Up Camp:**
-- Identify a food storage location 100+ feet from tents
-- Hang food in bear canister or bear bag
-- Scatter cookware and utensils in food hang
-- Set up cooking area away from sleeping area
+- Pick a food storage spot at least 200 feet from tents
+- Put food in a bear canister, food locker, or bear bag
+- Store cookware, trash, and anything with a smell along with the food
+- Set up the cooking area at least 200 feet from tents
 
 **Daily Management:**
 - Cook during daylight
 - Clean up immediately after meals
 - Don't leave food unattended
-- Bring all food inside before dark
-- Take out trash immediately
+- Store all food and trash before dark, never in a tent
+- Dump strained dishwater at least 200 feet from camp and water
 
 **If Wildlife Visits:**
-- Make noise (yelling, air horn, etc.)
-- Don't run or corner the animal
+- Get everyone together, and never run
+- Make noise from a safe distance
+- Don't corner the animal or feed it
 - Give animals an escape route
 - Let them leave without confrontation
-- Report habituated wildlife to rangers
+- Report it to rangers
 {{< /drg/checklist >}}
-
-{{< drg/external-link
-    title="Living with Black Bears"
-    url="https://www.nps.gov/articles/living-with-bears.htm"
-    description="National Park Service guide to understanding and preventing bear conflicts." >}}
 
 {{< drg/next-page
     text="With wildlife protection understood, you're ready to learn how to build shelters that protect you from the elements"

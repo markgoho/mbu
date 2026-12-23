@@ -77,8 +77,6 @@ Mistakes by climbers and belayers cause more accidents than gear failure. Forget
 The American Alpine Club's annual *Accidents in North American Climbing* report shows that the majority of climbing accidents involve human error — not equipment failure. Partner checks and verbal signals prevent most of these incidents.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/climbing-hazard-awareness.avif" alt="Outdoor rock climbing scene with labeled hazard zones including rockfall zone above, weather approaching, loose ground at base, and climber wearing helmet" >}}
-
 ## Putting It Together
 
 Anticipating hazards means thinking ahead. Before every climb, ask yourself: What could go wrong? What is the weather doing? Is the gear in good condition? Is my partner focused? This mindset — constant, calm awareness — is what separates safe climbers from lucky ones.

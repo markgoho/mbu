@@ -61,8 +61,6 @@ Current = 2,900 ÷ 120 ≈ 24.2 amps
 
 That would overload a 15-amp or 20-amp branch circuit.
 
-{{< drg/image src="images/overload-wattage-add-up-example.avif" alt="Three kitchen appliances adding up to more current than a 15-amp or 20-amp branch circuit can safely carry" >}}
-
 {{< drg/checklist title="How to check for overload" subtitle="Use labels or the power equation" >}}
 
 - **Find the devices** on the same branch circuit.
@@ -106,7 +104,7 @@ To reset a breaker safely:
 
 If it trips again right away, stop. That means the problem is not solved and needs further investigation by a qualified person.
 
-{{< drg/image src="images/tripped-breaker-reset-sequence.avif" alt="Breaker handle positions showing on, tripped, off, and the correct reset sequence back to on" >}}
+{{< drg/image src="images/breaker-reset-steps.avif" alt="Four breakers. A working breaker’s handle is at ON. A tripped one is in the middle. To reset it, first push the handle fully to OFF, then push it back to ON" caption="In many panels the handles move sideways instead of up and down. The order is the same: fully off first, then on. Turn off or unplug what’s on the circuit before you start." >}}
 
 {{< drg/safety-first >}}
 Never keep resetting a breaker again and again to "see if it holds." Repeated tripping is a warning sign. It may point to an overload, damaged device, or fault in the circuit.

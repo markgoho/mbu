@@ -75,8 +75,6 @@ Some of the best camp meals are the simplest. Experienced backpackers often say 
 
 {{< drg/external-link title="Scout Recipes — Scouting America" url="https://www.scouting.org/outdoor-programs/camping/" description="The official Scouting America camping page with resources and recipe ideas for troop campouts." >}}
 
-{{< drg/image src="images/patrol-eating-together.avif" alt="A patrol of Scouts sitting together at a campsite eating a meal they cooked, with camp stove and cooking gear visible in the background" >}}
-
 {{< drg/next-page
     text="You have cooked meals for your patrol in the outdoors."
     teaser="Now it is time to build your camping experience — 20 nights under the sky."

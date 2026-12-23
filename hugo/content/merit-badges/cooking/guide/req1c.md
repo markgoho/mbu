@@ -63,7 +63,7 @@ Never wash raw chicken. The USDA and food safety experts agree that rinsing poul
 - **Transport:** Keep separate from raw meats. Leafy greens are especially vulnerable to contamination.
 - **Prepare:** Wash all vegetables under running water before cutting or cooking — even if you plan to peel them. Bacteria on the skin can transfer to the flesh when you cut through it.
 
-{{< drg/image src="images/fridge-organization.avif" alt="A well-organized refrigerator showing proper food placement: raw meats on the bottom shelf in sealed containers, dairy on a middle shelf, vegetables in the crisper, and eggs in their carton" >}}
+{{< drg/image src="images/fridge-shelf-order.avif" alt="An open fridge. Ready-to-eat food is on the top shelf, milk and eggs in their carton in the middle, sealed raw meat on the lowest shelf, and vegetables in the drawer" caption="Raw meat goes below everything that could be dripped on. Keep it sealed, because the drawer is under it." >}}
 
 ### Cross-Contamination: The Invisible Threat
 

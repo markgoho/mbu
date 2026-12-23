@@ -87,7 +87,7 @@ Throughout every climb, use the verbal signals you learned in [Req 5](/merit-bad
 
 During the climb, call for **"Slack!"** or **"Take!"** as needed. If you fall, shout **"Falling!"** When you reach the top and are ready to descend: **"Take!"** followed by **"Lower!"**
 
-{{< drg/image src="images/climbing-technique-fundamentals.avif" alt="A climber on an indoor wall demonstrating proper technique with annotated callouts for hips close to wall, straight arms, and precise foot placement" >}}
+{{< drg/image src="images/hips-close-or-out.avif" alt="Two climbers from the side. The first has hips close to the wall, a straight arm and weight over the feet. The second has hips far from the wall and a bent arm, so the arms carry the weight" caption="Keep your hips close and your arms straight, and let your legs do the work." >}}
 
 ## Three Routes, Three Opportunities
 

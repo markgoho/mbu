@@ -103,16 +103,6 @@
       "v": "883da659"
     },
     {
-      "id": "water-treatment-comparison",
-      "file": "req8.md",
-      "style": "comparison",
-      "description": "Three water treatment methods shown side-by-side with labeled steps. Left panel: boiling method showing pot of water over campfire with label 'bring to rolling boil for 1 minute (3 minutes above 6500 ft).' Center panel: chemical treatment showing purification tablets dropping into a water bottle with label 'add tablets, wait 30 minutes.' Right panel: pump filter showing a portable filter pump drawing water from a stream into a clean bottle with label 'pump through 0.2 micron filter'",
-      "value": "Three methods side-by-side with visual step sequences — comparison of equipment and process at a glance",
-      "width": 800,
-      "height": 447,
-      "v": "85bbd711"
-    },
-    {
       "id": "water-filtration-before-after",
       "file": "req8.md",
       "style": "comparison",
@@ -121,26 +111,6 @@
       "width": 800,
       "height": 447,
       "v": "70e42489"
-    },
-    {
-      "id": "edible-plant-identification-grid",
-      "file": "req9.md",
-      "style": "illustrated",
-      "description": "Grid showing five common edible wild plants, each in its own panel with detailed botanical illustration. Each panel shows the whole plant with key identifying features highlighted: (1) Dandelion with jagged leaves and yellow flower, (2) Wild onion with grass-like leaves and bulb, (3) Wood sorrel with heart-shaped clover-like leaves, (4) Cattail with long leaves and brown seedhead, (5) Pine with needles and cone. Each plant labeled with name and edible parts circled in green",
-      "value": "Five plants with identifying features highlighted — plant ID is inherently visual; leaf shapes must be seen",
-      "width": 800,
-      "height": 447,
-      "v": "792c9cbc"
-    },
-    {
-      "id": "dandelion-cattail-detail",
-      "file": "req9.md",
-      "style": "illustrated",
-      "description": "Detailed side-by-side botanical illustration of two plants. Left: complete dandelion showing bright yellow flower, deeply lobed jagged leaves, long taproot, with edible parts highlighted in green (young leaves, flower, root). Right: complete cattail showing tall brown fuzzy seedhead, long flat blade leaves, thick rhizome underground, with edible parts highlighted in green (young shoots, immature flower head, rhizome). Clean white background with clear labels",
-      "value": "Botanical illustration with edible parts color-coded — root systems, flowers, leaves with green highlights",
-      "width": 800,
-      "height": 447,
-      "v": "b9bfa8c6"
     }
   ]
 }

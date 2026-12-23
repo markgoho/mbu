@@ -22,10 +22,10 @@ Before GPS, satellite phones, and modern gear, wilderness travelers relied entir
 
 ### Now: Modern Survival Education
 
-Today's wilderness survival skills blend traditional knowledge with modern understanding. We know far more about hypothermia, dehydration, and first aid than our ancestors did. We have better materials, better understanding of what kills people fastest in the wilderness (usually panic and bad decisions), and better training methods. But the fundamentals haven't changed: preparation, calmness, and practical know-how keep people alive.
+Today's wilderness survival skills blend traditional knowledge with modern understanding. We know far more about hypothermia, dehydration, and first aid than our ancestors did. We have better materials, better understanding of what kills people fastest in the wilderness (often panic and bad decisions), and better training methods. But the fundamentals haven't changed: preparation, calmness, and practical know-how keep people alive.
 
 {{< drg/did-you-know >}}
-The "Rule of Threes" in survival says you can survive roughly three weeks without food, three days without water, and three hours without shelter—but you can die in three *minutes* if you panic and make a bad decision.
+Survival teachers use a rough memory aid called the "Rule of Threes": about three *minutes* without air, three *hours* without shelter in harsh weather, three *days* without water, and three *weeks* without food. Real times vary a lot. In hot weather, going without water can turn deadly in hours.
 {{< /drg/did-you-know >}}
 
 ## Get Ready!
@@ -42,7 +42,7 @@ Winter wilderness demands protection from freezing temperatures and snow. Your b
 
 ### Hot & Dry Environments
 
-Desert and arid regions present the opposite problem: heat exhaustion, dehydration, and sun exposure. Shade becomes a survival priority. Water is scarce, so finding or rationing it is critical. The temperature swings between blazing days and freezing nights mean you need skills for both extremes. Navigation can also be harder in featureless terrain.
+Desert and arid regions present the opposite problem: heat exhaustion, dehydration, and sun exposure. Shade becomes a survival priority. Water is scarce, so carry plenty, drink it, and rest in the shade so you need less. The temperature swings between blazing days and freezing nights mean you need skills for both extremes. Navigation can also be harder in featureless terrain.
 
 ### Wet Environments
 
@@ -53,7 +53,7 @@ Rain, rivers, swamps, and coastlines bring unique challenges. Hypothermia can st
 Mountains bring thin air, rapid weather changes, exposure to wind, and extreme cold at night. Altitude sickness can impair your judgment. Terrain is unforgiving, and help is far away. Shelter materials are scarce at high elevations, and fire-starting becomes harder with limited fuel and oxygen.
 
 {{< drg/safety-first >}}
-No wilderness survival situation is worth getting yourself hurt or killed. If you're actually lost or in danger, your first priority is to stay calm, stay where you are, and signal rescuers. Don't take risks to practice skills.
+No wilderness survival situation is worth getting yourself hurt or killed. If you're really lost or in danger, STOP first: Stop, Think, Observe, Plan. Then stay where you are, if it's safe, and follow the seven priorities. Don't take risks to practice skills.
 {{< /drg/safety-first >}}
 
 ### Water-Based Environments

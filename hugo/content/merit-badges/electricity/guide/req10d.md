@@ -26,7 +26,7 @@ An easy way to show an SPDT switch working is to connect one battery source to t
 
 That makes the switching action visible right away.
 
-{{< drg/image src="images/spdt-switch-two-load-paths.avif" alt="SPDT switch routing current from one common terminal to one of two different light loads" >}}
+{{< drg/image src="images/spdt-switch-circuit.avif" alt="The same circuit twice. A battery feeds the common contact of a switch. With the switch on contact A, current flows through bulb A and bulb B is off. With the switch on contact B, bulb B is lit and bulb A is off" caption="Both bulbs share one wire back to the battery. The switch decides which one gets current." >}}
 
 {{< drg/checklist title="SPDT demonstration idea" subtitle="Keep the routing obvious" >}}
 

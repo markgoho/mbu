@@ -31,10 +31,11 @@ A safe wet exit starts before the capsize. You should know where your body conta
 
 {{< drg/checklist title="Wet Exit Sequence" subtitle="Simple actions to practice in order" >}}
 - **Take a breath before the capsize practice begins.**
-- **Stay calm for a moment when upside down.**
+- **Tuck forward, with your head facing the deck, as you go over.**
+- **Wait until the kayak has stopped upside down.**
 - **Release any spray skirt if one is being used and trained with.**
-- **Push yourself out cleanly using your hands and legs.**
-- **Surface, orient, and account for the boat and paddle.**
+- **Slide out of the cockpit as if you were taking off a pair of pants.**
+- **Take hold of the kayak, then come up next to the cockpit. Leave the kayak upside down.**
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}

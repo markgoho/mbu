@@ -28,20 +28,21 @@
     },
     {
       "id": "cyclist-scanning-road",
-      "file": "req1a.md",
-      "description": "A Scout on a bicycle scanning the road ahead while riding, hands positioned near the brake levers, wearing a bright yellow jersey and helmet, on a suburban street",
+      "file": "req5.md",
+      "description": "A Scout in a bright yellow jersey and a helmet looks over a shoulder while riding, with both hands on the handlebars",
       "width": 800,
       "height": 447,
       "v": "9a8e4e3d"
     },
     {
-      "id": "intersection-awareness",
+      "id": "crossing-conflicts",
       "file": "req1a.md",
-      "style": "diagram",
-      "description": "Bird's-eye view illustration of a cyclist approaching an intersection, showing sight lines and potential hazard zones with turning cars, crosswalks, and proper lane positioning",
-      "width": 800,
-      "height": 447,
-      "v": "9098d3f5"
+      "drawn": true,
+      "description": "A crossing from above: a cyclist goes straight while an oncoming car turns left, a car beside turns right, and a car enters from the right",
+      "value": "Shows which cars cross a cyclist's path at an intersection and from where",
+      "width": 1200,
+      "height": 1200,
+      "v": "41fc71c4"
     },
     {
       "id": "cycling-first-aid-kit",
@@ -61,12 +62,14 @@
       "v": "65883c1d"
     },
     {
-      "id": "helmet-fit-check",
+      "id": "helmet-fit-2-v-1",
       "file": "req3.md",
-      "description": "Close-up of a Scout demonstrating the 2-V-1 helmet fitting method, showing the helmet sitting two fingers above the eyebrow, straps forming a V below the ear, and chin strap snug",
-      "width": 800,
-      "height": 447,
-      "v": "6723911e"
+      "drawn": true,
+      "description": "Side view of a bicycle helmet fitted by the 2-V-1 method",
+      "value": "Shows where to measure the two fingers, the V and the one finger",
+      "width": 1040,
+      "height": 800,
+      "v": "4fad959c"
     },
     {
       "id": "cyclist-gear-layout",
@@ -79,42 +82,30 @@
     {
       "id": "abc-quick-check",
       "file": "req4.md",
-      "description": "A Scout crouched next to a bicycle performing a pre-ride safety check, squeezing the front tire to check air pressure, with the bike on a kickstand in a driveway",
+      "description": "A Scout crouches beside a bicycle and presses the front tire to check that it is firm, while another Scout watches",
       "width": 800,
       "height": 447,
       "v": "b013ea8b"
     },
     {
-      "id": "bike-chain-lube",
-      "file": "req4.md",
-      "description": "Close-up of a Scout applying chain lubricant to a bicycle chain while slowly turning the pedals backward, with the bike mounted on a simple repair stand",
-      "width": 800,
-      "height": 447,
-      "v": "4547c34b"
-    },
-    {
-      "id": "emergency-stop-technique",
+      "id": "emergency-stop-position",
       "file": "req5.md",
-      "description": "Side view of a Scout demonstrating an emergency stop on a bicycle in a parking lot, weight shifted far back behind the saddle, both brake levers firmly engaged",
-      "width": 800,
-      "height": 447,
-      "v": "d9203790"
+      "drawn": true,
+      "description": "Side view of a rider stopping hard: hips behind the saddle, pedals level, both brakes squeezed",
+      "value": "Shows how far back the hips go in a hard stop",
+      "width": 1040,
+      "height": 930,
+      "v": "0af5676a"
     },
     {
-      "id": "mtb-ready-position",
+      "id": "ready-position-side-view",
       "file": "req6b.md",
-      "description": "A Scout on a mountain bike demonstrating the ready (attack) position on a wide dirt trail, knees bent, elbows out, eyes looking forward, wearing helmet and protective gear",
-      "width": 800,
-      "height": 447,
-      "v": "f27eaa51"
-    },
-    {
-      "id": "trail-obstacle-technique",
-      "file": "req6b.md",
-      "description": "A Scout on a mountain bike crossing a section of trail with exposed tree roots, lifting the front wheel slightly, demonstrating proper body position with weight back",
-      "width": 800,
-      "height": 447,
-      "v": "934b1eb4"
+      "drawn": true,
+      "description": "Side view of a mountain biker in the ready position",
+      "value": "Shows how the hips, elbows, pedals and head line up in the ready position",
+      "width": 1040,
+      "height": 930,
+      "v": "bf4257d6"
     },
     {
       "id": "trail-biking-group",
@@ -123,6 +114,26 @@
       "width": 800,
       "height": 447,
       "v": "8ef4dc80"
+    },
+    {
+      "id": "door-zone-lane-position",
+      "file": "req2.md",
+      "drawn": true,
+      "description": "A two-lane road from above: a cyclist rides with traffic, 4 feet out from parked cars, clear of an open car door",
+      "value": "Shows how far 4 feet is from a parked car and which way the cyclist goes",
+      "width": 1240,
+      "height": 1180,
+      "v": "8fd0f950"
+    },
+    {
+      "id": "hand-signals-from-behind",
+      "file": "req2.md",
+      "drawn": true,
+      "description": "Four riders from behind showing left turn, right turn with the right arm, right turn with the left arm, and stop",
+      "value": "Shows each signal the way a driver behind you sees it",
+      "width": 1200,
+      "height": 1360,
+      "v": "51ddb4ab"
     }
   ]
 }

@@ -11,7 +11,7 @@ next_title: "Scout Essentials & Survival Kits"
 
 {{< drg/requirement number="1a" children="true" />}}
 
-Backcountry first aid is different from first aid at home. You're miles from a hospital, cell service may not work, and you can't just call 911. Your job as a first responder in the wilderness is to stabilize the patient, keep them comfortable, and get help to them—or get them to help. Prevention is even more important: many backcountry injuries are completely avoidable with the right preparation and awareness.
+Backcountry first aid is different from first aid at home. You may be miles from a hospital, and a phone may not work. Call 911 whenever you can. If you can't get through, use a satellite messenger or beacon, or send two people for help while others stay with the patient. Your job is to give first aid, keep the person comfortable, and get help to them, or get them to help. Prevention is even more important: many backcountry injuries are completely avoidable with the right preparation and awareness.
 
 Below are the 13 injury and condition types you need to understand. Each one demands a different response, but they all follow the same principle: assess the situation, manage what you can with what you have, and prioritize getting medical help.
 
@@ -19,11 +19,11 @@ Below are the 13 injury and condition types you need to understand. Each one dem
 
 Dehydration creeps up on you. You might not feel thirsty until it's too late, especially at high altitude or during intense activity. Your body needs water to regulate temperature, deliver oxygen, and keep your brain working—all critical in a survival situation.
 
-**Prevention:** Drink water regularly, not just when you're thirsty. Aim for small sips every 15-20 minutes during activity. Avoid alcohol and excessive caffeine, which dehydrate you faster. Wear light-colored clothing to reduce heat stress.
+**Prevention:** Drink water regularly, not just when you're thirsty. Drink small amounts often while you are active, about every 15 to 20 minutes. Wear light-colored clothing to reduce heat stress.
 
-**Recognition:** Early signs include dark urine, dry mouth, fatigue, and difficulty concentrating. Advanced dehydration brings dizziness, confusion, rapid pulse, and cessation of sweating (ironically, a bad sign).
+**Recognition:** Early signs include dark urine, dry mouth, fatigue, and difficulty concentrating. Severe dehydration brings dizziness, confusion, a fast pulse, and very little urine.
 
-**First Aid:** Move the patient to shade and have them drink water slowly. If they can't keep water down, let them sip small amounts or suck on ice. Cool their skin with water if they're overheated. Severe dehydration may require IV fluids—get medical help.
+**First Aid:** Move the patient to shade and have them drink water slowly. If they can't keep water down, let them sip small amounts or suck on ice. Cool their skin with water if they're overheated. Someone who is confused, faints, or can't keep fluids down needs medical help right away. Call 911.
 
 {{< drg/video
     title="Dehydration: Hiking in the Desert"
@@ -38,11 +38,11 @@ Dehydration creeps up on you. You might not feel thirsty until it's too late, es
 
 Heatstroke is a life-threatening emergency where your core body temperature rises above 104°F and your body's cooling system fails. Unlike heat exhaustion, heatstroke damages your organs and can kill you in hours.
 
-**Prevention:** Don't push yourself in extreme heat. Take frequent breaks in shade. Wear light, breathable clothing. Drink water constantly—don't wait until you're thirsty. Know the early warning signs of heat exhaustion (heavy sweating, weakness, nausea) and back off activity immediately.
+**Prevention:** Don't push yourself in extreme heat. Take frequent breaks in shade. Wear light, breathable clothing. Drink water often—don't wait until you're thirsty. Know the early warning signs of heat exhaustion (heavy sweating, weakness, nausea) and back off activity immediately.
 
-**Recognition:** Heatstroke victims may stop sweating (the body has given up trying to cool itself). They may be confused, aggressive, or unconscious. Their skin is hot to the touch.
+**Recognition:** The person may be confused, act strangely, have trouble walking, have a seizure, or pass out. The skin is hot. It may be dry or still sweaty, so don't rule out heatstroke because someone is sweating.
 
-**First Aid:** This is a medical emergency. Cool the patient aggressively—pour cold water over them, immerse them in a cool stream if available, or pack them in ice if you have it. Get emergency help immediately. Don't assume they'll recover on their own.
+**First Aid:** Call 911. Then cool the person fast, and don't stop until help arrives or they are acting normally. The best way is to put them in cold water up to the neck. Stay with them, and hold their head above the water. If you can't do that, move them to shade, soak their skin and clothes with cold water, fan them, and put ice packs or cold, wet cloths on the neck, armpits, and groin. **Do not give them anything to drink.** They could choke.
 
 {{< drg/video
     title="Diagnosis and Treatment of Heat Stroke"
@@ -52,11 +52,11 @@ Heatstroke is a life-threatening emergency where your core body temperature rise
 
 Hypothermia—a core body temperature below 95°F—is silent and deadly. It can strike in mild weather if you're wet and windy, and it clouds your judgment so you don't realize how much danger you're in.
 
-**Prevention:** Layer your clothing so you can adjust as you heat up or cool down. Avoid cotton, which traps moisture. Stay dry—wet clothes rob your body heat 25 times faster than air alone. Eat regular meals to fuel your body's heat production. Never stay in wet clothes.
+**Prevention:** Layer your clothing so you can adjust as you heat up or cool down. Avoid cotton, which traps moisture. Stay dry, because wet clothes pull heat away from your body. Eat regular meals to fuel your body's heat production. Never stay in wet clothes.
 
 **Recognition:** Early signs are shivering, confusion, and clumsiness. Advanced hypothermia brings paradoxical undressing (victims removing clothing despite being cold), slurred speech, slow pulse, and eventually unconsciousness. Shivering may stop, which is actually a very bad sign.
 
-**First Aid:** Get the patient warm, but gently. Remove wet clothing and replace with dry layers. Wrap them in blankets or a sleeping bag. Warm them from the core outward—warm drinks help, but avoid alcohol. Severe hypothermia patients should be handled carefully (rough movement can trigger dangerous heart rhythms) and evacuated to a hospital.
+**First Aid:** Get the patient warm, but gently. Remove wet clothing and replace with dry layers. Wrap them in blankets or a sleeping bag. Cover the head, and put padding between the person and the ground. Place warm water bottles wrapped in cloth against the chest, armpits, and neck. If the person is fully awake and can swallow, offer small sips of a warm drink, such as broth. Never give alcohol or caffeine. Don't rub the skin or put the person right next to a hot fire. **Call 911** if the person is confused, very sleepy, or has stopped shivering. Move them gently, because rough handling can cause a dangerous heartbeat.
 
 {{< drg/video
     title="Recognize the \"Umbles\" and Avoid Hypothermia"
@@ -79,7 +79,7 @@ Shock is your body's response to severe stress—blood loss, trauma, severe dehy
 
 **Recognition:** Shock victims are pale, cold, clammy, and anxious. Their pulse is rapid and weak. They may be confused or unconscious. Breathing is shallow and fast.
 
-**First Aid:** Lie the patient flat with legs elevated (unless head or spinal injury is suspected). Keep them warm with blankets. Control any bleeding. Keep them calm and reassured. Don't give them food or drink (they may need surgery). Evacuate to medical help urgently.
+**First Aid:** Call 911. Control any bleeding. Have the person lie flat on their back. If there is no sign of an injury to the head, neck, spine, hips, or legs, raise the feet 6 to 12 inches. Keep them from getting cold. Don't give them anything to eat or drink. If they vomit or are hard to wake, roll them onto their side. Stay with them and keep them calm.
 
 {{< drg/video
     title="Shock"
@@ -97,7 +97,7 @@ Blisters are fluid-filled pockets that form when skin is rubbed repeatedly. They
 
 **Recognition:** A blister is a fluid-filled bubble on the skin, usually on heels, toes, or ball of the foot. It's tender to the touch.
 
-**First Aid:** Don't pop the blister unless it's so large it prevents walking. If you must drain it, use a sterilized needle, make a small hole, and press out fluid gently. Cover with antibiotic ointment and a bandage. Keep it clean to prevent infection.
+**First Aid:** Don't pop the blister unless it's so large it prevents walking. Cover it loosely with a bandage or moleskin cut like a donut. If you must drain it, wash your hands and the blister, clean a needle with alcohol, make a small hole at the edge, and let the fluid out. Leave the skin on top in place. Cover it with petroleum jelly and a bandage. Keep it clean to prevent infection.
 
 {{< drg/external-link
     title="How to Prevent and Treat Blisters"
@@ -112,7 +112,7 @@ A foreign object in your eye, a scratch to the cornea, or exposure to harmful su
 
 **Recognition:** Pain, redness, tearing, light sensitivity, and blurred vision all indicate eye injury. Something may be visibly stuck in the eye.
 
-**First Aid:** For a foreign object, rinse the eye gently with clean water or saline solution. Blink repeatedly to help flush it out. Don't rub. If the object won't come out, cover the eye loosely and evacuate. For chemical exposure, flush with water for at least 15 minutes. For a scratched cornea, cover the eye and seek medical help.
+**First Aid:** Don't rub. For dust or an eyelash, blink several times and rinse the eye gently with clean water. If an object is **stuck in the eye, leave it there**. Don't rinse, press, or pull. Shield the eye with something that doesn't touch it, such as a paper cup, and get medical help right away. For chemicals, call 911 or Poison Control (1-800-222-1222), and rinse with lots of clean water for at least 15 minutes. Tilt the head so the hurt eye is lower. See a doctor for a scratch, blurred vision, or pain that does not go away.
 
 {{< drg/external-link
     title="5 Ways To Safely Remove Something Stuck In Your Eye"
@@ -127,7 +127,7 @@ A twisted ankle on a trail miles from the trailhead can turn a day hike into an 
 
 **Recognition:** Sprains cause sudden pain, swelling, and bruising. The joint feels unstable. Severe sprains make weight-bearing impossible.
 
-**First Aid:** RICE protocol: Rest, Ice (if available), Compression (wrap with elastic bandage), Elevation. Take over-the-counter pain relievers if you have them. Immobilize the joint to prevent further damage. If the person can't walk out, you may need to call for rescue or fashion a stretcher.
+**First Aid:** RICE protocol: Rest, Ice (if available), Compression (wrap with an elastic bandage, but not so tight that toes turn cold, numb, or blue), Elevation. Put a cloth between ice and skin, and take the ice off after 20 minutes. Take over-the-counter pain relievers if you have them. Immobilize the joint to prevent further damage. If the person can't put weight on the leg, or it looks bent, treat it as a broken bone. Splint it the way you found it and call for help.
 
 {{< drg/video
     title="First Aid for Ankle Sprains"
@@ -140,15 +140,15 @@ A twisted ankle on a trail miles from the trailhead can turn a day hike into an 
 
 ## Bug Bites: Chiggers, Ticks, Mosquitoes, and Biting Gnats
 
-Tiny bugs cause outsized misery. Chiggers and ticks burrow into skin; mosquitoes carry disease; biting gnats swarm in clouds. Understanding each helps you prevent and treat their bites.
+Tiny bugs cause outsized misery. Ticks and mosquitoes can carry disease; chiggers leave itchy welts; biting gnats swarm in clouds. Understanding each helps you prevent and treat their bites.
 
 ### Chiggers
 
-Chiggers are larvae of mites that burrow into skin and feed on skin cells, causing intense itching. They're most active in warm months in grassy, brushy areas.
+Chiggers are baby mites, almost too small to see. They attach to the skin and feed on skin cells, which causes strong itching. They do not burrow into your skin or stay in it. They're most active in warm months in grassy, brushy areas.
 
 **Prevention:** Tuck pants into socks. Use insect repellent on exposed skin and clothing. Shower after hiking and wash clothes in hot water.
 
-**First Aid:** Don't scratch (infection risk). Apply hydrocortisone cream and antihistamine. Nail polish or sulfur powder smothers them, but they've usually already burrowed deep. Itching lasts weeks—you just have to wait it out.
+**First Aid:** Wash with soap and water to remove any chiggers still on you. Don't scratch, because broken skin can get infected. Hydrocortisone cream, calamine lotion, or an antihistamine can help the itch. Don't use nail polish. By the time you itch, the chiggers are usually gone. Itching can last a week or more.
 
 {{< drg/video
     title="Chiggers 101"
@@ -156,11 +156,11 @@ Chiggers are larvae of mites that burrow into skin and feed on skin cells, causi
 
 ### Ticks
 
-Ticks attach to skin and feed on blood. Some carry Lyme disease or other infections. Removal is crucial—ticks must be removed carefully to avoid leaving mouth parts in the skin.
+Ticks attach to skin and feed on blood. Some carry Lyme disease or other infections. Remove a tick as soon as you find it. Don't wait to see a doctor first.
 
 **Prevention:** Wear long sleeves and pants. Tuck pants into socks. Check yourself and others for ticks after hiking. Use repellents rated for ticks.
 
-**First Aid:** Grasp the tick with tweezers as close to the skin as possible and pull straight out steadily. Don't twist or jerk. Don't use fire, petroleum jelly, or nail polish—these can make the tick regurgitate infected material into the wound. Save the tick in a plastic bag for identification if the person develops symptoms later.
+**First Aid:** Grasp the tick with tweezers as close to the skin as possible and pull straight out steadily. Don't twist or jerk. Don't use fire, petroleum jelly, or nail polish—these can make the tick regurgitate infected material into the wound. Then clean the bite and your hands with soap and water or rubbing alcohol. Take a photo of the tick and write down the date. See a doctor if a rash or fever shows up in the next few weeks.
 
 {{< drg/image src="images/tick-removal-technique.avif" alt="Correct tick removal technique showing fine-tipped tweezers gripping tick near skin and pulling straight up" >}}
 
@@ -173,7 +173,7 @@ Ticks attach to skin and feed on blood. Some carry Lyme disease or other infecti
 
 Mosquitoes transmit diseases like West Nile Virus and dengue fever. Avoid them if possible; treat bites if not.
 
-**Prevention:** Use insect repellent with DEET (20-30% for adults). Wear long sleeves and pants, especially at dawn and dusk when mosquitoes are most active. Camp away from standing water.
+**Prevention:** Use insect repellent with 20 to 30 percent DEET, and follow the label. Wear long sleeves and pants, especially at dawn and dusk when mosquitoes are most active. Camp away from standing water.
 
 **First Aid:** Avoid scratching. Apply hydrocortisone cream or calamine lotion for itching. Antihistamine tablets help if bites are severe.
 
@@ -202,7 +202,7 @@ Most bee stings are just painful annoyances, but for allergic individuals, they'
 
 **Recognition:** Normal sting: sharp pain, redness, swelling. Allergic reaction: difficulty breathing, swelling of lips/throat, hives, dizziness. Anaphylaxis is a medical emergency.
 
-**First Aid:** Remove the stinger by scraping (don't squeeze tweezers, which can inject more venom). Wash the area. Apply ice and take antihistamine or pain reliever. For allergic reactions, use an epinephrine auto-injector (EpiPen) if available and call for emergency help immediately.
+**First Aid:** Get the stinger out as fast as you can. Scrape it off, or use a fingernail or tweezers. Speed matters more than how you do it. Wash the area, and put a cold pack wrapped in cloth on it. For trouble breathing, swelling of the face or throat, or hives all over, **use the person's epinephrine auto-injector (such as an EpiPen) right away and call 911**. Do this even if they start to feel better.
 
 {{< drg/video
     title="How to Treat a Bee Sting"
@@ -216,7 +216,7 @@ Most spiders are harmless, but two North American spiders are medically signific
 
 **Recognition:** Most spider bites cause mild redness and itching. Black widow bites cause severe muscle pain, cramping, and sometimes numbness. Brown recluse bites cause tissue damage—the bite site blackens as flesh dies.
 
-**First Aid:** Clean the bite. Apply ice. For severe bites or unknown spiders, evacuate to medical help. There are antivenins for black widow and brown recluse bites if available at a hospital.
+**First Aid:** Wash the bite with soap and water. Put a cold pack wrapped in cloth on it. If it could be a black widow or brown recluse bite, or the person has bad pain, cramps, or trouble breathing, **call 911** or **Poison Control at 1-800-222-1222** and get medical help. Keep the bitten area raised and still. Doctors have an antivenom for serious black widow bites. There isn't one for brown recluse bites in the United States, so doctors treat the wound.
 
 {{< drg/video
     title="Black Widow and Brown Recluse Spider Bites"
@@ -234,7 +234,7 @@ Scorpions are found in warm, dry regions of the southwestern United States. Most
 
 **Recognition:** Local reaction: pain, redness, swelling at the sting site. Systemic reaction: numbness around the mouth, difficulty swallowing, muscle twitches, or respiratory distress (rare but serious).
 
-**First Aid:** Wash the sting site. Apply ice. Take pain relievers as needed. If the sting causes numbness, swelling of the throat, or difficulty breathing, evacuate to medical help.
+**First Aid:** Wash the sting with soap and water. Put a cold pack wrapped in cloth on it. It is hard to tell which scorpions are dangerous, so call **Poison Control at 1-800-222-1222** about any scorpion sting. **Call 911** if the person has muscle twitches, trouble breathing or swallowing, drooling, or odd eye movements. Young children are in the most danger.
 
 {{< drg/external-link
     title="Scorpion Stings—Symptoms and Causes"
@@ -249,7 +249,7 @@ Rabies is the main concern with wild mammal bites. Raccoons, bats, and foxes are
 
 **Recognition:** Bite wounds vary widely depending on the animal. Rabies symptoms appear weeks or months after infection and are nearly always fatal once symptoms appear.
 
-**First Aid:** Wash the wound thoroughly with soap and water for at least 5 minutes. Apply antibiotic ointment. Cover with a bandage. **Get medical help immediately**—rabies post-exposure prophylaxis (shots) is effective only if given before symptoms appear. Document what animal bit you, if possible.
+**First Aid:** If the bite is bleeding heavily, press on it and call 911. If not, wash it right away with soap and lots of water for **15 minutes**. Cover it with a clean bandage. **Get medical care right away, even for a small bite.** Rabies shots work only if they start before symptoms do. Remember what the animal looked like and where you saw it, but don't try to catch it. If you wake up and find a bat near you, see a doctor even if you can't find a bite.
 
 {{< drg/video
     title="Treatment of Animal and Human Bites"
@@ -263,7 +263,17 @@ Only a handful of venomous snakes live in North America (rattlesnakes, cottonmou
 
 **Recognition:** Fang marks, pain, swelling, discoloration, and tissue damage indicate a bite. Some bites are "dry" (no venom injected), but assume all snake bites are venomous until proven otherwise.
 
-**First Aid:** Keep the limb immobilized and at heart level. Remove jewelry (swelling will trap it). Clean the wound gently. **Get emergency medical help immediately**—antivenom is the only effective treatment and must be given within hours. Don't apply tourniquets, cut the wound, or try to suck out venom.
+**First Aid:**
+
+1. Move away from the snake. Don't try to catch or kill it. A photo from a safe distance is enough.
+2. **Call 911.** The person needs a hospital and may need antivenom.
+3. Keep the person calm and still. Have them walk only if there is no other way to reach help.
+4. Take off rings, watches, and tight clothing before swelling starts.
+5. Keep the bitten part still and **lower than the heart**.
+6. Wash the bite if you can, and cover it with a clean, dry dressing.
+7. Mark the edge of the swelling with a pen and write the time next to it.
+
+**Do not** cut the bite, suck out the venom, use a tourniquet, put on ice, or give an electric shock. None of these help, and they can cause more harm.
 
 {{< drg/external-link
     title="Venomous Snake Bites"
@@ -275,6 +285,6 @@ Prevention is always better than treatment. Most backcountry injuries are avoida
 {{< /drg/tip >}}
 
 {{< drg/next-page
-    text="Now that you understand the hazards, learn how the Scout Essentials form the foundation of your survival kit"
+    text="Now that you understand the hazards, learn how the Scout Basic Essentials form the foundation of your survival kit"
     teaser="and how they address each of these dangers."
     url="/merit-badges/wilderness-survival/guide/req1b/" >}}
