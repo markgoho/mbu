@@ -81,7 +81,7 @@ Understanding the problem is the first step. Solutions include:
 For your counselor discussion, be ready to explain not just what these activities are, but *why* they put Earth at risk. Connect each activity to specific sustainability impacts — like how deforestation affects the carbon cycle, water cycle, and biodiversity all at once.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/population-growth-timeline.avif" alt="An illustrated timeline showing world population growth from 1800 to projected 2100, with icons representing key milestones and resource consumption alongside" >}}
+{{< drg/image src="images/world-population-curve.avif" alt="Line chart of world population: 1 billion in 1800, 3 billion in 1960 and 8 billion in 2022. A dotted line shows a forecast peak of 10.3 billion in the 2080s" caption="Billions of people. Forecast from the United Nations, 2024." >}}
 
 {{< drg/external-link
     title="World Population Dashboard — UNFPA"

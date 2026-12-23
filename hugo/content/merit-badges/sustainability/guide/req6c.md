@@ -66,6 +66,8 @@ Look at the bottom of any plastic container and you will see a number inside a t
 | 6 — PS | Polystyrene (Styrofoam) | Takeout containers, packing peanuts | Rarely recycled |
 | 7 — Other | Mixed or specialty plastics | Water cooler bottles, some food containers | Rarely recycled |
 
+{{< drg/image src="images/seven-plastic-codes.avif" alt="The seven plastic codes. 1 PET: drink bottles. 2 HDPE: milk jugs. 3 PVC: pipes. 4 LDPE: plastic bags. 5 PP: yogurt cups. 6 PS: foam cups. 7 Other: all other plastics" caption="Codes 1 and 2, in green, are the ones most places recycle. The number names the plastic; it does not promise that it can be recycled." >}}
+
 **Key takeaway:** Only plastics **#1 and #2** are consistently recycled across the U.S. The rest often end up in landfills even if you put them in the recycling bin. Check your local recycling program's website to find out exactly which numbers they accept.
 
 {{< drg/tip >}}
@@ -101,8 +103,6 @@ Most electronics can be recycled in whole or in part:
 - **Certified e-waste recyclers** (look for R2 or e-Stewards certification) ensure responsible recycling
 
 For your counselor discussion, pick one electronic device in your household and research its average lifespan, what happens when it is discarded, and your local options for recycling it.
-
-{{< drg/image src="images/plastic-recycling-numbers.avif" alt="A clear illustration showing the seven plastic recycling symbols with their numbers, names, and common product examples" >}}
 
 {{< drg/external-link
     title="How to Recycle Electronics — EPA"
