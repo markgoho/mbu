@@ -26,8 +26,6 @@ One of the most exciting directions in modern gardening is the use of native pla
 
 Native plant gardening asks different questions than traditional ornamental gardening. Instead of only asking which flowers look best in a bed, you ask which plants support caterpillars, feed bees through the season, or provide seeds for birds. That ecological approach turns gardening into habitat restoration on a small scale.
 
-{{< drg/image src="images/native-plant-food-web-connections.avif" alt="Educational scene showing native flowers connected to bees, caterpillars, songbirds, and seeds in one habitat web, making the wildlife relationships visible at a glance" >}}
-
 Native plants are not maintenance-free, and they are not identical in every region. But when chosen well, they often fit local conditions better than imported species because they are adapted to the climate and soil. That can mean fewer inputs over time and a stronger connection between your garden and the living things around it.
 
 If the pollinator section of this badge interested you, native plant gardening is one of the most meaningful next steps you can take. It lets you put that knowledge into action in a way that supports entire food webs, not just one species.

@@ -31,7 +31,7 @@ That is why the first job is observation. Look closely at the leaves, stems, roo
 
 You may choose different pests based on your area, but here are five strong examples that help you understand the requirement.
 
-{{< drg/image src="images/common-garden-pests-identification-grid.avif" alt="Identification grid showing aphids, tomato hornworm, slug, powdery mildew, and tomato leaf spot side by side with one clear visual symptom for each" >}}
+{{< drg/image src="images/garden-pests-grid.avif" alt="Five garden problems side by side: aphids on a stem, a hornworm eating a plant, a slug on a chewed leaf, powdery mildew on a leaf, and leaf spot on a tomato leaf" caption="The hornworm shown has slanted white stripes and a red horn, so it is a tobacco hornworm. It eats tomato plants too. A tomato hornworm has V-shaped marks and a dark horn." >}}
 
 ### 1. Aphids
 

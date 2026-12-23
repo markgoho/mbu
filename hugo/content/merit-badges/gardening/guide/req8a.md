@@ -32,7 +32,7 @@ If the balance is right, the pile warms up and breaks down faster. If it is too 
 
 A compost bin does not have to be fancy. It can be made from wire mesh, pallets, wood, or a purchased container. What matters is that it can hold material, allow some airflow, and be placed where you can manage it.
 
-{{< drg/image src="images/compost-browns-greens-layers.avif" alt="Cross-section of a backyard compost bin showing alternating layers of browns and greens, airflow spaces, moisture, and finished compost forming at the bottom" >}}
+{{< drg/image src="images/compost-layers.avif" alt="Compost bin cut open to show browns and greens in turn, with browns on top and finished compost at the bottom. Air comes in through gaps in the sides." >}}
 
 Choose a site with decent drainage and convenient access. If the bin is too far away or hard to reach, people stop using it well.
 
