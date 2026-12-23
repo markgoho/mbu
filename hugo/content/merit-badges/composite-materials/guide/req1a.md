@@ -43,6 +43,8 @@ Carbon fiber dust is electrically conductive. In a workshop with exposed electro
 
 ## Your Protective Gear
 
+{{< drg/image src="images/resin-work-gear.avif" alt="A person dressed for work with resin: splash goggles, a respirator with two filter cartridges over the nose and mouth, coveralls, and nitrile gloves with the sleeves tucked in" caption="Dressed to mix or apply resin. Wear closed-toe shoes too." >}}
+
 The right safety equipment creates a barrier between you and every hazard listed above. Here is what you need and why.
 
 ### Eye Protection

@@ -27,8 +27,6 @@ A strong interview feels natural, but it starts with preparation. Before the int
 
 Good genealogy interview questions are open-ended. Instead of asking, "Did you like school?" ask, "What do you remember most about school when you were my age?" Open-ended questions encourage stories instead of one-word answers.
 
-{{< drg/image src="images/family-history-interview-setup.avif" alt="Scout interviewing an older relative with notebook, labeled family photos, and keepsakes spread out to prompt memories" >}}
-
 Here are some strong categories to ask about:
 
 - Childhood home and neighborhood

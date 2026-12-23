@@ -45,8 +45,6 @@ Your counselor will want to hear what stood out to you and how you plan to apply
     url="https://www.scouting.org/training/youth-protection/scouts-bsa/"
     description="Access the official Scouting America Digital Safety video and other youth protection training resources." >}}
 
-{{< drg/image src="images/scout-watching-safety-video.avif" alt="A teenager and parent sitting together at a desk looking at a laptop screen in a well-lit living room" >}}
-
 {{< drg/next-page
     text="Now that you have watched the Digital Safety video"
     teaser="learn how to protect the trail of information you leave online — your digital footprint."
