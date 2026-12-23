@@ -33,7 +33,7 @@ White King on d4, White Pawn on e3, Black King on e6.
 
 When two kings stand on the same file or rank with exactly **one square between them**, they are in **opposition**. The player whose turn it is to move is at a disadvantage — they must step aside, allowing the other king to advance.
 
-In this position, with one square separating the kings on the d- and e-files, opposition determines everything.
+In this position, the kings are not in opposition yet: White's is on the d-file and Black's is on the e-file. Whoever moves first can **take** the opposition, and that decides the result.
 
 ## Position 1: White to Move — White Wins
 
@@ -45,10 +45,10 @@ When White moves first, White can outmaneuver Black and escort the pawn to promo
 
 The key is for the White king to advance **in front of the pawn**, gaining opposition and pushing the Black king back.
 
-1. **Ke4** — White advances the king. Now the kings are on the same rank, separated by one square on the e-file. It is Black's turn, so Black has the opposition disadvantage.
-2. Black must move aside (e.g., **...Kd6** or **...Kf6**). Either way, the White king gains ground.
-3. White continues advancing the king in front of the pawn, maintaining opposition whenever possible.
-4. Once the White king reaches the 6th rank in front of the pawn, promotion is guaranteed. The Black king cannot stop the pawn from queening.
+1. **1. Ke4!** White takes the opposition. The kings are both on the e-file with one square between them, and it's Black's turn. This is the only first move that wins.
+2. Black must give way. After **1...Kd6**, White goes around the other side with **2. Kf5**. After **1...Kf6**, White plays **2. Kd5**.
+3. Keep the king in front of the pawn, and take the opposition again whenever you can. Don't hurry the pawn.
+4. Once the White king reaches the 6th rank in front of the pawn, the pawn will promote. Black can't stop it.
 
 **Key principle**: The king leads, the pawn follows. If the White king can reach the 6th rank in front of its pawn, the pawn promotes regardless of what Black does.
 
@@ -64,10 +64,10 @@ When Black moves first from the same position, Black can hold a draw by maintain
 
 ### The Technique
 
-1. **...Ke5!** — Black takes opposition directly. Now the kings face each other on the e-file with one square between them, and it is *White's* turn — so White is at the zugzwang disadvantage.
-2. White must step aside. If White plays **Kd3**, Black plays **...Kd5**, maintaining direct opposition. If White plays **Ke4**, the kings are on the same rank and Black mirrors with **...Ke6**.
-3. White eventually advances the pawn (e.g., **e4**), but Black keeps the opposition and blocks the White king from reaching the 6th rank in front of the pawn.
-4. The game results in stalemate or the Black king blockading the pawn — a draw.
+1. **1...Kd6!** Black takes the opposition. The kings are both on the d-file with one square between them, and it's White's turn. This is the only first move that draws. (Black can't play ...Ke5: that square is next to the White king, so the move is illegal.)
+2. White must give way. If **2. Ke4**, Black plays **2...Ke6**. If White goes the other way with **2. Kc4**, Black plays **2...Kc6**. Black faces the White king each time.
+3. If White pushes the pawn with **2. e4**, Black plays **2...Ke6** and stays in front of it. When the pawn comes to e5, stay in front of it again. If you have to step back, step **straight back**, so you can take the opposition when the White king comes forward.
+4. The game ends when White gives up the pawn, or in stalemate. Either way, it's a draw.
 
 **Key principle**: The defender draws by maintaining opposition. As long as the Black king stands directly in front of the White king when it is White's turn to move, White cannot make progress.
 
@@ -79,8 +79,8 @@ This single concept — opposition in king-and-pawn endgames — has decided tho
 
 Both positions demonstrate **zugzwang** — the compulsion to move that puts you at a disadvantage. In the starting position:
 
-- When **White moves first**, White can advance (Ke4), and Black is forced to step aside, giving White's king access to critical squares.
-- When **Black moves first**, Black takes opposition (Ke5), and White is forced to step aside or push the pawn prematurely, allowing Black to maintain the blockade.
+- When **White moves first**, White takes the opposition with 1. Ke4. Black has to step aside, and White's king gets in front of the pawn.
+- When **Black moves first**, Black takes the opposition with 1...Kd6. White has to step aside or push the pawn too soon, and Black holds the draw.
 
 The same position, the same pieces — but **who moves first** determines the result. This is what makes king-and-pawn endgames so fascinating.
 
@@ -91,7 +91,7 @@ The same position, the same pieces — but **who moves first** determines the re
 {{< drg/checklist title="King & Pawn Endgame Practice" subtitle="Drill these positions until they are automatic" >}}
 - Set up the position and practice White winning (White moves first) at least three times.
 - Set up the same position and practice Black drawing (Black moves first) at least three times.
-- Try variations: what if Black does NOT take opposition? Show that White wins even more easily.
+- Try variations: with Black to move, what if Black does NOT take the opposition? Show that White wins.
 - Practice with the pawn on different files (not just e3) — the principles are the same.
 {{< /drg/checklist >}}
 

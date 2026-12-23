@@ -87,7 +87,7 @@ This option develops leadership and organizational skills. You are not just a pl
 
 **Step 3: Gather equipment.** You need at least enough boards and sets for half the players to play simultaneously. Chess clocks are ideal but not strictly required for casual events.
 
-**Step 4: Create a schedule.** For a 5-player round robin, you need 4 rounds with 2 games each round (one player gets a bye each round). Write out the pairings in advance using a Berger table.
+**Step 4: Create a schedule.** For a 5-player round robin, you need 5 rounds with 2 games each round (one player gets a bye each round). Write out the pairings in advance using a Berger table.
 
 **Step 5: Prepare score sheets.** Print or create simple score sheets for recording moves (even if recording is optional).
 
@@ -108,11 +108,13 @@ This option develops leadership and organizational skills. You are not just a pl
 
 | Round | Board 1 | Board 2 | Bye |
 |-------|---------|---------|-----|
-| 1 | Player 1 vs. Player 5 | Player 2 vs. Player 4 | Player 3 |
-| 2 | Player 5 vs. Player 3 | Player 4 vs. Player 1 | Player 2 |
-| 3 | Player 2 vs. Player 5 | Player 3 vs. Player 4 | Player 1 |
-| 4 | Player 5 vs. Player 4 | Player 1 vs. Player 3 | Player 2 |
-| 5 | Player 3 vs. Player 2 | Player 4 vs. Player 5 | Player 1 |
+| 1 | Player 2 vs. Player 5 | Player 3 vs. Player 4 | Player 1 |
+| 2 | Player 5 vs. Player 3 | Player 1 vs. Player 2 | Player 4 |
+| 3 | Player 3 vs. Player 1 | Player 4 vs. Player 5 | Player 2 |
+| 4 | Player 1 vs. Player 4 | Player 2 vs. Player 3 | Player 5 |
+| 5 | Player 4 vs. Player 2 | Player 5 vs. Player 1 | Player 3 |
+
+The first player listed has White. Everyone plays each opponent once, sits out once, and gets White twice and Black twice.
 
 {{< drg/external-link
     title="US Chess — How to Run a Tournament"
