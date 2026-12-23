@@ -19,7 +19,7 @@ This requirement gives you four different ways to engage with music. You will ch
 - **[Req 3a — Listen and Describe](/merit-badges/music/guide/req3a/)**: Attend a live performance or listen to three hours of music from two styles, then describe what you heard and how it affected you. This option builds listening vocabulary and helps you notice musical details.
 - **[Req 3b — Family Music Interview](/merit-badges/music/guide/req3b/)**: Compare your favorite music with a relative's favorites from another generation. This option teaches you how music connects to memory, identity, and change over time.
 - **[Req 3c — Ensemble or Solo Service](/merit-badges/music/guide/req3c/)**: Commit to six months in a musical group or six public solo performances. This option builds discipline, teamwork, and stage confidence.
-- **[Req 3d — Influential Americans in Music](/merit-badges/music/guide/req3d/)**: Research five important Americans in music history and explain why they still matter. This option builds historical understanding and helps you connect people to lasting changes in music.
+- **[Req 3d — Important People in American Music](/merit-badges/music/guide/req3d/)**: Research five people who were important in the history of American music and explain why they still matter. This option builds historical understanding and helps you connect people to lasting changes in music.
 
 ## How to Choose
 

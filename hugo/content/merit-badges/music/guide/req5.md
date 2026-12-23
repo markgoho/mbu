@@ -16,7 +16,7 @@ The internet makes music easy to copy, send, clip, remix, and repost. That conve
 
 ## What Intellectual Property Means
 
-Intellectual property is creative work that the law protects. In music, that can include:
+Intellectual property is something a person creates with their mind that the law protects. It covers creative work, inventions, and brand names. In music, that can include:
 
 - the song itself
 - the lyrics
