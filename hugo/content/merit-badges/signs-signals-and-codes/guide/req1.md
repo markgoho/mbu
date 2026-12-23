@@ -20,7 +20,7 @@ Consider a few scenarios where spoken words fall short:
 
 - A hiker is lost in dense forest with no phone signal. She uses a mirror to flash sunlight toward a search plane she can hear overhead.
 - A referee on a football field blows a whistle and raises both arms. Players and fans hundreds of yards away instantly understand what happened.
-- A sailor needs to report an illness outbreak to the port authority. He raises a yellow flag—a universally understood signal.
+- A ship arrives from another country. Its crew raises a plain yellow flag, which tells the port, "My ship is healthy, and I ask permission to come in."
 - Two astronauts in spacesuits can't shout to each other across a lunar surface. Hand signals and radio codes keep the mission on track.
 
 In each case, a shared system of signs or signals replaces or supplements spoken words because the situation demands it.
@@ -42,14 +42,14 @@ Humans have been developing communication systems for thousands of years. Here a
 | Ancient Greece | Fire beacons on hilltops warned of approaching armies across long distances |
 | ~500 BCE | Greek soldiers used the *scytale* rod to encode military messages |
 | 1400s | European navies developed flag codes for ship-to-ship signaling |
-| 1795 | Claude Chappe built a mechanical semaphore tower network across France |
+| 1794 | The first official message travels along Claude Chappe's line of mechanical semaphore towers in France |
 | 1824 | Louis Braille adapts a military night-writing system into the tactile alphabet used worldwide today |
-| 1836 | Samuel Morse and Alfred Vail develop Morse code for electrical telegraphy |
+| 1844 | Samuel Morse sends the first message over his telegraph line from Washington, D.C., to Baltimore, using the code he and Alfred Vail developed |
 | 1900s | Radio codes, military hand signals, and highway sign standards are formalized worldwide |
 | Today | Digital encryption, emoji, and international symbol standards extend the tradition into the 21st century |
 
 {{< drg/did-you-know >}}
-The first transatlantic telegraph cable was completed in 1866. Suddenly a message that took two weeks by ship could cross the Atlantic in minutes using Morse code—one of the most dramatic communication revolutions in history.
+The first transatlantic telegraph cable to keep working was completed in 1866. (An 1858 cable failed after a few weeks.) Suddenly a message that took two weeks by ship could cross the Atlantic in minutes using Morse code—one of the most dramatic communication revolutions in history.
 {{< /drg/did-you-know >}}
 
 ## Key Terms to Know

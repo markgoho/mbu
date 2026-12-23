@@ -15,7 +15,7 @@ Humans have been finding clever ways to share information across distance, darkn
 
 ### Then
 
-Before phones or radios existed, people needed ways to send messages quickly and reliably. Ancient Greeks used fire beacons on hilltops. Sailors developed elaborate flag systems. The military invented hand signals so soldiers could coordinate silently under fire. In 1836, Samuel Morse and Alfred Vail developed a code of dots and dashes that made long-distance electrical telegraphy practical—and within decades messages could cross continents in seconds.
+Before phones or radios existed, people needed ways to send messages quickly and reliably. Ancient Greeks used fire beacons on hilltops. Sailors developed elaborate flag systems. The military invented hand signals so soldiers could coordinate silently under fire. In the 1830s and 1840s, Samuel Morse and Alfred Vail developed a code of dots and dashes that made long-distance electrical telegraphy practical—and within decades messages could cross continents in seconds.
 
 ### Now
 

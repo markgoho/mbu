@@ -22,9 +22,9 @@ A **barcode** is a pattern of parallel lines (bars) and spaces of varying widths
 A standard UPC barcode contains a **12-digit number**. This number does not describe the product directly — it is a reference code that the store's computer system looks up in a database to find the product name, price, and inventory information.
 
 The 12 digits break down as:
-- **First digit**: Product category (0 = standard grocery, 2 = weighted items like produce, 3 = health/beauty)
-- **Next 5 digits**: Manufacturer identification number
-- **Next 5 digits**: Specific product code (assigned by the manufacturer)
+- **First digit**: The kind of number (for example, 2 = items weighed in the store, 3 = drugs, and 0, 1, 6, 7, 8 = most other products)
+- **Company number**: The first 6 to 10 digits, including the first digit, identify the company
+- **Product number**: The digits after that, chosen by the company for each product
 - **Last digit**: A check digit used to verify the barcode was scanned correctly
 
 ### Examples of Barcode Use

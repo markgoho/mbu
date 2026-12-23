@@ -24,7 +24,7 @@ You must complete both parts: spelling your name and sending or receiving a mult
 
 ### Spelling Your Name in Semaphore
 
-Each letter corresponds to a specific combination of arm angles. There are eight basic positions for each arm, giving 64 combinations—more than enough for the full alphabet.
+Each letter corresponds to a specific combination of arm angles. Each flag can be held in one of eight positions, and every letter is a different pair of positions.
 
 {{< drg/image src="images/semaphore-alphabet.avif" alt="The 26 letters of the semaphore alphabet, each shown by a figure with two flags, as you see them when you face the sender" caption="You see each letter as the receiver does, facing the sender. When you send, your right hand is on the left of the picture." >}}
 
