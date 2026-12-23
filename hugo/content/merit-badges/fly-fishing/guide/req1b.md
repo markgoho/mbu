@@ -46,6 +46,8 @@ Mosquitoes are annoying, but ticks and stinging insects deserve more respect. Ti
 
 **Treatment:** Clean the bite area, use a cold pack for swelling, and avoid scratching. If you find a tick attached, remove it promptly with fine-tipped tweezers by pulling straight out. For a sting, remove the stinger if present, wash the area, and monitor for trouble breathing, swelling of the face, or widespread hives.
 
+{{< drg/image src="images/tick-removal-drawn.avif" alt="A tick from the side with its head at the skin. The two arms of the tweezers go around the body without touching it, and their tips grip the head right at the skin. An arrow points straight up." caption="Grip as close to the skin as you can and pull up slowly and steadily. Do not twist, and do not squeeze the body." >}}
+
 {{< drg/safety-first >}}
 Trouble breathing, facial swelling, confusion, or collapse after a bite or sting can mean a severe allergic reaction. Call emergency help right away. If the person has a prescribed epinephrine auto-injector, help them use it according to their training.
 {{< /drg/safety-first >}}

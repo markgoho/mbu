@@ -23,7 +23,7 @@ A fly may be small, but the hook is still sharp enough to puncture skin, clothin
 
 To prevent this, check behind you before every cast, keep a safe bubble around yourself, and wear eye protection. If you are teaching a friend or fishing with a group, spread out so nobody is in another angler's casting lane.
 
-{{< drg/image src="images/casting-safety-bubble-comparison.avif" alt="Side-by-side comparison showing a fly angler with safe clear casting space and eye protection versus an unsafe crowded casting lane with a person in the back-cast zone" >}}
+{{< drg/image src="images/casting-space-from-above.avif" alt="Two views from above of an angler with the line reaching far in front and, on the back cast, just as far behind. In the first the whole space is empty. In the second a person and a bush are behind the angler, inside the reach of the back cast." caption="The line goes as far behind you as in front. Look behind you before every cast." >}}
 
 ### Slippery Banks, Mud, and Wading Hazards
 

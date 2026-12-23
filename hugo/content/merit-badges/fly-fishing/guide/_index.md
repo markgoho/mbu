@@ -26,7 +26,7 @@ In North America, fly fishing spread into mountain streams, warmwater ponds, and
 
 Today, fly anglers still rely on observation and skill, but the equipment is lighter, stronger, and easier to maintain. Graphite rods replaced most bamboo. Modern fly lines float, sink, or hover at different depths. Leaders and tippets are made from precise materials that help flies move naturally in the water.
 
-{{< drg/image src="images/fly-line-types-comparison.avif" alt="Comparison of floating, sink-tip, full-sinking, and intermediate fly lines showing where each rides in the water column and the kinds of presentations each supports" >}}
+{{< drg/image src="images/fly-line-depths.avif" alt="Four fly lines in the water. Floating: the whole line stays on the surface. Intermediate: the whole line rides just under the surface. Sink tip: the line floats and its last part sinks. Full sinking: the whole line goes down near the bottom." caption="Orange is the fly line and blue is the leader." >}}
 
 Fly fishing is also broader than many people expect. People use it for trout in cold streams, bass in ponds, carp in city lakes, redfish on saltwater flats, and panfish close to home. Modern anglers also think more seriously about conservation, habitat protection, and catch-and-release practices so fish populations stay healthy.
 

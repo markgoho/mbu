@@ -66,8 +66,6 @@ Saltwater flies imitate shrimp, crabs, baitfish, and other coastal food sources.
 
 Use saltwater flies based on the species and habitat. A bonefish fly might imitate a shrimp on a sandy flat. A striped bass fly may imitate a baitfish in surf or estuary water.
 
-{{< drg/image src="images/fly-categories-identification-grid.avif" alt="Illustrated comparison grid showing seven fly categories side by side: dry fly, wet fly, nymph, streamer, bass bug, popper, and saltwater fly, each with a representative silhouette and the kind of prey it imitates" >}}
-
 ## How to Choose the Right Category
 
 Think about three things:

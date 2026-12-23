@@ -48,8 +48,6 @@ Look at:
 
 If local regulations allow keeping the fish, you may have more time to study it. If you are releasing it, make your observation quick and respectful.
 
-{{< drg/image src="images/freshwater-fish-identification-features.avif" alt="Illustrated guide to a common freshwater game fish with major identification features labeled, including mouth shape, dorsal fin, tail shape, lateral markings, and overall body profile" >}}
-
 {{< drg/tip >}}
 Carry a regional fish guide or state wildlife app on your phone. Even when you think you know the species, comparing key features makes your identification more confident and accurate.
 {{< /drg/tip >}}

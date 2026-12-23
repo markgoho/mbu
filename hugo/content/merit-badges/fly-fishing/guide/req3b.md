@@ -39,8 +39,6 @@ The exact hand motions take practice, but the big ideas are simple:
 5. Remove the tube and tighten the wraps carefully.
 6. Trim the tag and test the connection with steady pressure.
 
-{{< drg/image src="images/nail-knot-backing-to-fly-line.avif" alt="Step-by-step diagram of a nail knot tying backing to a fly line with a small tube, showing wrap direction, tag path through the tube channel, and the final slim finished connection" >}}
-
 {{< drg/tip >}}
 When learning the nail knot, use thick practice cord first so you can clearly see each wrap. Once you understand the path, switch to real backing and fly line.
 {{< /drg/tip >}}
