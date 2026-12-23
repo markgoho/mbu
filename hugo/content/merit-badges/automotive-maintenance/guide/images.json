@@ -3,30 +3,6 @@
   "style_context": "Automotive maintenance, vehicle repair, garage and shop environments. Clean, educational illustrations showing Scouts learning about cars, engines, and vehicle systems. Technical diagrams should be clear and well-labeled.",
   "images": [
     {
-      "id": "scout-under-hood",
-      "file": "_index.md",
-      "description": "A Scout in clean work clothes (not a Scout uniform) looking under the open hood of a modern sedan in a well-lit, organized home garage. An adult mentor stands nearby, pointing at the engine and explaining something. The garage is clean with tools organized on a pegboard wall. Natural lighting comes from the open garage door. The Scout looks engaged and curious.",
-      "width": 800,
-      "height": 447,
-      "v": "a51535f0"
-    },
-    {
-      "id": "maintenance-types-garage",
-      "file": "_index.md",
-      "description": "A clean, well-organized home garage set up for vehicle maintenance. A car is safely raised on heavy-duty jack stands on a flat concrete floor. A red rolling tool chest sits against one wall. On a workbench, maintenance supplies are neatly arranged: oil bottles, filters, a drain pan, and a funnel. A fire extinguisher hangs on the wall. Bright overhead LED shop lights illuminate the space.",
-      "width": 800,
-      "height": 447,
-      "v": "f4bf92b4"
-    },
-    {
-      "id": "obd-scanner",
-      "file": "_index.md",
-      "description": "Close-up of hands holding a handheld OBD-II diagnostic scanner with a small LCD screen displaying a trouble code. The scanner is plugged into the vehicle's OBD-II port located under the dashboard near the steering column. The dashboard and steering wheel are partially visible in the background. The screen shows a code like P0301 with a brief description.",
-      "width": 800,
-      "height": 447,
-      "v": "12f0fa3e"
-    },
-    {
       "id": "shop-safety-overview",
       "file": "req1a.md",
       "description": "A well-organized garage workspace focused on safety equipment. Visible elements include: a red fire extinguisher mounted on the wall near the exit, heavy-duty jack stands supporting a car, safety glasses and nitrile gloves laid out on a clean workbench, a clearly marked first-aid kit with a red cross on the wall, and a bright drop light illuminating the work area. The floor is clean concrete with no oil stains.",
@@ -60,12 +36,13 @@
       "v": "1f9cbf9b"
     },
     {
-      "id": "high-voltage-warning",
+      "id": "orange-high-voltage-cables",
       "file": "req1c.md",
-      "description": "Close-up under the hood of a hybrid vehicle showing bright orange high-voltage cables and a connector. A yellow high-voltage warning triangle sticker is clearly visible on a component near the cables. The orange color stands out against the darker engine bay components. The image conveys the message: do not touch these orange components.",
-      "width": 800,
-      "height": 447,
-      "v": "b7fa7793"
+      "description": "Close-up photograph under the hood of a modern hybrid car. Two thick high-voltage cables, solid bright orange along their entire visible length, run side by side in a smooth curve from the edge of the frame into one bright orange connector on a clean silver metal inverter housing. The orange cables are unbroken and never change color. A few ordinary thin black wires lie well apart from them. No people, no hands, no tools, no text, no labels, no stickers, no logos.",
+      "value": "Shows the exact color and thickness to look for before you reach under the hood",
+      "width": 1376,
+      "height": 768,
+      "v": "19f0dd60"
     },
     {
       "id": "owners-manual-schedule",
@@ -76,21 +53,15 @@
       "v": "be6d9736"
     },
     {
-      "id": "seatbelt-airbag-diagram",
+      "id": "seat-belt-fit",
       "file": "req1e.md",
       "style": "diagram",
-      "description": "A clear educational diagram showing a vehicle's interior safety restraint systems. A three-point seat belt is shown properly positioned across the chest and lap of a seated figure. Frontal airbag deployment zones are highlighted in the steering wheel and dashboard area. Side curtain airbag zones are shown along the ceiling edge. Labels point to each safety component. Clean, technical illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "9f4941a0"
-    },
-    {
-      "id": "inspection-sticker",
-      "file": "req1g.md",
-      "description": "A mechanic in a blue work uniform applying a vehicle inspection sticker to the lower corner of a car's windshield at a service station. An inspection report is visible on a clipboard resting on the dashboard. The service bay is clean and well-lit with automotive tools and equipment visible in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "d5461f06"
+      "drawn": true,
+      "description": "A person in a car seat, facing you. The shoulder belt crosses the middle of the shoulder and the chest, away from the neck, down to the buckle at the hip. The lap belt lies low across the hips, below the stomach.",
+      "value": "Shows where both parts of the belt belong on the body",
+      "width": 1360,
+      "height": 1020,
+      "v": "67f14562"
     },
     {
       "id": "checking-oil-dipstick",
@@ -101,12 +72,15 @@
       "v": "7e163ad4"
     },
     {
-      "id": "fuse-box-inspection",
+      "id": "good-and-blown-fuse",
       "file": "req2b.md",
-      "description": "A Scout using a small plastic fuse puller tool to carefully remove a blade-type fuse from a vehicle's interior fuse box located under the dashboard. The fuse box cover panel is open, and a fuse diagram is printed on the inside of the cover showing the location and amperage of each fuse. Colorful fuses (red, blue, yellow) are visible in their slots. Interior car lighting illuminates the scene.",
-      "width": 800,
-      "height": 447,
-      "v": "5d7f22bd"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two blade fuses. In the good one, an unbroken metal strip joins the two blades. In the blown one, the strip has melted through and left a dark mark.",
+      "value": "Shows what to look for in the clear window of a fuse",
+      "width": 1300,
+      "height": 720,
+      "v": "ff9e8dc7"
     },
     {
       "id": "belt-hose-inspection",
@@ -117,46 +91,26 @@
       "v": "9716bd8e"
     },
     {
-      "id": "light-check-helper",
-      "file": "req2d.md",
-      "description": "Two Scouts checking vehicle lights together as a team. One Scout sits in the driver's seat operating the headlight controls on the dashboard. The other Scout stands behind the vehicle, clearly visible through the rear window, giving a thumbs-up as both red brake lights illuminate brightly. The scene takes place in a driveway during the daytime.",
-      "width": 800,
-      "height": 447,
-      "v": "a37ac6ea"
-    },
-    {
-      "id": "air-filter-inspection",
-      "file": "req2d.md",
-      "description": "A Scout holding up a used engine air filter toward a bright light source to check its condition. The filter shows some gray discoloration from use. On the car's fender beside the Scout, a brand new clean white air filter sits in its packaging for comparison. The air filter housing is open on the engine behind them. Garage setting with good lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "f8734569"
-    },
-    {
-      "id": "instrument-cluster-labeled",
+      "id": "dashboard-gauges",
       "file": "req3.md",
-      "style": "annotated-photo",
-      "description": "A modern vehicle instrument cluster with a clear educational overlay. Labeled callout arrows point to each gauge: fuel gauge (with F and E markings), speedometer (showing MPH), tachometer (showing RPM x1000), oil pressure indicator, and engine temperature gauge (with C and H markings). The dashboard is illuminated with a blue-white backlight. Clean, diagram-style presentation.",
-      "width": 800,
-      "height": 447,
-      "v": "30739dfd"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Five gauges: a tachometer marked 0 to 8 in thousands of rpm with a red zone at the high end, a speedometer in miles per hour, and smaller gauges for fuel, engine temperature and oil pressure. The temperature and oil pressure needles are in the middle.",
+      "value": "Shows what each gauge looks like when the engine is running normally",
+      "width": 1500,
+      "height": 1000,
+      "v": "223e6ddc"
     },
     {
-      "id": "driver-info-center",
-      "file": "req3.md",
-      "description": "A close-up of a modern vehicle's driver information center — a small digital screen in the center of the instrument cluster. The screen displays a maintenance reminder message that reads 'Oil Life: 15% — Service Soon' along with trip computer data showing miles to empty and average MPG. The surrounding gauges (speedometer and tachometer) are partially visible around the screen. Dashboard is illuminated.",
-      "width": 800,
-      "height": 447,
-      "v": "194a1b72"
-    },
-    {
-      "id": "tire-sidewall-reading",
+      "id": "tire-size-code",
       "file": "req4a.md",
-      "style": "annotated-photo",
-      "description": "Close-up of a tire sidewall with an educational overlay. Callout arrows point to and label each part of the tire size code: P (passenger), 215 (width in mm), 65 (aspect ratio), R (radial), 16 (rim diameter), 98 (load index), and T (speed rating). The DOT date code is also highlighted. The tire is clean and the markings are clearly legible. White arrows and labels on a clean background.",
-      "width": 800,
-      "height": 447,
-      "v": "60d47938"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The code P215/65R16 98T with each part explained. P: passenger car. 215: width in millimeters. 65: the sidewall height is 65 percent of the width. R: radial. 16: the wheel is 16 inches across. 98: load index. T: speed rating. Below it, the DOT code ends in 2423: week 24 of 2023.",
+      "value": "Ties each part of the code to its meaning",
+      "width": 1500,
+      "height": 940,
+      "v": "f9a459a3"
     },
     {
       "id": "checking-tire-pressure",
@@ -167,146 +121,147 @@
       "v": "716dc47a"
     },
     {
-      "id": "alignment-angles-diagram",
+      "id": "wheel-alignment-angles",
       "file": "req4c.md",
       "style": "diagram",
-      "description": "A clear three-panel educational diagram showing the three wheel alignment angles. Left panel: Camber — front view of a tire showing it tilting inward (negative) and outward (positive) from vertical, with labeled arrows. Center panel: Caster — side view showing the steering axis tilting forward (negative) and backward (positive), with labeled arrows. Right panel: Toe — top-down bird's-eye view showing tire fronts pointing inward (toe-in) and outward (toe-out), with labeled arrows. Clean technical illustration style with minimal colors.",
-      "width": 800,
-      "height": 447,
-      "v": "1d9c6a27"
+      "drawn": true,
+      "description": "Three views. Camber, from the front: the tops of both tires lean in, which is negative camber. Caster, from the side: the top of the steering axis leans toward the back of the car, which is positive caster. Toe, from above: the fronts of the tires point toward each other, which is toe-in.",
+      "value": "Shows which way each angle is measured and from where you look",
+      "width": 1620,
+      "height": 860,
+      "v": "230db576"
     },
     {
-      "id": "four-stroke-cycle",
+      "id": "four-stroke-engine",
       "file": "req5a.md",
       "style": "diagram",
-      "description": "A four-panel educational diagram showing the four strokes of an internal combustion engine. Panel 1 (Intake): piston moving down with intake valve open and air-fuel mixture entering, labeled 'Intake'. Panel 2 (Compression): piston moving up with both valves closed, mixture being compressed, labeled 'Compression'. Panel 3 (Power): spark plug firing, explosion pushing piston down, labeled 'Power'. Panel 4 (Exhaust): piston moving up with exhaust valve open, gases exiting, labeled 'Exhaust'. Clean, colorful technical illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "6158062f"
+      "drawn": true,
+      "description": "One engine cylinder in four steps. 1, intake: the intake valve is open and the piston moves down. 2, compression: both valves are closed and the piston moves up. 3, power: both valves are closed, the spark fires and the piston is pushed down. 4, exhaust: the exhaust valve is open and the piston moves up.",
+      "value": "Shows piston direction and valve position together for each stroke",
+      "width": 1520,
+      "height": 880,
+      "v": "f27a0951"
     },
     {
-      "id": "hybrid-powertrain-diagram",
+      "id": "hybrid-power-flow",
       "file": "req5a.md",
       "style": "diagram",
-      "description": "A simplified top-down diagram of a hybrid vehicle showing the key powertrain components: a gasoline engine in the front, an electric motor connected between the engine and transmission, a battery pack under the rear seats or floor, and the wheels. Colored arrows indicate energy flow: red arrows for engine power, blue arrows for electric power, and green arrows for regenerative braking energy returning to the battery. Each component is clearly labeled.",
-      "width": 800,
-      "height": 447,
-      "v": "3df4bf07"
+      "drawn": true,
+      "description": "Two drawings of a hybrid. Speeding up: the engine and the battery both send power through the electric motor to the wheels. Slowing down: the engine is off, the wheels turn the motor, and the motor charges the battery.",
+      "value": "Shows that power runs backward through the motor when the car slows down",
+      "width": 1500,
+      "height": 890,
+      "v": "65d98e1d"
     },
     {
-      "id": "oil-bottle-labels",
+      "id": "api-oil-symbol",
       "file": "req5b.md",
-      "style": "annotated-photo",
-      "description": "Close-up of a bottle of engine oil (like a quart bottle of 5W-30 synthetic oil) with educational callout arrows pointing to key label elements. One arrow points to the API donut certification mark showing the API service category in the top half, SAE viscosity grade in the center, and Resource Conserving designation in the bottom. Another arrow points to the SAE 5W-30 viscosity designation on the front label. Clean, informational composition.",
-      "width": 800,
-      "height": 447,
-      "v": "b7ec4689"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The round API symbol from an oil bottle. The top half reads API SERVICE SQ, the quality grade. The center reads SAE 5W-30, the thickness grade. The bottom half reads RESOURCE CONSERVING, which means it helps save fuel.",
+      "value": "Shows where on the symbol each of the three facts is printed",
+      "width": 1400,
+      "height": 800,
+      "v": "5f814df4"
     },
     {
-      "id": "coolant-types",
-      "file": "req6.md",
-      "description": "Three different bottles of antifreeze/coolant sitting on a clean workbench: one with bright green liquid (IAT type), one with orange liquid (OAT type), and one with yellow liquid (HOAT type). Behind the bottles, a vehicle with its hood open shows the translucent coolant overflow reservoir. The bottles are clearly different colors to illustrate the different coolant formulations. Clean, well-lit garage setting.",
-      "width": 800,
-      "height": 447,
-      "v": "92327406"
-    },
-    {
-      "id": "air-fuel-system-diagram",
+      "id": "air-and-fuel-paths",
       "file": "req7.md",
       "style": "diagram",
-      "description": "A simplified educational diagram showing how air and fuel travel to the engine. The air path is shown in light blue: outdoor air enters the air intake opening, passes through the air filter (shown as a rectangular element), flows through the intake manifold, and into the cylinder. The fuel path is shown in orange: fuel from the tank travels through the fuel pump, through the fuel filter, and to the fuel injectors at the cylinder. Both paths converge at the combustion chamber. Clean, labeled technical illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "834a7b5b"
+      "drawn": true,
+      "description": "Two paths that meet in the engine cylinder. Air goes through the air filter, the throttle and the intake manifold. Fuel goes from the tank through the fuel pump, the fuel filter and the fuel injector.",
+      "value": "Shows the order of the parts on each path and where the paths join",
+      "width": 1560,
+      "height": 860,
+      "v": "95a60885"
     },
     {
-      "id": "ecu-sensor-network",
+      "id": "engine-computer-signals",
       "file": "req7.md",
       "style": "diagram",
-      "description": "A diagram showing the Engine Control Unit (ECU) as a central box with labeled connection lines radiating outward to various sensors positioned around a simplified engine outline. Sensors shown include: Mass Airflow Sensor (MAF), Throttle Position Sensor (TPS), Oxygen Sensors (O2) in the exhaust, Coolant Temperature Sensor, Crankshaft Position Sensor, and Fuel Injectors. Each sensor and the ECU are clearly labeled. Clean technical illustration with a light background.",
-      "width": 800,
-      "height": 447,
-      "v": "114af984"
+      "drawn": true,
+      "description": "Five sensors send signals to the engine control unit: air flow, throttle position, coolant temperature, crankshaft position and oxygen in the exhaust. The control unit sends signals out to the fuel injectors and the ignition coils.",
+      "value": "Shows what goes into the engine computer and what comes out",
+      "width": 1560,
+      "height": 900,
+      "v": "6cf0af82"
     },
     {
-      "id": "starting-charging-diagram",
+      "id": "starting-and-charging",
       "file": "req8a.md",
       "style": "diagram",
-      "description": "A clean, labeled educational diagram of a vehicle's starting and charging system. Components shown and labeled: battery (rectangular with + and - terminals), starter motor with solenoid attached (near the bottom of the engine), alternator (on the front of the engine with belt), ignition switch (at the dashboard), and voltage regulator. Red wires show positive connections, black wires show ground connections. Arrows indicate the direction of electrical current flow. Clean technical illustration on a light background.",
-      "width": 800,
-      "height": 447,
-      "v": "79e3cb20"
+      "drawn": true,
+      "description": "Two circuits. Starting: current flows from the battery's plus post through the ignition switch to the solenoid, which closes and lets a large current flow from the battery to the starter and to ground. Charging: the engine turns the alternator, and current flows from it back into the battery's plus post. The battery's minus post, the starter and the alternator all connect to ground.",
+      "value": "Traces both loops and shows the current reverse direction at the battery",
+      "width": 1600,
+      "height": 900,
+      "v": "f2d6bb82"
     },
     {
-      "id": "lighting-system-diagram",
+      "id": "headlight-circuit",
       "file": "req8a.md",
       "style": "diagram",
-      "description": "A labeled educational diagram of a vehicle's lighting system. Components shown: battery, fuse box with individual fuses, headlight switch on the dashboard, headlight relay, dimmer switch (on steering column stalk), and headlight assemblies (left and right). Wires connect the components in a circuit. Power flow arrows show current from battery through fuse to switch to relay to headlights and back to ground. Clean, simple technical illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "a9ce759f"
+      "drawn": true,
+      "description": "A headlight circuit with the low beams on. Current flows from the battery through a fuse, the closed relay and the dimmer switch to the left and right low beams, then to ground. The headlight switch feeds the coil that closes the relay. The high beams get no current because the dimmer is set to low.",
+      "value": "Shows a complete loop, including how a small switch current controls the relay",
+      "width": 1700,
+      "height": 920,
+      "v": "a482770a"
     },
     {
-      "id": "spark-plug-gap",
+      "id": "spark-plug-gap-gauge",
       "file": "req8b.md",
-      "style": "annotated-photo",
-      "description": "Close-up of a single spark plug against a clean background. Labeled callout arrows point to three key parts: the center electrode (the thin rod in the middle), the ground electrode (the curved metal arm), and the gap between them (the small space where the spark jumps). A round wire-type gap gauge tool is positioned next to the spark plug, showing the correct gap measurement. Clean, educational product-photo style.",
-      "width": 800,
-      "height": 447,
-      "v": "50319fa2"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The firing end of a spark plug, enlarged. The center electrode points down, and the ground electrode curves under it. The space between them is the gap. A gauge wire just fills that space.",
+      "value": "Shows where the gap is and how the gauge wire measures it",
+      "width": 1400,
+      "height": 820,
+      "v": "f9fa5019"
     },
     {
-      "id": "ev-charging-levels",
-      "file": "req8e.md",
-      "style": "infographic",
-      "description": "A three-panel illustration showing the three levels of electric vehicle charging. Left panel (Level 1): a car in a home garage plugged into a standard household wall outlet with a portable charging cord. Center panel (Level 2): a car in a driveway connected to a wall-mounted home charging station (EVSE) with a dedicated 240V outlet visible. Right panel (Level 3/DC Fast): a car at a commercial fast-charging station with a large pedestal charger. Each panel is labeled with the level number and approximate charging speed.",
-      "width": 800,
-      "height": 447,
-      "v": "843f3467"
-    },
-    {
-      "id": "drive-train-diagram",
+      "id": "rear-drive-train",
       "file": "req9a.md",
       "style": "diagram",
-      "description": "A top-down transparent diagram of a rear-wheel-drive vehicle showing the complete drivetrain power flow. Labeled components include: engine (front), transmission (behind engine), drive shaft (running lengthwise down the center), universal joints (at each end of the drive shaft), differential (at the rear axle), and axle shafts going to each rear wheel. Arrows show the direction of power flow from front to rear. The front wheels are shown without power connection. Clean technical illustration on a light background.",
-      "width": 800,
-      "height": 447,
-      "v": "a7842acc"
+      "drawn": true,
+      "description": "A rear-wheel-drive car from above, front at the left. Power goes from the engine to the transmission, along the drive shaft with a universal joint at each end, into the differential, and out through two axle shafts to the rear wheels.",
+      "value": "Shows the order of the parts and where power turns the corner",
+      "width": 1560,
+      "height": 780,
+      "v": "3936ee9e"
     },
     {
-      "id": "transmission-types",
-      "file": "req9a.md",
-      "style": "comparison",
-      "description": "A side-by-side comparison illustration showing two transmission types. On the left: a cutaway of a manual transmission with visible gear sets, shift fork, and clutch disc, labeled 'Manual Transmission.' On the right: a cutaway of an automatic transmission with the torque converter, planetary gear set, and clutch packs visible, labeled 'Automatic Transmission.' Both are rendered in a clean, educational technical illustration style with key internal parts labeled.",
-      "width": 800,
-      "height": 447,
-      "v": "f5fe779a"
-    },
-    {
-      "id": "drive-configurations",
+      "id": "drive-wheel-layouts",
       "file": "req9c.md",
       "style": "diagram",
-      "description": "A three-panel top-down diagram showing different drive configurations. Left panel (FWD): front wheels shaded in blue with power arrows pointing to them, rear wheels unshaded, engine and transaxle at front, labeled 'Front-Wheel Drive.' Center panel (RWD): rear wheels shaded in blue, drive shaft visible running to rear differential, labeled 'Rear-Wheel Drive.' Right panel (4WD/AWD): all four wheels shaded in blue, transfer case visible in center with power going to both axles, labeled 'Four-Wheel Drive.' Clean technical illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "006b76df"
+      "drawn": true,
+      "description": "Three cars from above, front at the top. Front-wheel drive: the engine and transmission drive only the front wheels. Rear-wheel drive: a drive shaft runs back to the rear wheels. Four- or all-wheel drive: a transfer case sends power to the front and the rear.",
+      "value": "Shows which wheels get power and the parts that take it there",
+      "width": 1500,
+      "height": 860,
+      "v": "ca28b00b"
     },
     {
-      "id": "disc-vs-drum-brakes",
+      "id": "disc-and-drum-brakes",
       "file": "req10.md",
-      "style": "comparison",
-      "description": "A side-by-side educational comparison. Left side: cutaway of a disc brake system showing the rotor (flat metal disc), caliper straddling the rotor, brake pad pressed against the rotor surface, and hydraulic piston, labeled 'Disc Brake.' Right side: cutaway of a drum brake system showing the hollow drum, two curved brake shoes inside pressing outward against the drum's inner surface, wheel cylinder, and return springs, labeled 'Drum Brake.' Clean, labeled technical illustration with a light background.",
-      "width": 800,
-      "height": 447,
-      "v": "21fdb67c"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Left, a disc brake seen from the edge: a caliper reaches over the spinning rotor and squeezes a pad against each side of it. Right, a drum brake with the cover off: a wheel cylinder at the top pushes two curved shoes outward against the inside of the drum.",
+      "value": "Shows the two motions: squeezing in on a disc and pushing out on a drum",
+      "width": 1500,
+      "height": 860,
+      "v": "0830dcdd"
     },
     {
-      "id": "brake-pad-inspection",
+      "id": "brake-pad-wear",
       "file": "req10.md",
-      "description": "A gloved hand pointing through the spokes of an alloy wheel at a brake pad visible against the brake rotor. A small ruler or caliper is being held up to measure the brake pad thickness. The brake rotor surface is also visible, showing a smooth, even surface. The wheel and brake components are clean enough to see the pad clearly. Close-up, educational photography style.",
-      "width": 800,
-      "height": 447,
-      "v": "d985cf3b"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two brake pads against a rotor. The new pad has 10 to 12 millimeters of lining on its steel backing. The worn-out pad has 3 millimeters or less.",
+      "value": "Shows what to measure and how thin worn out looks",
+      "width": 1400,
+      "height": 760,
+      "v": "808522f3"
     },
     {
       "id": "oil-change-process",
@@ -317,21 +272,37 @@
       "v": "736b708f"
     },
     {
-      "id": "automotive-careers",
-      "file": "req12.md",
-      "style": "infographic",
-      "description": "A three-panel collage showing different automotive career paths. Left panel: a technician in a blue uniform using a diagnostic scanner tablet connected to a car in a professional service bay. Center panel: an automotive engineer reviewing 3D vehicle designs on a large computer monitor in a bright office. Right panel: a service advisor in business casual attire talking with a customer across a service desk at a car dealership, with a clean service bay visible through a window behind them.",
-      "width": 800,
-      "height": 447,
-      "v": "eb6d3171"
+      "id": "tire-change-setup",
+      "file": "req11.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Left: a car on level ground with a flat front tire. The jack sits under the body just behind the flat, and wheel chocks are against both sides of a rear tire. Right: a wheel with five lug nuts, numbered 1 to 5 so that each one is across the wheel from the one before.",
+      "value": "Shows where the chocks and the jack go and the star order for the lug nuts",
+      "width": 1500,
+      "height": 780,
+      "v": "c7622703"
     },
     {
-      "id": "home-maintenance-station",
-      "file": "extended-learning.md",
-      "description": "A clean, well-organized corner of a home garage set up as a vehicle maintenance station. A red rolling tool chest with labeled drawers sits against one wall. A bright LED work light on a stand illuminates the area. A vehicle is safely raised on jack stands nearby. A small metal shelf holds neatly arranged supplies: motor oil, coolant, brake fluid, funnels, and a drain pan. A pegboard on the wall holds hand tools. The floor is clean concrete. Warm, inviting lighting suggests a well-maintained hobby space.",
-      "width": 800,
-      "height": 447,
-      "v": "5f0430a3"
+      "id": "under-hood-map",
+      "file": "req2a.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A typical engine bay from above, with the windshield at the top. On the left, from back to front: coolant, power steering and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it.",
+      "value": "Shows that each fluid has its own place and gives a starting point for finding it",
+      "width": 1500,
+      "height": 1080,
+      "v": "c18ca318"
+    },
+    {
+      "id": "jumper-cable-order",
+      "file": "req8d.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two cars side by side with four numbered clamps. 1: the red cable on the plus post of the dead battery. 2: its other end on the plus post of the good battery. 3: the black cable on the minus post of the good battery. 4: its other end on bare metal on the engine of the car with the dead battery, away from that battery.",
+      "value": "Shows which post each clamp goes on, in order, and that the last one goes on the engine and not the battery",
+      "width": 1400,
+      "height": 830,
+      "v": "24efe427"
     }
   ]
 }

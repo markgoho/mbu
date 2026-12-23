@@ -51,7 +51,7 @@ Parked cars are a hidden danger. A driver or passenger can open a door directly 
 {{< drg/be-prepared title="Avoiding the Door Zone" >}}
 - Ride at least 4 feet away from parked cars whenever possible.
 - Watch for signs that a door might open: brake lights, movement inside the car, or a driver checking their mirror.
-- If the lane is too narrow to ride outside the door zone safely, take the full lane — you have the right to do so.
+- If the lane is too narrow to ride outside the door zone safely, take the full lane. Most states allow this when a lane is too narrow to share, so check your state law.
 {{< /drg/be-prepared >}}
 
 #### Weather Conditions

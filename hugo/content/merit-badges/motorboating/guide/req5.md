@@ -40,7 +40,7 @@ A calm, confident boarding briefing prevents most awkward starts. People do bett
 
 ### Fueling the boat
 
-Fueling should be orderly and distraction-free. Engine off, flames away, passengers managed, spills cleaned, and vapors respected.
+Fueling should be orderly and distraction-free. Engine off, flames away, passengers ashore, spills wiped up, and the blower run for at least 4 minutes before you start. Follow the steps in [Requirement 3b](/merit-badges/motorboating/guide/req3/).
 
 ### Completing a safety check
 
@@ -60,11 +60,11 @@ Before launch, confirm fuel level, lines, gear, drain plug where applicable, lif
 
 ### Using the engine cut-off switch link
 
-If the boat has one, attach it correctly before operating. This simple device can stop the engine if the operator is thrown away from the helm.
+If the boat has one, attach the link to yourself, your clothes, or your life jacket before operating. Federal law requires this on most boats under 26 feet, and the *Motorboating* pamphlet says never to run a boat without the switch. This simple device can stop the engine if the operator is thrown away from the helm.
 
 ### Starting the motor safely
 
-Make sure the area is clear, passengers are in stable positions, and the boat is ready to move before starting. Listen for anything unusual.
+If the engine is in a closed space, run the blower for at least 4 minutes and sniff for fuel vapor. Make sure no one is in the water near the boat, passengers are seated, and the shift is in neutral before starting. Listen for anything unusual.
 
 ### Getting underway from dockside or beach launch
 

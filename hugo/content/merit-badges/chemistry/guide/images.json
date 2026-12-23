@@ -3,32 +3,6 @@
   "style_context": "Chemistry merit badge — lab experiments, safety equipment, chemical concepts, and real-world chemistry applications",
   "images": [
     {
-      "id": "scout-chemistry-lab",
-      "file": "_index.md",
-      "description": "A Scout aged 13-15 wearing safety goggles and blue nitrile gloves, standing at a chemistry lab bench. Colorful solutions in glass beakers and test tubes are arranged in front of them — red, blue, green, and yellow liquids. The Scout looks curious and engaged, examining one of the beakers. Clean lab environment with white surfaces and good lighting. The Scout wears a clean, presentable uniform.",
-      "width": 800,
-      "height": 447,
-      "v": "23e13ae0"
-    },
-    {
-      "id": "chemistry-branches-overview",
-      "file": "_index.md",
-      "style": "infographic",
-      "description": "An educational infographic titled 'The Six Branches of Chemistry' showing six labeled sections in a clean grid layout. Each branch has a simple icon: Organic (hexagonal carbon ring), Inorganic (crystal/mineral shape), Analytical (magnifying glass over molecules), Physical (energy wave/thermometer), Biochemistry (DNA double helix), Environmental (Earth with water droplet). Each icon sits inside a colored circle. Modern, clean design with a white background and bold sans-serif typography. Scout-friendly color palette of blues, greens, and golds.",
-      "width": 800,
-      "height": 447,
-      "v": "1d1744f8"
-    },
-    {
-      "id": "sds-document-sections",
-      "file": "req1a.md",
-      "style": "annotated-photo",
-      "description": "A Safety Data Sheet (SDS) document lying on a desk, with colored highlight boxes and labels pointing to key sections. Section 2 (Hazard Identification) is highlighted in red with an arrow labeled 'Pictograms & Signal Words'. Section 8 (Exposure Controls/PPE) is highlighted in blue with an arrow labeled 'What to Wear'. Section 7 (Handling and Storage) is highlighted in green with a label. The document looks realistic with printed text visible. A pair of safety goggles rests next to the document.",
-      "width": 800,
-      "height": 447,
-      "v": "ccab0499"
-    },
-    {
       "id": "ppe-types-labeled",
       "file": "req1b.md",
       "style": "diagram",
@@ -38,13 +12,14 @@
       "v": "7a3cbdf3"
     },
     {
-      "id": "ghs-pictograms-grid",
+      "id": "ghs-nine-pictograms",
       "file": "req1c.md",
-      "style": "infographic",
-      "description": "A clean 3x3 grid showing all nine GHS (Globally Harmonized System) hazard pictograms. Each pictogram is a red diamond border with a black symbol on white background: flame, flame over circle, exploding bomb, skull and crossbones, exclamation mark, health hazard silhouette, corrosion (hand/metal being dissolved), gas cylinder, and dead fish/tree (environment). Each pictogram has its name in bold text below it: Flammable, Oxidizer, Explosive, Acute Toxicity, Irritant, Health Hazard, Corrosive, Gas Under Pressure, Environmental Hazard. Clean white background with modern typography.",
-      "width": 800,
-      "height": 447,
-      "v": "3c9d9cfc"
+      "description": "The nine GHS hazard pictograms, each a black symbol in a red diamond: a flame for flammable, a flame over a circle for oxidizer, an exploding ball for explosive, a skull and crossbones for toxic, an exclamation mark for irritant, a person with a starburst on the chest for health hazard, liquid eating into metal and a hand for corrosive, a gas cylinder for gas under pressure, and a dead tree and fish for environment",
+      "value": "The nine real United Nations symbols a Scout must recognize on a label",
+      "drawn": true,
+      "width": 1200,
+      "height": 1190,
+      "v": "b8602672"
     },
     {
       "id": "soap-molecule-diagram",
@@ -56,22 +31,24 @@
       "v": "8f203f12"
     },
     {
-      "id": "micelle-formation",
+      "id": "soap-lifts-oil-and-powder",
       "file": "req2b.md",
-      "style": "diagram",
-      "description": "A three-step sequence diagram showing the soap cleaning process on a flat surface. Step 1: An oily layer with embedded powder particles sits on a surface, with water beading up on top (labeled 'Water alone cannot penetrate oil'). Step 2: Soap molecules approach the oil layer, with their hydrophobic tails beginning to embed in the oil (labeled 'Soap molecules surround oil'). Step 3: Micelles have formed and lifted away from the surface, carrying oil and dirt with them into the water (labeled 'Micelles carry dirt away'). Clean arrows connect the three steps. Educational diagram style.",
-      "width": 800,
-      "height": 447,
-      "v": "01c1339b"
+      "description": "Soap molecules drawn as a round head with a wavy tail. In step 1 their tails dig into a dome of oil and powder on the skin while the heads stay out in the water. In step 2 a ball of oil and powder, covered with tails pointing in and heads pointing out, floats free and rinses away",
+      "value": "Which way the heads and tails point, first on the skin and then around the loose drop",
+      "drawn": true,
+      "width": 1360,
+      "height": 750,
+      "v": "7db95187"
     },
     {
-      "id": "yeast-experiment-setup",
+      "id": "yeast-three-cups",
       "file": "req2c.md",
-      "style": "comparison",
-      "description": "Three clear plastic cups side by side on a white surface, viewed from the front. Cup A (labeled 'Control — No Alcohol') shows active, bubbly, foamy yeast with lots of CO2 bubbles at the surface. Cup B (labeled 'Low Dose Alcohol') shows moderate foam with fewer bubbles and less activity. Cup C (labeled 'High Dose Alcohol') shows very little or no foam, with flat, inactive liquid. Each cup contains the same yellowish yeast mixture. The difference in activity levels is clearly visible, demonstrating how increasing alcohol concentration kills yeast.",
-      "width": 800,
-      "height": 447,
-      "v": "783c9fab"
+      "description": "Three equal cups of yeast mixture after 30 minutes. Cup A, with no alcohol, has a thick layer of foam. Cup B, with 1 teaspoon of alcohol, has a thin layer. Cup C, with 1 tablespoon, has little or none",
+      "value": "The foam heights to compare across the three cups",
+      "drawn": true,
+      "width": 1200,
+      "height": 650,
+      "v": "1b1903a4"
     },
     {
       "id": "maillard-reaction-stages",
@@ -83,31 +60,14 @@
       "v": "7ad77531"
     },
     {
-      "id": "fire-triangle-diagram",
+      "id": "fire-triangle-take-one-away",
       "file": "req4.md",
-      "style": "diagram",
-      "description": "The fire triangle diagram showing three sides of a triangle labeled 'HEAT' (top, red), 'FUEL' (bottom left, orange), and 'OXYGEN' (bottom right, blue). A flame icon sits in the center of the triangle. Three arrows point away from the triangle, each showing how a different extinguisher type removes that element: 'Water removes HEAT' (arrow from top), 'Smothering removes OXYGEN' (arrow from right, with sand/CO2 icon), 'Removing fuel source' (arrow from left). Clean educational diagram with bold colors and clear labels.",
-      "width": 800,
-      "height": 447,
-      "v": "00dc371b"
-    },
-    {
-      "id": "green-chemistry-solutions",
-      "file": "req5.md",
-      "style": "infographic",
-      "description": "An infographic titled 'Chemistry Solutions for Single-Use Waste' with four quadrants on a clean background. Top left: 'Biodegradable Plastics' with a leaf/recycling icon, showing PLA and PHA materials. Top right: 'Chemical Recycling' with a circular arrow icon, showing depolymerization and enzymatic recycling. Bottom left: 'Better Batteries' with a battery icon, showing lithium-ion, solid-state, and sodium-ion technologies. Bottom right: 'Alternative Materials' with a mushroom/bamboo icon, showing mycelium packaging and bamboo straws. Each quadrant uses a different color. Modern, clean design with icons and brief text.",
-      "width": 800,
-      "height": 447,
-      "v": "eadb692c"
-    },
-    {
-      "id": "chemistry-fields-connections",
-      "file": "req6.md",
-      "style": "infographic",
-      "description": "A web diagram showing five main fields of chemistry as circles connected by lines. Center-top: 'Organic Chemistry' (green circle with carbon ring icon). Center-left: 'Inorganic Chemistry' (gray circle with crystal icon). Center-right: 'Analytical Chemistry' (blue circle with magnifying glass icon). Bottom-left: 'Physical Chemistry' (red/orange circle with energy wave icon). Bottom-right: 'Biochemistry' (purple circle with DNA icon). Lines connect each circle to every other circle, with small labels on key connections: 'Drug Design' between Organic and Biochemistry, 'Battery Science' between Inorganic and Physical, 'Quality Testing' between Analytical and Organic. Clean white background.",
-      "width": 800,
-      "height": 447,
-      "v": "6c6a9b09"
+      "description": "A triangle of three bars around a flame. Heat: take it away by cooling with water. Oxygen: take it away with sand, baking soda or carbon dioxide. Fuel: take it away by moving fuel that is not burning yet",
+      "value": "Ties each way of putting out a fire to the side of the triangle it removes",
+      "drawn": true,
+      "width": 1290,
+      "height": 900,
+      "v": "330500c6"
     },
     {
       "id": "epa-water-testing",
@@ -118,13 +78,14 @@
       "v": "9ce8ee86"
     },
     {
-      "id": "chemistry-careers-collage",
-      "file": "req8.md",
-      "style": "infographic",
-      "description": "A four-panel collage showing different chemistry career settings, each panel with a title. Top left: 'Research Lab' — a scientist at a bench with microscope and test tubes. Top right: 'Water Treatment' — a facility with tanks and monitoring equipment. Bottom left: 'Pharmaceutical' — a lab technician checking medicine quality. Bottom right: 'Food Science' — a professional testing food samples. Each panel uses a different accent color (blue, green, purple, orange). Clean, modern infographic layout with icons and labels.",
-      "width": 800,
-      "height": 447,
-      "v": "5ebc0b31"
+      "id": "cabbage-indicator-five-liquids",
+      "file": "req3b.md",
+      "description": "Five cups of red cabbage indicator from acidic to basic: white vinegar, pH 2 to 3, turns pink-red; milk, pH 6.5, stays purple; water, pH 7, is blue-violet; baking soda, pH 8 to 9, turns blue-green; laundry detergent, pH 10 to 11, turns green",
+      "value": "The colors side by side in pH order, to compare with the Scout's own cups",
+      "drawn": true,
+      "width": 1390,
+      "height": 730,
+      "v": "7e0e6c75"
     }
   ]
 }

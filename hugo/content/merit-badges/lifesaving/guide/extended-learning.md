@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/lifesaving/guide/req17/"
-prev_title: "Req 17 — Other Injuries & Illnesses"
+prev_title: "Other Injuries & Illnesses"
 ---
 
 ### A. Introduction
@@ -12,7 +12,7 @@ Congratulations — you have completed the Lifesaving merit badge, one of the mo
 
 ### B. Deep Dive: Becoming a Certified Lifeguard
 
-Earning the Lifesaving merit badge gives you a strong foundation, but professional lifeguarding takes your skills to the next level. Lifeguard certification courses — offered by the American Red Cross, YMCA, and other organizations — typically require candidates to be at least 15 years old and able to pass a swimming skills test similar to what you completed for this badge.
+Earning the Lifesaving merit badge gives you a strong foundation, but professional lifeguarding takes your skills to the next level. Lifeguard certification courses — offered by the American Red Cross, YMCA, and other organizations — set a minimum age and a swimming test. For the Red Cross course, you must be at least 15 by the last day of class and able to pass a swimming skills test similar to what you completed for this badge.
 
 A lifeguard certification course covers everything you learned here and goes much deeper. You will practice rescue scenarios with instructors creating realistic emergencies in the water. You will learn to use professional equipment like rescue tubes, backboards, and bag-valve masks. You will study facility management — how to handle chemical spills in a pool, manage crowds, and enforce rules without creating conflict.
 
@@ -21,7 +21,7 @@ Most certification courses take 25–30 hours to complete and include a written 
 Lifeguard certification must be renewed every two years, which includes updated training on the latest rescue techniques and CPR guidelines. This keeps your skills sharp and your knowledge current.
 
 {{< drg/tip >}}
-If you are 14 and eager to get started, ask your local Red Cross or YMCA about junior lifeguard programs. These programs build on exactly the skills you learned in this merit badge and prepare you for full certification when you turn 15.
+If you are 14 and eager to get started, ask your local Red Cross or YMCA about junior lifeguard programs. These programs build on exactly the skills you learned in this merit badge and prepare you for a full lifeguard course when you are old enough.
 {{< /drg/tip >}}
 
 ### C. Deep Dive: Water Rescue as a Career
@@ -37,12 +37,12 @@ The skills you have learned in this badge open doors to careers that combine phy
 **Aquatic Director / Facility Manager:** Behind every safe pool or waterfront is someone who manages the staff, maintains the facility, and ensures compliance with health and safety codes. This career combines lifesaving expertise with leadership and management skills. Many aquatic directors started as teenage lifeguards.
 
 {{< drg/did-you-know >}}
-The U.S. Coast Guard Rescue Swimmer school, located in Elizabeth City, North Carolina, has a training attrition rate of about 50%. Candidates are deliberately pushed to their physical and mental limits in the pool and ocean. Graduates are among the most skilled water rescuers in the world.
+The U.S. Coast Guard Rescue Swimmer school, located in Elizabeth City, North Carolina, is known for being very hard to pass. Candidates are deliberately pushed to their physical and mental limits in the pool and ocean. Graduates are among the most skilled water rescuers in the world.
 {{< /drg/did-you-know >}}
 
 ### D. Deep Dive: Drowning Prevention in Your Community
 
-One of the most powerful ways to use your new skills is to help prevent drowning before it happens. Drowning is the leading cause of unintentional death for children ages 1–4 and the second leading cause for children ages 5–14. Many of these deaths are preventable.
+One of the most powerful ways to use your new skills is to help prevent drowning before it happens. Drowning is the leading cause of unintentional death for children ages 1–4 and the second leading cause of accidental death, after car crashes, for children ages 5–14. Many of these deaths are preventable.
 
 You can make a difference in your community right now. Consider organizing a water safety awareness event at your local pool or community center. Partner with the American Red Cross or your local fire department to teach basic water safety to younger children. You do not need to be a certified instructor — you can share the Reach-Throw-Row-Go sequence, explain the buddy system, and demonstrate how to recognize someone in distress.
 

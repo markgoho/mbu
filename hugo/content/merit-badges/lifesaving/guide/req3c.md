@@ -25,7 +25,7 @@ If the victim is close to the edge of a pool, dock, or shoreline, you can rescue
 - A towel, shirt, or belt
 - A pole, paddle, branch, or pool noodle
 
-**Why it is safest:** You stay on solid ground. There is zero chance of the victim grabbing you and pulling you under.
+**Why it is safest:** You stay on solid ground. The victim can still pull you in, so always lie down or brace yourself first.
 
 **When it works:** The victim is within arm's reach or one object-length of the edge.
 
@@ -39,11 +39,11 @@ If the victim is too far to reach, throw them something that floats. Aim for acc
 
 **Why it is safe:** You still stay on dry ground. The victim gets flotation and you can pull them in with the line.
 
-**When it works:** The victim is within throwing range (typically up to about 50 feet with practice).
+**When it works:** The victim is within throwing range (typically up to about 50 feet with practice) and can still grab. A throw works best for tired and distressed swimmers. An active drowning victim can't reach for a float, and an unconscious one can't hold it.
 
 ### 3. Row
 
-If the victim is too far to reach or throw to, use a boat, canoe, kayak, or paddleboard to get to them. You approach from downwind or downcurrent, extend a paddle or oar, and let the victim hold on to the watercraft.
+If the victim is too far to reach or throw to, use a boat, canoe, kayak, or paddleboard to get to them. Wear a life jacket. Come in slowly, and hold out a paddle, oar, or float. Don't let a struggling victim grab the side of a small boat, because it could tip over.
 
 **Why it is safer than swimming:** You have a large, buoyant platform between you and the victim. You are much harder to capsize than to overpower in the water.
 
@@ -79,7 +79,7 @@ Practice the order by imagining yourself at different locations — your backyar
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-Professional lifeguards at pools almost always use "reach" or "throw" rescues. Studies show that the vast majority of pool rescues are completed without the lifeguard ever entering the water — because the right equipment is always within reach.
+"Go" has two meanings. It can mean going into the water with a float. It can also mean going for help. If a rescue is too dangerous or too hard for you, going for help is the right "go."
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

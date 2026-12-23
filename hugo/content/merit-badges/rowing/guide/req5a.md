@@ -53,7 +53,7 @@ Many cultures developed single-oar sculling methods long before modern racing sh
 {{< drg/checklist title="Dockside Communication Script" subtitle="Simple phrases that keep the boat calm" >}}
 - **"Wait until I say move."** Prevents surprise shifts.
 - **"One foot, then sit low."** Keeps the passenger balanced.
-- **"Hold here, not the gunwale edge."** Gives safer hand placement.
+- **"Step in the middle of the boat."** Keeps the boat from tipping.
 - **"Move slowly on three."** Turns movement into teamwork.
 {{< /drg/checklist >}}
 

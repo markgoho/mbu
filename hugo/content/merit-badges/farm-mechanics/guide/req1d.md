@@ -40,7 +40,7 @@ Every SDS follows the same 16-section format. Learning what each section contain
 - **Product name:** The chemical name and any common names
 - **Manufacturer:** Who makes it
 - **Recommended use:** What it is designed for (e.g., "engine lubricant")
-- **Hazards:** A quick summary of the main dangers
+- **Phone number:** Who to call in an emergency
 
 ### Section 2: Hazard Identification
 
@@ -179,7 +179,7 @@ You are required to have access to SDSs for every hazardous material in your sho
 If you cannot get an SDS from the supplier, you can find one online:
 
 - **Manufacturer's website:** Search "[Product Name] + SDS" on Google. Most manufacturers post their SDSs online.
-- **Safety data sheet repositories:** Websites like SafetyData.com and ChemicalBook.com index SDSs for thousands of products.
+- **Match the exact product.** Check that the brand and product name on the SDS are the same as on your container.
 
 ### OSHA Requirements
 
@@ -188,11 +188,11 @@ OSHA requires that:
 1. Your employer (or you, if you run your own shop) must have an SDS for every hazardous chemical in the workplace.
 2. The SDS must be in a format that employees can easily access (printed or digital).
 3. Employees must be trained on how to find and read the SDS.
-4. The SDS must be in a language that employees understand.
+4. The SDS must be in English. An employer may keep copies in other languages too.
 
 ## Reading an SDS in an Emergency
 
-In a crisis, you do not have time to read all 16 sections. Focus on these:
+If someone collapses, has trouble breathing, or is badly hurt, call 911 first. For any poisoning, call Poison Control at 1-800-222-1222. In a crisis, you do not have time to read all 16 sections. Focus on these:
 
 1. **Section 2 (Hazard Identification):** Quickly see what the main hazards are.
 2. **Section 4 (First-Aid Measures):** Get the emergency treatment instructions.
@@ -206,11 +206,10 @@ Keep SDSs organized and easy to find. If someone is injured and you need medical
 For this requirement, you need to collect SDSs for materials you will actually use while completing this merit badge. You will likely need:
 
 - **Engine oil:** If you change oil on an engine-powered machine (Req 4a)
-- **Oil filter:** Some filters have hazard information
+- **Engine coolant:** If you check or add coolant
 - **Hydraulic fluid:** If you work with hydraulic systems (Req 2b, 4b, 6a)
 - **Diesel fuel:** If you work with diesel equipment
 - **Grease:** If you grease fittings or joints
-- **Air filter:** Some filters have cardboard or plastic components with adhesives
 - **Any solvents or cleaners:** If you use degreaser or parts cleaner
 
 {{< drg/tip >}}

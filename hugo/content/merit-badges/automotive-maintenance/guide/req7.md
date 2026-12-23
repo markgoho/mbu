@@ -54,7 +54,7 @@ The fuel filter traps these particles before they reach the fuel injectors. Fuel
 A single fuel injector can spray fuel at pressures up to 2,000 PSI (pounds per square inch) in a modern gasoline direct injection (GDI) engine. Diesel injectors operate at even higher pressures — up to 30,000 PSI or more. At those pressures, keeping the fuel absolutely clean is critical.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/air-fuel-system-diagram.avif" alt="A simplified diagram showing the air path (air intake to air filter to intake manifold) and fuel path (fuel tank to fuel pump to fuel filter to fuel injectors) converging at the engine cylinders" >}}
+{{< drg/image src="images/air-and-fuel-paths.avif" alt="Two paths that meet in the engine cylinder. Air goes through the air filter, the throttle and the intake manifold. Fuel goes from the tank through the fuel pump, the fuel filter and the fuel injector." caption="In many engines the injector sprays into the intake just outside the cylinder." >}}
 
 ---
 
@@ -101,7 +101,7 @@ When a sensor fails or detects a problem, the ECU stores a **trouble code** and 
 If the check engine light comes on, do not panic — but do not ignore it either. A steady light usually means a non-emergency issue like a loose gas cap or a failing sensor. A flashing check engine light means a serious misfire is occurring and you should reduce speed and get the vehicle checked as soon as possible.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/ecu-sensor-network.avif" alt="A diagram showing the ECU at the center with lines connecting to various sensors around the engine: MAF sensor, throttle position sensor, O2 sensors, coolant temperature sensor, and fuel injectors" >}}
+{{< drg/image src="images/engine-computer-signals.avif" alt="Five sensors send signals to the engine control unit: air flow, throttle position, coolant temperature, crankshaft position and oxygen in the exhaust. The control unit sends signals out to the fuel injectors and the ignition coils." >}}
 
 {{< drg/video title="How a Car Fuel Injection System Works" url="https://youtu.be/DI4Oci7U2lA?si=gXVRcMg3qzrhN7g9" >}}
 

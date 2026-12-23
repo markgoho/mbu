@@ -129,8 +129,6 @@ Specialty plumbing tools often sit near the materials they are used with. That i
 If the store has cutaway displays or sample boards, spend extra time there. Seeing a labeled display is often the fastest way to connect the name of a pipe to its real-world use.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/hardware-store-plumbing-aisle.avif" alt="Scout and adult examining labeled shelves of PVC, CPVC, PEX, copper, steel fittings, and specialty plumbing tools in a hardware store aisle" >}}
-
 Now that you can identify the common materials, move on to a hands-on connection method by cutting and solvent welding plastic pipe.
 
 {{< drg/next-page

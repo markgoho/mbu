@@ -68,8 +68,6 @@ If someone asks for an accommodation — at school, at a Scout event, or in your
 - **Keep it private** — a person's disability is their information to share.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/accommodation-vs-adaptation.avif" alt="An infographic comparing adaptations and accommodations, with examples of each in a clean two-column layout" >}}
-
 ## Invisible Disability
 
 An **invisible disability** (also called a hidden disability) is a condition that significantly affects a person's daily life but has no outward signs. You cannot tell the person has a disability by looking at them.

@@ -17,13 +17,14 @@ This requirement sounds simple, but it is more useful than it first appears. It 
 
 For this requirement, focus on resources that come from the Earth and are used directly or indirectly to produce electricity. A current top-five list may change over time, so use the most recent official data your counselor prefers. In recent years, major sources have commonly included:
 
-- **Natural gas**
+- **Natural gas**, the largest source
+- **Uranium**, used in nuclear power
 - **Coal**
-- **Uranium** used in nuclear power
-- **Water** used in hydropower
-- **Wind** and other renewables may appear in broader electricity discussions, but this requirement specifically pushes you to think about Earth resources and geology-linked energy sources
+- **Wind**
+- **Sunlight**, used in solar power
+- **Water**, used in hydropower
 
-Depending on how your counselor interprets the wording and the latest national data, you may want to discuss how natural gas and coal dominate fuel-based generation while uranium and water also matter.
+In 2025, nuclear power made slightly more electricity than coal, and wind and solar each made more than hydropower. Some counselors count wind and sunlight as Earth resources, and some want only resources that come out of the ground or depend on the shape of the land. Ask yours before you make your list.
 
 ## Why This Matters in Geology
 

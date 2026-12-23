@@ -71,8 +71,6 @@ Use this simple process:
 The pamphlet recommends planning your veterinary-school application **14 to 18 months before** you want to enter. That is because prerequisites, experience, essays, recommendations, and deadlines all take time to organize.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/veterinary-training-pathway.avif" alt="Diagram showing the training path from high school science courses to college prerequisites, veterinary school, and licensing" >}}
-
 {{< drg/video
     title="What Major and Classes do I need to become a Veterinarian? — Dr. Jasmine Shanelle"
     url="https://www.youtube.com/watch?v=x26KiXFabvQ" >}}

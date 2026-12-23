@@ -50,8 +50,6 @@ Chemistry is also transforming the battery industry:
 - **Sodium-ion batteries** use abundant, inexpensive sodium instead of rare lithium, potentially making rechargeable batteries accessible to everyone.
 - **Researchers are even upcycling plastic bags into battery components** — turning waste into energy storage.
 
-{{< drg/image src="images/green-chemistry-solutions.avif" alt="An infographic showing four chemistry solutions for single-use waste: biodegradable plastics, chemical recycling, better batteries, and alternative materials" >}}
-
 #### 4. Alternative Materials
 
 Chemists are also developing entirely new materials to replace single-use items:

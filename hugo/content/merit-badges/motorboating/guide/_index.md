@@ -55,7 +55,7 @@ Pontoon boats feel stable because of their wide platform and roomy deck. They ar
 
 ### Personal-Watercraft-Style Handling vs. Traditional Helm Handling
 
-Some motorized craft turn sharply and respond quickly. Others, especially larger or heavier boats, keep moving after you reduce throttle and need more time to stop or turn. Learning motorboating means learning how your specific craft responds, not assuming every boat behaves the same way.
+Some motorized craft turn sharply and respond quickly. Others, especially larger or heavier boats, keep moving after you reduce throttle and need more time to stop or turn. Learning motorboating means learning how your specific craft responds, not assuming every boat behaves the same way. You cannot use a personal watercraft (a small sit-on-top jet boat) for this badge: Scouting America does not allow units to use them.
 
 ### Inland Lakes, Rivers, and Coastal Waters
 

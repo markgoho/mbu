@@ -49,8 +49,6 @@ Going in with questions prepared shows respect for the dentist's time and ensure
 - How has dentistry changed since you started practicing?
 - What do you wish more patients knew about their oral health?
 
-{{< drg/image src="images/scout-dental-visit-prep.avif" alt="A Scout in a clean Scout uniform sitting in a dental office waiting room, reviewing a small notebook of prepared questions" >}}
-
 ## What Happens During a Checkup
 
 When you tell your counselor about the visit, you should be able to describe each step of a typical dental examination. Here is what to watch for:
@@ -118,8 +116,6 @@ At the end of the exam, the dentist reviews their findings with you. They will d
 - Arrive a few minutes early
 - Pay attention to every step of the exam so you can describe it to your counselor
 {{< /drg/checklist >}}
-
-{{< drg/image src="images/dental-exam-steps.avif" alt="An infographic showing six steps of a dental checkup: medical history review, visual exam, periodontal probing, X-ray, professional cleaning, and findings discussion" >}}
 
 {{< drg/external-link
     title="Mouth Healthy — Dental Visit"

@@ -26,7 +26,7 @@ Think of PPE as your armor. Different tasks require different protection, and pa
 Eye protection is non-negotiable. When you are grinding, drilling, prying, or working near flying debris, your eyes are in danger.
 
 - **Safety glasses:** Clear plastic lenses that protect against dust and flying debris. Wear these whenever you are in a workshop.
-- **Face shield:** A clear plastic shield that covers your entire face. Use this when grinding or when there is a risk of splashing (coolant, hydraulic fluid, acid).
+- **Face shield:** A clear plastic shield that covers your entire face. Use this when grinding or when there is a risk of splashing (coolant, hydraulic fluid, acid). A face shield alone gives little protection from flying pieces, so always wear safety glasses or goggles under it.
 - **Welding helmet:** If you are cutting or welding metal, a welding helmet protects your eyes from the intense light and flying sparks.
 
 {{< drg/safety-first >}}
@@ -42,7 +42,7 @@ Your hands are exposed to sharp edges, hot surfaces, caustic chemicals, and rota
 - **Heat-resistant gloves:** Heavy leather or Kevlar gloves protect against heat when handling hot parts or working near welding.
 
 {{< drg/tip >}}
-Never wear loose gloves around rotating machinery — they can catch on a shaft or blade and pull your hand in. For work near spinning parts, use snug-fitting gloves or no gloves at all, depending on the specific hazard.
+Never wear loose gloves around rotating machinery — they can catch on a shaft or blade and pull your hand in. Take all gloves off, even snug ones, when you use a drill press, bench grinder, or wire-brush wheel.
 {{< /drg/tip >}}
 
 ### Feet & Lower Legs
@@ -58,7 +58,7 @@ Steel-toed boots are the standard in farm shops for a reason: dropping a wrench,
 Diesel fumes, welding smoke, and dust are hazards you breathe in if you do not protect your lungs.
 
 - **Dust mask (N95):** Filters dust and pollen. Use when grinding, sanding, or sweeping dusty areas.
-- **Respirator (half-face or full-face):** Rated cartridges filter chemical vapors, welding fumes, and particles. Use when working with solvents, cutting fluids, or in enclosed spaces with engine exhaust.
+- **Respirator (half-face or full-face):** Rated cartridges filter chemical vapors, welding fumes, and particles. Use when working with solvents or cutting fluids, with an adult who knows which cartridge is right. No dust mask or cartridge respirator protects you from the carbon monoxide in engine exhaust. Never run an engine in an enclosed space.
 
 {{< drg/did-you-know >}}
 Diesel exhaust contains nitrogen oxides and particulate matter that can damage lungs over time, especially in young people whose lungs are still developing. Chronic exposure to diesel fumes has been linked to respiratory disease in farm workers. Even brief tasks should not expose you to visible exhaust — work outdoors or use ventilation.
@@ -97,16 +97,18 @@ Before you start any task:
 
 **Changing oil and filters:** Wear gloves (the old oil is dirty) and safety glasses. Old oil can splash — a splash guard and a towel help catch drips.
 
-**Grinding or cutting metal:** Safety glasses or face shield (mandatory), apron if you have hot sparks, hearing protection if the grinder is loud.
+**Grinding or cutting metal:** Safety glasses and a face shield (mandatory), no gloves at a bench grinder, apron if you have hot sparks, hearing protection if the grinder is loud.
 
 **Working with hydraulic hoses:** Gloves, safety glasses, and ideally a towel to catch any spillage. Hydraulic fluid is toxic if ingested and can cause skin irritation.
 
-**Operating a power tool like a drill press:** Safety glasses, closed-toe shoes, no loose clothing, no jewelry. Tie back long hair. Loose sleeves and necklaces can catch on spinning bits.
+**Operating a power tool like a drill press:** Safety glasses with side shields, closed-toe shoes, no gloves, no loose clothing, no jewelry. Clamp the work. Never hold it by hand. Tie back long hair. Loose sleeves and necklaces can catch on spinning bits.
 
 **Welding:** Welding helmet (to protect eyes from arc light), leather apron, heat-resistant gloves, closed-toe boots, long-sleeved shirt.
 
 {{< drg/be-prepared title="You Get Hydraulic Fluid Splashed on Your Arm" safety="true" >}}
 You are tightening a hydraulic connection and hydraulic fluid squirts onto your skin. What do you do?
+
+**First, check for a puncture.** If the fluid came from a line under pressure and there is any mark or pain, it may have gone through your skin. Go to an emergency room right away, even if it looks tiny. If the fluid only splashed on you:
 
 - **Step 1:** Wash the area with soap and water immediately. Do not leave it on your skin.
 - **Step 2:** Do not rub your eyes or mouth until your hands are clean.

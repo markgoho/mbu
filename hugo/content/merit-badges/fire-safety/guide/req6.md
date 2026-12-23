@@ -11,7 +11,7 @@ next_title: "Fire Safety in Public Buildings"
 
  {{< drg/requirement number="6" children="true" />}}
 
-Liquids like gasoline, paint thinner, and kerosene are essential for many tasks, but they're far more dangerous than most people realize. A gallon of gasoline contains the explosive energy of several sticks of dynamite.
+Liquids like gasoline, paint thinner, and kerosene are essential for many tasks, but they're far more dangerous than most people realize. It is the vapor that burns, and you can't see it.
 
 {{< drg/video
     title="Flammable and Combustible Liquids Safety — Federal Safety Solutions"
@@ -37,25 +37,28 @@ Liquids like gasoline, paint thinner, and kerosene are essential for many tasks,
 
 **General rules:**
 
-- **Keep in approved containers.** Never store flammable liquids in glass jars, plastic milk jugs, or food containers. Use containers designed for the liquid (e.g., red metal cans for gasoline, metal kerosene cans).
+- **Keep in approved containers.** Never store flammable liquids in glass jars, plastic milk jugs, or food containers. Use containers designed for the liquid (for example, a safety can approved for gasoline).
 - **Store outside the home.** Flammable liquids should be in a garage, shed, or storage building—not inside living spaces.
 - **Keep away from heat and ignition sources.** No smoking, no open flames, no hot surfaces within 20 feet.
 - **Keep containers tightly sealed.** Vapors from open containers can travel and ignite elsewhere.
 - **Store in a cool location.** Heat increases vapor pressure and fire risk.
 - **Keep quantities small.** Don't stockpile large amounts. Buy what you need and use it.
 - **Label everything clearly.** No confusion about what's in a container.
+- **Put oily rags in a covered metal can.** They can heat up and catch fire on their own.
+- **Keep propane tanks outdoors or in a shed away from the house,** never in living areas.
 - **Store away from children and pets.**
 - **Ensure good ventilation.** If storing in a garage, make sure air can circulate.
 
 **For gasoline specifically:**
 
-- Use only red, metal, approved gasoline containers (usually 1–5 gallons).
+- Use only a container approved for gasoline. It can be metal or plastic, but it must be made and labeled for gasoline.
+- Set the container on the ground, outdoors, to fill it. Never fill it inside a car or truck.
 - Never store gasoline in a basement, attic, or living space.
 - Do not store gasoline in a car trunk for extended periods.
 - Never store gasoline near a water heater, furnace, or electrical equipment.
 
  {{< drg/safety-first >}}
-Gasoline vapors are heavier than air and can travel along the ground. A vapor trail from an open gas can in a garage can reach an ignition source 20 feet away. Never pour gasoline from one container to another in an unventilated space.
+Gasoline vapors are heavier than air and can travel along the ground. They can reach a flame or spark that seems far away. Never pour gasoline from one container to another in an unventilated space.
  {{< /drg/safety-first >}}
 
 ## Requirement 6b: Safe Refueling
@@ -66,14 +69,14 @@ When refueling a lawn mower, chainsaw, generator, or outboard motor:
 
 **Before refueling:**
 
-1. **Stop the engine** and let it cool for at least 5 minutes. Hot engines can ignite gasoline vapors.
-2. **Move to a well-ventilated area,** away from buildings, people, and ignition sources.
+1. **Work with an adult. Stop the engine** and let it cool completely. Hot engines can ignite gasoline vapors.
+2. **Work outdoors on level ground,** at least 6 feet from any building and away from people and ignition sources.
 3. **Never smoke or allow others to smoke.**
 4. **If refueling a boat at a gas dock,** follow the attendant's instructions precisely.
 
 **During refueling:**
 
-1. **Use a funnel.** Pouring directly from a gas can into a small tank often spills gasoline.
+1. **Stand, don't kneel, and use a pour spout or funnel.** Pouring directly from a gas can into a small tank often spills gasoline.
 2. **Fill slowly.** Splashing increases vapor release and spill risk.
 3. **Do not overfill.** Stop when fuel reaches the filler neck, not higher.
 4. **Cap the fuel tank immediately** once refueling is complete.
@@ -81,13 +84,14 @@ When refueling a lawn mower, chainsaw, generator, or outboard motor:
 
 **After refueling:**
 
-1. **Wait 5 minutes** before starting the engine (let any spilled fuel evaporate).
-2. **Clean up any spills.** Wipe up spilled gasoline with absorbent material (rags, sawdust, sand) and dispose of them in a safe location.
-3. **Store the gas can** in its designated location.
+1. **Let any spill dry completely** before you start the engine.
+2. **Don't wipe a spill with a rag.** A gas-soaked rag gives off vapor and is another fire hazard. The pamphlet says to rinse a spill on the engine with lots of water.
+3. **Move the gas can** several feet away before you start the engine. Then put it back where it is stored.
 
 **At a gas station (refueling a car):**
 
-- Follow the attendant's instructions.
+- Turn off the engine.
+- Follow the posted instructions.
 - Ground yourself before touching the pump (static can ignite vapors).
 - Do not smoke.
 - Never leave the pump unattended while fueling.

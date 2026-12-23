@@ -20,7 +20,7 @@ function head(x: number, y: number, angle: number, size = 1): string {
  * which wires are live, which way the arrows point and how bright a lamp is,
  * so a picture of a circuit that can't work can't be drawn.
  */
-class Circuit {
+export class Circuit {
   private parts: {
     a: Point;
     b: Point;

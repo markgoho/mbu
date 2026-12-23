@@ -31,8 +31,8 @@ A gas can, a spinning propeller, and an open stretch of water do not look equall
 Gasoline vapors ignite easily. They can collect in low spaces where you cannot see them, especially in enclosed areas. That is why fueling is a calm, checklist-driven job.
 
 - **Anticipate:** Know where fuel is stored, where vapors may collect, and whether passengers are carrying flame sources.
-- **Prevent:** Shut off the engine, keep everyone still, avoid smoking, and wipe spills immediately.
-- **Mitigate:** Ventilate after fueling and check for fuel odors before starting.
+- **Prevent:** Shut off the engine, send passengers ashore, allow no flames or smoking, and wipe up spills immediately.
+- **Mitigate:** Run the blower for at least 4 minutes after fueling, and sniff for fuel vapor before starting.
 - **Respond:** If fire starts, stop fuel flow if possible, use the proper extinguisher if trained and safe to do so, and get people clear.
 
 ### Carbon monoxide
@@ -40,9 +40,9 @@ Gasoline vapors ignite easily. They can collect in low spaces where you cannot s
 Carbon monoxide, often called CO, is especially dangerous because you cannot see or smell it. Engine exhaust can build up near the stern, under covers, or in poorly ventilated spaces.
 
 - **Anticipate:** Know where exhaust collects, especially when the engine is idling.
-- **Prevent:** Keep people away from exhaust areas and maintain ventilation.
-- **Mitigate:** Watch for headache, dizziness, confusion, nausea, or unusual fatigue.
-- **Respond:** Move everyone to fresh air at once, stop the source if possible, and get medical help.
+- **Prevent:** Keep people away from exhaust areas and maintain ventilation. Never let anyone swim near, sit on, or hold on to the stern or swim platform while an engine or generator is running.
+- **Mitigate:** Do not mistake it for seasickness. Watch for headache, dizziness, confusion, nausea, or unusual fatigue.
+- **Respond:** Move everyone to fresh air at once, stop the source if possible, and call 911 or the Coast Guard.
 
 ### Propellers
 
@@ -65,6 +65,12 @@ Most collisions are not caused by one giant mistake. They grow out of poor looko
 ### Falls overboard, capsize, and running aground
 
 People fall because boats shift, wake hits unexpectedly, or someone stands or moves at the wrong time. Capsize and grounding often begin with poor balance, bad loading, shallow water, or taking conditions too lightly.
+
+- **Anticipate:** Check the boat's capacity label, the weather, and a chart of the water depth.
+- **Prevent:** Load the boat evenly and lightly, keep everyone seated, and slow down in waves and shallow water.
+- **Mitigate:** Wear life jackets, and attach the engine cut-off switch link to the operator.
+- **Respond to a capsize:** Count people, stay with the boat, and signal for help.
+- **Respond to running aground:** Stop the engine, check for injuries, and look for leaks. Do not try to power off. If water is coming in, stay put, slow the leak, and call for help.
 
 {{< drg/checklist title="Hazard Response Habits" subtitle="What smart boaters do before trouble grows" >}}
 - **Count people often:** You should know who is aboard and where they are.
@@ -102,8 +108,8 @@ Hypothermia happens when the body loses heat faster than it can replace it. Cold
 - Move the person out of wind and wet conditions.
 - Replace wet clothing with dry layers if available.
 - Warm the person gradually with blankets or dry clothing.
-- Give warm drinks only if the person is awake and able to swallow.
-- Seek medical help for confusion, intense shivering, slurred speech, or clumsiness.
+- Give small sips of a warm drink with no caffeine only if the person is alert and able to swallow.
+- Call 911 or the Coast Guard if the person is confused or drowsy, slurs their words, stops shivering while still cold, or passes out.
 
 ### Heat reactions and dehydration
 
@@ -113,7 +119,8 @@ Heat exhaustion and dehydration often build slowly. A Scout may seem irritable, 
 - Loosen extra clothing or gear.
 - Give water or an appropriate sports drink in small amounts if the person is alert.
 - Cool with damp cloths or airflow.
-- Escalate quickly if there is vomiting, confusion, fainting, or hot dry skin.
+- Confusion, strange behavior, or passing out in the heat means **heatstroke**, even if the person is still sweating. Call 911, cool them as fast as you can with cold water, wet towels, or ice packs, and do not give them anything to drink.
+- Call for help and stop giving drinks if a person with heat exhaustion vomits or does not improve.
 
 ### Motion sickness
 
@@ -131,7 +138,7 @@ Motorboating often means docks, shorelines, waiting areas, and wet footwear. Tha
 
 - Wash the area if possible.
 - Use simple first-aid treatment for itching, swelling, or skin protection.
-- Watch for allergic reaction: trouble breathing, swelling of face or throat, or widespread hives needs urgent help.
+- Watch for a severe allergic reaction: trouble breathing, swelling of the face or throat, widespread hives, or faintness. Help the person use their epinephrine auto-injector right away and call 911.
 - Cover blisters before they tear open. A small hot spot becomes a painful problem quickly when feet stay wet.
 
 {{< drg/safety-first >}}
@@ -157,10 +164,10 @@ The policy includes qualified supervision, personal health review, swimming abil
 
 ### How Safety Afloat looks in motorboating
 
-- **Qualified supervision:** An adult leader with proper training oversees the activity and makes the final safety decisions.
+- **Qualified supervision:** An adult age 21 or older, with Safety Afloat training from the last two years, oversees the activity. You may drive only with an experienced leader or camp staff member in the boat who meets state rules for running a motorboat.
 - **Personal health review:** Leaders know about medical conditions, medications, or limits that matter on the water.
 - **Swimming ability:** People around boats need honest assessment of water skills, especially before open-water work.
-- **Life jackets:** Correctly fitted, worn, and fastened whenever required.
+- **Life jackets:** Everyone wears a correctly fitted, U.S. Coast Guard-approved life jacket while boating. Check that the label allows the activity, such as waterskiing.
 - **Buddy system:** No one disappears unnoticed.
 - **Skill proficiency:** The operator and crew practice skills before harder conditions.
 - **Planning:** The route, weather, float plan, and emergency contacts are thought through in advance.

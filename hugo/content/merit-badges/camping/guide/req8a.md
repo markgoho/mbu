@@ -77,7 +77,7 @@ Fuel should be stored away from heat sources, direct sunlight, and sleeping area
 
 - **Canister fuel:** Store upright in a cool, shaded area. Do not leave canisters in direct sunlight or inside a hot car — heat increases pressure and can cause the canister to vent or rupture. Always transport canisters in the upright position.
 - **Liquid fuel:** Store in its original can or in well-marked metal fuel bottles made for that use, with tight-fitting caps. Keep the bottle upright. Make sure the cap is on tight and there are no leaks. Store away from food — fuel can contaminate food through fumes or spills.
-- **At camp:** Keep spare fuel secured, upright, and away from flames, stoves in use, buildings, and tents.
+- **At camp:** Keep spare fuel secured, upright, and at least 20 feet from tents and buildings. Keep it well away from fires and stoves in use.
 - **At home:** Store all fuel in a shed, garage, or other building nobody lives in, never inside your house. Keep it away from anything hot or that can spark, such as a water heater. This goes for empty bottles and canisters too.
 - **Disposing of empty canisters:** Let the canister fully depressurize by running the stove until it goes out. Many outdoor stores and recycling centers accept empty canisters. Never puncture a canister to empty it unless you have a specialized tool designed for that purpose.
 

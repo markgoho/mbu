@@ -31,8 +31,6 @@ Today, chemistry is one of the most important sciences on the planet. Chemists d
 
 **Get Ready!** Chemistry is not just beakers and lab coats — it is the science of everything. By the time you finish this badge, you will have conducted real experiments, learned to read safety documents like a pro, and discovered how chemistry connects to cooking, camping, first aid, and the environment.
 
-{{< drg/image src="images/scout-chemistry-lab.avif" alt="A Scout wearing safety goggles and gloves, working at a chemistry lab bench with colorful solutions in beakers and test tubes" >}}
-
 ---
 
 ## Kinds of Chemistry
@@ -70,8 +68,6 @@ Environmental chemistry looks at how chemicals move through air, water, and soil
 {{< drg/safety-first >}}
 Chemistry involves working with chemicals, heat sources, and sometimes sharp tools. Throughout this badge, you will learn proper safety procedures — from reading Safety Data Sheets to wearing the right protective equipment. Always follow your merit badge counselor's instructions and never experiment alone. Requirements 4c and 4d must be supervised by your counselor or by a knowledgeable adult your counselor approved in advance.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/chemistry-branches-overview.avif" alt="An infographic showing six branches of chemistry with icons: organic, inorganic, analytical, physical, biochemistry, and environmental" >}}
 
 ---
 

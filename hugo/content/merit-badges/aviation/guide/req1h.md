@@ -17,7 +17,7 @@ Step inside the cockpit of a single-engine airplane and you will see a panel ful
 
 Most single-engine aircraft arrange six primary flight instruments in two rows of three, directly in front of the pilot. Pilots call this layout "the six pack."
 
-{{< drg/image src="images/cockpit-instrument-panel.avif" alt="A clean illustration of a single-engine aircraft instrument panel showing the six-pack arrangement of flight instruments with each gauge clearly visible and labeled" >}}
+{{< drg/image src="images/six-pack-instruments.avif" alt="Six round instruments in two rows. Top row: airspeed, attitude, altimeter. Bottom row: turn coordinator, heading, vertical speed. They show level flight to the north at 105 knots and 3,500 feet" caption="Read this panel: level, heading north, 105 knots, 3,500 feet. On the altimeter the short hand counts thousands of feet and the long hand counts hundreds." >}}
 
 ### Attitude Indicator (Artificial Horizon)
 
@@ -61,7 +61,7 @@ Pilots use the phrase "step on the ball" — if the ball slides left, press the 
 The **vertical speed indicator** shows whether the airplane is climbing, descending, or flying level, and how fast. It measures the rate of climb or descent in feet per minute. If the needle points to zero, the airplane is in level flight. Pointing up means climbing; pointing down means descending.
 
 {{< drg/tip >}}
-A simple way to remember the six-pack layout: the top row (attitude indicator, heading indicator, altimeter) tells you *where you are*, and the bottom row (airspeed indicator, turn coordinator, vertical speed indicator) tells you *how you are moving*.
+A simple way to remember the six-pack layout: the top row, from left to right, is airspeed, attitude, altimeter. The bottom row is turn coordinator, heading, vertical speed. The attitude indicator is top center because pilots look at it most.
 {{< /drg/tip >}}
 
 ### The Magnetic Compass

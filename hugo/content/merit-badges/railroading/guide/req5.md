@@ -58,8 +58,6 @@ These are the active devices installed at the crossing itself. They are triggere
 
 ### Flashing Red Lights (with or without bells)
 
-{{< drg/image src="images/crossing-signal-with-flashing-lights.avif" alt="Real highway-rail grade crossing signal assembly showing a crossbuck mounted above two flashing red lights" >}}
-
 - **Appearance:** Two round red lights mounted side by side (or on a horizontal bar) that flash alternately—left, right, left, right. Often mounted below a crossbuck sign on the same post. A bell may be mounted on the same assembly and rings while lights flash.
 - **Where located:** On a post at the right side of the road, at or just before the crossing. There is typically one on each side of the tracks.
 - **What it means:** A train is approaching or is in the crossing area.

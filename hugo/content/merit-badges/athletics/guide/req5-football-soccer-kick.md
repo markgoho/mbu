@@ -50,7 +50,7 @@ Whether you choose football field goals or soccer goals, this option tests your 
 In both soccer and football kicking, your plant foot is the steering wheel. Where your plant foot points, the ball will go. Before every kick, make sure your plant foot is aimed directly at your target.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/soccer-kick-form.avif" alt="A Scout mid-kick on a soccer field, striking the ball with proper instep form, with a goal visible in the background" >}}
+{{< drg/image src="images/soccer-plant-foot.avif" alt="A right-footed kick from above. The left foot is planted beside the ball and points at the goal. The kicking foot swings in from behind the ball, from an approach at a slight angle" caption="A right-footed kick. Plant your left foot about 6 inches beside the ball and point it at your target." >}}
 
 ### Training for Kicking
 

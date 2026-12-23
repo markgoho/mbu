@@ -21,7 +21,7 @@ Look for evidence that points downstream or shows where the current was stronger
 - **Cut banks:** These form on the outside of bends where erosion is stronger.
 - **Ripple marks or small dunes:** Their shapes can show current direction.
 - **Imbricated pebbles:** Flat pebbles may lean in a preferred direction in flowing water.
-- **Log jams and debris:** Sticks and plant material often pile up on the downstream side of obstacles.
+- **Log jams and debris:** Sticks and plant material often pile up against the upstream side of obstacles, where the water pushed them.
 - **Channel shape:** Narrower, deeper zones may mark the stronger flow path.
 
 {{< drg/image src="images/dry-streambed-flow-clues.avif" alt="Dry streambed annotated with ripple marks, imbricated pebbles, point bar, debris pile, and downstream flow direction" >}}

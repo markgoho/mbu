@@ -84,7 +84,7 @@ Here is how the certificates typically build on each other:
 4. **CFI** → Teach others and build hours
 5. **ATP** → Captain an airliner
 
-{{< drg/image src="images/pilot-career-ladder.avif" alt="A visual ladder or staircase showing the progression from Student Pilot at the bottom to ATP at the top, with each certificate level labeled and the minimum age and hours shown" >}}
+{{< drg/image src="images/pilot-career-ladder.avif" alt="Wooden steps with a sign for each pilot certificate and its youngest age, from the bottom: student pilot 16, private pilot with instrument rating 17, commercial pilot 18, certified flight instructor 18, airline transport pilot 23. A Scout stands beside or on each step" >}}
 
 {{< drg/external-link
     title="AOPA — Airline Transport Pilot"

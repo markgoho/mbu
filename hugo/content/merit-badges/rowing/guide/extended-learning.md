@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/rowing/guide/req9/"
-prev_title: "Req 9 — Technique, Weather & Boat Care"
+prev_title: "Technique, Weather & Boat Care"
 next: "/merit-badges/rowing/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

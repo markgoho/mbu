@@ -32,7 +32,7 @@ Fire codes vary by location. Some municipalities require smoke alarms in all bed
 
 Most fire codes recommend:
 - **Smoke alarms** on every level of the home, inside every bedroom, and outside sleeping areas.
-- **CO alarms** in every home with a furnace, water heater, or fireplace. At minimum, one on each level.
+- **CO alarms** in every home with a furnace, water heater, or fireplace. The merit badge checklist calls for them in all sleeping areas and on every level.
 
 ## Types of Smoke Alarms
 
@@ -70,7 +70,7 @@ Most CO alarms for homes are electrochemical. The key is that they display CO le
 
 - Check ceilings and walls in hallways, bedrooms, kitchen, and living areas for smoke alarms. (Most are white or beige circular discs on the ceiling or high on a wall.)
 - Check for CO alarms near bedrooms, near furnaces, or in central locations.
-- Open the cover or check the back to see the alarm type and expiration date. Most alarms are good for 7–10 years.
+- Open the cover or check the back to see the alarm type and expiration date. Smoke alarms last 10 years at most. Many CO alarms last a shorter time, so look for the date on each one.
 - Note the location and type in a list.
 
 **Example list:**
@@ -91,6 +91,7 @@ Most CO alarms for homes are electrochemical. The key is that they display CO le
 - Press and hold the test button on each alarm for 5–10 seconds.
 - The alarm should sound loudly. If it doesn't, replace the battery or the alarm itself.
 - Test every alarm in the home once monthly.
+- Never use a candle or any other flame to test an alarm. It can damage the alarm and start a fire.
 
 **Cleaning:**
 
@@ -103,13 +104,13 @@ Most CO alarms for homes are electrochemical. The key is that they display CO le
 
 **Replacing expired alarms:**
 
-- An alarm is expired if it has reached the end-of-life date (typically 7–10 years after installation).
+- Replace every smoke alarm when it is 10 years old, counting from the date it was made. Replace a CO alarm by the date on its label. The merit badge checklist looks for CO alarms less than 5 years old.
 - Purchase new alarms (check the package for type: ionization, photoelectric, dual-sensor, CO).
 - Follow the manufacturer's instructions to install (usually mount on ceiling or high on wall).
 - Write the installation date on the new alarm with a marker.
 
  {{< drg/safety-first >}}
-Expired alarms are useless. They look fine but won't detect smoke or CO. If you find expired alarms in your home, replace them immediately. An expired alarm in a house is like having no alarm at all—you have a false sense of security.
+Don't trust an expired alarm. It may look fine but fail to detect smoke or CO. If you find expired alarms in your home, replace them immediately. An expired alarm in a house is like having no alarm at all—you have a false sense of security.
  {{< /drg/safety-first >}}
 
  {{< drg/checklist title="Alarm Maintenance Checklist" subtitle="Do this monthly" >}}
@@ -132,7 +133,7 @@ Expired alarms are useless. They look fine but won't detect smoke or CO. If you 
 
 **If a CO alarm goes off:**
 
-1. Move everyone to fresh air immediately (outside or to a window).
+1. Get everyone outside to fresh air immediately.
 2. Call 911 from outside.
 3. Do not re-enter the building until authorities clear it.
 4. Have the home inspected for CO sources before returning.

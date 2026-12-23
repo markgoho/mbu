@@ -45,8 +45,6 @@ How does a patient move from check-in to exam to treatment to discharge? How doe
 
 Look for exam rooms, treatment areas, surgery prep, imaging, laboratory space, kennels, or recovery areas. Each space tells you something about what happens there.
 
-{{< drg/image src="images/veterinary-clinic-workflow-map.avif" alt="Diagram showing a veterinary patient workflow from check-in to exam, diagnostics, treatment, and discharge" >}}
-
 ## Questions that lead to a better presentation
 
 {{< drg/be-prepared title="Questions You Could Ask" >}}

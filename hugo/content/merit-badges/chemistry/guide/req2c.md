@@ -50,7 +50,7 @@ A good experiment needs a **control** — a sample that does not receive the tre
 
 **Step 4: Compare.** After 30 minutes, compare the amount of bubbling, foam, and activity in each cup.
 
-{{< drg/image src="images/yeast-experiment-setup.avif" alt="Three clear cups labeled A, B, and C showing the effect of increasing alcohol concentration on yeast activity" >}}
+{{< drg/image src="images/yeast-three-cups.avif" alt="Three equal cups of yeast mixture after 30 minutes. Cup A, with no alcohol, has a thick layer of foam. Cup B, with 1 teaspoon of alcohol, has a thin layer. Cup C, with 1 tablespoon, has little or none" >}}
 
 ### What You Should See
 

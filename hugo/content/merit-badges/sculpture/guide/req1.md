@@ -42,8 +42,6 @@ If you use electrical equipment such as a grinder, avoid loose-fitting clothes t
 Never try to hold a piece in one hand while cutting forcefully toward that hand with the other. Clamp, brace, or stabilize the material first. A rushed cut is one of the easiest ways to turn an art project into an emergency.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/sculpture-tool-safety-layout.avif" alt="Carving tools laid out beside goggles, gloves, and a properly braced workpiece with arrows showing safe cutting direction" >}}
-
 The official safety video below is useful because it shows how everyday studio habits—apron use, cleanup, and careful handling of tools—matter long before anything goes wrong.
 
 {{< drg/video

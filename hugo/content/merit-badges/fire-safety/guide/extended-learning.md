@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/fire-safety/guide/req10b/"
-prev_title: "Req 10b — Research a Fire Safety Career"
+prev_title: "Research a Fire Safety Career"
 ---
 
 ## A. Climate, Wildfires, and the Future
@@ -53,14 +53,13 @@ Resilience isn't just about individual preparedness; it's about communities supp
 
 **Fire Museums & Education Centers**
 
-- National Fire Academy (Emmitsburg, Maryland) — offers public programs
 - Firehouse siren tours and historical fire stations in many towns
 - Local fire department stations often have educational programs for Scouts
 
 **Wildland Firefighting Opportunity Programs**
 
 - U.S. Forest Service and Bureau of Land Management hire seasonal wildland firefighters
-- Crew Corps programs (Youth Corps) for ages 15–24 to fight fires and thin forests
+- These are adult jobs. Younger people can join youth conservation corps that do trail and forest work
 - Physical work, wilderness living, and real firefighting experience
 
 **Controlled Burn Events**
@@ -102,7 +101,7 @@ Resilience isn't just about individual preparedness; it's about communities supp
 - Climate resilience and prescribed burning programs
 
 **Local Fire Departments & Community Fire Stations**
-- Start here for volunteering opportunities, ride-alongs, and mentorship
+- Start here to ask about volunteering, youth programs, and careers
 
 ---
 

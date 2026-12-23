@@ -172,7 +172,7 @@ IMBA (International Mountain Bicycling Association) established the **Rules of t
 
 **When is a trail unsuitable for riding?**
 
-- **Muddy conditions:** Riding on wet, muddy trails causes ruts and erosion that can take years to repair. If you leave a rut deeper than one inch, the trail is too wet to ride.
+- **Muddy conditions:** Riding on wet, muddy trails causes ruts and erosion that can take years to repair. If your tires leave a track, the trail is too wet to ride.
 - **Closed or restricted trails:** Some trails ban bikes entirely; others close seasonally. Always check before riding.
 - **Beyond your skill level:** If a trail feature makes you feel unsafe, walk it. There is no shame in dismounting.
 - **Poorly maintained or hazardous trails:** Fallen trees, washed-out sections, or cliffside trails with no runout should be avoided or approached with extreme caution.

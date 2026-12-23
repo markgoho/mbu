@@ -11,7 +11,7 @@ next_title: "Careers in Farm Mechanics"
 
 {{< drg/requirement number="6" children="true" />}}
 
-This requirement asks you to master ONE specific maintenance procedure. Pick the task that matches your equipment access and your interests. You will perform the task, then explain each step to your counselor.
+This requirement asks you to **explain** each step in ONE maintenance procedure. You don't have to perform it. If you want to try it, do it with a knowledgeable adult and the operator's manual.
 
 {{< drg/video
     title="Tractor Tip Tuesday: Connecting Quick Couplers — Good Works Tractors"
@@ -41,8 +41,8 @@ Hydraulic hoses connect cylinders, motors, and valves to the main pump. Over tim
 
 1. **Park the equipment on level ground with wheels chocked (blocked).**
 2. **Shut off the engine and remove the keys.**
-3. **Relieve hydraulic pressure** by activating all controls once to release trapped pressure. Listen for the hiss of pressure being released.
-4. **Wait 5 minutes** for pressure to fully dissipate.
+3. **Lower everything to the ground, then relieve hydraulic pressure** by moving all the controls back and forth with the engine off. Follow the manual, because some systems store pressure even when the engine is off.
+4. **Never tighten or loosen a fitting that is under pressure.** If a gauge shows any pressure, stop.
 5. **Put on safety glasses and gloves.** Hydraulic fluid can splash when you loosen a fitting.
 
 ### Step-by-Step Procedure
@@ -57,8 +57,8 @@ Hydraulic hoses connect cylinders, motors, and valves to the main pump. Over tim
 
 There are two common types:
 
-- **JIC (Joint Industry Council) fittings:** Have a conical 37-degree cone angle. Most common on farm equipment.
-- **ISO (SAE) fittings:** Have a different angle. Using the wrong size wrench can round off the nut.
+- **Flare fittings (often called JIC):** Seal metal to metal on a cone.
+- **O-ring fittings:** Seal with a rubber ring. If the ring is damaged, tightening won't stop the leak. Using the wrong size wrench can round off either kind of nut.
 
 Know which type you are working with so you select the correct wrench size.
 
@@ -77,7 +77,7 @@ This is critical:
 - Turn the nut wrench slowly and steadily.
 - Tighten until the fitting is snug — you should feel slight resistance.
 - A properly tightened fitting should NOT leak, but it should not be so tight that you strip the threads.
-- Typical tightness: about 1/4 turn past finger-tight, or about 20–25 foot-pounds of torque if you have a torque wrench.
+- Fittings of different sizes need different amounts of force. If the manual gives a torque number, use it.
 
 **Do NOT over-tighten.** Over-tightening can:
 - Strip the threads
@@ -87,9 +87,9 @@ This is critical:
 
 **Step 5: Check for Leaks**
 
-- Visually inspect the fitting for any drips or seepage.
-- Let it sit for 30 seconds to ensure no oil is escaping.
-- If it is still leaking, you may need to re-tighten slightly or the fitting may need to be replaced.
+- Wipe the fitting dry. With everyone clear, the adult starts the engine and works the controls.
+- Hold a piece of cardboard near the fitting and look for a wet spot. **Never use your hand, even in a glove.** Fluid can go through your skin.
+- If it is still leaking, shut off the engine and relieve the pressure again before you touch the fitting. It may need to be tightened a little more or replaced.
 
 **Step 6: Move to the Next Fitting**
 
@@ -153,6 +153,7 @@ The air filter prevents dust, chaff, and dirt from entering the engine. A clogge
 
 Look at the condition:
 
+- Shine a flashlight or droplight through the paper. Bright spots mean holes, so replace the filter.
 - **Clean (white or light yellow foam/paper):** No action needed; reinstall and close the housing.
 - **Lightly soiled (tan or light gray):** Can be cleaned and reused.
 - **Very dirty (dark gray or black, clogged with debris):** Should be replaced with a new filter.
@@ -162,8 +163,8 @@ Look at the condition:
 Some filters are designed to be cleaned and reused:
 
 - **Foam filters:** Wash with soap and water, let dry completely (important!), then reinstall.
-- **Paper cartridge filters:** Tap gently to dislodge loose dust, or use light compressed air (low pressure) to blow dust away. Do NOT wash paper filters; water damages them.
-- **Dry foam or mesh filters:** Use compressed air or gentle tapping to clean.
+- **Paper cartridge filters:** Tap gently on the heel of your hand. Or blow air from the **inside** out, at no more than 30 pounds per square inch, while you wear eye protection and a dust mask. Air blown at the outside pushes dirt in. Wash a paper filter only if its label or the manual says you can. Then let it dry for a day or longer. Never use gasoline or a solvent.
+- **Second (inner) filter:** Many tractors have one as a backup. Never clean it. If it is dusty, the outer filter has failed, so replace both.
 
 **Step 5: Replace with New Filter (if needed)**
 
@@ -175,6 +176,7 @@ If the filter is very dirty:
 
 **Step 6: Reinstall the Housing Cover**
 
+- First, wipe out the inside of the housing with a clean, damp cloth, and empty the dust cup if there is one.
 - Place the cover back on the housing.
 - Tighten all fasteners snugly (do not over-tighten, as you might crack the plastic).
 - Ensure the seal is secure so air cannot bypass the filter.
@@ -209,48 +211,49 @@ A wire-brush wheel (attached to a bench grinder, rotary tool, or electric drill)
 
 - A wire-brush wheel (cup brush or cylindrical brush)
 - Power source (bench grinder, rotary tool, or electric drill)
-- Safety glasses (mandatory!)
-- Gloves (optional but recommended)
+- Safety glasses and a face shield (mandatory!)
+- No gloves. The pamphlet says not to wear them, because the wheel can catch them
 - The metal work piece to be cleaned
-- Clamp or vise to hold the work piece
+- Clamp or vise to hold the work if you use a drill, or pliers or a locking wrench to hold small pieces at a bench wheel
 - A clean work surface
 
 ### Pre-Work Safety
 
-**Wire-brush wheels are dangerous!** Take these precautions seriously:
+**Wire-brush wheels are dangerous!** Use one only with an adult supervising. Take these precautions seriously:
 
-1. **Always wear safety glasses.** Wire bristles can fly off and embed in your eye.
+1. **Always wear safety glasses and a face shield.** Wire bristles can fly off and embed in your eye.
 2. **Tie back long hair.** Hair can wrap around the spinning brush.
-3. **Wear gloves, but not loose ones.** Tight leather gloves are fine; loose fabric can catch.
-4. **Ensure the work piece is clamped.** A spinning brush can grab a loose piece and throw it or twist your wrist.
-5. **Start the tool and let it reach full speed before contacting the work piece.**
+3. **Do not wear gloves or jewelry.** The wheel can catch them and pull your hand in. Tuck in your shirt and button your cuffs.
+4. **Keep the guards on and control the work piece.** Clamp it if you use a drill. At a bench wheel, hold it with both hands. A spinning brush can grab a loose piece and throw it or twist your wrist.
+5. **Stand to one side while the tool starts, and let it reach full speed before contacting the work piece.**
 6. **Keep hands clear of the brush.** Let the brush do the work; do not force contact.
 
 ### Step-by-Step Procedure
 
 **Step 1: Set Up the Work Station**
 
-- Clamp the work piece securely in a vise or work holder.
+- With a drill, clamp the work piece securely in a vise. With a bench wheel, unplug it first and check that the brush is mounted with its flanges, the guards are on, and any tool rest is set properly.
 - Ensure the clamp is positioned so the area to be cleaned is easily accessible.
 - Position yourself so sparks and debris fly away from your face.
 
 **Step 2: Put on Safety Gear**
 
 - Safety glasses (non-negotiable)
-- Gloves if desired
+- No gloves
 - Tie back long hair
-- Roll up loose sleeves
+- Button your cuffs. Don't roll up your sleeves
 
 **Step 3: Start the Wire-Brush Wheel**
 
-- Turn on the power tool at low speed first, then gradually increase to full speed.
+- Stand to one side and turn on the tool.
 - Let the brush reach full rotational speed before contacting the work piece.
 
 **Step 4: Apply the Brush to the Work Piece**
 
-- Gently contact the work piece with the spinning brush.
+- At a bench wheel, hold the piece at or below the center of the brush, angled down in the direction the wheel turns. Never push an edge up against the spin, or the wheel can rip it out of your hands.
+- With a drill, gently touch the spinning brush to the clamped piece.
 - Use steady, even pressure — do not force the brush into the work.
-- Move the brush across the surface in overlapping strokes.
+- Let the tips of the wires do the work, in overlapping strokes.
 - Work until the rust, paint, or corrosion is removed.
 
 **Step 5: Inspect Progress**
@@ -275,9 +278,7 @@ A wire-brush wheel (attached to a bench grinder, rotary tool, or electric drill)
 ### Common Work Pieces to Clean
 
 - Rusty bolts or fasteners
-- Corroded battery terminals
-- Painted or rusted machine parts before welding
-- Bearing surfaces before inspection
+- Rusted machine parts before painting. Old paint can contain lead, so ask an adult before you brush any off
 - Equipment frames or supports with accumulated rust or buildup
 
 ### What to Tell Your Counselor
@@ -312,6 +313,6 @@ Be ready to explain:
 Any of these three procedures teaches valuable maintenance skills. Pick the one that best matches your resources and interests. Master the procedure, explain it clearly to your counselor, and you will be demonstrating professional-level equipment maintenance knowledge.
 
 {{< drg/next-page
-    text="You have now learned and performed specific maintenance procedures — the technical foundation of farm mechanics."
+    text="You can now explain a maintenance procedure step by step — the technical foundation of farm mechanics."
     teaser="Explore the career possibilities in farm mechanics — there are more paths than you might think."
     url="/merit-badges/farm-mechanics/guide/req7/" >}}

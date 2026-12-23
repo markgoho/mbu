@@ -39,15 +39,17 @@ These are small skills that make a big difference in real boat handling.
 
 ### Heave a line
 
+Split the coil in half, with one half in each hand. Swing your throwing arm straight back and forth, and let go at about shoulder height. Let the rest run out of your other hand. Make sure the end is tied to something first.
+
 A heaving line should be coiled so it can run free and thrown under control toward the target. Accuracy and a clean run matter more than dramatic distance.
 
 ### Coil a line
 
-Coiling keeps a line organized, easy to carry, and ready for the next use.
+Coil clockwise, in loops of the same size. Coiling keeps a line organized, easy to carry, and ready for the next use.
 
 ### Fake down a line
 
-To **fake down** a line is to lay it out in a way that lets it run without tangling. This matters any time a line needs to pay out smoothly.
+To **fake down** a line is to lay it on the deck in figure eights, one on top of another, so that it runs out without tangling. This matters any time a line needs to pay out smoothly.
 
 ## Requirement 7c
 

@@ -39,14 +39,14 @@ Different fabrics behave differently when exposed to flame:
 
 **Natural Fibers**
 
-- **Cotton** — Burns readily, catches fire easily, but burns relatively slowly. A cotton T-shirt will ignite from a flame, but it gives you a few seconds to react. Cotton is not flame-resistant.
-- **Wool** — Naturally harder to ignite than cotton. Wool fibers are thick and don't carry flames as quickly. It's a decent choice for fire safety, though not perfect.
-- **Silk** — Burns readily and quickly. Avoid silk near open flames.
+- **Cotton** — Burns readily, catches fire easily, but a heavy, tight weave like denim burns more slowly than a thin T-shirt. Cotton is not flame-resistant.
+- **Wool** — The least flammable common natural fiber. Wool fibers are thick and don't carry flames as quickly. It's a decent choice for fire safety, though not perfect.
+- **Silk** — The most flammable of the natural fibers. Avoid silk near open flames.
 - **Linen** — Burns similarly to cotton. Not flame-resistant.
 
 **Synthetic Fibers**
 
-- **Polyester** — Melts when heated, which means it can stick to your skin and cause worse burns than the fire itself. Many synthetic blends behave this way. When polyester melts, it pools and adheres to skin, preventing cooling and causing deeper burns.
+- **Polyester** — Slower to ignite than natural fibers, but it melts when heated, which means it can stick to your skin and cause worse burns than the fire itself. Many synthetic blends behave this way. When polyester melts, it pools and adheres to skin, preventing cooling and causing deeper burns.
 - **Nylon** — Similar to polyester—melts and sticks. Dangerous for fire scenarios.
 - **Acrylic** — Burns readily and releases a lot of heat and black smoke.
 
@@ -64,7 +64,7 @@ Some synthetic fibers are treated to be flame-resistant (FR fabrics). These are 
 - **Prefer closed-toe shoes** (in case of spilled boiling water or hot grease).
 
  {{< drg/tip >}}
-A Scout uniform made from cotton or a cotton blend is reasonably safe wear for most activities, including campfires. The fit is snug enough that fabric doesn't hang loose, and the material doesn't melt. Just avoid wrapping yourself in a fleece blanket and sitting right beside the flames.
+Read the label in your Scout uniform. Many shirts and pants contain polyester or nylon, which can melt onto your skin. If you are tending a fire or cooking, wear close-fitting cotton or wool. Just avoid wrapping yourself in a fleece blanket and sitting right beside the flames.
  {{< /drg/tip >}}
 
 ## How Clothing Protects or Contributes to Injury
@@ -81,7 +81,7 @@ Clothing can either reduce or increase burn severity:
 
 - **Melting synthetics** stick to skin, trapping heat and causing deeper burns. A polyester shirt that melts can fuse to your torso, preventing cooling and causing third-degree burns where a cotton shirt might only cause first-degree burns.
 - **Loose fit** allows flames to travel underneath and around your body, heating more skin simultaneously.
-- **Flammable materials** like acetate or nylon ignite quickly and burn hot.
+- **Light, fluffy, or open-weave fabrics** catch fire more easily than heavy, smooth ones.
 - **Pockets and folds** can trap flames and keep fabric in contact with skin longer.
 
 The counterintuitive truth: **A tight cotton shirt is safer than a loose polyester fleece**, even though fleece is thicker. Why? Cotton doesn't melt and stick; polyester does. When polyester melts onto skin, it's vastly more damaging than a cotton burn.

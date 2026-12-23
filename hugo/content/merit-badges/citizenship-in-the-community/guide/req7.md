@@ -142,8 +142,6 @@ Research shows that people who volunteer as teenagers are twice as likely to con
     url="https://www.volunteermatch.org/"
     description="Search for volunteer opportunities near you by cause, skill, or location. Many listings are open to youth volunteers." >}}
 
-{{< drg/image src="images/scout-community-service.avif" alt="A group of Scouts in clean uniforms working alongside adult volunteers to paint a mural on the side of a community center building, wearing work clothes over their uniforms" >}}
-
 ---
 
 {{< drg/next-page

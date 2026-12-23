@@ -42,7 +42,7 @@ Eight bolts and eight nuts (four per truck) that mount the trucks to the deck. S
 **Risers (optional)**
 Hard plastic pads placed between the truck baseplate and the deck to raise the board height. Risers reduce wheel bite (wheels touching the deck during sharp turns) and can soften the ride slightly.
 
-{{< drg/image src="images/skateboard-parts-diagram.avif" alt="Exploded diagram of a complete skateboard with labeled components including deck, grip tape, trucks with baseplate and hanger, wheels, bearings, and hardware" >}}
+{{< drg/image src="images/skateboard-truck-parts.avif" alt="A skateboard taken apart, seen from the end. From the top: grip tape, deck, bolts, baseplate, kingpin, bushing, hanger with the axle through it and a wheel on each end, second bushing, and nut. Below, a wheel from the side with a bearing in its center" caption="The kingpin holds the bushings and hanger to the baseplate. Each wheel has two bearings, one on each side." >}}
 
 ## Official Resources
 

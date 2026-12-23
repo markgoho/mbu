@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/emergency-preparedness/guide/req10/"
-prev_title: "Requirement 10 — Careers"
+prev_title: "Careers"
 ---
 
 ### A. Introduction
@@ -55,7 +55,7 @@ A dedicated weather radio receives continuous broadcasts from the National Weath
 
 **Wireless Emergency Alerts (WEA)**
 
-Your cell phone can receive WEA messages — those loud alerts about severe weather, AMBER alerts, and presidential alerts. Make sure this feature is enabled on your phone.
+Your cell phone can receive WEA messages — those loud alerts about severe weather, AMBER alerts, and national emergencies. Make sure this feature is enabled on your phone.
 
 ---
 

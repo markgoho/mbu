@@ -78,8 +78,6 @@ There is a significant shortage of qualified automotive technicians in the Unite
 If you are interested in an automotive career, talk to a local mechanic, service advisor, or dealership technician. Most are happy to discuss their career path with a Scout. You might even be able to arrange a visit to see a professional shop in action — a great experience to mention to your counselor.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/automotive-careers.avif" alt="A collage showing different automotive career paths: a technician using a diagnostic scanner on a car, an engineer reviewing vehicle designs on a computer screen, and a service advisor talking with a customer at a dealership service desk" >}}
-
 {{< drg/video title="Automotive Jobs: The Highest Paying Ones" url="https://youtu.be/BgN-1cQzbRM?si=gYwIG5Ea6V3-bLRy" >}}
 
 {{< drg/external-link title="Bureau of Labor Statistics — Automotive Service Technicians" url="https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm" description="Official salary data, job outlook, and educational requirements for automotive technicians." >}}

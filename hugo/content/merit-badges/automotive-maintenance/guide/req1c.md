@@ -128,6 +128,6 @@ If a high-voltage battery is damaged (from an accident, flood, or puncture) and 
 
 {{< drg/external-link title="Alternative Fuels Data Center — U.S. Department of Energy" url="https://afdc.energy.gov/vehicles" description="Comprehensive information on alternative fuel vehicles including electric, hydrogen, biodiesel, and more." >}}
 
-{{< drg/image src="images/high-voltage-warning.avif" alt="Close-up of an orange high-voltage cable and connector under the hood of a hybrid vehicle, with a high-voltage warning sticker clearly visible" >}}
+{{< drg/image src="images/orange-high-voltage-cables.avif" alt="Thick bright orange cables and an orange connector under the hood of a hybrid car, beside ordinary black wires and hoses." caption="Orange means high voltage. Look, but do not touch." >}}
 
 {{< drg/next-page text="You now understand how vehicles are powered and how to stay safe around high-voltage systems." teaser="Learn about maintenance schedules and why safety restraints matter." url="/merit-badges/automotive-maintenance/guide/req1e/" >}}

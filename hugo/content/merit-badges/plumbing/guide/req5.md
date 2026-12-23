@@ -67,8 +67,6 @@ PEX became popular partly because fewer fittings are needed on long runs. Fewer 
 When explaining pipe choices to your counselor, compare at least two materials directly. For example: “Copper is rigid and heat-resistant, while PEX is flexible and faster to route through finished spaces.”
 {{< /drg/tip >}}
 
-{{< drg/image src="images/pipe-material-comparison.avif" alt="Side-by-side labeled samples of copper, PEX, PVC, CPVC, and steel pipe with short notes on common uses" >}}
-
 You now know the vocabulary and materials. Next comes the most hands-on part of the badge: choosing four supervised plumbing tasks to complete.
 
 {{< drg/next-page

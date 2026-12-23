@@ -29,7 +29,7 @@ Picture frames often fail at the corners because that is where the parts meet an
 
 A good reinforcement keeps the frame aligned without making the repair look clumsy or uneven.
 
-{{< drg/image src="images/picture-frame-corner-reinforcement.avif" alt="Failing picture-frame corner compared with a neatly reinforced square corner" >}}
+{{< drg/image src="images/frame-corner-brace.avif" alt="The back of a picture frame, twice. In the first, the corner joint has opened and there is a gap. In the second, the joint is closed and a flat L-shaped metal corner is screwed across it." caption="Use screws shorter than the frame is thick." >}}
 
 {{< drg/tip >}}
 Dry-fit any reinforcing pieces or hardware before attaching them permanently. A small object can still be ruined by rushing the layout.

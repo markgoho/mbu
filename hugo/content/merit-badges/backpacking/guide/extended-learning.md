@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/backpacking/guide/req11/"
-prev_title: "Req 11 — The Big Trek"
+prev_title: "The Big Trek"
 ---
 
 ### A. Introduction
@@ -51,7 +51,7 @@ A well-planned backcountry menu balances all three macronutrients throughout the
 Advanced meal planners calculate their calorie needs based on body weight, pack weight, terrain, and temperature. A good starting point is 2,500 to 3,500 calories per day for moderate backpacking, increasing to 4,000 to 5,000 for strenuous high-mileage or cold-weather treks. Aim for about 1.5 to 2 pounds of food per person per day — if your food weighs significantly more than that, you are probably carrying items with too much water content (canned goods, fresh produce) that would be better replaced with dehydrated or freeze-dried alternatives.
 
 {{< drg/did-you-know >}}
-Peanut butter packs about 190 calories per ounce — one of the highest calorie-per-ounce ratios of any trail food. A single 16-ounce jar provides enough energy for an entire day of moderate hiking.
+Peanut butter packs a lot of energy for its weight because it is mostly fat, and fat has more than twice the calories per gram of carbohydrates or protein.
 {{< /drg/did-you-know >}}
 
 ### E. Real-World Experiences

@@ -37,7 +37,7 @@ The name "differential" comes from the fact that it allows two wheels to rotate 
 When creating your drive train diagram for your counselor, draw it from a top-down or side view showing: engine → transmission → drive shaft (if applicable) → differential → axle shafts → wheels. Label each component and use arrows to show the direction of power flow.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/drive-train-diagram.avif" alt="A top-down diagram of a rear-wheel-drive vehicle showing the power flow from engine through transmission, down the drive shaft, through the differential, and out the axle shafts to the rear wheels, with each component clearly labeled" >}}
+{{< drg/image src="images/rear-drive-train.avif" alt="A rear-wheel-drive car from above, front at the left. Power goes from the engine to the transmission, along the drive shaft with a universal joint at each end, into the differential, and out through two axle shafts to the rear wheels." >}}
 
 ---
 
@@ -73,8 +73,6 @@ An automatic transmission shifts gears on its own — the driver just selects Dr
 A **CVT** is a type of automatic transmission that uses a belt and two variable-diameter pulleys instead of fixed gears. It can smoothly adjust to any ratio between its minimum and maximum, giving the engine the most efficient speed at all times. You will notice that the engine RPM stays relatively constant while the vehicle accelerates — there are no distinct "shifts."
 
 {{< drg/video title="Manual vs Automatic Transmission" url="https://youtu.be/qAdJu3cwVME?si=iBSSp4Jwxk3jhgyr" >}}
-
-{{< drg/image src="images/transmission-types.avif" alt="Side-by-side comparison showing a cutaway of a manual transmission (with visible gear sets and shift fork) and an automatic transmission (with torque converter and planetary gears visible)" >}}
 
 {{< drg/external-link title="Edmunds — Transmission Types Explained" url="https://www.edmunds.com/car-technology/manual-vs-automatic-transmission.html" description="A clear comparison of manual, automatic, CVT, and dual-clutch transmissions with pros and cons." >}}
 

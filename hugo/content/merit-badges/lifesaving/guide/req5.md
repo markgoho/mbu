@@ -13,6 +13,8 @@ next_title: "Rowing Rescue"
 
 When a victim is beyond your reach, the next safest option is to throw them something that floats. Throwing rescues keep you on solid ground while extending your effective rescue range to 50 feet or more. The key is accuracy — a flotation device that lands 10 feet away from a drowning person might as well be on the moon.
 
+Throws work for tired and distressed swimmers who can still grab. An active drowning victim can't reach for a float, even one that lands close. Lay a line over their shoulder if you can, or go to the next method.
+
 ### The Throwing Technique
 
 Good throwing technique is surprisingly similar across different devices. Here is the universal approach:
@@ -41,7 +43,7 @@ The requirement says you need to land an aid within reach of a practice victim 2
 - Hold the free end of the rope in your non-throwing hand.
 - Throw the bag with an underhand motion — the rope uncoils behind it.
 - Very accurate because the bag's weight gives it a predictable arc.
-- After use, you must re-stuff the rope back into the bag before a second throw.
+- If you miss, don't stop to stuff the rope back in. Leave a little water in the bag and throw it like a coiled line.
 
 **Line (Rope):**
 - A simple coil of rope — no bag, no ring.
@@ -58,7 +60,7 @@ The requirement says you need to land an aid within reach of a practice victim 2
 {{< drg/image src="images/throwing-rescue-sequence.avif" alt="A three-panel sequence showing a Scout coiling a throw bag rope, throwing the bag, and pulling the rope as the person grabs the bag" >}}
 
 {{< drg/safety-first >}}
-Always keep the free end of the line secured to you or wrapped around a solid anchor point. If the victim grabs the rope and the current is strong, you could be pulled in if you are not anchored.
+Never tie the line to yourself or wrap it around your hand or body. A strong pull could drag you in. Hold the end so that you can let go at once, or use a loop big enough for your hand to slip out easily. Don't use a wrist loop when you throw from a moving boat. In a river, brace yourself, run the line around a stout tree or a large rock, or have others help you hold it.
 {{< /drg/safety-first >}}
 
 ### What If You Miss?
@@ -91,9 +93,9 @@ A single sealed one-gallon plastic jug can support about 8 pounds of weight in w
 You are at a lake on a windy day and need to throw a ring buoy to a swimmer 25 feet out. The wind is blowing toward you, pushing your throws short.
 
 - **Move closer** along the shore if possible.
-- **Throw harder and higher** to account for wind resistance.
+- **Allow for the wind.** Aim so that the wind carries the ring to the victim. If you can, move to a spot where the wind is behind you or to your side.
 - **Switch to a heavier device** — a throw bag resists wind better than a ring buoy.
-- **If the wind is too strong**, consider whether a reaching rescue from a dock or boat is possible instead.
+- **If the wind is too strong**, use another method. Try a reaching rescue from a dock, or a boat if you know how to handle one in that wind.
 - **Shout clear instructions** to the victim — the wind may carry your voice away from them.
 {{< /drg/be-prepared >}}
 

@@ -41,7 +41,7 @@ Portable water filters use a fine membrane or cartridge to physically remove bac
 Chemical treatments use iodine or chlorine dioxide to kill pathogens in water. You add the tablet or drops, wait a specified time (usually 15–30 minutes for bacteria, up to 4 hours for Cryptosporidium with chlorine dioxide), and then drink.
 
 - **Pros:** Extremely lightweight, inexpensive, no moving parts to break
-- **Cons:** Requires wait time, can leave a slight taste, iodine should not be used long-term or by people with thyroid conditions
+- **Cons:** Requires wait time, can leave a slight taste, some tablets do not work on Cryptosporidium, so read the label; iodine may not be safe for long-term use, during pregnancy, or with thyroid conditions
 - **Best for:** Backup method, ultralight backpacking, emergency kits
 
 ### Boiling

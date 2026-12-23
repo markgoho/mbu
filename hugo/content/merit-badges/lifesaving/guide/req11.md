@@ -34,7 +34,7 @@ The armpit tow is used for a **calm, cooperative victim who is already floating 
 
 **Step by step:**
 1. **Position yourself** behind the victim's head while they float on their back.
-2. **Reach under one of their arms** and grasp the armpit area — your hand cups their armpit from underneath with your palm against their upper back.
+2. **Reach under one of their arms** and grasp the armpit, with your thumb up and on the outside. Use your right hand for their right armpit, or your left hand for their left. Keep your towing arm straight.
 3. **Keep the victim's face above water.** Their back float does most of the work.
 4. **Swim on your back or side** using a modified backstroke kick or sidestroke kick. Your free arm can stroke if needed.
 5. **Kick steadily** toward shore. Do not rush — this is a controlled, calm tow.
@@ -50,8 +50,8 @@ The cross-chest carry is used for an **exhausted victim who is still responsive 
 
 **Step by step:**
 1. **Approach from behind.** Position yourself at the victim's back.
-2. **Reach your dominant arm across the victim's chest** — your arm goes diagonally from one of their shoulders to the opposite side of their ribcage, under the arm.
-3. **Lock the victim against your hip.** Their back rests against your side.
+2. **Reach your dominant arm across the victim's chest** — your arm goes diagonally from one of their shoulders to the opposite side of their ribcage, and your hand rests just below the armpit.
+3. **Lock the victim against your hip.** Hold their back against the side of your chest, with your hip in the middle of their back.
 4. **Lean back slightly** to bring the victim into a back-float position. Your body provides the buoyancy and angle.
 5. **Swim using the sidestroke** — your non-dominant arm pulls through the water while your legs do the scissor kick.
 6. **Keep the victim's mouth and nose above water** at all times.
@@ -85,7 +85,7 @@ Contact tows should only be performed on cooperative victims. If a victim begins
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The cross-chest carry has been a standard lifesaving technique for over 100 years. It was one of the original rescue methods taught by the Royal Life Saving Society in England in the 1890s — and the basic mechanics have hardly changed since then because they work so well.
+The cross-chest carry works better than other tows in rough water, but it takes a lot of energy. For a long distance, try the armpit tow first, or shout for someone to bring a float.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

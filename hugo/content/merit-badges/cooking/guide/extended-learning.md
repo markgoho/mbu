@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/cooking/guide/req7/"
-prev_title: "Req 7 — Careers & Hobbies"
+prev_title: "Careers & Hobbies"
 ---
 
 ### A. Introduction

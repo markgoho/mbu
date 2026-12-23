@@ -3,17 +3,6 @@
   "style_context": "Multisport training, transitions, first aid, swimming, cycling, running, and youth endurance event preparation",
   "images": [
     {
-      "id": "multisport-first-aid-kit-layout",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Overhead instructional photo of an open first-aid kit arranged beside running shoes, a bike helmet, and swim goggles, with the key items for common multisport injuries clearly visible and lightly labeled: blister pads, adhesive bandages, gauze pads, elastic wrap, instant cold pack, antiseptic wipes, medical tape, gloves, and emergency contact card; clean neutral background, horizontal labels only, no branding or logos",
-      "value": "Shows which first-aid items belong in a multisport kit and where each treatment tool fits in relation to common injuries, a visual inventory text alone cannot teach as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "ac236a47"
-    },
-    {
       "id": "multisport-gear-layout",
       "file": "req3.md",
       "style": "annotated-photo",
@@ -25,26 +14,26 @@
       "v": "ede00f35"
     },
     {
-      "id": "multisport-transition-area",
+      "id": "transition-spot-layout",
       "file": "req6.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Instructional photo of a neatly organized beginner multisport transition area beside a bike rack, showing a towel as the base, helmet placed first and closest to the rider, cycling shoes opened and ready, running shoes positioned behind them, and swim gear tucked to one side; a few short horizontal callouts point to the logical order of use, clean race-like setting, no visible logos or branded text",
-      "value": "Shows the exact physical layout and order-of-use in a transition area, a spatial routine that text alone cannot make immediately obvious",
-      "width": 800,
-      "height": 447,
-      "v": "53cf42f4"
+      "style": "diagram",
+      "drawn": true,
+      "description": "One transition spot from above. The bike hangs on the rack by its saddle. Beside it is a towel with the gear in a line. Closest to you is the helmet, upside down with the straps open, then bike shoes, running shoes and a hat",
+      "value": "Shows gear laid out in order of use",
+      "width": 1100,
+      "height": 980,
+      "v": "affa8ca8"
     },
     {
-      "id": "multisport-season-progression",
+      "id": "season-training-load",
       "file": "extended-learning.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational timeline diagram of a youth multisport season laid out left to right with four stages: base training, build weeks, taper, and race day; each stage shown as a horizontal panel with a simple icon and one short label, plus a curved effort line rising gradually through base and build, dropping during taper, and peaking at race day; white background, horizontal text only, no branding",
-      "value": "Shows how training load changes across a season and how taper fits before race day, a time-based relationship that is much easier to grasp visually than through description alone",
-      "width": 800,
-      "height": 447,
-      "v": "53efcc32"
+      "drawn": true,
+      "description": "Bar chart of training hours a week over 12 weeks. Base: about 3 to 4 hours. Build: rises to 5.5 hours, with an easier week in the middle. Taper: drops to 3.5 and then 2 hours. A flag marks race day after the taper",
+      "value": "Shows that load goes down before a race, not up",
+      "width": 1230,
+      "height": 690,
+      "v": "1bda82d8"
     }
   ]
 }
