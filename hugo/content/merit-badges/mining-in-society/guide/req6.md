@@ -5,7 +5,7 @@ group_title: "6. Reclamation and Sustainability"
 req_number: "6"
 req_path: "6"
 prev: "/merit-badges/mining-in-society/guide/req5f/"
-prev_title: "Your Community"
+prev_title: "Your Community's Mining Story"
 next: "/merit-badges/mining-in-society/guide/req7/"
 next_title: "Choose a Future-Focused Topic"
 ---

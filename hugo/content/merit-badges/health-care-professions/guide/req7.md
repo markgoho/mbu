@@ -4,7 +4,7 @@ layout: guide
 group_title: "7. Privacy and Trust"
 req_number: "7"
 prev: "/merit-badges/health-care-professions/guide/req6/"
-prev_title: "The Physician"
+prev_title: "The Physician's Oath"
 next: "/merit-badges/health-care-professions/guide/req8/"
 next_title: "Recent Medical Breakthroughs"
 ---

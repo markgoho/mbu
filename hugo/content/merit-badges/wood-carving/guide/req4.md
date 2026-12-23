@@ -36,15 +36,11 @@ Do not take a long pull stroke. Do not carve with the wood floating in the air. 
 
 ### What the basic cut does
 
-The basic cut removes a larger shaving and helps shape the general form of the project. It is often one of the first cuts you use when taking a block from rough shape to recognizable form.
+The pamphlet uses both names for **one cut**: "This cut is also known as the push cut." The knife moves **away from you** and takes off small pieces of wood. It helps turn a block from a rough shape into something you can recognize.
 
-### What the push cut does
+### How to show it well
 
-A push cut moves the knife away from your body under control. It is especially useful when the grain direction or the shape of the wood makes a pull cut awkward.
-
-### How to show them well
-
-For both cuts, keep your elbows in, use short motion, and cut with the grain when possible. Your counselor is looking for steady control and proper body position—not speed.
+Put the thumb of the hand that holds the wood on the back of the blade. Your thumb works as a lever, so the blade moves a short way and stops. Cut with the grain when you can. Your counselor is looking for steady control, not speed.
 
 {{< drg/tip >}}
 Practice these cuts on scrap wood first and pay attention to the surface left behind. A clean shaving usually means your edge is sharp and your cut direction matches the grain.

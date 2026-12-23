@@ -7,7 +7,7 @@ req_path: "1"
 prev: "/merit-badges/wood-carving/guide/"
 prev_title: "Introduction & Overview"
 next: "/merit-badges/wood-carving/guide/req2/"
-next_title: "Totin"
+next_title: "Totin' Chip and Safety Checklist"
 ---
 
 {{< drg/requirement number="1" />}}

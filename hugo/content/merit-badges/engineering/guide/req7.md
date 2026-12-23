@@ -6,7 +6,7 @@ req_number: "7"
 prev: "/merit-badges/engineering/guide/req6g/"
 prev_title: "Building an Engineering Project"
 next: "/merit-badges/engineering/guide/req8/"
-next_title: "The Engineer"
+next_title: "The Engineer's Code of Ethics"
 ---
 
 {{< drg/requirement number="7" />}}

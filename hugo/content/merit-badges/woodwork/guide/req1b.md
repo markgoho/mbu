@@ -6,7 +6,7 @@ req_number: "1b"
 prev: "/merit-badges/woodwork/guide/req1a/"
 prev_title: "Workshop Hazards"
 next: "/merit-badges/woodwork/guide/req1c/"
-next_title: "Totin"
+next_title: "Totin' Chip"
 ---
 
 {{< drg/requirement number="1b" />}}

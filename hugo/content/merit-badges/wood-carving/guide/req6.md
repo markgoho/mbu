@@ -64,9 +64,9 @@ A good in-the-round project has:
 - **Ask early**: A counselor can often save a project with one good suggestion.
   {{< /drg/be-prepared >}}
 
-### What your counselor will want to hear
+### Think back on your project
 
-You should be ready to explain:
+The requirement is to plan and finish the carving. These questions aren't part of it, but they'll help you with the next one:
 
 - why you chose this project
 - why your wood choice fit the project

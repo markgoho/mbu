@@ -33,7 +33,7 @@ For wood carving, the Totin' Chip matters because carving uses the same judgment
   {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-If you already earned Totin' Chip a while ago, review the rules before meeting with your counselor. They may ask you to explain safe habits out loud, not just say that you earned it once.
+If you already earned Totin' Chip a while ago, review the rules before you carve. Bring your card if you still have it, so your counselor can see that you earned it.
 {{< /drg/tip >}}
 
 ## Requirement 2b

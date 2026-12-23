@@ -4,7 +4,7 @@ layout: guide
 group_title: "2. Understanding Wood"
 req_number: "2a"
 prev: "/merit-badges/woodwork/guide/req1c/"
-prev_title: "Totin"
+prev_title: "Totin' Chip"
 next: "/merit-badges/woodwork/guide/req2b/"
 next_title: "Wood Identification"
 ---

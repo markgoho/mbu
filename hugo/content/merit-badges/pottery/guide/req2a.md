@@ -7,7 +7,7 @@ req_path: "2.a"
 prev: "/merit-badges/pottery/guide/req1/"
 prev_title: "Studio Safety"
 next: "/merit-badges/pottery/guide/req2b/"
-next_title: "How Potters"
+next_title: "How Potters' Wheels Work"
 ---
 
 {{< drg/requirement number="2a" />}}

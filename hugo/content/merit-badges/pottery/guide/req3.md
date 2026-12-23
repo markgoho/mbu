@@ -5,7 +5,7 @@ group_title: "3. Designing Forms"
 req_number: "3"
 req_path: "3"
 prev: "/merit-badges/pottery/guide/req2b/"
-prev_title: "How Potters"
+prev_title: "How Potters' Wheels Work"
 next: "/merit-badges/pottery/guide/req4/"
 next_title: "Pottery Vocabulary"
 ---

@@ -7,7 +7,7 @@ req_path: "8"
 prev: "/merit-badges/weather/guide/req7/"
 prev_title: "The Water Cycle in Motion"
 next: "/merit-badges/weather/guide/req9/"
-next_title: "Earth"
+next_title: "Earth's Tilt and Regional Climate"
 ---
 
 {{< drg/requirement number="8" />}}

@@ -4,7 +4,7 @@ layout: guide
 group_title: "6. Our Moon"
 req_number: "6d"
 prev: "/merit-badges/astronomy/guide/req6c/"
-prev_title: "Moon"
+prev_title: "Moon's Orbit"
 next: "/merit-badges/astronomy/guide/req7a/"
 next_title: "Composition of the Sun"
 ---

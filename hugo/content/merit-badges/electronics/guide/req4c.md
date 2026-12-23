@@ -6,7 +6,7 @@ req_number: "4c"
 prev: "/merit-badges/electronics/guide/req4b/"
 prev_title: "Binary & Decimal Conversion"
 next: "/merit-badges/electronics/guide/req5a/"
-next_title: "Ohm"
+next_title: "Ohm's Law"
 ---
 
 {{< drg/requirement number="4c" />}}

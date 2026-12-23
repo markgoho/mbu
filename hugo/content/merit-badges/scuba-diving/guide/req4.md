@@ -5,7 +5,7 @@ group_title: "4. Certification Journey"
 req_number: "4"
 req_path: "4"
 prev: "/merit-badges/scuba-diving/guide/req3/"
-prev_title: "The Scuba Diver"
+prev_title: "The Scuba Diver's Code"
 next: "/merit-badges/scuba-diving/guide/req5/"
 next_title: "Aquatic Ecosystems"
 ---

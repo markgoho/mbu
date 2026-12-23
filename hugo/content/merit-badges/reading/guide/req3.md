@@ -5,7 +5,7 @@ group_title: "3. Responding to Books"
 req_number: "3"
 req_path: "3"
 prev: "/merit-badges/reading/guide/req2/"
-prev_title: "Choose Books You"
+prev_title: "Choose Books You'll Actually Finish"
 next: "/merit-badges/reading/guide/req3a/"
 next_title: "Write a Thoughtful Review"
 ---

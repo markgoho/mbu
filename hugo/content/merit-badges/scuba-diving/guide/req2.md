@@ -7,7 +7,7 @@ req_path: "2"
 prev: "/merit-badges/scuba-diving/guide/req1/"
 prev_title: "Dive Safety Starts Here"
 next: "/merit-badges/scuba-diving/guide/req3/"
-next_title: "The Scuba Diver"
+next_title: "The Scuba Diver's Code"
 ---
 
 {{< drg/requirement number="2" />}}

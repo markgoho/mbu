@@ -5,7 +5,7 @@ group_title: "3. Tools and Technique"
 req_number: "3"
 req_path: "3"
 prev: "/merit-badges/wood-carving/guide/req2/"
-prev_title: "Totin"
+prev_title: "Totin' Chip and Safety Checklist"
 next: "/merit-badges/wood-carving/guide/req4/"
 next_title: "Practice the Basic Cuts"
 ---

@@ -4,7 +4,7 @@ layout: guide
 group_title: "9. Engineering Careers"
 req_number: "9"
 prev: "/merit-badges/engineering/guide/req8/"
-prev_title: "The Engineer"
+prev_title: "The Engineer's Code of Ethics"
 next: "/merit-badges/engineering/guide/extended-learning/"
 next_title: "Extended Learning"
 ---
