@@ -49,11 +49,11 @@ Pick a clear print in damp mud or soft soil. Avoid tracks that are crumbly, full
 
 ### Preparing the cast
 
-Build a small collar around the track with cardboard or a strip of plastic if needed. Mix plaster so it pours like pancake batter. Pour gently from one side so you do not wash out the details.
+Build a small collar around the track with cardboard or a strip of plastic if needed. Add the plaster powder to cold water, not water to the powder, and try not to breathe the dust. Stir with a stick, never your hand. Plaster gets hot as it hardens and can badly burn skin that is stuck in it. Mix it so it pours like pancake batter. Pour gently from one side so you do not wash out the details.
 
 ### Finishing the cast
 
-Let it set fully before lifting it. Later, clean it gently and label it with the date, place, and likely species. Your label matters because it turns the cast into usable field evidence.
+Let it set fully before lifting it. Later, clean it gently and label it with the date, place, and likely species. Your label matters because it turns the cast into usable field evidence. Wash your hands with soap and water when you are done.
 
 {{< drg/video
     title="How to Make Plaster Casts of an Animal Track (video)"
@@ -64,7 +64,7 @@ Let it set fully before lifting it. Later, clean it gently and label it with the
     url="https://www.youtube.com/watch?v=A_ksi4Ih_wU" >}}
 
 {{< drg/safety-first >}}
-Never reach into dens or try to corner a wild mammal for a better look. Rabies, bites, and defensive behavior are real risks. Study the evidence the animal leaves behind instead.
+Never reach into dens or try to corner a wild mammal for a better look. Rabies, bites, and defensive behavior are real risks. Study the evidence the animal leaves behind instead. Look at droppings, but do not touch them. If a wild mammal bites or scratches you, wash the wound with soap and water, tell an adult, and get medical care right away.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

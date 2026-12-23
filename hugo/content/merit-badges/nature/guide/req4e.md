@@ -37,7 +37,7 @@ Fish eat many kinds of animals depending on species and size. Good examples incl
 
 ### Collecting responsibly
 
-You might find examples by turning over rocks in shallow water, using a dip net where allowed, or observing shoreline life. Follow local rules and return living things carefully when possible.
+You might find examples by turning over rocks in shallow water, using a dip net where allowed, or observing shoreline life. Go with a buddy and an adult, wear shoes that grip, and stay in shallow, slow water. Check your state's fishing rules first, because some states require a license to catch minnows or crayfish, and some animals are protected. Return living things to the same water you took them from, and never move them to a different stream or pond.
 
 ### Connecting diet to fish behavior
 
@@ -48,7 +48,7 @@ A bass that hunts minnows uses a different feeding strategy than a sunfish picki
     url="https://www.youtube.com/watch?v=LVTGIn4gnTw" >}}
 
 {{< drg/tip >}}
-If you cannot collect every food item physically, ask your counselor what evidence is acceptable in your setting. Photos, notes, and careful field observation may still help you explain the relationship clearly.
+The requirement says to **collect** four kinds of animal food, so photos alone do not meet it. If local rules or access make collecting hard, talk with your counselor before your trip about where you can do it, or choose a different field for Req 4.
 {{< /drg/tip >}}
 
 Studying fish teaches you to think below the surface. Next, look at mollusks, crustaceans, and shells from aquatic habitats.

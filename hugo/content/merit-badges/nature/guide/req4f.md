@@ -36,7 +36,9 @@ Look at habitat too. A freshwater mussel tells a different story than a beach sn
 
 ### Collecting shells ethically
 
-Collect only empty shells where it is legal to do so. Some beaches, parks, and protected waters do not allow collecting. Never remove a shell that is still occupied.
+Collect only empty shells where it is legal to do so. Some beaches, parks, and protected waters do not allow collecting. Never remove a shell that is still occupied. Be extra careful with freshwater mussels. Many are endangered, and some states make it illegal to keep even an empty shell, so check with your state wildlife agency.
+
+At the coast, check the tide times before you go, take a buddy and an adult, and never turn your back on the waves.
 
 ### Mounting and labeling well
 

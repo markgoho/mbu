@@ -31,7 +31,7 @@ A super sits above the brood area of a hive and holds frames where bees store ho
 This is not a beginner-solo activity. Working around an active hive requires adult supervision, protective gear, calm behavior, and access to someone who knows safe beekeeping practice. If that support is not already available, another project option may be a better fit.
 
 {{< drg/safety-first >}}
-Never open or work a hive without trained adult supervision and proper protective equipment. Bee behavior, weather, colony condition, and your own allergy risk all matter. If anyone involved has a known severe allergy, follow the agreed safety plan exactly.
+Never open or work a hive without trained adult supervision and proper protective equipment. Bee behavior, weather, colony condition, and your own allergy risk all matter. Anyone with a known severe sting allergy should choose a different project. If someone who has been stung has trouble breathing, swelling of the face or throat, or feels faint, use an epinephrine auto-injector if there is one and call 911.
 {{< /drg/safety-first >}}
 
 ## Preparing a Super for Use
@@ -48,7 +48,7 @@ A filled super is heavy and full of the bees' stored surplus honey. Removal need
 
 ## Preparing Honey for Sale
 
-Preparing honey for sale usually involves extraction, straining if appropriate, clean containers, careful labeling, and good sanitation. This part of the requirement helps you understand that honey is an agricultural product. It moves from living colony to human use through a process that must be handled cleanly and responsibly.
+Preparing honey for sale usually involves extraction, straining if appropriate, clean containers, careful labeling, and good sanitation. This part of the requirement helps you understand that honey is an agricultural product. It moves from living colony to human use through a process that must be handled cleanly and responsibly. The label should name the beekeeper. States have their own rules for selling honey, so ask your beekeeper what yours requires. Never give honey to a baby under 1 year old, because it can cause a dangerous illness called infant botulism.
 
 {{< drg/checklist title="What to Observe in This Project" subtitle="Focus on process, timing, and bee management" >}}
 - When and why the super was added

@@ -16,11 +16,11 @@ Nature study can be harmful if it is done carelessly. A Scout who tramples a wet
 
 ### Why Leave No Trace matters in nature study
 
-The Leave No Trace Seven Principles remind you to plan ahead, travel and camp on durable surfaces, dispose of waste properly, leave what you find when appropriate, minimize impacts, respect wildlife, and be considerate of others. For a Nature Scout, these are not extra rules. They are field skills.
+The Leave No Trace Seven Principles remind you to plan ahead, travel and camp on durable surfaces, dispose of waste properly, leave what you find, minimize campfire impacts, respect wildlife, and be considerate of others. For a Nature Scout, these are not extra rules. They are field skills.
 
 ### How the Outdoor Code connects
 
-The Outdoor Code asks Scouts to be clean, careful, considerate, and conservation-minded. That fits nature study perfectly. You are not just visiting wild places. You are practicing stewardship while you observe them.
+The Outdoor Code asks Scouts to be clean in their outdoor manners, careful with fire, considerate in the outdoors, and conservation-minded. That fits nature study perfectly. You are not just visiting wild places. You are practicing stewardship while you observe them.
 
 {{< drg/checklist title="Outdoor ethics during nature study" subtitle="What your counselor wants to hear in a real example" >}}
 - How you stayed on durable surfaces or established trails
@@ -53,7 +53,7 @@ These are the kinds of specific examples that show you understand the principles
 - **Pause first.** A perfect view is not worth damaging a nesting area, stream bank, or wildflower patch.
 - **Back up to durable ground.** Observe from rock, packed soil, or an established trail.
 - **Use tools instead of getting closer.** Binoculars, zoom, and careful note-taking reduce disturbance.
-- **Leave signs of wildlife alone.** Feathers, nests, egg masses, and occupied shells should usually stay where they are.
+- **Leave signs of wildlife alone.** Leave feathers, nests, egg masses, and occupied shells where they are.
 {{< /drg/be-prepared >}}
 
 ### A useful way to explain your own behavior

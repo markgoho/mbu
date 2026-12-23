@@ -44,7 +44,7 @@ A strong mix is one air option, one land-mammal option, one plant option, one wa
 No matter which five you choose, bring a notebook, label what you observe right away, and record the date, place, weather, and habitat. Those notes make later discussion with your counselor much easier.
 
 {{< drg/safety-first >}}
-Never reach into holes, lift rocks onto yourself, handle venomous animals, or collect living things from protected areas unless you know the rules and have adult guidance. Good nature study protects both you and the habitat.
+Never put your hands or feet where you cannot see them, such as in holes, under logs, or under rocks. Never handle venomous animals. Go with a buddy, tell an adult where you will be, and stay out of deep or fast water. Before you collect anything, find out who owns or manages the land and what the rules are. Many parks and preserves do not let you take plants, animals, shells, or rocks at all. Good nature study protects both you and the habitat.
 {{< /drg/safety-first >}}
 
 {{< drg/video

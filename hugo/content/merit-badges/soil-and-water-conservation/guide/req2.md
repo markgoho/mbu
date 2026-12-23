@@ -45,7 +45,7 @@ Even if you do not live on a farm, erosion affects you. It can:
 - hurt fish and insects when sediment clouds streams
 - make communities spend more money on stormwater and water treatment
 
-After a heavy rain, look at the nearest storm drain or roadside ditch. If the runoff is brown, that color is often soil that used to be somewhere uphill.
+After the rain stops, look at the nearest storm drain or roadside ditch from a safe spot, away from traffic. Never step into fast-moving water. Just 6 inches of it can knock an adult down. If the runoff is brown, that color is often soil that used to be somewhere uphill.
 
 {{< drg/video
     title="Why Soil Conservation is Important to Human Agriculture? (video)"

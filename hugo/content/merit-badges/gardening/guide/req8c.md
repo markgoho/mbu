@@ -60,6 +60,10 @@ Your system might be a bucket grower, a small deep-water culture setup, or anoth
 
 Pay attention to leaks, algae growth, reservoir cleanliness, and root health. In hydroponics, maintenance is not just a side task. It is part of the gardening.
 
+{{< drg/safety-first >}}
+Pumps and lights put electricity close to water. Have an adult help you plug them into an outlet with a GFCI, which cuts the power if there is a fault. Keep plugs and power strips up off the floor and away from splashes. Unplug everything before you put your hands in the water. Follow the label when you mix nutrients, and store them away from small children and pets.
+{{< /drg/safety-first >}}
+
 ## What to Observe Over Time
 
 Hydroponics gives you lots to watch. Compare root growth to leaf growth. Notice water use, nutrient changes, and how plants respond to light intensity. Look for yellowing, stunted growth, root discoloration, or rapid improvement when conditions are corrected.
