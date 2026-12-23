@@ -67,8 +67,6 @@ Fly fishing uses a weighted line to cast very light flies that imitate insects, 
 
 Ponds, lakes, rivers, and streams hold species like bass, bluegill, trout, catfish, and crappie. Freshwater fishing is the most common starting point for Scouts because it is often close to home and does not require expensive equipment.
 
-{{< drg/image src="images/fishing-types-comparison.avif" alt="Side-by-side comparison of freshwater shore fishing and saltwater pier fishing with clearly different settings and tackle" >}}
-
 ### Saltwater Fishing
 
 Saltwater fishing can happen from beaches, piers, bays, flats, or offshore boats. Saltwater fish are often stronger and faster, and the salt itself is hard on gear. That means anglers must rinse and maintain equipment carefully after every trip.

@@ -59,8 +59,6 @@ You may also hear about **power** and **action**.
 
 A light, fast rod may be great for trout or panfish. A medium-heavy rod may be better for larger bass lures or stronger fish around cover.
 
-{{< drg/image src="images/spinning-vs-baitcasting-outfit-parts.avif" alt="Side-by-side labeled diagram of spinning and baitcasting outfits with rod and reel parts identified" >}}
-
 ### Parts of a Spinning Reel
 
 A spinning reel usually includes:
@@ -71,13 +69,15 @@ A spinning reel usually includes:
 - **Drag knob** — adjusts resistance when a fish pulls line
 - **Body and rotor** — support the moving parts
 
+{{< drg/image src="images/spinning-and-baitcasting-reels.avif" alt="Two reels. The spinning reel is seen from the side and hangs under the rod. Its bail is a wire arm in front of the spool, the drag knob is on the front of the spool, and the handle is on the body. The baitcasting reel is seen from above and sits on top of the rod. Its spool lies across the frame, the thumb bar is just behind the spool, and the star drag sits between the frame and the double handle." caption="A spinning reel hangs under the rod. A baitcasting reel sits on top. On some spinning reels, the drag is at the back." >}}
+
 ### Parts of a Baitcasting Reel
 
 A baitcasting reel includes:
 
 - **Spool** — rotates during the cast
 - **Handle** — retrieves line
-- **Drag star** — adjusts drag pressure
+- **Star drag** — adjusts drag pressure
 - **Thumb bar or spool release** — disengages spool for casting
 - **Braking/tension controls** — help manage spool speed and prevent backlash
 

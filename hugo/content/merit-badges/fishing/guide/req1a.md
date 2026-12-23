@@ -96,8 +96,6 @@ Mitigate with a first-aid kit and by knowing any allergies in your group.
 
 Respond based on the injury or exposure: remove ticks properly, wash plant oils off skin, monitor stings, and get emergency help for allergic reactions.
 
-{{< drg/image src="images/hazard-scan-fishing-scene.avif" alt="Shoreline fishing scene with major hazards called out, including loose hook, storm clouds, slippery bank, hot sun, and brushy shoreline" >}}
-
 ### A Pre-Trip Hazard Check
 
 {{< drg/checklist title="Before You Fish" subtitle="A fast hazard scan before the first cast" >}}

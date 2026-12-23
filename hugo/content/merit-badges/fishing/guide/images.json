@@ -3,26 +3,6 @@
   "style_context": "Freshwater and saltwater fishing techniques, safety, tackle, fish handling, and angling skills",
   "images": [
     {
-      "id": "fishing-types-comparison",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Side-by-side educational comparison of two fishing settings. Left side: a calm freshwater pond bank with a cleanly dressed Scout in a neat Scout uniform using a simple spinning outfit near reeds and a fallen log. Right side: a coastal pier at sunset with a cleanly dressed Scout in a neat Scout uniform using heavier saltwater tackle over open water. Emphasize the different environments, access points, and gear scale. No branding, no logos, no visible organizational text.",
-      "value": "Side-by-side contrast of freshwater shore fishing and saltwater pier fishing with visibly different settings and tackle scale — a real-world comparison text alone cannot show as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "c1f81ae2"
-    },
-    {
-      "id": "hazard-scan-fishing-scene",
-      "file": "req1a.md",
-      "style": "annotated-photo",
-      "description": "A realistic shoreline fishing scene with one Scout on a muddy bank near open water, shown with only five simple callouts total identifying major hazards: loose hook near tackle, dark storm clouds approaching, slippery muddy edge, direct hot sun overhead, and brushy shoreline where insects or plants could cause problems. The Scout wears a clean Scout uniform. Keep labels short and horizontal. No extra text, no logos, no branding.",
-      "value": "Single scene showing several fishing hazards in their actual spatial context — the reader can visually scan what to notice before fishing in a way a list cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "7cf94a5f"
-    },
-    {
       "id": "hook-removal-string-method",
       "file": "req1c.md",
       "style": "diagram",
@@ -32,36 +12,6 @@
       "width": 960,
       "height": 1190,
       "v": "fc30de2d"
-    },
-    {
-      "id": "spinning-vs-baitcasting-outfit-parts",
-      "file": "req2.md",
-      "style": "diagram",
-      "description": "Educational side-by-side tackle diagram comparing a spinning outfit and a baitcasting outfit. Show full rod and reel for each with short horizontal labels identifying rod tip, guides, blank, handle, reel seat, butt, spool, handle, drag control, and the spinning reel bail versus the baitcaster thumb bar and tension controls. Clear white or neutral background, precise equipment shapes, no extra scenery, no branding, no logos.",
-      "value": "Direct side-by-side labeled anatomy of two common fishing outfits — parts, reel placement, and control differences are spatial relationships text cannot teach as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "d06cc7f9"
-    },
-    {
-      "id": "spinning-vs-baitcaster-casting-hand-position",
-      "file": "req3.md",
-      "style": "comparison",
-      "description": "Split instructional comparison of proper casting setup. Left panel shows correct hand position for a spinning outfit: finger holding line, bail open, reel below rod. Right panel shows correct hand position for a baitcaster: thumb controlling spool, reel on top of rod, thumb bar pressed. Use realistic gear and hands, neutral background, and only a few short labels pointing to finger or thumb placement. No branding, no logos, no organizational text.",
-      "value": "Shows the distinct hand positions and reel control points for two casting systems — finger and thumb placement are physical techniques text cannot demonstrate clearly",
-      "width": 800,
-      "height": 447,
-      "v": "7b1a4737"
-    },
-    {
-      "id": "fishing-knots-reference-board",
-      "file": "req4.md",
-      "style": "illustrated",
-      "description": "Clean educational reference board with five finished fishing knots displayed separately on line segments against a simple background: improved clinch, Palomar, uni, uni to uni, and arbor knot. Each knot appears large enough to study, with a hook, swivel, joining lines, or reel spool where appropriate, and a short label beneath each. Keep the layout simple in a grid with horizontal text only. No branding or logos.",
-      "value": "Lets the reader visually compare the final shapes and applications of all five required knots at once — finished knot forms are much easier to memorize by sight than by description",
-      "width": 800,
-      "height": 447,
-      "v": "b2efb93f"
     },
     {
       "id": "five-lures-and-five-baits-grid",
@@ -74,14 +24,26 @@
       "v": "bd393e84"
     },
     {
-      "id": "catch-and-release-handling-sequence",
+      "id": "spinning-and-baitcasting-reels",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two reels. The spinning reel is seen from the side and hangs under the rod. Its bail is a wire arm in front of the spool, the drag knob is on the front of the spool, and the handle is on the body. The baitcasting reel is seen from above and sits on top of the rod. Its spool lies across the frame, the thumb bar is just behind the spool, and the star drag sits between the frame and the double handle.",
+      "value": "Shows where each part sits on the two kinds of reel",
+      "width": 1200,
+      "height": 1536,
+      "v": "bc43711c"
+    },
+    {
+      "id": "fish-release-drawn",
       "file": "req6b.md",
       "style": "diagram",
-      "description": "Four-panel fish handling sequence showing safe catch-and-release technique. Panel 1: fish kept partly in the water beside shore or boat. Panel 2: wet hands supporting the fish gently. Panel 3: pliers removing hook quickly. Panel 4: fish upright in water reviving and swimming away. Include one small crossed-out inset showing an incorrect rough throw-back. Minimal short horizontal labels only. No branding, no logos.",
-      "value": "Shows the proper order and body support needed for low-stress release — timing, hand placement, and revival posture are practical motions best learned visually",
-      "width": 800,
-      "height": 447,
-      "v": "67706257"
+      "drawn": true,
+      "description": "Three steps, all with the fish under water. 1: a bare hand supports the belly while pliers take the hook out of the lip. 2: one hand is under the belly and one holds the tail, with the fish level and its head facing the current. 3: the fish swims away.",
+      "value": "Shows how to support the fish and which way it faces",
+      "width": 1200,
+      "height": 1528,
+      "v": "97ec622b"
     }
   ]
 }
