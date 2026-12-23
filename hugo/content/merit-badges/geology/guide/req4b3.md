@@ -21,7 +21,7 @@ Reflection seismic sends energy waves into the ground and records how they bounc
 
 ### Electric Well Logs
 
-Electric well logs measure properties inside a borehole, such as resistivity and natural radiation. These data help geologists identify rock types, fluids, porosity, and layer boundaries.
+Electric well logs measure properties inside a borehole, such as how well the rock and the fluids in it carry electricity. They are often run along with other logs, such as gamma-ray logs, which measure natural radiation. These data help geologists identify rock types, fluids, porosity, and layer boundaries.
 
 ### Stratigraphic Correlation
 
