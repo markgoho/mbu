@@ -31,7 +31,7 @@ Today, Americans engage with their heritage in ways the founders never imagined.
 
 **Get Ready!** You are about to explore some of the most powerful ideas in human history — and discover how they connect to your hometown, your family, and your future. Let's dig in.
 
-{{< drg/image src="images/declaration-1823-engraving.avif" alt="The Declaration of Independence, with John Hancock's large signature at the center below the text" caption="The Declaration of Independence in an 1823 engraving. The original has faded so much that most people know it from this copy." >}}
+{{< drg/image src="images/declaration-1823-engraving.avif" alt="The Declaration of Independence, with John Hancock's large signature at the center below the text" caption="A print of the Declaration of Independence from a plate engraved in 1823. The original has faded so much that most people know it from this copy." >}}
 
 ---
 
