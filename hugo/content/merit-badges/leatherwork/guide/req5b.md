@@ -24,7 +24,7 @@ You should be able to explain where the hide came from, what method you used, wh
 ### Safety precautions to describe
 
 {{< drg/safety-first >}}
-Use gloves, protect the work surface, wash tools thoroughly, and follow any instructions for chemicals exactly as written. Never use a hide from an unsafe or questionable source, and never kill an animal just to complete this requirement.
+Use gloves and eye protection, protect the work surface, wash tools thoroughly, and follow any instructions for chemicals exactly as written. Never use a hide from an unsafe or questionable source, and never kill an animal just to complete this requirement.
 {{< /drg/safety-first >}}
 
 Sanitation matters because raw hides can carry bacteria. Ventilation matters if any chemical treatment is involved. Tool safety matters during scraping, trimming, or fleshing. If you used a particular tanning solution, be ready to explain how you handled storage, disposal, and skin protection.
