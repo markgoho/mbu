@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/farm-mechanics/guide/req7/"
-prev_title: "Req 7 — Careers in Farm Mechanics"
+prev_title: "Careers in Farm Mechanics"
 ---
 
 Earning the Farm Mechanics merit badge is just the beginning. The skills you have learned — understanding engine power, maintaining hydraulic systems, diagnosing equipment problems, performing preventive maintenance — are skills that professionals build over decades. This extended learning section points you toward deeper expertise and broader perspectives.
@@ -12,7 +12,7 @@ Earning the Farm Mechanics merit badge is just the beginning. The skills you hav
 
 Beyond the basic combustion cycle, modern diesel engines are engineered with remarkable precision. If engine mechanics fascinate you, dive deeper:
 
-**Fuel injection systems:** Modern diesels use high-pressure common rail fuel injection (2,000+ PSI) that allows precise control of injection timing and quantity. The system can adjust injection in milliseconds to optimize power, efficiency, and emissions. Study how fuel injectors work, how common rail pressure is maintained, and how fuel quality affects engine performance.
+**Fuel injection systems:** Modern diesels use high-pressure common rail fuel injection (often 20,000 PSI or more) that allows precise control of injection timing and quantity. The system can adjust injection in milliseconds to optimize power, efficiency, and emissions. Study how fuel injectors work, how common rail pressure is maintained, and how fuel quality affects engine performance.
 
 **Turbochargers and superchargers:** These force more air into the combustion chamber, increasing power without increasing engine size. A turbo uses exhaust gas pressure to spin a turbine that forces air into the intake. Understanding boost pressure, intercoolers, and lag helps you appreciate why engine breathing matters. Test driving a turbocharged tractor versus a naturally-aspirated one reveals the dramatic difference.
 
@@ -36,7 +36,7 @@ Basic hydraulic knowledge tells you how systems work. Advanced knowledge lets yo
 
 These tests reveal problems developing inside the system before they cause failure.
 
-**Common rail failure patterns:** Certain combinations of symptoms point to specific failures:
+**Common failure patterns:** Certain combinations of symptoms point to specific failures:
 - Slow extension with normal pressure = internal cylinder leak
 - Loss of pressure with no visible leak = relief valve stuck open
 - Jerky, unpredictable motion = air in the system
@@ -98,8 +98,8 @@ Modern farm equipment is increasingly computer-controlled. If you want to stay c
 **American Society of Agricultural and Biological Engineers (ASABE):**
 ASABE sets standards for farm equipment design and safety. Their website (asabe.org) provides technical resources and standards documents.
 
-**Equipment Manufacturers Institute (EMI):**
-EMI represents farm equipment manufacturers. Their website (emi.org) has information on careers, technical standards, and industry trends.
+**Association of Equipment Manufacturers (AEM):**
+AEM represents companies that make farm and construction equipment. Its website is aem.org.
 
 **Community and Technical Colleges:**
 Many offer two-year degree programs in farm equipment technology, diesel mechanics, or agricultural technology. These programs go far beyond this merit badge.

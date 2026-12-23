@@ -29,7 +29,9 @@ Manufacturers are legally required to warn users about hazards. But beyond the l
 
 The international hazard symbols you find on farm equipment follow a simple color and shape system:
 
-### Red — Stop / Fire Hazard
+The signal word tells you how serious the hazard is. **DANGER** is usually red and means the most serious hazard. **WARNING** is usually orange. **CAUTION** is usually yellow.
+
+### Red — Danger / Stop / Fire
 
 A red symbol or a red background indicates danger, an emergency condition, or fire hazard.
 
@@ -37,9 +39,9 @@ A red symbol or a red background indicates danger, an emergency condition, or fi
 - **Fire extinguisher location:** Red background with a fire extinguisher symbol. This tells you where the nearest fire extinguisher is mounted.
 - **Emergency stop:** A large red circle or red X on a lever or button. This stops all machine operation immediately.
 
-### Yellow with Black — Warning / Caution
+### Orange or Yellow with Black — Warning / Caution
 
-Yellow and black stripes or a yellow background indicate caution — potential hazard ahead.
+Look for a triangle or a panel in these colors. The picture shows what can hurt you. The examples below say yellow and black, but the same picture may be on orange or red.
 
 - **Rotating parts:** Yellow and black diagonal stripes with a symbol of rotating machinery or a hand caught in gears. This warns you not to touch rotating parts, not to wear loose clothing, and not to insert fingers, hair, or tools into the machinery while it is running.
 - **Hot surface:** Yellow and black with a hand being burned. This warns you that surfaces may be very hot — engine block, muffler, hydraulic fluid lines. A burn from touching a hot engine can happen in milliseconds.
@@ -59,7 +61,8 @@ A blue background typically indicates that you must do something — wear protec
 Black and white symbols communicate information or prohibition.
 
 - **Danger — High voltage:** Black and white symbol of a lightning bolt and hand. This warns you about electrical hazard — do not touch.
-- **No entry:** A red circle with a white bar across it. This means do not enter this area or do not perform this action.
+- **No entry:** A red circle with a white bar across it. This means do not enter.
+- **Do not:** A red circle with a slash through a picture. This means do not do what the picture shows, such as ride on the machine.
 - **Prohibit:** Black and white symbols indicating what you should NOT do — do not touch, do not run the engine in the building, do not weld while the fuel tank is full.
 
 ## Common Farm Equipment Warning Symbols
@@ -67,6 +70,13 @@ Black and white symbols communicate information or prohibition.
 When you find equipment for your requirement, look for these typical hazards:
 
 ### Tractor Hazards
+
+**Back of the tractor:**
+
+- **Slow-moving vehicle (SMV) emblem:** An orange triangle with a red border. It marks a vehicle that travels at 25 mph or slower on public roads.
+- **Speed identification symbol (SIS):** Shows the top speed of a machine designed to travel between 25 and 40 mph. It is used along with the SMV emblem.
+- **No riders:** Only one person belongs on a tractor. Never ride on a fender, a drawbar, or towed equipment.
+
 
 **Engine compartment:**
 - Rotating cooling fan (yellow and black rotating symbol)
@@ -82,7 +92,7 @@ When you find equipment for your requirement, look for these typical hazards:
 **Power takeoff (PTO):**
 - Fast-rotating shaft hazard (yellow and black, often showing a hand being caught)
 - The PTO shaft rotates at extremely high speed — loose clothing can wrap around it in an instant
-- Always shield the PTO or disconnect it before you work near it
+- Keep every shield in place. Before you go near the shaft, disengage the PTO, shut off the engine, take the key, and wait until everything stops turning
 
 **Hydraulic hoses:**
 - Pinch point where cylinders extend and retract
@@ -154,16 +164,16 @@ For this requirement, you need to find a piece of farm equipment and identify al
    - "This yellow and black pinch point symbol warns me that the hydraulic cylinder can crush my hand. I need to keep hands away from this area when the cylinder is moving."
 
 {{< drg/tip >}}
-If a symbol on equipment is faded or missing, that is a problem. Manufacturers are required to replace worn or damaged warning labels. If you notice missing labels on a piece of equipment you use, report it to the owner so they can order replacement labels and keep the equipment safe.
+If a symbol on equipment is faded or missing, that is a problem. The owner can order new labels from the manufacturer or a dealer. If you notice missing labels on a piece of equipment you use, report it to the owner so they can order replacement labels and keep the equipment safe.
 {{< /drg/tip >}}
 
 ## Understanding Symbol Language
 
 Warning symbols are a universal language designed to work without words. But understanding the principles behind them helps you recognize hazards even if you encounter a symbol you have never seen before:
 
-- **Red** = danger, emergency, stop
-- **Yellow with black** = caution, potential hazard
-- **Bright orange** = chemical hazard or electrical hazard
+- **Red** = danger, emergency, stop, fire equipment
+- **Yellow** = caution
+- **Orange** = warning, more serious than caution
 - **Blue** = required action, must do something
 
 When you see an unfamiliar symbol, use these color meanings to figure out what the hazard probably is. If you are still unsure, ask someone who knows the equipment or consult the equipment manual.
