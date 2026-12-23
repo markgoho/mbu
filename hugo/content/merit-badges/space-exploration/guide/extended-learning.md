@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/space-exploration/guide/req8/"
-prev_title: "Req 8 — Your Future in Space"
+prev_title: "Your Future in Space"
 next: "/merit-badges/space-exploration/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---
