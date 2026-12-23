@@ -46,7 +46,23 @@ After pool practice, you apply those skills in a real open-water setting such as
 
 This requirement does not ask you to earn just any card from anywhere. It asks for certification through an organization recognized by Scouting America's scuba policy. That matters because quality training depends on qualified instruction, standard procedures, supervised skills, and a clear system for entry-level diver limits.
 
+The *Scuba Diving* pamphlet lists PADI, NAUI, SSI, IDEA, PDIC, SDI/TDI, IANTD, RAID, SNSI, and NASE. Any current member of the World Recreational Scuba Training Council also counts. Scouting America does not certify divers itself. If you already earned an Open Water certification from a recognized agency outside of Scouting, it can count.
+
 Your counselor will not expect you to become an expert on every agency. They will expect you to understand that recognized certification means your training followed accepted standards rather than informal advice from a random person with gear.
+
+## Health and age rules
+
+{{< drg/safety-first >}}
+Some health conditions can make scuba deadly. Before training starts, you must fill out a scuba health form, and a physician must review and approve it. Tell the truth on it. Scouting America does not allow Scouting dives for anyone who has had seizures or is being treated for asthma. It also sets strict limits for diabetes and for some medicines for ADHD, anxiety, and depression. Talk with your parent, doctor, and counselor **before** you pay for a course.
+{{< /drg/safety-first >}}
+
+Divers under 15 earn a certification with limits:
+
+- **Under 12:** no deeper than 40 feet.
+- **Ages 12 to 14:** no deeper than 60 feet.
+- **Everyone under 15** must also have an assigned adult who is a certified diver in the dive group.
+
+On any Scouting dive, a certified divemaster, instructor, or assistant instructor must supervise.
 
 ## What can feel hardest for beginners
 
