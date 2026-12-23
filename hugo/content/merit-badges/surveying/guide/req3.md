@@ -50,7 +50,7 @@ A good order is:
 Use light pencil marks for the first pass. Once the lot shape closes correctly and the features look right, darken the final lines neatly.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/plotting-points-with-protractor.avif" alt="Close view of plotting survey points with a protractor and engineer scale on graph paper" >}}
+{{< drg/image src="images/plot-with-protractor.avif" alt="A protractor sits at A with its zero on the line from A to B. The edge of a scale runs from A through 45 degrees, and point C is marked at 150 feet" caption="This plots point C from the sample notes in requirement 2." >}}
 
 ## Include the required map elements
 
