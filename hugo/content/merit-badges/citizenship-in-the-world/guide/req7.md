@@ -15,6 +15,10 @@ next_title: "Extended Learning"
 
 ---
 
+Get your parent or guardian's permission before you start either one.
+
+---
+
 ## Option A: U.S. State Department Website
 
 {{< drg/requirement number="7a" />}}
@@ -74,7 +78,7 @@ Reporters Without Borders publishes an annual World Press Freedom Index that ran
 
 {{< drg/requirement number="7c" />}}
 
-One of the best ways to learn about another culture is to talk to someone who grew up in it. This option asks you to have a real conversation with someone from another country.
+One of the best ways to learn about another culture is to talk to someone who grew up in it. This option asks you to have a real conversation with someone from another country. Meet in a public place or at home with a parent, guardian, or another trusted adult there. If you talk online, have an adult with you, and keep your address, school, and passwords private.
 
 ### How to Find Someone
 
@@ -113,7 +117,7 @@ WOSM events bring Scouts from around the world together. Some are in-person gath
 
 **Jamboree Over The Air (JOTA)** — An annual event where Scouts use amateur (ham) radio to contact other Scouts in different countries. It happens every October and is one of the largest Scouting events in the world.
 
-**Jamboree Over The Internet (JOTI)** — Similar to JOTA, but using the internet. Scouts connect through video calls, chat rooms, and online activities. JOTI runs alongside JOTA each October.
+**Jamboree Over The Internet (JOTI)** — Similar to JOTA, but using the internet. Scouts connect through video calls, chat rooms, and online activities. JOTI runs alongside JOTA each October. Join with your unit's adult leaders, and never share your full name, address, school, or passwords in a chat.
 
 **World Scout Moot** — A gathering for older Scouts and Rovers (ages 18–25), focused on service, adventure, and cultural exchange.
 
@@ -134,11 +138,11 @@ You do not have to travel the world to experience it. Many communities host inte
 
 ### Events to Look For
 
-- **Cultural festivals** — Greek festivals, Chinese New Year celebrations, Diwali festivals, Oktoberfest, Cinco de Mayo events, Juneteenth celebrations
+- **Cultural festivals** — Greek festivals, Chinese New Year celebrations, Diwali festivals, Oktoberfest, Cinco de Mayo events
 - **International food fairs** — Many cities host food festivals featuring cuisines from around the world
 - **Music and dance performances** — Concerts, recitals, or dance shows featuring international artists or traditional performances
 - **Film festivals** — Some theaters or libraries host foreign film screenings
-- **Cultural heritage months** — Events celebrating Asian American, Hispanic, African American, Native American, and other cultural heritages
+- **Cultural heritage months** — Events that share the food, music, or traditions of other countries
 - **Art exhibits** — Museums and galleries often feature international artists
 
 {{< drg/be-prepared title="Making the Most of Your Event" >}}

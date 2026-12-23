@@ -42,7 +42,8 @@ The requirement specifies four areas your presentation must cover. Here is how t
 Tell the story of how your community came to be. You do not need to write a textbook — focus on the most interesting highlights.
 
 - When and why was your community founded?
-- Who were the original settlers or inhabitants?
+- Which Native nations lived there first, and do they live there today?
+- Who came later, and why?
 - What events shaped the community over time?
 - Are there historical landmarks or sites?
 

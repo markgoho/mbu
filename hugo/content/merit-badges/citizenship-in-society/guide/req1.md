@@ -59,7 +59,7 @@ The difference between equality and equity is one of the most discussed ideas in
 
 **Discrimination** means treating someone unfairly because of who they are — their race, gender, religion, disability, or any other part of their identity. It can be obvious (like refusing to let someone join a team) or subtle (like always ignoring someone's ideas in a group project).
 
-Discrimination is the opposite of the Scout Law. A Scout is *Fair*, *Friendly*, and *Kind*.
+Discrimination is the opposite of the Scout Law. A Scout is *Friendly*, *Courteous*, and *Kind*.
 
 {{< drg/safety-first >}}
 If you experience or witness discrimination, tell a trusted adult — a parent, teacher, Scoutmaster, or counselor. You do not have to handle it alone, and speaking up is not "tattling." It is leadership.
@@ -95,7 +95,7 @@ Your counselor will want to hear how *you* connect these terms to Scouting. Ther
 {{< drg/checklist title="Terms & the Scout Law" subtitle="Think about which points of the Scout Law each term connects to" >}}
 - Identities: A Scout is Friendly — to all kinds of people, not just those who are similar.
 - Diversity: A Scout is Courteous — treating everyone with respect regardless of background.
-- Equality: A Scout is Fair — giving everyone the same basic rights and dignity.
+- Equality: A Scout is Friendly — giving everyone the same basic rights and dignity.
 - Equity: A Scout is Helpful — recognizing when someone needs extra support.
 - Inclusion: A Scout is Kind — making people feel they truly belong.
 - Discrimination: A Scout is Brave — standing against unfair treatment.

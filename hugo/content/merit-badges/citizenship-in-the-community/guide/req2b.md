@@ -23,7 +23,7 @@ Not all local governments look the same. Most communities use one of these three
 
 ### Mayor-Council
 
-This is the most common structure. Voters elect both a **mayor** (the chief executive) and a **city council** (the legislative body). The mayor proposes budgets, appoints department heads, and runs day-to-day operations. The council passes laws (called ordinances), approves budgets, and provides oversight.
+This is one of the two most common structures. Voters elect both a **mayor** (the chief executive) and a **city council** (the legislative body). The mayor proposes budgets, appoints department heads, and runs day-to-day operations. The council passes laws (called ordinances), approves budgets, and provides oversight.
 
 - **Mayor** — Elected
 - **City Council Members** — Elected

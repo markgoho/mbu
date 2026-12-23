@@ -15,6 +15,8 @@ next_title: "Investigating a Community Issue"
 
 ## Requirement 3a: Attend a Government Meeting
 
+The requirement says **in person**. Watching a meeting online or on TV does not count. Tell your parent or guardian where you are going and bring them or another trusted adult. A council, school board, or local court session is fine. For any other state or local government meeting, get your counselor's approval first.
+
 ### Why Attend a Government Meeting?
 
 Reading about government is one thing. Watching it happen in real time is something else entirely. When you sit in on a city council meeting or a school board session, you see democracy at work — real people debating real issues that affect your community. It can be fascinating, frustrating, inspiring, and sometimes even boring. But it is always real.
@@ -22,7 +24,7 @@ Reading about government is one thing. Watching it happen in real time is someth
 Most government meetings are open to the public. That is not an accident — it is the law. Open meeting laws (sometimes called "sunshine laws") exist because citizens have the right to see how their government makes decisions.
 
 {{< drg/did-you-know >}}
-Every U.S. state has some form of open meeting law requiring government bodies to conduct business in public. The idea goes all the way back to the First Amendment's protection of the people's right to petition their government.
+Every U.S. state has some form of open meeting law requiring government bodies to conduct business in public.
 {{< /drg/did-you-know >}}
 
 ## Choosing a Meeting
