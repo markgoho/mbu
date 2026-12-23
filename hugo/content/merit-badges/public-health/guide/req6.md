@@ -52,6 +52,10 @@ A key public health point is that a drug's legal status is not the same thing as
 
 Prescription-drug misuse is especially risky because people may wrongly assume, "It came from a pharmacy, so it must be safe." Safe use depends on dose, timing, purpose, storage, and the person it was prescribed for.
 
+{{< drg/safety-first >}}
+Signs of an opioid overdose include a person who will not wake up, slow or gurgling breathing, blue or gray lips or nails, and tiny pupils. **Call 911 right away** and give naloxone if you have it. Try to keep the person awake and breathing, lay them on their side, and stay until help arrives.
+{{< /drg/safety-first >}}
+
 {{< drg/checklist title="Patterns to mention in your discussion" subtitle="Show that you understand both immediate and long-term harm" >}}
 
 - **Immediate risks**: impaired judgment, poisoning, overdose, injury

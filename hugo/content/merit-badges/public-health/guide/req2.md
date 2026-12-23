@@ -36,10 +36,10 @@ For this discussion, focus on the pattern rather than trying to sound perfect fr
 
 Young children are commonly immunized against several serious diseases early in life. Examples often discussed in childhood vaccine schedules include measles, mumps, rubella, polio, diphtheria, tetanus, pertussis, chickenpox, hepatitis B, and certain bacterial infections such as Hib or pneumococcal disease. Your counselor may want current local recommendations, so use an up-to-date source.
 
-Two examples of diseases for which people may need periodic reimmunization or booster protection include **tetanus** and **COVID-19**, depending on current guidance and age or risk group. The classic annual immunization is **influenza**.
+The two classic examples of diseases that everyone should be reimmunized against periodically are **tetanus** and **diphtheria**. One shot (called Td or Tdap) covers both, and adults need it every 10 years. The classic annual immunization is **influenza**.
 
 {{< drg/tip >}}
-Do not guess when you talk with your counselor. Bring a current schedule from a reliable source and point to examples from it.
+Do not guess when you talk with your counselor. Bring a current schedule from a reliable source and point to examples from it. Childhood schedules changed and were argued over in 2026, so two lists may not match. Your own doctor or nurse can tell you which shots you need.
 {{< /drg/tip >}}
 
 {{< drg/image src="images/vaccine-memory-cells.avif" alt="Friendly diagram showing a vaccine teaching immune cells to recognize a germ faster the next time" >}}
@@ -48,13 +48,23 @@ Do not guess when you talk with your counselor. Bring a current schedule from a 
 
 {{< drg/requirement number="2c" />}}
 
-This part matters because vaccines are powerful, but they do not exist for everything. Some conditions in Requirement 1 are not prevented by routine vaccination at all. Lead poisoning is an exposure problem, not an infectious disease. Emphysema is usually prevented by avoiding tobacco smoke and harmful inhaled irritants. Lyme disease prevention mainly depends on avoiding tick bites. Salmonellosis prevention depends heavily on safe food handling.
+This part matters because vaccines are powerful, but they do not exist for everything. The requirement points you to the seven diseases and conditions in **1(b)**. Sort that list like this:
+
+| Disease or condition in 1(b) | Vaccine for people in the United States? |
+|---|---|
+| **E. coli** | No. Prevention is handwashing, safe food, and safe water |
+| **Tetanus** | Yes, with a booster every 10 years |
+| **AIDS (HIV)** | No. Medicines can prevent and treat HIV, but they are not vaccines |
+| **Encephalitis** | It depends on the cause. Vaccines prevent some causes, such as measles. There is none for people against West Nile virus |
+| **Salmonellosis** | No. Prevention is safe food handling and washing hands after touching animals |
+| **Lyme disease** | Not yet. A vaccine has been tested in large studies, but none was approved as of late 2026. Prevention is avoiding tick bites |
+| **COVID-19** | Yes |
 
 Even when no vaccine is available, public health still has tools. Those tools include sanitation, better food safety, pest control, protective equipment, safer behaviors, testing, early treatment, and education.
 
 {{< drg/checklist title="When there is no vaccine" subtitle="Ask what public health uses instead" >}}
 
-- **Environmental controls**: remove lead, improve ventilation, improve sanitation
+- **Environmental controls**: clean water, working sewers, better sanitation
 - **Behavior changes**: safer handling of food, safer sex practices, handwashing
 - **Vector control**: reduce mosquitoes and ticks
 - **Early detection**: testing, reporting, and contact tracing when needed

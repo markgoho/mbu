@@ -13,7 +13,7 @@ next_title: "The Physician's Oath"
 
 This requirement turns health care from a list on a page into a real place with real people. A workplace visit helps you notice details you would never get from a career website alone: the pace, the sounds, the teamwork, the tools, and the way a professional talks to patients and coworkers.
 
-Before you visit, make a plan. Know which career you are exploring, bring a notebook, dress appropriately, and ask your parent or guardian and counselor for approval. Your goal is not to impress anyone. Your goal is to listen carefully and come away with honest observations.
+Before you visit, make a plan. Know which career you are exploring, bring a notebook, dress appropriately, and ask your parent or guardian and counselor for approval. Bring a parent, guardian, or another approved adult with you so you are never alone with the person you visit. Your goal is not to impress anyone. Your goal is to listen carefully and come away with honest observations.
 
 ## Requirement 5a: Why They Chose the Career
 

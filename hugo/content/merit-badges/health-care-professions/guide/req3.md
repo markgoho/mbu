@@ -71,7 +71,7 @@ Training in this group ranges from certificate-level programs to doctoral degree
 - **Medical appliance technician:** program or technical training depending on role and employer, plus hands-on skill development
 - **RT:** associate or bachelor's level respiratory therapy education, clinical training, certification exams, and state licensure where required
 - **Medical assistant:** certificate or diploma program, sometimes associate degree, and optional or employer-preferred certification
-- **RD:** college degree, supervised practice, national exam, and in many states licensure or certification
+- **RD:** graduate degree (required for new dietitians since 2024), supervised practice, national exam, and in many states licensure or certification
 - **SLP:** bachelor's degree plus graduate speech-language pathology program, supervised fellowship, national exam, and state licensure
 
 ### Matching Training to Responsibility
