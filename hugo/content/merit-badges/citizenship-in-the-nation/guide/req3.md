@@ -40,7 +40,7 @@ A bill must pass both the House and the Senate in identical form before it can b
 
 ### The Executive Branch — The President
 
-**What it does:** Enforces the laws. The President is the head of the executive branch, which includes the Vice President, the Cabinet (heads of federal departments like Defense, Education, and Justice), and millions of federal employees. The President signs bills into law, commands the military, and represents the nation to the world.
+**What it does:** Enforces the laws. The President is the head of the executive branch, which includes the Vice President, the Cabinet (heads of federal departments like State, Treasury, and Justice), and millions of federal employees. The President signs bills into law, commands the military, and represents the nation to the world.
 
 **Key powers:**
 - Sign or veto bills passed by Congress

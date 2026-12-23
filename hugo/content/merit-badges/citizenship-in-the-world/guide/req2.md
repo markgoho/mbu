@@ -19,7 +19,7 @@ There are two main paths to U.S. citizenship:
 
 ### Birthright Citizenship
 
-If you were born in the United States or certain U.S. territories, you are automatically a citizen. This principle is called _jus soli_ (Latin for "right of the soil") and is guaranteed by the Fourteenth Amendment to the Constitution. You are also a citizen at birth if at least one of your parents is a U.S. citizen, even if you were born in another country — this is called _jus sanguinis_ ("right of blood").
+If you were born in the United States or certain U.S. territories, you are almost always a citizen automatically. (One exception is the children of foreign diplomats.) This principle is called _jus soli_ (Latin for "right of the soil") and is guaranteed by the Fourteenth Amendment to the Constitution. You may also be a citizen at birth if you were born in another country and at least one of your parents is a U.S. citizen. The law has rules about how long that parent must have lived in the United States. This is called _jus sanguinis_ ("right of blood").
 
 ### Naturalization
 
@@ -36,7 +36,7 @@ People who are not born as U.S. citizens can become citizens through a process c
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-About 900,000 people become naturalized U.S. citizens every year. The civics test includes questions like "What is the supreme law of the land?" and "Name one right only for United States citizens." Could you pass it?
+More than 800,000 people became naturalized U.S. citizens in 2024. USCIS posts the civics test questions online so anyone can study them. Could you pass it?
 {{< /drg/did-you-know >}}
 
 ## Rights, Duties, and Obligations of U.S. Citizens
@@ -63,7 +63,7 @@ The Bill of Rights and subsequent amendments guarantee many freedoms, including:
 - Obey federal, state, and local laws
 - Pay taxes
 - Serve on a jury when called
-- Register with the Selective Service (required for males ages 18–25). A 2025 law makes registration automatic starting December 18, 2026; check [sss.gov](https://www.sss.gov/) for what you still need to do
+- Register with the Selective Service (required for males ages 18–25). A 2025 law makes registration automatic, with a start date of December 18, 2026; check [sss.gov](https://www.sss.gov/) for what you still need to do
 - Attend school (for minors, as required by state law)
 
 ### Obligations (Civic Responsibilities)
@@ -96,7 +96,7 @@ When you compare countries, look at these areas:
 
 Here are a few countries that make for interesting comparisons:
 
-**Germany** — Germany uses _jus sanguinis_ (citizenship through parents) as its primary method, though children born in Germany to long-term residents can also qualify. Germany requires military or civilian service registration and has strong protections for free speech, though it bans speech that promotes hatred or denies the Holocaust.
+**Germany** — Germany uses _jus sanguinis_ (citizenship through parents) as its primary method, though children born in Germany to long-term residents can also qualify. Under a law that began in 2026, men must fill out a military questionnaire when they turn 18, though serving is voluntary. Germany has strong protections for free speech, though it bans speech that promotes hatred or denies the Holocaust.
 
 **Japan** — Japan is one of the strictest countries for citizenship. It does not allow dual citizenship for adults and grants citizenship almost exclusively through parentage. Naturalization is possible but difficult. Japanese citizens have rights similar to Americans, but the culture places a strong emphasis on duties to society.
 

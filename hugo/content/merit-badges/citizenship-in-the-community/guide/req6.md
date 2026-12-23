@@ -18,7 +18,7 @@ Every time you drive on a paved road, check out a library book, drink clean wate
 Some of these services are so woven into daily life that you barely notice them. This requirement asks you to stop and look — to identify the services your community provides and understand why they matter.
 
 {{< drg/did-you-know >}}
-The average American household pays about $10,000–$15,000 per year in state and local taxes (including property, sales, and income taxes). That money funds the roads you drive on, the schools you attend, the police and fire departments that protect you, and dozens of other services.
+You pay local taxes too. In most states, part of the price of many things you buy is a sales tax. Taxes fund the roads you drive on, the schools you attend, the police and fire departments that protect you, and dozens of other services.
 {{< /drg/did-you-know >}}
 
 ## Common Taxpayer-Funded Services
@@ -44,7 +44,7 @@ These services protect people and property.
 These are the systems that keep your community physically functioning.
 
 - **Roads and Bridges** — Construction, repair, snow plowing, and traffic signals
-- **Water and Sewer Systems** — Clean drinking water delivery and wastewater treatment
+- **Water and Sewer Systems** — Clean drinking water delivery and wastewater treatment (in many places people pay for these with a monthly bill instead of taxes, so check before you list them)
 - **Stormwater Management** — Drainage systems that prevent flooding
 - **Streetlights** — Public lighting for safety and navigation
 - **Solid Waste Collection** — Trash pickup, recycling programs, and landfill operations

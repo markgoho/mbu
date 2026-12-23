@@ -89,14 +89,14 @@ Common types of visas:
 - **Transit visa** — For passing through a country on the way to somewhere else
 - **Diplomatic visa** — For government officials traveling on official business
 
-Not all countries require visas for U.S. citizens. Many countries have agreements that allow Americans to visit for short periods without a visa. For example, U.S. citizens can visit most European countries for up to 90 days without a visa.
+Not all countries require visas for U.S. citizens. Many countries have agreements that allow Americans to visit for short periods without a visa. For example, U.S. citizens can visit most European countries for up to 90 days without a visa. Rules change: the European Union plans to require an online travel authorization called ETIAS. Always check [travel.state.gov](https://travel.state.gov/) before a trip.
 
 {{< drg/be-prepared title="Getting Your First Passport" >}}
 If you do not have a passport yet, here is what to know:
 - **Step one**: Get a passport application form (Form DS-11) from the State Department website or a local post office.
 - **Step two**: Gather required documents — proof of citizenship (birth certificate), a photo ID, and a passport photo.
-- **Step three**: Apply in person at an authorized passport acceptance facility (many post offices serve this role).
-- **Step four**: Pay the application fee. Processing takes 6–8 weeks for standard service.
+- **Step three**: Apply in person at an authorized passport acceptance facility (many post offices serve this role). If you are under 16, both parents or guardians must approve and usually must come with you.
+- **Step four**: Pay the application fee. Check travel.state.gov for the current processing time, and leave extra weeks for mailing.
 - **Step five**: Consider getting a passport card as well — it works for land and sea travel to Canada, Mexico, the Caribbean, and Bermuda.
 {{< /drg/be-prepared >}}
 
