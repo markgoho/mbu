@@ -41,7 +41,7 @@ Gardening often happens outdoors in warm weather, and many Scouts keep working l
 Prevent heat problems by drinking water before you feel thirsty, taking breaks in shade, wearing a hat, and working during cooler morning or evening hours when possible. If someone becomes dizzy, weak, or overheated, stop work immediately, move them to shade, loosen tight clothing, give cool water if they are awake and alert, and ask an adult for help.
 
 {{< drg/safety-first >}}
-If a person becomes confused, slurs their words, has very hot skin, has a seizure, or passes out in the heat, treat it as heat stroke, even if they are still sweating. Call 911 right away. While you wait, move them to shade, take off extra clothing, and cool them fast with cold water, wet cloths, and a fan. Do not give drinks to someone who is confused or passed out. Heat stroke can kill.
+If a person becomes confused, slurs their words, has very hot skin, has a seizure, or passes out in the heat, treat it as heat stroke, even if they are still sweating. Call 911 right away. While you wait, move them to shade, take off extra clothing, and cool them fast with cold water, wet cloths, and a fan. Do not give them anything to drink. Heat stroke can kill.
 {{< /drg/safety-first >}}
 
 ### Repetitive Motion and Heavy Lifting

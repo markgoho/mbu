@@ -55,7 +55,7 @@ These are heat-related illnesses that happen when your body overheats, usually f
 
 **Treatment for heat exhaustion:** Move to a cool place and lie down. Loosen clothing, apply cool wet cloths, and sip a sports drink or water. Call 911 if they don't get better, vomit, can't drink, or become confused.
 
-**Treatment for heatstroke:** This is a medical emergency. Call 911 immediately. Cool them fast. Cold water up to the neck works best, with someone holding their head up. If you can't do that, use wet towels, a fan, and wrapped ice packs on the neck, armpits, and groin. Do not give fluids unless they are fully awake.
+**Treatment for heatstroke:** This is a medical emergency. Call 911 immediately. Cool them fast. Cold water up to the neck works best, with someone holding their head up. If you can't do that, use wet towels, a fan, and wrapped ice packs on the neck, armpits, and groin. Do not give them anything to drink.
 
 {{< drg/tip >}}
 The difference between heat exhaustion and heatstroke can save a life. Heat exhaustion means the body is struggling to cool down. Heatstroke means the body has stopped trying. Heatstroke is a life-threatening emergency — call 911.

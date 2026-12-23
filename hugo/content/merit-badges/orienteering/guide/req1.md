@@ -79,7 +79,7 @@ Orienteering happens in all weather, which means you need to recognize both heat
 |---|---|---|
 | **Sunburn** | Red, painful, warm skin | Cool compresses, aloe vera, stay hydrated. Prevent with sunscreen (SPF 30+) and a hat. |
 | **Heat exhaustion** | Heavy sweating, weakness, cold/clammy skin, nausea, fast pulse | Move to shade, loosen clothing, cool with wet cloths, sip water. Stay with the person and get them checked at a clinic. **Call 911** if they vomit, get worse, or are not better within an hour. |
-| **Heatstroke** | Confusion, slurred speech, passing out, a very high temperature, hot skin that may be dry or sweaty | **Call 911 immediately.** Cool the person fast with cold water or an ice bath. If you have neither, use wet cloths, fanning, and ice packs on the neck, armpits, and groin. Give no drinks to someone who is confused or passed out. This is life-threatening. |
+| **Heatstroke** | Confusion, slurred speech, passing out, a very high temperature, hot skin that may be dry or sweaty | **Call 911 immediately.** Cool the person fast with cold water or an ice bath. If you have neither, use wet cloths, fanning, and ice packs on the neck, armpits, and groin. Do not give them anything to drink. This is life-threatening. |
 
 {{< drg/external-link
     title="Heat Illness Safety — National Weather Service"
