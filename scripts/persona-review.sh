@@ -20,7 +20,9 @@
 # the persona checks each finding against the new commit
 # (docs/agents/persona-review.md, "Responding to a round").
 #
-# Each review is written to docs/research/persona-reviews/raw/ (gitignored).
+# Each review is written to docs/research/persona-reviews/raw/ (gitignored),
+# or for a paid guide to reviews/raw/ in the private repo
+# (scripts/guides-dir.sh).
 # The procedure is docs/agents/persona-review.md; the reviewer only reads.
 set -euo pipefail
 
@@ -30,7 +32,16 @@ harness=${3:-claude}
 model=${4:-}
 
 root=$(git rev-parse --show-toplevel)
-outdir="$root/docs/research/persona-reviews/raw"
+badge=${target%%/*}
+home=$("$root/scripts/guides-dir.sh" "$badge")
+where= dirs=()
+if [[ $home == "$root" ]]; then
+  outdir="$root/docs/research/persona-reviews/raw"
+else
+  outdir="$home/reviews/raw"
+  dirs=(--add-dir "$home")
+  where=" This is a paid guide in the private repo: read its pages in $home/guides/$badge/counselor/ in place of hugo/content/merit-badges/$badge/counselor/, and the screenshots and DESIGN.md in $home/reviews/raw/shots/. Everything else is in this repo."
+fi
 mkdir -p "$outdir"
 
 slug_of() {
@@ -61,22 +72,22 @@ run_one() {
   [[ $harness == or && -z $model ]] && model=deepseek/deepseek-v4.1-flash-1214
   tag=${model:-default}
   out="$outdir/$(date +%F)-${target//\//-}-$slug-$name-${tag//\//_}${PREVIOUS:+-recheck}.md"
-  prompt="Use the persona-review skill: follow docs/agents/persona-review.md with persona=$slug and target=$target. Harness: $name. Commit: $(git rev-parse --short HEAD). Read files only; do not run commands or edit anything. Reply with the review markdown only."
+  prompt="Use the persona-review skill: follow docs/agents/persona-review.md with persona=$slug and target=$target. Harness: $name. Commit: $(git -C "$home" rev-parse --short HEAD).$where Read files only; do not run commands or edit anything. Reply with the review markdown only."
   if [[ -n ${PREVIOUS:-} ]]; then
     prompt="$prompt This is a re-review: your earlier review is $PREVIOUS and the triage of it is ${TRIAGE:?TRIAGE required with PREVIOUS}. Follow step 2 of 'Responding to a round': first a 'Findings re-checked' section with each earlier finding id (from the triage) marked resolved, not resolved (why), or disagree with the decision (why); then review only what changed, in the usual format."
   fi
 
   case "$harness" in
     claude)
-      claude -p "$prompt" ${model:+--model "$model"} \
+      claude -p "$prompt" ${model:+--model "$model"} "${dirs[@]}" \
         --allowedTools "Read" "Grep" "Glob" >"$out"
       ;;
     or)
-      bash -ic 'claude-or "$@"' _ -p "$prompt" --model "$model" \
+      bash -ic 'claude-or "$@"' _ -p "$prompt" --model "$model" "${dirs[@]}" \
         --allowedTools "Read" "Grep" "Glob" >"$out"
       ;;
     agy)
-      agy -p "$prompt" --mode plan ${model:+--model "$model"} >"$out"
+      agy -p "$prompt" --mode plan "${dirs[@]}" ${model:+--model "$model"} >"$out"
       ;;
   esac
   echo "$out"

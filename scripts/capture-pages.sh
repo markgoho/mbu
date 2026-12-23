@@ -5,13 +5,15 @@
 #   scripts/capture-pages.sh <badge> [base_url]
 #
 #   badge     e.g. personal-management
-#   base_url  a running site, default http://localhost:1314 (bun run hugo:dev)
+#   base_url  a running site, default http://localhost:1315 (bun run guides:dev)
 #
 # Needs ffmpeg and chrome-headless-shell (Playwright's, from
 # `bunx playwright install chromium-headless-shell`, or set CHROME). Full
 # Chrome's headless mode won't make a window narrower than 500px, so a
 # "390px" phone shot from it is a 500px layout cut off at 390. Writes
 #   docs/research/persona-reviews/raw/shots/<badge>/<page>-<desktop|phone>-NN.png
+# or, for a paid guide, reviews/raw/shots/<badge>/ in the private repo
+# (scripts/guides-dir.sh).
 # Headless Chrome can't scroll, so each page is captured in one tall window
 # and cut into tiles; blank tiles past the end of the page are dropped. A page
 # taller than the window is captured again in a window twice as tall. A page
@@ -25,17 +27,25 @@ if [[ ! -x $chrome ]]; then
 fi
 
 badge=${1:?badge slug required}
-base=${2:-http://localhost:1314}
+base=${2:-http://localhost:1315}
 
 root=$(git rev-parse --show-toplevel)
-out="$root/docs/research/persona-reviews/raw/shots/$badge"
+home=$("$root/scripts/guides-dir.sh" "$badge")
+if [[ $home == "$root" ]]; then
+  guide="$root/hugo/content/merit-badges/$badge/counselor"
+  shots="$root/docs/research/persona-reviews/raw/shots"
+else
+  guide="$home/guides/$badge/counselor"
+  shots="$home/reviews/raw/shots"
+fi
+out="$shots/$badge"
 rm -rf "$out"
 mkdir -p "$out"
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
 pages=("counselors|/counselors/" "overview|/merit-badges/$badge/counselor/")
-for dir in "$root"/hugo/content/merit-badges/"$badge"/counselor/req*/; do
+for dir in "$guide"/req*/; do
   name=$(basename "$dir")
   pages+=("$name|/merit-badges/$badge/counselor/$name/")
 done
@@ -105,7 +115,7 @@ done
 
 # The design rules Theo checks against live in uni-theme, not in this repo.
 gh api repos/markgoho/uni-theme/contents/DESIGN.md -H "Accept: application/vnd.github.raw" \
-  >"$root/docs/research/persona-reviews/raw/shots/DESIGN.md"
+  >"$shots/DESIGN.md"
 
 ls "$out" | wc -l | xargs echo "tiles:"
 echo "$out"

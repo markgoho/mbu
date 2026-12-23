@@ -126,6 +126,8 @@ Multi-context layout: `CONTEXT-MAP.md` at the root points to the Hugo-site conte
 
 `/counselor-guide <badge>` writes a badge's counselor guide and takes it through persona review to a signed-off merge. See `docs/agents/counselor-guide.md`; Personal Management is the reference guide.
 
+Guides for Eagle-required badges, and Cybersecurity, are free and live here. Every other badge's guide is paid and lives in the private repo `markgoho/mbu-guides`, cloned beside this one. This repo is public: never put a paid guide's text, reviews or rulings in it, in a PR or issue, or on a preview channel. `scripts/check-paid-guides.sh` checks this in a pre-push hook (`bun install` installs it) and in CI. `bun run guides:dev` serves both kinds on :1315.
+
 ### Counselor personas
 
 Four counselor personas (Dana, a subject expert new to counseling; Hank, a veteran counselor; Ines, a progressive educator; Theo, an information designer who reviews screenshots from `scripts/capture-pages.sh`) review the counselor guides. `/persona-review <persona> <badge or badge/reqN>` runs one in any harness that reads `.agents/skills` (Claude Code, `claude-or`, `agy`); `scripts/persona-review.sh` runs them headlessly. See `docs/personas/README.md` and `docs/agents/persona-review.md`.

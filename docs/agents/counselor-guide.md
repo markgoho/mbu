@@ -6,11 +6,16 @@ The reader is an adult volunteer, often a subject expert new to counseling, read
 
 ## Steps
 
-### 1. Clear the badge to be written
+### 1. Find where the guide lives
 
-Before you write a file, settle where it will live. Guides for Eagle-required badges are free and go in this public repo. For any other badge, ask the owner first, because a paid guide can't be committed here (#365).
+Run `scripts/guides-dir.sh <badge>`. It prints the repo that holds the badge's guide:
 
-The step is done when the owner has said where the guide lives.
+- **This repo:** the guide is free (Eagle-required badges, and Cybersecurity). It goes in `hugo/content/merit-badges/<badge>/counselor/`.
+- **The private repo, `markgoho/mbu-guides`:** every other guide is paid (#365). It goes in `guides/<badge>/counselor/` there, and so does everything that quotes it: reviews, triage and rulings. Nothing from it goes in this public repo: not a file, a commit message, a PR, an issue or a preview channel. The pre-push hook (`scripts/check-paid-guides.sh`) stops guide and review files, but it can't read a PR body.
+
+Below, "the guide's folder" is that `counselor/` folder. A paid guide has no images for now, because ImageKit URLs are public.
+
+The step is done when you know the guide's folder.
 
 ### 2. Read the sources
 
@@ -28,25 +33,26 @@ The step is done when you can name, for every requirement, its verb, any clock (
 
 Use the page anatomy below. Write every requirement page before reviewing any of them.
 
-Run `hugo --quiet` in `hugo/`. The step is done when it builds and every top-level requirement has a page.
+Run `bun run guides:dev`: it serves the free and the paid counselor guides on :1315. The step is done when it builds and every top-level requirement has a page.
 
 ### 4. Review with the four personas
 
-Start the dev server on :1314 (`bun run hugo:dev`), run `scripts/capture-pages.sh <badge>`, then `scripts/persona-review.sh all <badge>`. To match the earlier rounds' models, run them one by one: Dana with `agy`, Hank and Theo with `claude`, Ines with `or`.
+With `bun run guides:dev` running, run `scripts/capture-pages.sh <badge>`, then `scripts/persona-review.sh all <badge>`. To match the earlier rounds' models, run them one by one: Dana with `agy`, Hank and Theo with `claude`, Ines with `or`.
 
-The step is done when four reviews are in `docs/research/persona-reviews/raw/`.
+The step is done when four reviews are in `docs/research/persona-reviews/raw/`, or for a paid guide in `reviews/raw/` in the private repo.
 
 ### 5. Triage, fix, recheck
 
 Follow "Responding to a round" in `docs/agents/persona-review.md`. Write the triage file, fix, and rerun each persona with `PREVIOUS` and `TRIAGE` set. Stop when a recheck brings only minor findings that you've fixed, or after two rechecks, whichever comes first. List any finding still open in the PR body, beside the rulings.
 
-The step is done when the last recheck's findings are fixed, decided in the triage, or listed as open in the PR body.
+For a paid guide, the triage goes in `reviews/` in the private repo, and open findings go in `rulings/<badge>.md`.
 
-### 6. Get rulings signed off, then merge
+The step is done when the last recheck's findings are fixed, decided in the triage, or listed as open.
 
-A **ruling** is any line that changes what a counselor may accept or require: each "Reasonable to expect", each "You can't ask for", and each Situations answer that says met or not met. List every ruling in the PR body, in plain words, and get the owner's explicit OK before merging. Everything else merges on green CI.
+### 6. Get rulings signed off, then merge or release
 
-The step is done when the owner has approved the listed rulings and the PR is merged.
+A **ruling** is any line that changes what a counselor may accept or require: each "Reasonable to expect", each "You can't ask for", and each Situations answer that says met or not met. - **A free guide:** list every ruling in the PR body, in plain words, and get the owner's explicit OK before merging. The step is done when the owner has approved them and the PR is merged.
+- **A paid guide:** list every ruling in `rulings/<badge>.md` in the private repo, then push to its `trunk` without waiting. The guide is **unreleased**. The owner approves the rulings later, and only then does the badge's slug go in `released.txt`. The step is done when the guide and its rulings are pushed.
 
 ## Page anatomy
 
