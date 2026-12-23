@@ -25,15 +25,14 @@
       "v": "1c40c06d"
     },
     {
-      "id": "campfire-extinguish-sequence",
+      "id": "campfire-drown-stir-feel",
       "file": "req4a.md",
-      "style": "photo",
-      "verb_family": "show",
-      "description": "Four-panel horizontal photographic sequence showing a teenager in a clean tan Scout uniform shirt properly extinguishing a campfire in a stone fire ring at a wooded campsite. Panel one: pouring water from a metal bucket over glowing coals, steam rising. Panel two: stirring the wet ashes and coals thoroughly with a small shovel. Panel three: scraping a partially burned stick with the shovel edge to expose hidden embers. Panel four: crouching low and holding the back of a bare hand a few inches above the flat gray ash to feel for heat. Natural daylight, realistic outdoor campsite, numbers 1 through 4 in the corner of each panel and no other text.",
-      "value": "Shows the four-step drown-stir-scrape-feel procedure as physical actions in order, including the bare-hand heat check — hand positioning and sequence that a written list cannot make concrete",
-      "width": 800,
-      "height": 447,
-      "v": "1f7bc64c"
+      "drawn": true,
+      "description": "Four steps to put out a campfire: drown it with water from a bucket, stir the ashes with a shovel, drown it again, and hold the back of a hand just above the ashes to feel for heat.",
+      "value": "Shows the order of the steps, including the check for heat that people skip.",
+      "width": 1300,
+      "height": 1330,
+      "v": "e7a2af90"
     },
     {
       "id": "defensible-space-zones",
@@ -47,48 +46,54 @@
       "v": "3b997d6c"
     },
     {
-      "id": "parts-of-a-wildfire-diagram",
+      "id": "wildfire-parts-map",
       "file": "req5.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Flat overhead map view of a wildfire, drawn on a plain light background, seen straight down with no 3D perspective. A long teardrop of black burned ground runs from the bottom of the frame to the top. The top end is wide and rimmed with bright orange flames. The bottom end is a narrow pointed tail with no flames. Two narrow black strips reach further upward past the flaming top end, with a wedge of green between them. One small green patch sits surrounded by black. Two small orange flame spots sit in the green above the flaming end. Green vegetation fills the rest of the frame. A single arrow at the right edge points upward. Exactly nine short horizontal text labels, each touching the feature it names: HEAD on the flaming top end, REAR on the narrow bottom tail, ORIGIN just below the tail, LEFT FLANK on the left long side, RIGHT FLANK on the right long side, FINGER on one narrow upward strip, ISLAND on the green patch inside the black, SPOT FIRE on one small flame spot, WIND on the arrow. No other words anywhere in the image.",
-      "value": "The actual shape and named anatomy of a wildfire in one overhead view — a Scout must see how head, flanks, fingers, pockets, islands, and spots relate spatially in order to draw the Req 5c diagram",
-      "width": 800,
-      "height": 447,
-      "v": "014cf377"
+      "drawn": true,
+      "description": "Map of a wildfire seen from above, with the wind blowing toward the top. Labels show the origin and rear at the bottom, the left and right flanks, the perimeter, the head at the top, two fingers with a pocket between them, an unburned island, spot fires ahead of the head, the black and the green.",
+      "value": "Shows each part of a fire in the right place compared with the wind, which the text alone cannot.",
+      "width": 1400,
+      "height": 1340,
+      "v": "08b424d6"
     },
     {
-      "id": "wildland-firefighter-ppe-labeled",
+      "id": "wildland-gear-labels",
       "file": "req6a.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Full-length front view of a wildland firefighter standing on a plain light background, wearing complete protective equipment: a hard hat with chin strap and headlamp, goggles, a fabric shroud covering the neck and ears, a loose-fitting yellow long-sleeved flame-resistant shirt, green flame-resistant trousers, leather gloves, and tall lace-up leather boots with lugged soles. A backpack with a hydration tube, a radio clipped at the chest, and a rectangular pouch on the belt hip. Short horizontal labels with thin lines pointing to each item: HARD HAT, GOGGLES, SHROUD, SHIRT, PANTS, GLOVES, BOOTS, PACK, RADIO, FIRE SHELTER. No other text, face not detailed.",
-      "value": "Every piece of wildland PPE shown in place on one figure with names attached — teaches the complete kit and where each item is worn, which a written list leaves abstract",
-      "width": 800,
-      "height": 447,
-      "v": "274d16ee"
+      "drawn": true,
+      "description": "Wildland firefighter from the front with labels for the hard hat, headlamp, goggles, chin strap, neck shroud, loose yellow shirt, radio, pack, fire shelter on the belt, leather gloves, loose green pants, and leather boots.",
+      "value": "Shows where each piece of gear is worn, so a Scout can find it when showing the full kit.",
+      "width": 1280,
+      "height": 1370,
+      "v": "625f9375"
     },
     {
-      "id": "wildland-hand-tools-comparison",
+      "id": "pulaski-mcleod-shovel",
       "file": "req8.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "A clean product-style lineup of three firefighting hand tools, upright, side by side, evenly spaced, at matching scale on a plain pale background. Each tool is viewed squarely from the side. Left tool: a wooden handle topped by one forged steel head combining an axe blade on one side and, opposite it on the same head, a wide flat rectangular grubbing blade turned crosswise with its edge facing downward. Center tool: a long straight wooden handle topped by a heavy solid rectangular steel plate mounted flat and crosswise, with six thick blunt square teeth along one long edge and a plain straight sharpened edge along the other. Right tool: a long wooden handle with a narrow steel spade blade tapering to a point, side edges sharpened. Absolutely no callouts, no annotation lines, no arrows, no measurements, no dimension marks, no descriptive sentences anywhere in the image. The only text in the entire image is three single words in bold capitals centered beneath each tool: PULASKI, MCLEOD, SHOVEL.",
-      "value": "Side-by-side identification of the three signature wildland tools at matched scale with their distinctive dual-purpose heads visible — a Scout must see the shapes to recognize and name them",
-      "width": 800,
-      "height": 447,
-      "v": "dd0e6c53"
+      "drawn": true,
+      "description": "Three fireline tools side by side: a pulaski with an axe on one side and an adze on the other, a McLeod with rake teeth on one side and a hoe edge on the other, and a fire shovel with a sharp, pointed blade.",
+      "value": "Shows the working edges that tell the three tools apart.",
+      "width": 1440,
+      "height": 980,
+      "v": "455900f7"
     },
     {
-      "id": "fireline-cross-section-cup-trench",
+      "id": "fireline-downhill-trench",
       "file": "req8.md",
-      "style": "diagram",
-      "verb_family": "create",
-      "description": "Cross-section side view cutting through a forested slope on a plain light background, with the hillside rising to the left and falling to the right. The soil is shown in layers: a dark brown organic duff and litter layer on top of lighter tan mineral soil. Across the middle of the slope, a cleared strip has the dark top layer completely scraped away exposing the tan layer beneath. On the uphill edge of the cleared strip, a shallow trench is dug with a raised lip, and a glowing pine cone rests caught inside it. A small pile of cut brush lies on the downhill side. Short horizontal labels only: DUFF, MINERAL SOIL, FIRELINE, CUP TRENCH. No other text.",
-      "value": "Cross-section showing what scraping to mineral soil actually means and how a cup trench catches rolling burning material — teaches the physics of why the line is built this way on a slope",
-      "width": 800,
-      "height": 447,
-      "v": "5cad4995"
+      "drawn": true,
+      "description": "Side view of a handline on a slope below a fire. The line is scraped to bare mineral soil. A trench with a lip on its downhill side catches a burning cone that rolls down from the fire. Cut brush lies on the green side, below the line.",
+      "value": "Shows why the trench and its lip go below the fire, which is hard to picture from words.",
+      "width": 1400,
+      "height": 1120,
+      "v": "29aaa75b"
+    },
+    {
+      "id": "lces-crew-map",
+      "file": "req6b.md",
+      "drawn": true,
+      "description": "Map of a crew working on a fireline. A lookout on a hill has a clear view of the fire and the crew, with a radio link to the crew. The crew's line starts at a road. Two escape routes lead from the crew to two safety zones, one of them in the cooled black.",
+      "value": "Shows how the four parts of LCES fit together on the ground.",
+      "width": 1400,
+      "height": 1240,
+      "v": "7a8b6c76"
     }
   ]
 }

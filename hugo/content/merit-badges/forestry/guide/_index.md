@@ -11,7 +11,7 @@ A forest can look quiet from the trail, but it is busy all the time. Trees trade
 
 The Forestry merit badge teaches you to notice what is really happening in the woods. You will identify species, study growth rings and tree damage, learn how forests protect water and wildlife, and see how professionals manage forests for many different goals. If you enjoy hiking, conservation, wildlife, fire science, or just learning how the outdoors works, this badge connects all of those interests.
 
-{{< drg/image src="forestry-merit-badge.avif" alt="Forestry merit badge" >}}
+{{< drg/image src="forestry-merit-badge.avif" alt="Forestry tools laid out on a table" >}}
 
 ## Then and Now
 

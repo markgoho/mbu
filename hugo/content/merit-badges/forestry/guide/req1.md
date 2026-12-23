@@ -58,7 +58,7 @@ Here are some clues to watch for:
 
 It helps to compare similar species side by side. A red oak and a white oak may both look like “oak” at first glance, but their leaves, bark, and acorns have differences. The same is true for hickories, maples, ashes, dogwoods, pines, and many other groups.
 
-{{< drg/image src="images/tree-identification-clues-comparison.avif" alt="Side-by-side comparison of common tree identification clues including leaves, buds, cones, and bark textures" >}}
+{{< drg/image src="images/leaf-clues.avif" alt="Six leaf clues: opposite leaves in pairs, alternate leaves one at a time, a compound leaf made of leaflets, needles in bundles, a toothed edge, and a lobed leaf." >}}
 
 {{< drg/checklist title="What to Record for Each Species" subtitle="Use more than one clue whenever possible" >}}
 - **Leaf or needle details**: shape, size, arrangement, and edge.

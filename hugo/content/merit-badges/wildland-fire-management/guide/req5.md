@@ -156,7 +156,7 @@ Every wildland firefighter uses the same vocabulary to describe a fire's shape, 
 - **Slopover (or breakover)** — fire that has crossed a control line but is still small enough to be caught.
 - **Smoldering / creeping / running / torching / crowning / spotting** — standard descriptions of *how* the fire is behaving, listed roughly from calmest to most extreme. **Torching** is a single tree or clump burning from bottom to top; **crowning** is fire moving through the canopy.
 
-{{< drg/image src="images/parts-of-a-wildfire-diagram.avif" alt="Overhead map-style diagram of a wildfire on sloping terrain with a labeled point of origin, head, rear or heel, right and left flanks, perimeter, two fingers with a pocket between them, an unburned island inside the perimeter, spot fires ahead of the head, the black burned area, and the green unburned area, with a wind direction arrow" >}}
+{{< drg/image src="images/wildfire-parts-map.avif" alt="Map of a wildfire seen from above, with the wind blowing toward the top. Labels show the origin and rear at the bottom, the left and right flanks, the perimeter, the head at the top, two fingers with a pocket between them, an unburned island, spot fires ahead of the head, the black and the green." caption="Stand at the rear (the heel) and look the way the fire is going: the left flank is on your left." >}}
 
 {{< drg/download
     title="Parts of a Wildfire Diagram Worksheet"

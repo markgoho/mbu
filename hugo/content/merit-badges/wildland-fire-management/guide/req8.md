@@ -51,7 +51,7 @@ Other tools you may be offered instead, all of which count as unique to wildland
 - **Flapper or swatter** — a rubber flap on a handle for beating out flame in grass.
 - **Drip torch** — a fuel canister with a wick and a looped spout that lays a line of fire, used in burnout and prescribed fire.
 
-{{< drg/image src="images/wildland-hand-tools-comparison.avif" alt="Side-by-side labeled illustration of a pulaski, a McLeod, and a wildland fire shovel, with call-outs identifying the axe and adze faces of the pulaski, the rake teeth and hoe edge of the McLeod, and the tapered sharpened blade of the fire shovel" >}}
+{{< drg/image src="images/pulaski-mcleod-shovel.avif" alt="Three fireline tools side by side: a pulaski with an axe on one side and an adze on the other, a McLeod with rake teeth on one side and a hoe edge on the other, and a fire shovel with a sharp, pointed blade." >}}
 
 {{< drg/video
     title="Wildland Firefighting Tools (video)"
@@ -76,7 +76,7 @@ A few standards to demonstrate:
 - **Tie in.** Every line must connect to another barrier at both ends. A line that just stops accomplishes nothing.
 - **The one-lick method.** Crews often move continuously, each person taking one or two strokes and stepping forward, so the line progresses steadily rather than each person finishing a section.
 
-{{< drg/image src="images/fireline-cross-section-cup-trench.avif" alt="Cross-section side view of a handline cut across a forested slope, showing the duff and litter layer scraped away down to bare mineral soil, the cleared line width, a cup trench dug into the uphill side with a raised lip catching a rolling burning pine cone, and cut brush thrown to the downhill green side away from the fire" >}}
+{{< drg/image src="images/fireline-downhill-trench.avif" alt="Side view of a handline on a slope below a fire. The line is scraped to bare mineral soil. A trench with a lip on its downhill side catches a burning cone that rolls down from the fire. Cut brush lies on the green side, below the line." caption="The trench is for a line below the fire. Its lip is on the downhill side, so what rolls down stops in the trench." >}}
 
 {{< drg/safety-first >}}
 Practice line construction only where you have explicit permission and adult supervision, and only with **no fire present**. A stretch of ground at your Scout camp, a fire department training area, or a section of trail you have permission to work on all make good practice sites. Wear leather gloves, sturdy boots, eye protection, and long sleeves and pants. Keep a ten-foot circle around every person swinging a tool, call out before you swing, and carry tools at your side with the head low and forward. Never run with a tool, and never toss one to another person.

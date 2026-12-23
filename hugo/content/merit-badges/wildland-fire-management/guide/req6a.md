@@ -18,7 +18,7 @@ That trade-off is the key to this requirement. Wildland **personal protective eq
 
 ## The Full Kit, Head to Toe
 
-{{< drg/image src="images/wildland-firefighter-ppe-labeled.avif" alt="Full-length illustration of a wildland firefighter in complete PPE with call-out labels for hard hat with chin strap, goggles, neck shroud, yellow flame-resistant shirt, green flame-resistant pants, leather gloves, 8-inch lace-up leather boots with lug soles, line gear pack, hydration bladder, radio, headlamp, and fire shelter case on the belt" >}}
+{{< drg/image src="images/wildland-gear-labels.avif" alt="Wildland firefighter from the front with labels for the hard hat, headlamp, goggles, chin strap, neck shroud, loose yellow shirt, radio, pack, fire shelter on the belt, leather gloves, loose green pants, and leather boots." >}}
 
 ### Hard hat
 

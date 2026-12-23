@@ -53,8 +53,6 @@ Poorly planned harvest can damage soil, increase erosion, reduce regeneration, h
 ### Urbanization
 Development can fragment habitat, increase invasive species, change drainage, create more edge, and isolate wildlife populations.
 
-{{< drg/image src="images/forest-threats-comparison.avif" alt="Six-panel comparison of major forest threats including wildfire, insects, disease, browse, erosion, and fragmentation" >}}
-
 {{< drg/checklist title="A Good Way to Tackle 7a" subtitle="Choose five threats you can explain with real cause-and-effect details" >}}
 - **Name the threat clearly.**
 - **Describe what it does to trees or forest structure.**

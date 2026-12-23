@@ -50,7 +50,7 @@ A forest is not just a place with trees. It is a layered habitat system. Canopy 
 
 Forests upstream affect fish downstream. Shade helps keep streams cool. Roots stabilize banks. Fallen trees create pools and cover. When forest cover is removed badly, streams can warm up and fill with sediment, making them worse for fish.
 
-{{< drg/image src="images/forested-watershed-benefits-diagram.avif" alt="Cross-section diagram showing how a forested watershed protects soil, water, and stream habitat" >}}
+{{< drg/image src="images/forest-protects-stream.avif" alt="Side view of a forested slope beside a stream. Leaves slow the rain, litter on the ground soaks it up, roots hold the soil, clean groundwater seeps to the stream, and shade keeps the stream cool." >}}
 
 ### 8. Threatened and Endangered Species
 
