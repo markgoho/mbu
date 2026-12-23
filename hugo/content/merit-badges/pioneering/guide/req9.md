@@ -72,8 +72,6 @@ These official videos give you a useful preview of the major project styles in t
     title="Double Tripod Chippewa Kitchen (video)"
     url="https://youtu.be/ttOG0msK4EQ?si=o3gujOvObReMDEfL" >}}
 
-{{< drg/image src="images/pioneering-project-options-grid.avif" alt="Comparison grid showing monkey bridge, A-frame bridge, trestle bridge, tower, gateway, and Chippewa kitchen silhouettes with icons for complexity and space needed" >}}
-
 Pick a project, talk it through with your counselor, and start with the first option page to see how one full-size build should be planned from the ground up.
 
 {{< drg/next-page

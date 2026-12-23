@@ -24,6 +24,8 @@ Daily hoof care helps you:
 - Spot cracks, missing nails, or loose shoes
 - Catch soreness before it turns into lameness
 
+{{< drg/image src="images/underside-of-the-hoof.avif" alt="The underside of a hoof with the toe at the top. Labels show the wall, white line, sole, bar and frog. Two arrows run from the heel toward the toe in the grooves on each side of the frog" caption="Lift the foot, then pick from heel to toe in the grooves beside the frog." >}}
+
 Regular trimming by a farrier also matters. Hooves keep growing, so they need routine care to keep the foot balanced and the horse moving correctly.
 
 {{< drg/video
@@ -45,8 +47,6 @@ Some horses need better grip for work or sport. A horse slipping in turns or on 
 ### Support or Correction
 
 Farriers and veterinarians may use special shoes to support a hoof problem, help with conformation issues, or manage certain injuries. That is one reason hoof care links closely with overall health.
-
-{{< drg/image src="images/hoof-anatomy-and-picking-sequence.avif" alt="Two-part diagram showing the underside of the hoof with labeled structures and the correct heel-to-toe hoof-picking motion that avoids the frog" >}}
 
 ## Barefoot vs. Shod
 

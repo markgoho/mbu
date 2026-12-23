@@ -65,7 +65,7 @@ A traverse is moving across a slope diagonally rather than straight up or down.
 
 Traversing reduces the effective steepness of terrain and is often the safest way to gain or lose elevation on moderate to steep slopes.
 
-{{< drg/image src="images/snowshoe-techniques-sequence.avif" alt="Four-panel instructional sequence showing trail breaking, uphill kick-stepping, downhill plunge stepping, and sideways traversing on a snowy slope" >}}
+{{< drg/image src="images/snowshoe-on-slopes.avif" alt="Three snowshoes on a slope. Uphill: the toe kicks into the slope. Downhill: the heel goes in first, with the toe up. Across: seen from behind, the edge on the uphill side presses into the slope" >}}
 
 ## Video Resources
 

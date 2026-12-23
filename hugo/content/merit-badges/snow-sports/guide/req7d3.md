@@ -48,7 +48,7 @@ Lightweight, minimalist designs for people who run on snowy trails. Features:
 - Very light weight and low profile so running gait is relatively natural
 - Not suitable for deep snow or off-trail travel
 
-{{< drg/image src="images/snowshoe-types-comparison.avif" alt="Comparison of recreational, trail backcountry, mountaineering, running, and traditional snowshoe types side by side with shape and traction differences" >}}
+{{< drg/image src="images/snowshoe-types-comparison.avif" alt="Five pairs of snowshoes side by side: recreational, trail, backcountry, running, and traditional with a wood frame. The running pair is the smallest" >}}
 
 ### Traditional / Native American-Style Snowshoes
 

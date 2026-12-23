@@ -30,13 +30,17 @@ The 3-2-1 system uses multiple stakes driven into the ground and tied together s
 - **Two stakes** go about 24 inches behind them.
 - **One stake** goes about 12 inches behind the two.
 
-That makes six stakes. Tie a rope from the top of each set to the bottom of the set behind it, and twist it tight. When the front row starts to lean, the stakes behind hold it back, so the force is spread across all six.
+That makes six stakes. Drive each one about 18 inches deep, leaning about 20 degrees away from the load. Tie a rope from the top of each set to the bottom of the set behind it, and twist it tight. When the front row starts to lean, the stakes behind hold it back, so the force is spread across all six.
+
+{{< drg/image src="images/anchor-3-2-1-side-and-top.avif" alt="A 3-2-1 anchor. From the side: stakes lean away from the load, and twisted ropes run from the top of each set down to the bottom of the set behind it. The load line pulls low on the front set. From above: a row of three stakes nearest the load, two stakes 24 inches behind, and one stake 12 inches behind those" caption="A small stick twists each rope tight. Push its end into the ground so the rope can't unwind." >}}
 
 ## The log-and-stake anchoring system
 
-This system uses a buried or ground-level log backed up by stakes. The rope pulls against the log, and the stakes help keep that log from shifting.
+This system uses a log, 4 to 6 inches thick, laid across the direction of the pull. Four stakes go in front of the log, on the side of the load. Four more go about 24 inches behind the front stakes. A twisted rope ties the top of each front stake to the bottom of the stake behind it. The load line pulls on the log, and the stakes hold the log in place.
 
 It is useful when you need a broad, solid anchor and ground conditions allow the system to seat firmly. It also helps Scouts see that anchoring is not only about the rope. The soil, the wood, and the direction of pull all matter.
+
+{{< drg/image src="images/log-and-stake-side-and-top.avif" alt="A log-and-stake anchor. From the side: a log lies on the ground behind the front stakes, and a twisted rope runs from the top of a front stake down to the bottom of the stake behind it. From above: the log lies across the pull, with four stakes on the load side and four more 24 inches behind them. A loop of rope around the middle of the log holds a ring, and the load line pulls on the ring" >}}
 
 {{< drg/checklist title="Questions to ask about any anchor" subtitle="Use these before trusting the system" >}}
 

@@ -19,8 +19,6 @@ Horse involvement can support physical fitness, patience, emotional control, and
 
 The key idea is sustainability. You are not just asking, “Would this be fun?” You are asking, “What would it take for me to keep doing this in a realistic way?”
 
-{{< drg/image src="images/horsemanship-lifestyle-pathways-grid.avif" alt="Four-panel comparison of riding lessons, volunteering at a therapeutic riding center, youth horse club participation, and supervised trail riding" >}}
-
 {{< drg/video
     title="United States Pony Club (video)"
     url="https://youtu.be/L6TQRrzyK8c" >}}

@@ -40,8 +40,6 @@ Conformation affects:
 
 These two words are related, but they do not mean exactly the same thing.
 
-{{< drg/image src="images/conformation-vs-lameness-visual-guide.avif" alt="Split comparison of a balanced horse standing square for conformation and a horse moving unevenly to show lameness" >}}
-
 ### Lameness
 
 Lameness means there is a problem with movement, usually caused by pain, injury, or mechanical difficulty. A lame horse may bob its head, shorten a stride, drag a toe, refuse a turn, or place less weight on one leg. Lameness is often something you notice while the horse is walking or trotting.

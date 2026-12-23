@@ -63,7 +63,7 @@ At the trot or jog, straightness becomes harder because the gait has more energy
 
 This movement combines bend and impulsion. You need enough forward energy to keep the trot, but enough organization that the horse does not fall in or drift out through the shoulder.
 
-{{< drg/image src="images/straight-line-vs-half-circle-riding-patterns.avif" alt="Bird's-eye arena diagram showing the straight-line and half-circle riding patterns with their required sizes at walk and trot or jog" >}}
+{{< drg/image src="images/riding-patterns-to-scale.avif" alt="Riding patterns from above, to scale. A straight line 60 feet long for the walk, then the trot or jog. A half-circle with a 16-foot radius for the walk. A larger half-circle with a 30-foot radius for the trot or jog" >}}
 
 {{< drg/video
     title="Tips for Trotting (video)"

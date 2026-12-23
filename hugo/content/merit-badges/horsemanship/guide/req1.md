@@ -28,7 +28,7 @@ A horse can weigh 900 to 1,200 pounds, yet it reacts like a prey animal. That me
 
 Most horses are safest when you approach at the shoulder, speaking calmly so they know where you are. Avoid walking straight up from behind or darting under the neck. A horse has blind spots directly in front of its forehead and directly behind its tail, so sudden movement there can trigger a fast defensive reaction.
 
-{{< drg/image src="images/horse-blind-spots-safety-diagram.avif" alt="Side-view horse diagram showing the safe approach zone at the shoulder and the blind spots directly in front and behind the horse" >}}
+{{< drg/image src="images/blind-spots-from-above.avif" alt="A horse from above. Shaded areas marked Blind are straight in front of its forehead and straight behind its tail. A person walks in from the side, toward the shoulder, outside both areas" >}}
 
 ### Dress and Work for Safety
 
@@ -104,8 +104,6 @@ Fire safety around horses also includes trailers, turnout areas, and access road
 ### What Good Fire Prevention Looks Like
 
 A safe horse facility usually has clean aisles, controlled storage, labeled extinguishers, working smoke or heat alarms where appropriate, and adults who take small hazards seriously. A frayed extension cord or a stack of damp hay bales may not look dramatic, but those details matter.
-
-{{< drg/image src="images/barn-fire-hazards-vs-safe-barn-comparison.avif" alt="Split comparison of an unsafe barn aisle with fire hazards and a properly organized safe barn aisle" >}}
 
 {{< drg/tip >}}
 When you visit a barn, quietly notice the exits, extinguisher locations, and where halters are stored. That habit helps you think like a safe horse person before an emergency ever happens.

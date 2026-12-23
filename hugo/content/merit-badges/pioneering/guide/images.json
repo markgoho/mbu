@@ -14,59 +14,44 @@
       "v": "ff6b184c"
     },
     {
-      "id": "rope-types-comparison",
-      "file": "req4.md",
-      "style": "comparison",
-      "verb_family": "describe",
-      "description": "Side-by-side educational comparison of two rope samples: natural-fiber rope on the left and synthetic rope on the right. Each sample is shown in close detail with a few short labels indicating grip, texture, stretch tendency, and weather resistance. Clean simple background, minimal text, no branding.",
-      "value": "Shows the visible texture and handling differences between natural-fiber and synthetic rope in a way descriptive prose cannot convey clearly",
-      "width": 800,
-      "height": 447,
-      "v": "1c1c231d"
-    },
-    {
-      "id": "rope-making-process",
-      "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "create",
-      "description": "Step-by-step educational diagram showing three yarns twisting into one strand, then three strands laying together into a finished rope on a simple rope-making machine. Clear sequence with arrows and very short horizontal labels only: yarns, strands, rope. Clean workshop style, no logos or branding.",
-      "value": "Shows the twist direction and sequence from yarns to strands to finished rope, which is much easier to grasp visually than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "5587c3f6"
-    },
-    {
-      "id": "trestle-load-path",
+      "id": "trestle-lashings-and-loads",
       "file": "req8.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational diagram of a pioneering trestle with labeled legs, cross members, X braces, and simple arrows showing downward load and sideways racking force. Clear structure-focused layout, short labels only, no background clutter, no logos.",
-      "value": "Shows how load moves through a trestle and how X braces resist sideways distortion, which is difficult to picture from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "af332167"
+      "drawn": true,
+      "description": "A trestle with two legs, two crosspieces and an X brace, with square and diagonal lashings marked",
+      "value": "Shows which lashing goes at each joint and where the forces push",
+      "width": 1310,
+      "height": 1060,
+      "v": "787324fe"
     },
     {
-      "id": "pioneering-project-options-grid",
-      "file": "req9.md",
-      "style": "illustrated",
-      "verb_family": "identify",
-      "description": "Educational illustrated grid showing simplified but recognizable silhouettes of major pioneering project types: monkey bridge, A-frame bridge, trestle bridge, lock bridge, climbing tower, gateway tower, and Chippewa kitchen. Each panel uses tiny simple icons for relative space needs and complexity with no readable text, no logos, and no branding.",
-      "value": "Shows the major project types side by side so readers can compare structure shape and scale at a glance before choosing",
-      "width": 800,
-      "height": 447,
-      "v": "34dbe777"
+      "id": "anchor-3-2-1-side-and-top",
+      "file": "req7.md",
+      "drawn": true,
+      "description": "A 3-2-1 anchor from the side and from above: rows of three, two and one stakes, tied top to bottom",
+      "value": "Shows the lean of the stakes, their spacing, and which end of each stake every rope goes to",
+      "width": 1240,
+      "height": 1190,
+      "v": "8355bb52"
     },
     {
-      "id": "lashing-comparison-chart",
-      "file": "req2.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Six-panel educational diagram comparing square, diagonal, round, shear, tripod, and floor lashings on spars. Each panel shows the pole relationship clearly with a short label for the lashing name and no other dense text. Clean neutral background, consistent visual style, no logos or branding.",
-      "value": "Shows the different spar relationships each lashing is designed for, making the use cases much faster to understand than text descriptions alone",
-      "width": 800,
-      "height": 447,
-      "v": "0046a8ab"
+      "id": "log-and-stake-side-and-top",
+      "file": "req7.md",
+      "drawn": true,
+      "description": "A log-and-stake anchor from the side and from above: a log behind four stakes, tied back to four more",
+      "value": "Shows which side of the stakes the log goes on and how the two rows are tied",
+      "width": 1240,
+      "height": 1300,
+      "v": "b5aff6cb"
+    },
+    {
+      "id": "strands-and-rope-twist",
+      "file": "req6.md",
+      "drawn": true,
+      "description": "Three strands with yarns twisted one way beside one rope with the strands twisted the other way",
+      "value": "Shows the two opposite twists that lock a rope together",
+      "width": 1120,
+      "height": 1090,
+      "v": "01ef69c5"
     }
   ]
 }
