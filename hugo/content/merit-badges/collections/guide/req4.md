@@ -81,6 +81,10 @@ At some point, you may want to sell — to upgrade, to fund a new interest, or s
 - **Auctions:** Auction houses handle high-value items; they charge a seller's commission (typically 10–20%)
 - **Other collectors:** Direct sales to people you know often get the best prices
 
+{{< drg/safety-first >}}
+eBay says members must be at least 18, so a parent or guardian needs to handle online buying and selling. Never meet a buyer or seller on your own. Do not post your address or say online where you keep valuable items.
+{{< /drg/safety-first >}}
+
 #### Realistic Expectations
 
 The gap between what you paid and what you can sell for depends on many factors. Common items in average condition often sell for less than you paid. Rare items in excellent condition can sell for more — sometimes much more. The market sets the price, not your personal attachment.

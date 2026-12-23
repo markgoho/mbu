@@ -15,13 +15,13 @@ Fingerprints are nature's signature. No two people have ever been found with ide
 
 ### Then
 
-The story of fingerprinting begins in the late 1800s, long before computers or smartphones existed. In the 1880s, an Argentine official named Juan Vucetich noticed something remarkable: the patterns of ridges on fingertips seemed to be unique to each person. Around the same time, Scottish physician Henry Faulds published a paper suggesting fingerprints could be used to identify criminals. The idea was revolutionary.
+People pressed fingerprints onto documents hundreds of years ago, but the science began in the 1800s, long before computers or smartphones existed. In 1880, Scottish physician Henry Faulds published an article suggesting fingerprints could be used to identify people. In 1891, an Argentine police official named Juan Vucetich began the first fingerprint files. The idea was revolutionary.
 
 By 1901, Scotland Yard—the famous London police force—decided to try fingerprinting instead of a measurement system called anthropometry. The results were so promising that fingerprinting quickly spread to police departments around the world. For the next 80 years, officers kept millions of fingerprint cards filed in cabinets, manually searching through them when they needed to match a print found at a crime scene. It was tedious, slow work, but it solved thousands of cases.
 
 ### Now
 
-Today, fingerprinting has entered the digital age. The FBI and police agencies around the world use AFIS—the Automated Fingerprint Identification System—which can scan a latent fingerprint (one left behind at a crime scene) and search millions of records in seconds. Meanwhile, your smartphone, laptop, and even some credit cards use fingerprint readers for security. Banks, airports, and government buildings protect their spaces with biometric fingerprint scanners. Fingerprinting has evolved from a detective's tool into a cornerstone of modern security and personal identification.
+Today, fingerprinting has entered the digital age. The FBI and police agencies around the world use AFIS—the Automated Fingerprint Identification System—which can scan a latent fingerprint (one left behind at a crime scene) and search millions of records in seconds. Meanwhile, many smartphones and laptops use fingerprint readers for security, and some workplaces and government buildings use fingerprint scanners to control who gets in. Fingerprinting has evolved from a detective's tool into a cornerstone of modern security and personal identification.
 
 ## Get Ready!
 
@@ -31,11 +31,11 @@ You're about to discover why your fingerprints make you one of a kind—and how 
 
 ### **Criminal Fingerprinting**
 
-Criminal fingerprinting is the original use—identifying suspects and criminals. Police collect fingerprints at crime scenes and compare them to databases of known criminals and people arrested in the past. A match can place a suspect at a location, confirm identity, or help link crimes to a single person. Criminal fingerprinting requires precision: even a single point of comparison can be crucial in a courtroom.
+Criminal fingerprinting is the original use—identifying suspects and criminals. Police collect fingerprints at crime scenes and compare them to databases of known criminals and people arrested in the past. A match can place a suspect at a location, confirm identity, or help link crimes to a single person. Criminal fingerprinting requires precision, because a mistake could blame an innocent person.
 
 ### **Civil Fingerprinting**
 
-Civil fingerprinting is different. It's used for background checks, driver's licenses, passports, employment screening, and adoption agencies. Instead of matching a print to a database of criminals, civil fingerprinting confirms your identity or verifies you don't have a criminal history. Millions of people are civilly fingerprinted every year for jobs, licenses, and travel.
+Civil fingerprinting is different. It's used to screen people for some jobs, such as teaching, child care, and police work, and for military service and adoption. It is also used to identify missing persons, people with memory loss, and people killed in disasters.
 
 ### **Forensic Fingerprinting**
 
@@ -43,7 +43,7 @@ Forensic fingerprinting is the detective work. When police find a fingerprint at
 
 ### **Biometric Fingerprinting**
 
-Biometric systems use your fingerprint as a key, not as evidence. Your smartphone's fingerprint sensor reads your fingertip, converts it into a digital code, and compares that code to the one you enrolled when you set it up. If they match, you unlock the phone. Airports use biometric fingerprint readers for border control. Banks use them for authentication. Biometric systems are about convenience and security in everyday life.
+Biometric systems use your fingerprint as a key, not as evidence. Your smartphone's fingerprint sensor reads your fingertip, converts it into a digital code, and compares that code to the one you enrolled when you set it up. If they match, you unlock the phone. Border officers use fingerprints and face scans to check many travelers. Many banking apps let you log in with your phone's fingerprint reader. Biometric systems are about convenience and security in everyday life.
 
 ### **Latent Fingerprints**
 

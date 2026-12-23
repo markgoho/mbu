@@ -32,7 +32,7 @@ The price a willing buyer and a willing seller would agree on, with neither unde
 The worth an item has to *you personally* that has nothing to do with money. Your grandfather's pocket watch might be worth $25 at market but be priceless to you. Sentimental value is real — it is just not financial.
 
 {{< drg/did-you-know >}}
-A 1952 Mickey Mantle Topps baseball card in PSA Gem Mint 10 condition sold for $12.6 million in 2022, making it the most expensive trading card ever sold. The same card in Good condition (PSA 2) might sell for around $20,000 — condition alone created a 600x difference in price.
+In February 2026, a Pikachu Illustrator Pokémon card sold at auction for about $16.5 million, the highest price paid for any trading card up to then. It was graded PSA 10, the top grade. Condition makes a huge difference: a worn copy of a famous card can sell for a tiny part of what a perfect one brings.
 {{< /drg/did-you-know >}}
 
 ## Where to Research Values
