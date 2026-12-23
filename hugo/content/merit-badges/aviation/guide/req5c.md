@@ -20,7 +20,7 @@ The **commercial pilot certificate** is the first certificate that allows a pilo
 **Key facts:**
 - **Minimum age:** 18 years old
 - **Flight time required:** 250 hours minimum (including time in specific categories like cross-country, night, and instrument flight)
-- **Prerequisites:** Private pilot certificate and instrument rating
+- **Prerequisites:** Private pilot certificate. An instrument rating isn't required, but without one you can't carry paying passengers at night or on trips longer than 50 nautical miles, so most pilots earn it first
 - **Exams:** Written knowledge test and a practical test (check ride) with higher performance standards than the private pilot check ride
 - **Medical certificate:** Requires at least a Second Class medical certificate (more rigorous than the Third Class required for private pilots)
 
@@ -29,11 +29,10 @@ The **commercial pilot certificate** is the first certificate that allows a pilo
 - Tow banners and gliders
 - Conduct aerial photography and surveying
 - Fly air tours
-- Serve as a copilot for a regional airline (with the right type ratings)
 - Fly cargo
 
 **What a commercial pilot cannot do (yet):**
-- Serve as pilot-in-command (captain) of a scheduled airline flight — that requires the ATP certificate
+- Fly for a scheduled airline, as captain or copilot. Both need an ATP certificate, though a copilot's can be the restricted kind
 
 {{< drg/tip >}}
 Many commercial pilots build flight hours by working jobs like banner towing, aerial surveying, or flying skydivers. These jobs may not be glamorous, but they provide valuable real-world experience and help pilots reach the hours needed for an airline career.
@@ -41,11 +40,11 @@ Many commercial pilots build flight hours by working jobs like banner towing, ae
 
 ### Airline Transport Pilot Certificate (ATP)
 
-The **airline transport pilot certificate** is the highest level of pilot certification. If the commercial certificate is a driver's license, the ATP is a CDL for the sky. An ATP is required to serve as the captain (pilot-in-command) of a scheduled airline.
+The **airline transport pilot certificate** is the highest level of pilot certification. If the commercial certificate is a driver's license, the ATP is a CDL for the sky. You need one to fly for a scheduled airline, as captain or as copilot.
 
 **Key facts:**
-- **Minimum age:** 23 years old (21 for restricted ATP under certain military or collegiate programs)
-- **Flight time required:** 1,500 hours minimum (1,000 for military pilots; 1,250 for graduates of approved aviation degree programs)
+- **Minimum age:** 23 years old (21 for a restricted ATP)
+- **Flight time required:** 1,500 hours minimum. A restricted ATP, which lets you be a copilot, can take fewer: 750 for military pilots, 1,000 with an approved bachelor's degree in aviation, or 1,250 with an approved associate's degree
 - **Prerequisites:** Commercial pilot certificate with instrument rating
 - **Exams:** ATP written knowledge test and a rigorous practical test
 - **Medical certificate:** First Class medical certificate (the most stringent — includes EKG screening for pilots over 40)
@@ -65,7 +64,7 @@ A **Certified Flight Instructor** is a pilot who is authorized to teach others t
 
 **Key facts:**
 - **Minimum age:** 18 years old
-- **Prerequisites:** Commercial pilot certificate (or ATP); instrument rating is required for CFII (Certified Flight Instructor — Instrument)
+- **Prerequisites:** Commercial pilot certificate (or ATP). To teach in airplanes, you also need an instrument rating. Teaching instrument flying takes a further rating, called CFII (Certified Flight Instructor — Instrument)
 - **Exams:** Written knowledge test on the fundamentals of instruction (FOI) and a practical test where the applicant demonstrates the ability to teach
 - **What makes the CFI unique:** The practical test is not just about flying well — it is about *explaining* what you are doing and *teaching* the examiner as if they were a student
 
@@ -82,7 +81,7 @@ Here is how the certificates typically build on each other:
 2. **Private Pilot** + **Instrument Rating** → Fly for personal use in most conditions
 3. **Commercial Pilot** → Fly for pay
 4. **CFI** → Teach others and build hours
-5. **ATP** → Captain an airliner
+5. **ATP** → Fly for an airline
 
 {{< drg/image src="images/pilot-career-ladder.avif" alt="Wooden steps with a sign for each pilot certificate and its youngest age, from the bottom: student pilot 16, private pilot with instrument rating 17, commercial pilot 18, certified flight instructor 18, airline transport pilot 23. A Scout stands beside or on each step" >}}
 
