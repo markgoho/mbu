@@ -126,7 +126,7 @@ A partial from another counselor | Accept what's signed off. Declining should be
 A one-day merit badge university | The log in 2c takes five days, 5 needs two mornings, 6 needs a hike, and the home meals happen at home. Expect to record a partial, on the blue card or in Scoutbook (7.0.3.3). For work done beforehand, look for some evidence, of any kind (7.0.3.2). Each Scout still has every discussion with you personally.
 Summer camp | Requirement 5 can fit a week in camp, but cooking the camp's printed menu isn't enough. The Scout plans the menus (5a), works out the recipes, amounts and cost (5b), and talks them over with you (5c). Ask the camp ahead of time what food its commissary has, and what it costs. The home meals (4) wait for home, and 6 needs a hike.
 A group class | Good for 1, 2b, 2e and 3: pass real food labels around, or have pairs explain a method to each other. Hear 2c and 2d apart from the group, in view of other adults. Each Scout answers for themselves (7.0.3.2).
-The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise (7.0.4.4). Ask which version they have. The numbers may not match this guide.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise. Ask which version they have. The numbers may not match this guide.
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Find the campout and the hike first.
 {{< /mbc/qa >}}
 

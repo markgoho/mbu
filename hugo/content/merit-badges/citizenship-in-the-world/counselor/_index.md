@@ -85,7 +85,7 @@ A filled-in worksheet | Fine for what's named (5b), and for an explanation writt
 ### Rules and timing
 
 {{< mbc/qa >}}
-The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise, such as for a safety concern (7.0.4.4). Ask when they started and which version they have.
+The requirements changed partway through | A Scout who had already started may finish under the old requirements (7.0.4.3), unless Scouting America's announcement says otherwise, such as for a safety concern. Ask when they started and which version they have.
 The pamphlet and the facts don't match | Parts of the [merit badge pamphlet](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Citizenship%20in%20the%20World.pdf) are out of date. A Scout who repeats one of them did the reading. Tell them what has changed, and judge the explanation.
 The Scout or their family isn't a U.S. citizen | It makes no difference to the badge, and don't ask.
 The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle requirement has to be done before the 18th birthday; the council grants extensions only rarely (9.0.4.0). Nothing here has a waiting period. For 7, the State Department website (7a) and the news story (7b) can both be done at home this week.

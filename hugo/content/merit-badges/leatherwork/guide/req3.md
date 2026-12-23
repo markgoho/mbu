@@ -11,7 +11,7 @@ next_title: "Patterns and Transfer"
 
 {{< drg/requirement number="3" />}}
 
-You must choose exactly 5 options from this requirement. This page is here to help you decide which skills belong in your project before you start cutting leather.
+You must use at least 5 of these steps. More is fine, and they can be spread over more than one article. This page is here to help you decide which skills belong in your project before you start cutting leather.
 
 ## Your Options
 

@@ -12,7 +12,7 @@ next_title: "Using Stamp Tongs"
 
 {{< drg/requirement number="5" />}}
 
-You must choose exactly 3 options from this requirement. This overview page helps you pick tools that match the kinds of stamps and projects you expect to handle most often.
+You must choose at least 3 options from this requirement. This overview page helps you pick tools that match the kinds of stamps and projects you expect to handle most often.
 
 ## Your Options
 

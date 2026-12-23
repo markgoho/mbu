@@ -17,7 +17,7 @@ The idea that your fingerprints are unique is so common today that it's easy to 
 
 **The Early Pioneers**
 
-The story begins with a Scottish doctor named Henry Faulds, who in 1880 published a paper proposing that fingerprints could identify criminals. Around the same time in Argentina, an official named Juan Vucetich was experimenting with the same idea. In 1891, Vucetich made history by solving the first crime using fingerprint evidence—a murder case in Buenos Aires. It was the moment fingerprinting proved itself in real life.
+The story begins with a Scottish doctor named Henry Faulds, who in 1880 published a paper proposing that fingerprints could identify criminals. Around the same time in Argentina, an official named Juan Vucetich was experimenting with the same idea. In 1892, Vucetich made history by solving the first crime using fingerprint evidence—a murder case in Buenos Aires. It was the moment fingerprinting proved itself in real life.
 
 By 1901, Scotland Yard—the famous police force in London—adopted fingerprinting as their official identification method. They replaced an older system called anthropometry, which measured body parts like arm length and head width. Fingerprinting was faster and more accurate. The British approach, called the Henry Classification System, organized fingerprints into categories so officers could search files more efficiently. It worked so well that police departments around the world copied it.
 
