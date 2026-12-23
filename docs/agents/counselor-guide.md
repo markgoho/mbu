@@ -35,6 +35,18 @@ Use the page anatomy below. Write every requirement page before reviewing any of
 
 Run `bun run guides:dev`: it serves the free and the paid counselor guides on :1315. The step is done when it builds and every top-level requirement has a page.
 
+Then read the pages once as the counselor, against this list. Each line is something reviews keep finding:
+
+- **The whole bar is in the expectation**, with its number ("at least two steps", "all eight"). A Situations row never holds a stricter or looser bar, and "a few" or "each" is never the only count.
+- **The same question gets one answer** on the overview, the requirement page and the glance line.
+- **What to have ready covers what each page asks for.** If a page needs eight samples, the list says eight.
+- **The Scout keeps the choice** where the text says ONE of the following. The plan asks; it doesn't assign.
+- **The plan says when the Scout learns** the parts they'll explain, not only when they're asked.
+- **Partner work:** who takes the product home, and what each Scout still does alone.
+- **A safety or privacy rule is on the page where it's needed**, as well as in Watch-outs.
+- **Situations rows open with the answer:** "Not yet", "Fine" or "Your call".
+- **Plain words count** where the text asks for an idea. Never hold a Scout up for a term the text doesn't print.
+
 ### 4. Review with the four personas
 
 With `bun run guides:dev` running, run `scripts/capture-pages.sh <badge>`, then `scripts/persona-review.sh all <badge>`. To match the earlier rounds' models, run them one by one: Dana with `agy`, Hank and Theo with `claude`, Ines with `or`.
