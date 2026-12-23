@@ -142,7 +142,7 @@ You can design a science fair project related to fingerprinting:
 
 **Forensic Science Clubs and Organizations**
 
-Some schools have forensic science clubs or science teams that compete in forensic competitions like those run by the National Forensic League. These competitions challenge students to solve mock crime scenes using fingerprinting, DNA, fiber analysis, and other techniques.
+Some schools have forensic science clubs or Science Olympiad teams. Clubs often solve mock crime scenes with fingerprints, fibers, and other evidence. Ask a science teacher what your school has, or whether they would help you start one.
 
 **Online Learning**
 
