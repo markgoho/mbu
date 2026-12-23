@@ -3,17 +3,6 @@
   "style_context": "Pottery tools, clay bodies, hand-building methods, potter's wheels, kilns, and ceramic materials",
   "images": [
     {
-      "id": "pottery-safety-setup",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Realistic pottery studio worktable arranged for safe use with a clean apron, tied-back hair, sponge and bucket for wet cleanup, neatly stored trimming and carving tools with tips pointed safely away, clay scraps contained, clear walkway, and a kiln in the background with a marked safety zone. Add only a few short instructional callouts such as wet cleanup, safe tool storage, tied-back hair, and clear kiln area. No logos, no branding, no decorative title.",
-      "value": "Shows the physical layout of safe pottery habits, tool placement, and kiln clearance in one view — studio setup details are easier to learn visually than from a verbal list",
-      "width": 800,
-      "height": 447,
-      "v": "b6165e0b"
-    },
-    {
       "id": "clay-body-comparison",
       "file": "req2a.md",
       "style": "diagram",

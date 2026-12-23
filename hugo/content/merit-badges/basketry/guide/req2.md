@@ -120,7 +120,7 @@ Twining uses two weavers at the same time. The weavers twist around each other b
 While you only need to describe three weaves, here are two more that you may encounter:
 
 - **Randing** — A simple over-one, under-one weave using a single weaver, common in wicker baskets. Very similar to plain weave but specifically used with round reed on round forms.
-- **Coiling stitch** — Used in coiled baskets. The stitching wraps around the core and attaches to the previous row. There are many named stitches (lazy squaw, figure-eight, Navajo), each producing a different look.
+- **Coiling stitch** — Used in coiled baskets. The stitching wraps around the core and attaches to the previous row. There are many named stitches (lazy stitch, figure-eight, Navajo), each producing a different look.
 
 {{< drg/image src="images/weave-types-illustrated.avif" alt="Three weave patterns shown side by side — simple (plain) weave, twill weave, and twining — each with a clear cross-section view and label" >}}
 

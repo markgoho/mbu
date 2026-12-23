@@ -52,8 +52,6 @@ How do visitors behave around the work? Do they pause, smile, take notes, whispe
 Some sculptures are designed to be touched, walked through, or even used. In the pamphlet's examples, artists like Isamu Noguchi and Maya Lin created works that change meaning when people physically interact with them.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/sculpture-gallery-observation.avif" alt="A Scout in an art museum sketching notes while comparing pedestal sculpture, wall labels, and visitor movement through the room" >}}
-
 ## Why Visual Arts Matter
 
 The second half of this requirement asks for something bigger than a field trip report. You need to discuss why visual arts matter and how they support social tolerance plus cultural, intellectual, and personal development.

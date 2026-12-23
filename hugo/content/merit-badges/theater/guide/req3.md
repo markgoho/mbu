@@ -64,7 +64,7 @@ Building scenery involves power saws, drills, paint, and other shop tools.
 - The meaning of common backstage calls ("Heads!", "Clear!", "Hold!").
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/backstage-safety.avif" alt="A well-organized backstage area with glow tape on step edges, clearly marked exits, a first-aid kit mounted on the wall, and neatly coiled cables" >}}
+{{< drg/image src="images/backstage-safety.avif" alt="Two Scouts backstage checking the bright green tape that marks the edges of dark steps. Spare cables hang coiled on the wall by the exit door, but a few cables still lie loose across the floor" caption="Good: taped step edges, a clear exit and coiled spares. Still to fix: the loose cables on the floor are a trip hazard until someone moves them or tapes them down." >}}
 
 ### Choose Your THREE Options
 

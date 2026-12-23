@@ -3,14 +3,6 @@
   "style_context": "Scouting America merit badge guide about visual art — drawing, painting, sculpture, and design. Illustrations should be warm, inviting, and age-appropriate for Scouts ages 11–17. Use a bright, clean illustration style.",
   "images": [
     {
-      "id": "scout-art-studio",
-      "file": "_index.md",
-      "description": "A Scout (age 13-14, wearing a clean Scout uniform shirt) standing confidently at a wooden easel in a bright, organized art studio. The Scout holds a paintbrush and looks at a canvas with a colorful landscape in progress. A well-organized table nearby holds tubes of paint, brushes in jars, a palette, and a cup of water. Natural light streams through a large window. The studio has white walls with a few framed artworks hanging on them.",
-      "width": 800,
-      "height": 447,
-      "v": "fd40dd61"
-    },
-    {
       "id": "pencil-sketching-still-life",
       "file": "_index.md",
       "description": "Close-up view of a Scout's hands holding a pencil, sketching a still-life arrangement on a spiral-bound sketchpad. The still life consists of a red apple, a ceramic vase with dried flowers, and a small wooden box arranged on a draped cloth. The sketch is partially complete, showing confident pencil lines and light shading. A few other pencils and an eraser sit on the table beside the sketchpad.",
@@ -108,14 +100,6 @@
       "width": 800,
       "height": 447,
       "v": "d9f72e9b"
-    },
-    {
-      "id": "filled-sketchbook-pages",
-      "file": "extended-learning.md",
-      "description": "An open sketchbook photographed from above, showing two facing pages filled with a variety of sketches in pencil and ink. The left page has quick gesture drawings of people in different poses, a detailed study of a hand, and a small landscape doodle. The right page has observational drawings of everyday objects — a coffee mug, a pair of shoes, a house key — along with some loose contour drawings and handwritten notes. The sketches range from rough and loose to carefully detailed, showing the natural variety of a working sketchbook.",
-      "width": 800,
-      "height": 447,
-      "v": "1c0ec94e"
     },
     {
       "id": "plein-air-painting-park",

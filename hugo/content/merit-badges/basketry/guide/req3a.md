@@ -67,8 +67,6 @@ Use clothespins to hold the stakes upright while you prepare to weave the sides.
 
 Start weaving your first row of weavers around the upright stakes. Go over one stake, under the next, all the way around. On the next row, reverse the pattern. Keep your rows snug and even — push each row down firmly against the one below it using a packing tool or your thumbs.
 
-{{< drg/image src="images/square-basket-weaving.avif" alt="Hands weaving flat reed through upright stakes of a square basket in progress, showing the over-under pattern clearly" >}}
-
 {{< drg/tip >}}
 Keep consistent tension as you weave. If your weavers are too loose, the basket will be floppy. If they are too tight, the stakes will pull inward and distort the shape. Aim for snug but not strained.
 {{< /drg/tip >}}

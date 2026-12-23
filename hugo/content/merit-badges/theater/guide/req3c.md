@@ -55,8 +55,6 @@ Consider these design principles:
 Professional set designers often build their models at a scale of 1/2 inch = 1 foot. That means a 40-foot-wide stage becomes a model just 20 inches across — small enough to fit on a table but detailed enough to show every wall, door, and piece of furniture.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/set-design-sketch.avif" alt="A hand-drawn set design sketch showing a living room stage layout with labeled furniture, doors, and windows, drawn from a three-quarter perspective view" >}}
-
 ### Building Your Model
 
 Your model brings your flat sketches into three dimensions. Here is how to build one:

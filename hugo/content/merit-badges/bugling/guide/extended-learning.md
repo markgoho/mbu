@@ -38,8 +38,6 @@ The organization Taps for Veterans (formerly Bugles Across America) connects vol
 
 Beyond funerals, many communities welcome a bugler at patriotic events: Fourth of July ceremonies, Veterans Day observances, flag retirement ceremonies, and civic gatherings. Contact your local VFW post, American Legion hall, or town government to offer your services. You may be surprised how many invitations follow.
 
-{{< drg/image src="images/taps-memorial-ceremony.avif" alt="A lone bugler in clean Scout uniform playing Taps at a veterans memorial, American flags visible in the background, solemn atmosphere" >}}
-
 ## E. Real-World Experiences
 
 {{< drg/external-link

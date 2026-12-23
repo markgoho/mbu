@@ -52,7 +52,7 @@ The next time you see public art, ask questions such as:
 
 That kind of thinking connects directly to what you practiced in Req 2c.
 
-{{< drg/image src="images/sculpture-public-art-context.avif" alt="A Scout comparing a memorial sculpture, a playful park sculpture, and a museum pedestal piece to notice how location changes meaning" >}}
+{{< drg/image src="images/sculpture-public-art-context.avif" alt="Three settings for the same abstract sculpture: on a stone base in a quiet memorial plaza, at ground level in a park where children play on it, and on a pedestal behind ropes in a museum" >}}
 
 ## Try Digital and Traditional Methods Together
 

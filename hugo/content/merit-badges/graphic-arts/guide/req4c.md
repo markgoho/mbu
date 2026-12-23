@@ -38,8 +38,6 @@ Because setup is simpler, it is easy to think digital printing will take care of
 
 That is why proofing matters. Compare your print to your screen and look for:
 
-{{< drg/image src="images/digital-proof-screen-vs-print-comparison.avif" alt="Split comparison of a flyer on screen and the printed proof, highlighting changes in brightness, contrast, and readability" >}}
-
 - text that is too small
 - colors that shift darker or duller on paper
 - margins that feel crowded

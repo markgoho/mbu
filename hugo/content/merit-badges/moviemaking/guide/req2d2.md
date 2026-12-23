@@ -45,8 +45,6 @@ Even if your cast is made up of friends or family, people perform better when th
 
 You also do not need lots of dialogue. Short features often become stronger when they rely on action, expression, and objects.
 
-{{< drg/image src="images/moviemaking-short-feature-set.avif" alt="Small short-feature film set with Scout filmmaker, actors, tripod camera, and storyboard" >}}
-
 ## Edit for shape, not just order
 
 During editing, ask whether every shot earns its place. If a scene takes too long to communicate one idea, tighten it. If the audience needs a reaction shot or cutaway to understand the moment, add it. Rhythm is part of the storytelling, not a finishing touch.

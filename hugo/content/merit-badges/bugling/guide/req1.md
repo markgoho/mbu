@@ -27,8 +27,6 @@ By the Middle Ages, hunters across Europe used brass and copper horns to coordin
 
 The modern bugle emerged in the 1700s when military instrument makers settled on a standard design: a single tube of brass, coiled into a compact shape, with no valves, keys, or slides. This simplicity was the point. A bugle needed to be loud, durable, and easy to carry into battle. A soldier could learn the basic calls in weeks, not years.
 
-{{< drg/image src="images/bugle-evolution-timeline.avif" alt="Timeline illustration showing the evolution of the bugle: animal horn, Roman cornu, medieval hunting horn, and modern military bugle" >}}
-
 ## The Bugle in American History
 
 The bugle played a critical role in the American military from the Revolutionary War through World War I. During the Civil War, every infantry and cavalry regiment had at least one bugler. These buglers were often teenagers — some as young as 12 or 13. They did not fight, but they were right in the middle of the action, sounding the calls that told thousands of soldiers when to advance, retreat, or hold their ground.
