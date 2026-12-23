@@ -49,13 +49,13 @@ Museums serve several purposes at once:
 A specimen collected more than 100 years ago can still help answer modern questions about pollution, disease, range shifts, or how body size has changed over time.
 {{< /drg/did-you-know >}}
 
-## Official Resource
+## Video Resource
 
-Use this official museum-focused video as one more reference point while you compare it to what you observed during your visit.
+Use this short museum video as one more reference point while you compare it to what you observed during your visit.
 
 {{< drg/video
-    title="What Is the Purpose of a Natural History Museum? (video)"
-    url="https://youtu.be/sCm6JFBdWfM?si=abiHDMFT2hvlOGJS" >}}
+    title="The Hidden Worlds Within Natural History Museums — TED-Ed"
+    url="https://www.youtube.com/watch?v=B-vYGcl_nA8" >}}
 
 {{< drg/tip >}}
 If possible, ask a staff member or volunteer one question about how specimens are labeled and stored. A direct answer from someone who works with collections can make your report much stronger.

@@ -80,8 +80,8 @@ Lettuce is low in calories and high in water, which makes it refreshing and usef
 Tomatoes provide vitamin C, potassium, and the antioxidant **lycopene**, which gives red tomatoes their color. Lycopene has been studied for its role in protecting cells from damage. Tomatoes are also versatile because they can be eaten raw or cooked.
 
 {{< drg/video
-    title="Tomatoes"
-    url="https://youtu.be/niTBMlWtW5w?si=gksvt0kr-ZljJtEh" >}}
+    title="Tomato Health Benefits!"
+    url="https://www.youtube.com/watch?v=M4T3bGDEyHY" >}}
 
 ### Cucumbers
 

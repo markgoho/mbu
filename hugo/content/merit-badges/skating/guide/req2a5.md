@@ -32,11 +32,11 @@ Proper off-season storage extends the life of your blades and boots. Skates that
 A light coat of oil (like 3-in-1 oil) on the blade before long-term storage prevents surface rust. Wipe it off completely before skating next season — oil on the ice creates a slip hazard.
 {{< /drg/tip >}}
 
-## Official Resources
+## Resources
 
 {{< drg/video
-    title="How Do I Store My Skates Correctly? (video)"
-    url="https://youtu.be/xCibThdzynI" >}}
+    title="8 Tips: How to Look After Your Skates — mySKATE"
+    url="https://www.youtube.com/watch?v=7n6_BHlh2fQ" >}}
 
 {{< drg/external-link
     title="Care for Your Ice Skates (website)"

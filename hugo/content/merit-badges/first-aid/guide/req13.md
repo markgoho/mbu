@@ -45,9 +45,10 @@ This final medical conditions requirement covers five situations that don't fit 
 
 **Prevention:** Safety glasses for power tools, woodworking, and chemistry; protective eyewear for outdoor activities in dusty or debris-prone environments.
 
-{{< drg/video
-    title="5 Ways to Safely Remove Something Stuck in Your Eye"
-    url="https://youtu.be/uJFZPFsHcCE?si=YgmlNzHWSWm3iWWH" >}}
+{{< drg/external-link
+    title="5 Ways to Safely Remove Something Stuck in Your Eye (video)"
+    url="https://www.youtube.com/watch?v=uJFZPFsHcCE"
+    description="Shows ways to remove a foreign object from your eye. Opens on YouTube." >}}
 
 {{< drg/video
     title="Penetrating and Chemical Eye Injuries"

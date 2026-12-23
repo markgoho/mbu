@@ -69,8 +69,8 @@ A tack weld is a small weld that holds the parts in alignment before the full we
 - The tack placement leaves room for the final weld.
 
 {{< drg/video
-    title="How to Weld a Butt Joint (video)"
-    url="https://youtu.be/3-ebx3hWu0Q?si=kV-5_qfTM5SZ3BC7" >}}
+    title="MIG Welding: The 4 Joints That Make Up Every Project (butt joint first) — TimWelds"
+    url="https://www.youtube.com/watch?v=cvME6dJIXN4" >}}
 
 ## Requirement 6d
 
@@ -86,8 +86,8 @@ Once the tack welds have locked the butt joint in place, you are ready to comple
 - Whether the second side shows improved control from the first
 
 {{< drg/video
-    title="How to Weld a Butt Joint (video)"
-    url="https://youtu.be/3-ebx3hWu0Q?si=kV-5_qfTM5SZ3BC7" >}}
+    title="MIG Welding: The 4 Joints That Make Up Every Project (butt joint first) — TimWelds"
+    url="https://www.youtube.com/watch?v=cvME6dJIXN4" >}}
 
 ## Requirement 6e
 

@@ -58,8 +58,8 @@ Photograph the whole site before you photograph the rings. A close-up of the stu
 {{< /drg/tip >}}
 
 {{< drg/video
-    title="What Can Tree Rings Tell Us? - Ecosystem Essentials — Ecosystem Essentials"
-    url="https://www.youtube.com/watch?v=G4FHVIL3Fh0" >}}
+    title="Tree Rings Tell Unique History — National Science Foundation"
+    url="https://www.youtube.com/watch?v=FAOYkx8E-Gc" >}}
 
 ## Three Strong Example Types
 

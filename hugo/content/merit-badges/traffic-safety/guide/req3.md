@@ -33,8 +33,8 @@ Walk around the vehicle with an adult and test:
 Make sure the lenses are not caked with mud, snow, or road salt. Then sit in the driver's seat and identify the switches so you know how to use them quickly.
 
 {{< drg/video
-    title="Types of Car Lights & Their Purposes (video)"
-    url="https://youtu.be/8FW-7dfAIwQ" >}}
+    title="Different Types of Car Lights and Their Purposes — Simple Mechanic Advice"
+    url="https://www.youtube.com/watch?v=omNUneDU1Jo" >}}
 
 {{< drg/tip >}}
 Turn signals are a courtesy and a safety tool. Signal early enough that other drivers can react, not at the exact moment you start moving.

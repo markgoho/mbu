@@ -104,8 +104,8 @@ Many communities offer "Green Challenge" grants or sustainability mini-grants sp
     description="Technical assistance and resources from the EPA to help communities implement smart growth and sustainability practices." >}}
 
 {{< drg/video
-    title="Sustainable Communities"
-    url="https://www.youtube.com/watch?v=VrBrpSTwPK8" >}}
+    title="Community Sustainability"
+    url="https://www.youtube.com/watch?v=lgEsYPxqdkA" >}}
 
 {{< drg/next-page
     text="You have developed a plan to improve sustainability in your community"

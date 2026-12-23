@@ -47,9 +47,10 @@ Apply the bead with even pressure. The goal is not a giant line of caulk. The go
 
 Many caulk jobs need to be smoothed right away so the material presses into the joint and sheds water neatly.
 
-{{< drg/video
+{{< drg/external-link
     title="The Secrets to Great Exterior Caulking (Windows, Doors, Trims)! (video)"
-    url="https://www.youtube.com/watch?v=lS0wiWLFzMw" >}}
+    url="https://www.youtube.com/watch?v=lS0wiWLFzMw"
+    description="Exterior caulking tips for windows, doors, and trim. Opens on YouTube." >}}
 
 The resource above is worth watching because it shows how professionals avoid the biggest beginner mistake: adding too much caulk and trying to fix it afterward.
 

@@ -54,12 +54,16 @@ Search for your water quality report at the EPA's website or simply search "[you
 {{< /drg/tip >}}
 
 {{< drg/video
-    title="Understanding a Drinking Water Quality Report"
-    url="https://www.youtube.com/watch?v=Wtc0Se2vz1A" >}}
+    title="Understanding Your Drinking Water Utility's Consumer Confidence Report — Clean Water for North Carolina"
+    url="https://www.youtube.com/watch?v=wsFDuOOdKfA" >}}
 
 {{< drg/video
     title="How Do Water Treatment Plants Work?"
     url="https://www.youtube.com/watch?v=0_ZcCqqpS2o" >}}
+
+{{< drg/video
+    title="How Do Wastewater Treatment Plants Work?"
+    url="https://www.youtube.com/watch?v=FvPakzqM3h8" >}}
 
 ---
 

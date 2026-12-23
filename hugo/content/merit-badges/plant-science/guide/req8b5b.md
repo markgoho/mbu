@@ -86,15 +86,15 @@ Choose any one crop and describe the steps from harvest to a finished product. Y
 
 Be specific—name the crop and walk through the major processing steps in order.
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
     title="How Pecans Are Manufactured | How It's Made (video)"
     url="https://youtu.be/EhqW-eZ9Vtg?si=HBV3u_RDnqeAiGbI" >}}
 
 {{< drg/video
-    title="How Are Raisins Made - Sun-Dried or Machine-Made? (video)"
-    url="https://youtu.be/QfyUcGuc8ww?si=1hEFDzcQt-kf2uBA" >}}
+    title="How Are Raisins Made – Sun-Dried or Machine-Made? — History of Simple Things"
+    url="https://www.youtube.com/watch?v=smnz5qVzTrA" >}}
 
 {{< drg/next-page
     text="The next project track covers woody ornamentals—continue if browsing other options."

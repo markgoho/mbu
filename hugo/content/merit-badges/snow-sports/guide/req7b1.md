@@ -43,11 +43,11 @@ Cross-country boots should feel comfortable with a normal walking sock. They are
 - **Inspect bindings and cable connections** before each use. Loose or cracked bindings cause unexpected release on the trail.
 - **Check boot soles** for cracking or separation, especially in cold temperatures. Old boots can fail in freezing conditions.
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
-    title="How to Choose Cross-Country Skis (video)"
-    url="https://youtu.be/vqKaNOw6Feg?si=wVLxSaHGNEfQXGAq" >}}
+    title="How to Size Cross-Country Skis — L.L.Bean"
+    url="https://www.youtube.com/watch?v=qMq_MIcwD5s" >}}
 
 ---
 

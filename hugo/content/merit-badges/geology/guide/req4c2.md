@@ -66,11 +66,11 @@ Crystal form describes the outward shape a mineral tends to grow when it has roo
 Color alone can fool you. Quartz, for example, appears in many different colors. That is why geologists combine several properties before making an identification.
 {{< /drg/tip >}}
 
-## Official Resources
+## Video Resources
 
 {{< drg/video
-    title="Rocks and Minerals (video)"
-    url="https://youtu.be/24O79WgKZO8" >}}
+    title="Gems, Minerals, Crystals & Rocks: What's the Difference? — American Museum of Natural History"
+    url="https://www.youtube.com/watch?v=MBbZnuV5RdI" >}}
 
 {{< drg/video
     title="Identifying Rocks and Minerals - Using Physical Properties for Identification (video)"

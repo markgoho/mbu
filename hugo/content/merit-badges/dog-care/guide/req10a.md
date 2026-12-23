@@ -68,8 +68,8 @@ If you research this career, pay close attention to college preparation, veterin
 Dog trainers teach dogs and owners how to communicate better. Some focus on pet manners, while others specialize in service work, behavior cases, agility, scent work, or sport training. Training careers vary widely, which means certification, mentoring, and reputation can matter a lot.
 
 {{< drg/video
-    title="What Is the Difference Between Dog Training Certification Programs? | Animal Care Jobs (video)"
-    url="https://www.youtube.com/watch?v=aDYaE4d_H94" >}}
+    title="Do You Need a Certification to Be a Dog Trainer? — The Academy of Pet Careers"
+    url="https://www.youtube.com/watch?v=qfjvdxPgHXM" >}}
 
 A trainer may need strong observation skills, patience, teaching ability, business sense, and continuing education in behavior science.
 

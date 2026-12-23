@@ -15,8 +15,8 @@ next_title: "Pick Two Stamp Projects"
 This requirement moves from collecting individual items to building a collection that looks organized and stays safe over time. One part is about how you mount and present material. The other is about how you protect it from the enemies every collector worries about: moisture, sunlight, rough handling, and poor storage.
 
 {{< drg/video
-    title="How Do You Mount Your Stamps in an Album (video)"
-    url="https://www.youtube.com/watch?v=WvQGoi62i9U" >}}
+    title="Stamp Collecting for Beginners: Mounting Stamps — Stanley Gibbons"
+    url="https://www.youtube.com/watch?v=befDKbqQD54" >}}
 
 ## Requirement 6a
 

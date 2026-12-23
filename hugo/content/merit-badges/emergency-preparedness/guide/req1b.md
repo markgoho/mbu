@@ -207,7 +207,9 @@ Chemical spills can occur at industrial facilities, during transportation, or ev
 
 **Think about:** What household chemicals should never be mixed? How do you shelter in place during a chemical release? What does an emergency broadcast tell you to do?
 
-{{< drg/video title="Chemical Spill Preparedness" url="https://www.youtube.com/watch?v=K30BBRgt7BM" >}}
+{{< drg/video
+    title="Shelter in Place — NC Emergency Management"
+    url="https://www.youtube.com/watch?v=xjpoh7lGqLg" >}}
 
 {{< drg/external-link title="Household Chemical Emergencies" url="https://www.ready.gov/household-chemical-emergencies" description="FEMA guidance on preparing for and responding to household chemical emergencies." >}}
 
@@ -217,7 +219,9 @@ Nuclear emergencies are rare, but communities near nuclear plants must have evac
 
 **Think about:** How far is the nearest nuclear power plant from your home? What does "shelter in place" mean during a nuclear emergency? What is potassium iodide and when is it used?
 
-{{< drg/video title="How to Stay Safe in a Nuclear Emergency" url="https://youtu.be/tqDna6z4F9c" >}}
+{{< drg/video
+    title="Protective Actions for Radiation Emergencies: Get Inside, Stay Inside, Stay Tuned — CDC"
+    url="https://www.youtube.com/watch?v=VXxIQLhL-XA" >}}
 
 ---
 

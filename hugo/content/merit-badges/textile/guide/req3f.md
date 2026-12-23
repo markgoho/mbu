@@ -24,8 +24,8 @@ These terms are close, but not identical.
 For this requirement, be ready to explain what method you used and how well it worked.
 
 {{< drg/video
-    title="A Simple DIY Way to Waterproof Anything (video)"
-    url="https://youtu.be/y83uXupu5tY" >}}
+    title="How to Waterproof a Tent — REI"
+    url="https://www.youtube.com/watch?v=XiLeIv7y0KE" >}}
 
 {{< drg/video
     title="DIY Seam Seal (video)"

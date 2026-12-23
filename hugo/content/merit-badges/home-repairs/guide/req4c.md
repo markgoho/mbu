@@ -13,9 +13,10 @@ next_title: "Replacing an Outlet"
 
 A single-pole switch is one of the simplest wall devices in a house, but the repair still demands exact shutdown and careful reconnection. The reward is learning how a very common home control works from the inside.
 
-{{< drg/video
+{{< drg/external-link
     title="How to Replace a Light Switch (video)"
-    url="https://www.youtube.com/watch?v=HreHB638a2g" >}}
+    url="https://www.youtube.com/watch?v=HreHB638a2g"
+    description="A beginner walkthrough of replacing a light switch. Opens on YouTube." >}}
 
 ## What to Focus On
 

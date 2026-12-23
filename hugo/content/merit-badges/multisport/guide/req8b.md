@@ -25,9 +25,10 @@ You might compare athletes by asking:
     title="Paralympic Triathlon (video)"
     url="https://www.youtube.com/watch?v=DtVyOewaX3Y%20" >}}
 
-{{< drg/video
+{{< drg/external-link
     title="Olympic Triathlon (video)"
-    url="https://www.youtube.com/watch?v=r_8jcSU6kNc%20" >}}
+    url="https://www.youtube.com/watch?v=r_8jcSU6kNc"
+    description="Highlights of the men's triathlon at the Paris 2024 Olympics. Opens on YouTube." >}}
 
 {{< drg/tip >}}
 When your counselor asks what inspires you, pick something specific. “They kept competing after injury” is stronger than “they worked hard.”

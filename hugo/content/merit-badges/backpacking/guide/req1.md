@@ -168,7 +168,13 @@ Catching a hotspot early takes two minutes. Ignoring it can sideline you for the
 
 {{< drg/video title="Backpacking First Aid" url="https://youtu.be/nxExCQiWa_U?si=E-FC1vbHZYI0vxhb" >}}
 
-{{< drg/video title="Preventing and Treating Blisters" url="https://youtu.be/lIvLRG31MZI?si=Y7vTYYNYNzcl_MV2" >}}
+{{< drg/video
+    title="How to Prevent Blisters and Care for Them — REI"
+    url="https://www.youtube.com/watch?v=mfZaTHz0wxQ" >}}
+
+{{< drg/video
+    title="How to Prevent and Treat Frostbite — American Academy of Dermatology"
+    url="https://www.youtube.com/watch?v=GHN8008brQw" >}}
 
 {{< drg/external-link title="Wilderness First Aid Basics — NOLS" url="https://www.nols.edu/en/coursefinder/courses/wilderness-first-aid-WFA/" description="Learn about wilderness first aid courses that teach you to handle medical emergencies far from hospitals." >}}
 

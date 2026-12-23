@@ -83,8 +83,8 @@ Your explanation should connect the process to the product. For example: "I chos
 This video is helpful for reviewing alignment, contrast, hierarchy, repetition, and white space before you finalize your piece.
 
 {{< drg/video
-    title="Best Graphic Designing Software (video)"
-    url="https://www.youtube.com/watch?v=qtHong4fWT4" >}}
+    title="5 Best Graphic Design Software in 2024 — Elegant Themes"
+    url="https://www.youtube.com/watch?v=K1HMi1rAd-M" >}}
 
 This video gives you a quick tour of common design software so you can explain which tools fit your project and budget.
 

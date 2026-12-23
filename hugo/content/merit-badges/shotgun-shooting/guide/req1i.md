@@ -25,6 +25,10 @@ In trap, shooters stand at five stations arranged in a line behind a single trap
 - **Key skill**: Quick target acquisition and consistent mount
 - **Why it's popular**: Trap is the most widely available shotgun sport in the United States. Many Scout camps with shotgun programs use trap-style setups.
 
+{{< drg/video
+    title="How to Shoot Trap: Shotgun Tips with Gil Ash — NSSF"
+    url="https://www.youtube.com/watch?v=yOcxjSEDPmk" >}}
+
 ### Skeet
 
 In skeet, two trap houses—a "high house" on the left and a "low house" on the right—throw targets across a fixed flight path. Shooters move through eight stations arranged in a semicircle. Targets cross in front of you, so you must lead the target (shoot ahead of its flight path). Some stations present doubles—one target from each house simultaneously.
@@ -42,10 +46,6 @@ Sporting clays is often called "golf with a shotgun." Shooters walk a course of 
 - **Targets per round**: Typically 50 or 100
 - **Key skill**: Adapting to varied presentations
 - **Why it's popular**: The variety makes sporting clays one of the fastest-growing shotgun sports. It rewards versatility over repetition.
-
-{{< drg/video
-    title="Difference between Skeet, Trap, 5-Stand and Sporting Clays | Shotgun Games Explained — Jackson Hole Shooting Experience"
-    url="https://www.youtube.com/watch?v=AtQ_9QTNwyA" >}}
 
 ## Finding Local Opportunities
 
