@@ -31,7 +31,7 @@ Key preparation steps include:
 
 If the cargo is fragile, bulky, or sensitive to moisture, your packaging needs to reflect that. Carriers can move freight efficiently, but they still need the shipper to prepare it correctly.
 
-{{< drg/image src="images/palletized-freight-prep-diagram.avif" alt="Labeled diagram of a properly prepared palletized shipment showing stacked cartons, corner protection, shrink wrap, pallet base, shipping label, and measurement points for length width, height, and weight" >}}
+{{< drg/image src="images/pallet-load-ready.avif" alt="Cartons stacked on a wood pallet with edge guards on the corners, stretch wrap around the load, a shipping label on the front and openings for the forks" caption="No carton hangs over the edge of the pallet. Measure the length, width and height with the pallet included, and weigh it all together." >}}
 
 {{< drg/checklist title="Shipment preparation checklist" subtitle="What to get right before pickup" >}}
 - Confirm the weight is about 500 pounds.

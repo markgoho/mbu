@@ -76,8 +76,6 @@ You could also talk about lane-departure warnings, traction control, crumple zon
     title="10 Car Safety Features That Every Car Must Have (video)"
     url="https://youtu.be/D2kM8gEoGYY" >}}
 
-{{< drg/image src="images/vehicle-safety-features-dashboard.avif" alt="Driver's-eye view diagram of a vehicle interior and safety-system indicators including backup camera, blind-spot warning, ABS, stability control, and automatic headlights" >}}
-
 The best vehicle safety systems work together. A careful driver, properly worn restraints, and a well-equipped vehicle create layers of protection. Up next, you will check whether a vehicle is actually road-ready before the trip begins.
 
 {{< drg/next-page

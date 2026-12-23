@@ -131,8 +131,6 @@ As a Scout, you are already practicing primary crime prevention every time you p
     url="https://cde.ucr.cjis.gov/"
     description="Explore national and state-level crime statistics from the FBI's Uniform Crime Reporting program." >}}
 
-{{< drg/image src="images/types-of-crime-infographic.avif" alt="Infographic showing four categories of crime — property crimes, crimes against people, white collar crime, and environmental crime — each with representative icons and brief descriptions" >}}
-
 {{< drg/next-page
     text="Now that you understand the foundation of criminal law"
     teaser="Discover the groups — from citizens to courts — that work together to prevent crime."

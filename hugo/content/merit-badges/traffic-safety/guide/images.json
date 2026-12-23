@@ -3,37 +3,48 @@
   "style_context": "Road safety, vehicle inspection, roadway design, and transportation safety systems",
   "images": [
     {
-      "id": "vehicle-safety-features-dashboard",
-      "file": "req2.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Driver's-eye view of a modern passenger vehicle interior and exterior safety system callouts, with a simple clean diagram style highlighting backup camera view, blind-spot warning indicator in side mirror, anti-lock braking icon, stability control icon, and automatic headlight indicator, minimal text labels only, no branding or logos",
-      "value": "Shows where multiple safety systems appear in the vehicle at the same time and how a driver encounters them visually — spatial relationships text cannot show clearly",
-      "width": 800,
-      "height": 447,
-      "v": "26c2afc1"
-    },
-    {
-      "id": "tire-pressure-tread-check",
+      "id": "penny-tread-test",
       "file": "req3.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Annotated instructional photo of a Scout in appropriate clean casual clothing beside a parked car, checking tire pressure with a handheld gauge on one tire while a close secondary callout shows tread depth measurement on the tire surface, arrows and brief labels only for gauge placement, valve stem, and tread measurement point, realistic daylight driveway setting, no branding or visible text on clothing",
-      "value": "Shows the exact hand placement, gauge position, and tread-check location on a real tire — physical technique and orientation that text alone cannot teach well",
-      "width": 800,
-      "height": 447,
-      "v": "1ab90105"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two drawings of a penny standing upside down in a tire groove. With good tread, rubber hides the top of Lincoln's head. On a worn tire, the whole head shows.",
+      "value": "Shows what to look for in the penny test the page names",
+      "width": 1200,
+      "height": 920,
+      "v": "6dfcb600"
     },
     {
-      "id": "safer-road-design-elements",
+      "id": "divided-road-safety-parts",
       "file": "req5a.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Overhead roadway safety diagram showing a divided road with raised median, paved shoulders, marked crosswalk, turn lane, and interstate-style entrance ramp merge area, each feature clearly separated and labeled with short horizontal labels only, clean educational colors, no logos, no branding, no decorative scenery",
-      "value": "Shows how multiple roadway features fit together in one traffic system and why their positions matter — a spatial layout impossible to explain as clearly with text alone",
-      "width": 800,
-      "height": 447,
-      "v": "b7c43b7e"
+      "drawn": true,
+      "description": "Divided road from above, with labels on the paved shoulder, edge line, median, turn lane and crosswalk",
+      "value": "Shows where each design feature on the page sits on a real road",
+      "width": 1300,
+      "height": 1000,
+      "v": "631b4ab7"
+    },
+    {
+      "id": "car-blind-spots-mirrors",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Diagram of a car from above. The mirrors show a wedge behind the car on each side. A white car in the next lane sits in the striped blind spot beside the rear of the car.",
+      "value": "Shows the hidden area that the lane-change routine is about",
+      "width": 1100,
+      "height": 1060,
+      "v": "21c3333b"
+    },
+    {
+      "id": "truck-no-zones-around",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Diagram of a tractor-trailer from above on a four-lane road with four striped no-zones: 20 feet in front, 30 feet behind, one lane on the left beside the cab and trailer, and two lanes on the right",
+      "value": "Shows the four truck blind spots the page warns about",
+      "width": 1100,
+      "height": 1420,
+      "v": "8bcfed5b"
     }
   ]
 }

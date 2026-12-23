@@ -18,7 +18,7 @@ Modern locomotives are engineering marvels — not purely mechanical machines bu
 
 Despite the name, a diesel locomotive does not connect its engine directly to the wheels. It is actually a diesel-electric: the diesel engine drives a generator (or alternator), which produces electricity, which powers electric traction motors mounted on each axle. Here is the sequence:
 
-{{< drg/image src="images/diesel-electric-locomotive-cutaway.avif" alt="Cutaway diagram of a diesel-electric locomotive showing the diesel engine, alternator, traction motors, and power flow to the wheels" >}}
+{{< drg/image src="images/diesel-electric-power-path.avif" alt="Side view of a locomotive with numbered parts: 1 diesel engine, 2 alternator, 3 inverters, 4 traction motors on the axles. Arrows show power moving from 1 to 4." caption="The engine never turns the wheels directly. It makes electricity, and motors on the axles do the pulling. This one has AC motors, so a rectifier and inverters shape the power." >}}
 
 1. **Diesel engine** — A large turbocharged diesel engine (typically 3,000–5,000 horsepower) burns fuel and produces mechanical rotation.
 2. **Main alternator** — The spinning diesel engine shaft turns a large alternator, converting mechanical energy into three-phase AC electricity.

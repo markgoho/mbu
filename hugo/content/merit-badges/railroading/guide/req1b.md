@@ -16,7 +16,7 @@ This requirement asks you to study a real railroad as a complete system — not 
 
 ## Step 1 — Choose Your Railroad
 
-**Class I railroads** are the seven largest freight railroads in North America, each earning over $500 million in annual revenue:
+**Class I railroads** are the largest freight railroads in the United States, each earning more than about $1 billion a year there. Since Canadian Pacific and Kansas City Southern merged in 2023, there are six:
 
 | Railroad | Abbreviation | Primary Territory |
 |----------|-------------|-------------------|
@@ -26,9 +26,8 @@ This requirement asks you to study a real railroad as a complete system — not 
 | Norfolk Southern Railway | NS | Eastern U.S., Southeast and Appalachian region |
 | Canadian National Railway | CN | U.S. Gulf Coast to Canada (operates in U.S.) |
 | Canadian Pacific Kansas City | CPKC | Central U.S. corridor, Canada to Mexico |
-| Soo Line / Canadian Pacific (merged) | — | See CPKC |
 
-**Regional railroads** are mid-size freight railroads operating over shorter distances. Examples: Florida East Coast Railway, Kansas City Southern (now part of CPKC), Iowa Interstate Railroad.
+**Regional railroads** are mid-size freight railroads operating over shorter distances. Examples: Florida East Coast Railway, Iowa Interstate Railroad.
 
 {{< drg/tip >}}
 BNSF and Union Pacific are popular choices because their route maps are easy to find and their networks are large and varied. CSX and Norfolk Southern are excellent choices if you live in the eastern half of the country.
@@ -66,8 +65,6 @@ What does your railroad primarily haul? Class I railroads tend to specialize:
 - **Union Pacific** — chemicals, intermodal, automotive, agriculture
 - **CSX** — intermodal, coal, chemicals, automotive
 - **Norfolk Southern** — intermodal, coal, metals, agricultural products
-
-{{< drg/image src="images/class-i-railroad-route-map.avif" alt="Route map of a major Class I railroad with its main lines, major served cities, terminals, service facilities, and crew change points marked" >}}
 
 ## Step 3 — Putting It Together
 

@@ -22,7 +22,7 @@ This is an explanation requirement — no building or operating is needed. You n
 
 **Block control:** A complex DC layout may have dozens of blocks, each with its own toggle switch. The operator selects which block gets power from which throttle. This works, but requires significant wiring and careful attention while operating.
 
-{{< drg/image src="images/dc-block-control-layout.avif" alt="Instructional diagram of a DC model railroad layout divided into three electrical blocks with toggle switches and one power pack" >}}
+{{< drg/image src="images/dc-blocks-one-power-pack.avif" alt="Oval of track with gaps that split it into three blocks. Three switches connect the blocks to one power pack. Block 1 is on, and engine A moves. Block 2 is off, and engine B stands still." caption="Gaps in the rails split the track into blocks. Only the block that is switched on gets power, so engine A runs and engine B waits. One wire stands for the two wires each block needs." >}}
 
 ## Digital Command Control (DCC)
 

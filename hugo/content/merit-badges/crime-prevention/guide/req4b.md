@@ -101,8 +101,6 @@ You'll use the results of this survey to build your crime prevention lesson in R
     url="https://www.ncpc.org/resources/home-neighborhood-safety/"
     description="Additional home and neighborhood security resources from the National Crime Prevention Council." >}}
 
-{{< drg/image src="images/security-survey-in-action.avif" alt="A teenager with a clipboard and an adult walking along the outside of a residential home, looking up at exterior lighting and noting observations" >}}
-
 {{< drg/next-page
     text="With your security survey complete"
     teaser="Turn your findings into a lesson you'll teach to your family or fellow Scouts."

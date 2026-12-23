@@ -14,37 +14,26 @@
       "v": "958a3bfc"
     },
     {
-      "id": "class-i-railroad-route-map",
-      "file": "req1b.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean route map of one major Class I railroad across the United States, with main lines highlighted, major served cities marked by dots, terminals marked with square icons, service facilities marked with wrench icons, and crew change points marked with small circles; simple legend, horizontal labels only, no decorative background",
-      "value": "Shows the spatial relationship between cities, terminals, service facilities, and crew change points across one railroad system, geography that text alone cannot communicate clearly",
-      "width": 800,
-      "height": 447,
-      "v": "c834a787"
-    },
-    {
-      "id": "railroad-car-types-reference",
+      "id": "ten-railroad-cars",
       "file": "req1c.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Reference sheet with ten clean side-view freight and passenger car silhouettes arranged in a grid: boxcar, tank car, covered hopper, open hopper, flatcar, gondola, autorack, centerbeam flatcar, passenger coach, and caboose; each silhouette visually distinct with short horizontal labels only, plain white background, educational field-guide style",
-      "value": "Shows the silhouette differences among ten common car types, making visual identification possible in a way list-based descriptions cannot",
-      "width": 800,
-      "height": 447,
-      "v": "4aadd065"
+      "drawn": true,
+      "description": "Side views of ten railroad cars: boxcar, flatcar, gondola, hopper, tank car, well car with two stacked containers, autorack, centerbeam, reefer and coach",
+      "value": "Lets Scouts match each car in the list to its shape",
+      "width": 1200,
+      "height": 1770,
+      "v": "1bbbe44a"
     },
     {
-      "id": "diesel-electric-locomotive-cutaway",
+      "id": "diesel-electric-power-path",
       "file": "req1d.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean side cutaway diagram of a modern diesel-electric locomotive showing the diesel engine, alternator, cooling section, fuel tank, traction motors on the trucks, and electrical power path from engine to wheels; arrows show energy flow, labels are short and horizontal, no branding",
-      "value": "Shows how engine power is converted into electricity and then into wheel motion through the locomotive, a hidden internal process that prose alone cannot make intuitive",
-      "width": 800,
-      "height": 447,
-      "v": "5c2cca29"
+      "drawn": true,
+      "description": "Side view of a locomotive with numbered parts: 1 diesel engine, 2 alternator, 3 inverters, 4 traction motors on the axles. Arrows show power moving from 1 to 4.",
+      "value": "Shows the power path the page lists step by step",
+      "width": 1340,
+      "height": 1010,
+      "v": "04ebc0e9"
     },
     {
       "id": "railroad-company-departments",
@@ -58,15 +47,15 @@
       "v": "3f15c06e"
     },
     {
-      "id": "rxr-pavement-marking-and-stop-bar",
+      "id": "crossing-road-marks-overhead",
       "file": "req5.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Driver-eye road diagram approaching a grade crossing showing the white RXR pavement marking, the large white X, yellow no-passing lines, and a stop bar clearly positioned before the nearest rail; simple roadway perspective, short horizontal labels only, no extra clutter",
-      "value": "Shows the placement of the RXR marking and stop bar in relation to the rail and lane, a position-based road marking concept that text alone cannot teach as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "0e0f90ca"
+      "drawn": true,
+      "description": "Road from above leading to a track. In the right lane are a large white X with an R on each side, then a white stop line. A double yellow line runs down the middle.",
+      "value": "Shows the three road marks in the order a driver meets them",
+      "width": 1120,
+      "height": 1500,
+      "v": "e9bf5649"
     },
     {
       "id": "crossbuck-and-ens-signs",
@@ -91,48 +80,70 @@
       "v": "ddc402cc"
     },
     {
-      "id": "model-layout-track-plan",
+      "id": "ho-track-plan-4x8",
       "file": "req7a1.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Top-down hand-drawn style track plan on graph paper for a beginner model railroad, showing a loop with a passing siding, a small yard, and a station area, plus a clear room or benchwork outline around the plan; short horizontal labels only, clean pencil-and-ink educational look",
-      "value": "Shows what a complete beginner layout plan looks like with routings and railroad features arranged in space, a planning concept that text alone cannot demonstrate effectively",
-      "width": 800,
-      "height": 447,
-      "v": "c0a0e06b"
+      "drawn": true,
+      "description": "Track plan on a grid, 8 feet by 4 feet: an oval main line, a siding on the far side next to a station, and a three-track yard inside the near side",
+      "value": "Gives an example of a simple plan with the parts the page names",
+      "width": 1408,
+      "height": 810,
+      "v": "d0da62cc"
     },
     {
-      "id": "model-scale-size-comparison",
+      "id": "boxcar-in-four-scales",
       "file": "req7a3.md",
-      "style": "comparison",
-      "verb_family": "identify",
-      "description": "Straight-on comparison of four model locomotives lined up smallest to largest on plain track sections: Z, N, HO, and O scales, with a ruler below and a common coin for size reference; neutral background, short scale labels only, no brand markings emphasized",
-      "value": "Shows the relative size difference among the major model scales at a glance, making scale comparison much easier than reading ratio numbers alone",
-      "width": 800,
-      "height": 447,
-      "v": "6a7206c2"
-    },
-    {
-      "id": "timesaver-layout-overhead",
-      "file": "req7a7.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Top-down diagram of a classic Timesaver switching layout with one lead track and five short spurs of different lengths, each spur holding one or two freight cars, turnout locations obvious, and the locomotive positioned at one end ready to switch; clean background, minimal labels, no scenery clutter",
-      "value": "Shows the compact geometry and unequal track lengths that create the Timesaver puzzle, a spatial problem that text alone cannot explain nearly as well",
-      "width": 800,
-      "height": 447,
-      "v": "1bb7a2b5"
+      "drawn": true,
+      "description": "The same 40-foot boxcar in four scales: O is about 10 inches long, HO about 5½ inches, N about 3 inches and Z about 2¼ inches",
+      "value": "Shows how much smaller each scale is than the one above it",
+      "width": 1100,
+      "height": 996,
+      "v": "dcc645be"
     },
     {
-      "id": "dc-block-control-layout",
+      "id": "dc-blocks-one-power-pack",
       "file": "req7a8.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Simple instructional diagram of a model railroad oval divided into three electrical blocks, with one locomotive in each block, a single DC power pack, and three toggle switches feeding the blocks; the powered block is highlighted while the others are dimmed, arrows showing power flow from the pack to the selected block, clean horizontal labels only",
-      "value": "Shows how DC block control sends power to selected track sections rather than individual locomotives, a wiring concept that is difficult to understand from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "f6f46c8c"
+      "drawn": true,
+      "description": "Oval of track with gaps that split it into three blocks. Three switches connect the blocks to one power pack. Block 1 is on, and engine A moves. Block 2 is off, and engine B stands still.",
+      "value": "Shows why DC needs blocks to run one of two trains",
+      "width": 1200,
+      "height": 1080,
+      "v": "75e1f105"
+    },
+    {
+      "id": "crossing-lights-and-gate",
+      "file": "req5.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Crossing signal with a bell on top, a white crossbuck, two red lights side by side and a red-and-white gate lowered across the lane",
+      "value": "Shows the active devices together, as a driver sees them",
+      "width": 1200,
+      "height": 1180,
+      "v": "194d1aae"
+    },
+    {
+      "id": "semaphore-three-positions",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Three semaphore signals. Arm level with a red light means stop. Arm raised 45 degrees with a yellow light means approach. Arm straight up with a green light means clear.",
+      "value": "Shows the three arm positions, which are easy to mix up in words",
+      "width": 1260,
+      "height": 960,
+      "v": "bccadd53"
+    },
+    {
+      "id": "track-clearance-end-view",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that, behind a No Trespassing sign.",
+      "value": "Shows overhang and the 15-foot distance, which are hard to picture from words",
+      "width": 1240,
+      "height": 860,
+      "v": "bf9c2401"
     }
   ]
 }

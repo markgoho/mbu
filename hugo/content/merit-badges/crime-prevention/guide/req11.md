@@ -116,8 +116,6 @@ When you meet with your counselor, be ready to share:
 Many crime prevention professionals say their career path wasn't a straight line. A cybersecurity analyst might have started in IT support. A victim advocate might have begun as a social worker. A crime analyst might have majored in math before discovering that criminal justice needed data experts. Keeping your options open and building transferable skills is often the best career strategy.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/crime-prevention-careers-montage.avif" alt="A four-panel infographic showing different crime prevention careers — forensic scientist, cybersecurity analyst, community officer, and urban planner" >}}
-
 {{< drg/next-page
     text="You've completed all the requirements"
     teaser="Explore extended learning opportunities to go even deeper into crime prevention."

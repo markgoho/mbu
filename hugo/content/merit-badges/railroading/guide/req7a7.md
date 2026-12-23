@@ -12,16 +12,14 @@ next_title: "DC and DCC Control"
 
 {{< drg/requirement number="7a7" />}}
 
-The Timesaver is a classic model railroad puzzle invented by John Allen in the 1960s. It is a small, specialized track arrangement — not a scenic layout — designed to challenge the operator's ability to move freight cars to their correct destinations in as few moves as possible. Switching contests are a staple at model railroad clubs and conventions.
-
-{{< drg/image src="images/timesaver-layout-overhead.avif" alt="Top-down diagram of a Timesaver switching layout with one lead track, five short spurs, and freight cars in place" >}}
+The Timesaver is a classic model railroad puzzle invented by John Allen. It is a small, specialized track arrangement — not a scenic layout — designed to challenge the operator's ability to move freight cars to their correct destinations in as few moves as possible. Switching contests are a staple at model railroad clubs and conventions.
 
 ## What Is the Timesaver?
 
 The **Timesaver layout** consists of:
-- A single curved or angled main line (the "lead")
-- **Five short stub tracks** (spurs) of different lengths branching off the lead
-- A set of freight cars placed on the spurs in a random starting order
+- **Five track switches**, with a short **runaround** in the middle that lets the engine get to the other end of a car
+- **Five short stub tracks** (spurs) of different lengths
+- A few freight cars placed in a starting order
 
 The goal: rearrange the cars so that each spur holds a specific type of car (a designated "solution" or target arrangement) — using the locomotive to push, pull, and shunt cars through the track switches. The fewer moves and less time you use, the better.
 
@@ -54,7 +52,7 @@ Switching contests are most commonly held by:
 - **Model railroad shows and conventions** — Timesaver contests are popular show floor activities
 
 {{< drg/did-you-know >}}
-The Timesaver was so influential that John Allen's original layout was destroyed in a 1973 house fire, yet the design survives because Allen published the exact track plan in *Model Railroader* magazine years earlier. Clubs around the world have built copies of it. The rules and dimensions are freely shared in the modeling community.
+John Allen published the Timesaver plan in *Model Railroader* magazine in November 1972, only weeks before he died. Clubs around the world have built copies of it since.
 {{< /drg/did-you-know >}}
 
 ## Recording Your Time
