@@ -23,7 +23,7 @@ Despite the name, a diesel locomotive does not connect its engine directly to th
 1. **Diesel engine** — A large turbocharged diesel engine (typically 3,000–5,000 horsepower) burns fuel and produces mechanical rotation.
 2. **Main alternator** — The spinning diesel engine shaft turns a large alternator, converting mechanical energy into three-phase AC electricity.
 3. **Rectifier / inverter** — Electronic equipment converts and conditions the power for the traction motors.
-4. **Traction motors** — One or two AC or DC traction motors are mounted on each powered axle. They receive electrical power and convert it back into rotational force — torque — which spins the wheels.
+4. **Traction motors** — An AC or DC traction motor drives each powered axle. They receive electrical power and convert it back into rotational force — torque — which spins the wheels.
 5. **Wheelset** — The traction motor's torque is applied to the wheel through a gear reduction, giving the locomotive the ability to move enormous weight at low speed.
 
 **Why diesel-electric instead of direct mechanical drive?** Electric motors deliver maximum torque at zero speed — exactly what you need to start a 15,000-ton train. A direct mechanical drivetrain would require an impossibly complex gearbox and clutch system. The diesel-electric arrangement elegantly solves the starting torque problem with off-the-shelf electrical components.
@@ -54,10 +54,10 @@ When the engineer selects dynamic braking, the traction motors are switched from
 **Why does this matter?**
 - **Saves brake shoes and wheel treads.** Friction brakes on each car wear out over time. Dynamic braking reduces how much the friction brakes are used, especially on long mountain descents.
 - **Controls speed on grades.** On long downhill grades like the Rockies, a heavy loaded coal train needs continuous braking for miles. Dynamic braking can hold the train at a steady speed without overheating the brake shoes.
-- **Modern AC locomotives** can also feed dynamic braking energy back into the electrical grid (regenerative braking) rather than wasting it as heat.
+- **Electric locomotives** can feed this energy back into the overhead wire for other trains to use (regenerative braking) rather than wasting it as heat. A diesel-electric has no wire to send it to, so it turns the energy into heat.
 
 {{< drg/tip >}}
-A simple way to explain dynamic braking to your counselor: "The wheels spin the motors in reverse — the motors act like generators and create resistance, which slows the train. The electricity is burned off as heat in the resistors on top of the locomotive."
+A simple way to explain dynamic braking to your counselor: "The turning wheels spin the motors — the motors act like generators and create resistance, which slows the train. The electricity is burned off as heat in the resistors on top of the locomotive."
 {{< /drg/tip >}}
 
 ## Radial Steering Trucks
@@ -74,7 +74,7 @@ A **radial steering truck** is a truck designed so the wheelsets can pivot sligh
   - Better stability at speed
   - The locomotive can navigate tighter curves more smoothly
 
-Modern locomotives from GE (now Wabtec) and EMD (now Progress Rail) use radial steering trucks as standard equipment on high-horsepower units.
+Modern locomotives from GE (now Wabtec) and EMD (now Progress Rail) have been built with radial steering trucks. Not every locomotive has them.
 
 {{< drg/checklist title="Req 1d Key Concepts Checklist" >}}
 - [ ] Can explain diesel-electric drive in simple terms (engine → alternator → traction motors → wheels)
