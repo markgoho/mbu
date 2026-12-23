@@ -12,7 +12,7 @@ next_title: "The Harms of Wildfire"
 
 {{< drg/requirement number="1" />}}
 
-On the morning of August 21, 1910, a Forest Service ranger named Ed Pulaski led 45 firefighters into a mine tunnel on the Coeur d'Alene River while a firestorm roared over the top of them. He held the men inside at gunpoint when panic set in, soaked blankets to hang across the entrance, and passed out from the smoke. Forty-one of them walked out alive. Pulaski later invented the combination axe-and-hoe tool that every wildland firefighter in America still carries — and still calls a **pulaski**.
+On the morning of August 21, 1910, a Forest Service ranger named Ed Pulaski led about 45 firefighters into a mine tunnel near Wallace, Idaho, while a firestorm roared over the top of them. He held the men inside at gunpoint when panic set in, soaked blankets to hang across the entrance, and passed out from the smoke. Five or six died, depending on the account. The rest walked out alive. Pulaski later invented the combination axe-and-hoe tool that every wildland firefighter in America still carries — and still calls a **pulaski**.
 
 That is how tangled this history is. The tools in your hands, the words on the radio, and the policies that decide whether a fire burns or gets attacked all trace back to specific fires, specific disasters, and specific arguments. Requirement 1 asks you to research that story and talk it through with your counselor, so this page gives you the spine of the narrative and the vocabulary to discuss it.
 
@@ -40,13 +40,13 @@ Work through this timeline before your counselor conversation. You do not need t
 | 1935 | The 10 a.m. policy | Formalized the goal of controlling every fire by 10 a.m. the day after report |
 | 1940 | First smokejumper fire jump | Made remote fires reachable within hours |
 | 1944 | Smokey Bear debuts | Launched the longest-running public service advertising campaign in U.S. history |
-| 1949 | Mann Gulch, Montana | Thirteen smokejumpers died; triggered serious study of fire behavior and firefighter safety |
+| 1949 | Mann Gulch, Montana | Thirteen firefighters died, nearly all of them smokejumpers; triggered serious study of fire behavior and firefighter safety |
 | 1957 | 10 Standard Firefighting Orders written | A task force reviewed 16 tragedy fires and produced the safety rules still taught today |
 | 1963 | The Leopold Report | Argued national parks should restore natural processes, including fire |
 | 1968 | National Park Service policy change | First federal agency to allow some natural fires to burn as **prescribed natural fire** |
 | 1978 | Forest Service replaces the 10 a.m. policy | Shifted the mission from fire *control* to fire *management* |
 | 1988 | Yellowstone fires | About 1.2 million acres burned inside and around the park; forced a national reckoning over letting fires burn |
-| 1994 | South Canyon Fire, Colorado | Fourteen firefighters died on Storm King Mountain; produced major changes in safety doctrine and the adoption of LCES |
+| 1994 | South Canyon Fire, Colorado | Fourteen firefighters died on Storm King Mountain; produced major changes in safety doctrine and made LCES, proposed in 1991, standard for every crew |
 | 1995 | Federal Wildland Fire Management Policy | First policy shared by all federal land agencies; recognized fire as an essential ecological process |
 | 2000 | National Fire Plan | Followed the escaped Cerro Grande prescribed burn at Los Alamos; funded fuels reduction and community protection at scale |
 | 2003 | Healthy Forests Restoration Act | Streamlined hazardous fuels projects, especially near communities |
@@ -62,7 +62,7 @@ The requirement names four things — fire, suppression, prevention, and managem
 
 ### Suppression: Getting Better at Stopping Fire
 
-Suppression history is a story of speed and reach. Lookout towers and telephone lines in the 1910s meant a fire could be reported in an hour instead of a day. The CCC put crews and roads everywhere in the 1930s. Smokejumpers arrived in 1940, aerial retardant drops in the 1950s, helicopters in the 1960s, and infrared mapping and satellite detection later still. Along the way, suppression got safer and more disciplined, largely because of tragedies: Mann Gulch produced the study of fire behavior, the 1957 review produced the 10 Standard Firefighting Orders, and South Canyon produced the LCES framework you will study in [Req 6b](/merit-badges/wildland-fire-management/guide/req6b/).
+Suppression history is a story of speed and reach. Lookout towers and telephone lines in the 1910s meant a fire could be reported in an hour instead of a day. The CCC put crews and roads everywhere in the 1930s. Smokejumpers arrived in 1940, aerial retardant drops in the 1950s, helicopters in the 1960s, and infrared mapping and satellite detection later still. Along the way, suppression got safer and more disciplined, largely because of tragedies: Mann Gulch produced the study of fire behavior, the 1957 review produced the 10 Standard Firefighting Orders, and South Canyon turned LCES, a safety check proposed in 1991, into standard practice. You will study it in [Req 6b](/merit-badges/wildland-fire-management/guide/req6b/).
 
 ### Prevention: Changing Human Behavior
 

@@ -65,19 +65,19 @@ Sort what you found into three groups: **high priority** (likely ember entry poi
 
 Then choose a project you can actually finish, and get your counselor's approval before you start. Realistic, high-value Scout projects include:
 
-- **Clean the roof, valleys, and gutters** of needles and leaves. Boring, and probably the single highest-value hour of work on this list.
+- **Get the roof, valleys, and gutters clean** of needles and leaves. An adult does the work up high, and you rake up and haul away what comes down. Boring, and probably the single highest-value hour of work on this list.
 - **Clear the first five feet** completely — pull combustible mulch and replace it with gravel or pavers, remove shrubs touching the wall, and relocate door mats and cushions.
 - **Move the woodpile** to at least 30 feet away and uphill of nothing.
 - **Clear everything out from under the deck** and screen the opening.
-- **Screen vents** with 1/8-inch metal mesh, working with an adult on ladder work.
+- **Screen vents** you can reach from the ground with 1/8-inch metal mesh. An adult does the high ones.
 - **Rake and remove litter** from the intermediate zone and haul it out.
-- **Limb up low branches** on trees within 30 feet, using hand tools within your training.
+- **Limb up low branches** on trees within 30 feet, using hand tools and standing on the ground.
 - **Clear the driveway** of overhanging limbs so an engine has clearance.
 - **Install or repair reflective address numbers** visible from the road.
 - **Assemble and post an evacuation plan** for the building, with routes and an assembly point.
 
 {{< drg/safety-first >}}
-Match the work to your training and to Scouting America's Age-Appropriate Guidelines. Chain saws, chippers, and brush cutters are not Scout tools without specific training, supervision, and protective equipment. Ladder work needs an adult holding the ladder and someone else present, and roof work generally should be left to adults entirely. Wear gloves, eye protection, long sleeves, and sturdy shoes. Know what poison ivy, oak, and sumac look like where you live, watch for wasp nests in eaves and under decks, and drink water — most Scouts on a fuels project underestimate the heat.
+Match the work to your training and to Scouting America's tool rules. Only trained adults 21 and older may use chain saws, and only adults may use wood chippers and pressure washers. All work at 4 feet or higher, on a ladder or a roof, is for adults only. Wear gloves, eye protection, long sleeves, and sturdy shoes. Know what poison ivy, oak, and sumac look like where you live, watch for wasp nests in eaves and under decks, and drink water — most Scouts on a fuels project underestimate the heat.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}

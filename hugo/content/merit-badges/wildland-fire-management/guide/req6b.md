@@ -28,7 +28,7 @@ Because the requirement asks you to *discuss* these documents, the actual text i
 
 ### Where they came from
 
-In 1957, after 14 firefighters died in three separate fires the previous year, U.S. Forest Service Chief Richard McArdle commissioned a task force to figure out what kept going wrong. The group reviewed the records of 16 tragedy fires between 1937 and 1956, looking for what the fatalities had in common. What they produced — modeled partly on the military's General Orders — was a list intended to be committed to memory by everyone with fire responsibility. Nearly seventy years later, it is unchanged.
+In 1957, U.S. Forest Service Chief Richard McArdle commissioned a task force to figure out what kept going wrong. The group reviewed the records of 16 tragedy fires between 1937 and 1956, looking for what the fatalities had in common. What they produced — modeled partly on the military's General Orders — was a list intended to be committed to memory by everyone with fire responsibility. The list was put in a different order in the late 1980s to make it easier to memorize, then changed back in the early 2000s, because the original order puts the most important things first.
 
 ### The Orders
 

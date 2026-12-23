@@ -14,7 +14,7 @@ next_title: "Acting as an Official"
 This requirement asks you to shift from competitor to course designer. You choose one of two options:
 
 - **Option A:** Set up a cross-country course at least 2,000 meters long with at least five control markers
-- **Option B:** Set up a score orienteering course with at least 12 control points and a 60-minute time limit
+- **Option B:** Set up a score orienteering course with at least 12 control points and a time limit of at least 60 minutes, with a point value for each control
 
 Both options require a master map and a control description sheet. Read through both options below and choose the one that best fits your situation, your available terrain, and the resources you have.
 
@@ -67,7 +67,7 @@ Assign point values based on difficulty:
 | Moderate | 30–40 | Requires compass bearing, farther from trails |
 | Hard | 50–60 | Off-trail, requires precise navigation, distant |
 
-Make sure the total points available exceed what anyone could reasonably collect in 60 minutes. This forces strategic choices.
+Make sure the total points available exceed what anyone could reasonably collect in the time you allow. This forces strategic choices.
 
 ### Penalty for Overtime
 

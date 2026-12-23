@@ -46,7 +46,7 @@ If there is no local club near you, talk to your merit badge counselor. You may 
 - **Walk the course with experienced orienteers.** Many events offer a "walk-through" or informal discussion afterward where you can compare routes and learn from others.
 
 {{< drg/checklist title="Event Day Checklist" subtitle="Pack and verify before each event" >}}
-- Orienteering compass: Charged or calibrated, with a working needle.
+- Orienteering compass: With a needle that swings freely and points north.
 - Watch: For time management, especially in score events.
 - Whistle: Three blasts = distress signal.
 - Water bottle: At least 500 mL for short courses, more for longer ones.

@@ -56,7 +56,7 @@ Do NOT cut the wound, try to suck out venom, apply a tourniquet, or ice the bite
 
 ## Insect Stings and Tick Bites
 
-**Insect stings** (bees, wasps, hornets): Remove the stinger by scraping it sideways with a flat edge — do not squeeze with tweezers, which can inject more venom. Clean the area, apply a cold pack to reduce swelling, and take an antihistamine if available. Watch for signs of a severe allergic reaction (anaphylaxis): difficulty breathing, swelling of the face or throat, dizziness, or rapid pulse. Anyone with a known allergy should carry an epinephrine auto-injector.
+**Insect stings** (bees, wasps, hornets): Remove the stinger by scraping it sideways with a flat edge — do not squeeze with tweezers, which can inject more venom. Clean the area, apply a cold pack to reduce swelling, and take an antihistamine if available. Watch for signs of a severe allergic reaction (anaphylaxis): difficulty breathing, swelling of the face or throat, dizziness, or rapid pulse. If you see those signs, **call 911 right away** and help the person use their epinephrine auto-injector if they have one. Anyone with a known severe allergy should carry one.
 
 **Tick bites**: Ticks are a serious concern for orienteers because you spend time in exactly the habitat ticks love — tall grass, leaf litter, and brushy areas. After every event, do a full tick check. To remove an attached tick:
 
@@ -78,8 +78,8 @@ Orienteering happens in all weather, which means you need to recognize both heat
 | Condition | Signs | Response |
 |---|---|---|
 | **Sunburn** | Red, painful, warm skin | Cool compresses, aloe vera, stay hydrated. Prevent with sunscreen (SPF 30+) and a hat. |
-| **Heat exhaustion** | Heavy sweating, weakness, cold/clammy skin, nausea, fast pulse | Move to shade, loosen clothing, cool with wet cloths, sip water. Seek medical help if symptoms worsen. |
-| **Heatstroke** | Hot/red/dry skin, temperature above 103°F, confusion, loss of consciousness | **Call 911 immediately.** Cool the person rapidly — ice packs on neck, armpits, and groin. This is life-threatening. |
+| **Heat exhaustion** | Heavy sweating, weakness, cold/clammy skin, nausea, fast pulse | Move to shade, loosen clothing, cool with wet cloths, sip water. Stay with the person and get them checked at a clinic. **Call 911** if they vomit, get worse, or are not better within an hour. |
+| **Heatstroke** | Confusion, slurred speech, passing out, a very high temperature, hot skin that may be dry or sweaty | **Call 911 immediately.** Cool the person fast with cold water or an ice bath. If you have neither, use wet cloths, fanning, and ice packs on the neck, armpits, and groin. Give no drinks to someone who is confused or passed out. This is life-threatening. |
 
 {{< drg/external-link
     title="Heat Illness Safety — National Weather Service"
@@ -88,7 +88,7 @@ Orienteering happens in all weather, which means you need to recognize both heat
 
 ### Cold Reactions
 
-**Hypothermia** occurs when your body loses heat faster than it can produce it. This can happen even in mild temperatures (50–60°F) if you are wet and exposed to wind. Signs progress from shivering and confusion to slurred speech and loss of coordination. Treatment: get the person out of wind and wet clothing, insulate them from the ground, wrap them in warm layers or a sleeping bag, and give warm (not hot) drinks if they are alert. Severe hypothermia requires professional medical care.
+**Hypothermia** occurs when your body loses heat faster than it can produce it. This can happen even in mild temperatures (50–60°F) if you are wet and exposed to wind. Signs progress from shivering and confusion to slurred speech and loss of coordination. Treatment: get the person out of wind and wet clothing, insulate them from the ground, wrap them in warm layers or a sleeping bag, and give warm (not hot) drinks if they are alert. Hypothermia is an emergency, so call 911 or get medical help as soon as you can. Handle the person gently, and warm the chest, neck, head, and groin first.
 
 {{< drg/did-you-know >}}
 Most hypothermia cases in orienteering happen not in winter but on cool, rainy autumn days. A sweaty competitor who stops moving in 50°F rain and wind can become hypothermic in under an hour.

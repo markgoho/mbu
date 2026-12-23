@@ -20,9 +20,9 @@ Orienteering teaches you to read the land itself — ridgelines, stream crossing
 
 ### Then
 
-In 1897, a Swedish military officer named Ernst Killander organized what is considered the first orienteering competition near Stockholm. The Swedish military had used cross-country navigation exercises for decades, but Killander saw something more — a way to make land navigation exciting enough that civilians would want to practice it too. The idea worked. By the 1920s, orienteering clubs had spread across Scandinavia, and the invention of affordable compasses by the Silva company in 1933 made the sport accessible to everyone, not just soldiers with military-grade equipment.
+The Swedish military had long used cross-country navigation exercises, and a sports club held a public competition near Oslo, Norway, in 1897. The sport took off in 1919, when Major Ernst Killander, a Swedish Scout leader, sent 155 people out around Stockholm with maps and compasses. Killander wanted to make land navigation exciting enough that anyone would want to practice it. The idea worked. After that, orienteering spread across Scandinavia, and the invention of affordable compasses by the Silva company in 1933 made the sport accessible to everyone, not just soldiers with military-grade equipment.
 
-The sport jumped to the rest of Europe in the 1950s and reached North America in the 1960s, when Björn Kjellström (one of the Silva compass inventors) began promoting it in the United States. The first U.S. orienteering championships were held in 1970.
+Björn Kjellström, one of the founders of Silva, helped bring the sport to the United States. The International Orienteering Federation was formed in 1961, and Orienteering USA followed in 1971.
 
 ### Now
 
