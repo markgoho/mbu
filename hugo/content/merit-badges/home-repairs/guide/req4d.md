@@ -25,8 +25,10 @@ Outlets seem ordinary because you use them every day, but they are one of the ma
 
 A successful repair means:
 
-- Power was shut off and verified off
-- The correct replacement outlet was used
+- Power was shut off at the panel, and a tester showed that both halves of the outlet were off
+- The new outlet has the same amp and voltage rating as the old one
+- Each wire went back to the same place: hot wires on the brass screws, neutral wires on the silver screws, and the ground wire on the green screw
+- If the metal tab between the two screws was broken off on the old outlet, it was broken off on the new one
 - Connections were secure and organized
 - The outlet sat properly in the box
 - The cover plate finished flat and tidy

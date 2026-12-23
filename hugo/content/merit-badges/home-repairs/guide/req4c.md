@@ -23,9 +23,10 @@ A single-pole switch is one of the simplest wall devices in a house, but the rep
 This requirement is about more than swapping old for new. It is about understanding the process:
 
 - Turn off the correct breaker
-- Verify power is off
+- Verify power is off. Touch one probe of a voltage tester to a screw on the switch and the other to the metal box or ground wire. It should not light. Check both switch wires. Try the tester on an outlet that works first, so you know the tester is good
 - Remove the switch carefully
 - Observe how the wires were connected
+- Connect the two switch wires to the new switch, and connect the bare or green ground wire to the green screw
 - Install the replacement device securely
 - Restore the cover and test the result safely
 

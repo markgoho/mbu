@@ -31,7 +31,7 @@ Electricity is the part of home repair where confidence must stay matched to cau
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never work on an energized circuit. Turn off the correct breaker, verify power is actually off, and keep hands, tools, and surfaces dry. If a device box looks scorched, brittle, or confusing, stop and get adult guidance before going further.
+Never work on an energized circuit. Turn off the correct breaker, then use a voltage tester to make sure the power is off. Don't trust the labels in the panel, because they can be wrong. Keep hands, tools, and floors dry. If a device box looks scorched, brittle, or confusing, stop and get adult guidance before going further.
 {{< /drg/safety-first >}}
 
 This section connects directly back to [Req 1 — Safety Basics](/merit-badges/home-repairs/guide/req1/). Electrical work is where “stop if you are unsure” becomes especially important.

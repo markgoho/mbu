@@ -23,6 +23,10 @@ Wear eye protection, sturdy gloves, long sleeves, and closed-toe shoes when hand
 
 ## What the Job Usually Involves
 
+**Check for lead paint first.** If your home was built before 1978, or you aren't sure when it was built, don't scrape the old paint or putty. Pick a different window or a different option. An adult should do any work at 4 feet or higher.
+
+Have the new pane cut about ⅛ inch smaller than the opening in each direction (1/16 inch on each side). A wood window needs room to swell.
+
 The exact steps vary by window type, but the basic process often includes:
 
 1. Removing loose broken glass safely

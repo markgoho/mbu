@@ -23,7 +23,7 @@ Faucets stop water by pressing internal parts into place. When those parts wear 
 
 A good repair usually includes:
 
-- Shutting off the local water supply first
+- Shutting off the water under the sink first, then opening the faucet to be sure the water has stopped
 - Keeping parts in order during disassembly
 - Matching replacement parts correctly
 - Reassembling carefully and testing slowly

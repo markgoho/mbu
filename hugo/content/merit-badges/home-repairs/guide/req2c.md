@@ -29,6 +29,8 @@ A neat bead depends on preparation more than speed.
 
 ### Clean the Surface
 
+**Check for lead paint first.** If your home was built before 1978, or you aren't sure when it was built, don't scrape or sand old paint. The paint may contain lead, and the dust is poisonous. Choose a different project, or work on something you know has no old paint.
+
 Old loose caulk, dirt, and peeling paint make new caulk fail. Remove damaged material and brush the area clean before you begin.
 
 ### Choose the Right Product

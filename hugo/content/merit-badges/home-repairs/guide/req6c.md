@@ -19,6 +19,7 @@ A curtain rod that is even slightly crooked is easy to notice every time you ent
 
 ## Skills This Project Builds
 
+- Letting an adult do any work at 4 feet or higher
 - Measuring left and right placement evenly
 - Checking level before drilling or mounting
 - Choosing a mounting point strong enough for the rod and fabric

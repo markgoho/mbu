@@ -19,6 +19,10 @@ Painting looks simple until you notice all the places where a rushed job gives i
 
 ## The Big Three: Prep, Coverage, Cleanup
 
+**Check for lead paint first.** If your home was built before 1978, or you aren't sure when it was built, don't scrape or sand old paint. The paint may contain lead, and the dust is poisonous. Choose a different project, or work on something you know has no old paint.
+
+Work from the floor. Use a roller on an extension pole for ceilings and high parts of walls, and leave any work at 4 feet or higher on a ladder to an adult. Open the windows for fresh air.
+
 **Prep** means clearing the area, protecting surfaces, fixing small flaws, and making sure the wall is clean and dry.
 
 **Coverage** means using even strokes, keeping a wet edge, and checking that your roller or brush reaches corners and edges without leaving heavy buildup.
