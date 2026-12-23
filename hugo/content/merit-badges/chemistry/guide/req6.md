@@ -55,8 +55,6 @@ While you only need five, here are additional fields that show just how broad ch
 - **Food Chemistry** — Studies the chemical composition and properties of food. The red cabbage indicator (Requirement 3b) is food chemistry in action.
 - **Forensic Chemistry** — Applies chemical analysis to criminal investigations. Drug testing, DNA analysis, and trace evidence analysis all rely on forensic chemistry.
 
-{{< drg/image src="images/chemistry-fields-connections.avif" alt="A web diagram showing five main fields of chemistry as interconnected nodes with lines showing how they overlap and interact" >}}
-
 ### How the Fields Interact
 
 Chemistry fields do not exist in isolation — they constantly overlap and depend on each other:

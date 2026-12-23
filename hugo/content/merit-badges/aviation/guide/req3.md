@@ -130,8 +130,6 @@ A **discovery flight** is an introductory flight lesson with a certified flight 
 - Duration of the flight
 - Your impressions: What did it feel like to control the airplane? What surprised you? What was harder or easier than you expected?
 
-{{< drg/image src="images/discovery-flight-cockpit.avif" alt="A young Scout seated in the left seat of a Cessna cockpit with a flight instructor in the right seat, both wearing headsets, with the runway visible through the windshield" >}}
-
 {{< drg/tip >}}
 Bring a small notebook to jot down your impressions right after landing, while the experience is fresh. Your counselor will want to hear specific details — not just "it was cool," but what you saw, felt, and learned.
 {{< /drg/tip >}}

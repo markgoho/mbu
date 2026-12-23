@@ -61,8 +61,6 @@ The **Civil Air Patrol** is the official civilian auxiliary of the United States
 - Visit the CAP website and use the unit locator to find squadrons near you
 - Many squadrons meet at local airports or community centers, usually one evening per week
 
-{{< drg/image src="images/cap-cadet-orientation-flight.avif" alt="A Civil Air Patrol cadet seated in the right seat of a Cessna with a CAP senior member pilot in the left seat, both wearing CAP uniforms and headsets" >}}
-
 {{< drg/did-you-know >}}
 The Civil Air Patrol has been around since December 1, 1941 — just six days before the attack on Pearl Harbor. During World War II, CAP volunteers flew coastal patrol missions, spotted enemy submarines, and even sank two German U-boats off the American coast.
 {{< /drg/did-you-know >}}
