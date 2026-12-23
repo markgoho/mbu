@@ -52,7 +52,7 @@ That is why polar climates are often:
 
 ## In the middle latitudes
 
-Regions between the equator and the poles get the biggest season changes that many Scouts know well. Their sunlight angle and day length change much more through the year, so temperatures and weather patterns shift a lot from season to season.
+Regions between the tropics and the polar areas have the four seasons that many Scouts know well. Their sunlight angle and day length change much more through the year than they do near the equator, so temperatures and weather patterns shift a lot from season to season.
 
 That is why many middle-latitude climates have:
 
