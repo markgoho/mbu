@@ -83,11 +83,6 @@ Imagine taking a short, highly maneuverable whitewater kayak on a long, windy la
 - **The boat is not “bad” — it is just built for a different job.**
 {{< /drg/be-prepared >}}
 
-{{< drg/external-link
-    title="American Canoe Association — Paddlesports Basics"
-    url="https://americancanoe.org/education/resource-hub/"
-    description="Explore instruction resources that explain how boat design affects paddling performance." >}}
-
 ## Requirement 4c
 
 {{< drg/requirement number="4c" />}}

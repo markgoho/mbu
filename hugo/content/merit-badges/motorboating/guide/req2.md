@@ -98,7 +98,7 @@ A life jacket on the seat is not safety equipment. It becomes safety equipment o
 
 {{< drg/external-link
     title="U.S. Coast Guard Boating Safety — Life Jackets"
-    url="https://www.uscgboating.org/recreational-boaters/life-jackets.php"
+    url="https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"
     description="Official guidance on life-jacket types, fit, wear, and maintenance for recreational boaters." >}}
 
 With swim readiness and life jackets covered, the next step is understanding the machine itself. Before you run a boat well, you need to know what powers it, how to fuel it safely, and how engine choices affect the way people use boats.
