@@ -58,7 +58,7 @@ The draw stroke moves the kayak sideways. You place the blade out from the boat 
 
 The stern draw is a steering stroke used near the rear of the kayak while the boat is moving. It helps the kayak keep tracking where you want or make small heading changes without a full sweep stroke.
 
-{{< drg/image src="images/six-essential-kayak-strokes-grid.avif" alt="Illustrated grid showing six essential kayak strokes with distinct paddle paths." >}}
+{{< drg/image src="images/kayak-strokes-drawn.avif" alt="Six strokes on the right side of a kayak, seen from above with the bow at the top. Forward: the blade moves from the feet to the hip, and the boat goes ahead. Back: hip to feet, and the boat backs up. Draw: with the paddle nearly upright, from out at the side in to the hull, and the boat moves right. Forward sweep: a wide arc from the feet to the stern, and the bow turns left. Reverse sweep: the same arc from the stern to the feet, and the bow turns right. Stern draw: from out behind the hip in to the stern, and the stern moves right." caption="The solid blade is where the stroke starts. The dashed blade is where it ends." >}}
 
 ## How These Strokes Work Together
 

@@ -68,7 +68,7 @@ Keep the boat balanced, eyes up, and corrections small so the hull does not snak
 
 ### Ferrying upstream
 
-An upstream ferry crosses current while holding a boat angle that gains position against the downstream push.
+In an upstream ferry, you face upstream and paddle forward with your bow at a small angle to the current. The boat moves sideways across the river, in the direction your bow is pointing.
 
 ### Why this matters
 
@@ -76,7 +76,7 @@ It helps you move across the river deliberately instead of simply drifting where
 
 ### How to do it well
 
-Set your angle, edge appropriately, keep paddling, and let the hull slice across the current instead of going broadside.
+Set your angle, raise your upstream edge, keep paddling, and let the hull slice across the current instead of going broadside.
 
 ## Requirement 10e
 
@@ -84,7 +84,7 @@ Set your angle, edge appropriately, keep paddling, and let the hull slice across
 
 ### Ferrying downstream
 
-A downstream ferry also crosses current, but the boat angle and feel are different because you are moving with more downstream energy.
+In a downstream ferry, you face downstream and backpaddle with your stern pointed upstream at a small angle to the current. The boat moves across the river in the direction your stern is pointing. It is harder than an upstream ferry.
 
 ### Why this matters
 
@@ -92,7 +92,7 @@ This move helps set up lines, avoid hazards, and reposition for the next rapid f
 
 ### How to do it well
 
-Choose the angle early, stay balanced over the hull, and avoid flattening the boat right as the current starts pushing harder.
+Choose the angle early, raise your upstream edge, and keep your body balanced over the hull. Avoid flattening the boat right as the current starts pushing harder.
 
 ## Requirement 10f
 
@@ -108,7 +108,7 @@ Eddies are your river parking spots. They let you stop, regroup, scout, or set s
 
 ### How to do it well
 
-Approach with angle, edge correctly as you cross the eddy line, and let the boat carve into the calm water instead of slamming flat into the seam.
+Cross the eddy line near the top of the eddy, at about 45 degrees, tilt the boat into the turn as you enter the eddy, and let the boat carve into the calm water instead of slamming flat into the seam.
 
 ## Requirement 10g
 
@@ -124,9 +124,9 @@ Every time you leave an eddy to continue downstream, you are trusting this move.
 
 ### How to do it well
 
-Build angle before crossing the seam, keep power on the blade, and edge the hull so the current joins the move instead of flipping or stalling the boat.
+Build angle before crossing the seam, keep power on the blade, and tilt the boat downstream so the current joins the move instead of flipping or stalling the boat.
 
-{{< drg/image src="images/whitewater-core-maneuvers-sequence.avif" alt="Diagram sequence showing launch, straight travel, backpaddle, upstream ferry, downstream ferry, eddy turn, and peel-out" >}}
+{{< drg/image src="images/whitewater-moves-drawn.avif" alt="Four moves from above, with the current flowing left to right. Upstream ferry: the bow points upstream at an angle and the kayak moves straight across. Downstream ferry: the bow points downstream, the stern points upstream at an angle, and the kayak moves straight across. Eddy turn: the kayak crosses into the calm water behind a rock and ends facing upstream. Peel-out: it leaves the eddy facing upstream and swings around to face downstream." caption="The faded kayak shows where each move ends. In both ferries and in the peel-out, raise your upstream edge." >}}
 
 {{< drg/checklist title="What connects all seven maneuvers" subtitle="Core habits that make moving-water practice safer" >}}
 - **Eyes up**: Boats follow attention.

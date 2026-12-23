@@ -29,6 +29,8 @@ When you cross an eddy line, the water on the other side hits your boat from a n
 
 The eddy line is a seam between water moving in different directions or at different speeds. If your boat hits that seam flat, the current can shove the bow or stern unpredictably. If the wrong edge is buried, the current can catch it and roll the boat.
 
+{{< drg/image src="images/raise-the-edge.avif" alt="A kayak seen from the end, with the current coming from the left. The left edge of the kayak is raised, and the boat tilts away from the current. The paddler wears a helmet and a life jacket and sits upright." caption="Raise the edge the current hits. Tilt the boat, not your body." >}}
+
 ### How to do it without leaning your body
 
 Keep your head centered over the boat. Let the boat tilt under you by using your hips and knees, not by throwing your shoulders out over the water. Think "boat moves, body stays balanced." That gives you more stability and makes it easier to keep paddling.

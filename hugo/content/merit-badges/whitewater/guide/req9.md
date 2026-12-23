@@ -16,7 +16,7 @@ This requirement is where your earlier skills come together. You are reading sur
 
 ### Find the main line first
 
-Start by locating the tongue of current that looks deepest and cleanest. That is often the backbone of the run. Then look for the moves required along that line. Does the boat need to start center and move left? Enter an eddy before the next drop? Avoid a downstream V hiding a rock? A good line is more than a destination. It is a sequence.
+Start by locating the tongue of current that looks deepest and cleanest. That is often the backbone of the run. Then look for the moves required along that line. Does the boat need to start center and move left? Enter an eddy before the next drop? Avoid an upstream V that marks a rock? A good line is more than a destination. It is a sequence.
 
 ### Identify alternative lines
 
@@ -28,7 +28,7 @@ Eddies can give you a place to stop or reset. A clean tongue can carry you into 
 
 ### Avoiding the bad spots
 
-Look carefully for strainers near shore, rocks that create downstream Vs, holes below ledges, and places where a missed move would send the boat broadside. The goal is not just "avoid danger" in a vague sense. It is to know exactly where the danger is and how your line stays away from it.
+Look carefully for strainers near shore, rocks that create upstream Vs, holes below ledges, and places where a missed move would send the boat broadside. The goal is not just "avoid danger" in a vague sense. It is to know exactly where the danger is and how your line stays away from it.
 
 {{< drg/checklist title="How to explain a Class II line" subtitle="A simple structure for your counselor discussion" >}}
 - **Main line**: State the preferred route through the rapid.
