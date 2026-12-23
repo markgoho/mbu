@@ -18,7 +18,7 @@ This requirement is the practical center of the badge. It covers the full cycle 
 
 {{< drg/requirement number="6a" />}}
 
-Before a good sailing session, the boat is inspected on land. Check the hull for damage, confirm the rudder and centerboard are ready, inspect lines and fittings, make sure sails are usable, and verify that required safety gear is present.
+Before a good sailing session, the boat is inspected on land. Check the hull for damage, confirm the rudder and centerboard are ready, inspect lines and fittings, put in the drain plugs, look up for power lines before you raise the mast, make sure sails are usable, and verify that required safety gear is present.
 
 {{< drg/checklist title="Pre-Sail Boat Check" subtitle="What to inspect before launch" >}}
 - **Hull and fittings:** no major cracks, leaks, or loose hardware.
@@ -116,7 +116,27 @@ This is useful when you need a pause to get bearings, wait for another boat, tal
 
 This is one of the most serious requirements in the badge. The goal is not to show bravery. The goal is to show calm, correct procedure under close supervision.
 
-For a capsize, stay with the boat, account for the crew, follow the counselor's instructions, and use the recovery method appropriate for the training craft. For a person overboard, keep visual contact, communicate clearly, and approach in a controlled way so the rescue does not create a second accident.
+### Capsize recovery
+
+1. Count heads. Make sure no one is hurt or trapped under the sail.
+2. Stay with the boat. Do not swim for shore.
+3. Release all the sheets from their cleats.
+4. Swim the hull around until it points into the wind.
+5. Go to the centerboard or daggerboard, and pull down or stand on its tip.
+6. Grab the hull as it comes up, before it drifts away.
+7. Climb aboard and bail.
+
+With two people, one can use the **scoop method**: one person rights the boat while the other floats beside the cockpit, holds on, and is scooped in as the boat comes up. If you cannot right the boat, stay with it and climb on top if the water is cold.
+
+### Person overboard
+
+1. Choose a spotter who never looks away from the person and keeps pointing at them.
+2. Come up from **downwind** on a close reach, and let the sails luff to slow down in the safety position.
+3. Make contact, and do not let go.
+4. Help the person in, often over the stern, where the boat is steadier. If they need a lift, reach through the armholes of their fastened life jacket and pull on the shoulder straps, or hang a loop tied with a bowline for a foothold.
+5. Keep the rest of the crew balanced, so the boat does not tip.
+
+Your counselor may teach a different method for your boat.
 
 {{< drg/safety-first >}}
 Do not practice capsize recovery casually. This requirement specifically calls for close counselor supervision and standby rescue support because cold water, tangled gear, and hull movement can injure people quickly.
@@ -126,7 +146,17 @@ Do not practice capsize recovery casually. This requirement specifically calls f
 
 {{< drg/requirement number="6h" />}}
 
-If the boat runs aground, stop making the problem worse. Reduce power in the sails, protect the rudder and centerboard, check whether anyone is hurt, and work through the recovery method your counselor teaches for the boat and bottom conditions. Groundings are as much about judgment as technique.
+If the boat runs aground, stop making the problem worse. Check whether anyone is hurt and whether the hull is leaking. Then:
+
+1. Release all the sheets so the sails luff.
+2. Turn the boat into the wind, and then toward deep water.
+3. Raise the rudder blade and the centerboard or daggerboard enough to free them.
+4. Push off with an oar, paddle, or pole.
+5. Lower the rudder and board again in deeper water, and sail on.
+
+Stay in the boat if you can. If you must get out, hold on to the boat forward of the mast so it cannot sail away without you.
+
+ Groundings are as much about judgment as technique.
 
 ## Requirement 6i
 
@@ -135,6 +165,10 @@ If the boat runs aground, stop making the problem worse. Reduce power in the sai
 ### Accepting the tow safely
 
 A towed boat must stay organized and communicate with the towing craft. Loose lines, poor balance, or surprise turns can make towing unsafe fast.
+
+- **Single line:** Tie the towline to the bow cleat or bow eye. The boats should be eight to 10 boat lengths apart.
+- **Side tow:** Put fenders between the boats. Tie them together with lines at the bow and stern, plus two spring lines that cross from bow to stern. Pull all the lines tight. The towing boat sits a little behind yours.
+- **Keep a knife ready** to cut the line in an emergency, and keep hands and feet clear of the line.
 
 ### Maneuvering while under tow
 

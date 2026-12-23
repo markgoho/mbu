@@ -54,6 +54,17 @@ For your counselor discussion, think in two layers:
 - **general boating navigation rules** that help boats avoid one another
 - **local or state rules** such as life-jacket laws, age or training requirements, restricted areas, and local launch rules
 
+### Rules to know
+
+The **stand-on** boat has the right-of-way and keeps its course and speed. The **give-way** boat must keep clear.
+
+- **Two sailboats on opposite tacks:** The boat on port tack gives way to the boat on starboard tack.
+- **Two sailboats on the same tack:** The windward (upwind) boat gives way to the leeward (downwind) boat.
+- **Overtaking:** The boat that is passing keeps clear, even if it is a sailboat passing a motorboat.
+- **Sailboat and motorboat:** The motorboat usually gives way. A sailboat that is running its engine counts as a motorboat.
+- **Everyone keeps clear of** disabled boats, boats that cannot turn easily, commercial boats that are fishing, and ships that must stay in a narrow channel.
+- **Any time a crash looks possible,** act early to avoid it, even if you have the right-of-way.
+
 A strong answer explains that local laws vary, so sailors must check the rules for the exact place where they boat.
 
 {{< drg/tip >}}
@@ -81,6 +92,13 @@ Thunderstorms, fast-moving fronts, dropping temperature, strong gusts, and reduc
 
 ### Heavy wind and performance
 
+The *Small-Boat Sailing* pamphlet gives this guide to steady wind speeds:
+
+- **5 to 15 mph:** Usually safe and fun for qualified sailors.
+- **Over 15 mph:** Beginners should wait for the wind to calm down.
+- **Near 20 mph:** Small-craft advisories may be posted, and the water can be dangerous for small boats and beginners.
+- **Over 25 mph:** Even experts struggle to control a small sailboat. Stay on shore.
+
 In stronger wind, the boat may heel harder, weather helm may increase, maneuvers happen faster, and mistakes get punished sooner. What feels exciting in a controlled setting can become unsafe if the crew is overloaded or undertrained.
 
 {{< drg/safety-first >}}
@@ -104,7 +122,15 @@ The key skill here is early recognition. Good sailors notice the day changing be
 
 ### What to do when weather worsens
 
-If heavy winds build or a storm approaches, shorten the problem immediately. Head for the safest landing or protected water, reduce sail if appropriate for the boat and supervision available, secure loose gear, and follow the adult leader's decision without delay.
+If heavy winds build or a storm approaches, shorten the problem immediately. Head for the safest landing or protected water, reduce sail if appropriate for the boat and supervision available, secure loose gear, and follow the adult leader's decision without delay. Once ashore, go into a building or hard-topped vehicle, and wait until 30 minutes after the last thunder or lightning.
+
+If a squall hits before you can get in:
+
+- Check that everyone's life jacket is fastened.
+- Lower the sails, and anchor so the bow points into the wind.
+- Stay low in the center of the boat.
+- Do not touch the mast or the wires that hold it up.
+- If you capsize, stay with the boat.
 
 {{< drg/be-prepared title="A storm is building faster than expected" >}}
 - **Stop treating the outing like normal practice.** The goal is now safe return.
@@ -151,11 +177,11 @@ Sailing clothing is about function first. You need gear that helps you move, sta
 
 ### Warm-weather choices
 
-Think sun shirt or quick-drying layers, hat, sunscreen, closed-toe footwear with grip if required by the activity, water bottle, and clothes that still work when wet.
+Think sun shirt or quick-drying layers, hat, sunscreen, boat shoes with nonskid soles that cover your toes and heels (not sandals), sunglasses on a strap, water bottle, and clothes that still work when wet.
 
 ### Cool-weather choices
 
-Add insulating synthetic or wool layers, a wind-blocking shell, extra dry clothes, and gear that protects hands and feet from staying cold and wet. Avoid cotton in cooler conditions because it holds water and loses warmth.
+Wear your life jacket on the outside of all your layers, and adjust the straps when you add or remove one. Add insulating synthetic or wool layers, a wind-blocking shell, extra dry clothes, and gear that protects hands and feet from staying cold and wet. Avoid cotton in cooler conditions because it holds water and loses warmth.
 
 ### Why this matters
 
