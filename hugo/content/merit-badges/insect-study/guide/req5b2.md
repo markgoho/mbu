@@ -38,7 +38,7 @@ Never inspect a hive without the permission and guidance of an experienced adult
 - **Worker behavior**: Calm, defensive, clustered, or highly active?
   {{< /drg/checklist >}}
 
-{{< drg/image src="images/bee-hive-frame-reading-diagram.avif" alt="Illustrated hive frame showing the queen, worker brood area, enlarged queen cells, and capped honey sections with simple labels so readers can see how beekeepers read one frame at a glance" >}}
+{{< drg/image src="images/brood-frame-map.avif" alt="Hive frame with honey across the top, an arch of pollen under it, then capped brood, with larvae in the middle. Two queen cells hang from the bottom edge." caption="A common pattern. Real frames vary, and some have no queen cells." >}}
 
 This option connects well with Req 7a, where you will learn more about bees and people. Hive study shows that bee colonies are not just interesting biology. They are also deeply connected to agriculture and food systems.
 

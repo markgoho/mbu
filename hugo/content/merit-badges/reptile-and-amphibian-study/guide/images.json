@@ -3,70 +3,34 @@
   "style_context": "North American reptiles and amphibians, field identification, habitats, ecology, safe observation, and natural history",
   "images": [
     {
-      "id": "reptile-amphibian-habitats-overview",
-      "file": "_index.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Three-panel habitat overview showing a wetland with a calling frog on emergent plants, a damp forest floor with a salamander beneath a rotting log, and a sunny pond edge with a basking turtle on a log, clean educational composition, minimal labels, no logos or decorative text",
-      "value": "Side-by-side habitat comparison shows where major reptile and amphibian groups are most likely to be found — a spatial overview that prose alone cannot teach as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "5da9cfba"
-    },
-    {
-      "id": "field-marks-reptile-amphibian-study",
+      "id": "herp-field-marks",
       "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Four-panel field identification diagram comparing a tree frog foot with toe pads, a turtle shell with visible scutes and shell shape, a patterned snake body with blotches and stripe cues, and a spotted salamander body with side markings, clean natural-history illustration, short part labels only, no branding",
-      "value": "Puts the most useful field marks side by side so a reader can visually compare identification clues across different animal groups in a way text cannot match",
-      "width": 800,
-      "height": 447,
-      "v": "3947ba3e"
+      "drawn": true,
+      "description": "Four field marks: round toe pads on a tree frog's foot, scutes on a turtle's shell, stripes, bands and blotches on snakes, and round yellow spots and side grooves on a spotted salamander.",
+      "value": "Puts names to the marks a field guide asks about.",
+      "width": 1400,
+      "height": 1310,
+      "v": "352c36fa"
     },
     {
-      "id": "local-range-map-reptile-amphibian-study",
-      "file": "req2.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Simplified map of the United States with soft color zones highlighting wetter amphibian-rich regions in the Southeast, Appalachians, Pacific Northwest, and mountain areas, and warmer reptile-rich regions in the Southeast and Southwest, with small habitat icons and a clean legend, no dense text",
-      "value": "Shows national distribution patterns at a glance so readers can see how moisture and climate shape reptile and amphibian diversity across regions",
-      "width": 800,
-      "height": 447,
-      "v": "e121d42d"
-    },
-    {
-      "id": "wetland-food-web-reptile-amphibian",
+      "id": "wetland-who-eats-whom",
       "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Educational wetland food web diagram with insects, tadpoles, frogs, salamanders, turtles, snakes, wading birds, and small mammals connected by simple arrows, pond and marsh setting, clean readable layout, minimal horizontal labels only",
-      "value": "Makes predator-prey relationships visible all at once, showing the ecological role of reptiles and amphibians in a food web that is hard to picture from sentences alone",
-      "width": 800,
-      "height": 447,
-      "v": "b9ade91a"
+      "drawn": true,
+      "description": "Wetland food web with arrows from food to eater. Algae and plants feed tadpoles and insects. Insects feed frogs and salamanders. Tadpoles feed turtles. Frogs and salamanders feed water snakes. Raccoons eat frogs and turtles. Herons eat water snakes and salamanders.",
+      "value": "Shows that reptiles and amphibians are both hunters and food.",
+      "width": 1240,
+      "height": 1240,
+      "v": "cd322f8e"
     },
     {
-      "id": "snake-movement-anatomy",
+      "id": "snake-ribs-and-plates",
       "file": "req6.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Cutaway diagram of a moving snake seen from slightly above and below, highlighting ventral belly plates contacting the ground, ribs within the body wall, and major muscle groups creating wave motion, with a few short labels and arrows showing forward push, realistic but clean educational style",
-      "value": "Shows how muscles, ribs, and belly plates work together during motion — an internal and external relationship that readers need to see, not just read about",
-      "width": 800,
-      "height": 447,
-      "v": "75f7051f"
-    },
-    {
-      "id": "frog-calling-throat-sac",
-      "file": "req9a.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Nighttime pond-edge scene with a frog calling on emergent vegetation, throat sac fully inflated, nearby Scout in appropriate outdoor clothing observing from a respectful distance with a flashlight pointed down, subtle callouts showing inflated throat sac and calling position, realistic instructional photo, no visible text beyond brief labels",
-      "value": "Shows the calling posture and inflated throat sac that help a Scout connect a sound to the animal making it — a visual moment difficult to explain clearly in text",
-      "width": 800,
-      "height": 447,
-      "v": "bffbe29d"
+      "drawn": true,
+      "description": "Cutaway of a snake's body from the side. Muscles run from the ribs down to the belly plates, which overlap and grip the ground.",
+      "value": "Shows how the ribs, muscles and belly plates connect, which cannot be seen on a live snake.",
+      "width": 1400,
+      "height": 940,
+      "v": "c1acd0d5"
     }
   ]
 }

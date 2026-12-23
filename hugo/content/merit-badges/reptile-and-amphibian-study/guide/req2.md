@@ -94,8 +94,6 @@ Once you know where species are likely to live, you stop wasting time searching 
 
 Those are the same kinds of questions wildlife biologists ask.
 
-{{< drg/image src="images/local-range-map-reptile-amphibian-study.avif" alt="Simplified United States map showing wetter amphibian-rich regions and warmer reptile-rich regions" >}}
-
 ## Get Ready for Your Counselor Conversation
 
 Bring your list and be prepared to explain:

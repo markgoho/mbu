@@ -50,8 +50,6 @@ Try looking in these places:
 - bark, leaf litter, and rotting wood for beetles and ants
 - porch lights at night for moths and other nocturnal species
 
-{{< drg/image src="images/insect-microhabitat-search-grid.avif" alt="Identification grid showing five microhabitats side by side: flowers, grassy edge, pond margin, rotting log, and porch light at night, with representative insects in each setting" >}}
-
 Pay attention to behavior, not just appearance. An insect perched on a stem, one carrying pollen, and one dragging prey all tell different stories. Those notes also help later when you identify ecosystem roles in 4d.
 
 {{< drg/video

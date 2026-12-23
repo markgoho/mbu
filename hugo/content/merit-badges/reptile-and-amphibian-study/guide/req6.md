@@ -40,7 +40,7 @@ Snakes have many ribs attached along much of the body. Those ribs help support t
 
 The wide scales on the underside are called **belly plates** or ventral scales. These catch against rough spots on the ground. When the muscles pull and the belly plates grip, the snake moves forward instead of just sliding in place.
 
-{{< drg/image src="images/snake-movement-anatomy.avif" alt="Cutaway diagram showing snake belly plates, ribs, and muscles working together during movement" >}}
+{{< drg/image src="images/snake-ribs-and-plates.avif" alt="Cutaway of a snake's body from the side. Muscles run from the ribs down to the belly plates, which overlap and grip the ground." >}}
 
 ## Common Ways Snakes Move
 

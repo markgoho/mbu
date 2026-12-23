@@ -52,7 +52,7 @@ Where you found the animal matters. A species seen calling from a pond at dusk s
 When you make sketches or take photos, aim for the details a field guide uses: side view, top view if possible, and a close look at the head, tail, shell, or markings. A clear photo of the pattern is usually more useful than a distant full-body shot.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/field-marks-reptile-amphibian-study.avif" alt="Four-panel field-mark comparison showing frog toe pads, turtle shell scutes, snake blotches, and salamander spots" >}}
+{{< drg/image src="images/herp-field-marks.avif" alt="Four field marks: round toe pads on a tree frog's foot, scutes on a turtle's shell, stripes, bands and blotches on snakes, and round yellow spots and side grooves on a spotted salamander." >}}
 
 ## Sketches and Photos That Actually Help
 
