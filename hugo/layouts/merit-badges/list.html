@@ -16,7 +16,7 @@
       </div>
       <div class="link-tiles">
         {{ range partial "merit-badges/listed-badges.html" .Pages }}
-          {{ partial "merit-badges/badge-tile.html" (dict "page" . "title_vt" true) }}
+          {{ partial "merit-badges/badge-tile.html" (dict "page" . "title_vt" true "mark_eagle" true) }}
         {{ end }}
       </div>
     </section>
