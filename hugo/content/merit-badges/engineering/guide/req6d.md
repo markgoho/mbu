@@ -33,8 +33,8 @@ For your experiments, you will primarily test flexural strength — how much a s
 
 | Material | Heat Conductivity | Strength | Common Engineering Uses |
 |---|---|---|---|
-| Metal (steel) | Very high | Very high | Structural beams, tools, machinery, cookware |
-| Metal (aluminum) | High | Moderate | Aircraft, beverage cans, heat sinks |
+| Metal (steel) | High | Very high | Structural beams, tools, machinery, cookware |
+| Metal (aluminum) | Very high (about four times steel) | Moderate | Aircraft, beverage cans, heat sinks |
 | Wood (oak) | Low | Moderate | Furniture, construction framing, flooring |
 | Plastic (PVC) | Very low | Low to moderate | Pipes, insulation, packaging, housings |
 | Plastic (nylon) | Very low | Moderate | Gears, bearings, cable ties |
@@ -91,7 +91,7 @@ Use samples of similar thickness for a fair comparison. A thick piece of wood wi
 - The order from fastest to slowest conductor should be: metal > wood > plastic (though wood and plastic are often close)
 
 {{< drg/safety-first >}}
-Use hot tap water, not boiling water, for the heat conductivity experiment. Do not heat materials with an open flame unless directly supervised by an adult. Metal samples will get hot enough to cause a burn — use tongs or pliers to handle them after the experiment. Always have cold water available in case of minor burns.
+Use hot tap water, not boiling water, for the heat conductivity experiment. Do not heat materials with an open flame unless directly supervised by an adult. Metal samples will get hot enough to cause a burn — use tongs or pliers to handle them after the experiment. If you get a minor burn, hold it under cool running water. Wear safety glasses for the strength test, because samples can snap.
 {{< /drg/safety-first >}}
 
 ## Why Engineers Care About Material Properties

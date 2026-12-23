@@ -15,7 +15,7 @@ This might be the most thought-provoking requirement in the entire badge. You've
 
 ### The Job Nobody Trains For
 
-Here's something most adults will tell you: parenting is the most important job they've ever had, and the one they had the least training for. There is no class, no certification, and no instruction manual. Parents and guardians learn on the job, make mistakes, adjust, and try again — just like you do in Scouting.
+Here's something most adults will tell you: parenting is the most important job they've ever had, and the one they had the least training for. Classes and books can help, but no one needs a certificate to become a parent. Parents and guardians learn on the job, make mistakes, adjust, and try again — just like you do in Scouting.
 
 Understanding this doesn't mean excusing poor parenting. It means recognizing that parents and guardians are human beings doing their best with the tools and knowledge they have.
 

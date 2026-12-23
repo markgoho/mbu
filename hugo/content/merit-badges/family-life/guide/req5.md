@@ -123,7 +123,7 @@ Not everyone in your family may be excited about the project. Here's how to hand
 
 {{< drg/external-link title="Time Management (video)" url="https://vimeo.com/1114227585" description="A video about managing your time effectively — useful for planning family projects." >}}
 
-{{< drg/external-link title="VolunteerMatch — Find Volunteer Opportunities" url="https://www.volunteermatch.org/" description="Search for volunteer opportunities in your area that your whole family can participate in." >}}
+{{< drg/external-link title="Idealist — Find Volunteer Opportunities" url="https://www.idealist.org/en/volunteer" description="Search for volunteer opportunities in your area that your whole family can participate in." >}}
 
 {{< drg/image src="images/family-volunteering-together.avif" alt="A family wearing matching volunteer T-shirts sorting canned food at a community food bank, working as a team with smiles" >}}
 

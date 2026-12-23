@@ -76,7 +76,7 @@ The second part of this requirement focuses on **communicating** your engineerin
 - **It is okay to say "I don't know"** — If a judge asks something you haven't considered, say so honestly and explain how you would find out
 
 {{< drg/did-you-know >}}
-Many professional engineers trace their career interest back to a science fair. Google co-founder Larry Page built a working inkjet printer from LEGO bricks for a science fair project. Scientists and engineers often say that the experience of presenting their work and answering tough questions at a young age was the moment they realized they loved the process of discovery.
+Many professional engineers trace their career interest back to a science fair. Scientists and engineers often say that the experience of presenting their work and answering tough questions at a young age was the moment they realized they loved the process of discovery.
 {{< /drg/did-you-know >}}
 
 ## Reflecting on the Experience
