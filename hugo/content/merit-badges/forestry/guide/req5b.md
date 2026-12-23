@@ -64,7 +64,7 @@ Logging sites and manufacturing plants can be dangerous. Stay with your guide, w
 
 {{< drg/external-link
     title="USDA Forest Service — Forest Products Laboratory"
-    url="https://www.fpl.fs.usda.gov/"
+    url="https://research.fs.usda.gov/fpl"
     description="Research and educational information about wood properties, wood products, and how forest materials are used." >}}
 
 {{< drg/next-page

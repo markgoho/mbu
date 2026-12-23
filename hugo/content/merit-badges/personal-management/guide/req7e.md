@@ -82,9 +82,9 @@ The easiest debt to pay off is the debt you never take on. The budgeting skills 
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Federal Trade Commission — Coping with Debt"
-    url="https://consumer.ftc.gov/articles/coping-debt"
-    description="Practical advice from the FTC on managing debt, understanding your rights, and finding legitimate help." >}}
+    title="Federal Trade Commission — How to Get Out of Debt"
+    url="https://consumer.ftc.gov/articles/how-get-out-debt"
+    description="Practical advice from the FTC on paying down debt yourself, finding legitimate help, and avoiding scams." >}}
 
 {{< drg/next-page
     text="You have learned how to handle credit and debt responsibly"

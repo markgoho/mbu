@@ -102,6 +102,6 @@ Modern "long-life" coolants (OAT and HOAT formulations) can last up to 150,000 m
 
 {{< drg/video title="Flushing and Filling Your Coolant System" url="https://youtu.be/XdyZDw7jOP0?si=erJ4Yd2RGSk2-DGB" >}}
 
-{{< drg/external-link title="Earth911 — How to Recycle Antifreeze" url="https://earth911.com/recycling-guide/how-to-recycle-antifreeze/" description="Find antifreeze recycling locations near you and learn about the recycling process." >}}
+{{< drg/external-link title="Earth911 — Recycling Mystery: Antifreeze" url="https://earth911.com/eco-tech/recycling-mystery-antifreeze/" description="What antifreeze is and how it is recycled." >}}
 
 {{< drg/next-page text="You understand the cooling system — why coolant matters, how to choose the right type, and how to flush and dispose of it safely." teaser="Next, learn how air and fuel work together to power your engine." url="/merit-badges/automotive-maintenance/guide/req7/" >}}

@@ -101,6 +101,6 @@ Battery terminal corrosion can be cleaned with a mixture of baking soda and wate
 
 {{< drg/video title="A Guide to Your Car's Fluids" url="https://youtu.be/RaxZUGP1Zr0?si=_Z1CMmzpR5nAPJkp" >}}
 
-{{< drg/external-link title="Car and Driver — How to Check Your Car's Fluids" url="https://www.caranddriver.com/features/a27109757/how-to-check-car-fluid-levels/" description="Step-by-step visual guide to checking all major vehicle fluids." >}}
+{{< drg/external-link title="AAA — How to Check a Car's Fluids" url="https://www.aaa.com/autorepair/articles/car-fluids-how-to-check-and-maintain-them-for-peak-performance" description="How to check engine oil, transmission fluid, coolant, and brake fluid." >}}
 
 {{< drg/next-page text="You can now check all seven essential fluids under the hood." teaser="Learn how to find and replace fuses, and how to inspect belts and hoses." url="/merit-badges/automotive-maintenance/guide/req2b/" >}}

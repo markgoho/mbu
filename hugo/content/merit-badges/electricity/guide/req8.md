@@ -76,8 +76,8 @@ LED bulbs use far less electricity than old incandescent bulbs and can last many
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="U.S. Department of Energy — Energy Saver"
-    url="https://www.energy.gov/energysaver/energy-saver"
+    title="U.S. Department of Energy — Energy Saver Guide (PDF)"
+    url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf"
     description="Practical home energy-saving advice covering lighting, heating and cooling, appliances, and everyday habits." >}}
 
 {{< drg/next-page

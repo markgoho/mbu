@@ -114,7 +114,7 @@ In [Req 3](/merit-badges/journalism/guide/req3/), you will choose a storytelling
 
 {{< drg/external-link
     title="Society of Professional Journalists — SPJ Code of Ethics"
-    url="https://www.spj.org/ethicscode.asp"
+    url="https://www.spj.org/spj-code-of-ethics/"
     description="A widely used ethics code covering truth, fairness, independence, and accountability in journalism." >}}
 
 Before you choose a reporting path, make sure you can explain why truth, fairness, and freedom all belong together in journalism.

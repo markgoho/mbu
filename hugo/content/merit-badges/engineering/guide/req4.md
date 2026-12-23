@@ -120,9 +120,9 @@ Do not worry if you do not understand every detail in the reports. The goal is t
 {{< drg/image src="images/engineering-tools-workspace.avif" alt="A clean engineering workspace showing a variety of tools — a laptop with CAD software, calipers, a 3D-printed prototype part, engineering drawings, and a calculator — arranged on a professional desk" >}}
 
 {{< drg/external-link
-    title="Discover Engineering — What Do Engineers Do?"
-    url="https://www.discovere.org/discover-engineering/what-do-engineers-do/"
-    description="DiscoverE profiles real engineers across many disciplines, with videos and descriptions of their daily work — great background research before your visit." >}}
+    title="DiscoverE — Engineering Careers"
+    url="https://discovere.org/engineering-careers/"
+    description="Types of engineering, what engineers do, and profiles of real engineers. Great background research before your visit." >}}
 
 {{< drg/next-page
     text="Now that you have seen engineering in practice"

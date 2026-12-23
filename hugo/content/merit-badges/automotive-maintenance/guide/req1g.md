@@ -88,6 +88,6 @@ Registration must be **renewed** periodically — usually every one or two years
 The first U.S. state to require vehicle registration was New York in 1901 — and the fee was just one dollar. Today, registration fees range from under $30 in some states to over $200 in others, and some states also charge a property tax based on the vehicle's value.
 {{< /drg/did-you-know >}}
 
-{{< drg/external-link title="USA.gov — Vehicle Registration" url="https://www.usa.gov/vehicle-registration" description="Find links to your state's DMV and registration requirements through this federal resource." >}}
+{{< drg/external-link title="USA.gov — State Motor Vehicle Services" url="https://www.usa.gov/state-motor-vehicle-services" description="Choose your state to find its motor vehicle agency, including how to register a car." >}}
 
 {{< drg/next-page text="You have completed all of Requirement 1 — safety, equipment, vehicle types, schedules, inspections, and registration." teaser="Time to get hands-on! Learn how to check the essential fluids that keep a vehicle running." url="/merit-badges/automotive-maintenance/guide/req2a/" >}}

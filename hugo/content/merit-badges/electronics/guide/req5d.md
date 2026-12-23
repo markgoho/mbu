@@ -77,9 +77,9 @@ Look inside any old desktop computer and compare it to a modern one. The differe
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="IPC — Association Connecting Electronics Industries"
-    url="https://www.ipc.org/content-page/About-IPC"
-    description="The global trade association for the electronics manufacturing industry. IPC sets the standards that define soldering quality, PCB design, and assembly methods used worldwide." >}}
+    title="Global Electronics Association (formerly IPC)"
+    url="https://www.electronics.org/"
+    description="The trade association for the electronics manufacturing industry. Its IPC standards cover soldering quality, PCB design, and assembly." >}}
 
 {{< drg/next-page
     text="You now understand how circuits are designed, built, and assembled"

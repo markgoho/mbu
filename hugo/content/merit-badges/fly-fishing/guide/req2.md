@@ -104,9 +104,9 @@ Never carry a rigged fly rod with the fly loose and swinging. Secure the fly to 
 A balanced setup does not guarantee fish, but it gives you a system that works with you instead of against you. Once you understand how the parts fit together, the next step is learning the knots that connect them.
 
 {{< drg/external-link
-    title="Orvis Learning Center — Fly Fishing Lines, Leaders, and Tippet"
-    url="https://howtoflyfish.orvis.com/fly-fishing-basics/line-leader-and-tippet"
-    description="A reliable overview of how fly lines, leaders, and tippet work together in a complete fly-fishing system." >}}
+    title="Orvis News — A Simple Approach to Leaders"
+    url="https://news.orvis.com/fly-fishing/pro-tips-a-simple-approach-to-leaders"
+    description="Explains leader parts, length, and tippet, and suggests a basic leader kit." >}}
 
 {{< drg/video
     title="How to Set Up Your Fly Line, Leader, Tippet, & Flies | Episode 8 — Ventures Fly Co."

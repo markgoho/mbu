@@ -83,8 +83,6 @@ Everyone has bad days. The key is not letting your frustration spill onto the pe
 
 {{< drg/external-link title="Introduction to Family Life (video)" url="https://vimeo.com/1114227663" description="An overview video introducing the core ideas behind the Family Life merit badge." >}}
 
-{{< drg/external-link title="Child Welfare Information Gateway — What Is a Family?" url="https://www.childwelfare.gov/topics/famcentered/" description="Resources from the U.S. Department of Health & Human Services about family-centered practices and what makes families work." >}}
-
 {{< drg/image src="images/ripple-effect-family.avif" alt="An illustration showing a Scout's positive action (helping with dishes) radiating outward like ripples in water, with family members smiling in response" >}}
 
 {{< drg/next-page

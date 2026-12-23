@@ -109,7 +109,7 @@ Your navigator trips on a root and twists their ankle badly. They cannot bear we
 
 {{< drg/external-link title="Philmont Crew Requirements" url="https://www.philmontscoutranch.org/treks/trekrequirements/crewrequirements/" description="See how Philmont Scout Ranch organizes trek crews, including size requirements and crew positions." >}}
 
-{{< drg/external-link title="Philmont Crew Positions" url="https://www.philmontscoutranch.org/treks/trek-resources/crew-positions/" description="Detailed descriptions of crew roles used at Philmont, a model for organizing any backpacking crew." >}}
+{{< drg/external-link title="Philmont — Crew Positions, Dynamics, and Leadership" url="https://www.philmontscoutranch.org/resources/crew-positions-dynamics-leadership/" description="Describes the crew leader, chaplain aide, and other roles used at Philmont, a model for organizing any backpacking crew." >}}
 
 {{< drg/next-page
     text="Your crew is organized and your risk plan is in place."

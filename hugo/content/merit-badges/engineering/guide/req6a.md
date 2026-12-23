@@ -83,9 +83,9 @@ If your model launches projectiles (like a catapult), always aim away from peopl
 {{< drg/image src="images/simple-machines-diagram.avif" alt="A clean educational diagram showing the six simple machines — lever, inclined plane, wheel and axle, pulley, screw, and wedge — each illustrated with a labeled example and arrows showing the direction of force and motion" >}}
 
 {{< drg/external-link
-    title="Museum of Science and Industry — Simple Machines"
-    url="https://www.msichicago.org/explore/whats-here/exhibits/simple-machines/"
-    description="Interactive exhibit guide from Chicago's Museum of Science and Industry explaining how simple machines work with real-world examples." >}}
+    title="TeachEngineering — Simple Machines"
+    url="https://www.teachengineering.org/popular-topics/simple-machines"
+    description="Explains the six simple machines and how engineers combine them." >}}
 
 {{< drg/next-page
     text="Finished with Transforming Motion?"

@@ -121,7 +121,7 @@ In extreme heat, your enemy is sun exposure and dehydration. Clothing serves to 
 
 {{< drg/external-link
     title="Clothing and Sun Protection"
-    url="https://www.aad.org/public/everyday-care/sun-protection/sunscreen/spf"
+    url="https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/what-to-wear-protect-skin-from-sun"
     description="American Academy of Dermatology guide to sun-protective clothing." >}}
 
 ## Clothing for Wet Conditions

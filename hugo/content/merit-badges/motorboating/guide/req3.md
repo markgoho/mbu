@@ -97,9 +97,9 @@ Never treat the engine compartment or stern area like storage space for random l
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="U.S. Coast Guard Boating Safety — Fueling Your Boat"
-    url="https://www.uscgboating.org/recreational-boaters/fueling-your-boat.php"
-    description="Official fueling steps and precautions to reduce fire, explosion, and vapor-related hazards." >}}
+    title="BoatUS Foundation — Fueling"
+    url="https://boatus.org/study-guide/trip-planning-preparation/fueling/"
+    description="Fueling steps that help prevent fires caused by gasoline vapors on board." >}}
 
 ## Requirement 3c
 

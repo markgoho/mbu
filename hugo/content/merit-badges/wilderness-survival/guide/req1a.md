@@ -67,9 +67,9 @@ Hypothermia—a core body temperature below 95°F—is silent and deadly. It can
     url="https://www.youtube.com/watch?v=my6JB41apTw" >}}
 
 {{< drg/external-link
-    title="Frostbite and Hypothermia"
-    url="https://health.mo.gov/living/healthcondiseases/hypothermia/index.php"
-    description="State health department guide to recognizing and treating cold injuries." >}}
+    title="CDC — Preventing Hypothermia"
+    url="https://www.cdc.gov/winter-weather/prevention/index.html"
+    description="How to avoid, spot, and treat hypothermia, with a section on frostbite." >}}
 
 ## Shock
 

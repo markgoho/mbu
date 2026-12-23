@@ -129,9 +129,9 @@ For each reinforcement material you choose, your counselor will expect you to ob
     url="https://youtu.be/jsAJIMKEoZQ" >}}
 
 {{< drg/external-link
-    title="CompositesWorld — Reinforcement Fibers Overview"
-    url="https://www.compositesworld.com/articles/the-fiber-"
-    description="Technical overview of glass, carbon, and aramid fibers including manufacturing processes and properties." >}}
+    title="CompositesWorld — Fibers for Composites"
+    url="https://www.compositesworld.com/articles/the-fiber"
+    description="Overview of glass fibers, high-performance fibers, and other reinforcement options." >}}
 
 You have the reinforcement side of the equation covered. Now you need to understand the other half — the resins that bind everything together.
 

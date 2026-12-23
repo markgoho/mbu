@@ -114,9 +114,9 @@ With your drawings done and materials purchased, follow these steps:
 {{< drg/image src="images/finished-wooden-shelf.avif" alt="A completed handmade wooden bookshelf made of pine, sanded smooth with a clear finish, sitting against a wall with a few books on it, natural light from a nearby window highlighting the wood grain" >}}
 
 {{< drg/external-link
-    title="Fine Woodworking — Project Plans"
-    url="https://www.finewoodworking.com/project-plans"
-    description="Hundreds of woodworking project plans with detailed drawings, materials lists, and step-by-step instructions for all skill levels." >}}
+    title="Fine Woodworking — Project Guides"
+    url="https://www.finewoodworking.com/project-guides"
+    description="Guides to projects by type, including a beginner section. Some articles need a paid membership." >}}
 
 ---
 

@@ -90,8 +90,8 @@ Your counselor will ask you to discuss threats specific to your state. Here's ho
 
 {{< drg/external-link
     title="Find Your State Fish and Wildlife Agency"
-    url="https://www.fishwildlife.org/afwa-members"
-    description="The Association of Fish and Wildlife Agencies lists every state and territorial fish and wildlife agency with direct links to their websites — your best source for state-specific threat information." >}}
+    url="https://www.fishwildlife.org/landing/membership/member-list"
+    description="The Association of Fish and Wildlife Agencies lists the state and territorial agencies. Start here to find your own state’s threat information." >}}
 
 {{< drg/external-link
     title="USGS Nonindigenous Aquatic Species — State Maps"

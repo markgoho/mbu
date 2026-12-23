@@ -111,9 +111,9 @@ Do not treat these habitat words like a vocabulary quiz only. Connect each term 
     url="https://youtu.be/MfWyzrkFkg8?si=UU1WeNHU7RJe8Zog" >}}
 
 {{< drg/external-link
-    title="Brackish Water (website)"
-    url="http://www.actforlibraries.org/what-is-brackish-water"
-    description="Background on mixed-salinity environments such as estuaries and the kinds of life they support." >}}
+    title="What Is an Estuary? (website)"
+    url="https://oceanservice.noaa.gov/education/tutorial_estuaries/est01_whatis.html"
+    description="NOAA background on estuaries, where fresh and salt water mix to make brackish water." >}}
 
 {{< drg/video
     title="Fluvial Processes (video)"

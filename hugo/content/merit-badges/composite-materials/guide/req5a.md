@@ -93,9 +93,9 @@ If you want to propose your own Project 2, here are ideas to get your thinking s
     url="https://youtu.be/scvXKij1hQ0" >}}
 
 {{< drg/external-link
-    title="Fibre Glast — Tutorials and How-To Guides"
-    url="https://www.fibreglast.com/product/Learning-Center"
-    description="Step-by-step composites fabrication tutorials, from beginner lay-ups to advanced vacuum infusion techniques." >}}
+    title="Fibre Glast — Learning Center"
+    url="https://www.fibreglast.com/blogs/learning-center"
+    description="Guides to composite fabrication, including molds, gel coats, and finishing, from a materials supplier." >}}
 
 You know what you want to build. Now you need to figure out where to build it.
 

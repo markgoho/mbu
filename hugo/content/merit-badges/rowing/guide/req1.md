@@ -101,8 +101,8 @@ Cold water can take control of your breathing in seconds. The first danger after
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="American Red Cross — First Aid Steps"
-    url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html"
+    title="American Red Cross — Learn First Aid"
+    url="https://www.redcross.org/take-a-class/resources/learn-first-aid"
     description="Trusted first-aid guidance for many of the injuries and illnesses rowers may face." >}}
 
 ## Requirement 1c

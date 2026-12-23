@@ -60,7 +60,7 @@ If you enjoyed shooting for your merit badge, competitive archery offers a path 
 
 {{< drg/external-link
     title="USA Archery — JOAD Program"
-    url="https://www.usarchery.org/programs/junior-olympic-archery-development"
+    url="https://www.usarchery.org/participate/junior-olympic-archery-development-program"
     description="Learn about the Junior Olympic Archery Development program, find a JOAD club near you, and see how to start competing." >}}
 
 ### E. Real-World Experiences

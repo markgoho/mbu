@@ -126,9 +126,9 @@ That kind of explanation shows design thinking, not just drawing skill.
 This requirement also connects strongly to [Req 2](/merit-badges/landscape-architecture/guide/req2/). The same ideas are here again: entry sequence, paths, comfort, planting function, and drainage. The difference is that now you are the one proposing improvements.
 
 {{< drg/external-link
-    title="EPA Green Infrastructure at Schools"
-    url="https://www.epa.gov/green-infrastructure/what-green-infrastructure"
-    description="Introduces practical drainage and stormwater ideas such as rain gardens, permeable surfaces, and planted areas that can improve school and civic sites." >}}
+    title="EPA — About Green Infrastructure"
+    url="https://www.epa.gov/green-infrastructure/about-green-infrastructure"
+    description="Explains how plants, soil, and permeable surfaces can soak up or reuse stormwater. These ideas work well on school and civic sites." >}}
 
 If you can explain the existing site clearly and defend your redesign decisions, you are doing real introductory landscape architecture work. The final requirement asks you to explore where those skills could lead as a career.
 

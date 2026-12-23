@@ -68,9 +68,9 @@ This is also why many anglers inspect this connection every season. If the line 
 Knots like the arbor knot and nail knot may seem like small details, but they are what make a fly outfit trustworthy. If one connection fails, the whole system fails with it.
 
 {{< drg/external-link
-    title="Orvis Learning Center — How to Tie a Nail Knot"
-    url="https://howtoflyfish.orvis.com/fly-fishing-knots/1634-how-to-tie-the-nail-knot"
-    description="A clear tutorial showing the nail knot and why it is useful for attaching backing and leaders to fly line." >}}
+    title="Animated Knots — Nail Knot"
+    url="https://www.animatedknots.com/nail-knot"
+    description="Step-by-step animation of the nail knot, used to attach backing to fly line and fly line to the leader." >}}
 
 With backing secured to the fly line, the next connection brings you closer to the fly itself.
 

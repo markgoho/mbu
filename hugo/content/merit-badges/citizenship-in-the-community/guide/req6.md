@@ -115,9 +115,9 @@ Imagine your community had to eliminate one major service due to budget cuts. Th
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="USA.gov — State and Local Government"
-    url="https://www.usa.gov/state-local-government"
-    description="Learn about the services state and local governments provide, how they are funded, and how to get involved." >}}
+    title="USA.gov — State and Local Governments"
+    url="https://www.usa.gov/state-local-governments"
+    description="Find contact information for state agencies, governors, local governments, and elected officials." >}}
 
 {{< drg/image src="images/scout-exploring-services.avif" alt="A Scout walking through their town past a library, fire station, and public park, looking around with curiosity and a notebook in hand" >}}
 

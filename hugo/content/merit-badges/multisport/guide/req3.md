@@ -52,7 +52,7 @@ When you explain your strongest and weakest areas, think in terms of **skills**,
 
 {{< drg/external-link
     title="Multisport Disciplines (website)"
-    url="https://www.usatriathlon.org/multisport/disciplines%20"
+    url="https://www.usatriathlon.org/multisport"
     description="USA Triathlon’s overview helps you compare the main multisport formats and understand how each one changes the challenge." >}}
 
 ## Requirement 3c

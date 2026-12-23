@@ -53,9 +53,9 @@ For this requirement, you need:
 This is the easiest coin to find for this badge — any dime in your pocket almost certainly qualifies. Focus your preparation on knowing the design features, the designer (John R. Sinnock), where to find "JS" on both sides, and the story of why Roosevelt appears on this coin.
 
 {{< drg/external-link
-    title="The Roosevelt Dime — CoinWeek"
-    url="https://coinweek.com/education/coin-profiles/coin-profiles-united-states/the-roosevelt-dime/"
-    description="A detailed profile of the Roosevelt dime covering its history, design evolution, and key dates for collectors." >}}
+    title="The Roosevelt Dime, 1965 to Present — CoinWeek"
+    url="https://coinweek.com/roosevelt-dime-1965-present/"
+    description="A profile of the modern Roosevelt dime: where it is made, its design, varieties, and values by date." >}}
 
 {{< drg/next-page
     text="The dime is in your collection"

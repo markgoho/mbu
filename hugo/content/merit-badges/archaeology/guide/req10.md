@@ -109,7 +109,7 @@ Talk to your counselor early. They can help you connect with local resources you
 
 {{< drg/external-link
     title="Archaeological Institute of America — Fieldwork Opportunities"
-    url="https://www.archaeological.org/fieldwork/afob"
+    url="https://www.archaeological.org/programs/professionals/fieldwork/afob/"
     description="A searchable database of archaeological field schools and volunteer projects around the world." >}}
 
 {{< drg/next-page

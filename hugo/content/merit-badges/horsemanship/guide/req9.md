@@ -112,9 +112,9 @@ Before naming tack parts to your counselor, picture the whole setup in order fro
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Horse Illustrated — Basic Tack Cleaning"
-    url="https://www.horseillustrated.com/horse-care-tack-cleaning"
-    description="A rider-friendly overview of routine tack cleaning and inspection habits." >}}
+    title="PetMD — How to Keep Your Horse Tack Clean"
+    url="https://www.petmd.com/horse/care/how-keep-your-horse-tack-clean"
+    description="How to clean and condition tack, spots people miss, and common mistakes." >}}
 
 In the next requirement, you will work from the ground again by approaching, leading, and tying a horse safely. Those skills matter every single time you handle a horse, even when you are not riding.
 

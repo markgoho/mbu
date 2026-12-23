@@ -76,9 +76,9 @@ The longest recorded throw of a baseball is 445 feet, 10 inches — set by Glen 
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Little League — Throwing Mechanics"
-    url="https://www.littleleague.org/university/articles/proper-mechanics-for-throwing-a-baseball/"
-    description="Step-by-step guide to proper throwing mechanics for young athletes." >}}
+    title="Little League — Throwing Accuracy Drill"
+    url="https://www.littleleague.org/university/articles/backyard-tip-throwing-accuracy-drill/"
+    description="A simple hit-the-target drill you can do with a ball, a glove, and a wall or fence." >}}
 
 {{< drg/next-page
     text="You have learned the mechanics of throwing for accuracy and distance."

@@ -83,9 +83,9 @@ If you are feeling isolated or struggling to connect with friends or family, her
     url="https://youtu.be/d4_rFMo7lCo?si=OkbtRuJzRNoVysV1" >}}
 
 {{< drg/external-link
-    title="Child Mind Institute — Healthy Social Development"
-    url="https://childmind.org/article/tips-for-socializing-teens/"
-    description="Tips and strategies for building healthy social connections as a teenager." >}}
+    title="Sutter Health — Friends"
+    url="https://www.sutterhealth.org/health/friends"
+    description="Written for teens: how to make friends, be a good friend, and handle peer pressure." >}}
 
 {{< drg/next-page
     text="You have explored all aspects of your fitness knowledge and habits"

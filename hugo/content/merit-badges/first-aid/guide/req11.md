@@ -241,9 +241,9 @@ Before heading out in cold, rainy conditions:
     description="BSA's safety framework for winter activities: Cover, Overexertion, Layers, and Dry." >}}
 
 {{< drg/external-link
-    title="Frostbite and Hypothermia"
-    url="https://health.mo.gov/living/healthcondiseases/hypothermia/index.php"
-    description="A practical reference covering both hypothermia and frostbite — common cold-weather companions." >}}
+    title="CDC — Preventing Hypothermia"
+    url="https://www.cdc.gov/winter-weather/prevention/index.html"
+    description="How to avoid, spot, and treat hypothermia, with a section on frostbite." >}}
 
 {{< drg/video
     title="Recognize the 'Umbles' and Avoid Hypothermia"

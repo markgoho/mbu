@@ -55,8 +55,8 @@ Even in everyday life, orienteering builds spatial reasoning, decision-making un
 
 {{< drg/external-link
     title="Orienteering USA — What Is Orienteering?"
-    url="https://orienteeringusa.org/new-to-orienteering/"
-    description="The national governing body's introduction to the sport, with links to find local clubs and events near you." >}}
+    url="https://orienteeringusa.org/explore/what-is-orienteering/"
+    description="The national governing body's introduction to the sport: maps, control descriptions, course types, and difficulty levels." >}}
 
 {{< drg/next-page
     text="You know what orienteering is"

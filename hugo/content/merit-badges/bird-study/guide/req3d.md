@@ -91,9 +91,9 @@ Describe a specific scenario for each device — your counselor will see that yo
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Spotting Scope vs. Binoculars — Chirper Birds"
-    url="https://chirperbirds.com/spotting-scope-vs-binoculars-for-birdwatching/"
-    description="A practical comparison of spotting scopes and binoculars for different birding scenarios." >}}
+    title="Audubon — Buy a Scope … Or Don't"
+    url="https://www.audubon.org/magazine/birdist-rule-29-buy-scopeor-dont"
+    description="A light-hearted look at what a spotting scope can do that binoculars cannot, and the trade-offs in price and portability." >}}
 
 ---
 

@@ -107,6 +107,6 @@ The two most critical hoses are:
 
 {{< drg/video title="How to Check Serpentine Belt" url="https://youtu.be/Clv2ZlS3hB0?feature=shared" >}}
 
-{{< drg/external-link title="Gates — Belt & Hose Inspection Guide" url="https://www.gates.com/us/en/knowledge-center/resource-library/catalogs/automotive-belts-and-hoses.html" description="Gates is a leading manufacturer of belts and hoses. Their inspection guide shows exactly what wear looks like." >}}
+{{< drg/external-link title="AAA — A Guide to Automotive Belts and Hoses" url="https://www.acg.aaa.com/connect/blogs/5c/auto/a-guide-to-automotive-belts-and-hoses" description="What belts and hoses do and the signs of wear to look for." >}}
 
 {{< drg/next-page text="You can now check fuses, belts, and hoses — three systems that are easy to inspect and critical to vehicle reliability." teaser="Learn how to check your vehicle's lights and air filters." url="/merit-badges/automotive-maintenance/guide/req2d/" >}}

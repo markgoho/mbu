@@ -84,9 +84,9 @@ When you meet with your counselor, be prepared to explain:
 - Whether your hypothesis was confirmed or disproven
 
 {{< drg/external-link
-    title="American Society for Microbiology — Yeast Experiments"
-    url="https://asm.org/education/resources"
-    description="Educational resources from the American Society for Microbiology, including classroom experiments with yeast and other microorganisms." >}}
+    title="American Society for Microbiology — What Food Does Yeast Like Best?"
+    url="https://asm.org/lesson-plans/what-food-does-yeast-like-best"
+    description="A simple yeast experiment. It was written for younger students, but the idea works well for testing what yeast uses as food." >}}
 
 {{< drg/next-page
     text="You have completed the Chemistry and First Aid section. Now let's head to the kitchen and discover the chemistry hiding in your food."

@@ -92,9 +92,9 @@ Pick three of these technologies to discuss with your counselor. For each one, b
 3. Where you might encounter it in your own life
 
 {{< drg/external-link
-    title="Technologies in Cybersecurity — CompTIA Future of Tech"
-    url="https://www.futureoftech.org/cybersecurity/3-technologies-in-cybersecurity/"
-    description="An overview of cybersecurity technologies with real-world applications and career connections." >}}
+    title="What Is Network Security? — IBM"
+    url="https://www.ibm.com/think/topics/network-security"
+    description="An overview of how organizations protect their networks, including multifactor authentication, VPNs, and network segmentation." >}}
 
 {{< drg/image src="images/defense-technologies-layers.avif" alt="Layered defense diagram showing Firewall, IDS/IPS, VPN, Antivirus, and Access Controls from outer to inner" >}}
 

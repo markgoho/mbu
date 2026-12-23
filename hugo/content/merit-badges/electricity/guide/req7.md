@@ -63,9 +63,9 @@ Use a legend on your drawing. A small circle can mean a ceiling light, a rectang
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Family Handyman — Understanding Your Home's Electrical System"
-    url="https://www.familyhandyman.com/article/home-electrical-system/"
-    description="A beginner-friendly overview of panels, circuits, outlets, and how home wiring is organized." >}}
+    title="Family Handyman — How an Electrical System Works"
+    url="https://www.familyhandyman.com/article/electrical-system/"
+    description="Follows electricity from the transformer to the meter, the service panel, and the branch circuits in your home." >}}
 
 {{< drg/next-page
     text="You can now map a room's wiring layout and connect what you see to the breaker that protects it."

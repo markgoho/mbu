@@ -94,23 +94,23 @@ The sportsmanship principles from [Req 2](/merit-badges/chess/guide/req2/) becom
 
 {{< drg/external-link
     title="Find a Local Chess Club"
-    url="https://new.uschess.org/clubs"
+    url="https://new.uschess.org/club-search-and-affiliate-directory"
     description="US Chess Federation directory of chess clubs across the country. Many welcome youth players and offer coaching." >}}
 
 {{< drg/external-link
-    title="Scholastic Chess Tournaments"
-    url="https://new.uschess.org/upcoming-events"
-    description="USCF calendar of upcoming scholastic and open tournaments, searchable by state." >}}
+    title="Upcoming Chess Tournaments"
+    url="https://new.uschess.org/upcoming-tournaments"
+    description="US Chess list of upcoming tournaments." >}}
 
 {{< drg/external-link
-    title="National Scholastic Chess Championship"
-    url="https://new.uschess.org/national-scholastic-championships"
-    description="The largest youth chess tournament in the United States, held annually with thousands of participants." >}}
+    title="National Events Calendar"
+    url="https://new.uschess.org/national-events-calendar"
+    description="Dates and places for US Chess national championships, including the scholastic championships." >}}
 
 {{< drg/external-link
-    title="Simultaneous Exhibition Events"
-    url="https://new.uschess.org/upcoming-events"
-    description="Some events feature simultaneous exhibitions (simuls) where a master plays 20+ opponents at once. Playing in a simul is unforgettable." >}}
+    title="Ways to Play Chess"
+    url="https://new.uschess.org/play-chess"
+    description="US Chess ideas for finding clubs and games. Ask a local club about simultaneous exhibitions (simuls), where one strong player takes on many opponents at once." >}}
 
 {{< drg/external-link
     title="Chess in the Park"

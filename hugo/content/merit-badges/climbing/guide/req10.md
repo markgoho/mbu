@@ -121,9 +121,9 @@ In competitive climbing, belayers are as important as climbers. At World Cup eve
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Petzl — Belaying Techniques"
-    url="https://www.petzl.com/US/en/Sport/Belaying-the-leader-with-a-GRIGRI"
-    description="Detailed visual guide to belay technique with different device types." >}}
+    title="Petzl — Belaying With the GRIGRI"
+    url="https://www.petzl.com/int/en/sport/tech-tips/basic-techniques/belaying-with-the-grigri/GRIGRI---Assurer-au-GRIGRI_SPO_a77w0000000KyxIAAS.html"
+    description="Illustrated belay technique for Petzl's GRIGRI, with examples of what not to do." >}}
 
 {{< drg/next-page
     text="You have the belaying skills to keep your partners safe"

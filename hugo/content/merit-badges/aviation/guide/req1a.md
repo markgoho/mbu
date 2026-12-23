@@ -58,9 +58,9 @@ Your counselor may ask about additional types. Here are a few more worth knowing
 - **Tiltrotor aircraft:** These combine features of helicopters and airplanes. The V-22 Osprey, used by the U.S. military, can take off vertically like a helicopter, then tilt its rotors forward to fly like an airplane at much higher speeds.
 
 {{< drg/external-link
-    title="FAA — Types of Aircraft"
-    url="https://www.faa.gov/education/students/career-and-education-resources"
-    description="The FAA's education portal with resources about different aircraft types and aviation careers." >}}
+    title="NASA — Airplane Parts and Function"
+    url="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/airplane-parts-function/"
+    description="Shows the main parts of a fixed-wing airplane and what each one does, using an airliner as the example." >}}
 
 {{< drg/next-page
     text="Now that you can define an aircraft and describe several kinds"

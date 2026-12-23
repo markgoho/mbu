@@ -69,9 +69,9 @@ Federal law requires non-toxic shot (steel, bismuth, or tungsten) for all waterf
 
 {{< drg/org-card name="Amateur Trapshooting Association (ATA)" description="Governs registered trap shooting in the United States. Hosts the Grand American — the world's largest trap shooting event — held annually in Sparta, Illinois. Youth programs and state-level competition are widely available." url="https://www.shootata.com/" >}}
 
-{{< drg/org-card name="National Skeet Shooting Association (NSSA)" description="Governs registered skeet shooting. Hosts the World Skeet Championships annually. Offers a classification system that matches you against shooters of similar skill." url="https://www.mynssa.com/" >}}
+{{< drg/org-card name="National Skeet Shooting Association (NSSA)" description="The world's largest organization dedicated to skeet shooting, with more than 600 member clubs. Runs the World Skeet Championships." url="https://mynssa.nssa-nsca.org/" >}}
 
-{{< drg/org-card name="National Sporting Clays Association (NSCA)" description="Governs sporting clays competition. Sporting clays is one of the fastest-growing shotgun sports, and NSCA events range from local club shoots to the national championship." url="https://www.mynsca.com/" >}}
+{{< drg/org-card name="National Sporting Clays Association (NSCA)" description="Governs sporting clays competition. Sporting clays is one of the fastest-growing shotgun sports, and NSCA events range from local club shoots to the national championship." url="https://nssa-nsca.org/" >}}
 
 {{< drg/org-card name="Scholastic Clay Target Program (SCTP)" description="The largest youth clay target program in the country. Team-based, coach-led, and available to middle and high school students. Disciplines include trap, skeet, sporting clays, and international formats." url="https://www.sssfonline.org/sctp" >}}
 
@@ -79,7 +79,7 @@ Federal law requires non-toxic shot (steel, bismuth, or tungsten) for all waterf
 
 {{< drg/org-card name="National Muzzle Loading Rifle Association (NMLRA)" description="The premier organization for muzzleloading sport and history. Hosts the annual National Championship at Friendship, Indiana. Publishes Muzzle Blasts magazine. Essential for Scouts who chose Option B and want to go deeper." url="https://www.nmlra.org/" >}}
 
-{{< drg/org-card name="State Fish and Wildlife Agencies" description="Beyond hunting regulations, many state agencies offer mentored hunting programs, hunter education clinics, and partnerships with local clubs — a resource for connecting shooting sports with conservation." url="https://www.fishwildlife.org/afwa-inspires/member-list" >}}
+{{< drg/org-card name="State Fish and Wildlife Agencies" description="Beyond hunting regulations, many state agencies offer mentored hunting programs, hunter education clinics, and partnerships with local clubs — a resource for connecting shooting sports with conservation." url="https://www.fishwildlife.org/landing/membership/member-list" >}}
 
 {{< drg/next-page
     text="Want to review everything in one place?"

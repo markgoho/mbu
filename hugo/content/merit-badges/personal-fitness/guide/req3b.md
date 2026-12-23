@@ -70,9 +70,9 @@ When discussing this with your counselor, be honest about the pressures you face
     url="https://youtu.be/6fmhLcYSn-Y?si=rRPr6HRcv5dSrVgG" >}}
 
 {{< drg/external-link
-    title="NIDA for Teens — National Institute on Drug Abuse"
-    url="https://nida.nih.gov/research-topics/parents-educators/lessons-plans-interactive-tools-media/mind-matters"
-    description="Science-based information about how drugs affect the teen brain, presented in an engaging, teen-friendly format." >}}
+    title="NIDA — Mind Matters Series"
+    url="https://nida.nih.gov/research-topics/parents-educators/mind-matter-series"
+    description="A National Institute on Drug Abuse series for young teens on how specific drugs affect the brain." >}}
 
 {{< drg/next-page
     text="You understand why avoiding harmful substances protects your fitness"

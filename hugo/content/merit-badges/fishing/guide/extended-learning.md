@@ -50,7 +50,7 @@ If you want to keep fishing for years, conservation is not extra credit. It is p
 
 {{< drg/org-card name="Take Me Fishing" description="A beginner-friendly fishing education site with gear guides, species basics, and easy-to-understand how-to articles for new anglers." url="https://www.takemefishing.org/" >}}
 
-{{< drg/org-card name="B.A.S.S. Conservation" description="A major angling organization that promotes bass fishing, conservation, youth engagement, and responsible fisheries practices." url="https://www.bassmaster.com/conservation/" >}}
+{{< drg/org-card name="B.A.S.S. Conservation" description="Conservation news from a major bass fishing organization, including habitat work, invasive species, and keeping bass alive after the catch." url="https://www.bassmaster.com/conservation-news/" >}}
 
 {{< drg/org-card name="Trout Unlimited" description="Works to protect and restore coldwater fisheries and the watersheds that support trout and salmon." url="https://www.tu.org/" >}}
 

@@ -84,9 +84,9 @@ After you debut your call, use it consistently at troop events. The more your tr
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="How to Compose a Bugle Call — wikiHow"
-    url="https://www.wikihow.com/Play-the-Bugle"
-    description="Step-by-step guide covering basic bugle technique that can help you experiment with note combinations." >}}
+    title="Learning to Play the Bugle — Taps Bugler"
+    url="https://www.tapsbugler.com/learning-to-play-the-bugle/"
+    description="Advice for beginners on instruments, teachers, and practice books. Solid basic technique makes it easier to experiment with notes for your own call." >}}
 
 ---
 

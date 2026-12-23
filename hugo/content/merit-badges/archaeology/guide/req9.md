@@ -88,9 +88,9 @@ The requirement suggests several methods — use at least one:
     description="Official U.S. government data on job outlook, pay, education requirements, and working conditions for archaeologists." >}}
 
 {{< drg/external-link
-    title="Society for American Archaeology — Careers in Archaeology"
-    url="https://www.saa.org/about-archaeology/careers-in-archaeology"
-    description="The SAA's comprehensive guide to career paths in archaeology, including advice for students just starting out." >}}
+    title="Society for American Archaeology — Archaeology as a Career"
+    url="https://www.saa.org/Member/SAAMember/About-Archaeology/Archaeology-as-a-Career.aspx"
+    description="Where archaeologists work, whether they travel, and what to study in high school and college." >}}
 
 {{< drg/next-page
     text="You have explored the career possibilities in archaeology."

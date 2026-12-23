@@ -155,9 +155,9 @@ Arrows are precision instruments. Treating them well means they will fly straigh
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Archery 360 — Caring for Your Arrows"
-    url="https://archery360.com/2018/08/23/how-to-care-for-your-arrows/"
-    description="Practical advice on arrow inspection, maintenance, and storage from the Archery Trade Association." >}}
+    title="Archery 360 — How to Inspect Your Arrows"
+    url="https://archery360.com/2026/04/07/how-to-inspect-your-arrows/"
+    description="What to check on each arrow before you shoot it again, starting with the fletching and nock." >}}
 
 {{< drg/next-page
     text="You have a solid understanding of arrows — their parts, types, materials, and care."

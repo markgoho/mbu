@@ -149,9 +149,9 @@ By synthesizing nylon yourself, you are creating the same type of material used 
 ---
 
 {{< drg/external-link
-    title="NFPA — Fire Extinguisher Types"
-    url="https://www.nfpa.org/education-and-research/home/safety-tips/fire-safety-equipment/fire-extinguishers"
-    description="National Fire Protection Association guide to fire extinguisher types and proper use." >}}
+    title="U.S. Fire Administration — Choosing and Using Fire Extinguishers"
+    url="https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
+    description="When to use a home fire extinguisher, how to use one, and how to keep it ready." >}}
 
 {{< drg/next-page
     text="You have explored the chemistry of camping — from waterproofing to fire science. Now let's look at how chemistry can help solve one of the biggest environmental challenges of our time."

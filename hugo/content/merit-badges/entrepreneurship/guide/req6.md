@@ -97,9 +97,9 @@ Your counselor will want to hear you think through these scenarios in your own w
 The point of this requirement is not to have perfect answers. It is to show that you have thought deeply about what it takes to run a business with integrity, resilience, and foresight.
 
 {{< drg/external-link
-    title="Better Business Bureau — Ethics Resources"
-    url="https://www.bbb.org/all/bbb-standards-for-trust"
-    description="The BBB Standards for Trust outline ethical principles that businesses of all sizes can follow to build and maintain customer trust." >}}
+    title="Better Business Bureau — Accreditation Standards"
+    url="https://www.bbb.org/business/accreditation/standards"
+    description="The standards a business agrees to meet for BBB accreditation, such as advertising honestly, telling the truth, and honoring promises." >}}
 
 {{< drg/next-page
     text="You have completed all six requirements for the Entrepreneurship merit badge"

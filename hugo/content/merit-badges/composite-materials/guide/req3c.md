@@ -96,9 +96,9 @@ A good counselor will push back on your ideas to test your understanding. Be rea
     url="https://youtu.be/gYTjC8GIwcU" >}}
 
 {{< drg/external-link
-    title="CompositesWorld — Innovation in Composites"
-    url="https://www.compositesworld.com/trend/innovation"
-    description="Latest developments in composite materials, applications, and manufacturing — a great source for seeing what kinds of new ideas are already being explored." >}}
+    title="CompositesWorld — Articles"
+    url="https://www.compositesworld.com/articles"
+    description="Recent articles on composite materials, applications, and manufacturing. A good source for seeing what new ideas are already being explored." >}}
 
 Now that you have explored composites from the inside — fibers, resins, and creative applications — it is time to see how the real industry works.
 

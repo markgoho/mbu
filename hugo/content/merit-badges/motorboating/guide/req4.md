@@ -157,9 +157,9 @@ If your counselor asks about a fire extinguisher, do not just point. Explain whe
 {{< drg/image src="images/required-motorboat-safety-gear-layout.avif" alt="Annotated overhead photo of common required motorboat safety gear laid out on a dock" >}}
 
 {{< drg/external-link
-    title="U.S. Coast Guard Boating Safety — Required Safety Equipment"
-    url="https://www.uscgboating.org/recreational-boaters/required-safety-equipment.php"
-    description="Official overview of common federally required equipment for recreational boats." >}}
+    title="BoatUS Foundation — Required Equipment"
+    url="https://boatus.org/study-guide/boating-equipment/required-equipment/"
+    description="Overview of the safety equipment boats are required to carry." >}}
 
 ## Requirement 4f
 

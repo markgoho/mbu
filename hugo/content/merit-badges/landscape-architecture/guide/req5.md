@@ -112,9 +112,9 @@ Landscape architects often work in teams with civil engineers, architects, ecolo
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="American Society of Landscape Architects — Discover Landscape Architecture"
-    url="https://www.asla.org/discoverlandscapearchitecture.aspx"
-    description="Explains what landscape architects do and offers a strong starting point for career research and examples of real projects." >}}
+    title="American Society of Landscape Architects — Become a Landscape Architect"
+    url="https://www.asla.org/become-a-la"
+    description="Information on education, licensing, and career paths in landscape architecture. A strong starting point for career research." >}}
 
 You have finished the requirements of the badge, but there is still more to explore. The next page looks beyond the badge at advanced ideas, experiences, and organizations in the field.
 

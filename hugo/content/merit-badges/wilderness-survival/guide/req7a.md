@@ -151,9 +151,9 @@ A fire with green branches creates smoke that's visible from the air, especially
 **Best use:** Use fire smoke as a *secondary* signal alongside ground-to-air marks. The X on the ground + smoke from a signal fire is more visible than either alone.
 
 {{< drg/external-link
-    title="Surface to Air Visual and Body Signals"
-    url="http://www.cap-es.net/zips/gnd2airsignals.PDF"
-    description="PDF guide to ground-to-air signals used by Civil Air Patrol." >}}
+    title="FAA — Emergency Services Available to Pilots"
+    url="https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html"
+    description="Scroll to Search and Rescue for the ground-to-air visual code and the body signals survivors use to signal aircraft." >}}
 
 ### Bright Cloth or Reflectors
 

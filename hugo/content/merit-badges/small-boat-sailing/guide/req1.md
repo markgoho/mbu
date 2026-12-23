@@ -97,9 +97,9 @@ A sailor who is getting quiet, clumsy, or slow to answer may not just be “tire
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="American Red Cross — First Aid Steps"
-    url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html"
-    description="Trusted first-aid guidance for common injuries and illnesses, including when to get more advanced care." >}}
+    title="American Red Cross — Learn First Aid"
+    url="https://www.redcross.org/take-a-class/resources/learn-first-aid"
+    description="Trusted first aid pages on common injuries and illnesses." >}}
 
 ## Requirement 1c
 

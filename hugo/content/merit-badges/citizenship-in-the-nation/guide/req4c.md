@@ -67,9 +67,9 @@ For your counselor discussion, be prepared to explain E Pluribus Unum in your ow
 ### Explore More
 
 {{< drg/external-link
-    title="U.S. Department of State — The Great Seal"
-    url="https://www.state.gov/the-great-seal/"
-    description="Learn about the history and symbolism of the Great Seal, including the motto E Pluribus Unum and every element of the design." >}}
+    title="National Museum of American Diplomacy — The Great Seal"
+    url="https://diplomacy.state.gov/the-great-seal/"
+    description="The history and use of the Great Seal of the United States, with an information packet you can open." >}}
 
 {{< drg/image src="images/currency-motto-collage.avif" alt="A collection of U.S. coins and a dollar bill arranged to show the E Pluribus Unum motto visible on each piece of currency" >}}
 

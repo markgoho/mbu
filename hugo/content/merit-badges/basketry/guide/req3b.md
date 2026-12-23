@@ -109,9 +109,9 @@ The word "wicker" actually refers to the weaving technique, not the material. A 
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="Basket Weaving 101 — Round Reed Basics"
-    url="https://www.jfreedmanbasketry.com/"
-    description="Jill Freedman's basketry site with instructional content on traditional round basket techniques." >}}
+    title="Over Two, Under One: Basket Weaving With Reeds"
+    url="https://www.motherearthnews.com/diy/over-two-under-one-basket-weaving-with-reeds-n/"
+    description="A step-by-step article on weaving a round reed basket, from preparing the reed to the border and handle." >}}
 
 {{< drg/next-page
     text="Two projects down, one to go."

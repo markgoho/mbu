@@ -156,7 +156,7 @@ Most snakes are harmless, but some are venomous. In North America, you should wa
 - **Signs and Symptoms:** Puncture marks, intense pain, swelling, and skin discoloration.
 - **First Aid:** Keep the victim calm and still. This slows the spread of venom. Wash the bite area and keep the injured limb at or slightly below the level of the heart. Do **not** apply a tourniquet, do **not** use ice, and do **not** try to suck out the venom. Seek medical help immediately.
 
-{{< drg/external-link title="American Red Cross — First Aid" url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html" description="Learn more about first aid basics from the American Red Cross, including free training courses you can take in your area." >}}
+{{< drg/external-link title="American Red Cross — Learn First Aid" url="https://www.redcross.org/take-a-class/resources/learn-first-aid" description="Learn first aid basics from the American Red Cross, with pages on common emergencies." >}}
 
 {{< drg/video title="Backpacking First Aid" url="https://youtu.be/nxExCQiWa_U?si=E-FC1vbHZYI0vxhb" >}}
 

@@ -77,7 +77,7 @@ When you show your system, tell the story in order:
 Bring a sketch or photo with arrows and labels. If your actual model is small or quick, the visual can make your explanation much easier to follow.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="Energy Literacy" url="https://www.energy.gov/eere/education/energy-literacy-essential-principles-and-fundamental-concepts-energy-education" description="Helpful background for understanding energy forms, systems, and why every conversion has limits." >}}
+{{< drg/external-link title="Energy Literacy (PDF)" url="https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf" description="Helpful background for understanding energy forms, systems, and why every conversion has limits." >}}
 
 You can now describe what energy does inside a device. Next, you will zoom out and look at a whole system to see where energy helps, where it is useful, and where it leaks away.
 

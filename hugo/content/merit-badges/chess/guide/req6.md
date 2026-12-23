@@ -123,8 +123,8 @@ Ratings change after each tournament game using a mathematical formula called th
 
 {{< drg/external-link
     title="US Chess Federation — Find a Tournament"
-    url="https://new.uschess.org/upcoming-events"
-    description="Search for USCF-rated chess tournaments near you, including scholastic events for youth players." >}}
+    url="https://new.uschess.org/upcoming-tournaments"
+    description="A US Chess list of upcoming tournaments, including events for scholastic players." >}}
 
 You are almost at the finish line. The final requirement asks you to put everything together and actually play.
 

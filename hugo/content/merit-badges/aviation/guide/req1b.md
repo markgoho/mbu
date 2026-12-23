@@ -66,9 +66,9 @@ When discussing notable moments with your counselor, do not just recite dates an
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Smithsonian National Air and Space Museum — Timeline of Flight"
-    url="https://airandspace.si.edu/topics/history-flight"
-    description="Explore the full timeline of aviation history with photos, artifacts, and stories from the Smithsonian's collection." >}}
+    title="Smithsonian National Air and Space Museum — Aviation"
+    url="https://airandspace.si.edu/explore/topics/aviation"
+    description="Stories, videos, and artifacts from aviation history, including the Wright brothers, Bessie Coleman, and the Tuskegee Airmen." >}}
 
 {{< drg/next-page
     text="Now that you know the story of how humans learned to fly"

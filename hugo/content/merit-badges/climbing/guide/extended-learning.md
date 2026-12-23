@@ -91,7 +91,7 @@ Climbing areas need maintenance — trail repair, erosion control, fixed hardwar
 
 {{< drg/external-link
     title="USA Climbing"
-    url="https://www.usaclimbing.org/"
+    url="https://usaclimbing.org/"
     description="The national governing body for competitive climbing. Organizes youth and adult competitions across the country, from local events to the national championship." >}}
 
 {{< drg/external-link

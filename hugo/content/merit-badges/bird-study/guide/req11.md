@@ -90,9 +90,9 @@ If you have House Sparrows or European Starlings visiting your backyard, use the
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="USGS — Invasive Species Program"
-    url="https://www.usgs.gov/programs/invasive-species"
-    description="Information on invasive species in the United States, including identification, impacts, and management." >}}
+    title="USGS — Biological Threats and Invasive Species"
+    url="https://www.usgs.gov/programs/biological-threats-and-invasive-species-research-program"
+    description="How USGS scientists study and detect invasive species and wildlife diseases in the United States." >}}
 
 ---
 

@@ -122,9 +122,9 @@ You are belaying and hear your climber shout something, but wind makes it unclea
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Petzl — Climbing Communication"
-    url="https://www.petzl.com/US/en/Sport/Signals-and-communication-while-climbing"
-    description="Visual guide to climbing communication signals from a leading climbing equipment manufacturer." >}}
+    title="Petzl — Communication When Climbing"
+    url="https://www.petzl.com/us/en/sport/tech-tips/basic-techniques/communication-when-climbing/Escalade-Communiquer-en-escalade_SPO_a77w0000000Gnb3AAC.html"
+    description="When climber and belayer need to talk, and why to agree on short, clear words in advance." >}}
 
 {{< drg/next-page
     text="Communication skills are dialed in"

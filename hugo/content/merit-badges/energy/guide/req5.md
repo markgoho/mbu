@@ -65,7 +65,7 @@ The best suggestions are realistic. A simple fix people will actually do is ofte
 
 {{< drg/image src="images/school-energy-waste-audit.avif" alt="Annotated school scene highlighting common energy waste like unnecessary lighting, escaping conditioned air, and vehicle idling" >}}
 
-{{< drg/external-link title="Energy Saver" url="https://www.energy.gov/energysaver/energy-saver" description="Useful examples of common energy waste and practical ways buildings and households can reduce it." >}}
+{{< drg/external-link title="Energy Saver Guide (PDF)" url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" description="Practical ways households can cut common energy waste." >}}
 
 You have learned how to spot waste and think through realistic fixes. Next, you will organize energy facts into pie charts so you can explain what the numbers reveal.
 

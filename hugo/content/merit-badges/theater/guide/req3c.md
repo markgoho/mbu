@@ -94,7 +94,7 @@ In addition to your model, create a simple ground plan — a top-down view of th
 
 {{< drg/external-link title="United States Institute for Theatre Technology (USITT)" url="https://www.usitt.org/" description="The national association for theater design and technology professionals, with student resources and design competitions." >}}
 
-{{< drg/external-link title="Set Design Resources — TheatreLinks" url="https://www.theatrelinks.com/set-design/" description="A curated collection of set design tutorials, inspiration galleries, and professional examples." >}}
+{{< drg/external-link title="Scenic Design — Theatrecrafts" url="https://theatrecrafts.com/pages/home/topics/scenic-stage-design/" description="A collection of set design articles, videos, and links from a technical theater reference site." >}}
 
 {{< drg/image src="images/set-model-closeup.avif" alt="A detailed foam board scale model of a theater set showing a living room with miniature furniture, painted walls, and tiny props, sitting on a table" >}}
 

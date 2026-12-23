@@ -68,9 +68,9 @@ A great sentence starter is: “I predicted ____, but the players actually ____ 
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="ESA — How Video Games Are Made"
-    url="https://www.theesa.com/resources/"
-    description="Industry resources from the Entertainment Software Association about how game development works, including iteration and collaboration." >}}
+    title="ESA — Who Makes Games?"
+    url="https://www.theesa.com/who-makes-games/"
+    description="The Entertainment Software Association describes the jobs behind a video game, from character artist to audio programmer." >}}
 
 You have now practiced analyzing and testing existing systems. Next, you will start designing one of your own from scratch.
 

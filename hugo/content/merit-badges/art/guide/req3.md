@@ -112,9 +112,9 @@ The six principles do not work in isolation. Every successful artwork uses multi
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="The Art Story — Principles of Design"
-    url="https://www.theartstory.org/definition/principles-of-design/"
-    description="A detailed overview of each design principle with examples from famous artworks throughout history." >}}
+    title="Getty Museum — Principles of Design (PDF)"
+    url="https://www.getty.edu/education/teachers/building_lessons/principles_design.pdf"
+    description="A short handout defining each principle of design, including balance, emphasis, and movement." >}}
 
 {{< drg/next-page
     text="You now understand both the building blocks and the rules for arranging them."

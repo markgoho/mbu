@@ -111,7 +111,7 @@ Fire management is shifting from a suppression problem to a coexistence problem,
 
 {{< drg/org-card
     name="Wildland Fire Lessons Learned Center"
-    url="https://www.wildfirelessons.net/"
+    url="https://lessons.wildfire.gov/"
     description="The clearinghouse for accident investigations, facilitated learning analyses, and after-action reviews — the best source for the case studies behind Requirement 10." >}}
 
 {{< drg/org-card

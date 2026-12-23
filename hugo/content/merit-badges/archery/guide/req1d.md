@@ -69,9 +69,9 @@ Carbon and fiberglass arrows can crack, split, or shatter. If you hear a crackin
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Archery 360 — Archery Safety Tips"
-    url="https://archery360.com/archery-safety/"
-    description="Beginner-friendly safety guidance from the Archery Trade Association, covering range procedures and equipment handling." >}}
+    title="Archery 360 — Range Safety and Etiquette"
+    url="https://archery360.com/2021/11/16/indoor-tournament-range-safety-and-etiquette/"
+    description="Safety and good manners on the shooting line and downrange. Written for indoor tournaments, but useful on any range." >}}
 
 {{< drg/next-page
     text="You know how to safely retrieve your arrows after each end."

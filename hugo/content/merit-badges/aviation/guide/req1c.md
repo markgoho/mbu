@@ -72,9 +72,9 @@ The first practical helicopter flight happened in 1939, when Igor Sikorsky flew 
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
-    title="NASA — How Do Helicopters Fly?"
-    url="https://www.grc.nasa.gov/www/k-12/helicopter/helicopter.html"
-    description="NASA's interactive guide explaining how helicopter rotors generate lift and how pilots control them." >}}
+    title="NASA — What Is a Helicopter?"
+    url="https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-helicopter/"
+    description="A student-friendly explanation of how spinning rotor blades create lift and let a helicopter do things an airplane cannot." >}}
 
 {{< drg/next-page
     text="You now understand the two main wing types and their strengths"

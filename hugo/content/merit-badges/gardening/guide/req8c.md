@@ -90,9 +90,9 @@ Hydroponics teaches that gardening is really about meeting plant needs, not abou
 This option connects well to [Req 4](/merit-badges/gardening/guide/req4/) because both require careful observation and evidence-based thinking. It also helps you appreciate how flexible gardening can be when space or soil quality is limited.
 
 {{< drg/external-link
-    title="University of Florida IFAS — Hydroponic Gardening"
-    url="https://gardeningsolutions.ifas.ufl.edu/design/types-of-gardens/hydroponic-gardening/"
-    description="A clear introduction to hydroponic gardening systems, plant choices, and practical home-growing considerations." >}}
+    title="University of Florida IFAS — Hydroponic Vegetable Gardening"
+    url="https://gardeningsolutions.ifas.ufl.edu/design/types-of-gardens/hydroponic-vegetable-gardening/"
+    description="Materials, plant choices, and steps for building a floating hydroponic garden." >}}
 
 You have now explored a soil-free growing system. Next, compare that technical approach with a project that blends plants, water, and design in a more decorative setting.
 

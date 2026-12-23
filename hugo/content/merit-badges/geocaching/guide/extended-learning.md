@@ -76,6 +76,6 @@ The longer you stay involved, the more you will see that the best geocachers are
     description="Outdoor ethics guidance that helps geocachers protect the places they enjoy." >}}
 
 {{< drg/external-link
-    title="Outdoor Code"
-    url="https://www.outdoorcode.org/"
+    title="Outdoor Code — Scouting America"
+    url="https://www.scouting.org/outdoor-programs/outdoor-ethics/outdoor-code/"
     description="A Scout-centered reminder that outdoor adventure and outdoor responsibility go together." >}}

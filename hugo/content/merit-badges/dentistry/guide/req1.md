@@ -135,8 +135,8 @@ Your counselor may provide printed X-ray images, digital files on a screen, or e
 
 {{< drg/external-link
     title="Mouth Healthy — Tooth Anatomy"
-    url="https://www.mouthhealthy.org/en/az-topics/t/teeth"
-    description="The American Dental Association's patient-friendly guide to tooth structure and types of teeth." >}}
+    url="https://www.mouthhealthy.org/all-topics-a-z/tooth"
+    description="The American Dental Association's patient-friendly guide to the tissues that make up a tooth." >}}
 
 {{< drg/image src="images/dental-xray-annotated.avif" alt="An educational diagram showing how dental radiographs reveal tooth structure, with four simplified tooth cross-sections highlighting enamel, dentin, pulp chamber, and a cavity" >}}
 

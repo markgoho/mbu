@@ -75,9 +75,9 @@ Try writing your vision statement in one or two sentences first. If it takes a w
     type="printable" >}}
 
 {{< drg/external-link
-    title="MIT Education Arcade — Game Design Thinking"
-    url="https://education.mit.edu/project/the-education-arcade/"
-    description="An educational project that explores how games are designed for learning, systems thinking, and player engagement." >}}
+    title="MIT Scheller Teacher Education Program — Games"
+    url="https://education.mit.edu/project-type/games/"
+    description="Learning games made at MIT, with a short explanation of why games help people experiment, collaborate, and solve problems." >}}
 
 {{< drg/video
     title="How to Write a Vision Statement — OnStrategy I Virtual Strategist"

@@ -87,9 +87,9 @@ Here is how the certificates typically build on each other:
 {{< drg/image src="images/pilot-career-ladder.avif" alt="A visual ladder or staircase showing the progression from Student Pilot at the bottom to ATP at the top, with each certificate level labeled and the minimum age and hours shown" >}}
 
 {{< drg/external-link
-    title="FAA — Airline Transport Pilot Certificate"
-    url="https://www.faa.gov/pilots/become/atp"
-    description="FAA guide to the ATP certificate, including eligibility requirements and the restricted ATP option for military and collegiate pilots." >}}
+    title="AOPA — Airline Transport Pilot"
+    url="https://www.aopa.org/training-and-safety/learn-to-fly/flying-for-a-career/airline-transport-pilot"
+    description="What you need for the ATP certificate, including flight hours and the restricted ATP option for military and collegiate pilots." >}}
 
 {{< drg/next-page
     text="You now understand the full pilot certification pathway"

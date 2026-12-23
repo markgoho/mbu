@@ -74,9 +74,9 @@ A good match between fly size and tippet helps the cast turn over and the fly dr
 As you keep building this system, notice how each connection gets you closer to the fly. The final knot is the one the fish will test directly.
 
 {{< drg/external-link
-    title="Animated Knots — Surgeon’s Knot"
-    url="https://www.animatedknots.com/surgeons-knot"
-    description="An easy visual reference for tying a surgeon’s knot and understanding when it is useful." >}}
+    title="Animated Knots — Surgeon’s Join Knot"
+    url="https://www.animatedknots.com/surgeons-join-knot"
+    description="Step-by-step animation of the surgeon’s knot, used to join two lines of slightly different size, such as tippet to leader." >}}
 
 {{< drg/video
     title="How To Attach Tippet To Your Leader With The Surgeon's Knot — Mad River Outfitters"

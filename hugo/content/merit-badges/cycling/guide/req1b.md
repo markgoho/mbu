@@ -134,7 +134,7 @@ Every cyclist should carry a compact first-aid kit. You can tuck one into a sadd
 
 {{< drg/video title="First Aid Guide for Mountain Bikers" url="https://www.youtube.com/watch?v=oPCWzECMD_4" >}}
 
-{{< drg/external-link title="American Red Cross — First Aid Steps" url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html" description="Comprehensive first-aid guides covering all the injuries and illnesses listed in this requirement." >}}
+{{< drg/external-link title="American Red Cross — Learn First Aid" url="https://www.redcross.org/take-a-class/resources/learn-first-aid" description="Red Cross first aid pages on common injuries and illnesses." >}}
 
 {{< drg/next-page
     text="Now that you know how to handle injuries and illnesses on the road and trail"

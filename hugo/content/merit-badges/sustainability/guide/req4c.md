@@ -107,9 +107,9 @@ Walk through your home with a parent or guardian to complete your assessment. Ch
 {{< drg/image src="images/home-energy-audit.avif" alt="A Scout with a parent examining insulation in an attic space, with a clipboard and flashlight, inspecting the home's energy efficiency" >}}
 
 {{< drg/external-link
-    title="Home Energy Score — U.S. Department of Energy"
-    url="https://www.energy.gov/eere/homes/articles/home-energy-score"
-    description="The Department of Energy's tool for assessing your home's energy efficiency, with recommendations for improvements." >}}
+    title="Home Energy Score FAQ — U.S. Department of Energy (PDF)"
+    url="https://www.energy.gov/sites/prod/files/2015/02/f19/HES_FAQ_Homeowners_013015.pdf"
+    description="Explains the Department of Energy's 1-to-10 home efficiency score: what an assessor looks for and how it is calculated." >}}
 
 {{< drg/video
     title="Environmental Footprint Calculator"

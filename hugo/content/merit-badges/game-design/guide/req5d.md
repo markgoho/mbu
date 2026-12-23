@@ -84,9 +84,9 @@ For active or outdoor games, draw boundaries, safe zones, and equipment placemen
     type="printable" >}}
 
 {{< drg/external-link
-    title="Cooper Hewitt — Design Process"
-    url="https://www.cooperhewitt.org/designprep/design-in-the-classroom/design-process/"
-    description="A museum design resource about sketching, prototyping, and improving visual ideas through iteration." >}}
+    title="Cooper Hewitt — Design Process Lesson (PDF)"
+    url="https://www.cooperhewitt.org/wp-content/uploads/2016/01/Student-Design-Challenge-Lesson-Plan.pdf"
+    description="A design museum lesson plan about designing a chair. It walks through brainstorming, sketching, prototyping, and improving an idea." >}}
 
 {{< drg/video
     title="5 TIPS for Designing Better Maps & Levels — John Aljets"

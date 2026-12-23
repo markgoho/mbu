@@ -81,9 +81,9 @@ If a position has queens but only a few other pieces, it might be a "queenless m
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Lichess — Opening Principles Practice"
-    url="https://lichess.org/practice/the-italian-game/cHmBIsrz/zqLRuYHn"
-    description="Practice games that teach you the principles of good opening play with interactive feedback." >}}
+    title="Lichess — Chess Openings"
+    url="https://lichess.org/opening"
+    description="Browse openings by name and see the moves on a board." >}}
 
 Ready to go deeper into opening play? Next, you will learn four core principles and the first moves of four famous openings.
 

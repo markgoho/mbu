@@ -128,7 +128,7 @@ Unlike the other patterns, Noah's Ark Trap does not end in checkmate. It wins ma
 
 {{< drg/external-link
     title="Lichess Checkmate Patterns Practice"
-    url="https://lichess.org/practice/checkmate-patterns/piece-checkmates-i/JGmNVMjy/tVMlnUeB"
+    url="https://lichess.org/practice/checkmates/practicestnamcheckmatepatternsi/fE4k21MW"
     description="Practice recognizing and delivering checkmate patterns in interactive exercises." >}}
 
 You have now mastered the fundamentals and some famous patterns. Time to go deeper into the strategic and tactical elements that separate beginners from intermediate players.

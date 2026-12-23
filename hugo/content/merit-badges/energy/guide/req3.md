@@ -82,7 +82,7 @@ Think about:
 Draw a picture with arrows before you talk. Energy systems become much easier to explain when you can point from source to parts to outcome.
 {{< /drg/tip >}}
 
-{{< drg/external-link title="Energy Saver" url="https://www.energy.gov/energysaver/energy-saver" description="The Department of Energy's practical guide to how systems in homes use energy and where efficiency improvements matter most." >}}
+{{< drg/external-link title="Energy Saver Guide (PDF)" url="https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf" description="The Department of Energy's practical guide to how systems in homes use energy and where efficiency improvements matter most." >}}
 
 You have mapped energy through a system. Next, you will apply that way of thinking at home by measuring real use and tracking changes over two weeks.
 

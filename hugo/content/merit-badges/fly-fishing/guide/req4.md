@@ -99,9 +99,9 @@ When you tie a practice fly, do not chase perfection right away. Ask a better qu
 In [Req 6](/merit-badges/fly-fishing/guide/req6/), you will use this same thinking to observe real fish food at the water and match your fly choice to it.
 
 {{< drg/external-link
-    title="Orvis Learning Center — Fly Fishing Flies"
-    url="https://howtoflyfish.orvis.com/fly-fishing-basics/types-of-flies"
-    description="A beginner-friendly overview of the main fly categories and what they imitate." >}}
+    title="Missouri Department of Conservation — Fly Fishing"
+    url="https://mdc.mo.gov/fishing/get-started-fishing/fly-fishing"
+    description="Fly-fishing basics, with sections on nymphs, dry flies, and streamers and how to fish each one." >}}
 
 {{< drg/video
     title="Fly Fishing Flies Explained (Streamers, Nymphs, Dry Flies & More) — Trident Fly Fishing"

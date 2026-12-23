@@ -62,7 +62,7 @@ If you remember one big idea from this badge, let it be this: the cleanest and c
 
 {{< drg/org-card name="U.S. Energy Information Administration" description="The best place to find understandable energy data, charts, and explanations about U.S. production, use, imports, and electricity." url="https://www.eia.gov/" >}}
 
-{{< drg/org-card name="National Renewable Energy Laboratory" description="A major U.S. research lab focused on renewable energy, efficiency, storage, transportation, and grid technologies." url="https://www.nrel.gov/" >}}
+{{< drg/org-card name="National Laboratory of the Rockies" description="A major U.S. energy research lab, formerly called the National Renewable Energy Laboratory (NREL)." url="https://www.nlr.gov/" >}}
 
 {{< drg/org-card name="Nuclear Regulatory Commission" description="Independent federal agency that regulates commercial nuclear power plants and explains nuclear safety oversight." url="https://www.nrc.gov/" >}}
 

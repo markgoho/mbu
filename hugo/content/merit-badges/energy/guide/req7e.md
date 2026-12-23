@@ -34,7 +34,7 @@ Workers deal with drilling hazards, hot fluids, pressure, steam, and industrial 
 Unlike solar and wind, geothermal can often provide steady power day and night because the heat source is underground rather than weather-driven.
 {{< /drg/did-you-know >}}
 
-{{< drg/external-link title="U.S. Department of Energy — Geothermal Energy" url="https://www.energy.gov/eere/geothermal/geothermal-energy" description="DOE introduction to geothermal systems, drilling, enhanced geothermal, and current research." >}}
+{{< drg/external-link title="U.S. Department of Energy — Geothermal Basics" url="https://www.energy.gov/hgeo/geothermal/geothermal-basics" description="DOE introduction to geothermal electricity, heating and cooling, and enhanced geothermal systems." >}}
 
 You have looked below ground for energy. Next, compare that with nuclear power, where the heat source comes from atomic reactions rather than Earth’s geology.
 

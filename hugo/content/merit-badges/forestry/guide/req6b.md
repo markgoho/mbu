@@ -69,9 +69,9 @@ Do not approach recently cut trees, root plates, suspended limbs, or active work
     url="https://www.youtube.com/watch?v=ByoF3U0ZEEg" >}}
 
 {{< drg/external-link
-    title="Arbor Day Foundation — Tree Care"
-    url="https://www.arborday.org/trees/tree-care/"
-    description="General tree care guidance that helps explain pruning, tree condition, and why healthy structure matters." >}}
+    title="Arbor Day Foundation — Tree Care & Maintenance"
+    url="https://www.arborday.org/tree-care-maintenance"
+    description="Tips on choosing, watering, pruning, and mulching trees and keeping them healthy." >}}
 
 {{< drg/next-page
     text="You can now read a professional hazard tree report and compare it with what happened in the field."

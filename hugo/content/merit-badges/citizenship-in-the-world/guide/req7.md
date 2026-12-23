@@ -121,8 +121,8 @@ WOSM events bring Scouts from around the world together. Some are in-person gath
 
 {{< drg/external-link
     title="World Organization of the Scout Movement — Events"
-    url="https://www.scout.org/our-work/events"
-    description="Find upcoming WOSM events, including Jamboree Over The Air and Jamboree Over The Internet, which you can participate in from home." >}}
+    url="https://www.scout.org/events"
+    description="Find upcoming world Scouting events and read stories from past ones." >}}
 
 ---
 

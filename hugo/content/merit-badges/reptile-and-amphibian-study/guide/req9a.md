@@ -65,9 +65,9 @@ This part is easy to overlook, but it matters. When you find the caller, pay att
 Your imitation does not need to sound perfect. Your counselor is looking for proof that you learned to notice the pattern. A simple description plus your best imitation is often enough to show the difference between species.
 
 {{< drg/external-link
-    title="Pet Journaling: Track Your Pet's Needs and Your Time Efficiently (website)"
-    url="https://fluent-time-management.com/pet-journaling-track-your-pets-needs-and-your-time-efficiently/"
-    description="Use the note-taking ideas here to build a clear observation log with dates, times, locations, and call descriptions." >}}
+    title="FrogWatch USA (website)"
+    url="https://www.akronzoo.org/frogwatch"
+    description="A citizen science program where volunteers listen for and report frog and toad calls near home." >}}
 
 ## Safety and Courtesy at Night
 

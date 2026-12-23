@@ -102,6 +102,6 @@ Old tires cannot simply be thrown in the trash. In most states, it is illegal to
 About 300 million scrap tires are generated in the United States every year. Thanks to recycling efforts, over 80% of them are now reused or recycled rather than ending up in landfills — a dramatic improvement from the 1990s when most were simply stockpiled.
 {{< /drg/did-you-know >}}
 
-{{< drg/external-link title="EPA — Scrap Tires" url="https://www.epa.gov/recycle/scrap-tires" description="Environmental Protection Agency information on tire recycling, regulations, and disposal options." >}}
+{{< drg/external-link title="EPA — Scrap Tires (archived)" url="https://archive.epa.gov/epawaste/conserve/materials/tires/web/html/basic.html" description="Older EPA background on uses for scrap tires, landfill rules, illegal dumping, and health concerns. Check local rules for current disposal options." >}}
 
 {{< drg/next-page text="You now understand tire specs, pressure, alignment, wear indicators, and disposal." teaser="Let's look under the hood and learn how engines actually work." url="/merit-badges/automotive-maintenance/guide/req5a/" >}}

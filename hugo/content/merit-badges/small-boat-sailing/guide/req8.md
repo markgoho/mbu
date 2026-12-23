@@ -68,9 +68,9 @@ A good maintenance description does not sound fancy. It sounds specific: “I wo
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="BoatUS Foundation for Boating Safety and Clean Water"
-    url="https://www.boatus.org/foundation/"
-    description="Boating education resources that support safe equipment habits and routine care." >}}
+    title="BoatUS Foundation — Study Guide"
+    url="https://boatus.org/study-guide/"
+    description="Free online boating safety lessons, including equipment and trip preparation." >}}
 
 With boat care covered, finish the guide by sharpening your sailing vocabulary and comparing different kinds of sailboats.
 

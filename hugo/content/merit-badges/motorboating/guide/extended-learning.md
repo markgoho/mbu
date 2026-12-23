@@ -76,6 +76,6 @@ If you want to keep building on this badge, do not just chase more speed or bigg
 
 {{< drg/org-card name="National Association of State Boating Law Administrators (NASBLA)" description="Helps coordinate boating education and state boating-law information across the United States." url="https://www.nasbla.org/" >}}
 
-{{< drg/org-card name="BoatUS Foundation for Boating Safety and Clean Water" description="Provides practical education on knots, navigation, trailering, and environmentally responsible boating." url="https://www.boatus.org/foundation/" >}}
+{{< drg/org-card name="BoatUS Foundation for Boating Safety and Clean Water" description="A nonprofit that promotes safe, clean boating and offers online boating safety courses." url="https://boatus.org/" >}}
 
 {{< drg/org-card name="U.S. Coast Guard Auxiliary" description="A volunteer uniformed service that supports recreational boating safety, public education, and vessel safety checks." url="https://www.cgaux.org/" >}}

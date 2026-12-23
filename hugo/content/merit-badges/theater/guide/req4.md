@@ -116,7 +116,7 @@ Marcel Marceau, the most famous mime artist of the 20th century, performed his s
 
 ### Explore More Resources
 
-{{< drg/external-link title="International Mime Association" url="https://www.mimeassociation.org/" description="Resources about the art of mime, including history, technique, and profiles of famous mime artists." >}}
+{{< drg/external-link title="Improvisational Drama Without Words — Yale-New Haven Teachers Institute" url="https://teachersinstitute.yale.edu/curriculum/units/1990/2/90.02.02.x.html" description="A teacher-written unit on mime and acting without speaking." >}}
 
 {{< drg/image src="images/mime-techniques-practice.avif" alt="A Scout practicing mime techniques in front of a mirror in a rehearsal room, showing the fixed point technique with hands pressed against an invisible wall" >}}
 

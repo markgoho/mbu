@@ -72,9 +72,9 @@ These common mistakes can destroy a knocked-out tooth's chances of survival:
 If you have already worked on the [First Aid](/merit-badges/first-aid/) merit badge, you know about scene assessment and calling for help. Those same skills apply here — check the scene, check the person, call for help, and then focus on the tooth. The principles of Check, Call, Care work for dental emergencies just like any other.
 
 {{< drg/external-link
-    title="ADA — Knocked-Out Tooth"
-    url="https://www.mouthhealthy.org/en/az-topics/k/knocked-out-teeth"
-    description="The American Dental Association's step-by-step guide for handling an avulsed (knocked-out) tooth." >}}
+    title="MouthHealthy — Dental Emergencies"
+    url="https://www.mouthhealthy.org/dental-care/dental-emergencies/"
+    description="American Dental Association answers on what to do for a knocked-out or cracked tooth and other dental emergencies." >}}
 
 {{< drg/image src="images/tooth-storage-options.avif" alt="A comparison showing three tooth storage options ranked from best to worst: a tooth preservation kit, a glass of cold milk, and the person's own mouth" >}}
 

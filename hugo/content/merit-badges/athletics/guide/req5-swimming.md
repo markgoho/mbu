@@ -72,8 +72,8 @@ Competitive swimmers shave their entire bodies before major races. Removing body
 
 {{< drg/external-link
     title="USA Swimming — Learn to Swim"
-    url="https://www.usaswimming.org/parents-resources/learn-to-swim"
-    description="Resources and programs from the national governing body for competitive swimming." >}}
+    url="https://www.usaswimming.org/swimmers-parents/learn-the-basics/learn-to-swim"
+    description="Why learning to swim matters and how to choose a swim lesson provider, from the national governing body for competitive swimming." >}}
 
 {{< drg/next-page
     text="You have explored the fundamentals of competitive swimming."

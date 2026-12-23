@@ -86,9 +86,9 @@ You expected a dry-fly evening, but the water looks quiet.
 In [Req 4](/merit-badges/fly-fishing/guide/req4/), you learned what the main fly types imitate. This requirement puts that knowledge into the real world by asking you to compare your flies to actual fish food.
 
 {{< drg/external-link
-    title="Orvis Learning Center — Matching the Hatch"
-    url="https://howtoflyfish.orvis.com/fly-fishing-basics/matching-the-hatch"
-    description="A practical explanation of how anglers observe insect activity and choose flies that better match what fish are eating." >}}
+    title="Orvis Learning Center — Hatches (videos)"
+    url="https://howtoflyfish.orvis.com/video-lessons/advanced-intermediate-fly-fishing-lessons/10-hatches"
+    description="Short video lessons on identifying hatching insects, seeing how trout respond, and picking a fly." >}}
 
 {{< drg/video
     title="First Cast Fly Fishing Academy: How to Match the Hatch! — Postfly"

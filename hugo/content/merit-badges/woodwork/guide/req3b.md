@@ -117,9 +117,9 @@ You are in the middle of a project and your chisel starts tearing instead of cut
 {{< drg/image src="images/sharpening-supplies-layout.avif" alt="A flat lay arrangement of sharpening supplies on a workbench: a combination water stone in a holder, a leather strop, a honing guide with a chisel clamped in it, a small bottle of honing oil, and a flat diamond stone" >}}
 
 {{< drg/external-link
-    title="Paul Sellers — Sharpening Hand Tools"
-    url="https://paulsellers.com/sharpen/"
-    description="Free video tutorials from master woodworker Paul Sellers on sharpening chisels, plane blades, and saws using affordable methods." >}}
+    title="Paul Sellers — Keep Sharpening Simple"
+    url="https://paulsellers.com/2015/04/keep-sharpening-simple/"
+    description="A woodworker explains why sharpening hand tools does not need to be complicated or expensive." >}}
 
 ---
 

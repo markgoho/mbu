@@ -79,7 +79,7 @@ These organizations can help you continue developing your speaking and communica
 
 {{< drg/org-card name="National Speech and Debate Association" description="The largest interscholastic speech and debate organization in the United States, serving middle and high school students with competitions, resources, and community." url="https://www.speechanddebate.org/" >}}
 
-{{< drg/org-card name="National Forensic League" description="The honor society of the National Speech and Debate Association, recognizing outstanding achievement in speech, debate, and congressional debate." url="https://www.speechanddebate.org/nfl/" >}}
+{{< drg/org-card name="National Speech & Debate Association Honor Society" description="Also known as the National Forensic League. Students earn merit points and degrees for taking part in speech and debate." url="https://www.speechanddebate.org/honor-society/" >}}
 
 {{< drg/org-card name="National Association of Parliamentarians" description="Dedicated to teaching and promoting parliamentary procedure. Offers educational materials, certification programs, and youth resources." url="https://www.parliamentarians.org/" >}}
 

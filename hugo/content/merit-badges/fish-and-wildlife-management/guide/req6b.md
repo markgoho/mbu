@@ -101,14 +101,14 @@ Choosing three species from different categories (one endangered, one invasive, 
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="USFWS Endangered Species — State Listings"
-    url="https://www.fws.gov/program/ecological-services/endangered-species"
-    description="The U.S. Fish and Wildlife Service's Ecological Services program maintains the federal Endangered Species list and provides state-by-state information on listed species." >}}
+    title="USFWS — Endangered Species"
+    url="https://www.fws.gov/species/endangered-species"
+    description="How the U.S. Fish and Wildlife Service protects endangered species, with a search for listed species." >}}
 
 {{< drg/external-link
-    title="Association of Fish and Wildlife Agencies — State Agency Contacts"
-    url="https://www.fishwildlife.org/afwa-members"
-    description="Direct links to every state fish and wildlife agency — where you'll find state-specific endangered species lists, game species regulations, and invasive species information." >}}
+    title="Association of Fish and Wildlife Agencies — State Agencies"
+    url="https://www.fishwildlife.org/landing/membership/member-list"
+    description="A list of state fish and wildlife agencies. Look on your state’s site for its endangered species list, game regulations, and invasive species information." >}}
 
 Once you've completed your species classification research, you can compare options or move to the fish study requirement.
 

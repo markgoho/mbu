@@ -102,9 +102,9 @@ You do not have to wait for college to start building cybersecurity skills:
 - **Scholarship programs** — organizations like CyberCorps offer full scholarships for cybersecurity students who commit to government service after graduation
 
 {{< drg/external-link
-    title="Careers in Cybersecurity — CompTIA Future of Tech"
-    url="https://www.futureoftech.org/cybersecurity/6-careers-in-cybersecurity/"
-    description="Explore cybersecurity career paths, required skills, and how to get started in the field." >}}
+    title="Cyber Career Pathways Tool — CISA"
+    url="https://niccs.cisa.gov/tools/cyber-career-pathways-tool"
+    description="An interactive tool for exploring cybersecurity work roles and the skills each one needs." >}}
 
 {{< drg/external-link
     title="Degrees & Certifications — Cyber.org"

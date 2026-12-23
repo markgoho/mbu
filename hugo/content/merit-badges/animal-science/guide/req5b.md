@@ -73,9 +73,9 @@ Producers use several crossbreeding systems depending on their goals:
 {{< drg/image src="images/pure-vs-crossbreed-diagram.avif" alt="An educational diagram showing two paths: on the left, a purebred Angus bull bred to a purebred Angus cow producing a purebred Angus calf; on the right, an Angus bull bred to a Hereford cow producing a crossbred calf with traits from both breeds" >}}
 
 {{< drg/external-link
-    title="University of Kentucky Extension — Crossbreeding Systems for Beef Cattle"
-    url="https://afs.ca.uky.edu/beef/crossbreeding-systems-for-beef-cattle"
-    description="A detailed overview of crossbreeding strategies, hybrid vigor, and how to design a crossbreeding program for a beef cattle operation." >}}
+    title="University of Kentucky Extension — Crossbreeding for the Commercial Beef Producer"
+    url="https://publications.mgcafe.uky.edu/asc-168"
+    description="A downloadable extension publication on crossbreeding in a commercial beef herd." >}}
 
 ---
 

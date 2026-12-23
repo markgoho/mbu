@@ -94,9 +94,9 @@ When explaining the calls to your counselor, organize them by time of day rather
     url="https://www.youtube.com/watch?v=M1TeQKsEJNI" >}}
 
 {{< drg/external-link
-    title="U.S. Army Bugle Calls"
-    url="https://www.music.army.mil/music/buglecalls/"
-    description="The official U.S. Army Band page with descriptions, audio, and history for every standard bugle call." >}}
+    title="U.S. Army — Bugle Calls Explained"
+    url="https://www.army.mil/article/273186/fort_jackson_bugle_calls_explained"
+    description="An Army article on the bugle calls heard each day at Fort Jackson and what they mean." >}}
 
 ---
 

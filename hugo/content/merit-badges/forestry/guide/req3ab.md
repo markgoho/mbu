@@ -94,9 +94,9 @@ Req 3 is really about seeing forests as infrastructure. Roads, pipes, and dams a
 This leads naturally to Req 4. If forests are important for so many reasons, how should they be managed? That is the question foresters face every day.
 
 {{< drg/external-link
-    title="USDA Forest Service — Forest Management and Water"
-    url="https://www.fs.usda.gov/managing-land/private-land/forest-management/water"
-    description="An overview of how forests influence water quality, soil protection, and watershed health." >}}
+    title="USDA Forest Service — From Forests to Faucets"
+    url="https://www.fs.usda.gov/about-agency/features/forests-faucets-where-does-your-drinking-water-come"
+    description="How water moves through forested watersheds and ends up in our taps." >}}
 
 {{< drg/next-page
     text="You now understand the many benefits forests provide and why your watershed matters."

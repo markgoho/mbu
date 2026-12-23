@@ -105,9 +105,9 @@ That keeps a technical topic from sounding too abstract.
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Society of Diagnostic Medical Sonography — What Is a Sonographer?"
-    url="https://www.sdms.org/resources/careers/work-description"
-    description="A career overview explaining what sonographers do and how ultrasound helps diagnose medical problems." >}}
+    title="Society of Diagnostic Medical Sonography — What Is Sonography?"
+    url="https://www.sdms.org/resources/what-is-sonography"
+    description="Explains how sound waves make images of organs and blood flow, who is qualified to do an exam, and what to expect." >}}
 
 {{< drg/external-link
     title="American Society for Clinical Laboratory Science — Medical Laboratory Professionals"

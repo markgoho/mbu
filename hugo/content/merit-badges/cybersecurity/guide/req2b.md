@@ -92,9 +92,9 @@ When discussing these scenarios with your counselor, do not just describe what y
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="Ethical Issues in Cybersecurity — CompTIA Future of Tech"
-    url="https://www.futureoftech.org/cybersecurity/4-ethical-issues-in-cybersecurity/"
-    description="Explore real-world ethical dilemmas in cybersecurity, including privacy, surveillance, and whistleblowing." >}}
+    title="An Introduction to Cybersecurity Ethics — Markkula Center"
+    url="https://www.scu.edu/ethics/focus-areas/technology-ethics/resources/an-introduction-to-cybersecurity-ethics/"
+    description="A reading and case studies about the ethical issues cybersecurity professionals face. No background in ethics is needed." >}}
 
 {{< drg/image src="images/ethics-decision-flowchart.avif" alt="Cyber Ethics Decision Guide flowchart with three decision points: Do I have permission, Could this harm someone, Would I do this if someone were watching" >}}
 

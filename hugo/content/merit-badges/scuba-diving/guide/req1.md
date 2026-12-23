@@ -73,8 +73,8 @@ Never try to “tough out” ear pain, confusion, breathing trouble, or unusual 
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
-    title="American Red Cross — First Aid Steps"
-    url="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/first-aid.html"
+    title="American Red Cross — Learn First Aid"
+    url="https://www.redcross.org/take-a-class/resources/learn-first-aid"
     description="Trusted first-aid guidance that helps you review symptoms, priorities, and basic care for many injuries and illnesses." >}}
 
 ## Requirement 1b:

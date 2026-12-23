@@ -75,9 +75,9 @@ Composites have moved from specialty applications to mainstream manufacturing:
     url="https://youtu.be/8tEf_X9Rzts" >}}
 
 {{< drg/external-link
-    title="CompositesWorld — History of Composites"
-    url="https://www.compositesworld.com/articles/the-evolution-of-composite-materials"
-    description="An in-depth timeline of how composite materials developed from early experiments to modern industrial applications." >}}
+    title="Mar-Bal — History of Composites"
+    url="https://www.mar-bal.com/applications/history-of-composites/"
+    description="A timeline of composite materials from ancient times to today, from a composites manufacturer." >}}
 
 Now that you understand what composites are and where they came from, let's compare them head-to-head with the traditional materials they often replace.
 

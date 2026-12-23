@@ -90,6 +90,6 @@ If you notice musty or unpleasant smells when you turn on the air conditioning o
 
 {{< drg/video title="Check and Change Air Filter" url="https://youtu.be/noid4J2TbpU?si=skrUm5VlKpkcKADO" >}}
 
-{{< drg/external-link title="Consumer Reports — When to Replace Filters" url="https://www.consumerreports.org/cars/car-maintenance/when-to-replace-your-car-air-filter-a1133133312/" description="Guidance on how often to check and replace both engine and cabin air filters." >}}
+{{< drg/external-link title="Family Handyman — When to Replace an Engine Air Filter" url="https://www.familyhandyman.com/article/how-often-to-replace-air-filter-in-car/" description="Why an engine air filter matters, how it differs from the cabin filter, and how often to replace it." >}}
 
 {{< drg/next-page text="You have completed all of Requirement 2 — fluids, fuses, belts, hoses, lights, and air filters." teaser="Time to learn what all those gauges and warning lights on the dashboard mean." url="/merit-badges/automotive-maintenance/guide/req3/" >}}

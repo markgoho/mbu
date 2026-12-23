@@ -142,9 +142,9 @@ You uncoil your rope and it is a tangled mess. Now what?
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Sterling Rope — Rope Care and Maintenance"
-    url="https://sterlingrope.com/resource-center/rope-care"
-    description="Detailed rope care guidelines from one of the leading climbing rope manufacturers." >}}
+    title="Sterling Rope — Four Easy Rope Care Techniques"
+    url="https://sterlingrope.com/sterling-solid/four-easy-rope-care-techniques/"
+    description="A rope maker explains how to inspect, clean, retire, and replace a climbing rope." >}}
 
 {{< drg/next-page
     text="You understand how to choose, inspect, and care for your rope"

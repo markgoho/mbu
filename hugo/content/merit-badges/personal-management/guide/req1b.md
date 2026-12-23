@@ -87,8 +87,8 @@ Not every family is in a position to save for a big purchase. That is completely
 
 {{< drg/external-link
     title="MyMoney.gov — Saving & Investing"
-    url="https://www.mymoney.gov/saving-investing"
-    description="The U.S. government's resource on saving strategies, setting financial goals, and building a savings habit." >}}
+    url="https://www.mymoney.gov/saving-and-investing/"
+    description="Links to U.S. government information on saving, investing, and planning for goals." >}}
 
 {{< drg/next-page
     text="You have a savings plan — now it is time to become a smart shopper"

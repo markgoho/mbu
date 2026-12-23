@@ -172,9 +172,9 @@ Lip fatigue is completely normal, especially when you are starting out. Your emb
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
-    title="Bugle Calls of the U.S. Armed Forces — Music Sheet Library"
-    url="https://www.music.army.mil/music/buglecalls/"
-    description="Official U.S. Army page with audio recordings and sheet music for all standard bugle calls." >}}
+    title="Twenty Bugle Calls — U.S. Air Force Band (PDF)"
+    url="https://www.music.af.mil/Portals/33/Bands/USAF%20Band/PDFs/Twenty%20Bugle%20Calls.pdf"
+    description="Sheet music for twenty calls used in the U.S. armed forces, each with a short note on its origin and use." >}}
 
 ---
 

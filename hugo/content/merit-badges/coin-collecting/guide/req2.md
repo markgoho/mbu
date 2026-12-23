@@ -82,9 +82,9 @@ Many collectors do both — a type set for the big picture and a date set for th
 These six terms form the foundation of everything you will learn in this badge. When your counselor asks you to explain the design features of a coin, you will use "obverse" and "reverse." When you discuss why modern coins look different from older ones, you will talk about "clad" construction. And when you describe how your collection is organized, you will use "type set" or "date set" — or both.
 
 {{< drg/external-link
-    title="Coin Terminology Glossary — American Numismatic Association"
-    url="https://www.money.org/numismatic-glossary"
-    description="A comprehensive glossary of coin collecting terms from the ANA, covering hundreds of terms beyond the six covered here." >}}
+    title="Coin Collecting Glossary — The Royal Mint"
+    url="https://www.royalmint.com/collect/get-into-coin-collecting/coin-collecting-glossary/"
+    description="An A-to-Z glossary of coin collecting terms from Britain's mint, with more terms than the six covered here." >}}
 
 {{< drg/next-page
     text="Now that you speak the language"

@@ -80,9 +80,9 @@ If one of your three plant types struggles:
 This project brings together most of the badge. You use safe habits from [Req 1a–1b](/merit-badges/gardening/guide/req1ab/), growing knowledge from [Req 2a](/merit-badges/gardening/guide/req2a/) and [Req 2b](/merit-badges/gardening/guide/req2b/), and problem-solving skills from [Req 7](/merit-badges/gardening/guide/req7/). It is the broadest single test of what you have learned.
 
 {{< drg/external-link
-    title="University of Illinois Extension — Vegetable Garden Basics"
-    url="https://extension.illinois.edu/vegetables/home-vegetable-gardening"
-    description="A practical overview of planning, planting, and maintaining a home vegetable garden." >}}
+    title="University of Illinois Extension — Growing Vegetables"
+    url="https://extension.illinois.edu/gardening"
+    description="Steps for planting, harvesting, cooking, and preserving a home vegetable garden." >}}
 
 You have now seen all six project paths in Requirement 8. Next, finish the badge by choosing between careers in gardening or gardening as a healthy lifelong hobby.
 

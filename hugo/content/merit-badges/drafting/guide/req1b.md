@@ -97,9 +97,9 @@ Once your lettering is consistent and confident, fill in the title blocks on bot
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Technical Lettering Tutorial — Learn Engineering Drawing"
-    url="https://learnengineering.org/technical-lettering.html"
-    description="A visual guide to single-stroke Gothic lettering with stroke-by-stroke formation for every letter and numeral." >}}
+    title="Lettering — Blueprint Reading and Technical Sketching"
+    url="https://workforce.libretexts.org/Courses/Sacramento_City_College/Blueprint_Reading_and_Technical_Sketching_(Gentry)/03:_Lettering"
+    description="An open textbook chapter on lettering for technical drawings: why it matters, styles, and technique." >}}
 
 With your sheets formatted, bordered, and titled, you are ready for the main event — creating your manual drafting project.
 

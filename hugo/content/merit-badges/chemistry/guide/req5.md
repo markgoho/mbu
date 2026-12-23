@@ -91,9 +91,9 @@ You do not need to be a chemist to reduce single-use waste. Here are practical s
     description="The American Chemical Society's hub for green chemistry resources, including the 12 Principles and current research." >}}
 
 {{< drg/external-link
-    title="EPA — Reducing and Reusing Basics"
-    url="https://www.epa.gov/recycle/reducing-and-reusing-basics"
-    description="EPA guide to reducing waste and understanding the environmental impact of single-use items." >}}
+    title="EPA — What You Can Do to Reduce Plastic Waste"
+    url="https://www.epa.gov/plastics/what-you-can-do-reduce-plastic-waste"
+    description="Everyday ways to replace disposable items with reusable ones." >}}
 
 {{< drg/next-page
     text="You have seen how chemistry is tackling environmental challenges. Now let's zoom out and explore the major branches of chemistry as a whole."
