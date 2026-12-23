@@ -77,8 +77,6 @@ Everyone follows the rules. The supervisor has authority to stop the activity if
 Safety Afloat is not bureaucracy — it is a system designed to keep you alive. Every point exists because, at some time in the past, someone was hurt or killed when that precaution was not taken. Know the nine points, follow them every time, and help others follow them too.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/safety-afloat-infographic.avif" alt="An infographic showing the nine points of Safety Afloat as numbered icons arranged in a grid: supervision, health review, swimming ability, life jackets, buddy system, skill proficiency, planning, equipment, discipline" >}}
-
 ## How Safety Afloat Connects to This Badge
 
 Almost every requirement in the Canoeing merit badge ties back to Safety Afloat. The swimmer test (Requirement 2) covers Point 3. Life jacket selection (Requirement 5) covers Point 4. Equipment care (Requirement 6) covers Point 8. Rescue skills (Requirement 8) support Points 1 and 6. When your counselor asks you to discuss Safety Afloat, show that you understand not just the rules, but *why* each rule matters.

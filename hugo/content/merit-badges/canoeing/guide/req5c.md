@@ -64,7 +64,7 @@ A **throw bag** is a nylon bag filled with coiled rope, designed to be thrown to
 
 You will practice using a throw bag in [Requirement 8f](/merit-badges/canoeing/guide/req8f/) — where you need to land the rope within 3 feet of a swimmer 30 feet away.
 
-{{< drg/image src="images/canoe-safety-gear-layout.avif" alt="A flat-lay photo of canoe safety equipment arranged on a dock: whistle on a lanyard, extra paddle, large sponge, cut-jug bailer, hand bilge pump, rescue sling, coiled painter rope, and a throw bag" >}}
+{{< drg/image src="images/canoe-safety-gear-dock.avif" alt="Canoe safety gear laid out on a dock: a whistle on a cord, a spare paddle, a large sponge, a bailer cut from a plastic jug, a tube-shaped hand bilge pump, a webbing rescue sling, a coiled yellow rope and a red throw bag" >}}
 
 {{< drg/checklist title="Canoe Safety Equipment" subtitle="Required gear for every outing" >}}
 - Sound signal device (whistle): Clipped to your PFD.

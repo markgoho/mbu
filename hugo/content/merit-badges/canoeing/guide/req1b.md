@@ -91,7 +91,7 @@ Water reflects up to 100% of UV rays — meaning you can get sunburned from belo
 
 Seek medical attention if the person cannot bear weight, the joint looks deformed, or pain is severe.
 
-{{< drg/image src="images/canoe-first-aid-kit.avif" alt="A well-organized first aid kit laid out on a dry bag beside a canoe, showing labeled supplies: bandages, moleskin, sunscreen, electrolyte packets, cold pack, elastic wrap" >}}
+{{< drg/image src="images/canoe-first-aid-kit.avif" alt="A first aid kit open on a blue dry bag on a dock beside a canoe, with bandages, moleskin, sunscreen, an elastic wrap, a foil blanket, electrolyte packets, ointment, tape and a small bottle of pills" >}}
 
 {{< drg/checklist title="Paddler's First Aid Kit Essentials" subtitle="Items to pack for every canoeing outing" >}}
 - Adhesive bandages and moleskin: For blisters and small cuts.
