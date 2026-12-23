@@ -94,9 +94,9 @@ Working with friends sounds great in theory, but it can strain relationships if 
 The personnel section of your plan does not need to be long. For a solo operation, a paragraph about your qualifications and a note about future hiring is sufficient. The point is to show that you have thought about who will do the work — and that the work will actually get done.
 
 {{< drg/external-link
-    title="Youth Entrepreneurship Council"
+    title="Young Entrepreneur Council"
     url="https://www.yec.co/"
-    description="A community for young entrepreneurs to connect, share ideas, and learn from experienced founders about building teams and growing businesses." >}}
+    description="An invitation-only group for founders of established companies. Scouts cannot join, but you can read about its members and what they have built." >}}
 
 {{< drg/next-page
     text="Your personnel plan is in place"

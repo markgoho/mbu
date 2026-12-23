@@ -46,7 +46,7 @@ Know these details before talking to anyone:
 ### Sell safely
 
 - Get your parent's or guardian's permission, and follow your unit's and council's rules for the sale. Your unit leaders handle any council approval the fundraiser needs.
-- Sell with a buddy and an adult. Never go door-to-door alone.
+- Sell with a buddy and an adult. Never go door-to-door alone. When your unit sells together, at least two registered adult leaders age 21 or over must be there.
 - Never go inside a customer's home, and stop before dark.
 - Do not carry large amounts of cash. Hand money to an adult often.
 - Do not give customers your address, phone number, or other personal details.
