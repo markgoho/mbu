@@ -15,10 +15,10 @@ Every modern browser gives you clear visual signals about whether your connectio
 
 ## The Padlock Icon
 
-The most visible indicator is the **padlock icon** in your browser's address bar. When you see it, your connection to that website is encrypted using TLS (Transport Layer Security).
+Many browsers show a **padlock icon** in the address bar when your connection to that website is encrypted using TLS (Transport Layer Security). Chrome replaced its padlock with a small settings icon in 2023, because people thought the padlock meant a site was honest. Click that icon to see "Connection is secure."
 
-- **Padlock present** — your connection is encrypted. Data you send (passwords, form submissions, credit card numbers) is protected in transit.
-- **No padlock / "Not Secure" warning** — the connection is not encrypted. Anything you type can potentially be intercepted by someone on the same network.
+- **Padlock, or an https:// address with no warning** — your connection is encrypted. Data you send (passwords, form submissions, credit card numbers) is protected in transit.
+- **"Not Secure" warning** — the connection is not encrypted. Anything you type can potentially be intercepted by someone on the same network.
 
 {{< drg/safety-first >}}
 Never enter a password, credit card number, or any personal information on a website that shows "Not Secure" in the address bar. On an unencrypted connection, this data travels in plain text — anyone monitoring the network can read it.
@@ -35,20 +35,21 @@ Modern browsers are moving toward hiding the "https://" prefix because it is so 
 
 ## Viewing Certificate Details
 
-Clicking the padlock icon reveals more information about the encryption:
+Clicking the padlock or settings icon reveals more information about the encryption:
 
-1. **Click the padlock** in your browser's address bar
+1. **Click the icon** beside the address
 2. Look for "Connection is secure" or similar text
 3. Click for more details to see the **certificate information**
 
 The certificate tells you:
-- **Who issued it** — a Certificate Authority (CA) like Let's Encrypt, DigiCert, or Comodo verified that the website owner is who they claim to be
+- **Who issued it** — a Certificate Authority (CA) like Let's Encrypt, DigiCert, or Sectigo, which checked that the owner controls that web address
 - **Who it was issued to** — the domain name the certificate covers
 - **When it expires** — certificates must be renewed regularly
-- **The encryption strength** — typically TLS 1.2 or 1.3 with AES-256
+
+Some browsers also show the encryption used, typically TLS 1.2 or 1.3 with AES.
 
 {{< drg/tip >}}
-Try this right now: open your browser and visit a website you use regularly. Click the padlock icon and explore the certificate details. Then try visiting a site that uses plain HTTP (these are increasingly rare but still exist) and notice the "Not Secure" warning. Understanding these visual cues becomes second nature once you start looking.
+Try this right now: open your browser and visit a website you use regularly. Click the icon beside the address and explore the certificate details. Then try visiting a site that uses plain HTTP (these are increasingly rare but still exist) and notice the "Not Secure" warning. Understanding these visual cues becomes second nature once you start looking.
 {{< /drg/tip >}}
 
 ## What Encrypted Connections Do and Do Not Protect
@@ -70,7 +71,7 @@ As of 2024, over 95% of web traffic is encrypted with HTTPS. Just ten years ago,
 ## Demonstrating for Your Counselor
 
 Show your counselor the following:
-1. The padlock icon on a website and what happens when you click it
+1. The padlock or settings icon beside a web address and what happens when you click it
 2. The difference between https:// and http:// in the address bar
 3. The certificate details — who issued it, who it is for, and when it expires
 4. Explain that HTTPS alone does not guarantee a site is trustworthy (just that the connection is encrypted)

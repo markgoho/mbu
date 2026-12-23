@@ -70,13 +70,11 @@ The best way to deepen your understanding of AI is to experiment with it. These 
 
 Ready to test your skills against other students? These competitions are designed for middle and high school students:
 
-{{< drg/experience-card title="Technovation Girls" details="Ages: 10-18 | A global technology entrepreneurship competition where girls and non-binary students identify a problem in their community and build a mobile app (often using AI) to solve it" >}}
+{{< drg/experience-card title="Technovation Girls" details="Ages: 8-18 | A global technology competition where teams of girls work with a mentor to build an app or AI prototype that solves a problem in their community" >}}
 
-{{< drg/experience-card title="AI4ALL Summer Programs" details="Ages: High school | Intensive summer programs at top universities that teach AI fundamentals with a focus on diversity and social impact" >}}
 
 {{< drg/experience-card title="Congressional App Challenge" details="Ages: Middle and high school | Students create apps (AI-powered or otherwise) and submit them to represent their Congressional district" >}}
 
-{{< drg/experience-card title="Google Science Fair" details="Ages: 13-18 | An online science competition where AI and machine learning projects are regularly among the winners" >}}
 
 ### F. Free Courses and Learning Paths
 
@@ -88,7 +86,7 @@ If this merit badge sparked your interest and you want to go further, these free
 
 {{< drg/external-link title="Elements of AI (University of Helsinki)" url="https://www.elementsofai.com/" description="A free online course designed for non-experts that covers AI fundamentals, neural networks, and societal implications." >}}
 
-{{< drg/external-link title="Google — AI for Anyone" url="https://www.coursera.org/learn/ai-for-everyone" description="A free Coursera course by Andrew Ng (one of the world's leading AI educators) that explains AI without requiring technical background." >}}
+{{< drg/external-link title="DeepLearning.AI — AI for Everyone" url="https://www.coursera.org/learn/ai-for-everyone" description="A Coursera course by Andrew Ng (one of the world's leading AI educators) that explains AI without requiring technical background." >}}
 
 {{< drg/external-link title="Scratch + AI Activities" url="https://machinelearningforkids.co.uk/" description="Combine Scratch visual programming with real machine learning models to build projects that classify text, images, and numbers." >}}
 
@@ -96,7 +94,7 @@ If this merit badge sparked your interest and you want to go further, these free
 
 These organizations are dedicated to making AI education accessible, diverse, and responsible. Many offer free programs, resources, and community connections for young people.
 
-{{< drg/org-card name="AI4ALL" description="A nonprofit working to increase diversity and inclusion in AI education through summer programs, curriculum, and community building." url="https://ai-4-all.org/" >}}
+{{< drg/org-card name="AI4ALL" description="A nonprofit working to increase diversity and inclusion in AI. Its national program now serves college students, though some universities still run their own summer programs for high schoolers." url="https://ai-4-all.org/" >}}
 
 {{< drg/org-card name="AI4K12" description="A national initiative developing guidelines and resources for teaching AI in K-12 schools, backed by AAAI and CSTA." url="https://ai4k12.org/" >}}
 

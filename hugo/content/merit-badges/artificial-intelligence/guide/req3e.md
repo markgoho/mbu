@@ -25,7 +25,7 @@ Just like with the AI timeline in [Requirement 2e](/merit-badges/artificial-inte
 
 The ancient Greek inventor Ctesibius built one of the earliest known automatic devices: a water clock that kept time by regulating the flow of water through a mechanism. It required no human intervention to operate — the earliest concept of a self-running machine.
 
-### 1784 — The Power Loom
+### 1785 — The Power Loom
 
 Edmund Cartwright patented the power loom, which automated the weaving of cloth. Before this, fabric was woven entirely by hand on manual looms. The power loom was a key invention of the **Industrial Revolution** and dramatically increased textile production.
 
@@ -49,11 +49,7 @@ George Devol patented "Unimate," the first programmable industrial robot. In 196
 
 The PLC was invented for General Motors to replace the complex relay systems that controlled factory equipment. PLCs allowed engineers to reprogram factory automation with software instead of rewiring physical circuits. Today, PLCs control everything from traffic lights to roller coasters to water treatment plants.
 
-### 1971 — The First Email Auto-Responder
-
-Shortly after email was invented, someone figured out how to make a computer automatically reply to messages. This was one of the first examples of software-based office automation — a concept that would grow into the massive workflow automation industry we see today.
-
-### 2001 — Roomba, the Robot Vacuum
+### 2002 — Roomba, the Robot Vacuum
 
 iRobot's Roomba brought automation into people's homes in a new way. It navigated rooms autonomously using sensors and pre-programmed movement patterns. While early Roombas were not AI-powered (they bounced off walls randomly), they showed millions of people what a personal robot could do.
 
