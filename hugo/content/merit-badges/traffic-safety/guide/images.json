@@ -22,18 +22,18 @@
       "value": "Shows where each design feature on the page sits on a real road",
       "width": 1300,
       "height": 1000,
-      "v": "631b4ab7"
+      "v": "811808d9"
     },
     {
       "id": "car-blind-spots-mirrors",
       "file": "req6.md",
       "style": "diagram",
       "drawn": true,
-      "description": "Diagram of a car from above. The mirrors show a wedge behind the car on each side. A white car in the next lane sits in the striped blind spot beside the rear of the car.",
+      "description": "Diagram of a car from above. The mirrors show the area behind the car. A white car in the next lane sits in the striped blind spot beside the rear of the car.",
       "value": "Shows the hidden area that the lane-change routine is about",
       "width": 1100,
       "height": 1060,
-      "v": "21c3333b"
+      "v": "b2683b1f"
     },
     {
       "id": "truck-no-zones-around",

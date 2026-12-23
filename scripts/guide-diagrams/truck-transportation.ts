@@ -16,13 +16,21 @@ function billOfLading(): Diagram {
     `<rect x="${x}" y="${y}" width="${wide}" height="${tall}" fill="#fff" stroke="${INK}" stroke-width="4"/>` +
     text(x + 22, y + 52, title, { size: 44, weight: 700, anchor: "start" }) +
     lines
-      .map((s, i) => text(x + 22, y + 108 + i * 52, s, { size: 42, anchor: "start" }))
+      .map((s, i) =>
+        text(x + 22, y + 108 + i * 52, s, { size: 42, anchor: "start" }),
+      )
       .join("");
   const body =
     `<rect x="14" y="14" width="${w - 28}" height="${h - 28}" fill="#f2efe2" stroke="${INK}" stroke-width="6"/>` +
     text(w / 2, 88, "BILL OF LADING", { size: 60, weight: 700 }) +
-    box(50, 130, 440, 240, "Shipper (from)", ["Oak Street Tools", "Dayton, Ohio"]) +
-    box(510, 130, 440, 240, "Consignee (to)", ["Lakeside Hardware", "Erie, Pa."]) +
+    box(50, 130, 440, 240, "Shipper (from)", [
+      "Oak Street Tools",
+      "Dayton, Ohio",
+    ]) +
+    box(510, 130, 440, 240, "Consignee (to)", [
+      "Lakeside Hardware",
+      "Erie, Pa.",
+    ]) +
     box(50, 390, 580, 240, "Goods", ["1 pallet, 12 cartons", "hand tools"]) +
     box(650, 390, 300, 240, "Weight", ["500 lb"]) +
     box(50, 650, 900, 180, "Freight charges", ["Paid by: shipper (prepaid)"]) +

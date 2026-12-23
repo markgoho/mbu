@@ -22,7 +22,7 @@
       "value": "Lets Scouts match each car in the list to its shape",
       "width": 1200,
       "height": 1770,
-      "v": "1bbbe44a"
+      "v": "d7ce5881"
     },
     {
       "id": "diesel-electric-power-path",
@@ -33,7 +33,7 @@
       "value": "Shows the power path the page lists step by step",
       "width": 1340,
       "height": 1010,
-      "v": "04ebc0e9"
+      "v": "efef6405"
     },
     {
       "id": "railroad-company-departments",
@@ -110,7 +110,7 @@
       "value": "Shows why DC needs blocks to run one of two trains",
       "width": 1200,
       "height": 1080,
-      "v": "75e1f105"
+      "v": "5cf62e20"
     },
     {
       "id": "crossing-lights-and-gate",
@@ -121,7 +121,7 @@
       "value": "Shows the active devices together, as a driver sees them",
       "width": 1200,
       "height": 1180,
-      "v": "194d1aae"
+      "v": "c323ab77"
     },
     {
       "id": "semaphore-three-positions",
@@ -139,11 +139,11 @@
       "file": "req4.md",
       "style": "diagram",
       "drawn": true,
-      "description": "Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that, behind a No Trespassing sign.",
+      "description": "Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that.",
       "value": "Shows overhang and the 15-foot distance, which are hard to picture from words",
-      "width": 1240,
+      "width": 1100,
       "height": 860,
-      "v": "bf9c2401"
+      "v": "9ee701f8"
     }
   ]
 }

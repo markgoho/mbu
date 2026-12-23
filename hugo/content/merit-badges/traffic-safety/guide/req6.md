@@ -84,7 +84,7 @@ Different states have specific rules about divided and undivided roads, so learn
 
 Mirrors do not show everything. Blind spots are areas beside or behind a vehicle that a driver cannot see clearly in the mirrors alone. Trucks have especially large blind spots, but passenger cars have them too.
 
-{{< drg/image src="images/car-blind-spots-mirrors.avif" alt="Diagram of a car from above. The mirrors show a wedge behind the car on each side. A white car in the next lane sits in the striped blind spot beside the rear of the car." caption="Even with mirrors set well, a car in the next lane can hide beside your rear door. Exact zones differ with the car and the mirrors, so turn your head and look before you change lanes." >}}
+{{< drg/image src="images/car-blind-spots-mirrors.avif" alt="Diagram of a car from above. The mirrors show the area behind the car. A white car in the next lane sits in the striped blind spot beside the rear of the car." caption="Even with mirrors set well, a car in the next lane can hide beside your rear door. Exact zones differ with the car and the mirrors, so turn your head and look before you change lanes." >}}
 
 ### Why blind spots cause crashes
 

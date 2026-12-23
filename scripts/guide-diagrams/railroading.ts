@@ -1,5 +1,15 @@
 import { INK, LINE, MARK, text, type Diagram } from "./draw";
-import { arrow, at, dot, label, limb, PANTS, pointer, SHIRT, SKIN } from "./shared/figure";
+import {
+  arrow,
+  at,
+  dot,
+  label,
+  limb,
+  PANTS,
+  pointer,
+  SHIRT,
+  SKIN,
+} from "./shared/figure";
 import { GRASS, ROAD } from "./shared/road";
 
 const RED = "#d0342c";
@@ -13,7 +23,7 @@ const dims = (x1: number, x2: number, y: number) =>
 
 /** The track from the end: how far a train hangs over, and where it's safe. 22 px to a foot. */
 function clearance(): Diagram {
-  const [w, h, g, c] = [1240, 860, 680, 220];
+  const [w, h, g, c] = [1100, 860, 680, 220];
   const rail = (x: number) =>
     `<path d="M${x - 8} ${g - 74} h16 v8 h-5 v18 h9 v6 h-24 v-6 h9 v-18 h-5 Z" fill="${STEEL}" stroke="${INK}" stroke-width="3"/>`;
   const right = c + 52;
@@ -29,20 +39,58 @@ function clearance(): Diagram {
     <path d="M${right} ${g - 40} V${g + 78} M${c + 115} ${g - 100} V${g + 42}" stroke="${INK}" stroke-width="3" stroke-dasharray="10 9"/>` +
     dims(right, right + 330, g + 62) +
     label(right + 90, g + 130, "15 ft from the rail", 52, "start", 700) +
-    label(400, 90, "Overhang: 3 ft", 52, "start", 700) +
-    pointer(470, 110, c + 100, 290) +
-    `<path d="M830 ${g} V330" stroke="${INK}" stroke-width="14"/><rect x="690" y="290" width="270" height="170" fill="#fff" stroke="${INK}" stroke-width="6"/>` +
-    text(825, 362, "NO", { size: 50, weight: 700 }) +
-    text(825, 424, "TRESPASSING", { size: 38, weight: 700 }) +
-    `` +
-    limb([[1095, 530], [1085, 600], [1080, 662]], 30, PANTS) +
-    limb([[1125, 530], [1135, 600], [1140, 662]], 30, PANTS) +
-    limb([[1110, 435], [1110, 520]], 66, SHIRT) +
-    limb([[1078, 430], [1062, 480], [1070, 530]], 20, SHIRT) +
-    limb([[1142, 430], [1158, 480], [1150, 530]], 20, SHIRT) +
+    label(420, 330, "Overhang", 52, "start", 700) +
+    label(420, 390, "3 ft", 52, "start") +
+    pointer(440, 410, right + 32, g - 86) +
+    `<g transform="translate(900 ${g}) scale(.34) translate(-1110 ${-g + 18})">` +
+    limb(
+      [
+        [1095, 530],
+        [1085, 600],
+        [1080, 662],
+      ],
+      30,
+      PANTS,
+    ) +
+    limb(
+      [
+        [1125, 530],
+        [1135, 600],
+        [1140, 662],
+      ],
+      30,
+      PANTS,
+    ) +
+    limb(
+      [
+        [1110, 435],
+        [1110, 520],
+      ],
+      66,
+      SHIRT,
+    ) +
+    limb(
+      [
+        [1078, 430],
+        [1062, 480],
+        [1070, 530],
+      ],
+      20,
+      SHIRT,
+    ) +
+    limb(
+      [
+        [1142, 430],
+        [1158, 480],
+        [1150, 530],
+      ],
+      20,
+      SHIRT,
+    ) +
     dot([1110, 356], 40, SKIN) +
-    label(1110, 250, "Stay on", 52, "middle", 700) +
-    label(1110, 306, "this side", 52, "middle", 700);
+    "</g>" +
+    label(900, 440, "Stay on", 52, "middle", 700) +
+    label(900, 500, "this side", 52, "middle", 700);
   return { width: w, height: h, body };
 }
 
@@ -60,7 +108,7 @@ function crossingSignal(): Diagram {
   const stripes = Array.from(
     { length: 9 },
     (_, i) =>
-      `<path d="M${90 + i * 75} 790 l37 0 l-20 44 l-37 0 Z" fill="${RED}"/>`,
+      `<rect x="${98 + i * 75}" y="790" width="38" height="44" fill="${RED}"/>`,
   ).join("");
   const lamp = (x: number, on: boolean) =>
     `<circle cx="${x}" cy="560" r="78" fill="#2a2e2b" stroke="${INK}" stroke-width="5"/><circle cx="${x}" cy="560" r="44" fill="${on ? RED : "#6b2a26"}" stroke="${INK}" stroke-width="5"/>` +
@@ -140,7 +188,13 @@ function roadMarks(): Diagram {
 
 /** An upper-quadrant semaphore: the arm to the right of the mast. */
 function semaphore(): Diagram {
-  const panel = (i: number, angle: number, color: string, name: string, say: string) =>
+  const panel = (
+    i: number,
+    angle: number,
+    color: string,
+    name: string,
+    say: string,
+  ) =>
     at(
       i * 420 + 150,
       0,
@@ -191,8 +245,8 @@ function locomotive(): Diagram {
       .join("") +
     text(270, 578, "4", { size: 50, weight: 700 }) +
     text(1070, 578, "4", { size: 50, weight: 700 }) +
-    arrow("M870 400 V505 H1000 V520", 9) +
-    arrow("M850 400 V505 H330 V520", 9) +
+    arrow("M870 400 V494 H1070 V516", 9) +
+    arrow("M850 400 V494 H270 V516", 9) +
     `<path d="M0 616 H1340" stroke="${INK}" stroke-width="10"/>` +
     row(715, "1", "Diesel engine", "burns fuel, turns") +
     row(800, "2", "Alternator", "makes electricity") +
@@ -214,42 +268,95 @@ function carTypes(): Diagram {
   const cars: [string, string][] = [
     [
       "Boxcar",
-      box("M28 206 V50 H512 V206 Z", "#b5764f", ln("M205 58 V206 M335 58 V206 M270 58 V206 M70 50 V206 M115 50 V206 M160 50 V206 M380 50 V206 M425 50 V206 M470 50 V206")),
+      box(
+        "M28 206 V50 H512 V206 Z",
+        "#b5764f",
+        ln(
+          "M205 58 V206 M335 58 V206 M270 58 V206 M70 50 V206 M115 50 V206 M160 50 V206 M380 50 V206 M425 50 V206 M470 50 V206",
+        ),
+      ),
     ],
     ["Flatcar", box("M28 206 V176 H512 V206 Z", "#d8b487")],
     [
       "Gondola",
-      box("M28 206 V110 H512 V206 Z", "#8fa7b5", ln("M90 110 V206 M150 110 V206 M210 110 V206 M270 110 V206 M330 110 V206 M390 110 V206 M450 110 V206")),
+      box(
+        "M28 206 V110 H512 V206 Z",
+        "#8fa7b5",
+        ln(
+          "M90 110 V206 M150 110 V206 M210 110 V206 M270 110 V206 M330 110 V206 M390 110 V206 M450 110 V206",
+        ),
+      ),
     ],
     [
       "Hopper",
-      box("M28 66 H512 V120 L445 176 L400 176 L380 214 H330 L300 176 H240 L210 214 H160 L140 176 L95 176 L28 120 Z", "#9b9b93", ln("M100 66 V170 M185 66 V176 M270 66 V176 M355 66 V176 M440 66 V170 M34 124 V200 M506 124 V200") + ln("M28 202 H512", 10)),
+      box(
+        "M28 66 H512 V120 L445 176 L400 176 L380 214 H330 L300 176 H240 L210 214 H160 L140 176 L95 176 L28 120 Z",
+        "#9b9b93",
+        ln(
+          "M100 66 V170 M185 66 V176 M270 66 V176 M355 66 V176 M440 66 V170 M34 124 V200 M506 124 V200",
+        ) + ln("M28 202 H512", 10),
+      ),
     ],
     [
       "Tank car",
-      box("M70 80 H470 A62 62 0 0 1 470 200 H70 A62 62 0 0 1 70 80 Z", "#3f464c", `<rect x="236" y="54" width="68" height="28" fill="${STEEL}" stroke="${INK}" stroke-width="5"/>` + ln("M28 206 H512", 12)),
+      box(
+        "M70 80 H470 A62 62 0 0 1 470 200 H70 A62 62 0 0 1 70 80 Z",
+        "#3f464c",
+        `<rect x="236" y="54" width="68" height="28" fill="${STEEL}" stroke="${INK}" stroke-width="5"/>` +
+          ln("M28 206 H512", 12),
+      ),
     ],
     [
       "Well car",
       `<rect x="120" y="24" width="300" height="94" fill="#c8603f" stroke="${INK}" stroke-width="5"/><rect x="120" y="120" width="300" height="94" fill="#5c94b8" stroke="${INK}" stroke-width="5"/>` +
-        ln("M160 24 V118 M200 24 V118 M240 24 V118 M280 24 V118 M320 24 V118 M360 24 V118 M160 120 V170 M200 120 V170 M240 120 V170 M280 120 V170 M320 120 V170 M360 120 V170") +
-        box("M28 206 V176 H110 V172 H430 V176 H512 V206 H440 V226 H100 V206 Z", "#e9b949"),
+        ln(
+          "M160 24 V118 M200 24 V118 M240 24 V118 M280 24 V118 M320 24 V118 M360 24 V118 M160 120 V170 M200 120 V170 M240 120 V170 M280 120 V170 M320 120 V170 M360 120 V170",
+        ) +
+        box(
+          "M28 206 V176 H112 V172 H428 V176 H512 V206 H430 V226 H110 V206 Z",
+          "#e9b949",
+        ),
     ],
     [
       "Autorack",
-      box("M28 206 V26 H512 V206 Z", "#b9bdb6", ln("M28 86 H512 M28 146 H512 M88 26 V206 M148 26 V206 M208 26 V206 M268 26 V206 M328 26 V206 M388 26 V206 M448 26 V206")),
+      box(
+        "M28 206 V26 H512 V206 Z",
+        "#b9bdb6",
+        ln(
+          "M28 86 H512 M28 146 H512 M88 26 V206 M148 26 V206 M208 26 V206 M268 26 V206 M328 26 V206 M388 26 V206 M448 26 V206",
+        ),
+      ),
     ],
     [
       "Centerbeam",
-      box("M28 206 V180 H512 V206 Z M28 180 V40 H50 V180 Z M490 180 V40 H512 V180 Z", "#c8603f", `<rect x="50" y="40" width="440" height="24" fill="#c8603f" stroke="${INK}" stroke-width="5"/>` + ln("M110 64 V180 M170 64 V180 M230 64 V180 M290 64 V180 M350 64 V180 M410 64 V180", 12) + ln("M110 180 L170 64 M230 180 L290 64 M350 180 L410 64", 5)),
+      box(
+        "M28 206 V180 H512 V206 Z M28 180 V40 H50 V180 Z M490 180 V40 H512 V180 Z",
+        "#c8603f",
+        `<rect x="50" y="40" width="440" height="24" fill="#c8603f" stroke="${INK}" stroke-width="5"/>` +
+          ln(
+            "M110 64 V180 M170 64 V180 M230 64 V180 M290 64 V180 M350 64 V180 M410 64 V180",
+            12,
+          ) +
+          ln("M110 180 L170 64 M230 180 L290 64 M350 180 L410 64", 5),
+      ),
     ],
     [
       "Reefer",
-      box("M28 206 V50 H512 V206 Z", "#fff", ln("M215 58 V206 M325 58 V206") + `<rect x="430" y="96" width="68" height="84" fill="${STEEL}" stroke="${INK}" stroke-width="5"/>` + ln("M440 114 H488 M440 130 H488 M440 146 H488 M440 162 H488")),
+      box(
+        "M28 206 V50 H512 V206 Z",
+        "#fff",
+        ln("M215 58 V206 M325 58 V206") +
+          `<rect x="430" y="96" width="68" height="84" fill="${STEEL}" stroke="${INK}" stroke-width="5"/>` +
+          ln("M440 114 H488 M440 130 H488 M440 146 H488 M440 162 H488"),
+      ),
     ],
     [
       "Coach",
-      box("M28 206 V74 Q30 50 60 50 H480 Q510 50 512 74 V206 Z", STEEL, `<path d="M100 88 h62 v44 h-62 Z M176 88 h62 v44 h-62 Z M252 88 h62 v44 h-62 Z M328 88 h62 v44 h-62 Z" fill="#cfe6f2" stroke="${INK}" stroke-width="5"/><rect x="44" y="84" width="42" height="122" fill="#fff" stroke="${INK}" stroke-width="5"/><rect x="424" y="84" width="42" height="122" fill="#fff" stroke="${INK}" stroke-width="5"/>`),
+      box(
+        "M28 206 V74 Q30 50 60 50 H480 Q510 50 512 74 V206 Z",
+        STEEL,
+        `<path d="M100 88 h62 v44 h-62 Z M176 88 h62 v44 h-62 Z M252 88 h62 v44 h-62 Z M328 88 h62 v44 h-62 Z" fill="#cfe6f2" stroke="${INK}" stroke-width="5"/><rect x="44" y="84" width="42" height="122" fill="#fff" stroke="${INK}" stroke-width="5"/><rect x="424" y="84" width="42" height="122" fill="#fff" stroke="${INK}" stroke-width="5"/>`,
+      ),
     ],
   ];
   const body = cars
@@ -257,7 +364,12 @@ function carTypes(): Diagram {
       at(
         (i % 2) * 600 + 30,
         Math.floor(i / 2) * 350 + 10,
-        trucks(...((name === "Well car" ? [65, 475] : [95, 445]) as [number, number])) +
+        trucks(
+          ...((name === "Well car" ? [60, 480] : [95, 445]) as [
+            number,
+            number,
+          ]),
+        ) +
           d +
           text(270, 318, name, { size: 56, weight: 700 }),
       ),
@@ -284,7 +396,10 @@ function trackPlan(): Diagram {
     track(
       `M${X(24)} ${Y(5)} H${X(72)} A${r} ${r} 0 0 1 ${X(72)} ${Y(41)} H${X(24)} A${r} ${r} 0 0 1 ${X(24)} ${Y(5)} Z`,
     ) +
-    track(`M${X(26)} ${Y(5)} L${X(36)} ${Y(9)} H${X(60)} L${X(70)} ${Y(5)}`, "#2b6cb0") +
+    track(
+      `M${X(26)} ${Y(5)} L${X(36)} ${Y(9)} H${X(60)} L${X(70)} ${Y(5)}`,
+      "#2b6cb0",
+    ) +
     track(`M${X(68)} ${Y(41)} L${X(48)} ${Y(33)} H${X(22)}`, "#b4472e") +
     track(`M${X(58)} ${Y(37)} H${X(22)}`, "#b4472e") +
     track(`M${X(48)} ${Y(33)} L${X(38)} ${Y(29)} H${X(22)}`, "#b4472e") +
@@ -323,12 +438,21 @@ function scales(): Diagram {
         wheels +
         `<rect x="40" y="${y}" width="${wide}" height="${tall - 2.6 * k}" fill="#b5764f" stroke="${INK}" stroke-width="5"/><path d="M${40 + 16 * k} ${y + 6} V${y + tall - 2.7 * k} M${40 + 24.5 * k} ${y + 6} V${y + tall - 2.7 * k}" stroke="${INK}" stroke-width="4"/>`;
       const big = name === "O";
-      const [tx, ty] = big ? [70, y + tall + 58] : [40 + wide + 40, y + tall / 2 + 20];
+      const [tx, ty] = big
+        ? [70, y + tall + 58]
+        : [40 + wide + 40, y + tall / 2 + 20];
       y += tall + (big ? 96 : 40);
       return (
         car +
-        text(tx, ty, `${name}  1:${ratio}`, { size: 60, weight: 700, anchor: "start" }) +
-        text(tx + (name === "HO" ? 300 : 290), ty, size, { size: 56, anchor: "start" })
+        text(tx, ty, `${name}  1:${ratio}`, {
+          size: 60,
+          weight: 700,
+          anchor: "start",
+        }) +
+        text(tx + (name === "HO" ? 300 : 290), ty, size, {
+          size: 56,
+          anchor: "start",
+        })
       );
     })
     .join("");
@@ -349,13 +473,17 @@ function blocks(): Diagram {
   const feeder = (x: number, i: number, on: boolean) =>
     `<path d="M${x} 560 V690 M${x} 800 V880" stroke="${colors[i]}" stroke-width="12"/>
     <path d="M${x} 800 L${on ? x : x + 62} ${on ? 690 : 712}" stroke="${INK}" stroke-width="14" stroke-linecap="round"/><circle cx="${x}" cy="800" r="13" fill="${INK}"/><circle cx="${x}" cy="690" r="13" fill="${INK}"/>` +
-    text(x + 40, on ? 770 : 790, on ? "On" : "Off", { size: 56, weight: 700, anchor: "start" });
+    text(x + (on ? 40 : 80), on ? 770 : 790, on ? "On" : "Off", {
+      size: 56,
+      weight: 700,
+      anchor: "start",
+    });
   const body =
     seg("M590 90 H300 A220 220 0 0 0 300 530 H390", true) +
     seg("M414 530 H786", false) +
     seg("M810 530 H900 A220 220 0 0 0 900 90 H614", false) +
     loco(330, 90, "A") +
-    loco(600, 530, "B") +
+    loco(695, 530, "B") +
     arrow("M220 190 Q160 235 150 310", 12) +
     text(300, 330, "Block 1", { size: 60, weight: 700 }) +
     text(600, 440, "Block 2", { size: 60, weight: 700 }) +
@@ -368,7 +496,6 @@ function blocks(): Diagram {
     text(600, 1010, "Power pack", { size: 60, weight: 700 });
   return { width: 1200, height: 1080, body };
 }
-
 
 export const diagrams: Record<string, () => Diagram> = {
   "track-clearance-end-view": clearance,

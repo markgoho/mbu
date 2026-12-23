@@ -21,17 +21,14 @@ function carBlindSpots(): Diagram {
   const body =
     hatch +
     `<rect x="${l}" width="720" height="${h}" fill="${ROAD}"/><path d="M${l} 0 V${h} M${lane(3)} 0 V${h}" stroke="${INK}" stroke-width="6"/>` +
-    seen(`M${x - 74} ${y - 14} L${lane(0) + 40} ${h} H${x} L${x - 60} ${y + 150} Z`) +
-    seen(`M${x + 74} ${y - 14} L${lane(3) - 40} ${h} H${x} L${x + 60} ${y + 150} Z`) +
-    zone(
-      `M${x - 74} ${y + 10} L${lane(0) + 8} ${y + 70} V${y + 610} L${x - 80} ${y + 20} Z`,
+    seen(
+      `M${x - 74} ${y - 14} L${lane(0) + 8} ${y + 610} V${h} H${lane(3) - 8} V${y + 610} L${x + 74} ${y - 14} Z`,
     ) +
-    zone(
-      `M${x + 74} ${y + 10} L${lane(3) - 8} ${y + 70} V${y + 610} L${x + 80} ${y + 20} Z`,
-    ) +
+    zone(`M${x - 74} ${y - 14} L${lane(0) + 8} ${y + 70} V${y + 610} Z`) +
+    zone(`M${x + 74} ${y - 14} L${lane(3) - 8} ${y + 70} V${y + 610} Z`) +
     `<path d="M${lane(1)} 0 V${h} M${lane(2)} 0 V${h}" stroke="#fff" stroke-width="8" stroke-dasharray="90 80"/>` +
     at(x, y, carAbove(), 2) +
-    at(lane(0) + 82, y + 245, carAbove("#fff"), 2) +
+    at(lane(0) + 82, y + 215, carAbove("#fff"), 2) +
     label(w / 2 - 5, 80, "Your car", 56, "middle", 700) +
     pointer(w / 2 - 5, 96, x, 170) +
     label(16, 290, "Blind", 56, "start", 700) +
@@ -69,11 +66,15 @@ function safeRoad(): Diagram {
     <rect x="${b + 20}" y="452" width="${w}" height="96" rx="40" fill="${GRASS}" stroke="${INK}" stroke-width="6"/>
     <path d="M320 552 H625" stroke="#fff" stroke-width="9"/><path d="M626 503 V706" stroke="#fff" stroke-width="16"/><path d="M${b + 14} 294 V448" stroke="#fff" stroke-width="16"/>` +
     walk(232, 768) +
-    turn(505, 530, "M0 0 H60 Q84 0 84 -16") +
+    turn(505, 540, "M0 0 H50 Q66 0 66 -10 M54 -10 L66 -24 L78 -10 Z") +
     at(110, 590, `<g transform="rotate(90) scale(.62)">${carAbove()}</g>`) +
     at(300, 670, `<g transform="rotate(90) scale(.62)">${carAbove()}</g>`) +
     at(1220, 330, `<g transform="rotate(270) scale(.62)">${carAbove()}</g>`) +
-    at(440, 526, `<g transform="rotate(90) scale(.5)">${carAbove("#fff")}</g>`) +
+    at(
+      440,
+      526,
+      `<g transform="rotate(90) scale(.5)">${carAbove("#fff")}</g>`,
+    ) +
     label(40, 90, "Shoulder", 56, "start") +
     pointer(170, 110, 170, 260) +
     label(400, 90, "Crosswalk", 56, "start") +
@@ -96,7 +97,14 @@ function pennyTest(): Diagram {
     <g clip-path="url(#${id})"><g transform="translate(0 ${bottom - 200}) rotate(180) scale(-1 1)">
       <path d="M-150 210 C-140 120 -80 108 -52 90 C-70 74 -80 58 -76 34 L-98 26 L-78 -14 C-92 -66 -84 -132 -20 -156 C56 -172 104 -118 100 -46 C100 6 82 34 74 74 C90 116 150 120 170 210 Z" fill="#a4663a" stroke="${INK}" stroke-width="6"/>
       <path d="M-72 40 C-52 104 22 108 62 60" fill="none" stroke="${INK}" stroke-width="14"/><circle cx="-54" cy="-28" r="8" fill="${INK}"/></g></g>`;
-  const panel = (x: number, id: string, depth: number, name: string, a: string, b: string) => {
+  const panel = (
+    x: number,
+    id: string,
+    depth: number,
+    name: string,
+    a: string,
+    b: string,
+  ) => {
     const top = 500;
     const ribs = [-270, -130, 10, 150]
       .map(

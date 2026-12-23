@@ -93,7 +93,7 @@ These nine considerations are specifically for pedestrians who may be legitimate
 - **9. Do not linger in the crossing area.** Cross briskly and move at least 15 feet from the nearest rail before stopping.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/track-clearance-end-view.avif" alt="Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that, behind a No Trespassing sign." caption="The train is wider than the track. Fifteen feet from the nearest rail is where a driver or walker stops at a public crossing. Anywhere else, stay off railroad property completely." >}}
+{{< drg/image src="images/track-clearance-end-view.avif" alt="Train seen from the front. Its side sticks out 3 feet past the rail. A line marks 15 feet from the rail, and a person stands farther away than that." caption="The train is wider than the track. Fifteen feet from the nearest rail is where a driver or walker stops at a public crossing. Anywhere else, stay off railroad property completely." >}}
 
 {{< drg/safety-first >}}
 Distraction is the number-one factor in pedestrian incidents at crossings. Even a brief glance at a phone can cost a second of reaction time that matters enormously when a train is seconds away.
