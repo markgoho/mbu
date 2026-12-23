@@ -36,7 +36,7 @@ Hockey skates prioritize speed, lateral mobility, and durability. The boot is lo
 
 Speed skates maximize gliding efficiency. The boot is very low-cut to allow full ankle range of motion. The blade is long — often extending beyond both the toe and heel of the boot — and nearly flat. Speed skates have no toe pick. Two types exist: **short-track** skates (for 111-meter indoor ovals) and **long-track** skates (for 400-meter ovals), with the long-track version sometimes using a **clap-skate** mechanism that hinges at the toe to increase push-off power.
 
-{{< drg/image src="images/ice-skate-types-comparison.avif" alt="Side-by-side diagram of figure skate, hockey skate, and speed skate with labeled parts including blade, toe pick, rocker, and boot height" >}}
+{{< drg/image src="images/ice-skate-parts.avif" alt="Side views of three skates. The figure skate has a high boot, toe picks at the front of the blade and a curved blade. The hockey skate has a lower boot, a hard toe cap and no toe picks. The speed skate has a very low boot and a long, flat blade that sticks out past the toe and heel. A fourth picture shows a blade from the end: two edges, inside and outside, with a hollow between them" caption="The inside edge is the one next to your other foot." >}}
 
 {{< drg/tip >}}
 When discussing this requirement with your counselor, bring your skates and point to each part as you explain it. Physical examples are more convincing than reciting a list from memory.

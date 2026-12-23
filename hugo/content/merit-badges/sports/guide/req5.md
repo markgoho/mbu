@@ -114,7 +114,7 @@ A good diagram shows that you understand where the sport happens and how the spa
 - key lines, marks, zones, or apparatus
 - any special safety zones if relevant
 
-{{< drg/image src="images/playing-area-diagram-example.avif" alt="Simple labeled sports playing area diagram with boundaries, scoring areas, and player positions" >}}
+{{< drg/image src="images/soccer-field-markings.avif" alt="Soccer field from above with labels: goal, goal area, penalty area, penalty mark, center circle, halfway line, touchline on the long side and goal line on the short side" caption="An example for soccer. Label your own sport's field, court, pool or track the same way." >}}
 
 ## Requirement 5g
 

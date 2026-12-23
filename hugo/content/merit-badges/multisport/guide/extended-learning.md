@@ -34,7 +34,7 @@ Beginners often think transitions are just about speed. They are really about cl
 
 Elite athletes practice transitions because they know small mistakes multiply under pressure. That is true for Scouts too. The more automatic your setup becomes, the more energy you save for the parts of the event that matter most.
 
-{{< drg/image src="images/multisport-season-progression.avif" alt="Visual timeline showing base training, build weeks, taper, and race day for a youth multisport season" >}}
+{{< drg/image src="images/season-training-load.avif" alt="Bar chart of training hours a week over 12 weeks. Base: about 3 to 4 hours. Build: rises to 5.5 hours, with an easier week in the middle. Taper: drops to 3.5 and then 2 hours. A flag marks race day after the taper" caption="An example 12-week season. Training drops before the race so you start rested." >}}
 
 ## Adaptive and Inclusive Multisport
 
