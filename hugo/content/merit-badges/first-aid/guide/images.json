@@ -3,17 +3,6 @@
   "style_context": "Emergency response, first aid procedures, medical assessment, CPR, wound care, splinting, bandaging, and outdoor injury response techniques",
   "images": [
     {
-      "id": "glove-removal-sequence",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Four-panel instructional sequence showing hands removing disposable medical gloves safely: pinch the outside of one glove near the wrist, peel it off inside-out, slide two bare fingers under the remaining glove cuff, peel it off inside-out over the first glove, and drop both gloves into a sealed trash bag; clean neutral background, short callout labels only, no branding or logos",
-      "value": "Shows the exact inside-out glove removal sequence and finger placement that text alone cannot teach clearly",
-      "width": 800,
-      "height": 447,
-      "v": "483df88f"
-    },
-    {
       "id": "tick-removal-technique",
       "file": "req3.md",
       "style": "annotated-photo",
@@ -36,6 +25,28 @@
       "v": "2a07f908"
     },
     {
+      "id": "tourniquet-above-wound",
+      "file": "req4.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "An arm with a tourniquet 2 to 3 inches above a forearm wound, and a leg with a wound just below the knee and the tourniquet above the knee",
+      "value": "Shows which side of the wound the tourniquet goes on, how far away, and what to do near a joint",
+      "width": 1100,
+      "height": 830,
+      "v": "f449ea15"
+    },
+    {
+      "id": "recovery-position-from-above",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A person on their side seen from above: head on the outstretched lower arm, top hand on the ground in front, top knee bent in front",
+      "value": "Shows where each arm and leg goes so the body stays on its side",
+      "width": 1200,
+      "height": 690,
+      "v": "0f6a3893"
+    },
+    {
       "id": "aed-pad-placement-chest",
       "file": "req7.md",
       "style": "diagram",
@@ -47,48 +58,48 @@
       "v": "6ca8e11c"
     },
     {
-      "id": "injury-tissue-map",
+      "id": "cpr-hands-and-push",
+      "file": "req7.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "The spot for the heel of the hand on the lower half of the breastbone, and a rescuer pushing with straight arms",
+      "value": "Shows the exact hand position and the straight-armed push over the chest",
+      "width": 1000,
+      "height": 1275,
+      "v": "7f16fd40"
+    },
+    {
+      "id": "elbow-tissues",
       "file": "req8a.md",
-      "style": "illustrated",
-      "verb_family": "describe",
-      "description": "Educational cross-section illustration of a joint region with clearly differentiated bone, ligament, tendon, muscle, and joint surfaces, each visually distinct and lightly labeled, with small callouts matching common injuries to the tissue involved: sprain to ligament, strain and tear to muscle, tendon rupture to tendon, fracture to bone, dislocation to joint alignment; clean textbook style, horizontal labels only",
-      "value": "Shows how the injured tissues relate to each other anatomically, which turns vocabulary into a mental model that text cannot provide",
-      "width": 800,
-      "height": 447,
-      "v": "c8d04cc3"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A bent elbow in cutaway with bone, muscle, tendon, ligament and joint labeled",
+      "value": "Shows what each tissue connects, so the injury names make sense",
+      "width": 980,
+      "height": 860,
+      "v": "9edfcb89"
     },
     {
-      "id": "rice-elevation-and-compression",
-      "file": "req8b.md",
-      "style": "comparison",
-      "verb_family": "show",
-      "description": "Two-panel comparison for ankle injury care: left panel shows a lower leg elevated on packs so the ankle is above heart level with a cloth-wrapped cold pack and light compression wrap, right panel shows the common wrong setup with the ankle resting too low and ice placed directly on bare skin; realistic but clean educational scene, no branding, tiny correct and wrong labels only",
-      "value": "Shows above-heart elevation and proper ice-plus-compression setup in a way text cannot demonstrate spatially",
-      "width": 800,
-      "height": 447,
-      "v": "74d7dc81"
-    },
-    {
-      "id": "arm-sling-triangular-bandage",
+      "id": "arm-sling-two-steps",
       "file": "req8d.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Three-panel triangular bandage sling diagram: panel one shows bandage orientation before folding around the injured arm, panel two shows a completed standard sling with forearm at about 90 degrees and hand slightly higher than elbow, panel three shows an elevation sling for collarbone injury with fingertips pointing toward the opposite shoulder and a swathe around the torso; short horizontal labels only, clean white background",
-      "value": "Shows the difference between standard and elevation sling geometry, a positional distinction prose alone is poor at teaching",
-      "width": 800,
-      "height": 447,
-      "v": "ad5e42e9"
+      "drawn": true,
+      "description": "Two steps of an arm sling: the open cloth behind the forearm, then the lower end brought up and tied at the side of the neck",
+      "value": "Shows which way the cloth faces and where each corner ends up",
+      "width": 1300,
+      "height": 900,
+      "v": "49c3eb45"
     },
     {
-      "id": "ankle-figure-eight-wrap-sequence",
-      "file": "req8d.md",
-      "style": "illustrated",
-      "verb_family": "show",
-      "description": "Four-step instructional sequence for wrapping a sprained ankle with an elastic bandage: start at the ball of the foot, wrap around the foot, angle diagonally across the front of the ankle, continue behind the ankle and repeat the figure-eight pattern, ending with overlapping spirals up the lower leg and toes left exposed; clean medical illustration, minimal labels, no logos",
-      "value": "Shows the wrap path and repeated figure-eight pattern that text alone cannot make easy to follow while bandaging",
-      "width": 800,
-      "height": 447,
-      "v": "610663d1"
+      "id": "femur-splint-two-boards",
+      "file": "req8e.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A person on their back seen from above with a long outer splint, a shorter inner splint and six ties, none on the break",
+      "value": "Shows how long each splint is and where the ties go",
+      "width": 1260,
+      "height": 650,
+      "v": "bb685066"
     },
     {
       "id": "box-breathing-cycle",
@@ -102,15 +113,15 @@
       "v": "6e9ef129"
     },
     {
-      "id": "stroke-fast-checks",
+      "id": "stroke-face-and-arm-signs",
       "file": "req13.md",
-      "style": "comparison",
-      "verb_family": "identify",
-      "description": "Four-panel FAST stroke recognition image: face droop when smiling, one arm drifting lower when both arms are raised, slurred speech while repeating a simple phrase shown as a distorted speech bubble, and a final urgent clock panel emphasizing time to call emergency services immediately; clear medical illustration style, large simple labels face arms speech time only, no logos",
-      "value": "Shows the visible differences a bystander must recognize during FAST screening, pattern recognition that text alone cannot train as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "19a5e644"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A face with one side drooping, and a person holding out both arms while one drifts down",
+      "value": "Shows what a droop and an arm drift look like",
+      "width": 1290,
+      "height": 620,
+      "v": "38325dc5"
     }
   ]
 }

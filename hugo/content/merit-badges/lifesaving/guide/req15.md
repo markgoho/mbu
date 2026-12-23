@@ -52,37 +52,39 @@ When in doubt, **assume a spinal injury.** If there is any chance the victim hit
 
 ### Requirement 15b: Supporting Faceup Victim
 
-This technique is called **in-line stabilization.** You keep the victim's head, neck, and spine in a straight line while supporting them at the surface in standing-depth water.
+In calm water, use the **hip and shoulder support.** You hold the victim level at the surface with the head, neck, and spine in a straight line.
 
 **Step by step:**
 1. **Approach the victim carefully** — do not create waves or disturbance that could move them.
-2. **Position yourself at the victim's head.** Stand behind them (at the top of their head).
-3. **Place your hands on either side of the victim's head** — one hand on each side, fingers supporting the back of the skull, palms against the ears.
-4. **Gently squeeze your forearms against the victim's upper arms/shoulders.** This traps the head between your forearms and creates a "splint" effect.
-5. **Keep the head, neck, and body in a straight line.** Do not tilt, bend, or rotate.
-6. **Lower yourself** so that the victim's head and body float at the surface. The water provides buoyancy — you provide stability.
-7. **Hold this position** and wait for help. Do not move the victim unless they are in immediate danger (e.g., the water is rising).
+2. **Move to the victim's side** and lower yourself until the water is at your chest.
+3. **Tell a conscious victim not to move,** and to answer you out loud instead of nodding or shaking the head.
+4. **Slide one arm under the shoulders and the other under the hips.**
+5. **Keep the face clear of the water,** but don't lift the victim any higher.
+6. **Hold this position** and wait for help. Check that the victim is breathing. Another rescuer can support the other side or stand near the head to keep swimmers away.
+
+{{< drg/image src="images/hip-and-shoulder-support.avif" alt="A rescuer stands in chest-deep water beside a victim who floats faceup and level. One of the rescuer’s arms is under the victim’s shoulders and the other is under the hips. The victim’s face is clear of the water" caption="This works in calm water. In waves it doesn’t keep the head still, so use the head splint." >}}
+
+**Head splint for a faceup victim:** Stand behind the head, facing the feet. Bring the victim's arms up beside the head, then press them against the ears so the head can't move.
 
 ### Requirement 15c: Turning Facedown Victim Faceup
 
-A facedown victim with a potential spinal injury cannot breathe. You must turn them faceup — but you must do it without bending or twisting their spine. This technique is called a **log roll** or **vice grip turn.**
+A facedown victim with a potential spinal injury cannot breathe. You must turn them faceup — but you must do it without bending or twisting their spine. Use the **head splint**, which holds the head still between the victim's own arms.
 
 **Step by step:**
-1. **Approach the victim at their side**, near their head.
-2. **Place one arm along the victim's spine** — your forearm along their back, your hand supporting the base of their skull.
-3. **Place your other arm along the victim's chest** — your forearm across their breastbone, your hand supporting their chin.
-4. **Clamp your arms together**, trapping the victim's head between your forearms. This is the "vice grip."
-5. **Slowly roll the victim toward you**, rotating their entire body as a single unit. Do not let the head move independently of the body.
-6. **Continue the rotation until the victim is faceup.**
-7. **Transition to the faceup support position** — both hands supporting the head, forearms bracing the shoulders.
-8. **Ensure the victim's face is clear of the water** and check for breathing.
+1. **Approach from the side** and stand near the victim's head.
+2. **Move the victim's arms forward** alongside the head if they are hanging down.
+3. **Grasp both upper arms,** between the elbow and the shoulder. Reach across to the far arm first: your right hand to their right arm, or left to left, with your thumb toward their hand.
+4. **Squeeze the arms against the ears** to trap the head.
+5. **Glide the victim slowly forward** and roll them faceup. Push the near arm down and pull the far arm across. Lower yourself in the water so you don't lift them.
+6. **Keep the pressure on the arms.** Brace your near hand against your shoulder to make it easier.
+7. **Make sure the face is clear of the water** and check for breathing.
 
 ### Critical Rules for Spinal Management
 
 {{< drg/checklist title="Do's and Don'ts" subtitle="Absolute rules when managing a suspected spinal injury" >}}
 - DO call 911 immediately — this is a medical emergency beyond your training to fully manage
 - DO keep the victim still — movement is the enemy
-- DO support the head and neck at all times
+- DO keep the head, neck, and spine in a straight line. Use the head splint if there are waves
 - DO keep the victim in the water until professional help arrives (the water supports the body and reduces movement)
 - DO NOT bend, twist, or rotate the victim's neck
 - DO NOT pull the victim out of the water unless they are in immediate danger or not breathing (and you must perform CPR)
@@ -100,7 +102,7 @@ At a lake, someone dives off a rock into shallow water. They float to the surfac
 - **Assume spinal injury.** The mechanism (diving + impact) makes it likely.
 - **Call 911 immediately.** Send a bystander.
 - **Wade carefully** to the victim. Do not create waves.
-- **Perform the vice grip turn** — rotate them faceup while keeping head, neck, and body aligned.
+- **Use the head splint** — rotate them faceup while keeping head, neck, and body aligned.
 - **Support in the faceup position.** Check for breathing.
 - **If not breathing**, you must remove them from the water and begin CPR — keeping the spine as straight as possible during extrication.
 - **Wait for EMS.** Maintain stabilization until paramedics take over.

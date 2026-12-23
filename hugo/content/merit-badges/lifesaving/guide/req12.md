@@ -15,14 +15,14 @@ This is the requirement that could save your life as a rescuer. No matter how ca
 
 ### The Principle Behind Every Escape
 
-Every escape technique is built on one simple fact: **a panicking victim wants to stay at the surface.** If you submerge, they will let go. Their survival instinct forces them to push away from anything that is going down and reach for anything that is going up.
+Every escape technique is built on one simple fact: **a panicking victim wants to stay at the surface.** If you submerge, they will likely let go. Their survival instinct forces them to push away from anything that is going down and reach for anything that is going up.
 
 This means your escape strategy always starts the same way:
 
-1. **Take a deep breath.** You are about to go underwater.
+1. **Take a quick breath.** You are about to go underwater.
 2. **Tuck your chin.** Protect your airway.
-3. **Submerge.** Push yourself down.
-4. **Break the grip** using the specific technique for that hold.
+3. **Submerge** fast.
+4. **If they still hold on, break the grip** using the specific technique for that hold.
 5. **Swim away underwater** and resurface at a safe distance.
 6. **Reassess and try again** — this time with a buoyant aid and better positioning.
 
@@ -47,25 +47,22 @@ Practice the wrist escape on dry land first with a partner. Have them grab your 
 A victim facing you wraps both arms around your head and shoulders, pressing you against their chest.
 
 **Technique:**
-1. **Take a breath and tuck your chin** against the victim's chest. This protects your airway.
-2. **Submerge.** Push yourself downward by bending at the waist and driving your hips under the victim.
-3. **Place both hands on the victim's hips** and push them away from you as you go deeper.
-4. **Turn the victim** as you push — spin them so their back is toward you.
-5. **Swim away underwater** behind them and resurface at a safe distance.
-6. **If possible**, transition to a rear approach position for a safer rescue attempt.
+1. **Take a quick breath.**
+2. **Tuck your chin** down so it doesn't catch on the victim's arm. Turn your head to either side and raise your shoulders.
+3. **Submerge.** Sweep your arms up, as in a feetfirst surface dive, and take the victim down with you. Most victims let go here.
+4. **If they don't let go,** put your hands under their arms and push up and away. With a small victim, you can push up against the hips instead.
+5. **Swim clear underwater** and surface at a safe distance.
 
 ### Rear Head Hold Escape
 
 A victim behind you wraps both arms around your head and shoulders from the rear.
 
 **Technique:**
-1. **Take a breath and tuck your chin.** The victim's arms are around your neck from behind — tucking your chin protects your airway and creates space.
-2. **Submerge.** Drive yourself downward.
-3. **Grab the victim's elbow** (the arm that is highest or most constraining) with both hands.
-4. **Push the arm up and over your head** while you duck under it.
-5. **Spin to face the victim** as you come free. Keep hold of their arm.
-6. **Push them away** and swim to a safe distance.
-7. **Resurface** behind or to the side of the victim.
+1. **Take a quick breath.**
+2. **Tuck your chin** to either side and raise your shoulders.
+3. **Submerge.** Sweep your arms up, as in a feetfirst surface dive, and take the victim down with you. Most victims let go here.
+4. **If they don't let go,** grasp their upper arms near the elbows. Shove up and away while you twist your head and shoulders free.
+5. **Swim clear underwater** before you surface. Don't struggle with the victim or try to hold them.
 
 ### After the Escape
 
@@ -97,8 +94,8 @@ You are in the water and a panicking swimmer lunges at you, wrapping arms around
 
 - **Do not fight.** Fighting at the surface wastes energy and keeps you in danger.
 - **Take a breath** if you can, then **tuck your chin** and **submerge.**
-- **Place your hands on the victim's hips** and push firmly downward and away.
-- **Swim underwater** behind the victim and surface at least 10 feet away.
+- **If they still hold on,** put your hands under their arms and push up and away.
+- **Swim underwater** and surface at least 10 feet away.
 - **Shout for backup** if anyone else is nearby.
 - **Do not approach again** without a buoyant aid between you and the victim.
 {{< /drg/be-prepared >}}

@@ -32,6 +32,8 @@ Drowning is one of the fastest emergencies you will ever encounter. From the mom
 
 Not every person in trouble is actively drowning. It is important to tell the difference, because your rescue approach will change.
 
+{{< drg/image src="images/distressed-or-drowning.avif" alt="Two swimmers in deep water. The distressed swimmer has the head above the surface, waves one arm, calls for help and kicks. The drowning person is upright and silent with the mouth at the surface, both arms pressing down at the sides and the legs still" caption="A distressed swimmer can wave and call. A drowning person can’t." >}}
+
 **Distressed Swimmer:**
 - Can still wave or call for help
 - May be floating or treading water poorly

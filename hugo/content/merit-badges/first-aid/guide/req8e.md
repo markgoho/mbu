@@ -97,6 +97,8 @@ A femur fracture is one of the most serious orthopedic injuries. As discussed in
 5. Check distal PSM after.
 6. A femur fracture patient should be evacuated as a priority — this injury requires hospital care.
 
+{{< drg/image src="images/femur-splint-two-boards.avif" alt="A person on their back, seen from above. One splint runs along the outside from the armpit past the heel, and one along the inside from the crotch past the heel. Ties go around the chest, hip, above the break, below the break, knee and ankle, all knotted on the outer splint" caption="Pad both splints. Tying the legs together as well adds support." >}}
+
 {{< drg/safety-first >}}
 A femur fracture patient may be in or developing shock. Monitor for pale, cool skin, rapid weak pulse, and confusion. Keep them warm with a sleeping bag or emergency blanket. Do not delay transport while perfecting the splint.
 {{< /drg/safety-first >}}

@@ -24,7 +24,7 @@ Every hike, climb, and game of capture-the-flag carries a chance of injuring a m
 
 Understanding which of these is injured helps you understand the mechanism, the severity, and the care required.
 
-{{< drg/image src="images/injury-tissue-map.avif" alt="Joint-region anatomy map showing bone, ligament, tendon, muscle, and joint surfaces with callouts linking each injury type to the tissue involved" >}}
+{{< drg/image src="images/elbow-tissues.avif" alt="A bent elbow, cut away. A muscle on the upper arm ends in a white tendon that attaches to the forearm bone. A yellow ligament crosses the joint from the upper-arm bone to the forearm bone" caption="A strain hurts the muscle or tendon. A sprain hurts the ligament. A fracture breaks the bone, and a dislocation moves it out of the joint." >}}
 
 ## Soft Tissue Injuries (Muscles and Tendons)
 

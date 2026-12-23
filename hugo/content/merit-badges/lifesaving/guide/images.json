@@ -19,14 +19,6 @@
       "v": "134095f6"
     },
     {
-      "id": "lake-lifeguard-stand",
-      "file": "_index.md",
-      "description": "A wooden lifeguard stand at a freshwater lake beach. A red rescue tube hangs on the side of the chair. In the background, swimmers enjoy the designated swimming area marked by buoy lines. Pine trees line the far shore. Late afternoon golden light. Peaceful but vigilant atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "21e4594e"
-    },
-    {
       "id": "safe-swim-defense-pool",
       "file": "req1.md",
       "description": "A supervised swimming area at a Scout summer camp. Clearly marked swimming lanes with rope and buoy dividers separating shallow and deep areas. A buddy board is visible near the entrance. A lifeguard sits on an elevated wooden chair scanning the water. Several Scouts swim in the background. Clean, organized, safe environment.",
@@ -42,6 +34,17 @@
       "width": 800,
       "height": 447,
       "v": "7236bf25"
+    },
+    {
+      "id": "distressed-or-drowning",
+      "file": "req3b.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A distressed swimmer waving and calling next to a drowning person, upright and silent with the mouth at the surface",
+      "value": "Shows the two body positions at the waterline, which look alike in words but not in the water",
+      "width": 1300,
+      "height": 900,
+      "v": "cc068875"
     },
     {
       "id": "reach-throw-row-go",
@@ -119,13 +122,48 @@
       "value": "Shows the positions all at once: rescuer between the swimmer and shore, about 10 feet of open water between them, hands empty, back to shore. Spacing and facing that a list of steps cannot show"
     },
     {
-      "id": "surface-dives-comparison",
+      "id": "wrist-tow-head-first",
+      "file": "req13.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A rescuer on their side towing a faceup victim head first by the wrist, both arms straight",
+      "value": "Shows the direction of the tow and how the two bodies line up",
+      "width": 1300,
+      "height": 640,
+      "v": "cc5406ac"
+    },
+    {
+      "id": "feetfirst-surface-dive-steps",
       "file": "req14.md",
-      "style": "comparison",
-      "description": "A side-by-side illustration showing two types of surface dives. On the left, a feetfirst surface dive: a swimmer pushes arms down, rises up, then sinks straight down feetfirst with arms at sides, then tucks to swim along the bottom. On the right, a headfirst pike dive: a swimmer bends at the waist, lifts legs above the surface, and drives down headfirst in a streamlined position. Both sequences shown with multiple body positions in a progression. Blue water, clear educational style.",
-      "width": 800,
-      "height": 447,
-      "v": "f21155f0"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four stages of a feetfirst surface dive, upright from start to finish",
+      "value": "Shows that the feet stay down the whole way and when the arms push up",
+      "width": 1280,
+      "height": 900,
+      "v": "c4d2f879"
+    },
+    {
+      "id": "headfirst-surface-dive-steps",
+      "file": "req14.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Four stages of a pike surface dive, from a glide to a vertical body with the legs in the air",
+      "value": "Shows the sharp bend at the waist and the straight, vertical finish",
+      "width": 1280,
+      "height": 900,
+      "v": "3281d982"
+    },
+    {
+      "id": "hip-and-shoulder-support",
+      "file": "req15.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A rescuer beside a faceup victim in chest-deep water with one arm under the shoulders and one under the hips",
+      "value": "Shows where the arms go and that the body stays level",
+      "width": 1200,
+      "height": 700,
+      "v": "c8b7acd5"
     },
     {
       "id": "cpr-assessment-steps",

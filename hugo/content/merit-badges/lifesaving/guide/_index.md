@@ -92,8 +92,6 @@ If someone falls through ice, do NOT walk out onto the ice after them. Lie flat 
 The United States Lifesaving Association estimates that lifeguards at guarded beaches rescue over 100,000 people from the surf every year. The survival rate for drowning at a beach staffed with trained lifeguards is over 99%.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/lake-lifeguard-stand.avif" alt="A lifeguard stand at a lake beach with a red rescue tube hanging on the side, swimmers visible in the background" >}}
-
 ---
 
 Now let's dive into the requirements for the Lifesaving merit badge — starting with the foundation of every safe aquatic activity.

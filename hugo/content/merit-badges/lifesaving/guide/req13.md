@@ -55,11 +55,12 @@ This technique is used when no equipment is available and the victim is facedown
 1. **Enter and swim** to the victim with a strong approach stroke.
 2. **Verify unconsciousness** (voice + splash).
 3. **Approach from the front** — swim to the victim's head.
-4. **Grasp one of the victim's wrists** with your dominant hand.
-5. **Roll the victim faceup** if they are facedown (turn them toward you so you can see their face).
-6. **Extend their arm above their head** and tow, keeping their face above water.
-7. **Swim on your side** using the sidestroke, pulling the victim by the wrist.
-8. **Remove from the water and position for CPR.**
+4. **Take the victim's opposite wrist.** Reach across as if to shake hands, and grip under the wrist with your palm up.
+5. **Roll the victim faceup.** Start the tow, then turn your thumb up and over. The arm turns and the body follows.
+6. **Tow with the sidestroke.** Keep your towing arm and the victim's arm straight. The pull keeps the victim faceup.
+7. **Remove from the water and position for CPR.**
+
+{{< drg/image src="images/wrist-tow-head-first.avif" alt="A rescuer swims on their side and tows a victim head first. The victim floats faceup with one arm stretched out past the head, and the rescuer holds that wrist. Both arms are straight, and both faces are above the water" caption="The arrow shows the way they travel." >}}
 
 ### Requirement 13c: Rear Approach and Armpit Tow
 

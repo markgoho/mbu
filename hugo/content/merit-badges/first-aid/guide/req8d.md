@@ -30,13 +30,13 @@ An arm sling immobilizes the arm, supports the weight of the forearm and hand, a
 
 1. Place the triangular bandage with one point at the elbow; the long edge runs along the uninjured side.
 2. Support the arm at a 90-degree angle or slightly above, with the hand slightly higher than the elbow.
-3. Bring the bottom point of the triangle up over the forearm and tie behind the neck. Pad the knot for comfort.
-4. The wrist and thumb should be exposed to monitor circulation (check color, warmth, and capillary refill).
+3. Bring the bottom point of the triangle up over the forearm and tie the ends at the side of the neck. Pad the knot for comfort.
+4. Leave the fingers showing so you can check circulation (check color, warmth, and capillary refill).
 5. Secure the elbow point with a pin or by twisting and tucking it.
 
 ### Elevation Sling (for shoulder or collarbone injury)
 
-For collarbone (clavicle) fractures, the arm needs to be supported with the elbow slightly elevated — not in the standard 90-degree position.
+For collarbone (clavicle) fractures, the hand sits higher than the elbow, and a second bandage holds the upper arm against the body.
 
 1. Place the triangular bandage as above, but angle the forearm higher, so fingertips point toward the opposite shoulder.
 2. The injured shoulder should be allowed to drop naturally — not forced up.
@@ -51,7 +51,7 @@ After any sling, check the fingers for:
 
 If circulation is impaired, loosen the sling immediately.
 
-{{< drg/image src="images/arm-sling-triangular-bandage.avif" alt="Three-panel triangular bandage diagram showing standard sling setup, completed sling, and elevation sling for collarbone injury" >}}
+{{< drg/image src="images/arm-sling-two-steps.avif" alt="Two steps of an arm sling. First, the open triangle lies between the arm and the chest, with one corner over the good shoulder, the point past the injured elbow and the long edge down the good side. Second, the lower corner comes up over the forearm and is tied to the other corner beside the neck, with the hand higher than the elbow" caption="Pad the knot, and leave the fingers showing so you can check them." >}}
 
 {{< drg/video
     title="Bandages for Sprained Ankle, Head, Upper Arm, Collarbone"
@@ -78,8 +78,6 @@ Ankle wrapping supports the joint, limits excessive movement, and reduces swelli
 ### Cravat Bandage for Ankle
 
 A cravat is a triangular bandage folded lengthwise to form a strip. It can be used as a figure-8 wrap for the ankle in the same manner as the elastic wrap above.
-
-{{< drg/image src="images/ankle-figure-eight-wrap-sequence.avif" alt="Four-step ankle wrapping sequence showing the figure-eight path from the ball of the foot across the ankle and up the lower leg" >}}
 
 **Field tip:** If no elastic bandage is available, a clothing strip, rolled sock, or bandana can be used as an improvised cravat.
 

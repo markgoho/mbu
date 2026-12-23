@@ -136,6 +136,10 @@ Use a tourniquet when:
 - On neck, chest, or abdominal wounds (only for extremities)
 - Over a joint (knee or elbow)
 
+Place it 2 to 3 inches above the wound, between the wound and the heart. If that spot is a joint, move it above the joint.
+
+{{< drg/image src="images/tourniquet-above-wound.avif" alt="Two examples. On the arm, the wound is on the forearm and the tourniquet is 2 to 3 inches closer to the heart, below the elbow. On the leg, the wound is just below the knee and the tourniquet is above the knee. The elbow and knee are crossed out" caption="The tourniquet always goes between the wound and the heart." >}}
+
 ### Benefits
 
 - Can stop life-threatening limb hemorrhage within seconds
