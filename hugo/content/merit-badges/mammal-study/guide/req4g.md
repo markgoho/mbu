@@ -31,10 +31,10 @@ That reaches a carnivorous mammal in four stages after the soil.
 
 Another might be:
 
-1. **Soil nutrients** support berry-producing shrubs
-2. **Shrubs** feed a rabbit
-3. **Rabbit** is eaten by a weasel
-4. **Weasel** is the carnivorous mammal
+1. **Soil nutrients** support meadow grass
+2. **Grass** feeds a grasshopper
+3. **Grasshopper** is eaten by a mouse
+4. **Mouse** is eaten by a weasel
 
 Your exact chains will depend on species and habitats in your area.
 
