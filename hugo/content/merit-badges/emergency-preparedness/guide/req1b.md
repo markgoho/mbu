@@ -107,7 +107,7 @@ Tsunamis are triggered by underwater earthquakes or volcanic eruptions. A wave c
 
 ### 18. Major Flooding or Flash Flood with Water Outage
 
-Floods are the most common natural disaster in the United States. Flash floods can develop in minutes. Just six inches of moving water can knock you off your feet, and two feet can carry away a vehicle.
+Floods are the most common natural disaster in the United States. Flash floods can develop in minutes. Just six inches of moving water can knock you off your feet, 12 inches can carry away most cars, and two feet can carry away SUVs and trucks.
 
 **Think about:** Why should you never walk or drive through floodwater? Where is the safest place during a flood? How do you purify water if the supply is contaminated?
 
@@ -153,7 +153,7 @@ Car crashes are a leading cause of death for young people. Knowing how to respon
 
 ### 6. Vehicle Stalled in the Desert
 
-A stalled vehicle in the desert puts you at risk of dehydration, heat stroke, and exposure. The vehicle itself is your best shelter — it provides shade, is visible to rescuers, and stores supplies.
+A stalled vehicle in the desert puts you at risk of dehydration, heat stroke, and exposure. Stay with the vehicle, because rescuers can see it from far away. But don't sit inside it in the heat. Sit in its shade, on a seat cushion or something else that keeps you off the hot ground.
 
 **Think about:** Why should you stay with your vehicle? How much water does a person need in desert heat? What signals can you use to attract attention?
 
@@ -163,7 +163,7 @@ A stalled vehicle in the desert puts you at risk of dehydration, heat stroke, an
 
 Getting trapped in a blizzard can happen suddenly. Visibility drops to zero, roads become impassable, and temperatures plummet. Your vehicle becomes your shelter — but carbon monoxide from a running engine is a deadly risk.
 
-**Think about:** Why should you crack a window if running the engine for heat? What supplies should you carry in your car during winter? How do you signal for help in a whiteout?
+**Think about:** Why should you run the engine only about 10 minutes each hour, keep the exhaust pipe clear of snow, and open a window a little on the side away from the wind? What supplies should you carry in your car during winter? How do you signal for help in a whiteout?
 
 {{< drg/video title="What to Do If Stranded in a Snowstorm" url="https://www.youtube.com/watch?v=_elbVNM4Rvg" >}}
 
@@ -191,13 +191,18 @@ Capsizing, falling overboard, or swamping a boat can lead to drowning, hypotherm
 
 ## Chemical, Toxic & Technological Emergencies
 
-### 3. Gas Leak in or Near a Home
+### 3. Gas Leak in or Near a Home or With Outside Cooking
 
 Natural gas is odorless, but utility companies add a rotten-egg smell (mercaptan) so you can detect leaks. A gas leak can cause an explosion, fire, or suffocation. Knowing the signs and response is critical.
 
-**Think about:** What does a gas leak smell like? What should you avoid doing (no flames, no light switches)? How do you turn off the main gas valve?
+**Think about:** What does a gas leak smell like? What should you avoid doing (no flames, no light switches, no phone calls inside)? Why should you get everyone out first and call 911 or the gas company from outside? How do you check a camp stove or grill hose for leaks, and why do you cook with it only outdoors?
 
 {{< drg/video title="What to Do If You Smell Gas" url="https://youtu.be/RPJGdDOeGx0?si=1sYjSYZy3Hn1xwUW" >}}
+
+{{< drg/safety-first >}}
+If you smell gas, get everyone out and call from outside. Don't look for the leak, and don't go back in to reach a valve. The next video shows an adult how to shut off the gas. Do it only if the valve is outside, you can reach it safely, and an adult is in charge. Once it is off, only the gas company should turn it back on.
+{{< /drg/safety-first >}}
+
 
 {{< drg/video title="How to Turn Off Main Gas Valve" url="https://youtu.be/W8OKKu0dVUA" >}}
 

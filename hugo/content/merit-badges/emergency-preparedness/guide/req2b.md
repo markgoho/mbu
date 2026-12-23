@@ -86,7 +86,7 @@ A plan on paper is only as good as the practice behind it. Hold a family fire dr
 - Make sure young children and elderly family members can navigate the routes
 
 {{< drg/did-you-know >}}
-The National Fire Protection Association (NFPA) recommends practicing your home fire escape plan at least twice a year. Studies show that families who practice their plans can evacuate in under two minutes — the critical window for escaping a home fire.
+The National Fire Protection Association (NFPA) recommends practicing your home fire escape plan at least twice a year. The merit badge pamphlet says at least once a year. Twice is safer, and one of the drills should be at night.
 {{< /drg/did-you-know >}}
 
 ---

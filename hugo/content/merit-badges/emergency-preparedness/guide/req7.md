@@ -89,7 +89,7 @@ Scout troops are not first responders, but they can be a valuable part of the em
 
 **Roles a Scout troop can fill:**
 
-- **Crowd and traffic control:** Directing pedestrians away from a hazard area
+- **Crowd and traffic control:** Only at official Scouting America functions, under the officials in charge
 - **Messenger service:** Carrying messages between command posts when electronic communication is down
 - **Collection and distribution:** Helping organize and distribute donated supplies (food, water, clothing)
 - **Shelter support:** Assisting with setup and operation of emergency shelters (cots, food service, sanitation)
@@ -99,10 +99,10 @@ Scout troops are not first responders, but they can be a valuable part of the em
 
 When a troop mobilizes for emergency service, it should use ICS principles:
 
-- **The Scoutmaster acts as the troop's Incident Commander**, coordinating with the community's IC.
+- **The Scoutmaster leads the troop and reports to one supervisor** at the incident. There is only one Incident Commander, and it is not the Scoutmaster.
 - **Patrol leaders lead their patrols** as team leaders within the assigned section.
 - **Everyone follows the chain of command** — individual Scouts do not freelance.
-- **Communication flows up and down** the chain — patrol members report to patrol leaders, patrol leaders report to the Scoutmaster, the Scoutmaster reports to the community IC.
+- **Communication flows up and down** the chain — patrol members report to patrol leaders, patrol leaders report to the Scoutmaster, the Scoutmaster reports to the supervisor the community assigns.
 
 {{< drg/safety-first >}}
 Scout troops should never self-deploy to an emergency. Always wait for a request from community officials or your council. Well-meaning volunteers who show up unannounced can interfere with professional operations and put themselves at risk.

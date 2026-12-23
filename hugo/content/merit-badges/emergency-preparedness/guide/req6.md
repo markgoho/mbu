@@ -35,7 +35,7 @@ You will not always have a commercial stretcher in the backcountry. These two me
 
 ### Method 1: Blanket and Poles Stretcher
 
-**Materials needed:** Two sturdy poles (6-7 feet long — hiking sticks, tent poles, or straight branches) and a blanket, tarp, or sleeping bag.
+**Materials needed:** Two strong poles (6-7 feet long — thick, straight branches or small trees, not tent poles or trekking poles, which can snap) and a blanket, tarp, or sleeping bag.
 
 **How to build it:**
 
@@ -60,7 +60,7 @@ You will not always have a commercial stretcher in the backcountry. These two me
 2. Thread the poles through the sleeves of each jacket so the poles run along the inside of the jacket.
 3. Space the jackets evenly along the poles to support the patient's head, torso, and legs.
 
-**Why it works:** The jacket sleeves act as loops that hold the poles in place. Multiple jackets distribute the weight across the length of the stretcher. This method is fast to assemble with materials almost always available on a camping trip.
+**Why it works:** The jacket sleeves act as loops that hold the poles in place. Multiple jackets distribute the weight across the length of the stretcher. This method is fast to assemble. Overlap the bottoms of the jackets so that they hold better, and test the stretcher with someone uninjured before you carry a patient.
 
 ---
 
@@ -74,7 +74,7 @@ Once the stretcher is built, the carrying technique matters just as much as the 
 - Put a carrier at each end, or one at each corner with four people, and move together
 - Carry the patient feet-first so the lead carrier can watch for obstacles
 - Keep the stretcher as level as possible — especially on slopes
-- Switch carriers frequently to prevent exhaustion (every 5-10 minutes)
+- Switch carriers often. If only two of you are carrying, stop every 30 to 60 minutes and rest for 5 to 10 minutes
 - Communicate clearly: "Step up," "Rock ahead," "Turning left"
 - If going uphill, carry the patient head-first so the head stays higher than the feet
 - If going downhill, carry the patient feet-first

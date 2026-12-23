@@ -29,9 +29,9 @@ Prevention means taking action to avoid an emergency in the first place. This is
 
 **Examples:**
 
-- Installing and testing smoke detectors prevents undetected fires.
+- Keeping towels and paper away from the stove prevents a kitchen fire.
 - Storing flammable liquids away from heat sources prevents accidental ignition.
-- Wearing a seatbelt prevents injuries in a crash.
+- Driving without phones or other distractions prevents crashes.
 - Checking weather forecasts before a hike prevents getting caught in a storm.
 
 {{< drg/tip >}}
@@ -75,6 +75,8 @@ Mitigation means taking steps to reduce the severity of an emergency's impact. E
 
 **Examples:**
 
+- Wearing a seatbelt mitigates a crash. It doesn't stop the crash, but it lowers the chance of a serious injury.
+- Smoke alarms and an escape plan mitigate a house fire.
 - Elevating a home in a flood zone mitigates flood damage.
 - Trimming trees near power lines mitigates storm-related outages.
 - Learning CPR mitigates the impact of a cardiac emergency.
