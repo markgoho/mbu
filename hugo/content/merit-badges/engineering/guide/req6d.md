@@ -116,7 +116,7 @@ When you talk with your counselor, be ready to explain:
 3. **Why the results make sense** — connect your observations to the material's structure (metals have tightly packed atoms that transmit both force and heat efficiently; plastics have long, flexible polymer chains that absorb force and block heat)
 4. **Real-world applications** — why is a frying pan metal but its handle is plastic? Why are house frames wood but the nails are steel?
 
-{{< drg/image src="images/materials-strength-test.avif" alt="A teenager in a Scout uniform conducting a materials strength experiment with thin strips of wood, metal, and plastic bridging two supports, with a small weight container hanging from the center strip and a notebook for recording data" >}}
+{{< drg/image src="images/bend-test-setup.avif" alt="A strip lies across two supports with a weight hung from its middle. A dashed line marks where the strip was, and a mark shows how far it has bent" caption="Test one strip of each material. Keep the strips the same size and wear safety glasses in case one snaps." >}}
 
 {{< drg/external-link
     title="Material Properties Database — MatWeb"

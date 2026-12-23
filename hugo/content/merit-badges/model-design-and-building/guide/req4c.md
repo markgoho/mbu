@@ -44,7 +44,7 @@ This option works well with straws, tubing, wire, dowels, or printed parts becau
 If you use computer tools, they can help you lay out clean pipe routes, test spacing, or print connectors and fixtures. Just remember that the finished result still needs to communicate the system clearly to another person.
 
 {{< drg/tip >}}
-Use one consistent color for cold water, another for hot water, and a third for waste and venting. Even simple colored tape or marker lines can make your model much easier to understand.
+Use one consistent color for cold water, another for hot water, a third for waste, and a fourth for vents. Even simple colored tape or marker lines can make your model much easier to understand.
 {{< /drg/tip >}}
 
 ## Problems You May Run Into
@@ -67,7 +67,7 @@ If your plumbing model starts looking like a knot of lines:
     url="https://www.epa.gov/watersense/homes"
     description="Helpful background on how plumbing systems are planned in real homes, especially around fixtures, water use, and system layout." >}}
 
-{{< drg/image src="images/house-plumbing-process-model.avif" alt="A cutaway house plumbing model with clearly color-coded hot water, cold water, waste, and vent lines" >}}
+{{< drg/image src="images/house-plumbing-lines.avif" alt="Cutaway house with a water heater, sink, toilet and tub. Cold water runs to all four. Hot water runs from the heater to the sink and tub only. Waste pipes run down to one sloping drain, and vent pipes join and go out through the roof" caption="Every drain needs a trap, which holds water to block sewer gas, and a vent to let air in. A toilet has its trap built in." >}}
 
 If you would rather build something that moves instead of something that flows, the mechanical model gives you a chance to turn force into action.
 

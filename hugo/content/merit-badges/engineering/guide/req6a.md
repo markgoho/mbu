@@ -80,7 +80,7 @@ The requirement asks you to describe a real product that uses the same mechanism
 If your model launches projectiles (like a catapult), always aim away from people, pets, and breakable objects. Wear safety glasses when testing. Use soft projectiles like marshmallows or ping-pong balls rather than hard objects.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/simple-machines-diagram.avif" alt="A clean educational diagram showing the six simple machines — lever, inclined plane, wheel and axle, pulley, screw, and wedge — each illustrated with a labeled example and arrows showing the direction of force and motion" >}}
+{{< drg/image src="images/six-simple-machines.avif" alt="The six simple machines: lever, wheel and axle, pulley, inclined plane, wedge and screw. Each one has a red arrow for your push or pull and a white arrow for the way the load moves" caption="Solid red arrows show your push or pull. White arrows show what it does." >}}
 
 {{< drg/external-link
     title="TeachEngineering — Simple Machines"
