@@ -33,7 +33,7 @@ Diesel engines are also internal combustion engines, but they work differently t
 - **Common in:** Pickup trucks, commercial vehicles, buses, and heavy equipment
 
 {{< drg/did-you-know >}}
-Rudolf Diesel, the inventor of the diesel engine in 1893, originally designed it to run on peanut oil. Modern diesel engines can actually run on biodiesel made from vegetable oils, used cooking grease, and other renewable sources.
+Rudolf Diesel developed the diesel engine in the 1890s. In 1900, one of these engines ran on peanut oil at a show in Paris, without any changes to the engine. Modern diesel engines can actually run on biodiesel made from vegetable oils, used cooking grease, and other renewable sources.
 {{< /drg/did-you-know >}}
 
 ### Hybrid Electric Vehicles (HEVs)
@@ -60,7 +60,7 @@ Battery electric vehicles — commonly just called "EVs" — have no gasoline en
 
 - **Fuel:** Electricity only
 - **Charging:** Level 1 (household outlet, slowest), Level 2 (240V home or public charger), or DC fast charging (fastest)
-- **Maintenance needs:** Far fewer moving parts than a gas engine. No oil changes, no transmission fluid, no spark plugs. Focus shifts to tires, brakes, battery health, and cabin air filters
+- **Maintenance needs:** Far fewer moving parts than a gas engine. No engine oil changes and no spark plugs. Focus shifts to tires, brakes, battery health, and cabin air filters
 - **Range:** Typically 200 to 350 miles per charge, depending on the vehicle and conditions
 
 {{< drg/safety-first >}}
@@ -116,10 +116,10 @@ High-voltage components include:
 {{< drg/be-prepared title="You See Sparks or Smoke from an EV Battery" safety="true" >}}
 If a high-voltage battery is damaged (from an accident, flood, or puncture) and you see sparks, smoke, or fire:
 
-- **Move away immediately** — at least 50 feet from the vehicle.
+- **Get everyone out and move far away**, upwind and uphill. Do not breathe the smoke, which can be poisonous.
 - **Call 911.** Tell the dispatcher that it is an electric or hybrid vehicle with a possible battery fire.
-- **Do not use water** from a garden hose. Lithium-ion battery fires require large amounts of water or specialized suppression agents that only fire departments have.
-- **Do not return to the vehicle** until emergency responders clear the scene.
+- **Do not try to put it out.** Lithium-ion battery fires require large amounts of water or specialized suppression agents that only fire departments have.
+- **Do not return to the vehicle** until emergency responders clear the scene. A battery fire can start again after it looks out.
 {{< /drg/be-prepared >}}
 
 {{< drg/video title="Working on High Voltage Vehicles" url="https://youtu.be/t_jDdsC5UBc?si=X3i6HvfGoSnFMV05" >}}

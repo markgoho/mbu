@@ -67,7 +67,9 @@ The clear coat is delicate. Harsh chemicals, abrasive cleaners, automatic car wa
 
 **Waxing** adds a protective layer on top of the clear coat that shields it from UV rays, bird droppings, tree sap, and minor scratches. Wax also makes water bead up and roll off the surface.
 
-**Vinyl and rubber protectant** is applied to non-painted surfaces like door seals, tire sidewalls, vinyl trim, and dashboard surfaces. It prevents cracking, fading, and drying caused by UV exposure and temperature extremes.
+**Inside:** Take out the trash and floor mats, vacuum the seats and carpets, and wipe the dashboard and doors with a soft cloth and an interior cleaner. Clean the windows last. Open the doors for fresh air, and never mix cleaning products.
+
+**Vinyl and rubber protectant** is applied to non-painted surfaces like door seals, tire sidewalls, vinyl trim, and dashboard surfaces. It prevents cracking, fading, and drying caused by UV exposure and temperature extremes. It is slippery, so keep it off the tire tread, pedals, floor mats, and steering wheel.
 
 {{< drg/video title="How to Wax Your Car" url="https://youtu.be/9vYTXat5jZc?feature=shared" >}}
 
@@ -75,18 +77,20 @@ The clear coat is delicate. Harsh chemicals, abrasive cleaners, automatic car wa
 
 ### Option C: Changing a Tire
 
+For this option you must find the manufacturer's jack, the one that came with the vehicle, and show how to engage it correctly. Do it with an adult.
+
 This is one of the most practical skills you can learn — and one you will likely need to use someday.
 
 {{< drg/safety-first >}}
-Never change a tire on a highway unless there is absolutely no other option. If possible, drive slowly to a safe, flat, paved area away from traffic. Turn on your hazard lights. Place reflective triangles or flares behind the vehicle if you have them.
+Never change a tire on a highway unless there is absolutely no other option. If possible, drive slowly to a safe, flat, paved area away from traffic. Turn on your hazard lights. Everyone else gets out and waits well away from traffic. Place reflective triangles or flares behind the vehicle if you have them.
 {{< /drg/safety-first >}}
 
 {{< drg/checklist title="Tire Change Procedure" subtitle="Step-by-step, in order" >}}
-- Park on a flat, firm surface. Engage the parking brake. Place wheel chocks behind the tires that will stay on the ground.
+- Park on a flat, firm surface. Put the vehicle in park (or in gear if it has a manual transmission) and set the parking brake. Chock the wheel diagonally opposite the flat, in front of it and behind it.
 - Locate the spare tire, jack, and lug wrench (usually in the trunk or under the vehicle).
 - Loosen the lug nuts on the flat tire about half a turn BEFORE jacking up the vehicle. The weight of the car keeps the wheel from spinning while you break them loose.
 - Position the jack at the manufacturer's designated jack point (shown in the owner's manual). This is a reinforced spot on the frame designed to support the vehicle's weight.
-- Raise the vehicle until the flat tire is about 6 inches off the ground.
+- Raise the vehicle only until the flat tire is off the ground, with room for the spare. Keep your hands, feet, and body out from under it.
 - Remove the lug nuts completely and pull the flat tire off.
 - Mount the spare tire and hand-tighten the lug nuts in a star pattern (not in a circle) to seat the wheel evenly.
 - Lower the vehicle until the tire just touches the ground but does not bear the full weight.
@@ -107,22 +111,23 @@ Never change a tire on a highway unless there is absolutely no other option. If 
 Changing your own oil is one of the most satisfying and money-saving maintenance tasks you can do.
 
 {{< drg/safety-first >}}
-Never work under a vehicle supported only by a jack. Always use jack stands. Ensure the engine is warm (not hot) — warm oil drains faster and carries more contaminants out with it. Wear safety glasses and nitrile gloves.
+Never work under a vehicle supported only by a jack. Always use jack stands. The vehicle's own jack is only for changing a tire. Let the engine cool first, because hot oil and exhaust parts can burn you. Some guides say to drain the oil warm because it flows faster, but the pamphlet says cold. Work with an experienced adult. Wear safety glasses and nitrile gloves.
 {{< /drg/safety-first >}}
 
 {{< drg/checklist title="Oil Change Procedure" subtitle="Step-by-step" >}}
 - Gather supplies: correct oil type and amount (check owner's manual), new oil filter, drain pan, wrench for the drain plug, oil filter wrench, funnel, gloves, and rags.
-- Run the engine for a few minutes to warm the oil, then turn it off.
+- Check that the engine is off and has cooled. Set the parking brake and take off the oil filler cap.
 - If you need more room, park on a flat, hard surface, chock the wheels that stay on the ground, raise the vehicle with a jack, and set it down on jack stands.
 - Place the drain pan under the oil drain plug (located on the bottom of the oil pan).
-- Remove the drain plug with a wrench and let the oil drain completely (5–10 minutes).
+- Remove the drain plug with a wrench and let the oil drain completely (5–10 minutes). Slide out from under the vehicle while it drains.
 - While the oil drains, remove the old oil filter using the oil filter wrench. Some oil will spill — keep the drain pan positioned.
+- Make sure the old filter's gasket came off with it.
 - Apply a thin coat of new oil to the gasket (rubber ring) on the new filter. This ensures a proper seal.
 - Install the new filter by hand — tighten until the gasket contacts the mounting surface, then turn an additional 3/4 turn. Do not over-tighten.
 - Replace the drain plug and tighten snugly (check the torque spec if you have a torque wrench).
 - Lower the vehicle.
 - Add the correct amount of new oil through the oil filler cap using a funnel.
-- Start the engine and let it run for 30 seconds. Check under the vehicle for leaks around the drain plug and filter.
+- Move away from under the vehicle. With the vehicle outdoors, have the adult start the engine and let it idle for a few minutes. Look from the side for leaks around the drain plug and filter.
 - Turn off the engine, wait a few minutes, and check the oil level with the dipstick. Add more if needed.
 - Reset the oil life monitor if your vehicle has one (see the owner's manual for the procedure).
 {{< /drg/checklist >}}

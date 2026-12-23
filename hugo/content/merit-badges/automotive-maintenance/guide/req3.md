@@ -32,7 +32,7 @@ If the engine temperature gauge suddenly climbs toward the red zone:
 
 - **Turn off the air conditioning** immediately — it puts extra load on the engine.
 - **Turn on the heater** to full blast. This sounds strange, but the heater core acts as a small radiator and helps pull heat away from the engine.
-- **Pull over safely** as soon as possible. Turn off the engine and let it cool for at least 15 to 20 minutes.
+- **Pull over safely** as soon as possible. Turn off the engine and let it cool completely.
 - **Do not open the radiator cap** while the engine is hot. The system is under pressure and can spray boiling coolant.
 - Call for assistance if the vehicle cannot be driven safely.
 {{< /drg/be-prepared >}}
@@ -65,7 +65,7 @@ Here are some of the most important warning lights to recognize:
 | Oil can | Red | Low oil pressure — stop driving immediately |
 | Thermometer in water | Red | Engine is overheating — pull over immediately |
 | Battery | Red | Charging system failure — the alternator may have stopped working |
-| Exclamation mark in circle (brakes) | Red/Yellow | Brake system issue — red means critical, yellow means ABS issue |
+| Exclamation mark in circle (brakes) | Red | The parking brake is on, or the brakes have a problem. If the parking brake is off, stop safely and do not drive |
 | Tire with exclamation mark (TPMS) | Yellow | One or more tires have low pressure |
 | Seat belt icon | Red | Seat belt not fastened |
 | Air bag icon | Red/Yellow | Air bag system malfunction |

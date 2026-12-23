@@ -88,7 +88,13 @@ The front brakes do the majority of the stopping work because when you brake, th
 
 ### How to Inspect Brakes
 
-A basic brake inspection can be done visually and by paying attention to how the brakes feel and sound.
+A basic brake inspection can be done visually and by paying attention to how the brakes feel and sound. Do it with an adult. An adult does any test driving.
+
+**Before you start:**
+
+- Park on level ground, turn off the engine, and let the brakes cool. They can be hot enough to burn you.
+- For a full look, chock the other wheels, raise the vehicle, set it on jack stands, and take off the wheel.
+- **Do not breathe brake dust.** Some brake parts contain asbestos. Never blow the dust off with air or brush it dry. If the brakes need work, let a shop do it.
 
 **Visual inspection (disc brakes):**
 
@@ -97,12 +103,18 @@ A basic brake inspection can be done visually and by paying attention to how the
 - Examine the **rotor surface**. It should be smooth and even. Deep grooves, scoring, or a lip at the outer edge indicate the rotor may need to be resurfaced or replaced.
 - Look for brake fluid leaks around the caliper and along the brake lines.
 
+**Visual inspection (drum brakes):**
+
+- You cannot see the shoes until the drum is off, so leave that to your counselor or a shop.
+- The pamphlet says to replace shoes or pads that are worn to within about 2/32 inch (1.6 mm) of the metal. Many shops use 3 mm, which leaves more safety margin.
+- Bluish metal means that the drum or rotor got too hot.
+
 **Listen and feel:**
 
 - **Squealing or squeaking** — Many brake pads have a built-in metal wear indicator that makes a high-pitched squeal when the pad wears down to the replacement point. This is a designed warning.
 - **Grinding** — A harsh grinding noise means the pads have worn completely through and metal is grinding on metal. This damages the rotor and requires immediate repair.
 - **Pulling** — If the vehicle pulls to one side when braking, a caliper may be sticking or pads may be wearing unevenly.
-- **Soft pedal** — If the brake pedal feels spongy or sinks to the floor, there may be air in the brake lines or a brake fluid leak.
+- **Soft pedal** — If the brake pedal feels spongy or sinks to the floor, there may be air in the brake lines or a brake fluid leak. Do not drive the vehicle. Have it towed.
 - **Vibration** — Pulsing or vibration in the pedal during normal braking (not ABS activation) usually indicates a warped rotor.
 
 {{< drg/checklist title="Brake Inspection Checklist" subtitle="What to check and what to look for" >}}
@@ -115,6 +127,8 @@ A basic brake inspection can be done visually and by paying attention to how the
 - Parking brake: Should hold the vehicle on a moderate slope.
 - Warning lights: ABS and brake warning lights should not be illuminated during driving.
 {{< /drg/checklist >}}
+
+Then tell your counselor what you recommend: nothing yet, a check at the next service, or a repair before anyone drives the vehicle.
 
 {{< drg/be-prepared title="Your Brakes Start Grinding" >}}
 If you hear a grinding noise when braking:

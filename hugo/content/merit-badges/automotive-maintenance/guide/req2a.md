@@ -24,6 +24,7 @@ Most fluid checks should be done when the engine is cool and the vehicle is park
 **How to check it:**
 - Locate the **brake fluid reservoir** — a small, translucent plastic container on top of the master cylinder, usually near the back of the engine compartment on the driver's side.
 - The fluid level should be between the "MIN" and "MAX" lines marked on the reservoir. You can usually see the level through the translucent plastic without opening the cap.
+- If the level is low, tell an adult and have the brakes checked. The pads may be worn, or there may be a leak. Add only the type named on the cap or in the owner's manual (often DOT 3).
 - The fluid should be clear to light amber. Dark or murky fluid needs to be replaced.
 
 {{< drg/tip >}}
@@ -68,7 +69,7 @@ Many newer vehicles use **electric power steering** instead of hydraulic systems
 
 **How to check it:**
 - Locate the **washer fluid reservoir** — usually a large, translucent plastic container with a cap marked with a windshield/wiper icon.
-- Check the level visually and top off with premixed washer fluid if low.
+- Check the level visually and top off with premixed washer fluid if low. Many washer fluids contain methanol, which is poisonous and can burn.
 - Never substitute plain water in cold climates — it will freeze and crack the reservoir or damage the pump.
 
 ### 6. Transmission Fluid
@@ -76,7 +77,7 @@ Many newer vehicles use **electric power steering** instead of hydraulic systems
 **What it does:** Transmission fluid lubricates and cools the gears inside the transmission. In automatic transmissions, it also serves as a hydraulic fluid that enables gear shifts.
 
 **How to check it:**
-- Some vehicles have a **transmission dipstick** (similar to the oil dipstick but usually located farther back in the engine bay). Some vehicles require checking while the engine is running and warm.
+- Some vehicles have a **transmission dipstick** (similar to the oil dipstick but usually located farther back in the engine bay). On many cars you check it with the engine warm and idling. An adult should do this outdoors, with the shift lever in park and the parking brake set. Keep hands, hair, and sleeves away from the belts and fan.
 - Many newer vehicles have **sealed transmissions** with no dipstick — these are designed to be checked only by a technician with a lift.
 - If your vehicle has a dipstick, pull it, wipe it, reinsert it, and check the level. Transmission fluid should be pink or red and should not smell burned.
 
@@ -85,14 +86,14 @@ Many newer vehicles use **electric power steering** instead of hydraulic systems
 **What it does:** Inside a traditional lead-acid battery, a mixture of water and sulfuric acid (called **electrolyte**) creates the chemical reaction that produces electricity. The battery terminals connect the battery to the vehicle's electrical system.
 
 **How to check it:**
-- **Battery fluid:** Some batteries are "maintenance-free" (sealed) and cannot be checked. If the battery has removable caps on top, you can open them to check that the electrolyte covers the lead plates inside. If the level is low, add **distilled water only** — never tap water or acid.
+- **Battery fluid:** Some batteries are "maintenance-free" (sealed) and cannot be checked. If the battery has removable caps on top, put on eye protection and gloves and keep flames and sparks away. Then you can open them to check that the electrolyte covers the lead plates inside. If the level is low, add **distilled water only** — never tap water or acid.
 - **Terminal condition:** Look at the battery posts (the metal nubs on top) and the cable connectors attached to them. Look for:
   - White, blue, or green **corrosion** buildup (a powdery or crusty substance)
   - Loose connections (cables should be tight and not wiggle)
   - Cracked or damaged cables
 
 {{< drg/tip >}}
-Battery terminal corrosion can be cleaned with a mixture of baking soda and water and an old toothbrush. Disconnect the cables first (negative terminal first!), scrub the corrosion away, rinse with clean water, dry thoroughly, and reconnect (positive terminal first).
+Battery terminal corrosion can be cleaned with a mixture of baking soda and water and an old toothbrush. Wear eye protection and gloves, because the powder and the acid can burn you. Check the owner's manual before you disconnect the battery, because some cars need reprogramming afterward. With the engine off, disconnect the cables (negative terminal first!), scrub the corrosion away, rinse with clean water, dry thoroughly, and reconnect (positive terminal first).
 {{< /drg/tip >}}
 
 {{< drg/image src="images/under-hood-map.avif" alt="A typical engine bay from above, with the windshield at the top. On the left, from back to front: coolant, power steering and washer fluid. The engine is in the middle, with the oil dipstick at its front. On the right: brake fluid at the back, near the windshield, and the battery in front of it." caption="One common layout. Yours will differ, so match the symbol on each cap to the owner's manual before you open it. The wrong fluid in the brakes can make them fail." >}}

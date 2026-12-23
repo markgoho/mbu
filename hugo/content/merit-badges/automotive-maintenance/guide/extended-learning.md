@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/automotive-maintenance/guide/req12/"
-prev_title: "Req 12 — Career Exploration"
+prev_title: "Career Exploration"
 ---
 
 ### A. Introduction
@@ -65,7 +65,7 @@ Take your automotive knowledge beyond the garage with these hands-on experiences
 
 {{< drg/experience-card title="Attend a Local Car Show or Cars and Coffee" details="Location: Check local event listings | Highlights: See a wide variety of vehicles from classic hot rods to modern supercars, talk to owners about their builds and maintenance routines, and learn to appreciate automotive history and culture." >}}
 
-{{< drg/experience-card title="Tour an Auto Manufacturing Plant" details="Location: Various (Honda in Ohio, Toyota in Kentucky, BMW in South Carolina, Tesla in Texas) | Highlights: See how vehicles are assembled from raw materials to finished product. Many plants offer free public tours." >}}
+{{< drg/experience-card title="Tour an Auto Manufacturing Plant" details="Location: Various (Honda in Ohio, Toyota in Kentucky, BMW in South Carolina, Tesla in Texas) | Highlights: See how vehicles are assembled from raw materials to finished product. Check the plant's website first, because not every plant gives tours." >}}
 
 {{< drg/experience-card title="Take a Vocational Auto Shop Class" details="Location: Your school or community college | Highlights: Get structured, hands-on experience working on real vehicles with professional instruction and proper equipment." >}}
 

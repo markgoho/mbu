@@ -58,7 +58,7 @@ Most modern engine oils are **multi-grade**, meaning they work well across a ran
 | 10W-40 | Good | Heavier protection | Older engines, warmer climates |
 
 {{< drg/did-you-know >}}
-Synthetic oil is not actually "made" from oil at all — it is engineered in a lab from chemical compounds. Because its molecules are uniform in size and shape, synthetic oil flows better in cold weather, resists breakdown at high temperatures, and lasts longer than conventional oil. Most new vehicles are designed to use synthetic or synthetic-blend oil.
+Synthetic oil is not just refined from crude oil. Chemists build or reshape its molecules, often starting from petroleum or natural gas. Because its molecules are uniform in size and shape, synthetic oil flows better in cold weather, resists breakdown at high temperatures, and lasts longer than conventional oil. Most new vehicles are designed to use synthetic or synthetic-blend oil.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/api-oil-symbol.avif" alt="The round API symbol from an oil bottle. The top half reads API SERVICE SQ, the quality grade. The center reads SAE 5W-30, the thickness grade. The bottom half reads RESOURCE CONSERVING, which means it helps save fuel." >}}

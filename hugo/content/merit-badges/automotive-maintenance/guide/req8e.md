@@ -49,13 +49,13 @@ There are three levels of EV charging, each progressively faster:
 
 **Level 1 — Standard Household Outlet (120V):**
 - Uses the portable charging cord that comes with most EVs — plugs into a regular wall outlet.
-- Adds about **3 to 5 miles of range per hour** of charging.
+- Adds about **5 miles of range per hour** of charging.
 - Best for: Overnight charging at home when daily driving is short (under 40 miles).
 - A full charge from empty can take **24 to 48+ hours**.
 
 **Level 2 — Dedicated 240V Circuit:**
 - Uses a wall-mounted charging station (called an EVSE — Electric Vehicle Supply Equipment) connected to a 240-volt circuit, like the ones used for clothes dryers.
-- Adds about **15 to 30 miles of range per hour** of charging.
+- Adds about **25 miles of range per hour** of charging.
 - Best for: Home charging (overnight gives a full charge), workplace charging, and public charging stations at shopping centers and parking garages.
 - A full charge from empty typically takes **6 to 12 hours**.
 
@@ -64,6 +64,20 @@ There are three levels of EV charging, each progressively faster:
 - Adds about **100 to 200+ miles of range in 30 minutes** (varies widely by vehicle and charger).
 - Best for: Long road trips when you need to charge quickly.
 - Not recommended for daily use — frequent DC fast charging can accelerate battery degradation over time.
+
+### Steps for Recharging
+
+The requirement asks you to explain the procedure. The owner's manual has the exact steps for a car. In general:
+
+1. Park, shift into park, and turn the car off.
+2. Look over the charger, cable, and plug. Never use one that is damaged.
+3. For Level 1, plug the cord straight into a wall outlet that can handle it. Never use an extension cord or a multiplug adapter.
+4. Open the charge port and push the connector in until it clicks. Keep the connector and port dry.
+5. Start the charge. A public station may need a card or an app.
+6. Check that the light on the car or charger shows that it is charging.
+7. When it is done, stop the charge, unlock the connector, and pull it out by the handle, not the cable.
+8. Close the port and hang up the cable so that no one trips on it.
+
 
 {{< drg/did-you-know >}}
 Most EV owners do about 80% of their charging at home, overnight — just like charging a phone. The average American drives about 37 miles per day, which means even a Level 1 charger can fully replenish a day's driving in about 8 to 10 hours.
@@ -98,7 +112,7 @@ In a modern vehicle, almost every system relies on the electrical system to func
 - Lane-keeping assist, adaptive cruise control, automatic emergency braking, blind-spot monitoring, and parking sensors all rely on cameras, radar, and ultrasonic sensors powered by the electrical system.
 
 {{< drg/tip >}}
-If your battery dies, you will lose much more than just the ability to start the car. Power door locks may not work (trapping you or locking you out), the alarm system may activate unexpectedly, and electronically controlled transmissions may lock in "park." A healthy electrical system is the foundation everything else builds on.
+If your battery dies, you will lose much more than just the ability to start the car. Power door locks may not work, so find the manual door release in the owner's manual before you need it. Also, the alarm system may activate unexpectedly, and electronically controlled transmissions may lock in "park." A healthy electrical system is the foundation everything else builds on.
 {{< /drg/tip >}}
 
 {{< drg/video title="Factors Affecting Range" url="https://youtu.be/FlaskUlzdmU?si=CIjEtDAEGsjmaiP6" >}}
