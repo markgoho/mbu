@@ -77,10 +77,6 @@ Depending on what horses you know locally, you might also discuss breeds such as
 
 Color and breed are not the same thing. For example, a horse being bay, black, chestnut, or gray tells you about coat color, not breed. Also, not every horse of a breed acts exactly the same. Breed gives you patterns and tendencies, but training, handling, and individual personality still matter.
 
-{{< drg/did-you-know >}}
-Arabian horses have one fewer lumbar vertebra than many other breeds. That slightly shorter back is one reason they often look compact and balanced.
-{{< /drg/did-you-know >}}
-
 {{< drg/tip >}}
 If you know horses at your stable, pick four breeds you have actually seen. Real examples are easier to remember and easier to explain than a random list from memory.
 {{< /drg/tip >}}

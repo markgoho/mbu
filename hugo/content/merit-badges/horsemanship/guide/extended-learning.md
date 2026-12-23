@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/horsemanship/guide/req12b/"
-prev_title: "Req 12b — Horsemanship as a Hobby or Lifestyle"
+prev_title: "Horsemanship as a Hobby or Lifestyle"
 ---
 
 ## A. Congratulations

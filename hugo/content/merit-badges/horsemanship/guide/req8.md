@@ -38,6 +38,19 @@ Feeding plans usually consider:
 
 A hard-working horse may need more energy than hay alone can provide. A pony or easy keeper may need controlled portions to avoid obesity or laminitis risk.
 
+### How Much Feed?
+
+Feed is measured by weight, not by scoops or flakes. Start with the horse's weight. A common guide is that a horse eats about **2 percent of its body weight** in hay or other feed each day. For a 1,000-pound horse, that is about 20 pounds.
+
+The University of Minnesota gives these examples for a 1,000-pound adult horse:
+
+| Work | Hay each day | Grain or concentrate each day |
+|---|---|---|
+| None | 20 pounds | None |
+| Moderate (3 to 5 hours a week) | 15 pounds | 5 pounds |
+
+Hay should make up at least half of the diet, even for a horse in heavy work. The *Horsemanship* pamphlet lists its own amounts for every 100 pounds of horse, so read that too. All of these are starting points. Split grain into several small meals, and have a veterinarian or horse nutritionist help set the real plan.
+
 ## Why Activity Level Changes Feeding
 
 A lightly used trail horse or lesson horse may do well on quality hay, pasture, and maybe a simple ration balancer if advised. A horse in frequent training burns more energy and may need more total feed, added concentrate, or special support for recovery.
@@ -77,6 +90,8 @@ Never change a horse's diet suddenly without adult direction. Quick feed changes
 
 - Feed on a regular schedule
 - Make changes gradually
+- Let a hot or tired horse cool off before it eats
+- Wait about an hour after feeding before work
 - Keep feed rooms secured
 - Watch how much each horse actually eats
 - Notice manure, appetite, and weight changes

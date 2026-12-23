@@ -36,7 +36,7 @@ Not every horse shows the same signs. Some become dramatic, while others get qui
 {{< drg/image src="images/colic-warning-signs-comparison.avif" alt="Multi-panel comparison showing a horse pawing, looking at its side, trying to roll, and standing normally for contrast" >}}
 
 {{< drg/safety-first >}}
-If you suspect colic, alert the horse's owner, instructor, or veterinarian right away. Do not force feed, do not give medicine unless an adult professional directs it, and be careful around a horse that wants to lie down and roll because it may strike out with its legs.
+If you suspect colic, tell the horse's owner or your instructor right away so they can call a veterinarian. Take away its hay and grain until the veterinarian says it can eat. Do not give medicine unless the veterinarian directs it. An experienced adult may walk the horse slowly to keep it from rolling, but should never walk it until it is worn out. Stay back yourself, and be careful around a horse that wants to lie down and roll because it may strike out with its legs.
 {{< /drg/safety-first >}}
 
 ## Four Other Health Problems to Know

@@ -50,7 +50,7 @@ Always follow your stable's specific routine if it differs.
 
 ## Picking Hooves Safely
 
-Hoof picking is part skill and part positioning. Stand close to the horse, facing toward the tail when working on front feet and slightly backward near hind feet, depending on what your instructor teaches. Run your hand down the leg, ask for the foot, and support it without twisting the leg awkwardly.
+Hoof picking is part skill and part positioning. Stand close beside the horse and face its tail for both the front and the hind feet. Ask your instructor to show you how to hold a hind leg. Run your hand down the leg, ask for the foot, and support it without twisting the leg awkwardly.
 
 Use the hoof pick from heel toward toe so you do not jab sensitive structures. Clear mud, stones, bedding, and manure. Notice smell, cracks, bruising, or anything packed tightly into the sole.
 
