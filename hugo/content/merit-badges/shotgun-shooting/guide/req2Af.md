@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-f"
 req_path: "2.A.f"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ae/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ae/"
 prev_title: "Misfires, Hangfires, and Squib Fires"
-next: "/merit-badges/shotgun-shooting/guide/req2Ag/"
+next: "/merit-badges/shotgun-shooting/guide/req2ag/"
 next_title: "Cleaning Safety Rules and Materials"
 ---
 
@@ -64,4 +64,4 @@ This requirement is demonstrated, not just discussed. Show your counselor throug
 {{< drg/next-page
     text="Range skills demonstrated. Now let's talk about caring for the gun after shooting."
     teaser="Req 2A-g covers the safety rules for cleaning a shotgun and the materials you'll need."
-    url="/merit-badges/shotgun-shooting/guide/req2Ag/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ag/" >}}

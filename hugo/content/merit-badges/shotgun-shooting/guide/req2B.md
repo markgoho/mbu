@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B"
 req_path: "2.B"
-prev: "/merit-badges/shotgun-shooting/guide/req2Aj/"
+prev: "/merit-badges/shotgun-shooting/guide/req2aj/"
 prev_title: "Shooting Moving Targets"
-next: "/merit-badges/shotgun-shooting/guide/req2Ba/"
+next: "/merit-badges/shotgun-shooting/guide/req2ba/"
 next_title: "History of the Muzzleloading Shotgun"
 ---
 
@@ -16,19 +16,19 @@ Option B takes you back to the roots of shotgun shooting. You will learn to load
 
 ## What You'll Complete
 
-- **[Req 2B-a — History of the Muzzleloading Shotgun](/merit-badges/shotgun-shooting/guide/req2Ba/)**: Discuss the development of the muzzleloading shotgun with your counselor.
-- **[Req 2B-b — Principal Parts and How They Work](/merit-badges/shotgun-shooting/guide/req2Bb/)**: Identify the principal parts and explain their functions.
-- **[Req 2B-c — Safe Storage and Handling](/merit-badges/shotgun-shooting/guide/req2Bc/)**: Know and demonstrate safe storage and handling rules.
-- **[Req 2B-d — Grades of Black Powder](/merit-badges/shotgun-shooting/guide/req2Bd/)**: Identify the various grades and explain their proper use.
-- **[Req 2B-e — Black Powder Storage Safety](/merit-badges/shotgun-shooting/guide/req2Be/)**: Discuss how black powder must be stored safely.
-- **[Req 2B-f — Components of a Load](/merit-badges/shotgun-shooting/guide/req2Bf/)**: Learn what goes into a muzzleloading shotgun charge.
-- **[Req 2B-g — Loading Procedures and Accessories](/merit-badges/shotgun-shooting/guide/req2Bg/)**: Identify the procedures and accessories for safely loading.
-- **[Req 2B-h — Misfires, Hangfires, and Squib Fires](/merit-badges/shotgun-shooting/guide/req2Bh/)**: Understand firing failures and the correct response for a muzzleloader.
-- **[Req 2B-i — Range Procedures and Commands](/merit-badges/shotgun-shooting/guide/req2Bi/)**: Demonstrate safe behavior and follow commands on the range.
-- **[Req 2B-j — Cleaning Safety Rules and Materials](/merit-badges/shotgun-shooting/guide/req2Bj/)**: Learn the rules and materials for cleaning a muzzleloader.
-- **[Req 2B-k — Clean a Muzzleloader Properly](/merit-badges/shotgun-shooting/guide/req2Bk/)**: Demonstrate the full cleaning process.
-- **[Req 2B-l — Selecting a Muzzleloading Shotgun](/merit-badges/shotgun-shooting/guide/req2Bl/)**: Discuss what to consider when choosing a muzzleloading shotgun.
-- **[Req 2B-m — Shooting Moving Targets](/merit-badges/shotgun-shooting/guide/req2Bm/)**: Break clay targets with a muzzleloader and meet the minimum score.
+- **[Req 2B-a — History of the Muzzleloading Shotgun](/merit-badges/shotgun-shooting/guide/req2ba/)**: Discuss the development of the muzzleloading shotgun with your counselor.
+- **[Req 2B-b — Principal Parts and How They Work](/merit-badges/shotgun-shooting/guide/req2bb/)**: Identify the principal parts and explain their functions.
+- **[Req 2B-c — Safe Storage and Handling](/merit-badges/shotgun-shooting/guide/req2bc/)**: Know and demonstrate safe storage and handling rules.
+- **[Req 2B-d — Grades of Black Powder](/merit-badges/shotgun-shooting/guide/req2bd/)**: Identify the various grades and explain their proper use.
+- **[Req 2B-e — Black Powder Storage Safety](/merit-badges/shotgun-shooting/guide/req2be/)**: Discuss how black powder must be stored safely.
+- **[Req 2B-f — Components of a Load](/merit-badges/shotgun-shooting/guide/req2bf/)**: Learn what goes into a muzzleloading shotgun charge.
+- **[Req 2B-g — Loading Procedures and Accessories](/merit-badges/shotgun-shooting/guide/req2bg/)**: Identify the procedures and accessories for safely loading.
+- **[Req 2B-h — Misfires, Hangfires, and Squib Fires](/merit-badges/shotgun-shooting/guide/req2bh/)**: Understand firing failures and the correct response for a muzzleloader.
+- **[Req 2B-i — Range Procedures and Commands](/merit-badges/shotgun-shooting/guide/req2bi/)**: Demonstrate safe behavior and follow commands on the range.
+- **[Req 2B-j — Cleaning Safety Rules and Materials](/merit-badges/shotgun-shooting/guide/req2bj/)**: Learn the rules and materials for cleaning a muzzleloader.
+- **[Req 2B-k — Clean a Muzzleloader Properly](/merit-badges/shotgun-shooting/guide/req2bk/)**: Demonstrate the full cleaning process.
+- **[Req 2B-l — Selecting a Muzzleloading Shotgun](/merit-badges/shotgun-shooting/guide/req2bl/)**: Discuss what to consider when choosing a muzzleloading shotgun.
+- **[Req 2B-m — Shooting Moving Targets](/merit-badges/shotgun-shooting/guide/req2bm/)**: Break clay targets with a muzzleloader and meet the minimum score.
 
 ## Preparation Tips
 
@@ -39,4 +39,4 @@ Study the knowledge requirements (2B-a through 2B-l) before your range day. Load
 {{< drg/next-page
     text="Let's start with where it all began."
     teaser="Req 2B-a covers the history of the muzzleloading shotgun—from matchlock fowling pieces to the percussion cap era."
-    url="/merit-badges/shotgun-shooting/guide/req2Ba/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ba/" >}}

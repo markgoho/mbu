@@ -6,7 +6,7 @@ req_number: "2"
 req_path: "2"
 prev: "/merit-badges/shotgun-shooting/guide/req1j/"
 prev_title: "Sources of Information on Firearms"
-next: "/merit-badges/shotgun-shooting/guide/req2A/"
+next: "/merit-badges/shotgun-shooting/guide/req2a/"
 next_title: "Option A Overview"
 ---
 
@@ -16,10 +16,10 @@ You will complete exactly one of the two options below. Read through both before
 
 ## The Two Options at a Glance
 
-**[Option A — Shotgun Shooting (Modern Shotshell Type)](/merit-badges/shotgun-shooting/guide/req2A/)**
+**[Option A — Shotgun Shooting (Modern Shotshell Type)](/merit-badges/shotgun-shooting/guide/req2a/)**
 You shoot a modern break-action, pump, or semi-automatic shotgun using factory-loaded shotshells at clay targets. You learn the principal parts, action types, gauges, shotshell construction, safe storage and handling, range procedures, cleaning, and how to select a shotgun. Then you demonstrate shooting skill by breaking clay targets using the four fundamentals: position, mount, vision, and movement. This is the most common choice—the vast majority of Scout camps and commercial ranges support it.
 
-**[Option B — Muzzleloading Shotgun Shooting](/merit-badges/shotgun-shooting/guide/req2B/)**
+**[Option B — Muzzleloading Shotgun Shooting](/merit-badges/shotgun-shooting/guide/req2b/)**
 You shoot a percussion-cap muzzleloading shotgun using black powder and loose shot. This option covers the history of muzzleloading shotguns, principal parts, black powder grades and storage, loading procedures, firing failures, range procedures, cleaning, and shotgun selection. You finish by breaking clay targets with the same four fundamentals. This option is more involved and requires a range equipped for muzzleloading. Choose it if you have a strong interest in historical firearms or black powder traditions.
 
 ## How to Choose
@@ -38,4 +38,4 @@ The most important factor is **what your counselor's authorized range supports**
 {{< drg/next-page
     text="Ready to look at Option A?"
     teaser="The Option A overview page maps out the ten sub-requirements for modern shotshell shooting and provides preparation tips."
-    url="/merit-badges/shotgun-shooting/guide/req2A/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2a/" >}}

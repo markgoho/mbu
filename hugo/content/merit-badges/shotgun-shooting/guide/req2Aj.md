@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-j"
 req_path: "2.A.j"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ai/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ai/"
 prev_title: "Selecting a Shotgun"
-next: "/merit-badges/shotgun-shooting/guide/req2B/"
+next: "/merit-badges/shotgun-shooting/guide/req2b/"
 next_title: "Option B Overview"
 ---
 
@@ -70,4 +70,4 @@ Your counselor and range officer will manage the target setup, but you should un
 {{< drg/next-page
     text="That completes Option A. Next is the Option B overview for muzzleloading shotgun."
     teaser="Option B covers the history, mechanics, and shooting of a muzzleloading shotgun using black powder."
-    url="/merit-badges/shotgun-shooting/guide/req2B/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2b/" >}}

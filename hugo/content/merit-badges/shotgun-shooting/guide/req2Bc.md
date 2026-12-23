@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-c"
 req_path: "2.B.c"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bb/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bb/"
 prev_title: "Principal Parts and How They Work"
-next: "/merit-badges/shotgun-shooting/guide/req2Bd/"
+next: "/merit-badges/shotgun-shooting/guide/req2bd/"
 next_title: "Grades of Black Powder"
 ---
 
@@ -37,4 +37,4 @@ Your counselor will ask you to physically demonstrate proper handling—picking 
 {{< drg/next-page
     text="Handling covered. Next: the fuel that makes a muzzleloader work."
     teaser="Req 2B-d identifies the various grades of black powder and explains how each is used safely."
-    url="/merit-badges/shotgun-shooting/guide/req2Bd/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bd/" >}}

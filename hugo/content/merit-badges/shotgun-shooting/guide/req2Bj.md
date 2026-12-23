@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-j"
 req_path: "2.B.j"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bi/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bi/"
 prev_title: "Range Procedures and Commands"
-next: "/merit-badges/shotgun-shooting/guide/req2Bk/"
+next: "/merit-badges/shotgun-shooting/guide/req2bk/"
 next_title: "Clean a Muzzleloader Properly"
 ---
 
@@ -47,4 +47,4 @@ Be ready to name the materials, explain why hot water is the primary solvent for
 {{< drg/next-page
     text="Rules and materials are covered. Now demonstrate the full process."
     teaser="Req 2B-k asks you to clean a muzzleloading shotgun from start to finish under your counselor's observation."
-    url="/merit-badges/shotgun-shooting/guide/req2Bk/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bk/" >}}

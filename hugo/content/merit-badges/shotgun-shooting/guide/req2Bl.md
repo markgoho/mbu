@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-l"
 req_path: "2.B.l"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bk/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bk/"
 prev_title: "Clean a Muzzleloader Properly"
-next: "/merit-badges/shotgun-shooting/guide/req2Bm/"
+next: "/merit-badges/shotgun-shooting/guide/req2bm/"
 next_title: "Shooting Moving Targets"
 ---
 
@@ -55,4 +55,4 @@ Be ready to discuss at least four points you would consider (ignition type, gaug
 {{< drg/next-page
     text="Selection covered. Time for the final challenge: breaking clay targets with a muzzleloader."
     teaser="Req 2B-m is the scored shooting exercise—hit at least 5 out of 15 in each of two groups using the four fundamentals."
-    url="/merit-badges/shotgun-shooting/guide/req2Bm/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bm/" >}}

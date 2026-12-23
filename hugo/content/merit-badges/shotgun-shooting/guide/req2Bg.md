@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-g"
 req_path: "2.B.g"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bf/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bf/"
 prev_title: "Components of a Load"
-next: "/merit-badges/shotgun-shooting/guide/req2Bh/"
+next: "/merit-badges/shotgun-shooting/guide/req2bh/"
 next_title: "Misfires, Hangfires, and Squib Fires"
 ---
 
@@ -53,4 +53,4 @@ Your counselor will likely ask you to walk through the loading sequence verbally
 {{< drg/next-page
     text="Loading procedures covered. What happens when the gun doesn't fire as expected?"
     teaser="Req 2B-h covers misfires, hangfires, and squib fires in a muzzleloader—and the specific procedures for each."
-    url="/merit-badges/shotgun-shooting/guide/req2Bh/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bh/" >}}

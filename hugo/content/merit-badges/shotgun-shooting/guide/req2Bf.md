@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-f"
 req_path: "2.B.f"
-prev: "/merit-badges/shotgun-shooting/guide/req2Be/"
+prev: "/merit-badges/shotgun-shooting/guide/req2be/"
 prev_title: "Black Powder Storage Safety"
-next: "/merit-badges/shotgun-shooting/guide/req2Bg/"
+next: "/merit-badges/shotgun-shooting/guide/req2bg/"
 next_title: "Loading Procedures and Accessories"
 ---
 
@@ -47,4 +47,4 @@ Be ready to name all five components in order and explain what each one does. Yo
 {{< drg/next-page
     text="You know the components. Now let's learn the procedure for putting them in the barrel."
     teaser="Req 2B-g covers the step-by-step process and accessories for safely loading a muzzleloading shotgun."
-    url="/merit-badges/shotgun-shooting/guide/req2Bg/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bg/" >}}

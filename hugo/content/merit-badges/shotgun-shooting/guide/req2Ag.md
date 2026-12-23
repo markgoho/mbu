@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-g"
 req_path: "2.A.g"
-prev: "/merit-badges/shotgun-shooting/guide/req2Af/"
+prev: "/merit-badges/shotgun-shooting/guide/req2af/"
 prev_title: "Range Procedures and Commands"
-next: "/merit-badges/shotgun-shooting/guide/req2Ah/"
+next: "/merit-badges/shotgun-shooting/guide/req2ah/"
 next_title: "Clean a Shotgun Properly"
 ---
 
@@ -45,4 +45,4 @@ Be ready to list the safety rules from memory and name the materials. Your couns
 {{< drg/next-page
     text="You know the rules and the materials. Time to put them together."
     teaser="Req 2A-h asks you to demonstrate the complete cleaning process from start to finish."
-    url="/merit-badges/shotgun-shooting/guide/req2Ah/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ah/" >}}

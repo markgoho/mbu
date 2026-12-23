@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-h"
 req_path: "2.A.h"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ag/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ag/"
 prev_title: "Cleaning Safety Rules and Materials"
-next: "/merit-badges/shotgun-shooting/guide/req2Ai/"
+next: "/merit-badges/shotgun-shooting/guide/req2ai/"
 next_title: "Selecting a Shotgun"
 ---
 
@@ -65,4 +65,4 @@ Demonstrate the entire process while narrating what you are doing and why. Your 
 {{< drg/next-page
     text="The gun is clean. Next: what to think about when choosing a shotgun."
     teaser="Req 2A-i discusses the factors that go into selecting the right shotgun for your needs."
-    url="/merit-badges/shotgun-shooting/guide/req2Ai/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2ai/" >}}

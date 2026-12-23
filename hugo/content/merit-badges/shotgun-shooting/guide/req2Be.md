@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option B — Muzzleloading Shotgun"
 req_number: "2B-e"
 req_path: "2.B.e"
-prev: "/merit-badges/shotgun-shooting/guide/req2Bd/"
+prev: "/merit-badges/shotgun-shooting/guide/req2bd/"
 prev_title: "Grades of Black Powder"
-next: "/merit-badges/shotgun-shooting/guide/req2Bf/"
+next: "/merit-badges/shotgun-shooting/guide/req2bf/"
 next_title: "Components of a Load"
 ---
 
@@ -43,4 +43,4 @@ Be ready to list at least five specific storage rules and explain the reason beh
 {{< drg/next-page
     text="Storage is settled. Let's look at what goes into the barrel."
     teaser="Req 2B-f covers the proper components of a muzzleloading shotgun charge—powder, wads, and shot."
-    url="/merit-badges/shotgun-shooting/guide/req2Bf/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2bf/" >}}

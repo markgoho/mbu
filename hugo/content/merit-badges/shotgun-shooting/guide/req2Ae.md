@@ -4,9 +4,9 @@ layout: "guide"
 group_title: "2. Option A — Modern Shotshell"
 req_number: "2A-e"
 req_path: "2.A.e"
-prev: "/merit-badges/shotgun-shooting/guide/req2Ad/"
+prev: "/merit-badges/shotgun-shooting/guide/req2ad/"
 prev_title: "Shotgun Gauges"
-next: "/merit-badges/shotgun-shooting/guide/req2Af/"
+next: "/merit-badges/shotgun-shooting/guide/req2af/"
 next_title: "Range Procedures and Commands"
 ---
 
@@ -76,4 +76,4 @@ Your counselor will likely quiz you on all three types: what each one sounds lik
 {{< drg/next-page
     text="Firing failures covered. Now let's get on the range."
     teaser="Req 2A-f covers the range procedures and commands you must understand and follow during every range session."
-    url="/merit-badges/shotgun-shooting/guide/req2Af/" >}}
+    url="/merit-badges/shotgun-shooting/guide/req2af/" >}}
