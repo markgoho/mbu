@@ -43,6 +43,8 @@ For the career you pick, gather information about:
 - **Training path** — apprenticeship, trade school, community college, or employer-based training
 - **Licensing or certification** — what your state or local area requires
 - **Entry costs** — tuition, tools, transportation, work clothes, and exam fees
+- **Experience** — how many years or hours of work you need before you can move up or get a license
+- **Job prospects** — whether employers expect to hire more people in this career
 - **Starting pay** — apprentice wages or entry-level salary
 - **Future growth** — journeyman, master plumber, supervisor, estimator, inspector, or owner
 
@@ -53,6 +55,7 @@ For the career you pick, gather information about:
 - **What tools or gear would you need to buy?**
 - **What kind of work setting is most common?**
 - **What would make this career appealing or unappealing to you?**
+- **What career goals could you set, and does this job fit them?**
   {{< /drg/checklist >}}
 
 {{< drg/tip >}}

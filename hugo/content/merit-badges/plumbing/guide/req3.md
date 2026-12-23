@@ -24,6 +24,8 @@ Five important plumber's tools you can learn for this requirement include:
 
 A pipe wrench grips round pipe and threaded fittings. Its jaws bite harder as you pull. That is useful on steel pipe, but it can damage softer finishes, so it is not the right tool for every visible fixture.
 
+**How to use it:** Adjust the jaws to fit the pipe, then pull so the teeth bite. It turns the pipe only one way. To turn the pipe the other way, take the wrench off and flip it over.
+
 **Best use:** Threaded metal pipe and sturdy fittings.
 
 ## Tongue-and-Groove Pliers
@@ -42,11 +44,15 @@ A basin wrench is designed for the awkward nuts that hold a faucet under a sink.
 
 Clean cuts matter in plumbing. A tubing cutter makes a smooth, square cut on copper. Plastic pipe cutters are made for materials such as PEX or some plastic pipe. A square cut helps fittings seal correctly.
 
+**How to use it:** Put the wheel of a tubing cutter on your mark. Turn the cutter around the pipe, and tighten the handle a little at a time. Then remove the sharp burr inside the pipe.
+
 **Best use:** Making clean cuts before soldering, crimping, or fitting pipe.
 
 ## Plunger or Closet Auger
 
 A plunger is often the first response to a simple clog. A closet auger is designed for toilets and reaches deeper into the trapway without damaging the bowl when used correctly.
+
+**How to use a plunger:** Cover the cup with water and block any overflow hole with a wet rag. Push down firmly about 10 times, then see if the water drains. Never plunge a drain that has chemical cleaner in it.
 
 **Best use:** Clearing simple drain or toilet blockages.
 

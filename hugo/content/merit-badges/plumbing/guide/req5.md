@@ -30,7 +30,7 @@ PEX is a flexible plastic tubing used mainly for water supply. Because it bends,
 
 ## PVC
 
-PVC is common for cold-water applications and many drain, waste, and vent systems. It is lightweight and easy to cut and join with solvent cement.
+PVC is common for cold-water applications and many drain, waste, and vent systems. It is lightweight and easy to cut and join with solvent cement. Hot water weakens PVC, so the pamphlet says not to use it for the water supply inside a house.
 
 **Why it is used:** Affordable, lightweight, corrosion-resistant, and common for drainage and some non-hot-water uses.
 

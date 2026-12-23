@@ -24,12 +24,15 @@ The trap holds water that blocks sewer gases from rising into the room. That mea
 
 ## Basic trap service steps
 
+**Ask first if anyone has used a chemical drain cleaner.** If so, don't open the trap. The cleaner inside can burn your skin and eyes. Run water through the drain and wait a day or so. If the drain is blocked and the cleaner won't wash out, leave the job to an adult or a plumber.
+
 1. Put a bucket or pan underneath.
 2. Loosen the slip nuts carefully.
 3. Lower the trap and expect dirty water.
 4. Clean out debris or replace worn parts.
 5. Reassemble the trap in the correct orientation.
-6. Run water and inspect every connection for leaks.
+6. Tighten the slip nuts by hand, then give each one about a quarter turn with a wrench.
+7. Fill the sink, let it drain, and inspect every connection for leaks.
 
 ## What to look for during the job
 
@@ -53,7 +56,7 @@ Lay the removed parts on a towel in the order they came apart. That makes it muc
   {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Trap water can smell bad and may contain bacteria. Wear gloves if appropriate, avoid splashing, and clean the area afterward. If the trap is metal and badly corroded, do not force it with too much pressure.
+Trap water can smell bad and may contain bacteria. Wear gloves and goggles, avoid splashing, and clean the area afterward. If the trap is metal and badly corroded, do not force it with too much pressure.
 {{< /drg/safety-first >}}
 
 {{< drg/image src="images/sink-trap-parts.avif" alt="The parts of a sink trap pulled apart. At each end of the U-shaped trap, a slip nut slides onto the upper pipe first, then a washer with its narrow side down, toward the trap. A bucket sits under the trap." >}}
