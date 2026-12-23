@@ -56,7 +56,7 @@ A V-cut makes a narrow groove with sloping sides. It is used for sharp detail li
 
 ### How to show a clean V-cut
 
-The cut is usually made by forming two angled cuts that meet. The depth and spacing need to stay even. If the angles wander, the groove looks ragged instead of crisp.
+The cut is usually made by forming two angled cuts that meet. The pamphlet adds one step first: hold the knife straight up and down and make a stop cut along the center line. Then slice in from each side to meet it. With a V-tool, make a small stop cut where the groove should end, then guide the tool up to it. The depth and spacing need to stay even. If the angles wander, the groove looks ragged instead of crisp.
 
 ### Where it matters later
 

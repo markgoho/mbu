@@ -46,7 +46,7 @@ A carving knife is small enough to feel harmless right up until it slips. Most w
   {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never carve while walking around, joking with friends, or holding the wood in midair. Sit down, support the work, and make one controlled cut at a time.
+Never carve while walking around, joking with friends, or holding the wood in midair. Sit at a table, support the work, and make one controlled cut at a time. Never carve in your lap or near your face.
 {{< /drg/safety-first >}}
 
 ### How to lessen a hazard once you notice it
