@@ -108,7 +108,7 @@ Released baitfish can create real ecological problems. They may:
 Even if the baitfish looks healthy, releasing it where it did not come from can damage the fishery you are trying to enjoy.
 
 {{< drg/safety-first >}}
-Never dump bait buckets, aquarium water, or unused live bait into a lake, pond, stream, or boat ramp. Follow local disposal rules or dispose of bait on land where it cannot wash back into the water.
+Never dump bait buckets, aquarium water, or unused live bait into a lake, pond, stream, or boat ramp. Put it in the trash, even worms, unless your state says to do something else.
 {{< /drg/safety-first >}}
 
 ### How to Talk About Fishing With Each One

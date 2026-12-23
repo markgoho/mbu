@@ -28,23 +28,36 @@ Then look at the hook carefully. Is it shallow or deeply embedded? Is it in a si
 Do **not** try to remove a barbed hook from the eye, face, neck, genitals, or from a deeply embedded location near tendons, joints, or blood vessels. In those cases, stabilize the hook, control bleeding, and get professional medical help immediately.
 {{< /drg/safety-first >}}
 
-### The Basic Idea
+### If the Barb Has Not Gone In
 
-For a hook lodged in someone's arm, the usual idea is to avoid simply yanking it backward through the barb. That tears tissue. Instead, you either remove it using a technique that controls the barb, or you get medical help if the hook is too deep, the location is unsafe, or you are not trained to do it.
+Sometimes only the point of the hook is in the skin. If the barb hasn't taken hold, ease the hook back out the way it went in. Then wash and cover the wound.
 
-For discussion with your counselor, you should understand the **advance-and-cut** method because it shows why the barb matters.
+### If the Barb Is In, See a Doctor First
 
-### Advance-and-Cut Method
+A barb points backward, so pulling the hook straight back tears the skin. The *Fishing* merit badge pamphlet says it's best to let a doctor remove it. A doctor can numb the area first. Keep the hook still with tape or a bandage on the way.
 
-1. **Clean the area as best you can.** Use clean water and antiseptic if available.
-2. **Push the hook point forward** through the skin until the barb comes out the other side.
-3. **Cut off the barb** with proper cutting pliers or wire cutters.
-4. **Back the remaining shaft out** through the original entry path.
-5. **Clean the wound again**, apply pressure if needed, and bandage it.
+The two methods below are for when medical help isn't available, and only for a hook that is **not deep** and is in a safe place such as the fleshy part of the arm. Be ready to explain at least one to your counselor.
 
-This method makes sense because once the barb is removed, the hook can slide back without catching more tissue.
+### The String Method
 
-{{< drg/image src="images/barbed-hook-advance-and-cut-sequence.avif" alt="Four-panel diagram showing the advance-and-cut method for a shallow barbed hook in an arm" >}}
+This is the pamphlet's main method. It doesn't make a second hole in the skin.
+
+1. **Get ready.** Everyone puts on eye protection and stands clear of the line. Wash your hands and the skin around the hook. Cut off the fishing line, and cut or tape over any other hook points.
+2. **Loop** a length of strong string or fishing line around the **bend** of the hook.
+3. **Press the shank down** toward the skin and hold it there. This frees the barb.
+4. **Jerk the string** hard and fast, straight back along the skin, **away from the eye of the hook**. The hook comes out the way it went in.
+
+{{< drg/image src="images/hook-removal-string-method.avif" alt="Three steps of the string method. A line is looped around the bend of a hook lodged in the skin. The shank is pressed down and held. The line is jerked along the skin, away from the eye of the hook" caption="Side view, with the point and barb under the skin. Keep pressing down while you pull." >}}
+
+### The Cutting Method
+
+Use this one only when the barb already shows through the skin, or the point is so close to the surface that a small push brings it out.
+
+1. **Bring the barb out** through the skin, if it isn't out already.
+2. **Cut off the point and barb** with wire cutters. Cover the end with your hand or a cloth so the piece can't fly.
+3. **Back the rest of the hook out** the way it went in.
+
+Never back the hook out while the barb is still on it.
 
 ### When Not to Try It Yourself
 
@@ -70,11 +83,11 @@ Many anglers carry long-nose pliers for routine hook removal from fish, but cutt
 
 Hook removal is not the end of the job.
 
-- Wash the wound thoroughly.
+- Wash the wound well with soap and water.
 - Apply an antibiotic ointment if appropriate.
-- Cover it with a clean bandage.
+- Cover it loosely with a clean bandage. Don't tape it shut.
 - Watch for infection.
-- Make sure the person knows to ask about tetanus protection if needed.
+- See a doctor about any puncture wound. The person may need a tetanus shot.
 
 If the person feels faint, sits down suddenly, or looks pale, treat that seriously too. Sometimes the injury itself is minor, but the person's reaction is the bigger issue.
 
@@ -82,7 +95,7 @@ If the person feels faint, sits down suddenly, or looks pale, treat that serious
 A Scout hooks their arm while trying to free a lure from a bush.
 - **Step one:** Stop all casting and secure the rod.
 - **Step two:** Check whether only one point is embedded or more than one.
-- **Step three:** If the location is safe and shallow, explain the removal plan calmly.
+- **Step three:** If the location is safe and shallow, and no doctor is near, explain the removal plan calmly.
 - **Step four:** If the hook is deep, in a dangerous location, or too painful to manage safely, stabilize it and seek medical help.
 - **Step five:** After removal, clean, bandage, and monitor the wound.
 {{< /drg/be-prepared >}}
@@ -93,18 +106,18 @@ Your counselor is not looking for you to act like an emergency room doctor. They
 
 A strong explanation includes these points:
 
-- A barbed hook should not usually be ripped backward through tissue.
-- You first decide whether the location is safe for field removal.
-- In a simple arm location, you can explain the advance-and-cut method.
-- Dangerous locations or deep hooks need professional care.
+- A barbed hook can't just be pulled back out, and you can say why.
+- With the barb in, a doctor is the first choice.
+- If there's no doctor, you can explain one method, with its steps in order.
+- A deep hook, or one in a dangerous place, always needs a doctor.
 - After removal, the wound must be cleaned and monitored.
 
 That answer shows judgment, which matters as much as the technique itself.
 
 {{< drg/external-link
-    title="Mayo Clinic — Fishhook Removal"
-    url="https://www.mayoclinic.org/first-aid/first-aid-fishhooks/basics/art-20056628"
-    description="Medical guidance on when fishhook removal can be handled simply and when professional care is the better choice." >}}
+    title="MedlinePlus — Fishhook Removal"
+    url="https://medlineplus.gov/ency/article/000055.htm"
+    description="The National Library of Medicine explains both methods, and when to get medical help right away." >}}
 
 You have now covered one of the most specific fishing injuries. Next, zoom back out and lock in the safety habits every angler should follow on every trip.
 
