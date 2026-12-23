@@ -39,14 +39,14 @@
       "v": "9e3824a9"
     },
     {
-      "id": "four-forces-on-airplane",
+      "id": "four-forces-in-level-flight",
       "file": "req1e.md",
       "description": "An airplane seen from the side, flying left. Lift points up, weight points down, thrust points forward from the propeller, and drag points back from the tail",
       "value": "The direction of each force on the airplane",
       "drawn": true,
       "width": 1320,
       "height": 860,
-      "v": "0d9ade96"
+      "v": "4bd3aec2"
     },
     {
       "id": "airfoil-lift-airflow",
@@ -104,14 +104,14 @@
       "v": "2d065995"
     },
     {
-      "id": "runway-numbers-from-above",
+      "id": "runway-numbers-by-heading",
       "file": "req4.md",
-      "description": "Two crossing runways seen from above with north at the top. The south end of one is painted 36 and its north end 18. The west end of the other is painted 09 and its east end 27. A pilot landing toward the north on heading 360 degrees uses runway 36; one landing toward the east on heading 090 uses runway 09",
+      "description": "Two crossing runways seen from above with north at the top. The south end of one is painted 36 and its north end 18. The west end of the other is painted 9 and its east end 27. A pilot landing toward the north on heading 360 degrees uses runway 36; one landing toward the east on heading 090 uses runway 9",
       "value": "Which end of the pavement carries which number",
       "drawn": true,
       "width": 1240,
       "height": 1040,
-      "v": "461c8ee6"
+      "v": "35bb6477"
     }
   ]
 }

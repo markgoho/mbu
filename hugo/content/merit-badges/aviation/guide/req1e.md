@@ -41,7 +41,7 @@ Without thrust, the aircraft would slow down, lose airflow over the wings, and l
 
 Drag always acts in the opposite direction of the aircraft's motion.
 
-{{< drg/image src="images/four-forces-on-airplane.avif" alt="An airplane seen from the side, flying left. Lift points up, weight points down, thrust points forward from the propeller, and drag points back from the tail" >}}
+{{< drg/image src="images/four-forces-in-level-flight.avif" alt="An airplane seen from the side, flying left. Lift points up, weight points down, thrust points forward from the propeller, and drag points back from the tail" >}}
 
 ### How the Forces Work Together
 

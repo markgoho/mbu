@@ -36,7 +36,7 @@ When you coat your hands again and wash with soap and water, you will notice:
 - The powder lifts off your skin with the oil
 - Your hands feel completely clean after rinsing
 
-{{< drg/image src="images/soap-lifts-oil-from-skin.avif" alt="Soap molecules drawn as a round head with a wavy tail. In step 1 their tails dig into a dome of oil and pepper on the skin while the heads stay out in the water. In step 2 a ball of oil and pepper, covered with tails pointing in and heads pointing out, floats free and rinses away" caption="The ball in step 2 is a micelle. Real ones are far too small to see." >}}
+{{< drg/image src="images/soap-lifts-oil-and-powder.avif" alt="Soap molecules drawn as a round head with a wavy tail. In step 1 their tails dig into a dome of oil and powder on the skin while the heads stay out in the water. In step 2 a ball of oil and powder, covered with tails pointing in and heads pointing out, floats free and rinses away" caption="The ball in step 2 is a micelle. It is not drawn to scale: a real micelle is far too small to see, and much smaller than a grain of powder." >}}
 
 ### Running the Experiment
 

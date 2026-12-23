@@ -1,11 +1,4 @@
-import {
-  INK,
-  MARK,
-  arrow,
-  shape,
-  text,
-  type Diagram,
-} from "./draw";
+import { INK, MARK, arrow, shape, text, type Diagram } from "./draw";
 
 const label = (x: number, y: number, s: string, size = 50, anchor = "middle") =>
   text(x, y, s, { size, weight: 700, anchor });
@@ -25,10 +18,7 @@ const mul = (a: Complex, b: Complex): Complex => [
 ];
 const div = (a: Complex, b: Complex): Complex => {
   const d = b[0] ** 2 + b[1] ** 2;
-  return [
-    (a[0] * b[0] + a[1] * b[1]) / d,
-    (a[1] * b[0] - a[0] * b[1]) / d,
-  ];
+  return [(a[0] * b[0] + a[1] * b[1]) / d, (a[1] * b[0] - a[0] * b[1]) / d];
 };
 const sub = (a: Complex, b: Complex): Complex => [a[0] - b[0], a[1] - b[1]];
 
@@ -125,7 +115,7 @@ function runways(): Diagram {
     return `<g transform="translate(${cx} ${cy}) rotate(${turn})">${s}</g>`;
   };
   let b = `<rect width="1240" height="1040" fill="#dfe6d3"/>`;
-  b += strip(90, "09", "27") + strip(0, "36", "18");
+  b += strip(90, "9", "27") + strip(0, "36", "18");
   b += `<rect x="${cx - 52}" y="${cy - 52}" width="104" height="104" fill="#4a5055"/>`;
   b += arrow(cx + 100, 950, cx + 100, 740, 16);
   b += label(cx + 140, 830, "Landing north,", 50, "start");
@@ -134,7 +124,7 @@ function runways(): Diagram {
   b += arrow(130, 420, 340, 420, 16);
   b += label(40, 252, "Landing east,", 50, "start");
   b += label(40, 314, "heading 090°:", 50, "start");
-  b += label(40, 376, "runway 09", 50, "start");
+  b += label(40, 376, "runway 9", 50, "start");
   b += `<g transform="translate(1110 150)"><path d="M0 -100 L34 60 L0 34 L-34 60 Z" fill="${INK}"/>${label(0, 122, "N", 64)}</g>`;
   return { width: 1240, height: 1040, body: b };
 }
@@ -245,13 +235,13 @@ const planeSide = (x: number, y: number, k = 1, rudder = BODY) =>
 function fourForces(): Diagram {
   let b = `<rect width="1320" height="860" fill="#e4f0f7"/>`;
   b += planeSide(650, 440);
-  b += arrow(600, 250, 600, 110, 26);
+  b += arrow(600, 260, 600, 120, 26);
   b += label(660, 130, "Lift", 66, "start");
-  b += arrow(600, 580, 600, 740, 26);
+  b += arrow(600, 580, 600, 720, 26);
   b += label(660, 740, "Weight", 66, "start");
-  b += arrow(230, 420, 70, 420, 26);
+  b += arrow(220, 430, 80, 430, 26);
   b += label(130, 350, "Thrust", 66);
-  b += arrow(1130, 440, 1262, 440, 26);
+  b += arrow(1122, 430, 1262, 430, 26);
   b += label(1200, 370, "Drag", 66);
   return { width: 1320, height: 860, body: b };
 }
@@ -271,7 +261,8 @@ function controls(): Diagram {
   b += `<path d="M40 800 H1360" stroke="#d9dcd3" stroke-width="5"/>`;
   b += `<g transform="translate(700 1050)">${shape("M-300 -44 L190 -20 L186 34 L-300 60 Z", BODY)}${shape("M-20 -30 L70 -190 L148 -190 L140 -20 Z", BODY)}${shape("M112 -190 L156 -190 L200 -16 L150 -18 L126 -40 Z", RED)}${shape("M40 0 C60 -10 120 -10 160 -4 L160 10 L50 12 Z", GRAY)}${shape("M160 -5 L226 0 L226 8 L160 11 Z", RED)}</g>`;
   b += pointer(1010, 900, 850, 920) + label(1026, 920, "Rudder", 60, "start");
-  b += pointer(1010, 1070, 906, 1056) + label(1026, 1090, "Elevator", 60, "start");
+  b +=
+    pointer(1010, 1070, 906, 1056) + label(1026, 1090, "Elevator", 60, "start");
   b += text(60, 890, "The tail", { size: 50, anchor: "start" });
   b += text(60, 948, "from the side", { size: 50, anchor: "start" });
   return { width: 1400, height: 1140, body: b };
@@ -311,24 +302,35 @@ function engine(): Diagram {
     b += `<rect x="${x - 13}" y="${side < 0 ? end - 58 : end}" width="26" height="58" fill="#fff" stroke="${INK}" stroke-width="5"/><path d="M${x} ${end} V${end - side * 22}" stroke="${INK}" stroke-width="7"/>`;
   }
   b += `<g fill="none" stroke-linejoin="round"><g stroke="${INK}" stroke-width="32">${crank}</g><g stroke="#c9704a" stroke-width="21">${crank}</g></g>`;
-  b += shape(`M170 ${y0 - 40} L230 ${y0 - 34} V${y0 + 34} L170 ${y0 + 40} Q120 ${y0} 170 ${y0 - 40} Z`, GRAY);
-  b += shape(`M180 ${y0 - 40} Q150 ${y0 - 200} 176 ${y0 - 370} Q206 ${y0 - 380} 210 ${y0 - 340} Q214 ${y0 - 160} 206 ${y0 - 38} Z`, INK);
-  b += shape(`M180 ${y0 + 40} Q150 ${y0 + 200} 176 ${y0 + 370} Q206 ${y0 + 380} 210 ${y0 + 340} Q214 ${y0 + 160} 206 ${y0 + 38} Z`, INK);
+  b += shape(
+    `M170 ${y0 - 40} L230 ${y0 - 34} V${y0 + 34} L170 ${y0 + 40} Q120 ${y0} 170 ${y0 - 40} Z`,
+    GRAY,
+  );
+  b += shape(
+    `M180 ${y0 - 40} Q150 ${y0 - 200} 176 ${y0 - 370} Q206 ${y0 - 380} 210 ${y0 - 340} Q214 ${y0 - 160} 206 ${y0 - 38} Z`,
+    INK,
+  );
+  b += shape(
+    `M180 ${y0 + 40} Q150 ${y0 + 200} 176 ${y0 + 370} Q206 ${y0 + 380} 210 ${y0 + 340} Q214 ${y0 + 160} 206 ${y0 + 38} Z`,
+    INK,
+  );
   b += label(150, 66, "Propeller", 52);
   b += pointer(1110, 90, 833, 90) + label(1126, 108, "Spark plug", 52, "start");
   b += pointer(1110, 240, 902, 260) + label(1126, 258, "Cylinder", 52, "start");
   b += pointer(1110, 340, 868, 376) + label(1126, 358, "Piston", 52, "start");
-  b += pointer(1130, 500, 1080, 500) + label(1146, 518, "Crankshaft", 52, "start");
-  b += pointer(1110, 660, 946, 578) + label(1126, 658, "Connecting", 52, "start");
+  b +=
+    pointer(1130, 500, 1080, 500) + label(1146, 518, "Crankshaft", 52, "start");
+  b +=
+    pointer(1110, 660, 946, 578) + label(1126, 658, "Connecting", 52, "start");
   b += label(1126, 718, "rod", 52, "start");
   return { width: 1430, height: 960, body: b };
 }
 
 export const diagrams: Record<string, () => Diagram> = {
   "airfoil-lift-airflow": airfoil,
-  "runway-numbers-from-above": runways,
+  "runway-numbers-by-heading": runways,
   "six-pack-instruments": sixPack,
-  "four-forces-on-airplane": fourForces,
+  "four-forces-in-level-flight": fourForces,
   "control-surfaces-two-views": controls,
   "flat-four-piston-engine": engine,
 };

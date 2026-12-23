@@ -31,14 +31,14 @@
       "v": "8f203f12"
     },
     {
-      "id": "soap-lifts-oil-from-skin",
+      "id": "soap-lifts-oil-and-powder",
       "file": "req2b.md",
-      "description": "Soap molecules drawn as a round head with a wavy tail. In step 1 their tails dig into a dome of oil and pepper on the skin while the heads stay out in the water. In step 2 a ball of oil and pepper, covered with tails pointing in and heads pointing out, floats free and rinses away",
+      "description": "Soap molecules drawn as a round head with a wavy tail. In step 1 their tails dig into a dome of oil and powder on the skin while the heads stay out in the water. In step 2 a ball of oil and powder, covered with tails pointing in and heads pointing out, floats free and rinses away",
       "value": "Which way the heads and tails point, first on the skin and then around the loose drop",
       "drawn": true,
       "width": 1360,
       "height": 750,
-      "v": "ae49fa41"
+      "v": "7db95187"
     },
     {
       "id": "yeast-three-cups",
@@ -60,14 +60,14 @@
       "v": "7ad77531"
     },
     {
-      "id": "fire-triangle-take-away",
+      "id": "fire-triangle-take-one-away",
       "file": "req4.md",
-      "description": "A triangle of three bars around a flame. Heat: take it away by cooling with water. Oxygen: take it away with sand, baking soda or carbon dioxide. Fuel: take it away by moving what can burn",
+      "description": "A triangle of three bars around a flame. Heat: take it away by cooling with water. Oxygen: take it away with sand, baking soda or carbon dioxide. Fuel: take it away by moving fuel that is not burning yet",
       "value": "Ties each way of putting out a fire to the side of the triangle it removes",
       "drawn": true,
       "width": 1290,
       "height": 900,
-      "v": "868305f7"
+      "v": "330500c6"
     },
     {
       "id": "epa-water-testing",

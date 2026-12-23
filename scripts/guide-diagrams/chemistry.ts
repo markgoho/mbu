@@ -66,7 +66,7 @@ function fireTriangle(): Diagram {
   b += text(870, 322, "Take it away: sand,", { size: 46, anchor: "start" });
   b += text(870, 378, "baking soda, CO₂", { size: 46, anchor: "start" });
   b += label(600, 806, "Fuel", 64);
-  b += text(600, 868, "Take it away: move what can burn", { size: 46 });
+  b += text(600, 868, "Take it away: move unburned fuel", { size: 46 });
   return { width: 1290, height: 900, body: b };
 }
 
@@ -125,12 +125,15 @@ const specks = (points: number[][]) =>
 function soapLiftsOil(): Diagram {
   let b = `<rect y="230" width="1360" height="520" fill="${WATER}"/>`;
   b += shape("M-10 640 H1370 V770 H-10 Z", SKIN);
-  b += label(680, 716, "skin", 50);
+  b += label(760, 716, "skin", 50);
   // One molecule, named.
   b += soap(240, 70, -90, 1.7);
   b += text(195, 88, "head", { size: 48, weight: 700, anchor: "end" });
   b += text(400, 88, "tail", { size: 48, weight: 700, anchor: "start" });
-  b += text(560, 60, "The head sticks to water.", { size: 46, anchor: "start" });
+  b += text(560, 60, "The head sticks to water.", {
+    size: 46,
+    anchor: "start",
+  });
   b += text(560, 120, "The tail sticks to oil.", { size: 46, anchor: "start" });
   b += line(0, 230, 1360, 230);
   // 1: tails in the oil.
@@ -177,6 +180,7 @@ function soapLiftsOil(): Diagram {
   b += text(1225, 560, "rinses", { size: 46 });
   b += text(1225, 610, "away", { size: 46 });
   b += arrow(580, 560, 780, 510);
+  b += text(300, 688, "oil and powder", { size: 46 });
   return { width: 1360, height: 750, body: b };
 }
 
@@ -214,8 +218,8 @@ function yeastCups(): Diagram {
 
 export const diagrams: Record<string, () => Diagram> = {
   "ghs-nine-pictograms": ghs,
-  "fire-triangle-take-away": fireTriangle,
+  "fire-triangle-take-one-away": fireTriangle,
   "cabbage-indicator-five-liquids": cabbage,
-  "soap-lifts-oil-from-skin": soapLiftsOil,
+  "soap-lifts-oil-and-powder": soapLiftsOil,
   "yeast-three-cups": yeastCups,
 };
