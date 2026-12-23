@@ -23,15 +23,15 @@ Burns are classified by severity:
 
 **First Aid for Burns:**
 
-1. Remove the source of the burn. Move away from the hot surface, flame, or liquid.
-2. Cool the burn under cool (not ice-cold) running water for at least 10 minutes. This is the single most effective treatment for minor burns.
+1. Remove the source of the burn. Move away from the hot surface, flame, or liquid. Take off jewelry and clothing near the burn, unless it is stuck.
+2. Cool the burn under cool (not ice-cold) clean running water for 10 to 20 minutes. This is the single most effective treatment for minor burns.
 3. Do NOT apply butter, oil, toothpaste, or ice — these old remedies can actually make the injury worse.
 4. Cover the burn loosely with a sterile, non-stick bandage.
 5. Take an over-the-counter pain reliever if needed.
-6. Seek medical attention for any burn larger than 3 inches, any burn on the face, hands, feet, or joints, or any second- or third-degree burn.
+6. Get medical care for any burn that is more than a first-degree burn. **Call 911** for a third-degree burn, a large burn, trouble breathing, or a burn on the face, mouth, hands, feet, joints, or groin.
 
 {{< drg/safety-first >}}
-Steam burns are deceptive. Steam is actually hotter than boiling water because it carries extra energy. Always tilt lids away from your face when opening a pot, and stand back when draining pasta or boiling water.
+Steam burns are deceptive. Steam can burn worse than boiling water because it gives off extra heat when it turns back to water on your skin. Always tilt lids away from your face when opening a pot, and stand back when draining pasta or boiling water.
 {{< /drg/safety-first >}}
 
 **Prevention:**
@@ -73,16 +73,16 @@ Choking happens when food or another object blocks the airway. It can happen to 
 **Signs of choking:**
 
 - The person grabs their throat (the universal choking sign).
-- They cannot speak, cough, or breathe.
+- They cannot speak, cough, or breathe, or they cough weakly or make high-pitched sounds. If they can cough hard or speak, let them keep coughing and stay with them.
 - Their skin may turn blue or gray.
 
 **First Aid for Choking (Conscious Person):**
 
-1. Ask, "Are you choking? Can I help?" If they nod yes but cannot speak, act immediately.
+1. Ask, "Are you choking? Can I help?" If they nod yes but cannot speak, have someone call 911 and act immediately.
 2. Stand behind the person, put one arm across their chest, and lean them forward. Give five firm back blows between the shoulder blades with the heel of your hand.
 3. If they still can't breathe, wrap your arms around their waist. Make a fist with one hand and place it just above their belly button, below the ribcage.
 4. Grasp your fist with your other hand.
-5. Give up to five quick, inward and upward thrusts (abdominal thrusts / Heimlich maneuver). Repeat five back blows and five thrusts until the object is dislodged or the person can breathe.
+5. Give up to five quick, inward and upward thrusts (abdominal thrusts / Heimlich maneuver). Repeat five back blows and five thrusts until the object is dislodged or the person can breathe. If the person is pregnant or too large for you to reach around, give chest thrusts instead.
 6. If the person becomes unconscious, lower them to the ground and call 911. Begin CPR if you are trained.
 
 {{< drg/be-prepared title="Someone Is Choking at the Table" safety="true" >}}
@@ -108,13 +108,14 @@ Food allergies are a serious and potentially life-threatening concern. An allerg
 **Signs of a mild allergic reaction:**
 
 - Hives, itching, or a rash
-- Tingling or swelling of the lips, tongue, or throat
-- Stomach cramps, nausea, or vomiting
+- Itching or tingling in the mouth
+- A mild upset stomach
 
 **Signs of anaphylaxis (severe reaction):**
 
 - Difficulty breathing or wheezing
-- Swelling of the throat that makes it hard to swallow or speak
+- Swelling of the face, tongue, or throat, a hoarse voice, or trouble swallowing or speaking
+- Hives or swelling along with vomiting, cramps, or any other symptom on this list
 - Rapid or weak pulse
 - Dizziness or fainting
 - A feeling of "something is very wrong"
@@ -125,7 +126,7 @@ Food allergies are a serious and potentially life-threatening concern. An allerg
 2. Call 911 right away for any signs of anaphylaxis.
 3. Help the person sit up to make breathing easier (unless they feel faint, then help them lie down with legs elevated).
 4. Stay with them until emergency help arrives.
-5. For mild reactions with only skin symptoms, an antihistamine (like Benadryl) may help, but always follow up with a medical professional.
+5. For mild reactions with only skin symptoms, an antihistamine (like Benadryl) may help, but it does not stop anaphylaxis. Watch the person closely, and use epinephrine and call 911 if it gets worse.
 
 {{< drg/safety-first >}}
 As a cook, you are responsible for knowing about the food allergies of everyone you are serving. The "Big Nine" allergens — milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, and sesame — account for most serious food allergy reactions. Always ask before you cook.

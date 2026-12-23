@@ -38,7 +38,7 @@ Trail food gets a "taste bonus" — when you are tired and hungry after miles of
 - **"The food did not rehydrate completely."** Next time, use more water, hotter water, or let it sit longer. Insulate the pot or bag to keep the water hot.
 - **"We were still hungry after dinner."** Trail appetites are bigger than home appetites. Increase portions by 25–50% for your next trip.
 - **"The trail mix was boring by the afternoon."** Vary your snack flavors. Alternate between salty, sweet, and savory options throughout the day.
-- **"Cleanup was difficult without much water."** Minimize dishes by eating from the pot or bag. Use a small amount of water and a scraper to clean, then do a full wash when you reach a water source.
+- **"Cleanup was difficult without much water."** Minimize dishes by eating from the pot or from a pouch made for boiling water. Use a small amount of water and a scraper to clean, then do a full wash when you reach a water source.
 
 {{< drg/image src="images/trail-meal-evaluation.avif" alt="A group of hikers sitting on rocks at a scenic overlook, eating from lightweight bowls while one Scout takes notes in a small notebook" >}}
 

@@ -30,7 +30,7 @@ Here is what each term on the label means and why it matters:
 **Sodium** — Salt. Your body needs some sodium to function, but most people eat far too much. High sodium intake raises blood pressure and increases the risk of heart disease and stroke. Processed foods, canned soups, and fast food tend to be loaded with sodium.
 
 {{< drg/did-you-know >}}
-The American Heart Association recommends no more than 2,300 milligrams of sodium per day for teens — that is about one teaspoon of salt. A single serving of canned soup can contain over 800 milligrams, and a fast-food meal can exceed the entire daily limit in one sitting.
+The Daily Value for sodium on a food label is less than 2,300 milligrams per day — that is about one teaspoon of salt. A single serving of canned soup can contain over 800 milligrams, and a fast-food meal can exceed the entire daily limit in one sitting.
 {{< /drg/did-you-know >}}
 
 **Carbohydrate** — Your body's primary source of energy. Carbohydrates are broken down into glucose (sugar), which fuels your muscles and brain. This number includes all types of carbohydrates: fiber, sugar, and starches.

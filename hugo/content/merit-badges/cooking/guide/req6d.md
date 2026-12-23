@@ -35,7 +35,7 @@ At least one of your two meals must be cooked using a fire or trail stove. Here 
 3. **Boil water** — most trail meals are designed around boiling water and adding it to dried ingredients.
 4. **Follow your pre-written instructions** on the zip-lock bags you prepared at home.
 5. **Let food rehydrate** for the specified time (usually 5–15 minutes) before eating.
-6. **Eat directly from the bag or pot** to minimize dishes.
+6. **Eat directly from the pot or mug** to minimize dishes. Only pour boiling water into a pouch that is made for it. An ordinary zip-lock bag can soften, leak, and burn you.
 
 {{< drg/tip >}}
 Insulate your pot or meal pouch while food rehydrates. Wrap it in a fleece jacket, a towel, or set it inside your pack. This keeps the water hot longer and ensures full rehydration — the difference between a tasty meal and crunchy, half-cooked rice.
@@ -59,7 +59,7 @@ Distribute snacks from the pre-portioned bags. Trail snacks are best served duri
 
 - **Conserve fuel.** Use a lid on your pot to boil water faster and use less fuel. Know how much fuel you have and how many meals it needs to cover.
 - **Conserve water.** Plan your water usage for cooking, drinking, and cleanup. Know where your next water source is.
-- **Minimize dishes.** Eat from the pot, eat from the bag, or use a single bowl. Fewer dishes means less water used for cleanup and less weight to carry.
+- **Minimize dishes.** Eat from the pot, from a pouch made for boiling water, or from a single bowl. Fewer dishes means less water used for cleanup and less weight to carry.
 - **Pack out everything.** Every zip-lock bag, every wrapper, every scrap of food goes into your trash bag and comes out with you.
 
 {{< drg/be-prepared title="Your Stove Will Not Light" >}}

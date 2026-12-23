@@ -31,7 +31,7 @@ Specializes in breads, desserts, pastries, and confections. Pastry work demands 
 Combines cooking knowledge with science. Food scientists develop new products, improve food safety, study nutrition, and work for food manufacturers, government agencies, or research institutions. This path typically requires a college degree in food science.
 
 **Registered Dietitian / Nutritionist**
-Uses nutrition knowledge to help people eat healthier. Dietitians work in hospitals, schools, sports teams, and private practice. This career requires a bachelor's degree and a supervised internship.
+Uses nutrition knowledge to help people eat healthier. Dietitians work in hospitals, schools, sports teams, and private practice. To become a registered dietitian, you need a graduate degree (since 2024), supervised practice, and a passing score on a national exam.
 
 **Personal / Private Chef**
 Cooks for individuals or families, often preparing customized meals based on dietary needs and preferences. Personal chefs may work for one client or rotate among several.

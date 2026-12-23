@@ -33,7 +33,7 @@ Here is how it works:
 | Rice | 2 min | 20 min | 22 min | 5:38 PM |
 | Salad | 10 min | 0 min | 10 min | 5:50 PM |
 
-By mapping it out, you can see that the chicken goes in the oven first, the rice starts about 20 minutes later, the broccoli starts toward the end, and the salad is assembled last. Everything hits the table at 6:00.
+By mapping it out, you can see that the chicken goes in the oven first, the rice starts about half an hour later, the broccoli starts toward the end, and the salad is assembled last. Everything hits the table at 6:00.
 
 {{< drg/tip >}}
 Write your timing plan down on a piece of paper and tape it to the wall next to your cooking area. When you are busy stirring, chopping, and flipping, having the schedule visible keeps you on track. A timer on your phone is helpful too — set one for each dish.

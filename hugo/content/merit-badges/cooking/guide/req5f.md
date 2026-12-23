@@ -41,7 +41,7 @@ Outdoor cooking adds challenges you do not face at home. Evaluate your performan
 Common lessons that Scouts discover during camp cooking:
 
 - **"I underestimated how long charcoal takes to get ready."** Plan 20–30 minutes for briquettes to ash over before cooking.
-- **"The wind kept blowing out my camp stove."** Use a windscreen and position the stove with the wind at your back.
+- **"The wind kept blowing out my camp stove."** Set up behind a natural windbreak. Never put a windscreen around a stove that sits on its fuel canister, because the canister can explode.
 - **"Food took longer to cook than the recipe said."** Altitude, wind, and outdoor temperature all affect cooking time. Build extra time into your plan.
 - **"I did not make enough food."** Active Scouts eat more than you expect. It is better to have leftovers than hungry patrol members.
 - **"Cleanup took way longer than I thought."** Start heating wash water before the meal is done.
