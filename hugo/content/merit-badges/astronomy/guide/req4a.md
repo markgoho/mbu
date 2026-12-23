@@ -13,6 +13,8 @@ next_title: "Bright Stars"
 
 Constellations are patterns of stars that humans have grouped together and named for thousands of years. Today, the International Astronomical Union officially recognizes 88 constellations that divide the entire sky into regions, like countries on a map. Learning constellations is the first step to navigating the night sky — once you can recognize a few key patterns, you can use them to find stars, planets, and deep-sky objects.
 
+You may learn the constellations in a planetarium, but you must still find them outside under the real night sky. The same rule covers the stars in Requirement 4b.
+
 ### What Is a Constellation?
 
 A constellation is not a physical group of stars — the stars in a constellation are usually at vastly different distances from Earth and have no real connection to each other. They just happen to appear near each other from our viewpoint. Think of it like looking at a city skyline: buildings that appear side by side from where you stand may actually be blocks apart.

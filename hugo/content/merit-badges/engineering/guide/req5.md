@@ -69,9 +69,11 @@ Compare your concepts against your requirements list. Which design meets the mos
 
 When scores are close, consider which requirements matter most. Portability might be more important than capacity for a backpacking patrol.
 
+The requirement asks you to **design** your item. Building and testing it, in the next three steps, is a good way to improve a design, but the requirement does not say you must. Ask your counselor what they would like to see.
+
 ### Step 6: Build a Prototype
 
-A prototype is a first version built to test your ideas. It does not need to be perfect or pretty — it needs to be functional enough to test whether your design works. Use whatever materials are available: cardboard, wood, PVC pipe, duct tape, 3D printing, or craft supplies.
+A prototype is a first version built to test your ideas. It does not need to be perfect or pretty — it needs to be functional enough to test whether your design works. Use whatever materials are available: cardboard, wood, PVC pipe, duct tape, 3D printing, or craft supplies. Have an adult with you when you use tools, and wear safety glasses. Power saws are for adults only in Scouting.
 
 ### Step 7: Test and Evaluate
 

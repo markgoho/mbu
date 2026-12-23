@@ -34,7 +34,7 @@ CCD cameras are essential for:
 - **Scientific measurement** — Precisely measuring the brightness of stars (photometry), which reveals information about variable stars, eclipsing binaries, and exoplanet transits.
 - **Discovery** — Many asteroids, comets, and supernovae are discovered by amateur astronomers using CCD cameras on their backyard telescopes.
 
-Professional observatories use massive CCD arrays with hundreds of millions of pixels. The camera on the Vera C. Rubin Observatory in Chile will have a 3.2-billion-pixel sensor — the largest digital camera ever built.
+Professional observatories use massive CCD arrays with hundreds of millions of pixels. The camera on the Vera C. Rubin Observatory in Chile has a 3.2-billion-pixel sensor — the largest digital camera ever built.
 
 {{< drg/did-you-know >}}
 Amateur astronomers using backyard telescopes with CCD cameras have discovered hundreds of asteroids, dozens of comets, and even supernovae in distant galaxies. Citizen science projects like those at Zooniverse let anyone contribute to real astronomical research.
