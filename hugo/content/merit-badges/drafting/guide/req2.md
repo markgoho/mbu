@@ -58,7 +58,7 @@ A mechanical drawing shows a physical object — a tool, a device, a bracket, a 
 
 **Orthographic (Third-Angle) Projection** — Shows the object from three views: front, top, and right side. Each view shows the object as if you are looking straight at it from that direction. This is the standard for manufacturing drawings in the United States.
 
-**Isometric Drawing** — Shows the object in a 3D-looking view where all three axes (width, height, depth) are drawn at equal angles (30 degrees from horizontal). Isometric drawings give a good visual sense of the object's shape but are not used for dimensioning in manufacturing.
+**Isometric Drawing** — Shows the object in a 3D-looking view where all three axes (width, height, depth) are drawn at equal angles (30 degrees from horizontal). Isometric drawings give a good visual sense of the object's shape but factories usually build from orthographic views. If you choose isometric for this badge, you still need to show dimensions, because the requirement asks for them.
 
 {{< drg/image src="images/orthographic-projection-views.avif" alt="Third-angle orthographic projection diagram showing front, top, and right side views of an L-shaped bracket with projection lines connecting features" >}}
 
@@ -69,7 +69,7 @@ A mechanical drawing shows a physical object — a tool, a device, a bracket, a 
 - A birdhouse or toolbox
 
 {{< drg/did-you-know >}}
-Orthographic projection has two main systems: third-angle (used in the United States, Canada, and Australia) and first-angle (used in Europe and most of Asia). They arrange the views differently on the page. A small symbol in the title block — either a truncated cone in a circle or a truncated cone beside a circle — tells the reader which system was used.
+Orthographic projection has two main systems: third-angle (used in the United States, Canada, and Australia) and first-angle (used in Europe and most of Asia). They arrange the views differently on the page. A small symbol in the title block shows two views of a cone with its tip cut off. The order of the two views tells the reader which system was used.
 {{< /drg/did-you-know >}}
 
 **Key elements to include:**

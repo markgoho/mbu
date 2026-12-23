@@ -66,6 +66,8 @@ Places to look for a visit: architecture firms, engineering consulting companies
 
 {{< drg/checklist title="Workplace Visit Prep" subtitle="Be ready before you arrive" >}}
 - Arrange the visit through your counselor or a parent/guardian — do not just show up.
+- Bring your parent or another adult with you. Never meet someone from the business alone, in person or on a call.
+- On a shop floor, wear safety glasses, stay with your guide, and don't touch machines.
 - Write down your questions in advance so you do not forget anything.
 - Bring a notebook to record answers and observations.
 - Wear appropriate clothing (collared shirt, closed-toe shoes if visiting a shop floor).
@@ -75,6 +77,8 @@ Places to look for a visit: architecture firms, engineering consulting companies
 ---
 
 ### Option B: Research the Drafting Trade
+
+Get your parent or guardian's permission before you do research online. The requirement asks for it.
 
 {{< drg/requirement number="7b" />}}
 
@@ -112,7 +116,7 @@ The history of drafting tools stretches back thousands of years. Here are some s
 **Modern media:** CAD files stored on hard drives, cloud servers, and version-controlled repositories. Drawings are shared as PDFs, plotted on large-format inkjet printers, or viewed directly on screens and tablets at job sites.
 
 {{< drg/did-you-know >}}
-The blueprint process, invented in 1842 by Sir John Herschel (son of the astronomer), used potassium ferricyanide and ferric ammonium citrate coated on paper. When exposed to ultraviolet light through a translucent original drawing, the exposed areas turned deep blue while the drawn lines remained white. The distinctive blue color gave "blueprints" their name — even though modern copies are printed with ink on white paper.
+The blueprint process, invented in 1842 by Sir John Herschel, an astronomer and chemist, used potassium ferricyanide and ferric ammonium citrate coated on paper. When exposed to ultraviolet light through a translucent original drawing, the exposed areas turned deep blue while the drawn lines remained white. The distinctive blue color gave "blueprints" their name — even though modern copies are printed with ink on white paper.
 {{< /drg/did-you-know >}}
 
 #### Sub-requirement 7b(3): New Media and New Uses
