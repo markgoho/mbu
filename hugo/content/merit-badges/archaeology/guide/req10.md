@@ -43,6 +43,7 @@ Active archaeological sites present real hazards: open pits with unstable walls,
 - **Always listen to the site director.** They are responsible for everyone's safety.
 - **Wear closed-toe shoes, a hat, sunscreen, and work gloves.**
 - **Never enter an excavation unit without permission.**
+- **Stay out of deep holes.** Do not dig or stand in any pit or trench 4 feet deep or more. The walls can cave in without warning and bury you.
 - **Stay hydrated** — bring more water than you think you need.
 - **Report any injury immediately**, no matter how small.
 {{< /drg/safety-first >}}
@@ -69,7 +70,7 @@ Keep a field journal during your experience. After your eight hours, be ready to
 
 ### Option B: Simulated Archaeological Project
 
-If a live dig is not available, a simulated site provides the same learning experience in a controlled setting. A qualified instructor sets up a mock excavation with planted artifacts and features, and you work through the archaeological process from start to finish.
+If a live dig is not available, a simulated site provides the same learning experience in a controlled setting. The project must be designed by a qualified archaeologist and approved by your counselor. It is a mock excavation with planted artifacts and features, and you work through the archaeological process from start to finish.
 
 #### What the Simulation Should Include
 
@@ -97,8 +98,8 @@ During the simulation, focus on these ideas:
 {{< drg/be-prepared title="What If You Cannot Find a Live Dig or Simulation?" >}}
 Talk to your counselor early. They can help you connect with local resources you might not know about. If you are in a rural area far from universities or museums, consider these alternatives:
 
-- **Online simulated excavation programs** offered by some universities
-- **Partnering with a science teacher** who can help set up a simulation at school
+- **Online simulated excavation programs** offered by some universities (ask your counselor first whether one meets the requirement)
+- **Partnering with a science teacher** who can help set up a simulation at school that a qualified archaeologist designs
 - **Contacting your state archaeological society** — many organize public archaeology days specifically for situations like this
 {{< /drg/be-prepared >}}
 

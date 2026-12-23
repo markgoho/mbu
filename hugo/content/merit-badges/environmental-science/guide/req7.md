@@ -111,7 +111,7 @@ Household hazardous waste (HHW) includes products in your home that contain chem
 Look around your home for items like these:
 
 - **Paints and stains** — contain volatile organic compounds (VOCs) and heavy metals
-- **Batteries** (especially lithium-ion and button cell) — contain toxic metals like lead, cadmium, and mercury
+- **Batteries** — lithium-ion batteries can catch fire if they are crushed or damaged, and car batteries contain lead and acid
 - **Cleaning products** — bleach, ammonia, oven cleaners, drain openers
 - **Pesticides and herbicides** — leftover garden chemicals
 - **Motor oil and antifreeze** — toxic to animals and contaminates water
@@ -122,7 +122,7 @@ Look around your home for items like these:
 - **Propane tanks and aerosol cans** — pressurized and potentially explosive
 
 {{< drg/safety-first >}}
-Never mix household chemicals. Some combinations — like bleach and ammonia — create toxic gases that can cause serious injury or death. Always store hazardous materials in their original containers with labels intact, away from heat and out of reach of children and pets.
+Never mix household chemicals. Some combinations — like bleach and ammonia — create toxic gases that can cause serious injury or death. Do not open containers to see what is inside. Just read the label with an adult. Tape over the ends of used lithium batteries, put each one in its own plastic bag, and stay away from any battery that is swollen, hot, or leaking. Always store hazardous materials in their original containers with labels intact, away from heat and out of reach of children and pets.
 {{< /drg/safety-first >}}
 
 ### Proper Disposal

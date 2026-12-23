@@ -37,6 +37,10 @@ The best site is one you can visit comfortably on two days in a row, because the
 Visit the same spot at different times of day if you can. A field at dawn sounds completely different from the same field at noon. Morning brings birdsong and dew; midday brings insect buzz and heat.
 {{< /drg/tip >}}
 
+{{< drg/safety-first >}}
+Go with a buddy and tell an adult where you will be. Learn what poison ivy and poison oak look like, and check for ticks when you get home. Stay back from deep or fast water, and do not sit under dead trees or big dead branches. Watch wild animals from a distance, and never touch a dead one with bare hands. If you hear thunder, go inside a sturdy building or a hard-topped car, and wait 30 minutes after the last thunder.
+{{< /drg/safety-first >}}
+
 ## How to Observe Like a Scientist
 
 This requirement asks you to use three senses: **sight**, **sound**, and **smell**. Here is how to make the most of each.

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/archaeology/guide/req11/"
-prev_title: "Req 11 — Sharing Archaeology"
+prev_title: "Sharing Archaeology"
 ---
 
 ### A. Introduction
@@ -20,7 +20,7 @@ Modern archaeology looks nothing like it did even 20 years ago. New technologies
 
 **Photogrammetry and 3D Scanning** create precise digital models of artifacts and sites. An archaeologist can photograph an object from dozens of angles, and software stitches those photos into a 3D model that can be rotated, measured, and shared online. Museums are using this technology to make their collections accessible to anyone with an internet connection.
 
-**Ancient DNA (aDNA) Analysis** extracts and sequences DNA from bones, teeth, and even ancient soil. This has revolutionized our understanding of human migration, family structures, and disease. DNA from a 40,000-year-old finger bone discovered in Denisova Cave, Siberia, revealed an entirely unknown branch of the human family tree — the Denisovans — who had never been identified from bones alone.
+**Ancient DNA (aDNA) Analysis** extracts and sequences DNA from bones, teeth, and even ancient soil. This has revolutionized our understanding of human migration, family structures, and disease. DNA from a finger bone discovered in Denisova Cave, Siberia, revealed an entirely unknown branch of the human family tree — the Denisovans — who had never been identified from bones alone.
 
 **Satellite Imagery** allows archaeologists to search for sites across vast landscapes from their desks. Changes in vegetation, soil color, and terrain visible from space can indicate buried structures. The archaeologist Sarah Parcak, sometimes called a "space archaeologist," has used satellite data to identify thousands of potential sites in Egypt, including lost pyramids.
 
@@ -44,7 +44,7 @@ Archaeology is not just about science — it also involves difficult ethical que
 
 You do not need to wait for a dig opportunity to practice archaeological thinking. Here are ways to sharpen your skills using the world around you.
 
-**Survey your neighborhood.** Walk through your neighborhood with an archaeologist's eye. Look at buildings and structures: how old are they? What materials were used? Can you identify different construction phases where additions or repairs were made in different styles? Old foundations, abandoned wells, stone walls, and even changes in vegetation can all be clues to past land use.
+**Survey your neighborhood.** Walk through your neighborhood with an archaeologist's eye. Look at buildings and structures: how old are they? What materials were used? Can you identify different construction phases where additions or repairs were made in different styles? Old foundations, abandoned wells, stone walls, and even changes in vegetation can all be clues to past land use. Look from the sidewalk or a public trail. Never go into an empty building or near an old well, and get permission before you step onto private land.
 
 **Read old maps.** Historical maps of your area are often available at the library or online through the Library of Congress. Compare a map from 100 or 150 years ago to a current map of the same area. What has changed? Where did roads move? What buildings are gone? Where might archaeological evidence of those old structures still exist underground?
 
@@ -53,7 +53,7 @@ You do not need to wait for a dig opportunity to practice archaeological thinkin
 **Start a field journal.** Archaeologists document everything. Start a notebook where you record observations — interesting old buildings, local landmarks, natural features, and anything else that catches your eye. Practice sketching, noting locations, and writing detailed descriptions. This discipline will serve you well if you pursue archaeology further.
 
 {{< drg/did-you-know >}}
-In 2015, a 15-year-old Canadian student named William Gadoury made headlines when he proposed that ancient Maya cities were built to mirror star constellations. While professional archaeologists debated his theory, the story highlights an important truth: fresh eyes and creative thinking can lead to new questions in archaeology, regardless of age.
+In 2016, a 15-year-old Canadian student named William Gadoury made headlines when he proposed that ancient Maya cities were built to mirror star constellations. While professional archaeologists debated his theory, the story highlights an important truth: fresh eyes and creative thinking can lead to new questions in archaeology, regardless of age.
 {{< /drg/did-you-know >}}
 
 ### E. Real-World Experiences

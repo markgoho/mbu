@@ -17,7 +17,7 @@ next_title: "Water Systems"
 
 ## Understanding Your Water Footprint
 
-Every household uses water differently, but the average American family uses about 300 gallons of water per day. That is enough to fill six bathtubs. Some of that water is obvious — showers, flushing toilets, running the dishwasher. But a lot of it is hidden, like the water used to grow your food or manufacture your clothes.
+Every household uses water differently, but the average American family uses about 300 gallons of water per day. That is enough to fill about four bathtubs. Some of that water is obvious — showers, flushing toilets, running the dishwasher. But a lot of it is hidden, like the water used to grow your food or manufacture your clothes.
 
 To complete this requirement, you need to become a water detective in your own home.
 

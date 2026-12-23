@@ -53,7 +53,7 @@ Petroleum is refined into gasoline, diesel, jet fuel, and heating oil. It is als
 Nuclear power plants split uranium atoms in a process called fission, releasing enormous amounts of heat to generate electricity.
 
 - **Sustainability concerns:** Produces no greenhouse gases during operation. However, mining uranium has environmental impacts, and nuclear waste remains radioactive for thousands of years. The risk of accidents (like Chernobyl or Fukushima), though rare, carries enormous consequences.
-- **Current status:** Nuclear provides about 19% of U.S. electricity from 93 reactors.
+- **Current status:** Nuclear provides about 19% of U.S. electricity from more than 90 reactors.
 
 ### Solar (Renewable)
 
@@ -89,7 +89,7 @@ The amount of solar energy that hits Earth's surface in one hour is enough to po
 
 ## Three Common U.S. Energy Sources
 
-The three largest sources of U.S. electricity are **natural gas** (~40%), **nuclear** (~19%), and **coal** (~16%). However, **wind** and **solar** are growing rapidly and are expected to overtake coal within a few years.
+The three largest sources of U.S. electricity are **natural gas** (~40%), **nuclear** (~19%), and **coal** (~16%). **Wind** and **solar** are growing rapidly. Together they now make about as much electricity as coal.
 
 For this requirement, choose three energy sources and be ready to explain how each one's production and consumption affects sustainability — including its environmental impact, economic costs, and long-term availability.
 

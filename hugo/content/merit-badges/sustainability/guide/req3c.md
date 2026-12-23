@@ -62,7 +62,7 @@ Food scraps that cannot be eaten — like banana peels, coffee grounds, and eggs
 
 ### Understanding Date Labels
 
-"Sell by," "best by," and "use by" dates are confusing — and they cause a lot of unnecessary waste. In most cases, these dates indicate peak quality, not safety. Milk that is one day past its "sell by" date is usually still fine. Use your senses — smell it, look at it, taste a small amount — before throwing food away just because of a date.
+"Sell by," "best by," and "use by" dates are confusing — and they cause a lot of unnecessary waste. In most cases, these dates indicate peak quality, not safety. Milk that is one day past its "sell by" date is usually still fine if it stayed cold. Throw food out if it smells bad or looks spoiled. **Never taste food to find out if it is safe.** The germs that make you sick often do not change how food smells, looks, or tastes. Eat or freeze leftovers within 3 to 4 days, and throw out food that sat at room temperature for more than 2 hours. When in doubt, throw it out.
 
 {{< drg/did-you-know >}}
 Confusion over date labels is responsible for an estimated 20% of consumer food waste. Except for infant formula, federal law does not require date labels on food products. Most "best by" dates are set by manufacturers as quality suggestions, not safety deadlines.
@@ -76,7 +76,7 @@ Continue tracking your food waste daily during the two-week period. Use a simple
 |------|-------------|--------|--------|-------------------------------|
 | Day 1 | Lettuce | Half a head | Wilted | Yes — eat sooner or store properly |
 
-At the end of two weeks, compare your results to your baseline. Calculate the change in total food waste. Most families who actively try to reduce waste can cut it by 25–50% in just two weeks.
+At the end of two weeks, compare your results to your baseline. Calculate the change in total food waste.
 
 {{< drg/tip >}}
 Take photos of your food waste each day — it makes the tracking easier and gives you a powerful visual record to share with your counselor. A picture of a half-full waste container on Day 1 versus a nearly empty one on Day 14 tells a compelling story.
@@ -86,7 +86,7 @@ Take photos of your food waste each day — it makes the tracking easier and giv
 Changing habits can be hard, and not everyone in your household may be on board at first. Here is how to handle pushback:
 
 - **Make it easy.** Set up systems (labeled containers, a visible meal plan) so reducing waste takes less effort, not more.
-- **Show the money.** Track how much wasted food cost. Families that reduce food waste often save $50–$100 per month on groceries.
+- **Show the money.** Track how much wasted food cost. Add up the price of everything on your list.
 - **Start small.** Focus on one change at a time instead of overhauling everything at once.
 - **Lead by example.** When your family sees you eating leftovers, composting scraps, and planning meals, they are more likely to join in.
 {{< /drg/be-prepared >}}

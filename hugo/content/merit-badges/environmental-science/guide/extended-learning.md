@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/environmental-science/guide/req11/"
-prev_title: "Req 11 — Career Exploration"
+prev_title: "Career Exploration"
 ---
 
 ### A. Introduction
@@ -40,6 +40,8 @@ In Requirement 4, you may have reviewed a water quality report. But you can go f
 - **Nitrates and phosphates** — Nutrients that are essential in small amounts but cause problems in excess. High levels usually come from fertilizer runoff, sewage, or animal waste and fuel algal blooms.
 - **Temperature** — Affects dissolved oxygen levels and the types of organisms that can survive. Many fish species are sensitive to even small temperature changes.
 
+**Stay safe:** Take an adult and a buddy. Sample from the bank where the footing is solid, not from fast, deep, or flooded water. Wear gloves, keep the test chemicals off your skin and away from your eyes, and wash your hands after.
+
 **How to get started:**
 
 Basic water testing kits are available from educational science suppliers for $15–$30 and test multiple parameters. For more advanced testing, look into programs like the **Izaak Walton League's Save Our Streams** or your state's volunteer water monitoring program. Many states train volunteers and provide free testing equipment.
@@ -65,7 +67,7 @@ A pollinator garden also makes an excellent Eagle Scout service project, conserv
 
 ### E. Real-World Experiences
 
-{{< drg/experience-card title="National Wildlife Refuges" details="Location: Over 560 refuges across all 50 states | Highlights: Managed habitats for migratory birds, endangered species, and native ecosystems. Many offer volunteer opportunities and guided tours." >}}
+{{< drg/experience-card title="National Wildlife Refuges" details="Location: More than 570 refuges across all 50 states | Highlights: Managed habitats for migratory birds, endangered species, and native ecosystems. Many offer volunteer opportunities and guided tours." >}}
 
 {{< drg/experience-card title="EPA Superfund Site Tours" details="Location: Various locations nationwide | Highlights: Some cleaned-up Superfund sites offer public access and interpretive trails. See environmental restoration in action and learn about the science behind cleanup." >}}
 

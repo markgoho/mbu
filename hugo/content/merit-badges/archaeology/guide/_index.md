@@ -44,7 +44,7 @@ Archaeology is not just one thing. Different branches focus on different time pe
 Prehistoric archaeology studies people who lived before the invention of writing. Since there are no written records, everything we know about these cultures comes from physical evidence — stone tools, cave paintings, animal bones, and the remains of shelters. This branch covers the vast majority of human history, stretching back millions of years.
 
 {{< drg/did-you-know >}}
-The oldest known stone tools are about 3.3 million years old — discovered in Kenya in 2011. That is more than a million years older than scientists previously thought humans had been making tools.
+The oldest known stone tools are about 3.3 million years old — discovered in Kenya in 2011. That is about 700,000 years older than the oldest tools known before then.
 {{< /drg/did-you-know >}}
 
 ### Historical Archaeology

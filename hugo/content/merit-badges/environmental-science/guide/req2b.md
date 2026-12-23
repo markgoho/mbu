@@ -13,7 +13,7 @@ next_title: "Air Pollution"
 
 ## Sorting Your Observations
 
-After observing your ecosystem in Requirement 2a, you need to organize what you found into three categories. Scientists use these categories to map out the structure of any ecosystem.
+Requirement 2 also says to discuss your work with your counselor, so keep your notes. After observing your ecosystem in Requirement 2a, you need to organize what you found into three categories. Scientists use these categories to map out the structure of any ecosystem.
 
 ### Living Components (Biotic)
 

@@ -46,9 +46,9 @@ If you are interested in archaeology as a career, start building experience now.
 
 ### Job Prospects and Salary
 
-According to the Bureau of Labor Statistics, the median annual salary for archaeologists and anthropologists in the United States is approximately $61,000. Entry-level positions (field technicians) typically start lower, while senior researchers, project managers, and professors can earn significantly more.
+According to the Bureau of Labor Statistics, the median annual salary for archaeologists and anthropologists in the United States was $70,770 in May 2025. Entry-level positions (field technicians) typically start lower, while senior researchers, project managers, and professors can earn significantly more.
 
-Job growth in archaeology is expected to be steady, driven by:
+The Bureau expects these jobs to grow 6% from 2025 to 2035. The average for all jobs is 3%. It is a small field, with only about 800 openings each year. Work comes from:
 - Federal and state laws requiring archaeological surveys before construction
 - Growing public interest in heritage preservation
 - Advances in technology creating new specialties (GIS mapping, remote sensing, digital archaeology)

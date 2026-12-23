@@ -66,12 +66,12 @@ Get creative. An old t-shirt can become a cleaning rag. A jar can store art supp
 
 Electronics, batteries, and certain plastics should not go in the regular trash. Find local recycling drop-off locations for:
 - Old phones, tablets, and computers (many electronics stores accept these)
-- Batteries (check your local recycling center)
+- Batteries (check your local recycling center). Never put lithium batteries in the trash or a home recycling bin, because they can start fires. Tape over the ends and bag each one. Leave a swollen or damaged battery to an adult
 - Clothing that is too worn to donate (some stores have textile recycling programs)
 
 ### Sell or Swap
 
-Garage sales, online marketplaces, and Scout troop swap events let you pass items to someone who will use them — and maybe earn a little money in the process.
+Garage sales, online marketplaces, and Scout troop swap events let you pass items (let a parent handle any online sale, and erase your information from old phones and computers first) to someone who will use them — and maybe earn a little money in the process.
 
 {{< drg/be-prepared title="When Letting Go Is Hard" >}}
 It can be difficult to part with things, even when you know you do not need them. Here are some strategies:

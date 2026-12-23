@@ -101,7 +101,7 @@ Be honest in your assessment — the goal is not a perfect score but an understa
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-Walk through your home with a parent or guardian to complete your assessment. Check the thermostat settings, look at window types, examine the water heater temperature, and peek in the attic for insulation. Your energy bill may also list your home's energy usage compared to similar homes in your area — many utilities include this information.
+Walk through your home with a parent or guardian to complete your assessment. Check the thermostat settings, look at window types, and ask the adult to check the water heater setting and the attic insulation. Leave the attic and any ladder to the adult. Your energy bill may also list your home's energy usage compared to similar homes in your area — many utilities include this information.
 {{< /drg/tip >}}
 
 {{< drg/external-link
