@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6e"
 req_path: "8.c.6.e"
 prev: "/merit-badges/plant-science/guide/req8c6d/"
-prev_title: "Herbarium Visit"
+prev_title: "Visiting an Herbarium"
 next: "/merit-badges/plant-science/guide/req9/"
-next_title: "Leave No Trace & Plant Science"
+next_title: "Outdoor Ethics in Plant Science"
 ---
 
 {{< drg/requirement number="8c6e" />}}

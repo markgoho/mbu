@@ -27,13 +27,13 @@ Your nest box plan should start with the question: what cavity-nesting wildlife 
 
 **Wood duck**: Near water — wetlands, ponds, streams, flooded timber. Larger box (4" x 3" oval entrance) mounted on a metal pole in or at the water's edge with a predator guard. Straw or wood shavings inside help ducks settle.
 
-**American kestrel**: Open farmland, grasslands, forest edges. Medium-sized box (3" entrance hole) mounted 10–30 feet high on a post or tree.
+**American kestrel**: Open farmland, grasslands, forest edges. Medium-sized box (3" entrance hole) mounted 10–30 feet high on a post or tree. That is too high for a Scout to work, so an adult must hang and check it.
 
 **Tree swallow**: Similar habitat to bluebird — open fields and meadows near water. Accepts the same boxes. Often the first species to move in if bluebirds are slow to arrive.
 
-**Flying squirrel or gray squirrel**: Woodland edges and forest interiors. Larger boxes (3" entrance) mounted 10–20 feet up a tree.
+**Flying squirrel or gray squirrel**: Woodland edges and forest interiors. Larger boxes (3" entrance) mounted 10–20 feet up a tree by an adult.
 
-**Screech-owl**: Woodland edges, suburban trees, orchards. Medium box (3" hole) mounted 10–15 feet up in a tree or on a post.
+**Screech-owl**: Woodland edges, suburban trees, orchards. Medium box (3" hole) mounted 10–15 feet up in a tree or on a post by an adult.
 
 {{< drg/tip >}}
 If you're unsure what species to target, install two different box designs for two different species. This satisfies the "at least two" requirement and teaches you the important lesson that different species need different accommodations — just like different people prefer different houses.
@@ -52,7 +52,7 @@ Use untreated, unpainted wood — cedar, pine, or fir work well. Never use press
 Do not add a perch below the entrance hole. Perches help predators, not birds.
 
 {{< drg/safety-first >}}
-When using power tools to build your boxes, follow all standard woodworking safety procedures: eye protection, hearing protection, keep fingers away from blades, and adult supervision if you're under 18. When erecting boxes on poles or trees, use a ladder properly — someone should hold the base. Never work alone at height.
+Wear eye protection. You can use hand saws, drills, screwdrivers, and sanding blocks with an adult watching and after you have been trained. Table saws, circular saws, jigsaws, band saws, and scroll saws are for adults only. Scouts may only use a ladder that is under 4 feet tall. Pick a species whose box you can put up from the ground or a low step, or have an adult do the high work. Wear a life jacket and go with an adult if your wood duck box stands in or near water.
 {{< /drg/safety-first >}}
 
 ## Placing Your Boxes
@@ -61,21 +61,22 @@ Location determines success. General principles:
 
 - Mount boxes at the height appropriate for your target species (see species list above)
 - Face entrances away from prevailing winds and direct afternoon sun (facing north or east is often best)
-- Space multiple boxes at least 100 feet apart for small species like bluebirds; wood ducks can be closer together since they don't defend territories the same way
+- Space bluebird boxes at least 300 feet apart, because bluebirds defend a territory. Keep wood duck boxes at least 600 feet apart
 - Install a predator guard (metal baffle or PVC sleeve on the mounting pole) — raccoons and snakes are effective nest predators
 
 Write down the GPS coordinates or describe the exact location of each box. This is your first written record entry.
 
 ## Monitoring Protocol
 
-Check your boxes every 5–7 days throughout nesting season (April–July for most small birds; earlier for wood ducks). When you check:
+Check your boxes every 3–7 days throughout nesting season (April–July for most small birds; earlier for wood ducks). When you check:
 
-1. Approach quietly; tap on the box before opening so adults can exit
+1. Pick a dry, mild time of day, not early morning, dusk, or bad weather. Approach quietly; tap on the box before opening so adults can exit. Look for wasps before you put a hand near it
 2. Open the monitoring panel and record what you see (nest material present, eggs, nestlings, adults)
 3. Don't touch eggs or very young nestlings unless necessary
-4. Close the box and move away quickly to minimize disturbance
+4. Close the box and move away in less than a minute
+5. Stop opening the box once the young have feathers and look ready to leave. If you scare them out too early, they can die. Watch from a distance instead
 
-After each nesting attempt (successful or failed), clean the box — remove old nest material so parasites don't accumulate and so the pair or a new occupant can start fresh.
+After the young have left or the nest has failed, wear gloves and clean the box — remove old nest material so parasites don't accumulate and so the pair or a new occupant can start fresh.
 
 {{< drg/download
     title="Nest Box Monitoring Log"
@@ -115,7 +116,7 @@ Don't panic if your boxes sit empty for weeks:
 
 - **Check timing**: Is it before nesting season? Bluebirds scout boxes early but may not start nesting until late March or April depending on your region.
 - **Check placement**: Is the habitat right for your target species? A box in dense woods won't attract bluebirds.
-- **Check for competitors**: House sparrows and starlings may be evicting your target species. Remove house sparrow nests immediately — house sparrows are a non-native species and their nests are not legally protected. Starlings can be excluded by ensuring the entrance hole diameter is correct (1.5" for bluebirds excludes starlings but not house sparrows).
+- **Check for competitors**: House sparrows and starlings may be evicting your target species. House sparrows are a non-native species and their nests are not protected by federal law, but native birds' nests and eggs are. Have an adult who knows birds confirm which species it is before anyone removes a nest. Starlings can be excluded by ensuring the entrance hole diameter is correct (1.5" for bluebirds excludes starlings but not house sparrows).
 - **Be patient**: It often takes two years for a box location to become established. Keep your records even if occupancy is low — "box not used" is a valid and useful data point.
 {{< /drg/be-prepared >}}
 

@@ -36,12 +36,12 @@ Under a hand lens or low-power microscope, you count the annuli from the center 
     url="https://www.youtube.com/watch?v=CQtwfmdv0GM" >}}
 
 {{< drg/did-you-know >}}
-The world's oldest known fish, a rougheye rockfish caught off Alaska, was determined to be 205 years old — using the same annuli-counting technique you're learning here. Otoliths (small bones in the inner ear) are used for deep-sea species where scales are less reliable, but the counting principle is identical.
+Some fish live longer than people do. A rougheye rockfish caught off Alaska was estimated to be about 205 years old. For fish like that, scientists count rings in the otoliths (small bones in the inner ear) instead of the scales, but the idea is the same.
 {{< /drg/did-you-know >}}
 
 ## Getting Fish Scales
 
-**Catch and release**: If you fish, you can take scale samples from fish you catch without harming them. Use a dull knife or fingernail to scrape 5–10 scales from just behind the pectoral fin. Put them in a labeled envelope (species, date, length, water body). Release the fish.
+**Catch and release**: If you fish, you can take scale samples from fish you catch without harming them. Follow your state's fishing rules. Wet your hands first and work fast. The pamphlet says to take a scale from behind the dorsal fin, near the top of the fish: slip needle-nose pliers under the scale and tug gently toward the tail. The fish can grow it back. Put them in a labeled envelope (species, date, length, water body). Release the fish.
 
 **State hatchery**: Many state fish hatcheries welcome students and will provide scale samples or allow you to take samples from hatchery fish. Your merit badge counselor may know someone there.
 
@@ -86,7 +86,7 @@ For example, bluegill in a farm pond might cluster around:
 - 5–7 inches: age-2 fish
 - 7+ inches: age-3 and older
 
-By electrofishing data (from a state survey) or by measuring a sample of fish you catch, you can see the size distribution and infer the year classes. Compare your data to known growth rates published in fisheries literature for your species and region.
+With data from a state survey, or by measuring a sample of fish you catch, you can see the size distribution and infer the year classes. Compare your data to known growth rates published in fisheries literature for your species and region.
 
 {{< drg/external-link
     title="American Fisheries Society"

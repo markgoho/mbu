@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a4"
 req_path: "8.a.4"
 prev: "/merit-badges/plant-science/guide/req8a3/"
-prev_title: "Crop Pests, Diseases & Weeds"
+prev_title: "Crop Pests and Weeds"
 next: "/merit-badges/plant-science/guide/req8a5/"
-next_title: "Choose a Crop"
+next_title: "Choose a Crop Study"
 ---
 
 {{< drg/requirement number="8a4" />}}

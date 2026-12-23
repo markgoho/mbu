@@ -5,7 +5,7 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6"
 req_path: "8.c.6"
 prev: "/merit-badges/plant-science/guide/req8c5/"
-prev_title: "Rare Plants"
+prev_title: "Rare Plants and Conservation"
 next: "/merit-badges/plant-science/guide/req8c6a/"
 next_title: "Tree Inventory"
 ---

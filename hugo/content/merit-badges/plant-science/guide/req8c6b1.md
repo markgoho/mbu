@@ -7,7 +7,7 @@ req_path: "8.c.6.b.1"
 prev: "/merit-badges/plant-science/guide/req8c6b/"
 prev_title: "Transect Study"
 next: "/merit-badges/plant-science/guide/req8c6b2/"
-next_title: "Run the Transect"
+next_title: "Running a Transect"
 ---
 
 {{< drg/requirement number="8c6b1" />}}

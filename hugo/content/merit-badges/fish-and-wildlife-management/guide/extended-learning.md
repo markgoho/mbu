@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/fish-and-wildlife-management/guide/req8/"
-prev_title: "Req 8 — Career Opportunities"
+prev_title: "Career Opportunities"
 ---
 
 ## A. You've Earned It — Now Go Deeper
@@ -18,7 +18,7 @@ One of the biggest unsolved problems in conservation biology is **habitat fragme
 
 **Wildlife corridors** are narrow strips of habitat connecting isolated patches — riparian (streamside) buffers, hedgerows, highway underpasses, or landscape-scale corridors across hundreds of miles. The theory is simple: if animals can move between patches, populations stay connected, genetic diversity is maintained, and species can shift their ranges in response to climate change.
 
-But corridor science is more complicated than it sounds. Not all corridors work for all species. A 30-foot-wide grass strip might connect rabbit populations but do nothing for forest-interior birds. A mountain lion corridor that crosses 12 lanes of interstate traffic requires carefully designed underpasses with specific dimensions and vegetation — and even then, not all individuals will use them. The I-70 wildlife crossings in Colorado and the proposed Wallis Annenberg Wildlife Crossing on U.S. 101 in California represent cutting-edge attempts to reconnect fragmented populations.
+But corridor science is more complicated than it sounds. Not all corridors work for all species. A 30-foot-wide grass strip might connect rabbit populations but do nothing for forest-interior birds. A mountain lion corridor that crosses 12 lanes of interstate traffic requires carefully designed underpasses with specific dimensions and vegetation — and even then, not all individuals will use them. The Wallis Annenberg Wildlife Crossing, which opened in December 2026 over 10 lanes of U.S. 101 in California, is one of the biggest attempts yet to reconnect a fragmented population.
 
 The monitoring challenge is equally difficult. How do you know if a corridor is working? Remote cameras, radio telemetry, genetic sampling from scent posts, and population-level monitoring before and after construction are all used. Wildlife managers now have decades of data from older crossings in Europe — where highway wildlife passages have been common since the 1980s — and the results are encouraging but inconsistent. The science is being refined constantly.
 
@@ -28,7 +28,7 @@ What makes corridors particularly relevant to management is the intersection wit
 
 Professional fisheries biologists don't just count fish — they read rivers the way a doctor reads vital signs. The technique is called **bioassessment**: using the composition of the biological community (what's living there) to evaluate the ecological health of a water body.
 
-The most common approach uses **macroinvertebrates** — the insects, crustaceans, worms, and snails living in stream sediments and on rocks. These creatures are exquisitely sensitive to water quality. Species like stonefly nymphs, caddisfly larvae, and riffle beetles can only survive in cold, clean, well-oxygenated water. Pollution-tolerant species like midges, worms, and some snails can survive in degraded conditions. The ratio of sensitive species to tolerant species — an **Index of Biotic Integrity (IBI)** — tells you more about long-term water quality than a single chemical water test.
+The most common approach uses **macroinvertebrates** — the insects, crustaceans, worms, and snails living in stream sediments and on rocks. These creatures are exquisitely sensitive to water quality. Species like stonefly nymphs, caddisfly larvae, and riffle beetles can only survive in cold, clean, well-oxygenated water. Pollution-tolerant species like midges, worms, and some snails can survive in degraded conditions. Scientists combine several measures like these into one score, called an **Index of Biotic Integrity (IBI)**. That score tells you more about long-term water quality than a single chemical water test.
 
 Why does this matter for fish management? Because you can't manage a trout population effectively in a stream where the invertebrate community has already collapsed due to agricultural runoff, sedimentation, or thermal pollution. The invertebrates are the food base. Restore the invertebrates and you restore the trout. Ignore them and stocking programs become a band-aid over a deeper problem.
 
@@ -38,9 +38,9 @@ Learning to identify stream macroinvertebrates is a skill that takes a few hours
 
 The 1995 reintroduction of gray wolves to Yellowstone National Park is one of the most documented wildlife management events in history — and its implications are still being studied. When wolves were removed from Yellowstone in the 1920s, the elk population grew unchecked. Elk overgrazed stream banks, consuming willow, aspen, and cottonwood down to bare ground. Streamside willows disappeared. Beavers lost their building material and left. Streams widened, eroded, and warmed.
 
-When 14 wolves were reintroduced in 1995, the cascade of effects was startling:
+When 14 wolves were reintroduced in 1995, scientists began to track a chain of changes. They still disagree about how much of it the wolves caused, because bears, mountain lions, hunting, and weather changed too:
 
-**Behavioral changes came first.** Elk stopped congregating in river valleys where wolves could corner them. They moved. This gave willows and cottonwood on stream banks a chance to grow — not because there were fewer elk, but because the elk changed where they spent time. The fear of predation changed grazing patterns.
+**Behavioral changes came first.** Elk stopped congregating in river valleys where wolves could corner them. They moved. There were also many fewer elk than before. Together, these changes gave willows and cottonwood on stream banks a chance to grow.
 
 **Vegetation recovered.** Willows along stream banks grew taller. Aspen regenerated in areas where elk had browsed it to nothing for decades. Song birds returned to nest in the recovered shrubs.
 
@@ -50,7 +50,7 @@ When 14 wolves were reintroduced in 1995, the cascade of effects was startling:
 
 This process — where adding or removing a top predator cascades through the ecosystem, changing the behavior and distribution of prey and the structure of vegetation — is called a **trophic cascade**. It's the same principle you encountered in Req 1, but here you see it play out in documented detail.
 
-The Yellowstone wolf case has inspired reintroduction proposals and debates across the country: mountain lions and their effects on deer; sea otter reintroduction and its effects on urchin populations and kelp forests; cougar populations expanding into the eastern United States along the Appalachians. Understanding trophic cascades is central to modern large-scale wildlife management.
+The Yellowstone wolf case has inspired reintroduction proposals and debates across the country: mountain lions and their effects on deer; and sea otter reintroduction and its effects on urchin populations and kelp forests. Understanding trophic cascades is central to modern large-scale wildlife management.
 
 ## E. Real-World Experiences to Seek Out
 
@@ -68,7 +68,7 @@ The field comes alive when you're actually in it. Here are experiences that will
 
 {{< drg/experience-card
   title="Attend a National Wildlife Refuge Open House"
-  details="The U.S. Fish and Wildlife Service manages 568 National Wildlife Refuges covering 150 million acres. Many refuges host public events — waterfowl migration viewing programs, eagle surveys, birding walks, and environmental education days. Find your nearest refuge at fws.gov/refuges and check their events calendar."
+  details="The U.S. Fish and Wildlife Service manages more than 570 National Wildlife Refuges. Many refuges host public events — waterfowl migration viewing programs, eagle surveys, birding walks, and environmental education days. Find your nearest refuge at fws.gov/refuges and check their events calendar."
 >}}
 
 {{< drg/experience-card

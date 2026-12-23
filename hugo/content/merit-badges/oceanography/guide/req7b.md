@@ -59,6 +59,8 @@ Show the island gone from above sea level, leaving a reef ring and central lagoo
 
 ## Building Tips
 
+If you use plaster, have an adult help. Wear gloves, eye protection, and a dust mask when you mix it. Never put your hand or any body part in wet plaster, because it heats up as it sets and can burn you badly. Do not pour leftovers down a sink.
+
 Clay works well because you can shape the island and reef line clearly. A board base helps keep each stage stable. Use different colors for land, reef, and water so your counselor can see the transition quickly.
 
 {{< drg/tip >}}

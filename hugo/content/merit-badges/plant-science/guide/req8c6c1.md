@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6c1"
 req_path: "8.c.6.c.1"
 prev: "/merit-badges/plant-science/guide/req8c6c/"
-prev_title: "Nested Plot"
+prev_title: "Nested Plot Study"
 next: "/merit-badges/plant-science/guide/req8c6c2/"
-next_title: "Mark Off Plots"
+next_title: "Marking Off Nested Plots"
 ---
 
 {{< drg/requirement number="8c6c1" />}}

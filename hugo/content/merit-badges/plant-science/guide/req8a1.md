@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a1"
 req_path: "8.a.1"
 prev: "/merit-badges/plant-science/guide/req8a/"
-prev_title: "Agronomy Overview"
+prev_title: "Agronomy Roadmap"
 next: "/merit-badges/plant-science/guide/req8a2/"
-next_title: "Seed Germination Tester"
+next_title: "Seed Germination Testing"
 ---
 
 {{< drg/requirement number="8a1" />}}
@@ -29,7 +29,7 @@ A good seedbed is:
 {{< drg/checklist title="Seedbed Preparation Steps" subtitle="Work from site cleanup to final planting surface" >}}
 - **Clear the area:** Remove weeds, crop residue, and large stones.
 - **Check the soil:** Notice texture, drainage, and compaction. A soil test is even better.
-- **Loosen the soil:** Use a shovel, fork, hoe, or tiller to break up compacted soil.
+- **Loosen the soil:** Contact 811 a few business days before you dig a new plot so buried pipes and wires can be marked. Wear sturdy closed-toe shoes. Use a shovel, fork, or hoe to break up compacted soil. If the plot needs a power tiller, an adult runs it.
 - **Add amendments if needed:** Compost improves many soils. Lime or sulfur may be used only if a soil test shows the pH needs adjustment.
 - **Break clods and smooth the surface:** Seeds germinate more evenly in fine, crumbly soil.
 - **Firm lightly:** Press or rake so the seedbed is not fluffy and uneven.

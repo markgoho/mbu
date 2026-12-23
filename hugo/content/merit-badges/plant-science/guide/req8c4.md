@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c4"
 req_path: "8.c.4"
 prev: "/merit-badges/plant-science/guide/req8c3/"
-prev_title: "Identification Keys"
+prev_title: "Using Plant Identification Keys"
 next: "/merit-badges/plant-science/guide/req8c5/"
-next_title: "Rare Plants"
+next_title: "Rare Plants and Conservation"
 ---
 
 {{< drg/requirement number="8c4" />}}
@@ -15,7 +15,7 @@ next_title: "Rare Plants"
 A pressed plant specimen is more than a souvenir. It is a record of what was found, where it was found, and when it was collected. That is why botanists call well-documented specimens **voucher specimens**—they support later study and prove that an identification was made from a real plant.
 
 {{< drg/safety-first >}}
-Never collect plants without permission, and never collect rare, protected, or unknown species just to fill your set. This requirement is for plants that are common in your area.
+Never collect plants without permission, and never collect rare, protected, or unknown species just to fill your set. This requirement is for plants that are common in your area. Do not collect plants that can hurt you, such as poison ivy, hemlock, or wild parsnip. Dried poison ivy still causes a rash. Wear gloves for prickly stems and wash your hands when you finish.
 {{< /drg/safety-first >}}
 
 ## Basic Specimen Workflow

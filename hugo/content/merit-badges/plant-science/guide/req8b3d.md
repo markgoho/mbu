@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b3d"
 req_path: "8.b.3.d"
 prev: "/merit-badges/plant-science/guide/req8b3c/"
-prev_title: "Pruning Techniques"
+prev_title: "Pruning with Purpose"
 next: "/merit-badges/plant-science/guide/req8b4/"
-next_title: "Landscape Design Principles"
+next_title: "Smart Landscape Choices"
 ---
 
 {{< drg/requirement number="8b3d" />}}
@@ -19,7 +19,7 @@ Planting a tree or shrub is one of the most impactful horticultural acts a Scout
 Permission is explicit in the requirement. Before you plant:
 - If planting on family property, get verbal permission from the property owner (a parent or guardian).
 - If planting in a park, school yard, or Scout camp, obtain written permission from whoever manages the land.
-- Check for underground utilities before digging any hole deeper than 12 inches—call 811 (USA) or your local dig-safe service.
+- Contact 811 a few business days before you dig, no matter how shallow the hole is. The service is free, and crews will mark buried pipes and wires.
 
 ## Selecting an Appropriate Site
 

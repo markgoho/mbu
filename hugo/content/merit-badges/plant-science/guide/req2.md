@@ -32,7 +32,7 @@ In plain language: plants take in carbon dioxide from the air and water from the
 - **Energy storage** — The sugar plants produce fuels their own growth and is the original energy source for fossil fuels formed from ancient plant material.
 
 {{< drg/did-you-know >}}
-A single large tree can produce enough oxygen for two to four people for an entire year. A mature oak produces roughly 100,000 liters of oxygen annually through photosynthesis.
+Land plants are not the only oxygen makers. Scientists estimate that about half of the oxygen made on Earth comes from the ocean, mostly from tiny drifting plankton that also use photosynthesis.
 {{< /drg/did-you-know >}}
 
 ## Five Ways Humans Depend on Plants

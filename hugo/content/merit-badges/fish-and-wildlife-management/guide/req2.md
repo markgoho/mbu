@@ -31,7 +31,7 @@ The lower 48 states have lost more than 53% of their original wetlands since Eur
 
 ## Invasive Species
 
-A non-native species becomes "invasive" when it establishes itself in a new ecosystem and causes ecological or economic harm. Invasive species are the second leading cause of wildlife decline globally — and they're one of the fastest-growing threats because they're so hard to reverse.
+A non-native species becomes "invasive" when it establishes itself in a new ecosystem and causes ecological or economic harm. Invasive species are one of the major causes of wildlife decline around the world, and the damage is very hard to reverse.
 
 **Invasive plants** like purple loosestrife, buckthorn, and kudzu crowd out native vegetation, reducing food and cover quality for wildlife. An upland bird that evolved to nest in native switchgrass is poorly equipped to use a dense stand of invasive phragmites.
 
@@ -51,7 +51,7 @@ A non-native species becomes "invasive" when it establishes itself in a new ecos
 
 Fish and aquatic wildlife are especially vulnerable to water pollution, and most of it comes from non-point sources — meaning it doesn't come from a single pipe but from the cumulative runoff of millions of sources: fertilized lawns, farms, parking lots, construction sites, and urban streets.
 
-**Agricultural runoff** carries nitrogen and phosphorus into waterways, triggering algae blooms. When the algae die and decompose, bacteria consume all the dissolved oxygen, creating "dead zones" where fish cannot survive. The Gulf of Mexico hypoxic zone, fed by runoff from the Mississippi River basin, covers an area the size of New Jersey each summer.
+**Agricultural runoff** carries nitrogen and phosphorus into waterways, triggering algae blooms. When the algae die and decompose, bacteria consume all the dissolved oxygen, creating "dead zones" where fish cannot survive. The Gulf of Mexico hypoxic zone, fed by runoff from the Mississippi River basin, forms each summer. Its size changes a lot from year to year. The average for the five years through 2026 was about 3,700 square miles, bigger than Delaware and Rhode Island put together.
 
 **Sedimentation** from eroding stream banks and construction sites smothers the gravel beds where trout and salmon spawn. Larvae that hatch in those gravels cannot escape and suffocate.
 
@@ -83,7 +83,7 @@ Wetland-dependent species face flooding and drought extremes that destroy nests,
 Your counselor will ask you to discuss threats specific to your state. Here's how to find solid information:
 
 - **Step 1**: Visit your state fish and wildlife agency's website (e.g., "Pennsylvania Fish and Boat Commission" or "Florida Fish and Wildlife Conservation Commission"). Look for a "Species of Concern" or "Wildlife Issues" section.
-- **Step 2**: Search your state's name plus "invasive species" to find your state's invasive species council — every state has one.
+- **Step 2**: Search your state's name plus "invasive species" to find the council or agency that tracks invasive species where you live.
 - **Step 3**: Look up your state on the U.S. Fish and Wildlife Service's website for a list of federally threatened and endangered species in your area.
 - **Step 4**: Ask your merit badge counselor — they likely know the local landscape better than any website.
 {{< /drg/be-prepared >}}

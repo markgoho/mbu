@@ -5,7 +5,7 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b2"
 req_path: "8.b.2"
 prev: "/merit-badges/plant-science/guide/req8b1/"
-prev_title: "Visit a Horticultural Site"
+prev_title: "Learning by Visiting Growing Spaces"
 next: "/merit-badges/plant-science/guide/req8b3/"
 next_title: "Choose a Hands-On Skill"
 ---
@@ -20,7 +20,7 @@ These 14 terms are the foundation of every plant-selection conversation a hortic
 
 **Shade tolerance** — How well a plant grows with reduced light. Full-sun plants need 6+ hours of direct sun; full-shade plants can thrive with fewer than 2 hours.
 
-**pH** — A measure of soil acidity or alkalinity on a scale of 1–14 (7 is neutral). Most landscape plants prefer slightly acidic to neutral soil (pH 6–7). Blueberries want pH 4.5–5.5; lilacs prefer 6.5–7.
+**pH** — A measure of soil acidity or alkalinity on a scale of 0–14 (7 is neutral). Most landscape plants prefer slightly acidic to neutral soil (pH 6–7). Blueberries want pH 4.5–5.5; lilacs prefer 6.5–7.
 
 **Moisture requirement** — How much water a plant needs to thrive. Ranges from drought-tolerant (cacti, lavender) to consistently moist (cardinal flower, marsh marigold).
 
@@ -38,11 +38,11 @@ These 14 terms are the foundation of every plant-selection conversation a hortic
 
 **Evergreen** — A plant that retains its leaves year-round (needled or broadleaf). Examples: pine, boxwood, rhododendron.
 
-**Deciduous** — A plant that drops all its leaves seasonally, typically in fall. Examples: oak, forsythia, hostas.
+**Deciduous** — A plant that drops all its leaves seasonally, typically in fall. Examples: oak, forsythia, lilac.
 
 **Annual** — A plant that completes its entire life cycle (germinate, grow, flower, seed, die) in one growing season. Must be replanted each year.
 
-**Perennial** — A plant that lives for more than two years, dying back to the roots in cold climates and re-sprouting each spring.
+**Perennial** — A plant that lives for more than two years. Many garden perennials die back to the roots in cold climates and re-sprout each spring.
 
 ## Finding Your Hardiness Zone
 

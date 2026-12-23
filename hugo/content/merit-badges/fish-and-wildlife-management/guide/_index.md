@@ -21,7 +21,7 @@ The turning point came in the late 1800s when hunters and naturalists — alarme
 
 Today, fish and wildlife management is a rigorous science. Biologists use population surveys, radio telemetry, genetic sampling, and satellite tracking to monitor hundreds of species. Each state has a fish and wildlife agency staffed by professionals who set hunting and fishing seasons based on population data, restore habitat through land acquisition and conservation easements, manage hatcheries and stocking programs, and coordinate with federal agencies and neighboring states on species that cross borders.
 
-The results are remarkable: white-tailed deer populations have recovered from near-extinction in parts of the East; wild turkey range has expanded into all 49 continental states; bald eagles — once listed as endangered — now number in the tens of thousands. These recoveries didn't happen by accident. They happened because of the conservation framework you're about to explore.
+The results are remarkable: white-tailed deer populations have recovered from near-extinction in parts of the East; wild turkeys now live in every state except Alaska; bald eagles — once listed as endangered — were estimated at more than 316,000 in the lower 48 states in the government's 2020 report. These recoveries didn't happen by accident. They happened because of the conservation framework you're about to explore.
 
 {{< drg/did-you-know >}}
 The North American Model of Wildlife Conservation — the set of principles underlying U.S. and Canadian wildlife law — declares that wildlife belongs to all citizens, not to landowners or whoever can catch it. This idea, radical when it was adopted in the early 1900s, is the reason you can fish a public lake without owing the shoreline owner anything.
@@ -48,7 +48,7 @@ Upland game managers focus on birds like pheasant, quail, turkey, and grouse, an
 Ducks, geese, swans, and shorebirds depend on wetland habitats that have been drained at staggering rates — the lower 48 states have lost more than half their original wetlands. Waterfowl managers restore and protect marshes, manage water levels in impoundments, and coordinate international flyway management because migratory birds don't recognize state or national borders.
 
 {{< drg/safety-first >}}
-Whenever you work near water — surveying wetlands, checking fish traps, or paddling to a wildlife blind — wear a properly fitted personal flotation device (PFD). More wildlife biologists are injured or killed near water than in any other field setting. Check water depth before wading and always tell someone where you're going and when you plan to return.
+Whenever you work near water — surveying wetlands, checking fish traps, or paddling to a wildlife blind — wear a properly fitted personal flotation device (PFD). Go with a buddy and an adult. Check water depth before wading and always tell someone where you're going and when you plan to return.
 {{< /drg/safety-first >}}
 
 ### Furbearer and Predator Management

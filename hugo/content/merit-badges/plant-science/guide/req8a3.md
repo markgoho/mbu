@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a3"
 req_path: "8.a.3"
 prev: "/merit-badges/plant-science/guide/req8a2/"
-prev_title: "Seed Germination Tester"
+prev_title: "Seed Germination Testing"
 next: "/merit-badges/plant-science/guide/req8a4/"
-next_title: "U.S. Crop Regions"
+next_title: "Major Crop Regions"
 ---
 
 {{< drg/requirement number="8a3" />}}
@@ -32,6 +32,12 @@ You only need one example for each crop group, but choose examples that are actu
 
 For each one, be ready to explain what part of the plant is damaged, how that lowers yield or quality, and how growers try to control it.
 
+The boll weevil has been wiped out in most of the U.S. Cotton Belt. If you use it as your example, tell the story of how growers and the government worked together to do that.
+
+## Collect Five Weeds
+
+The requirement says to **collect** and name five weeds that compete with crops where you live. Get the landowner's permission, and stay out of fields that were just sprayed. Wear gloves, long sleeves, and long pants. Do not collect poison ivy, poison hemlock, wild parsnip, or any plant you cannot identify. Press or bag each weed, label it with its name and where you found it, and wash your hands.
+
 ## Weed Control Without Unnecessary Harm
 
 Weeds compete for sunlight, water, space, and nutrients. The safest control plan usually uses **integrated pest management** instead of jumping straight to broad chemical control.
@@ -41,7 +47,7 @@ Weeds compete for sunlight, water, space, and nutrients. The safest control plan
 - **Mulch or cover the soil:** Block light so weed seeds do not sprout.
 - **Hand-pull or hoe early:** Small weeds are easier to control before they flower and set seed.
 - **Use crop rotation and spacing:** Healthy crops can outcompete some weeds.
-- **Spot-treat only when needed:** If herbicide is required, use the smallest targeted treatment and follow the label exactly.
+- **Spot-treat only when needed:** If herbicide is required, use the smallest targeted treatment and follow the label exactly. An adult must do the spraying.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}

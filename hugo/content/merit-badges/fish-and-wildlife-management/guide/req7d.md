@@ -22,18 +22,19 @@ A 10–20 gallon aquarium works well for this project. Larger is generally more 
 - **Substrate**: Aquarium gravel, sand, or ideally a mix of both. Native pond sediment can also work but introduces unknowns.
 - **Filtration**: A basic aquarium filter (hang-on-back or sponge filter) keeps water oxygenated and filtered. If you're collecting organisms from a clean water source, a sponge filter is gentler on invertebrates.
 - **Lighting**: Natural light (but not direct sunlight, which causes temperature swings and algae blooms) or a simple aquarium light on a timer
+- **Safe setup**: A full 10-gallon tank weighs about 100 pounds, so set it on a strong, level surface before you fill it. Plug the filter and light into a GFCI outlet, let each cord hang below the outlet so drips cannot run into it, and unplug everything before you put your hands in the water. Wash your hands afterward
 - **Hiding spots**: Smooth rocks, driftwood, and dense plant groupings give animals cover — which reduces stress and shows you more natural behavior
 
-**Do not** use tap water without dechlorinating it first — chlorine kills invertebrates. Fill the tank a few days before adding organisms, or use a dechlorinator available at any aquarium store.
+**Do not** use tap water without dechlorinating it first — chlorine kills invertebrates. Fill the tank and let it stand for about a week before adding organisms, or use a dechlorinator available at any aquarium store.
 
 ### Collecting Native Organisms
 
-**Check your state's regulations before collecting anything.** Most states allow limited collection of common invertebrates and small fish for educational purposes, but some require a permit, and some species are protected. A note from a teacher or merit badge counselor explaining the educational purpose can help if you're questioned.
+**Check your state's regulations before collecting anything.** Most states allow limited collection of common invertebrates and small fish for educational purposes, but some require a permit, and some species are protected. Get any permit, and the landowner's permission, before you collect. A note from a counselor does not take the place of a permit.
 
 **Where to collect**:
 - A clean, unpolluted stream or pond in your area
 - The edge of a natural lake (wade carefully in shallow areas)
-- Vernal pools in spring for tadpoles and salamander larvae
+- Leave vernal pools (small spring ponds) alone. They are fragile, and many of the animals in them are protected
 - Submerged plant beds for invertebrates
 
 **How to collect**:
@@ -114,13 +115,13 @@ The requirement includes an important warning: check local laws before releasing
 - **Accidental introduction of plants**: Aquatic plants spread easily and many become invasive
 
 **Acceptable disposal methods**:
-- Return organisms exactly to the water body where they were collected, same day if possible
+- Return organisms to the exact water body they came from **only** if your state wildlife agency says it is legal and your counselor agrees. After 60 days in a tank they may carry disease
 - Find a new home with another Scout, educator, or aquarium enthusiast
 - Contact a local pet store or nature center — many accept aquarium donations
 - If organisms must be humanely euthanized, your counselor can advise on appropriate methods
 
 {{< drg/did-you-know >}}
-The National Invasive Species Information Center estimates that improperly discarded aquarium fish and plants are responsible for establishing multiple invasive species populations in U.S. waters, including goldfish, koi, and numerous aquatic plants. A few seconds of thought at disposal prevents years of ecological damage.
+Dumped aquarium fish and plants have started invasive populations in U.S. waters, including goldfish. A few seconds of thought at disposal prevents years of ecological damage.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link
