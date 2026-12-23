@@ -35,6 +35,8 @@ Useful instructions are short:
 
 The pivot is the heart of the requirement. You are positioning the safest part of the boat for contact. The stern gives the swimmer a stable point without interfering with your oars.
 
+{{< drg/image src="images/stern-tow-drawn.avif" alt="Three views from above. 1: a rower in a life jacket rows toward a swimmer. 2: the boat has stopped short and turned, so its stern faces the swimmer. 3: the swimmer holds the stern with both hands while the rower rows bow first to shore." caption="Turn when you are within a boat length, and stay 8 to 10 feet away until you have talked to the swimmer. Then back up slowly until they can reach the stern." >}}
+
 Once the swimmer has the stern, check that they are actually secure before you start towing.
 
 {{< drg/checklist title="Swimmer-Tow Sequence" subtitle="Do the rescue in a calm order" >}}
@@ -62,8 +64,6 @@ This requirement also reminds you why [Req 2](/merit-badges/rowing/guide/req2/) 
 {{< drg/safety-first >}}
 This is a practiced rescue skill, not a stunt. Always train it with qualified supervision and a designated swimmer who knows the drill.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/stern-tow-rowboat.avif" alt="Top-down rescue diagram showing a rowboat pivoted so a swimmer holds the stern for a tow to shore" >}}
 
 A good rescue rower does not just reach the swimmer. They keep the whole situation organized. Next, the guide shifts from rescue skills to rowing knowledge about craft types, materials, and oarlocks.
 

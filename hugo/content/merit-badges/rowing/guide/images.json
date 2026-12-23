@@ -3,48 +3,37 @@
   "style_context": "Rowing technique, small-boat handling, dockside safety, rescue positioning, life-jacket fitting, and rowing equipment",
   "images": [
     {
-      "id": "rowboat-pivot-maneuver",
+      "id": "rowboat-pivot-drawn",
       "file": "req4a.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Bird's-eye instructional diagram of a fixed-seat rowboat traveling to a buoy, stopping, pivoting in place, and returning to the start line. Show clean path lines, boat orientation at each phase, and two marker buoys with very short horizontal labels only. Emphasize turn geometry and controlled return path, not scenery.",
-      "value": "Shows the spatial sequence of stopping, pivoting, and returning on course — maneuver geometry that is difficult to picture from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "8239ab1c"
+      "drawn": true,
+      "description": "A rowboat from above, with the bow at the top and the rower facing the stern. The rower pulls the oar on the left and pushes the oar on the right, so the blades move in opposite directions. The bow swings to the right and the boat stays in place.",
+      "value": "Shows that the blades move in opposite directions while the boat turns in place",
+      "width": 1100,
+      "height": 860,
+      "v": "f0dce355"
     },
     {
-      "id": "stern-sculling-motion",
-      "file": "req5a.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Clean educational stern view of a fixed-seat rowboat with one oar sculling over the stern in a smooth figure-eight pattern. Show the blade at several positions in the cycle with simple directional path cues and minimal short labels only. Focus on the changing oar angle and water-pressure path, with no decorative background.",
-      "value": "Shows the figure-eight blade path and changing oar angle used in stern sculling — motion mechanics that are much easier to understand visually than from text",
-      "width": 800,
-      "height": 447,
-      "v": "0bf256c4"
-    },
-    {
-      "id": "stern-tow-rowboat",
+      "id": "stern-tow-drawn",
       "file": "req7.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Top-down rescue diagram of a rowboat approaching a swimmer, pivoting so the swimmer grips the stern, then towing steadily toward shore. Show three clear stages with simple path arrows and very short labels only: approach, stern hold, tow to shore. Keep the layout visual-first with calm water and no extra scenery.",
-      "value": "Shows the safe rescue positioning between rower, stern, swimmer, and shore in one view — a spatial relationship that text alone is hard to visualize",
-      "width": 800,
-      "height": 447,
-      "v": "c530d56c"
+      "drawn": true,
+      "description": "Three views from above. 1: a rower in a life jacket rows toward a swimmer. 2: the boat has stopped short and turned, so its stern faces the swimmer. 3: the swimmer holds the stern with both hands while the rower rows bow first to shore.",
+      "value": "Shows which end of the boat faces the swimmer at each step",
+      "width": 1200,
+      "height": 1440,
+      "v": "a1da64ae"
     },
     {
-      "id": "rowing-oarlock-comparison",
-      "file": "req8.md",
+      "id": "rowing-life-jacket-lift-test",
+      "file": "req3.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Side-by-side clean educational diagram comparing a simple recreational rowboat oarlock with a competitive rowing gate-and-pin system mounted on a rigger. Use short horizontal labels for only the major visible parts and keep the background plain. Focus on structural differences and where the oar pivots in each system.",
-      "value": "Shows the visual and structural differences between recreational and competitive oarlock systems side by side — equipment distinctions that are hard to grasp from description alone",
-      "width": 800,
-      "height": 447,
-      "v": "a8e9f76e"
+      "drawn": true,
+      "description": "A buddy stands behind a Scout and lifts both shoulders of the Scout’s buckled life jacket. The jacket stays below the chin.",
+      "value": "Shows where the buddy holds the jacket and where it has to stay",
+      "width": 1200,
+      "height": 900,
+      "v": "e2c516a7"
     }
   ]
 }
