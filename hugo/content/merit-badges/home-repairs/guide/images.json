@@ -3,26 +3,6 @@
   "style_context": "Home repair techniques, household maintenance tasks, hand tools, basic home systems, and safe repair procedures",
   "images": [
     {
-      "id": "hazard-scan-icons",
-      "file": "req1.md",
-      "style": "illustrated",
-      "description": "A clean educational illustration showing six common home-repair hazards in a 2x3 grid: utility knife causing a cut, flying debris hitting safety glasses, ladder overreach causing a fall risk, electrical outlet with power shut off and tester, fumes from paint or cleaner with an open window for ventilation, and a heavy box lifted with bent knees. Each panel uses simple realistic household scenes, minimal horizontal labels only, no branding, no extra text.",
-      "value": "Side-by-side visual identification of six distinct repair hazards and their matching safe responses — pattern recognition that plain text lists cannot teach as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "b81ad880"
-    },
-    {
-      "id": "yard-tool-reconditioning-sequence",
-      "file": "req2a.md",
-      "style": "comparison",
-      "description": "A four-panel comparison image showing the same shovel through a reconditioning sequence on a workshop bench: dirty and rusty before condition, cleaning with brush, sharpening and tightening, then clean dry tool hanging on proper wall storage. Hands in work gloves, tools organized, realistic home workshop setting, no visible brand names, only four short horizontal panel labels.",
-      "value": "Step-by-step before-and-after progression from neglected tool to cleaned, sharpened, and properly stored condition — a visual process sequence text alone cannot demonstrate clearly",
-      "width": 800,
-      "height": 447,
-      "v": "6b3ac947"
-    },
-    {
       "id": "weatherstripping-gap-comparison",
       "file": "req2b.md",
       "style": "comparison",

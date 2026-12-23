@@ -55,10 +55,6 @@ If the dead vehicle cranks slowly or does not start after several minutes of cha
 Consider carrying a **portable jump starter** (also called a jump pack) in your vehicle. These battery-powered devices can jump-start a car without needing a second vehicle. Many modern jump packs are small enough to fit in a glove compartment and can also charge your phone.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/jumper-cable-connection.avif" alt="A clear diagram showing two cars facing each other with jumper cables connected in the correct order: red cable on dead battery positive, red on good battery positive, black on good battery negative, and black on dead car engine block — with numbered steps" >}}
-
-{{< drg/image src="images/jump-start-action.avif" alt="Two Scouts jump-starting a car in a parking lot, one connecting the jumper cable to the engine block while an adult supervises nearby" >}}
-
 {{< drg/video title="How to Properly Jump Start a Car" url="https://youtu.be/iI1o2hNy2hE?si=t_Z0kfFFLqNt1lkQ" >}}
 
 {{< drg/external-link title="Scout Life — How to Jump Start a Dead Battery" url="https://scoutlife.org/features/150888/how-to-jump-start-a-dead-battery/" description="Step-by-step guide from Scout Life magazine with helpful illustrations." >}}
