@@ -122,7 +122,7 @@ This is one of the most serious requirements in the badge. The goal is not to sh
 2. Stay with the boat. Do not swim for shore.
 3. Release all the sheets from their cleats.
 4. Swim the hull around until it points into the wind.
-5. Go to the centerboard or daggerboard, and pull down on it. If you have to stand on it, stand close to the hull. Weight on the tip can break the board, though the pamphlet shows it that way.
+5. Go to the centerboard or daggerboard, and pull down on it. If you have to stand on it, stand close to the hull. US Sailing warns that weight on the tip can break the board, though the pamphlet says to use the tip.
 6. Grab the hull as it comes up, before it drifts away.
 7. Climb aboard and bail.
 
