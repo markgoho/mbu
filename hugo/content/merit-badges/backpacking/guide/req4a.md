@@ -19,7 +19,7 @@ These seven principles were developed by the Leave No Trace Center for Outdoor E
 
 **1. Plan Ahead and Prepare.** Research regulations, weather, and trail conditions before you go. Proper planning prevents situations where you are forced to damage the environment out of desperation — like building an illegal fire because you forgot your stove.
 
-**2. Travel on Durable Surfaces.** Stick to established trails and camp on existing campsites, rock, gravel, or dry grass. Walking off-trail crushes fragile vegetation that can take years to recover.
+**2. Travel and Camp on Durable Surfaces.** Stick to established trails and camp on existing campsites, rock, gravel, or dry grass. Walking off-trail crushes fragile vegetation that can take years to recover.
 
 **3. Dispose of Waste Properly.** Pack out everything you pack in — food scraps, wrappers, hygiene products, everything. You will learn more about waste disposal in Requirement 4b.
 
@@ -29,7 +29,7 @@ These seven principles were developed by the Leave No Trace Center for Outdoor E
 
 **6. Respect Wildlife.** Observe animals from a distance. Never feed wildlife — human food can make animals sick and teaches them to approach people, which often leads to the animal being relocated or euthanized.
 
-**7. Be Considerate of Other Visitors.** Keep noise down, yield the trail to uphill hikers and pack animals, and camp away from other groups when possible.
+**7. Be Considerate of Others.** Keep noise down, yield the trail to uphill hikers and pack animals, and camp away from other groups when possible.
 
 {{< drg/image src="images/leave-no-trace-campsite.avif" alt="A pristine backcountry campsite with no visible impact — no litter, no fire scars, tent pitched on durable ground" >}}
 
