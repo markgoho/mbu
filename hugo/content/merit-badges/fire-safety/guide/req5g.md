@@ -36,6 +36,8 @@ A fire escape plan is the difference between panicking and acting. When smoke is
 
 - If you're in the kitchen and smell smoke, your route might be: kitchen → dining room → front door.
 - If you're in an upstairs bedroom and the hallway is blocked, your route is: window → escape ladder (if available).
+- If you can't get out, close the door, block the cracks and vents with cloth, call 911, and signal from the window with a light or a light-colored cloth.
+- Sleep with bedroom doors closed. A closed door slows fire and smoke.
 
 **Step 4: Establish a family meeting point**
 
@@ -48,7 +50,7 @@ A fire escape plan is the difference between panicking and acting. When smoke is
 
 - **Young children:** Who will help them evacuate? Assign a responsible adult.
 - **Elderly or mobility-limited family members:** Who will assist them? Is there an accessible exit? May need a specialized plan.
-- **Pets:** Plan to grab pets if safely possible, but never delay evacuation for a pet. Pets can survive a fire; people cannot.
+- **Pets:** Never delay your escape for a pet, and never go back in for one. Tell firefighters right away if a pet is inside.
 - **Night evacuation:** Alarms will sound, waking you. Practice this scenario so everyone knows to evacuate immediately, not investigate.
 
 ## Drawing Your Floor Plan
@@ -58,7 +60,7 @@ Create a simple diagram of your home showing:
 1. **Layout:** Rooms, doors, windows, hallways. This doesn't need to be architectural—a sketch is fine.
 2. **Exits:** Mark all doors and windows in red or with an arrow pointing outward.
 3. **Two escape routes:** For each room, draw arrows showing two different paths to exit.
-4. **Meeting point:** Mark the location outside (mailbox, tree, etc.) clearly.
+4. **Meeting point:** The requirement also asks for a map. Draw your home, the street, and the place outside where your family will meet.
 5. **Alarm locations:** Mark where smoke and CO alarms are installed.
 
 **Example legend:**
@@ -74,8 +76,8 @@ Your sketch doesn't need to be fancy. Its purpose is to make exit routes visible
 
 Plan to conduct fire drills regularly:
 
-- **At minimum:** Once every 6 months
-- **Ideally:** Every 3 months (quarterly)
+- **At minimum:** Twice a year
+- **Better:** Every two or three months, as the merit badge pamphlet recommends
 - **In homes with young children:** Monthly drills
 
 **How to run a drill:**
@@ -96,9 +98,9 @@ Some families set drills during specific events (first day of summer, first day 
 
 ## Special Scenarios to Practice
 
-**Escape ladder drills:** If your home has a second story with windows, practice deploying an escape ladder from a bedroom window. Make sure everyone knows how to use it.
+**Escape ladder drills:** If your home has a second story with windows, learn how the escape ladder works with an adult, using the maker's instructions. Don't climb out of an upstairs window for practice. A fall could hurt you badly.
 
-**Low-visibility practice:** In a real fire, smoke will be thick. During a drill, have people close their eyes while evacuating (a family member guides them) to simulate disorientation.
+**Low-visibility practice:** In a real fire, smoke will be thick. Practice crawling low and feeling your way out. If you close your eyes, have someone guide you, and don't do it on stairs.
 
 **Nighttime evacuation:** Run a drill at night, with the home dark except for the alarm sound. This simulates a real fire when you're asleep.
 

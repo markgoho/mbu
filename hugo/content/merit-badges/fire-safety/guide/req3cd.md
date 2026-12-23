@@ -50,7 +50,7 @@ Grease fires (when oil in a pan ignites) cause severe burn injuries. Even worse,
 *Prevention:*
 - Keep oil at a moderate temperature (don't superheat).
 - Never leave frying oil unattended.
-- If a grease fire starts, cover the pan with a lid or fire blanket (cuts off oxygen).
+- If a grease fire starts, turn off the heat and slide a lid over the pan (cuts off oxygen). Leave it on until the pan is cool.
 - Never use water on a grease fire.
 
 **Campfire Burns**
@@ -91,7 +91,16 @@ Touching a live electrical wire or faulty appliance. Electrical burns can cause 
 
 An airway burn occurs when hot gases or steam damage the inside of your mouth, throat, or lungs. This is one of the most dangerous types of fire injury because swelling can block breathing within minutes.
 
+**Prevention:**
+
+- Keep smoke alarms working, so you can get out before the smoke is thick.
+- Crawl low under smoke. The hottest, most poisonous air is near the ceiling.
+- Leave right away and never go back in.
+- Keep your face away from steam, and never lean over a fire or a grill while you light it.
+
 **Symptoms & Signs:**
+
+- Burns on the face, or soot around the nose or mouth
 
 - Singed nasal hairs (a sign you've inhaled hot air)
 - Coughing or difficulty breathing
@@ -105,7 +114,7 @@ An airway burn occurs when hot gases or steam damage the inside of your mouth, t
 - **Do not try to treat it yourself.** Swelling can develop rapidly.
 - **Keep the victim sitting upright** (to help breathing).
 - **Do not give the victim anything to eat or drink** (their airway might swell and they might choke).
-- **Have the victim breathe cool, humid air** (open a window or go outside if it's safe).
+- **Get the victim into fresh air** if you can do it safely. If they stop breathing, start CPR.
 
 Airway burns can kill by suffocation within hours, even if the external burns are mild. Always treat suspected airway burns as a life-threatening emergency.
 
@@ -140,7 +149,7 @@ The tricky part: CO poisoning symptoms resemble the flu (headache, fatigue, naus
 
 - **Install CO detectors** on every level of your home and near bedrooms. Test them monthly.
 - **Never run a car in an attached garage**, even with the door open.
-- **Never use a charcoal grill indoors.** Only use camping stoves (liquid-fueled or gas) in properly ventilated tents or outdoors.
+- **Never use a charcoal grill indoors.** Never use a camp stove, grill, or fuel-burning lantern or heater inside a tent, cabin, or vehicle, even with a door or window open.
 - **Have furnaces and chimneys inspected** annually.
 - **Ensure all gas appliances are properly vented** to the outside.
 - **Never block furnace or dryer vents.**
@@ -150,7 +159,7 @@ The tricky part: CO poisoning symptoms resemble the flu (headache, fatigue, naus
 
 - **Get to fresh air immediately.** Leave the building.
 - **Call 911.**
-- **If the victim is unconscious, perform CPR** if trained to do so.
+- **If the victim is not breathing, start CPR.**
 - **In a hospital setting,** hyperbaric oxygen therapy can help reverse CO damage to the brain.
 
  {{< drg/did-you-know >}}
@@ -161,7 +170,7 @@ CO detectors work differently than smoke alarms. CO detectors measure the *conce
 
 CO poisoning is more common than many people realize. According to the CDC, over 400 Americans die from unintentional CO poisoning annually, and thousands more are injured. Most cases happen in the winter when people seal their homes and rely on furnaces.
 
-A particularly dangerous scenario: A Scout camping trip in a tent with a charcoal grill or camping stove running inside. Even a small grill producing CO in a sealed tent can kill everyone inside within hours. Always use camp stoves outside or in well-ventilated areas.
+A particularly dangerous scenario: A Scout camping trip in a tent with a charcoal grill or camping stove running inside. Even a small grill producing CO in a sealed tent can kill everyone inside within hours. Always use camp stoves and grills outside.
 
 ---
 

@@ -27,7 +27,7 @@ This requirement covers the fundamental chemistry and physics that explain how f
 
 Fire is a chemical reaction called **combustion**. It's not a thing you can hold in your hand—it's a process. Three ingredients must be present at the same time for combustion to occur: **fuel** (something to burn), **oxygen** (the air around us), and **heat** (energy to get the reaction started). Remove any one of these three, and the fire stops.
 
-The ancient understanding of fire as a mysterious force was replaced in the 1600s when scientists realized combustion was a chemical reaction, not something magical. By the 1900s, firefighters added a fourth element to the model—a **chemical chain reaction**—which explains why even when you have fuel, oxygen, and heat, fire sometimes won't sustain itself. This four-part model is called the **fire tetrahedron**.
+The ancient understanding of fire as a mysterious force was replaced over time as scientists realized combustion was a chemical reaction, not something magical. By the 1900s, firefighters added a fourth element to the model—a **chemical chain reaction**—which explains why even when you have fuel, oxygen, and heat, fire sometimes won't sustain itself. This four-part model is called the **fire tetrahedron**.
 
 ## Requirement 1b: Fire Tetrahedron and Combustion Products
 
@@ -39,7 +39,7 @@ Imagine a pyramid with four sides. Each side represents one part of what's neede
 
 **Oxygen** — The air around us is about 21% oxygen. Fire needs oxygen to sustain combustion. In a low-oxygen environment (like a sealed room after the oxygen is consumed), fire will slow and eventually stop.
 
-**Heat** — The energy that starts the combustion process and keeps it going. Heat is measured in temperature. Different fuels have different "ignition temperatures"—the minimum heat needed to make them catch fire. Paper ignites around 451°F, but gasoline only needs about 495°F.
+**Heat** — The energy that starts the combustion process and keeps it going. Heat is measured in temperature. Different fuels have different "ignition temperatures"—the minimum heat needed to make them catch fire. Fuels burn as vapor. Wood must get hot before it gives off enough vapor to burn, but gasoline gives off vapor even in freezing weather, so one spark can light it.
 
 **Chemical Chain Reaction** — Once combustion starts, the heat from the burning fuel breaks apart fuel molecules, releasing gases that continue to burn. This self-sustaining cycle is what keeps fire going even if you stop adding heat from an outside source. To stop a fire, you must break this chain reaction—usually by cooling the fuel below its ignition temperature or by removing oxygen.
 
@@ -51,7 +51,7 @@ The temperature of a campfire's blue flame (the hottest part) can exceed 1,800°
 
 When fuel burns, it doesn't vanish—it transforms. The products of combustion are:
 
-**Carbon Dioxide (CO₂)** — The main gas released when anything carbon-based burns. It's heavier than air, so it sinks. In a house fire, it accumulates near the floor and can displace oxygen, making it harder to breathe.
+**Carbon Dioxide (CO₂)** — The main gas released when anything carbon-based burns. In a house fire, it rises with the hot smoke and can displace oxygen, making it harder to breathe. That is one reason to stay low.
 
 **Water Vapor (H₂O)** — Released when fuels containing hydrogen burn. You've seen this as steam rising from a campfire.
 
@@ -77,11 +77,11 @@ The fire starts. Heat reaches the ignition temperature of a fuel, combustion beg
 
 **Growth Phase**
 
-The fire spreads. Heat from the initial flames ignites nearby fuel. If there's plenty of fuel and oxygen, the fire grows exponentially. Flames spread to curtains, furniture, walls. Heat builds up in the room, and smoke fills the space. This phase can last minutes or hours depending on fuel density and ventilation. In a closed room with lots of fuel, the temperature can become extreme. This is when most escape attempts happen—people have maybe 3–5 minutes to safely exit before smoke becomes too thick to navigate.
+The fire spreads. Heat from the initial flames ignites nearby fuel. If there's plenty of fuel and oxygen, the fire grows exponentially. Flames spread to curtains, furniture, walls. Heat builds up in the room, and smoke fills the space. This phase can last minutes or hours depending on fuel density and ventilation. In a closed room with lots of fuel, the temperature can become extreme. This is when most escape attempts happen—a fire can become life-threatening in just two minutes, so leave right away.
 
 **Flashover**
 
-In an enclosed space like a house, heat accumulates near the ceiling. When the temperature reaches a critical point (around 1,100°F), all the fuel in the room—walls, ceiling, furniture—suddenly ignites at once. This is flashover, and it's explosive. If you're still in the building during flashover, you will not survive. Flashover is why firefighters operate on the principle: "Get low and go"—if you're escaping a fire, crawl to stay below the smoke.
+In an enclosed space like a house, heat accumulates near the ceiling. When the temperature reaches a critical point (around 1,100°F), all the fuel in the room—walls, ceiling, furniture—suddenly ignites at once. This is flashover, and it's explosive. If you're still in the building during flashover, you will not survive. Get out long before this point. Heat and smoke collect at the ceiling first, so "get low and go": crawl below the smoke.
 
 **Steady-State (Fully Developed) Phase**
 
@@ -114,7 +114,7 @@ Hot air and gases rise, carrying heat upward. In a house fire, hot gases rise to
 Heat energy radiates outward in all directions, like light from a bulb. You feel this as warmth when you stand near a campfire—the flames aren't touching you, but heat radiates across the distance. In a house fire, radiant heat from a fully burning room can ignite fuel across the room without conduction or convection playing a role. Radiant heat is why firefighters wear protective gear—it shields them from the intense heat radiating from flames.
 
  {{< drg/checklist title="Heat Transfer in Action" subtitle="Identify these in a real fire or simulation" >}}
-- **Conduction**: Feel a metal object near a flame—it gets hot.
+- **Conduction**: Put a metal spoon in a cup of warm water and feel the handle slowly warm up. Never touch metal that is near a flame.
 - **Convection**: Watch smoke rise from a campfire, then spread sideways at the top.
 - **Radiation**: Stand at arm's length from a campfire and feel warmth on your face without touching the flames.
  {{< /drg/checklist >}}
@@ -124,7 +124,7 @@ Heat energy radiates outward in all directions, like light from a bulb. You feel
 Now that you understand the four parts of the fire tetrahedron, you understand how to stop a fire. Remove any one side of the pyramid, and the fire ends:
 
 - **Remove the fuel**: Move unburned wood away from the flames.
-- **Remove the oxygen**: Smother the fire with a blanket, soil, or CO₂ extinguisher.
+- **Remove the oxygen**: Smother the fire with a lid, a fire blanket, or a CO₂ extinguisher.
 - **Remove the heat**: Cool the fire with water.
 - **Break the chain reaction**: Use certain extinguishing agents (like dry powder or halons) that interrupt the chemical process.
 

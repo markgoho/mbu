@@ -50,7 +50,7 @@ As you walk through, examine these categories:
 **Heating & Ventilation**
 
 - If there's a fireplace, when was the chimney last inspected?
-- Is the furnace accessible and maintained?
+- Is the furnace maintained, with a clear space of at least 3 feet around it?
 - Are vents (dryer, furnace, bathroom) clear and unobstructed?
 - Is there a CO alarm? (Check if present and working.)
 
@@ -63,7 +63,7 @@ As you walk through, examine these categories:
 
 - Is the dryer lint trap clean?
 - Can you see air coming out of the dryer vent outside?
-- Is the dryer at least 4 feet away from flammable materials?
+- Is the space around the dryer clear of lint, clothes, and other things that burn?
 
 **Bedrooms**
 
@@ -87,7 +87,9 @@ As you walk through, examine these categories:
 
 **Hazardous Materials**
 
-- Are flammable liquids (gasoline, paint, propane) stored safely in approved containers away from ignition sources?
+- Are flammable liquids (gasoline, paint) stored in approved containers, away from ignition sources and living areas?
+- Are propane tanks kept outdoors or in a shed away from the house?
+- Are oily rags in a covered metal can?
 - Are rechargeable batteries in good condition (no swelling or damage)?
 
 {{< drg/video

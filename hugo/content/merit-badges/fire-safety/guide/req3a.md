@@ -30,19 +30,19 @@ When you drop and roll, you accomplish three things:
 
 **Step 1: STOP**
 
-Stop moving immediately. Do not run. The temptation to run is overwhelming, but it makes the fire worse. Take a breath (if you can without breathing fire), and mentally prepare for the next step.
+Stop moving immediately. Do not run. The temptation to run is overwhelming, but it makes the fire worse. Don't take a deep breath, because you could breathe in flames or hot smoke. Go straight to the next step.
 
 **Step 2: DROP**
 
-Fall or lower yourself to the ground as quickly as possible. You're not diving gracefully—you're urgently getting to the ground. If your clothing is already burning on your head or face, covering your face with your hands as you fall offers some protection against flame and smoke inhalation.
+Fall or lower yourself to the ground as quickly as possible. You're not diving gracefully—you're urgently getting to the ground. Cover your face with your hands.
 
 **Step 3: ROLL**
 
-Roll back and forth across the ground, covering the flames with your body. Roll multiple times—at least 10–15 rolls. The goal is to press burning fabric against the ground and cut off oxygen. If you can, cover your head and face with your hands to minimize burns to sensitive areas. Keep rolling until you think the flames are out, then roll a few more times to be sure.
+Roll back and forth across the ground, covering the flames with your body. Roll multiple times—at least 10–15 rolls. The goal is to press burning fabric against the ground and cut off oxygen. Keep your hands over your face. Keep rolling until you think the flames are out, then roll a few more times to be sure.
 
 **Step 4: COOL**
 
-Once the flames are out, cool the burned area immediately. If water is available (a stream, a bucket, a hose), soak the burned area for at least 10 minutes. Cooling stops the burning process and reduces pain and further damage. If no water is available, use cool air—but *do not* apply ice directly to the skin, as it can cause additional tissue damage.
+Once the flames are out, cool the burned area immediately. If water is available (a stream, a bucket, a hose), cool the burned area with cool, clean water for at least 10 minutes and up to 20. Cooling stops the burning process and reduces pain and further damage. Do not use ice. It can damage the skin more. Take off hot or wet clothing near the burn, but leave anything that is stuck to the skin.
 
 **Step 5: CALL**
 
@@ -51,7 +51,7 @@ Call 911 immediately. Even if the burns seem minor, a medical professional shoul
  {{< drg/safety-first >}}
 **If you are helping someone else:**
 - Do not panic. Calm movements are faster and more effective than frantic ones.
-- If you have a blanket, coat, or jacket nearby, you can throw it over the burning person to smother flames, then help them drop and roll.
+- If you have a blanket, coat, or jacket nearby, get the person to the ground, then smother the flames with it. Have them cover their face and roll.
 - Do not try to remove burning clothing—focus on smothering the flames first.
 - Once flames are out, cool the area and call for emergency help.
  {{< /drg/safety-first >}}
@@ -74,7 +74,7 @@ The best way to prepare is to practice the steps *before* you need them. In a sa
 
 1. Stand upright.
 2. Pretend clothing catches fire.
-3. Stop and mentally prepare.
+3. Stop right away. Cover your face with your hands.
 4. Drop to the ground.
 5. Roll (or mime rolling if doing it on a clean floor is awkward).
 

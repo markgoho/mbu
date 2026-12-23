@@ -13,7 +13,7 @@ next_title: "Candle Safety"
 
  {{< drg/requirement number="5b" />}}
 
-The statistics are stark: Every 87 seconds, a home fire is reported in the United States. Most are preventable. This requirement is about understanding the specific hazards in your home and taking action.
+The merit badge pamphlet says that a fire department in the United States responds to a fire every 21 seconds. Most home fires are preventable. This requirement is about understanding the specific hazards in your home and taking action.
 
 {{< drg/video
     title="Hidden Home Fire Hazards — Mark D. Olejniczak Realty, Inc."
@@ -32,7 +32,7 @@ Unattended cooking is the leading cause of home fires and cooking injuries. The 
 - **Set timers** so you remember what's cooking.
 - **Turn pot handles inward** so no one bumps them.
 - **Keep flammable items** (towels, plastic utensils, paper) away from the stove.
-- **If a grease fire starts**, cover the pan with a lid or fire blanket. Never use water.
+- **If a grease fire starts**, turn off the heat and slide a lid over the pan. Leave it covered until it is cool. Never use water.
 - **Wear fitted clothing** with sleeves that won't brush the burner.
 - **Have a fire extinguisher** in the kitchen and know how to use it.
 - **If a fire gets too big, get out.** Leave and close the door, then call 911 from outside.
@@ -42,7 +42,7 @@ Unattended cooking is the leading cause of home fires and cooking injuries. The 
 Faulty wiring, overloaded outlets, damaged appliances, and misused extension cords cause thousands of home fires annually.
 
 **Prevention:**
-- **Do not overload outlets.** One outlet = one high-power appliance. Use power strips with built-in surge protection and automatic shutoff.
+- **Do not overload outlets.** Plug big appliances and anything that makes heat, such as a space heater, straight into a wall outlet, never into a power strip or extension cord. For small electronics, use a power strip with overload protection.
 - **Inspect cords regularly.** Frayed, cracked, or damaged insulation is a fire hazard. Replace the cord or the appliance.
 - **Unplug appliances** you're not actively using (toasters, space heaters, curling irons, hair dryers).
 - **Do not use extension cords permanently.** If you consistently need an outlet somewhere, have an electrician install one.
@@ -84,6 +84,9 @@ Lithium-ion batteries (in phones, laptops, power tools, e-scooters, hover boards
 - **Replace batteries if a device is recalled** for battery defects.
 - **Do not leave devices charging overnight** in bedrooms. Charge them in common areas where you're awake.
 - **Keep lithium batteries away from heat** and moisture.
+- **Stop using a battery** that smells odd, changes color or shape, leaks, gets too hot, or makes noise.
+- **If one catches fire, get out,** close the door, and call 911.
+- **Never put them in the trash.** Take them to a battery recycling location.
 
  {{< drg/checklist title="Home Fire Hazard Inspection" subtitle="Walk through each room and check" >}}
 - [ ] Kitchen: Is the area around the stove clear? Are pot handles inward?
@@ -120,10 +123,10 @@ Real Christmas trees are a fire risk if not properly maintained. Decorative ligh
 - **Choose a fresh tree.** If the needles are brown or fall off easily, the tree is too dry. A dry tree can ignite from a single spark on lights.
 - **Cut the bottom of the tree** (about an inch) just before bringing it home to expose fresh wood.
 - **Place the tree in water** and keep the stand full of water. A tree drinks water—a tree in a dry stand dries out in days and becomes extremely flammable.
-- **Keep the tree away from heat sources**: radiators, fireplaces, space heaters, heat vents.
+- **Keep the tree at least 3 feet away from heat sources**: radiators, fireplaces, space heaters, heat vents, candles. Don't let it block an exit.
 - **Check lights before hanging them.** Damaged cords should be replaced, not taped up.
 - **Use LED lights** if possible—they generate far less heat than incandescent strings.
-- **Do not use lights made for outdoor use indoors** (they handle moisture, which isn't needed inside).
+- **Use indoor lights indoors.** Don't put outdoor lights on an indoor tree, and never put electric lights on a metal tree.
 - **Do not leave lights on unattended** or overnight.
 - **Remove the tree** by early January. Dead trees are extremely flammable.
 
@@ -141,19 +144,20 @@ Holiday candles create ambiance but are a major fire source. Candles left unatte
 
 #### Fireworks
 
-Consumer fireworks cause thousands of injuries and home fires annually. Even small fireworks can cause serious burns, eye injuries, and fires.
+Consumer fireworks cause thousands of injuries and home fires annually. Even small fireworks can cause serious burns, eye injuries, and fires. The merit badge pamphlet says the safest way to handle fireworks is not to handle them. Leave them to professionals and go to a public display.
 
 **Prevention:**
-- **Use fireworks only in open, clear areas**, well away from buildings, trees, and dry grass.
+If adults in your family still choose to use legal fireworks:
+
+- **Only an adult lights them,** in an open, clear area, well away from buildings, trees, and dry grass.
 - **Keep a bucket of water** nearby when using fireworks.
 - **Never try to relight** a firework that doesn't work.
 - **Never point fireworks at people or animals.**
-- **Supervise children closely.** Many hand injuries happen when children mishandle fireworks.
-- **Consider professional fireworks displays** instead of consumer fireworks. They're safer and more impressive.
+- **Keep children well back.** Never hold a lit firework.
 - **Do not use homemade fireworks** or fireworks purchased outside the U.S. (safety standards are lax).
 
  {{< drg/did-you-know >}}
-A Christmas tree fire in a properly watered tree takes about 17 minutes to fully engulf the tree. A dry tree (in a stand with no water) ignites completely in about 5 minutes. The difference is water.
+In a test by the National Institute of Standards and Technology, a dry Fraser fir burst into flames in less than 7 seconds and was gone in a little over a minute. On a well-watered tree, the flames soon died out. The difference is water.
  {{< /drg/did-you-know >}}
 
 ## The Pattern

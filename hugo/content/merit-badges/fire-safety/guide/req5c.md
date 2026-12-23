@@ -35,9 +35,9 @@ Hold the lighter or match to the wick and apply flame until the wick catches fir
 
 Once lit, let the candle burn for 30 seconds to ensure the flame is stable. The wick should stand upright with a steady flame, not flickering violently or smoking heavily.
 
-**Step 5: Trim the wick**
+**Step 5: Keep the wick short**
 
-If you notice the wick is longer than ¼ inch, or if the candle is smoking, blow out the candle, wait for it to cool slightly, then trim the wick. Trim it with scissors or a wick trimmer to about ¼ inch above the wax.
+Trim the wick to ¼ inch before you light the candle. If it gets longer than that while it burns, or if the candle is smoking, blow out the candle, wait for it to cool slightly, then trim the wick. Trim it with scissors or a wick trimmer to about ¼ inch above the wax.
 
 ## Extinguishing a Candle Safely
 
@@ -74,7 +74,9 @@ As a Scout, you'll often teach skills to younger Scouts. Use these talking point
 - Establish a rule: **candles are never left unattended.** If you're leaving the room, blow it out.
 - Talk about who is allowed to light candles (maybe only adults, or older teens with supervision).
 - Agree that if someone smells smoke from a candle, they blow it out immediately and tell an adult.
-- If you use candles during power outages, agree to keep them away from flammable items and never leave them lit if anyone is sleeping.
+- For power outages, use flashlights and battery-powered lights instead of candles.
+- Never use a candle in a home where someone uses medical oxygen.
+- Put a candle out before it burns down close to its holder. Never put one near an exit or in a window.
 
 **With younger Scouts (if teaching):**
 
@@ -89,7 +91,7 @@ As a Scout, you'll often teach skills to younger Scouts. Use these talking point
 Candles at camp are less common than at home, but they appear in lanterns or during special programs.
 
 - **Only light candles if authorized by camp leadership.**
-- **Never light candles inside tents.** Camp stoves and lanterns are designed for enclosed spaces; candles are not.
+- **Never light a candle, stove, or fuel-burning lantern inside a tent or cabin.** They can start a fire and give off carbon monoxide. Use a battery-powered light.
 - **Use enclosed lanterns** rather than open candles in windy outdoor settings.
 - **Always keep a water source nearby** when using any flame at camp.
 
