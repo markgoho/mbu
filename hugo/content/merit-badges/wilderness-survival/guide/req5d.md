@@ -87,7 +87,7 @@ Nature often provides partial shelters:
 
 **Dense evergreen trees:** Branches form a natural shelter. Add dry leaves or needles to sit on, and you have a quick shelter. Don't use a tree that stands alone or is the tallest around if lightning is possible.
 
-{{< drg/image src="images/forest-shelter-types-comparison.avif" alt="Three forest shelter types in cross-section: lean-to, A-frame debris shelter, and rock overhang with labeled construction details" >}}
+{{< drg/image src="images/lean-to-side-view.avif" alt="A lean-to from the side. Branches slope from a waist-high crossbeam down to the ground on the side the wind comes from, under 6 to 12 inches of leaves. A sleeper lies on a deep bed under the roof" caption="The roof slopes at about 60 degrees, with its back to the wind. The sleeper lies along the crossbeam, seen here from the feet." >}}
 
 ### Building Materials and Methods
 
@@ -146,7 +146,7 @@ A snow cave gives the best protection in a bad storm. It also takes the most tim
 
 **Protection:** Excellent insulation. The snow blocks wind completely. Inside, it can be much warmer than outside, though still near freezing.
 
-{{< drg/image src="images/snow-cave-cross-section.avif" alt="Cross-section of a snow cave showing entrance tunnel, raised sleeping platform, ventilation hole, and cold air sump" >}}
+{{< drg/image src="images/snow-cave-cutaway.avif" alt="A snow cave cut open from the side. A tunnel slants up from a low entrance to a sleeping floor that is higher. Two air holes go through the roof, which is at least 18 inches thick. A marker stands on top. A label says no flames inside" caption="Warm air rises and stays with the sleeper. Check often that the air holes are open." >}}
 
 {{< drg/video
     title="Tree Well Shelter"

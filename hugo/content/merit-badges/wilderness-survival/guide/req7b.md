@@ -86,8 +86,6 @@ If you don't have a mirror, improvise:
 
 3. **When the flash appears in the sighting hole,** the reflection is pointing directly at your target. You've achieved aim.
 
-{{< drg/image src="images/signal-mirror-aiming-diagram.avif" alt="Step-by-step signal mirror aiming technique showing sun position, mirror angle, sighting hole alignment, and reflected beam path to aircraft target" >}}
-
 4. **Flash the signal:** Hold steady for a few seconds, let them see the bright reflection.
 
 5. **Release and re-aim:** Drop the mirror briefly, then re-aim and repeat. Intermittent flashing is more noticeable than a continuous beam.
@@ -101,6 +99,8 @@ If you don't have a mirror, improvise:
 3. **Find the bright spot.** Tilt the mirror until the reflected light lands on your fingers.
 
 4. **Send the flash.** Keep the target between your fingers and move the light back and forth across the V.
+
+{{< drg/image src="images/mirror-aim-with-fingers.avif" alt="Two steps. First, a Scout holds a mirror close to one eye and stretches out the other arm. Sunlight bounces off the mirror, past two raised fingers, toward an aircraft. Second, the two fingers make a V with the aircraft between them and the bright spot on one finger" caption="1: The sun and the aircraft are both in front of you. 2: This is what you see past your outstretched hand. Move the light across the V to send the flash." >}}
 
 ## Signaling Patterns
 

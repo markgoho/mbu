@@ -3,74 +3,59 @@
   "style_context": "Wilderness survival skills including shelter building, fire starting, first aid, water treatment, signaling for rescue, and outdoor emergency preparedness",
   "images": [
     {
-      "id": "tick-removal-technique",
+      "id": "tick-pull-straight-up",
       "file": "req1a.md",
-      "style": "annotated-photo",
-      "description": "Close-up of correct tick removal technique: fine-tipped tweezers gripping a tick as close to the skin surface as possible, pulling straight upward with steady pressure. Annotated arrows show the correct grip position near the skin and the straight-up pull direction. A small inset in the corner shows the wrong methods crossed out: no matches, no petroleum jelly, no twisting",
-      "value": "Shows correct grip angle near skin, straight-up pull direction, and crossed-out wrong methods — hand positioning that text cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "2e118d7c"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A tick on skin, from the side. Fine-tipped tweezers hold its head right at the skin, and an arrow points straight up",
+      "value": "Shows exactly where the tweezers grip and which way to pull",
+      "width": 1000,
+      "height": 740,
+      "v": "ec59326f"
     },
     {
-      "id": "exposure-conditions-shelter-types",
-      "file": "req5a.md",
-      "style": "comparison",
-      "description": "Five shelter types arranged in a row, each paired with its matching weather condition shown as an icon above it: snow cave under a snowflake icon, shade shelter under a sun icon, lean-to with tarp under a rain icon, rock windbreak under a wind icon, and elevated platform under a water/flood icon. Each shelter drawn in clean cross-section style showing key structural features",
-      "value": "Five shelter cross-sections paired with weather conditions — shows structural differences text describes abstractly",
-      "width": 800,
-      "height": 447,
-      "v": "01b34bb9"
-    },
-    {
-      "id": "clothing-layers-hot-cold-wet",
-      "file": "req5b.md",
-      "style": "comparison",
-      "description": "Three side-by-side columns showing complete clothing layering systems. Cold weather column: wool base layer, insulating fleece mid-layer, waterproof shell outer layer. Hot weather column: lightweight wicking shirt, wide-brim hat, loose long pants. Wet weather column: wicking base, waterproof breathable shell, rain pants. Each column shows a figure wearing the layers with layer names labeled",
-      "value": "Three layering systems as dressed figures side-by-side — visual comparison of layer thickness and coverage across climates",
-      "width": 800,
-      "height": 447,
-      "v": "9bbed665"
-    },
-    {
-      "id": "footwear-terrain-selection",
-      "file": "req5b.md",
-      "style": "comparison",
-      "description": "Four types of hiking footwear shown side-by-side with terrain type labeled beneath each: sturdy hiking boots labeled 'rocky/mountain terrain', waterproof boots labeled 'wet/muddy trails', lightweight trail shoes labeled 'dry established trails', insulated winter boots labeled 'snow/cold weather'. Each boot shown in profile view with key features like ankle support, tread pattern, and waterproofing visible",
-      "value": "Four boot types in profile with visible structural differences (ankle height, tread, insulation) that text describes abstractly",
-      "width": 800,
-      "height": 447,
-      "v": "6e430a21"
-    },
-    {
-      "id": "bear-camp-setup-diagram",
+      "id": "bear-camp-triangle",
       "file": "req5c.md",
       "style": "diagram",
-      "description": "Bird's-eye view diagram of a properly organized backcountry campsite. Three distinct zones clearly labeled with distance measurements between them: sleeping area with tent at top, cooking and eating area 200 feet away at bottom-left, food storage area 200 feet away at bottom-right showing a bear hang rope system from a tall tree. Dotted lines with distance labels connect each zone. Prevailing wind arrow shows cooking downwind from sleeping",
-      "value": "Bird's-eye spatial layout of three camp zones with 200-foot distances and wind direction — spatial relationships impossible in text",
-      "width": 800,
-      "height": 447,
-      "v": "8d9b2c80"
+      "drawn": true,
+      "description": "A camp seen from above. The cooking area and the food are each at least 200 feet from the tents, and the tents are at least 200 feet from the stream. The wind blows from the tents toward the cooking area",
+      "value": "Shows how the 200-foot distances and the wind direction fit together in one camp",
+      "width": 1300,
+      "height": 1240,
+      "v": "bee133b4"
     },
     {
-      "id": "forest-shelter-types-comparison",
-      "file": "req5d.md",
-      "style": "comparison",
-      "description": "Three forest shelter types shown side-by-side in cross-section view. Left: lean-to shelter with angled roof of branches against a ridgepole, open front, labeled parts (ridgepole, support posts, layered branches). Center: A-frame debris shelter with peaked roof, narrow entrance, labeled parts (ridgepole, ribbing branches, leaf insulation layer). Right: natural rock overhang with added branch wall across opening, labeled parts (rock ceiling, branch windbreak, ground insulation)",
-      "value": "Three shelter cross-sections showing roofline angles, ribbing, insulation layering — essential for understanding shelter geometry",
-      "width": 800,
-      "height": 447,
-      "v": "9712c39a"
+      "id": "bear-bag-two-trees",
+      "file": "req5c.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale",
+      "value": "Shows the height and the distance from both trunks to scale",
+      "width": 1280,
+      "height": 1090,
+      "v": "67660b1d"
     },
     {
-      "id": "snow-cave-cross-section",
+      "id": "lean-to-side-view",
       "file": "req5d.md",
       "style": "diagram",
-      "description": "Cross-section cutaway diagram of a snow cave showing the internal structure. Key features labeled with arrows: entrance tunnel angled downward, raised sleeping platform positioned higher than the entrance to trap warm air, ventilation hole in the ceiling with a stick marking it from outside, smooth domed interior walls to prevent dripping, and cold air sump at the lowest point near the entrance",
-      "value": "Warm air stratification, raised sleeping platform, cold air sump, ventilation hole — teaches the physics of WHY the design works",
-      "width": 800,
-      "height": 447,
-      "v": "f7fca6b6"
+      "drawn": true,
+      "description": "A lean-to from the side. Branches slope from a waist-high crossbeam down to the ground on the side the wind comes from, under 6 to 12 inches of leaves. A sleeper lies on a deep bed under the roof",
+      "value": "Shows which way the roof faces the wind and how low and tight the shelter is",
+      "width": 1240,
+      "height": 850,
+      "v": "33902d1d"
+    },
+    {
+      "id": "snow-cave-cutaway",
+      "file": "req5d.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A snow cave cut open from the side. A tunnel slants up from a low entrance to a sleeping floor that is higher. Two air holes go through the roof, which is at least 18 inches thick. A marker stands on top. A label says no flames inside",
+      "value": "Shows how the low entrance, the high floor and the open air holes work together",
+      "width": 1300,
+      "height": 980,
+      "v": "fa5737ad"
     },
     {
       "id": "fire-building-stages",
@@ -83,24 +68,15 @@
       "v": "6de06b0e"
     },
     {
-      "id": "signal-mirror-aiming-diagram",
-      "file": "req7b.md",
+      "id": "ferro-rod-pull-back",
+      "file": "req6.md",
       "style": "diagram",
-      "description": "Overhead diagram showing the geometry of signal mirror aiming. A person holding a mirror with sun behind them, reflected beam of light shown as a bright line traveling toward a distant aircraft. Key angles labeled: sun position, mirror angle, reflected beam path to target. A second small inset shows the hand technique: two fingers in a V forming a sight, with the bright reflection spot aligned between the fingers toward the target",
-      "value": "Sun → mirror → sighting hole → target geometry including V-finger aiming technique — light path angles essential for the technique",
-      "width": 800,
-      "height": 447,
-      "v": "47a2b69c"
-    },
-    {
-      "id": "ground-signal-size-visibility",
-      "file": "req7c.md",
-      "style": "diagram",
-      "description": "Bird's-eye view showing a large X signal on open ground made from dark logs and branches contrasting against lighter terrain. Measurement labels show the signal is at least 10 feet across in each direction. A small human figure stands next to the X for scale. Dotted line extending upward represents the line of sight from a search aircraft, emphasizing that bigger signals with higher contrast are more visible",
-      "value": "Ground signal from above with measurements and human scale figure — teaches what '30 feet' looks like from altitude",
-      "width": 800,
-      "height": 447,
-      "v": "883da659"
+      "drawn": true,
+      "description": "Two hands above a pile of tinder on the ground. One holds a scraper still, close to the tinder. The other pulls a ferro rod up and back along the scraper, and sparks fall into the tinder",
+      "value": "Shows which hand moves, which stays still, and where the sparks land",
+      "width": 1200,
+      "height": 880,
+      "v": "ff8f60cb"
     },
     {
       "id": "water-filtration-before-after",
@@ -111,6 +87,39 @@
       "width": 800,
       "height": 447,
       "v": "70e42489"
+    },
+    {
+      "id": "debris-shelter-cutaway",
+      "file": "req5e.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A debris shelter cut along its length. A ridgepole runs from a forked prop down to the ground, with 8 to 12 inches of leaves on top. The sleeper lies on a deep bed with their feet in the low end. The wind hits the closed end, and there is a gap to crawl in at the other end",
+      "value": "Shows how the slope, the bed and the wind direction fit around one sleeper",
+      "width": 1480,
+      "height": 810,
+      "v": "332c74f5"
+    },
+    {
+      "id": "mirror-aim-with-fingers",
+      "file": "req7b.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two steps. First, a Scout holds a mirror close to one eye and stretches out the other arm. Sunlight bounces off the mirror, past two raised fingers, toward an aircraft. Second, the two fingers make a V with the aircraft between them and the bright spot on one finger",
+      "value": "Shows where the mirror, the fingers, the bright spot and the aircraft line up",
+      "width": 1200,
+      "height": 1420,
+      "v": "39995355"
+    },
+    {
+      "id": "ground-to-air-five-symbols",
+      "file": "req7c.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "The five ground-to-air signals. V: require assistance. X: require medical help. N: no. Y: yes. An arrow: going this way. A tiny person beside a 30- to 40-foot line shows how big to make the long lines",
+      "value": "Shows the shape of each signal and how big it is next to a person",
+      "width": 1260,
+      "height": 960,
+      "v": "7416b36e"
     }
   ]
 }

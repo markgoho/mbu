@@ -162,7 +162,7 @@ Ticks attach to skin and feed on blood. Some carry Lyme disease or other infecti
 
 **First Aid:** Grasp the tick with tweezers as close to the skin as possible and pull straight out steadily. Don't twist or jerk. Don't use fire, petroleum jelly, or nail polish—these can make the tick regurgitate infected material into the wound. Then clean the bite and your hands with soap and water or rubbing alcohol. Take a photo of the tick and write down the date. See a doctor if a rash or fever shows up in the next few weeks.
 
-{{< drg/image src="images/tick-removal-technique.avif" alt="Correct tick removal technique showing fine-tipped tweezers gripping tick near skin and pulling straight up" >}}
+{{< drg/image src="images/tick-pull-straight-up.avif" alt="A tick on skin, from the side. Fine-tipped tweezers hold its head right at the skin, and an arrow points straight up" caption="Don’t twist or jerk, and don’t squeeze the body." >}}
 
 {{< drg/external-link
     title="Preventing and Treating Tick Bites"

@@ -49,6 +49,8 @@ Store food so that bears can't get it. Check the rules before your trip, because
 - Where hanging is allowed, hang a bear bag from a rope at least 12 feet above the ground and 6 feet from any tree trunk.
 - Never store food in your tent. Not ever.
 
+{{< drg/image src="images/bear-bag-two-trees.avif" alt="A bear bag hangs from the middle of a rope between two trees, at least 12 feet above the ground and at least 6 feet from each trunk. The rope goes over a branch on each tree and is tied to the trunks. A person stands below for scale" caption="Measure to the bottom of the bag. The rope goes over a branch on each tree, and the bag is tied in the middle." >}}
+
 **What to store (anything with a smell):**
 - All food, drinks, and food packaging
 - Garbage
@@ -81,7 +83,7 @@ Never keep food in your tent. Not a little bit. Not "just for breakfast." Keep o
 - Burn only wood in fires, not trash with food residue.
 - Never bury garbage—bears will dig it up.
 
-{{< drg/image src="images/bear-camp-setup-diagram.avif" alt="Bird's-eye campsite layout with cooking, sleeping, and food storage zones 200 feet apart" >}}
+{{< drg/image src="images/bear-camp-triangle.avif" alt="A camp seen from above. The cooking area and the food are each at least 200 feet from the tents, and the tents are at least 200 feet from the stream. The wind blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. Cook downwind, so food smells blow away from the tents." >}}
 
 ### While Hiking
 

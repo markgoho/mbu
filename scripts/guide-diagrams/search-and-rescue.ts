@@ -19,7 +19,7 @@ export function tickRemoval(): Diagram {
   b += `<rect x="${x - 82}" y="180" width="26" height="230" fill="${ARROW}"/><path d="M${x - 124} 190 L${x - 69} 96 L${x - 14} 190 Z" fill="${ARROW}"/>`;
   b += text(40, 200, "Pull", { anchor: "start", size: 64, weight: 700 });
   b += text(40, 272, "straight up", { anchor: "start", size: 64, weight: 700 });
-  b += `<path d="M706 526 L${x + 40} ${skin - 22}" stroke="${INK}" stroke-width="5"/>`;
+  b += `<path d="M706 526 L${x + 24} ${skin - 14}" stroke="${INK}" stroke-width="5"/>`;
   b += text(716, 500, "Grip at", { anchor: "start", size: 64, weight: 700 });
   b += text(716, 568, "the skin", { anchor: "start", size: 64, weight: 700 });
   return { width: 1000, height: 740, body: b };
