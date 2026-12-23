@@ -62,7 +62,7 @@ When you explain wheel types, do not stop at naming them. Say how the motion get
     url="https://ceramic.school/pottery-wheels/"
     description="A broader comparison of wheel styles, useful for seeing how power, speed, and studio needs affect wheel choice." >}}
 
-{{< drg/image src="images/pottery-wheel-types.avif" alt="A three-part diagram comparing kick, treadle, and electric potter's wheels and how each one drives the wheel head" >}}
+{{< drg/image src="images/how-three-wheels-turn.avif" alt="Three potter’s wheels: a foot kicks a flywheel, a foot moves a treadle bar joined to a crank, and a motor and belt turn the wheel with a speed pedal" caption="All three spin a flat wheel head. Only the power source is different." >}}
 
 Once you understand clay bodies and wheels, the next step is designing a form before you build it. Req 3 moves from equipment to observation and planning.
 

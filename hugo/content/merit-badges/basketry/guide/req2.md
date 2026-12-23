@@ -76,7 +76,7 @@ Ribbed baskets start with a frame — usually two intersecting hoops that form t
 
 **Common uses:** Egg baskets, gathering baskets, wall decorations, and Appalachian-style baskets.
 
-{{< drg/image src="images/basket-type-comparison.avif" alt="Four baskets in a 2x2 grid showing plaited, coiled, wicker, and ribbed styles, each clearly labeled" >}}
+{{< drg/image src="images/basket-types-by-structure.avif" alt="Four baskets compared: a plaited grid of flat strips, a coil stitched to itself, a wicker base with a round weaver over and under spokes, and a ribbed basket with a hoop handle" caption="The way the parts hold together gives each type its name." >}}
 
 {{< drg/tip >}}
 When identifying a basket, start by looking at the base. Plaited baskets have a flat, woven grid. Coiled baskets show a tight spiral. Wicker baskets have spokes radiating outward. Ribbed baskets have hoop frames. The base tells the story of how the basket was built.
@@ -122,7 +122,7 @@ While you only need to describe three weaves, here are two more that you may enc
 - **Randing** — A simple over-one, under-one weave using a single weaver, common in wicker baskets. Very similar to plain weave but specifically used with round reed on round forms.
 - **Coiling stitch** — Used in coiled baskets. The stitching wraps around the core and attaches to the previous row. There are many named stitches (lazy stitch, figure-eight, Navajo), each producing a different look.
 
-{{< drg/image src="images/weave-types-illustrated.avif" alt="Three weave patterns shown side by side — simple (plain) weave, twill weave, and twining — each with a clear cross-section view and label" >}}
+{{< drg/image src="images/plain-twill-twining.avif" alt="Three weaves compared: plain goes over one and under one, twill goes over two and under two and shifts each row, and twining twists two weavers around each stake" caption="In twill, each row starts one stake over. That makes the diagonal steps." >}}
 
 {{< drg/external-link
     title="North Carolina Basketmakers Association"

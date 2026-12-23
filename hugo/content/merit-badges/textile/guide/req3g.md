@@ -58,7 +58,7 @@ Walk your counselor through it in this order:
 - explain what those differences suggest about the fiber
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/fiber-identification-comparison.avif" alt="Side-by-side comparison of microscope fiber views and a hand breaking test for textile samples" >}}
+{{< drg/image src="images/fibers-under-a-microscope.avif" alt="Three fibers magnified: cotton is a twisted flat ribbon, wool has overlapping scales, and polyester is a smooth even rod" caption="These drawings show shape, not true size." >}}
 
 After these project choices, the guide turns back to a full requirement page focused on textile terms you will hear throughout the field.
 

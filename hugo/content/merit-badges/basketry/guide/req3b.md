@@ -56,8 +56,6 @@ Group your spokes into two bundles. Lay one bundle horizontally and the other ve
 
 Some weavers split the center of one bundle and thread the other through it to lock them together. Others lash the cross with a short piece of weaving reed. Either method works — the goal is a stable center that will not shift as you start weaving.
 
-{{< drg/image src="images/round-basket-base-cross.avif" alt="Close-up of a round basket base showing spokes arranged in a cross pattern at the center, with the first few rows of weaving visible" >}}
-
 #### 3. Weave the Base
 
 Begin twining (or simple weaving) around the cross, treating each bundle of spokes as a single unit for the first few rows. After 2–3 rows, fan the spokes apart so each one is separate and evenly spaced. Continue weaving outward in a spiral until the base reaches your target diameter.

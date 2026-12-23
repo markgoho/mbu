@@ -65,7 +65,7 @@ A good explanation connects structure to behavior.
 If the structures are hard to see, shine light across the fabric from the side instead of straight down. Side lighting often makes the texture easier to notice.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/woven-knit-nonwoven-closeup.avif" alt="Magnified comparison of woven grid, knitted loops, and nonwoven felted fibers" >}}
+{{< drg/image src="images/woven-knit-nonwoven.avif" alt="Three fabrics magnified: woven yarns go over and under, knitted yarns make loops through loops, and nonwoven fibers lie tangled" caption="Pull on a scrap of each. The knit stretches most." >}}
 
 Once you have compared structures, the next option lets you make a nonwoven fabric yourself by turning loose fibers into felt.
 

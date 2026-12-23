@@ -3,15 +3,6 @@
   "style_context": "Basketry merit badge — weaving baskets from natural reed and flat reed materials. Scouts working hands-on with weaving tools and techniques.",
   "images": [
     {
-      "id": "plaited-basket-closeup",
-      "file": "_index.md",
-      "style": "illustrated",
-      "description": "A detailed illustration of a plaited basket viewed from a slight angle, with a magnified inset showing the over-under checkerboard weave pattern of flat reed strips. The strips are woven at right angles in alternating colors (natural tan and light brown) to make the pattern clearly visible. Clean white background with labels pointing to 'flat strips' and 'over-under pattern'. Educational, clean line art style.",
-      "width": 800,
-      "height": 447,
-      "v": "9e5c4723"
-    },
-    {
       "id": "basketry-tools-labeled",
       "file": "req1.md",
       "style": "diagram",
@@ -29,22 +20,26 @@
       "v": "6d9e8b1b"
     },
     {
-      "id": "basket-type-comparison",
-      "file": "req2.md",
-      "style": "comparison",
-      "description": "A four-panel comparison image showing the structural differences between basket types. Panel 1 (top-left): Plaited basket base showing flat strips woven in a grid, labeled 'Plaited — flat strips at right angles'. Panel 2 (top-right): Coiled basket base showing tight spiral from center, labeled 'Coiled — spiral from center outward'. Panel 3 (bottom-left): Wicker basket base showing radiating spokes with weavers, labeled 'Wicker — spokes with weavers'. Panel 4 (bottom-right): Ribbed basket showing hoop frame with curved ribs, labeled 'Ribbed — hoop frame with ribs'. Clean white dividers between panels.",
-      "width": 800,
-      "height": 447,
-      "v": "069886e8"
-    },
-    {
-      "id": "weave-types-illustrated",
+      "id": "basket-types-by-structure",
       "file": "req2.md",
       "style": "diagram",
-      "description": "Three weave patterns shown side by side in cross-section detail view. Left panel: 'Simple (Plain) Weave' showing a weaver going over-one, under-one with alternating rows. Center panel: 'Twill Weave' showing a weaver going over-two, under-two with offset creating diagonal lines. Right panel: 'Twining' showing two weavers twisting around each other between spokes. Each panel has clean line art with the weaver in a darker color and the stakes/spokes in lighter color. Labels below each panel. White background, educational diagram style.",
-      "width": 800,
-      "height": 447,
-      "v": "c60f68eb"
+      "drawn": true,
+      "description": "Four baskets compared: a plaited grid of flat strips, a coil stitched to itself, a wicker base with a round weaver over and under spokes, and a ribbed basket with a hoop handle",
+      "value": "Shows the structure that tells the four basket types apart",
+      "width": 1240,
+      "height": 1140,
+      "v": "7d60d191"
+    },
+    {
+      "id": "plain-twill-twining",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Three weaves compared: plain goes over one and under one, twill goes over two and under two and shifts each row, and twining twists two weavers around each stake",
+      "value": "Shows exact over and under order, which is hard to follow in words",
+      "width": 1590,
+      "height": 670,
+      "v": "20180424"
     },
     {
       "id": "completed-square-basket",
@@ -55,30 +50,15 @@
       "v": "d03918d5"
     },
     {
-      "id": "round-basket-base-cross",
-      "file": "req3b.md",
-      "style": "illustrated",
-      "description": "An illustrated close-up of a round basket base being started. Shows round reed spokes arranged in a cross pattern (two groups of spokes crossing at the center), with the first 3-4 rows of weaving visible spiraling outward. The spokes are beginning to fan apart as the weaving progresses. Labels point to 'spokes', 'center cross', and 'weaver'. Clean educational illustration on a light background with subtle shadows.",
-      "width": 800,
-      "height": 447,
-      "v": "e1e8f498"
-    },
-    {
-      "id": "campstool-frame-diagram",
+      "id": "campstool-seat-warp-weft",
       "file": "req3c.md",
       "style": "diagram",
-      "description": "A technical diagram of a campstool X-frame (folding style) shown from a three-quarter angle. The wooden frame has two pairs of legs connected by a pivot bolt at the center, with seat rails across the top. Labels point to: 'seat rails' (where the woven seat attaches), 'legs', 'pivot bolt', and 'seat area' (the rectangular opening to be filled with weaving). The frame is shown without a seat to clearly indicate where the weaving goes. Clean line art on white background.",
-      "width": 800,
-      "height": 447,
-      "v": "4489a53e"
-    },
-    {
-      "id": "campstool-seat-weaving",
-      "file": "req3c.md",
-      "description": "Close-up of hands weaving flat reed strips across a campstool frame. The warp strips (front-to-back) are already in place, and the weaver is threading a weft strip (side-to-side) through them in an over-under pattern. The wooden campstool frame is visible at the edges. The weave is tight and neat, about two-thirds complete. Natural indoor lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "629d7b23"
+      "drawn": true,
+      "description": "Campstool seat seen from above: warp strips run from the front rail to the back rail, and weft strips weave across them from side to side, starting at the front",
+      "value": "Shows which way the warp and weft run on the frame",
+      "width": 1340,
+      "height": 830,
+      "v": "a6233022"
     },
     {
       "id": "completed-campstool",

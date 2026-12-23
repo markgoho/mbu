@@ -69,7 +69,7 @@ When you show your woven piece, be ready to discuss:
 
 A belt or headband that looks slightly uneven is still a success if you can explain how it was made and what you would improve next time.
 
-{{< drg/image src="images/cardboard-loom-weaving.avif" alt="Homemade cardboard loom with warp and weft labeled while a narrow woven band is being made" >}}
+{{< drg/image src="images/cardboard-loom-warp-weft.avif" alt="Cardboard loom with warp yarn held in notches at the top and bottom and one weft yarn weaving back and forth, over one and under one" caption="The weft turns around at each edge. Do not pull it tight or the cloth gets narrow." >}}
 
 Weaving teaches how yarn becomes fabric. The next option helps you compare textile structures even more closely by looking at fabrics under magnification.
 

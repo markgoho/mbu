@@ -14,15 +14,15 @@
       "v": "3437b13c"
     },
     {
-      "id": "pottery-wheel-types",
+      "id": "how-three-wheels-turn",
       "file": "req2b.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Simple three-column diagram of a kick wheel, treadle wheel, and electric potter's wheel, each shown from the side with the wheel head, power source, and motion path clearly visible. Show a foot kicking the flywheel on the kick wheel, a pumping treadle on the treadle wheel, and a motor with pedal control on the electric wheel. Use only short horizontal labels for the three types and a few small motion arrows.",
-      "value": "Shows how motion is created and transferred differently in kick, treadle, and electric wheels — mechanical relationships are much clearer in a visual comparison",
-      "width": 800,
-      "height": 447,
-      "v": "6c80e6df"
+      "drawn": true,
+      "description": "Three potter’s wheels: a foot kicks a flywheel, a foot moves a treadle bar joined to a crank, and a motor and belt turn the wheel with a speed pedal",
+      "value": "Shows what makes each kind of wheel turn",
+      "width": 1690,
+      "height": 930,
+      "v": "238ab589"
     },
     {
       "id": "pottery-form-sketches",

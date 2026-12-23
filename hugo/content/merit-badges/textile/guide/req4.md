@@ -115,7 +115,7 @@ Greige goods, also spelled gray goods, are unfinished fabric straight from the l
 Pick 10 terms and make one real-world example for each. For instance, "spandex—stretch leggings" or "greige goods—fabric before it is dyed or finished." Examples make the definition easier to explain out loud.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/textile-terms-reference.avif" alt="Diagram of loom parts and manufactured-fiber spinneret process paired with key textile terms" >}}
+{{< drg/image src="images/loom-parts-side-view.avif" alt="Side view of a loom with the warp beam, warp, two harnesses, a heddle, the open shed where the weft goes, and the finished cloth" caption="One harness lifts and one drops. The gap between them is the shed." >}}
 
 Once you can talk like a textile maker, the next step is to compare the strengths, weaknesses, and environmental concerns tied to different fiber groups.
 
