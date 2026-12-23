@@ -40,7 +40,7 @@ There are many types of business insurance, but here are five that are especiall
 **Why it matters:** Most states require businesses with employees to carry workers' compensation insurance. It protects workers and protects the business from being sued by injured employees.
 
 {{< drg/safety-first >}}
-Workers' compensation exists because workplace injuries are a serious reality. In the United States, about 2.6 million nonfatal workplace injuries are reported each year. Businesses have a legal and moral responsibility to provide safe working conditions and to take care of employees who get hurt.
+Workers' compensation exists because workplace injuries are a serious reality. In 2025, private employers in the United States reported about 2.4 million workplace injuries and illnesses that were not fatal. Businesses have a legal and moral responsibility to provide safe working conditions and to take care of employees who get hurt.
 {{< /drg/safety-first >}}
 
 ### 4. Professional Liability Insurance (Errors & Omissions)

@@ -68,6 +68,8 @@ For each of the five primary areas, try to answer the key questions below. You d
 
 ## How to Do Your Research
 
+If you visit a business or interview someone there, get your parent or guardian's permission first. Bring them or another trusted adult with you, and never meet anyone alone.
+
 Here are some practical ways to gather information:
 
 ### For Local Businesses
