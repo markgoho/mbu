@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/cycling/guide/req6b/"
-prev_title: "Req 6b — Trail Biking Option"
+prev_title: "Trail Biking Option"
 ---
 
 ### A. Introduction
@@ -42,7 +42,7 @@ Professional cyclists in the Tour de France consume 6,000–8,000 calories per d
 
 ### D. Deep Dive: Basic Trail Building and Maintenance
 
-If you love riding trails, consider giving back by helping build and maintain them. Trail work is a fantastic community service project and can even count toward Eagle Scout service hours.
+If you love riding trails, consider giving back by helping build and maintain them. Trail work is great community service, and it can count as service hours for rank if your Scoutmaster approves it first.
 
 - **What trail maintenance involves:** Clearing fallen trees and debris, repairing drainage features (water bars, grade reversals), trimming overgrowth, and filling ruts.
 - **Why it matters:** Well-maintained trails are safer, more fun, and more sustainable. Erosion from neglected trails can damage ecosystems and lead to trail closures.
@@ -69,7 +69,7 @@ You do not need expensive gear to ride safely. A good set of rechargeable lights
 
 Ready to take your riding to the next level? These experiences will challenge you and create memories that last a lifetime.
 
-{{< drg/experience-card title="RAGBRAI — Register's Annual Great Bicycle Ride Across Iowa" details="Distance: ~450 miles over 7 days | Location: Iowa (coast to coast) | Highlights: The oldest, largest, and longest multi-day recreational bicycle touring event in the world" >}}
+{{< drg/experience-card title="RAGBRAI — Register's Annual Great Bicycle Ride Across Iowa" details="Distance: ~450 miles over 7 days | Location: Iowa | Highlights: The oldest, largest, and longest multi-day recreational bicycle touring event in the world" >}}
 
 {{< drg/experience-card title="Great Divide Mountain Bike Route" details="Distance: 2,768 miles | Location: Banff, Canada to the Mexico border | Highlights: The longest off-pavement cycling route in the world, following the Continental Divide" >}}
 

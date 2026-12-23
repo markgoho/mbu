@@ -18,8 +18,9 @@ Cycling takes you through a wide variety of environments — city streets, count
 Cuts and scratches are the most common cycling injuries. A fall on pavement or gravel can leave you with "road rash" — a painful scrape across the skin.
 
 {{< drg/checklist title="Treating Cuts and Scratches" subtitle="Step-by-step first aid" >}}
-- Stop the bleeding by applying gentle, direct pressure with a clean cloth or gauze.
-- Clean the wound thoroughly with clean water. Remove dirt, gravel, or debris carefully.
+- Stop the bleeding by applying firm, direct pressure with a clean cloth or gauze.
+- If the bleeding is heavy or does not stop, keep pressing and call 911.
+- Clean the wound with soap and clean water. Remove dirt, gravel, or debris carefully.
 - Apply antibiotic ointment to help prevent infection.
 - Cover with a sterile bandage or adhesive dressing.
 - Monitor for signs of infection over the next few days: increasing redness, swelling, warmth, or pus.
@@ -43,6 +44,8 @@ Signs to watch for:
 - Nausea or vomiting
 - Slurred speech or difficulty concentrating
 - Loss of consciousness (even briefly)
+
+**Call 911** if the person passes out, has a seizure, vomits, has a change in vision, has a headache that keeps getting worse, gets more confused or hard to wake, or has weakness, numbness, or neck pain. If they may have hurt their neck, do not move them, and leave the helmet on unless it blocks their breathing.
 
 ### Blisters
 
@@ -69,11 +72,11 @@ Cycling in hot weather puts you at risk for heat exhaustion and heatstroke — a
 
 **Heat exhaustion** happens when your body overheats but can still cool itself. Symptoms include heavy sweating, weakness, cool and clammy skin, nausea, and a fast pulse.
 
-**Heatstroke** is a medical emergency. Your body's cooling system has failed. Symptoms include hot, dry, or red skin, a body temperature above 103°F, confusion, and possible loss of consciousness.
+**Heatstroke** is a medical emergency. Your body's cooling system has failed. The key sign is confusion, strange behavior, or passing out in the heat. Skin may be hot and dry, or the person may still be sweating.
 
 {{< drg/checklist title="Heat Illness Response" subtitle="Know the difference and act fast" >}}
-- Heat exhaustion: Move the person to shade, loosen clothing, apply cool wet cloths, and give sips of water. Rest until symptoms pass completely.
-- Heatstroke: Call 911 immediately. Move the person to shade, cool them rapidly with water or wet cloths, and fan them. Do not give fluids if they are confused or unconscious.
+- Heat exhaustion: Move the person to shade, loosen clothing, apply cool wet cloths, and give sips of water. Rest until symptoms pass completely. Call 911 and stop giving drinks if they do not improve, vomit, or become confused.
+- Heatstroke: Call 911 immediately. Move the person to shade, cool them rapidly with water or wet cloths, and fan them. Put ice packs on the neck, armpits, and groin if you have them. Do not give them anything to drink.
 {{< /drg/checklist >}}
 
 ### Hypothermia and Frostbite
@@ -85,8 +88,8 @@ Cold-weather cycling — especially at high speeds on descents — can rapidly l
 **Frostbite** affects exposed extremities — fingers, toes, ears, and nose. Skin turns pale or waxy and feels numb or hard.
 
 {{< drg/be-prepared title="Handling Cold-Weather Emergencies" safety="true" >}}
-- **Hypothermia:** Get the person out of the wind and cold. Remove any wet clothing and replace it with dry layers. Warm them gradually with blankets, warm drinks (if conscious), and body heat. Call for help.
-- **Frostbite:** Get to a warm shelter. Do not rub the affected area — this causes more damage. Warm the area gradually in lukewarm (not hot) water. Seek medical attention.
+- **Hypothermia:** Get the person out of the wind and cold. Remove any wet clothing and replace it with dry layers. Warm them slowly with blankets and body heat. Give small sips of a warm drink with no caffeine only if they are alert and can swallow. **Call 911** if they are confused or drowsy, stop shivering while still cold, or pass out.
+- **Frostbite:** Get to a warm shelter. Do not rub the affected area — this causes more damage. Do not thaw it if it might freeze again. Otherwise, warm it in warm (not hot) water, 99–104°F, or against warm skin. Get medical care if the skin is hard, numb, or blistered.
 {{< /drg/be-prepared >}}
 
 ### Dehydration
@@ -101,16 +104,16 @@ Drink water before you feel thirsty. A good rule for cycling is to take a few si
 
 Cyclists — especially trail riders — pass through areas where insects, ticks, and snakes live.
 
-- **Insect stings:** Remove the stinger by scraping it off (don't squeeze it). Clean the area, apply ice, and watch for signs of allergic reaction (swelling of the face or throat, difficulty breathing). A severe reaction requires an EpiPen and immediate 911 call.
-- **Tick bites:** Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull straight out with steady pressure. Clean the area and save the tick in a sealed bag for identification. Watch for a bullseye rash or flu-like symptoms in the following weeks.
-- **Snakebite:** Keep the person calm and still. Do not cut the bite, try to suck out venom, or apply a tourniquet. Keep the bitten area below heart level and get to a hospital as quickly as possible.
+- **Insect stings:** Remove the stinger as fast as you can. Speed matters more than method: scrape it out or use tweezers. Clean the area and apply a cold pack wrapped in a cloth. For trouble breathing, a swollen face or throat, widespread hives, or faintness, help the person use their epinephrine auto-injector right away and call 911, even if they have no known allergy.
+- **Tick bites:** Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull straight out with steady pressure. Clean the area and wash your hands. See a doctor if a rash, fever, or flu-like symptoms show up in the next few weeks.
+- **Snakebite:** Call 911 for any snakebite, even if you are not sure the snake was venomous. Keep the person calm and still, with the bite lower than the heart, and do not let them walk or ride. Take off jewelry and tight clothing near the bite. Do not cut the bite, try to suck out venom, or apply ice or a tourniquet.
 
 ### Poisonous Plants and Animals
 
 Your counselor wants you to know why identifying local hazards matters. Trail cyclists ride through areas with poison ivy, poison oak, and poison sumac — plants that cause painful, itchy rashes on contact. Mountain bikers in some regions may encounter venomous snakes or spiders.
 
 {{< drg/tip >}}
-Learn the phrase "Leaves of three, let it be" to identify poison ivy and poison oak. Before riding in a new area, research what poisonous plants and animals are common there. Wearing long sleeves and pants on trails provides an extra layer of protection.
+Learn the phrase "Leaves of three, let it be" to identify poison ivy and poison oak. Poison sumac is different: it has 7 to 13 leaflets on each stem. If you touch one of these plants, stop and wash your skin with soap and water right away. Before riding in a new area, research what poisonous plants and animals are common there. Wearing long sleeves and pants on trails provides an extra layer of protection.
 {{< /drg/tip >}}
 
 {{< drg/image src="images/trail-hazard-plants.avif" alt="An illustrated guide showing poison ivy, poison oak, and poison sumac leaves side by side for identification" >}}

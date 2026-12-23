@@ -31,6 +31,15 @@ The ABC Quick Check takes less than 60 seconds once you get the hang of it. Make
 
 {{< drg/image src="images/abc-quick-check.avif" alt="A Scout crouches beside a bicycle and presses the front tire to check that it is firm, while another Scout watches" >}}
 
+### Clean Your Bike
+
+The requirement says to clean your bike as well as adjust it. Clean it before the inspection, because worn or broken parts are easier to see on a clean bike.
+
+- Wash the frame, spokes, rims, and tires with a soft brush or rag and mild soapy water. Rinse and dry.
+- Brush the chain, chainrings, cassette, and derailleurs with bike degreaser or dish soap. Wipe them dry, then lubricate the chain.
+- Wipe the rims or brake rotors with a clean, dry rag. Keep wax and oil off them.
+- Never use a high-pressure washer. It forces water into the bearings, and they rust.
+
 ### Requirement 4a — Safety Inspection Points
 
 {{< drg/requirement number="4a" />}}

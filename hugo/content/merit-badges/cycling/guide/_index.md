@@ -30,7 +30,7 @@ The bicycle changed society in ways nobody expected. It gave ordinary people aff
 
 ### Now — Two Wheels, Endless Possibilities
 
-Today, cycling is a global phenomenon. Over a billion bicycles are in use worldwide — more than double the number of cars. People ride for fitness, fun, competition, commuting, and adventure. Professional road racing draws millions of fans to events like the Tour de France. Mountain biking has become an Olympic sport. Cities around the world are building bike lanes and launching bike-share programs to reduce traffic and pollution.
+Today, cycling is a global phenomenon. Bicycles are used in every part of the world. People ride for fitness, fun, competition, commuting, and adventure. Professional road racing draws millions of fans to events like the Tour de France. Mountain biking has become an Olympic sport. Cities around the world are building bike lanes and launching bike-share programs to reduce traffic and pollution.
 
 Modern bikes are engineering marvels. Carbon fiber frames weigh less than a gallon of water. Electronic shifting changes gears with the press of a button. Fat-tire bikes roll across sand and snow. And adaptive cycles make riding accessible to people of all abilities.
 
