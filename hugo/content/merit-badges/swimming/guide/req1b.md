@@ -23,14 +23,14 @@ Hypothermia occurs when your body loses heat faster than it can produce it, and 
 
 **Prevention:**
 - Know the water temperature before swimming
-- Limit time in water below 70°F
+- Keep swims short at 70°F or colder: about 20 minutes at 70°F, and none in open water at 65°F or lower
 - Wear a wetsuit in cold water
 - Get out of the water at the first sign of shivering
 
-**Treatment:** Get the person out of the water immediately. Remove wet clothing and wrap them in dry blankets. Give warm (not hot) drinks if they are alert. Seek medical help for severe cases.
+**Treatment:** Get the person out of the water immediately. Remove wet clothing and wrap them in dry blankets. Put warm (not hot) packs wrapped in a towel on the chest and neck only. Don't rub or heat the arms and legs. Give small sips of a warm drink without caffeine or alcohol only if they are fully awake. Call 911 if they are confused, very sleepy, or stop shivering without getting warmer. Watch them for several hours, even after a mild case.
 
 {{< drg/safety-first >}}
-Hypothermia can sneak up on you. In water between 60°F and 70°F, you may feel fine for the first 15 minutes but become dangerously cold within an hour. Always pay attention to how your body feels and get out at the first sign of uncontrolled shivering.
+Hypothermia can sneak up on you. Bluish lips and shivering are early signs. As it gets worse, you stop thinking clearly, so you may not notice it yourself. Watch your buddy, and both get out at the first sign.
 {{< /drg/safety-first >}}
 
 ### Dehydration
@@ -49,13 +49,13 @@ These are heat-related illnesses that happen when your body overheats, usually f
 
 **Heat exhaustion signs:** Heavy sweating, cool and clammy skin, fast and weak pulse, nausea, dizziness
 
-**Heatstroke signs:** High body temperature (above 103°F), hot and red skin, fast and strong pulse, confusion, loss of consciousness
+**Heatstroke signs:** Very high body temperature, hot and red skin that may be dry or sweaty, fast pulse, confusion, loss of consciousness
 
 **Prevention:** Take breaks in the shade, drink plenty of water, wear sunscreen, avoid prolonged exposure during peak heat (10 a.m. to 4 p.m.).
 
-**Treatment for heat exhaustion:** Move to a cool place, loosen clothing, apply cool wet cloths, sip water.
+**Treatment for heat exhaustion:** Move to a cool place and lie down. Loosen clothing, apply cool wet cloths, and sip a sports drink or water. Call 911 if they don't get better, vomit, can't drink, or become confused.
 
-**Treatment for heatstroke:** This is a medical emergency. Call 911 immediately. Move the person to a cool area and cool them rapidly with cold water or ice packs on the neck, armpits, and groin. Do not give fluids if they are unconscious.
+**Treatment for heatstroke:** This is a medical emergency. Call 911 immediately. Cool them fast. Cold water up to the neck works best, with someone holding their head up. If you can't do that, use wet towels, a fan, and wrapped ice packs on the neck, armpits, and groin. Do not give fluids unless they are fully awake.
 
 {{< drg/tip >}}
 The difference between heat exhaustion and heatstroke can save a life. Heat exhaustion means the body is struggling to cool down. Heatstroke means the body has stopped trying. Heatstroke is a life-threatening emergency — call 911.
@@ -89,9 +89,9 @@ A cramp is a sudden, involuntary contraction of a muscle. In the water, cramps u
 
 Hyperventilation is rapid, deep breathing that lowers carbon dioxide levels in your blood. Some swimmers intentionally hyperventilate before underwater swimming, thinking it lets them hold their breath longer. This is extremely dangerous. It does not increase oxygen — it tricks your brain into not feeling the urge to breathe, which can cause you to black out underwater.
 
-**Prevention:** Never hyperventilate before swimming underwater. Take normal, relaxed breaths before a breath-hold.
+**Prevention:** Never hyperventilate before swimming underwater. Take normal, relaxed breaths. Breath-holding contests are not allowed at Scout swims.
 
-**Treatment:** If someone hyperventilates on deck, have them breathe slowly into cupped hands. If someone loses consciousness in the water, remove them immediately and begin rescue breathing if needed.
+**Treatment:** Get a panicky swimmer out of the water. Calm them down and coach them to breathe slowly. If someone passes out in the water, get them out, call 911, and start CPR with rescue breaths if they aren't breathing.
 
 {{< drg/safety-first >}}
 Intentional hyperventilation before underwater swimming is one of the leading causes of drowning among experienced swimmers. It is sometimes called "shallow water blackout." Never do it, and stop anyone you see doing it.
@@ -103,7 +103,7 @@ Diving into shallow water is the most common cause of swimming-related spinal in
 
 **Prevention:** Never dive into water of unknown depth. Always enter feetfirst in unfamiliar water. Follow all posted depth markers and diving rules.
 
-**Treatment:** If you suspect a spinal injury, do not move the person. Stabilize their head and neck in line with their body. If they are in the water, support them faceup at the surface without bending or twisting the spine. Call 911 immediately.
+**Treatment:** If you suspect a spinal injury, do not move the person unless you must, such as to keep them from drowning or to give CPR. Stabilize their head and neck in line with their body. If they are in the water, support them faceup at the surface without bending or twisting the spine. Call 911 immediately.
 
 ## Environmental Hazards
 
@@ -113,7 +113,7 @@ In open water, you may encounter jellyfish, sea urchins, stingrays, insects, or 
 
 **Prevention:** Wear water shoes in natural water. Shuffle your feet when wading (the "stingray shuffle"). Learn what hazards exist in your local waterways before swimming.
 
-**Treatment:** For jellyfish stings, rinse with vinegar and remove tentacles with tweezers. For insect stings, remove the stinger and apply a cold compress. For any bite or sting with severe pain, swelling, or allergic reaction, seek medical help.
+**Treatment:** For jellyfish stings, get out of the water. Lift off tentacles with a gloved hand, a towel, or a blunt stick, never bare hands. Rinse with seawater, or with vinegar for most jellyfish. Then soak the area in water as hot as the person can stand without scalding, for at least 20 minutes. For insect stings, get the stinger out fast and apply a cold compress. Get medical help for severe pain or any snakebite. Call 911 for trouble breathing, a swollen face or throat, or dizziness, and help the person use their own epinephrine.
 
 ### Cuts and Scrapes
 
