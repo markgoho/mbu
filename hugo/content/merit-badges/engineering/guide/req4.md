@@ -32,9 +32,7 @@ You have several options. The requirement specifically says the engineer may be 
 - **College engineering departments** — University professors and graduate students are often happy to talk with interested young people
 
 {{< drg/tip >}}
-Never meet an engineer alone, in person or online. Bring a parent or another adult, and have that adult join any video call and be copied on emails and texts.
-
-If an in-person visit is not possible, ask your counselor whether a video call can count. Many engineers are willing to do a 30-minute video chat. Prepare your questions in advance and be respectful of their time — arrive on time, stay focused, and send a thank-you note afterward.
+If an in-person visit is not possible, a video call can work. Many engineers are willing to do a 30-minute video chat. Prepare your questions in advance and be respectful of their time — arrive on time, stay focused, and send a thank-you note afterward.
 {{< /drg/tip >}}
 
 ## Preparing Great Questions

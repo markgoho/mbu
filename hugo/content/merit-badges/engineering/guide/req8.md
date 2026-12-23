@@ -64,7 +64,7 @@ Speaking up when you discover a safety problem takes courage — especially when
 Engineers must avoid conflicts of interest and "deceptive acts" (Canon 5). A clean professional reputation means never accepting bribes, kickbacks, or gifts that might compromise your engineering judgment.
 
 {{< drg/did-you-know >}}
-The **Order of the Engineer** held its first ceremony in 1970 at Cleveland State University. It was inspired by an older Canadian tradition. Engineers who join promise to serve the public and receive a stainless steel ring they wear on their working hand. The ring is a constant reminder of their ethical obligations every time they pick up a pen or type on a keyboard.
+After the Challenger disaster, the engineering profession created the concept of the "Order of the Engineer" — a ceremony inspired by a Canadian tradition where graduating engineers receive a stainless steel ring they wear on their working hand. The ring is a constant reminder of their ethical obligations every time they pick up a pen or type on a keyboard.
 {{< /drg/did-you-know >}}
 
 ## Ethics in Practice

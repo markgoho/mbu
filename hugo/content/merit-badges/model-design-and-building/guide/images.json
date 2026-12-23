@@ -25,37 +25,37 @@
       "v": "7fca1ad1"
     },
     {
-      "id": "wood-frame-corner-model",
+      "id": "house-corner-framing",
       "file": "req4b.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clear educational diagram of a 1:8 scale wood-frame building corner model on a plain background. The framing members are easy to distinguish and have short horizontal labels radiating outward: joist, bridging, subfloor, sill, sole plate, stud, rafter. Clean technical illustration style.",
-      "value": "Shows the spatial relationship of framing members in a structural corner, something much harder to understand from a word list alone",
-      "width": 800,
-      "height": 447,
-      "v": "87203dfa"
+      "drawn": true,
+      "description": "Corner of a wood house frame with its parts named. A sill sits on the foundation. Joists cross the sill and a girder, with bridging between them. Subfloor covers the joists. A sole plate, studs and rafters stand above",
+      "value": "Names every framing member the requirement lists and shows how they stack.",
+      "width": 1400,
+      "height": 1240,
+      "v": "afd98c6d"
     },
     {
-      "id": "house-plumbing-process-model",
+      "id": "house-plumbing-lines",
       "file": "req4c.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Cutaway house plumbing model in diagram style with simple room outlines and clearly separated pipe runs. Cold-water lines are blue, hot-water lines are red, waste lines are dark gray, and vent lines are light gray. Short horizontal labels only for the four system types. No dense text.",
-      "value": "Shows how supply, waste, and vent lines travel through one house as a connected system, a spatial relationship that text alone cannot convey well",
-      "width": 800,
-      "height": 447,
-      "v": "bc1664af"
+      "drawn": true,
+      "description": "Cutaway house with a water heater, sink, toilet and tub. Cold water runs to all four. Hot water runs from the heater to the sink and tub only. Waste pipes run down to one sloping drain, and vent pipes join and go out through the roof",
+      "value": "Shows the four kinds of line the model needs and where each one goes.",
+      "width": 1300,
+      "height": 1190,
+      "v": "5906a1c6"
     },
     {
-      "id": "simple-machines-device-model",
+      "id": "lever-and-pulley-model",
       "file": "req4d.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "A working model of a small lifting device built from wood and simple hardware on a neutral background, clearly using a lever and pulley. Clean arrows show the direction of hand force and the direction of the lifted load. Short labels only: lever, pulley, effort, load. No other text.",
-      "value": "Shows the force path and moving parts of a two-machine device, which readers need to see rather than only read about",
-      "width": 800,
-      "height": 447,
-      "v": "b3a847a0"
+      "drawn": true,
+      "description": "A model that lifts a load. You push down on the end of a lever. The lever pulls a string down, the string runs over a pulley, and the load goes up",
+      "value": "Shows two simple machines working together in one model that really works.",
+      "width": 1300,
+      "height": 900,
+      "v": "fe03724a"
     },
     {
       "id": "passenger-vehicle-scale-model",

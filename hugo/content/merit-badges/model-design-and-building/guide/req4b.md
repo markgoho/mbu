@@ -78,7 +78,7 @@ When a structural model begins going crooked:
     url="https://www.awc.org/codes-standards/publications/wcd1"
     description="A professional reference that helps explain wood framing members and how structural parts work together in real buildings." >}}
 
-{{< drg/image src="images/wood-frame-corner-model.avif" alt="A 1:8 scale corner framing model with labeled joist, sill, sole plate, stud, subfloor, bridging, and rafter members" >}}
+{{< drg/image src="images/house-corner-framing.avif" alt="Corner of a wood house frame with its parts named. A sill sits on the foundation. Joists cross the sill and a girder, with bridging between them. Subfloor covers the joists. A sole plate, studs and rafters stand above" caption="Part of the subfloor is left off so that you can see the joists and bridging." >}}
 
 If you like the idea of showing a hidden system instead of a visible structure, the process model moves from framing to flow.
 

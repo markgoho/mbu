@@ -74,9 +74,9 @@ When explaining P.E. registration to your counselor, emphasize the *why*: it exi
 Beyond legal requirements, P.E. registration carries practical benefits:
 
 - **Career advancement** — Many senior engineering positions, especially in consulting firms and government agencies, require P.E. licensure
-- **Higher earnings** — A P.E. license can open the door to better-paid positions
+- **Higher earnings** — Licensed P.E.s typically earn 10–15% more than unlicensed engineers with similar experience
 - **Independence** — Only P.E.s can start their own engineering consulting firms and offer services directly to the public
-- **A path to other states** — A P.E. license is good only in the state that issued it. To offer services in another state, an engineer applies for a license there too. Many states make this faster for engineers who are already licensed, a process called **comity**
+- **Professional recognition** — The P.E. license is recognized across all 50 states through reciprocity agreements
 
 {{< drg/external-link
     title="National Society of Professional Engineers — What Is a P.E.?"

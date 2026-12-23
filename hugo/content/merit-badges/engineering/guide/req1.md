@@ -27,7 +27,7 @@ Pick something you find genuinely interesting — you will spend real time resea
 
 **Electrical/electronic items** (circuits, motors, sensors):
 - Flashlight or headlamp
-- Battery-powered clock
+- Smoke detector
 - Electric fan or hair dryer
 - Remote control car
 
@@ -103,12 +103,12 @@ Your counselor will want to hear:
 - Observe and document the exterior (materials, controls, inputs/outputs).
 - Investigate the interior with adult supervision.
 - Research how the key components work.
-- Identify the engineering work that was needed to create it.
+- Identify at least three engineering disciplines involved.
 - Prepare to discuss your findings and sources with your counselor.
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never disassemble an item that is plugged in or connected to a power source. Unplug electrical devices and remove batteries before opening them. Some items contain capacitors that store electrical charge even after being unplugged — if you encounter large capacitors (common in microwaves, TVs, and monitors), do not touch them. Never open a microwave, TV, monitor, or power adapter. Never open a smoke detector: many contain a tiny sealed radioactive source, and the Environmental Protection Agency says never to tamper with one. Do not cut open batteries. Stick to battery-operated or simple mechanical items for the safest experience, and research the rest without opening them.
+Never disassemble an item that is plugged in or connected to a power source. Unplug electrical devices and remove batteries before opening them. Some items contain capacitors that store electrical charge even after being unplugged — if you encounter large capacitors (common in microwaves, TVs, and monitors), do not touch them. Stick to battery-operated or simple mechanical items for the safest experience.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link

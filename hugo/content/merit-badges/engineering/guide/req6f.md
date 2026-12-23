@@ -18,16 +18,16 @@ Every morning, millions of people across the country are solving the same proble
 Start by researching the transportation options in your community. Not every community has all of these, and that is part of the story:
 
 ### Personal Vehicles
-Cars and trucks are the dominant mode of transportation in most American communities. According to the U.S. Census Bureau, about 70% of American workers drove to work alone in 2025. Others carpool. Personal vehicles offer flexibility but create congestion, require parking infrastructure, and produce emissions.
+Cars and trucks are the dominant mode of transportation in most American communities. According to the U.S. Census Bureau, about 76% of American workers drive to work alone. Another 9% carpool. Personal vehicles offer flexibility but create congestion, require parking infrastructure, and produce emissions.
 
 ### Public Transit
-Buses, subways, commuter trains, light rail, and streetcars serve denser communities. Public transit moves more people per lane of road than private cars and reduces congestion in urban areas. Just under 4% of American workers used public transit in 2025, but in a city like New York the share is far higher.
+Buses, subways, commuter trains, light rail, and streetcars serve denser communities. Public transit moves more people per lane of road than private cars and reduces congestion in urban areas. About 5% of American workers use public transit, but in cities like New York, that number exceeds 50%.
 
 ### Active Transportation
-Walking and cycling account for a small but growing share of commutes — only a few percent nationally. Communities with good sidewalks, bike lanes, and shorter distances between homes and workplaces see higher rates. Active transportation produces zero emissions and improves public health.
+Walking and cycling account for a small but growing share of commutes — about 3.5% nationally. Communities with good sidewalks, bike lanes, and shorter distances between homes and workplaces see higher rates. Active transportation produces zero emissions and improves public health.
 
 ### Remote Work
-Since 2020, working from home has become a significant factor in commuting patterns. About 13% of American workers worked from home in 2025. Some workers have eliminated the commute entirely, reducing traffic for everyone else.
+Since 2020, working from home has become a significant factor in commuting patterns. Some workers have eliminated the commute entirely, reducing traffic for everyone else.
 
 {{< drg/tip >}}
 Survey your neighborhood. Ask family members, neighbors, or troop parents how they get to work. Tally the results and calculate percentages. Compare your findings to national averages — are people in your community more or less car-dependent than the national norm?
@@ -40,7 +40,7 @@ This is where you do real engineering observation. You will measure traffic volu
 ### Choosing Your Location
 
 Pick a spot that is:
-- **Safe** — You must be able to observe from a yard or a spot well back from the curb, with a buddy and a parent or other adult. Never stand in the road or on the median
+- **Safe** — You must be able to observe from a sidewalk, yard, or other safe location away from traffic
 - **Observable** — You can see vehicles clearly and count them accurately
 - **Variable** — Traffic volume changes noticeably between rush hour and off-peak times
 

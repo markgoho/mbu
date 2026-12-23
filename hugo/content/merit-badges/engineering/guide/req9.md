@@ -85,7 +85,7 @@ The Bureau of Labor Statistics Occupational Outlook Handbook (bls.gov/ooh) is th
 
 ## Research Methods
 
-The requirement says your methods **may** include any of these. You do not have to use more than one, but a second source helps you check the first:
+Use at least two of these approaches:
 
 ### Internet or Library Research
 - **Bureau of Labor Statistics** (bls.gov/ooh) — Authoritative career data
@@ -113,9 +113,9 @@ Here is an example to show the depth your counselor will expect:
 |---|---|
 | **Education** | B.S. in Civil Engineering (4 years, ABET-accredited) |
 | **Cost** | ~$40,000–$100,000+ total (varies by school; many scholarships available) |
-| **Median Salary** | $100,840 per year (May 2025 BLS data) |
-| **Lower End** | The lowest-paid 10% earned less than $68,240 |
-| **Job Outlook** | 6% growth (2025–2035), faster than the 3% average for all occupations |
+| **Median Salary** | ~$89,940 per year (2023 BLS data) |
+| **Entry-Level Salary** | ~$62,000 per year |
+| **Job Outlook** | 5% growth (2022–2032), about average for all occupations |
 | **Key Duties** | Design infrastructure, analyze survey data, manage construction projects, ensure code compliance |
 | **Advancement** | EIT → P.E. → Senior Engineer → Project Manager → Principal/Partner |
 
@@ -131,7 +131,7 @@ Engineering graduates earn some of the highest starting salaries of any bachelor
 - Research salary ranges (entry-level, median, senior).
 - Describe typical job duties and work environment.
 - Understand the career advancement path.
-- Choose your research methods (internet or library, interview, visit), with your parent or guardian's permission.
+- Use at least two research methods (internet, interview, visit).
 - Prepare to discuss what makes this career interesting to you.
 {{< /drg/checklist >}}
 

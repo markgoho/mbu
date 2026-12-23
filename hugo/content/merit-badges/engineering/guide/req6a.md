@@ -41,7 +41,7 @@ Archimedes reportedly said, "Give me a lever long enough and a fulcrum on which 
 
 ## Building Your Model
 
-Your model should clearly show how basic mechanical elements, such as levers and inclined planes, produce motion. Using two or more together gives you more to explain. Here are project ideas:
+Your model should clearly show how at least two simple machines work together to transform motion. Here are project ideas:
 
 ### Rube Goldberg Machine
 A chain reaction device where each step triggers the next — a ball rolls down a ramp (inclined plane), hits a lever that releases a marble, which falls through a pulley system. This is a fun way to demonstrate multiple simple machines working in sequence.
@@ -56,7 +56,7 @@ Using a construction set (like LEGO Technic or K'NEX), build a gear train that s
 Combine a pulley system with a lever arm and a wheel-and-axle winding mechanism. This demonstrates three simple machines working together to lift and move objects.
 
 {{< drg/checklist title="Model Building Steps" subtitle="Follow this process" >}}
-- Choose which simple machines your model will demonstrate.
+- Choose which simple machines your model will demonstrate (at least two).
 - Gather materials — construction set pieces, craft sticks, cardboard, string, rubber bands, or household items.
 - Sketch your design before building.
 - Build the model and test it.
@@ -80,7 +80,7 @@ The requirement asks you to describe a real product that uses the same mechanism
 If your model launches projectiles (like a catapult), always aim away from people, pets, and breakable objects. Wear safety glasses when testing. Use soft projectiles like marshmallows or ping-pong balls rather than hard objects.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/simple-machines-diagram.avif" alt="A clean educational diagram showing the six simple machines — lever, inclined plane, wheel and axle, pulley, screw, and wedge — each illustrated with a labeled example and arrows showing the direction of force and motion" >}}
+{{< drg/image src="images/six-simple-machines.avif" alt="The six simple machines: lever, wheel and axle, pulley, inclined plane, wedge and screw. Each one has a red arrow for your push or pull and a white arrow for the way the load moves" caption="Solid red arrows show your push or pull. White arrows show what it does." >}}
 
 {{< drg/external-link
     title="TeachEngineering — Simple Machines"

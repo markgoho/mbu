@@ -56,7 +56,7 @@ Civil engineers build the infrastructure that keeps society running: roads, brid
 Electrical engineers work with electricity and electronics — from massive power plants that generate electricity for entire cities to the tiny circuits inside your smartphone. This field splits into two main branches: **power engineering** (generating, transmitting, and distributing electricity) and **electronics engineering** (designing circuits, microchips, and electronic devices). Almost every modern technology depends on the work of electrical engineers.
 
 {{< drg/safety-first >}}
-Electricity is one of the most useful forces engineers harness — and one of the most dangerous. Even household current (120 volts in the US) can cause serious injury or death. Throughout this badge, any experiments involving electricity should use only small batteries, never wall current.
+Electricity is one of the most useful forces engineers harness — and one of the most dangerous. Even household current (120 volts in the US) can cause serious injury or death. Throughout this badge, any experiments involving electricity should use only batteries or low-voltage sources unless you are directly supervised by a knowledgeable adult.
 {{< /drg/safety-first >}}
 
 ### Chemical Engineering

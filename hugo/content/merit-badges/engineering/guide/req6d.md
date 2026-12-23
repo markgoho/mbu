@@ -33,8 +33,8 @@ For your experiments, you will primarily test flexural strength — how much a s
 
 | Material | Heat Conductivity | Strength | Common Engineering Uses |
 |---|---|---|---|
-| Metal (steel) | High | Very high | Structural beams, tools, machinery, cookware |
-| Metal (aluminum) | Very high (about four times steel) | Moderate | Aircraft, beverage cans, heat sinks |
+| Metal (steel) | Very high | Very high | Structural beams, tools, machinery, cookware |
+| Metal (aluminum) | High | Moderate | Aircraft, beverage cans, heat sinks |
 | Wood (oak) | Low | Moderate | Furniture, construction framing, flooring |
 | Plastic (PVC) | Very low | Low to moderate | Pipes, insulation, packaging, housings |
 | Plastic (nylon) | Very low | Moderate | Gears, bearings, cable ties |
@@ -91,7 +91,7 @@ Use samples of similar thickness for a fair comparison. A thick piece of wood wi
 - The order from fastest to slowest conductor should be: metal > wood > plastic (though wood and plastic are often close)
 
 {{< drg/safety-first >}}
-Use hot tap water, not boiling water, for the heat conductivity experiment. Do not heat materials with an open flame unless directly supervised by an adult. Metal samples will get hot enough to cause a burn — use tongs or pliers to handle them after the experiment. If you get a minor burn, hold it under cool running water. Wear safety glasses for the strength test, because samples can snap.
+Use hot tap water, not boiling water, for the heat conductivity experiment. Do not heat materials with an open flame unless directly supervised by an adult. Metal samples will get hot enough to cause a burn — use tongs or pliers to handle them after the experiment. Always have cold water available in case of minor burns.
 {{< /drg/safety-first >}}
 
 ## Why Engineers Care About Material Properties
@@ -116,7 +116,7 @@ When you talk with your counselor, be ready to explain:
 3. **Why the results make sense** — connect your observations to the material's structure (metals have tightly packed atoms that transmit both force and heat efficiently; plastics have long, flexible polymer chains that absorb force and block heat)
 4. **Real-world applications** — why is a frying pan metal but its handle is plastic? Why are house frames wood but the nails are steel?
 
-{{< drg/image src="images/materials-strength-test.avif" alt="A teenager in a Scout uniform conducting a materials strength experiment with thin strips of wood, metal, and plastic bridging two supports, with a small weight container hanging from the center strip and a notebook for recording data" >}}
+{{< drg/image src="images/bend-test-setup.avif" alt="A strip lies across two supports with a weight hung from its middle. A dashed line marks where the strip was, and a mark shows how far it has bent" caption="Test one strip of each material. Keep the strips the same size and wear safety glasses in case one snaps." >}}
 
 {{< drg/external-link
     title="Material Properties Database — MatWeb"
