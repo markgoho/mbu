@@ -50,7 +50,7 @@ Everything you learned in Req 3a still applies. Your display should:
 | Stamps | Stockbooks or framed pages under UV-filtering glass | Use hingeless mounts, never tape |
 | Rocks & minerals | Shadow boxes, compartmented display cases | Keep specimens separated to prevent scratching |
 | Cards | Binder pages, framed slabs, tabletop stands | UV-filtering frames prevent fading |
-| Insects | Riker mounts, Schmitt boxes with pinned specimens | Mothballs or naphthalene keep pests away |
+| Insects | Riker mounts, Schmitt boxes with pinned specimens | Use a tight-closing case and check often for pests. Do not use mothballs: their fumes are harmful to breathe |
 | Fossils | Display stands, padded cases, museum putty | Use putty, not glue, for positioning |
 
 {{< drg/did-you-know >}}

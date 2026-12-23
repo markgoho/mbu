@@ -33,7 +33,7 @@ Each option teaches something different. Some help you learn. Some help you sear
 {{< /drg/checklist >}}
 
 {{< drg/tip >}}
-When you make contact, prepare two or three clear questions in advance. That helps the conversation stay focused and shows respect for the other person's time.
+Get your parent's or guardian's permission before you contact anyone, and copy them on emails or have them with you on calls and visits. Never meet someone from an online group alone, and do not share private details about living relatives. When you make contact, prepare two or three clear questions in advance. That helps the conversation stay focused and shows respect for the other person's time.
 {{< /drg/tip >}}
 
 {{< drg/external-link

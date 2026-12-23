@@ -40,15 +40,15 @@ If only you know your password, then only you can log in. It's simple and it wor
 Passwords have serious weaknesses. People reuse passwords across multiple sites. People write them down. People share them. Hackers use software to guess weak passwords quickly. "123456" is the most common password in the world—it's essentially useless as security. And as your digital life grows (email, social media, banking, games, streaming services), remembering dozens of unique, strong passwords becomes impossible.
 
 {{< drg/did-you-know >}}
-The average person has over 100 online accounts but can remember only about 5 passwords. This is why password managers (secure apps that store your passwords) are becoming more popular.
+Most people have far more accounts than they can remember strong passwords for. This is why password managers (secure apps that store your passwords) are becoming more popular.
 {{< /drg/did-you-know >}}
 
 **Password Best Practices**
-- Use passwords with mix of uppercase, lowercase, numbers, and symbols
+- Make passwords long: at least 16 characters, either random or made of several unrelated words
 - Never reuse passwords across different sites
 - Use a password manager to store complex passwords securely
 - Enable two-factor authentication when available (a second security layer beyond just the password)
-- Never share your password with anyone, not even friends or family
+- Never share your password with anyone except a parent or guardian, not even your best friend
 
 ## Biometrics: Your Body as a Key
 
@@ -110,7 +110,7 @@ Society is slowly moving away from passwords because they're weak and burdensome
 Companies like Apple, Google, and Microsoft are pushing "passkeys"—a modern approach that combines cryptography (mathematical security) with biometrics. Instead of remembering passwords, you verify who you are with your fingerprint or face, and the system confirms your identity cryptographically. It's more secure and more convenient than passwords.
 
 {{< drg/safety-first >}}
-Never share your passwords, PINs, biometric data, or tokens with anyone except trusted family members. Be cautious about biometric systems that aren't from reputable companies—your fingerprints and facial data are permanent and sensitive. If a company's biometric system is hacked, you can't change your fingerprints like you can change a password.
+Never share your passwords, PINs, biometric data, or tokens with anyone except your parent or guardian. Be cautious about biometric systems that aren't from reputable companies—your fingerprints and facial data are permanent and sensitive. If a company's biometric system is hacked, you can't change your fingerprints like you can change a password.
 {{< /drg/safety-first >}}
 
 {{< drg/video

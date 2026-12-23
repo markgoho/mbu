@@ -22,7 +22,7 @@ AFIS stands for Automated Fingerprint Identification System. It's the technology
 An AFIS computer analyzes specific features of your fingerprint—the ridge patterns, the ridge endings, the way loops and whorls form—and assigns coordinates and characteristics to each unique feature. This creates a digital "fingerprint" that's much more efficient to search than an actual image. When a latent print from a crime scene is scanned, AFIS finds the top candidates (say, the 20 most likely matches) in seconds. A human examiner then carefully compares the latent print to each candidate print to confirm a match.
 
 {{< drg/did-you-know >}}
-The FBI's AFIS system called NGIS (Next Generation Identification) can search 70 million fingerprints and return results in minutes. In the pre-AFIS era, the same search took weeks of manual card-filing.
+The FBI's system is called Next Generation Identification (NGI). The FBI has more than 250 million sets of fingerprint records. A search through paper cards could once take 40 days. Computers now do it in seconds or minutes.
 {{< /drg/did-you-know >}}
 
 **What AFIS Needs**
@@ -35,7 +35,7 @@ The real power of AFIS is speed and scale. In 1970, matching a fingerprint meant
 
 ## Biometric Fingerprint Systems: Everyday Security
 
-Biometric fingerprint systems are everywhere. Your smartphone might unlock with your fingerprint. Your company's office door might have a fingerprint reader. Airports use fingerprint scanners at immigration. Banks use them for withdrawals. These systems all work on a similar principle: scan your fingerprint, compare it to the one you enrolled, and grant access if they match.
+Biometric fingerprint systems are everywhere. Your smartphone might unlock with your fingerprint. An office door might have a fingerprint reader. Border officers at airports scan the fingerprints or faces of many travelers. Most access systems work on a similar principle: scan your fingerprint, compare it to the one you enrolled, and grant access if they match.
 
 **How Biometric Fingerprint Systems Work**
 
@@ -47,7 +47,7 @@ Biometric fingerprint systems are convenient, but remember: once someone has you
 
 **The Biometric Advantage**
 
-Biometric systems are fast, convenient, and secure. You can't lose your fingerprint (unlike a password or a key). You can't forget it. And it's very difficult to fake—you'd need a high-quality mold of someone's actual finger to spoof most modern biometric readers, and even then, many systems include "liveness detection" to ensure they're scanning an actual finger, not a photograph or mold.
+Biometric systems are fast, convenient, and secure. You can't lose your fingerprint (unlike a password or a key). You can't forget it. Copying one takes work, but it is not impossible: people have fooled some readers with a mold of a finger. Many systems include "liveness detection" to ensure they're scanning an actual finger, not a photograph or mold.
 
 ## Key Differences: AFIS vs. Biometric Systems
 
@@ -63,12 +63,12 @@ Biometric systems are fast, convenient, and secure. You can't lose your fingerpr
 
 {{< drg/be-prepared title="You Encounter a Fingerprint Scanner at the Airport" >}}
 Here's what's happening when you scan your fingerprint at airport immigration:
-- **Step One**: The scanner captures a high-quality image of your index or thumb.
-- **Step Two**: It creates a digital template—a mathematical representation of your fingerprint's key features.
-- **Step Three**: That template is compared to the template you enrolled when you got your passport or entered the trusted traveler program.
-- **Step Four**: If they match with sufficient confidence, you're cleared. If not, a human agent reviews it manually.
+- **Step One**: The scanner captures clear images of the traveler's fingers. In the United States, this is mostly for visitors from other countries. Many airports now compare faces instead.
+- **Step Two**: It creates a digital template—a mathematical representation of the print's key features.
+- **Step Three**: That template is compared with prints or photos the government already has, such as those from a visa application.
+- **Step Four**: An officer looks at the result and decides what happens next.
 
-The system is NOT connected to the criminal AFIS database (those are separate). It's verifying your identity against your own enrolled print, similar to how a smartphone fingerprint reader works.
+This is different from your phone. Your phone only compares your finger with the print you saved. Border officers can also check prints against government records, including criminal and security records.
 {{< /drg/be-prepared >}}
 
 ## Why Both Systems Exist

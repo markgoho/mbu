@@ -27,7 +27,7 @@ Marketing is not just advertising. It includes every way you communicate your bu
 
 **Social media.** Platforms like Instagram, TikTok, Facebook, and Nextdoor let you showcase your work, interact with customers, and reach people beyond your immediate circle. More on this below.
 
-**Flyers and posters.** Physical marketing still works, especially for local businesses. A well-designed flyer on a community bulletin board, at a local coffee shop, or in mailboxes can drive real traffic.
+**Flyers and posters.** Physical marketing still works, especially for local businesses. A well-designed flyer on a community bulletin board, or at a local coffee shop can drive real traffic. Ask before you post one. Never put a flyer in a mailbox: federal law allows only mail with paid postage there.
 
 **Community events.** Setting up a booth at a farmers' market, craft fair, school event, or community festival puts your product directly in front of potential customers. Face-to-face selling is one of the most effective ways to build trust and make sales.
 
@@ -63,7 +63,7 @@ The internet makes it possible for a teenager in a small town to reach customers
 - **Educational content** that establishes you as knowledgeable about your field
 
 {{< drg/safety-first >}}
-Protect your privacy online. Never share your home address, phone number, or school name on public social media accounts. Use a business email address (not your personal one) for customer inquiries. If you are under 13, most social media platforms require parental permission. Even if you are older, discuss your online presence with a parent or guardian before posting.
+Protect your privacy online. Never share your home address, phone number, or school name on public social media accounts. Use a business email address (not your personal one) for customer inquiries. Most social media platforms do not allow regular accounts for anyone under 13. At any age, get your parent's or guardian's permission before you open a business account or post, let them see the messages you get, and never meet an online customer alone. Get permission before you post a photo of a customer.
 {{< /drg/safety-first >}}
 
 ### Designing a Promotional Flyer or Poster
@@ -76,11 +76,11 @@ An effective flyer includes:
 2. **A clear description** of what you offer. One or two sentences maximum.
 3. **Your unique value.** Why choose you? ("Handmade with organic ingredients" or "Same-day service, guaranteed.")
 4. **Pricing or a starting price.** People want to know what it costs before they contact you.
-5. **A call to action.** Tell them exactly what to do: "Text 555-0123 to place an order" or "Visit our Instagram @CookiesByJordan."
+5. **A call to action.** Tell them exactly what to do: "Email orders@example.com to place an order" or "Visit our Instagram @CookiesByJordan." Use contact information your parent or guardian has approved, not your home address or personal phone number.
 6. **Visual appeal.** Use a clean layout, readable fonts, and a photo or illustration of your product.
 
 {{< drg/did-you-know >}}
-Marketing research shows that people decide whether to keep reading a flyer within three seconds. That means your headline and main image need to grab attention instantly. A wall of small text — no matter how informative — will end up in the recycling bin.
+People often give a flyer only a quick glance. That means your headline and main image need to grab attention right away. A wall of small text — no matter how informative — will end up in the recycling bin.
 {{< /drg/did-you-know >}}
 
 **Free design tools** you can use:

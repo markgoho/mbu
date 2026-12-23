@@ -46,7 +46,7 @@ Named after a 16th-century Spanish priest, the Ruy Lopez is one of the oldest an
 ```
 1. e4    e5       White and Black both stake a claim to the center.
 2. Nf3   Nc6      White attacks the e5 pawn; Black defends it.
-3. Bb5   a6       White pins pressure on the knight defending e5;
+3. Bb5   a6       White puts pressure on the knight defending e5;
 4. Ba4   Nf6        Black chases the bishop and develops.
 5. O-O   Be7      White castles early; Black prepares to castle.
 ```

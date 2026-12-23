@@ -64,6 +64,17 @@
       "width": 800,
       "height": 447,
       "v": "1c0df96d"
+    },
+    {
+      "id": "resin-work-gear",
+      "file": "req1a.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A person dressed for work with resin: splash goggles, a respirator with two filter cartridges over the nose and mouth, coveralls, and nitrile gloves with the sleeves tucked in",
+      "value": "Shows all the gear on one body, with no gaps at the eyes, mouth or wrists.",
+      "width": 1300,
+      "height": 1060,
+      "v": "0ea284a2"
     }
   ]
 }

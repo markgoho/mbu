@@ -25,7 +25,7 @@ Most good sales presentations move through four stages:
 3. **Show the value**
 4. **Ask for the sale or next step**
 
-That structure works whether you are selling fundraiser tickets, a service like dog walking, or a product your counselor assigns.
+That structure works for almost any sale. For this requirement, your counselor assigns the product, so find out what it is before you prepare.
 
 ### Open with a problem or goal
 

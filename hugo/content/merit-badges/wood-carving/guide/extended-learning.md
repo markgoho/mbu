@@ -14,7 +14,7 @@ You turned sharp tools, plain wood, and patient practice into finished projects.
 
 ## Spoon Carving and Green Wood
 
-Many carvers love working with fresh-cut "green" wood because it can be easier to shape before it dries. Spoon carving is a great example. It combines safe knife work with practical design: bowls, handles, curves, and smooth transitions all matter.
+Many carvers love working with fresh-cut "green" wood because it can be easier to shape before it dries. Spoon carving is a great example. It combines safe knife work with practical design: bowls, handles, curves, and smooth transitions all matter. Some trees and shrubs are poisonous, so never make a spoon or a cooking stick from wood you cannot identify.
 
 If you explore this next, you will quickly learn how moisture changes the feel of the cut. Green wood often slices differently than seasoned stock, and that makes grain direction even more important.
 
@@ -29,6 +29,10 @@ This kind of work rewards layout and spacing. A clean letter carved with control
 A carving is not fully done when the last chip falls off. Finishing choices change how the project looks and lasts. Some carvings are painted. Others are stained, oiled, waxed, or left natural.
 
 Each finish has tradeoffs. Oil can deepen the wood's color. Paint can highlight relief details. Outdoor items may need stronger protection than an indoor display piece. Learning finishes is a whole new part of the craft.
+
+{{< drg/safety-first >}}
+Rags soaked with oil finishes, such as linseed oil, can heat up and catch fire by themselves. Never pile them up or toss them in the trash. Have an adult help you spread them flat outdoors, away from anything that burns, until they are fully dry. Use finishes and paint where there is plenty of fresh air.
+{{< /drg/safety-first >}}
 
 ## Teaching Through Carving
 

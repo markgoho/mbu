@@ -22,7 +22,7 @@ The key metric in lean thinking is **validated learning** — proving through re
 
 Lean startups also emphasize the concept of the **feedback loop**. After every customer interaction, ask: What worked? What did the customer want that I did not expect? What should I change before the next round? This relentless focus on learning is what separates entrepreneurs who adapt from those who cling to a plan that is not working.
 
-Some of the most successful companies in history started as something completely different. YouTube began as a video dating site. Slack started as an internal communication tool for a video game company that never launched. Twitter emerged from a failed podcasting platform called Odeo. In each case, the founders paid attention to what users actually wanted and pivoted accordingly.
+Some of the most successful companies in history started as something completely different. YouTube began as a video dating site. Slack started as an internal communication tool at a company whose online game, Glitch, shut down in 2012. Twitter emerged from a failed podcasting platform called Odeo. In each case, the founders paid attention to what users actually wanted and pivoted accordingly.
 
 {{< drg/external-link
     title="U.S. Small Business Administration — Plan Your Business"
@@ -41,7 +41,7 @@ In [Req 5c](/merit-badges/entrepreneurship/guide/req5c/), you learned about star
 
 **Reading financial statements.** As your business grows, you will eventually need to understand three basic financial documents: the **income statement** (revenue minus expenses over a period), the **balance sheet** (what you own versus what you owe at a point in time), and the **cash flow statement** (tracking money in and out). You do not need to master these now, but knowing they exist puts you ahead of most first-time entrepreneurs.
 
-**Tax basics for young entrepreneurs.** If you earn more than $400 in self-employment income in a year, you are required to file a federal tax return. Self-employment taxes include both the employer and employee portions of Social Security and Medicare taxes (roughly 15.3%). Many young entrepreneurs are surprised by this. Keep records of all income and expenses from day one — it makes tax time much less stressful.
+**Tax basics for young entrepreneurs.** Under current IRS rules, if you have $400 or more in net self-employment earnings in a year, you must file a federal tax return, even if you are a minor. Net means your income minus your business expenses. Self-employment taxes include both the employer and employee portions of Social Security and Medicare taxes (roughly 15.3%). Many young entrepreneurs are surprised by this. Keep records of all income and expenses from day one — it makes tax time much less stressful.
 
 {{< drg/external-link
     title="IRS — Tax Tips for Teens With Jobs"
@@ -81,7 +81,7 @@ The best way to learn entrepreneurship is to practice it. Seek out these experie
 
 **Sell at a farmers' market or craft fair.** Nothing teaches you more about customers, pricing, and marketing than standing behind a table and selling your product face-to-face. Many markets have affordable booth fees for youth vendors, and some offer special "young entrepreneur" days.
 
-**Shadow a business owner for a day.** Ask the entrepreneur you interviewed in [Req 3](/merit-badges/entrepreneurship/guide/req3/) if you can spend a day watching them work. Seeing the behind-the-scenes reality — the emails, the decision-making, the problem-solving — gives you insight that no classroom can provide.
+**Shadow a business owner for a day.** Ask the entrepreneur you interviewed in [Req 3](/merit-badges/entrepreneurship/guide/req3/) if you can spend a day watching them work. Get your parent's or guardian's permission first, and have them or another trusted adult there with you. Seeing the behind-the-scenes reality — the emails, the decision-making, the problem-solving — gives you insight that no classroom can provide.
 
 ### F. Organizations and Resources
 

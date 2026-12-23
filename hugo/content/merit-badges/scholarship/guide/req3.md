@@ -31,7 +31,7 @@ Leadership is not limited to being class president. It can mean setting a positi
 Service means contributing to something larger than yourself. That could happen through school clubs, classroom help, tutoring, campus cleanups, student government, peer mentoring, performances, or other acts that benefit the community.
 
 {{< drg/checklist title="Before You Ask for the Note" subtitle="Make it easy for the adult writing it" >}}
-- **Know who to ask**: Principal, assistant principal, counselor, dean, or other school official if that is how your school handles these requests.
+- **Know who to ask**: Start with your principal. Another school official, such as an assistant principal or counselor, can write the note only if the principal names that person.
 - **Ask politely and clearly**: Explain that this is for the Scholarship merit badge.
 - **Give enough time**: Do not ask the day you need it.
 - **Be ready with examples**: If helpful, mention activities, leadership roles, or service you have done this year.
@@ -66,11 +66,11 @@ That reflection can also help with [Req 4a](/merit-badges/scholarship/guide/req4
 The requirement already gives a path for that situation. If your school environment does not include a principal, you may get a note from a counterpart such as your parent or guardian. The same idea still applies: the note should speak honestly to your behavior, leadership, and service over the past year.
 
 {{< drg/be-prepared title="If You Are Unsure Who Counts as a School Official" >}}
-Start by asking your counselor or your school office.
+The requirement lets your principal choose someone else to write the note. Start with the principal or the school office.
 
 - **Explain the requirement clearly.**
-- **Ask who usually handles conduct or student records.**
-- **Choose someone who knows your participation well.**
+- **Ask whether the principal will write the note** or name another official to do it.
+- **Go to the person the principal names.**
 - **Make sure the note covers all three areas:** behavior, leadership, and service.
 {{< /drg/be-prepared >}}
 

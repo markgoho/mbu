@@ -29,7 +29,7 @@ Many of these methods are used when graphite or ink alone won't work—for examp
 
 If you're interested in how fingerprints are stored, searched, and matched at scale, research the systems used by law enforcement:
 
-- **NGIS** (Next Generation Identification): The FBI's modern fingerprint database system
+- **NGI** (Next Generation Identification): The FBI's modern fingerprint database system
 - **State fingerprint databases**: Each state maintains fingerprints of arrested individuals and background-check subjects
 - **INTERPOL**: International fingerprint sharing for cases that cross borders
 - **Biometric databases**: How facial recognition, iris scanning, and other biometrics are integrated with fingerprint systems
@@ -89,7 +89,7 @@ Modern biometric systems use "liveness detection" to prevent spoofing—sensors 
 
 **The Future of Biometrics**
 
-Biometric technology will become even more common. Already, airports use facial recognition, banks use fingerprints, and phones use iris scans. In the future, you might expect:
+Biometric technology will become even more common. Already, airports use facial recognition, and phones and banking apps use fingerprints and faces. In the future, you might expect:
 
 - **Multimodal biometrics**: Combining fingerprint, iris, and facial recognition for higher security
 - **Behavioral biometrics**: Identifying you based on how you type, walk, or hold your phone
@@ -102,23 +102,23 @@ As these technologies develop, the privacy and security questions become even mo
 
 Learning about real cases shows how fingerprinting is used in practice.
 
-**The Crippen Case (1910)**
+**The Vucetich Case (1892)**
 
-Dr. Hawley Harvey Crippen was accused of murdering his wife in London. He fled to Canada with his secretary, disguised as his nephew. Scotland Yard used fingerprints to identify him. This was one of the first major crimes solved using fingerprint evidence. Crippen was arrested, extradited to England, tried, and executed. The case is famous because it showed fingerprinting could work on an international scale.
+In Argentina, bloody fingerprints were left at the scene of a murder. Police official Juan Vucetich's methods were used to match them to a suspect. It was the first criminal fingerprint identification.
 
 **The Kennedy Assassination (1963)**
 
-Lee Harvey Oswald's fingerprints were found on the rifle allegedly used to assassinate President John F. Kennedy. Fingerprint evidence helped establish Oswald's connection to the weapon, though the case remains controversial, and some people question aspects of the fingerprint evidence.
+The Warren Commission, which investigated the assassination of President John F. Kennedy, reported that Lee Harvey Oswald's palm print was found on the rifle. It is a good reminder that palms have friction ridges too.
 
-**The Yorkshire Ripper Case**
+**A Print Taken From Skin (1979)**
 
-Peter Sutcliffe, known as the Yorkshire Ripper, killed 13 people in England in the 1970s-80s. Fingerprint evidence was crucial in linking him to multiple murders. His fingerprint was found at several crime scenes, providing crucial connections between cases.
+In a murder case in Miami, Florida, a latent print lifted from the victim's hand led police to the killer. It was the first time a print taken from human skin was used to identify and convict someone.
 
 **Modern Cold Cases**
 
 DNA and advanced fingerprinting techniques have reopened thousands of cold cases. Old fingerprints preserved from crime scenes from decades ago have been re-examined with modern AFIS technology, leading to arrests and convictions of criminals decades after their crimes.
 
-The Golden State Killer case is a famous recent example where old biological evidence and modern DNA analysis led to the arrest and conviction of a serial killer 40 years after his crimes.
+
 
 ## E. Real-World Experiences and Skills
 
@@ -176,7 +176,7 @@ AAFS brings together forensic scientists, examiners, and researchers. They hold 
 
 **Mission**: Provide forensic science services to law enforcement agencies.
 
-The FBI's lab employs thousands of forensic examiners and scientists. Their website has information about fingerprinting, AFIS, and forensic science. They occasionally offer programs for students interested in forensic careers.
+The FBI's lab employs forensic examiners and scientists in many fields. Its website has information about fingerprinting, AFIS, and forensic science. They occasionally offer programs for students interested in forensic careers.
 
 **Website**: fbi.gov/laboratory
 
@@ -192,22 +192,13 @@ NIST works on standardizing fingerprint imaging, AFIS systems, and biometric tec
 
 ---
 
-**American Biometric Society**
-
-**Mission**: Advance biometric science and technology.
-
-If you're interested in the biometric side of fingerprinting (fingerprint readers, security systems, etc.), the American Biometric Society focuses on biometric technology, research, and standards.
-
-**Website**: americanbiometrics.org
-
----
 
 ## Your Next Steps
 
 You've completed the Fingerprinting merit badge. If you want to continue:
 
 1. **Explore one of the advanced topics above** that most interested you.
-2. **Pursue a related merit badge**: Consider earning the Forensic Science merit badge (if available) or other STEM badges that build on this knowledge.
+2. **Pursue a related merit badge**: Consider earning the Crime Prevention, Law, or Chemistry merit badge.
 3. **Visit a forensic lab or police department** to see the work in action.
 4. **Research a forensic career** more deeply if you're considering this field.
 5. **Stay curious**: Fingerprinting and biometric science are constantly evolving. New techniques, new technologies, and new legal developments happen every year.

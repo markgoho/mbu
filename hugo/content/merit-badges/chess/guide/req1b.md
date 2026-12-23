@@ -25,7 +25,7 @@ Steinitz was the first official **World Chess Champion** (1886–1894). Before h
 
 Known as the "Chess Machine," the Cuban-born Capablanca was famous for making chess look effortless. He learned the game at age four by watching his father play and went on to become World Champion from 1921 to 1927. His endgame technique is still considered among the finest ever.
 
-**Key accomplishment**: Lost only 36 serious games in his entire career — a remarkably low number for a top player.
+**Key accomplishment**: Lost only 34 serious games as an adult — a remarkably low number for a top player.
 
 ### Bobby Fischer (1943–2008)
 
@@ -34,18 +34,18 @@ The American prodigy became the youngest U.S. Champion at age 14 and defeated Bo
 **Key accomplishment**: Ended Soviet control of world chess and popularized the game in the United States.
 
 {{< drg/did-you-know >}}
-Bobby Fischer's IQ was estimated at 181. He dropped out of high school at 16 to focus entirely on chess, saying, "All I want to do, ever, is play chess."
+Bobby Fischer dropped out of high school at 16 to focus entirely on chess, saying, "All I want to do, ever, is play chess."
 {{< /drg/did-you-know >}}
 
 ### Garry Kasparov (1963–present)
 
-Many consider Kasparov the greatest chess player of all time. He became the youngest-ever undisputed World Champion at age 22 in 1985 and held the top ranking for 20 consecutive years — an all-time record. He is also famous for his 1997 match against IBM's Deep Blue computer, one of the pivotal moments in artificial intelligence history.
+Many consider Kasparov the greatest chess player of all time. He became World Champion at age 22 in 1985, the youngest undisputed champion until Gukesh Dommaraju won at 18 in 2024. He was ranked number one for most of the time from 1984 until he retired in 2005. He is also famous for his 1997 match against IBM's Deep Blue computer, one of the pivotal moments in artificial intelligence history.
 
 **Key accomplishment**: Dominated chess for two decades and helped launch the era of human-vs-computer competition.
 
 ### Judit Polgár (1976–present)
 
-The Hungarian grandmaster shattered gender barriers in chess. She became the youngest grandmaster in history at age 15 (breaking Fischer's record at the time) and competed exclusively in open (non-gender-segregated) tournaments. She defeated multiple World Champions, including Kasparov, Karpov, and Spassky.
+The Hungarian grandmaster shattered gender barriers in chess. She became a grandmaster at age 15, the youngest in history at that time (breaking Fischer's record). She rarely played in women-only events and stopped after 1990, choosing to compete against everyone. She defeated multiple World Champions, including Kasparov, Karpov, and Spassky.
 
 **Key accomplishment**: Proved that women could compete at the absolute highest level in chess, reaching a peak world ranking of #8.
 

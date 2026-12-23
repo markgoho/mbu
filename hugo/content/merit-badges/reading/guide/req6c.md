@@ -20,6 +20,8 @@ Choose books that match the age of the audience. Picture books with rhythm, repe
     title="Top Tips for Reading to Children (video)"
     url="https://youtu.be/iRPNPCAf84E" >}}
 
+Always have a parent, teacher, or librarian in the room while you read, even with only one child.
+
 {{< drg/checklist title="Make story time work" subtitle="Simple techniques keep young listeners with you" >}}
 - **Show the pictures**: Give everyone a chance to see the page.
 - **Use expression**: Different voices and tone changes make stories come alive.

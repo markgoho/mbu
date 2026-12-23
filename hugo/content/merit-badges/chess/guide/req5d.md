@@ -50,7 +50,7 @@ The key is for the White king to advance **in front of the pawn**, gaining oppos
 3. Keep the king in front of the pawn, and take the opposition again whenever you can. Don't hurry the pawn.
 4. Once the White king reaches the 6th rank in front of the pawn, the pawn will promote. Black can't stop it.
 
-**Key principle**: The king leads, the pawn follows. If the White king can reach the 6th rank in front of its pawn, the pawn promotes regardless of what Black does.
+**Key principle**: The king leads, the pawn follows. If the White king can reach the 6th rank in front of its pawn, the pawn promotes regardless of what Black does (except with a pawn on the a-file or h-file).
 
 {{< drg/tip >}}
 The phrase "king in front of the pawn on the 6th rank" is the golden rule of king-and-pawn endgames. Memorize it. If your king is on e6 and your pawn is on e5, your pawn will promote. If your king is *behind* the pawn, promotion is much harder or impossible.
@@ -92,7 +92,7 @@ The same position, the same pieces — but **who moves first** determines the re
 - Set up the position and practice White winning (White moves first) at least three times.
 - Set up the same position and practice Black drawing (Black moves first) at least three times.
 - Try variations: with Black to move, what if Black does NOT take the opposition? Show that White wins.
-- Practice with the pawn on different files (not just e3) — the principles are the same.
+- Practice with the pawn on different files (not just e3). The ideas are the same, except for a pawn on the a-file or h-file. There, a defending king that reaches the corner in front of the pawn draws.
 {{< /drg/checklist >}}
 
 {{< drg/external-link

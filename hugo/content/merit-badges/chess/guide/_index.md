@@ -25,14 +25,14 @@ Chess was born around the 6th century in India, where it was called **Chaturanga
 
 ### Now — The Digital Chess Boom
 
-The 21st century transformed chess from a quiet parlor game into a global phenomenon. In 2020, the Netflix series *The Queen's Gambit* sparked a massive wave of new players, and online platforms saw registrations surge by hundreds of percent. World Champion Magnus Carlsen became a household name, and chess streamers on Twitch and YouTube turned the game into a spectator sport.
+The 21st century transformed chess from a quiet parlor game into a global phenomenon. In 2020, the Netflix series *The Queen's Gambit* sparked a massive wave of new players, and online platforms saw registrations surge by hundreds of percent. Magnus Carlsen, World Champion from 2013 to 2023, became a household name, and chess streamers on Twitch and YouTube turned the game into a spectator sport.
 
 - **Tools**: Online platforms like Lichess and Chess.com; AI engines like Stockfish and AlphaZero that play at superhuman levels
 - **Approach**: Rapid and blitz formats for fast-paced games; computer analysis to study every move after a game
 - **Impact**: More people play chess today than at any point in history — over 600 million worldwide
 
 {{< drg/did-you-know >}}
-After just four moves by each player, there are more than 288 billion possible board positions. The total number of possible chess games is estimated to exceed the number of atoms in the observable universe.
+After just four moves by each player, there are almost 85 billion different ways the game could have gone. The total number of possible chess games is estimated to exceed the number of atoms in the observable universe.
 {{< /drg/did-you-know >}}
 
 ## Get Ready!
@@ -49,7 +49,7 @@ Classical chess is the traditional format — two players, a standard board, and
 
 ### Rapid & Blitz Chess
 
-Not every game needs to last two hours. **Rapid chess** gives each player 10 to 30 minutes total, while **blitz chess** shrinks the clock to 3 to 5 minutes per side. The fastest format, **bullet chess**, allows just 1 to 2 minutes per player for the entire game. These faster time controls test instinct and pattern recognition as much as calculation. They are a great way to practice openings and sharpen your tactical eye.
+Not every game needs to last two hours. **Rapid chess** gives each player more than 10 but less than 60 minutes, while **blitz chess** gives each player 10 minutes or less, often 3 to 5. The fastest format, **bullet chess**, allows just 1 to 2 minutes per player for the entire game. These faster time controls test instinct and pattern recognition as much as calculation. They are a great way to practice openings and sharpen your tactical eye.
 
 {{< drg/tip >}}
 Start with longer time controls (15 minutes or more per side) when you are learning. Blitz is fun, but you will build better habits when you have time to think through your moves.
@@ -57,7 +57,7 @@ Start with longer time controls (15 minutes or more per side) when you are learn
 
 ### Online Chess
 
-The internet made chess available to anyone with a phone or computer. Platforms like **Lichess** (completely free and open-source) and **Chess.com** offer games against players at every level, puzzles to sharpen your tactics, lessons, and computer analysis of your games. You can play a five-minute blitz game against someone on the other side of the world during a lunch break, then review every move with an engine afterward.
+The internet made chess available to anyone with a phone or computer. Platforms like **Lichess** (completely free and open-source) and **Chess.com** offer games against players at every level, puzzles to sharpen your tactics, lessons, and computer analysis of your games. You can play a five-minute blitz game against someone on the other side of the world during a lunch break, then review every move with an engine afterward. Ask a parent or guardian before you make an account, check the site's age rules, and keep your real name, school, and location private. ChessKid is made for younger players.
 
 {{< drg/external-link
     title="Lichess — Free, Open-Source Chess"

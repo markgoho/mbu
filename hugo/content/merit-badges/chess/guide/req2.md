@@ -37,7 +37,7 @@ Grandmasters do not calculate more moves ahead than strong amateurs — they cal
 
 ### Critical Thinking
 
-Chess forces you to evaluate positions, weigh trade-offs, and choose between competing plans. Every move requires answering: "What does my opponent want to do? What are my options? Which move best serves my plan while limiting theirs?" This is critical thinking in its purest form — and research shows it transfers to academic performance, particularly in math and reading comprehension.
+Chess forces you to evaluate positions, weigh trade-offs, and choose between competing plans. Every move requires answering: "What does my opponent want to do? What are my options? Which move best serves my plan while limiting theirs?" This is critical thinking, and you can use the same questions in schoolwork and other decisions. Scientists still disagree about how much chess by itself raises school grades, so think of examples from your own life.
 
 ### Concentration
 
@@ -53,12 +53,12 @@ The next time you face a tough decision at school or in your troop, try the ches
 
 ### Beyond the Board
 
-These skills do not stay on the chessboard. Studies have linked regular chess play to:
+These skills do not have to stay on the chessboard. Playing regularly gives you practice in:
 
-- Improved problem-solving ability
-- Better memory and pattern recognition
-- Greater patience and emotional control (learning to stay calm after making a mistake)
-- Enhanced planning and foresight
+- Solving problems
+- Remembering and recognizing patterns
+- Patience and self-control (learning to stay calm after making a mistake)
+- Planning ahead
 
 ## Requirement 2c: Sportsmanship and Etiquette
 
@@ -72,10 +72,10 @@ Chess has a strong tradition of mutual respect between opponents. Good sportsman
 
 ### During the Game
 
-- **Touch move**: If you touch a piece, you must move it (if a legal move exists). If you touch an opponent's piece, you must capture it (if a legal capture exists). This is one of the most important rules in chess etiquette. If you need to adjust a piece on its square without moving it, say **"I adjust"** or **"J'adoube"** (the traditional French phrase) *before* touching it.
+- **Touch move**: If you touch one of your pieces on purpose, you must move it (if a legal move exists). If you touch an opponent's piece, you must capture it (if a legal capture exists). This is one of the most important rules in chess etiquette. If you need to adjust a piece on its square without moving it, say **"I adjust"** or **"J'adoube"** (the traditional French phrase) *before* touching it.
 - **Stay quiet.** Do not talk, hum, tap, or make distracting noises.
 - **Do not offer draw excessively.** Repeated draw offers are considered unsportsmanlike.
-- **Use one hand** to move pieces and press the clock.
+- **Use one hand.** Press the clock with the same hand that moved the piece.
 
 ### After the Game
 

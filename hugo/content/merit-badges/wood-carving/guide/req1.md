@@ -24,7 +24,7 @@ A carving knife is small enough to feel harmless right up until it slips. Most w
 
 **Sharp-edge injuries** are the biggest risk. Knives, gouges, and chisels can slice skin quickly, especially when you cut toward your supporting hand or lap.
 
-**Flying chips and dust** can irritate your eyes and lungs. This matters even more if you use sanding tools or power equipment to prepare a piece.
+**Flying chips and dust** can irritate your eyes and lungs. This matters even more if you sand or use power equipment to prepare a piece. Wear eye protection, and wear a dust mask when you make sawdust.
 
 **Tool-control problems** happen when the wood shifts, the tool is dull, or your grip is awkward. A tool that suddenly jumps is much harder to stop than one moving in a short, controlled cut.
 
@@ -78,16 +78,16 @@ Most carving injuries are minor cuts. The goal is to stop bleeding first, then c
 - **Step 1**: Put the tool down safely so no one else gets hurt.
 - **Step 2**: Apply gentle pressure with a clean cloth or gauze.
 - **Step 3**: If the first layer soaks through, add another layer on top instead of pulling the first one away.
-- **Step 4**: Raise the injured area if needed to help slow bleeding.
-- **Step 5**: Once bleeding is controlled, wash gently with clean water.
+- **Step 4**: Keep steady pressure on until the bleeding stops. Do not keep lifting the cloth to look.
+- **Step 5**: Once bleeding is controlled, wash the cut gently with soap and clean water.
 - **Step 6**: Cover with a clean bandage and keep the area clean.
   {{< /drg/be-prepared >}}
 
-For a deep cut, a wound that will not stop bleeding, or a cut that gapes open, get adult help immediately. That is no longer a "finish it yourself" injury.
+For a deep cut, a wound that will not stop bleeding, or a cut that gapes open, get adult help immediately. Keep pressing on the wound the whole time. If blood is spurting or pouring out, or pressure does not slow it, have someone call 911.
 
 ### Splinters
 
-Splinters are common because carving and sanding both expose rough fibers. A small splinter near the surface can often be removed carefully with clean tweezers. Pull it out in the same direction it entered if possible. Then wash the area and cover it if needed.
+Splinters are common because carving and sanding both expose rough fibers. First, wash your hands and the skin around the splinter with soap and water, and clean the tweezers with rubbing alcohol. Grab the end of a small splinter and pull it out at the same angle it went in. Then wash the area again and cover it if needed.
 
 Do not dig around aggressively for a deep splinter. That can damage more tissue and increase the chance of infection. Get adult help instead.
 

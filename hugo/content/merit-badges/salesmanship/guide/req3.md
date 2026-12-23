@@ -14,7 +14,7 @@ next_title: "Give a Sales Presentation"
 
 A sales plan is like a trail map for selling. Without one, you may know the destination but still wander around. With one, you can explain who your customer is, where you will sell, what message you will use, and how you will know whether the effort worked.
 
-In this badge, a **sales territory** means the group of people or the area where you will try to sell. That could be a neighborhood, a school event, a troop fundraiser table, a local business district, or another group your counselor approves.
+In this badge, a **sales territory** means the group of people or the area where you will try to sell. That could be a neighborhood, a school event, a troop fundraiser table, or a local business district. For this requirement, your counselor assigns both the product and the territory, so ask for them before you start writing.
 
 ### What a strong sales plan includes
 

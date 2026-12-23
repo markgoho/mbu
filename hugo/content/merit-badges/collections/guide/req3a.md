@@ -55,6 +55,10 @@ Keep a pair of cotton gloves and a soft pad in your collection storage area so t
 Cleaning a rare coin can reduce its value by 50% or more. Professional grading services like PCGS and NGC will mark a coin as "cleaned" on its certification — and collectors pay significantly less for cleaned coins than for originals in the same condition.
 {{< /drg/did-you-know >}}
 
+{{< drg/safety-first >}}
+Some collectibles can hurt you. Certain minerals contain asbestos, mercury, arsenic, lead, or uranium. Old toys may have lead paint, and old glow-in-the-dark dials may contain radium. Find out what an item is made of before you brush, scrape, or open it. If you are not sure, leave it alone and ask an expert. Wear safety glasses when you chip or pick at rock, and wash your hands afterward.
+{{< /drg/safety-first >}}
+
 ### When Cleaning Is Appropriate
 
 Some items do benefit from careful cleaning — a fossil still embedded in rock matrix, a mineral caked with clay, or a vintage toy covered in surface dust. The key is research: learn the accepted cleaning methods for your specific type of collection before you touch anything.

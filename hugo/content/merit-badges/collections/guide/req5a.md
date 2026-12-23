@@ -71,7 +71,7 @@ Your counselor will want you to define each term and explain how it relates to y
 4. **Be ready for follow-up questions** — your counselor may ask how a term affects value, condition, or your collecting strategy
 
 {{< drg/did-you-know >}}
-The most expensive typo in philately history is the "Inverted Jenny" — a 1918 U.S. airmail stamp where the airplane was accidentally printed upside down. A sheet of 100 was sold at a post office before anyone noticed the error. Today, a single Inverted Jenny is worth over $1 million.
+The most expensive typo in philately history is the "Inverted Jenny" — a 1918 U.S. airmail stamp where the airplane was accidentally printed upside down. A sheet of 100 was sold at a post office before anyone noticed the error. Today, the best single examples have sold for more than $1 million.
 {{< /drg/did-you-know >}}
 
 {{< drg/checklist title="Vocabulary Preparation" subtitle="Steps to get your 10 terms ready" >}}

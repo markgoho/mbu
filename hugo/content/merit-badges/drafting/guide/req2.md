@@ -46,7 +46,7 @@ A great beginner project is to draw a floor plan of your own bedroom or a single
 
 An architect's scale has multiple scales printed on its edges. The most common for residential drawings is 1/4" = 1'-0", which means every 1/4 inch on your drawing represents 1 foot in real life. To draw a 12-foot wall, you would measure 3 inches on your paper using the 1/4-inch scale edge.
 
-{{< drg/image src="images/architects-scale-reading.avif" alt="An architect's triangular scale ruler with a close-up view showing how to read the 1/4 inch scale markings" >}}
+{{< drg/image src="images/reading-quarter-inch-scale.avif" alt="The quarter-inch edge of an architect's scale beside a wall. One end of the wall is at 12 on the left. The other end is at the 6 inch mark, to the right of 0. The wall is 12 feet 6 inches long" caption="Put the end of the wall in the small inch marks and the other end on a whole foot. A real scale also has numbers for a second scale on the same edge." >}}
 
 ---
 
@@ -60,7 +60,7 @@ A mechanical drawing shows a physical object — a tool, a device, a bracket, a 
 
 **Isometric Drawing** — Shows the object in a 3D-looking view where all three axes (width, height, depth) are drawn at equal angles (30 degrees from horizontal). Isometric drawings give a good visual sense of the object's shape but factories usually build from orthographic views. If you choose isometric for this badge, you still need to show dimensions, because the requirement asks for them.
 
-{{< drg/image src="images/orthographic-projection-views.avif" alt="Third-angle orthographic projection diagram showing front, top, and right side views of an L-shaped bracket with projection lines connecting features" >}}
+{{< drg/image src="images/third-angle-views.avif" alt="Three views of an L-shaped bracket. The top view is above the front view and the right side view is to its right. Dashed lines join the matching edges. A picture of the part is beside them" caption="The top view goes above the front view, and the right side view goes on the right." >}}
 
 **Good project ideas:**
 - A simple hand tool (hammer, wrench, screwdriver)

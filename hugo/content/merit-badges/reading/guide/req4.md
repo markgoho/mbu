@@ -14,12 +14,14 @@ next_title: "Read the Wider World"
 
 This requirement proves that reading can lead directly to action. A good how-to book does more than give information. It gives directions, explains order, warns about mistakes, and helps you build or do something real. Your job is to choose a project you can actually complete, then use the reading as your guide.
 
+Two rules to know first. You need **both your counselor's and your parent or guardian's permission** before you do the project. And the project must come from a nonfiction book or magazine. Reading a merit badge pamphlet does not count.
+
 ## Pick a project that fits real life
 
 The best choice is not the flashiest one. It is the one you can finish safely with the materials, space, and permission you have. A simple recipe, a knot-tying challenge, a small woodworking item, or a basic science activity may teach you more than a giant project you never complete.
 
 {{< drg/checklist title="Before you begin" subtitle="Set yourself up for a successful project" >}}
-- **Get permission**: Some projects need tools, heat, chemicals, or internet access.
+- **Get permission**: Show the project to your counselor and your parent or guardian, and get a yes from both.
 - **Read the whole project first**: Do not begin at step one without knowing what step eight requires.
 - **Gather materials early**: Missing one item can stop the whole project.
 - **Choose a realistic timeline**: A project you can finish is better than an ambitious one that stalls.

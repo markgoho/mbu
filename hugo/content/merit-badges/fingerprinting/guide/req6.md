@@ -31,9 +31,9 @@ On a typical day, an examiner might:
 
 **Training and Education**
 
-- **Minimum**: High school diploma + on-the-job training (2-3 years)
-- **Preferred**: Associate's degree in forensic science or criminal justice
-- **Advanced**: Bachelor's degree in forensic science, chemistry, or biology
+- **Typical**: Bachelor's degree in forensic science or a science such as chemistry or biology
+- **Some jobs**: Associate's degree
+- **On the job**: Training in the lab before you work cases on your own
 - **Certification**: Certified Latent Print Examiner (CLPE) through the International Association for Identification (IAI)
 
 **Experience Requirements**
@@ -42,13 +42,12 @@ Most law enforcement agencies require 1-3 years of general police or forensic sc
 
 **Starting Salary & Advancement**
 
-- **Starting**: $35,000-$45,000/year
-- **Experienced (10 years)**: $60,000-$80,000/year
+- **Pay**: The Bureau of Labor Statistics groups this job with forensic science technicians. Their median pay was $72,060 in May 2025, and the lowest-paid 10 percent earned less than $48,250.
 - **Career progression**: Latent Print Examiner → Lead Examiner → Supervisor → Laboratory Director
 
 **Job Outlook**
 
-Steady demand. As forensic science becomes more central to criminal investigations and DNA/biometric technology evolves, demand for fingerprint examiners remains strong.
+The Bureau of Labor Statistics expects jobs for forensic science technicians to grow 13 percent from 2025 to 2035, much faster than average. It is a small field, with about 2,800 openings a year.
 
 ### **Career 2: Biometric Security Specialist**
 
@@ -70,7 +69,7 @@ On a typical day, a specialist might:
 - **Minimum**: High school diploma + vocational training in security or IT
 - **Preferred**: Associate's degree in Information Technology, Cybersecurity, or Security Management
 - **Advanced**: Bachelor's degree in Cybersecurity, Computer Science, or Information Security
-- **Certifications**: Certified Information Systems Security Professional (CISSP), Certified Biometric Professional (CBP), or Security+ certification
+- **Certifications**: Security+ is a common first step. Certified Information Systems Security Professional (CISSP) is for people with years of experience
 
 **Experience Requirements**
 
@@ -78,8 +77,7 @@ Entry-level positions typically require 1-2 years of experience in IT support, s
 
 **Starting Salary & Advancement**
 
-- **Starting**: $40,000-$55,000/year
-- **Experienced (10 years)**: $70,000-$100,000/year
+- **Pay**: Look up "information security analyst" and "computer support specialist" at bls.gov for current pay
 - **Career progression**: Biometric Technician → Biometric Specialist → Senior Specialist → Manager of Biometric Operations
 
 **Job Outlook**
@@ -113,8 +111,7 @@ Federal positions often prefer 1-3 years of experience in law enforcement, finge
 
 **Starting Salary & Advancement**
 
-- **Starting**: $35,000-$50,000/year (varies by federal pay grade)
-- **Experienced (10 years)**: $65,000-$90,000/year
+- **Pay**: Set by federal pay grade and location. Look at current job listings on usajobs.gov
 - **Career progression**: Fingerprint Technician → Fingerprint Analyst → Senior Analyst → Supervisor
 
 **Benefits**: Federal positions typically include excellent health insurance, retirement planning (defined benefit pension), and job security.
@@ -196,7 +193,7 @@ Additional research strategies:
 - **Bureau of Labor Statistics** (bls.gov): Search for "forensic science technician" or "information security analyst" for official job descriptions, salary data, and job outlook.
 - **LinkedIn**: Search for people working in your chosen field and read their job descriptions and career paths.
 - **Professional Organizations**: The International Association for Identification (IAI) has resources for fingerprint examiners. Security industry organizations have resources for biometric specialists.
-- **Informational Interviews**: If possible, contact someone working in your chosen field and ask if they'd be willing to discuss their career (many professionals are happy to do this).
+- **Informational Interviews**: If possible, have a parent or guardian help you contact someone working in your chosen field and ask if they'd be willing to discuss their career (many professionals are happy to do this).
 - **University Programs**: Visit websites of forensic science or cybersecurity programs to learn about education requirements.
 - **Job Postings**: Look at actual job listings on sites like Indeed, LinkedIn, or government job boards to see what employers are looking for.
 

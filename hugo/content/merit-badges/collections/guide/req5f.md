@@ -20,7 +20,7 @@ Many collectibles have catalog numbers assigned by reference authorities. These 
 | Collection Type | Catalog System | Example |
 |---|---|---|
 | Stamps | Scott Catalog numbers | US #C3a (the Inverted Jenny) |
-| Coins | Krause-Mishler (KM) numbers | KM#201 (US quarter) |
+| Coins | Krause-Mishler (KM) numbers | KM# followed by a number, such as those listed on Numista |
 | Trading cards | Set name + card number | 2021 Topps #1 (Fernando Tatis Jr.) |
 | Minerals | Mindat ID numbers | Mindat #3337 (quartz) |
 | Comics | Issue number + publisher | Amazing Spider-Man #129 (Marvel) |
@@ -44,7 +44,7 @@ A **series** is a group of related items issued together or over a defined perio
 Knowing which series an item belongs to tells you how many pieces exist in the set, what you still need, and how common or rare individual pieces are within that series.
 
 {{< drg/did-you-know >}}
-The U.S. Mint marks coins with tiny letters indicating where they were made: "P" for Philadelphia, "D" for Denver, "S" for San Francisco, and "W" for West Point. Before 1979, Philadelphia coins had no mint mark at all — the absence of a mark *was* the mark.
+The U.S. Mint marks coins with tiny letters indicating where they were made: "P" for Philadelphia, "D" for Denver, "S" for San Francisco, and "W" for West Point. Before 1979, almost all Philadelphia coins had no mint mark (some nickels made during World War II were an exception). The absence of a mark *was* the mark.
 {{< /drg/did-you-know >}}
 
 ## Brand Names and Manufacturers

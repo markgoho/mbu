@@ -20,7 +20,7 @@ Chess began as **Chaturanga** in northern India around the 6th century CE. The n
 Chaturanga was the first known game to feature two critical elements that define chess today: different pieces with different powers, and a win condition based on one specific piece (the king).
 
 {{< drg/did-you-know >}}
-The original Ashtāpada board was also used for a racing game involving dice. When Chaturanga was invented, the dice were dropped — making it one of the first pure strategy games in history, where victory depended entirely on skill.
+The original Ashtāpada board was also used for a racing game involving dice. Chess kept the board but became a game of skill, where you choose every move yourself.
 {{< /drg/did-you-know >}}
 
 ## Westward Through Persia and the Islamic World
@@ -75,6 +75,8 @@ The 2020s brought another explosion. The Netflix series *The Queen's Gambit*, ch
 | 1972 | Fischer vs. Spassky — "The Match of the Century" |
 | 1997 | Deep Blue defeats Kasparov |
 | 2020 | *The Queen's Gambit* sparks global chess boom |
+| 2024 | Gukesh Dommaraju becomes the youngest undisputed World Champion, at 18 |
+| 2026 | Javokhir Sindarov of Uzbekistan wins the World Championship |
 
 When you discuss chess history with your counselor, think about the big themes: how the game traveled across cultures, how each culture adapted it, and why it has endured for over 1,400 years. Now let's meet some of the players who made chess history.
 

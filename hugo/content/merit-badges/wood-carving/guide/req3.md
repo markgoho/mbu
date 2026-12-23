@@ -32,7 +32,7 @@ A larger knife removes wood faster during the early shaping stage. This tool hel
 
 A gouge has a curved cutting edge that scoops or channels wood. It is useful for hollows, rounded details, and some relief carving work. Gouges must be kept sharp and protected so the edge does not bang into other tools.
 
-### 4. V-tool or veiner
+### 4. V-tool
 
 A V-tool makes crisp grooves and lines, especially in relief work and decorative detail. It is excellent for borders, feathers, fur lines, and deep corners that are hard to reach with a straight blade.
 
@@ -82,7 +82,7 @@ Sharpening is not random rubbing. You are shaping two bevels so they meet in a c
 - **Hold a steady angle**: Match the bevel already on the blade as closely as you can.
 - **Use controlled strokes**: Smooth, even motions work better than fast scrubbing.
 - **Check for a burr**: A tiny wire edge tells you the stone has reached the cutting edge.
-- **Strop to finish**: Polish the edge and remove the burr.
+- **Strop to finish**: Pull the blade **away from** its cutting edge, with the back of the blade leading. This removes the burr. If you push the edge forward, it will cut into the leather and could slip.
 - **Test safely**: Look for a clean slicing feel on soft wood—never test by touching the edge directly.
   {{< /drg/be-prepared >}}
 
