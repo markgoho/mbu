@@ -34,6 +34,8 @@ These are the problems created by the lake, river, or weather itself.
 - **Lightning and storms** turn an open lake into a dangerous place in minutes.
 - **Boat traffic, docks, stumps, and swimmers** leave less room for error.
 
+If you hear thunder or see lightning, get everyone off the water. Go into a building or a hard-topped vehicle, and wait until 30 minutes after the last thunder or lightning.
+
 To anticipate these hazards, inspect the area before anyone rides. Ask: How deep is it? Where are the shallow spots? What is the weather doing? Which direction keeps the rider away from docks, swimmers, and heavy traffic?
 
 {{< drg/checklist title="Pre-run hazard scan" subtitle="Ask these questions before every pull" >}}
@@ -61,7 +63,9 @@ Prevent people hazards by using a dedicated observer, reviewing hand signals, an
 
 The boat itself creates special risks: propellers, stern approach, sudden acceleration, tight turns, and poor pickups after a fall. The rider's safety depends heavily on the driver and observer doing their jobs well.
 
-Mitigate boat-operation hazards by keeping the observer focused on the rider, approaching a fallen skier carefully, cutting the motor when needed, and never letting someone approach the stern while the engine is running.
+Mitigate boat-operation hazards by keeping the observer focused on the rider, approaching a fallen skier carefully, turning the motor off before anyone boards, and never letting someone approach the stern while the engine is running. Propellers can cut a person even in neutral.
+
+Engine exhaust is another hazard you cannot see or smell. It contains **carbon monoxide**, which can kill in minutes. Never sit on, hang on to, or swim near the swim platform while the engine is running. Headache, dizziness, or feeling sick can be carbon monoxide, not just seasickness. Get the person into fresh air and call 911.
 
 {{< drg/safety-first >}}
 Never wrap the towrope around your hands, arms, or body, and never put part of your body through the handle. If the line jerks tight, that mistake can cause serious injury instantly.
@@ -116,7 +120,7 @@ A Scout who can describe symptoms clearly sounds prepared.
 - **Cold-water shock**: Gasping, rapid breathing, panic, loss of control soon after cold immersion.
 - **Hypothermia**: Shivering, blue lips, clumsiness, confusion, then extreme lethargy.
 - **Dehydration**: Headache, dry mouth, dizziness, fatigue, dark urine.
-- **Heat-related illness**: Heavy sweating, cramps, weakness, nausea, headache; heat stroke adds confusion, collapse, and possible loss of sweating.
+- **Heat-related illness**: Heavy sweating, cramps, weakness, nausea, headache; heatstroke adds confusion, strange behavior, or passing out, with or without sweating.
 - **Sunburn**: Red, painful skin and later blistering in worse cases.
 - **Sprains and strains**: Pain, swelling, weakness, limited movement.
 - **Minor cuts and bruises**: Bleeding, swelling, tenderness, discoloration.
@@ -131,16 +135,17 @@ Cold-water shock can begin in about the first minute after sudden immersion, and
 
 Use calm, simple explanations with your counselor.
 
-- **Blisters**: Stop the rubbing, pad the area, and keep it clean.
+- **Blisters**: Stop the rubbing, leave the blister unbroken, and cover it.
 - **Cold-water shock**: Get the person out of the water as quickly as possible and watch breathing closely.
-- **Hypothermia**: Remove wet clothing, dry the person, wrap them in blankets, warm the trunk first, and avoid rough handling.
+- **Hypothermia**: Remove wet clothing, dry the person, wrap them in blankets, warm the trunk first, and avoid rough handling. Give small sips of a warm drink with no caffeine only if the person is alert and can swallow. Call 911 if they are confused or drowsy, stop shivering while still cold, or pass out.
 - **Dehydration**: Move to shade and give water or other appropriate fluids if the person is alert.
-- **Heat illness**: Cool the person, rest them, give fluids if appropriate, and get urgent help for signs of heat stroke.
+- **Heat exhaustion**: Rest in the shade, cool the person with wet cloths and a fan, and give sips of water or a sports drink. Call 911 and stop giving drinks if they vomit, become confused, or do not improve.
+- **Heatstroke**: Call 911. Cool the person as fast as you can with cold water, wet towels, or ice packs. Do not give them anything to drink.
 - **Sunburn**: Get out of the sun, cool the skin, and protect it from more exposure.
-- **Sprains and strains**: Rest the injured area, limit use, cool it, and support it.
+- **Sprains and strains**: Rest the injured area and keep it still. Use a cold pack wrapped in a thin towel for no more than 20 minutes at a time, and raise the area if you can. Get medical care if the pain is bad or a bone could be broken.
 - **Minor cuts and bruises**: Clean cuts, control bleeding, bandage if needed, and monitor swelling.
-- **Spinal injury**: Do not move the person unless there is immediate danger. Stabilize and get emergency help.
-- **Concussion/head trauma**: End activity, monitor closely, and get medical evaluation before return to sports.
+- **Spinal injury**: Call 911. Hold the head and neck still, and do not move the person unless there is immediate danger. In the water, keep their face up and out of the water, keep the head, neck, and body in line, and get trained help to bring them in. If they are not breathing, get them out and start CPR.
+- **Concussion/head trauma**: End activity for the day, watch the person closely, and have a health care provider check them before they return to sports. Call 911 for passing out, repeated vomiting, a headache that gets worse, a seizure, slurred speech, stumbling, or confusion.
 
 {{< drg/safety-first >}}
 Suspected spinal injury or concussion is never a "shake it off" moment. Stop the activity, keep the injured person still, and get qualified medical help.
@@ -156,8 +161,8 @@ These are the nine points you should know how to discuss:
 
 {{< drg/checklist title="The nine points of Safety Afloat" subtitle="How they connect to water sports" >}}
 
-- **Qualified supervision**: A mature, trained adult leads the activity. For towed sports, supervision includes both a skilled boat driver and a separate observer.
-- **Personal health review**: Leaders know about medical issues that could make participation unsafe.
+- **Qualified supervision**: An adult age 21 or older, with current Safety Afloat training, leads the activity. For towed sports, supervision includes both a skilled boat driver and a separate observer who is at least 18 years old.
+- **Personal health review**: Everyone turns in a health history, so leaders know about medical issues that could make participation unsafe.
 - **Swimming ability**: All waterskiers and wakeboarders must pass the Scouting America swimmer test before deep-water activity.
 - **Life jackets**: Properly fitted U.S. Coast Guard-approved life jackets are required, and towed participants need one marked for waterskiing.
 - **Buddy system**: Every participant has a buddy, and the group keeps track of one another.

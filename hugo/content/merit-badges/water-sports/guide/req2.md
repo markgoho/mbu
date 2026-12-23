@@ -25,7 +25,7 @@ The Water Sports merit badge pamphlet explains that properly fitted U.S. Coast G
 ### What makes a good water-sports life jacket
 
 - **U.S. Coast Guard approved**
-- **Marked for waterskiing or appropriate to the activity**
+- **Marked for waterskiing.** Some approved life jackets have a label that says they are *not* for waterskiing or wakeboarding
 - **Snug fit** so it does not ride up
 - **Secure closures** such as zippers, buckles, and side straps
 - **Freedom of movement** so the rider can start, hold the handle, and recover safely
@@ -98,14 +98,18 @@ The rider may get most of the attention, but a careless driver can ruin the whol
 - make wide, deliberate pickups after falls
 - watch water depth and hazards all the way through the route
 - follow the observer's communication, because the observer has the best view of the skier
-- cut the motor when needed during pickup and boarding
+- put the motor in neutral when passing a fallen skier, and turn it off for pickup and boarding
+- keep the fallen skier on the driver's side, and never point the back of the boat at them while in gear
+- never start the motor when anyone is in the water near the stern
+- never let anyone ride on the edge of the boat or the back of a seat
+- know the state rule for distance. Most states require 150 feet from shore, docks, boats, and people unless you go slowly enough to make no wake
 
 {{< drg/be-prepared title="The rider falls and does not give the skier-safe signal" safety="true" >}}
 Treat that as a possible emergency, not as a delay.
 
 - **Observer watches the rider continuously**: Do not look away or assume they are fine.
 - **Driver circles back under control**: Approach carefully and avoid the propeller zone.
-- **Slow and secure the boat**: Use neutral or shut down as needed during pickup.
+- **Slow and secure the boat**: Stay a safe distance away, and turn off the motor before anyone moves toward the boat.
 - **Check for injury before restarting**: Ask simple questions and look for head, neck, or back concerns.
 {{< /drg/be-prepared >}}
 
