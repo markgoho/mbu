@@ -46,7 +46,7 @@ Architecture is a broad field with many specialties. Here are some of the major 
 This is the architecture of homes — houses, apartments, condominiums, and townhouses. Residential architects design spaces where people eat, sleep, and spend time with family. They think about how rooms connect, where natural light enters, and how a home fits into its neighborhood.
 
 {{< drg/did-you-know >}}
-The average American home has grown from about 980 square feet in the 1950s to over 2,300 square feet today — even though family sizes have gotten smaller.
+New American houses have grown from about 980 square feet in 1950 to more than 2,100 square feet in 2025 — even though family sizes have gotten smaller.
 {{< /drg/did-you-know >}}
 
 ### Commercial Architecture

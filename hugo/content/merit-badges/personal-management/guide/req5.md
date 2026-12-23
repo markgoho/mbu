@@ -69,7 +69,7 @@ A strategy called **CD laddering** involves buying CDs with different maturity d
 A **savings account** is the most basic and accessible place to keep money. You deposit money at a bank or credit union, earn a small amount of interest, and can withdraw your money whenever you need it.
 
 **Key features:**
-- **FDIC insured** (up to $250,000 per depositor, per bank) — your money is protected even if the bank fails
+- **Insured** (up to $250,000 per depositor, by the FDIC at banks and the NCUA at federally insured credit unions) — your money is protected even if the bank fails
 - **Liquid** — you can access your money at any time
 - **Low return** — interest rates are typically lower than other investments
 - **No risk** — your balance will never go down (the interest rate might change, but your principal is safe)
@@ -87,7 +87,7 @@ A **U.S. savings bond** is a loan you make to the federal government. You buy th
 - **Series EE bonds:** Guaranteed to double in value over 20 years. They earn a fixed interest rate.
 - **Series I bonds:** Earn a combination of a fixed rate plus an inflation rate that adjusts every six months. These protect your money from losing purchasing power due to inflation.
 
-**How to buy them:** U.S. savings bonds are purchased online through [TreasuryDirect.gov](https://www.treasurydirect.gov). You can buy them for as little as $25.
+**How to buy them:** U.S. savings bonds are purchased online through [TreasuryDirect.gov](https://www.treasurydirect.gov). You can buy them for as little as $25. If you are under 18, a parent or guardian must set up the account for you. You cannot cash a bond in its first 12 months, and you lose three months of interest if you cash it before five years.
 
 {{< drg/did-you-know >}}
 During World War II, the U.S. government sold "war bonds" to help fund the military effort. Scouts actually helped sell them — going door to door in their communities. Over $185 billion in war bonds were sold, with ordinary Americans funding a huge portion of the war effort.
@@ -99,7 +99,7 @@ Here is how these investments compare:
 
 | Investment | Risk Level | Liquidity | Typical Return | Best For |
 |---|---|---|---|---|
-| Savings account | Very low | High | 1–5% | Emergency fund, short-term goals |
+| Savings account | Very low | High | Under 1% to about 5% | Emergency fund, short-term goals |
 | CD | Very low | Low (locked in) | 2–5% | Money you will not need soon |
 | U.S. savings bonds | Very low | Low (penalties if cashed early) | 2–5% | Long-term, safe growth |
 | Mutual funds | Medium | Medium | 7–10% (historical average) | Long-term growth, diversification |

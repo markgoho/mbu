@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/surveying/guide/req8/"
-prev_title: "Req 8 — Surveying Career Paths"
+prev_title: "Surveying Career Paths"
 next: "/merit-badges/surveying/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

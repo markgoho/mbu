@@ -15,7 +15,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="8b" />}}
 
-The final requirement asks you to explore what a career in AI or automation looks like. Whether you research a career on your own (8A) or interview a professional (8B), you will discover that AI careers are some of the fastest-growing, most in-demand, and highest-paying fields in the world today. And many of them did not even exist ten years ago.
+The final requirement asks you to explore what a career in AI or automation looks like. Whether you research a career on your own (8A) or interview a professional (8B), you will discover a field that is growing and changing fast. Many of them did not even exist ten years ago.
 
 ---
 
@@ -58,7 +58,7 @@ These roles are brand new and growing rapidly:
 - **Human-AI Interaction Designer** — Designs the interfaces between humans and AI systems
 
 {{< drg/did-you-know >}}
-The U.S. Bureau of Labor Statistics projects that computer and information technology occupations will grow by 15% from 2022 to 2032 — much faster than the average for all occupations. AI-specific roles are growing even faster, with some estimates suggesting a 40% increase in demand for AI and machine learning specialists by 2027.
+The U.S. Bureau of Labor Statistics projects that computer and information technology jobs will grow faster than the average for all jobs from 2025 to 2035, with about 280,000 openings each year. The median pay for these jobs was $109,470 a year in May 2025.
 {{< /drg/did-you-know >}}
 
 ---

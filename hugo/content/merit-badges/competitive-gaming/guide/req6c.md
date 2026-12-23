@@ -27,6 +27,10 @@ Bring a specific question you're curious about — like how players warm up befo
 
 After the event, think about how the experience compares to playing the same game alone at home. Did the pressure of an audience change how you'd expect a player to perform? Did watching people compete in person shift how you think about your own relationship to competitive gaming?
 
+{{< drg/safety-first >}}
+Get your parent or guardian's permission and go with an adult they approve. If you go with your troop or patrol, Scouting requires at least two registered adult leaders. Stay with your group, agree on a meeting place, and do not go anywhere alone with someone you just met.
+{{< /drg/safety-first >}}
+
 ## What to Bring
 
 There's no official resource link for this option. Bring a short account of the event — what you saw, who you attended with, and how the live atmosphere compared to watching or playing on a screen — to share with your counselor.

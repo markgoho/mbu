@@ -40,7 +40,7 @@ The cleaner and better sorted the paper is, the more useful it is to mills.
 
 ## Why Sorting Matters So Much
 
-Paper grades are not all interchangeable. Corrugated cardboard, white office paper, newspaper, and mixed residential paper each have different fiber qualities and contamination risks. A pizza box soaked with grease or a paper load tangled with plastic can lower the value of the material or make it unusable.
+Paper grades are not all interchangeable. Corrugated cardboard, white office paper, newspaper, and mixed residential paper each have different fiber qualities and contamination risks. Leftover food or a paper load tangled with plastic can lower the value of the material or make it unusable. Many mills do take empty pizza boxes with a little grease on them, so check your local rules.
 
 That means recycling begins before the truck arrives. It starts with how households, schools, and businesses prepare what they throw into recycling bins.
 

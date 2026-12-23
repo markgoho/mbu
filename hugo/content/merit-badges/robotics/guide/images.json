@@ -36,15 +36,15 @@
       "v": "184f56a8"
     },
     {
-      "id": "robotics-design-sketch",
+      "id": "two-joint-arm-sketch",
       "file": "req4b.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Engineering notebook style robot design diagram with top and side sketches of a small wheeled robot with lifting arm, sensor placement marked on the front, battery and controller locations labeled, and two degrees of freedom highlighted with arrows for drive movement and arm lift, clean educational drafting style, short labels only",
-      "value": "Shows sensor placement, subsystem layout, and two independent motions in one plan view — those design relationships are hard to visualize from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "4da4aaaa"
+      "drawn": true,
+      "description": "Sketch of a wheeled robot with an arm. Motor 1 turns the shoulder and motor 2 turns the elbow. A claw is on the end of the arm, a distance sensor is on the front, and the battery sits low between the wheels",
+      "value": "Shows two degrees of freedom and where each part goes, as the requirement asks.",
+      "width": 1300,
+      "height": 960,
+      "v": "283685fb"
     },
     {
       "id": "robotics-flowchart-example",

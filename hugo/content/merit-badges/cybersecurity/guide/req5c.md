@@ -21,8 +21,8 @@ This is the hands-on heart of the Cybersecurity merit badge. You will pick three
 
 A strong password is your first defense against unauthorized access. Here is what makes one strong:
 
-- **Length matters most.** A 16-character password is exponentially harder to crack than an 8-character one. Aim for at least 12 characters, ideally 16 or more.
-- **Use a passphrase.** String together random, unrelated words: "correct-horse-battery-staple" is much stronger (and easier to remember) than "P@ssw0rd123."
+- **Length matters most.** A 16-character password is exponentially harder to crack than an 8-character one. Aim for at least 16 characters.
+- **Use a passphrase.** String together random, unrelated words: four to seven of them in a row are much stronger (and easier to remember) than "P@ssw0rd123." Make up your own, and never use an example you saw printed somewhere.
 - **Mix character types.** Include uppercase, lowercase, numbers, and symbols — but length is more important than complexity.
 - **Never reuse passwords.** If one site gets breached, every account sharing that password is compromised.
 
@@ -62,7 +62,7 @@ Popular free options include Bitwarden (open source) and the built-in password m
 
 {{< drg/requirement number="5c4" />}}
 
-Run a full system scan using your device's built-in antivirus (Windows Defender on Windows, XProtect on macOS) or a reputable third-party scanner. A full scan examines every file on your device and compares it against known malware signatures.
+Run a full system scan using your device's built-in antivirus (Microsoft Defender in the Windows Security app) or a reputable scanner from a well-known company. A Mac's built-in XProtect works by itself and has no scan button, so on a Mac you need a separate scanner. A full scan examines every file on your device and compares it against known malware signatures.
 
 Before scanning, make sure your antivirus definitions are up to date. The scan may take anywhere from 15 minutes to over an hour depending on how many files you have. Screenshot or save the results to show your counselor.
 
@@ -88,10 +88,10 @@ Look for processes you recognize (your browser, games) and ones you do not. Rese
 
 Every program that communicates over the internet opens a **network connection**. You can see all active connections using the command line:
 
-- **Windows:** Open Command Prompt and type `netstat -an`
-- **macOS/Linux:** Open Terminal and type `netstat -an` or `lsof -i`
+- **Windows:** Open Command Prompt and type `netstat -ano`. The last column is the PID, a number for the program. Match it to the PID column in the Details tab of Task Manager.
+- **macOS/Linux:** Open Terminal and type `lsof -i` to see program names, or `netstat -an` for addresses only
 
-The output shows which programs are connected to which remote servers, on which ports. You will see your browser's connections to websites, your email client checking for new mail, and potentially background services you did not expect.
+The output shows connections to remote servers, and on which ports. You will see your browser's connections to websites, your email client checking for new mail, and potentially background services you did not expect.
 
 ---
 

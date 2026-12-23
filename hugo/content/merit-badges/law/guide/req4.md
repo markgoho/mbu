@@ -57,6 +57,8 @@ You need **five people**, and no more than one can be from your immediate family
 - A coach or mentor
 - Someone who works in or with law enforcement (if you know one)
 
+Get your parent or guardian's permission first. Talk with people you already know, and have your parent, guardian, or another trusted adult with you. Do not go door to door or meet anyone alone.
+
 ### What to Ask
 
 Keep your questions open-ended to encourage real discussion. Here are some good starting points:

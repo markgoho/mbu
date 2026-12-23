@@ -38,7 +38,7 @@ Here are features you will frequently find in green buildings. You need to ident
 **Recycled and locally sourced materials.** Using materials that were recycled or sourced nearby reduces the energy spent on manufacturing and transportation.
 
 {{< drg/did-you-know >}}
-Buildings account for nearly 40% of all energy used in the United States and about 30% of greenhouse gas emissions. Designing greener buildings is one of the most impactful ways to fight climate change.
+Homes and commercial buildings used about 37% of all the energy in the United States in 2023, counting the energy lost in making their electricity, and about 30% of greenhouse gas emissions. Designing greener buildings is one of the most impactful ways to fight climate change.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/green-building-cutaway.avif" alt="Cutaway of a building with solar panels on a sloping roof, plants on a flat roof, thick wall insulation, large windows, and a tank that catches rain from the roof" caption="Five of the features in the list above, on one building." >}}

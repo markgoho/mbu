@@ -111,7 +111,7 @@ A library card matters because it turns the library from a place you visit into 
     title="How Do I...Get a Library Card (video)"
     url="https://youtu.be/LOhNkY0yb4s?si=fCdFQINKX1P4wNYJ" >}}
 
-{{< drg/image src="images/library-call-number-search.avif" alt="A Scout comparing a library catalog screen entry with the call number label on a nonfiction book spine in the library stacks" >}}
+{{< drg/image src="images/call-number-on-the-shelf.avif" alt="A catalog entry reads Butterflies, by Lopez, 595.78 LOP. Below, five book spines stand in order: 595.7 BUR, 595.76 HAN, 595.78 LOP, 597.8 FRO and 598 ALV. An arrow points to the matching book" caption="Read the number one digit at a time after the point. 595.76 comes before 595.78." >}}
 
 When you finish this requirement, you will know how to find books instead of waiting for books to find you. Next, you will use those library skills to choose books worth reading.
 

@@ -68,7 +68,7 @@ A classmate types their password in front of you and you catch it. Or you see a 
 You discover that a website has a security flaw — maybe personal data is visible in the URL, or you can access pages you should not be able to reach.
 
 {{< drg/safety-first >}}
-Exploiting a security vulnerability — even to "prove" it exists — can be illegal under the Computer Fraud and Abuse Act, regardless of your intentions. The law does not distinguish between "I was just curious" and "I wanted to steal data." Report vulnerabilities; do not exploit them.
+Exploiting a security vulnerability — even to "prove" it exists — can be illegal under the Computer Fraud and Abuse Act and state laws. "I was just curious" may not protect you. Report vulnerabilities; do not exploit them.
 {{< /drg/safety-first >}}
 
 - **Do not explore the vulnerability.** Do not try to access more data or test how far the flaw goes.
@@ -84,7 +84,7 @@ Technology changes fast, but ethics do not. You will encounter situations that n
 - **Brave:** Report problems even when it is easier to stay quiet.
 
 {{< drg/did-you-know >}}
-In many states, accessing someone's computer or account without permission — even without damaging anything — is a criminal offense. A teenager in 2019 was charged with a felony for accessing a school computer system to change a grade, even though they used a teacher's password that was left on a sticky note. "I found the password" is not a legal defense.
+In many states, accessing someone's computer or account without permission — even without damaging anything — is a criminal offense. In 2015, a 14-year-old in Florida was charged with a felony after he used a teacher's password, which he had seen the teacher type, to change the background picture on the teacher's computer. "I saw the password" is not permission.
 {{< /drg/did-you-know >}}
 
 {{< drg/tip >}}
@@ -96,7 +96,7 @@ When discussing these scenarios with your counselor, do not just describe what y
     url="https://www.scu.edu/ethics/focus-areas/technology-ethics/resources/an-introduction-to-cybersecurity-ethics/"
     description="A reading and case studies about the ethical issues cybersecurity professionals face. No background in ethics is needed." >}}
 
-{{< drg/image src="images/ethics-decision-flowchart.avif" alt="Cyber Ethics Decision Guide flowchart with three decision points: Do I have permission, Could this harm someone, Would I do this if someone were watching" >}}
+{{< drg/image src="images/ethics-three-questions.avif" alt="Three questions in a row. Do I have permission? If no, stop. Could it harm someone? If yes, stop. Would I do it if my family were watching? If no, stop. If you pass all three, go ahead. Not sure? Stop and ask an adult you trust" caption="One wrong answer is enough to stop." >}}
 
 {{< drg/next-page
     text="With a strong ethical foundation in place"

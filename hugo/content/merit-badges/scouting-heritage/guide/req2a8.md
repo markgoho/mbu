@@ -22,11 +22,11 @@ Dr. Charles Alexander Eastman (Ohiyesa) (1858-1939) was a Dakota Sioux physician
 
 - **Two worlds:** Eastman was raised in the traditional Dakota way until age 15, learning woodcraft, tracking, and survival skills from his elders. He then pursued a Western education, eventually earning a medical degree from Boston University in 1890 — one of the first Native Americans to do so.
 - **Author and advocate:** Eastman wrote eleven books, including *Indian Boyhood* (1902) and *The Soul of the Indian* (1911), which introduced white American audiences to Native American philosophy, traditions, and outdoor skills. His writing was widely read and highly influential.
-- **Role in early Scouting:** Eastman was involved with the BSA from its earliest years. He helped establish summer camps and contributed his knowledge of outdoor skills, nature lore, and campcraft to the developing Scouting program. He was one of the founders of the Camp Fire Club of America and worked closely with Ernest Thompson Seton on programs that brought Native American outdoor traditions into youth organizations.
+- **Role in early Scouting:** Eastman was involved with the BSA from its earliest years. He helped establish summer camps and contributed his knowledge of outdoor skills, nature lore, and campcraft to the developing Scouting program. In 1914, he published *Indian Scout Talks*, a guide for Boy Scouts and Camp Fire Girls.
 - **Bridging cultures:** Eastman's unique position — deeply rooted in Dakota traditions and highly educated in Western institutions — allowed him to serve as a bridge between cultures. He helped Scouting incorporate respect for nature, observation skills, and outdoor living practices drawn from Native American heritage.
 
 {{< drg/did-you-know >}}
-Eastman's Dakota name, Ohiyesa, means "the winner." He received this name after his grandmother found him alive following a period when his family believed he had been killed during the U.S.-Dakota War of 1862.
+Eastman's Dakota name, Ohiyesa, means "the winner." As a baby he was called Hakadah, "the pitiful last," because his mother died soon after he was born. He was given the name Ohiyesa as a boy, after his band won a lacrosse game.
 {{< /drg/did-you-know >}}
 
 ## Preparing Your Summary

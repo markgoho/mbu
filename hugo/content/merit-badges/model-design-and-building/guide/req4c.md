@@ -33,9 +33,9 @@ If those lines all look the same, the model becomes hard to read. Use color, lab
 
 ## Plan Before You Build
 
-Start with a simple house layout. Mark fixture locations first, then connect them with supply and drain paths. You do not need to copy every pipe in a real house. You do need to show the logic of the system clearly.
+The requirement asks for the plumbing of **your** house, so start by walking through it with a parent or guardian. Find the water heater, each fixture, and the vent pipes. Look up at the vents from the ground, and never climb on the roof. Then draw a simple house layout. Mark fixture locations first, then connect them with supply and drain paths. You do not need to copy every pipe in a real house. You do need to show the logic of the system clearly.
 
-At 1:16 scale, readability matters more than tiny detail. If pipes overlap too much, viewers will lose the system. It is often better to space parts slightly for clarity while still keeping the model believable.
+The requirement gives a scale of 1:16, or another scale that you and your counselor agree on. At any scale, readability matters more than tiny detail. If pipes overlap too much, viewers will lose the system. It is often better to space parts slightly for clarity while still keeping the model believable.
 
 ## Good Materials for System Models
 

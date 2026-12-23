@@ -17,7 +17,7 @@ Business is not just about making money. It is about solving problems, creating 
 
 When the United States was young, business looked very different. Colonial merchants traded furs, tobacco, and lumber with Europe. Blacksmiths, cobblers, and printers ran small shops on main streets. The Constitution gave Congress the power to regulate commerce between states, creating the framework for a unified national economy.
 
-In the 1800s, the Industrial Revolution transformed everything. Factories replaced workshops. Railroads connected coasts. Entrepreneurs like Andrew Carnegie, John D. Rockefeller, and Madam C.J. Walker built empires that changed how Americans lived and worked.
+In the 1800s and early 1900s, the Industrial Revolution transformed everything. Factories replaced workshops. Railroads connected coasts. Entrepreneurs like Andrew Carnegie, John D. Rockefeller, and Madam C.J. Walker built empires that changed how Americans lived and worked.
 
 - **Purpose:** Survival, trade, nation-building
 - **Mindset:** Build something from nothing — opportunity awaits those who work hard
@@ -43,12 +43,12 @@ Businesses come in many shapes and sizes. Before you dive into the requirements,
 
 ### Small Business
 
-Small businesses are the backbone of the American economy. They include everything from a neighborhood bakery to a local landscaping company to a freelance graphic designer. The U.S. Small Business Administration defines a small business as one with fewer than 500 employees, but most have far fewer — many are run by just one or two people.
+Small businesses are the backbone of the American economy. They include everything from a neighborhood bakery to a local landscaping company to a freelance graphic designer. In its research, the U.S. Small Business Administration (SBA) usually counts any independent business with fewer than 500 employees as small, but most have far fewer — many are run by just one or two people.
 
 Small businesses often start with a simple idea and a willingness to take a risk. They create jobs, serve their communities, and keep money circulating locally.
 
 {{< drg/did-you-know >}}
-There are over 33 million small businesses in the United States, and they account for about 44% of all U.S. economic activity. Your local pizza shop, hair salon, and auto repair shop are all part of this massive engine.
+There are more than 36 million small businesses in the United States, and they account for more than 43% of all U.S. economic activity. Your local pizza shop, hair salon, and auto repair shop are all part of this massive engine.
 {{< /drg/did-you-know >}}
 
 ### Corporations
@@ -59,7 +59,7 @@ Corporations have complex structures with boards of directors, executive officer
 
 ### Nonprofit Organizations
 
-Not every business exists to make a profit. Nonprofits are organizations that use their revenue to pursue a mission — like feeding the hungry, protecting the environment, or funding medical research. The Boy Scouts of America is itself a nonprofit organization.
+Not every business exists to make a profit. Nonprofits are organizations that use their revenue to pursue a mission — like feeding the hungry, protecting the environment, or funding medical research. Scouting America is itself a nonprofit organization.
 
 Nonprofits still need to manage money carefully, hire employees, and market their services. The difference is that any surplus goes back into the mission, not into the pockets of owners or shareholders.
 

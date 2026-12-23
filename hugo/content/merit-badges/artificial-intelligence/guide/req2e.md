@@ -57,7 +57,7 @@ Google DeepMind's AlphaGo defeated world champion Lee Sedol at the board game Go
 
 ### 2022 — ChatGPT Changes Everything
 
-In November 2022, OpenAI released ChatGPT to the public. It could write essays, answer questions, generate code, and hold remarkably human-like conversations. Within two months, it reached **100 million users** — the fastest-growing consumer application in history. ChatGPT brought generative AI into the mainstream and sparked a worldwide conversation about how AI will reshape society.
+In November 2022, OpenAI released ChatGPT to the public. It could write essays, answer questions, generate code, and hold remarkably human-like conversations. Within two months, it reached **100 million users** — the fastest growth of any consumer app up to that time. ChatGPT brought generative AI into the mainstream and sparked a worldwide conversation about how AI will reshape society.
 
 ### 2023–Present — The Age of AI Everywhere
 

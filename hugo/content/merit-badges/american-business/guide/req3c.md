@@ -29,7 +29,7 @@ A company's reputation is one of its most valuable assets. A single scandal — 
 
 ### The Law Is Not Enough
 
-Many things are legal but not ethical. A company might find a loophole that lets it avoid paying taxes, or it might use deceptive advertising that technically does not break any law. Just because something is legal does not mean it is right. Ethical businesses go beyond what the law requires and ask, "Is this the right thing to do?"
+Many things are legal but not ethical. A company might find a loophole that lets it avoid paying taxes, or it might run an ad that is true word for word but still leaves people with the wrong idea. (An ad that actually deceives people is against the law.) Just because something is legal does not mean it is right. Ethical businesses go beyond what the law requires and ask, "Is this the right thing to do?"
 
 {{< drg/did-you-know >}}
 In 2001, the energy company Enron collapsed after it was revealed that executives had used dishonest accounting tricks to hide billions of dollars in debt. Thousands of employees lost their jobs and retirement savings. The scandal led to new laws (like the Sarbanes-Oxley Act) that require greater financial transparency. Enron became a cautionary tale about what happens when ethics fail.

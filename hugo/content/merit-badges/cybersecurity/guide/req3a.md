@@ -30,7 +30,7 @@ This is the layer closest to you — your phone, laptop, tablet, gaming console,
 - Botnet recruitment: compromised devices can be secretly used to attack other systems
 
 {{< drg/did-you-know >}}
-In 2016, a massive cyberattack called the Mirai botnet took down major websites including Twitter, Netflix, and Reddit — not by attacking those sites directly, but by hijacking over 600,000 home devices like security cameras and routers that had weak default passwords. Your home router could be a weapon without you knowing.
+In 2016, a massive cyberattack called the Mirai botnet took down major websites including Twitter, Netflix, and Reddit — not by attacking those sites directly, but by hijacking hundreds of thousands of devices like security cameras and routers that had weak default passwords. Your home router could be a weapon without you knowing.
 {{< /drg/did-you-know >}}
 
 ## Business and Enterprise Systems
@@ -56,7 +56,7 @@ This is where cybersecurity becomes a matter of life and death. **Critical infra
 - Transportation: air traffic control, train switching systems, and traffic signals all run on computer systems
 
 {{< drg/safety-first >}}
-Cyberattacks on critical infrastructure are not hypothetical. In 2021, attackers used ransomware to shut down Colonial Pipeline, which supplies roughly 45% of the fuel to the eastern United States. Gas stations ran dry, airlines could not refuel, and it took days to restore operations. In the same year, a hacker attempted to change the chemical levels at a Florida water treatment plant to dangerous concentrations. An alert operator caught the change in time.
+Cyberattacks on critical infrastructure are not hypothetical. In 2021, attackers used ransomware to shut down Colonial Pipeline, which supplies roughly 45% of the fuel to the eastern United States. Some gas stations ran dry, and it took days to restore operations. In the same year, someone raised a chemical setting at a water plant in Oldsmar, Florida, to a dangerous level, and an operator put it back within minutes. It was reported as a hack, but a former city manager later said it was probably an employee's mistake. Either way, it showed that water plants need protection.
 {{< /drg/safety-first >}}
 
 ## Choosing Your Three for Your Counselor

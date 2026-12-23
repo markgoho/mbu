@@ -120,8 +120,8 @@ Your lesson must include these four elements:
 
 The interactive demo is the highlight of your lesson. Here are ideas that work well with groups:
 
-- **Live chatbot Q&A:** Open ChatGPT or Google Gemini and let the Scouts suggest questions. Show how different prompts lead to different answers.
-- **Teachable Machine group activity:** Train an image classifier together using the webcam — have each Scout contribute training images.
+- **Live chatbot Q&A:** Open ChatGPT or Google Gemini on your own screen and let the Scouts suggest questions. You do the typing, because most chatbots do not allow users under 13. Never type in anyone's name or personal details. Show how different prompts lead to different answers.
+- **Teachable Machine group activity:** Train an image classifier together using the webcam. Use objects or hand signs instead of faces, and do not save or upload pictures of other Scouts.
 - **"AI or Not?" game:** Run the same game from Requirement 2d with your group. Show scenarios and have them vote.
 - **Prompt engineering challenge:** Give everyone the same task ("write a camping packing list") and see who can write the best prompt. Compare results.
 - **AI art creation:** Use a free image generator to create merit badge-themed artwork based on audience suggestions.

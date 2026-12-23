@@ -44,13 +44,15 @@
       "v": "a662d1e9"
     },
     {
-      "id": "world-map-sites",
+      "id": "six-sites-map",
       "file": "req4a.md",
-      "style": "illustrated",
-      "description": "A stylized illustrated world map on aged parchment paper with five archaeological sites marked with red pins and labels: Mesa Verde (Colorado, USA), Cahokia Mounds (Illinois, USA), Pompeii (Italy), Great Zimbabwe (Southern Africa), and Lascaux Cave (France). Dotted lines connect the pins. Each pin has a small icon representing the site — cliff dwellings, a mound, a volcano, stone walls, and a cave painting.",
-      "width": 800,
-      "height": 447,
-      "v": "19ef8dab"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Map of the Americas, Europe and Africa with six numbered sites: 1 Mesa Verde and 2 Cahokia and 3 Jamestown in the United States, 4 Lascaux in France, 5 Pompeii in Italy, and 6 Great Zimbabwe in southern Africa",
+      "value": "Puts each site in its real place.",
+      "width": 1260,
+      "height": 950,
+      "v": "db1bc034"
     },
     {
       "id": "scout-presenting",

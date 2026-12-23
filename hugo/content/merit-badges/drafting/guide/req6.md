@@ -34,7 +34,7 @@ Here are some industry-specific angles to consider. Think about which one resona
 **Architectural** — Building Information Modeling (BIM) goes beyond flat drawings to create a complete digital twin of a building. Architects, structural engineers, mechanical engineers, and electrical engineers all work on the same model. If an HVAC duct conflicts with a structural beam, the software detects the clash before construction begins.
 
 {{< drg/did-you-know >}}
-SpaceX uses CAD and simulation so extensively that they can design, test, and iterate on rocket engine components in days rather than months. Their Raptor engine went through hundreds of digital design iterations before the first physical prototype was built — an approach that would have been impossible with manual drafting.
+GE engineers went through about 50 versions of a 3D-printed jet engine fuel nozzle before they had one that worked. Because the design was a CAD file, they could change it and print the next version instead of making new tools each time.
 {{< /drg/did-you-know >}}
 
 ## Lettering Execution

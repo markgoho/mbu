@@ -17,7 +17,7 @@ This requirement helps you see the real people behind the games. Your goal is no
 
 ### Get Permission and Prepare
 
-Because the requirement says you need parent or guardian permission and counselor approval, take care of both before the visit or interview. Then prepare questions that help you learn about both the job itself and its place in the pipeline.
+Because the requirement says you need parent or guardian permission and counselor approval, take care of both before the visit or interview. Bring a parent or guardian, or another adult they approve, and never meet or video chat alone with an adult you do not know. Then prepare questions that help you learn about both the job itself and its place in the pipeline.
 
 ### Roles You Might Meet
 

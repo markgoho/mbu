@@ -16,7 +16,7 @@ next_title: "James E. West"
 
 ## Who Was Ernest Thompson Seton?
 
-Ernest Thompson Seton (1860-1946) was a British-born, American-raised naturalist, wildlife artist, author, and youth leader. He was the BSA's first Chief Scout and brought a deep love of nature and woodcraft into the Scouting program.
+Ernest Thompson Seton (1860-1946) was a naturalist who was born in England and grew up in Canada. He was also a wildlife artist, author, and youth leader. He was the BSA's first Chief Scout and brought a deep love of nature and woodcraft into the Scouting program.
 
 **Key facts for your biographical summary:**
 

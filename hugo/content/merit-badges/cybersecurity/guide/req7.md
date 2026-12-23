@@ -77,7 +77,7 @@ You get a notification from a stranger through your family's smart doorbell. The
 - **Smart toys** — connected stuffed animals and games that record conversations
 
 {{< drg/did-you-know >}}
-In 2015, security researchers demonstrated they could remotely take control of a Jeep Cherokee through its internet-connected entertainment system — steering the vehicle, disabling the brakes, and killing the engine while it was on the highway. Chrysler recalled 1.4 million vehicles to patch the vulnerability.
+In 2015, security researchers demonstrated they could remotely take control of a Jeep Cherokee through its internet-connected entertainment system — cutting its power on the highway, and disabling the brakes at low speed. Chrysler recalled 1.4 million vehicles to patch the vulnerability.
 {{< /drg/did-you-know >}}
 
 ## General IoT Protection Rules
@@ -97,7 +97,7 @@ No matter which four devices you discuss, these principles apply to all of them:
     url="https://www.ibm.com/think/topics/internet-of-things"
     description="A comprehensive overview of IoT technology, applications, and security considerations from IBM." >}}
 
-{{< drg/image src="images/iot-smart-home-network.avif" alt="Cutaway house showing IoT devices in different rooms connected by dotted lines to a central Wi-Fi router" >}}
+{{< drg/image src="images/one-router-many-devices.avif" alt="Outline of a house with one router in the middle. Dotted lines join it to a smart TV, a video doorbell, a game console, a smart speaker, a smart thermostat and a phone" caption="Every device joins the same router, so one weak device can put the others at risk." >}}
 
 {{< drg/next-page
     text="You understand the security challenges of our connected world"

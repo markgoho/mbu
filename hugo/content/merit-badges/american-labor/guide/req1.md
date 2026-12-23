@@ -44,7 +44,7 @@ The Fair Labor Standards Act establishes the standard 40-hour workweek and requi
 Wages are one of the most debated labor topics in America. The federal minimum wage sets a floor, but many states and cities set higher minimums. Workers in tipped occupations (like restaurant servers) often have a lower base wage. The question of what constitutes a "living wage" — enough to cover basic needs like housing, food, and transportation — is at the center of many labor discussions.
 
 {{< drg/did-you-know >}}
-The first federal minimum wage was set in 1938 at just 25 cents per hour. Adjusted for inflation, that would be roughly $5.00 today — still below the current federal minimum wage.
+The first federal minimum wage was set in 1938 at just 25 cents per hour. Adjusted for inflation, that would be a little under $6.00 today — less than the current federal minimum wage of $7.25.
 {{< /drg/did-you-know >}}
 
 #### Job Security and Seniority

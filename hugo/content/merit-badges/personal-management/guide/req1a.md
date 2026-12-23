@@ -47,7 +47,7 @@ Before finalizing your choice, think about whether this item is a **need** or a 
 - **Want:** Something that improves quality of life but is not strictly necessary — a bigger TV, a vacation, a gaming console
 
 {{< drg/did-you-know >}}
-The average American household spends about $63,000 per year. Understanding the difference between needs and wants helps families direct money where it matters most, while still enjoying life.
+The average American household spent about $81,900 in 2025, according to the Bureau of Labor Statistics. Understanding the difference between needs and wants helps families direct money where it matters most, while still enjoying life.
 {{< /drg/did-you-know >}}
 
 Most major purchases fall somewhere in between. A car might be a need, but a *brand-new* car is partly a want. Being honest about this distinction will help you in the next steps when you build your savings plan.

@@ -56,13 +56,13 @@ The program does not need to be huge. It just needs to show that you are getting
 {{< drg/external-link
     title="GitHub Docs — Hello World"
     url="https://docs.github.com/en/get-started/start-your-journey/hello-world"
-    description="GitHub's beginner documentation is useful if your second environment involves saving code, tracking changes, or sharing work online." >}}
+    description="GitHub's beginner documentation is useful if your second environment involves saving code, tracking changes, or sharing work online. You must be at least 13 to have a GitHub account." >}}
 
 {{< drg/tip >}}
 After finishing your second project, write down two short notes: one thing this language made easier and one thing it made harder. Those notes will make your counselor discussion much stronger.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/two-coding-environments-comparison.avif" alt="Side-by-side screens showing the same simple logic built in two different programming environments with notes about syntax and tools" >}}
+{{< drg/image src="images/one-program-two-languages.avif" alt="The same program in Python and in JavaScript. Each one sets temp to 85, checks whether temp is more than 80, and prints Hot day" caption="Python uses a colon and an indent. JavaScript uses parentheses around the test, braces and semicolons. Your own program must also take input." >}}
 
 You now have one more project left. That last project is a good place to stretch your comfort zone and show how flexible programming skills can be.
 

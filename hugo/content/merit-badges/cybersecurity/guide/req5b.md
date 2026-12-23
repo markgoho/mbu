@@ -30,7 +30,7 @@ Software updates typically include three types of changes:
 Security patches are by far the most important. When a security researcher discovers a vulnerability, the software company races to create a patch before attackers can exploit it. Once the patch is released, the clock starts ticking — attackers reverse-engineer the patch to figure out the vulnerability it fixes, then target anyone who has not updated yet.
 
 {{< drg/did-you-know >}}
-The WannaCry ransomware attack of 2017 exploited a vulnerability in Windows that Microsoft had already patched *two months earlier*. Every computer that was infected could have been protected by simply installing the update. Over 230,000 computers in 150 countries were hit because their owners clicked "Remind me later."
+The WannaCry ransomware attack of 2017 exploited a vulnerability in Windows that Microsoft had already patched *two months earlier*. Over 230,000 computers in 150 countries were hit. Most of them could have been protected by installing the update.
 {{< /drg/did-you-know >}}
 
 ### What Kinds of Problems Updates Prevent

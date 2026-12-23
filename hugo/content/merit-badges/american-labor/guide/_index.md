@@ -17,7 +17,7 @@ Labor is about more than paychecks. It is about dignity, safety, opportunity, an
 
 ### Then — The Fight for Basic Rights
 
-In the 1800s and early 1900s, American workers faced brutal conditions. Children as young as five worked in coal mines and textile mills. Factory shifts lasted 12 to 16 hours, six or seven days a week. Injuries were common, and workers who were hurt on the job were simply replaced. There were no weekends, no minimum wage, and no safety rules.
+In the 1800s and early 1900s, American workers faced brutal conditions. Children younger than ten worked in coal mines, canneries, and textile mills. Factory shifts lasted 12 to 16 hours, six or seven days a week. Injuries were common, and workers who were hurt on the job were simply replaced. There were no weekends, no minimum wage, and no safety rules.
 
 Workers began organizing into unions to demand change. They marched, they went on strike, and sometimes they were met with violence. Slowly, laws were passed: child labor was banned, the eight-hour workday became standard, and workers gained the right to bargain collectively with their employers.
 

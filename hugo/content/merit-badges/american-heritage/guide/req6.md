@@ -49,7 +49,7 @@ Archivists and librarians are the keepers of primary sources — the original do
 **Education:** A bachelor's degree is required; a master's degree in library science (MLS) or archival studies is standard for most positions.
 
 {{< drg/did-you-know >}}
-The National Archives employs about 3,000 people across the country. They care for more than 13 billion pages of documents, 40 million photographs, and millions of maps, charts, and architectural drawings.
+The staff of the National Archives work at sites across the country. They care for more than 13 billion pages of documents, 40 million photographs, and millions of maps, charts, and architectural drawings.
 {{< /drg/did-you-know >}}
 
 ### Archaeology

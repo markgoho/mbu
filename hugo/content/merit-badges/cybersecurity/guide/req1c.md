@@ -80,7 +80,7 @@ You are hiking on a Scout outing and want to check the trail map on your phone. 
     url="https://www.kidsplus.com/parent-resources/doctors-notes/computer-ergonomics/"
     description="Guidance from pediatric specialists on setting up ergonomic workstations for young people." >}}
 
-{{< drg/image src="images/ergonomic-desk-setup.avif" alt="Side-view diagram of proper computer workstation ergonomics showing screen at eye level, elbows at 90 degrees, feet flat on floor" >}}
+{{< drg/image src="images/desk-posture-from-the-side.avif" alt="Side view of a person at a desk. The top of the screen is at or just below eye level and 20 to 40 inches away. The back is supported, elbows bend about 90 degrees, wrists are straight, and feet are flat on the floor" caption="Set the chair height first, then the screen." >}}
 
 {{< drg/next-page
     text="You have covered the physical and digital safety basics"

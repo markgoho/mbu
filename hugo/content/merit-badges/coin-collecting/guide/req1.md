@@ -49,7 +49,7 @@ After striking, coins pass through automated inspection systems that check for d
 The U.S. Mint produces roughly 14 billion coins per year. Laid edge to edge, that is enough to circle the Earth more than 20 times.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/coin-striking-process.avif" alt="Diagram showing the six steps of coin production: metal coil, blanking press punching circles, annealing furnace, upsetting mill adding rim, coining press with two dies striking, and finished coins in a bag" >}}
+{{< drg/image src="images/coin-six-steps.avif" alt="Making a coin: A roll of metal, B punch out blanks, C heat and wash, D raise the rim, E strike both sides at once, F check and count" caption="These pictures start at step 3 on this page. In E, a ring called the collar keeps the coin round while the dies strike." >}}
 
 ## Active U.S. Mint Facilities
 
@@ -69,7 +69,7 @@ Located in San Francisco, California. Once a major producer of circulating coins
 
 ### West Point Mint (W)
 
-Located at the United States Military Academy in West Point, New York. This facility produces gold, silver, and platinum bullion coins, as well as commemorative coins marked with a "W." It also serves as a secure storage site for gold and silver bullion.
+Located in West Point, New York, near the United States Military Academy. This facility produces gold, silver, and platinum bullion coins, as well as commemorative coins marked with a "W." It also serves as a secure storage site for gold and silver bullion.
 
 ### Headquarters — Washington, D.C.
 
@@ -88,7 +88,7 @@ When you examine your coins for this badge, look for the mint mark. On modern co
     url="https://www.usmint.gov/learn/coin-and-medal-programs/how-coins-are-made"
     description="The official U.S. Mint page walks through the entire coin production process with photos and diagrams." >}}
 
-{{< drg/image src="images/us-mint-facilities-map.avif" alt="A simple map of the United States showing the locations of all active U.S. Mint facilities: Philadelphia (PA), Denver (CO), San Francisco (CA), West Point (NY), Washington D.C. headquarters, and Fort Knox (KY), with each location labeled with its mint mark letter" >}}
+{{< drg/image src="images/mint-locations-map.avif" alt="Map of the United States. Coins are made in San Francisco (S), Denver (D), Philadelphia (P) and West Point (W). Washington has the Mint's offices and Fort Knox is a vault" caption="The letters are the mint marks to look for on your coins." >}}
 
 ## Why This Matters to Collectors
 

@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/landscape-architecture/guide/req5/"
-prev_title: "Req 5 — Exploring Landscape Architecture Careers"
+prev_title: "Exploring Landscape Architecture Careers"
 ---
 
 ## A. Congratulations
@@ -18,7 +18,7 @@ That is where features like rain gardens, bioswales, tree trenches, permeable pa
 
 These ideas matter because hard surfaces such as parking lots and roofs increase runoff. More runoff means more erosion, more flooding, and more pollution carried into waterways. Good design can reduce those problems while still making a place attractive.
 
-{{< drg/image src="images/stormwater-features-comparison.avif" alt="Side-by-side comparison of a rain garden, bioswale, permeable pavement, and planted detention area" >}}
+{{< drg/image src="images/four-stormwater-features.avif" alt="Four sections through the ground. A rain garden is a shallow bowl where water soaks in. A bioswale is a planted channel, seen from the side, that moves water downhill. Permeable paving lets water through gaps into gravel. A planted basin holds deep water and lets it out through a pipe" caption="Blue arrows show water soaking in. Red arrows show water moving away." >}}
 
 If you enjoyed the drainage part of [Req 4](/merit-badges/landscape-architecture/guide/req4/), this is a great area to keep exploring. Many schools, parks, and civic sites now use visible green infrastructure so visitors can actually see how stormwater is being managed.
 

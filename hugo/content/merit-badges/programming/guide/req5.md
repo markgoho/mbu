@@ -12,7 +12,7 @@ next_title: "First Language Project"
 
 {{< drg/requirement number="5" />}}
 
-You must choose exactly **three** options here — and in this badge, that means all three project pages. The real choice is not whether to do three projects. It is **which three languages and development environments** will help you learn the most.
+You must choose exactly **three** options here — and in this badge, that means all three project pages. The real choice is not whether to do three projects. It is **which three languages and development environments** will help you learn the most. The requirement says to select them with your counselor's guidance, so talk with your counselor before you start.
 
 ## Your Options
 

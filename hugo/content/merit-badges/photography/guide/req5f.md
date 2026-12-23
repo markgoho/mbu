@@ -16,7 +16,7 @@ This requirement gives you choices, but each choice says something different abo
 
 ### Candid
 
-A candid photo catches a real moment without the subject performing for the camera. It often feels natural and honest. Good candid photos usually come from patience and observation.
+A candid photo catches a real moment without the subject performing for the camera. It often feels natural and honest. Candid does not mean secret: ask ahead of time whether it is all right to take pictures, and delete a picture if the person asks you to. Good candid photos usually come from patience and observation.
 
 ### Posed
 

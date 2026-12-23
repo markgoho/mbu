@@ -43,7 +43,7 @@ The two key factors in digital audio quality are:
 
 Think of it like a flipbook: each page shows a single frame, and when you flip through them fast enough, you see smooth motion. Audio sampling works the same way — enough snapshots played back fast enough sound like continuous music.
 
-{{< drg/image src="images/sound-digitization.avif" alt="Diagram showing a smooth analog sound wave being converted to a stepped digital representation with sampling points" >}}
+{{< drg/image src="images/sound-wave-samples.avif" alt="A smooth sound wave with 16 dots on it. Below, each dot has become a bar whose height is the number the computer stores" caption="CD audio takes 44,100 samples each second." >}}
 
 ## How Images Are Digitized
 

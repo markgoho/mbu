@@ -19,7 +19,7 @@ A compound bow looks more mechanical than a recurve, and that is because it is. 
 
 - **Riser:** The central frame of the bow. On a compound bow, the riser is typically made of machined aluminum or carbon and holds the grip, arrow rest, sight mount, and stabilizer mount.
 - **Upper Limb and Lower Limb:** Shorter and stiffer than recurve limbs, compound limbs store energy through a cam-and-cable system rather than by bending dramatically.
-- **Cams (or Wheels):** The round or oval pulleys at each limb tip. These are the defining feature of a compound bow. The cam system creates a mechanical advantage called "let-off" — once you pull past a peak weight, the holding weight drops dramatically (often to 20–15% of the peak), letting you hold at full draw more comfortably while aiming.
+- **Cams (or Wheels):** The round or oval pulleys at each limb tip. These are the defining feature of a compound bow. The cam system creates a mechanical advantage called "let-off" — once you pull past a peak weight, the holding weight drops dramatically (often to about 20 percent of the peak), letting you hold at full draw more comfortably while aiming.
 - **Cables:** Steel or synthetic cords that connect the cams and limbs. The cables work with the cams to create the let-off effect.
 - **Cable Guard/Cable Slide:** A rod or roller system that routes the cables away from the arrow's path so the fletchings do not hit them during the shot.
 - **Bowstring:** The string that the archer pulls to draw the bow. On a compound bow, the string wraps around both cams.
@@ -30,7 +30,7 @@ A compound bow looks more mechanical than a recurve, and that is because it is. 
 - **Stabilizer:** A weighted rod that extends from the front of the riser to reduce vibration and balance the bow during the shot.
 
 {{< drg/did-you-know >}}
-The compound bow was invented in 1966 by Holless Wilbur Allen of Billings, Missouri. He filed the patent in 1969, and it revolutionized archery — especially bowhunting — by making it possible to hold at full draw for much longer while aiming.
+Holless Wilbur Allen of Missouri applied for a patent on the compound bow in 1966 and received it in 1969. His design revolutionized archery — especially bowhunting — by making it possible to hold at full draw for much longer while aiming.
 {{< /drg/did-you-know >}}
 
 ## Req 5b — Care and Storage
@@ -62,17 +62,17 @@ The compound bow was invented in 1966 by Holless Wilbur Allen of Billings, Misso
 
 The 11 Steps of Shooting are the same sequence used for both recurve and compound bows. The core principles are identical, but a few steps have compound-specific details:
 
-1. **Stance** — Same as recurve: feet shoulder-width apart, body perpendicular to the target.
-2. **Nock** — Place the arrow on the rest and clip the nock onto the string at the nocking point.
-3. **Set Draw Hand** — If using a finger release, same as recurve. If using a mechanical release, clip the release aid onto the string loop (D-loop) or directly onto the string.
-4. **Set Bow Hand** — Same open, relaxed grip in the web of the hand.
-5. **Pre-Draw** — Raise the bow and begin the draw.
-6. **Draw** — Pull through the peak weight using your back muscles. You will feel the let-off engage as you pass the "wall" — the point where the cams roll over and the weight drops.
-7. **Anchor** — Bring the string to your anchor point. With a release aid, this is often the corner of your jaw or below your ear. With fingers, same as recurve.
-8. **Aim** — Align your sight pin with the target. The reduced holding weight at full draw gives you more time to aim steadily — this is one of the compound bow's biggest advantages.
-9. **Release** — If using a release aid, squeeze the trigger smoothly with steady back tension. If using fingers, relax and let the string slide off.
-10. **Follow-Through** — Hold your position. Keep your bow arm up and draw hand in place until the arrow hits.
-11. **Feedback** — Evaluate the shot. Was the release clean? Did the pin stay on target?
+1. **Stance**: Same as for a recurve. Straddle the shooting line with your feet shoulder-width apart.
+2. **Nock**: Place the arrow on the rest and snap the nock onto the string at the nocking point.
+3. **Hook and Grip**: With a finger release, hook the string the same way as on a recurve. With a mechanical release, clip it onto the string loop (D-loop) or the string, and keep your finger off the trigger. Hold the bow with a loose hand.
+4. **Posture/Alignment (Set)**: Stand tall, turn your head toward the target, and keep your bow arm out of the string's path.
+5. **Raise Bow (Set-Up)**: Lift the bow until your bow hand is at shoulder height.
+6. **Draw**: Pull straight back with your back muscles. The weight peaks and then drops as the cams roll over. That drop is the let-off.
+7. **Anchor**: Bring your hand to the same spot on your face every time. With fingers, that is the corner of your mouth. With a release aid, it is often the corner of your jaw.
+8. **Transfer to Hold**: Move your drawing elbow slightly behind the arrow so your back holds the weight.
+9. **Aim**: Line up your sight pin, or the point of the arrow, with the target. The let-off gives you more time to aim steadily.
+10. **Release/Follow-Through**: With fingers, relax them and let the string roll off. With a release aid, squeeze the trigger smoothly. Keep your bow arm up.
+11. **Feedback**: Think about the shot. Was the release clean? What would you improve?
 
 {{< drg/tip >}}
 The "wall" on a compound bow is the point at full draw where the cams have fully rotated and you cannot pull the string any farther. When you feel the wall, settle into your anchor and aim — do not try to pull past it.

@@ -57,11 +57,11 @@ Tab or glove — which is better? It comes down to personal preference. Tabs giv
 A quiver holds your arrows safely and keeps them accessible. Quivers come in several styles:
 
 - **Hip quiver:** Hangs from your belt at your side. Most common for target archery.
-- **Back quiver:** Slings over your shoulder with arrows pointing up behind you. Traditional style, popular for field archery and historical reenactment.
+- **Back quiver:** Slings over your shoulder with the points down and the fletching sticking up behind you. Traditional style, popular for field archery and historical reenactment.
 - **Ground quiver:** A stand that holds arrows upright next to the shooting line. Common at ranges.
 - **Bow-mounted quiver:** Attaches directly to the bow. Used mainly for bowhunting.
 
-- **Use:** Place arrows point-down in the quiver (hip or ground quiver) or point-up (back quiver). Always retrieve arrows from the quiver — never from the ground or your other hand.
+- **Use:** Always place arrows in the quiver with the points down. Always retrieve arrows from the quiver — never from the ground or your other hand.
 - **Why:** Loose arrows are a tripping and stabbing hazard. A quiver keeps them organized, protected, and ready to use.
 - **Care:** Check for worn stitching, broken clips, or bent supports. Clean fabric quivers periodically.
 - **Storage:** Store upright or hanging. Remove arrows before long-term storage.

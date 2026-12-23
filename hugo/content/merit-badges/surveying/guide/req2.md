@@ -50,7 +50,7 @@ A simple field-note pattern might include:
 - distance measured
 - short remarks, such as "large boulder" or "double-trunk cedar"
 
-{{< drg/image src="images/radial-survey-field-notes.avif" alt="Diagram of a radial survey field notebook with station point, angle rays, distances, and labeled features" >}}
+{{< drg/image src="images/radial-survey-notes.avif" alt="A five-sided lot with corners A to E and an oak, a rock and a shrub, all measured from corner A. The notes list the angle from line A to B and the distance: B 0 degrees 100 feet, C 45 degrees 150 feet, D 75 degrees 140 feet, E 90 degrees 110 feet, oak 20 degrees 65 feet, rock 60 degrees 90 feet, shrub 80 degrees 50 feet" caption="Every angle is turned clockwise from the line A to B. This sample has three features. You need five." >}}
 
 {{< drg/tip >}}
 Write down measurements immediately. Trusting your memory for "just one more point" is a fast way to mix up angles, distances, or feature names.
@@ -64,7 +64,7 @@ Surveying is not only about property boundaries. Real survey crews also pay atte
 
 {{< drg/inherited-requirement number="2b" req_path="2.b" />}}
 
-Now you compare two ways of measuring. Use GPS to locate three of the same points you already measured in 2a, then compare those distances with your earlier instrument-based work. Do not expect the numbers to match perfectly. The value of the comparison is understanding why.
+Now you compare two ways of measuring. Use GPS to locate three of the same points you already measured in 2a, then compare those distances with your earlier instrument-based work. Do not expect the numbers to match perfectly. A phone under open sky is usually right to within about 16 feet, so on a small lot the GPS distances can be far off. Survey-grade GPS is much closer. The value of the comparison is understanding why.
 
 ### Use GPS for a fair comparison
 

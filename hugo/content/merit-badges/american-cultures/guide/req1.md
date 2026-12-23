@@ -21,6 +21,8 @@ Pick your three cultural groups for the entire badge early on. Requirements 2, 3
 
 ---
 
+For every option that takes you somewhere or has you meet someone, get your parent or guardian's permission first, and bring them or another trusted adult.
+
 ### Option A: Attend a Festival or Celebration
 
 {{< drg/requirement number="1a" />}}
@@ -50,7 +52,7 @@ Juneteenth, which celebrates the end of slavery in the United States, became a f
 It is completely normal to feel a little awkward when you are the newcomer. Here is how to handle it:
 - **Smile and be open.** Most people at cultural events are proud of their heritage and happy to share it.
 - **Ask questions.** "Can you tell me about this tradition?" is almost always welcome.
-- **Try the food.** Sharing a meal is one of the oldest ways humans connect across differences.
+- **Try the food.** Sharing a meal is one of the oldest ways humans connect across differences. If you have a food allergy, ask what is in a dish before you taste it.
 - **Be respectful.** If a ceremony is taking place, watch quietly. Follow the lead of the people around you.
 {{< /drg/be-prepared >}}
 
@@ -105,7 +107,7 @@ A one-on-one conversation can teach you things no book or website ever could. He
 - "What has changed about your community's traditions over time?"
 
 {{< drg/safety-first >}}
-Always arrange conversations through a trusted adult — your parent, counselor, or Scout leader. Meet in public places or with an adult present. This is standard Scout safety practice for meeting with adults outside your family.
+Always arrange conversations through a trusted adult — your parent, counselor, or Scout leader. Have your parent, guardian, or another trusted adult with you the whole time, even in a public place or on a video call. Never meet anyone alone.
 {{< /drg/safety-first >}}
 
 {{< drg/tip >}}
@@ -129,7 +131,7 @@ This option asks you to go beyond observing — you actually learn a piece of a 
 
 **Where to learn:**
 
-- Ask a member of the cultural group to teach you directly (this counts for Option C too!)
+- Ask a member of the cultural group to teach you directly (but you need a **different** group for your second option)
 - Visit your local library for recordings, books of folk tales, or poetry anthologies
 - Look for community classes or workshops in traditional dance or music
 - Museums and cultural centers often have educational programs

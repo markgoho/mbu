@@ -26,7 +26,7 @@ A pet, farm animal, zoo animal, or backyard bird can all work. The requirement d
 - wait for alert ears, open eyes, or interesting behavior
 
 {{< drg/safety-first >}}
-Do not approach wildlife too closely, bait animals for a photo, or disturb nests, dens, or resting places. If your presence changes the animal's behavior, you are too close.
+Do not approach wildlife too closely, bait animals for a photo, or disturb nests, dens, or resting places. If your presence changes the animal's behavior, you are too close. Many national parks require at least 25 yards from most animals and 100 yards from bears and wolves, so use zoom instead of walking closer. Ask the owner before you photograph or go near a pet or farm animal.
 {{< /drg/safety-first >}}
 
 ### Patience beats chasing

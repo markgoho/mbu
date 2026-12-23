@@ -49,7 +49,7 @@ Mechanical models almost always need adjustment. Axles may bind. Pulleys may wob
 If you use digital tools, simulate fit and movement before building. But even a well-designed digital model still needs real-world testing because friction, loose joints, and material flex can change the result.
 
 {{< drg/tip >}}
-Build one moving section first before committing to the whole device. A small test rig can save a lot of wasted material if an axle hole is too tight or a lever ratio does not work the way you expected.
+Build one moving section first before committing to the whole device. Wear safety glasses when you test, because parts under tension can snap and fly. A small test rig can save a lot of wasted material if an axle hole is too tight or a lever ratio does not work the way you expected.
 {{< /drg/tip >}}
 
 ## Materials and Construction Choices

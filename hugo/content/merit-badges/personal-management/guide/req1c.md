@@ -81,7 +81,7 @@ Timing can make a big difference. Many products go on sale at predictable times 
 - **Outdoor gear:** End of season (winter gear on sale in spring, summer gear on sale in fall)
 
 {{< drg/did-you-know >}}
-The average American can save 20 to 40 percent on major purchases just by timing them right. Retailers follow predictable sale cycles, and knowing those patterns puts money back in your pocket.
+Retailers follow sale cycles you can often predict, and knowing those patterns can put money back in your pocket.
 {{< /drg/did-you-know >}}
 
 ### Writing Your Shopping Strategy

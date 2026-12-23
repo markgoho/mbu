@@ -45,12 +45,12 @@ Try encoding a message for a friend or fellow Scout, then give them the key and 
 Apps with E2EE include **Signal** (widely considered the gold standard for secure messaging), **WhatsApp**, and **iMessage** (between Apple devices).
 
 **Why E2EE is more secure than SMS:**
-- SMS text messages are sent in plain text across cell towers — they can be intercepted
+- SMS text messages are not end-to-end encrypted — your phone company can read them, and they can sometimes be intercepted
 - Your carrier stores SMS messages on their servers
 - SMS is vulnerable to SIM swapping attacks
 - E2EE messages cannot be read even if the server is breached
 
-For your counselor, install Signal or another E2EE app (with parental permission), send a test message, and explain how the encryption works behind the scenes.
+For your counselor, get your parent or guardian's permission, download Signal or another E2EE app from your phone's official app store, and send a test message. Signal and WhatsApp both require you to be at least 13. Then explain how the encryption works behind the scenes.
 
 ---
 
@@ -63,7 +63,7 @@ A **hash** is a fixed-size digital fingerprint of data. Feed any file — no mat
 **How to create a hash:**
 - **Windows:** Open Command Prompt and type `certutil -hashfile filename SHA256`
 - **macOS/Linux:** Open Terminal and type `shasum -a 256 filename`
-- **Online:** Use a tool like tools4noobs.com/online_tools/hash/
+- **Online:** Use a tool like tools4noobs.com/online_tools/hash/ for a practice sentence. Don't paste private information into a website.
 
 **The demonstration:**
 1. Create a text file with a message
@@ -99,7 +99,7 @@ This is the most advanced option and gives you direct experience with asymmetric
     url="https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:online-data-security/xcae6f4a7ff015e7d:data-encryption-techniques/a/encryption-decryption-and-code-cracking"
     description="Interactive exercises on encryption techniques from basic ciphers to modern cryptography." >}}
 
-{{< drg/image src="images/cipher-wheel-activity.avif" alt="A colorful cipher wheel with outer and inner alphabet rings offset for encoding and decoding messages" >}}
+{{< drg/image src="images/cipher-wheel-shift-3.avif" alt="A cipher wheel with two rings of the alphabet. The inner ring is turned so that D sits under A. With this setting, SCOUT becomes VFRXW" caption="To read a coded message, find each letter on the inner ring and write down the letter outside it." >}}
 
 {{< drg/next-page
     text="You have experienced cryptography firsthand"

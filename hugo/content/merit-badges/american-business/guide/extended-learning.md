@@ -138,7 +138,7 @@ These organizations support business education, entrepreneurship, and economic l
     description="The federal agency that supports small businesses with loans, grants, counseling, and educational resources." >}}
 
 {{< drg/external-link
-    title="National Foundation for Teaching Entrepreneurship (NFTE)"
+    title="Network for Teaching Entrepreneurship (NFTE)"
     url="https://www.nfte.com/"
     description="Provides entrepreneurship education programs for young people, including curriculum, competitions, and mentoring." >}}
 

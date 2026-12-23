@@ -45,16 +45,22 @@ A photographer often gets so focused on the shot that they stop noticing the spa
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never climb onto railroad tracks, roofs, ledges, or unsafe structures for a better photo. If a location would be dangerous without a camera, it is still dangerous with one.
+Never take photos on or near railroad tracks. It is trespassing, and a train can reach you before you hear it. Stay off roofs, ledges, and unsafe structures too. If a location would be dangerous without a camera, it is still dangerous with one.
 {{< /drg/safety-first >}}
+
+### Respond when something goes wrong
+
+Stop shooting first. Move away from the danger, then give first aid or get an adult. Call 911 for a serious injury. Carry a small first-aid kit, a charged phone, and water, and tell someone where you will be.
 
 ### Prepare for weather, sun, and water
 
+Never point a camera with an optical viewfinder at the sun and look through it. The lens can focus sunlight and badly hurt your eye in an instant. Eclipse glasses do not protect you behind a lens, either.
+
 For **sun**, wear sunscreen, a hat, and light clothing when appropriate. Drink water before you feel thirsty. A long sports game or camp event can mean hours of exposure.
 
-For **rain or spray**, keep a dry bag, zipper bag, or rain cover ready. Wipe wet hands before handling electronics. If lightning is nearby, stop shooting and get to proper shelter.
+For **rain or spray**, keep a dry bag, zipper bag, or rain cover ready. Wipe wet hands before handling electronics. If you hear thunder or see lightning, stop shooting right away and get into a building or a hard-topped vehicle. Wait 30 minutes after the last thunder before you go back out.
 
-For **cold**, keep spare batteries warm in a pocket because cold drains them faster. For **heat**, give both yourself and your gear shade breaks. For **water**, avoid turning your back on waves and never wade deeper just to improve your composition.
+For **cold**, keep spare batteries warm in an inside pocket because cold drains them faster. Put each one in a case or cover its metal contacts so that keys or coins cannot short it out and start a fire. For **heat**, give both yourself and your gear shade breaks. For **water**, avoid turning your back on waves and never wade deeper just to improve your composition.
 
 {{< drg/tip >}}
 A simple neck strap or wrist strap prevents many dropped-camera accidents. Use it whenever you are near hard ground, water, or crowds.
@@ -92,6 +98,8 @@ Check the background before you post. House numbers, license plates, computer sc
 ### Respect other people
 
 Ask before posting photos of friends, younger Scouts, or family members. A funny picture to you might feel embarrassing to someone else. That is part of being trustworthy and kind with a camera.
+
+Never use a phone or camera in a restroom, shower, changing area, or anywhere else people expect privacy. Scouting's youth protection rules forbid it. Never take, ask for, or share nude or sexual pictures of anyone. If someone asks you for one, tell a parent, guardian, or another trusted adult.
 
 ### Think long-term
 
