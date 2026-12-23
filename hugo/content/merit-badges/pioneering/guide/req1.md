@@ -38,11 +38,13 @@ The most common pioneering hazards are not mysterious. They are the predictable 
 - **Tool misuse**: Saws, mallets, and knives used around spars and rope need clear spacing and attention.
   {{< /drg/checklist >}}
 
-### Safety rules from the pamphlet
+### Safety rules to know
 
-The *Pioneering* pamphlet lists safety points for every build. Your counselor will expect you to know these:
+These come from the *Pioneering* pamphlet and Scouting America's safety rules. Your counselor will expect you to know them:
 
 - **Height limit:** If anyone will be more than 6 feet above the ground, the council's risk management committee must review the project first. Anyone whose feet are more than 6 feet up must be on a top-rope belay.
+- **Working up high:** Scouts tie lashings from the ground. Scouting America's tool-use rules say no youth may work 4 feet up or higher.
+- **Water:** If anyone will be in water more than knee deep to build a bridge, Safe Swim Defense applies.
 - **Weather:** Don't work in rain or wet conditions. Rope and spars get slippery, and knots can slip.
 - **Safety officer:** Choose one person to watch the site, keep it clear, and check anchors and lashings. Mark every guy line with flagging tape.
 - **One voice:** Only one person gives instructions and signals.
@@ -122,12 +124,12 @@ Outdoor builds often last long enough for heat, cold, and sun exposure to matter
 Bring a simple site first-aid kit to every major build: gloves, bandages, gauze, tape, antiseptic wipes, tweezers, sunscreen, and water. You do not want the kit to be somewhere back at camp when the build site is where the problem happens.
 {{< /drg/tip >}}
 
-The official safety checklist is useful because it turns general safety ideas into a pre-build review you can use with your patrol.
+The official safety checklist is a short list of injuries that can happen on a build, with how to prevent and treat each one. One line needs care: for heatstroke, do not give the person anything to drink, even if they are awake. Call 911 and cool them fast.
 
 {{< drg/external-link
     title="Pioneering Safety Checklist (PDF)"
     url="https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Requirement%20Resources/Pioneering/Pioneering_Safety_Checklist.pdf"
-    description="Use this checklist to review site setup, lifting, tools, and structural safety before you start building." >}}
+    description="Prevention and first aid for common pioneering injuries, from rope burns to falls." >}}
 
 Use this short sunburn video as a reminder that even a cloudy day on an open field can do damage while you are focused on the project.
 

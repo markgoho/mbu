@@ -7,7 +7,11 @@
 {{- with . -}}
 <ol class="mbc-req-children">
   {{- range . }}
-  <li><span class="mbc-req-children__num">{{ .req_id }}.</span><div>{{ partial "mbc/req-text.html" .text }}{{ partial "mbc/req-children.html" .subrequirements }}</div></li>
+  {{- /* "option3" reads as "3."; a named option ("beef-cattle") already
+    opens its own text with "Option A—", so it gets a bullet. */ -}}
+  {{- $label := printf "%s." (strings.TrimPrefix "option" .req_id) -}}
+  {{- if gt (len $label) 5 }}{{ $label = "•" }}{{ end }}
+  <li><span class="mbc-req-children__num">{{ $label }}</span><div>{{ partial "mbc/req-text.html" .text }}{{ partial "mbc/req-children.html" .subrequirements }}</div></li>
   {{- end }}
 </ol>
 {{- end -}}
