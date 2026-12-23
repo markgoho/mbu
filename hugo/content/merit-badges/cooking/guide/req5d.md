@@ -32,12 +32,12 @@ You get to choose which meals use which method. A smart approach is to match the
 ### Camp Stove Cooking
 
 {{< drg/safety-first >}}
-Set up your camp stove on a flat, stable surface away from tents, dry brush, and overhanging branches. Never use a camp stove inside a tent or enclosed space. Keep the fuel canister upright and check all connections for leaks before lighting.
+Set up your camp stove on a flat, stable surface away from tents, dry brush, and overhanging branches. Never use a camp stove inside a tent or enclosed space. Keep the fuel canister upright and check all connections for leaks before lighting. An adult who knows the stove and its fuel must supervise. Keep spare fuel at least 20 feet from tents and buildings, and away from fires and lit stoves.
 {{< /drg/safety-first >}}
 
 **Tips for success:**
 - Light the stove according to the manufacturer's instructions. Practice before the trip if it is your first time.
-- Use a windscreen if your stove has one — wind steals heat and wastes fuel.
+- Set up out of the wind, which steals heat and wastes fuel. Never put a windscreen around a stove that sits on its fuel canister. The canister can get too hot and explode.
 - Adjust the flame just as you would at home. Camp stoves have excellent temperature control.
 - Keep a pot of water heating on a second burner (if available) for cleanup.
 

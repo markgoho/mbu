@@ -19,9 +19,9 @@ The standard camp dishwashing method uses three basins (or large pots) in sequen
 
 1. **Wash basin** — Hot water with biodegradable camp soap. Scrub dishes, pots, and utensils to remove all food residue.
 2. **Rinse basin** — Clean hot water (no soap). Rinse off all soap residue.
-3. **Sanitize basin** — Water with a capful of bleach (about 1 tablespoon per gallon) or very hot water. Dip items briefly to kill remaining bacteria.
+3. **Sanitize basin** — Cold water with a sanitizing tablet or a few drops of bleach. Follow the label for how much to use and how long to soak. Never mix bleach with another cleaner.
 
-After the three basins, air-dry everything on a clean surface or dry with a clean towel. Do not stack wet dishes — this traps moisture and promotes bacterial growth.
+After the three basins, air-dry everything on a clean surface. Do not stack wet dishes — this traps moisture and promotes bacterial growth.
 
 {{< drg/tip >}}
 Start heating your wash water before the meal is finished. By the time everyone has eaten and you have collected the dishes, your wash water will be hot and ready. This simple step can cut cleanup time in half.
@@ -71,7 +71,7 @@ After dishes are done and food is stored, clean the entire cooking area:
 
 This requirement says **lead** the cleanup — not do it all yourself. Good leadership means:
 
-- **Delegate tasks.** Assign someone to wash, someone to rinse, someone to dry, someone to handle trash, and someone to wipe down the cooking area.
+- **Delegate tasks.** Assign someone to wash, someone to rinse, someone to sanitize, someone to handle trash, and someone to wipe down the cooking area.
 - **Set the standard.** Check the work before declaring cleanup complete. Run your hand over the cooking surface — if it is sticky or greasy, it is not clean yet.
 - **Be present.** Stay involved and work alongside your team. Do not just give orders and walk away.
 
