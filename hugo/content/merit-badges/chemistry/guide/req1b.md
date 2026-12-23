@@ -76,9 +76,9 @@ Let's revisit sucrose, isopropyl alcohol, and waterproofing spray from Requireme
 |---|---|---|---|---|
 | **Sucrose** | Safety glasses (dust) | Optional gloves | Dust mask if grinding | Lab coat optional |
 | **Isopropyl alcohol** | Safety goggles | Nitrile gloves | Ventilation or fume hood | Lab coat |
-| **Waterproofing spray** | Safety goggles | Chemical-resistant gloves | Respirator with organic vapor cartridge | Use outdoors; full coverage clothing |
+| **Waterproofing spray** | Safety goggles | Chemical-resistant gloves | The kind the SDS names, if it calls for one | Use outdoors; full coverage clothing |
 
-Notice how the PPE requirements escalate as the hazard level increases. Sugar barely needs any protection. Rubbing alcohol needs goggles and gloves. Waterproofing spray — the most hazardous of the three — needs respiratory protection and should only be used outdoors.
+Notice how the PPE requirements escalate as the hazard level increases. Sugar barely needs any protection. Rubbing alcohol needs goggles and gloves. Waterproofing spray — the most hazardous of the three — can seriously harm your lungs. Use it only outdoors, with the wind at your back, and follow the SDS for your product on whether you need a respirator and which kind.
 
 {{< drg/safety-first >}}
 Always put on your PPE before you open any chemical container, and keep it on until you have finished working and cleaned up. Removing goggles "just for a second" is when accidents happen.
