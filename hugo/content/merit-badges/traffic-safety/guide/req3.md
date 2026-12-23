@@ -48,7 +48,7 @@ A driver cannot respond to what they cannot see. Visibility problems include dir
 
 ### The smear-and-clear test
 
-Spray washer fluid or water onto the windshield and run the wipers. Good blades should clear the glass smoothly. Bad blades chatter, skip, streak, or leave a greasy film that catches headlights.
+Mix a little liquid soap or soap powder with a small amount of water and whip it into thick suds. Smear the suds on the windshield and turn on the wipers. Good blades should clear the glass completely in about three wipes. If they don't, or if they chatter, skip, or streak, replace them. If the rear window has a wiper, test it the same way.
 
 {{< drg/checklist title="Visibility problems to notice" subtitle="Look through every window, not just the windshield" >}}
 
@@ -68,7 +68,7 @@ Spray washer fluid or water onto the windshield and run the wipers. Good blades 
 
 Your tires are the only parts of the vehicle touching the road. All braking, turning, and accelerating depend on those four contact patches. That is why tire condition matters so much.
 
-The recommended tire pressure is usually found on a sticker inside the driver's door frame, not on the maximum-pressure number molded into the tire sidewall. Use a tire gauge when the tires are cold. For tread, many people use the penny test, but any tread-depth gauge works even better.
+The recommended tire pressure is in the owner's manual and usually on a sticker inside the driver's door frame. The number molded into the tire sidewall is the maximum pressure, not the recommended one. Use a tire gauge when the tires are cold. A tire needs replacing when its tread is worn down to 1/16 of an inch. For tread, many people use the penny test, but any tread-depth gauge works even better.
 
 ### Why pressure and tread matter
 
@@ -109,14 +109,34 @@ If you have a flat near fast-moving traffic, your first job is scene safety. Mov
 
 ### Steps to explain in your demonstration
 
-1. secure the vehicle on level ground
-2. set the parking brake and hazards
-3. place the jack at the correct lift point
-4. loosen lug nuts before fully lifting if appropriate
-5. lift the vehicle enough to remove and replace the tire
-6. tighten lug nuts in a star pattern
-7. lower the vehicle and retighten
-8. check the repaired or replacement tire as soon as possible
+Do this only with an adult helping, and follow the owner's manual.
+
+1. park on firm, level ground and have everyone get out, well away from traffic
+2. put the vehicle in park, set the parking brake, and turn on the hazard flashers
+3. block the wheel diagonally opposite the flat so the vehicle cannot roll
+4. loosen each lug nut about one turn while the tire is still on the ground
+5. place the jack at the lift point shown in the owner's manual
+6. raise the vehicle just enough to take off the flat and put on the spare
+7. put the lug nuts on and snug them in a star pattern
+8. lower the vehicle, then tighten the lug nuts fully in a star pattern
+9. check the spare's pressure and follow its speed limit
+10. have a shop check the lug nuts and repair or replace the flat soon
+
+{{< drg/safety-first >}}
+A jack can slip. Never put any part of your body under a vehicle that is held up by a jack, and never start or lean on the vehicle while it is raised.
+{{< /drg/safety-first >}}
+
+### How to use tire sealant
+
+The requirement asks you to show how to use sealant too. Read the kit's instructions with your adult, then walk through the steps. You can do this without actually filling a good tire with sealant.
+
+1. check that the hole is small and in the tread, not in the sidewall, and that the sealant has not expired
+2. connect the sealant bottle, hose, and compressor the way the kit shows, with the hose tight on the tire valve
+3. run the compressor until the tire reaches the pressure on the door-frame sticker
+4. drive a short distance to spread the sealant, then check the pressure again
+5. stay under the kit's speed and distance limits and have the tire repaired or replaced soon
+
+If the tire will not hold pressure, do not drive on it. Call for help.
 
 {{< drg/video
     title="Tire Inflator and Sealant Kit (video)"

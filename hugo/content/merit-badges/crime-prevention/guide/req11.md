@@ -98,6 +98,7 @@ For each career, the BLS provides:
 - What is the starting salary in my state?
 - What is the salary range for experienced professionals?
 - Is this field growing? What's the projected job growth over the next 10 years?
+- What career goals could you reach in this field?
 - What are the advancement opportunities? (e.g., patrol officer → detective → sergeant → lieutenant)
 - What does a typical day look like?
 - What skills from Scouting would help in this career?

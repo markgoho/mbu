@@ -85,9 +85,9 @@ Domestic violence affects families of every background. Signs that someone may b
 
 ### How to Report
 
-If you suspect child abuse or domestic violence:
+If you suspect child abuse or domestic violence and someone is in danger right now, call **911**. Otherwise:
 
-- **Tell a trusted adult** — a parent, teacher, school counselor, coach, or Scout leader
+- **Tell a trusted adult** — a parent, teacher, school counselor, coach, or Scout leader. If that person is the problem, or does nothing, tell someone else.
 - **Call the Childhelp National Child Abuse Hotline: 1-800-422-4453** (available 24/7)
 - **Contact the National Domestic Violence Hotline: 1-800-799-7233** (or text START to 88788)
 - **Report to local child protective services** — every state has a reporting system
@@ -102,16 +102,16 @@ The three R's provide a simple framework for protecting yourself in any dangerou
 
 ### Recognize
 
-Learn to identify potentially dangerous situations before they escalate. This means:
+Learn to identify potentially dangerous situations before they escalate. Anyone could be an abuser. This means:
 
 - Trusting your instincts — if something feels wrong, it probably is
 - Being aware of your surroundings, especially in unfamiliar places
 - Knowing the warning signs of predatory behavior (excessive friendliness from strangers, attempts to isolate you, offering gifts or special attention)
 - Understanding that danger can come from people you know, not just strangers
 
-### Resist
+### Respond
 
-Take action to protect yourself:
+When someone does something that feels wrong or breaks the safety rules, take action to protect yourself:
 
 - Say "No" firmly and loudly if someone tries to touch you inappropriately or pressure you into something unsafe
 - Remove yourself from the situation — leave, walk away, go to a public place

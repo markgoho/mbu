@@ -15,7 +15,7 @@ next_title: "Company Departments and Jobs"
 A truck terminal is where freight, equipment, drivers, maintenance staff, and dispatch all come together. This requirement works best if you treat your visit like a field study. Bring a notebook, pay attention to safety rules, and ask clear questions so you can explain what you learned later.
 
 {{< drg/safety-first >}}
-Truck terminals are active workplaces. Stay with your host, wear any required safety gear, and never walk behind backing trucks, cross a loading area without permission, or climb on equipment unless you are invited and it is safe to do so. A terminal visit should teach you how safety is practiced, not put you in danger.
+Get your parent or guardian's permission, and go with a parent, guardian, or Scout leaders, never alone. Truck terminals are active workplaces. Stay with your host, wear any required safety gear, and never walk behind backing trucks, cross a loading area without permission, or climb on equipment unless you are invited and it is safe to do so. A terminal visit should teach you how safety is practiced, not put you in danger.
 {{< /drg/safety-first >}}
 
 ## Requirement 4a
@@ -101,7 +101,7 @@ The pamphlet also highlights two more major safety ideas: never exceed the speed
 
 The driver log is a safety record, not just paperwork. The pamphlet explains that every interstate driver must complete a driver's log for each day worked so hours-of-service rules can be followed. It says the daily log shows the driver's name, the date, and the number of miles driven that day, and that drivers keep a logbook containing all their daily logs.
 
-In practice, a driver log may also show duty status changes such as driving, on duty but not driving, off duty, and sleeper berth time. Modern fleets often use electronic logging devices, but the goal is the same: create a record that shows whether the driver stayed within the legal limits.
+In practice, a driver log may also show duty status changes such as driving, on duty but not driving, off duty, and sleeper berth time. Most interstate drivers must now use an electronic logging device (ELD) that records driving time automatically. Paper logs are allowed only in certain cases. The goal is the same: create a record that shows whether the driver stayed within the legal limits.
 
 {{< drg/external-link
     title="How to Fill Out a Logbook for CDL Drivers"
@@ -122,7 +122,14 @@ Important examples include:
 - **National Highway Traffic Safety Administration (NHTSA):** Sets and enforces safety standards for motor vehicles and equipment.
 - **Pipeline and Hazardous Materials Safety Administration (PHMSA):** Regulates safe transportation and packaging of hazardous materials.
 
-The pamphlet also describes **hours-of-service** rules. It says a driver may not drive more than 11 hours in a day, may not work more than 14 straight hours in a day, must have 10 straight hours off each day, and cannot work more than 60 hours in a seven-day period. These rules are meant to reduce fatigue and keep tired drivers off the road.
+**Hours-of-service** rules limit how long a driver can work. For drivers who carry freight, the main federal limits are:
+
+- **11 hours of driving** at most, and only after 10 hours off duty in a row
+- **No driving after the 14th hour** from the time they came on duty, even if they took breaks
+- **A 30-minute break** from driving after 8 hours of driving
+- **No driving after 60 hours on duty in 7 days**, or 70 hours in 8 days if the company runs trucks every day of the week
+
+There are some exceptions, such as for bad weather and short local routes. These rules are meant to reduce fatigue and keep tired drivers off the road.
 
 {{< drg/external-link
     title="Federal Motor Carrier Safety Administration (FMCSA) - Regulations Overview"

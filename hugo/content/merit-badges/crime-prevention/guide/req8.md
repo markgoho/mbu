@@ -25,7 +25,7 @@ Every substance carries both legal penalties and health risks. Understanding bot
 ### Alcohol
 
 **Legal consequences for minors:**
-- Underage possession or consumption is illegal in all 50 states
+- The legal age to buy or publicly possess alcohol is 21 in every state; a few states allow narrow exceptions, such as a religious ceremony, so look up your own state's law
 - Penalties include fines, community service, mandatory alcohol education, and suspension of driving privileges
 - A Minor in Possession (MIP) charge goes on your record and can affect college applications, scholarships, and job opportunities
 - Providing alcohol to minors is a separate crime for the person who supplies it
@@ -53,7 +53,7 @@ Every substance carries both legal penalties and health risks. Understanding bot
 **Legal consequences:**
 - Possession, use, sale, and manufacturing of illegal drugs are all crimes
 - Penalties range from fines and probation to years in prison, depending on the substance and quantity
-- Drug convictions can result in loss of financial aid for college, loss of driving privileges, and a permanent criminal record
+- Drug convictions can lead to a criminal record that makes it harder to get a job, housing, or a professional license, and in some states to loss of driving privileges
 - Even in states where marijuana has been legalized for adults, it remains illegal for anyone under 21
 
 **Health consequences by substance type:**
@@ -64,7 +64,7 @@ Every substance carries both legal penalties and health risks. Understanding bot
 | Cocaine/Crack | Heart attack, stroke, seizures, addiction, overdose death |
 | Heroin/Opioids | Overdose death (leading cause of accidental death in the U.S.), severe addiction, collapsed veins |
 | Methamphetamine | Extreme addiction, severe dental damage, psychosis, brain damage |
-| Fentanyl | Extremely potent — a dose the size of two grains of salt can be fatal; often mixed into other drugs without the user's knowledge |
+| Fentanyl | Extremely potent — as little as two milligrams, about what fits on the tip of a pencil, can be fatal; often mixed into other drugs without the user's knowledge |
 
 {{< drg/safety-first >}}
 Fentanyl has changed the drug landscape dramatically. It is now mixed into counterfeit pills, cocaine, heroin, and other substances — often without the user's knowledge. There is no way to see, smell, or taste fentanyl, and an amount small enough to fit on the tip of a pencil can kill. This makes any use of illegal drugs significantly more dangerous than it was even a decade ago.
@@ -90,7 +90,7 @@ Substance use and crime are deeply intertwined. The connection runs in multiple 
 
 ### Crimes Committed Under the Influence
 
-Alcohol and drugs impair judgment, lower inhibitions, and increase aggression. The Bureau of Justice Statistics reports that approximately 40% of violent crimes involve an offender who was using alcohol at the time. Crimes committed under the influence include:
+Alcohol and drugs impair judgment, lower inhibitions, and increase aggression. Crimes committed under the influence include:
 
 - Assault and domestic violence
 - DUI/DWI (driving under the influence)
@@ -152,16 +152,16 @@ If you or someone you know is struggling with substance use, help is available �
 {{< drg/checklist title="Crisis Resources" subtitle="Save these numbers — you may need them for yourself or a friend" >}}
 - SAMHSA National Helpline: 1-800-662-4357 (free, confidential, 24/7)
 - Crisis Text Line: Text HOME to 741741
-- National Suicide Prevention Lifeline: 988
-- Poison Control (for overdose): 1-800-222-1222
-- Local emergency: 911
+- 988 Suicide & Crisis Lifeline: call or text 988
+- Overdose or any other emergency: 911
+- Poison Control, for questions when the person has no symptoms: 1-800-222-1222
 {{< /drg/checklist >}}
 
 **Steps to take:**
 
 1. **Talk to a trusted adult** — A parent, school counselor, doctor, Scout leader, or religious leader
 2. **Call the SAMHSA helpline** (1-800-662-4357) for free referrals to treatment facilities, support groups, and counselors
-3. **If someone is overdosing, call 911 immediately** — Most states have Good Samaritan laws that protect people who call for help during an overdose from drug possession charges
+3. **If someone may be overdosing, call 911 immediately** — Signs are that you can't wake the person, breathing is slow or shallow, or lips or nails look blue or gray. Give naloxone (Narcan) if you have it; it won't harm someone who didn't take opioids. Lay the person on their side, and stay until help arrives. Most states have Good Samaritan laws that may protect people who call for help.
 
 {{< drg/external-link
     title="SAMHSA National Helpline"

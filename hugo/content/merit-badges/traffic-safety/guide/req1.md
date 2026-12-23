@@ -23,7 +23,7 @@ A crash rarely starts with the impact. It usually starts earlier, when a driver 
 
 {{< drg/requirement number="1a" />}}
 
-Looking away for only a few seconds can mean traveling the length of a basketball court without really seeing the road. A distracted driver is dangerous because driving is not one skill. It is many skills happening at once: steering, scanning, judging speed, reading signs, watching mirrors, and predicting what everyone else might do next.
+At 50 miles per hour, looking away for five seconds means traveling more than the length of a football field without seeing the road. A distracted driver is dangerous because driving is not one skill. It is many skills happening at once: steering, scanning, judging speed, reading signs, watching mirrors, and predicting what everyone else might do next.
 
 ### Common distractions
 
@@ -72,7 +72,7 @@ Alcohol and drugs change the very abilities driving depends on: judgment, coordi
 
 ### How alcohol affects driving
 
-The Traffic Safety pamphlet explains that blood alcohol concentration, or **BAC**, measures the amount of alcohol in the bloodstream. In all 50 states, **0.08 BAC** is the legal standard for intoxication, but impairment begins well before that. The pamphlet notes that measurable effects can appear as low as **0.02 BAC**, especially in judgment.
+The Traffic Safety pamphlet explains that blood alcohol concentration, or **BAC**, measures the amount of alcohol in the bloodstream. In every state except Utah, driving with a BAC of **0.08** or higher is illegal. Utah's limit is lower: **0.05**. Every state also has a stricter "zero-tolerance" limit, between 0.00 and 0.02, for drivers under 21. Impairment begins well before 0.08. The pamphlet notes that measurable effects can appear as low as **0.02 BAC**, especially in judgment.
 
 Alcohol can:
 

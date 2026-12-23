@@ -22,16 +22,16 @@ This requirement covers two aspects of retail crime:
 
 ### How Big Is the Problem?
 
-Retail shrinkage costs U.S. retailers tens of billions of dollars every year. The National Retail Federation estimates that shrinkage averaged $112.1 billion in recent years. That's not just a number — it translates into real consequences.
+Retail shrinkage costs U.S. retailers tens of billions of dollars every year. The National Retail Federation estimated that shrinkage cost stores $112.1 billion in 2022. That's not just a number — it translates into real consequences.
 
 **Where shrinkage comes from:**
 
-| Source | Approximate Share |
+| Source | Approximate Share (2022) |
 |---|---|
-| External theft (shoplifting, organized retail crime) | ~37% |
+| External theft (shoplifting, organized retail crime) | ~36% |
 | Employee/internal theft | ~29% |
-| Process and control failures (shipping errors, pricing mistakes) | ~25% |
-| Other/unknown | ~9% |
+| Process and control failures (shipping errors, pricing mistakes) | ~27% |
+| Other/unknown | ~7% |
 
 ### Impact on Finances
 

@@ -33,7 +33,7 @@ The internet is an incredible tool, but it's also a hunting ground for criminals
 - **Keep software updated** — Security updates patch vulnerabilities that criminals exploit
 
 {{< drg/tip >}}
-Apply the three R's from Req 6 to online situations: **Recognize** suspicious messages, links, or requests. **Resist** the urge to click, respond, or share information. **Report** suspicious activity to a trusted adult, the platform, or law enforcement.
+Apply the three R's from Req 6 to online situations: **Recognize** suspicious messages, links, or requests. **Respond** safely: don't click, don't reply, and don't share information. **Report** suspicious activity to a trusted adult, the platform, or law enforcement.
 {{< /drg/tip >}}
 
 ## Requirement 9b: Common Online Scams
@@ -61,7 +61,7 @@ A pop-up message or phone call claiming your computer has a virus. The "tech sup
 A person builds a fake relationship online, then invents a crisis (medical emergency, legal trouble, travel problem) and asks for money. These scams increasingly target young people through social media and gaming platforms.
 
 {{< drg/did-you-know >}}
-The FBI's Internet Crime Complaint Center (IC3) received over 880,000 complaints in a recent year, with reported losses exceeding $12.5 billion. The actual number is likely much higher, because many victims are too embarrassed to report being scammed.
+The FBI's Internet Crime Complaint Center (IC3) received over 880,000 complaints in 2023, with reported losses exceeding $12.5 billion. The actual number is likely much higher, because many victims are too embarrassed to report being scammed.
 {{< /drg/did-you-know >}}
 
 ## Requirement 9c: Online Security Practices
@@ -86,7 +86,7 @@ Think of online security like locking your doors — it won't stop every determi
 
 ### Safe Browsing
 
-- Look for **HTTPS** (the padlock icon) in the address bar before entering any personal information
+- **Check the web address** letter by letter before entering any personal information. A padlock or **HTTPS** only means the connection is encrypted. Scammers use it on fake sites too.
 - Don't click links in unsolicited emails or texts — type the URL directly into your browser instead
 - Keep your browser, operating system, and apps updated
 - Be cautious with public Wi-Fi — avoid logging into sensitive accounts on networks you don't control
@@ -178,6 +178,10 @@ These are serious felonies that can result in prison time and sex offender regis
 
 {{< drg/safety-first >}}
 This is not a scare tactic — it is the law. If someone sends you an explicit image, do not save it, do not forward it, and tell a trusted adult immediately. If someone pressures you to send an explicit image of yourself, that person is not looking out for your best interests. Say no, block them, and report the request to a trusted adult.
+{{< /drg/safety-first >}}
+
+{{< drg/safety-first >}}
+**Sextortion** is when someone threatens to share a private image unless you send money or more images. Criminals often pretend to be another teen. If it happens to you, it is not your fault, and you are not in trouble. Don't pay and don't send anything else, because giving in rarely makes it stop. Tell a trusted adult, save the messages and the profile name, then block the account. Report it to the CyberTipline (report.cybertip.org or 1-800-843-5678). NCMEC's free service at takeitdown.ncmec.org can help get images removed.
 {{< /drg/safety-first >}}
 
 ### Other Digital Crimes

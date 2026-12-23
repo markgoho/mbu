@@ -7,7 +7,7 @@ req_path: "4"
 prev: "/merit-badges/traffic-safety/guide/req3/"
 prev_title: "Maintenance and Emergency Stops"
 next: "/merit-badges/traffic-safety/guide/req5/"
-next_title: "Choose Your Roadway Focus"
+next_title: "Road Designs and Signs"
 ---
 
 {{< drg/requirement number="4" />}}
@@ -43,7 +43,7 @@ A traffic stop can feel stressful, but the safest approach is simple: make the o
 {{< drg/checklist title="During a traffic stop" subtitle="Stay calm, visible, and cooperative" >}}
 
 - **Pull over safely and promptly:** Use your signal and stop where there is room.
-- **Turn off the engine if appropriate and stay in the vehicle:** Keep your hands where they can be seen.
+- **Put the car in park and stay in the vehicle:** Roll down your window and keep your hands on the steering wheel, where they can be seen.
 - **At night, consider turning on the interior light:** It helps the officer see inside the vehicle.
 - **Wait before reaching for documents:** Tell the officer where they are before moving.
 - **Speak respectfully:** Even if you disagree, the roadside is not the place for an argument.
@@ -99,9 +99,9 @@ These documents show that the driver is authorized to drive, the vehicle is prop
 Know where these documents are stored before you start driving. Searching frantically through the glove box during a traffic stop makes the situation more stressful for everyone.
 {{< /drg/tip >}}
 
-Traffic safety is easier when rules are clear, but drivers still need roads that communicate well. Next, you will choose one path: how roads are designed for safety or how signs, signals, and markings guide drivers.
+Traffic safety is easier when rules are clear, but drivers still need roads that communicate well. Next, you will study both: how roads are designed for safety, and how signs, signals, and markings guide drivers.
 
 {{< drg/next-page
     text="You now know the legal duties that shape safe behavior on public roads."
-    teaser="Next, choose whether to study safer road design or the visual language of signs, signals, and pavement markings."
+    teaser="Next, study safer road design and the visual language of signs, signals, and pavement markings."
     url="/merit-badges/traffic-safety/guide/req5/" >}}

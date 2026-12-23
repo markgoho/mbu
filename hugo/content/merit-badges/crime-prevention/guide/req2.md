@@ -32,7 +32,7 @@ You don't need a badge or a uniform to prevent crime. Citizens are the eyes and 
 - Youth advisory councils that give young people a voice in community safety planning
 
 {{< drg/did-you-know >}}
-The Crime Stoppers program, which lets citizens report crimes anonymously and receive cash rewards, has helped solve over 1.5 million cases worldwide since its founding in 1976 in Albuquerque, New Mexico.
+The Crime Stoppers program, which lets citizens report crimes anonymously and receive cash rewards, began in 1976 in Albuquerque, New Mexico, and has spread to communities around the world.
 {{< /drg/did-you-know >}}
 
 ## Requirement 2b: Schools' Role
@@ -59,7 +59,7 @@ When people are connected to their community, crime goes down. Social isolation 
 - **Community athletic leagues** provide positive outlets and adult supervision during after-school hours — a peak time for juvenile crime
 
 {{< drg/tip >}}
-For your research, interview a leader from one of these groups in your community. Ask them specifically how their work prevents crime. You may be surprised by the connections they draw — a soccer league coach, for example, might explain how giving kids a safe place to be after school keeps them out of risky situations.
+For your research, get your parent or guardian's permission and interview a leader from one of these groups in your community, with a parent or another trusted adult along. Ask them specifically how their work prevents crime. You may be surprised by the connections they draw — a soccer league coach, for example, might explain how giving kids a safe place to be after school keeps them out of risky situations.
 {{< /drg/tip >}}
 
 ## Requirement 2d: Private Security
@@ -132,7 +132,7 @@ After a person is convicted, the corrections system takes over. Its goal is twof
 - **Reentry programs** — Help former offenders transition back to the community with housing, employment assistance, and mentoring
 
 {{< drg/did-you-know >}}
-Studies show that inmates who participate in education programs while incarcerated are 43% less likely to commit another crime after release. Giving people skills and opportunities is one of the most effective long-term crime prevention strategies.
+A RAND study found that people who took part in education programs in prison had 43% lower odds of committing another crime after release. Giving people skills and opportunities is one of the most effective long-term crime prevention strategies.
 {{< /drg/did-you-know >}}
 
 The most effective crime prevention happens when all seven of these groups work together. Citizens report suspicious activity. Police investigate. Courts deliver justice. Corrections work to prevent reoffending. And community groups, schools, and youth like you fill in the gaps that the justice system alone can't reach.
