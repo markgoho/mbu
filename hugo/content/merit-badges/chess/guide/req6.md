@@ -69,8 +69,8 @@ Common time controls:
 | Format | Time per Player | Character |
 |--------|----------------|-----------|
 | **Classical** | 90 minutes + 30 seconds per move | Deep, careful play |
-| **Rapid** | 15–30 minutes total | Faster; less time to calculate |
-| **Blitz** | 3–5 minutes total | Very fast; instinct and pattern recognition |
+| **Rapid** | More than 10 but less than 60 minutes | Faster; less time to calculate |
+| **Blitz** | 10 minutes or less, often 3–5 | Very fast; instinct and pattern recognition |
 | **Bullet** | 1–2 minutes total | Extremely fast; nearly instant decisions |
 
 Many tournaments use a "time increment" — an extra 2–30 seconds added to your clock after each move. This prevents players from losing purely on time in a complex position.
@@ -87,7 +87,7 @@ If you are new to tournaments, look for events with **G/30** (game in 30 minutes
 - If you touch an opponent's piece, you must capture it (if a legal capture exists).
 - Say **"I adjust"** or **"j'adoube"** before touching a piece if you only want to center it on its square.
 
-Touch move is strictly enforced in tournaments. If you accidentally brush a piece, your opponent can call the tournament director.
+Touch move is strictly enforced in tournaments. It applies when you touch a piece on purpose. Bumping one by accident does not count. If you and your opponent disagree, stop the clock and raise your hand for the tournament director.
 
 ## Scoring
 
@@ -117,7 +117,9 @@ A chess **rating** is a number that estimates your playing strength. The higher 
   - **International Master (IM)**: 2400+
   - **Grandmaster (GM)**: 2500+
 
-Ratings change after each tournament game using a mathematical formula called the **Elo system** (named after physicist Arpad Elo). If you beat a higher-rated player, your rating goes up significantly. If you lose to a lower-rated player, it drops more.
+For the International Master and Grandmaster titles, a rating is not enough. A player must also earn **norms**, which are very strong results in tournaments with other titled players.
+
+Ratings change after rated games using a mathematical formula called the **Elo system** (named after physicist Arpad Elo). If you beat a higher-rated player, your rating goes up significantly. If you lose to a lower-rated player, it drops more.
 
 {{< drg/image src="images/chess-tournament-scene.avif" alt="Wide-angle photograph of a youth chess tournament with rows of tables, chess boards, clocks, and players concentrating on their games" >}}
 

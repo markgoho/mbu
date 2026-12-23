@@ -68,9 +68,9 @@ You gain space primarily by advancing pawns. A pawn on e5 (for White) controls m
 A **tempo** is a unit of time in chess — essentially, one move. Gaining a tempo means achieving your goal in fewer moves than your opponent. Losing a tempo means wasting a move.
 
 Examples of tempo:
-- Developing a piece with an attack (e.g., playing Bb5 to develop the bishop while threatening the knight on c6) gains tempo because your opponent must respond.
+- Developing a piece while attacking gains tempo because your opponent must respond. After 1. e4 d5 2. exd5 Qxd5, White plays 3. Nc3. The knight comes out and attacks the queen, so Black has to move her again.
 - Moving the same piece twice in the opening (without a forcing reason) loses tempo because you used two moves for what should take one.
-- In the openings from [Req 4c](/merit-badges/chess/guide/req4c/), the Ruy Lopez (3. Bb5) gains tempo by forcing Black to spend a move on ...a6.
+- In Noah's Ark Trap from [Req 4d](/merit-badges/chess/guide/req4d/), Black's 8...c5 gains tempo. The pawn attacks the queen, so White has no time to save the bishop.
 
 ## Clock Management
 

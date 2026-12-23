@@ -19,12 +19,12 @@ In [Req 3a](/merit-badges/chess/guide/req3a/), you learned the names of the six 
 
 | Piece | Movement | Captures |
 |-------|----------|----------|
-| **King** | One square in any direction | Same as movement |
+| **King** | One square in any direction, but never to a square that is under attack | Same as movement |
 | **Queen** | Any number of squares horizontally, vertically, or diagonally | Same as movement |
 | **Rook** | Any number of squares horizontally or vertically | Same as movement |
 | **Bishop** | Any number of squares diagonally | Same as movement |
 | **Knight** | "L" shape: 2+1 squares; can jump over pieces | Same as movement |
-| **Pawn** | Forward one square (or two on first move) | One square diagonally forward |
+| **Pawn** | Forward one empty square (or two on its first move, if both squares are empty) | One square diagonally forward |
 
 Most pieces capture the same way they move — by landing on a square occupied by an opponent's piece. The pawn is the exception: it moves straight ahead but captures diagonally.
 
@@ -41,6 +41,8 @@ Castling is a unique move that involves the **king and a rook** moving simultane
 **How it works:**
 - **Kingside castling (O-O)**: The king moves two squares toward the h-rook, and the rook jumps over the king to the adjacent square. White: Ke1→g1 and Rh1→f1.
 - **Queenside castling (O-O-O)**: The king moves two squares toward the a-rook, and the rook jumps over the king. White: Ke1→c1 and Ra1→d1.
+
+**Move the king first,** then the rook, using one hand. If you move the rook first and let go, that can count as your whole move.
 
 **The four rules of castling** — all four must be true:
 

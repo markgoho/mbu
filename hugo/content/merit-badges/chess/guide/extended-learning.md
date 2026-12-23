@@ -16,7 +16,7 @@ The difference between a casual player and an improving one comes down to struct
 
 ### Tactical Training
 
-Solving puzzles is the single most effective way to improve at chess. Grandmaster Simon Williams recommends solving at least 10–15 puzzles per day, focusing on accuracy over speed. Start with puzzles at your current skill level and gradually increase difficulty.
+Solving puzzles is the single most effective way to improve at chess. Try to solve a few every day, and care more about accuracy than speed. Start with puzzles at your current skill level and gradually increase difficulty.
 
 The key is to **calculate the full solution** before moving any pieces. Guessing and checking teaches your brain to be sloppy. Taking 2–3 minutes on a hard puzzle and getting it right trains the deep pattern recognition that strong players rely on.
 
@@ -64,7 +64,7 @@ However, relying too heavily on engines can hurt your development. The engine te
 
 Chess has exploded online in the 2020s. Platforms like Lichess and Chess.com host millions of games daily. YouTube channels and Twitch streams have created a new generation of chess fans who watch grandmaster commentary, follow tournament drama, and participate in community events.
 
-Notable chess content creators include GothamChess (Levy Rozman), Hikaru Nakamura's speed chess streams, and Daniel Naroditsky's educational "speed run" series, where he plays games at various levels while explaining his thought process in real time.
+Notable chess content creators include GothamChess (Levy Rozman), Hikaru Nakamura's speed chess streams, and the educational "speedrun" videos of Daniel Naroditsky, who died in 2025. In them, he plays opponents at many levels and explains his thinking. Chat and comments on these sites are open to strangers, so watch with a parent's permission and do not share personal details.
 
 ## D. The Psychology of Chess
 

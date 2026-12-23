@@ -29,7 +29,7 @@ White aims the bishop and queen at the f7 square — the weakest point in Black'
 **Lesson**: The f7 (and f2 for White) square is vulnerable early in the game because only the king defends it. Always be aware of attacks aimed at this square.
 
 {{< drg/tip >}}
-Scholar's Mate is easy to defend against once you know it. After 3. Qh5, Black should play 3...g6!, attacking the queen and forcing it to retreat. Then Black can develop normally with a good position. Knowing this trap protects you from falling for it *and* helps you punish opponents who try it.
+Scholar's Mate is easy to defend against once you know it. After 3. Qh5, Black should play 3...g6!, attacking the queen and forcing it to retreat. If White plays 4. Qf3, threatening the same mate again, Black blocks with 4...Nf6 and has a good position. Knowing this trap protects you from falling for it *and* helps you punish opponents who try it.
 {{< /drg/tip >}}
 
 ## Fool's Mate
@@ -41,9 +41,9 @@ Scholar's Mate is easy to defend against once you know it. After 3. Qh5, Black s
 2. g4??  Qh4#
 ```
 
-The fastest possible checkmate in chess. White weakens the kingside catastrophically by pushing both the f- and g-pawns, and Black's queen delivers checkmate on h4. The White king has no escape — the pawn moves have blocked all retreat squares.
+The fastest possible checkmate in chess. White weakens the kingside catastrophically by pushing both the f- and g-pawns, and Black's queen delivers checkmate on h4. The White king has no escape. Its own pieces fill every square next to it except f2, and the queen attacks f2. No White piece can block the diagonal or capture the queen.
 
-**Lesson**: The f2/f7 pawn protects the king's diagonal. Moving it early — especially combined with g2/g7 — creates fatal weaknesses. Never play f3 and g4 in the opening.
+**Lesson**: The f-pawn covers the diagonal that leads to your king. Moving it early, especially along with the g-pawn, opens that diagonal. Never play f3 and g4 in the opening.
 
 {{< drg/did-you-know >}}
 Fool's Mate almost never happens in tournament play because it requires White to make two terrible moves in a row. But it is an excellent teaching tool — it shows new players exactly how dangerous it is to weaken the king's position with careless pawn moves.
@@ -110,7 +110,7 @@ When demonstrating these patterns for your counselor, make sure you can explain 
 11. Qd5  c4
 ```
 
-Unlike the other patterns, Noah's Ark Trap does not end in checkmate. It wins material. It comes from the Ruy Lopez (which you learned in [Req 4c](/merit-badges/chess/guide/req4c/)). White's mistake is taking back with the queen on move 8. Black attacks the queen with 8...c5, and White tries threats of its own against f7 and the rook on a8. Black answers each one, then plays 11...c4. Now the bishop on b3 is shut in by Black's pawns on b5 and c4 and by White's own pawns. It can't escape, so White loses it for a pawn.
+Unlike the other patterns, Noah's Ark Trap does not end in checkmate. It wins material. It comes from the Ruy Lopez (which you learned in [Req 4c](/merit-badges/chess/guide/req4c/)). White's mistake is taking back with the queen on move 8. Black attacks the queen with 8...c5, and White tries threats of its own against f7 and the rook on a8. Black answers each one, then plays 11...c4. Now the bishop on b3 is shut in by Black's pawns on b5 and c4 and by White's own pawns. It can't escape, so White loses it for only a pawn or two.
 
 **Lesson**: Always check whether your pieces have retreat squares. Here, 8. Bd5 or 8. c3 keeps the bishop safe. Taking the pawn right away doesn't.
 
