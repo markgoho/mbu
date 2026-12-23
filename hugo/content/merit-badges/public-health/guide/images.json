@@ -3,16 +3,6 @@
   "style_context": "Community health systems, disease prevention, sanitation, water safety, food safety, environmental health, and public health careers",
   "images": [
     {
-      "id": "public-health-systems-overview",
-      "file": "_index.md",
-      "style": "diagram",
-      "description": "Clean educational cutaway illustration of a small town showing the hidden systems of public health working together: a water tower and treatment plant, a health department office, a restaurant kitchen being inspected, a vaccination clinic, a mosquito-control truck treating standing water, and homes connected to sewer lines. No visible branding or organization names. Use simple labels only for system names such as water treatment, vaccination, food inspection, and vector control.",
-      "value": "Shows multiple public-health systems operating at the same time in one community scene — a systems view text alone cannot convey as clearly",
-      "width": 800,
-      "height": 447,
-      "v": "e8a98423"
-    },
-    {
       "id": "disease-transmission-routes",
       "file": "req1.md",
       "style": "diagram",
@@ -33,28 +23,6 @@
       "width": 800,
       "height": 447,
       "v": "c9edc52c"
-    },
-    {
-      "id": "camp-water-treatment-methods",
-      "file": "req3.md",
-      "style": "comparison",
-      "verb_family": "show",
-      "description": "Side-by-side instructional comparison. Left panel: a Scout in appropriate outdoor clothing boiling water on a camp stove with a pot at a rolling boil. Right panel: a Scout using a backpacking water filter to treat stream water into a clean bottle. Add a few short labels for each method such as boil and filter, plus simple callouts for key steps and limitations. No logos or branding.",
-      "value": "Shows the equipment, posture, and setup differences between boiling and filtering so readers can immediately compare two field-treatment methods visually",
-      "width": 800,
-      "height": 447,
-      "v": "69c7714e"
-    },
-    {
-      "id": "vector-control-home-camp-community",
-      "file": "req4.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Three-panel educational diagram about vector control. Panel 1: home scene with dumping standing water from a bucket and sealing food. Panel 2: campsite scene with food stored securely, trimmed area, and a Scout checking for ticks after a hike. Panel 3: community sanitation scene with trash pickup, drain maintenance, and neighborhood mosquito-control work. Clean labels, no decorative background.",
-      "value": "Shows which vector-control actions happen at home, camp, and community scale — a level-of-responsibility comparison that text alone is slower to teach",
-      "width": 800,
-      "height": 447,
-      "v": "713c6c0d"
     },
     {
       "id": "wastewater-treatment-flow",

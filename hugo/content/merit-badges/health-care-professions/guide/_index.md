@@ -45,8 +45,6 @@ These professionals figure out what is wrong, decide on treatment plans, and gui
 
 They need strong observation skills, careful judgment, and the ability to explain complicated ideas in plain language. A good diagnosis is not just a smart guess. It comes from listening closely, asking the right questions, gathering evidence, and choosing the next best step.
 
-{{< drg/image src="images/health-care-team-map.avif" alt="Four-panel comparison showing a family doctor listening to a patient, an optometrist using an eye exam device, an audiologist performing a hearing test, and a physical therapist helping a patient walk, illustrating how different specialists solve different health problems" >}}
-
 ### Bedside and Emergency Care
 
 These professionals spend a lot of time directly with patients. Registered nurses, licensed practical nurses, nursing assistants, nurse midwives, nurse anesthetists, EMTs, and paramedics all help keep people safe when care must happen quickly or continuously.

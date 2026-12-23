@@ -83,8 +83,6 @@ Use these four questions for each career you choose:
 - **OD:** undergraduate preparation plus four years of optometry school, national board exams, and state licensure
 - **AudD:** doctoral training in audiology, supervised clinical experience, exam or certification steps depending on state, and state licensure
 
-{{< drg/image src="images/group-1-training-paths.avif" alt="Horizontal comparison chart showing seven Group 1 careers as rows with icons for degree, school years, supervised clinical training, and licensure, making it easy to compare how long and complex each path is" >}}
-
 ### Why Licensing Matters
 
 A license is the public's safety check. It shows that a professional met minimum standards and is legally allowed to practice. Continuing education matters too. Health care changes fast, so professionals usually must keep learning to renew a license or certification.

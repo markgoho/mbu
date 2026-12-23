@@ -59,7 +59,7 @@ Proper cooking is one of the most important ways to kill disease-causing microbe
 A pan of food can look hot on the outside and still be unsafe in the middle. That is why public health guidance depends on internal temperature, not appearance.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/food-safety-danger-zone.avif" alt="Food thermometer inserted into different foods with a labeled danger zone temperature band and arrows for chill fast and cook thoroughly" >}}
+{{< drg/image src="images/food-safety-danger-zone.avif" alt="Two Scouts in aprons check cooked chicken with a food thermometer between a hot-holding cabinet and a refrigerator. Labels say hold hot above 135°F, keep cold below 41°F, and cook poultry to 165°F" >}}
 
 ## Requirement 5b3
 

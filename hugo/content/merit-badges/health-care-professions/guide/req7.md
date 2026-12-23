@@ -43,8 +43,6 @@ HIPAA does not mean health information can never be shared. It means there are r
 
 Those habits are part of privacy, even when nobody says the word HIPAA out loud.
 
-{{< drg/image src="images/confidentiality-do-dont-comparison.avif" alt="Split comparison showing correct privacy habits on one side and crossed-out mistakes on the other: a clinician speaking quietly behind a curtain, a locked computer screen, and verified paperwork versus gossiping in a hallway, an unattended open chart, and records visible to others" >}}
-
 {{< drg/video
     title="5 Scenarios of Maintaining Patient Confidentiality — Etactics"
     url="https://www.youtube.com/watch?v=8kNlqc7H8pY" >}}

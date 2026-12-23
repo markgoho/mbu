@@ -3,34 +3,13 @@
   "style_context": "Health care careers, clinical teamwork, medical technology, patient privacy, rehabilitation, and community health service",
   "images": [
     {
-      "id": "health-care-team-map",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Four-panel comparison showing different health care roles in action: a family doctor listening to a patient in an exam room, an optometrist using an eye exam device, an audiologist performing a hearing test in a quiet clinic room, and a physical therapist helping a patient walk with parallel bars. Clean professional environments, realistic medical equipment, no branding, no visible organizational text.",
-      "value": "Shows how different specialists work in distinct care settings with different tools and patient interactions — role differences that text alone cannot visualize",
-      "width": 800,
-      "height": 447,
-      "v": "021282fd"
-    },
-    {
-      "id": "group-1-training-paths",
-      "file": "req1.md",
-      "style": "illustrated",
-      "description": "Horizontal comparison chart with seven rows for MD/DO, DPM, DC, NP, Psychologist, OD, and AudD. Each row uses simple icons and short labels to show degree level, approximate years of education, supervised clinical training, and licensure. Clean visual hierarchy, large readable labels only, text-light layout, medical education pathway infographic style.",
-      "value": "Side-by-side visual comparison of seven training pathways with degree, time, clinical training, and licensure steps — comparative complexity that is hard to grasp from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "2678f9a0"
-    },
-    {
-      "id": "group-2-care-settings",
+      "id": "nurse-pharmacist-paramedic-at-work",
       "file": "req2.md",
-      "style": "comparison",
-      "description": "Three-panel comparison of Group 2 careers in their real work settings: a registered nurse checking a hospital patient's monitor and medications, a pharmacist counseling a patient at a pharmacy counter with prescription bins behind them, and a paramedic providing care beside an ambulance with emergency equipment visible. Professional clinical realism, no logos, no branding.",
-      "value": "Shows how bedside, pharmacy, and emergency roles differ in pace, setting, and equipment — workplace contrasts that text cannot convey as quickly",
-      "width": 800,
-      "height": 447,
-      "v": "8d3d60bc"
+      "description": "A photo divided into three equal vertical panels side by side, with thin white gaps. Left panel: a registered nurse in blue scrubs checks the blood pressure of an adult patient sitting up in a hospital bed. Middle panel: a pharmacist in a white coat talks with an adult customer across a pharmacy counter, shelves of plain unlabeled boxes behind. Right panel: two paramedics in dark uniforms and gloves care for an adult patient on a stretcher beside an open ambulance. All people are adults. Absolutely no text, letters, labels, check marks, crosses or icons anywhere.",
+      "value": "Shows how different the three workplaces are: a hospital room, a pharmacy counter and an ambulance",
+      "width": 1376,
+      "height": 768,
+      "v": "313a1c81"
     },
     {
       "id": "rehab-goals-comparison",
@@ -53,26 +32,6 @@
       "v": "109fcd8a"
     },
     {
-      "id": "health-care-workplace-observation-grid",
-      "file": "req5.md",
-      "style": "illustrated",
-      "description": "Six-panel observation grid for a workplace visit, showing a clinic exam room, pharmacy counter, ambulance equipment area, lab bench with samples, electronic health record screen viewed over a shoulder without readable private data, and a front desk check-in station. Each panel is visually distinct and designed to help a teenager notice work setting, tools, and workflow. Minimal text, no branding.",
-      "value": "Shows the main work zones, tools, and observation targets a Scout should notice during a visit — visual scanning cues that a checklist alone cannot teach",
-      "width": 800,
-      "height": 447,
-      "v": "27a52e7e"
-    },
-    {
-      "id": "confidentiality-do-dont-comparison",
-      "file": "req7.md",
-      "style": "comparison",
-      "description": "Split comparison image. Left side shows correct privacy habits: a clinician speaking quietly behind a privacy curtain, a locked computer screen, and paperwork handed to a verified person at a desk. Right side shows incorrect habits with clear visual warning cues: gossiping in a hallway, an unattended open chart on a screen, and records visible to bystanders. No patient-identifying details, no branding.",
-      "value": "Shows correct versus incorrect privacy behaviors in concrete scenes — do-and-don't contrasts that are much faster to learn visually than through abstract explanation",
-      "width": 800,
-      "height": 447,
-      "v": "854c5592"
-    },
-    {
       "id": "ai-diagnosis-workflow",
       "file": "req8.md",
       "style": "diagram",
@@ -83,24 +42,15 @@
       "v": "914a5b8c"
     },
     {
-      "id": "community-health-event-flow",
+      "id": "health-fair-visitor-flow",
       "file": "req9.md",
       "style": "diagram",
-      "description": "Bird's-eye diagram of a community health fair or blood drive layout with simple labeled zones for check-in, waiting area, screening tables, privacy area, volunteer help desk, and exit. Include arrows showing visitor flow and volunteers guiding people between stations. Clean organized layout, horizontal labels only, no organization names, no branding.",
-      "value": "Shows spatial layout and visitor flow at a health event, including how volunteers and privacy areas fit into the setup — spatial relationships that prose cannot show clearly",
-      "width": 800,
-      "height": 447,
-      "v": "8841381e"
-    },
-    {
-      "id": "team-based-care-coordination",
-      "file": "extended-learning.md",
-      "style": "diagram",
-      "description": "Central patient in a simple care-coordination diagram surrounded by connected professionals: primary care clinician, pharmacist, dietitian, audiologist, psychologist, and medical records specialist. Use clean arrows showing information and care-plan coordination between team members. Minimal text, horizontal labels only, modern educational medical diagram style, no branding.",
-      "value": "Shows how multiple professionals connect around one patient and share information as a coordinated team — networked care relationships that are hard to picture from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "e3598214"
+      "drawn": true,
+      "description": "A health fair floor plan: enter, check-in, waiting, screening, privacy area, exit, with a help desk to one side",
+      "value": "Shows the order of the stations and which jobs a volunteer could do",
+      "width": 1240,
+      "height": 730,
+      "v": "4355820a"
     }
   ]
 }

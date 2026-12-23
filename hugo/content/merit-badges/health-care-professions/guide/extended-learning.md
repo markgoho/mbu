@@ -16,8 +16,6 @@ You may now feel more interested in one specific career, or you may simply under
 
 Many people picture health care as one expert walking into a room and solving a problem alone. Real health care is almost never like that. A patient with diabetes, a foot injury, hearing loss, and anxiety may need a primary care clinician, a podiatrist, an audiologist, a dietitian, a pharmacist, a psychologist, and a medical records system that helps all of them stay coordinated.
 
-{{< drg/image src="images/team-based-care-coordination.avif" alt="Central patient surrounded by connected professionals including a primary care clinician, pharmacist, dietitian, audiologist, psychologist, and medical records specialist, with simple arrows showing how information and care plans move between team members" >}}
-
 That is called **team-based care**. The goal is not just to bring many professionals into the same building. The goal is to make sure each professional contributes the right expertise at the right time. One person may diagnose. Another may teach. Another may monitor progress. Another may handle equipment or lab testing. Good care happens when those pieces connect.
 
 Team-based care also reduces the chance that a patient falls through the cracks. If everyone communicates clearly, medicines are safer, follow-up is more likely, and the patient spends less time trying to repeat the same story over and over. This is one reason electronic health records, care coordinators, and standardized communication tools matter so much.

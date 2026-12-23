@@ -61,8 +61,6 @@ Your digital life is part of your real life. Passwords, passkeys, phishing scams
 
 Some of the most important safety skills are about protecting people who depend on the group. Scouting's safeguarding rules, emergency plans, buddy systems, and reporting expectations exist because a safe community does not happen by accident. It is built on trust, accountability, and speaking up.
 
-{{< drg/image src="images/public-safety-scan.avif" alt="A Scout entering a public building and quietly noticing exit signs, stairwells, and crowd flow before an event starts" >}}
-
 Safety starts with the same first move almost everywhere: notice what could go wrong before it does. Next, you will build that foundation by learning the difference between safety, hazards, and risk.
 
 {{< drg/next-page

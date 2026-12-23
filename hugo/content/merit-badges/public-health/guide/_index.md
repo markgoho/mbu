@@ -13,8 +13,6 @@ Public health is the science of helping whole communities stay healthy. It is th
 
 This badge shows you that health is bigger than one doctor's office or one patient. Public health asks bigger questions: How do we stop disease from spreading? How do we make food and water safer? How do communities respond to disasters and outbreaks? As a Scout, you already practice many public health habits when you wash your hands, cook safely, treat water at camp, and help your unit stay prepared.
 
-{{< drg/image src="images/public-health-systems-overview.avif" alt="Cutaway scene showing a town with a water tower, health department, restaurant kitchen inspection, vaccination clinic, and mosquito-control truck" >}}
-
 ## Then and Now
 
 ### Then
