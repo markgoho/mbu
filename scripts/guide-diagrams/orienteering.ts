@@ -273,7 +273,7 @@ function declinationMap(): Diagram {
     );
     b += halo(...name[s]!, s, 44, "middle", value === 0 ? RED : INK);
   }
-  b += halo(205, 430, "Subtract", 56) + halo(1000, 430, "Add", 60);
+  b += halo(240, 430, "Subtract", 56) + halo(1000, 430, "Add", 60);
   b += "</g>";
   const dial = (x: number, turn: number, city: string, s: string) => {
     let d = circle(x, 1150, 180, "#fff", `stroke="${INK}" stroke-width="6"`);
