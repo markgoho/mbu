@@ -15,6 +15,10 @@ next_title: "Football or Soccer Kick"
 - 10 free-throw shots for accuracy
 - Shots from 8 positions: left-side layup, right-side layup, left side of hoop along the key line, right side of hoop along the key line, where key line and free-throw line meet (left side), where key line and free-throw line meet (right side), top of the key, and another spot along the three-point line
 
+{{< drg/tip >}}
+**The official text looks like a mistake.** Scouting.org lists "Where key line and free-throw line meet, left side" twice. The other shots come in left and right pairs, so this page makes the second one the right side. Check with your counselor before you start.
+{{< /drg/tip >}}
+
 Basketball shooting is a skill that rewards practice more than natural talent. The best shooters in the world did not start that way — they built their accuracy through thousands of hours of repetition, muscle memory, and attention to form.
 
 ### Free-Throw Shooting
