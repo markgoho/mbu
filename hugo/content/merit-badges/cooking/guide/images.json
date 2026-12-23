@@ -43,21 +43,15 @@
       "v": "c9d7c203"
     },
     {
-      "id": "allergy-awareness-cooking",
-      "file": "req1b.md",
-      "description": "A Scout (age 15) at a camp kitchen table carefully reading the ingredient label on a food package. Another Scout points to a clipboard posted nearby that shows a handwritten list titled 'Allergy Alert' with food allergen names listed. Outdoor camp kitchen setting with a canopy overhead.",
-      "width": 800,
-      "height": 447,
-      "v": "47b6a030"
-    },
-    {
-      "id": "fridge-organization",
+      "id": "fridge-shelf-order",
       "file": "req1c.md",
-      "style": "annotated-photo",
-      "description": "A well-organized open refrigerator viewed from the front. Raw meats are on the bottom shelf in sealed containers, dairy products on a middle shelf, vegetables in the crisper drawers, and eggs in their carton on a shelf. Labels or arrows point to each section showing proper placement. Clean, bright interior.",
-      "width": 800,
-      "height": 447,
-      "v": "0feeda55"
+      "style": "diagram",
+      "drawn": true,
+      "description": "An open fridge. Ready-to-eat food is on the top shelf, milk and eggs in their carton in the middle, sealed raw meat on the lowest shelf, and vegetables in the drawer",
+      "value": "Shows that raw meat sits below ready-to-eat food, so it can’t drip on it",
+      "width": 1240,
+      "height": 1200,
+      "v": "c1e48b97"
     },
     {
       "id": "cross-contamination-prevention",
@@ -84,14 +78,6 @@
       "v": "3b5f4700"
     },
     {
-      "id": "camp-label-check",
-      "file": "req1e.md",
-      "description": "Three Scouts (ages 13-15, diverse appearances) at a camp kitchen picnic table checking food packages. One Scout marks an allergen warning on a can with a red permanent marker. A clipboard with a posted allergy list is visible nearby. Outdoor camp setting.",
-      "width": 800,
-      "height": 447,
-      "v": "524df734"
-    },
-    {
       "id": "myplate-diagram",
       "file": "req2a.md",
       "description": "A colorful, appetizing dinner plate divided into the five MyPlate food group sections. The plate has real food arranged in each section: fruits (strawberries, orange slices), vegetables (broccoli, carrots), grains (brown rice), protein (grilled chicken), with a glass of milk beside it representing dairy. Clean white background, top-down view.",
@@ -100,13 +86,15 @@
       "v": "09244455"
     },
     {
-      "id": "sugar-in-foods",
+      "id": "soda-sugar-cubes",
       "file": "req2b.md",
-      "style": "infographic",
-      "description": "A clean tabletop showing four common foods lined up in a row (a soda can, a container of flavored yogurt, a granola bar, and a bottle of ketchup). Next to each item, stacks of sugar cubes represent the sugar content — tallest stack by the soda, decreasing to the smallest by the ketchup. Educational and visual, clean white background.",
-      "width": 800,
-      "height": 447,
-      "v": "7a958f46"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A 12-ounce can of soda next to 10 sugar cubes, and a stack of 6 cubes for the most added sugar a child should have in a day",
+      "value": "Shows a can of soda against the daily limit, cube for cube",
+      "width": 1160,
+      "height": 640,
+      "v": "91c6a7e1"
     },
     {
       "id": "activity-tracker-notebook",
@@ -126,13 +114,15 @@
       "v": "bf2a16fb"
     },
     {
-      "id": "nutrition-label-annotated",
+      "id": "nutrition-facts-example",
       "file": "req2e.md",
-      "style": "annotated-photo",
-      "description": "A large, clearly readable Nutrition Facts label on a white background. Small arrows and labels point to each key line item: Calories, Total Fat, Saturated Fat, Trans Fat, Cholesterol, Sodium, Total Carbohydrate, Dietary Fiber, Total Sugars, Added Sugars, and Protein. Educational diagram style, clean and easy to read.",
-      "width": 800,
-      "height": 447,
-      "v": "f4d2c6ba"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A Nutrition Facts label. 8 servings per container, serving size 1 cup (55 g), 230 calories. Total fat 8 g, 10%. Saturated fat 1 g, 5%. Trans fat 0 g. Cholesterol 0 mg, 0%. Sodium 160 mg, 7%. Total carbohydrate 37 g, 13%. Dietary fiber 4 g, 14%. Total sugars 12 g. Added sugars 10 g, 20%. Protein 3 g",
+      "value": "Shows where each term sits on a real label and how the % Daily Value column reads",
+      "width": 1080,
+      "height": 1420,
+      "v": "0a7cfa69"
     },
     {
       "id": "cooking-methods-grid",
@@ -169,14 +159,6 @@
       "v": "17da319c"
     },
     {
-      "id": "menu-planning-table",
-      "file": "req4a.md",
-      "description": "A Scout (age 14) sitting at a kitchen table with an open notebook showing a three-day meal plan grid. A tablet nearby displays the MyPlate website. A pencil and colorful sticky notes are on the table. The notebook has handwritten meal names organized by day and meal type. Bright, organized home setting.",
-      "width": 800,
-      "height": 447,
-      "v": "0bd15373"
-    },
-    {
       "id": "shopping-list-budget",
       "file": "req4b.md",
       "description": "A Scout (age 13) standing in a grocery store aisle holding a clipboard with a shopping list. The Scout compares two brands of pasta sauce, looking at the price tags on the shelf. A grocery cart with a few items is visible beside them. Standard grocery store interior lighting.",
@@ -185,36 +167,12 @@
       "v": "1307d760"
     },
     {
-      "id": "counselor-review-plan",
-      "file": "req4c.md",
-      "description": "A Scout (age 14) sitting across a table from an adult merit badge counselor in a community room. The Scout shows an open notebook with a meal plan while the counselor reviews it and points to a section. Both are engaged in discussion. Indoor meeting room setting.",
-      "width": 800,
-      "height": 447,
-      "v": "606012ce"
-    },
-    {
       "id": "scout-cooking-home",
       "file": "req4d.md",
       "description": "A Scout (age 15) at a home kitchen stove, carefully pan-frying eggs in a skillet on one burner while a pot of oatmeal simmers on a back burner. The Scout wears an apron. The workspace is clean and organized with prepped ingredients in small bowls. Morning light through a kitchen window.",
       "width": 800,
       "height": 447,
       "v": "b6bd04b4"
-    },
-    {
-      "id": "timing-in-action",
-      "file": "req4e.md",
-      "description": "A Scout (age 14) in a home kitchen checking a timer on their phone while simultaneously stirring a pot on the stove with the other hand. On the refrigerator door behind them, a handwritten timing plan is posted with magnetic clips. Multiple pots and a baking dish are visible on the counter.",
-      "width": 800,
-      "height": 447,
-      "v": "a490e031"
-    },
-    {
-      "id": "evaluation-notebook",
-      "file": "req4f.md",
-      "description": "A Scout (age 14) sitting at a dining table with an empty plate pushed aside, writing in a notebook labeled 'Meal Evaluation'. An adult family member across the table smiles and gestures, offering feedback. The dining table has a simple table setting. Warm evening lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "ed2e7b6d"
     },
     {
       "id": "camp-kitchen-setup",
@@ -231,14 +189,6 @@
       "width": 800,
       "height": 447,
       "v": "41480562"
-    },
-    {
-      "id": "camp-plan-counselor",
-      "file": "req5c.md",
-      "description": "A Scout (age 14) showing a camp menu plan on a clipboard to a merit badge counselor at an outdoor meeting area. The counselor is pointing to a specific section of the plan. Both are sitting at a picnic table. Trees and camp buildings visible in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "33208ff4"
     },
     {
       "id": "dutch-oven-coals",
@@ -289,12 +239,13 @@
       "v": "33d3cdb9"
     },
     {
-      "id": "repackaging-station",
+      "id": "repackaging-trail-oatmeal",
       "file": "req6c.md",
-      "description": "A Scout (age 15) at a kitchen table transferring oatmeal from a cardboard box into a zip-lock bag. A permanent marker, kitchen scale, labeled zip-lock bags of various trail foods, and the discarded cardboard packaging are visible on the table. Organized workspace, home kitchen setting.",
-      "width": 800,
-      "height": 447,
-      "v": "bee47150"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. Two youths at a home kitchen table repackaging food for a backpacking trip. Sofia spoons dry rolled oats from a small bowl standing on a kitchen scale into an open clear zip-top bag. Maya presses the air out of a filled, sealed zip-top bag of trail mix. Plain, unprinted bags. No food boxes, no labels, no paper, no writing, blank scale display. Clean tidy kitchen, morning light.",
+      "value": "Shows the job itself: weigh one portion, bag it and press the air out",
+      "width": 1376,
+      "height": 768,
+      "v": "327bdd1a"
     },
     {
       "id": "trail-stove-cooking",
@@ -328,6 +279,17 @@
       "width": 800,
       "height": 447,
       "v": "82fa2772"
+    },
+    {
+      "id": "bear-bag-pct-hang",
+      "file": "req6f.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A bear bag hangs from a branch, 12 feet above the ground, 6 feet from the trunk and 5 feet below the branch. The cord runs over the branch and back down through a clip on the bag, where a stick keeps it from slipping through. The loose end hangs down",
+      "value": "Shows all three distances to scale and how the stick holds the line at the clip",
+      "width": 1200,
+      "height": 1190,
+      "v": "57452684"
     }
   ]
 }

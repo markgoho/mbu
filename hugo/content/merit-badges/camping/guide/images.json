@@ -1,6 +1,6 @@
 {
   "badge": "camping",
-  "style_context": "Scouting America camping activities — tents, campfires, outdoor cooking, hiking, nature, patrol teamwork in forests, mountains, and campgrounds",
+  "style_context": "Camping: tents, campsites, outdoor cooking, map and compass, and group teamwork in forests, mountains and campgrounds",
   "images": [
     {
       "id": "scout-campsite-sunset",
@@ -51,14 +51,6 @@
       "v": "22f5cefb"
     },
     {
-      "id": "first-aid-kit-camping",
-      "file": "req1c.md",
-      "description": "An open camping first-aid kit laid out on a wooden camp table. Organized compartments show adhesive bandages, gauze rolls, antiseptic wipes, moleskin sheets, tweezers, medical tape, nitrile gloves, and an emergency blanket. The kit bag is red with a white cross. Forest campsite background.",
-      "width": 800,
-      "height": 447,
-      "v": "ccdd6729"
-    },
-    {
       "id": "tick-removal-technique",
       "file": "req1c.md",
       "style": "illustrated",
@@ -66,14 +58,6 @@
       "width": 800,
       "height": 447,
       "v": "1010377f"
-    },
-    {
-      "id": "leave-no-trace-campsite",
-      "file": "req2.md",
-      "description": "A pristine forest campsite that shows zero impact. No trash, no fire scars, no trampled vegetation. A cleared tent pad with no tent (as if the camper has already packed up and left no evidence). Healthy green vegetation, clean ground, and a beautiful natural forest clearing. The scene represents a perfectly executed Leave No Trace departure.",
-      "width": 800,
-      "height": 447,
-      "v": "b5fe8e57"
     },
     {
       "id": "scout-picking-up-trash",
@@ -92,20 +76,13 @@
       "v": "dd4d5c20"
     },
     {
-      "id": "scout-using-compass-trail",
+      "id": "compass-held-level",
       "file": "req3.md",
-      "description": "A Scout standing on a trail holding a compass flat in their outstretched palm, sighting along the direction-of-travel arrow toward a mountain ridge in the distance. A folded topo map is visible in their other hand. Hiking trail setting with mountains and trees in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "34c0776c"
-    },
-    {
-      "id": "patrol-duty-roster-board",
-      "file": "req4.md",
-      "description": "A handwritten duty roster on a small portable whiteboard or poster at a campsite. The roster shows a grid with patrol member names across the top and meal duties (Cook, Fire Tender, Cleanup, Water) down the side. Dry-erase markers are nearby. Campsite setting with tents visible in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "1cd0618e"
+      "description": "Photograph. Everyone wears plain outdoor clothes with no uniform, no patches, no name strips and no lettering anywhere. Maya stands on a mountain trail facing three-quarters toward the camera. She holds a clear baseplate compass flat and level in both hands at mid-chest height, elbows tucked in at her sides, close to her body, and looks straight down at it. James stands a step behind her with a backpack, watching. Conifer forest and mountains behind. Hands and compass are sharp and natural.",
+      "value": "Shows how high and how flat to hold a compass, and that the body turns with it",
+      "width": 1376,
+      "height": 768,
+      "v": "a9ef0ce7"
     },
     {
       "id": "scouts-teaching-tent-setup",
@@ -172,14 +149,6 @@
       "v": "920ef2c1"
     },
     {
-      "id": "scout-pack-inspection",
-      "file": "req5e.md",
-      "description": "A Scout standing with a fully loaded backpack in front of a Scoutmaster at a troop meeting or campsite. The Scoutmaster is looking at gear visible in the pack — a sleeping bag peeking from the bottom, a water bottle in a side pocket, and the top lid slightly open showing a first-aid kit. The Scout stands confidently.",
-      "width": 800,
-      "height": 447,
-      "v": "2ea385ef"
-    },
-    {
       "id": "pack-contents-laid-out",
       "file": "req5e.md",
       "description": "All the contents of a well-packed camping backpack laid out in organized groups on a blue tarp. Groups include: clothing (shirts, socks, rain jacket), sleeping gear (bag and pad), cooking gear (stove, pot, utensils), food (bags of trail mix, pasta, oatmeal), essentials (first aid, headlamp, map), and hygiene items. The empty backpack sits to one side.",
@@ -220,13 +189,15 @@
       "v": "0f4d8e10"
     },
     {
-      "id": "ideal-campsite-labeled",
+      "id": "campsite-plan-distances",
       "file": "req6c.md",
       "style": "diagram",
-      "description": "A bird's-eye illustrated view of an ideal campsite layout. A tent is positioned on level ground behind a cluster of trees that serve as a windbreak. A cooking area with a camp stove is set up downwind, about 200 feet from the tent. A bear bag hangs from a tree further away. A stream runs through the scene at a safe distance from all camp elements. Clean, informative diagram style.",
-      "width": 800,
-      "height": 447,
-      "v": "44a7cd52"
+      "drawn": true,
+      "description": "A camp seen from above. The tents, cooking area, food and latrine are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area",
+      "value": "Shows how the 200-foot distances and the wind direction fit together in one camp",
+      "width": 1300,
+      "height": 1240,
+      "v": "e234278d"
     },
     {
       "id": "scout-surveying-campsite",
@@ -245,13 +216,15 @@
       "v": "408ab323"
     },
     {
-      "id": "pack-fitting-diagram",
+      "id": "pack-straps-side-view",
       "file": "req6d.md",
-      "style": "annotated-photo",
-      "description": "A Scout wearing a properly fitted internal-frame backpack shown from the side profile. Visual labels point to key fit areas: the hip belt sitting on the hip bones, shoulder straps wrapping over the shoulders, load lifter straps angling at 45 degrees from shoulder to pack top, and the sternum strap across the chest. Clean instructional style.",
-      "width": 800,
-      "height": 447,
-      "v": "445e8a4d"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A person wearing a pack, from the side. The hip belt sits on the hip bones, the shoulder strap wraps the shoulder with no gap, the load lifter runs up to the pack at about 45 degrees, the sternum strap crosses the chest, and heavy gear is close to the back",
+      "value": "Shows where each strap sits on the body and the angle of the load lifter",
+      "width": 1260,
+      "height": 1180,
+      "v": "e910ed9c"
     },
     {
       "id": "sleeping-bag-types",
@@ -262,22 +235,26 @@
       "v": "a2dc9dfb"
     },
     {
-      "id": "ground-bed-layers",
+      "id": "ground-bed-stack",
       "file": "req6e.md",
       "style": "diagram",
-      "description": "A cutaway cross-section illustration showing the layers of a comfortable camping ground bed from bottom to top: a waterproof ground cloth, the tent floor, a sleeping pad (inflatable style), and a sleeping bag laid on top. Each layer is labeled. Clean educational illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "96a58a87"
+      "drawn": true,
+      "description": "The layers of a ground bed from top to bottom: sleeping bag, sleeping pad, tent floor, a ground cloth that is slightly smaller than the tent, and the ground",
+      "value": "Shows the order of the layers and what each one blocks",
+      "width": 1130,
+      "height": 900,
+      "v": "a3987cfc"
     },
     {
-      "id": "backpack-packing-zones",
+      "id": "pack-zones-cutaway",
       "file": "req7.md",
       "style": "diagram",
-      "description": "A cutaway diagram of a backpack showing four labeled packing zones. The bottom compartment contains a sleeping bag. The middle core zone (close to the back) holds heavy items like food and a stove. The top zone contains rain gear and snacks. Side pockets hold water bottles, and the lid pocket shows a first-aid kit and headlamp. Color-coded zones.",
-      "width": 800,
-      "height": 447,
-      "v": "110ee8d0"
+      "drawn": true,
+      "description": "A pack cut open from the side. The sleeping bag is at the bottom. Food and stove are in the core, against the back, with light gear on the outside. Rain gear and lunch are on top. A first-aid kit is in the lid and a water bottle is in the side pocket",
+      "value": "Shows which side of the pack the heavy gear goes on",
+      "width": 980,
+      "height": 1010,
+      "v": "c56daf28"
     },
     {
       "id": "scouts-dividing-patrol-gear",
@@ -302,22 +279,6 @@
       "width": 800,
       "height": 447,
       "v": "b1656f15"
-    },
-    {
-      "id": "camp-menu-planning-table",
-      "file": "req8c.md",
-      "description": "A patrol of Scouts gathered around a kitchen table at home during a planning meeting. A whiteboard on the wall shows a meal planning grid with slots for breakfasts, lunches, and dinners. One Scout writes on the whiteboard while others discuss. A grocery list notepad and some food items are on the table.",
-      "width": 800,
-      "height": 447,
-      "v": "c44e7ee2"
-    },
-    {
-      "id": "patrol-eating-together",
-      "file": "req8d.md",
-      "description": "A patrol of diverse Scouts sitting on logs and camp chairs around a campsite, eating a meal they cooked together. They hold plates and cups. A camp stove and cooking gear are visible on a table in the background. The mood is cheerful and communal. Evening golden light.",
-      "width": 800,
-      "height": 447,
-      "v": "cc3b3d6f"
     },
     {
       "id": "camping-log-journal",
@@ -375,6 +336,17 @@
       "width": 800,
       "height": 447,
       "v": "33ca7025"
+    },
+    {
+      "id": "bear-bag-one-branch",
+      "file": "req8c.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A bear bag hangs from a branch, 12 feet above the ground and 8 feet from the trunk. The cord goes over the branch and is tied to a second tree. A person stands nearby for scale",
+      "value": "Shows the height and the distance from the trunk to scale, and where the cord is tied",
+      "width": 1200,
+      "height": 1190,
+      "v": "5da339cd"
     }
   ]
 }

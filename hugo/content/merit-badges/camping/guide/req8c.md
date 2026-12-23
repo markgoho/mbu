@@ -104,8 +104,6 @@ Here is a sample menu for a patrol of six. Adjust quantities based on your group
 Create a detailed food list from your menu. For each recipe, list every ingredient and the quantity needed for your group size. Then combine like items. This prevents buying duplicates and makes your shopping trip efficient.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/camp-menu-planning-table.avif" alt="A patrol gathered around a kitchen table at home, planning their camp menu with a whiteboard showing meal slots and a grocery list being written" >}}
-
 ### Protecting Your Food
 
 Food is vulnerable to three threats in the outdoors: bad weather, animals, and contamination.
@@ -125,6 +123,8 @@ Animals are attracted to food by smell — not just food itself, but anything wi
 - **Bear country:** Use a bear canister (required in many areas) or hang a bear bag at least 12 feet off the ground and 8 feet from the trunk, 200 feet from your sleeping area.
 - **Raccoons and rodents:** These clever animals can open zippers and chew through bags. Hard-sided containers are your best defense.
 - **Birds and insects:** Keep food covered at all times. Clean up spills immediately. Use mesh food covers if available.
+
+{{< drg/image src="images/bear-bag-one-branch.avif" alt="A bear bag hangs from a branch, 12 feet above the ground and 8 feet from the trunk. The cord goes over the branch and is tied to a second tree. A person stands nearby for scale" caption="Look for a branch about 20 feet up. Measure to the bottom of the bag." >}}
 
 {{< drg/video title="Food Storage & Protection: Bears & Mini-Bears" url="https://youtu.be/7YAiuAuo49Y?si=y87nPJnLJsVPZtJ9" >}}
 

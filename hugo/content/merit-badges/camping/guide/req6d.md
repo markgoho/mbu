@@ -78,7 +78,7 @@ No matter which type you choose, make sure it fits your body properly. A well-fi
 
 {{< drg/video title="How to Choose a Backpack" url="https://youtu.be/LI1va-97f4w?si=Yt51x6hhjMUuf7uV" >}}
 
-{{< drg/image src="images/pack-fitting-diagram.avif" alt="A Scout wearing a properly fitted internal-frame backpack from the side, with labels pointing to the hip belt, shoulder straps, load lifters, and sternum strap" >}}
+{{< drg/image src="images/pack-straps-side-view.avif" alt="A person wearing a pack, from the side. The hip belt sits on the hip bones, the shoulder strap wraps the shoulder with no gap, the load lifter runs up to the pack at about 45 degrees, the sternum strap crosses the chest, and heavy gear is close to the back" caption="Tighten the hip belt first, then the shoulder straps, the load lifters and the sternum strap." >}}
 
 {{< drg/next-page
     text="You understand the differences between internal and external frame packs."
