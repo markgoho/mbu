@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/hiking/guide/req5/"
-prev_title: "Requirement 5 — Hike Reports"
+prev_title: "Hike Reports"
 ---
 
 ### A. Introduction
@@ -51,7 +51,7 @@ You don't need weeks of time to see incredible sights. These iconic day hikes of
 
 {{< drg/experience-card title="The Narrows — Zion National Park, UT" details="Distance: Up to 9.4 miles | Highlights: Wade through the Virgin River in a stunning slot canyon" >}}
 
-{{< drg/experience-card title="Angel's Landing — Zion National Park, UT" details="Distance: 5.4 miles round trip | Highlights: A thrilling ridgeline trail with chain-assisted scrambling and panoramic views" >}}
+{{< drg/experience-card title="Angel's Landing — Zion National Park, UT" details="Distance: 5.4 miles round trip | Highlights: A ridgeline with chains to hold and long drop-offs; permit required" >}}
 
 {{< drg/experience-card title="Half Dome — Yosemite National Park, CA" details="Distance: 14-16 miles round trip | Highlights: Iconic granite dome reached via cable route; permit required" >}}
 
@@ -59,7 +59,7 @@ You don't need weeks of time to see incredible sights. These iconic day hikes of
 
 Hiking isn't just for the deep woods. "Urban hiking" allows you to explore the history, architecture, and hidden green spaces of our greatest cities.
 
-{{< drg/experience-card title="New York City Freedom Trail" details="Location: Manhattan, NY | Highlights: Walk through Central Park, the High Line, Brooklyn Bridge, and historic neighborhoods" >}}
+{{< drg/experience-card title="New York City Urban Hike" details="Location: Manhattan, NY | Highlights: Walk through Central Park, the High Line, Brooklyn Bridge, and historic neighborhoods" >}}
 
 {{< drg/experience-card title="San Francisco Urban Hike" details="Location: San Francisco, CA | Highlights: Explore the Golden Gate Bridge, Lands End Trail, and waterfront Embarcadero" >}}
 
