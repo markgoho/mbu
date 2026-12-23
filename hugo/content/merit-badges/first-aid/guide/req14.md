@@ -106,7 +106,7 @@ Have this discussion first, then teach. Once you've taught it, let your counselo
 {{< drg/external-link
     title="The Teaching EDGE: The Best Way to Teach Someone a New Skill"
     url="https://blog.scoutingmagazine.org/2017/05/05/living-on-the-edge-this-is-the-correct-way-to-teach-someone-a-skill/"
-    description="Scout Life's explanation of the EDGE teaching method with examples of how to apply it to Scouting skills." >}}
+    description="Scouting magazine's explanation of the EDGE teaching method with examples of how to apply it to Scouting skills." >}}
 
 ---
 

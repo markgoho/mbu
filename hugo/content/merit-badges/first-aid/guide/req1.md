@@ -133,7 +133,7 @@ Blood and bodily fluids can carry pathogens — disease-causing organisms — in
 
 ### What to Use
 
-- **Nitrile or latex gloves** — Don a pair before touching any wound or bodily fluid. If none are available, use multiple layers of plastic bags, extra bandages, or have the victim apply pressure themselves.
+- **Nonlatex gloves, such as nitrile** (some people are allergic to latex) — Don a pair before touching any wound or bodily fluid. If none are available, use multiple layers of plastic bags, extra bandages, or have the person press on the wound themselves.
 - **Eye protection** — If there's a risk of blood splashing (arterial bleeding, for example), protect your eyes.
 - **Masks** — For rescue breathing, use a CPR face mask or face shield; avoid direct mouth-to-mouth whenever possible.
 
@@ -293,12 +293,13 @@ Early shock is hard to recognize. Late shock is a medical emergency with a high 
 
 ### First Aid for Shock
 
-1. **Control the cause** if possible — stop bleeding, treat anaphylaxis with epinephrine.
-2. **Lay the patient flat.** (Unless there's a head injury or difficulty breathing.)
-3. **Raise the legs** 6–12 inches if there's no suspected spinal injury and no fractures. This shifts blood toward the core.
-4. **Keep them warm.** Shock patients lose body heat quickly.
-5. **Do not give anything by mouth.** A patient in shock may need surgery.
-6. **Call 911** and monitor continuously until help arrives.
+1. **Call 911**, or send someone to call.
+2. **Control the cause** if possible — stop bleeding, treat anaphylaxis with epinephrine.
+3. **Lay the patient flat.** (Someone who has trouble breathing may need to sit up. Someone who is drowsy or vomiting goes in the recovery position.)
+4. **Raise the legs** 6–12 inches, but only if you don't suspect a head, neck, or back injury or a broken hip or leg. This shifts blood toward the core.
+5. **Keep them warm.** Shock patients lose body heat quickly.
+6. **Do not give anything by mouth.** They could choke or vomit, or may need surgery.
+7. **Watch them the whole time** until help arrives.
 
 {{< drg/safety-first >}}
 Shock is a downward spiral — a patient who appears stable can deteriorate quickly. Once you identify signs of shock, get professional help coming immediately. Do not wait to see if they "improve on their own."

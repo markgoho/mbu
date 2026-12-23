@@ -5,7 +5,7 @@ group_title: "8. Muscle & Bone Injuries"
 req_number: "8b"
 req_path: "8.b"
 prev: "/merit-badges/first-aid/guide/req8a/"
-prev_title: "Understanding Injuries"
+prev_title: "Understanding Musculoskeletal Injuries"
 next: "/merit-badges/first-aid/guide/req8c/"
 next_title: "Sprains, Fractures & Dislocations"
 ---
@@ -81,14 +81,14 @@ Some guidelines now use **POLICE** (Protection, Optimal Loading, Ice, Compressio
 **First aid:**
 - Immobilize the joint in a neutral position; do not allow weight-bearing on an Achilles or knee tendon rupture.
 - Apply ice to limit swelling and pain.
-- Transport/evacuate for medical care — complete tendon ruptures almost always require surgical repair for full functional recovery.
+- Transport/evacuate for medical care — many complete tendon ruptures need surgery.
 
 {{< drg/be-prepared title="Suspected Achilles Tendon Rupture at a Campout" safety="true" >}}
 If a Scout injures the back of their ankle and can't push off their foot:
 
 - **Stop all activity immediately.** Do not allow them to try walking normally.
 - **Improvise support:** Use a sleeping pad or foam rolled into a splint; wrap with a bandage to maintain a neutral ankle position.
-- **Evacuate:** This injury will require surgery — don't wait until you return from a week-long trip.
+- **Evacuate:** This injury needs a doctor soon and may need surgery — don't wait until you return from a week-long trip.
 - **Use a human crutch** (described in Req 10) to transport them from the backcountry to a trailhead.
 {{< /drg/be-prepared >}}
 

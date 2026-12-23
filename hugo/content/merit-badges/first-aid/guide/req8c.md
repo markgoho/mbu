@@ -5,7 +5,7 @@ group_title: "8. Muscle & Bone Injuries"
 req_number: "8c"
 req_path: "8.c"
 prev: "/merit-badges/first-aid/guide/req8b/"
-prev_title: "Strains, Tears & Tendons"
+prev_title: "Strains, Tears & Tendon Injuries"
 next: "/merit-badges/first-aid/guide/req8d/"
 next_title: "Bandaging Techniques"
 ---
@@ -32,7 +32,7 @@ This requirement focuses specifically on the **symptoms, signs, and potential co
 - **Osteochondral injury:** The force that sprains the ligament can also bruise or chip the joint cartilage or underlying bone.
 - **Compartment syndrome (rare):** Severe swelling in a closed compartment (the ankle/leg) can impair circulation. Signs: severe, escalating pain; swelling that seems out of proportion; pain with passive stretching; tingling or numbness; pale or bluish toes.
 
-**Field assessment tip:** If the Scout can bear weight and take four steps, it's unlikely to be a fracture — but when in doubt, splint and transport.
+**Field tip:** Being able to move or walk on a joint does not prove the bone isn't broken. Treat every joint injury as a possible fracture: splint it and get it checked.
 
 ---
 
@@ -44,7 +44,7 @@ This requirement focuses specifically on the **symptoms, signs, and potential co
 - Point tenderness — pressing directly on the fracture site causes intense pain (distinguishes fractures from soft tissue injuries, which have more diffuse tenderness)
 - Deformity — the limb may be bent or shortened
 - Swelling and bruising
-- Crepitus — a grating or crunching sensation when the fracture site moves
+- A grating feeling the person notices when the part moves (don't move it to check)
 - Loss of function — the patient cannot use the limb normally
 - An audible crack at the time of injury
 - With compound fractures: visible bone or wound overlying the fracture
@@ -57,7 +57,7 @@ This requirement focuses specifically on the **symptoms, signs, and potential co
 - **Shock:** The femur can contain 1–2 liters of blood in a closed fracture. Pelvic fractures can contain even more. Significant blood loss leads to hypovolemic shock.
 
 {{< drg/safety-first >}}
-A fractured femur (thigh bone) is a life-threatening injury. The femur can bleed 1–2 liters of blood into the thigh — enough to cause severe shock without any external bleeding visible. Any suspected femur fracture requires immediate evacuation and aggressive shock prevention.
+A fractured femur (thigh bone) is a life-threatening injury. The femur can bleed 1–2 liters of blood into the thigh — enough to cause severe shock without any external bleeding visible. Call 911. Any suspected femur fracture requires immediate evacuation and aggressive shock prevention.
 {{< /drg/safety-first >}}
 
 ---
@@ -83,7 +83,7 @@ A fractured femur (thigh bone) is a life-threatening injury. The femur can bleed
 {{< drg/checklist title="Distal PSM Check" subtitle="Do this every time you splint or suspect a limb injury" >}}
 
 - **Pulse:** Is there a pulse distal to the injury? (radial pulse for arm injuries; dorsalis pedis or posterior tibial for leg)
-- **Sensation:** Can the patient feel a light touch or pinprick distal to the injury?
+- **Sensation:** Can the patient feel a light touch distal to the injury?
 - **Movement:** Can the patient wiggle their fingers or toes distal to the injury?
 {{< /drg/checklist >}}
 

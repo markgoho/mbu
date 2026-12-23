@@ -63,13 +63,13 @@ Move a patient when the scene itself is dangerous and cannot be made safe:
 
 ### Common Transport Methods
 
-**One-person drags (for immediate danger, no spinal injury suspected):**
-- *Clothes drag:* Grasp the back of the collar or shirt and drag backward.
+**One-person drags (for immediate danger):**
+- *Clothes drag:* Grasp the clothing behind the shoulders and neck, cradle the head in your forearms, and pull headfirst in a straight line. This is the drag to use if you suspect a head, neck, or back injury and must move the person.
 - *Blanket drag:* Roll patient onto a blanket and drag.
 
 **One-person carries (conscious, cooperative patient, no spinal injury):**
 - *Pack-strap carry:* Patient is on your back, arms around your neck; use for short distances.
-- *Firefighter's carry:* Patient draped across shoulders; challenging but frees hands.
+- *Firefighter's carry:* Patient draped across your shoulders. It works for longer distances if the injuries allow it.
 
 **Two-person carries:**
 - *Two-person seat carry:* Rescuers interlock wrists under the patient's thighs and behind their back.
@@ -103,13 +103,13 @@ Move a patient when the scene itself is dangerous and cannot be made safe:
 ### Two-Person Rescue
 
 1. One rescuer at the shoulders/head; one at the legs.
-2. Lift on a coordinated count — keep the patient as horizontal as possible.
+2. Lift on a coordinated count — keep the patient, and yourselves, as low as possible. If you can't stay under the smoke while lifting, drag the person together instead.
 3. One person walks backward toward the exit; the other forward.
 
 **Safety:** Do not attempt a smoke rescue if you cannot stay below the smoke level, if you are not physically capable of moving the patient, or if the room is on fire. Call 911 and provide as much information about the patient's location as you can.
 
 {{< drg/safety-first >}}
-Never enter a smoke-filled room without knowing your exit route. Smoke can disorienting, make it impossible to see, and can cause rapid loss of consciousness from carbon monoxide. Your life matters too — a rescuer who is overcome becomes a second victim.
+If going in would put you in danger, stay out and wait for firefighters. Never enter a smoke-filled room without knowing your exit route. Smoke can disorient you, make it impossible to see, and can cause rapid loss of consciousness from carbon monoxide. Your life matters too — a rescuer who is overcome becomes a second victim.
 {{< /drg/safety-first >}}
 
 {{< drg/video
@@ -159,8 +159,8 @@ Lay the patient on a tarp or sleeping bag. All helpers grab the edges and lift s
 ### Carrying the Stretcher
 
 1. Assign one person at the head to call pace and coordinate.
-2. Keep the patient's head elevated slightly above feet (unless shock is suspected — then feet up).
-3. Position carriers at each end and on the sides of a long stretcher.
+2. Keep the patient level, and have one first aider stay by the head to watch their breathing and condition.
+3. Use at least four carriers: at each end, and at the sides to share the weight and stop the person rolling off.
 4. **Count "1-2-3, lift"** — everyone lifts at the same time to the same height.
 5. Move slowly and communicate about terrain changes, obstacles, and rest stops.
 6. Rotate carriers every 25–50 yards to prevent fatigue.

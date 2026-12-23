@@ -35,13 +35,14 @@ This final medical conditions requirement covers five situations that don't fit 
 2. Blink rapidly several times — natural tearing may flush the object.
 3. If blinking doesn't work, flush the eye with clean, room-temperature water for several minutes. Tilt the head so the affected eye is lower; pour water from the inner corner outward.
 4. Gently lift the upper eyelid to look under it for the object; gently pull down the lower lid. If you see the object on the white of the eye or inside the lid, gently remove it with a damp corner of a clean cloth.
-5. If the object is on the cornea (the colored part), do not attempt to remove it.
+5. If the object is over the colored part of the eye, won't wash out, or is stuck, do not try to remove it. Cover the eye and get to a doctor.
+6. For a chemical splash, call 911 and keep flushing with water until help takes over.
 
 **First aid for a penetrating eye injury:**
 - Do NOT remove any object embedded in the eye.
-- Cover both eyes loosely (covering one reduces sympathetic eye movement).
+- Keep the object from moving, and cover the injured eye loosely without touching the object.
 - Do not apply pressure.
-- Seek emergency care immediately.
+- Call 911 or seek emergency care immediately.
 
 **Prevention:** Safety glasses for power tools, woodworking, and chemistry; protective eyewear for outdoor activities in dusty or debris-prone environments.
 
@@ -82,16 +83,18 @@ This final medical conditions requirement covers five situations that don't fit 
 
 ### Knocked-Out Tooth (Avulsed Tooth)
 
-A knocked-out permanent tooth is a dental emergency. It can often be re-implanted successfully if treated within 30–60 minutes.
+A knocked-out permanent tooth is a dental emergency. It can often be saved if a dentist sees it fast, ideally within 30 minutes.
 
 **First aid:**
 1. Find the tooth; handle it by the crown (top), not the root.
 2. If dirty, gently rinse with water or milk — do not scrub.
-3. **Best option:** Reinsert the tooth in the socket immediately and bite down gently on gauze to hold it.
-4. **If reimplantation isn't possible:** Store the tooth in milk, the patient's own saliva, or a commercial tooth preservation solution (Save-A-Tooth). Do NOT let it dry out; do NOT store in plain water.
-5. Get to a dentist or emergency room within 30–60 minutes.
+3. **Within the first 20 minutes:** if the person is fully awake and it can be done easily, put the tooth back in its socket, press firmly, and have them bite their teeth together.
+4. **If that isn't possible, or more than 20 minutes have passed:** Keep the tooth in milk or a tooth preservation solution (Save-A-Tooth). Do NOT let it dry out. Use cool water only if you have nothing better. Bite on gauze to stop the bleeding.
+5. Go straight to a dentist or emergency room.
 
 **Note:** This applies only to permanent teeth. Baby teeth should not be reimplanted.
+
+**Prevention:** Wear a mouth guard for contact sports and a seat belt in the car. Don't chew ice or open packages with your teeth.
 
 {{< drg/did-you-know >}}
 Milk is a surprisingly effective emergency tooth storage medium — it has the right pH and osmolarity to keep dental cells alive for up to an hour. Most people have it in their camp cooler.
@@ -164,7 +167,10 @@ Appendicitis is the most critical cause a Scout should know. It begins with pain
 - Rest in a comfortable position.
 - Do not give pain medications unless directed by a healthcare provider (pain masking can complicate diagnosis).
 - Do not give laxatives.
+- If you think it could be appendicitis, give nothing to eat or drink, and call 911 or a doctor right away.
 - Monitor and seek care if pain doesn't resolve quickly or shows any warning signs.
+
+**Prevention:** Wash your hands, eat food that was stored and cooked safely, drink clean water, and eat enough fiber. You can't prevent appendicitis, so learn its signs.
 
 {{< drg/video
     title="Causes of Abdominal Pain"
@@ -212,6 +218,8 @@ The FAST acronym is the standard public recognition tool:
 3. Do NOT give anything by mouth — they may have difficulty swallowing.
 4. Do NOT leave them alone.
 5. Prepare to perform CPR if they lose consciousness and stop breathing.
+
+**Prevention:** Don't smoke, stay active, eat healthy food, and keep blood pressure, cholesterol, and diabetes under control.
 
 {{< drg/safety-first >}}
 There is a lifesaving treatment for ischemic stroke (clot-dissolving medication, tPA) that must be given within 3–4.5 hours of symptom onset. But it requires imaging to rule out hemorrhage first. Every minute you delay calling 911 reduces the treatment window and worsens outcomes.

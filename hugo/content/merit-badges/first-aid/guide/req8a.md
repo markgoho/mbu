@@ -7,7 +7,7 @@ req_path: "8.a"
 prev: "/merit-badges/first-aid/guide/req7/"
 prev_title: "CPR and AED"
 next: "/merit-badges/first-aid/guide/req8b/"
-next_title: "Strains, Tears & Tendons"
+next_title: "Strains, Tears & Tendon Injuries"
 ---
 
 {{< drg/requirement number="8a" />}}
@@ -51,7 +51,7 @@ A **tendon rupture** is a complete or near-complete tear of a tendon. The most n
 **Signs:** A pop sensation at the time of injury; sudden severe pain; inability to use the affected muscle group (can't point the foot, can't straighten the knee); a gap in the tendon may be palpable.
 
 {{< drg/did-you-know >}}
-A ruptured Achilles tendon — a serious injury requiring surgery — is diagnosed with the "Thompson test": squeezing the calf while the patient lies face-down. If the foot doesn't plantar-flex (move downward), the Achilles is ruptured. First responders don't use this test, but understanding it illustrates how injury location explains the symptoms.
+A ruptured Achilles tendon — a serious injury that often needs surgery — is diagnosed with the "Thompson test": squeezing the calf while the patient lies face-down. If the foot doesn't plantar-flex (move downward), the Achilles is ruptured. First responders don't use this test, but understanding it illustrates how injury location explains the symptoms.
 {{< /drg/did-you-know >}}
 
 ## Joint Injuries (Ligaments)

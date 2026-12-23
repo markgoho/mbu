@@ -72,9 +72,9 @@ A forearm fracture (radius, ulna, or both) is common after falling on an outstre
 **Splinting:**
 1. Support the arm in a comfortable position — usually with the elbow bent at 90 degrees, forearm parallel to the ground, palm facing down.
 2. Place padding (rolled clothing, sleeping pad) under and over the forearm.
-3. Apply a rigid splint (a stick, tent pole, folded SAM splint, or rolled sleeping pad) on the underside of the forearm, extending from the palm to well above the elbow.
+3. Apply a rigid splint (a stick, tent pole, folded SAM splint, or rolled sleeping pad) on the underside of the forearm, extending from the palm almost to the elbow, so the hand and forearm can't move. The sling holds the elbow still.
 4. Secure with cravats, bandages, or strips of clothing — above the fracture and below it. Never tie directly over the break.
-5. Place the arm in a sling for support during transport.
+5. Place the arm in a sling with the hand a little higher than the elbow.
 6. Check distal PSM after application.
 
 {{< drg/video
@@ -90,7 +90,7 @@ A forearm fracture (radius, ulna, or both) is common after falling on an outstre
 A femur fracture is one of the most serious orthopedic injuries. As discussed in Req 8c, it can bleed 1–2 liters internally, causing shock. It is extremely painful. Traction splints are the definitive field device for mid-shaft femur fractures, but improvised rigid splinting is the Scout-level skill.
 
 **Improvised rigid splinting:**
-1. Check for shock and begin treating it (lay flat and keep warm, but do not raise the legs with a hip or leg fracture).
+1. **Call 911.** Check for shock and begin treating it (lay flat and keep warm, but do not raise the legs with a hip or leg fracture).
 2. Gently but firmly support the leg — do not move it unnecessarily.
 3. Place padded splints on the outside of the leg (from armpit to foot) and inside of the leg (from groin to foot). You need two long, rigid objects (trekking poles, straight branches).
 4. Secure with cravats around the chest, hip, knee, and ankle, plus one above the break and one below it. Never tie directly over the break. Tie on the outer splint side.
