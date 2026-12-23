@@ -17,7 +17,7 @@ This merit badge takes you under the hood. You will learn how computers turn mus
 
 ### Then — Rooms Full of Wires
 
-The first general-purpose electronic computer, **ENIAC**, came to life in 1945. It weighed 30 tons, filled a room the size of a gymnasium, and used 18,000 vacuum tubes that burned out so often that engineers spent most of their time replacing them. Programming meant physically rewiring cables and flipping switches — there were no keyboards, no screens, and no software as we know it.
+The first general-purpose electronic computer, **ENIAC**, came to life in 1945. It weighed 30 tons, filled a large room, and used about 18,000 vacuum tubes that burned out often and had to be found and replaced. Programming meant physically rewiring cables and flipping switches — there were no keyboards, no screens, and no software as we know it.
 
 - **Storage**: Early data was stored on punched cards — stiff paper rectangles with holes punched in specific positions to represent numbers and letters
 - **Speed**: ENIAC could perform about 5,000 additions per second — impressive in 1945, but your phone's processor handles billions of operations per second

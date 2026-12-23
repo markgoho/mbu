@@ -29,7 +29,7 @@ Lossless compression is essential when **every bit of data matters**:
 
 - **Documents and spreadsheets** (ZIP, GZIP) — changing even one character in a contract or formula could cause problems
 - **Software and programs** (ZIP) — a single corrupted bit in code can crash an application
-- **Medical images** (PNG) — doctors need every detail to make accurate diagnoses
+- **Medical images** (often stored in a format called DICOM) — doctors need every detail to make accurate diagnoses
 - **Audio production** (FLAC, ALAC) — recording studios need perfect copies for editing and mixing
 
 {{< drg/did-you-know >}}

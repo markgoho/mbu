@@ -37,11 +37,11 @@ Basketball has some of the clearest, most practiced signals in organized sports:
 
 | Signal | How to Make It | Meaning | Why used |
 |--------|---------------|---------|---------|
-| **Personal foul** | Raise one fist above head, other arm extended | A player made illegal physical contact | Stops play and assigns the foul to a specific player clearly visible to the scorer's table |
+| **Foul** | Raise one fist above head, other arm extended low toward the player, palm down | A player made illegal physical contact | Stops play and assigns the foul to a specific player clearly visible to the scorer's table |
 | **Traveling** | Rotate forearms in circles in front of the body | Ball carrier took illegal steps without dribbling | Quickly communicates the rule violation from mid-court without shouting |
 | **Technical foul** | Form a T with both hands at chest level | Non-contact rule violation or unsportsmanlike conduct | Distinguishes from a physical-contact foul; triggers free throws |
-| **Three-second violation** | Extend three fingers, move hand toward lane | Offensive player stayed in the paint too long | Communicates the specific violation and which team it's against |
-| **Jump ball** | Point thumb upward, extend other arm with palm up | Neither team has clear possession; jump ball situation | Visible to both teams and the scorer's table simultaneously |
+| **Three-second violation** | Extend three fingers and swing the arm back and forth at your side | Offensive player stayed in the paint too long | Communicates the specific violation and which team it's against |
+| **Jump ball** | Raise both fists with both thumbs pointing up | Neither team has clear possession; jump ball situation | Visible to both teams and the scorer's table simultaneously |
 
 ## Suggested Signal Set (American Football Example)
 
@@ -50,10 +50,10 @@ Football signals must be visible at 100+ yards:
 | Signal | How to Make It | Meaning | Why used |
 |--------|---------------|---------|---------|
 | **Touchdown / field goal** | Both arms extended overhead | Score is good | Visible to all 80,000 fans and both teams |
-| **Roughing the passer** | Grab own forearm with other hand, raise | Defense hit the QB after release | Penalty must be communicated to both benches and the press box before the whistle stops |
-| **Holding** | Grab own wrist, raise above head | Player illegally grabbed opponent | Describes the specific foul to coaches who missed the play |
+| **Personal foul** | Raise both arms and strike one wrist against the other above your head | A player made dangerous or illegal contact | Both benches and the press box need to know what the penalty is for |
+| **Holding** | Make a fist in front of your chest and grab that wrist with the other hand | Player illegally grabbed opponent | Describes the specific foul to coaches who missed the play |
 | **False start** | Rotate forearms repeatedly before snap | Offensive player moved illegally | Communicates before play resumes |
-| **First down** | Point arm toward the team's end zone | The offense gained 10 yards | Quick confirmation to both teams about game state |
+| **First down** | Point one arm straight out in the direction the offense is moving | The offense gained 10 yards | Quick confirmation to both teams about game state |
 
 ## Demonstrating Your Five Signals
 

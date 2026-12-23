@@ -20,28 +20,22 @@ An aircraft carrier flight deck is one of the noisiest, most dangerous work envi
 
 In this environment, radio chatter between deck crew is impossible. The noise level would drown it out instantly. Instead, the U.S. Navy's carrier flight deck operates on an intricately choreographed system of hand signals, body signals, and colored jersey assignments—every crew member knows their role and their signals exactly.
 
-The deck crew wears color-coded jerseys that identify their specialty at a glance: yellow (aircraft handling officers, catapult/arresting gear), green (catapult crew, aircraft handlers), red (ordnance, crash crew), blue (aircraft directors and elevator operators), purple (fuel), brown (plane captains), and white (safety and medical).
+The deck crew wears color-coded jerseys that identify their specialty at a glance: yellow (officers and directors who move and launch aircraft), green (catapult and arresting gear crews), red (ordnance and crash crews), blue (plane handlers, elevator operators, and tractor drivers), purple (fuel), brown (plane captains), and white (safety, medical, and landing signal officers).
 
 ## Five Key Carrier Deck Signals
 
-The requirement specifies "catapult crew signals" specifically. The following are drawn from U.S. Navy catapult launch operations:
+The requirement asks for catapult crew signals. These are the daytime signals shown in the badge pamphlet:
 
 | Signal | How to Make It | Meaning | Why it's used |
 |--------|---------------|---------|--------------|
-| **Tension / take tension** | Point both index fingers forward at waist, pull toward body | Apply launch bar tension; aircraft ready to take tension on catapult | The catapult officer confirms the aircraft is aligned and ready for attachment; this is the beginning of the launch sequence |
-| **Wipe out controls / final check** | Move arm in sweeping motion across front of body | Pilot: cycle all control surfaces for a final visual check | The catapult officer observes ailerons, elevator, and rudder moving to confirm all flight controls work before launch |
-| **Run up engines** | Point index finger in a circle above head, then point in direction of takeoff | Bring engines to full power | Gives the pilot the signal to advance throttle to full military power before catapult release |
-| **Two-finger salute (ready for launch)** | Pilot touches helmet with two fingers, salutes | "I am ready for launch" | The pilot communicates readiness to the shooter (catapult officer) without radio—this is the pilot's authorization signal |
-| **Launch (firing)** | Touch deck, then sweep arm forward in a wide arc toward bow | Fire the catapult | The final launch signal—the catapult officer touches the deck (a ritual safety check), then sweeps the arm forward to signal the shooter to fire; the aircraft launches 0.5 seconds later |
+| **First ready / catapult ready** | Raise one arm straight up with one finger pointing up | The catapult is ready | The whole crew can see that the launch steps are starting |
+| **Taking tension** | Sweep one arm down across your body, then point it straight out toward the bow | Pull the aircraft tight against the catapult | Everyone must stay clear, because the aircraft is now attached and pulling |
+| **Final ready** | Raise both arms straight up, palms forward | The final checks are done | One clear signal replaces a shout nobody could hear |
+| **Final turnup** | Raise one arm with two fingers up and move your hand in small circles | Bring the engines up to launch power | The pilot can't hear an order over the engines |
+| **Fire / launch** | Start with one arm raised. Sweep it down as you drop to one knee, touch the deck, then raise your arm to point toward the bow | Launch the aircraft | It is a large motion that can't be mistaken for any other |
+| **Suspend** | Cross both wrists above your head | Stop the launch | It must be easy to see at once, because it keeps people safe when something is wrong |
 
-Additional signals used in carrier flight operations:
-
-| Signal | Meaning |
-|--------|---------|
-| Both fists crossed overhead | Emergency stop / abort launch |
-| Raised closed fist | Hold; do not proceed |
-| Point to aircraft, then taxi signal | Taxi to designated position |
-| Thumb down | Lower aircraft on elevator |
+At night, crews use lighted wands and some of the signals change. For example, the night signal for suspend is one wand held straight up.
 
 ## Demonstrating Your Five Signals
 
@@ -50,7 +44,7 @@ Additional signals used in carrier flight operations:
 3. Knowing the color-jersey system helps give your explanation context—mention it when explaining why the crew is close enough to signal but can't speak.
 
 {{< drg/did-you-know >}}
-The catapult officer on a U.S. Navy carrier—known as the "shooter"—is the person who physically triggers the catapult launch. That single arm-sweep forward sends a pilot hurtling off the bow at takeoff speed. It's one of the most choreographed signal moments in military operations.
+The catapult officer on a U.S. Navy carrier—known as the "shooter"—gives the signal to launch. After that arm sweep, the catapult fires and the aircraft goes off the bow at takeoff speed. It's one of the most choreographed signal moments in military operations.
 {{< /drg/did-you-know >}}
 
 {{< drg/next-page
