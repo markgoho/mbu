@@ -116,7 +116,7 @@ Sheen is how shiny a finish looks when light hits it. It matters because it affe
     title="Paint Sheen Differences Explained (video)"
     url="https://www.youtube.com/watch?v=DyKh80Yt9k0" >}}
 
-{{< drg/image src="images/paint-sheen-board.avif" alt="Sample board showing the same paint color in flat, eggshell, satin, semi-gloss, and gloss finishes under angled light" >}}
+{{< drg/image src="images/five-paint-sheens.avif" alt="The same paint color in five sheens, from flat with no reflection to gloss with a sharp reflection" caption="The color never changes. Only the reflection gets sharper." >}}
 
 ## Requirement 2d: Why each finish is best for its use
 

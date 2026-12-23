@@ -15,7 +15,7 @@ Think of the elements of art as the basic ingredients in a recipe. Just as every
 
 Your counselor will ask you to not only define these elements but also **show examples**. Look around your home, flip through a magazine, or search online to find real artwork that demonstrates each one. Bringing specific examples will show your counselor that you truly understand these concepts.
 
-{{< drg/image src="images/elements-of-art-overview.avif" alt="A colorful infographic-style illustration showing the seven elements of art (line, value, shape, form, space, color, texture) each represented by a simple visual example" >}}
+{{< drg/image src="images/seven-elements-of-art.avif" alt="Seven small drawings, one each for line, shape, form, space, value, color and texture" caption="Shape is flat. Form has depth." >}}
 
 ### Line
 
@@ -73,7 +73,7 @@ Great artists pay just as much attention to negative space as they do to positiv
 
 **Perspective** is an artist's tool for creating the illusion of depth on a flat surface. Roads that narrow toward the horizon, buildings that shrink in the distance, and overlapping objects all use perspective to create a sense of space.
 
-{{< drg/image src="images/positive-negative-space.avif" alt="A side-by-side illustration showing positive and negative space: on the left, a black vase on a white background; on the right, the same image but highlighting how the white space creates two face profiles" >}}
+{{< drg/image src="images/vase-or-two-faces.avif" alt="The same outline shown twice: once with a dark vase on white, and once with two red faces looking at each other" caption="See the vase, and the white on each side is negative space. See the faces, and the white in the middle is." >}}
 
 ### Color
 
@@ -90,6 +90,8 @@ The **color wheel** organizes colors by their relationships:
 - **Primary colors:** Red, yellow, blue — these cannot be mixed from other colors
 - **Secondary colors:** Orange, green, violet — made by mixing two primaries
 - **Tertiary colors:** Red-orange, yellow-green, etc. — made by mixing a primary with a secondary
+
+{{< drg/image src="images/color-wheel-twelve-hues.avif" alt="Color wheel with 12 named colors: yellow, red and blue are evenly spaced, with orange, violet and green between them and a mixed color on each side" caption="Colors straight across from each other are complementary." >}}
 
 Artists also use color temperature. **Warm colors** (reds, oranges, yellows) tend to advance and feel energetic. **Cool colors** (blues, greens, violets) tend to recede and feel calm. Understanding these relationships helps you choose colors that work well together.
 

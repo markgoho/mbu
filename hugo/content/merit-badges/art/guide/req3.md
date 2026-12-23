@@ -15,7 +15,7 @@ If the elements of art are your ingredients, the principles of design are your r
 
 Think of it this way: you already use these principles without thinking about it. When you arrange photos on your wall so they look balanced, you are using **balance**. When you wear a bright red shirt to stand out, you are using **emphasis**. This requirement helps you put names to things you already sense.
 
-{{< drg/image src="images/principles-of-design-grid.avif" alt="A six-panel illustration, each panel showing one principle of design with a simple visual example: rhythm (repeating arches), balance (symmetrical butterfly), proportion (large tree beside a small house), variety (different-colored leaves), emphasis (one red circle among gray circles), unity (a harmonious landscape painting)" >}}
+{{< drg/image src="images/six-principles-of-design.avif" alt="Six small designs that each show one principle of design" caption="Each picture uses simple shapes so you can see one principle at a time." >}}
 
 ### Rhythm
 

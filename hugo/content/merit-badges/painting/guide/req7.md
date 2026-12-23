@@ -80,7 +80,7 @@ Paint or solvent poured on the ground, into a storm drain, or down a sink can co
 Never burn painted material, grind unknown old paint into dust, or improvise disposal because you want the mess gone quickly. When you are uncertain, stop and ask an adult or local disposal authority before continuing.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/responsible-paint-disposal-flow.avif" alt="Diagram showing leftover paint being sealed in labeled containers, kept off storm drains, and taken to an approved recycling or disposal site" >}}
+{{< drg/image src="images/leftover-paint-where-it-goes.avif" alt="Leftover latex paint mixed with cat litter and put in the trash once dry, oil-based paint taken to a hazardous waste drop-off, and a drain crossed out" caption="Rules differ. Check with your town, or look for a PaintCare drop-off." >}}
 
 The final badge requirement asks you to look beyond the project itself and think about where painting knowledge can lead next — as a career, a hobby, or part of a healthy lifestyle.
 

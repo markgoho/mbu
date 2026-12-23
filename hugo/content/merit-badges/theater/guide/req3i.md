@@ -125,6 +125,4 @@ If an actor does not appear when they should:
 
 {{< drg/external-link title="Stage Managers Association" url="https://www.stagemanagers.org/" description="A professional network for stage managers with resources, mentorship programs, and career guidance." >}}
 
-{{< drg/image src="images/prompt-book-closeup.avif" alt="A closeup of an open prompt book showing a script page with handwritten cue notations in the margins, colored tabs, and blocking diagrams on the facing page" >}}
-
 {{< drg/next-page text="Stage management keeps the whole production running" teaser="Discover the unique role of the musical director — the person who brings the music of a musical to life." url="/merit-badges/theater/guide/req3j/" >}}
