@@ -19,7 +19,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "A circuit over its energy chain. Current flows from the battery's plus side through a closed switch, then splits: one path goes through a resistor and an LED, the other through a buzzer. The paths join and return to the battery's minus side. The chain reads: chemical energy in the battery, electrical energy in the wires, then light from the LED plus sound from the buzzer.",
-      "value": "Ties each part of a buildable circuit to a step in the energy chain"
+      "value": "Ties each part of a buildable circuit to a step in the energy chain",
+      "width": 1600,
+      "height": 890,
+      "v": "90db73bf"
     }
   ]
 }

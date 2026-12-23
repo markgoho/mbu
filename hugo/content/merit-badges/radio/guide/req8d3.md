@@ -180,7 +180,7 @@ The most popular Scout-friendly ARDF antenna project is the **tape-measure Yagi*
 
 ### Materials
 
-- 3 steel tape measures (at least 40 inches each) — dollar store tape measures work fine
+- 3 steel tape measures (at least 42 inches each) — dollar store tape measures work fine
 - 1 PVC pipe, 3/4" diameter, about 36" long (the boom)
 - 3 PVC cross fittings or hose clamps to mount the tape-measure elements
 - 1 BNC or SO-239 connector (to connect the coax cable)

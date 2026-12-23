@@ -423,11 +423,14 @@ function mountTypes(): Diagram {
       box(226, 400, 288, 70, BOARD) +
       box(546, 400, 134, 70, BOARD) +
       leads
-        .map(([x]) =>
-          shape(
-            `M${x - 58} 472 H${x + 58} Q${x + 18} 490 ${x + 11} 550 H${x - 11} Q${x - 18} 490 ${x - 58} 472 Z`,
-            SOLDER,
-          ),
+        .map(
+          ([x]) =>
+            box(x - 66, 470, 50, 14, COPPER) +
+            box(x + 16, 470, 50, 14, COPPER) +
+            shape(
+              `M${x - 58} 484 H${x + 58} Q${x + 18} 500 ${x + 11} 550 H${x - 11} Q${x - 18} 500 ${x - 58} 484 Z`,
+              SOLDER,
+            ),
         )
         .join("") +
       big(370, 650, "Solder underneath") +

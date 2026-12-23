@@ -24,7 +24,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "A hand holding a part on a circuit board. A strap around the wrist joins a coiled cord, the cord joins an anti-static mat under the board, and a wire joins the mat to ground.",
-      "value": "Shows the full path that carries static from your body to ground"
+      "value": "Shows the full path that carries static from your body to ground",
+      "width": 1500,
+      "height": 860,
+      "v": "6aaa3ef5"
     },
     {
       "id": "schematic-symbol-chart",
@@ -32,7 +35,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "Nine symbols. Resistor: a zigzag. Capacitors: two straight plates, or one straight and one curved with a plus sign by the straight one. Transistor: a circle with leads B, C and E and an arrow pointing out at E. Integrated circuit: a box with pins on two sides. Battery: a long thin line for plus and a short thick line for minus. Ground: three lines, each shorter than the last. LED: a diode with two arrows leaving it. Diode: a triangle pointing at a bar. Switch: an open arm between two contacts.",
-      "value": "Gives the standard shape of each symbol the page names"
+      "value": "Gives the standard shape of each symbol the page names",
+      "width": 1460,
+      "height": 1060,
+      "v": "9146ca6e"
     },
     {
       "id": "led-hold-schematic",
@@ -40,7 +46,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "A schematic. The plus side of B1, a 9-volt battery, feeds two branches. In the first, switch S1 leads to a junction with C1, a 100 microfarad capacitor whose other side goes to battery minus, and with R1, 10 kilohms, which leads to the base of transistor Q1, a 2N2222. In the second, R2, 470 ohms, leads to LED D1 and then to the collector of Q1. The emitter of Q1 goes to battery minus.",
-      "value": "Shows a working circuit with every part the requirement names, labeled the way the checklist asks"
+      "value": "Shows a working circuit with every part the requirement names, labeled the way the checklist asks",
+      "width": 1500,
+      "height": 1050,
+      "v": "081925f9"
     },
     {
       "id": "solder-joint-section",
@@ -48,7 +57,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "Solder joints cut open from the side. Making the joint: the iron touches the pad and the lead together on one side, and the solder touches the joint from the other side. Good: the solder curves up from the pad to the lead like a small volcano. Cold: the solder is a round ball that sits on the pad without spreading.",
-      "value": "Shows where the iron and the solder touch, and how to judge the result"
+      "value": "Shows where the iron and the solder touch, and how to judge the result",
+      "width": 1600,
+      "height": 940,
+      "v": "ad1cf3f3"
     },
     {
       "id": "circuit-board-parts",
@@ -56,7 +68,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "A circuit board from above. Silkscreen: a white outline marked R1 between two holes. Through-hole pads: copper rings around holes. Trace: a copper path between pads. Via: a small plated hole at the end of a trace. Surface-mount pads: two copper rectangles with no holes.",
-      "value": "Puts each name from the page on the part it means"
+      "value": "Puts each name from the page on the part it means",
+      "width": 1500,
+      "height": 960,
+      "v": "9d12f3df"
     },
     {
       "id": "logic-gates-symbols",
@@ -73,7 +88,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "The binary number 101010 under the place values 32, 16, 8, 4, 2 and 1. The places with a 1 are 32, 8 and 2, and they add up to 42.",
-      "value": "Shows the add-the-places method in one look"
+      "value": "Shows the add-the-places method in one look",
+      "width": 1400,
+      "height": 640,
+      "v": "1dd42d68"
     },
     {
       "id": "multimeter-hookups",
@@ -81,7 +99,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "Three ways to connect a meter. Voltage: the probes touch both sides of a lit bulb, with the power on. Current: the loop is opened and the meter sits in the gap, so the current flows through it. Resistance: the resistor is out of the circuit, with no power, and the probes touch its two ends.",
-      "value": "Shows how the hookup changes with what you measure"
+      "value": "Shows how the hookup changes with what you measure",
+      "width": 1680,
+      "height": 790,
+      "v": "8d9278d1"
     },
     {
       "id": "resistor-color-bands-example",
@@ -98,7 +119,10 @@
       "style": "diagram",
       "drawn": true,
       "description": "Two parts on circuit boards cut open from the side. Through hole: the resistor's leads go down through the board and are soldered underneath. Surface mount: a small block sits on two pads and is soldered at both ends on top of the board.",
-      "value": "Shows where the solder goes for each type"
+      "value": "Shows where the solder goes for each type",
+      "width": 1500,
+      "height": 700,
+      "v": "105e4dcd"
     },
     {
       "id": "electronics-career-paths",

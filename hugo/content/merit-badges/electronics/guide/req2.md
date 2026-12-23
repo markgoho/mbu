@@ -85,11 +85,11 @@ Professional engineers use software like KiCad (free and open source), Fritzing,
 
 ## Requirement 2b: Explaining Your Circuit
 
-After you draw your schematic, you need to explain what each part does. Do not just name the components — describe their role in **your specific circuit**. For example:
+After you draw your schematic, you need to explain what each part does. Do not just name the components — describe their role in **your specific circuit**. For example, for the circuit in the drawing below:
 
-- "R1 (470 ohm resistor) limits the current flowing through the LED so it does not burn out."
-- "C1 (10uF capacitor) smooths out voltage ripples from the power supply."
-- "Q1 (NPN transistor) acts as a switch — when the sensor sends a signal to the base, Q1 turns on and allows current to flow through the motor."
+- "R2 (470 ohm resistor) limits the current flowing through the LED so it does not burn out."
+- "C1 (100uF capacitor) stores charge while the switch is closed. That charge keeps the LED on for a moment after the switch opens."
+- "Q1 (NPN transistor) acts as a switch. When a small current flows into its base through R1, Q1 turns on and lets a larger current flow through the LED."
 
 The key is connecting the general purpose of each component to its specific job in the circuit you drew.
 
