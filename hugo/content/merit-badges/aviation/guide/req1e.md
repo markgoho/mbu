@@ -52,8 +52,8 @@ When all four forces are balanced, the aircraft flies in steady, level flight:
 
 When a pilot wants to change what the aircraft is doing, they change the balance:
 
-- **To climb:** Increase thrust (add power) or increase lift (pull back on the stick to raise the nose). Now lift is greater than weight.
-- **To descend:** Reduce thrust (reduce power) or reduce lift (push forward on the stick to lower the nose). Now weight is greater than lift.
+- **To climb:** Pull back on the stick to raise the nose, and add power. For a moment, lift is greater than weight and the path bends upward. In a steady climb the forces balance again, and it's the extra thrust that keeps the airplane going up.
+- **To descend:** Reduce power and let the nose drop. For a moment, weight is greater than lift and the path bends downward. In a steady descent the forces balance again, with weight helping to pull the airplane along.
 - **To speed up:** Increase thrust. Now thrust is greater than drag.
 - **To slow down:** Reduce thrust or increase drag (such as extending flaps or landing gear). Now drag is greater than thrust.
 
