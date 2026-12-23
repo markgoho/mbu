@@ -41,7 +41,7 @@ Before you letter anything, you need to draw the border and title block outline 
 
 3. **Line weight:** The border and title block outlines should be drawn with a thick, dark line. Use a softer pencil (like an HB or B) or press firmly with your mechanical pencil.
 
-{{< drg/image src="images/title-block-layout.avif" alt="A clean diagram showing a standard engineering title block with labeled sections for drawing title, scale, date, drawn by, checked by, sheet number, and drawing number" >}}
+{{< drg/image src="images/title-block-fields.avif" alt="A title block with boxes for title, drawn by, date, checked by, scale, drawing number and sheet" caption="A drawing made by one person can leave Checked by empty." >}}
 
 ## Gothic Lettering Basics
 
@@ -68,7 +68,7 @@ Good Gothic lettering comes down to consistent habits:
 - **Spacing:** Leave consistent space between letters. The spacing should look even to the eye, which means the actual distance varies — letters with open sides (like L and T) need slightly less space between them than letters with closed sides (like M and W).
 - **Uniformity:** All letters of the same size should be exactly the same height. All vertical strokes should be exactly vertical (or at the same slant angle). This consistency is what makes professional lettering readable.
 
-{{< drg/image src="images/gothic-lettering-sample.avif" alt="Sample of single-stroke vertical Gothic lettering showing the full alphabet in uppercase, numerals 0-9, and guidelines demonstrating proper letter height and spacing" >}}
+{{< drg/image src="images/single-stroke-letters.avif" alt="The capital letters A to Z and the numbers 0 to 9 in single-stroke vertical Gothic lettering, between guidelines" caption="Every letter fills the space between two guidelines, and every line has the same thickness." >}}
 
 {{< drg/did-you-know >}}
 Before the invention of CAD, government agencies like NASA and the U.S. Army Corps of Engineers required all engineering drawings to use single-stroke Gothic lettering. Military standard MIL-STD-100 specified exact letter proportions, stroke sequences, and minimum heights. A drafter who could not letter neatly was considered unqualified for the job.

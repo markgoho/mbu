@@ -78,7 +78,7 @@ Now transfer your measurements to paper using the 1/4 inch = 1 foot scale.
 
 Architects use standard symbols so that anyone reading a floor plan knows exactly what they are looking at:
 
-**Walls** — Draw walls as two parallel lines with a small gap between them (about 1/16 inch apart on your drawing). This represents the thickness of the wall.
+**Walls** — Draw walls as two parallel lines with a small gap between them (about 1/8 inch apart at a scale of 1/4 inch to a foot). This represents the thickness of the wall.
 
 **Doors** — Show doors as a gap in the wall with a quarter-circle arc indicating the direction the door swings. The arc shows the space the door needs to open.
 
@@ -131,7 +131,7 @@ These are the most common mistakes Scouts make on this requirement — and how t
     url="https://casn.berkeley.edu/wp-content/uploads/resource_files/intro_arch_drafting.pdf"
     description="A beginner handout on drawing floor plans to ¼-inch scale, with the tools and standard architectural symbols." >}}
 
-{{< drg/image src="images/floor-plan-example.avif" alt="A clean, neatly drawn floor plan on graph paper showing a bedroom with labeled walls, a door with swing arc, two windows, a closet, and a title block in the corner with name, date, room name, and scale" >}}
+{{< drg/image src="images/bedroom-floor-plan.avif" alt="Floor plan of a bedroom 14 feet by 12 feet on graph paper. It shows thick walls, a door with its swing, two windows and a closet. A box in the corner has places for the room name, scale, your name and the date" caption="One square is one foot." >}}
 
 ---
 
