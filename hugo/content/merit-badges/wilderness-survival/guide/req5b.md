@@ -65,8 +65,6 @@ The shell is your armor against wind and rain. A good shell is breathable so swe
 The shell layer is the easiest to add or remove. If you're warming up during a hike, unzip it before you sweat. If clouds roll in, put it on before you get wet. This responsiveness prevents overheating and the wet clothes that cause problems.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/clothing-layers-hot-cold-wet.avif" alt="Three layering systems compared: cold weather, hot weather, and wet weather" >}}
-
 ## Clothing for Extremely Cold Weather
 
 When temperatures drop below 30°F, proper clothing is the difference between a fun hike and a life-threatening situation.
@@ -173,8 +171,6 @@ Your feet are your foundation. Bad footwear ruins hikes and creates survival sit
 
 - **For rain and mud:** Wear waterproof boots, and rain pants or gaiters to keep water out of the tops.
 - **For wading or warm, wet trails:** Wear shoes with mesh that drains and dries fast. A waterproof boot holds water in once it fills up.
-
-{{< drg/image src="images/footwear-terrain-selection.avif" alt="Four types of hiking footwear matched to terrain type" >}}
 
 {{< drg/did-you-know >}}
 Hypothermia can happen well above freezing. A Scout in rain-soaked cotton on a windy 45°F day can be in real danger. Wool and synthetics hold on to some warmth even when they get wet, and synthetics dry fast.

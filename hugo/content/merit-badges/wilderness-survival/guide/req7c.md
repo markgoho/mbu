@@ -15,7 +15,9 @@ Pilots and aerial rescue teams are trained to recognize specific ground signals.
 
 ## The Five Core Ground-to-Air Signals
 
-These five come from the code that the Federal Aviation Administration publishes for survivors. Make each one as big as you can. Arms 30 to 40 feet long are easy to see from the air.
+These five come from the code that the Federal Aviation Administration publishes for survivors. Make each one as big as you can. The FAA says at least 10 feet high. Arms 30 to 40 feet long are easier to see from the air.
+
+{{< drg/image src="images/ground-to-air-five-symbols.avif" alt="The five ground-to-air signals. V: require assistance. X: require medical help. N: no. Y: yes. An arrow: going this way. A tiny person beside a 30- to 40-foot line shows how big to make the long lines" caption="The tiny person is drawn to scale. Make the long lines 30 to 40 feet if you can, and make them stand out from the ground." >}}
 
 ### Signal 1: V
 
@@ -114,8 +116,6 @@ You may see other symbols in older books, such as **F** for food and water and *
 - Larger is better
 
 **Rule of thumb:** Make signals at least 30 feet across. Bigger signals are visible from farther away.
-
-{{< drg/image src="images/ground-signal-size-visibility.avif" alt="Bird's-eye view of a large X signal on open ground with measurement annotations showing 30-40 foot arms, contrast against terrain, and altitude visibility ranges for helicopters and fixed-wing aircraft" >}}
 
 ## Multiple Signals Strategy
 

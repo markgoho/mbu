@@ -110,6 +110,8 @@ Describing how to build a shelter is one thing. Actually building one from scrat
 - Add more insulation to weak spots
 - Make sure it's cozy, not spacious
 
+{{< drg/image src="images/debris-shelter-cutaway.avif" alt="A debris shelter cut along its length. A ridgepole runs from a forked prop down to the ground, with 8 to 12 inches of leaves on top. The sleeper lies on a deep bed with their feet in the low end. The wind hits the closed end, and there is a gap to crawl in at the other end" caption="There is just enough room for one person. Pile the bed 12 to 18 inches deep, because it packs down under you." >}}
+
 ### Environmental Responsibility
 
 **Leave no trace:**

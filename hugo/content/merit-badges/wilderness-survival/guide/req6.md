@@ -74,6 +74,8 @@ The rod contains ferrocerium, a rare-earth metal alloy that sparks at 3,000°F w
 - Use the scraper that came with the rod, or the back of a knife blade, never the sharp edge
 - Sparks shower down onto the tinder
 
+{{< drg/image src="images/ferro-rod-pull-back.avif" alt="Two hands above a pile of tinder on the ground. One holds a scraper still, close to the tinder. The other pulls a ferro rod up and back along the scraper, and sparks fall into the tinder" caption="The scraper stays put and the rod moves, so you don’t knock the tinder away." >}}
+
 **3. Light the tinder**
 - It takes several sparks, sometimes many. Don't get discouraged.
 - Good sparks land in the tinder and create a small glow

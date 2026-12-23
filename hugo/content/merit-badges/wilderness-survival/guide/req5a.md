@@ -13,8 +13,6 @@ next_title: "Outdoor Clothing"
 
 Survival in different exposure conditions requires understanding what kills you fastest in each environment and planning accordingly. The principles are the same (shelter, water, fire), but the strategies differ dramatically.
 
-{{< drg/image src="images/exposure-conditions-shelter-types.avif" alt="Five shelter types matched to their weather conditions: snow, sun, rain, wind, and water" >}}
-
 ## Cold and Snowy Conditions
 
 **Killer:** Hypothermia (core temperature drops below 95°F)
