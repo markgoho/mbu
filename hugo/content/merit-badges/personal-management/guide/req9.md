@@ -31,8 +31,6 @@ The requirement gives you several examples. Pick something you genuinely care ab
 Choose a project that is complex enough to plan but realistic enough to be achievable. "Plan a troop camping trip" is a sweet spot — it involves people, logistics, food, gear, transportation, and a budget. "Plan a trip to Mars" is too complex. "Plan to clean my room" is too simple.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/scout-project-planning.avif" alt="A Scout standing in front of a whiteboard covered with sticky notes, timelines, and a project plan outline, with a marker in hand, looking focused and organized" >}}
-
 ### Requirement 9a: Define Your Project and Goal
 
 Every good project starts with a clear goal. Your goal should answer the question: **"When this project is complete, what will we have accomplished?"**

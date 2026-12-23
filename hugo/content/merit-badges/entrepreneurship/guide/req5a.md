@@ -59,7 +59,7 @@ Think about:
 - **Space and equipment:** Where will you work? Do you have the tools you need?
 - **Bottlenecks:** What is the one thing that limits how much you can produce?
 
-{{< drg/image src="images/business-capacity-planning.avif" alt="A teenager sitting at a kitchen table with ingredients, baking supplies, and a notebook, planning out a weekly production schedule with a whiteboard calendar in the background" >}}
+{{< drg/image src="images/business-capacity-planning-plain.avif" alt="A teenager sitting at a kitchen table with ingredients, baking supplies, and a notebook, planning out a weekly production schedule with a whiteboard calendar in the background" >}}
 
 {{< drg/did-you-know >}}
 In manufacturing, the concept of a "bottleneck" comes from the neck of a bottle — no matter how wide the bottle is, liquid can only flow out as fast as the narrowest point allows. In your business, the bottleneck might be your oven (you can only bake two dozen cookies at a time), your schedule (you only have Saturdays free), or your budget (you can only buy supplies for ten orders at once).

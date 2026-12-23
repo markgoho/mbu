@@ -36,12 +36,14 @@
       "v": "bf1bc030"
     },
     {
-      "id": "scout-helping-family",
+      "id": "scout-helping-family-plain",
       "file": "req2.md",
       "description": "A Scout sitting at a kitchen table helping a younger sibling with homework. The Scout is pointing at a textbook and explaining something while the younger child looks engaged. In the background, a parent is preparing dinner at the stove, glancing over with a warm smile. The scene conveys everyday helpfulness and family connection.",
+      "drawn": true,
+      "value": "Same photo with the lettering on the shirt taken off",
       "width": 800,
       "height": 447,
-      "v": "4b787c4a"
+      "v": "f68bbf9a"
     },
     {
       "id": "family-appreciation-circle",
@@ -50,22 +52,6 @@
       "width": 800,
       "height": 447,
       "v": "41424a01"
-    },
-    {
-      "id": "scout-doing-chores",
-      "file": "req3.md",
-      "description": "A Scout vacuuming a living room floor with a positive expression. In the background, a simple chore chart or checklist is visible on the wall with several items checked off. The room is tidy and well-lit. The Scout is wearing casual clothes appropriate for housework.",
-      "width": 800,
-      "height": 447,
-      "v": "f39925be"
-    },
-    {
-      "id": "chore-tracking-calendar",
-      "file": "req3.md",
-      "description": "A close-up view of a colorful wall calendar or tracking chart showing several weeks of completed chores. Different colored checkmarks and small star stickers mark completed tasks. A hand holding a marker is about to check off another item. The calendar is on a kitchen wall with a few family photos visible nearby.",
-      "width": 800,
-      "height": 447,
-      "v": "c8aea352"
     },
     {
       "id": "scout-organizing-garage",
@@ -123,14 +109,6 @@
       "width": 800,
       "height": 447,
       "v": "513ade95"
-    },
-    {
-      "id": "parent-teaching-moment",
-      "file": "req7.md",
-      "description": "A parent and a Scout sitting together on the front porch steps of a home, having a calm one-on-one conversation. Both are turned toward each other with open, relaxed body language. The parent is gesturing gently while speaking, and the Scout is listening with a thoughtful expression. Late afternoon golden sunlight bathes the scene. A backpack sits nearby suggesting the Scout just came home.",
-      "width": 800,
-      "height": 447,
-      "v": "7bad0467"
     },
     {
       "id": "family-walking-together",

@@ -13,26 +13,6 @@
       "v": "34b4f3c6"
     },
     {
-      "id": "media-platforms-overview",
-      "file": "req2.md",
-      "style": "diagram",
-      "description": "Four-part visual grid comparing journalism platforms: print newspaper front page, magazine article spread, online news page on a laptop, and broadcast studio monitor. Each panel shows the same story adapted to that platform with clear visual differences in layout, pacing, and media format. Short single-word labels only, clean educational diagram, no logos or brand names.",
-      "value": "Shows the same story reshaped across print, magazine, web, and broadcast formats — the platform-driven differences in layout and presentation are easier to grasp visually",
-      "width": 800,
-      "height": 447,
-      "v": "02f95ee5"
-    },
-    {
-      "id": "story-comparison-notes-grid",
-      "file": "req2a1.md",
-      "style": "diagram",
-      "description": "Simple four-column comparison board on a clean desk, each column represented by a distinct card for local news, national news, magazine, and social feed. Use icons, color coding, short horizontal labels, and visual markers for story length, source count, context depth, and tone. Avoid dense worksheet text. Clean top-down educational diagram with a notebook, pen, and highlighter nearby, minimal text only.",
-      "value": "A side-by-side comparison grid reveals how multiple outlets emphasize different angles, sources, and context for the same event — a relationship that is hard to hold in plain text",
-      "width": 800,
-      "height": 447,
-      "v": "68df8498"
-    },
-    {
       "id": "newsroom-departments-flow",
       "file": "req2a2.md",
       "style": "diagram",
@@ -43,34 +23,15 @@
       "v": "dfd28a74"
     },
     {
-      "id": "broadcast-rundown-timeline",
+      "id": "half-hour-newscast-rundown",
       "file": "req2b1.md",
       "style": "diagram",
-      "description": "A broadcast rundown board presented as a horizontal timeline with color-coded story blocks of different lengths. Blocks are labeled with short terms like lead, weather, package, live, feature, and sports. Small icons indicate anchor intro, sound bite, graphic, and live shot. The layout looks like a real control-room planning screen but simplified for education. Minimal text only.",
-      "value": "Shows how airtime is divided among broadcast story types and elements — the timed sequence is inherently visual and difficult to convey through description alone",
-      "width": 800,
-      "height": 447,
-      "v": "27af24d1"
-    },
-    {
-      "id": "broadcast-station-roles-map",
-      "file": "req2b2.md",
-      "style": "diagram",
-      "description": "Top-down station map linking assignment desk, producers and writers, studio, control room, and field crew. Each area has one or two people and the key equipment used there, such as headsets, cameras, teleprompter, switcher, and editing station. Clean arrows show how information and footage move from field to air. Horizontal labels only, no brand text.",
-      "value": "Maps how multiple departments coordinate to get a story from assignment to broadcast — the role-and-flow relationships are clearer as a spatial diagram",
-      "width": 800,
-      "height": 447,
-      "v": "6ba9b7dd"
-    },
-    {
-      "id": "hard-news-vs-feature-structure",
-      "file": "req3.md",
-      "style": "comparison",
-      "description": "Split-panel writing structure comparison. Left panel shows a hard news article layout with a bold lead, stacked key facts, quotes, and brief background arranged in descending importance. Right panel shows a feature story layout beginning with a scene, character detail, rising narrative flow, and reflective ending. Clean page mockups with arrows indicating reading flow, minimal headings only.",
-      "value": "Contrasts two story structures at a glance — the difference between immediate information hierarchy and narrative pacing is far easier to see visually",
-      "width": 800,
-      "height": 447,
-      "v": "640af254"
+      "drawn": true,
+      "description": "Made-up rundown for a half-hour newscast: storm closes schools, live shot; city budget vote, reporter package; news in brief; ads; weather; ads; sports; ads; and a feature about a dog that learns to skate",
+      "value": "Shows what a comparison log of one newscast can capture",
+      "width": 1180,
+      "height": 1380,
+      "v": "921dff2f"
     },
     {
       "id": "five-ws-and-h-reporting-wheel",
@@ -83,24 +44,15 @@
       "v": "a902b644"
     },
     {
-      "id": "interview-question-funnel",
-      "file": "req3b.md",
-      "style": "diagram",
-      "description": "A visual interview planning board shaped like a funnel. At the top are broad open-ended starter questions on note cards, in the middle are follow-up prompts like why and how, and at the bottom are deeper story-revealing answers highlighted in a notebook. Includes a seated interview setup with two chairs, notebook, and recorder in the background. Minimal text, organized educational style.",
-      "value": "Shows how broad interview questions narrow into deeper follow-ups and stronger quotes — the progression of good interviewing technique is more intuitive visually",
-      "width": 800,
-      "height": 447,
-      "v": "2cd94fca"
-    },
-    {
-      "id": "inverted-pyramid-vs-chronological",
+      "id": "same-game-two-story-orders",
       "file": "req4a.md",
-      "style": "comparison",
-      "description": "Comparison of two article structures. Left panel is a large inverted pyramid with biggest facts at the top and progressively smaller supporting details below. Right panel is a horizontal timeline with beginning, middle, and end moments from an event in time order. Clean newsroom training graphic, bold simple shapes, only a few large horizontal labels.",
-      "value": "Directly compares information hierarchy against time-order storytelling — the structural difference between the two writing methods is best understood as shapes",
-      "width": 800,
-      "height": 447,
-      "v": "48c44ec8"
+      "style": "diagram",
+      "drawn": true,
+      "description": "The same soccer game told two ways. The inverted pyramid starts with the result, Eagles win 3-2, then the late goal, then records. The chronological story goes from the start at 6:00 to the win at 7:30.",
+      "value": "Shows the two orders side by side with one event",
+      "width": 1300,
+      "height": 860,
+      "v": "5d7b8c11"
     },
     {
       "id": "shot-types-photojournalism-grid",
@@ -111,16 +63,6 @@
       "width": 800,
       "height": 447,
       "v": "c708791c"
-    },
-    {
-      "id": "journalism-careers-pathways",
-      "file": "req5.md",
-      "style": "diagram",
-      "description": "Career pathways diagram centered on journalism skills, branching to reporter or correspondent, photojournalist or video journalist, and editor or producer. Each branch includes simple icons for tools, workplace setting, and advancement directions. Clean professional educational design with minimal text and horizontal labels only.",
-      "value": "Shows how one core skill set leads into multiple journalism careers and advancement paths — the branching relationships are easier to understand visually than in a list",
-      "width": 800,
-      "height": 447,
-      "v": "dc99d754"
     }
   ]
 }

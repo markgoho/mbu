@@ -39,8 +39,6 @@ These questions help you gather enough information for a trustworthy story:
 
 If you cannot answer several of these clearly, your reporting probably needs more work.
 
-{{< drg/image src="images/hard-news-vs-feature-structure.avif" alt="Split comparison of hard news structure versus feature story structure with different reading flow" >}}
-
 ## Your Four Choices
 
 **[Req 3a — Write the Story](/merit-badges/journalism/guide/req3a/)**: Write either a hard news or feature article about a current or unusual event.
