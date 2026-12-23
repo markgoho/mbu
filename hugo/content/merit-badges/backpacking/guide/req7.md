@@ -38,7 +38,7 @@ Rain is the most common weather challenge for backpackers. It can range from a g
 - **Keep moving if safe to do so.** Standing still in rain makes you colder. A moderate pace generates body heat. But if trails become dangerously slippery or visibility drops, stop and wait it out.
 - **Set up camp early if needed.** If a storm is building and you have not reached your planned campsite, find a safe spot and make camp. Do not push through dangerous conditions to stick to a schedule.
 
-{{< drg/image src="images/rain-gear-trail.avif" alt="A Scout hiking along a forest trail in rain gear — waterproof jacket, pack cover, and gaiters — with rain falling through the tree canopy" >}}
+{{< drg/image src="images/rain-gear-trail.avif" alt="A Scout walks a wet, muddy forest trail in a yellow hooded rain jacket and long pants, with a blue cover on the pack and trekking poles" >}}
 
 ### Lightning
 

@@ -69,8 +69,6 @@ If you are discussing field packs with your counselor, organize your answer arou
 | Team gets separated or rerouted | Radio, notebook, map, compass | Supports clear, accurate communication and navigation. |
 | Minor gear failure in rough terrain | Tape, cord, multitool, repair items | A broken strap or boot lace should not become a mission-ending problem. |
 
-{{< drg/image src="images/sar-pack-layout.avif" alt="Search and rescue field pack with major safety gear laid out and labeled by hazard category" >}}
-
 {{< drg/safety-first >}}
 Carrying gear does not replace training. Rope systems, swiftwater equipment, technical rescue hardware, and advanced medical gear should only be used by people trained and authorized to use them.
 {{< /drg/safety-first >}}

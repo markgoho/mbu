@@ -34,6 +34,8 @@ Portable water filters use a fine membrane or cartridge to physically remove bac
 - **Cons:** Does not remove viruses (usually not a concern in North American backcountry), filters can clog in silty water, adds weight to your pack
 - **Best for:** Groups (gravity filters can treat large volumes) and day-to-day trail use
 
+{{< drg/image src="images/pump-filter-two-hoses.avif" alt="A pump filter with two hoses. One runs from a strainer hanging under a float in the stream. The other runs from the pump into a water bottle" caption="Keep the stream hose away from the clean hose and the bottle, on the bank and in your pack. A drip of stream water can make clean water unsafe again." >}}
+
 ### Chemical Treatment (Tablets or Drops)
 
 Chemical treatments use iodine or chlorine dioxide to kill pathogens in water. You add the tablet or drops, wait a specified time (usually 15–30 minutes for bacteria, up to 4 hours for Cryptosporidium with chlorine dioxide), and then drink.
@@ -57,8 +59,6 @@ UV purifiers (like the SteriPEN) use ultraviolet light to destroy the DNA of pat
 - **Pros:** Fast, no chemicals, lightweight
 - **Cons:** Requires batteries, does not work on cloudy water (particles block UV light), fragile electronics
 - **Best for:** Solo hikers, clear water sources
-
-{{< drg/image src="images/water-treatment-methods.avif" alt="Four water treatment methods side by side: a pump filter, chemical tablets, a pot boiling on a stove, and a UV purifier in a water bottle" >}}
 
 {{< drg/tip >}}
 Carry at least two treatment methods on every trek. If your filter breaks or you run out of tablets, you always have a backup. Most experienced backpackers carry a primary filter and chemical tablets as a backup.

@@ -43,7 +43,7 @@ You need water for drinking, cooking, and washing, so camping near a water sourc
 
 A campsite sheltered by trees, rock formations, or natural terrain features is warmer and more comfortable than one exposed to wind. In mountain environments, ridgetops and passes are the windiest spots — drop down to a sheltered bench or valley floor. In hot environments, shade from afternoon sun makes a big difference.
 
-{{< drg/image src="images/ideal-campsite-diagram.avif" alt="A bird's-eye diagram of an ideal backcountry campsite layout showing tent area, cooking area 200 feet away, water source 200 feet away, bear hang location, and cathole area" >}}
+{{< drg/image src="images/backcountry-camp-plan.avif" alt="A camp seen from above. The tents, cooking area, food and cathole are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. Cook downwind of the tents, and hang food at least 10 feet up and 4 feet from the trunk." >}}
 
 **5. Environmental impact.**
 

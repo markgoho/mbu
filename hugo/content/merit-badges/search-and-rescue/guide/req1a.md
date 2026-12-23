@@ -124,7 +124,7 @@ Wash the area, reduce scratching, and use itch relief if available. For ticks, r
 ### Prevention of bug bites
 Use insect repellent, wear long sleeves and pants in buggy areas, tuck pants into socks when needed, and do full tick checks after the outing.
 
-{{< drg/image src="images/tick-removal-technique.avif" alt="Correct tick removal with fine-tipped tweezers pulling straight out close to the skin" >}}
+{{< drg/image src="images/tick-tweezers-side-view.avif" alt="A tick on skin, from the side. Fine-tipped tweezers hold its head right at the skin, and an arrow points straight up" caption="Don’t twist or jerk, and don’t squeeze the body." >}}
 
 ## Requirement 1a9
 

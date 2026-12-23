@@ -84,7 +84,7 @@ Do not just draw a big circle and stop there. Look for features that searchers c
 - **Then:** Highlight roads, drainages, ridges, streams, or other edges that could hold or reveal movement.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/containment-map-example.avif" alt="Topographic map with place last seen marked and likely containment boundaries highlighted along a road, stream, and ridgeline" >}}
+{{< drg/image src="images/containment-four-edges.avif" alt="A map with the place last seen in the middle of a shaded area. A dashed circle around it shows how far the person could have gone. The shaded area ends at a ridge, a road, a trail and a stream" caption="The dashed circle is how far the person could have gone. The shaded area ends at features that searchers can find and watch." >}}
 
 {{< drg/external-link
     title="USGS — Reading Topographic Maps"

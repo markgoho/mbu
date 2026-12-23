@@ -117,7 +117,7 @@ function pine(x: number, y: number, s = 1): string {
 }
 
 /** Bird's-eye camp plan at 1.9 px a foot, so 200 ft is 380 px. */
-export function campMap(toilet: string): Diagram {
+export function campMap(toilet?: string): Diagram {
   const label = (x: number, y: number, s: string) =>
     text(x, y, s, { size: 50, weight: 700 });
   let b = `<rect width="1300" height="1240" fill="${LIGHT}"/>`;
@@ -139,18 +139,22 @@ export function campMap(toilet: string): Diagram {
   // kitchen: a stove on a table
   b += `<g stroke="${INK}" stroke-width="5"><rect x="935" y="545" width="150" height="80" rx="8" fill="#cfa877"/><rect x="960" y="562" width="100" height="46" rx="6" fill="#aab2b5"/><circle cx="987" cy="585" r="13" fill="none"/><circle cx="1033" cy="585" r="13" fill="none"/></g>`;
   b += label(1010, 690, "Cooking");
-  // food
-  b += `<circle cx="500" cy="1080" r="62" fill="${LEAF}"/>${sack(500, 1036, 62, 82)}`;
-  b += label(500, 1200, "Food");
-  // toilet
-  b += `<g transform="translate(1010 1090)" stroke="${INK}" stroke-width="5"><ellipse cx="0" cy="26" rx="58" ry="22" fill="#6b5138"/><path d="M52 -62 L20 10" stroke-width="11"/><path d="M10 0 L34 10 L18 42 Q0 40 0 24 Z" fill="#aab2b5"/></g>`;
-  b += label(1010, 1200, toilet);
+  // food; with no toilet in the plan it moves toward the middle
+  const food = toilet ? 500 : 700;
+  b += `<circle cx="${food}" cy="1080" r="62" fill="${LEAF}"/>${sack(food, 1036, 62, 82)}`;
+  b += label(food, 1200, "Food");
+  if (toilet) {
+    b += `<g transform="translate(1010 1090)" stroke="${INK}" stroke-width="5"><ellipse cx="0" cy="26" rx="58" ry="22" fill="#6b5138"/><path d="M52 -62 L20 10" stroke-width="11"/><path d="M10 0 L34 10 L18 42 Q0 40 0 24 Z" fill="#aab2b5"/></g>`;
+    b += label(1010, 1200, toilet);
+    b += measure(1010, 712, 1010, 1018) + plate(1010, 885, "200 ft");
+    b += measure(580, 1090, 930, 1090) + plate(755, 1075, "200 ft");
+  }
   // distances, edge to edge
   b += measure(345, 118, 345, 498) + plate(345, 320, "200 ft");
   b += measure(480, 585, 918, 585) + plate(700, 570, "200 ft");
-  b += measure(370, 726, 478, 1010) + plate(420, 885, "200 ft");
-  b += measure(1010, 712, 1010, 1018) + plate(1010, 885, "200 ft");
-  b += measure(580, 1090, 930, 1090) + plate(755, 1075, "200 ft");
+  b += toilet
+    ? measure(370, 726, 478, 1010) + plate(420, 885, "200 ft")
+    : measure(400, 726, 650, 1024) + plate(525, 890, "200 ft");
   // wind
   b += `<g fill="#3c6e9f"><rect x="850" y="262" width="230" height="22"/><path d="M1070 226 L1150 273 L1070 320 Z"/></g>`;
   b += text(985, 236, "Wind", { size: 54, weight: 700, fill: "#2c5478" });

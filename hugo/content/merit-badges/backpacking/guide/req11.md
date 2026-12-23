@@ -75,8 +75,6 @@ Your safety plan should be more detailed than for a weekend trip because you wil
 - Any gear rentals or purchases needed
 - Emergency fund
 
-{{< drg/image src="images/trek-planning-spread.avif" alt="A planning workspace showing a topographic map, a handwritten schedule, a food list, and gear laid out on a table" >}}
-
 ### Requirement 11b: Execute the Trek
 
 {{< drg/requirement number="11b" />}}

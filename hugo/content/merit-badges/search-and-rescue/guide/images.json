@@ -3,26 +3,15 @@
   "style_context": "Outdoor search and rescue field techniques, navigation, signaling, field packs, and containment planning",
   "images": [
     {
-      "id": "tick-removal-technique",
+      "id": "tick-tweezers-side-view",
       "file": "req1a.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Close-up instructional photo of fine-tipped tweezers grasping a tick as close to the skin surface as possible and pulling straight upward, with one small crossed-out inset showing wrong squeezing or twisting methods; skin and tool only, clean medical demonstration, minimal text, no logos",
-      "value": "Shows the exact grip location near the skin and straight-up pull direction that text alone cannot teach clearly",
-      "width": 800,
-      "height": 447,
-      "v": "3d0fec5b"
-    },
-    {
-      "id": "sar-pack-layout",
-      "file": "req1c.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Top-down educational layout of a search and rescue field pack with gear grouped into four color-coded hazard categories: exposure, travel, medical, and information; labeled items include rain shell, insulating layer, gloves, emergency bivy, headlamp, extra batteries, water, snacks, first aid kit, map, compass, radio, notebook, pencil, repair tape, multitool, and blister kit; clean white background, short horizontal labels only, no branding",
-      "value": "Shows how pack contents group by hazard category and where each item fits in the system, a visual relationship that text alone cannot convey well",
-      "width": 800,
-      "height": 447,
-      "v": "0fd6c447"
+      "drawn": true,
+      "description": "A tick on skin, from the side. Fine-tipped tweezers hold its head right at the skin, and an arrow points straight up",
+      "value": "Shows exactly where the tweezers grip and which way to pull",
+      "width": 1000,
+      "height": 740,
+      "v": "e504aea1"
     },
     {
       "id": "signal-mirror-aiming",
@@ -36,15 +25,15 @@
       "v": "ee2785fe"
     },
     {
-      "id": "containment-map-example",
+      "id": "containment-four-edges",
       "file": "req3.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Simple topographic map diagram with a place last seen marked by a bold dot, a stream on one side, a road on another, a ridgeline forming an upper boundary, and a shaded likely containment area between them; a few short labels identify PLS, road, stream, ridge, and containment boundary, all horizontal and minimal, no extra text",
-      "value": "Shows how natural and human-made boundaries combine around a place last seen to form a containment area, a spatial planning concept text alone cannot make immediate",
-      "width": 800,
-      "height": 447,
-      "v": "b026b299"
+      "drawn": true,
+      "description": "A map with the place last seen in the middle of a shaded area. A dashed circle around it shows how far the person could have gone. The shaded area ends at a ridge, a road, a trail and a stream",
+      "value": "Shows how the circle around the place last seen turns into an area with edges on the ground",
+      "width": 1240,
+      "height": 1000,
+      "v": "b004bf9a"
     }
   ]
 }

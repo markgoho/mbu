@@ -31,7 +31,7 @@ We call these the **Five W's of a Trip Plan**:
 
 By answering these five questions, you’ve already started preventing emergencies. You’ve checked if the hike is too hard for your group and you’ve given yourself a deadline.
 
-{{< drg/image src="images/trip-plan-clipboard.avif" alt="A handwritten trip plan on a clipboard with a map and pencil beside it on a picnic table" >}}
+{{< drg/image src="images/trip-plan-five-ws.avif" alt="A filled-in trip plan. Who: 4 Scouts and 2 adults. What: day hike, 7 miles. When: leave 9:00 am, back by 3:00 pm. Where: Mill Road trailhead, Ridge Trail to the pond. Why: train for a 10-mile hike" caption="Leave your plan with someone at home. The return time tells them when to worry." >}}
 
 ### The Gear That Keeps You Safe
 
@@ -135,8 +135,6 @@ Most animals want to avoid you as much as you want to avoid them. To prevent an 
 - Back away slowly while keeping your eye on the animal.
 - Make yourself look big by raising your arms.
   {{< /drg/be-prepared >}}
-
-{{< drg/image src="images/trail-map-compass.avif" alt="A Scout pausing on a trail to read a map and compass with forest in the background" >}}
 
 {{< drg/tip >}}
 When you encounter a hazard on the trail, like a fallen tree or a washed-out path, take a moment to discuss it with your group. Deciding together on the safest way to bypass the hazard is great leadership in action!

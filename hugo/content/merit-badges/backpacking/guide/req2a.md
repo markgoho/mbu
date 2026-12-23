@@ -30,8 +30,6 @@ These items are sometimes called the "Ten Essentials" — a concept first develo
 - Emergency shelter (tent, tarp, or bivy): Your tent or tarp is your home in the backcountry. Even on a day hike that turns into an unexpected overnight, an emergency bivy or space blanket can save your life.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/ten-essentials-flatlay.avif" alt="A flat-lay arrangement of the ten essential backpacking items on a wooden surface: map, compass, headlamp, sunscreen, first-aid kit, knife, lighter, energy bars, water filter, and emergency shelter" >}}
-
 ### Why These Specific Items?
 
 Notice that every essential item on this list serves at least one of three purposes:
