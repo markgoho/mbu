@@ -39,7 +39,7 @@ Talking about why you matter can feel strange, so here's a framework to make it 
 
 1. Write down several reasons (three or more) you think you're important to your family. Be honest and specific. Think about everyday things, not just big accomplishments.
 2. Think about what your family members have told you. Have they ever thanked you for something? Told you they were proud of you? Those moments are clues.
-3. Consider what would change if you weren't there. This isn't meant to be sad — it's a thought experiment. Would chores pile up? Would someone miss having a dinner companion? Would a sibling lose their closest friend?
+3. Think about what your family would miss if you were away at camp for a week. Would chores pile up? Would someone miss having a dinner companion? Would a sibling lose their closest friend?
 
 **During the conversation:**
 
@@ -69,6 +69,7 @@ Some Scouts might struggle with this requirement because they don't feel valued 
 
 - **Your feelings are valid.** It's okay to feel underappreciated. Many teenagers go through this.
 - **Talk to your counselor.** Your merit badge counselor is a trusted adult who can help you think through this requirement in a way that feels safe.
+- **Get help right away if you feel hopeless or think about hurting yourself.** Tell a trusted adult, and call or text **988** at any hour. If someone is in danger now, call 911.
 - **Look for small moments.** Importance doesn't always come with praise. If your family relies on you for anything — even small things — that's evidence that you matter.
 - **Focus on what you can control.** You can choose to contribute more, communicate more, and be more present. Those choices often change how your family responds to you.
 {{< /drg/be-prepared >}}

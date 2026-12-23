@@ -31,7 +31,7 @@ Pick projects that interest you and that you can connect to real Scouting activi
 
 **For the troop roster:**
 - Create columns for Name, Rank, Patrol, and Phone Number
-- Enter data for your troop (or create sample data with at least 10–15 entries)
+- Enter data for each Scout in your troop. Names and phone numbers are private: ask your Scoutmaster first, and share the file only with your counselor and troop leaders
 - Demonstrate sorting by rank, by patrol, and alphabetically by name
 - Consider using data validation or dropdown lists for rank and patrol fields
 
@@ -59,7 +59,7 @@ Focus on using word processing features like headers, bold/italic text, bulleted
 
 {{< drg/requirement number="6c" />}}
 
-**Tools you can use:** Google Drawings, Canva, Microsoft Publisher, GIMP (free), Adobe Express
+**Tools you can use:** Google Drawings, Canva, GIMP (free), Adobe Express
 
 **For the campsite plan:**
 - Draw a bird's-eye view of the campsite layout

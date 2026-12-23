@@ -25,7 +25,7 @@ If you spent months building an app, writing a song, or designing a logo, you wo
 - The right to distribute, perform, and display the work publicly
 - The right to license others to do any of the above
 
-**How long it lasts:** In the United States, copyright lasts for the life of the creator plus 70 years.
+**How long it lasts:** In the United States, copyright in a new work usually lasts for the life of the creator plus 70 years. Works made by employees for a company last 95 years from publication or 120 years from creation, whichever is shorter.
 
 **Why it exists:** Without copyright, creators would have little incentive to invest time and effort in new works. Why spend a year writing a novel if anyone could immediately copy and sell it? Copyright ensures that creators can earn a living from their work.
 
@@ -35,12 +35,12 @@ The blog entries, photos, and webpage you created for Req 6 are automatically pr
 
 ## Patents
 
-**What they protect:** Inventions — new and useful processes, machines, manufactured items, or compositions of matter. In the tech world, patents cover things like new chip designs, algorithms, device mechanisms, and manufacturing processes.
+**What they protect:** Inventions — new and useful processes, machines, manufactured items, or compositions of matter. In the tech world, patents cover things like new chip technology, device mechanisms, and manufacturing processes. An abstract idea or a math formula by itself can't be patented.
 
 **How they work:** Unlike copyright, patent protection is **not automatic**. You must apply to the **U.S. Patent and Trademark Office (USPTO)**, describe your invention in detail, and prove that it is genuinely new, useful, and non-obvious. The application process can take years and cost thousands of dollars.
 
 **What they give the inventor:**
-- The exclusive right to make, use, and sell the invention for a limited time
+- The right to stop others from making, using, or selling the invention for a limited time
 - The right to license the invention to others (often for royalty payments)
 
 **How long they last:** Utility patents last 20 years from the filing date. Design patents last 15 years.
