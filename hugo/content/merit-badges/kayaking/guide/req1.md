@@ -58,7 +58,7 @@ You launched on a calm lake in the morning, but by afternoon the wind is blowing
 {{< /drg/be-prepared >}}
 
 {{< drg/safety-first >}}
-If you hear thunder, see lightning, or watch dark storm clouds building fast, get off the water immediately. A kayak is never the place to “wait and see” whether a thunderstorm will pass around you.
+If you hear thunder, see lightning, or watch dark storm clouds building fast, get off the water immediately. Go into a building or a hard-topped car, and wait at least 30 minutes after the last thunder or lightning. A kayak is never the place to “wait and see” whether a thunderstorm will pass around you.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link
@@ -80,21 +80,33 @@ Blisters usually come from friction between your hand and the paddle shaft. Prev
 
 Cold-water shock happens immediately after sudden immersion in cold water. The body gasps, breathing becomes harder to control, and panic can set in fast. Hypothermia develops when the body loses heat faster than it can make it.
 
-Prevent both by dressing for water temperature, not just air temperature, and by keeping capsize recovery skills sharp. For first aid, get the person out of the water, replace wet clothing when possible, insulate them from wind and cold, and seek emergency help for serious symptoms.
+Prevent both by dressing for water temperature, not just air temperature, and by keeping capsize recovery skills sharp. Wear your life jacket, because cold-water shock can make you gasp while your head is underwater.
+
+For cold-water shock, hold on to the kayak, keep your head up, and try to slow your breathing. It usually eases in a few minutes. Then get out of the water as soon as you can.
+
+For hypothermia, get the person out of the water and handle them gently. Take off wet clothing, dry them, and wrap them in dry clothes and blankets. Cover the head. Warm the chest, neck, and groin first, not the hands and feet, and wrap any hot pack in cloth. Give warm drinks only if they are alert and can swallow easily. Call 911 any time you think someone has hypothermia.
 
 ### Heat Illness, Dehydration, and Sunburn
 
 Heat exhaustion, dehydration, and sunburn often show up together. Sun reflects off the water, and wind can trick you into thinking you are not getting overheated. Prevention means drinking before you feel thirsty, using sun-protective clothing, wearing a hat, and applying sunscreen early and often.
 
+- **Dehydration:** Rest in the shade and take small, steady sips of water or a sports drink. Get medical help if the person is confused, faints, or cannot keep fluids down.
+- **Heat exhaustion:** Move to a cool, shady place, loosen clothing, put cool, wet cloths on the skin, and sip water. Get medical help if the person vomits, gets worse, or is not better in an hour.
+- **Heatstroke:** The person has a very high temperature and hot skin that may be dry or sweaty. They may be confused, slur their words, or pass out. **This is an emergency. Call 911.** Cool them fast with cold water or ice, wet cloths, and fanning. Do not give them anything to drink.
+- **Sunburn:** Get out of the sun, cool the skin with cool, damp cloths, use aloe or a moisturizer, and drink extra water. Do not pop blisters. Get medical help for bad blistering, fever, or chills.
+
 ### Sprains and Strains
 
 Sprains affect ligaments. Strains affect muscles or tendons. In kayaking they often come from awkward carrying, bad landings, sudden twisting, or overusing shoulders and torso. Prevention means lifting with help, using good posture, warming up, and using torso rotation instead of pulling only with your arms.
+
+For first aid, stop using the injured part. Put a cold pack wrapped in a cloth on it for up to 20 minutes at a time. An elastic bandage and raising the injured part may help. Get medical help if the person cannot use or put weight on it, if it looks bent out of shape, or if it is not improving after a day.
 
 {{< drg/checklist title="Know the Signs" subtitle="Problems a paddler should catch early" >}}
 - **Blisters:** Hot spots, rubbing, skin tenderness.
 - **Cold-water shock:** Gasping, fast breathing, panic right after immersion.
 - **Hypothermia:** Shivering, clumsiness, slurred speech, confusion.
 - **Heat exhaustion:** Heavy sweating, headache, weakness, nausea.
+- **Heatstroke:** Confusion, hot skin, very high temperature, passing out. Call 911.
 - **Dehydration:** Thirst, dark urine, dry mouth, fatigue, poor focus.
 - **Sunburn:** Red, painful skin that later blisters or peels.
 - **Sprains and strains:** Swelling, pain with movement, weakness, limited range of motion.
@@ -124,7 +136,7 @@ The policy includes ideas such as qualified supervision, personal health review,
 It also means the group uses boats and gear that fit the trip. A calm pond, a windy lake, and a moving river are not the same situation. Safety Afloat asks you to match the place, the weather, the equipment, and the people.
 
 {{< drg/checklist title="How Safety Afloat Shows Up in Kayaking" subtitle="What the policy looks like on a real trip" >}}
-- **Qualified supervision:** An experienced adult or trained leader oversees the activity.
+- **Qualified supervision:** A responsible adult, age 21 or older, who is trained in Safety Afloat supervises. That adult is skilled in kayaking or has skilled helpers.
 - **Personal health review:** Leaders know about asthma, allergies, recent injuries, and other conditions that affect paddling.
 - **Swimming ability:** Scouts complete the swimmer test before the kayaking skills in requirements 3 through 8.
 - **Life jackets:** Properly fitted life jackets are worn at all times while paddling.

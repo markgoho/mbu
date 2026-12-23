@@ -23,7 +23,7 @@ This requirement focuses on the paddle itself and the habits that make it work w
 
 Many beginners try to move a kayak with their arms alone. That works for a few minutes, then the shoulders get tired and the strokes get sloppy. Good paddling uses your torso, posture, and rhythm. The paddle is not just something you pull with. It is a tool you plant in the water so your body can move the boat past it.
 
-A correct grip starts with hands spaced comfortably on the shaft and blades oriented the right way. Keep a tall posture, relax your shoulders, and rotate from your torso instead of curling forward. Catch the water near your feet, move through the power phase smoothly, and finish before the stroke drifts too far behind your hip.
+To find a correct grip, hold the paddle level above your head with your elbows bent at about 90 degrees. Your hands should be the same distance from each blade. The smooth or scooped side of the blade, called the **power face**, should face you. Keep a tall posture, relax your shoulders, and rotate from your torso instead of curling forward. Catch the water near your feet, move through the power phase smoothly, and finish before the stroke drifts too far behind your hip.
 
 ### Good Technique Habits
 
@@ -65,6 +65,8 @@ Knowing paddle parts matters for setup, instruction, and care. If someone tells 
 - **Blade:** The flat part that goes in the water.
 - **Shaft:** The section you hold with your hands.
 - **Tip:** The far end of the blade.
+- **Power face:** The side of the blade that presses against the water in a forward stroke.
+- **Back face:** The other side of the blade.
 - **Shoulder / throat area:** Transition between shaft and blade.
 - **Ferrule:** Joint where a two-piece paddle comes apart and reconnects.
 - **Feather angle:** The offset between the two blades on some paddles.

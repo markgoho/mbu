@@ -19,7 +19,7 @@ Weather is the single biggest variable on the water. Conditions can change fast,
 
 **Wind** can turn a calm lake into a challenging and dangerous environment in minutes. Strong headwinds make forward progress exhausting. Crosswinds push you off course. Tailwinds feel easy until you try to turn around. On large lakes, sustained wind creates waves that can swamp an open canoe.
 
-**Lightning** is an immediate, life-threatening danger on open water. A canoe on a lake is often the tallest object around. If you hear thunder or see lightning, get off the water immediately. The 30/30 rule is a good guide: if the time between a flash of lightning and the sound of thunder is 30 seconds or less, seek shelter. Stay sheltered until 30 minutes after the last thunder.
+**Lightning** is an immediate, life-threatening danger on open water. A canoe on a lake is often the tallest object around. If you hear thunder or see lightning, get off the water immediately. The 30/30 rule is a good guide: if the time between a flash of lightning and the sound of thunder is 30 seconds or less, seek shelter. The safest shelter is a building. If there is none, use a hard-topped car, bus, or van. Stay away from tall trees standing alone, metal fences, and open shorelines. Stay sheltered until 30 minutes after the last thunder.
 
 **Fog** reduces visibility and makes navigation difficult. On large bodies of water, you can lose sight of the shoreline entirely. Carry a compass and know how to use it.
 
@@ -34,6 +34,8 @@ The water itself presents hazards that you need to recognize and respect.
 **Cold water** is one of the most underestimated dangers in canoeing. Water does not need to be freezing to be dangerous — water below 70°F (21°C) drains body heat 25 times faster than air at the same temperature. Cold-water shock can cause gasping, hyperventilation, and loss of muscle control within seconds of immersion. This is why wearing a life jacket at all times is non-negotiable.
 
 **Currents and moving water** can sweep you downstream faster than you expect. Even gentle river currents exert powerful force on a broadside canoe. Strainers — fallen trees or branches that let water through but trap boats and swimmers — are especially dangerous on rivers.
+
+**Low-head dams** are small dams that stretch across a river. From upstream they can be hard to see. The water below them rolls back toward the dam and can trap and drown a boater, even one in a life jacket. Never paddle over one. Learn where the dams are before your trip, get out well above them, and carry around.
 
 **Submerged obstacles** like rocks, logs, and stumps can damage your canoe or throw you off balance. In shallow water, look ahead and read the surface — ripples and changes in water color often signal something below.
 
@@ -66,7 +68,7 @@ Your counselor will want to hear you think through hazards using four steps:
 You are halfway across a lake when a strong wind picks up, creating 1-foot waves.
 
 - **Stay calm.** Do not panic or try to sprint to shore.
-- **Turn your bow into the waves** at a slight angle (about 30°). Never let waves hit you broadside.
+- **Point your bow into the waves at an angle** (about 45°). Do not head straight into them, and never let waves hit you broadside.
 - **Lower your center of gravity.** Kneel instead of sitting.
 - **Head for the nearest sheltered shoreline** — this may not be your original destination.
 - **Communicate with your partner.** Agree on a plan before you start paddling.

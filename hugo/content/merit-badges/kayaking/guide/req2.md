@@ -15,6 +15,17 @@ A kayak adds flotation only while you stay with it and stay in control. The swim
 
 The swimmer test is not just about passing one time. It shows that you can move through the water with control, keep going when you are tired, and recover your breathing under stress. Those are exactly the qualities that help kayakers during rescues and reentry practice.
 
+## What the Test Is
+
+You take the test without a life jacket, in one try, without stopping:
+
+1. **Jump feetfirst** into water over your head, level off, and start swimming.
+2. **Swim 75 yards** in a strong manner using one or more of these strokes: sidestroke, breaststroke, trudgen, or crawl.
+3. **Swim 25 yards** using an easy, resting backstroke. The full 100 yards must include at least one sharp turn.
+4. **Rest by floating** after the swim.
+
+You need to pass the test again every year to keep taking part as a swimmer.
+
 ## Why This Comes Before Everything Else
 
 Requirements 3 through 8 ask you to wear a fitted life jacket, capsize on purpose, reenter a kayak, demonstrate strokes, and maneuver the boat alone. All of that assumes you are comfortable in the water. A Scout who fears immersion will struggle to learn wet exits or rescue skills well.

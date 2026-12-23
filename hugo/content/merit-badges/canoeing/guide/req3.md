@@ -34,7 +34,7 @@ A canoe has a deceptively simple design, but every part serves a purpose.
 - **Seats** — Mounted between the gunwales near the bow and stern. Canoe seats are typically positioned so you face forward. The bow seat is wider and set farther from the end; the stern seat is narrower and closer to the end.
 - **Decks** (or deck plates) — Small triangular pieces at the bow and stern that cap the gunwales where they come together. Decks add strength and provide a grab point.
 - **Ribs** — Curved internal supports running across the bottom of the hull. Found mainly in traditional wood-and-canvas canoes, ribs give the hull its shape and strength.
-- **Planking** — Thin strips of wood running lengthwise inside a wood-and-canvas canoe, layered over the ribs. In modern canoes, the hull material itself replaces traditional planking.
+- **Planking** — Thin strips of wood running lengthwise along the outside of the ribs in a wood-and-canvas canoe. The canvas goes over the planking. In modern canoes, the hull material itself replaces traditional planking.
 
 {{< drg/image src="images/canoe-parts-drawn.avif" alt="A canoe from above and from the side, with the bow on the right. Labels: stern seat, thwarts, yoke, bow seat, decks, gunwale, hull and keel line. The bow seat is farther from its end than the stern seat." >}}
 
@@ -54,7 +54,7 @@ Two canoes can look similar at a glance but behave completely differently on the
 ### Width (Beam)
 
 - **Wider canoes** feel more stable when you first sit in them (called *initial stability*). They are forgiving for beginners. But they are slower because they push more water aside.
-- **Narrower canoes** feel tippy at first but are actually more stable in rough water (called *secondary stability* or *final stability*). They slice through the water efficiently.
+- **Narrower canoes** feel tippier at first, but they slice through the water efficiently. How well a canoe resists tipping over once it leans is called *secondary stability* or *final stability*. It depends mostly on the shape of the hull.
 
 ### Hull Shape
 

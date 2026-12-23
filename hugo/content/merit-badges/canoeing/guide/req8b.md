@@ -17,7 +17,7 @@ Filling your canoe with water on purpose is one of the most valuable exercises i
 
 Because it will happen eventually. Wind, waves, a clumsy move, or an unexpected obstacle can flip a canoe. Paddlers who have never capsized tend to panic. Paddlers who have practiced it stay calm — because they have been there before and they know what to do.
 
-A capsized canoe still floats. Even swamped and upside down, a canoe provides significant flotation. Two paddlers can hold onto a capsized canoe and float indefinitely with their life jackets. It is almost always safer to stay with the boat than to try to swim to shore.
+A capsized canoe still floats. Even swamped and upside down, a canoe provides significant flotation. Two paddlers in life jackets can hold onto a capsized canoe and float while they wait for help. In cold water, time matters, so get out of the water as soon as you can. It is almost always safer to stay with the boat than to try to swim to shore.
 
 ## How to Perform a Controlled Capsize
 
@@ -40,7 +40,7 @@ Once both paddlers are in the water with the canoe, the priority is simple: **do
 
 ### Why Stay with the Canoe?
 
-- **Flotation** — A capsized canoe supports the weight of two paddlers easily. Even swamped, canoes made of aluminum, plastic, or fiberglass have enough buoyancy to keep you floating.
+- **Flotation** — A capsized canoe supports the weight of two paddlers easily. Most canoes have foam, air tanks, or a hull material that keeps them floating even when they are swamped. Check that yours does before you use it.
 - **Visibility** — A canoe is much easier for rescuers to spot than a swimmer's head in the water. Bright-colored hulls are visible from a distance.
 - **Rest** — Holding the canoe and letting your life jacket support you conserves energy. Swimming to shore — especially in cold water, current, or waves — burns energy fast and can lead to exhaustion.
 - **Decision-making** — Staying with the canoe gives you time to think, assess the situation, and wait for help or plan your next move.
@@ -62,7 +62,7 @@ An overturned canoe traps a large pocket of air underneath it. This trapped air 
 A capsize in wind and waves is more stressful than in calm water, but the same rules apply.
 
 - **Stay with the canoe.** The wind will push the canoe and you together — do not try to swim against it.
-- **Position yourself on the upwind side** of the canoe so the wind pushes the canoe toward you, not away.
+- **Stay on the upwind side** of the canoe, and hold on. If you are on the downwind side, wind and waves can push the heavy canoe into you.
 - **Keep your head above water** and let your PFD support you.
 - **Signal for help** with your whistle — three sharp blasts.
 - **Wait for rescue** or kick the canoe slowly toward the nearest sheltered shore.

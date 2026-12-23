@@ -20,7 +20,7 @@ This requirement covers the gear that keeps a kayaking problem from becoming an 
 
 {{< drg/requirement number="3a" />}}
 
-A life jacket for kayaking should let you paddle freely, stay secure in the water, and remain comfortable long enough that you will actually wear it. That usually means a paddling-specific design with large arm openings, a cut that works with a seated position, and enough adjustment points to create a snug fit.
+A life jacket for kayaking should let you paddle freely, stay secure in the water, and remain comfortable long enough that you will actually wear it. That usually means a paddling-specific design with large arm openings, a cut that works with a seated position, and enough adjustment points to create a snug fit. Check the label for U.S. Coast Guard approval. The kind most paddlers use is called **Type III** on older labels and **Level 70** on newer ones. It keeps a person who is awake floating upright, but it may not turn an unconscious person face up.
 
 Kayaking life jackets are different from cheap, bulky “just in case” jackets stored under a bench seat. A kayaker needs a jacket that stays on the body during swimming, reentry, and rescue work. If it rides up around your ears or shifts when you lift your arms, it does not fit correctly.
 

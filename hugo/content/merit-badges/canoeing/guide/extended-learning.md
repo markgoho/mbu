@@ -63,7 +63,9 @@ Moving water communicates through its surface:
 - **Horizon line** — The water appears to disappear. This means a drop-off, ledge, or dam ahead. Pull over and scout from shore before proceeding.
 
 {{< drg/safety-first >}}
-Never run a stretch of river you have not scouted or do not know. Pull over, walk downstream, and look at the rapids from shore. If you are not confident you can navigate it safely, portage around. There is no shame in a portage — only in swimming an avoidable rapid.
+Never run a stretch of river you have not scouted or do not know. Pull over, walk downstream, and look at the rapids from shore. If you are not confident you can navigate it safely, portage around. There is no shame in a portage. Never go over a low-head dam, even a small one.
+
+Scout units have extra rules. Everyone wears a helmet in Class II rapids and above. Class III trips need a professional guide in each canoe, or American Canoe Association (or equal) training for everyone. Units may not canoe Class IV or higher.
 {{< /drg/safety-first >}}
 
 ### River Classification
@@ -88,7 +90,7 @@ Your canoe gives you access to places most people never see — and that makes y
 **Bird and wildlife surveys** are a natural fit for canoe trips. Canoeing is quiet — you can get closer to wildlife than hikers or motorboaters can. Programs like eBird (from the Cornell Lab of Ornithology) accept sightings from anywhere, and your observations from remote waterways are especially valuable because few other observers reach those areas.
 
 {{< drg/did-you-know >}}
-The Izaak Walton League's Save Our Streams program has trained over 100,000 volunteers to monitor water quality since 1969. Volunteer data has been used to identify pollution sources, protect clean waterways, and restore degraded streams across the United States.
+The Izaak Walton League's Save Our Streams program trains volunteers to monitor water quality. Volunteer data can help find pollution sources, protect clean waterways, and restore degraded streams across the United States.
 {{< /drg/did-you-know >}}
 
 ## E. Real-World Experiences

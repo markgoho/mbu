@@ -25,7 +25,7 @@ Canoeing puts you outdoors for hours at a time, often on or near water in varyin
 
 These are two related but different dangers, and both can be life-threatening.
 
-**Cold-water shock** happens the instant you fall into cold water (below about 60°F / 15°C). Your body gasps involuntarily, your heart rate spikes, and your blood pressure jumps. This reflex can cause you to inhale water. The shock phase lasts 1–3 minutes.
+**Cold-water shock** happens the instant you fall into cold water. It is worst below about 60°F (15°C), but it can happen in water in the 60s and even the 70s. Your body gasps involuntarily, your heart rate spikes, and your blood pressure jumps. This reflex can cause you to inhale water. The shock phase lasts 1–3 minutes.
 
 **Hypothermia** develops more slowly as your core body temperature drops below 95°F (35°C). It can happen in water that feels only mildly cool if you are in it long enough.
 
@@ -33,7 +33,7 @@ These are two related but different dangers, and both can be life-threatening.
 
 **Symptoms of hypothermia:** Shivering, confusion, slurred speech, clumsiness, drowsiness. As it progresses, shivering stops — that is a danger sign.
 
-**First aid:** Get the person out of the water and out of wet clothes. Wrap them in dry blankets or sleeping bags. Give warm (not hot) drinks if they are conscious and alert. Do not rub their skin or apply direct heat. Call for emergency help if shivering stops, the person is confused, or they lose consciousness.
+**First aid:** Get the person out of the water and out of wet clothes. Wrap them in dry blankets or sleeping bags. Cover their head, and warm the chest, neck, and groin first, not the hands and feet. Wrap any hot pack in cloth so it does not touch the skin. Give warm (not hot) drinks only if they are alert and can swallow easily. Move them gently, and do not rub their skin. Call 911 any time you think someone has hypothermia.
 
 {{< drg/safety-first >}}
 Cold-water shock is the number one reason to always wear your life jacket while paddling — no exceptions. A life jacket keeps your head above water during those critical first seconds when your body's gasp reflex could pull water into your lungs.
@@ -57,7 +57,7 @@ Paddling in direct sun with limited shade exposure puts you at risk for heat exh
 
 **Symptoms of heat stroke:** High body temperature (above 103°F / 39°C), hot skin that may be dry or sweaty, confusion, rapid and strong pulse, possible unconsciousness. Heat stroke is a medical emergency.
 
-**First aid for heat exhaustion:** Move to shade, loosen clothing, apply cool wet cloths, and sip water slowly. Rest until symptoms pass.
+**First aid for heat exhaustion:** Move to shade, loosen clothing, apply cool wet cloths, and sip water slowly. Rest until symptoms pass. Get medical help if the person vomits, gets worse, or is not better in an hour.
 
 **First aid for heat stroke:** Call 911 immediately. Move the person to shade, cool them as rapidly as possible with water, wet towels, or fanning. Do not give them anything to drink.
 
@@ -74,7 +74,7 @@ A wet bandana around your neck is one of the simplest and most effective cooling
 **First aid:** Get out of the sun. Apply cool compresses and aloe vera gel. Take over-the-counter pain relief if needed. Drink extra water. Do not pop blisters. Severe sunburn with blistering or fever requires medical attention.
 
 {{< drg/did-you-know >}}
-Water reflects up to 100% of UV rays — meaning you can get sunburned from below while paddling. Your chin, the underside of your nose, and the backs of your hands get hit with a double dose of UV on the water.
+Water reflects some of the sun's UV rays, often about 10%, and more when the sun is low. That means you can get sunburned from below while paddling, on places such as your chin and the underside of your nose.
 {{< /drg/did-you-know >}}
 
 ## Sprains and Strains
