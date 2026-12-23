@@ -83,8 +83,6 @@ A strong answer compares the tradeoffs: stretch, grip, durability, cost, and res
     title="Six Knots - AB Marlinespike Seamanship Practical Demonstration — US Captain's Training"
     url="https://www.youtube.com/watch?v=oWQpfGYyRus" >}}
 
-{{< drg/image src="images/sailing-knots-and-line-types.avif" alt="Annotated training board showing key sailing knots plus examples of sheet, halyard, and dock line materials" >}}
-
 {{< drg/external-link
     title="Animated Knots — Boating Knots"
     url="https://www.animatedknots.com/boating-knots"

@@ -42,6 +42,8 @@ Type I and Type II jackets are useful in other boating situations, but they are 
 - **Move like a rider**: Pretend to crouch, hold a handle, and rotate your shoulders. A good fit stays secure during movement.
 {{< /drg/checklist >}}
 
+{{< drg/image src="images/water-sports-life-jacket-lift-test.avif" alt="A buddy stands behind a rider and lifts both shoulders of the rider’s buckled life jacket. The jacket stays below the chin." caption="Your buddy lifts both shoulders. A jacket that fits stays below your chin." >}}
+
 ### Why you must always wear it
 
 Falls in water sports are not gentle tumbles onto grass. A rider may hit the water hard, lose the handle, get turned around, or need to wait for a pickup in boat traffic or cold conditions. A life jacket gives immediate flotation during all of those moments. It is especially important because cold-water shock can cause involuntary gasping and loss of control right after immersion.
@@ -49,8 +51,6 @@ Falls in water sports are not gentle tumbles onto grass. A rider may hit the wat
 {{< drg/safety-first >}}
 Life belts and ski belts are not acceptable substitutes for a proper life jacket. If a jacket is torn, sun-damaged, missing hardware, or altered, replace it instead of trying to make it "good enough."
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/life-jacket-fit-check-water-sports.avif" alt="Rider checking zipper, buckles, and shoulder fit on a Type III water-sports life jacket" >}}
 
 ## Requirement 2b
 

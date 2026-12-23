@@ -21,11 +21,13 @@ The Water Sports merit badge pamphlet explains that every ski boat should have a
 - **Skier safe**: Hands clasped high over the head to show you are okay after a fall.
 - **Faster**: Thumbs up or another agreed signal asking the driver to increase speed.
 - **Slower**: Thumbs down or another agreed signal asking the driver to reduce speed.
-- **Turns**: Point or signal the direction you want to turn.
+- **Turns**: Circle one raised finger, then point the way you want to go.
 - **Back to dock**: Pat your head or use the crew's agreed signal to end the run and return.
 - **Cut motor**: Signal clearly when the engine needs to stop for safety during pickup or boarding.
 - **Skier in water**: Hold one ski upright if possible so nearby boats can spot you more easily.
 {{< /drg/checklist >}}
+
+{{< drg/image src="images/skier-signals-drawn.avif" alt="Eight skier signals. Skier safe: hands clasped overhead. Skier in water: one ski held upright. Back to dock: a hand on the head. Faster: thumb up. Slower: thumb down. Cut motor: a hand moved across the throat. Turn right and turn left: an arm held straight out to that side." caption="This is what the observer sees from the boat. To ask for a turn, circle one raised finger first, then point." >}}
 
 ### Why these signals matter
 
@@ -54,8 +56,6 @@ If you are not injured, give the skier-safe signal as soon as you can.
 {{< drg/tip >}}
 Do not mumble signals with tiny hand motions. Make them large, high, and obvious. The driver and observer may be dealing with spray, distance, engine noise, and bright sun.
 {{< /drg/tip >}}
-
-{{< drg/image src="images/skier-hand-signals-water-sports.avif" alt="Diagram of the standard skier safe, faster, slower, back to dock, cut motor, and skier in water hand signals" >}}
 
 ### The observer's job
 

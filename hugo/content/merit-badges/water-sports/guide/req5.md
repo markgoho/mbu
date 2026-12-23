@@ -27,16 +27,18 @@ Use the stern platform or ladder when boarding and entering. Keep clear of the p
 ### Deepwater start basics
 
 - float in a balanced crouch
-- keep the handle low and close
+- hold the handle with your arms straight and outside your knees
 - point skis or board in the right starting position
 - let the boat pull you up instead of trying to jump to your feet
 - keep arms straight and knees bent as you rise
 
-For two skis, keep the tips up and close together. For a wakeboard, keep the board sideways until the pull begins, then let the board rotate under you. In both cases, patience matters more than strength.
+For two skis, keep them parallel and about shoulder-width apart, with 6 to 12 inches of the tips above the water and the rope between them. For a wakeboard, keep the board sideways until the pull begins, then let the board rotate under you. In both cases, patience matters more than strength.
+
+{{< drg/image src="images/deepwater-ski-start.avif" alt="A skier in a life jacket floats and leans back, ready to start. The knees are bent, the arms are straight, and the tips of both skis stick out of the water with the rope between them." caption="Lean back, stay in a crouch and let the boat pull you up." >}}
 
 {{< drg/checklist title="Deepwater start sequence" subtitle="Think smooth, not sudden" >}}
 
-- **Get set**: Body compact, knees bent, handle in close, eyes up.
+- **Get set**: Body compact, knees bent, arms straight, eyes up.
 - **Wait for tension**: Do not call for speed until the rope is tight.
 - **Let the boat pull**: Resist the urge to stand up too fast.
 - **Rise gradually**: Move from crouch to balanced riding stance.
@@ -78,7 +80,7 @@ Do not panic or yank the handle.
 
 The requirement is not only about crossing out and back. It is about returning to the center wake under control after each pass. That proves you are riding the whole pattern, not barely surviving one edge change.
 
-{{< drg/image src="images/wake-crossing-path.avif" alt="Top-down diagram showing a rider starting outside the wakes, crossing both wakes, and returning to center repeatedly" >}}
+{{< drg/image src="images/wake-crossing-drawn.avif" alt="A towboat and its two wakes from above. The rider starts outside the right wake, crosses both wakes to the left side, then comes back to the center between the wakes." caption="This is one crossing. The requirement asks for four." >}}
 
 ## Requirement 5c
 

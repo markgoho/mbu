@@ -104,6 +104,10 @@ Most common water-sports injuries are easier to prevent than to treat.
 - **Sprains, strains, cuts, and bruises**: Warm up, use well-maintained gear, and avoid rough landings or shallow water.
 - **Spinal injury and concussion**: Never ride in unsafe depth, never push tired riders past control, and treat hard falls seriously.
 
+If you end up in cold water, get yourself out first if you can. If safety is too far away, hold still and save heat until help comes.
+
+{{< drg/image src="images/help-position-drawn.avif" alt="A person in a life jacket floats with their head out of the water. Their arms are held tight against the chest and their knees are pulled up." caption="This is the HELP position, the heat escape lessening posture." >}}
+
 ### Symptoms to watch for
 
 A Scout who can describe symptoms clearly sounds prepared.
@@ -141,8 +145,6 @@ Use calm, simple explanations with your counselor.
 {{< drg/safety-first >}}
 Suspected spinal injury or concussion is never a "shake it off" moment. Stop the activity, keep the injured person still, and get qualified medical help.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/help-position-cold-water.avif" alt="Rider floating in the HELP position while wearing a life jacket in cold water" >}}
 
 ## Requirement 1c
 
