@@ -27,7 +27,11 @@ Heavy, waterlogged clothing can drown a rescuer. But removing clothes takes time
 - The victim is about to go under and every second counts
 - Your clothing is lightweight (shorts and a T-shirt)
 - Removing clothes would take longer than the swim itself
-- You are in cold water and the clothing provides insulation
+- The bottom or shore is rough. Then keep your shoes on.
+
+{{< drg/safety-first >}}
+Avoid swimming rescues in very cold water. It can kill in minutes, and clothes won't protect you. If you are dressed for cold weather, reach, throw, or go for help instead.
+{{< /drg/safety-first >}}
 
 {{< drg/tip >}}
 The 20-second standard for removing street clothes is generous once you practice. The key is a specific sequence: kick off shoes first (they are the heaviest), then pull your shirt over your head, then drop your pants. Practice this at home a few times — fully clothed, standing on dry ground — until the sequence is smooth.
@@ -84,7 +88,7 @@ A nonbuoyant aid tow is significantly more exhausting than a buoyant aid tow. Pa
 - **Keep it short.** The closer the victim is to you, the more efficiently you can tow. But maintain enough distance that they cannot grab you.
 
 {{< drg/did-you-know >}}
-During World War II, Navy pilots who ditched in the ocean were trained to remove their flight suits in the water and inflate the pants legs by tying the ankles and scooping air into them. A pair of inflated pants can keep a person afloat for hours — an improvised life preserver made from clothing.
+The pamphlet's shirttail rescue leaves both hands free for the swim out: carry the shirt in your teeth. Then flip it over the victim's shoulder and tell them to hold on.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

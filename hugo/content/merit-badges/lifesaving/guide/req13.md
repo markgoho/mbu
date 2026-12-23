@@ -19,6 +19,8 @@ next_title: "Submerged Victim Recovery"
 
 Rescuing an unconscious victim is a race against time. An unconscious person in the water cannot breathe, cannot hold onto a device, and cannot assist in their own rescue. The clock is ticking from the moment they go unresponsive — brain damage begins within 4–6 minutes without oxygen. Speed, proper technique, and a plan for what happens after the rescue are all critical.
 
+**Have someone call 911 before you go in.** Don't wait until the victim is out of the water.
+
 ### Confirming Unconsciousness
 
 Before making contact with a victim who appears unconscious, you must verify their condition. The requirement says to **speak to the subject and splash water on them.** Here is why:
@@ -82,7 +84,7 @@ Removing an unconscious person from the water is one of the most physically chal
 {{< drg/checklist title="Extrication Steps" subtitle="Getting the victim onto the deck or shore" >}}
 - At a pool: Position the victim at the wall. Place their hands on the gutter or deck edge. Get out of the water, then reach down and pull them up and over the edge by their wrists or under the arms.
 - With a partner: One person supports from the water, the other pulls from the deck.
-- On a sloping shore: Drag the victim up the slope by their arms, keeping their body straight.
+- On a sloping shore: Hold the victim under the armpits and walk slowly backward up the slope. Support the head with your forearms or against your chest.
 - Always protect the head and neck — support the head as you move the victim.
 - Place them flat on their back on a firm surface immediately.
 {{< /drg/checklist >}}
@@ -94,7 +96,7 @@ Once the victim is out of the water and on a firm surface:
 1. **Place them flat on their back.**
 2. **Tilt the head back and lift the chin** to open the airway (unless spinal injury is suspected).
 3. **Check for breathing** — look, listen, feel for 5–10 seconds.
-4. **If not breathing, begin CPR immediately.** You will learn the specifics in [Req 16](/merit-badges/lifesaving/guide/req16/).
+4. **If not breathing, begin CPR immediately.** For a drowning victim, start with 2 rescue breaths. You will learn the specifics in [Req 16](/merit-badges/lifesaving/guide/req16/).
 5. **Send someone to call 911 and get an AED** if not already done.
 
 {{< drg/tip >}}
@@ -102,7 +104,7 @@ Practice the full sequence — entry, approach, verification, rescue, extricatio
 {{< /drg/tip >}}
 
 {{< drg/did-you-know >}}
-The "splash and shout" verification step was added to lifesaving training after multiple incidents where rescuers approached victims they assumed were unconscious — only to be grabbed. Even a few seconds of assessment can prevent a dangerous surprise.
+A person who comes around after a water rescue may say they feel fine. They still need a doctor. Water in the lungs can make a person collapse hours later.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

@@ -29,7 +29,7 @@ By the late 1800s, surf lifesaving clubs were forming in Australia and the Unite
 
 Modern lifesaving is built on science, training, and a clear order of rescue methods. Today's lifeguards and rescuers follow standardized protocols developed by the American Red Cross, the YMCA, and the United States Lifesaving Association. Equipment like rescue tubes, rescue boards, and automated external defibrillators (AEDs) are standard at pools and beaches across the country.
 
-The biggest shift? The emphasis on **prevention**. Programs like Scouting America's Safe Swim Defense and the CDC's drowning-prevention campaigns have dramatically reduced drowning rates. Modern lifesaving starts before anyone gets in the water.
+The biggest shift? The emphasis on **prevention**. Programs like Scouting America's Safe Swim Defense set out to stop drowning before it starts. Modern lifesaving starts before anyone gets in the water.
 
 - **Purpose:** Prevent drowning through education, supervision, and rapid response
 - **Mindset:** Reach-Throw-Row-Go — always choose the safest rescue method first
@@ -77,7 +77,7 @@ Rip currents are the number one hazard at surf beaches. If caught in a rip curre
 Rivers, streams, and floodwaters move — and moving water is incredibly powerful. Even knee-deep flowing water can knock an adult off their feet. Swiftwater rescue is a specialized discipline that uses throw bags, tethered swimmers, and technical rope systems.
 
 {{< drg/safety-first >}}
-Never enter moving water to attempt a rescue unless you have specific swiftwater training. The force of moving water is deceptive — a current moving at just 6 miles per hour exerts the same force per square foot as wind blowing at 270 mph.
+Never enter moving water to attempt a rescue unless you have specific swiftwater training. The force of moving water is deceptive. Stay on the bank and throw a line, and get trained help.
 {{< /drg/safety-first >}}
 
 ### Ice Rescue
@@ -85,11 +85,11 @@ Never enter moving water to attempt a rescue unless you have specific swiftwater
 Frozen lakes and ponds create a unique and extremely dangerous rescue environment. When ice breaks, victims plunge into water that is at or near freezing. Hypothermia sets in within minutes, and the ice around the break zone is often too weak to support a rescuer's weight.
 
 {{< drg/safety-first >}}
-If someone falls through ice, do NOT walk out onto the ice after them. Lie flat to distribute your weight and extend a pole, rope, or ladder. Call 911 immediately — ice rescue requires specialized training and equipment.
+If someone falls through ice, do NOT go out onto the ice after them. Call 911 immediately. Stay on solid ground and reach with a pole or ladder, or throw a rope. — ice rescue requires specialized training and equipment.
 {{< /drg/safety-first >}}
 
 {{< drg/did-you-know >}}
-The United States Lifesaving Association estimates that lifeguards at guarded beaches rescue over 100,000 people from the surf every year. The survival rate for drowning at a beach staffed with trained lifeguards is over 99%.
+Scouts have been saving lives in the water since Scouting began in the United States in 1910. The Lifesaving merit badge pamphlet says Scouts save about 100 people from drowning every year.
 {{< /drg/did-you-know >}}
 
 ---

@@ -45,7 +45,7 @@ Not every person in trouble is actively drowning. It is important to tell the di
 - Cannot wave or call for help
 - Mouth is at or just below the surface
 - Body is vertical, no effective kick
-- Cannot follow instructions or grab equipment voluntarily
+- Probably cannot follow instructions or reach for a rescue aid, even one that is close
 - Has 20–60 seconds before submersion
 
 **Passive Drowning:**
@@ -70,7 +70,7 @@ Beyond the drowning response itself, there are other clues that someone may need
 - A swimmer drifting into deeper water without seeming to notice
 - Hyperventilating or gasping at the surface
 - A swimmer who looks like they are trying to roll onto their back but cannot
-- A child who has been underwater for more than 30 seconds
+- Anyone who has gone under and hasn't come right back up. Don't count the seconds. Act now.
 {{< /drg/checklist >}}
 
 ### Scanning Technique
