@@ -24,6 +24,8 @@ Your finished rope has three levels:
 
 That opposite twist is what makes rope stable. If everything twists the same way, the rope wants to snarl or separate.
 
+{{< drg/image src="images/strands-and-rope-twist.avif" alt="Three strands, each with yarns that slant down to the right. Next to them is a finished rope, where the three strands slant up to the right, the opposite way" >}}
+
 {{< drg/checklist title="Keys to a good rope-making session" subtitle="What to watch while the machine is turning" >}}
 
 - **Keep the yarns even** so one strand is not fatter than the others.
@@ -60,8 +62,6 @@ These splice videos also help because they show how rope structure matters after
 {{< drg/video
     title="How to Create a Short Splice (video)"
     url="https://youtu.be/8HZbsRtxgw0?si=gQq1qdxcJrRcY2lQ" >}}
-
-{{< drg/image src="images/rope-making-process.avif" alt="Step-by-step diagram showing yarns twisting into strands and three strands laying into a finished rope on a rope-making machine" >}}
 
 In [Req 7](/merit-badges/pioneering/guide/req7/), you will apply the same mechanical thinking to anchors, where small setup choices make a huge difference in safety.
 

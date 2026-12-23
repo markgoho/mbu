@@ -94,8 +94,6 @@ This official video is especially useful because it connects rope care with spar
     title="How to Prepare and Preserve Lashing Ropes and Pioneering Spars (video)"
     url="https://youtu.be/2GfbsP7G5YE?si=VuSeeyD_YzDOVzEO" >}}
 
-{{< drg/image src="images/rope-types-comparison.avif" alt="Side-by-side comparison of natural-fiber and synthetic rope with labels for grip, stretch, weather resistance, and common pioneering uses" >}}
-
 In [Req 5](/merit-badges/pioneering/guide/req5/), you will go a step farther and learn splices, which let you finish or repair rope in ways knots cannot.
 
 {{< drg/next-page

@@ -60,6 +60,8 @@ True North (the geographic North Pole) and Magnetic North (where your compass ne
 3. Walk to that landmark, then re-check your compass and pick the next landmark. This is called **waypoint navigation**.
 4. Keep your eyes up. Never walk while staring at the compass.
 
+{{< drg/image src="images/map-bearing-in-three-steps.avif" alt="Three steps with a map and compass. 1, Join the points: the edge of the baseplate runs from the start to the goal. 2, Turn the dial: the baseplate stays where it was, and the dial turns until its lines match the north lines on the map. 3, Turn yourself: with the needle inside the arrow on the dial, the travel arrow points to a tree to walk to" caption="Ignore the needle in steps 1 and 2. Correct the bearing for declination before step 3." >}}
+
 ### Dead Reckoning
 
 Dead reckoning is estimating your position by tracking how far and in what direction you have traveled from a known starting point. For snowshoeing, a rough rule of thumb is about **2 miles per hour on flat groomed terrain**; steeper terrain or deep powder cuts that significantly.

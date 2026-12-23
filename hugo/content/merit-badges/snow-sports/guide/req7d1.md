@@ -31,7 +31,7 @@ The hinge that allows your heel to lift freely with each step while the front of
 **Crampons / Traction System**
 Metal spikes or cleats mounted on the underside of the snowshoe, typically at the toe and heel areas. Crampons dig into hard-packed or icy snow to provide traction when climbing or traversing. Without them, snowshoes would slide on any surface harder than fresh powder.
 
-{{< drg/image src="images/snowshoe-parts-labeled.avif" alt="Labeled snowshoe diagram showing frame, deck, binding, pivot point, crampons, heel lift, and toe strap" >}}
+{{< drg/image src="images/snowshoe-parts-top-and-side.avif" alt="A snowshoe from above with labels for the frame, toe strap, pivot, heel strap and deck. From the side, a boot tips forward on the pivot with its heel resting on the heel lift. The toe crampon is under the pivot and the heel crampon is farther back" >}}
 
 **Heel Lift (on some models)**
 A small bail or wire that can be flipped up under the heel to reduce calf strain when climbing steep terrain. When the heel lift is deployed, your foot is at a slightly different angle, taking pressure off the Achilles tendon and calf muscles on long uphill stretches.

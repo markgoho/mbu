@@ -194,8 +194,6 @@ When your counselor asks "Why this lashing?" answer with the direction of the fo
     title="How to Tie a Floor Lashing (video)"
     url="https://youtu.be/aS8mPYPGJGI?si=Ud7walIeV2dsRYwa" >}}
 
-{{< drg/image src="images/lashing-comparison-chart.avif" alt="Six-panel comparison of square, diagonal, round, shear, tripod, and floor lashings with labeled use cases" >}}
-
 In [Req 3](/merit-badges/pioneering/guide/req3/), you will put these rope skills to work on real camp gadgets where clean lashings make the difference between wobbly and solid.
 
 {{< drg/next-page

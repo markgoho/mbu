@@ -25,7 +25,7 @@ Learning tack names helps you follow instructions and notice when something is w
 
 Tack care matters because leather dries, cracks, and weakens if ignored. Sweat and dirt also wear down stitching and hardware over time.
 
-{{< drg/image src="images/saddle-and-bridle-parts-diagram.avif" alt="Labeled diagram of a saddled and bridled horse showing major saddle and bridle parts in place" >}}
+{{< drg/image src="images/saddle-and-bridle-parts.avif" alt="Two views. On the horse's head: headstall, browband, cheekpiece, throatlatch, noseband, bit and reins. On its back: pommel, seat, cantle, pad, flap, girth, stirrup leather and stirrup of an English saddle" caption="The billets are the straps under the flap that the girth buckles to." >}}
 
 {{< drg/video
     title="Parts of a Saddle (video)"
@@ -75,8 +75,6 @@ Always check the girth or cinch again before mounting. A loose saddle can shift 
 Mounting should be smooth and balanced so you do not jab the horse in the side, yank the saddle, or surprise the horse with uneven pressure. Many riders use a mounting block because it is easier on both horse and rider.
 
 For a basic left-side mount, gather the reins, place the left foot in the stirrup, rise with control, swing the right leg over without kicking the horse, and settle quietly into the saddle. For dismounting, halt squarely, remove both feet from the stirrups, swing the right leg back over, and lower yourself down under control.
-
-{{< drg/image src="images/mounting-block-safe-mount-sequence.avif" alt="Three-panel sequence showing preparation at the mounting block, stepping into the stirrup, and mounting softly into the saddle" >}}
 
 {{< drg/video
     title="Using a Mounting Block and Adjusting Tack (video)"

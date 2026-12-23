@@ -62,7 +62,7 @@ The anchoring video connects directly to this requirement because a strong trest
     title="Anchoring Pioneering Projects (video)"
     url="https://youtu.be/_z-GzDAjVZM?si=qyEvV1jFW0nCHHT8" >}}
 
-{{< drg/image src="images/trestle-load-path.avif" alt="Trestle diagram showing legs, cross members, X braces, and arrows for downward and sideways forces" >}}
+{{< drg/image src="images/trestle-lashings-and-loads.avif" alt="A trestle with two legs, a crosspiece near the top, a crosspiece near the bottom and an X brace between them. The crosspieces are on the front of the legs. The braces are on the back, except for one end that is on the front. Square lashings join each pole to the legs. A diagonal lashing joins the two braces where they cross. Arrows show the load going down the legs and a sideways push" caption="The load goes down the legs. The X brace stops a sideways push from folding the frame." >}}
 
 Next comes the biggest decision in the badge: choosing and planning your full-size project for [Req 9](/merit-badges/pioneering/guide/req9/).
 

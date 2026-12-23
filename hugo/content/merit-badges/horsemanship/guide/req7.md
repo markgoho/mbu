@@ -40,8 +40,6 @@ Many barns teach a routine like this:
 
 Always follow your stable's specific routine if it differs.
 
-{{< drg/image src="images/horse-grooming-tool-sequence.avif" alt="Four-panel grooming sequence showing curry comb, stiff brush, soft brush, and mane comb use on the same horse" >}}
-
 {{< drg/checklist title="What to Look For While Grooming" subtitle="Grooming doubles as a health check" >}}
 - **Heat or swelling:** Especially in legs and around joints.
 - **Cuts or scrapes:** Small wounds matter under tack.

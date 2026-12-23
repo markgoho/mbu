@@ -25,7 +25,7 @@ The international system used in North America assigns a shape and color to each
 | Diamond | Black | Most Difficult | Steep terrain; requires confident parallel turns and strong speed control |
 | Double Diamond | Black | Expert Only | Extreme steepness, moguls, cliffs, or narrow chutes; for experts only |
 
-{{< drg/image src="images/trail-marking-symbols-guide.avif" alt="Guide to ski trail symbols showing green circle, blue square, black diamond, double black diamond, terrain park sign, and closed trail marker side by side" >}}
+{{< drg/image src="images/trail-signs.avif" alt="Six ski area signs. Green circle: easiest. Blue square: more difficult. Black diamond: most difficult. Two black diamonds: experts only. Orange oval with a ramp: terrain park. Red CLOSED sign on a rope: keep out" >}}
 
 ### Additional Markers You Will See
 

@@ -3,15 +3,14 @@
   "style_context": "Snow sports safety, trail symbols, avalanche awareness, snowshoe equipment, winter trail technique, and backcountry navigation",
   "images": [
     {
-      "id": "trail-marking-symbols-guide",
+      "id": "trail-signs",
       "file": "req3.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean educational diagram showing six winter trail markers in a simple grid on a plain light background: green circle easiest trail, blue square more difficult trail, black diamond most difficult trail, double black diamond expert only trail, orange terrain park sign, and red closed-trail marker. Use short horizontal labels only and keep each symbol large, crisp, and easy to compare. No logos, no branding, no extra scenery.",
-      "value": "Shows the visual shape-and-color differences among common snow-sport trail markers side by side — symbol recognition is much faster by sight than by text description alone",
-      "width": 800,
-      "height": 447,
-      "v": "edab6a11"
+      "drawn": true,
+      "description": "Six ski area signs: green circle, blue square, black diamond, double black diamond, orange oval, and a CLOSED sign on a rope",
+      "value": "Shows the shape and color of each sign side by side",
+      "width": 1140,
+      "height": 830,
+      "v": "4c406435"
     },
     {
       "id": "avalanche-terrain-warning-signs",
@@ -25,48 +24,55 @@
       "v": "f4debe0a"
     },
     {
-      "id": "snowshoe-parts-labeled",
+      "id": "snowshoe-parts-top-and-side",
       "file": "req7d1.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean labeled diagram of a modern snowshoe seen from a slight top-and-side angle with short horizontal labels only for frame, deck, binding, pivot rod, toe strap, crampons, and heel lift. Show the underside traction area clearly enough that the crampons make visual sense. Plain uncluttered background, no branding, no logos.",
-      "value": "Shows the exact location and relationship of the main snowshoe parts in one view — part names are much easier to learn visually than from a list",
-      "width": 800,
-      "height": 447,
-      "v": "4a469837"
+      "drawn": true,
+      "description": "A snowshoe from above and from the side with its parts labeled",
+      "value": "Shows the parts under the boot, and how the heel lift holds the heel up",
+      "width": 1440,
+      "height": 1000,
+      "v": "fe4b42d2"
     },
     {
-      "id": "snowshoe-size-flotation-comparison",
+      "id": "snowshoe-size-and-sinking",
       "file": "req7d2.md",
-      "style": "comparison",
-      "verb_family": "identify",
-      "description": "Split-frame winter comparison on a plain snowy background. Left panel shows a smaller snowshoe under a heavier hiker sinking deeper into loose powder. Right panel shows a larger snowshoe supporting the same total load with better flotation. Add a second small row or inset comparing packed snow where both sizes perform adequately. Use only short horizontal labels such as smaller, larger, powder, packed. No branding, no logos.",
-      "value": "Shows how flotation changes with snowshoe size and snow condition — the amount of sink and support is easier to judge visually than by text alone",
-      "width": 800,
-      "height": 447,
-      "v": "96904d22"
+      "drawn": true,
+      "description": "The same hiker on small snowshoes in powder, large snowshoes in powder, and small snowshoes on packed snow",
+      "value": "Shows how much deeper a small snowshoe sinks in powder than a large one",
+      "width": 1440,
+      "height": 860,
+      "v": "d5d50a77"
     },
     {
       "id": "snowshoe-types-comparison",
       "file": "req7d3.md",
       "style": "comparison",
       "verb_family": "identify",
-      "description": "Clean side-by-side educational comparison of five snowshoe types on a plain background: recreational flat-terrain, trail backcountry, mountaineering, running, and traditional wood-frame style. Emphasize differences in length, width, deck shape, bindings, and traction. Use only short horizontal labels naming each type. No extra scenery, no branding, no logos.",
+      "description": "Five pairs of snowshoes side by side: recreational, trail, backcountry, running, and traditional with a wood frame. The running pair is the smallest",
       "value": "Shows how snowshoe categories differ in shape and traction at a glance — these design differences are easier to compare visually than through paragraphs of description",
       "width": 800,
       "height": 447,
       "v": "c82fe463"
     },
     {
-      "id": "snowshoe-techniques-sequence",
+      "id": "snowshoe-on-slopes",
       "file": "req7d8.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Four-panel step-by-step winter skills sequence showing one person on snowshoes in appropriate cold-weather hiking clothing, not a uniform. Panel 1: breaking trail through fresh snow with high deliberate steps. Panel 2: uphill kick-stepping with poles. Panel 3: downhill plunge-stepping with knees bent and weight slightly back. Panel 4: sideways traverse across a slope with uphill edge engaged. Use only short horizontal panel labels. Keep the terrain simple and the body positions clear. No branding or logos.",
-      "value": "Shows the body position and foot placement differences among the four core snowshoe techniques — movement mechanics are much clearer visually than through text alone",
-      "width": 800,
-      "height": 447,
-      "v": "41301c8b"
+      "drawn": true,
+      "description": "Three snowshoes on slopes: toe kicked in uphill, heel driven in downhill, uphill edge pressed in across",
+      "value": "Shows which part of the snowshoe bites the snow in each direction",
+      "width": 1680,
+      "height": 700,
+      "v": "c295aa4c"
+    },
+    {
+      "id": "map-bearing-in-three-steps",
+      "file": "req7d-10.md",
+      "drawn": true,
+      "description": "Three steps: baseplate edge joins start and goal, dial turned to the map's north lines, body turned until the needle sits in the arrow",
+      "value": "Shows that the baseplate stays still while the dial turns, and what lines up at each step",
+      "width": 1800,
+      "height": 760,
+      "v": "96d94706"
     }
   ]
 }

@@ -43,7 +43,7 @@ These are approximate. Always check the specific manufacturer's sizing chart for
 
 **Flat walking / recreational trails** — Standard sizing by weight is ideal.
 
-{{< drg/image src="images/snowshoe-size-flotation-comparison.avif" alt="Comparison of smaller and larger snowshoes under different total weights showing how flotation changes in packed snow versus deep powder" >}}
+{{< drg/image src="images/snowshoe-size-and-sinking.avif" alt="The same hiker three times. Small snowshoes sink deep in powder. Large snowshoes sink only a little in powder. Small snowshoes stay on top of packed snow" >}}
 
 ## For Youth Hikers
 

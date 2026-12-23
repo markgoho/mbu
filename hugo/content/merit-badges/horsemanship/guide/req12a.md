@@ -19,8 +19,6 @@ Horse careers cover a wide range of work. You might research an equine veterinar
 
 Choosing one career makes your research more useful. Then you can ask practical questions instead of collecting random facts.
 
-{{< drg/image src="images/horse-career-pathways-grid.avif" alt="Four-panel overview of horse careers showing an equine veterinarian, farrier, riding instructor, and barn manager at work" >}}
-
 {{< drg/video
     title="Careers Working With Horses (video)"
     url="https://youtu.be/00UQQttaXUs?si=wkiU7zrCaLhmzHis" >}}

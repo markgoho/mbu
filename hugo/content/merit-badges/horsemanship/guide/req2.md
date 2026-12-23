@@ -33,7 +33,7 @@ You do not need to memorize every possible body part in one sitting. Focus on le
 
 Most horse body parts fit into a few broad areas: the head, neck, front end, barrel or middle, hind end, and legs. If you can picture those regions clearly, the smaller parts make more sense.
 
-{{< drg/image src="images/horse-parts-labeled-diagram.avif" alt="Labeled horse anatomy diagram showing major external body parts such as muzzle, withers, shoulder, flank, hock, fetlock, and hoof" >}}
+{{< drg/image src="images/parts-of-the-horse.avif" alt="A horse from the side with labels for the poll, neck, withers, back, hip, nostril, muzzle, shoulder, barrel, flank, stifle, hock, cannon bone, fetlock and hoof" >}}
 
 ### Head and Face
 
