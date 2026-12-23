@@ -38,7 +38,7 @@ Water gardens often use a mix of plant types:
 
 The right plant mix depends on the size and depth of your setup. Your counselor can help you keep the project realistic.
 
-{{< drg/image src="images/water-garden-plant-zones.avif" alt="Cross-section of a small container water garden showing floating plants at the surface, submerged oxygenating plants below, and marginal plants rooted on raised shelves around the edge" >}}
+{{< drg/image src="images/water-garden-zones.avif" alt="Water garden tub cut open: duckweed floats on the surface, hornwort floats underwater, and pickerelweed grows in a pot on a shelf at the edge." caption="Duckweed spreads fast. Never put water garden plants in a pond, lake or stream." >}}
 
 ## Maintenance Over 90 Days
 
