@@ -83,16 +83,6 @@
       "v": "4309a835"
     },
     {
-      "id": "finishing-operations-four-panel",
-      "file": "req5.md",
-      "style": "illustrated",
-      "description": "Four-panel educational sequence showing common postpress operations on printed sheets. Panel one: padding with a glued edge forming a tear-off memo pad. Panel two: drilling a neat stack of paper with round holes. Panel three: cutting a large printed sheet into smaller pieces with a guillotine cutter. Panel four: trimming a booklet to final clean edges. Use one short horizontal label per panel, simple workshop visuals, no extra text.",
-      "value": "Four distinct finishing operations shown as recognizable physical actions and results — the differences between these postpress steps are easier to learn by seeing them side by side",
-      "width": 800,
-      "height": 447,
-      "v": "0598a2da"
-    },
-    {
       "id": "binding-types-spine-comparison",
       "file": "req5.md",
       "style": "illustrated",

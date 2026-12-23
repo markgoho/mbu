@@ -13,17 +13,6 @@
       "v": "a0d082ce"
     },
     {
-      "id": "sculpture-tool-safety-layout",
-      "file": "req1.md",
-      "style": "diagram",
-      "verb_family": "show",
-      "description": "Clean instructional diagram of a sculpture work surface with carving tools, goggles, gloves, a dust respirator, and a wood block clamped in place. Show one bold safe cutting arrow moving away from the body and one crossed-out unsafe cutting direction toward the support hand. Use only short labels like goggles, respirator, clamp workpiece, safe cut, and never cut toward hand. Keep text minimal and layout clear.",
-      "value": "Shows the exact physical relationship between tool direction, hand placement, clamping, and protective gear — safe cutting setup is much clearer in a visual than in prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "33eff95d"
-    },
-    {
       "id": "sculpture-head-proportions",
       "file": "req2a.md",
       "style": "illustrated",

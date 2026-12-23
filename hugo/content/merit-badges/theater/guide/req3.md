@@ -98,6 +98,4 @@ Think about what excites you most. Do you like being in front of people? Try act
 
 {{< drg/external-link title="OSHA — Theater Safety Alliance" url="https://www.osha.gov/alliances/usitt-iatse/usitt-iatse" description="OSHA's safety partnership with two theater organizations, with links to their safety resources." >}}
 
-{{< drg/image src="images/theater-crew-teamwork.avif" alt="A team of teenage crew members working together backstage, one holding a clipboard, another adjusting a light, all wearing black crew shirts" >}}
-
 {{< drg/next-page text="Ready to explore your first option?" teaser="Learn what it takes to step into a role and bring a character to life on stage." url="/merit-badges/theater/guide/req3a/" >}}
