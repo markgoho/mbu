@@ -62,6 +62,7 @@ const plan: WorksheetPlan = {
     ],
   },
 
+  "2": { optionPages: true },
   // Option A: Traditional Golf
   "2.a.1": { fields: [tick("Studied the USGA Rules of Golf now in use")] },
   "2.a.1.a": {

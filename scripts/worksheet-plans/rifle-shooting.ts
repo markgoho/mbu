@@ -156,7 +156,7 @@ export const supervised = (instructor: "rifle" | "Shotgun"): PlanEntry => ({
   ],
 });
 
-export const storing = (option: string, gun: string): PlanEntry => ({
+export const storing = (option: string, gun: string, lines = 5): PlanEntry => ({
   prompt: `What could go wrong if someone put ${gun} away in a hurry?`,
   fields: [
     split(
@@ -164,7 +164,7 @@ export const storing = (option: string, gun: string): PlanEntry => ({
         `${option}: rules for safe storing`,
         `${option}: rules for safe handling`,
       ],
-      5,
+      lines,
     ),
     tick("Demonstrated the rules for safe storing"),
     tick("Demonstrated the rules for safe handling"),
@@ -182,7 +182,7 @@ export const onTheRange = (option: string, gun: string): PlanEntry => ({
   ],
 });
 
-export const cleaningRules = (option: string): PlanEntry => ({
+export const cleaningRules = (option: string, lines = 4): PlanEntry => ({
   prompt: "What has to be checked before any cleaning starts?",
   fields: [
     split(
@@ -190,7 +190,7 @@ export const cleaningRules = (option: string): PlanEntry => ({
         `${option}: basic safety rules for cleaning`,
         `${option}: materials needed`,
       ],
-      4,
+      lines,
     ),
   ],
 });
@@ -199,9 +199,13 @@ export const demonstrated = (option: string): PlanEntry => ({
   fields: [tick(`${option}: demonstrated`)],
 });
 
-export const selecting = (option: string, gun: string): PlanEntry => ({
+export const selecting = (
+  option: string,
+  gun: string,
+  lines = 3,
+): PlanEntry => ({
   prompt: "If two of them cost the same, how would you choose?",
-  fields: [talk(`selecting ${gun} (${option})`, 3)],
+  fields: [talk(`selecting ${gun} (${option})`, lines)],
 });
 
 export const failureToFire = (option: string): PlanEntry => ({
@@ -315,7 +319,7 @@ const fundamentals = (option: string): PlanEntry => ({
         "Follow-through",
       ],
       [["What it is and how you do it", 1]],
-      1.9,
+      1.6,
     ),
     tick("Demonstrated all five fundamentals"),
   ],
@@ -331,7 +335,7 @@ const mainParts = (option: string, gun: string): PlanEntry => ({
         ["Part", 1],
         ["How it functions", 2],
       ],
-      2.2,
+      1.7,
     ),
   ],
 });
@@ -387,7 +391,14 @@ const plan: WorksheetPlan = {
     ],
   },
   // Option A: modern cartridge
-  "2": supervised("rifle"),
+  "2": {
+    ...supervised("rifle"),
+    optionPages: {
+      "2.a": "Modern Cartridge",
+      "2.b": "Air Rifle",
+      "2.c": "Muzzleloading",
+    },
+  },
   "2.a.a": mainParts("Option A", "a rifle"),
   "2.a.b": storing("Option A", "a rifle"),
   "2.a.c": {
@@ -448,7 +459,7 @@ const plan: WorksheetPlan = {
 
   // Option B: air rifle
   "2.b.a": mainParts("Option B", "an air rifle"),
-  "2.b.b": storing("Option B", "an air rifle"),
+  "2.b.b": storing("Option B", "an air rifle", 4),
   "2.b.c": {
     fields: [
       line("Option B: first type of ammunition", "Option B: second type"),
@@ -456,9 +467,9 @@ const plan: WorksheetPlan = {
   },
   "2.b.d": fundamentals("Option B"),
   "2.b.e": onTheRange("Option B", "an air rifle"),
-  "2.b.f": cleaningRules("Option B"),
+  "2.b.f": cleaningRules("Option B", 3),
   "2.b.g": demonstrated("Option B"),
-  "2.b.h": selecting("Option B", "an air rifle"),
+  "2.b.h": selecting("Option B", "an air rifle", 2),
   "2.b.i": {
     fields: [
       {

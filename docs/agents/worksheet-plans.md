@@ -43,7 +43,7 @@ Good: "Follow one mouthful of feed from start to finish. Where does it spend the
 - Portrait cells narrower than about a quarter of the page hold only a few words.
 - `lines`: 2 for a definition, 3 to 5 for an explanation, 6 or more for a plan, report or paragraph. Do not pad.
 - `list: true` prints sub-requirements as a list above one shared set of fields. Use it when they are items of one table or one talk. `list: "plain"` leaves out the choice boxes, for a number in the text that counts something else (Citizenship in Society 9).
-- `optionPages: true` makes one PDF per option. Use it only where a Scout picks one option and each fills several pages.
+- `optionPages: true` makes one PDF per option. Use it where a Scout picks one option, each option fills two pages or more, and the option PDF is at least four pages shorter than the full one. Give short names by path when an option's own title is long or repeats the badge name.
 - `short: true` columns are for dates and amounts.
 
 ## Check a draft

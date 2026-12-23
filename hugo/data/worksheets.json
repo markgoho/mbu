@@ -195,6 +195,40 @@
         }
       ]
     },
+    "golf": {
+      "requirement": "2",
+      "worksheets": [
+        {
+          "label": "Traditional Golf",
+          "file": "golf-traditional-golf-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Disc Golf",
+          "file": "golf-disc-golf-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "metalwork": {
+      "requirement": "5",
+      "worksheets": [
+        {
+          "label": "Sheet Metal Mechanic/Tinsmith",
+          "file": "metalwork-sheet-metal-mechanic-tinsmith-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Silversmith",
+          "file": "metalwork-silversmith-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Founder",
+          "file": "metalwork-founder-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Blacksmith",
+          "file": "metalwork-blacksmith-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
     "multisport": {
       "requirement": "4",
       "worksheets": [
@@ -255,6 +289,78 @@
         {
           "label": "FRS and GMRS Walkie Talkies",
           "file": "radio-frs-and-gmrs-walkie-talkies-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "rifle-shooting": {
+      "requirement": "2",
+      "worksheets": [
+        {
+          "label": "Modern Cartridge",
+          "file": "rifle-shooting-modern-cartridge-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Air Rifle",
+          "file": "rifle-shooting-air-rifle-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Muzzleloading",
+          "file": "rifle-shooting-muzzleloading-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "shotgun-shooting": {
+      "requirement": "2",
+      "worksheets": [
+        {
+          "label": "Modern Shotshell",
+          "file": "shotgun-shooting-modern-shotshell-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Muzzleloading",
+          "file": "shotgun-shooting-muzzleloading-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "skating": {
+      "requirement": "2",
+      "worksheets": [
+        {
+          "label": "Ice Skating",
+          "file": "skating-ice-skating-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Roller Skating",
+          "file": "skating-roller-skating-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "In-Line Skating",
+          "file": "skating-in-line-skating-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Skateboarding",
+          "file": "skating-skateboarding-merit-badge-worksheet.pdf"
+        }
+      ]
+    },
+    "snow-sports": {
+      "requirement": "7",
+      "worksheets": [
+        {
+          "label": "Downhill (Alpine) Skiing",
+          "file": "snow-sports-downhill-alpine-skiing-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Cross-Country (Nordic) Skiing",
+          "file": "snow-sports-cross-country-nordic-skiing-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Snowboarding",
+          "file": "snow-sports-snowboarding-merit-badge-worksheet.pdf"
+        },
+        {
+          "label": "Snowshoeing",
+          "file": "snow-sports-snowshoeing-merit-badge-worksheet.pdf"
         }
       ]
     }
