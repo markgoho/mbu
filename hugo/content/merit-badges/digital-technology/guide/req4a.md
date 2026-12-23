@@ -38,7 +38,7 @@ Modern CPUs perform this cycle **billions of times per second**. The speed is me
 
 Most modern CPUs also have **multiple cores** — essentially multiple brains that can work on different instructions simultaneously. A quad-core processor can execute four instruction streams at once, which is why your computer can play music, download a file, and display a webpage all at the same time.
 
-{{< drg/image src="images/cpu-fetch-decode-execute.avif" alt="Circular diagram showing the CPU fetch-decode-execute cycle with three stages connected by arrows" >}}
+{{< drg/image src="images/cpu-three-step-cycle.avif" alt="A cycle of three steps: 1 fetch, get the instruction; 2 decode, work out what it is; 3 execute, do it; then back to fetch" caption="A fast CPU goes around this loop billions of times each second." >}}
 
 ## The Role of Memory (RAM)
 

@@ -13,15 +13,15 @@
       "v": "5b519406"
     },
     {
-      "id": "pc-parts-labeled-diagram",
+      "id": "inside-a-gaming-pc",
       "file": "req5.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean exploded diagram of a desktop gaming PC tower with the case open, showing labeled components: CPU on the motherboard, motherboard itself, RAM sticks in their slots, graphics card (GPU), power supply unit (PSU), storage drive, and case cooling fans. Each component has a short single-word label with a thin leader line pointing to it. Simple, uncluttered technical illustration style with a light background.",
-      "value": "Labeled spatial layout showing where each component physically sits inside the case and how they connect — the physical arrangement and relative size of parts is something text alone cannot convey",
-      "width": 800,
-      "height": 447,
-      "v": "ad5a2863"
+      "drawn": true,
+      "description": "Inside a desktop computer: motherboard, CPU under its cooler, SSD storage, graphics card, RAM, case fans, power supply and case",
+      "value": "Shows where each part in the list goes.",
+      "width": 1400,
+      "height": 1120,
+      "v": "c19a3b54"
     }
   ]
 }
