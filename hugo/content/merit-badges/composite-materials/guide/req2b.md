@@ -22,7 +22,7 @@ The table below compares key properties across all five material types. Keep in 
 | **Density (weight)** | Low | Low | Medium | High | High |
 | **Tensile strength** | High (directional) | Low–Medium | Medium | Low–Medium | High |
 | **Stiffness** | Medium–High (directional) | Low–Medium | Medium | Low | High |
-| **Electrical conductivity** | Very low (insulator) | Very low | High | Very high | Medium |
+| **Electrical conductivity** | Very low for fiberglass; carbon fiber conducts | Very low | High | Very high | Medium |
 | **Thermal conductivity** | Low | Low | High | Very high | Medium |
 | **Corrosion resistance** | Excellent | Poor (rots, fungus) | Good (oxide layer) | Good (patina) | Poor (rusts) |
 | **Flammability** | Burns, toxic fumes | Burns readily | Non-flammable | Non-flammable | Non-flammable |
@@ -77,7 +77,7 @@ Steel is an alloy of iron and carbon — and it has been the backbone of constru
 **Where composites win:** Weight. A carbon fiber composite part can be 70% lighter than its steel equivalent while matching or exceeding its strength. Composites also do not rust. Where steel wins: cost (steel is far cheaper), stiffness in all directions, weldability, and recyclability. Steel structures can be repaired with standard tools and techniques that every fabricator knows.
 
 {{< drg/did-you-know >}}
-The Statue of Liberty's skin is made of copper (which is why it turned green), its skeleton is steel, and its pedestal is concrete (a composite of cement, sand, and gravel). One monument, three material classes — each chosen for the property it does best.
+The Statue of Liberty's skin is made of copper (which is why it turned green), its skeleton is iron and steel, and its pedestal is concrete (a composite of cement, sand, and gravel). One monument, three material classes — each chosen for the property it does best.
 {{< /drg/did-you-know >}}
 
 ## The Composites Trade-Off
@@ -88,7 +88,7 @@ No material is perfect for every application. Here is a quick way to think about
 - Weight savings justify the cost (aerospace, racing, portable equipment)
 - Corrosion resistance matters (marine, chemical processing)
 - Complex shapes are needed in a single piece (reducing joints and fasteners)
-- Electrical insulation is required
+- Electrical insulation is required (fiberglass, not carbon fiber)
 
 **Choose traditional materials when:**
 - Cost is the top priority (structural steel in buildings)

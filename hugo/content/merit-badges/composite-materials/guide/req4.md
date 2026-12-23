@@ -11,7 +11,7 @@ next_title: "Hands-On Projects"
 
 {{< drg/requirement number="4" />}}
 
-This requirement gives you two paths to explore the composites industry beyond your workbench. You only need to complete **one** — choose the option that works best for your location and interests.
+This requirement gives you two paths to explore the composites industry beyond your workbench. You only need to complete **one** — choose the option that works best for your location and interests. Both options need your parent or guardian's permission and your counselor's approval before you start.
 
 - **Option A:** Visit a company that manufactures or repairs composites
 - **Option B:** Find and explore three composites-related websites
@@ -27,7 +27,7 @@ Composites companies are more common than you might think. Look for:
 - **Boat builders** — fiberglass boat manufacturing is one of the largest composites sectors
 - **Auto body repair shops** — many repair fiberglass and carbon fiber body panels
 - **Aerospace manufacturers** — if you live near a Boeing, Lockheed Martin, or Northrop Grumman facility, some offer tours or educational programs
-- **Wind turbine blade manufacturers** — companies like TPI Composites and LM Wind Power operate plants across the country
+- **Wind turbine blade manufacturers** — search for a plant near you
 - **Custom fabrication shops** — small businesses that make composite parts for racing, marine, or industrial clients
 - **Composite repair facilities** — aviation repair stations that fix composite aircraft structures
 

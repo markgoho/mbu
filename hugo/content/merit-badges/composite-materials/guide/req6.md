@@ -118,7 +118,7 @@ When discussing your findings with your counselor, cover:
 - **Long-term goals:** Where could this hobby take you in a year? Five years?
 
 {{< drg/tip >}}
-If your composites hobby leads you to build something for your troop or community — a repair on a canoe, a custom equipment rack, a lightweight trail marker — you might have the seed of an Eagle Scout project.
+If your composites hobby leads you to build something for your community — signs for a park, or a repaired canoe for a nature center — you might have the seed of an Eagle Scout project. An Eagle project must help a group outside Scouting, so work for your own troop does not count.
 {{< /drg/tip >}}
 
 {{< drg/external-link

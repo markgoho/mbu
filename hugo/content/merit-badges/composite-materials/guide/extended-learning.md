@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: guide
 group_title: "Beyond the Badge"
 prev: "/merit-badges/composite-materials/guide/req6/"
-prev_title: "Req 6 — Careers & Hobbies"
+prev_title: "Careers & Hobbies"
 ---
 
 ## A. Congratulations
@@ -30,7 +30,7 @@ The downside is cost. Industrial autoclaves can be 20 feet in diameter and cost 
 
 A robotic arm lays narrow strips of prepreg tape onto a mold surface with computer-controlled precision. The robot places each strip at the exact angle, speed, and tension specified by the engineering design. AFP can build up complex curved structures — like aircraft fuselage sections — that would be nearly impossible to lay by hand with the same accuracy.
 
-Boeing uses AFP machines to build the barrel sections of the 787 Dreamliner fuselage. Each section is a single, seamless composite cylinder — no rivets, no joints, no metal fatigue points where leaks could develop.
+Boeing uses AFP machines to build the barrel sections of the 787 Dreamliner fuselage. Each section is made as one piece, so it needs far fewer rivets and joints than a fuselage built from aluminum sheets.
 
 ### 3D-Printed Composites
 
@@ -68,7 +68,7 @@ Spacecraft structures must survive extreme temperature swings (from -250°F in s
 
 ### Deep Sea
 
-Pressure vessels for deep-ocean submersibles face crushing hydrostatic pressure — over 15,000 psi at the bottom of the Mariana Trench. Carbon fiber composite pressure hulls offer the strength-to-weight advantage needed for neutral buoyancy while resisting compressive forces that would crush most metals at equivalent wall thickness.
+Pressure vessels for deep-ocean submersibles face crushing hydrostatic pressure — over 15,000 psi at the bottom of the Mariana Trench. Light, strong composites look tempting for this job, but carbon fiber is much better at resisting pulling than squeezing. In June 2023 the *Titan* submersible, which had a carbon fiber hull, imploded on a dive to the *Titanic* and killed all five people aboard. Investigators at the National Transportation Safety Board found flaws in the hull, layers that had come apart, and too little testing. It is a hard lesson in why composite parts must be tested and inspected.
 
 ### Extreme Heat
 
