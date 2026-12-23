@@ -59,8 +59,6 @@ Bring a folder or rigid envelope if you plan to collect a paper sample. A bent, 
 Paper mills use fast-moving rolls, hot drying sections, chemicals, and high noise levels. Follow every site rule, stay with the guide, and keep your hands away from equipment and sample areas unless the staff invites you closer.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/paper-mill-sample-analysis.avif" alt="A Scout holding a paper sample beside notes labeling smoothness, thickness, brightness, and likely end use after a paper-mill tour" >}}
-
 If you cannot visit a paper mill, the next options show other important parts of the industry. The box-plant option is especially good for understanding packaging.
 
 {{< drg/next-page

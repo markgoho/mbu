@@ -24,8 +24,6 @@ Keep every sketchbook you fill. In six months, flip back to your earliest pages.
 Get a small, portable sketchbook (5x7 inches is a great size) and a pencil or pen you enjoy using. Keep them in your backpack so you always have them. The best sketchbook is the one you actually carry with you.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/filled-sketchbook-pages.avif" alt="An open sketchbook showing two pages filled with varied sketches: quick gesture drawings, detailed studies of hands and objects, and loose landscape doodles, all in pencil and ink" >}}
-
 ### C. Deep Dive: Understanding Color Mixing
 
 In Requirement 4, you worked with paint — and you probably noticed that getting the right color is harder than it looks. Understanding how to mix colors from a limited palette is one of the most valuable skills a painter can develop, and it saves you from buying dozens of tubes of paint you do not need.

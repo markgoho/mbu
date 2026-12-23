@@ -63,8 +63,6 @@ If you hear "Fire Call" at camp, treat it as real until told otherwise. Move to 
 
 **Taps** — Lights out. The final call of the day. "Taps" signals that it is time for silence and sleep. At military installations, lights must be turned off. At Scout camp, talking stops and the day is officially over. "Taps" is also played at military funerals and memorial services to honor the fallen.
 
-{{< drg/image src="images/retreat-ceremony-flag.avif" alt="Scouts standing at attention facing a flag being lowered at sunset during a retreat ceremony at camp" >}}
-
 ## A Day in Bugle Calls
 
 Here is what a full day might look like at a Scout camp with a bugler:

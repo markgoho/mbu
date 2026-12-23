@@ -40,7 +40,7 @@ The climax is the turning point — the moment of highest tension when the confl
 Think of the climax as the moment when the audience leans forward in their seats. Does the character succeed or fail? Do they make a choice that changes everything?
 
 {{< drg/did-you-know >}}
-The basic story structure — setup, rising action, climax, resolution — was first described by the ancient Greek philosopher Aristotle in his work *Poetics* around 335 BCE. Playwrights have been following this blueprint for nearly 2,400 years.
+Around 335 BCE, the ancient Greek philosopher Aristotle wrote in his *Poetics* that a good plot has a beginning, a middle, and an end. The rising line up to a climax and back down came much later: German writer Gustav Freytag drew it as a pyramid in 1863.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/playwright-notebook.avif" alt="A notebook open on a desk showing a hand-drawn story arc diagram with labels for setup, rising action, climax, and resolution, with a pencil and coffee mug nearby" >}}
@@ -132,7 +132,5 @@ Ten minutes of stage time is roughly 8–12 pages of script, depending on how mu
 {{< drg/external-link title="Young Playwrights Inc." url="https://youngplaywrights.org/" description="A national organization that supports young writers in creating original plays, with contests and workshops." >}}
 
 {{< drg/external-link title="Playwriting 101 — The Basics" url="https://www.playwriting101.com/" description="Free online tutorials covering script format, character development, and story structure for beginning playwrights." >}}
-
-{{< drg/image src="images/scouts-reading-script.avif" alt="Two Scouts sitting cross-legged on a stage reading from a script together, laughing and gesturing, with stage lights dimly visible above" >}}
 
 {{< drg/next-page text="You have learned how to write a play from scratch" teaser="Before you step onto the stage, let's talk about keeping everyone safe in a theater environment." url="/merit-badges/theater/guide/req3/" >}}

@@ -89,17 +89,6 @@
       "width": 800,
       "height": 447,
       "v": "db37efce"
-    },
-    {
-      "id": "textile-ecological-tradeoffs",
-      "file": "req5.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Four-column visual comparison of textile fiber categories: natural plant, natural animal, cellulosic manufactured, and synthetic manufactured. Each column uses simple icons and one-word labels to show water use, durability, chemical processing, and microfiber concerns. Clean horizontal layout with large readable symbols, minimal text only.",
-      "value": "Visual side-by-side tradeoff map across four fiber groups — lets readers compare multiple impacts at once in a way plain paragraphs cannot",
-      "width": 800,
-      "height": 447,
-      "v": "70b516d5"
     }
   ]
 }

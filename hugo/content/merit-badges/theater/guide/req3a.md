@@ -56,7 +56,7 @@ Rehearsals are where you transform from someone reading lines into a living char
 Professional actors spend an average of four to six weeks in rehearsal for a single play. Many also spend weeks before rehearsals even begin studying their character, researching the time period, and memorizing their lines.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/actor-rehearsal-stage.avif" alt="A teenage actor standing center stage during a rehearsal, script in hand, gesturing expressively while a director watches from the front row" >}}
+{{< drg/image src="images/actor-rehearsal-stage.avif" alt="A teenage actor at the front of the stage during a rehearsal, script in one hand, gesturing with the other while a director takes notes in the front row" >}}
 
 ### Memorizing Your Lines
 

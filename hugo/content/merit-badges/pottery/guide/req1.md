@@ -42,8 +42,6 @@ Some glaze ingredients are safe to use only when handled correctly. Never taste 
 
 Kilns are never casual equipment. Even the outside of a kiln can be hot, and the inside can cause severe burns. Only load, unload, or operate a kiln with trained adult guidance. Use kiln shelves, posts, and tongs the right way, and stay clear of hot lids and peepholes.
 
-{{< drg/image src="images/pottery-safety-setup.avif" alt="A realistic pottery studio worktable arranged for safe use, with wet-cleanup tools, safely stored carving tools, tied-back hair, and a clear safety zone around a kiln" >}}
-
 ## Safe Studio Habits
 
 {{< drg/checklist title="Safe Habits Before You Start" subtitle="A quick routine that prevents most pottery accidents" >}}

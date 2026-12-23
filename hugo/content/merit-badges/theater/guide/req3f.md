@@ -85,6 +85,4 @@ Broadway shows sometimes spend over a million dollars on scenery alone. The set 
 
 {{< drg/external-link title="USITT — Scenic Design & Technology" url="https://www.usitt.org/" description="The United States Institute for Theatre Technology offers resources on scenic construction, painting, and design for students and professionals." >}}
 
-{{< drg/image src="images/scenic-painting.avif" alt="A teenager painting a large scenic flat on the floor, using a long-handled brush to create a brick wall texture, paint cans and brushes nearby" >}}
-
 {{< drg/next-page text="You have helped build the physical world of the show" teaser="Now discover how lighting design shapes the mood, focus, and magic of every scene." url="/merit-badges/theater/guide/req3g/" >}}

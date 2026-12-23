@@ -49,7 +49,7 @@ A well-organized rehearsal schedule keeps your production on track. Plan backwar
 - Final days: Polish, add any technical elements (lights, sound, props), and do at least one full dress rehearsal.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/director-giving-notes.avif" alt="A teenage director sitting in the front row of an auditorium, notebook in hand, giving notes to actors standing on stage" >}}
+{{< drg/image src="images/director-giving-notes.avif" alt="A teenage director sitting in the front row of an auditorium with a notebook, giving notes to three actors who stand in front of the stage with their scripts" >}}
 
 ### Blocking: Putting Actors in Motion
 

@@ -63,16 +63,6 @@
       "v": "4dbfdf14"
     },
     {
-      "id": "digital-proof-screen-vs-print-comparison",
-      "file": "req4c.md",
-      "style": "comparison",
-      "description": "Split educational image comparing a flyer on a computer monitor and the printed proof held beside it. The screen version appears bright and balanced, while the paper proof shows slightly darker color and tighter readability. Include subtle zoom insets highlighting headline size, contrast, and margin spacing differences. Realistic desk scene, no logos, no branding, minimal horizontal labels only.",
-      "value": "Before-and-after proof comparison reveals how a digital design can change when it moves from screen to paper — those print shifts are best learned visually",
-      "width": 800,
-      "height": 447,
-      "v": "6b545c95"
-    },
-    {
       "id": "relief-printing-form-and-impression",
       "file": "req4d.md",
       "style": "comparison",

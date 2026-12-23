@@ -78,8 +78,6 @@ Continue weaving around the upright spokes, building the walls row by row. Keep 
 
 This is where the basket takes shape. You will feel the rhythm of the weave — over, under, over, under — and each row reinforces the structure.
 
-{{< drg/image src="images/round-basket-in-progress.avif" alt="Hands weaving a round basket showing the curved walls rising from the base, with clothespins holding spokes in place" >}}
-
 {{< drg/tip >}}
 Take a step back after every few rows and look at your basket from the side. Is it symmetrical? Are the walls rising evenly? Spotting problems early is much easier than fixing them later.
 {{< /drg/tip >}}

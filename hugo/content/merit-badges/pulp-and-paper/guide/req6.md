@@ -77,8 +77,6 @@ Sort your 10 examples into small groups before you meet:
 That structure makes it easier to explain what each product is made to do.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/paper-products-sort-table.avif" alt="A tabletop with 10 household paper products grouped into absorbent, writing, packaging, and specialty categories, each with simple labels" >}}
-
 You have now worked from forests all the way to products in your own home. Next comes a choose-one requirement where you will explore the industry more directly through a visit or research experience.
 
 {{< drg/next-page

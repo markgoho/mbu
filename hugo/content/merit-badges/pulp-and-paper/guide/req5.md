@@ -69,7 +69,7 @@ The big idea is that paper is not just one material. Engineers can adjust fiber 
 A glossy printed sheet can actually use less ink on the surface because the coating keeps the ink from soaking too deeply into the paper.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/coated-vs-uncoated-paper.avif" alt="Side-by-side comparison of glossy magazine paper, matte brochure paper, uncoated notebook paper, and absorbent paper towel with short notes on how each surface behaves" >}}
+{{< drg/image src="images/coated-vs-uncoated-paper.avif" alt="Side-by-side comparison of glossy magazine paper, matte brochure paper, uncoated notebook paper, and absorbent paper towel with short notes on how each surface behaves" caption="Neither kind is better. Coating keeps ink sharp on the surface. Uncoated paper takes pencil and soaks up liquid." >}}
 
 In Req 4, you followed the basic papermaking process. Here, you saw how manufacturers fine-tune the final product. Next, you will bring that knowledge home by identifying real pulp and paper products around you.
 
