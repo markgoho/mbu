@@ -38,6 +38,8 @@ Your shelter-in-place kit is designed to sustain your family at home for at leas
 - Important documents in a waterproof container (IDs, insurance, medical records)
 - Cash in small bills (ATMs may be offline)
 - Blankets or sleeping bags
+- Portable stove and fuel, if you have one. Use it only outdoors, away from windows and the garage, because it gives off carbon monoxide
+- Soap or hand sanitizer, toilet paper, and a bucket with bags for an emergency toilet
 - Change of clothes for each family member
 - Entertainment for children (books, cards, games)
 - Pet supplies if applicable (food, water, leash, carrier)
@@ -49,13 +51,15 @@ Your shelter-in-place kit is designed to sustain your family at home for at leas
 
 ### Evacuation Kit (Go Bag)
 
-Your evacuation kit — often called a "go bag" — is a portable kit you can grab and carry on foot or load into a car within minutes. It should be lighter and more compact than your shelter-in-place kit because you may need to carry it.
+Your evacuation kit — often called a "go bag" — is a portable kit you can grab and carry on foot or load into a car within minutes. The Scouting America checklist asks for three days of supplies, so plan to load the heavy items, such as water, into the car. Keep a smaller bag that each person can carry if you have to walk.
 
 {{< drg/checklist title="Evacuation Kit (Go Bag) Essentials" subtitle="Ready to grab in 5 minutes or less" >}}
 
-- Water: At least one liter per person (water bottles or hydration bladder)
-- Food: Compact, high-calorie items (energy bars, trail mix, jerky)
-- First aid kit (personal size)
+- Water: Three-day supply, one gallon per person per day, plus a bottle for each person to carry
+- Food: Three-day supply that doesn't need cooking, plus a manual can opener
+- Family first aid kit
+- Battery-powered or hand-crank radio
+- Blanket or sleeping bag for each person
 - Medications: 3-day supply of prescriptions
 - Flashlight and extra batteries
 - Portable phone charger (fully charged)
@@ -83,9 +87,9 @@ Your evacuation kit — often called a "go bag" — is a portable kit you can gr
 | Feature | Shelter-in-Place Kit | Evacuation Kit (Go Bag) |
 |---|---|---|
 | **Location** | Stored at home | Stored near the door or in the car |
-| **Weight** | Can be heavy — not meant to carry | Lightweight and portable |
-| **Duration** | At least five days of supplies | 24-72 hours of supplies |
-| **Water supply** | 1 gallon per person per day | Minimum 1 liter per person |
+| **Weight** | Can be heavy — not meant to carry | Heavy items go in the car; each person has a light bag |
+| **Duration** | At least five days of supplies | Three days of supplies |
+| **Water supply** | 1 gallon per person per day | 1 gallon per person per day |
 | **Food** | Canned goods, bulk items | Compact, lightweight items |
 
 ---
