@@ -16,7 +16,7 @@ This option is less about spotting one animal in the wild and more about telling
 
 ## Start With a Good Species Choice
 
-Pick a **nongame mammal** that actually lives in your area and that has enough reliable information available. Good choices are often species such as bats, squirrels, opossums, muskrats, beavers, or shrews, depending on your region.
+Pick a **nongame mammal** that actually lives in your area and that has enough reliable information available. **Nongame** means your state has no hunting or trapping season for it. Good choices are often bats, shrews, moles, mice, or chipmunks. Many states have seasons for squirrels, opossums, muskrats, and beavers, so those count as game there. Check your state wildlife agency's list of seasons before you start writing.
 
 Avoid picking a species that is so rare in your area that reliable local information is hard to find.
 
