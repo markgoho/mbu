@@ -34,6 +34,8 @@ The feetfirst surface dive is the safest way to go underwater from the surface. 
 5. **When you reach the bottom,** grab the object.
 6. **Push off the bottom** and kick to the surface.
 
+{{< drg/image src="images/feetfirst-dive-steps.avif" alt="Four stages of a feetfirst surface dive. 1: treading water with the head up. 2: hands press down and the body rises out of the water. 3: the body sinks upright, feet together, arms at the sides. 4: under the surface, still feet down, the arms sweep up" caption="The feet lead all the way down." >}}
+
 {{< drg/tip >}}
 The key to a good feetfirst surface dive is the initial push. The higher you get your body out of the water, the more momentum you have going down. Think of it as a reverse jump — press hard with your arms, rise up, then let gravity do the work.
 {{< /drg/tip >}}
@@ -51,6 +53,8 @@ The pike dive is performed with straight legs:
 3. **Lift your legs straight up** out of the water. The weight of your legs above the surface drives you down.
 4. **As you submerge,** use a breaststroke pull to swim toward the bottom.
 5. **Grab the object** and kick to the surface.
+
+{{< drg/image src="images/pike-dive-steps.avif" alt="Four stages of a pike dive. 1: gliding facedown at the surface. 2: the body bends at the waist, head and arms pointing down, legs still at the surface. 3: the legs lift out of the water. 4: the body is straight and vertical, head down, legs in the air" caption="The weight of your legs above the water pushes you down." >}}
 
 ### Tuck Dive
 

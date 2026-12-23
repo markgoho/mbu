@@ -118,7 +118,7 @@ If you see someone drowning and there are no adults or lifeguards nearby:
 
 {{< drg/image src="images/line-rescue.avif" alt="Two Scouts on a dock practicing a throwing rescue — one throwing a coiled rope to a practice victim in the water while the other braces from behind" >}}
 
-{{< drg/image src="images/reaching-rescue.avif" alt="A Scout lying on a pool deck extending a shepherd's crook rescue pole to another person in the water, demonstrating a reaching rescue" >}}
+{{< drg/image src="images/reaching-rescue.avif" alt="A Scout lies flat on a wooden lake dock and holds a shepherd’s crook out to a practice victim in a life jacket, who reaches for it" >}}
 
 ---
 

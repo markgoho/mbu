@@ -54,7 +54,7 @@ ICS was developed in the 1970s after devastating wildfires in Southern Californi
 
 {{< drg/video title="ICS" url="https://youtu.be/phcKeMWaN3o?si=UJEgaKfVdkod4Yd2" >}}
 
-{{< drg/image src="images/ics-chart.avif" alt="An organizational chart showing the ICS structure: Incident Commander at the top with Operations, Planning, Logistics, and Finance sections below" >}}
+{{< drg/image src="images/incident-command-chart.avif" alt="A chart with the Incident Commander at the top and four equal boxes below: Operations, do the work; Planning, make the plan; Logistics, get supplies; Finance, track costs" caption="The four section chiefs report to the Incident Commander. The full name of the last section is Finance/Administration." >}}
 
 ---
 
