@@ -29,7 +29,7 @@ A **cache** is the hidden container itself. It may be tiny, small, regular, or a
 
 ### Accuracy
 
-**Accuracy** is how close your GPS reading is to your true location. GPS is good, but it is not perfect. Trees, buildings, weather, and device quality can all affect the reading. That is why geocaching always requires observation in addition to technology.
+**Accuracy** is how close your GPS reading is to your true location. GPS is good, but it is not perfect. Trees, buildings, and device quality can all affect the reading. Ordinary weather does not stop GPS from working. That is why geocaching always requires observation in addition to technology.
 
 {{< drg/did-you-know >}}
 Even when your screen says you are exactly at the coordinates, the cache may still be several feet away because GPS readings drift. Many finds happen only after you stop staring at the arrow and start studying the hiding spot.
