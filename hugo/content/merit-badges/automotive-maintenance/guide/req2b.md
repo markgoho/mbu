@@ -64,7 +64,7 @@ Keep a small assortment of spare fuses in your glove compartment. Many auto part
 
 {{< drg/video title="How to Check Car Fuses" url="https://youtu.be/PF5G4llnvQs?si=TTLfI1ev6g2UtMw-" >}}
 
-{{< drg/image src="images/fuse-box-inspection.avif" alt="A Scout using a fuse puller to remove a blade fuse from a vehicle's interior fuse box, with the fuse box diagram visible on the inside of the cover panel" >}}
+{{< drg/image src="images/good-and-blown-fuse.avif" alt="Two blade fuses. In the good one, an unbroken metal strip joins the two blades. In the blown one, the strip has melted through and left a dark mark." caption="Take the fuse out before you look at it." >}}
 
 ---
 

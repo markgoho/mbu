@@ -57,8 +57,6 @@ Keep a **maintenance log** — either a small notebook in the glove compartment 
 
 Finally, consider subscribing to a reliable automotive YouTube channel or website that covers DIY maintenance for your specific vehicle. Channels like ChrisFix, Engineering Explained, and Scotty Kilmer offer thousands of free tutorials that can walk you through nearly any maintenance or repair task step by step.
 
-{{< drg/image src="images/home-maintenance-station.avif" alt="A clean, organized corner of a home garage set up as a vehicle maintenance station: a tool chest with labeled drawers, a work light, a vehicle on jack stands, and a small shelf with fluids and supplies neatly arranged" >}}
-
 ### E. Real-World Experiences
 
 Take your automotive knowledge beyond the garage with these hands-on experiences:

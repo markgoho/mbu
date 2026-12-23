@@ -47,8 +47,6 @@ Inspection requirements vary widely by state. Some important things to research 
 Research your own state's inspection requirements before meeting with your counselor. A great place to start is your state's Department of Motor Vehicles (DMV) website. Write down the requirements, frequency, and any exemptions so you can explain them clearly.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/inspection-sticker.avif" alt="A mechanic applying an inspection sticker to the windshield of a vehicle inside a service station, with the inspection report visible on a clipboard nearby" >}}
-
 ### Requirement 1h — Vehicle Registration
 
 {{< drg/requirement number="1h" />}}

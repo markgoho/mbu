@@ -33,8 +33,6 @@ Today's vehicles are rolling computers. A modern car can have over 100 million l
 
 **Get Ready!** You are about to learn how a vehicle works from bumper to bumper. From checking your oil to understanding how brakes stop a two-ton machine, this badge will give you real-world skills that matter. Let's get under the hood!
 
-{{< drg/image src="images/scout-under-hood.avif" alt="A Scout in clean work clothes looking under the open hood of a car in a well-lit garage, with an adult mentor standing nearby pointing at the engine" >}}
-
 ---
 
 ## Kinds of Vehicle Maintenance
@@ -68,10 +66,6 @@ Different seasons put different demands on your vehicle. Before winter, you migh
 {{< drg/safety-first >}}
 Never ignore a dashboard warning light, especially the oil pressure or engine temperature warnings. These lights mean something is wrong right now. Continuing to drive with low oil pressure or an overheating engine can destroy the motor in minutes.
 {{< /drg/safety-first >}}
-
-{{< drg/image src="images/maintenance-types-garage.avif" alt="A clean, organized home garage with a car on jack stands, a tool chest, and maintenance supplies neatly arranged on a workbench" >}}
-
-{{< drg/image src="images/obd-scanner.avif" alt="Close-up of hands holding an OBD-II diagnostic scanner plugged into a vehicle's port under the dashboard" >}}
 
 ---
 

@@ -123,6 +123,6 @@ Air bags are called "passive" because they work automatically — you do not nee
 
 {{< drg/video title="Seatbelt — How Does it Work?" url="https://youtu.be/uRaU1HMJyCo?si=35wRwtjnIBBaBQk3" >}}
 
-{{< drg/image src="images/seatbelt-airbag-diagram.avif" alt="A clear diagram showing a vehicle's interior safety systems: three-point seat belt properly positioned on a crash-test dummy, with frontal and side airbag deployment zones highlighted" >}}
+{{< drg/image src="images/seat-belt-fit.avif" alt="A person in a car seat, facing you. The shoulder belt crosses the middle of the shoulder and the chest, away from the neck, down to the buckle at the hip. The lap belt lies low across the hips, below the stomach." caption="Never put the shoulder belt under your arm or behind your back." >}}
 
 {{< drg/next-page text="You understand maintenance schedules and how safety restraints protect you." teaser="Find out about vehicle inspections and registration requirements in your state." url="/merit-badges/automotive-maintenance/guide/req1g/" >}}
