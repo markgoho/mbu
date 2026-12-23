@@ -23,24 +23,26 @@
       "v": "e5e6cd8a"
     },
     {
-      "id": "difficulty-vs-terrain-grid",
+      "id": "difficulty-and-terrain",
       "file": "req3.md",
       "style": "diagram",
-      "description": "Clean two-axis diagram with horizontal axis labeled difficulty from easy to hard and vertical axis labeled terrain from easy to hard. Place four simple illustrated cache examples in the quadrants: easy walk/easy hide, easy walk/hard hide, hard hike/easy hide, hard hike/hard hide. Keep labels short and horizontal. White or light background, simple educational icons, no dense text.",
-      "value": "Maps difficulty and terrain as separate axes with example cache types, making the difference between mental challenge and physical challenge immediately understandable in a way definitions alone cannot",
-      "width": 800,
-      "height": 447,
-      "v": "bdd4bc9b"
+      "drawn": true,
+      "description": "A chart with four caches. Difficulty goes up the side from 1 to 5 and terrain goes along the bottom from 1 to 5. A large box by a flat path is low in both. A tiny disguised box by a sidewalk is hard to find but easy to reach. An easy box at the end of a steep trail is the opposite. A hard puzzle and a rocky climb is high in both",
+      "value": "Shows that the two ratings are separate.",
+      "width": 1240,
+      "height": 860,
+      "v": "1bd8dbcb"
     },
     {
-      "id": "gps-trilateration-diagram",
+      "id": "gps-three-distances",
       "file": "req4.md",
       "style": "diagram",
-      "description": "Clean educational diagram showing four GPS satellites above Earth and one handheld GPS receiver on the ground. Each satellite sends a signal represented by distance arcs or circles intersecting at the receiver's location. Show the receiver position where the ranges overlap. Minimal labels only: satellite, signal range, receiver, position. Horizontal text only. No branding or decorative elements.",
-      "value": "Shows how multiple satellite ranges intersect to calculate one position, making trilateration spatially understandable — the geometry is much easier to learn from a picture than from verbal explanation alone",
-      "width": 800,
-      "height": 447,
-      "v": "2b71c386"
+      "drawn": true,
+      "description": "Three satellites above the ground. An arc of a circle around each satellite passes through one point on the ground, where the receiver is",
+      "value": "Shows why several distances fix one position.",
+      "width": 1300,
+      "height": 900,
+      "v": "085b0bac"
     },
     {
       "id": "gps-vs-map-compass-comparison",
