@@ -24,6 +24,10 @@ Start with open-ended questions so the person can explain what they really see:
 - What causes them to keep happening?
 - What would help reduce one of those problems?
 
+### Set it up safely
+
+Get your parent or guardian's permission before you contact anyone. Meet in a public place such as the station or office, and bring a parent, guardian, or another trusted adult so you are never alone with the person you interview. A phone or video call works too, with a parent or guardian taking part.
+
 ### How to prepare
 
 Research your community first. Notice school zones, busy intersections, speeding complaints, poor lighting, distracted walking, or risky pickup lines. Then compare your observations with what the professional says.

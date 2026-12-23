@@ -37,7 +37,7 @@ Activities build skills — teamwork, communication, conflict resolution, goal-s
 Strong relationships with family, mentors, coaches, and community leaders create what criminologists call "social bonds." These bonds give people something to lose. When you value your relationships and your reputation in your community, the cost of committing a crime — disappointing the people who believe in you — becomes a powerful deterrent.
 
 {{< drg/did-you-know >}}
-Research consistently shows that after-school programs reduce juvenile crime by as much as 20% in communities where they're available. The key factor isn't the specific activity — it's having a safe place with caring adults during the hours when young people are most vulnerable.
+The hours right after school are when many young people have the least supervision. The key factor isn't the specific activity — it's having a safe place with caring adults during the hours when young people are most vulnerable.
 {{< /drg/did-you-know >}}
 
 ## How Design Prevents Crime (CPTED)
