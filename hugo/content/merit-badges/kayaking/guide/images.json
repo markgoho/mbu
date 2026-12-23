@@ -33,24 +33,26 @@
       "v": "be717187"
     },
     {
-      "id": "six-essential-kayak-strokes-grid",
+      "id": "kayak-strokes-drawn",
       "file": "req7.md",
-      "style": "illustrated",
-      "description": "Clean illustrated 2-by-3 grid of six separate kayaker views on calm water, each demonstrating one essential stroke with minimal short labels and clear paddle-path cues: forward stroke, backstroke, forward sweep, reverse sweep, draw stroke, and stern draw. Consistent boat orientation where helpful, clear spacing, and no decorative background.",
-      "value": "Shows the distinct blade paths and boat effects of all six essential strokes side by side — comparisons that help the reader visually separate similar motions",
-      "width": 800,
-      "height": 447,
-      "v": "ecc50e44"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Six strokes on the right side of a kayak, seen from above with the bow at the top. Forward: the blade moves from the feet to the hip, and the boat goes ahead. Back: hip to feet, and the boat backs up. Draw: with the paddle nearly upright, from out at the side in to the hull, and the boat moves right. Forward sweep: a wide arc from the feet to the stern, and the bow turns left. Reverse sweep: the same arc from the stern to the feet, and the bow turns right. Stern draw: from out behind the hip in to the stern, and the stern moves right.",
+      "value": "Shows the path of the blade and what the boat does for each stroke",
+      "width": 1260,
+      "height": 1220,
+      "v": "5c1d1f75"
     },
     {
-      "id": "kayak-figure-eight-course-overhead",
+      "id": "kayak-figure-eight-drawn",
       "file": "req8.md",
       "style": "diagram",
-      "description": "Bird's-eye educational diagram of a kayak paddling a figure-eight course around two buoys spaced a few boat lengths apart, with smooth path lines showing early turn setup, crossing point, and balanced loops around each marker. Minimal labels, clear water background, and path-focused layout.",
-      "value": "Shows the spatial path and timing of a smooth figure-eight maneuver around buoys — course geometry and turn setup that are difficult to picture from text alone",
-      "width": 800,
-      "height": 447,
-      "v": "a6dd1022"
+      "drawn": true,
+      "description": "A figure-eight course from above around two buoys, 3 to 4 boat lengths apart. The kayak starts at the first buoy, crosses the middle, goes around the second buoy, crosses back, and goes around the first buoy the other way.",
+      "value": "Shows one route around both buoys, in order",
+      "width": 1540,
+      "height": 760,
+      "v": "8b48c62a"
     }
   ]
 }

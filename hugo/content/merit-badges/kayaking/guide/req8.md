@@ -88,7 +88,7 @@ If your figure 8 turns turn into wide circles or sudden zigzags:
 - **Keep the kayak moving.** A little forward momentum often makes the boat easier to guide.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/kayak-figure-eight-course-overhead.avif" alt="Bird's-eye diagram of a kayak paddling a figure-eight course around two buoys." >}}
+{{< drg/image src="images/kayak-figure-eight-drawn.avif" alt="A figure-eight course from above around two buoys, 3 to 4 boat lengths apart. The kayak starts at the first buoy, crosses the middle, goes around the second buoy, crosses back, and goes around the first buoy the other way." caption="Follow the numbers. You turn left around one buoy and right around the other." >}}
 
 {{< drg/safety-first >}}
 Boat-control practice should happen in water and conditions that let you focus on skill, not survival. Strong wind, heavy traffic, or cold, rough water make learning harder and raise the consequences of mistakes.

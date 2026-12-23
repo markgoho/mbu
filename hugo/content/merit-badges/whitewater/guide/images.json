@@ -3,37 +3,15 @@
   "style_context": "Whitewater river reading, paddling technique, rescue skills, and safety equipment",
   "images": [
     {
-      "id": "whitewater-river-features-diagram",
-      "file": "req2a.md",
-      "style": "diagram",
-      "verb_family": "identify",
-      "description": "Overhead river diagram with labeled examples of upstream V, downstream V, riffle, eddy, eddy line, ledge, river bend, shallows, current at different depths, drop, horizon line, and hydraulic, with clear current arrows and minimal text labels only",
-      "value": "Shows multiple river-surface features and how current bends around them in one visual field—spatial relationships that text alone cannot teach clearly",
-      "width": 800,
-      "height": 447,
-      "v": "1cc996e4"
-    },
-    {
-      "id": "standing-wave-vs-wave-train",
-      "file": "req2b.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Two-panel instructional river diagram comparing a single standing wave over one riverbed obstacle with a wave train over a longer shallow section, with arrows showing current direction and very short labels only",
-      "value": "Shows the visual difference between one fixed standing wave and a repeating wave train, including how riverbed shape creates each pattern—contrast that text alone cannot make immediate",
-      "width": 800,
-      "height": 447,
-      "v": "156c883f"
-    },
-    {
-      "id": "whitewater-core-maneuvers-sequence",
+      "id": "whitewater-moves-drawn",
       "file": "req10.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Instructional sequence diagram showing seven whitewater maneuvers in simple top-down river panels: launch, straight travel, backpaddle, upstream ferry, downstream ferry, eddy turn, and peel-out, with current arrows and clear boat paths, minimal text labels only",
-      "value": "Shows how the core maneuvers differ in boat path, angle, and relationship to current—movement patterns that are difficult to understand from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "08bffb56"
+      "drawn": true,
+      "description": "Four moves from above, with the current flowing left to right. Upstream ferry: the bow points upstream at an angle and the kayak moves straight across. Downstream ferry: the bow points downstream, the stern points upstream at an angle, and the kayak moves straight across. Eddy turn: the kayak crosses into the calm water behind a rock and ends facing upstream. Peel-out: it leaves the eddy facing upstream and swings around to face downstream.",
+      "value": "Shows the boat’s angle to the current and its path for each move",
+      "width": 1520,
+      "height": 1280,
+      "v": "8915efd2"
     },
     {
       "id": "whitewater-throw-rope-rescue",
@@ -47,15 +25,48 @@
       "v": "3008b0cb"
     },
     {
-      "id": "whitewater-pfd-helmet-fit",
-      "file": "req1.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Scout in appropriate whitewater paddling clothing wearing a properly fitted whitewater helmet and life jacket with simple callouts showing snug helmet fit, chin strap position, shoulder adjustment, waist fit, and whistle placement on the life jacket, no visible organization names or logos",
-      "value": "Shows the exact fit points of a helmet and life jacket so a reader can visually judge correct adjustment—fit details that are hard to learn from words alone",
-      "width": 800,
-      "height": 447,
-      "v": "8501f7be"
+      "id": "river-features-drawn",
+      "file": "req2a.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A river from above, flowing left to right past two rocks. An upstream V points upstream at each rock and opens downstream around it. Between the rocks, a downstream V narrows to a point downstream. Behind each rock is an eddy, where the water flows back upstream, with an eddy line along its edge.",
+      "value": "Shows which V marks the route and which marks a rock, and where the eddies sit",
+      "width": 1600,
+      "height": 1000,
+      "v": "d3670417"
+    },
+    {
+      "id": "standing-wave-and-train",
+      "file": "req2b.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A river from the side. Current flows over a rock on the riverbed, dips, and rises into a tall standing wave downstream of the rock. Smaller waves follow it and make a wave train.",
+      "value": "Shows where the waves form below the rock and how they shrink",
+      "width": 1600,
+      "height": 700,
+      "v": "8caa42fd"
+    },
+    {
+      "id": "raise-the-edge",
+      "file": "req2c.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "A kayak seen from the end, with the current coming from the left. The left edge of the kayak is raised, and the boat tilts away from the current. The paddler wears a helmet and a life jacket and sits upright.",
+      "value": "Shows a tilted boat under an upright body, and which edge is up",
+      "width": 1200,
+      "height": 800,
+      "v": "cd3f36a3"
+    },
+    {
+      "id": "river-signals-drawn",
+      "file": "req6.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Six river signals. Stop: a paddle held level overhead, moved up and down. Help: a paddle waved overhead with three long whistle blasts. Are you OK: one hand taps the helmet with the elbow out. Come ahead: a paddle held straight up. Go river left and go river right: the paddle points 45 degrees to the side to take, as you see it from upstream.",
+      "value": "Shows the position of the arms and paddle for each signal",
+      "width": 1320,
+      "height": 1440,
+      "v": "2c22d67f"
     }
   ]
 }

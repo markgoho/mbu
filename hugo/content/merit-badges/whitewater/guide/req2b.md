@@ -26,6 +26,8 @@ Standing waves can be friendly or serious. Small ones may simply bounce the boat
 
 A **wave train** is a series of standing waves lined up one after another. This usually happens when the current stays fast over a longer stretch of uneven bottom. Instead of one rise and fall, the river repeats the pattern several times.
 
+{{< drg/image src="images/standing-wave-and-train.avif" alt="A river from the side. Current flows over a rock on the riverbed, dips, and rises into a tall standing wave downstream of the rock. Smaller waves follow it and make a wave train." caption="The waves stay in place while the water flows through them. Each wave is smaller than the one before." >}}
+
 Wave trains matter because they can wear out a paddler's balance and timing. A boat that enters crooked may get knocked more off line with each wave. A boat that enters with speed and the right angle often rides through much more cleanly.
 
 ### What changes the size and shape of waves
@@ -42,8 +44,6 @@ That last point connects directly to [Req 5](/merit-badges/whitewater/guide/req5
 {{< drg/did-you-know >}}
 The same feature can feel totally different at two different water levels. A harmless splashy wave at one flow can become a boat-stopping pile later, while a rocky technical chute may smooth out when the river rises.
 {{< /drg/did-you-know >}}
-
-{{< drg/image src="images/standing-wave-vs-wave-train.avif" alt="Side-by-side diagram comparing one standing wave with a wave train over a longer shallow stretch" >}}
 
 {{< drg/tip >}}
 When you describe a wave to your counselor, mention both the cause and the result. For example: "The current speeds over a shallow ledge, rises into a standing wave, and then drops into slower water behind it."
