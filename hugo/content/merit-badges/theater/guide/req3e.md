@@ -16,7 +16,7 @@ Stage makeup is an essential part of theater — and it is very different from e
 For this requirement, your counselor will direct you to create one of four looks: a historical figure, a clown, an extraterrestrial, or a monster. Each one uses different techniques, but the fundamentals are the same.
 
 {{< drg/safety-first >}}
-Always use makeup products designed for skin use. Never apply adhesives or latex near the eyes without proper training. Do a patch test on a small area of skin before applying any new product to check for allergic reactions. Remove all makeup thoroughly after use with proper makeup remover — never sleep in stage makeup.
+Always use makeup products designed for skin use. Never apply adhesives or latex near the eyes. Some people are allergic to latex, so ask first. Use clean applicators, and never share eye makeup. Do a patch test on a small area of skin before applying any new product to check for allergic reactions. Remove all makeup thoroughly after use with proper makeup remover — never sleep in stage makeup.
 {{< /drg/safety-first >}}
 
 ### Stage Makeup Basics
@@ -28,7 +28,7 @@ Before you tackle a character look, you need to understand the basics that apply
 Foundation evens out skin tone and provides a base for everything else. Stage foundation is thicker and more pigmented than everyday foundation because it needs to be visible from a distance.
 
 - Apply with a sponge or brush, blending outward from the center of the face
-- Choose a shade that matches the subject's skin tone (or the character's intended skin tone)
+- Choose a shade that matches the subject's skin tone (clowns, aliens, and monsters can use any color)
 - Blend carefully at the jawline and hairline — no visible edges
 
 **Highlight and Shadow**
@@ -61,7 +61,9 @@ Research your chosen figure thoroughly. Look for portraits, photographs, and des
 - Distinctive facial features (a prominent nose, bushy eyebrows, a specific beard style)
 - Hairstyle (wigs or hair styling may be needed)
 - Age (use highlight and shadow to add or reduce apparent age)
-- Skin tone appropriate to the historical person
+- Clothing, hair, and props that people connect with that person
+
+Do not darken or change your skin color to play a person of another race. That copies a cruel old stage practice called blackface. Show who the person is with hair, costume, and features instead.
 
 {{< drg/tip >}}
 When making up as a historical figure, focus on the two or three features people recognize most. Abraham Lincoln's beard and angular face. Cleopatra's bold eye makeup. Benjamin Franklin's round glasses and receding hairline. Capture those signature elements and the audience will know who you are.
@@ -92,7 +94,7 @@ Monster makeup uses shadow, texture, and sometimes prosthetics to create a frigh
 - Deep shadows around the eyes and cheekbones for a skull-like effect
 - Scars and wounds created with liquid latex and tissue paper
 - Altered skin color (pale for a vampire, green for Frankenstein's monster)
-- Teeth and contact lenses (if available and safe to use)
+- Costume teeth (skip costume contact lenses, which can damage your eyes; all contact lenses need a prescription from an eye doctor)
 
 {{< drg/did-you-know >}}
 The classic "Bride of Frankenstein" hairstyle — that towering streak of white in dark hair — was created for the 1935 film by building a wire frame covered with hair. Stage versions of this look use the same basic technique today, proving that some theatrical inventions never go out of style.
@@ -105,7 +107,7 @@ Hair is part of the total look. Depending on your character, you may need:
 - **Styling** — Curling, straightening, pinning up, or parting the hair differently
 - **Wigs** — For dramatic changes in length, color, or style
 - **Hair pieces** — Clip-on braids, buns, or extensions for added volume or length
-- **Products** — Hairspray, gel, and temporary color spray for quick transformations
+- **Products** — Hairspray, gel, and temporary color spray for quick transformations. Sprays can catch fire, so keep them away from flames and hot styling tools, and cover the eyes.
 
 {{< drg/checklist title="Makeup Kit Essentials" subtitle="Basic supplies for theater makeup" >}}
 - Foundation in several shades.

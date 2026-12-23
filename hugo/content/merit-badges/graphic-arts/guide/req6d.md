@@ -26,7 +26,7 @@ For example, you might compare:
 That gives you a broader view than visiting three nearly identical sites.
 
 {{< drg/external-link
-    title="GCEA - Graphic Communicators Education Association (website)"
+    title="GCEA - Graphic Communications Education Association (website)"
     url="https://www.gceaonline.org/"
     description="This organization helps you see how educators and industry supporters promote graphic communications learning and career development." >}}
 

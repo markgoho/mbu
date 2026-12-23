@@ -54,7 +54,7 @@ Installation means setting up all the sound equipment for a production:
 - Testing every connection for signal and clarity
 
 {{< drg/safety-first >}}
-Speakers can be heavy — always use proper lifting techniques and have help when hanging speakers overhead. Audio cables should be taped down or run through cable troughs to prevent trip hazards. Never handle electrical connections with wet hands, and make sure all equipment is properly grounded.
+Speakers can be heavy — always lift with a partner. Leave hanging anything overhead to trained adults. Keep the volume down when people are near the speakers, because loud sound can damage hearing. Audio cables should be taped down or run through cable troughs to prevent trip hazards. Never handle electrical connections with wet hands, and make sure all equipment is properly grounded.
 {{< /drg/safety-first >}}
 
 **Focusing**
@@ -89,7 +89,7 @@ During the show, the sound operator:
 - Troubleshoots problems instantly (a dead microphone, feedback, a missed cue)
 
 {{< drg/did-you-know >}}
-The first Broadway show to use wireless microphones was *Hair* in 1968. Before that, actors had to project their voices to fill entire theaters without any amplification at all — a skill that took years to develop and is still taught in acting schools today.
+Wireless microphones worn by actors reached Broadway in the 1960s. Before that, actors had to project their voices to fill entire theaters without any amplification at all — a skill that took years to develop and is still taught in acting schools today.
 {{< /drg/did-you-know >}}
 
 ### Common Sound Challenges

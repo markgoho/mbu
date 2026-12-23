@@ -28,7 +28,7 @@ To get started with improv, find a friend and try this exercise: one of you star
 
 Theater has always been at the forefront of technology. The ancient Greeks invented the **deus ex machina** — a crane that lowered actors playing gods onto the stage. Today, technology in theater has evolved into something those Greek engineers could never have imagined.
 
-**Projection design** is one of the fastest-growing fields in theater. Instead of painting scenery, designers project digital images and video onto screens, scrims, and even moving set pieces. A single projection system can transform a bare stage into a forest, a city skyline, or the surface of another planet in seconds. Shows like *Dear Evan Hansen* and *Hadestown* use projections as a central storytelling tool.
+**Projection design** is one of the fastest-growing fields in theater. Instead of painting scenery, designers project digital images and video onto screens, scrims, and even moving set pieces. A single projection system can transform a bare stage into a forest, a city skyline, or the surface of another planet in seconds. *Dear Evan Hansen* used projections as a central storytelling tool.
 
 **Automation** uses computer-controlled motors to move scenery, turntables, and even actors. The rotating turntable in *Hamilton* is a famous example — it moves continuously during the show, driven by a motor programmed to hit exact positions at exact moments. Flying systems have also gone digital, with computerized winches that can move actors and scenery along precise three-dimensional paths.
 
