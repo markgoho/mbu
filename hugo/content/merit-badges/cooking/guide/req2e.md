@@ -50,7 +50,7 @@ The **% Daily Value (%DV)** column on the right side of the label tells you how 
 
 For nutrients you want more of (fiber, vitamins, minerals), look for higher %DV. For nutrients you want to limit (saturated fat, sodium, added sugars), look for lower %DV.
 
-{{< drg/image src="images/nutrition-label-annotated.avif" alt="A large Nutrition Facts label with arrows pointing to each key term (calories, fat, saturated fat, trans fat, cholesterol, sodium, carbohydrate, fiber, sugar, protein) with brief explanations" >}}
+{{< drg/image src="images/nutrition-facts-example.avif" alt="A Nutrition Facts label. 8 servings per container, serving size 1 cup (55 g), 230 calories. Total fat 8 g, 10%. Saturated fat 1 g, 5%. Trans fat 0 g. Cholesterol 0 mg, 0%. Sodium 160 mg, 7%. Total carbohydrate 37 g, 13%. Dietary fiber 4 g, 14%. Total sugars 12 g. Added sugars 10 g, 20%. Protein 3 g" caption="Start with the serving size. This food is high in added sugars (20%) and low in saturated fat (5%). A real label also lists vitamins and minerals at the bottom." >}}
 
 ### Calculating for Multiple Servings
 

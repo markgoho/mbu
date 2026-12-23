@@ -95,7 +95,7 @@ Your sleeping bag provides insulation from the cold air above you, but the cold 
 
 #### The Ground Bed System
 
-1. **Ground cloth or footprint** — A waterproof layer under your tent that blocks ground moisture.
+1. **Ground cloth or footprint** — A waterproof layer under your tent that blocks ground moisture. Fold or cut it slightly smaller than the tent floor, so rain can’t collect on it and run under the tent.
 2. **Tent floor** — Provides a second waterproof barrier.
 3. **Sleeping pad** — The most important component. A sleeping pad insulates you from the cold ground and provides cushioning. Types include:
    - **Closed-cell foam pads** — Inexpensive, indestructible, and provide good insulation. They do not puncture like inflatable pads. Lightweight but bulky.
@@ -111,7 +111,7 @@ A sleeping pad is not optional — it is essential. Even in summer, the ground p
 Sleep with a hat on in cold weather. You lose significant heat through your head, and a warm hat inside your sleeping bag makes a noticeable difference on cold nights. Cinch your mummy bag hood around your face, leaving just your nose and mouth exposed.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/ground-bed-layers.avif" alt="A cutaway illustration showing the layers of a comfortable ground bed: ground cloth at the bottom, tent floor, sleeping pad, and sleeping bag on top" >}}
+{{< drg/image src="images/ground-bed-stack.avif" alt="The layers of a ground bed from top to bottom: sleeping bag, sleeping pad, tent floor, a ground cloth that is slightly smaller than the tent, and the ground" caption="The layers are pulled apart here so you can see the order." >}}
 
 {{< drg/next-page
     text="You understand sleeping bags and how to build a comfortable ground bed."

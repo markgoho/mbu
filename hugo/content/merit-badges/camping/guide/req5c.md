@@ -97,7 +97,7 @@ Good gear care comes down to three principles:
 
 Follow these three rules and your gear will last for years of adventures.
 
-{{< drg/image src="images/gear-drying-clothesline.avif" alt="Camping gear drying on a clothesline in a backyard: a sleeping bag draped over, socks and shirts hanging, boots sitting upside down on the ground below" >}}
+{{< drg/image src="images/gear-drying-clothesline.avif" alt="Camping gear drying on a backyard clothesline: an open sleeping bag, socks and T-shirts, with three pairs of boots standing upright below, stuffed with newspaper" >}}
 
 {{< drg/next-page
     text="You know how to keep your gear in top condition."

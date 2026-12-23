@@ -59,7 +59,7 @@ Added sugar is not just in candy and soda. It hides in foods you might not expec
 
 Remember the label-reading skills from [Req 1e](/merit-badges/cooking/guide/req1e/) — check the ingredients list for sugar's many names (high fructose corn syrup, dextrose, sucrose, maltose, honey, agave, and more).
 
-{{< drg/image src="images/sugar-in-foods.avif" alt="A table showing common foods with their sugar content measured in sugar cubes stacked beside each item: a soda, flavored yogurt, granola bar, and ketchup bottle" >}}
+{{< drg/image src="images/soda-sugar-cubes.avif" alt="A 12-ounce can of soda next to 10 sugar cubes, and a stack of 6 cubes for the most added sugar a child should have in a day" caption="Each cube is about one teaspoon of sugar. One can holds more than the American Heart Association’s limit for a whole day, which is 6 teaspoons for children." >}}
 
 ### The Balance
 

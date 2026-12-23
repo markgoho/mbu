@@ -66,6 +66,8 @@ Wildlife will find your food if you do not protect it. Animals have a much stron
 - The bag should hang at least 12 feet off the ground, 6 feet from the tree trunk, and 5 feet below the branch.
 - This method takes practice — learn it before your trip.
 
+{{< drg/image src="images/bear-bag-pct-hang.avif" alt="A bear bag hangs from a branch, 12 feet above the ground, 6 feet from the trunk and 5 feet below the branch. The cord runs over the branch and back down through a clip on the bag, where a stick keeps it from slipping through. The loose end hangs down" caption="The PCT method. Pull the bag up to the branch, tie a stick into the free line as high as you can reach, then let the bag down until the stick stops at the clip. Nothing is tied to a tree where a bear could claw it loose." >}}
+
 **Bear Box (Where Available)**
 - Some established campsites and trail shelters have metal bear boxes.
 - Store all food, trash, and scented items inside and latch it securely.

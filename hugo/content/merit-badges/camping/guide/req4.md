@@ -52,8 +52,6 @@ A good duty roster is simple and clear. Here is an example format for a two-day,
 The patrol method has been part of Scouting since the very beginning. Baden-Powell designed it so that a small group of 6–8 Scouts would operate as a team, with an elected patrol leader managing the group. It is still the core unit of Scout camping today.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/patrol-duty-roster-board.avif" alt="A handwritten duty roster on a whiteboard or poster at a campsite, showing patrol member names and their assigned tasks across meals" >}}
-
 ## Requirement 4b: Preparing Other Scout Patrols
 
 ### Helping Others Prepare

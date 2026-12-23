@@ -87,7 +87,7 @@ Think of your pack as having four zones:
 - Headlamp, sunscreen, sunglasses (top lid)
 - Snacks, compass, lip balm (hip belt pockets)
 
-{{< drg/image src="images/backpack-packing-zones.avif" alt="A cutaway diagram of a backpack showing four labeled packing zones: bottom (sleeping bag), core/middle (heavy items close to back), top (rain gear and snacks), and accessory pockets (water bottles and quick-access items)" >}}
+{{< drg/image src="images/pack-zones-cutaway.avif" alt="A pack cut open from the side. The sleeping bag is at the bottom. Food and stove are in the core, against the back, with light gear on the outside. Rain gear and lunch are on top. A first-aid kit is in the lid and a water bottle is in the side pocket" caption="The heaviest things ride in the middle, against your back." >}}
 
 #### Packing Principles
 

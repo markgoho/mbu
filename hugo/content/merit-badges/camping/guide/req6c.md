@@ -62,7 +62,7 @@ Look up and look down before you pitch.
 Walk your campsite before you set up. Do a slow lap around the area, looking up at the tree canopy for dead branches, scanning the ground for animal sign and insect activity, and feeling the terrain for level ground. Two minutes of scouting can save you hours of misery.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/ideal-campsite-labeled.avif" alt="An illustrated birds-eye view of an ideal campsite showing the tent on level ground, 200 feet from a stream, behind a natural tree windbreak, with the cooking area downwind and a bear bag hung away from the sleeping area" >}}
+{{< drg/image src="images/campsite-plan-distances.avif" alt="A camp seen from above. The tents, cooking area, food and latrine are at least 200 feet apart, and the tents are at least 200 feet from the stream. Trees shelter the tents from the wind, which blows from the tents toward the cooking area" caption="Every distance is at least 200 feet. The trees block the wind, and cooking is downwind of the tents." >}}
 
 ### Sun and Shade
 
