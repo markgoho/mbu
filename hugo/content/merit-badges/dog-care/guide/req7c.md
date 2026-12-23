@@ -31,11 +31,17 @@ Some wounds need veterinary help immediately. Deep punctures, heavy bleeding, la
 
 ### First Aid for a Dog Bite to a Person
 
-If a person is bitten by a dog, first aid should start right away. Wash the bite thoroughly with soap and water, control bleeding with clean pressure if needed, and seek adult and medical help promptly. Dog bites can become infected, and reporting rules may apply depending on local law and the situation.
+If a person is bitten by a dog, first aid should start right away. Get away from the dog and tell an adult.
 
-It is also important to gather information about the dog if possible, especially vaccination status and ownership.
+- **If the bite is bleeding heavily, call 911** and press hard on it with a clean cloth.
+- **Wash the bite with soap and running water for 15 minutes** once heavy bleeding is under control. This helps wash out germs, including rabies virus.
+- **Cover it** with a clean, dry dressing.
+- **See a doctor for every dog bite**, even a small one. The doctor will decide if shots for rabies or tetanus are needed. Rabies shots work only if they are given before a person gets sick.
+- **Report the bite** to animal control or the police.
 
-{{< drg/checklist title="When a Dog Bite Needs Medical Attention Fast" subtitle="Treat these as urgent" >}}
+If the owner is there, have an adult ask for their name, phone number, and proof of the dog's rabies shot. Do not try to catch the dog.
+
+{{< drg/checklist title="When a Dog Bite Needs Emergency Care" subtitle="Every bite needs a doctor. These cannot wait." >}}
 - **The bite is deep or keeps bleeding**
 - **The bite is on the face, hands, or near a joint**
 - **The skin is badly torn or crushed**
