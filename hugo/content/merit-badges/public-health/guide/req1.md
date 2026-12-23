@@ -83,7 +83,7 @@ You only need to choose four, but studying the full list helps you pick a balanc
 | **Hepatitis** | Varies by type: some spread through contaminated food or water, others through blood or body fluids | Vaccination for some types, handwashing, safe food and water, avoiding blood exposure |
 | **Emphysema** | Usually develops after long-term exposure to tobacco smoke or other lung irritants | Do not smoke or vape, avoid secondhand smoke and harmful dusts or fumes |
 | **Meningitis** | Varies by type: some spread through respiratory droplets or close contact | Vaccination for some types, handwashing, avoiding close exposure when someone is ill |
-| **Herpes** | Direct contact with infected skin, saliva, or sexual contact depending on type | Avoid direct contact during active outbreaks, safer sexual-health practices |
+| **Herpes** | Direct contact with infected skin, saliva, or sexual contact depending on type | Avoid direct contact with sores, safer sexual-health practices; herpes can also spread when no sore can be seen |
 | **Lead poisoning** | Swallowing or breathing in lead from paint dust, contaminated soil, water, or certain products | Test older homes, control dust, wash hands, avoid known lead sources |
 
 {{< drg/checklist title="A strong way to choose your four" subtitle="Pick diseases that let you show different routes of transmission and prevention" >}}
@@ -118,10 +118,10 @@ A chart works especially well here because the requirement is asking for side-by
 | **Botulism** | Toxin produced by bacteria | None | Safe food preservation, safe canning, refrigeration when needed | Urgent medical care, antitoxin, breathing support in severe cases |
 | **Influenza** | Viral | None | Annual vaccination, handwashing, respiratory hygiene, staying home when sick | Rest, fluids, supportive care, antiviral medicine for some cases |
 | **Syphilis** | Bacterial | None | Safer sexual-health practices, testing, prompt treatment | Antibiotics |
-| **Hepatitis** | Viral in the most common forms discussed here | None | Vaccination for some types, safe food and water, avoiding blood or body-fluid exposure | Depends on type; supportive care or antiviral treatment for some forms |
+| **Hepatitis** | Viral in the most common forms discussed here | None | Vaccination for some types, safe food and water, avoiding blood or body-fluid exposure | Depends on type; supportive care for hepatitis A, antiviral medicine for some hepatitis B, and pills taken for 8 to 12 weeks that cure most hepatitis C |
 | **Emphysema** | Chronic lung disease; environmental or exposure-related | None | Avoid smoking, vaping, secondhand smoke, and chronic lung irritants | Inhaled medicines, oxygen for some patients, pulmonary rehab, stopping exposure |
 | **Meningitis** | Often viral or bacterial | None | Vaccination for some forms, handwashing, limiting close exposure, rapid medical evaluation | Depends on cause; bacterial meningitis needs urgent antibiotics, viral cases often need supportive care |
-| **Herpes** | Viral | None | Avoid direct contact during outbreaks, safer sexual-health practices | Antiviral medicines can help control symptoms and reduce spread |
+| **Herpes** | Viral | None | Avoid direct contact with sores, safer sexual-health practices; it can also spread with no sore showing | No cure; antiviral medicines can shorten outbreaks and reduce spread |
 | **Lead poisoning** | Environmental toxic exposure | None | Remove lead sources, wet-clean dust, test older homes or water, wash hands | Remove exposure; medical follow-up and sometimes chelation therapy |
 
 ### What the word "vector" means here

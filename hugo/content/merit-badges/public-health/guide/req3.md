@@ -36,7 +36,9 @@ Boiling is one of the most dependable field methods. Bring clear water to a roll
 
 ### Filtration or purification treatment
 
-Portable filters remove bacteria and parasites, but most don't remove viruses, while chemical treatments or purifier systems work by killing or inactivating them. Some tools do one job better than the other, so Scouts should know what their device is designed to handle.
+Most portable filters remove parasites, and filters with very small pores (0.3 micron or less) also remove bacteria. Filters like these do not remove viruses. Chemical disinfectants, such as chlorine dioxide tablets, kill viruses and bacteria but may not kill every parasite. *Cryptosporidium* is the hardest one to kill with chemicals. That is why the CDC's next-best choice after boiling is to **filter first, then disinfect**.
+
+Read the label for the number of tablets and the waiting time, and wait the whole time before you drink. Check the expiration date, too.
 
 **Best for:** lighter packs, faster processing, and situations where fuel is limited.
 
@@ -49,7 +51,7 @@ Portable filters remove bacteria and parasites, but most don't remove viruses, w
 {{< /drg/checklist >}}
 
 {{< drg/safety-first >}}
-Never assume that clear, cold, or fast-moving water is automatically safe. Also, do not treat water in a container that previously held fuel or chemicals. A good purification method cannot fix chemical contamination from the wrong bottle.
+Never assume that clear, cold, or fast-moving water is automatically safe. Also, do not treat water in a container that previously held fuel or chemicals. Boiling and disinfecting cannot remove chemicals, fuel, or toxins, so do not use water that may contain them.
 {{< /drg/safety-first >}}
 
 ## Washing dishes and utensils safely
@@ -62,8 +64,8 @@ At home, dishwashers and hot running water do much of the work. At camp, you nee
 
 1. **Scrape food scraps first.** Less food left on dishes means less organic material for germs.
 2. **Wash in hot, soapy water.** This removes grease and visible dirt.
-3. **Rinse in clean water.** Soap left behind is unpleasant and can interfere with sanitation steps.
-4. **Sanitize when appropriate.** Follow the guidance your unit and counselor use for camp sanitation.
+3. **Rinse in clean, hot water.** Use tongs so you do not burn your hands.
+4. **Or sanitize in a cold rinse.** If your rinse water is cold, treat it with six drops of unscented chlorine bleach per gallon at least 30 minutes before you use it. An adult should handle the bleach. Never mix bleach with another cleaner.
 5. **Air-dry completely.** Towels can spread contamination if they are dirty. Air-drying is usually safer than wiping everything dry with the same cloth.
 
 ### Keeping gear sanitary
@@ -78,7 +80,7 @@ If your patrol keeps getting lazy at cleanup time, remind everyone that dishwash
     title="How to Filter Water in the Backcountry || REI — REI"
     url="https://www.youtube.com/watch?v=Kb_6eXF8kVE" >}}
 
-{{< drg/external-link title="CDC — Making Water Safe in the Outdoors" url="https://www.cdc.gov/drinking-water/about/making-water-safe-outdoors.html" description="A practical guide to outdoor water treatment methods and what each method can and cannot do." >}}
+{{< drg/external-link title="CDC — Water Treatment When Hiking, Camping, or Traveling" url="https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html" description="A practical guide to outdoor water treatment methods and what each method can and cannot do." >}}
 
 You have now looked at disease prevention through sanitation. Next comes another big public health strategy: controlling the animals that carry disease from place to place.
 

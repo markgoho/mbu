@@ -58,7 +58,7 @@ When your counselor asks which vectors individuals can control, do not answer "a
 Vector control prevents disease, lowers medical costs, protects outdoor recreation, and keeps outbreaks smaller. It also protects people who may not be able to protect themselves easily, including young children, older adults, and people with weaker immune systems.
 
 {{< drg/safety-first >}}
-Do not handle wild rodents, nests, or dead animals with bare hands. If you find a serious infestation or a pest-control issue involving chemicals, get an adult involved and follow local guidance. The goal is safer conditions, not risky heroics.
+Do not handle wild rodents, nests, or dead animals. Never sweep or vacuum mouse or rat droppings, because that can put virus into the air you breathe. An adult wearing rubber gloves should air out the space for 30 minutes, soak the droppings with disinfectant for at least 5 minutes, and wipe them up with paper towels. If you find a serious infestation or a pest-control issue involving chemicals, get an adult involved and follow local guidance. The goal is safer conditions, not risky heroics.
 {{< /drg/safety-first >}}
 
 {{< drg/external-link title="CDC — Tick Bite Prevention" url="https://www.cdc.gov/ticks/prevention/index.html" description="Useful guidance for one of the clearest examples of how individuals can lower vector-related disease risk." >}}

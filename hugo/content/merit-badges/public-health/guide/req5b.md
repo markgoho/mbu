@@ -49,7 +49,9 @@ Microorganisms grow best when they have moisture, nutrients, the right temperatu
 
 ### Preventing growth and spread
 
-The best prevention methods are keeping food out of unsafe temperature ranges, avoiding cross-contamination, cleaning surfaces, washing hands, chilling leftovers quickly, and using safe storage times.
+Germs multiply fastest between 40°F and 140°F, which is often called the **danger zone**. Keep cold food at 40°F or below and hot food at 140°F or above. Put perishable food in the refrigerator within 2 hours, or within 1 hour if it is hotter than 90°F outside.
+
+The best prevention methods are keeping food out of the danger zone, avoiding cross-contamination, cleaning surfaces, washing hands, chilling leftovers quickly, and using safe storage times.
 
 ### Killing harmful microorganisms
 
@@ -65,7 +67,15 @@ A pan of food can look hot on the outside and still be unsafe in the middle. Tha
 
 {{< drg/requirement number="5b3" />}}
 
-A thermometer replaces guessing with evidence. You cannot tell a safe internal temperature just by looking at meat, casseroles, or leftovers. Color, texture, and steam can fool you.
+A thermometer replaces guessing with evidence. You cannot tell a safe internal temperature just by looking at meat, casseroles, or leftovers. Color, texture, and steam can fool you. Put the tip in the thickest part and look for these numbers:
+
+| Food | Safe internal temperature |
+|---|---|
+| Chicken, turkey, and other poultry | 165°F |
+| Leftovers and casseroles | 165°F |
+| Ground beef and other ground meat | 160°F |
+| Steaks, chops, and roasts | 145°F, then rest for 3 minutes |
+| Fish | 145°F |
 
 Thermometers also matter for refrigerators, freezers, hot-holding equipment, and dish sanitation systems. Public health depends on measurements because harmful microorganisms grow when food stays too warm for too long.
 

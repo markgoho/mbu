@@ -58,7 +58,7 @@ Bring notes, a sketch of the process, or a short list of observations. Specific 
 
 In the wilderness, you do not have pipes, pumps, or engineered landfills. That means your patrol has to use outdoor ethics and sanitation skills to keep the environment — and other people — safe.
 
-Human waste should be handled according to local rules and Leave No Trace guidance. In some places that means catholes; in others, it means pack-it-out systems or designated toilets. Trash should never be buried unless local rules explicitly allow a specific practice, because animals dig it up and weather exposes it again. Food scraps, grease, and wash water can attract animals and contaminate campsites.
+Human waste should be handled according to local rules and Leave No Trace guidance. In some places that means catholes; in others, it means pack-it-out systems or designated toilets. Dig a cathole about 8 inches deep and at least 200 feet from water, trails, and camp. Cover it completely when you are done, then wash your hands. Trash should never be buried unless local rules explicitly allow a specific practice, because animals dig it up and weather exposes it again. Food scraps, grease, and wash water can attract animals and contaminate campsites. Strain the food bits out of dishwater and pack them out. Then carry the water at least 200 feet from camp, water, and trails, and scatter it over a wide area.
 
 The main public health idea is simple: **keep waste away from water, camps, food areas, and wildlife**.
 
