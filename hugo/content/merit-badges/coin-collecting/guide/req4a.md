@@ -20,7 +20,7 @@ The Lincoln cent is the longest-running coin design in U.S. history — Abraham 
 In 1959 — the 150th anniversary of Lincoln's birth — the Mint replaced the "Wheat Ears" reverse with a new design showing the Lincoln Memorial in Washington, D.C. This design, created by **Frank Gasparro**, ran for nearly fifty years, making it one of the most familiar images in American coinage.
 
 **Design features to know:**
-- **Obverse:** Lincoln's portrait facing right, designed by **Victor David Brenner** in 1909. Look for the designer's initials "VDB" on the truncation of Lincoln's shoulder (they are tiny — a magnifying glass helps). The date and mint mark appear below and to the right of the portrait.
+- **Obverse:** Lincoln's portrait facing right, designed by **Victor David Brenner** in 1909. Look for the designer's initials "VDB" on the truncation of Lincoln's shoulder (they are tiny — a magnifying glass helps). "IN GOD WE TRUST" is above the portrait, "LIBERTY" is to the left, and the date and mint mark are to the right.
 - **Reverse:** The Lincoln Memorial building with the words "UNITED STATES OF AMERICA" above and "ONE CENT" below. The designer's initials "FG" (Frank Gasparro) appear to the right of the Memorial near the base.
 
 {{< drg/did-you-know >}}
@@ -33,7 +33,8 @@ In 2010, the Mint introduced the **Union Shield** reverse, designed by **Lyndall
 
 **Design features:**
 - **Obverse:** Same Lincoln portrait by Brenner, updated slightly over the years but essentially unchanged since 1909.
-- **Reverse:** A heraldic shield with a horizontal bar across the top inscribed "ONE CENT," a vertical stripe pattern below, and a scroll banner across the middle reading "E PLURIBUS UNUM." The designer's initials "LB" (Lyndall Bass) appear below the shield.
+- **Reverse:** A shield with "E PLURIBUS UNUM" on the bar across the top and 13 vertical stripes below it, one for each original state. A scroll across the middle reads "ONE CENT." Under the scroll, look with a magnifying glass for the tiny initials "LB" (Lyndall Bass) to the left of the shield and "JFM" (Joseph Menna, the sculptor) to the right.
+- **End of an era:** The Mint struck the last penny made for circulation on November 12, 2025. Pennies are still legal money, and the Mint still makes a few for collectors.
 
 ## The Special Year: 2009
 
@@ -59,7 +60,7 @@ Part of this requirement asks you to locate the designer's name and initials on 
 |---|---|---|---|
 | Obverse (all years) | Victor David Brenner | VDB | Truncation of Lincoln's shoulder |
 | Reverse (1959–2008) | Frank Gasparro | FG | Right of the Lincoln Memorial, near the base |
-| Reverse (2010–present) | Lyndall Bass | LB | Below the shield |
+| Reverse (2010–present) | Lyndall Bass | LB | Left of the shield, under the scroll |
 | 2009 reverses | Various (RM, CV, JI, SG) | Varies | Near the bottom of each design |
 
 {{< drg/external-link
@@ -73,7 +74,7 @@ For this requirement, you need:
 - **One cent dated 1959–2008** (Lincoln Memorial reverse)
 - **One cent dated 2010 or later** (Union Shield reverse)
 
-Check your pockets, your family's coin jars, or ask at the bank for rolls of pennies. The Lincoln Memorial cent is becoming less common in circulation as older coins get worn out and replaced, but they are still out there. The Union Shield cent is in your change right now.
+Check your pockets, your family's coin jars, or ask at the bank for rolls of pennies. The Lincoln Memorial cent is becoming less common in circulation as older coins get worn out and replaced, but they are still out there. The Union Shield cent is easy to find too, even though no more are being made for circulation.
 
 Be ready to explain to your counselor what makes each design different, who designed it, and where to find the initials. And do not forget the 2009 story — your counselor will want to hear why that year was special.
 

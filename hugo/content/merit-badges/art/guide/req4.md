@@ -81,7 +81,7 @@ Watercolors are known for their transparency and luminous quality. The white of 
 - Let layers dry completely before adding new ones to avoid muddy colors
 
 {{< drg/safety-first >}}
-Always use non-toxic, student-grade watercolors. Some professional-grade watercolors contain pigments like cadmium or cobalt that should not be ingested. Wash your hands after painting and never put brushes in your mouth.
+Use paints labeled non-toxic. Some professional-grade watercolors contain pigments like cadmium or cobalt that are harmful if you swallow them. Wash your hands after painting and never put brushes in your mouth.
 {{< /drg/safety-first >}}
 
 ### Pencil
@@ -111,7 +111,7 @@ Pastels deliver rich, vibrant color that you apply directly — no brushes neede
 **What you need:** A set of pastels (soft or oil), textured paper (pastel paper or construction paper — smooth paper will not hold the pigment), fixative spray (for soft pastels)
 
 {{< drg/safety-first >}}
-Soft pastels create fine dust that you should avoid inhaling. Work in a well-ventilated area and wash your hands thoroughly after use. If you use fixative spray to preserve your work, always spray outdoors — never in an enclosed space.
+Soft pastels create fine dust that you should avoid inhaling. Work in a well-ventilated area and wash your hands thoroughly after use. Do not blow the dust off your drawing: tap it off outdoors or over a trash can. Fixative spray fumes are toxic and can catch fire. Spray outdoors, away from flames and sparks, with an adult's help.
 {{< /drg/safety-first >}}
 
 ### Oil Paints
@@ -127,7 +127,7 @@ Oil paints are the medium of the Old Masters — Rembrandt, Vermeer, and Monet a
 - Work in a well-ventilated area
 
 {{< drg/safety-first >}}
-Traditional oil painting solvents like turpentine produce strong fumes. Use **odorless mineral spirits** instead, and always work with good ventilation. Wear old clothes or an apron — oil paint does not wash out of fabric easily. Rags with oil paint, linseed oil, or solvent on them can heat up and **catch fire by themselves**. Never leave them in a pile, a box, or an open wastebasket. Ask an adult to put them straight into a covered metal can that keeps air out, or to spread them out one by one outdoors, on something that can't burn, until they are dry. Then ask your city or county how to get rid of them.
+Traditional oil painting solvents like turpentine produce strong fumes. **Odorless mineral spirits** smell less, but the fumes can still harm you and the liquid can catch fire. Use them only with an adult, with windows open and away from heat and flames. Or choose water-mixable oil paints, which clean up with soap and water. Wear old clothes or an apron — oil paint does not wash out of fabric easily. Rags with oil paint, linseed oil, or solvent on them can heat up and **catch fire by themselves**. Never leave them in a pile, a box, or an open wastebasket. Ask an adult to put them straight into a covered metal can that keeps air out, or to spread them out one by one outdoors, on something that can't burn, until they are dry. Then ask your city or county how to get rid of them.
 {{< /drg/safety-first >}}
 
 ### Tempera
@@ -175,7 +175,7 @@ Charcoal is one of the oldest drawing materials — and one of the most dramatic
 - **Erase** to create highlights — a kneaded eraser can "lift" charcoal to reveal the white paper
 
 {{< drg/safety-first >}}
-Charcoal is dusty. Work on a covered surface, wear old clothes, and avoid blowing on your drawing to remove loose charcoal dust — it will go everywhere. Use fixative spray outdoors to preserve your finished work.
+Charcoal is dusty. Work on a covered surface, wear old clothes, and avoid blowing on your drawing to remove loose charcoal dust — it will go everywhere. Fixative spray fumes are toxic and can catch fire, so spray outdoors, away from flames.
 {{< /drg/safety-first >}}
 
 ### Computer Drawing or Painting
@@ -183,7 +183,7 @@ Charcoal is dusty. Work on a covered surface, wear old clothes, and avoid blowin
 Digital art opens up possibilities that traditional media cannot match — infinite undo, unlimited colors, layers you can rearrange, and no cleanup required. Many professional artists today work entirely on a computer or tablet.
 
 **What you can use:**
-- **Free software:** Krita, GIMP, MediBang Paint, Autodesk Sketchbook
+- **Free software:** Krita, GIMP, MediBang Paint
 - **Hardware:** A drawing tablet (like a Wacom), a tablet with a stylus (iPad with Apple Pencil), or even a mouse
 - **Mobile apps:** Procreate (iPad), ibisPaint (free, iOS/Android), Sketchbook (free)
 

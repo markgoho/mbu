@@ -32,7 +32,8 @@ This option is about **functional design** — creating an object that serves a 
 1. **Identify a problem or need.** What could be improved? What is missing? Look at your Scout gear, your room, your school supplies, or your camp equipment.
 2. **Brainstorm solutions.** Sketch several rough ideas quickly — do not worry about perfection. Get your ideas onto paper.
 3. **Refine your best idea.** Choose your strongest concept and create a detailed sketch or a 3-D model (using clay, cardboard, or foam board).
-4. **Create a promotional piece.** Design a poster, advertisement, or packaging that shows off your product. Include your design drawing and a description of what it does and why someone would want it.
+4. **Get your counselor's approval.** Show your counselor your sketch or model and your plan before you make the promotional piece.
+5. **Create a promotional piece.** Design a poster, advertisement, or packaging that shows off your product. The requirement says to use a picture or pictures, so include at least one. Add a description of what it does and why someone would want it.
 
 {{< drg/tip >}}
 Great functional design is simple and solves a real problem. You do not need to invent something wildly complex. A better pencil holder for your desk, a redesigned patrol flag, or a more efficient camp kitchen organizer are all excellent starting points.
@@ -80,11 +81,11 @@ This option is about **graphic design and branding** — creating a visual symbo
 **How to approach it:**
 
 1. **Choose what the logo represents.** Your patrol, your troop, a school club, a family crest, a fictional company, or a personal brand.
-2. **Research.** Look at logos you admire. What makes them effective? Notice how the best logos work in one or two colors and are recognizable even at a small size.
+2. **Research.** Look at logos you admire. What makes them effective? Notice how the best logos work in one or two colors and are recognizable even at a small size. Learn from them, but do not copy them: company logos and Scouting America's emblems are protected by trademark law.
 3. **Brainstorm and sketch.** Draw at least 10–15 rough concepts. Do not judge them yet — just get ideas flowing.
 4. **Refine your best concept.** Pick the strongest idea and create a clean, polished version.
-5. **Explain the significance.** Be ready to tell your counselor why you chose the shapes, colors, and symbols you used. What does each element represent?
-6. **Apply it.** With permission, put your logo on something real — a patrol flag, a piece of furniture, a ceramic mug, a T-shirt, a hat, or a piece of Scout equipment.
+5. **Share and explain it.** Be ready to tell your counselor why you chose the shapes, colors, and symbols you used. What does each element represent?
+6. **Get permission, then apply it.** You need your parent or guardian's permission **and** your counselor's approval first. Then put your logo on something real — a patrol flag, a piece of furniture, a ceramic mug, a T-shirt, a hat, or a piece of Scout equipment.
 
 {{< drg/checklist title="Logo Design Principles" subtitle="What makes a great logo" >}}
 - Simple: Can you draw it from memory? If not, simplify it.

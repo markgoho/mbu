@@ -14,6 +14,8 @@ next_title: "Research Stamp History"
 
 A review is more than a summary. It tells what the article covered, what made it interesting, and whether it helped you understand stamp collecting better.
 
+Your article can come from a stamp newspaper, magazine, book, or website. Get your **parent or guardian's permission** before you use a website.
+
 ### A simple review structure
 
 1. **Identify the source**: Give the article title, author, and where you found it.

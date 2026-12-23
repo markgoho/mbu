@@ -23,7 +23,7 @@ The obverse usually carries the date, the mint mark, and the motto "IN GOD WE TR
 
 ### Reverse
 
-The **reverse** is the back of the coin — the "tails" side. This is where designers often get the most creative freedom. The reverse of the Lincoln cent has changed from the Lincoln Memorial (1959–2008) to the Union Shield (2010–present). The quarter's reverse has transformed dramatically through the 50 State Quarters, America the Beautiful, and American Women programs.
+The **reverse** is the back of the coin — the "tails" side. This is where designers often get the most creative freedom. The reverse of the Lincoln cent has changed from the Lincoln Memorial (1959–2008) to the Union Shield (2010–present). The quarter's reverse has transformed dramatically through the 50 State Quarters, America the Beautiful, and American Women programs, and again in 2026 for the nation's 250th birthday.
 
 The reverse typically displays the denomination (how much the coin is worth), "UNITED STATES OF AMERICA," and the motto "E PLURIBUS UNUM" — Latin for "Out of Many, One."
 
@@ -37,11 +37,11 @@ The reverse typically displays the denomination (how much the coin is worth), "U
 
 Reeding was originally an anti-counterfeiting and anti-clipping measure. In the days when coins were made of precious metals, dishonest people would shave or "clip" tiny amounts of silver or gold from the edges and melt the shavings down. Reeded edges made this kind of tampering immediately obvious. Today, reeding serves mainly as a tactile identifier — it helps visually impaired people distinguish between coins of similar size by touch.
 
-Not all coins have reeding. The cent and nickel have smooth (plain) edges. The Presidential dollar coins feature edge lettering instead of traditional reeding.
+Not all coins have reeding. The cent, the nickel, and the Sacagawea dollar (2000–2008) have smooth (plain) edges. The Presidential dollar coins feature edge lettering instead of traditional reeding.
 
 ### Clad
 
-**Clad** describes a coin made from layers of different metals bonded together. Before 1965, dimes, quarters, and half dollars were made of 90% silver. When the price of silver rose above the face value of these coins, Congress passed the Coinage Act of 1965, replacing silver with clad construction.
+**Clad** describes a coin made from layers of different metals bonded together. Before 1965, dimes, quarters, and half dollars were made of 90% silver. When the price of silver rose above the face value of these coins, Congress passed the Coinage Act of 1965, replacing silver with clad construction in dimes and quarters. Half dollars kept some silver (40%) until 1970.
 
 A clad coin is a sandwich: a core of pure copper between outer layers of copper-nickel alloy (75% copper, 25% nickel). This combination gives the coin a silvery appearance while keeping production costs low. Look at the edge of any modern quarter or dime — the reddish-brown stripe you see is the copper core peeking through.
 

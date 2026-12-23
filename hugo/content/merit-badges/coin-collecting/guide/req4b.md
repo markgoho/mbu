@@ -18,11 +18,11 @@ The nickel has one of the most interesting stories in modern American coinage. F
 The Jefferson nickel was introduced in 1938, replacing the beloved Buffalo nickel. The original design was created by **Felix Schlag**, who won a public design competition. His portrait of Jefferson faces left on the obverse, and his rendering of Monticello — Jefferson's Virginia home — appears on the reverse.
 
 **Design features to know:**
-- **Obverse:** Jefferson facing left. "IN GOD WE TRUST" appears along the left rim. The date and mint mark are to the right of Jefferson's portrait.
-- **Reverse:** Monticello, Jefferson's home near Charlottesville, Virginia. "MONTICELLO" appears below the building, "E PLURIBUS UNUM" above, and "FIVE CENTS" at the bottom. The designer's initials "FS" appear below the right side of Monticello (they were added in 1966 after originally being omitted).
+- **Obverse:** Jefferson facing left. "IN GOD WE TRUST" appears along the left rim. "LIBERTY" and the date are on the right. Schlag's initials "FS" are under the portrait. They were added in 1966, so a nickel dated 1959–1965 has no initials.
+- **Reverse:** Monticello, Jefferson's home near Charlottesville, Virginia. "MONTICELLO" appears below the building, "E PLURIBUS UNUM" above, and "FIVE CENTS" and "UNITED STATES OF AMERICA" at the bottom. On nickels dated 1964 or earlier, the mint mark is on this side, to the right of Monticello. Since 1968 it has been on the front, near the date.
 
 {{< drg/did-you-know >}}
-Felix Schlag originally designed the Jefferson obverse with a three-quarter view — not a strict profile. The Mint rejected it and asked for a traditional left-facing profile instead. It took 66 years, but Schlag's three-quarter view idea finally made it onto the nickel in 2005.
+Felix Schlag's first design showed Monticello from a corner, with a tree beside it. Officials did not like it, so he redrew the house from straight ahead. That is the view you see on the nickel today.
 {{< /drg/did-you-know >}}
 
 ## The Westward Journey Nickels (2004–2005)
@@ -41,7 +41,7 @@ Both 2004 nickels kept the classic Schlag portrait of Jefferson on the obverse b
 
 The 2005 nickels changed both sides of the coin — something rarely done:
 
-3. **American Bison** (first half of 2005) — The reverse features a bison (buffalo), an animal central to the Great Plains that Lewis and Clark documented extensively. Designed by **Jamie Franki** (initials "JF"). The obverse features a new, more lifelike portrait of Jefferson by **Joe Fitzgerald** (initials "JF"), based on a marble bust by Jean-Antoine Houdon.
+3. **American Bison** (first half of 2005) — The reverse features a bison (buffalo), an animal central to the Great Plains that Lewis and Clark documented extensively. Designed by **Jamie Franki** (initials "JNF"). The obverse features a new, more lifelike portrait of Jefferson by **Joe Fitzgerald** (initials "JF"), based on a marble bust by Jean-Antoine Houdon. The word "Liberty" is in Jefferson's own handwriting.
 
 4. **Ocean in View** (second half of 2005) — The reverse shows the Pacific Ocean as seen from the expedition's campsite, inspired by William Clark's journal entry: "Ocian in view! O! the joy!" Designed by **Joe Fitzgerald** (initials "JF"). The obverse uses the same new Fitzgerald portrait of Jefferson.
 
@@ -50,8 +50,10 @@ The 2005 nickels changed both sides of the coin — something rarely done:
 In 2006, Monticello returned to the reverse, but the obverse got a permanent update. The new **forward-facing portrait** of Jefferson, designed by **Jamie Franki** based on the Rembrandt Peale painting of 1800, replaced the classic left-facing profile. This was the first time a regular U.S. circulating coin depicted a president facing forward instead of in profile.
 
 **Design features:**
-- **Obverse:** Jefferson facing forward. "IN GOD WE TRUST" appears in Jefferson's own handwriting along the left side. Designer's initials "JNF" (Jamie N. Franki) appear below the portrait.
-- **Reverse:** Monticello, redesigned by **Felix Schlag** (original) and re-engraved by **John Reich** and Mint staff. "FS" initials appear below Monticello.
+- **Obverse:** Jefferson facing forward. The word "Liberty" is in Jefferson's own handwriting. Designer's initials "JNF" (Jamie N. Franki) appear below the portrait.
+- **Reverse:** Felix Schlag's 1938 view of Monticello, restored by Mint sculptor-engraver **John Mercanti**. Schlag's initials "FS" are now on this side, to the right of Monticello.
+
+Nickels made in 2026 carry the dates "1776 ~ 2026" for the nation's 250th birthday.
 
 {{< drg/tip >}}
 Compare a 2003 nickel and a 2006 nickel side by side. Even though both show Jefferson and Monticello, the differences are striking — the obverse changed from a profile to a forward-facing portrait, and the styling of the text changed dramatically. This is a great way to demonstrate your knowledge to your counselor.
@@ -61,13 +63,16 @@ Compare a 2003 nickel and a 2006 nickel side by side. Even though both show Jeff
 
 | Coin | Designer | Initials | Location |
 |---|---|---|---|
-| Obverse (1959–2004) | Felix Schlag | FS | Below the date |
-| Obverse (2005–present) | Jamie Franki | JNF | Below the portrait |
-| Reverse (1959–2003, 2006–present) | Felix Schlag | FS | Below Monticello (right side) |
-| 2004 Peace Medal | Norman E. Nemeth | NEN | Lower right |
-| 2004 Keelboat | Al Maletsky | AM | Lower right |
-| 2005 Bison | Jamie Franki | JF | Lower right |
-| 2005 Ocean in View | Joe Fitzgerald | JF | Lower right |
+| Obverse (1959–1965) | Felix Schlag | None | Not on the coin |
+| Obverse (1966–2004) | Felix Schlag | FS | Under the portrait |
+| Obverse (2005) | Joe Fitzgerald | JF | Look near the rim |
+| Obverse (2006–present) | Jamie Franki | JNF | Below the portrait |
+| Reverse (1959–2003) | Felix Schlag | None | His initials are only on the front |
+| Reverse (2006–present) | Felix Schlag | FS | Right of Monticello |
+| 2004 Peace Medal reverse | Norman E. Nemeth | NEN | Look near the rim |
+| 2004 Keelboat reverse | Al Maletsky | AM | Look near the rim |
+| 2005 Bison reverse | Jamie Franki | JNF | Look near the rim |
+| 2005 Ocean in View reverse | Joe Fitzgerald | JF | Look near the rim |
 
 ## What to Collect
 

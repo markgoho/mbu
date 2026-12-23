@@ -119,9 +119,9 @@ Artists create implied texture through careful use of line, value, and pattern. 
 {{< /drg/checklist >}}
 
 {{< drg/external-link
-    title="Khan Academy — Elements of Art"
+    title="Khan Academy — Color"
     url="https://www.khanacademy.org/computing/pixar/color"
-    description="Free video lessons from Khan Academy and Pixar exploring how color and other elements work in art and animation." >}}
+    description="Free video lessons from Khan Academy and Pixar on how color works in art and animation." >}}
 
 {{< drg/external-link
     title="National Gallery of Art — Learning Resources"

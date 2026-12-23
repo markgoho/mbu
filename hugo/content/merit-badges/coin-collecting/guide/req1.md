@@ -25,7 +25,7 @@ Once a design is approved, a sculptor-engraver creates a large clay or digital m
 
 ### Step 2: Making the Dies
 
-The large model is transferred to a steel hub using a pantograph-like device called a reducing lathe (or, increasingly, digital engraving technology). The hub creates a master die, and the master die stamps out working dies — the hardened steel cylinders that will actually strike the coins. A single working die can produce hundreds of thousands of coins before it wears out and is replaced.
+A computer-controlled machine cuts the design into a steel hub at coin size. (In the past, a device called a reducing lathe traced the large model.) The hub creates a master die, and the master die stamps out working dies — the hardened steel cylinders that will actually strike the coins. A single working die can produce hundreds of thousands of coins before it wears out and is replaced.
 
 ### Step 3: Preparing the Blanks
 
@@ -46,7 +46,7 @@ The planchet enters a coining press, where it sits in a collar (a ring that cons
 After striking, coins pass through automated inspection systems that check for defects. Rejected coins are recycled. Accepted coins are counted by machine, poured into large bags, and shipped to Federal Reserve Banks, which distribute them to commercial banks — and eventually to your pocket.
 
 {{< drg/did-you-know >}}
-The U.S. Mint produces roughly 14 billion coins per year. Laid edge to edge, that is enough to circle the Earth more than 20 times.
+The U.S. Mint made about 13.6 billion coins for general circulation in 2022. The number changes a lot from year to year with demand.
 {{< /drg/did-you-know >}}
 
 {{< drg/image src="images/coin-six-steps.avif" alt="Making a coin: A roll of metal, B punch out blanks, C heat and wash, D raise the rim, E strike both sides at once, F check and count" caption="These pictures start at step 3 on this page. In E, a ring called the collar keeps the coin round while the dies strike." >}}
@@ -57,7 +57,7 @@ The United States Mint operates several facilities, each with a specific role. T
 
 ### Philadelphia Mint (P)
 
-Located in Philadelphia, Pennsylvania — where the Mint has operated since 1792. This is the largest Mint facility and produces coins for circulation (marked with a "P" or, historically, no mint mark at all). It also manufactures the dies used by all other facilities.
+Located in Philadelphia, Pennsylvania — where the Mint has operated since 1792. This is the largest Mint facility and produces coins for circulation (marked with a "P" or, historically, no mint mark at all). It also makes the master dies for every U.S. coin. The Denver Mint uses them to make its own working dies.
 
 ### Denver Mint (D)
 

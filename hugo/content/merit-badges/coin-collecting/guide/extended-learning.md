@@ -20,9 +20,9 @@ The industry standard is the **Sheldon scale**, which runs from 1 (barely identi
 |---|---|---|
 | 1–3 | PO to AG | Heavily worn, major details visible but barely |
 | 4–6 | G | Worn smooth in high spots, major design clear |
-| 8–15 | VG to F | Moderate wear, all major and most minor details visible |
-| 20–35 | VF to XF | Light wear on high points, sharp details remain |
-| 40–45 | AU | Slight wear on the very highest points only, most luster intact |
+| 8–15 | VG to F | Moderate to heavy wear, all major details visible |
+| 20–35 | VF | Some wear, but most fine details remain |
+| 40–45 | XF (or EF) | Light wear on high points, sharp details remain |
 | 50–58 | AU | Trace of wear, nearly full luster |
 | 60–70 | MS (Mint State) | No wear at all — uncirculated |
 
@@ -71,7 +71,7 @@ If ancient coins interest you, start with late Roman bronzes. They are affordabl
 
 ### Visit the Smithsonian's National Numismatic Collection
 
-The National Museum of American History in Washington, D.C. houses one of the world's largest coin collections — over 450,000 objects. The collection includes the legendary 1933 Double Eagle, colonial coins, and currency from around the world. If you are ever in D.C., this is a must-see.
+The National Museum of American History in Washington, D.C. houses one of the world's largest coin collections. The collection includes the legendary 1933 Double Eagle, colonial coins, and currency from around the world. If you are ever in D.C., this is a must-see.
 
 ### Attend an ANA Convention
 
@@ -106,7 +106,7 @@ Even if you cannot take a full tour of a Mint facility, the gift shops at the Ph
 {{< drg/external-link
     title="Numista"
     url="https://en.numista.com/"
-    description="A free online catalog and community for world coin collectors. You can catalog your collection, identify unknown coins, and swap with collectors worldwide." >}}
+    description="A free online catalog and community for world coin collectors. You can catalog your collection and identify unknown coins. Get your parent or guardian's permission before you make an account, and let them handle any swap with someone you do not know." >}}
 
 {{< drg/external-link
     title="Professional Coin Grading Service (PCGS) — CoinFacts"

@@ -18,8 +18,8 @@ No U.S. coin has gone through more design changes in the past thirty years than 
 The Washington quarter was introduced in 1932 to mark the 200th anniversary of George Washington's birth. The obverse portrait was designed by **John Flanagan**, based on a bust of Washington by sculptor Jean-Antoine Houdon. The original reverse featured a heraldic eagle.
 
 **Design features:**
-- **Obverse:** Washington facing left. "LIBERTY" above, "IN GOD WE TRUST" below and to the left, date at the bottom. Flanagan's initials "JF" (later "JFL") appear at the base of Washington's neck.
-- **Reverse:** A heraldic eagle with outstretched wings, clutching arrows and an olive branch. "UNITED STATES OF AMERICA" and "E PLURIBUS UNUM" above, "QUARTER DOLLAR" below.
+- **Obverse:** Washington facing left. "LIBERTY" above, "IN GOD WE TRUST" below and to the left, date at the bottom. Flanagan's initials "JF" appear at the base of Washington's neck.
+- **Reverse:** An eagle with outstretched wings, perched on a bundle of arrows above two olive branches. "UNITED STATES OF AMERICA" and "E PLURIBUS UNUM" above, "QUARTER DOLLAR" below.
 
 This design ran without major changes from 1965 through 1998 (the 1975–1976 Bicentennial coins were a temporary exception — you will learn about those in [Req 5](/merit-badges/coin-collecting/guide/req5/)).
 
@@ -43,12 +43,12 @@ Building on the success of the State Quarters, this program featured 56 designs 
 
 ## The American Women Quarters Program (2022–2025)
 
-The most recent program features notable American women on the reverse — women who have made significant contributions to the country in a wide range of fields. The program runs from 2022 through 2025, with up to five new designs released each year. The obverse features an updated portrait of Washington by **Laura Gardin Fraser** — a design originally submitted for the 1932 quarter but passed over at that time.
+This program features notable American women on the reverse — women who have made significant contributions to the country in a wide range of fields. It ran from 2022 through 2025, with five new designs each year. The obverse features a portrait of Washington facing right by **Laura Gardin Fraser** — a design originally submitted for the 1932 quarter but passed over at that time.
 
 **Purpose:** The American Women Quarters Program honors the achievements of women who have shaped American history, including Maya Angelou (poet and civil rights activist), Sally Ride (astronaut), Wilma Mankiller (Cherokee Nation chief), and many others. The program aims to ensure that American currency reflects the diversity of the people who built the nation.
 
 {{< drg/tip >}}
-For the American Women Quarters, the requirement specifies 2022–2024 even though the program extends through 2025. You need two designs from this program. Check your change carefully — these quarters are in active circulation. Coin roll hunting (buying rolls of quarters from the bank and searching through them) is an efficient way to find specific designs.
+For the American Women Quarters, the requirement specifies 2022–2024 even though the program ran through 2025. You need two designs from this program, so pick coins dated 2022, 2023, or 2024. Check your change carefully — these quarters are in active circulation. Coin roll hunting (buying rolls of quarters from the bank and searching through them) is an efficient way to find specific designs.
 {{< /drg/tip >}}
 
 ## What to Collect
@@ -63,6 +63,8 @@ For this requirement, you need **seven quarters total:**
 {{< /drg/checklist >}}
 
 The 1965–1998 quarter is getting harder to find in circulation but still turns up regularly. All the program quarters are common and affordable — your change jar is the best starting point.
+
+Requirement 4 also asks for the **designer's name and initials** on every coin. Each program quarter has a different reverse designer. Look for tiny initials near the edge of the picture, then look up that quarter on the Mint's website to match them to a name.
 
 Be prepared to explain the purpose of each program to your counselor: why the Mint started it, what it celebrates, and how the designs were chosen.
 
