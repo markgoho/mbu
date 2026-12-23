@@ -19,6 +19,8 @@ Programming looks safe because most of the work happens at a desk, but coders st
 
 ## Requirement 1a
 
+Get your parent or guardian's permission before you view the Digital Safety video.
+
 {{< drg/requirement number="1a" />}}
 
 A strong programmer is not just someone who can write code. It is also someone who knows how to behave wisely in digital spaces. When you learn online, share code, join forums, or collaborate on projects, you leave a digital trail. That trail can help you build trust — or create problems if you move too fast.

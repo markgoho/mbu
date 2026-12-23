@@ -56,7 +56,7 @@ The program does not need to be huge. It just needs to show that you are getting
 {{< drg/external-link
     title="GitHub Docs — Hello World"
     url="https://docs.github.com/en/get-started/start-your-journey/hello-world"
-    description="GitHub's beginner documentation is useful if your second environment involves saving code, tracking changes, or sharing work online." >}}
+    description="GitHub's beginner documentation is useful if your second environment involves saving code, tracking changes, or sharing work online. You must be at least 13 to have a GitHub account." >}}
 
 {{< drg/tip >}}
 After finishing your second project, write down two short notes: one thing this language made easier and one thing it made harder. Those notes will make your counselor discussion much stronger.

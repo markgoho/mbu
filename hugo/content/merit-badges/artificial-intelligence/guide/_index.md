@@ -22,7 +22,7 @@ The idea of machines that can "think" is older than you might expect. In 1950, B
 - **Purpose:** Explore whether machines could replicate human thought
 - **Mindset:** Theoretical, experimental — most people thought true AI was decades or even centuries away
 
-Six years later, in 1956, a group of researchers gathered at Dartmouth College and officially coined the term "artificial intelligence." They believed that every aspect of learning could, in principle, be described so precisely that a machine could be made to simulate it. The field of AI was born — but progress would prove much harder and slower than those early pioneers expected.
+Six years later, in 1956, a group of researchers gathered at Dartmouth College for a workshop on a new subject with a new name: "artificial intelligence." They believed that every aspect of learning could, in principle, be described so precisely that a machine could be made to simulate it. The field of AI was born — but progress would prove much harder and slower than those early pioneers expected.
 
 {{< drg/image src="images/early-computer-room.avif" alt="A historical photograph-style scene of a 1950s or 1960s university computer room with large mainframe computers, reel-to-reel tape drives, and a researcher in a white shirt and tie examining printouts." >}}
 
