@@ -54,8 +54,6 @@ Go in with questions ready. Here are topics that will impress your counselor and
 - A list of at least five questions to ask
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/composites-facility-tour.avif" alt="A teenager in safety glasses observing a technician performing a hand lay-up in a composites manufacturing shop" >}}
-
 ## Option B: Explore Three Composites Websites
 
 If a facility visit is not practical, you can learn about the industry through focused online research. The key word is **focused** — you are not just browsing. You are identifying three websites, studying them, and preparing to discuss what you learned with your counselor.

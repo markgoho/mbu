@@ -89,8 +89,6 @@ You are laying up fiberglass and a glob of mixed epoxy lands on your forearm abo
 - **Document** the exposure — your counselor needs to know, and an SDS (covered in [Req 1c](/merit-badges/composite-materials/guide/req1c/)) will tell medical providers exactly what chemicals were involved.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/ppe-composite-worker.avif" alt="Personal protective equipment for composites work laid out on a workbench: safety glasses, respirator with cartridges, nitrile gloves, and long-sleeve work shirt" >}}
-
 {{< drg/video
     title="Fibreglass Safety 101"
     url="https://youtu.be/tXmTLRSMZSM" >}}

@@ -82,8 +82,6 @@ Ask the architect why specific materials were chosen for each part of the buildi
 - How are the walls attached to the foundation?
 - How do the windows stay sealed against rain and wind?
 
-{{< drg/image src="images/construction-site-overview.avif" alt="An active construction site showing a partially completed building with visible steel framing, workers in hard hats, and construction equipment, with an architect pointing at construction drawings on a table" >}}
-
 ---
 
 ## Option C: Interview a Client

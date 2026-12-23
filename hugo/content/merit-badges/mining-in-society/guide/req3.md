@@ -86,8 +86,6 @@ Technology helps, but it does not replace training. Rescue plans, escape routes,
 Mine emergencies are handled by trained workers and rescue teams using strict procedures. Technology supports those teams, but it does not make mining casual or low-risk. Safety depends on following procedures every day, not only when something goes wrong.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/mine-monitoring-and-rescue-tech.avif" alt="Split scene showing a handheld gas monitor underground and a rescue drone inspecting a hazardous mine area" >}}
-
 {{< drg/external-link
     title="MSHA Safety and Health"
     url="https://www.msha.gov/safety-and-health"

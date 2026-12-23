@@ -69,16 +69,6 @@
       "v": "4da4aaaa"
     },
     {
-      "id": "robotics-prototype-bench",
-      "file": "req4c.md",
-      "verb_family": "create",
-      "description": "Clean instructional photo of a half-built small student robot on a workbench, with visible frame, wheels, battery, controller, and sensor wiring laid out clearly during assembly, no labels, no branding, no visible organizational text",
-      "value": "Shows how the main subsystems physically fit together during a real prototype build — the transition from sketch to hardware is clearer visually than in text",
-      "width": 800,
-      "height": 447,
-      "v": "7456f525"
-    },
-    {
       "id": "robotics-flowchart-example",
       "file": "req4d2.md",
       "style": "diagram",

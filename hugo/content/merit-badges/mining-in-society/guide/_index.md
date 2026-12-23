@@ -11,7 +11,7 @@ Mining is one of those subjects you notice more once you start looking for it. T
 
 Mining in Society is not only about digging holes in the ground. It is about geology, engineering, transportation, environmental science, history, and careers that shape how modern life works. As you work through this guide, you will connect the minerals around you to the mines, people, and decisions that made them available.
 
-{{< drg/image src="mining-in-society-merit-badge.avif" alt="The Mining in Society merit badge patch showing crossed mining tools over a mine entrance" >}}
+{{< drg/image src="images/mining-in-society-merit-badge.avif" alt="A table above an open-pit mine with a hard hat and headlamp, a safety vest, gloves, safety glasses, rock samples, copper wire and a gas detector" >}}
 
 ## Then and Now
 

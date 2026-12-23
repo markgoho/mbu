@@ -36,8 +36,6 @@ To prevent these problems:
 - Look at the ground before stepping off a trail or over a log.
 - Keep your hands free when moving through rough ground.
 
-{{< drg/image src="images/geocaching-hazard-scan.avif" alt="Annotated trail-side geocaching scene highlighting loose rocks, roots, a drop-off, poison ivy, and a safe standing zone so readers can see the kind of quick hazard scan they should do before searching" >}}
-
 If someone falls, stop moving, check for pain, swelling, or bleeding, and decide whether they can walk safely or need help. Do not turn a small injury into a bigger one by pushing ahead carelessly.
 
 ### Weather and exposure hazards

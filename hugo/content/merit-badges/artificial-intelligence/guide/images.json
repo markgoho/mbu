@@ -132,22 +132,6 @@
       "v": "f29428c5"
     },
     {
-      "id": "deepfake-detection",
-      "file": "req5.md",
-      "description": "A Scout looking critically at a laptop screen, leaning in with a skeptical expression, as if analyzing whether a video is real or fake. Study room setting with good lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "93df8a34"
-    },
-    {
-      "id": "scout-reporting-phone",
-      "file": "req5.md",
-      "description": "A Scout showing their phone screen to a trusted adult (parent or counselor), both looking serious but calm. The adult has a reassuring posture. Living room or office setting.",
-      "width": 800,
-      "height": 447,
-      "v": "b870614e"
-    },
-    {
       "id": "teachable-machine-training",
       "file": "req6a.md",
       "description": "A Scout sitting at a computer using a webcam, holding up hand gestures to train an image recognition model. The screen shows a training interface with progress bars. Bright, casual setting.",
@@ -163,14 +147,6 @@
       "width": 800,
       "height": 447,
       "v": "11506434"
-    },
-    {
-      "id": "voice-assistant-interaction",
-      "file": "req6b.md",
-      "description": "A Scout speaking to a voice assistant device on a kitchen counter while preparing food. Natural, everyday scene showing voice-based AI communication.",
-      "width": 800,
-      "height": 447,
-      "v": "7af08761"
     },
     {
       "id": "prompt-engineering-screen",

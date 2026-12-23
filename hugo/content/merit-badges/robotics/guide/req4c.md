@@ -63,8 +63,6 @@ When the robot fails its first test:
 - The robot can safely perform a simple dry run.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/robotics-prototype-bench.avif" alt="Half-built student robot on a bench showing frame, motors, battery, controller, and wiring" >}}
-
 You now have hardware to work with. Next, choose whether you will show the robot's logic as working code or as a clear flowchart.
 
 {{< drg/next-page

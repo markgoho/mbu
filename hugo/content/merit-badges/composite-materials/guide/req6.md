@@ -121,8 +121,6 @@ When discussing your findings with your counselor, cover:
 If your composites hobby leads you to build something for your troop or community — a repair on a canoe, a custom equipment rack, a lightweight trail marker — you might have the seed of an Eagle Scout project.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/composites-hobby-montage.avif" alt="Four hobby applications of composites: custom surfboards, RC aircraft building, boat building, and cosplay prop making" >}}
-
 {{< drg/external-link
     title="SAMPE — Society for the Advancement of Material and Process Engineering"
     url="https://www.sampe.org/"

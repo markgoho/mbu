@@ -67,17 +67,6 @@
       "v": "97656124"
     },
     {
-      "id": "mine-monitoring-and-rescue-tech",
-      "file": "req3.md",
-      "style": "comparison",
-      "verb_family": "show",
-      "description": "Split-frame educational comparison. Left panel: close-up of a miner underground using a handheld gas monitor with clear display and protective gear visible. Right panel: rescue drone or robotic device inspecting a hazardous mine passage from a distance. Minimal short labels only, clean layout, strong visual contrast between monitoring and remote rescue technology.",
-      "value": "Shows the contrast between on-site danger detection and remote rescue inspection technology — operational differences that are much easier to grasp visually than through prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "0da9d5b4"
-    },
-    {
       "id": "abandoned-mine-warning-scene",
       "file": "req4.md",
       "style": "annotated-photo",
