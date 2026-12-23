@@ -39,6 +39,8 @@ The safest Scouts learn to name the hazard before they start the job. In metalwo
 
 The right protective gear depends on the process. Safety glasses are the baseline. When forging or chipping scale, a face shield may be added. Hearing protection can matter during repeated hammering or power-tool use. Heat-resistant gloves may help when moving hot material, but gloves are not universal—some rotating tools and some fine-detail work are safer without loose hand coverings. That is why you should follow your counselor's shop rules instead of making assumptions.
 
+Scouting America's tool rules limit power tools too. With an adult supervising, Scouts may solder and may use small power tools such as drills. Only adults may use metal grinders, band saws, and other power saws. Only adults may weld, except Scouts working on the Welding merit badge.
+
 {{< drg/tip >}}
 A glove is not magic armor. Thin fabric gloves can burn, melt, snag, or give you false confidence. Use the protective gear that matches the job, not the gear that simply feels toughest.
 {{< /drg/tip >}}

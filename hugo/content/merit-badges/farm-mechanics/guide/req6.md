@@ -219,7 +219,7 @@ A wire-brush wheel (attached to a bench grinder, rotary tool, or electric drill)
 
 ### Pre-Work Safety
 
-**Wire-brush wheels are dangerous!** Use one only with an adult supervising. Take these precautions seriously:
+**Wire-brush wheels are dangerous!** Use one only with an adult supervising. Scouting America's tool rules let Scouts use a small electric or battery drill, but only adults may run a metal grinder. If your brush is on a bench grinder, watch an adult use it and explain the steps. Take these precautions seriously:
 
 1. **Always wear safety glasses and a face shield.** Wire bristles can fly off and embed in your eye.
 2. **Tie back long hair.** Hair can wrap around the spinning brush.
@@ -304,7 +304,7 @@ Be ready to explain:
 - You prefer the least complex procedure
 
 **Wire-brush wheel (Option C)** if:
-- You have access to a bench grinder, rotary tool, or power drill
+- You have access to a power drill, or an adult who can show you a bench grinder (Scouts may not run a grinder)
 - You want to develop tool skills
 - You prefer learning a safety-focused power tool technique
 

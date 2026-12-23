@@ -27,7 +27,7 @@ A **bevel** is an angled cut along an edge — instead of a sharp 90-degree corn
 - **Hand plane with a tilted fence** for consistent bevel angles
 - **Spokeshave** for rounded edges and curves
 - **Rasp and file** for shaping curves, followed by sanding
-- **Router with a roundover bit** (if power tools are available)
+- **Router with a roundover bit** (if power tools are available and an adult is supervising)
 
 ### Project Ideas
 
@@ -54,7 +54,7 @@ Mark your bevel angle with a sliding bevel gauge before cutting. Set the gauge t
 - **Bow saw** — For larger, gentler curves in thicker stock
 - **Chisels and gouges** — For incised (carved) designs
 - **Rasp, file, and sandpaper** — For smoothing curves after cutting
-- **Scroll saw** (if power tools are available) — For intricate curved cuts
+- **Scroll saw** — For intricate curved cuts. Scouting America's rules say only adults may use one, so make your own cuts with a coping saw
 
 ### How to Cut a Curve
 

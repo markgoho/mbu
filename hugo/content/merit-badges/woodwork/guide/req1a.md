@@ -61,6 +61,8 @@ Lumber is heavy. A board sliding off a workbench or a tool falling from a shelf 
 
 Power tools like routers, planers, and table saws produce noise levels that can permanently damage your hearing over time.
 
+Scouting America's tool rules also limit who may use them. With an adult supervising, Scouts may use small power tools such as drills, routers, and palm sanders. Belt sanders and other large sanders are for Scouts who are 14 or older, or 13 and done with eighth grade. Power saws and planers are for adults only.
+
 **How to prevent hearing damage:**
 - Wear hearing protection (earmuffs or earplugs) when using power tools
 - Limit exposure time to loud machinery

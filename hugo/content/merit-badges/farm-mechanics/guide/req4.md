@@ -43,7 +43,7 @@ Modern farm equipment has grease fittings (also called zerks or grease nipples) 
 - Common locations: wheel bearings, steering components, bucket pivot points, boom pivot pins.
 - Count them — you might find 10–20 or more.
 
-**Safety note:** Before you start, ensure the engine is OFF, keys are removed, and the equipment is parked on level ground with wheels chocked (blocked) to prevent accidental movement.
+**Safety note:** Scouting America's tool rules say only adults may operate tractors and other farm equipment. When a step says to start or run the engine, have the adult do it. Before you start, ensure the engine is OFF, keys are removed, and the equipment is parked on level ground with wheels chocked (blocked) to prevent accidental movement.
 
 If the machine has a loader or other raised part, lower it to the ground. Never get under a machine that is held up only by a jack or by hydraulics. Use jack stands or blocks. Follow the operator's manual, and have a knowledgeable adult with you.
 

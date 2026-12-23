@@ -97,13 +97,13 @@ Before you start any task:
 
 **Changing oil and filters:** Wear gloves (the old oil is dirty) and safety glasses. Old oil can splash — a splash guard and a towel help catch drips.
 
-**Grinding or cutting metal:** Safety glasses and a face shield (mandatory), no gloves at a bench grinder, apron if you have hot sparks, hearing protection if the grinder is loud.
+**Grinding or cutting metal:** Scouting America's rules say only adults may use metal grinders and power saws. If you are watching nearby, wear eye and hearing protection too. The person doing the work needs safety glasses and a face shield (mandatory), no gloves at a bench grinder, apron if you have hot sparks, hearing protection if the grinder is loud.
 
 **Working with hydraulic hoses:** Gloves, safety glasses, and ideally a towel to catch any spillage. Hydraulic fluid is toxic if ingested and can cause skin irritation.
 
 **Operating a power tool like a drill press:** Safety glasses with side shields, closed-toe shoes, no gloves, no loose clothing, no jewelry. Clamp the work. Never hold it by hand. Tie back long hair. Loose sleeves and necklaces can catch on spinning bits.
 
-**Welding:** Welding helmet (to protect eyes from arc light), leather apron, heat-resistant gloves, closed-toe boots, long-sleeved shirt.
+**Welding:** Only adults may weld, except Scouts working on the Welding merit badge. Never look at the arc without a welding helmet. The welder wears a welding helmet (to protect eyes from arc light), leather apron, heat-resistant gloves, closed-toe boots, long-sleeved shirt.
 
 {{< drg/be-prepared title="You Get Hydraulic Fluid Splashed on Your Arm" safety="true" >}}
 You are tightening a hydraulic connection and hydraulic fluid squirts onto your skin. What do you do?
