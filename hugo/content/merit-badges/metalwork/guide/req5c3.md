@@ -34,8 +34,6 @@ The **gate** gives the molten metal a path into the cavity. The **vent** gives t
 Molten metal and moisture are a dangerous combination. Follow your counselor's exact shop rules for dry materials, protective gear, pouring position, and safe distance. Never improvise with molten metal.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/casting-pour-sequence.avif" alt="A step-by-step sequence showing a prepared two-piece mold, molten lead-free pewter being poured into the gate, and the finished casting after release" >}}
-
 Founding teaches a different kind of craftsmanship from forging or tinsmithing. Instead of forcing metal into shape directly, you create the conditions that allow the shape to happen.
 
 {{< drg/next-page

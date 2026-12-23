@@ -27,11 +27,11 @@ Silversmithing tools are smaller than many blacksmithing or sheet-metal tools, b
 - **Flux brush** — applies flux to support clean solder flow
 - **Polishing materials** — smooth and brighten the final surface
 
-{{< drg/image src="images/silversmith-bench-tools.avif" alt="A silversmith bench with a jeweler's saw, bench pin, small hammers, files, soldering torch, tweezers, and forming stakes neatly arranged" >}}
+{{< drg/image src="images/silversmith-tools.avif" alt="Six silversmith tools with their names: jeweler’s saw, bench pin, chasing hammer, dapping block, tweezers and flux brush" caption="The bench pin is seen from above. Its V-shaped gap leaves room for the saw blade while the wood holds the metal." >}}
 
 ### Precision Matters More Than Force
 
-A jeweler's saw is not just a smaller saw. It is meant for accuracy and control. A bench pin is not just a block of wood. It gives your saw blade support where you need it. These tools work together to help you make clean shapes without tearing or twisting the metal.
+A jeweler's saw is not just a smaller saw. It is meant for accuracy and control. A bench pin is not just a block of wood. It holds the metal steady right beside the saw cut. These tools work together to help you make clean shapes without tearing or twisting the metal.
 
 {{< drg/safety-first >}}
 Small hot parts can be more dangerous than large ones because people forget how quickly they heat up. Use tools to move recently soldered pieces, and never assume a tiny object is safe to touch just because it looks harmless.

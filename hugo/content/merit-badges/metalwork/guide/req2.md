@@ -21,7 +21,7 @@ This requirement gives you the vocabulary that makes the rest of the badge easie
 - **Nonferrous** — a metal or alloy with little or no iron.
 - **Ferrous** — a metal or alloy that contains iron.
 
-{{< drg/image src="images/ferrous-vs-nonferrous-comparison.avif" alt="A side-by-side comparison showing common ferrous and nonferrous metals with icons for magnetism, corrosion resistance, and typical uses" >}}
+{{< drg/image src="images/ferrous-vs-nonferrous-comparison.avif" alt="A chart comparing carbon steel, cast iron and stainless steel with copper, brass, bronze and aluminum by magnetism and corrosion resistance" >}}
 
 ## Requirement 2a: Early Nonferrous Alloys
 

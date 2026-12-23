@@ -117,7 +117,7 @@ Do not treat machine setup like a puzzle to solve by trial and error while the t
 - **Ask for inspection**: Let your counselor approve the area before you weld.
   {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/welding-station-setup.avif" alt="Welding station laid out for inspection with machine, secured cylinder, regulator, work clamp, cables, filler material, and ventilation labeled" >}}
+{{< drg/image src="images/mig-station-layout.avif" alt="A MIG station. A gas cylinder is chained upright to the wall, and a hose runs from its regulator to the machine. One cable goes to the gun, which hangs on a hook. The other goes to a work clamp on the metal on the table" caption="Trace each line from the machine: gas from the regulator, one cable to the gun, one to the work clamp. The table also needs ventilation." >}}
 
 ### Why counselor inspection matters
 

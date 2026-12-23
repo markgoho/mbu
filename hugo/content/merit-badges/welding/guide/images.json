@@ -3,48 +3,59 @@
   "style_context": "Metal welding processes, welding shop safety, joint preparation, and fabrication techniques",
   "images": [
     {
-      "id": "welding-processes-overview",
+      "id": "four-welding-processes",
       "file": "_index.md",
       "style": "diagram",
-      "verb_family": "identify",
-      "description": "Clean educational comparison diagram showing four welding process setups side by side: stick welding with power source, electrode holder, rod, work clamp, and weld puddle; MIG welding with machine, wire spool, gun, gas cylinder, regulator, and work clamp; TIG welding with tungsten torch, filler rod, gas cylinder, and foot control; oxy-fuel setup with oxygen cylinder, fuel gas cylinder, regulators, hoses, torch, and flame. Minimal workshop background, horizontal labels only, no branding, no logos, no decorative text.",
-      "value": "Shows the major parts and physical differences among four welding setups in one glance — spatial equipment relationships that are hard to compare in prose",
-      "width": 800,
-      "height": 447,
-      "v": "b7b4b450"
+      "drawn": true,
+      "description": "Close views of four welding processes. Stick: a coated rod in a holder makes an arc. MIG: a wire and gas come out of the gun. TIG: a tungsten makes the arc and a separate filler rod adds metal. Oxy-fuel: a torch flame melts the metal and a filler rod adds more",
+      "value": "Shows what makes the heat, where the filler comes from and what shields each weld",
+      "width": 1240,
+      "height": 1120,
+      "v": "7a3239ee"
     },
     {
-      "id": "welding-puddle-protection",
+      "id": "welding-clothing-front",
+      "file": "req2.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Someone dressed for welding, seen from the front: a helmet tipped up, safety glasses, a leather jacket closed to the collar, long gloves over the jacket’s cuffs, cotton pants without cuffs, and high leather boots with the pants over them",
+      "value": "Shows how each layer overlaps the next so sparks can’t get in",
+      "width": 1325,
+      "height": 1195,
+      "v": "5d39ca19"
+    },
+    {
+      "id": "weld-pool-shielding",
       "file": "req3.md",
       "style": "diagram",
-      "verb_family": "describe",
-      "description": "Educational cutaway welding diagram showing base metal plates, electrode, arc, molten weld pool, filler metal addition, shielding gas cloud on one side and flux/slag protection concept on another, with solidified bead behind the puddle. Simple arrows and short labels only: electrode, arc, weld pool, slag, shielding gas, base metal, weld bead. White background, textbook style, no branding.",
-      "value": "Shows how the molten weld pool, filler, and shielding interact at the same moment — a dynamic relationship that text descriptions make hard to visualize",
-      "width": 800,
-      "height": 447,
-      "v": "1942eaa9"
+      "drawn": true,
+      "description": "Two welds cut through the middle. In stick welding the flux on the rod gives off gas over the weld pool and leaves slag on the bead. In MIG welding gas from the nozzle covers the wire and the pool, and there is no slag",
+      "value": "Shows where the shielding comes from in each process, and why only one leaves slag",
+      "width": 1250,
+      "height": 715,
+      "v": "42fc0b65"
     },
     {
-      "id": "welding-station-setup",
+      "id": "mig-station-layout",
       "file": "req5.md",
       "style": "diagram",
-      "verb_family": "create",
-      "description": "Organized welding station diagram prepared for counselor inspection: welding machine, secured upright gas cylinder with chain, regulator and flowmeter, welding leads, work clamp attached to clean metal, filler materials laid out, helmet and gloves nearby, ventilation hood visible, clear floor space, no combustibles. Short labels only for major components. Neat shop layout, no logos, no branding.",
-      "value": "Shows the full physical layout of a safe ready-to-inspect welding station, including where major components sit relative to one another — spatial planning that text alone cannot convey clearly",
-      "width": 800,
-      "height": 447,
-      "v": "1aded296"
+      "drawn": true,
+      "description": "A MIG station. A gas cylinder is chained upright to the wall, and a hose runs from its regulator to the machine. One cable goes to the gun, which hangs on a hook. The other goes to a work clamp on the metal on the table",
+      "value": "Shows which line connects to what",
+      "width": 1350,
+      "height": 900,
+      "v": "1a8ce88d"
     },
     {
-      "id": "practice-bead-plate",
+      "id": "practice-bead-spacing",
       "file": "req6.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Realistic close-up photo of a small steel practice plate covered with several side-by-side weld beads. Overlaid instructional callouts highlight one even bead with consistent spacing, one bead with overlap problem, and one bead with wavering travel. Clean metalwork bench background, short labels only, no brand text.",
-      "value": "Shows what consistent bead spacing looks like versus common beginner errors on the same plate — visual differences in weld appearance that are difficult to teach with words alone",
-      "width": 800,
-      "height": 447,
-      "v": "71b40188"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Practice beads cut through and seen from above. Good beads overlap the one before evenly. Beads too far apart leave gaps. Beads too close pile up into a ridge",
+      "value": "Shows good spacing next to the two common mistakes, from the end and from above",
+      "width": 1260,
+      "height": 890,
+      "v": "c9563b66"
     }
   ]
 }

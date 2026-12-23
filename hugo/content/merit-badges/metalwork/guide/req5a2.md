@@ -24,7 +24,7 @@ Your sketch should answer three questions:
 
 That means your drawing should label each component and include measurements such as length, width, height, diameter, flange width, or tab size wherever they matter.
 
-{{< drg/image src="images/sheet-metal-project-sketch-example.avif" alt="A hand-drawn sheet metal project sketch showing a small tray and a scoop with labeled dimensions, bend lines, tabs, and separate parts identified" >}}
+{{< drg/image src="images/tray-flat-pattern.avif" alt="The flat pattern for a tray. A base 9 by 6 inches has a 1-inch side on each edge, and the two long sides have a half-inch tab at each end" caption="Cut on the solid lines and bend on the dashed lines. The tabs fold behind the short sides, where you can rivet or solder them. If you’ll fold the top edges over for a hem, add a strip for it to each side." >}}
 
 ### Good Beginner Project Ideas
 

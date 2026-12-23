@@ -62,7 +62,7 @@ The welding pamphlet explains this clearly in its discussion of shielding. In st
 
 That is why terms like **flux**, **shielding gas**, and **slag** matter so much. If the molten puddle is left exposed to the atmosphere, contamination can weaken the weld.
 
-{{< drg/image src="images/welding-puddle-protection.avif" alt="Diagram of a weld pool showing base metal, electrode, filler metal, shielding gas or flux, slag, and cooling bead" >}}
+{{< drg/image src="images/weld-pool-shielding.avif" alt="Two welds cut through the middle. In stick welding the flux on the rod gives off gas over the weld pool and leaves slag on the bead. In MIG welding gas from the nozzle covers the wire and the pool, and there is no slag" caption="In both, the gas keeps air away from the weld pool until the metal hardens." >}}
 
 ### A quick compare: stick, MIG, and TIG
 

@@ -26,13 +26,13 @@ Sawing is one of the skills that separates fine hand work from simple cutting. A
 
 A sunken part means you deliberately form the metal inward to create a shallow recessed shape. This teaches you how support tools and controlled hammering can move metal without tearing it.
 
+{{< drg/image src="images/sinking-over-a-hollow.avif" alt="Two cutaway views of sinking. A flat sheet lies over a hollow in a wood block, and a mallet with a rounded face drives the middle down. After later blows the sheet is close to the shape of the hollow" caption="This view is sliced through the middle. Strike the inside of the shape, and work down into the hollow a little at a time." >}}
+
 ## Requirement 5b3c: Clean and Polish
 
 {{< drg/inherited-requirement number="5b3c" req_path="5.b.3.c" />}}
 
 Finishing is not an afterthought. Cleaning removes flux residue, oxidation, fingerprints, and scratches. Polishing helps the final shape and workmanship show clearly. A strong project may begin with accurate cutting and joining, but it looks complete only after proper cleanup.
-
-{{< drg/image src="images/silversmith-project-sequence.avif" alt="A four-step sequence showing copper sheet being sawed, a shallow sunken form being made, a soldered seam being heated, and the finished polished object" >}}
 
 {{< drg/safety-first >}}
 Flux, torch heat, and polishing compounds all create hazards. Ventilation, eye protection, and careful handling of hot small parts matter throughout this process—not just during soldering.
