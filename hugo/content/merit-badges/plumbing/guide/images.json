@@ -91,17 +91,6 @@
       "v": "940a78ae"
     },
     {
-      "id": "copper-soldering-workstation",
-      "file": "req6d.md",
-      "style": "annotated-photo",
-      "verb_family": "show",
-      "description": "Instructional photo of a safe copper soldering workstation on a bench: cleaned copper pipe and fitting, flux brush, solder coil, gas torch, heat shield, and knowledgeable adult supervising nearby. Add a few short callouts like cleaned joint, heat shield, hot zone, and solder. Emphasize safety and clear setup, no brand names, no decorative text.",
-      "value": "Shows the safe physical arrangement of tools, materials, and hot-work protection around a copper soldering job — workspace setup is best understood visually",
-      "width": 800,
-      "height": 447,
-      "v": "3c80aa46"
-    },
-    {
       "id": "faucet-replacement-under-sink",
       "file": "req6e.md",
       "style": "annotated-photo",

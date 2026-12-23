@@ -98,8 +98,6 @@ Never change a tire on a highway unless there is absolutely no other option. If 
 
 {{< drg/video title="How to Change a Flat Tire" url="https://youtu.be/owHHcbrytvU?si=NvpQkfFmzJBbYzT9" >}}
 
-{{< drg/image src="images/changing-tire.avif" alt="A Scout kneeling beside a vehicle on jack stands, removing a wheel with a lug wrench while an adult mentor watches, on a flat driveway surface with wheel chocks visible" >}}
-
 ---
 
 ### Option D: Oil & Filter Change

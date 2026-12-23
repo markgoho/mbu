@@ -93,15 +93,6 @@
       "v": "d5461f06"
     },
     {
-      "id": "under-hood-fluids",
-      "file": "req2a.md",
-      "style": "diagram",
-      "description": "A labeled educational illustration of a typical car engine bay viewed from above with the hood open. Clear callout labels point to the locations of: the engine oil dipstick (yellow handle), coolant reservoir (translucent tank), brake fluid reservoir (small container near the firewall), power steering reservoir, windshield washer fluid reservoir (large container with windshield icon), and the battery. Each label is connected by a line to its component. Clean, diagram-style illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "bc6f8fe8"
-    },
-    {
       "id": "checking-oil-dipstick",
       "file": "req2a.md",
       "description": "Close-up of a Scout's gloved hands (wearing blue nitrile gloves) pulling out an engine oil dipstick from the engine bay. The dipstick has a bright yellow handle. Oil is visible on the flat end of the dipstick between the minimum and maximum marks. A clean rag is held in the other hand. The engine bay is visible but blurred in the background.",
@@ -220,14 +211,6 @@
       "v": "92327406"
     },
     {
-      "id": "coolant-flush-drain",
-      "file": "req6.md",
-      "description": "A black drain pan positioned under a radiator, catching old greenish coolant flowing from the open radiator petcock (drain valve). A gloved hand operates the small valve. The underside of the front of the vehicle is visible above the drain pan. The scene takes place on a clean concrete garage floor with good lighting. The flowing coolant is clearly visible against the black pan.",
-      "width": 800,
-      "height": 447,
-      "v": "3c8bdc19"
-    },
-    {
       "id": "air-fuel-system-diagram",
       "file": "req7.md",
       "style": "diagram",
@@ -271,23 +254,6 @@
       "width": 800,
       "height": 447,
       "v": "50319fa2"
-    },
-    {
-      "id": "jumper-cable-connection",
-      "file": "req8d.md",
-      "style": "diagram",
-      "description": "A clear educational diagram showing two cars facing each other with jumper cables connected in the correct order. The dead battery car is on the left, the good battery car on the right. Red cables connect positive terminal to positive terminal. The black cable connects from the good battery's negative terminal to a metal bracket on the dead car's engine block (NOT to the battery). Numbered labels (1, 2, 3, 4) show the connection order. Battery terminals are marked + and -. Clean, overhead-angle technical illustration.",
-      "width": 800,
-      "height": 447,
-      "v": "4c6d1f5f"
-    },
-    {
-      "id": "jump-start-action",
-      "file": "req8d.md",
-      "description": "Two Scouts and an adult mentor in a parking lot jump-starting a car. One Scout is connecting the black jumper cable clamp to a metal bracket on the engine block of the car with the dead battery. The other Scout stands near the good car, monitoring the connection. The adult watches from a safe distance, supervising. Both car hoods are open. Red and black jumper cables stretch between the vehicles. Daytime, outdoor parking lot setting.",
-      "width": 800,
-      "height": 447,
-      "v": "69d87515"
     },
     {
       "id": "ev-charging-levels",
@@ -341,14 +307,6 @@
       "width": 800,
       "height": 447,
       "v": "d985cf3b"
-    },
-    {
-      "id": "changing-tire",
-      "file": "req11.md",
-      "description": "A Scout kneeling beside a vehicle in a flat driveway, using a lug wrench to remove a wheel. The vehicle is safely raised on a jack with wheel chocks visible behind the rear tires. An adult mentor stands nearby watching and offering guidance. The spare tire and jack tools are laid out on the ground next to the Scout. The Scout wears casual clothes and work gloves. Daytime, residential driveway setting.",
-      "width": 800,
-      "height": 447,
-      "v": "fb023f49"
     },
     {
       "id": "oil-change-process",
