@@ -306,7 +306,7 @@ export const muzzleloading = (
   );
 };
 
-const fundamentals = (option: string): PlanEntry => ({
+const fundamentals = (option: string, lines = 1.9): PlanEntry => ({
   prompt: "Stretch out your arm, look at your thumb and breathe. What moves?",
   fields: [
     grid(
@@ -319,7 +319,7 @@ const fundamentals = (option: string): PlanEntry => ({
         "Follow-through",
       ],
       [["What it is and how you do it", 1]],
-      1.6,
+      lines,
     ),
     tick("Demonstrated all five fundamentals"),
   ],
@@ -335,7 +335,7 @@ const mainParts = (option: string, gun: string): PlanEntry => ({
         ["Part", 1],
         ["How it functions", 2],
       ],
-      1.7,
+      2.2,
     ),
   ],
 });
@@ -465,7 +465,7 @@ const plan: WorksheetPlan = {
       line("Option B: first type of ammunition", "Option B: second type"),
     ],
   },
-  "2.b.d": fundamentals("Option B"),
+  "2.b.d": fundamentals("Option B", 1.6),
   "2.b.e": onTheRange("Option B", "an air rifle"),
   "2.b.f": cleaningRules("Option B", 3),
   "2.b.g": demonstrated("Option B"),
