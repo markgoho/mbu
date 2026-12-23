@@ -42,7 +42,7 @@ The multimeter is the single most important tool in electronics. It is called a 
 When measuring current, always start with the meter set to the highest current range and work down. If the current is higher than the range you selected, you can blow the meter's internal fuse — or worse. Never connect a multimeter in current mode across a voltage source (in parallel) — this creates a near-short circuit through the meter.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/multimeter-measurement-modes.avif" alt="A digital multimeter with its display screen and test probes positioned next to a small circuit board" >}}
+{{< drg/image src="images/multimeter-hookups.avif" alt="Three ways to connect a meter. Voltage: the probes touch both sides of a lit bulb, with the power on. Current: the loop is opened and the meter sits in the gap, so the current flows through it. Resistance: the resistor is out of the circuit, with no power, and the probes touch its two ends." caption="Never connect the meter straight across a battery when it is set to current." >}}
 
 ### 2. Oscilloscope
 

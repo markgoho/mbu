@@ -122,7 +122,7 @@ There is a faster method that some people prefer. Start with the largest power o
 
 Result: **45 = 101101**
 
-{{< drg/image src="images/binary-conversion-cheatsheet.avif" alt="A visual reference card showing the powers of 2 from 1 to 128 with worked examples of decimal-to-binary and binary-to-decimal conversions" >}}
+{{< drg/image src="images/binary-place-values.avif" alt="The binary number 101010 under the place values 32, 16, 8, 4, 2 and 1. The places with a 1 are 32, 8 and 2, and they add up to 42." >}}
 
 {{< drg/tip >}}
 Practice with numbers you know. Your age, your house number, the year you were born — convert them all to binary and back. The more you practice, the faster it gets. Many Scouts find that the place-value method feels more intuitive than the division method after a few tries.

@@ -241,7 +241,7 @@ Place at least **eight** of these services on your chart at their correct freque
 | **Wi-Fi** | 2,400 – 2,483 MHz | UHF |
 | **Bluetooth** | 2,400 – 2,483 MHz | UHF |
 
-{{< drg/image src="images/radio-spectrum-services-map.avif" alt="Log-scale radio spectrum diagram from 300 kilohertz to 3 gigahertz with MF, HF, VHF, and UHF bands labeled and common radio services placed in their ranges" >}}
+{{< drg/image src="images/spectrum-log-chart.avif" alt="A frequency scale from 300 kilohertz to 3,000 megahertz, where each step is ten times higher, split into MF, HF, VHF and UHF. Above it: AM radio in MF, CB radio near the top of HF, FM radio in VHF, and GPS and Wi-Fi in UHF. Below it, amateur bands: 160 meters in MF; 80, 40 and 20 meters in HF; 2 meters in VHF; 70 centimeters in UHF." >}}
 
 {{< drg/tip >}}
 Wi-Fi and Bluetooth share the same 2.4 GHz band — that's why your Bluetooth headphones can sometimes interfere with your Wi-Fi. They use different protocols to share the space, but they're neighbors in the same frequency "apartment building."

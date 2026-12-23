@@ -186,7 +186,7 @@ The sun's ultraviolet radiation creates a layer of weakly ionized gas called the
 
 When the sun sets, the D layer **rapidly disappears** because it requires continuous solar radiation to sustain itself. Without the D layer acting as an absorber, medium-wave signals can now reach the **E and F layers** (60–200 miles altitude), which reflect the signals back to Earth. The signals can bounce between the ionosphere and the ground multiple times, traveling **hundreds or thousands of miles.**
 
-{{< drg/image src="images/day-vs-night-medium-wave-propagation.avif" alt="Comparison diagram showing daytime medium-wave absorption by the D layer and nighttime skywave reflection from higher ionospheric layers" >}}
+{{< drg/image src="images/d-layer-day-and-night.avif" alt="Two drawings of an AM radio tower. Day: the signal going up is soaked up in the D layer, so a radio hundreds of miles away hears nothing. Night: the D layer is gone, and the signal bounces off the E and F layers down to the far radio. A near radio hears the ground wave both times." caption="Not to scale." >}}
 
 This is why:
 - During the day, you hear only local AM stations.

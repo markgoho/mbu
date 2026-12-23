@@ -31,7 +31,7 @@ Through Hole components have wire leads (legs) that pass **through** holes drill
 
 **Simple to inspect and rework** — Because the components and solder joints are relatively large, you can visually inspect them without magnification. If a joint is bad or a component needs to be replaced, desoldering and reworking is straightforward with basic tools (as you demonstrated in [Req 3a](/merit-badges/electronics/guide/req3/)).
 
-{{< drg/image src="images/through-hole-vs-smt-comparison.avif" alt="Side-by-side comparison showing a through-hole resistor next to a surface mount resistor on a circuit board, with the dramatic size difference clearly visible" >}}
+{{< drg/image src="images/through-hole-and-surface-mount.avif" alt="Two parts on circuit boards cut open from the side. Through hole: the resistor's leads go down through the board and are soldered underneath. Surface mount: a small block sits on two pads and is soldered at both ends on top of the board." caption="The parts are not drawn to the same scale. Surface-mount parts are usually much smaller." >}}
 
 ## Surface Mount Technology (SMT)
 

@@ -205,7 +205,7 @@ Your diagram should show three distinct propagation modes:
 - **Range:** Typically limited by the horizon — about 30–50 miles for a tower-mounted antenna, much less for a handheld radio on flat ground. Tall buildings, mountains, and the curvature of the Earth itself block these signals.
 - **On your diagram:** Draw a straight dashed line from a transmitter on a hill or tower to a receiver, with the Earth's curve shown below. Optionally show a blocked path where terrain interrupts the signal.
 
-{{< drg/image src="images/radio-propagation-modes.avif" alt="Diagram comparing ground-wave, skywave, and line-of-sight radio propagation with Earth curvature and the ionosphere labeled" >}}
+{{< drg/image src="images/three-signal-paths.avif" alt="A radio tower on the curved Earth and three paths. Ground wave: follows the curve of the ground to a nearby radio. Line of sight: a straight dashed line to a radio with nothing in the way. Sky wave: goes up to the ionosphere and comes back down to a radio far around the curve." caption="Not to scale. The ionosphere is much higher and the distances are much longer." >}}
 
 {{< drg/tip >}}
 Your diagram should clearly show the Earth's curved surface, the ionosphere as a layer above it, and all three propagation paths labeled. Use different colors or line styles (solid, dashed, dotted) to distinguish the three modes.

@@ -56,7 +56,7 @@ A camera flash uses a capacitor to store energy from the battery over several se
 
 **Purpose:** An integrated circuit is a miniature circuit — sometimes containing millions of components — manufactured on a single chip of silicon. Instead of wiring up hundreds of individual transistors and resistors, you can use one IC that does the same job. Common ICs include the 555 timer (used in countless hobby projects), operational amplifiers, and microcontrollers.
 
-{{< drg/image src="images/schematic-symbols-reference.avif" alt="A clean reference sheet showing standard electronic schematic symbols for resistor, capacitor, transistor, integrated circuit, battery, ground, LED, diode, and switch" >}}
+{{< drg/image src="images/schematic-symbol-chart.avif" alt="Nine symbols. Resistor: a zigzag. Capacitors: two straight plates, or one straight and one curved with a plus sign by the straight one. Transistor: a circle with leads B, C and E and an arrow pointing out at E. Integrated circuit: a box with pins on two sides. Battery: a long thin line for plus and a short thick line for minus. Ground: three lines, each shorter than the last. LED: a diode with two arrows leaving it. Diode: a triangle pointing at a bar. Switch: an open arm between two contacts." caption="The transistor shown is an NPN. On a PNP, the arrow points in." >}}
 
 ## Additional Symbols You Should Know
 
@@ -85,15 +85,15 @@ Professional engineers use software like KiCad (free and open source), Fritzing,
 
 ## Requirement 2b: Explaining Your Circuit
 
-After you draw your schematic, you need to explain what each part does. Do not just name the components — describe their role in **your specific circuit**. For example:
+After you draw your schematic, you need to explain what each part does. Do not just name the components — describe their role in **your specific circuit**. For example, for the circuit in the drawing below:
 
-- "R1 (470 ohm resistor) limits the current flowing through the LED so it does not burn out."
-- "C1 (10uF capacitor) smooths out voltage ripples from the power supply."
-- "Q1 (NPN transistor) acts as a switch — when the sensor sends a signal to the base, Q1 turns on and allows current to flow through the motor."
+- "R2 (470 ohm resistor) limits the current flowing through the LED so it does not burn out."
+- "C1 (100uF capacitor) stores charge while the switch is closed. That charge keeps the LED on for a moment after the switch opens."
+- "Q1 (NPN transistor) acts as a switch. When a small current flows into its base through R1, Q1 turns on and lets a larger current flow through the LED."
 
 The key is connecting the general purpose of each component to its specific job in the circuit you drew.
 
-{{< drg/image src="images/simple-schematic-example.avif" alt="A hand-drawn style schematic diagram showing a simple circuit with labeled resistors, LED, transistor, capacitor, and integrated circuit" >}}
+{{< drg/image src="images/led-hold-schematic.avif" alt="A schematic. The plus side of B1, a 9-volt battery, feeds two branches. In the first, switch S1 leads to a junction with C1, a 100 microfarad capacitor whose other side goes to battery minus, and with R1, 10 kilohms, which leads to the base of transistor Q1, a 2N2222. In the second, R2, 470 ohms, leads to LED D1 and then to the collector of Q1. The emitter of Q1 goes to battery minus." caption="Close S1 and the LED lights. Open it and the LED stays on for a moment, because C1 keeps feeding the transistor." >}}
 
 {{< drg/external-link
     title="KiCad — Free Schematic & PCB Design Software"
