@@ -57,6 +57,8 @@ Where you ride within the lane matters. There are three basic lane positions:
 Never ride in the "gutter" — the far right edge of the road near the curb. It is full of debris, drain grates, and uneven pavement. Riding too far right also makes you less visible to drivers and encourages unsafe passing. Claim your space.
 {{< /drg/safety-first >}}
 
+{{< drg/image src="images/door-zone-lane-position.avif" alt="A two-lane road from above. A cyclist rides near the middle of the right lane, in the same direction as its traffic, well clear of a 4-foot door zone beside parked cars. One car door is open across the zone" caption="Stay at least 4 feet from parked cars, out of reach of most opening doors." >}}
+
 ### Changing Lanes
 
 Changing lanes on a bicycle follows the same basic steps as in a car:
@@ -65,6 +67,8 @@ Changing lanes on a bicycle follows the same basic steps as in a car:
 2. **Signal your intention** — Extend your left arm straight out for a left lane change or your right arm straight out for a right lane change.
 3. **Check again** — Make sure the gap is clear.
 4. **Move smoothly** — Merge into the new lane gradually. No sudden swerves.
+
+{{< drg/image src="images/hand-signals-from-behind.avif" alt="Four cyclists in helmets, seen from behind. Left turn: left arm straight out. Right turn: right arm straight out. Another right turn signal: left arm bent up at the elbow. Stop: left arm bent down at the elbow" caption="This is what a driver behind you sees. For a stop, turn your palm to the rear." >}}
 
 ### Making Turns
 

@@ -74,8 +74,6 @@ Your climbing partner is lowered to the ground after being struck by a falling r
 - **Use an AED** if one is available (many climbing gyms have them).
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/cpr-check-sequence.avif" alt="Three-panel diagram showing the CPR assessment sequence: checking responsiveness, checking breathing, and checking carotid pulse" >}}
-
 ## Get Trained
 
 Reading about CPR is not the same as practicing it. To be truly prepared, take a hands-on CPR course where you practice on a training mannequin with a certified instructor. Many Scout councils offer CPR training, and the [First Aid merit badge](/merit-badges/first-aid/) covers CPR in detail.

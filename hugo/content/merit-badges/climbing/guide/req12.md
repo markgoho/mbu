@@ -63,7 +63,7 @@ The hardest part of rappelling is the first move — leaning back over the edge.
 ### Descending
 
 - **Feet flat on the wall**, shoulder-width apart, legs slightly bent
-- **Body perpendicular** to the rock face — sit back into the harness
+- **Legs straight out from the rock, torso upright** — sit back into the harness
 - **Feed rope smoothly** with your brake hand — small, controlled movements
 - **Walk** down the wall in steady steps, matching your footwork to your rope feed
 - **Do not bounce** or jump — this shocks the system and can damage the rope or anchor
@@ -88,7 +88,7 @@ Use the rappelling signals from [Req 5](/merit-badges/climbing/guide/req5/):
 5. You: **"Off rappel."**
 6. Belayer: **"Belay off."**
 
-{{< drg/image src="images/rappelling-body-position.avif" alt="A rappeller on a rock face demonstrating proper form with feet flat on wall, brake hand behind hip, and body perpendicular to the rock" >}}
+{{< drg/image src="images/rappel-position.avif" alt="A rappeller from the side, sitting in the harness with torso upright, legs reaching to the rock and feet flat on it. The rappeller wears a helmet and gloves. The guide hand holds the rope above the device. The brake hand holds the rope below the device, behind the hip" >}}
 
 ## Three Rappels, Three Routes
 

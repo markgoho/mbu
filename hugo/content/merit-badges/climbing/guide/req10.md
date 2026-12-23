@@ -61,10 +61,12 @@ Regardless of which belay device you use, the technique is the same: your brake 
 
 When belaying a top-rope climber, the belayer's job is to take in slack as the climber ascends. The basic cycle:
 
-1. **Pull** rope through the device with the guide hand
-2. **Brake** hand slides up to meet the guide hand (brake hand stays on the rope the entire time)
-3. **Grip** the rope below the device with the brake hand in the new position
-4. **Repeat** — slide the guide hand back up the rope and pull more slack through
+1. **Pull:** Your guide hand pulls the climber's side of the rope down. At the same time, your brake hand pulls the slack out through the device.
+2. **Brake:** Your brake hand brings the rope straight down below the device, into the locked position.
+3. **Under:** Your guide hand moves to the brake side and grips the rope below your brake hand.
+4. **Slide:** Your brake hand slides up toward the device without letting go of the rope. Then your guide hand goes back to the climber's side, and you repeat.
+
+{{< drg/image src="images/belay-pull-brake-under-slide.avif" alt="Four steps for taking in slack. 1, Pull: the guide hand pulls the climber's rope down while the brake hand pulls rope out of the device. 2, Brake: the brake hand brings the rope down below the device. 3, Under: the guide hand grips the rope below the brake hand. 4, Slide: the brake hand slides up toward the device while the guide hand holds the rope below" caption="The brake hand stays wrapped around the rope in every step." >}}
 
 When catching a fall, pull the brake strand sharply downward and step back slightly. The friction in the device does most of the work — your job is to maintain the brake position.
 
