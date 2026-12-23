@@ -86,7 +86,7 @@ Never change a tire on a highway unless there is absolutely no other option. If 
 {{< /drg/safety-first >}}
 
 {{< drg/checklist title="Tire Change Procedure" subtitle="Step-by-step, in order" >}}
-- Park on a flat, firm surface. Put the vehicle in park (or in gear if it has a manual transmission) and set the parking brake. Chock the wheel diagonally opposite the flat, in front of it and behind it.
+- Park on a flat, firm surface. Put the vehicle in park (or in gear if it has a manual transmission) and set the parking brake. Chock the wheels that will stay on the ground, in front and behind. Start with the one diagonally opposite the flat.
 - Locate the spare tire, jack, and lug wrench (usually in the trunk or under the vehicle).
 - Loosen the lug nuts on the flat tire about half a turn BEFORE jacking up the vehicle. The weight of the car keeps the wheel from spinning while you break them loose.
 - Position the jack at the manufacturer's designated jack point (shown in the owner's manual). This is a reinforced spot on the frame designed to support the vehicle's weight.

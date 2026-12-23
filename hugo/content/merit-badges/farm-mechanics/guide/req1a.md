@@ -30,7 +30,7 @@ Eye protection is non-negotiable. When you are grinding, drilling, prying, or wo
 - **Welding helmet:** If you are cutting or welding metal, a welding helmet protects your eyes from the intense light and flying sparks.
 
 {{< drg/safety-first >}}
-If a speck of metal or dust gets in your eye, resist the urge to rub it. Flush your eye with clean water for at least 15 minutes and seek medical help if the irritation continues. Permanent eye damage can happen in seconds if debris is embedded in the cornea.
+If a speck of metal or dust gets in your eye, don't rub it. Rinse out loose dust with clean water. Get medical help if it still hurts or your sight is blurry. **If something is stuck in the eye, leave it there.** Don't rinse it, touch it, or press on it. Cover both eyes loosely and get medical help right away. Permanent eye damage can happen in seconds if debris is embedded in the cornea.
 {{< /drg/safety-first >}}
 
 ### Hands & Arms
