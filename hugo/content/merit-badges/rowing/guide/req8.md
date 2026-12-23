@@ -46,15 +46,15 @@ When describing craft to your counselor, focus on what the boat is built to do. 
 
 ### Wood
 
-Wood looks beautiful and can feel lively on the water. It is repairable and traditional, but it needs careful maintenance. Moisture, rot, and warping are real concerns if storage is poor.
+Wood looks beautiful and can feel lively on the water. A boat made of wood planks floats even when it is full of water. It is repairable and traditional, but it needs caulk and paint on a regular schedule to stay watertight. Moisture, rot, and warping are real concerns if storage is poor.
 
 ### Aluminum
 
-Aluminum is tough, durable, and common in utility boats. It resists rot and can take hard use, but it may be heavier and louder on the water. In extreme heat or cold, it can also feel less comfortable to handle.
+Aluminum is tough, durable, and common in utility boats. It is lightweight, needs little care, and can take hard use. But aluminum does not float by itself, so the boat needs flotation built in. It can also be louder on the water. In extreme heat or cold, it can also feel less comfortable to handle.
 
 ### Fiberglass
 
-Fiberglass allows builders to shape smooth hulls and make relatively light recreational boats. It resists many weather problems better than wood, but impacts can crack or chip it, and repairs may require special materials.
+Fiberglass allows builders to shape smooth hulls and make relatively light recreational boats. It will not rust or dent and does not need paint. But it is somewhat heavier than aluminum and needs flotation built in. Impacts can crack or chip it, and repairs may require special materials.
 
 ### Carbon fiber or composite materials
 
@@ -62,8 +62,8 @@ High-performance shells often use carbon fiber or related composites because the
 
 {{< drg/checklist title="Material Tradeoffs" subtitle="A simple way to compare boatbuilding choices" >}}
 - **Wood:** classic look, repairable, high maintenance.
-- **Aluminum:** durable, affordable, often heavier.
-- **Fiberglass:** shaped efficiently, moderate weight, can crack.
+- **Aluminum:** light and durable, needs built-in flotation.
+- **Fiberglass:** strong, somewhat heavier than aluminum, can crack.
 - **Carbon/composite:** very light and stiff, expensive, needs careful handling.
 {{< /drg/checklist >}}
 
