@@ -52,8 +52,6 @@ Pacing matters here. Start at a strong but sustainable effort — about 85–90%
 - Cool-down: 100–200 meters of easy swimming to recover.
 {{< /drg/checklist >}}
 
-{{< drg/image src="images/swimmer-freestyle.avif" alt="A swimmer doing freestyle in a lane of an outdoor pool, with water splashing cleanly and lane ropes visible" >}}
-
 {{< drg/safety-first >}}
 Never swim alone. Always train with a buddy, a coach, or a lifeguard present. Know the depth of the pool before diving. If you feel dizzy, lightheaded, or unusually short of breath, stop swimming and get out of the water immediately.
 {{< /drg/safety-first >}}

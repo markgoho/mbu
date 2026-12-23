@@ -53,7 +53,7 @@ Jump vertically from a standstill, using arm swing and leg drive to reach maximu
 High jump requires a proper crash mat (landing pad) that is at least 16 feet wide, 8 feet deep, and 26 inches thick for practice. Never attempt high jump without a regulation mat — landing on hard ground or an inadequate pad can cause serious injury.
 {{< /drg/safety-first >}}
 
-{{< drg/image src="images/long-jump-takeoff.avif" alt="A Scout in mid-air during a running long jump, legs extended forward over a sand pit, with the takeoff board visible behind them" >}}
+{{< drg/image src="images/long-jump-measure.avif" alt="Long jump pit from above. The distance runs straight from the takeoff line to a handprint in the sand, which is closer to the line than the footprints" caption="Measure from the takeoff line to the nearest mark in the sand. Here a hand landed behind the feet, so the hand counts." >}}
 
 ### Training for Jumping Events
 

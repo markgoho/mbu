@@ -57,8 +57,6 @@ Goal kicks for accuracy and kicks for distance.
 **Option I — [Weight Training](/merit-badges/athletics/guide/req5-weight-training/)**
 Chest/bench press and leg curls.
 
-{{< drg/image src="images/nine-options-overview.avif" alt="A wide illustration showing nine athletic activities arranged in a grid: a sprinter, a distance runner, a long jumper, a swimmer, someone doing pull-ups, a baseball thrower, a basketball shooter, a soccer kicker, and a weight lifter" >}}
-
 {{< drg/safety-first >}}
 Before starting any new athletic activity, review the safety information on each option's page. Some options (like weight training and swimming) have specific safety requirements that must be followed. Always train with a buddy or under adult supervision.
 {{< /drg/safety-first >}}

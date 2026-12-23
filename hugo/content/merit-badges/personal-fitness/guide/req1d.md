@@ -29,8 +29,6 @@ Your body, mind, emotions, and spirit are not separate systems that operate inde
 Research shows that people who exercise regularly are 25% less likely to develop depression or anxiety over the next five years. Physical fitness is one of the most effective and accessible tools for protecting your mental health.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/fitness-wheel-diagram.avif" alt="An illustrated wheel diagram showing the four dimensions of fitness connected by arrows, demonstrating how they support each other" >}}
-
 ### What Happens When One Area Falls Behind
 
 Imagine a Scout who is incredibly strong and fast but cannot manage their anger. Their physical fitness is impressive, but their emotional fitness is holding them back — and it affects their friendships, their troop experience, and their ability to lead.

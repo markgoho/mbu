@@ -43,13 +43,15 @@
       "v": "88a2b1b8"
     },
     {
-      "id": "rice-method-diagram",
+      "id": "ankle-rice-position",
       "file": "req1b.md",
-      "style": "infographic",
-      "description": "An illustrated infographic showing the four steps of the RICE method for treating athletic injuries. Four panels in a row: REST (a person sitting down), ICE (an ice pack on an ankle), COMPRESSION (an elastic bandage being wrapped around a knee), ELEVATION (a leg propped up on a pillow). Clean, simple graphic style with bold labels.",
-      "width": 800,
-      "height": 447,
-      "v": "4faf19bb"
+      "style": "diagram",
+      "drawn": true,
+      "description": "An athlete lies on their back with one leg on a stack of pillows. The ankle is wrapped, with a cold pack on it, and is higher than a line drawn level with the heart",
+      "value": "Shows how high elevation has to be and where the pack and wrap go",
+      "width": 1200,
+      "height": 590,
+      "v": "d59bf937"
     },
     {
       "id": "sports-first-aid-action",
@@ -58,14 +60,6 @@
       "width": 800,
       "height": 447,
       "v": "ec4d061f"
-    },
-    {
-      "id": "doctor-physical-exam",
-      "file": "req2a.md",
-      "description": "A young athlete (age 14, diverse appearance) sitting on an exam table in a bright, modern doctor's office. A doctor in a white coat uses a stethoscope to listen to the athlete's heart. Both are smiling warmly. Medical equipment and a growth chart are visible in the background. Professional, reassuring atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "5361cb73"
     },
     {
       "id": "healthy-habits-montage",
@@ -93,22 +87,6 @@
       "v": "96f2ea05"
     },
     {
-      "id": "scout-reviewing-log",
-      "file": "req3.md",
-      "description": "A Scout (age 15) and an adult counselor sitting together on metal bleachers, reviewing a spiral notebook training log. The Scout points at an entry while the counselor nods approvingly. An outdoor track with lane markings is visible in the background. Late afternoon light, collaborative atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "92c7f487"
-    },
-    {
-      "id": "referee-signals",
-      "file": "req4a.md",
-      "description": "A referee in a black and white striped shirt standing on an athletics track, holding a starting pistol raised above their head with one arm. Several young runners are crouched at the starting line in the background, ready to sprint. Clean track surface, bright competition day atmosphere.",
-      "width": 800,
-      "height": 447,
-      "v": "1832cf14"
-    },
-    {
       "id": "dynamic-stretching",
       "file": "req4b.md",
       "description": "A group of young athletes (ages 12-16) on an outdoor track performing dynamic warm-up exercises in a line. The athletes at the front demonstrate walking lunges while others behind do leg swings. All wear clean athletic clothing. Lane markings visible on the red track surface. Bright morning light.",
@@ -134,15 +112,6 @@
       "v": "1bc66824"
     },
     {
-      "id": "nine-options-overview",
-      "file": "req5.md",
-      "style": "infographic",
-      "description": "A wide panoramic illustration showing nine athletic activities in small circular vignettes arranged in a 3x3 grid: a sprinter on a track, a distance runner on a trail, a long jumper over a sand pit, a swimmer in a pool, someone doing pull-ups on a bar, a baseball thrower, a basketball shooter at a hoop, a soccer player kicking, and a weight lifter on a bench. Each vignette has a clean background. Colorful, energetic style.",
-      "width": 800,
-      "height": 447,
-      "v": "647d0dd3"
-    },
-    {
       "id": "sprinter-starting-blocks",
       "file": "req5-sprinting.md",
       "description": "A Scout (age 14) in the set position in starting blocks on a red track, fingers behind the starting line, weight loaded onto their rear leg, focused expression looking down the lane. Clean athletic clothing including running spikes. Lane markings and other empty lanes visible. Intense, pre-race moment.",
@@ -159,20 +128,15 @@
       "v": "baaaf348"
     },
     {
-      "id": "long-jump-takeoff",
+      "id": "long-jump-measure",
       "file": "req5-jumping.md",
-      "description": "A Scout (age 14) in mid-air during a running long jump, legs extended forward over a sand pit. The white takeoff board is visible on the ground behind them. A measuring tape extends along the edge of the pit. The Scout wears clean athletic clothing and shows good form with arms reaching forward. Bright outdoor competition setting.",
-      "width": 800,
-      "height": 447,
-      "v": "05110876"
-    },
-    {
-      "id": "swimmer-freestyle",
-      "file": "req5-swimming.md",
-      "description": "A young swimmer doing freestyle in a lane of an outdoor pool, photographed from slightly above water level. The swimmer's arm is extended forward mid-stroke, with clean water splashing. Blue lane ropes are visible on both sides. The swimmer wears goggles and a swim cap. Clear, bright pool environment.",
-      "width": 800,
-      "height": 447,
-      "v": "a7000bdd"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Long jump pit from above. The distance runs straight from the takeoff line to a handprint in the sand, which is closer to the line than the footprints",
+      "value": "Shows how to measure a jump, which Scouts get wrong when they measure to the feet",
+      "width": 1200,
+      "height": 670,
+      "v": "4d659954"
     },
     {
       "id": "pull-up-form",
@@ -191,21 +155,26 @@
       "v": "a33d0094"
     },
     {
-      "id": "basketball-court-positions",
+      "id": "eight-shooting-spots",
       "file": "req5-basketball-shooting.md",
       "style": "diagram",
-      "description": "A bird's-eye view diagram of a basketball court showing the key, free-throw line, three-point arc, and basket. Eight numbered dots mark the shooting positions: two layup spots (left and right), two spots along the key line, two at the elbow (where key meets free-throw line), top of the key, and one on the three-point line. Clean, labeled diagram style with clear markings.",
-      "width": 800,
-      "height": 447,
-      "v": "98f01fe6"
+      "drawn": true,
+      "description": "Half court from above with the basket at the top and eight numbered spots. 1 and 2 are close to the basket on the left and right. 3 and 4 are on the two key lines. 5 and 6 are where the free-throw line meets the key lines. 7 is the top of the key. 8 is on the three-point line to the right",
+      "value": "Shows where each of the eight required positions is on a real court",
+      "width": 1000,
+      "height": 640,
+      "v": "835ca72e"
     },
     {
-      "id": "soccer-kick-form",
+      "id": "soccer-plant-foot",
       "file": "req5-football-soccer-kick.md",
-      "description": "A Scout (age 14) on a green soccer field mid-kick, striking a soccer ball with the instep (laces) of their foot. The plant foot is beside the ball pointing at the goal, and the kicking leg is in full follow-through. A soccer goal with a white net is visible in the background. Clean athletic clothing. Bright afternoon light.",
-      "width": 800,
-      "height": 447,
-      "v": "1b33cd21"
+      "style": "diagram",
+      "drawn": true,
+      "description": "A right-footed kick from above. The left foot is planted beside the ball and points at the goal. The kicking foot swings in from behind the ball, from an approach at a slight angle",
+      "value": "Shows plant foot position and approach angle, which are hard to picture from words",
+      "width": 900,
+      "height": 1000,
+      "v": "eda13623"
     },
     {
       "id": "field-day-setup",
@@ -230,6 +199,17 @@
       "width": 800,
       "height": 447,
       "v": "b2ee90df"
+    },
+    {
+      "id": "bench-press-form",
+      "file": "req5-weight-training.md",
+      "style": "diagram",
+      "drawn": true,
+      "description": "Two views of a bench press. From the side, the lifter lies on the bench with feet flat and the bar over the chest, and a spotter stands behind with a hand close under the bar. From above, the bar crosses the middle of the chest, the upper arms are at 45 degrees to the body, and a collar holds the plate on each end",
+      "value": "Shows the spotter's place and the elbow angle",
+      "width": 1100,
+      "height": 1040,
+      "v": "f3211106"
     }
   ]
 }
