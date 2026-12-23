@@ -22,14 +22,14 @@ Each classification carries different legal protections and management approache
 **Endangered** species face an imminent threat of extinction. **Threatened** species are likely to become endangered without protective action. Both categories trigger legal protections under the federal Endangered Species Act (ESA) and most state equivalents.
 
 For a listed species, "management practices" might include:
-- **Critical habitat designation**: legal protection of areas essential to the species' survival, even on private land
+- **Critical habitat designation**: a map of areas essential to the species' survival. Federal agencies must not fund, permit, or do anything that would ruin that habitat. It does not control what private owners do when no federal agency is involved
 - **Recovery plans**: formal documents outlining what it will take to recover the population to the point where listing is no longer necessary
 - **Captive breeding and reintroduction**: raising individuals in captivity and releasing them to boost wild populations
 - **Predator management**: controlling or removing species that prey heavily on listed species
 - **Voluntary landowner agreements**: incentive programs that compensate private landowners for protecting habitat
 
 {{< drg/did-you-know >}}
-A species doesn't have to be rare to be listed. The flatwoods salamander of the Southeast isn't widely known, but habitat loss from pine plantation forestry drove it onto the federal threatened list. Meanwhile, common species like white-tailed deer — which number in the tens of millions — are never listed because abundance, not familiarity, determines status.
+A species doesn't have to be famous to be listed. Few people have heard of the flatwoods salamanders of the Southeast, but loss of their habitat put two species on the federal list. The reticulated flatwoods salamander is endangered, and the frosted flatwoods salamander is threatened.
 {{< /drg/did-you-know >}}
 
 {{< drg/video

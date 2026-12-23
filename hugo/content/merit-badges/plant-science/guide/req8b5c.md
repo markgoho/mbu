@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b5c"
 req_path: "8.b.5.c"
 prev: "/merit-badges/plant-science/guide/req8b5b/"
-prev_title: "Fruit, Berry & Nut Crops"
+prev_title: "Fruit, Berry, and Nut Crops"
 next: "/merit-badges/plant-science/guide/req8b5d/"
-next_title: "Home Gardening"
+next_title: "Home Gardening for People and Wildlife"
 ---
 
 {{< drg/requirement number="8b5c" />}}
@@ -39,6 +39,8 @@ For woody ornamentals, pruning serves structural, health, and aesthetic goals:
 - Finally, shape for **structure and form**—preferably by thinning (removing entire branches) rather than heading (shortening), which produces unnatural regrowth.
 
 Always cut just outside the **branch collar** (the swollen ring at the base of a branch). The collar produces chemicals that close the wound; cutting into it removes that protective tissue.
+
+Prune with both feet on the ground, and wear eye protection and gloves. Do not use a power saw or prune from a ladder. Leave high branches and anything near a power line to trained adults.
 
 Be prepared to explain each cut you make to your counselor and why it was necessary.
 

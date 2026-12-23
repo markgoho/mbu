@@ -59,6 +59,8 @@ Grafting joins a piece of one plant (the **scion**) onto the root system of anot
 
 **Advantages:** Combines desirable fruit quality (from the scion) with a strong, disease-resistant root system (from the rootstock).
 
+Cutting and grafting knives are very sharp. Have an adult show you how first. Hold the stem on a flat surface, cut away from your body and your other hand, and close or cover the blade when you set it down.
+
 ## Growing Your Plant
 
 You must grow a plant by **one** of these five methods. Here are practical options:
@@ -68,7 +70,7 @@ You must grow a plant by **one** of these five methods. Here are practical optio
 | Seeds | Beans, sunflowers, marigolds, lettuce | 1–2 weeks to germinate |
 | Roots (division) | Hostas, daylilies, mint | Immediate replanting |
 | Cuttings | Pothos, coleus, basil, rosemary | 2–6 weeks to root |
-| Tubers | Potatoes, sweet potatoes | 2–3 weeks to sprout |
+| Tubers | Potatoes, Jerusalem artichokes | 2–3 weeks to sprout |
 | Grafting | Tomatoes onto rootstock, fruit tree scion | 3–6 weeks to heal |
 
 {{< drg/tip >}}

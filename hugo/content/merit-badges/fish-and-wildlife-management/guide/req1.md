@@ -11,7 +11,7 @@ next_title: "Major Threats to Fish and Wildlife"
 
 {{< drg/requirement number="1" />}}
 
-A river in Montana holds more trout today than it did thirty years ago — not because trout spontaneously rebounded, but because fisheries managers studied the population, identified what was limiting it, and took targeted action. That's fish and wildlife management in a single sentence: science-driven intervention on behalf of wild animal populations. But to understand management, you first need to understand what it's managing *for* — and that's where conservation comes in.
+Picture a river where trout are disappearing. Fisheries managers study the population, find out what is limiting it, and take action to fix it. That's fish and wildlife management in a single sentence: science-driven intervention on behalf of wild animal populations. But to understand management, you first need to understand what it's managing *for* — and that's where conservation comes in.
 
 ## Conservation: The Big Idea
 

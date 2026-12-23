@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c6c3"
 req_path: "8.c.6.c.3"
 prev: "/merit-badges/plant-science/guide/req8c6c2/"
-prev_title: "Mark Off Plots"
+prev_title: "Marking Off Nested Plots"
 next: "/merit-badges/plant-science/guide/req8c6d/"
-next_title: "Herbarium Visit"
+next_title: "Visiting an Herbarium"
 ---
 
 {{< drg/requirement number="8c6c3" />}}

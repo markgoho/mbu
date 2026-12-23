@@ -5,14 +5,16 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c3"
 req_path: "8.c.3"
 prev: "/merit-badges/plant-science/guide/req8c2/"
-prev_title: "Study Site Inventory"
+prev_title: "Surveying a Study Site"
 next: "/merit-badges/plant-science/guide/req8c4/"
-next_title: "Pressing & Mounting Plants"
+next_title: "Pressing and Mounting Specimens"
 ---
 
 {{< drg/requirement number="8c3" />}}
 
 An identification key is a step-by-step tool that helps you narrow down a plant by choosing between paired statements. Instead of guessing from one picture, you work through observable features such as leaf arrangement, flower shape, stem type, or fruit structure until only one answer fits.
+
+The 10 plants you identify here must be **in addition to** the ones you identified for Requirement 5.
 
 ## How a Key Works
 

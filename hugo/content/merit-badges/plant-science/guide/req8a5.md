@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a5"
 req_path: "8.a.5"
 prev: "/merit-badges/plant-science/guide/req8a4/"
-prev_title: "U.S. Crop Regions"
+prev_title: "Major Crop Regions"
 next: "/merit-badges/plant-science/guide/req8a5a/"
-next_title: "Corn"
+next_title: "Corn in the Field"
 ---
 
 {{< drg/requirement number="8a5" />}}

@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b1"
 req_path: "8.b.1"
 prev: "/merit-badges/plant-science/guide/req8b/"
-prev_title: "Horticulture Overview"
+prev_title: "Horticulture Roadmap"
 next: "/merit-badges/plant-science/guide/req8b2/"
-next_title: "Horticulture Terms & Hardiness"
+next_title: "Speaking the Language of Horticulture"
 ---
 
 {{< drg/requirement number="8b1" />}}

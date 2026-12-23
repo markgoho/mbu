@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c"
 req_path: "8.c"
 prev: "/merit-badges/plant-science/guide/req8b5d/"
-prev_title: "Home Gardening"
+prev_title: "Home Gardening for People and Wildlife"
 next: "/merit-badges/plant-science/guide/req8c1/"
-next_title: "Visit a Natural Area"
+next_title: "Observing a Natural Area"
 ---
 
 {{< drg/requirement number="8" req_path="8.c" option="Field Botany" />}}
@@ -26,6 +26,10 @@ Field Botany takes you out of the garden and into the natural world. You will vi
 ## Preparing for the Option
 
 Start early: requirements 8c1–8c5 require visits to natural areas, and 8c4 (pressing specimens) needs lead time—pressed plants take 1–2 weeks to dry completely. Coordinate with your counselor before collecting any plants to confirm which species may be collected on the property you intend to use.
+
+{{< drg/safety-first >}}
+Go with a buddy, get permission, and tell an adult where you will be and when you will be back. Learn to spot poison ivy, poison oak, poison sumac, giant hogweed, and wild parsnip before you go. Wear long pants and closed-toe shoes, use insect repellent, and check for ticks when you get home. Watch where you put your hands and feet, because snakes hide in brush and under logs. Leave right away if you hear thunder.
+{{< /drg/safety-first >}}
 
 A field notebook is your most important tool throughout this option. Record dates, locations (GPS coordinates or clear descriptions), weather conditions, and everything you observe—your counselor will expect to discuss your field notes.
 

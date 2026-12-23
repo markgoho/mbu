@@ -5,18 +5,20 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a5b"
 req_path: "8.a.5.b"
 prev: "/merit-badges/plant-science/guide/req8a5a/"
-prev_title: "Corn"
+prev_title: "Corn in the Field"
 next: "/merit-badges/plant-science/guide/req8a5c/"
-next_title: "Forage Crops"
+next_title: "Forage Crops and Soil Health"
 ---
 
 {{< drg/requirement number="8a5b" />}}
 
-Cotton is both a field crop and an industrial crop. This track helps you connect the biology of the plant with the economics of fiber, seed, and pest control. If you live outside a warm cotton-growing region, talk with your counselor early about how you will observe or document the growing portion of the requirement.
+Cotton is both a field crop and an industrial crop. This track helps you connect the biology of the plant with the economics of fiber, seed, and pest control. You must grow a plot of cotton and have your counselor inspect it, so if you live where summers are short or cool, choose a different crop.
 
 ## Requirement 8a5b1
 
-{{< drg/inherited-requirement number="8b5b1" req_path="8.a.5.b.1" />}}
+{{< drg/inherited-requirement number="8a5b1" req_path="8.a.5.b.1" />}}
+
+**Check the law before you plant.** Some states, such as Georgia, do not let anyone grow cotton at home without a permit, because garden cotton can shelter the boll weevil. Ask your state department of agriculture.
 
 Cotton needs a long, warm growing season and plenty of sun. Seeds should go into warm soil, not cold spring ground. Keep your plot weeded and watch closely for insect damage on leaves, squares, and bolls.
 

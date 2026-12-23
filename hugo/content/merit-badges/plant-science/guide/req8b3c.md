@@ -38,6 +38,10 @@ Your counselor will ask you to explain this, so be ready with specific reasons:
 
 **Timing matters:** Most deciduous shrubs and trees are best pruned in late winter/early dormancy before bud break. Spring-blooming shrubs (lilac, forsythia) should be pruned right after they bloom, not in winter or you'll remove the flower buds.
 
+{{< drg/safety-first >}}
+Wear eye protection, gloves, and closed-toe shoes. Use hand pruners, loppers, or a hand pruning saw, with both feet on the ground. Do not climb the tree or prune from a ladder. Keep your other hand well away from the blade, and never stand under the branch you are cutting. Stay far away from power lines. Chain saws and other power saws are for trained adults only.
+{{< /drg/safety-first >}}
+
 ## What Your Demonstration Should Show
 
 - At least one correct **thinning cut** to an appropriate lateral or the main stem

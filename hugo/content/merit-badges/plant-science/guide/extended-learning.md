@@ -3,7 +3,7 @@ title: "Extended Learning"
 layout: "guide"
 group_title: "Beyond the Badge"
 prev: "/merit-badges/plant-science/guide/req9/"
-prev_title: "Req 9 — Outdoor Ethics in Plant Science"
+prev_title: "Outdoor Ethics in Plant Science"
 next: "/merit-badges/plant-science/guide/print/"
 next_title: "Complete Digital Resource Guide"
 ---

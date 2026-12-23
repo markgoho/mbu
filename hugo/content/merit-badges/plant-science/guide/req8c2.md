@@ -5,16 +5,16 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c2"
 req_path: "8.c.2"
 prev: "/merit-badges/plant-science/guide/req8c1/"
-prev_title: "Visit a Natural Area"
+prev_title: "Observing a Natural Area"
 next: "/merit-badges/plant-science/guide/req8c3/"
-next_title: "Identification Keys"
+next_title: "Using Plant Identification Keys"
 ---
 
 {{< drg/requirement number="8c2" />}}
 
 ## Choosing and Surveying Your Site
 
-The site must be at least 100×100 feet (10,000 sq ft)—roughly the footprint of a small city block. It can overlap with the area you used in Req 8c1, or it can be a different location. Walk the site thoroughly before settling on your list; the first 10 plants you spot may not represent the full diversity present.
+The site must be at least 100×100 feet (10,000 sq ft)—a little less than a quarter of an acre, or about the size of two basketball courts. It can overlap with the area you used in Req 8c1, or it can be a different location. Walk the site thoroughly before settling on your list; the first 10 plants you spot may not represent the full diversity present.
 
 **Woody plants** have stems that persist and harden year to year: trees and shrubs. You only need 10 species, but try to include a range of sizes and forms—a canopy tree, a mid-story tree, a large shrub, and a low shrub if all are present on your site.
 

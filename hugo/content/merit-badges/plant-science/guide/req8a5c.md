@@ -5,9 +5,9 @@ group_title: "8. Option A — Agronomy"
 req_number: "8a5c"
 req_path: "8.a.5.c"
 prev: "/merit-badges/plant-science/guide/req8a5b/"
-prev_title: "Cotton"
+prev_title: "Cotton from Field to Fiber"
 next: "/merit-badges/plant-science/guide/req8a5d/"
-next_title: "Small Grains"
+next_title: "Small Grains from Harvest to Mill"
 ---
 
 {{< drg/requirement number="8a5c" />}}
@@ -44,7 +44,7 @@ But legumes can also deplete soil if the crop is removed and nutrients are not r
 
 {{< drg/requirement number="8a5c3" />}}
 
-The exact poisonous plants depend on your region, so use local extension or veterinary sources. Common examples in some parts of the country include poison hemlock, water hemlock, lupine, jimsonweed, and oleander. Do not guess—get local names right.
+The exact poisonous plants depend on your region, so use local extension or veterinary sources. Common examples in some parts of the country include poison hemlock, water hemlock, lupine, jimsonweed, and oleander. Do not guess—get local names right. Learn these plants from photos and do not touch or collect them. Water hemlock and poison hemlock can kill people too. If someone swallows part of one, call Poison Control at 1-800-222-1222 right away. Call 911 if they have a seizure, pass out, or have trouble breathing.
 
 Forage crops may be used as:
 

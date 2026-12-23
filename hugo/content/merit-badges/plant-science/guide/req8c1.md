@@ -5,9 +5,9 @@ group_title: "8. Option C — Field Botany"
 req_number: "8c1"
 req_path: "8.c.1"
 prev: "/merit-badges/plant-science/guide/req8c/"
-prev_title: "Field Botany Overview"
+prev_title: "Option C: Field Botany"
 next: "/merit-badges/plant-science/guide/req8c2/"
-next_title: "Study Site Inventory"
+next_title: "Surveying a Study Site"
 ---
 
 {{< drg/requirement number="8c1" />}}
@@ -65,6 +65,10 @@ These are all **edge or disturbance habitats**—places where conditions differ 
 - **Near water** (stream banks, pond margins): expect moisture-loving species—willows, alders, sedges, rushes, touch-me-nots, and native ferns. Soil is often saturated seasonally.
 - **Burned areas**: fire-adapted and early-successional species colonize quickly—fireweed (*Epilobium angustifolium*), native grasses, and nitrogen-fixing plants like clover. Look for patterns based on fire intensity (hotter areas may still be bare; cooler margins show vigorous regrowth).
 - **Roadsides and railroads**: These corridors spread exotic invasive species—garlic mustard, Queen Anne's lace, chicory, purple loosestrife. Salt, compaction, and mowing also shape what survives here.
+
+{{< drg/safety-first >}}
+Never walk on or beside railroad tracks. It is trespassing, and trains are fast and quieter than you expect. Look at plants near a railroad from a public road, sidewalk, or crossing. Stay well back from road traffic too. In a burned area, go only when the land manager says it is open, and keep away from burned trees, which can fall without warning.
+{{< /drg/safety-first >}}
 
 For your field notebook, record the specific location (edge of the trail near the creek, burned patch in the southwest corner), the plants you observed, and what you think explains their presence there.
 

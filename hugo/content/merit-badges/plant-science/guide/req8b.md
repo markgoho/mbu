@@ -5,9 +5,9 @@ group_title: "8. Option B — Horticulture"
 req_number: "8b"
 req_path: "8.b"
 prev: "/merit-badges/plant-science/guide/req8a5e/"
-prev_title: "Oil Crops"
+prev_title: "Soybeans and Oil Crops"
 next: "/merit-badges/plant-science/guide/req8b1/"
-next_title: "Visit a Horticultural Site"
+next_title: "Learning by Visiting Growing Spaces"
 ---
 
 {{< drg/requirement number="8" req_path="8.b" option="Horticulture" />}}

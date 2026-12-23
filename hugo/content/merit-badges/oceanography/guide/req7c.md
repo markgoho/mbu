@@ -49,7 +49,7 @@ For example, if the water is 6 feet deep:
 - bottom = just above the bottom sediment
 
 {{< drg/safety-first >}}
-Do not lean dangerously over docks or enter unsafe water to get measurements. If the site is slippery, deep, or fast-moving, pick a safer location or work with an adult who can help you collect the data safely.
+Take a buddy and an adult every time, even for the quick early and late readings. Wear a properly fitted life jacket on a dock, in a boat, or beside deep water, and stop if you hear thunder. Do not lean over docks or enter unsafe water to get measurements. If the site is slippery, deep, or fast-moving, pick a safer location or work with an adult who can help you collect the data safely.
 {{< /drg/safety-first >}}
 
 ## Understanding Turbidity

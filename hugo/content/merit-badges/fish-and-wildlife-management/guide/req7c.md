@@ -32,7 +32,7 @@ The requirement is explicit: you don't need to catch the fish yourself. Options 
 **Fisheries biologist cooperation**: Your merit badge counselor may be able to connect you with a state biologist who is conducting a fish survey and would include diet analysis.
 
 {{< drg/safety-first >}}
-Treat fish stomachs as you would any biological specimen. Wash your hands thoroughly before and after. Use disposable gloves if available. Keep specimens cool to prevent decomposition (a small cooler with ice works well). If you're examining fish that have been dead for a while, the stomach contents may be partially digested — note this in your records as it affects identification.
+Treat fish stomachs as you would any biological specimen. Wash your hands thoroughly before and after. Wear disposable gloves and eye protection. Cut away from yourself with an adult watching. When you are done, wash your tools and work surface with hot, soapy water, and put the remains in the trash or bury them 6 to 8 inches deep, at least 200 feet from water, trails, and campsites. Keep specimens cool to prevent decomposition (a small cooler with ice works well). If you're examining fish that have been dead for a while, the stomach contents may be partially digested — note this in your records as it affects identification.
 {{< /drg/safety-first >}}
 
 ## Conducting the Analysis
@@ -88,9 +88,6 @@ For each fish, interpret your findings:
 - Notes on identification certainty
 {{< /drg/checklist >}}
 
-{{< drg/did-you-know >}}
-Stomach content analysis revealed that sea otters in Alaska weren't just eating urchins — they were eating specific urchin species selectively based on size, which had cascading effects on kelp forest structure. Diet analysis of this kind has reshaped our understanding of how top predators shape entire ecosystems.
-{{< /drg/did-you-know >}}
 
 {{< drg/external-link
     title="Stroud Water Research Center — Aquatic Invertebrate ID"
