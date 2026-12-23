@@ -30,7 +30,7 @@ World coins open a window to other cultures, histories, and artistic traditions.
 
 - **Friends and family who have traveled** often have leftover foreign change sitting in drawers.
 - **Coin shops** usually have bins of unsorted world coins at low prices (often $0.25–$1.00 each).
-- **Online dealers** sell assorted world coin lots — a bag of 50 mixed coins from multiple countries typically costs $10–$20.
+- **Online dealers** (get your parent or guardian's permission before you buy) sell assorted world coin lots — a bag of 50 mixed coins from multiple countries typically costs $10–$20.
 - **Currency exchange leftovers** at airports or banks.
 
 ### What to Look For
@@ -56,7 +56,7 @@ World paper money (called **banknotes**) showcases some of the most elaborate ar
 
 - **Travelers in your family or troop** may have leftover bills from trips.
 - **Coin and currency dealers** sell world banknotes, often at modest markups above face value.
-- **Online marketplaces** offer assorted lots of world banknotes for collectors.
+- **Online marketplaces** offer assorted lots of world banknotes for collectors. Have your parent or guardian do the buying.
 - **Banks** occasionally have foreign currency available, though usually only major currencies.
 
 ### What to Look For
@@ -129,6 +129,7 @@ With your parent or guardian's permission, visit an online numismatic exhibit ap
 {{< drg/image src="images/coin-show-floor.avif" alt="A bustling coin show floor with dealers at tables displaying coins in cases, visitors examining coins with magnifying glasses, and display boards showing coin albums and grading services signage, with a welcoming and educational atmosphere" >}}
 
 {{< drg/checklist title="Preparing for Your Experience (Option d)" >}}
+- Go with an adult: Bring your parent, guardian, or another adult your family approves.
 - Contact the venue in advance: Confirm dates, hours, and any admission fees.
 - Bring a magnifying glass: You will want to examine coins up close.
 - Bring a notebook: Write down what you see, what surprises you, and questions that come up.

@@ -14,6 +14,8 @@ next_title: "Extended Learning"
 
 This option turns your mailbox into a research site. Instead of building from bought packets or old album pages, you watch real incoming mail for a month and collect the postal clues it carries.
 
+Ask your family before you start. Open only mail that is addressed to you. For other mail, ask the person it was sent to for the empty envelope. Cover or cut off names and addresses you do not want to show other people.
+
 ### What to save
 
 Look for envelopes and cards that show different types from [Req 3](/merit-badges/stamp-collecting/guide/req3/), such as metered mail, commemoratives, definitives, cancellations, postmarks, booklet or coil stamps, or postal stationery.

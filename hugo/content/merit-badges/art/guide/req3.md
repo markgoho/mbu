@@ -52,7 +52,7 @@ The Great Wave off Kanagawa by the Japanese artist Hokusai is one of the most fa
 
 **Proportion** is the size relationship between different parts of an artwork. When the parts feel like they belong together at the right sizes, we say the proportions are "correct" — though in art, there is no single correct answer.
 
-Realistic proportion means drawing things at sizes that match reality. A person's head is about one-seventh of their total height. A cat's eyes are about one-third of the way down from the top of its head. Learning these ratios helps you draw more accurately.
+Realistic proportion means drawing things at sizes that match reality. A person's head is about one-seventh of their total height. Learning these ratios helps you draw more accurately.
 
 But artists often break proportion *on purpose* for effect:
 

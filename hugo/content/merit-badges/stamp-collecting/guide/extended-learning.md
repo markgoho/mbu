@@ -45,7 +45,7 @@ Many collectors become fascinated by how stamps are made. Printing methods, perf
 
 {{< drg/experience-card
   title="Track a Month of Mail Again"
-  details="Repeat the 30-day mail study in a different season or from a different household and compare the results."
+  details="Repeat the 30-day mail study in a different season and compare the results. A relative could also save empty envelopes for you."
 >}}
 
 ## Organizations

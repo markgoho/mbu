@@ -23,7 +23,7 @@ For most of history, collecting meant examining coins by eye, trusting your own 
 
 Modern numismatics is a blend of tradition and technology. Third-party grading services like PCGS and NGC use expert teams and precise scales (from 1 to 70) to authenticate and grade coins in tamper-evident holders. Online marketplaces let you buy a Roman denarius from a seller in London while sitting at your kitchen table. Digital cataloging apps help you track every coin in your collection with photos, grades, and estimated values.
 
-The U.S. Mint itself has become a collector's best friend, releasing special programs like the 50 State Quarters, America the Beautiful series, and American Women Quarters that turn pocket change into a nationwide treasure hunt. More people collect coins today than at any point in history — and many of them started exactly where you are right now.
+The U.S. Mint itself has become a collector's best friend, releasing special programs like the 50 State Quarters, America the Beautiful series, and American Women Quarters that turn pocket change into a nationwide treasure hunt. Many collectors started exactly where you are right now.
 
 ## Get Ready!
 
@@ -50,12 +50,12 @@ The U.S. Mint issues special coins to honor people, places, and events. These in
 Minting is a high-speed industrial process, and mistakes happen. A die might strike a blank off-center. Two images might overlap, creating a "doubled die." A wrong metal blank might slip into the press. Error collectors hunt for these oddities, and rare errors can be worth far more than their perfect counterparts.
 
 {{< drg/did-you-know >}}
-In 1955, a Lincoln cent was struck from a die with a dramatically doubled image. Today, a well-preserved 1955 Doubled Die cent can sell for over $25,000 — making it one of the most famous error coins in American history.
+In 1955, a Lincoln cent was struck from a die with a dramatically doubled image. Even worn examples sell for far more than one cent, and it is one of the most famous error coins in American history.
 {{< /drg/did-you-know >}}
 
 ### World Coin Collecting
 
-Every country that has ever existed has produced coins, and many of them are beautiful, strange, or historically significant. Some world coin collectors focus on a single country. Others collect by theme — animals, ships, famous buildings. A handful of ancient Roman or Greek coins can be surprisingly affordable and put two thousand years of history in your hands.
+Countries all over the world have made coins, and many of them are beautiful, strange, or historically significant. Some world coin collectors focus on a single country. Others collect by theme — animals, ships, famous buildings. A handful of ancient Roman or Greek coins can be surprisingly affordable and put two thousand years of history in your hands.
 
 ### Ancient Coin Collecting
 

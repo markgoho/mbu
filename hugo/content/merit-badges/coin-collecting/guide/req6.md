@@ -28,7 +28,7 @@ Every denomination of U.S. paper money features a prominent American leader. Her
 | **$100** | Benjamin Franklin | Founding Father, diplomat, inventor, and scientist |
 
 {{< drg/did-you-know >}}
-Benjamin Franklin is the only person on current U.S. paper currency who was never President of the United States. Alexander Hamilton, who appears on the $10 bill, was also never president — he was the first Secretary of the Treasury and was killed in a duel with Vice President Aaron Burr in 1804.
+Two people on current U.S. paper money were never President of the United States: Benjamin Franklin on the $100 bill and Alexander Hamilton on the $10 bill. Hamilton was the first Secretary of the Treasury. He died after a duel with Vice President Aaron Burr in 1804.
 {{< /drg/did-you-know >}}
 
 ### The $2 Bill — Rarer Than You Think
@@ -57,22 +57,22 @@ The original and primary facility, located at 14th and C Streets SW in Washingto
 
 ### Fort Worth, Texas Facility
 
-The Western Currency Facility in Fort Worth, Texas, opened in 1991 to supplement production. Notes printed here carry a small "FW" designation near the Federal Reserve seal — a detail most people never notice.
+The Western Currency Facility in Fort Worth, Texas, opened in 1991 to supplement production. Notes printed here carry a small "FW" next to the face plate number on the front — a detail most people never notice.
 
 {{< drg/tip >}}
-You can tell where a bill was printed by looking for the "FW" mark. If "FW" appears near the upper left Federal Reserve seal on the front of the bill, it was printed in Fort Worth. If there is no "FW," it was printed in Washington, D.C. Check the bills in your wallet and see if you can find examples from both facilities.
+You can tell where a bill was printed by looking for the "FW" mark. On the front of the bill, find the tiny letter and number called the face plate number. If "FW" is next to it, the bill was printed in Fort Worth. If there is no "FW," it was printed in Washington, D.C. Check the bills in your wallet and see if you can find examples from both facilities.
 {{< /drg/tip >}}
 
 ### How Paper Money Is Made
 
 The BEP uses a combination of **intaglio printing** (where ink is applied to engraved plates and wiped from the surface, leaving ink only in the recessed lines) and **offset printing** (for background colors and patterns). This multi-step process creates the distinctive raised feel of genuine U.S. currency — run your finger across the portrait on a bill and you can feel the texture of the ink.
 
-Modern U.S. bills also include advanced security features:
+Modern U.S. bills of $5 and up also include advanced security features. ($1 and $2 bills do not have a watermark, a security thread, or color-shifting ink.)
 
 {{< drg/checklist title="Security Features on Modern U.S. Bills" >}}
 - Watermark: Hold the bill up to light and you will see a faint portrait matching the one on the front.
 - Security thread: A thin embedded strip that glows a specific color under ultraviolet light (different for each denomination).
-- Color-shifting ink: The denomination number in the lower right corner changes color when you tilt the bill.
+- Color-shifting ink ($10 and up): The denomination number in the lower right corner changes color when you tilt the bill.
 - Microprinting: Tiny text visible only with magnification, printed around the portrait and in other locations.
 - 3-D security ribbon ($100 only): A blue ribbon woven into the paper that shows moving images when tilted.
 {{< /drg/checklist >}}
@@ -83,7 +83,7 @@ Since this badge focuses on coin collecting, it is worth noting the key distinct
 
 - **Coins** are made by the **U.S. Mint** (Department of the Treasury). **Paper money** is printed by the **Bureau of Engraving and Printing** (also Department of the Treasury, but a separate bureau).
 - Coins are "minted" (struck from metal). Paper money is "printed" (on special cotton-linen blend paper — not wood-pulp paper like books or newspapers).
-- Coins last 25–30+ years in circulation. Paper bills last only 5–15 years depending on denomination (the $1 bill lasts about 6 years on average).
+- Coins can last for decades in circulation. The Federal Reserve estimates that a $1 bill lasts about 7 years, a $10 bill about 6 years, and a $100 bill about 24 years.
 - Both coins and paper money are distributed to the public through the Federal Reserve System.
 
 {{< drg/external-link

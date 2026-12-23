@@ -16,7 +16,7 @@ The single most effective thing you can do to improve as an artist is to draw re
 
 Start with a commitment you can keep. Five minutes a day is better than an hour once a month. Draw what you see: your breakfast, your dog, the view from your window, a stranger on a bus. Do not worry about making it "good." The goal is to train your eye to observe and your hand to respond. Over time, you will notice your lines getting more confident, your proportions getting more accurate, and your shading getting more nuanced.
 
-Try themed challenges to keep things interesting. "Inktober" is a popular October challenge where artists create one ink drawing per day based on daily prompts. "Sketch a Day" communities online share themes like "draw your shoe" or "draw something round." These low-stakes challenges push you to draw subjects you would never choose on your own, which is exactly how you grow.
+Try themed challenges to keep things interesting. "Inktober" is a popular October challenge where artists create one ink drawing per day based on daily prompts. Online "Sketch a Day" groups (get your parent or guardian's permission before you join or post) share themes like "draw your shoe" or "draw something round." These low-stakes challenges push you to draw subjects you would never choose on your own, which is exactly how you grow.
 
 Keep every sketchbook you fill. In six months, flip back to your earliest pages. The improvement will be dramatic — and seeing your own progress is one of the most motivating things in the world. Your sketchbook is not a gallery; it is a gym. Nobody judges you for what you look like at the gym. They respect you for showing up.
 
@@ -28,7 +28,7 @@ Get a small, portable sketchbook (5x7 inches is a great size) and a pencil or pe
 
 In Requirement 4, you worked with paint — and you probably noticed that getting the right color is harder than it looks. Understanding how to mix colors from a limited palette is one of the most valuable skills a painter can develop, and it saves you from buying dozens of tubes of paint you do not need.
 
-Start with a **limited palette** of just five colors: titanium white, ivory black, cadmium yellow, cadmium red (or a red like alizarin crimson), and ultramarine blue. From these five tubes, you can mix nearly every color you will ever need. This forces you to understand color relationships rather than just grabbing a pre-mixed color from the tube.
+Start with a **limited palette** of just five colors: titanium white, ivory black, a warm yellow, a red like alizarin crimson, and ultramarine blue. Tubes marked "hue," such as "cadmium yellow hue," give you the color without the toxic cadmium. From these five tubes, you can mix nearly every color you will ever need. This forces you to understand color relationships rather than just grabbing a pre-mixed color from the tube.
 
 Practice making a **color chart**. Squeeze a small amount of each primary onto your palette. Mix yellow + blue to get green. Mix red + blue to get violet. Mix red + yellow to get orange. Then try adjusting each mixture: add more of one color to shift the hue. Add white to create a tint (lighter version). Add a tiny bit of the complementary color (the color across the color wheel) to create a more muted, natural tone. Earthy browns, olive greens, and subtle grays all come from mixing complementary colors together.
 

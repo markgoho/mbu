@@ -15,7 +15,7 @@ Whether you have been drawing since you could hold a crayon or you have never pi
 
 ### Then — The First Artists
 
-Long before written language existed, humans were making art. The cave paintings at Lascaux, France — created roughly 17,000 years ago — show galloping horses, leaping bulls, and mysterious symbols. Nobody taught those ancient artists how to draw. They picked up natural pigments, mixed them with animal fat, and pressed their visions onto stone walls by firelight.
+Long before written language existed, humans were making art. The cave paintings at Lascaux, France — created roughly 17,000 years ago — show galloping horses, leaping bulls, and mysterious symbols. Those ancient artists used natural pigments, such as charcoal and colored minerals, and worked on stone walls deep in a dark cave.
 
 Throughout history, art has marked every major civilization. Egyptian painters covered tomb walls with stories of the afterlife. Greek sculptors carved figures so lifelike they seemed ready to step off their pedestals. Renaissance masters like Leonardo da Vinci and Michelangelo pushed art into new frontiers of realism, anatomy, and perspective. In every era, art captured what people valued, feared, celebrated, and dreamed about.
 
@@ -60,7 +60,7 @@ Sculpture is three-dimensional art. You might carve wood, mold clay, weld metal,
 Digital art uses computers, tablets, and software as creative tools. This category includes digital painting, photo manipulation, 3-D modeling, animation, and graphic design. Many of the movies, video games, and advertisements you see every day are made almost entirely with digital art tools.
 
 {{< drg/did-you-know >}}
-The first piece of digital art was created in 1967 when a computer scientist used a program to generate patterns on a screen. Today, digital art sells for millions of dollars and hangs in major museums alongside oil paintings and marble sculptures.
+Computer art is older than most people think. In 1962, A. Michael Noll programmed a computer at Bell Telephone Laboratories to make visual patterns as art. Today, digital art sells for millions of dollars and hangs in major museums alongside oil paintings and marble sculptures.
 {{< /drg/did-you-know >}}
 
 ### Photography
@@ -72,7 +72,7 @@ Photography captures light to create an image. While some debate whether photogr
 Mixed media art combines multiple materials or techniques in a single piece. A collage might layer magazine clippings, fabric, paint, and found objects. Mixed media encourages you to experiment and break rules — there is no wrong way to combine materials if the result communicates your idea.
 
 {{< drg/safety-first >}}
-When working with art supplies, always read labels and follow safety instructions. Some materials — like spray fixatives, certain paints, and solvents — require good ventilation. Never eat or drink while using art materials, and wash your hands thoroughly when you are finished.
+When working with art supplies, always read labels and follow safety instructions. Look for the words "Conforms to ASTM D-4236," which mean the label has to warn you about long-term health hazards. Some materials — like spray fixatives, certain paints, and solvents — require good ventilation. Never eat or drink while using art materials, and wash your hands thoroughly when you are finished.
 {{< /drg/safety-first >}}
 
 ---

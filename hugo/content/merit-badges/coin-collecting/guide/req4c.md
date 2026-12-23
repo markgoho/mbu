@@ -11,7 +11,7 @@ next_title: "The Quarter"
 
 {{< drg/requirement number="4c" />}}
 
-The Roosevelt dime is a coin with a straightforward requirement — but its story is richer than its small size suggests. This tiny coin honors a president who transformed America and helped defeat polio, and its design has barely changed in nearly eighty years.
+The Roosevelt dime is a coin with a straightforward requirement — but its story is richer than its small size suggests. This tiny coin honors a president who transformed America and helped defeat polio, and its design barely changed from 1946 through 2025.
 
 ## The Roosevelt Dime (1946–Present)
 
@@ -20,8 +20,8 @@ The Roosevelt dime was introduced in 1946, one year after President Franklin D. 
 The coin was designed by **John R. Sinnock**, the Mint's Chief Engraver.
 
 **Design features to know:**
-- **Obverse:** Roosevelt's portrait facing left, with "LIBERTY" along the left rim and "IN GOD WE TRUST" along the lower left. The date appears at the bottom right, and the mint mark is just above the date. Sinnock's initials "JS" appear at the base of Roosevelt's neck.
-- **Reverse:** A torch flanked by an olive branch (on the left, symbolizing peace) and an oak branch (on the right, symbolizing strength and independence). "UNITED STATES OF AMERICA" arcs across the top, "E PLURIBUS UNUM" runs along the bottom left, and "ONE DIME" appears at the base. Sinnock's initials "JS" also appear at the base of the torch.
+- **Obverse:** Roosevelt's portrait facing left, with "LIBERTY" along the left rim and "IN GOD WE TRUST" along the lower left. The date appears at the bottom right, and the mint mark is just above the date. Sinnock's initials "JS" appear at the base of Roosevelt's neck, to the left of the date.
+- **Reverse:** A torch flanked by an olive branch (on the left, symbolizing peace) and an oak branch (on the right, symbolizing strength and independence). "UNITED STATES OF AMERICA" arcs across the top, "E PLURIBUS UNUM" runs across the field behind the torch, and "ONE DIME" appears at the base. There are no initials on this side.
 
 {{< drg/did-you-know >}}
 The dime is the smallest and thinnest U.S. coin currently in circulation, yet it is worth more than the physically larger nickel. This dates back to the days when coins were made of precious metals — the dime contained more silver (by value) than the nickel contained in base metal, so size did not determine worth.
@@ -39,16 +39,18 @@ The design itself did not change in 1965 — only the metal composition. This ma
 
 ## A Design That Endures
 
-Unlike the cent, nickel, and quarter — which have all received new reverse designs in recent decades — the Roosevelt dime has kept essentially the same design since 1946. Minor adjustments have been made (the mint mark moved from the reverse to the obverse in 1968, and the lettering has been slightly refined), but the overall design remains John Sinnock's original vision.
+Unlike the cent, nickel, and quarter — which have all received new reverse designs in recent decades — the Roosevelt dime kept essentially the same design from 1946 through 2025. Minor adjustments have been made (the mint mark moved from the reverse to the obverse in 1968, and the lettering has been slightly refined), but the overall design remains John Sinnock's original vision.
 
-This consistency makes the Roosevelt dime one of the simplest coins to collect but also one of the most understated. It does not get the attention of flashy quarter programs or bicentennial specials, but it has quietly honored Roosevelt's legacy for nearly eight decades.
+This consistency makes the Roosevelt dime one of the simplest coins to collect but also one of the most understated. It does not get the attention of flashy quarter programs or bicentennial specials, but it quietly honored Roosevelt's legacy for eight decades.
+
+**The 2026 exception:** For the nation's 250th birthday, the Mint made a special one-year dime. It shows Liberty on the front and a flying eagle on the back, with no portrait of Roosevelt. If you collect a 2026 dime, look up its designers and initials on the Mint's website.
 
 ## What to Collect
 
 For this requirement, you need:
 - **One dime dated 1965 or later** (clad Roosevelt dime)
 
-This is the easiest coin to find for this badge — any dime in your pocket almost certainly qualifies. Focus your preparation on knowing the design features, the designer (John R. Sinnock), where to find "JS" on both sides, and the story of why Roosevelt appears on this coin.
+This is the easiest coin to find for this badge — any dime in your pocket almost certainly qualifies. Focus your preparation on knowing the design features, the designer (John R. Sinnock), where to find "JS" on the front, and the story of why Roosevelt appears on this coin.
 
 {{< drg/external-link
     title="The Roosevelt Dime, 1965 to Present — CoinWeek"

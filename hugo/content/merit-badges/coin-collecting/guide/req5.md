@@ -11,7 +11,7 @@ next_title: "U.S. Currency"
 
 {{< drg/requirement number="5" />}}
 
-In 1976, the United States celebrated its 200th birthday. The Mint marked the occasion by doing something it had never done before and has never done since: temporarily replacing the reverse designs on three circulating denominations at the same time. These Bicentennial coins are among the most distinctive in American numismatic history.
+In 1976, the United States celebrated its 200th birthday. The Mint marked the occasion by doing something it had never done before: temporarily replacing the reverse designs on three circulating denominations at the same time. These Bicentennial coins are among the most distinctive in American numismatic history.
 
 ## A National Celebration
 
@@ -47,9 +47,9 @@ The obverse retains Frank Gasparro's Eisenhower portrait with the dual date. The
 
 ## Special Collector Editions
 
-In addition to the regular copper-nickel clad versions struck for circulation, the Mint also produced special **40% silver** versions of all three Bicentennial coins. These were sold in collector sets and are distinguished by their "S" mint mark (San Francisco). The silver versions have a slightly different luster and feel compared to the clad versions.
+In addition to the regular copper-nickel clad versions struck for circulation, the Mint also produced special **40% silver** versions of all three Bicentennial coins. These were sold in collector sets and have an "S" mint mark (San Francisco). Regular clad proof coins have an "S" too, so check the edge: a clad coin shows a clear copper stripe.
 
-The Mint offered three-coin sets containing all three silver Bicentennial coins in both uncirculated and proof finishes. These sets remain popular with collectors today and can be found at coin shops and online for $15–$30.
+The Mint offered three-coin sets containing all three silver Bicentennial coins in both uncirculated and proof finishes. These sets remain popular with collectors today and can be found at coin shops and online. The price goes up and down with the price of silver.
 
 {{< drg/tip >}}
 The regular (clad) Bicentennial quarter is still common in circulation — check your change carefully. The half dollar and dollar are harder to find in everyday use, but any coin shop will have them at modest prices. Having all three in hand makes your discussion with your counselor much more effective than just describing them from memory.
@@ -64,7 +64,7 @@ For collectors, the Bicentennial coins are also a case study in how temporary de
 {{< drg/be-prepared title="Talking Points for Your Counselor" >}}
 When you discuss the Bicentennial coins, consider covering these angles:
 
-- **Why three denominations?** Congress wanted the celebration to be visible in everyday commerce, so they changed the three largest circulating denominations.
+- **Why three denominations?** Congress wanted the celebration to be visible in everyday commerce, so they changed the three highest-value circulating coins.
 - **Why a design competition?** Opening the contest to the public reinforced the democratic spirit of the bicentennial.
 - **Why dual-date?** Using "1776–1976" made the coins instantly recognizable as commemoratives while keeping them in circulation.
 - **Why no 1975 coins?** The Mint began striking Bicentennial coins in 1975, so no standard-dated coins were produced for these three denominations that year.

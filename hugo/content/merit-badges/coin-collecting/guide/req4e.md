@@ -22,8 +22,10 @@ The Kennedy half dollar was created with extraordinary speed. President John F. 
 - **Reverse:** A heraldic eagle based on the Presidential Seal, designed by **Frank Gasparro**. The eagle holds an olive branch and a bundle of arrows, surrounded by a ring of 50 stars (one for each state). Gasparro's initials "FG" appear between the eagle's tail feathers and the left leg. "UNITED STATES OF AMERICA" and "HALF DOLLAR" frame the design.
 
 {{< drg/did-you-know >}}
-The 1964 Kennedy half dollar was the last 90% silver coin produced for general circulation by the U.S. Mint. From 1965 to 1970, the half dollar was struck in 40% silver (a silver-clad composition), and from 1971 onward, it has been made with the same copper-nickel clad construction as dimes and quarters.
+The 1964 Kennedy half dollar was 90% silver. That was the only year for it. From 1965 to 1970, the half dollar was struck in 40% silver (a silver-clad composition), and from 1971 onward, it has been made with the same copper-nickel clad construction as dimes and quarters.
 {{< /drg/did-you-know >}}
+
+**Check the date:** The requirement asks for a half dollar from **1965 to the present**, so a 1964 coin does not count. The 2026 half dollar has a special one-year design for the nation's 250th birthday, without Kennedy's portrait. Look up its designers on the Mint's website if you collect one.
 
 ## Why You Do Not See Them in Change
 
@@ -32,7 +34,7 @@ The Kennedy half dollar is still legal tender and still produced, but it does no
 - **Sentimental value:** From the very beginning, people saved Kennedy halves rather than spending them.
 - **Vending machines:** Most vending machines and parking meters do not accept half dollars, reducing demand.
 - **Size and weight:** At 30.6mm in diameter, the half dollar is significantly larger and heavier than a quarter, making it impractical for everyday pocket change.
-- **Low production:** The Mint now produces Kennedy halves primarily for collector rolls and bags rather than for general circulation.
+- **Low production:** Since 2002, the Mint has made most Kennedy halves for collectors rather than for everyday use.
 
 ## How to Find One
 

@@ -11,7 +11,7 @@ next_title: "Extended Learning"
 
 {{< drg/requirement number="7" />}}
 
-Art is not just a hobby — it is a career path that millions of people follow every day. Chances are, almost everything you have touched, worn, or looked at today was shaped by someone with art skills. Your phone was designed by an industrial designer. The app icons were drawn by a graphic designer. The movie you watched was created by animators, set designers, and visual effects artists. Art careers are everywhere, and many of them pay well and are in high demand.
+Art is not just a hobby — it is a career path that millions of people follow every day. Chances are, almost everything you have touched, worn, or looked at today was shaped by someone with art skills. Your phone was designed by an industrial designer. The app icons were drawn by a graphic designer. The movie you watched was created by animators, set designers, and visual effects artists. Art careers are everywhere. Pay and demand vary a lot from one to the next, so look up the numbers for the careers you choose.
 
 ### Career Fields in Art
 
@@ -36,7 +36,7 @@ Creates art through printing processes — screen printing, lithography, woodcut
 ### Design & Applied Arts
 
 **Graphic Designer**
-Creates visual content for print and digital media — logos, websites, advertisements, packaging, and branding. This is one of the most in-demand art careers. Nearly every business needs a graphic designer.
+Creates visual content for print and digital media — logos, websites, advertisements, packaging, and branding. Graphic designers work for design firms, publishers, and companies of all kinds, and many work for themselves.
 
 **Industrial / Product Designer**
 Designs the physical products people use every day — furniture, appliances, sporting goods, vehicles, and consumer electronics. Industrial designers combine art skills with engineering and user experience.
@@ -56,7 +56,7 @@ Creates clothing, shoes, and accessories. Fashion designers sketch concepts, sel
 Brings characters and stories to life through movement — in movies, TV shows, video games, and advertisements. Animators may work in 2-D (traditional drawing) or 3-D (computer-generated).
 
 **Video Game Artist**
-Creates the visual world of video games — characters, environments, textures, user interfaces, and special effects. This is one of the fastest-growing art careers.
+Creates the visual world of video games — characters, environments, textures, user interfaces, and special effects.
 
 **UX/UI Designer**
 Designs the interfaces of websites, apps, and software. UX (User Experience) designers focus on how a product works and feels. UI (User Interface) designers focus on how it looks. Both require strong visual skills.
@@ -79,7 +79,7 @@ Selects, organizes, and cares for collections of art in museums and galleries. C
 Uses art as a therapeutic tool to help people deal with stress, trauma, and mental health challenges. Art therapists work in hospitals, clinics, schools, and community centers.
 
 {{< drg/did-you-know >}}
-According to the Bureau of Labor Statistics, the median salary for graphic designers is over $50,000 per year, and UX designers earn even more — often over $80,000. Art careers are not just fulfilling — they can also be financially rewarding.
+The Bureau of Labor Statistics says the median pay for graphic designers was $62,960 in May 2025. For web and digital interface designers it was $104,000. It expects jobs for graphic designers to shrink 2 percent from 2025 to 2035, while jobs for web and digital interface designers grow 6 percent.
 {{< /drg/did-you-know >}}
 
 ### Researching Your Chosen Career
@@ -109,7 +109,7 @@ Once you have identified three careers that interest you, pick one for a deeper 
     description="An interactive tool that helps you explore careers based on your interests. Search for art-related careers and see what skills and education they require." >}}
 
 {{< drg/tip >}}
-If possible, try to talk to someone who actually works in the career you are researching. Ask your counselor, parents, or teachers if they know anyone in the field. A five-minute conversation with a working professional will teach you more than an hour of reading. Prepare two or three specific questions before reaching out.
+If possible, try to talk to someone who actually works in the career you are researching. Ask your counselor, parents, or teachers if they know anyone in the field. A five-minute conversation with a working professional will teach you more than an hour of reading. Prepare two or three specific questions before reaching out. Have a parent or guardian join any call, message, or visit with someone you do not know.
 {{< /drg/tip >}}
 
 ### Discussing with Your Counselor

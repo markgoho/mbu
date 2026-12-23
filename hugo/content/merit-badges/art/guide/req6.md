@@ -39,6 +39,7 @@ Going in with a plan will make your visit more meaningful — and give you plent
 
 {{< drg/checklist title="Before Your Visit" subtitle="Plan ahead for a great experience" >}}
 - Get permission from your parent or guardian and approval from your counselor
+- Go with your parent, guardian, or another adult your family approves, especially to an artist's studio or workshop
 - Check the venue's hours, admission cost, and any rules (some places do not allow backpacks or photography)
 - Decide if you want to focus on a particular artist, time period, or style — or explore broadly
 - Bring a small notebook and pencil for jotting down observations and artist names

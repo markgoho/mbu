@@ -50,7 +50,8 @@ For coins that deserve individual attention, collectors use two main types of ho
 **Drawbacks:**
 - More time-consuming to organize than an album
 - Capsules take up more space
-- Cardboard flips can contain PVC (a type of plastic that breaks down over time and damages coins) — you must buy "Mylar" or "archival" flips to avoid this
+- Some soft plastic flips contain PVC (a type of plastic that breaks down over time and damages coins) — buy holders marked "Mylar," "PVC-free," or "archival" to avoid this
+- Staples can scratch a coin, so press them flat and keep them away from it
 - Buying individual holders for a large collection adds up
 
 **Cost:** Cardboard flips cost about $5–$10 per 100. Hard plastic capsules cost $0.50–$1.50 each depending on size.
@@ -91,7 +92,7 @@ No matter which method you choose, a few universal rules apply:
 - Hold coins by the edges: Never touch the obverse or reverse with bare fingers. The oils on your skin can leave permanent marks.
 - Store in a cool, dry place: Heat and humidity accelerate toning and corrosion. Avoid attics, basements, and bathrooms.
 - Never clean your coins: Cleaning removes the natural surface (called "luster") and almost always reduces a coin's value. Collectors and dealers can spot a cleaned coin instantly.
-- Keep coins away from rubber bands, cardboard, and paper: These materials contain sulfur and acids that cause toning and corrosion over time.
+- Keep coins away from rubber bands and ordinary paper or cardboard: These materials can contain sulfur and acids that cause toning and corrosion over time. Buy folders and holders made for coins.
 - Use PVC-free materials only: Check labels before buying storage supplies.
 {{< /drg/checklist >}}
 

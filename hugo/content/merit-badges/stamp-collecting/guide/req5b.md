@@ -21,12 +21,12 @@ The tray holds clean water while the paper softens. After a short soak, the stam
 ### How to demonstrate it
 
 1. Cut the envelope paper around the used stamp, leaving space around it.
-2. Put the piece face up in a tray of clean lukewarm water.
+2. Put the piece face up in a tray of clean, cool water. Hot water can make the colors run.
 3. Wait until the stamp loosens from the backing paper.
 4. Lift the stamp out gently with tongs.
 5. Place it face down on a clean drying surface, then press it flat between blotting paper or clean absorbent sheets.
 
-Not every stamp should be soaked. Some self-adhesive stamps, colored envelopes, or fragile covers need different treatment. That is why careful collectors test before they rush.
+Not every stamp should be soaked. Many newer U.S. self-adhesive stamps will not come off in water, so collectors trim the envelope paper around them and keep them on it. Some other self-adhesive stamps, colored envelopes, or fragile covers need different treatment. That is why careful collectors test before they rush.
 
 {{< drg/safety-first >}}
 Do not soak rare covers, first day covers, or any item you might want to keep intact as a whole. Once you separate the stamp, you cannot undo it.
