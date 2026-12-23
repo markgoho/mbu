@@ -13,15 +13,17 @@ next_title: "Drowning Situations"
 
 {{< drg/requirement number="2b" />}}
 
-## Requirement 2a: Swimming Merit Badge
-
-### Requirement 2b: Continuous 400-Yard Swim
+## Before You Start: The Badge and the Swim
 
 Lifesaving is built on top of strong swimming. You cannot rescue someone in the water if you are struggling yourself. That is why these two prerequisites must be completed before you begin any of the rescue requirements (3–15).
 
 #### Why Swimming Comes First
 
 Imagine trying to tow an exhausted swimmer to shore while fighting to keep your own head above water. It would not work — and it would put both of you in danger. A rescuer must be a confident, capable swimmer who can cover distance efficiently and still have energy left when they arrive.
+
+**Requirement 2a:** Earn the Swimming merit badge.
+
+**Requirement 2b:** Swim 400 yards without stopping. In that swim, use front crawl, sidestroke, breaststroke, and elementary backstroke, each for at least 50 yards in a row. That adds up to 200 yards. Agree with your counselor how you will swim the rest.
 
 The 400-yard continuous swim is not just a test — it is a benchmark that proves you have the endurance and technique to handle real rescue situations.
 

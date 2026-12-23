@@ -33,7 +33,7 @@ When you practice rescues, your counselor may be busy teaching. Ask who the look
 
 **6. Ability Groups** — Swimmers are classified by a swim test: nonswimmer, beginner, and swimmer. Each group swims in an area matched to their ability. This prevents a beginner from accidentally wandering into deep water. The test is renewed every year, even if you have the Swimming merit badge. For your lifesaving training in deep water, you need to be a current swimmer.
 
-**7. Buddy System** — Every swimmer has a buddy. Buddies enter and exit the water together, stay within arm's reach of each other, and check in regularly during buddy checks. If your buddy goes under, you are the first person to notice.
+**7. Buddy System** — Every swimmer has a buddy. Buddies enter and exit the water together, stay together the whole time, watch each other, and check in regularly during buddy checks. If your buddy goes under, you are the first person to notice.
 
 **8. Discipline** — Everyone follows the rules. No running on the pool deck. No diving in shallow water. No horseplay that could push someone underwater. Discipline is not about being strict for the sake of it — it is about keeping the environment safe so everyone can have fun.
 
@@ -52,7 +52,7 @@ You might wonder why you need to learn a prevention system before you learn how 
 As you work through the rest of this merit badge, you will see Safe Swim Defense principles woven into every rescue scenario. A qualified supervisor ensures your practice sessions are safe. A buddy system means someone is watching when you perform drills. Ability groups ensure the right people are in the right part of the water.
 
 {{< drg/did-you-know >}}
-Scouting America introduced its first water safety program in 1910, making it one of the oldest organized youth aquatic safety programs in the world. Safe Swim Defense in its current eight-point form has been the standard since 1990.
+More than half of the victims in guarded pools are first noticed by someone other than the lifeguards. That is one reason for the buddy system.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

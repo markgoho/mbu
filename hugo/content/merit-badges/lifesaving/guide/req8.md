@@ -21,11 +21,12 @@ This is where your training shifts from knowledge to action. You are entering th
 
 Every swimming rescue starts with a proper water entry. You are not diving into unknown water — you are entering quickly and safely.
 
-**Stride Jump (Compact Entry):**
-- Step forward off the edge with one foot leading.
+**Stride Jump:**
+- Use it only in deep, clear water with nothing under the surface, and only from a height lower than you are tall.
+- Take one giant step out from the edge, not up. Lean slightly forward with your arms stretched out.
 - Keep your head up and eyes on the victim.
-- Squeeze your legs together and press your arms down as you enter to prevent going too deep.
-- This entry keeps you at the surface so you can start swimming immediately.
+- Snap your legs together as they enter the water, and push down with your arms. This keeps your head above water.
+- If you don't know the depth, or the water is shallow, wade in or ease in from the edge instead.
 
 Do not dive headfirst. You need to maintain visual contact with the victim, and a dive takes your eyes off them.
 
