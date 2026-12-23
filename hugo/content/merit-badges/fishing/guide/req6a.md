@@ -65,7 +65,7 @@ Share the shoreline, avoid casting across others, keep noise down, and leave the
 When anglers follow these principles, fishing resources improve.
 
 - Shorelines stay healthier and resist erosion.
-- Wildlife avoid fewer dangerous hooks and line tangles.
+- Wildlife run into fewer dangerous hooks and line tangles.
 - Water stays cleaner.
 - Fish habitat remains stronger.
 - Access stays open because landowners and agencies see respectful behavior.

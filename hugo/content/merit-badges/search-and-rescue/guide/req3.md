@@ -74,7 +74,7 @@ This is where map reading becomes SAR planning. A place last seen is your starti
 
 Natural boundaries might include rivers, ridges, lakes, cliffs, or canyon walls. Human-made boundaries might include roads, fences, rail lines, neighborhoods, campgrounds, or trailheads.
 
-The merit badge pamphlet explains confinement as creating a search perimeter that likely contains the subject. On page 67, it describes plotting the PLS or LKP, then building a search circle and looking for roads, trails, streams, or ridges that can serve as boundaries.
+The merit badge pamphlet explains confinement as creating a search perimeter that likely contains the subject. It describes plotting the PLS or LKP, then building a search circle and looking for roads, trails, streams, or ridges that can serve as boundaries.
 
 {{< drg/be-prepared title="You are marking containment on a practice map" >}}
 Do not just draw a big circle and stop there. Look for features that searchers can actually use.

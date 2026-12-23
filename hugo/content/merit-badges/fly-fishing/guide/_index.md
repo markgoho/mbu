@@ -48,7 +48,7 @@ Fly fishing is not one single style. The place you fish, the species you target,
 This is what many people picture first: standing in moving water and casting to trout in riffles, runs, and pools. Stream fly fishing rewards careful reading of current seams, underwater structure, and insect activity. A short drift in exactly the right place often matters more than a long cast.
 
 {{< drg/safety-first >}}
-Moving water is stronger than it looks. Wear secure footwear, use a wading staff when needed, and never wade deeper or faster water than you can handle safely.
+Moving water is stronger than it looks. Wear secure footwear, use a wading staff when needed, and never wade deeper or faster water than you can handle safely. Always wade with a buddy. If you fish from a boat, wear a life jacket the whole time.
 {{< /drg/safety-first >}}
 
 ### Lake and Pond Fly Fishing

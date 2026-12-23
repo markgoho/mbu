@@ -14,22 +14,22 @@ next_title: "What Goes in an SAR Pack"
 
 Most lost-person incidents start with a chain of small mistakes: no light, not enough water, poor navigation, bad clothing choices, or no way to signal. The Scout Basic Essentials break that chain. They are not just a packing checklist. They are a hazard-control system that helps you prevent trouble, stay functional if plans change, and give searchers a better chance of finding you quickly.
 
-A common way to think about the essentials is by function: navigation, sun protection, insulation, illumination, first aid supplies, fire, repair tools, nutrition, hydration, and emergency shelter. Your troop or counselor may group them slightly differently, but the safety idea stays the same: each item covers a predictable outdoor problem.
+There are ten Scout Basic Essentials: a pocketknife, first-aid kit, extra clothing, rain gear, water bottle, flashlight, trail food, matches and fire starters, sun protection, and a map and compass. Each one covers a predictable outdoor problem. Add a whistle and a signal mirror so searchers can find you.
 
 ## Match the essential to the hazard
 
 | Essential | Hazard it addresses | How it helps a lost Scout stay safe |
 | --- | --- | --- |
-| Navigation tools | Wrong turns, poor visibility, confusion | Map, compass, and approved GPS tools help you relocate yourself before the problem grows. |
+| Map and compass | Wrong turns, poor visibility, confusion | They help you work out where you are before the problem grows. A GPS device helps too, but its battery can die. |
 | Sun protection | Sunburn, overheating, dehydration | Hat, sunscreen, sunglasses, and shade habits reduce heat stress. |
-| Insulation | Cold, wind, wet weather | Extra layers help you stay warm even after delays or weather changes. |
-| Illumination | Darkness, low visibility, slow travel | A headlamp or flashlight helps you move safely or signal after sunset. |
-| First aid supplies | Blisters, cuts, bites, sprains | Small treatments early can keep a bad day from turning into an emergency. |
-| Fire | Cold and morale problems | When allowed and safe, fire can add warmth, signaling, and comfort. |
-| Repair kit and tools | Gear failure | Tape, cord, and simple tools can fix boots, packs, shelters, and clothing. |
-| Nutrition | Fatigue, poor judgment | Extra food helps maintain energy during delays. |
-| Hydration | Dehydration, heat illness | Water is one of the first limits in a search situation. |
-| Emergency shelter | Exposure to wind, rain, and cold | Even a small tarp, bivy, or space blanket can cut heat loss fast. |
+| Extra clothing | Cold and wind | Extra layers help you stay warm even after delays or weather changes. |
+| Flashlight | Darkness, low visibility, slow travel | A headlamp or flashlight helps you move safely or signal after sunset. |
+| First-aid kit | Blisters, cuts, bites, sprains | Small treatments early can keep a bad day from turning into an emergency. |
+| Matches and fire starters | Cold and morale problems | When allowed and safe, fire can add warmth, signaling, and comfort. |
+| Pocketknife | Gear failure | It cuts cord, tape, and cloth to fix boots, packs, shelters, and clothing. |
+| Trail food | Fatigue, poor judgment | Extra food helps maintain energy during delays. |
+| Water bottle | Dehydration, heat illness | Water is one of the first limits in a search situation. |
+| Rain gear | Rain, wind, and hypothermia | Staying dry is the best way to stay warm while you wait. |
 
 {{< drg/did-you-know >}}
 Many outdoor emergencies do not begin with a dramatic injury. They begin with fatigue and bad decisions caused by being cold, thirsty, sunburned, or behind schedule.
@@ -53,7 +53,7 @@ If you ever feel pressure to leave behind an essential because your pack feels h
 A lost Scout does not need to solve the entire situation alone. The better goal is to avoid making the situation worse.
 
 - Stop moving once you realize you are truly lost unless immediate danger forces you to relocate.
-- Use insulation and shelter early rather than waiting until you are cold and shaky.
+- Put on extra clothing and rain gear early rather than waiting until you are cold and shaky.
 - Ration effort, not necessarily water. Slow down, rest in shade, and reduce sweating.
 - Keep signaling tools ready in the open, not buried at the bottom of the pack.
 - Make yourself easier to find by staying near clear features when safe and by using signals at the right moments.
@@ -62,7 +62,7 @@ A lost Scout does not need to solve the entire situation alone. The better goal 
 
 - **Can I navigate?** I have the right tools and know the route.
 - **Can I handle weather?** My clothing matches the forecast and the backup forecast.
-- **Can I spend an unplanned night out?** I have enough insulation, water, and emergency shelter to stay safe.
+- **Can I spend an unplanned night out?** I have enough extra clothing, rain gear, food, and water to stay safe.
 - **Can I signal?** I have light, whistle, and other attention-getting tools where I can reach them quickly.
   {{< /drg/checklist >}}
 

@@ -46,7 +46,7 @@ Anticipate this by checking where you plan to stand before you unpack gear. Ask 
 
 Prevent slips by wearing shoes with grip, moving slowly, and keeping your area uncluttered. On a boat, stow tackle so nobody steps on it.
 
-Mitigate the risk by fishing with a buddy when possible and by keeping emergency gear easy to reach. On boats, that includes life jackets.
+Mitigate the risk by always fishing with a buddy and by keeping emergency gear easy to reach. On a boat, wear your life jacket the whole time.
 
 Respond by helping the person out of immediate danger first, then checking for head, back, or limb injuries before moving them more than necessary.
 
@@ -111,7 +111,7 @@ You hear a low rumble and see dark clouds building across the water.
 - **Step one:** Reel in immediately and stop casting.
 - **Step two:** Secure rods and move away from the shoreline or boat launch.
 - **Step three:** Head to a building or vehicle, not a picnic shelter or lone tree.
-- **Step four:** Wait until the storm has clearly passed before returning.
+- **Step four:** Stay inside until at least 30 minutes after the last thunder you hear.
 {{< /drg/be-prepared >}}
 
 ### Talk Like an Angler Who Plans Ahead

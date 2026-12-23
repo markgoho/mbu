@@ -59,7 +59,7 @@ This knot joins two fishing lines together, often lines of different materials o
 
 This knot attaches fishing line to the reel spool.
 
-**How it is used:** Wrap the line around the spool, tie an overhand knot in the tag end, tie another overhand knot in the standing part area as a stopper, and tighten so the knot cinches onto the spool.
+**How it is used:** Pass the line around the spool, then tie an overhand knot around the main line with the tag end. Tie a second overhand knot in the tag end as a stopper. Pull the main line so the first knot slides down tight on the spool and the stopper jams against it.
 
 **When to use it:** When loading new line onto a reel.
 

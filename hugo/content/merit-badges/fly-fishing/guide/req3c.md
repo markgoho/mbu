@@ -23,9 +23,9 @@ This method is useful when you want a permanent or semi-permanent leader connect
 
 ## Option 2: Loop-to-Loop Connection
 
-Many modern fly lines have a welded loop at the front end. Some leaders are sold with a loop in the butt section too. If both sides have loops, you can connect them quickly by passing the leader loop through the fly-line loop and then threading the leader through its own loop.
+Many modern fly lines have a welded loop at the front end. Some leaders are sold with a loop in the butt section too. If both sides have loops, you can connect them quickly. Slide the leader's loop over the fly-line loop. Then pass the other end of the leader through the fly-line loop and pull it all the way through until the two loops lock together.
 
-This creates a handshake-style connection that is easy to change.
+The loops should look like two hands shaking, or a square knot. If one loop is folded back and choking the other, take it apart and try again.
 
 ### Why anglers like loop-to-loop
 

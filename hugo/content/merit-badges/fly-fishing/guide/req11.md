@@ -52,7 +52,7 @@ Simple cooking methods are often best for Scouts:
 - Baking
 - Camp stove skillet cooking
 
-The goal is to cook the fish until it is done safely and flakes easily. Avoid undercooking. Also avoid leaving raw fish warm for long periods.
+Cook the fish to 145°F, or until the flesh is opaque and flakes easily with a fork. Avoid undercooking. Also avoid leaving raw fish warm for long periods.
 
 {{< drg/checklist title="Safe Fish-to-Meal Process" subtitle="A smart sequence from catch to camp kitchen" >}}
 - **Confirm it is legal and safe to keep**: Regulations and health advisories first

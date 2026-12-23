@@ -39,7 +39,7 @@ Mosquitoes, biting flies, chiggers, ticks, and stinging insects are part of fish
 
 **Prevention:** Use insect repellent, wear long sleeves or pants when appropriate, avoid heavy brush, and check for ticks after the trip.
 
-**Treatment:** Clean the bite or sting area, use a cold pack for swelling or pain, and try not to scratch. Remove ticks promptly with tweezers by pulling steadily near the skin. Watch for allergic reactions or signs of tick-borne illness.
+**Treatment:** Clean the bite or sting area, use a cold pack for swelling or pain, and try not to scratch. Remove ticks promptly with tweezers by pulling steadily near the skin. Watch for signs of tick-borne illness. Trouble breathing, a swollen face or throat, or hives all over means a severe allergic reaction. Call 911, and help the person use their epinephrine auto-injector if they have one.
 
 ### Hypothermia
 
@@ -47,7 +47,7 @@ Hypothermia happens when the body loses heat faster than it can make it. Rain, w
 
 **Prevention:** Dress in layers, bring rain gear, avoid staying wet, and pack dry clothes.
 
-**Treatment:** Move the person out of wind and wet conditions, replace wet clothing with dry layers, warm them gradually, and give warm drinks only if they are alert and able to swallow. Serious cases need medical help.
+**Treatment:** Move the person out of wind and wet conditions, replace wet clothing with dry layers, warm them gradually, and give warm drinks only if they are alert and able to swallow. Shivering, confusion, slurred speech, clumsy hands, or sleepiness are warning signs. Get medical help as soon as you can, and call 911 if the person is confused, very sleepy, or passed out.
 
 ### Dehydration
 

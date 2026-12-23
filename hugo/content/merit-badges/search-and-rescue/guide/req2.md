@@ -67,7 +67,7 @@ A good signal is noticeable, repeatable, and easy to interpret as human-made. Se
 
 Useful signals include:
 
-- **Sound:** Whistle blasts carry farther than yelling and use less energy.
+- **Sound:** Whistle blasts carry farther than yelling and use less energy. Three of anything, such as three blasts, is a call for help.
 - **Light:** Flashlights, headlamps, or mirror flashes work well in open areas.
 - **Movement:** Waving a bright jacket or tarp can catch attention.
 - **Ground signals:** Large shapes in open terrain can help aircraft see you.

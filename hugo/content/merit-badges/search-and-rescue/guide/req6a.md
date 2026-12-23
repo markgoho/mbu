@@ -5,7 +5,7 @@ group_title: "6. Search Procedure Skills"
 req_number: "6a"
 req_path: "6.a"
 prev: "/merit-badges/search-and-rescue/guide/req6/"
-prev_title: "Choose Four Search Procedure Skills"
+prev_title: "Search Procedures and Terms"
 next: "/merit-badges/search-and-rescue/guide/req6b/"
 next_title: "PLS and LKP"
 ---

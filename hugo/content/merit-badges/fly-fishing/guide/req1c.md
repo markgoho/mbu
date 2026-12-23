@@ -29,7 +29,7 @@ Do **not** try to remove the hook yourself if:
 A hook in the eye or face is always an emergency. Stabilize the area as best you can, do not yank on the hook, and get professional medical help immediately.
 {{< /drg/safety-first >}}
 
-If the hook is in the arm, shallow, and the situation is calm, you may be able to explain the correct field response to your counselor.
+Even for a hook in the arm, the *Fly-Fishing* merit badge pamphlet says to cut the line and let a doctor remove it if possible. The steps below are for when you can't reach a doctor and the hook is shallow and in a safe place. Be ready to explain them to your counselor.
 
 ## The Basic Removal Idea
 
@@ -41,15 +41,19 @@ A common field method for a barbed hook in the arm is the **string-yank techniqu
 
 1. **Stay calm and stop movement.** Secure the rod and line so nothing tugs on the hook.
 2. **Assess the location.** Make sure it is really an arm injury and not near a sensitive structure.
-3. **Clean the surrounding skin** if supplies are available.
-4. **Choose an appropriate removal method** only if the hook is shallow and safe to address in the field.
+3. **Get ready.** Cut the fishing line. Wash your hands, put on disposable gloves and eye protection, and clean the skin around the hook.
+4. **Choose the method.** If the barb is under the skin, use the string-yank method below. If the barb already shows through the skin, cut off the barbed end with wire cutters, then back the rest of the hook out the way it went in.
 5. **Control bleeding and clean the wound** after removal.
 6. **Bandage the area** and monitor for infection.
-7. **Seek medical care** if there is any doubt, especially for tetanus concerns or deep punctures.
+7. **See a doctor as soon as you can.** The risk of infection is high with any puncture wound, and the person may need a tetanus shot.
 
 ## What the String-Yank Method Does
 
-In the string-yank method, a loop of strong line is placed around the bend of the hook while pressure is applied to the shank. The quick pull backs the barb out along the entry path. It works best on a single hook embedded in fleshy tissue like the arm.
+1. Wrap a 3-foot length of fishing line around the bend of the hook, and wrap the ends securely around your finger.
+2. Hold the arm flat and still. Push down firmly on the shank, so it lies along the skin. This frees the barb.
+3. Keep everyone else well back. While you keep pressing, give the line a quick, sharp jerk straight back along the skin, away from the eye of the hook. Watch out for the hook as it flies free.
+
+It works best on a single hook in fleshy tissue like the arm.
 
 The important point for your counselor discussion is *why* it works: pressing down on the shank helps disengage the barb, and the quick pull follows the same path the hook took going in. A slow pull usually hurts more and tears more tissue.
 
