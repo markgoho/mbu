@@ -38,7 +38,7 @@ A good memory trick is this: **score and slip** go together. Scratch first, then
 
 **Bone dry** — Clay that feels room-temperature dry and has no visible moisture left. At this stage it is very fragile.
 
-**Greenware** — Any unfired clay object after it has been formed and dried.
+**Greenware** — Any clay piece that has been formed but not fired yet, whether it is still damp or fully dry.
 
 **Bisque** — Pottery that has gone through its first firing. Bisque ware is harder than greenware but still porous enough to absorb glaze.
 

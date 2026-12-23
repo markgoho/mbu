@@ -68,7 +68,7 @@ Start with the biggest forms first. If you want to make an owl, dragon, or face,
 
 - Build around a solid form, not a pile of tiny details.
 - Watch for weak overhangs like arms, ears, wings, or tails.
-- Hollow very thick sections if your instructor recommends it so the piece dries and fires more safely.
+- Hollow out any part thicker than about ½ inch. The pamphlet says it must be hollow, or it can break in the kiln.
 - Add texture only after the main proportions look right.
 
 {{< drg/tip >}}
