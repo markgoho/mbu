@@ -7,7 +7,8 @@ on:
   pull_request:
     types: [closed]
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   delete_previews:
@@ -18,6 +19,11 @@ jobs:
       PROJECT: merit-badge-university
       PR: ${{ github.event.pull_request.number }}
     steps:
+      # The channel commands refuse to run without firebase.json.
+      - uses: actions/checkout@v7.0.0
+        with:
+          sparse-checkout: firebase.json
+          sparse-checkout-cone-mode: false
       - name: Delete the PR's channels on both sites
         shell: bash # Sets pipefail, so that a failed list fails the job.
         env:
@@ -29,7 +35,7 @@ jobs:
           for site in merit-badge-university mbu-platform; do
             # action-hosting-deploy names a channel pr<number>-<branch>.
             channels=$(firebase hosting:channel:list --project "$PROJECT" --site "$site" --json |
-              jq -r --arg prefix "pr$PR-" '.result.channels[].name | split("/") | last | select(startswith($prefix))')
+              jq -r --arg prefix "pr$PR-" 'if .status == "error" then error(.error) else .result.channels[].name end | split("/") | last | select(startswith($prefix))')
             for channel in $channels; do
               firebase hosting:channel:delete "$channel" --project "$PROJECT" --site "$site" --force
             done
