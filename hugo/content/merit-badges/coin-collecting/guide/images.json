@@ -3,31 +3,37 @@
   "style_context": "Coin collecting (numismatics) — coins, currency, minting process, collecting equipment, and coin shows",
   "images": [
     {
-      "id": "coin-striking-process",
+      "id": "coin-six-steps",
       "file": "req1.md",
       "style": "diagram",
-      "description": "A clean educational diagram showing six steps of coin production in a horizontal flow. Step 1: a metal coil being fed into a machine. Step 2: a blanking press punching circular blanks from the strip. Step 3: an annealing furnace with heat waves. Step 4: an upsetting mill adding a raised rim to a blank. Step 5: a coining press with upper and lower dies striking a planchet. Step 6: finished coins cascading into a collection bin. Each step is labeled with a number and short description. Arrows connect the steps left to right. Clean white background with blue and gray tones.",
-      "width": 800,
-      "height": 447,
-      "v": "69475a80"
+      "drawn": true,
+      "description": "Making a coin: A roll of metal, B punch out blanks, C heat and wash, D raise the rim, E strike both sides at once, F check and count",
+      "value": "Shows the order of the steps and what happens to the metal.",
+      "width": 1320,
+      "height": 900,
+      "v": "af0f4fe1"
     },
     {
-      "id": "us-mint-facilities-map",
+      "id": "mint-locations-map",
       "file": "req1.md",
-      "style": "infographic",
-      "description": "A simplified map of the United States showing the locations of all active U.S. Mint facilities. Philadelphia PA is marked with a P, Denver CO with a D, San Francisco CA with an S, West Point NY with a W, Washington DC labeled as Headquarters, and Fort Knox KY labeled as Bullion Depository. Each location has a small pin icon and its city name. The map uses a clean, minimal style with a light blue background for water, light gray for states, and bold colored markers for each facility. A small legend explains what each facility does.",
-      "width": 800,
-      "height": 447,
-      "v": "27ea9929"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Map of the United States. Coins are made in San Francisco (S), Denver (D), Philadelphia (P) and West Point (W). Washington has the Mint's offices and Fort Knox is a vault",
+      "value": "Shows where each mint mark comes from.",
+      "width": 1640,
+      "height": 960,
+      "v": "ab252e1a"
     },
     {
-      "id": "coin-anatomy-labeled",
+      "id": "coin-parts",
       "file": "req2.md",
       "style": "diagram",
-      "description": "A large educational diagram showing a quarter from three perspectives. Left: the obverse (front) with labeled callout lines pointing to the portrait of Washington, LIBERTY text, IN GOD WE TRUST motto, date, mint mark, and designer initials JFL. Center: a cross-section cutaway of the coin edge showing the three-layer clad construction with copper core between two copper-nickel outer layers, each layer labeled. Right: the reverse (back) with labeled callouts pointing to the eagle design, E PLURIBUS UNUM, UNITED STATES OF AMERICA, QUARTER DOLLAR denomination, and reeded edge detail. Clean white background, precise technical illustration style.",
-      "width": 800,
-      "height": 447,
-      "v": "9aec08c2"
+      "drawn": true,
+      "description": "Drawing of a made-up quarter. The front shows the rim, the date and the mint mark. The back shows the value. The edge has reeding, with a copper core between two layers of copper-nickel",
+      "value": "Names the parts and shows which way the layers run.",
+      "width": 1300,
+      "height": 1130,
+      "v": "f5b32559"
     },
     {
       "id": "coin-show-floor",
