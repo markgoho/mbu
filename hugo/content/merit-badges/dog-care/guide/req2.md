@@ -54,7 +54,7 @@ If you need a solid starter list for your counselor, these ten parts are excelle
 
 You can absolutely learn more than ten, and that is often helpful.
 
-{{< drg/image src="images/dog-anatomy-labeled.avif" alt="Side-view dog anatomy diagram labeling major external body parts including muzzle, withers, brisket, hock, and paw" >}}
+{{< drg/image src="images/dog-body-parts.avif" alt="Side view of a dog with labels for the nose, stop, ears, muzzle, neck, chest, withers, back, abdomen, tail, elbow, pastern, stifle, hock and paw" >}}
 
 {{< drg/checklist title="How to Practice Dog Anatomy" subtitle="Make the body terms stick" >}}
 - **Use a real dog if it is safe and calm:** Point gently and say each term out loud.

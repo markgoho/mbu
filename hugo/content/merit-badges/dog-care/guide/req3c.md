@@ -25,8 +25,6 @@ One of the biggest causes of family frustration is getting a dog that needs far 
 
 A lower-energy dog may still need walks and play, but the daily commitment will usually be different. Families should be honest about how much activity they can really provide in all seasons, not just on their best days.
 
-{{< drg/image src="images/dog-selection-comparison.avif" alt="Side-by-side comparison of a high-energy active dog outdoors and a calm lower-energy companion dog resting indoors" >}}
-
 ### Size and Strength
 
 Size affects space, handling, food cost, travel, and safety. A giant dog in a small apartment creates different challenges from a toy breed in the same space. Strength matters too. A powerful dog that pulls hard on leash may be difficult for some family members to control.

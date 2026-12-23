@@ -34,7 +34,13 @@ If your pet is part of a family routine, make sure you can show which part of th
 Short notes beat perfect notes. A log entry like "Fed 1 cup kibble, fresh water, 20-minute walk, checked ears, no issues" is far more useful than waiting a week and trying to remember everything at once.
 {{< /drg/tip >}}
 
-{{< drg/image src="images/pet-care-log-example.avif" alt="Sample weekly pet care log showing feeding, cleaning, exercise, and health-check entries across several days" >}}
+Here is a sample log for a dog:
+
+| Day | Food and water | Cleaning | Exercise | Health check |
+|---|---|---|---|---|
+| Monday | 1 cup, twice; fresh water | Washed bowls | 20-minute walk | Ears clean |
+| Tuesday | 1 cup, twice; fresh water | Shook out bed | 30-minute walk | Ate less than usual |
+| Wednesday | 1 cup, twice; fresh water | Brushed coat | 20-minute walk | Appetite back to normal |
 
 ## Build a Routine You Can Actually Keep
 
