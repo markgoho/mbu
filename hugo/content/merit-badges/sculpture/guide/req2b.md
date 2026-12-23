@@ -35,7 +35,7 @@ A simple shape completed neatly is better than a complicated shape that traps th
 
 ### 1. Prepare the original
 
-Clean and dry the fruit or vegetable. Decide how it will sit while the mold material goes around it. You may need clay, a tray, or another support to keep it stable.
+Clean and dry the fruit or vegetable. Coat it with a thin layer of petroleum jelly or oil so the plaster will not stick. Decide how it will sit while the mold material goes around it. You may need clay, a tray, or another support to keep it stable.
 
 ### 2. Build the mold
 
@@ -43,7 +43,7 @@ The requirement asks for a **plaster** mold. Plaster sets quickly, so have your 
 
 ### 3. Make the copy
 
-Once the mold is ready, you can create a copy by filling it with casting material. The copy will reveal how well you planned the mold, sealed details, and handled cleanup.
+Once the mold is ready, coat the inside with petroleum jelly or oil. Then create a copy by filling it with casting material. The copy will reveal how well you planned the mold, sealed details, and handled cleanup.
 
 {{< drg/checklist title="Mold-making success habits" subtitle="Small setup choices make a big difference" >}}
 - Protect the table before mixing plaster.
@@ -85,7 +85,7 @@ Your exact materials may vary, but your counselor will likely want to hear about
 - mixing container and stir tool
 - plaster or casting material
 - support tray or work surface protection
-- release strategy if your counselor recommends one
+- petroleum jelly or oil, so the plaster does not stick
 - cleanup tools and water source
 - carving or smoothing tools for light finishing after the cast is removed
 

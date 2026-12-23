@@ -36,7 +36,7 @@ Different tools create different risks. Soft clay tools may seem mild, but loop 
 
 The sculpture pamphlet gives a few especially important reminders. When using knives and chisels for wood or other carving work, carve away from your body. Pay attention to where your fingers are holding the material. Take your time instead of forcing the cut. When carving or chipping, wear protective goggles so flying chips do not hit your eyes.
 
-If you use electrical equipment such as a grinder, avoid loose-fitting clothes that could catch. Follow the instructions for the specific tool, and do not use equipment unless a qualified adult has shown you how.
+Pocketknives take some training first. Scouting America's tool-use rules say you need your Totin' Chip to use one. Metal grinders are for adults only, so stand well back if an adult runs one. For any other electrical tool, ask your counselor what the rules allow at your age, follow the tool's instructions, and avoid loose clothes that could catch.
 
 {{< drg/safety-first >}}
 Never try to hold a piece in one hand while cutting forcefully toward that hand with the other. Clamp, brace, or stabilize the material first. A rushed cut is one of the easiest ways to turn an art project into an emergency.
