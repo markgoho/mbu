@@ -59,7 +59,13 @@ A useful beginner IAP includes:
 
 {{< drg/requirement number="7c" />}}
 
-Even if your local team or counselor uses different wording, the point of a PAUSE briefing is the same: stop before movement, look at the risk picture, and make sure the team is ready.
+PAUSE is Scouting America's last safety check before an activity starts:
+
+- **P**ause before you start.
+- **A**ssess possible hazards.
+- **U**nderstand how to proceed safely.
+- **S**hare your plan with others.
+- **E**xecute the activity safely.
 
 A strong Scout-level PAUSE briefing should cover:
 
@@ -70,7 +76,7 @@ A strong Scout-level PAUSE briefing should cover:
 - **Emergency actions:** What to do if someone is hurt or if the team finds the subject.
 
 {{< drg/safety-first >}}
-A practice mission should stay within the skills and supervision level of your group. Avoid technical terrain, moving water, night operations beyond your group's ability, and any scenario that creates a real rescue hazard.
+Plan this exercise with adult leaders, use buddy pairs, and tell the people nearby that it's only practice. A practice mission should stay within the skills and supervision level of your group. Avoid technical terrain, moving water, night operations beyond your group's ability, and any scenario that creates a real rescue hazard.
 {{< /drg/safety-first >}}
 
 ## Requirement 7d

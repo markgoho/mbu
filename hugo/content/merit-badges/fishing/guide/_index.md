@@ -56,7 +56,7 @@ Look for places where fish naturally gather: near weeds, fallen logs, rocks, sha
 Fishing from a boat lets you reach deeper water, offshore structure, and spots that shore anglers cannot easily access. It also adds extra responsibilities like life jackets, weather awareness, and safe movement around hooks and gear.
 
 {{< drg/safety-first >}}
-On a boat, wear a properly fitted life jacket when conditions require it or whenever the operator says to. Keep decks uncluttered, stay aware of hooks during casts, and never stand up suddenly in a small craft without checking your balance.
+On a boat, always wear a properly fitted, U.S. Coast Guard–approved life jacket, and follow Scouting America's Safety Afloat plan. Keep decks uncluttered, stay aware of hooks during casts, and never stand up suddenly in a small craft without checking your balance.
 {{< /drg/safety-first >}}
 
 ### Fly Fishing

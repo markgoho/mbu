@@ -54,7 +54,7 @@ Plan harder travel for cooler parts of the day, drink often, wear light clothing
 Shivering, fumbling hands, slurred speech, confusion, and stumbling are common early signs. Later, the person may stop shivering and become sleepy or hard to wake.
 
 ### First aid for hypothermia
-Get the person out of wind, rain, snow, or cold water. Replace wet clothing with dry layers, insulate the head and torso, and warm the person gradually with blankets or body heat. Give warm drinks only if the person is awake and can swallow.
+Get the person out of wind, rain, snow, or cold water. Get medical help as soon as you can, and call 911 if the person is confused, very sleepy, or passed out. Handle them gently. Replace wet clothing with dry layers, insulate the head and torso, and warm the person gradually with blankets or body heat. Give warm drinks only if the person is awake and can swallow.
 
 ### Prevention of hypothermia
 Stay dry, add layers early, eat and drink regularly, and protect yourself from wind. Cold rain at 50°F can be more dangerous than dry snow because wet clothing steals heat fast.
@@ -67,7 +67,7 @@ Stay dry, add layers early, eat and drink regularly, and protect yourself from w
 Shock means the body is not moving enough blood to vital organs. Look for pale or cool skin, weakness, restlessness, fast breathing, confusion, and a weak pulse.
 
 ### First aid for shock
-Call for help and treat the cause if you can do so safely. Have the person lie down, protect them from cold or heat, control bleeding, and keep them calm. Do not give food or drink if surgery or vomiting may become an issue.
+Call 911 and treat the cause if you can do so safely. Have the person lie down, protect them from cold or heat, control bleeding, and keep them calm. Do not give food or drink.
 
 ### Prevention of shock
 Prevent severe injuries from getting worse, control bleeding quickly, and respond early to heat, cold, dehydration, and allergic reactions before the whole body starts to fail.
@@ -93,7 +93,7 @@ Wear broken-in footwear, dry socks, and shoes that fit. Fix hot spots as soon as
 Pain, tearing, blurred vision, redness, light sensitivity, or the feeling that something is stuck in the eye all matter. Any change in vision is serious.
 
 ### First aid for eye injuries
-Do not rub the eye. If loose dirt is present, flush gently with clean water. If an object is stuck in the eye or there is major trauma, protect the eye without pressing on it and get medical help right away.
+Do not rub the eye. If loose dirt is present, flush gently with clean water. If a chemical such as stove fuel gets in the eye, flush it with clean water right away for at least 15 minutes and get medical help. If an object is stuck in the eye or there is major trauma, protect the eye without pressing on it and get medical help right away.
 
 ### Prevention of eye injuries
 Wear eye protection when needed, avoid snapping branches back into people behind you, and be careful with campfire smoke, dust, and chemicals such as stove fuel.
@@ -147,7 +147,7 @@ Do not swat wildly at bees. Watch where you place hands and feet, avoid scented 
 Many bites are minor and look like other insect bites. Serious bites may cause stronger pain, cramping, sweating, or a worsening wound.
 
 ### First aid for spider bites
-Wash the area, keep the person calm, and get medical advice if symptoms grow worse or if a dangerous spider may be involved. Save a photo of the spider only if this can be done safely.
+Wash the area with soap and water, use a cold pack, and keep the person calm. If a black widow or brown recluse may have done it, or symptoms grow worse, get medical care or call Poison Control at 1-800-222-1222. Call 911 for trouble breathing or severe cramps. Save a photo of the spider only if this can be done safely.
 
 ### Prevention of spider bites
 Shake out boots, gloves, and sleeping gear before use. Avoid reaching blindly into woodpiles, rock cracks, and dark storage spaces.
@@ -160,7 +160,7 @@ Shake out boots, gloves, and sleeping gear before use. Avoid reaching blindly in
 Expect immediate pain, tingling, or numbness. In more serious cases, muscle twitching, trouble swallowing, or breathing problems may appear.
 
 ### First aid for a scorpion sting
-Wash the area, apply a cool compress, keep the person still, and get medical help if symptoms are severe or the person is very young, elderly, or medically fragile.
+Wash the area, apply a cool compress, and keep the person still. Call Poison Control at 1-800-222-1222 for advice. Call 911 for trouble breathing or swallowing, muscle twitching, or roving eyes. Get a child who has been stung to medical care right away.
 
 ### Prevention of a scorpion sting
 Check shoes, sleeping bags, and clothing before use in scorpion country. Keep tents zipped and avoid putting hands under rocks or logs without looking first.
@@ -186,7 +186,7 @@ Never approach, corner, feed, or try to rescue wild animals yourself. Animals th
 Pain, swelling, fang marks, nausea, weakness, and worsening tissue damage may appear. Some bites start mildly and worsen later.
 
 ### First aid for a venomous snakebite
-Call for emergency help. Keep the person calm, limit movement, and keep the bitten area still. Remove rings or tight gear before swelling increases. Do not cut the wound, suck out venom, or apply a tourniquet.
+Call for emergency help. Keep the person calm, limit movement, and keep the bitten area still. Remove rings or tight gear before swelling increases. Do not cut the wound, suck out venom, put ice on it, or apply a tourniquet.
 
 ### Prevention of a venomous snakebite
 Watch where you step or place hands, especially around rocks, logs, and tall grass. Give snakes space and never try to handle one.

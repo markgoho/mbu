@@ -60,7 +60,7 @@ Early signs include shivering, clumsiness, numb hands, slow thinking, and slurre
 
 **Prevention:** Dress in layers, avoid staying wet, bring rain gear, and pack dry spare clothing if conditions are cold. Limit time in cold water and eat and drink enough to keep your body fueled.
 
-**Treatment:** Move the person out of wind and wet conditions, remove wet clothing if possible, wrap them in dry layers and blankets, and warm them gradually. Give warm drinks only if they are alert and able to swallow.
+**Treatment:** Move the person out of wind and wet conditions, remove wet clothing if possible, wrap them in dry layers and blankets, and warm them gradually. Give warm drinks only if they are alert and able to swallow. Get medical help as soon as you can, and call 911 if the person is confused, very sleepy, or passed out.
 
 ## Hot Problems: Dehydration, Heat Exhaustion, and Heatstroke
 

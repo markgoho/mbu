@@ -22,7 +22,7 @@ A young child may wander without understanding that they are lost, may not respo
 
 ## Teenager
 
-On page 56, the pamphlet describes youth ages 13 to 15 as more likely to be exploring, traveling in groups, using trails or shortcuts, heading toward landmarks or high points, and sometimes panicking into poor choices. That means a search plan for a teenager may look farther from the start point than it would for a very young child, with extra attention to trails, ridges, favorite hangouts, and obvious adventure routes.
+The pamphlet says youth ages 13 to 15 often get lost in groups while exploring. They rarely travel far if they are in a group, and they usually answer calls and whistles. Some panic and make poor choices. That means a search plan for a teenager checks trails, shortcuts, landmarks, high points, and water, and includes calling out and listening for an answer. Searchers also ask friends about favorite places and hideouts.
 
 ## Adult
 

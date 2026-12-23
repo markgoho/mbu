@@ -50,7 +50,7 @@ What matters most is safe food handling:
 
 - keep raw fish cold until cooking,
 - avoid cross-contamination with ready-to-eat food,
-- cook thoroughly,
+- cook the fish to 145°F, or until the flesh is opaque and flakes easily with a fork,
 - and clean tools and surfaces afterward.
 
 A simple seasoning and careful cooking often tastes better than trying to hide the fish under too many ingredients.

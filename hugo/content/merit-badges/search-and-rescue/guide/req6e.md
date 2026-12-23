@@ -24,7 +24,7 @@ Urgency means deciding how quickly and aggressively the search must begin. The m
 
 {{< drg/inherited-requirement number="6e2" req_path="6.e.2" />}}
 
-Confinement means setting a search perimeter that likely contains the subject and beyond which they are unlikely to pass without being noticed. On page 67, the pamphlet describes using the PLS or LKP, then looking for roads, trails, streams, ridges, and other boundaries that can help hold the search area.
+Confinement means setting a search perimeter that likely contains the subject and beyond which they are unlikely to pass without being noticed. The pamphlet describes using the PLS or LKP, then looking for roads, trails, streams, ridges, and other boundaries that can help hold the search area.
 
 ## Requirement 6e3
 

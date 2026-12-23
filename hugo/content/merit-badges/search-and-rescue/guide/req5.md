@@ -7,7 +7,7 @@ req_path: "5"
 prev: "/merit-badges/search-and-rescue/guide/req4/"
 prev_title: "How the Command System Works"
 next: "/merit-badges/search-and-rescue/guide/req6/"
-next_title: "Choose Four Search Procedure Skills"
+next_title: "Search Procedures and Terms"
 ---
 
 {{< drg/requirement number="5" />}}
@@ -85,6 +85,6 @@ A strong answer for this requirement does not just name the team. It explains th
 Now that you know the major team types, move into the vocabulary and planning ideas that searchers use when they talk through a mission.
 
 {{< drg/next-page
-    text="Move from team types to search procedure choices."
-    teaser="Choose four SAR procedure topics and learn how searchers describe and plan the mission."
+    text="Move from team types to search procedures."
+    teaser="Work through five SAR procedure topics and learn how searchers describe and plan the mission."
     url="/merit-badges/search-and-rescue/guide/req6/" >}}
