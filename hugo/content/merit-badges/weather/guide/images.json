@@ -15,12 +15,12 @@
     {
       "id": "cloud-types-by-height",
       "file": "req6.md",
-      "description": "Clouds by height. High, above 20,000 feet: cirrus, cirrocumulus and cirrostratus. Middle, 6,500 to 20,000 feet: altocumulus and altostratus. Low, below 6,500 feet: stratus, stratocumulus, cumulus and nimbostratus. A cumulonimbus rises from the low level into the high level",
+      "description": "Clouds by height. High, above 20,000 feet: cirrus, cirrocumulus and cirrostratus. Middle, 6,500 to 20,000 feet: altocumulus and altostratus. Low, below 6,500 feet: stratus, stratocumulus and cumulus. Nimbostratus starts in the middle level and reaches down into the low one, with rain below it. A cumulonimbus rises from the low level into the high level",
       "value": "Sorts the cloud names by level",
       "drawn": true,
       "width": 1400,
       "height": 1390,
-      "v": "0d929ecb"
+      "v": "35722f9e"
     },
     {
       "id": "water-cycle-hills-to-sea",
