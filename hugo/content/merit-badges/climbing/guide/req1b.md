@@ -21,7 +21,7 @@ Climbing in warm weather puts you at risk for heat-related illness. The progress
 
 **First aid for heat exhaustion:** Move the person to shade. Have them lie down with feet elevated. Cool them with wet cloths on the neck, armpits, and forehead. Give small sips of water. If they do not improve in 15 minutes, this is a medical emergency.
 
-**First aid for heat stroke:** This is life-threatening. The person may be confused, have hot and dry skin, or lose consciousness. Call 911 immediately. Cool them aggressively — pour water over them, fan them, pack ice around the neck and armpits.
+**First aid for heat stroke:** This is life-threatening. The person may be confused, have hot skin that is dry or sweaty, or lose consciousness. Call 911 immediately. Cool them aggressively — pour water over them, fan them, pack ice around the neck and armpits. Do not give them anything to drink.
 
 {{< drg/safety-first >}}
 Heat stroke can kill. If someone stops sweating on a hot day, becomes confused, or has skin that feels hot and dry, treat it as a medical emergency. Cool first, call 911, and do not leave them alone.

@@ -101,7 +101,7 @@ Prevent heat problems by drinking water regularly, wearing light clothing in hot
 
 Heat exhaustion often includes heavy sweating, weakness, headache, nausea, dizziness, and cool clammy skin. Move the person to shade, loosen clothing, cool them, and give small, frequent sips of cool water if they are alert. Stay with them. If they do not get better soon, get medical care.
 
-Heatstroke is an emergency. Warning signs include confusion, altered behavior, fainting, and very high body temperature. Call 911, then cool the person fast. Move them to shade, take off extra clothing, soak them with cold water, and fan them. Put cold, wet cloths on the head, neck, armpits, and groin. Do not give drinks to someone who is confused or passed out.
+Heatstroke is an emergency. Warning signs include confusion, altered behavior, fainting, and very high body temperature. Call 911, then cool the person fast. Move them to shade, take off extra clothing, soak them with cold water, and fan them. Put cold, wet cloths on the head, neck, armpits, and groin. Do not give them anything to drink.
 
 ### Cold reactions and hypothermia
 

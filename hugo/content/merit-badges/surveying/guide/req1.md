@@ -102,7 +102,7 @@ Hot weather can lead to heavy sweating, dizziness, cramps, headache, nausea, and
 
 **Heat exhaustion** means heavy sweating, dizziness, headache, nausea, or weakness. Move the person to a cool place, loosen or take off extra clothing, put cool wet cloths on the head and neck, and give small sips of cool water. Stay with the person and have them checked by a doctor or clinic. If you can't get to one, call 911.
 
-**Heatstroke can kill.** The signs are confusion, slurred speech, passing out, or a very hot body, with or without sweat. Call 911. While you wait, move the person to shade and cool them fast with cold water or an ice bath. If you can't do that, wet the skin and clothes and fan them. Don't give a confused person anything to drink.
+**Heatstroke can kill.** The signs are confusion, slurred speech, passing out, or a very hot body, with or without sweat. Call 911. While you wait, move the person to shade and cool them fast with cold water or an ice bath. If you can't do that, wet the skin and clothes and fan them. Do not give them anything to drink.
 
 {{< drg/video
     title="Heat and Cold Emergencies - How to Treat Dehydration (video)"

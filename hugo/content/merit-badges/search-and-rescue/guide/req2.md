@@ -50,7 +50,7 @@ Weather changes where you can travel, how fast you can move, what gear you need,
 
 Seasonal weather affects larger choices: snowpack, swollen creeks, hunting seasons, fire restrictions, heat risk, and daylight hours. Daily weather affects tactical choices: when to start, whether to take exposed ridges, how much water to carry, and whether fog or storms may block visibility.
 
-Page 41 of the merit badge pamphlet warns Scouts to know the weather where they are going and to understand how quickly it can change. That is why trip plans should include forecast checks and backup decisions, not just a destination.
+The merit badge pamphlet warns Scouts to know the weather where they are going and to understand how quickly it can change. That is why trip plans should include forecast checks and backup decisions, not just a destination.
 
 | Condition | Trip-plan change it may require |
 | --- | --- |

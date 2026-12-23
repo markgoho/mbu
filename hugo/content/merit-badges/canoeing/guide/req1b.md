@@ -55,11 +55,11 @@ Paddling in direct sun with limited shade exposure puts you at risk for heat exh
 
 **Symptoms of heat exhaustion:** Heavy sweating, weakness, nausea, dizziness, cool and clammy skin, fast but weak pulse.
 
-**Symptoms of heat stroke:** High body temperature (above 103°F / 39°C), hot and dry skin (sweating may stop), confusion, rapid and strong pulse, possible unconsciousness. Heat stroke is a medical emergency.
+**Symptoms of heat stroke:** High body temperature (above 103°F / 39°C), hot skin that may be dry or sweaty, confusion, rapid and strong pulse, possible unconsciousness. Heat stroke is a medical emergency.
 
 **First aid for heat exhaustion:** Move to shade, loosen clothing, apply cool wet cloths, and sip water slowly. Rest until symptoms pass.
 
-**First aid for heat stroke:** Call 911 immediately. Move the person to shade, cool them as rapidly as possible with water, wet towels, or fanning. Do not give fluids if they are confused or unconscious.
+**First aid for heat stroke:** Call 911 immediately. Move the person to shade, cool them as rapidly as possible with water, wet towels, or fanning. Do not give them anything to drink.
 
 {{< drg/tip >}}
 A wet bandana around your neck is one of the simplest and most effective cooling tools on the water. Re-wet it every 20–30 minutes for steady relief from the heat.

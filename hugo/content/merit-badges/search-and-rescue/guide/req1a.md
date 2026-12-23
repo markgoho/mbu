@@ -41,7 +41,7 @@ Drink before you feel thirsty, especially in heat, wind, or dry air. Carry more 
 This is a life-threatening emergency. Warning signs include hot skin, confusion, vomiting, collapse, strange behavior, a rapid pulse, or loss of consciousness.
 
 ### First aid for heatstroke
-Call for emergency help. Move the person to shade immediately and cool them fast with cold water, wet cloths, fans, or ice packs at the neck, armpits, and groin. If the person is not fully alert, do not give food or drink.
+Call for emergency help. Move the person to shade immediately and cool them fast with cold water, wet cloths, fans, or ice packs at the neck, armpits, and groin. Do not give them anything to eat or drink.
 
 ### Prevention of heatstroke
 Plan harder travel for cooler parts of the day, drink often, wear light clothing, and slow down before heat builds up. Searchers who ignore fatigue, heavy packs, and direct sun are much more likely to get into trouble.
