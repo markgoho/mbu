@@ -28,7 +28,7 @@ GPS is usually very good, but several things affect accuracy:
 - Trees and canyon walls can block or reflect signals.
 - Tall buildings can interfere in urban areas.
 - Cheap or older receivers may be less precise.
-- Weather and satellite geometry can slightly affect readings.
+- The positions of the satellites and conditions high in the atmosphere can slightly affect readings.
 - Your device settings may not match the listing format.
 
 That is why geocaching always needs both technology and common sense. If your unit says you are there but the hiding spot makes no sense, pause and think.

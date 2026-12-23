@@ -15,7 +15,7 @@ This is the requirement where geocaching becomes real. You are no longer just le
 
 ## Step one: get permission and set up the search
 
-The requirement is very clear: ask your parent or guardian before creating an account or starting the online search. Set up the free account together. Do not put your full name, address, school, or photo in your profile or logs. Once you have permission, use Geocaching.com to look for public caches in your area.
+The requirement is very clear: ask your parent or guardian before creating an account or starting the online search. Set up the free account together. If you are under 16, the site's terms say your parent or guardian must own and manage the account. Do not put your full name, address, school, or photo in your profile or logs. Once you have permission, use Geocaching.com to look for public caches in your area.
 
 Do not pick the first cache you see just because it is close. Read the listing like a navigator. You are trying to choose a cache that is safe, realistic, and interesting.
 
@@ -85,7 +85,7 @@ You reach the area, search carefully, and still cannot find the cache.
 - **Step one:** Check the hint, recent logs, and size again.
 - **Step two:** Make sure you are searching without damaging the area.
 - **Step three:** If the cache still does not appear, log the attempt honestly as a DNF instead of pretending it was there.
-- **Step four:** Be ready to explain the experience to your counselor. A careful unsuccessful search can still teach a lot.
+- **Step four:** Be ready to explain the experience to your counselor. If you did not find the first one, you still learned something. Try another, because the requirement says to find the cache.
 {{< /drg/be-prepared >}}
 
 {{< drg/external-link
