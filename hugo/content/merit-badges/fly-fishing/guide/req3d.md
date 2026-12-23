@@ -35,8 +35,6 @@ You overlap the leader end and the tippet, create a loop with both lines togethe
 
 The doubled pass increases friction, and the knot seats compactly when pulled down correctly. It is a good knot for Scouts because it is simple enough to learn without special tools.
 
-{{< drg/image src="images/surgeons-knot-tippet-connection.avif" alt="Step-by-step diagram showing leader and tippet overlapped, both tag ends passed twice through a shared loop, and the finished surgeon's knot seated with trimmed tags" >}}
-
 ## Loop-to-Loop Connection
 
 If both the leader end and the tippet section have loops, you can use a loop-to-loop connection. This is less common for standard trout tippet than for some specialty systems, but it is allowed by the requirement and useful to understand.

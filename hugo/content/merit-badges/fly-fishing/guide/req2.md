@@ -28,7 +28,7 @@ A simple balanced trout setup might look like this:
 
 That is not the only right answer, but it shows the idea: the pieces are chosen to work together.
 
-{{< drg/image src="images/balanced-fly-tackle-system.avif" alt="Labeled diagram of a complete fly-fishing setup from reel to fly, showing rod, reel, fly line, tapered leader, tippet, and fly with each section scaled and connected in order" >}}
+{{< drg/image src="images/fly-tackle-reel-to-fly.avif" alt="One unbroken line runs from the reel, through the rod’s guides and out of the tip. The thick fly line joins a leader that gets thinner, then a thin tippet, then the fly." caption="Not to scale. Backing, a thin line under the fly line, fills the bottom of the reel." >}}
 
 ## Matching Rod, Line, and Leader
 

@@ -27,8 +27,6 @@ The knot works by creating a stopper around the standing line after the first wr
 4. Pull on the standing line until the first knot slides down and jams against the stopper knot at the arbor.
 5. Trim the tag neatly.
 
-{{< drg/image src="images/arbor-knot-tying-sequence.avif" alt="Four-panel step-by-step diagram showing backing wrapped around a reel arbor, overhand knot around the standing line, stopper knot in the tag end, and the finished arbor knot seated on the spool" >}}
-
 That is the basic sequence your counselor will want to see. Practice it a few times off the reel first so the steps feel automatic.
 
 {{< drg/tip >}}

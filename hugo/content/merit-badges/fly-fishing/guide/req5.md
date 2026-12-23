@@ -41,7 +41,7 @@ This makes it perfect for tight streams and quick repositioning.
 
 If the D-loop is weak or blocked by bushes, the cast usually collapses.
 
-{{< drg/image src="images/overhead-vs-roll-cast-comparison.avif" alt="Side-by-side comparison of an overhead cast and a roll cast, showing line path, back-cast space needed, and the D-loop shape behind the rod in the roll cast" >}}
+{{< drg/image src="images/overhead-and-roll-cast.avif" alt="Two casts from the side. Overhead cast: the line goes straight out behind the angler before the rod comes forward, so the space behind has to be open. Roll cast: the line hangs from the rod tip in a D shape close behind the angler and its end stays on the water in front, so a bush behind is not in the way." >}}
 
 {{< drg/tip >}}
 For both casts, imagine painting a straight line in the air with your rod tip. Wild arm swings and huge circles usually waste energy and reduce accuracy.

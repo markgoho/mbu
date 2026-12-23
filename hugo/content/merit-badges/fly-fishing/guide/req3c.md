@@ -27,8 +27,6 @@ Many modern fly lines have a welded loop at the front end. Some leaders are sold
 
 This creates a handshake-style connection that is easy to change.
 
-{{< drg/image src="images/leader-to-fly-line-loop-connection.avif" alt="Diagram showing two welded loops being connected handshake-style, with the leader loop passing through the fly-line loop and the leader threaded through itself to form a loop-to-loop connection" >}}
-
 ### Why anglers like loop-to-loop
 
 - Fast leader changes

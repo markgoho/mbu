@@ -52,7 +52,7 @@ You do not need a perfect scientific match every time, but you should think thro
 
 A fly that matches the right size and behavior often works even if the color is not exact.
 
-{{< drg/image src="images/matching-the-hatch-observation-scene.avif" alt="Comparison image showing a streamside observation setup above and below the water surface: rising trout and drifting adult insects on top, with overturned rock revealing nymphs and subsurface prey below" >}}
+{{< drg/image src="images/scouts-checking-stream-insects.avif" alt="Two Scouts crouch at the edge of a shallow stream. One holds a wet rock turned over to look at its underside and the other holds a small net." >}}
 
 {{< drg/checklist title="Observation Routine at the Water" subtitle="How to study what fish are eating before choosing a fly" >}}
 - **Watch the water for a few minutes before casting**: Do not rush straight into fishing.

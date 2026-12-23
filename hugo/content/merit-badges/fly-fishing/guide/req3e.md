@@ -29,8 +29,6 @@ For many freshwater fly-fishing situations, it is a solid choice that Scouts can
 6. Pull the standing line and tag carefully until the knot seats snugly.
 7. Trim the tag end.
 
-{{< drg/image src="images/improved-clinch-knot-sequence.avif" alt="Step-by-step diagram of an improved clinch knot on a fly hook, showing wraps around the standing line, the tag through the first loop, back through the larger loop, and the finished knot seated at the eye" >}}
-
 When demonstrating, slow hands beat fast hands. A neat clinch knot almost always outperforms a rushed one.
 
 ## When It Works Best
