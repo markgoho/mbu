@@ -71,7 +71,7 @@ If you see lightning or hear thunder during outdoor practice, you need to act fa
 When an injury does occur, how you respond in the first few minutes can make a huge difference. The basics of emergency response apply to every sport:
 
 1. **Stop the activity.** Make sure the scene is safe for you and the injured person.
-2. **Assess the injury.** Is the person conscious? Breathing? Can they move the injured area?
+2. **Check the person.** Are they awake? Breathing normally? If an athlete collapses, does not respond, and is not breathing normally, call 911, start CPR, and send someone for an AED.
 3. **Call for help.** If the injury is serious — head injury, broken bone, difficulty breathing, or severe bleeding — call 911 immediately.
 4. **Provide first aid.** Use what you know and what is in your first-aid kit. The next page covers specific first-aid techniques for common athletic injuries.
 5. **Do not move the person** if you suspect a neck, back, or head injury. Wait for trained medical help.

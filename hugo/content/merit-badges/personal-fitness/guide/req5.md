@@ -51,7 +51,7 @@ Your target area does not have to be your absolute weakest area — it should be
 
 {{< drg/requirement number="5c" />}}
 
-For three consecutive days (ideally two weekdays and one weekend day), write down **everything** you eat and drink. Include:
+For three days (two weekdays and one weekend day work well), write down **everything** you eat and drink. Include:
 
 - What you ate or drank
 - How much (estimate portion sizes)

@@ -15,7 +15,7 @@ What does it mean to be physically fit? You might picture a professional athlete
 
 ### The Four Pillars of Physical Fitness
 
-When experts talk about physical fitness, they break it down into four measurable components. A truly fit person has a healthy balance of all four.
+When experts talk about physical fitness, they break it down into parts you can measure: cardiorespiratory fitness, muscular strength and endurance, flexibility, and body composition. A truly fit person has a healthy balance of all four.
 
 **Cardiorespiratory endurance** is your body's ability to supply oxygen to your muscles during sustained physical activity. If you can jog for 20 minutes without feeling like you are going to collapse, your cardiorespiratory system is doing its job. Activities like running, swimming, cycling, and even brisk walking build this kind of fitness.
 
@@ -26,7 +26,7 @@ When experts talk about physical fitness, they break it down into four measurabl
 **Flexibility** is how far your joints can move through their full range of motion. Touching your toes, reaching behind your back, and rotating your trunk all depend on flexibility. Good flexibility reduces your risk of injury and helps you move more efficiently.
 
 {{< drg/did-you-know >}}
-The President's Council on Sports, Fitness & Nutrition has been promoting youth fitness since 1956. Their fitness tests — including the mile run, curl-ups, and sit-and-reach — are still used in schools across the country to measure the same four components you are learning about here.
+The President's Council on Sports, Fitness & Nutrition has been promoting youth fitness since 1956.
 {{< /drg/did-you-know >}}
 
 ### What Physical Fitness Looks Like in Real Life
@@ -45,9 +45,9 @@ When you describe a physically fit person to your counselor, think about someone
 
 {{< drg/image src="images/scout-running-trail.avif" alt="A Scout running along a wooded trail with good form, looking energetic and focused" >}}
 
-### Body Composition — The Fifth Factor
+### Body Composition — The Fourth Part
 
-Some fitness experts include **body composition** as a fifth component. Body composition is the ratio of lean tissue (muscle, bone, organs) to fat in your body. A healthy body composition means you have enough muscle to support your activities and enough body fat to protect your organs and provide energy reserves — but not so much that it slows you down or puts stress on your heart.
+**Body composition** is the ratio of lean tissue (muscle, bone, organs) to fat in your body. A healthy body composition means you have enough muscle to support your activities and enough body fat to protect your organs and provide energy reserves — but not so much that it slows you down or puts stress on your heart.
 
 Body composition is influenced by genetics, diet, and activity level. It is not something you can change overnight, but regular exercise and balanced nutrition will move it in a healthy direction over time.
 

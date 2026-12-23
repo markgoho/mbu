@@ -15,7 +15,7 @@ Sleep is the hidden superpower of personal fitness. While you are sleeping, your
 
 ### How Much Sleep Do You Need?
 
-The American Academy of Sleep Medicine recommends that teenagers (ages 13–18) get **8 to 10 hours of sleep per night**. Not 6. Not 7. Eight to ten.
+The American Academy of Sleep Medicine recommends that teenagers (ages 13–18) get **8 to 10 hours of sleep per night**. Not 6. Not 7. Eight to ten. If you are 11 or 12, you need even more: 9 to 12 hours.
 
 Most teens do not come close. Studies show that more than 70% of high school students get less than 8 hours on school nights. The result? A generation of chronically sleep-deprived young people who struggle with focus, mood, and physical performance.
 

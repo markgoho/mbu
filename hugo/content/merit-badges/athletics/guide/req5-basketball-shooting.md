@@ -24,7 +24,7 @@ The free throw is the most practiced shot in basketball. You stand 15 feet from 
 **The fundamentals (B.E.E.F.):**
 
 - **B — Balance:** Feet shoulder-width apart, slightly staggered (shooting foot slightly forward). Weight evenly distributed. Knees slightly bent.
-- **E — Eyes:** Focus on the target. Most coaches recommend looking at the back of the rim (the part closest to you) or just over the front of the rim.
+- **E — Eyes:** Focus on the target. Most coaches recommend picking one spot and always using it: the back of the rim (the part farthest from you) or just over the front of the rim (the part closest to you).
 - **E — Elbow:** Your shooting elbow should be directly under the ball, forming an "L" shape. Keep it tucked in — do not let it wing out to the side.
 - **F — Follow-through:** Extend your arm fully, snap your wrist, and hold the follow-through position. Your fingers should point down toward the basket like you are reaching into a cookie jar on a high shelf.
 
@@ -76,7 +76,7 @@ The remaining positions test your ability to shoot from different angles and dis
 {{< /drg/checklist >}}
 
 {{< drg/did-you-know >}}
-NBA legend Steph Curry makes about 90% of his free throws and has led the league in three-point shooting multiple times. His secret? He shoots 300–500 practice shots per day, every day, and has done so since high school.
+NBA legend Steph Curry makes about 90% of his free throws and has led the league in three-point shooting multiple times. He is known for how much he practices.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

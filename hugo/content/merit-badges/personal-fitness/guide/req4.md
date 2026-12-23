@@ -62,7 +62,7 @@ Proper form matters more than high numbers. A sit-up done with poor form can str
 
 {{< drg/requirement number="4c" />}}
 
-**Back-saver sit-and-reach:** Sit on the floor with one leg extended and the other bent with the foot flat against the inner thigh of the straight leg. Reach forward along the extended leg as far as you can. Measure the distance. Repeat with the other leg.
+**Back-saver sit-and-reach:** Take off your shoes. Sit on the floor with one leg straight and that foot flat against the test box. Bend the other knee and put that foot flat on the floor beside the straight leg. Keep your hips square and reach slowly forward along the straight leg as far as you can, without bouncing. Measure the distance. Repeat with the other leg.
 
 **Back scratch test (shoulder flexibility):** Reach one hand over your shoulder and down your back. Reach the other hand behind your back and up. Try to touch or overlap your fingers. Measure the distance between your fingertips (or how much they overlap).
 

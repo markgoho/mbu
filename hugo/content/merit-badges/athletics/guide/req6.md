@@ -108,7 +108,7 @@ Be ready to discuss with your counselor:
 - How did the experience change your perspective on officials in sports?
 
 {{< drg/did-you-know >}}
-There are over 750,000 registered high school sports officials in the United States, and the number has been declining. Many sports leagues at all levels face a shortage of referees and officials. Volunteering as a young official is a valuable service to your community.
+Many sports leagues at all levels face a shortage of referees and officials. Volunteering as a young official is a valuable service to your community.
 {{< /drg/did-you-know >}}
 
 {{< drg/be-prepared title="An Athlete Argues a Call" >}}

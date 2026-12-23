@@ -21,7 +21,9 @@ Each sport must have:
 - regular practice sessions
 - at least four structured, officiated, scored games, meets, or contests
 - enough time for you to train and keep records
-- a setting your counselor approves in advance
+- a sport from the list in the requirement, or another recognized sport your counselor approves in advance
+
+A sport that Scouting America prohibits can't count, even with approval. Boxing and martial arts where people strike each other are examples.
 
 That means a few casual games in the backyard would not qualify. A school team season, community league, club season, swim schedule, track season, wrestling club, or other organized competitive setup usually makes more sense.
 

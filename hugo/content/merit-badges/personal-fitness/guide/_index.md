@@ -18,7 +18,7 @@ Personal fitness is not about being the fastest runner or the strongest lifter. 
 
 ### Then — Fitness as a Way of Life
 
-In ancient Greece, physical training was not optional — it was a core part of being a citizen. Young men trained in the gymnasium (the word comes from the Greek *gymnos*, meaning "to exercise") to prepare for both athletics and military service. The original Olympic Games, starting in 776 BCE, celebrated the ideal of a strong body and a sharp mind working together.
+In ancient Greece, physical training was not optional — it was a core part of being a citizen. Young men trained in the gymnasium (the word comes from the Greek *gymnos*, meaning "naked," because that is how they trained) to prepare for both athletics and military service. The original Olympic Games, starting in 776 BCE, celebrated the ideal of a strong body and a sharp mind working together.
 
 For centuries after that, physical fitness was something people got naturally — through farming, building, walking, and manual labor. There was no need for a gym because daily life *was* the workout.
 

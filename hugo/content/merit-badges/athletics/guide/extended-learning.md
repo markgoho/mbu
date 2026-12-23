@@ -38,7 +38,7 @@ Physical fitness gets you to the starting line. Mental fitness carries you acros
 
 **Self-talk.** The words you say to yourself during competition matter enormously. Replace "I can't keep up this pace" with "I've trained for this — one more lap." Replace "I'm going to miss this free throw" with "I've made this shot a thousand times in practice." Positive, instructional self-talk has been shown to improve endurance, accuracy, and confidence under pressure.
 
-**Embracing failure.** Every great athlete has a long history of losing. Michael Jordan was cut from his high school basketball team. Simone Biles fell during her first elite competition. The difference between a champion and someone who quits is how they respond to failure. Each loss is a data point — information that helps you improve. Each failure is proof that you are competing at a level that challenges you, which is exactly where growth happens.
+**Embracing failure.** Every great athlete has a long history of losing. Michael Jordan did not make his high school varsity team the first time he tried out. The difference between a champion and someone who quits is how they respond to failure. Each loss is a data point — information that helps you improve. Each failure is proof that you are competing at a level that challenges you, which is exactly where growth happens.
 
 {{< drg/image src="images/mental-focus-athlete.avif" alt="A Scout sitting quietly on a bench before a track event, eyes closed in focused visualization, with the track and competitors warming up in the background" >}}
 
@@ -55,7 +55,7 @@ Athletics is for everyone. Adaptive sports modify rules, equipment, or technique
 You can support inclusive athletics by volunteering at Special Olympics events, advocating for adaptive sports programs in your school or community, or simply recognizing that athletic achievement looks different for every person — and every version of it deserves respect.
 
 {{< drg/did-you-know >}}
-Wheelchair racers in the marathon regularly finish faster than the fastest runners on foot. The wheelchair marathon world record is under 1 hour and 17 minutes — more than 50 minutes faster than the running world record. Different abilities, extraordinary achievement.
+Wheelchair racers in the marathon regularly finish faster than the fastest runners on foot. The men's wheelchair marathon world record is under 1 hour and 18 minutes — about 40 minutes faster than the best runners. Different abilities, extraordinary achievement.
 {{< /drg/did-you-know >}}
 
 ### E. Real-World Experiences

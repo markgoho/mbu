@@ -20,7 +20,7 @@ Most of the time, you feel fine. That is great — but "feeling fine" does not a
 Annual checkups also give your doctor or healthcare provider a **baseline** — a record of what is normal for you. If something changes next year, they can compare it to this year's results and spot the difference. Without that baseline, small changes can go unnoticed until they become big problems.
 
 {{< drg/did-you-know >}}
-Scouting America requires a current Annual Health and Medical Record (AHMR) for participation in many Scouting events. The form has three parts, and Part C — which requires a physician's signature — is needed for events lasting more than 72 hours, like summer camp and high-adventure trips.
+Everyone who takes part in Scouting activities needs Parts A and B of the Annual Health and Medical Record (AHMR). Part C is a physical exam, done and signed by a doctor, nurse practitioner, or physician assistant. You need it for events of 72 hours or more, like summer camp and high-adventure trips.
 {{< /drg/did-you-know >}}
 
 ### What Happens During a Physical Exam
