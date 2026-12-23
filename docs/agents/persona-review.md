@@ -10,7 +10,7 @@ Review a counselor guide, or one page of it, as one persona from [`docs/personas
 ## What to read
 
 1. The persona file, whole: `docs/personas/<slug>.md`.
-2. The guide's pages: `hugo/content/merit-badges/<badge>/counselor/_index.md` (the overview) and each `req*/index.md`. For a single-page target, read the overview too, because the page is reached from it.
+2. The guide's pages: `hugo/content/merit-badges/<badge>/counselor/_index.md` (the overview) and each `req*/index.md`. A paid guide is in the private repo instead, at `guides/<badge>/counselor/`; its screenshots are in `reviews/raw/shots/` there. Your instructions give the full path (`scripts/guides-dir.sh <badge>` prints the repo). For a single-page target, read the overview too, because the page is reached from it.
 3. The official requirements: `hugo/data/merit-badges/<badge>.json`. A page's `{{< mbc/req path="2.a" >}}` shortcode renders that path's `text` (and its sub-requirements) word for word, so read it there. `{{< mbc/expect path="2.a" >}}` renders the same official text beside its inner text, what it's reasonable to expect for that requirement. Other `{{< mbc/... >}}` shortcodes are layout: `card` is a titled block, `split` puts cards side by side, `qa` rows are `situation | answer`, `timeline` rows are `when | title | text`.
 4. The general counseling pages the guide links to: `hugo/content/counselors/*.md`.
 5. For Dana only: set her expertise from the badge's subject (the `category` and requirements in the data file) and say in one line what she does for a living.
@@ -71,6 +71,6 @@ A review is one invented person's reading on one model. It is a hypothesis to we
 
 ## Responding to a round
 
-1. **Triage.** For each round, write `docs/research/persona-reviews/<date>-<badge>-triage.md`. Give every finding an id (H1, D3, I7), a decision (fixed, changed, declined, or moved to an issue) and the reason. Mark any change to what a counselor may accept as a **Ruling**; the site owner signs those off before merge.
+1. **Triage.** For each round, write `docs/research/persona-reviews/<date>-<badge>-triage.md` (for a paid guide, `reviews/<date>-<badge>-triage.md` in the private repo). Give every finding an id (H1, D3, I7), a decision (fixed, changed, declined, or moved to an issue) and the reason. Mark any change to what a counselor may accept as a **Ruling**; the site owner signs those off before a free guide merges, or before a paid guide is released.
 2. **Re-review.** Run the same persona on the same model against the new commit, giving it its earlier review and the triage. It answers per finding id: resolved, not resolved (with why), or disagrees with the decision. It then reviews only what changed. A finding that survives a re-review goes back to triage.
 

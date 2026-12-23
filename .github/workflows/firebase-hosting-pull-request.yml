@@ -28,6 +28,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7.0.0
+      - name: Check that no paid counselor guide is in this repo
+        run: bash scripts/check-paid-guides.sh
       - name: Install dependencies
         run: bun install
       - name: Build Hugo site and search index
