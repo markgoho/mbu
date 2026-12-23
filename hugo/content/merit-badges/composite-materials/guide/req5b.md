@@ -19,11 +19,12 @@ You would not spray-paint in a closet or weld in a living room. Composites work 
 
 Resin fumes (especially styrene from polyester and amine vapor from epoxy hardeners) must be carried away from your breathing zone. A good workspace has:
 
-- **Cross-ventilation** — at minimum, open windows or doors on two sides so air flows through the space rather than stagnating
-- **Exhaust fan** — a box fan in a window blowing outward pulls fumes away from you. Position yourself between the fresh air source and the exhaust so clean air passes over your work.
-- **Ideally, a dedicated fume extraction system** — professional shops use ducted ventilation hoods. If your counselor works in a professional shop, this is likely already in place.
+- **Open air** — the merit badge pamphlet says to do every project outdoors, in a large open area with plenty of fresh air. A concrete driveway works well. Stand so the breeze carries fumes away from you.
+- **No flames, sparks, or other heat sources** — solvents such as acetone catch fire easily, and so do their vapors. No smoking, grills, or pilot lights nearby.
+- **No fans or extension cords** — never use a household fan to clear the fumes. A spark from its motor can set off an explosion or fire. If you plan to use a vacuum pump or power tool, ask your counselor how to keep it away from solvents and wet resin.
+- **Adult supervision, always** — never work alone. Work with a knowledgeable adult there the whole time, in a group of two or three Scouts.
 
-Working outdoors solves the ventilation problem but introduces dust, bugs (which stick to wet resin), and weather variables. A covered patio or carport is a good compromise if indoor ventilation is limited.
+Working outdoors does bring dust, bugs (which stick to wet resin), and weather, so pick a dry, calm day.
 
 {{< drg/safety-first >}}
 Never work with resins in a closed, unventilated space — not a basement without windows, not an enclosed garage with the door shut, not a bedroom. Even with a respirator, you are still exposing your skin and eyes to fumes, and concentrations can build to dangerous levels quickly.
@@ -38,7 +39,8 @@ Cover your work surface with disposable material — plastic sheeting, wax paper
 Your workspace needs:
 
 - A **trash container** for contaminated gloves, mixing cups, and cured scraps
-- **Paper towels** and a **solvent container** (sealed metal can) for tool cleanup
+- **Paper towels** for wiping up spills
+- A **closed metal safety container** for solvent and any rags soaked with it
 - A **sealed container for used solvent** — do not dump it down a drain
 - Access to **soap and water** for skin decontamination (not solvent — remember [Req 1a](/merit-badges/composite-materials/guide/req1a/))
 
@@ -50,14 +52,15 @@ Most resins cure best between 65°F and 85°F (18–29°C). Below 60°F, epoxy a
 
 | Location | Pros | Cons |
 |----------|------|------|
-| **Counselor's shop** | Purpose-built, equipped, ventilated | Schedule coordination |
-| **School shop/maker space** | Equipment available, supervised environment | May need special permission for chemical work |
-| **Garage (door open)** | Convenient, tolerates mess | May lack ventilation without open door; temperature varies |
-| **Covered patio/carport** | Excellent ventilation | Weather dependent, dust/insects |
-| **Community maker space** | Tools and ventilation available | May have rules about chemicals |
+| **Concrete driveway** | Open air, easy to cover and clean | Weather dependent, dust and insects |
+| **Outdoor area at your counselor's home or shop** | Tools and expert help close by | Schedule coordination |
+| **Outdoor area at a school or maker space** | Equipment available, supervised | Needs permission for chemical work |
+| **Carport open on all sides** | Shade and fresh air | Weather dependent, dust and insects |
+
+A garage, even with the door open, can trap fumes and often has a water heater, outlets, or a car nearby that can light them. Keep the resin work outside.
 
 {{< drg/tip >}}
-If your counselor works in a professional composites shop, that is the best option. You will have proper ventilation, tools, and an expert watching your technique. Ask your counselor first — many are happy to host Scouts in their workspace.
+Your counselor has to help you choose the site, so ask before you set anything up. The adult who supervises must know about composites and be approved by your counselor.
 {{< /drg/tip >}}
 
 ## Setting Up Your Space
@@ -75,10 +78,9 @@ Before your first project session, set up the workspace completely. Mixing resin
 - Soap and water accessible for skin washing
 - Fire extinguisher visible and reachable
 - SDS sheets for all chemicals posted or available nearby
-- Ventilation running (fan on, windows open)
+- Outdoors in the open air, with no fans, cords, flames, or sparks nearby
+- Approved adult present
 {{< /drg/checklist >}}
-
-{{< drg/image src="images/composites-workspace-setup.avif" alt="A well-organized composites workspace in a garage with the door open, showing a covered work table, ventilation fan, PPE, and fire extinguisher" >}}
 
 Your workspace is ready and your projects are underway. When they are finished, you and your counselor will evaluate the results together.
 

@@ -9,6 +9,17 @@ next: "/merit-badges/composite-materials/guide/req3b/"
 next_title: "Resins"
 ---
 
+{{< drg/requirement number="3" />}}
+
+## How Composite Materials Are Made
+
+Most composites are made in a **mold**. Fibers and liquid resin go in, the resin soaks the fibers, and the resin **cures** (hardens) around them. There are two main families of methods:
+
+- **Open molding** — the fibers and resin cure while open to the air. **Hand lay-up** is the simplest kind: you place fabric in the mold, brush on resin, and roll out the air bubbles. **Spray-up** uses a chopper gun to spray resin and short fibers together. **Casting** and **filament winding** are open methods too.
+- **Closed molding** — the material cures inside a two-sided mold or a sealed bag. Examples are compression molding, resin transfer molding, vacuum bag molding, and pultrusion. The machines cost more, so factories use these methods to make large numbers of parts.
+
+You will use hand lay-up for your own projects in [Req 5a](/merit-badges/composite-materials/guide/req5a/).
+
 {{< drg/requirement number="3a" />}}
 
 If the matrix is the body of a composite, the reinforcement is its skeleton. Reinforcement fibers carry the loads, resist the forces, and give composites their remarkable strength-to-weight ratio. In this requirement, you will choose three reinforcement materials, understand what each does best (and worst), and read their Safety Data Sheets — putting the SDS knowledge from [Req 1c](/merit-badges/composite-materials/guide/req1c/) to real use.

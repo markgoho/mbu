@@ -40,12 +40,12 @@ After laying up wet fabric on a mold, you cover the part with a release film and
 
 ### Casting
 
-Resin is poured into a mold without any reinforcement fiber. This produces solid resin objects — useful for decorative items, embedments (like coins or objects suspended in clear resin), or testing resin properties. While technically not a fiber composite, casting teaches you a lot about resin mixing, pot life, and curing behavior.
+Resin is poured into a mold without any reinforcement fiber. This produces solid resin objects — useful for decorative items, embedments (like coins or objects suspended in clear resin), or testing resin properties. Resin poured with nothing added is not a composite, so a plain casting will not count as one of your two projects. It is still good practice in resin mixing, pot life, and curing.
 
 **What you learn:** Mixing ratios, exothermic reactions, bubbles and how to remove them, demolding techniques.
 
 {{< drg/safety-first >}}
-Before starting any project, review the safety protocols from [Req 1a](/merit-badges/composite-materials/guide/req1a/) and [Req 1b](/merit-badges/composite-materials/guide/req1b/). Wear your full PPE — gloves, safety glasses, respirator — even for small projects. Have your SDS sheets accessible. Make sure your counselor or approved adult supervisor is present.
+Before starting any project, review the safety protocols from [Req 1a](/merit-badges/composite-materials/guide/req1a/) and [Req 1b](/merit-badges/composite-materials/guide/req1b/). Do the resin work outdoors. Wear your full PPE — gloves, splash goggles, respirator — even for small projects. Have your SDS sheets accessible. Make sure your counselor or approved adult supervisor is present.
 {{< /drg/safety-first >}}
 
 ## Planning Your Projects
