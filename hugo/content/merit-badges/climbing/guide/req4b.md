@@ -43,15 +43,15 @@ Lead climbing involves fall factors that are fundamentally different from top-ro
 
 ## Bouldering
 
-Bouldering is climbing without ropes on short walls or boulders, typically under 20 feet. Instead of a belay system, boulderers use thick foam crash pads on the ground and rely on spotters.
+Bouldering is climbing without ropes on low walls or boulders. In Scouting, your feet stay no higher than your own shoulders, and never above 6 feet. To climb higher, you must be on belay. Instead of a belay system, boulderers use thick foam crash pads on the ground and rely on spotters.
 
 **The appeal:** Bouldering strips climbing down to pure movement. Routes (called "problems") are short but intensely difficult. Each problem is a puzzle — figuring out the sequence of moves is half the challenge. Bouldering builds strength, flexibility, and creative problem-solving faster than any other climbing style.
 
 **Spotting:** A spotter does not catch the falling climber. Instead, the spotter guides the climber's upper body so they land feet-first on the crash pad. Spotting is a skill that requires attention and positioning — you will practice it in [Req 5d](/merit-badges/climbing/guide/req5/).
 
-**Risks:** Even at low heights, awkward falls cause injuries. Ankle sprains and wrist fractures are the most common. Always use crash pads, keep the landing zone clear of rocks and gear, and have at least one attentive spotter.
+**Risks:** Even at low heights, awkward falls cause injuries. Ankle sprains and wrist fractures are the most common. Always use crash pads, keep the landing zone clear of rocks and gear, and have two or three spotters, even if you are only a foot or two up.
 
-{{< drg/image src="images/top-rope-lead-bouldering.avif" alt="Three ways to climb. Top rope: the rope runs from the belayer up through an anchor at the top and down to the climber. Lead: the rope runs from the belayer up through two clips to a climber who is above the last clip, and an arrow shows a long fall. Bouldering: a climber low on a rock with no rope, a pad below and a spotter with arms up" caption="A lead climber falls past the last clip: at least twice the distance climbed above it." >}}
+{{< drg/image src="images/top-rope-lead-boulder-spotters.avif" alt="Three ways to climb. Top rope: the rope runs from the belayer up through an anchor at the top and down to the climber. Lead: the rope runs from the belayer up through two clips to a climber who is above the last clip, and an arrow shows a long fall. Bouldering: a climber low on a rock with no rope, a pad below and two spotters with arms up" caption="A lead climber falls past the last clip: at least twice the distance climbed above it." >}}
 
 ## Comparing the Three Styles
 
@@ -59,12 +59,12 @@ Bouldering is climbing without ropes on short walls or boulders, typically under
 |---|---|---|---|
 | **Rope** | Anchored at top | Climber clips as they go | No rope |
 | **Fall distance** | Inches | Feet to tens of feet | Full height to ground |
-| **Protection** | Top anchor | Bolts or removable gear | Crash pads + spotter |
+| **Protection** | Top anchor | Bolts or removable gear | Crash pads + spotters |
 | **Best for** | Beginners, skill building | Experienced climbers | Strength, problem-solving |
-| **Height** | Full wall height | Full wall height | Under 20 feet |
+| **Height** | Full wall height | Full wall height | In Scouting: feet no higher than your shoulders, 6 feet at most |
 
 {{< drg/did-you-know >}}
-Bouldering was once considered just a training exercise for "real" climbing. It became a respected discipline in its own right during the 1990s, and now has its own Olympic medal event. Some of the hardest climbing moves ever done have been on boulders less than 15 feet tall.
+Bouldering was once considered just a training exercise for "real" climbing. It became a respected discipline in its own right during the 1990s, and now has its own Olympic medal event. Expert boulderers often climb much higher than Scouts are allowed to.
 {{< /drg/did-you-know >}}
 
 {{< drg/external-link

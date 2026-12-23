@@ -33,8 +33,8 @@ The morning was clear, but dark clouds are building to the west. Thunder rumbles
 - **Stop setting up new climbs.** Do not start a route if weather is approaching.
 - **Lower any climbers on the wall** immediately.
 - **Retreat from the cliff base.** Rock faces attract lightning, and water runoff can send debris down.
-- **Seek low ground** away from tall trees and cliff edges.
-- **Wait 30 minutes** after the last lightning or thunder before considering a return.
+- **Go to a safe place:** a building with plumbing or wiring, or a metal-topped car with the windows up. No place outside is safe in a thunderstorm.
+- **Wait 30 minutes** after the last thunder before considering a return.
 {{< /drg/be-prepared >}}
 
 ## Visibility

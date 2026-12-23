@@ -27,7 +27,7 @@ Your climbing rope is the single most important piece of safety equipment you ow
 
 **Dynamic ropes** are designed to stretch under the force of a fall, absorbing energy gradually rather than stopping the climber with a sudden jerk. This stretch is critical — a rope that does not stretch transfers all the force of a fall directly to the climber's body, the anchor, and the belayer.
 
-Dynamic ropes are the **only ropes acceptable for climbing** where falls are possible. They are what you will use for top-rope climbing, lead climbing, and rappelling with a belay.
+Dynamic ropes are the **only ropes for lead climbing**, where falls are long. They also work for top-rope climbing and for belaying a rappeller.
 
 Dynamic ropes come in three categories:
 
@@ -37,17 +37,18 @@ Dynamic ropes come in three categories:
 | **Half rope** | 8.0–9.0mm | Used in pairs for trad climbing; each strand clips different protection |
 | **Twin rope** | 7.0–8.0mm | Used in pairs, both strands clipped together; ultralight alpine use |
 
-For this merit badge, you will most likely use a single dynamic rope.
+For climbing in this merit badge, you may well use a single dynamic rope. Your instructor chooses the rope.
 
 ### Static Ropes
 
-**Static ropes** do not stretch significantly. They are used for:
+**Static ropes** hardly stretch at all. **Low-stretch ropes** stretch a little more. They are used for:
+- Rappelling, which is their most common use
+- Top-rope belays, where the rope is always above you and falls are very short
 - Fixed lines (hauling gear, ascending with mechanical ascenders)
 - Rescue operations
-- Rappelling on fixed installations (when no falls are possible)
 
 {{< drg/safety-first >}}
-Never use a static rope for top-rope climbing or lead climbing. A fall onto a static rope generates forces that can break bones, damage anchors, and snap the rope itself. Static ropes are for situations where stretch is undesirable and falls should never occur.
+Never lead climb on a static rope. A long fall onto a rope that does not stretch can break bones and damage anchors. On a top rope, a static rope is safe only if the belayer keeps the slack out, so falls stay short. Use only kernmantle rope made for climbing, never rope from a hardware store.
 {{< /drg/safety-first >}}
 
 ### Rope Construction
@@ -123,7 +124,7 @@ When you retire a rope, cut it into short lengths so no one accidentally uses it
 
 ## Requirement 6e: Coiling a Rope
 
-A properly coiled rope stores neatly, deploys without tangles, and is easy to carry. There are several coiling methods — your counselor will show you the technique they prefer. Here is the general approach for the **mountaineer's coil** (also called the butterfly coil):
+A properly coiled rope stores neatly, deploys without tangles, and is easy to carry. There are several coiling methods — your counselor will show you the technique they prefer. Here is the general approach for the **butterfly coil** (also called the backpacker's coil):
 
 1. Find the middle of the rope
 2. Drape the midpoint over the back of your neck, with equal lengths hanging on each side

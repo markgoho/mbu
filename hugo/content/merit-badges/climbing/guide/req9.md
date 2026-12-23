@@ -15,27 +15,29 @@ A climber ties in, the belayer loads the rope into the device, and someone calls
 
 The CHECK system is a pre-climb safety inspection that both the climber and belayer perform before anyone leaves the ground. It takes thirty seconds and catches the mistakes that cause accidents.
 
-## C — Carabiners
+## C — Clothing
 
-Check every carabiner in the system. Is each one:
+Look at what both of you are wearing:
 
-- **Locked?** Screw-gate carabiners should be screwed shut. Auto-locking carabiners should click into the locked position. An unlocked carabiner can open under load and release the rope.
-- **Properly oriented?** The carabiner gate should face away from the rock and away from the direction of loading. A gate pressed against rock can be forced open.
-- **Loaded on the spine?** Carabiners are strongest when the load runs along the spine (the solid side opposite the gate). Cross-loading — where the force pulls across the gate — reduces strength by up to 70%.
+- **Nothing baggy?** Loose shirts and jackets can get pulled into the belay or rappel device.
+- **Jewelry off?** Take off rings, watches, bracelets, and necklaces.
+- **Hair tied up or tucked in?** Tuck long hair into your helmet or the back of your shirt.
+- **Drawstrings tucked in?** They can catch just like hair.
 
-{{< drg/did-you-know >}}
-A standard locking carabiner is rated to hold about 24 kN (roughly 5,400 pounds of force) along the spine. But when cross-loaded or loaded with the gate open, that drops to as low as 7 kN — barely enough to hold a moderate climbing fall. Gate orientation matters enormously.
-{{< /drg/did-you-know >}}
-
-## H — Harness
+## H — Harnesses and Helmets
 
 Check both the climber's and belayer's harnesses:
 
-- **Waist belt above the hip bones?** A low belt can allow the climber to slip out during an inverted fall.
-- **Buckles doubled back?** (If the harness requires it.) Modern auto-locking buckles do not need doubling back, but many rental and older harnesses do.
+- **Waist belt above the hip bones?** A low belt can let the climber slip out if they flip upside down.
+- **Buckles done the way the maker says?** Many harnesses need the strap doubled back through the buckle. Some newer buckles lock by themselves.
 - **Leg loops snug?** Loose leg loops let the climber slide down in the harness during a fall.
-- **Belay loop intact?** No fraying, cuts, or visible wear.
-- **Gear loops clear?** Nothing is clipped to a gear loop that should be on the belay loop.
+- **Rope attached in the right place?** It goes where the harness maker says.
+- **Belay loop in good shape?** No fraying, cuts, or visible wear.
+
+Then check both helmets:
+
+- **Level and snug?** The helmet should not shift when you shake your head.
+- **Chin strap fastened?**
 
 ## E — Environment
 
@@ -50,14 +52,20 @@ Look around you. Assess the immediate climbing environment:
 
 Check every point where the system connects:
 
-- **Climber's knot:** Is the figure eight follow-through tied correctly with a sufficient tail? Are the strands parallel through the knot?
 - **Rope through the harness:** Is the rope threaded through both tie-in points (not just the belay loop)?
+- **Carabiners locked?** Screw each locking carabiner down, then squeeze it to be sure. An unlocked carabiner can open and let go of the rope.
+- **Carabiners loaded the right way?** The pull should run along the spine, the solid side across from the gate. A carabiner pulled sideways is much weaker.
+- **Carabiners in the right place?** They clip to the belay loop, not to a gear loop.
 - **Belay device threaded correctly?** Is the rope loaded properly into the ATC, GriGri, or other device?
 - **Anchor connections (if applicable):** Is the top-rope anchor built correctly and equalized?
 
 {{< drg/safety-first >}}
-The Connections check is where most errors are caught. A figure eight that looks "close enough" might have a twist that weakens it. A belay device loaded backward will not brake properly. Take the time to trace the rope from the climber's harness through the entire system to the belayer's device. Every connection point must be correct.
+The Connections check is where most errors are caught. A carabiner that looks closed might not be locked. A belay device loaded backward will not brake properly. Take the time to trace the rope from the climber's harness through the entire system to the belayer's device. Every connection point must be correct.
 {{< /drg/safety-first >}}
+
+{{< drg/did-you-know >}}
+A standard locking carabiner is rated to hold about 24 kN (roughly 5,400 pounds of force) along the spine. But when cross-loaded or loaded with the gate open, that drops to as low as 7 kN — barely enough to hold a moderate climbing fall. Gate orientation matters enormously.
+{{< /drg/did-you-know >}}
 
 ## K — Knots
 
@@ -72,14 +80,14 @@ The final check focuses specifically on knots:
 The CHECK system is not a formality. It is a structured way to catch the mistakes that experience alone does not prevent. Even professional climbing guides run through a safety check before every pitch. Make it a habit from your very first climb, and it will protect you for the rest of your climbing life.
 
 {{< drg/tip >}}
-Run the CHECK system out loud with your partner. "Carabiners — locked. Harness — buckled and snug. Environment — clear. Connections — knot looks good, device loaded. Knots — dressed, tail long enough." Speaking the checks aloud makes it a conversation, not a solo exercise, and catches things both people might miss alone.
+Run the CHECK system out loud with your partner. "Clothing — nothing loose, hair tucked in. Harnesses and helmets — buckled and snug. Environment — clear. Connections — device loaded, carabiners locked. Knots — dressed, tail long enough." Speaking the checks aloud makes it a conversation, not a solo exercise, and catches things both people might miss alone.
 {{< /drg/tip >}}
 
 {{< drg/checklist title="CHECK Quick Reference" subtitle="Run through before every climb" >}}
-- **C**arabiners: Locked, properly oriented, loaded on the spine.
-- **H**arness: Waist belt above hips, buckles secure, leg loops snug.
+- **C**lothing: Nothing baggy, no loose jewelry, hair tied up or tucked in.
+- **H**arnesses and helmets: Waist belt above hips, buckles secure, leg loops snug, helmets level with chin straps fastened.
 - **E**nvironment: Ground clear, weather stable, no overhead hazards.
-- **C**onnections: Knot to harness correct, belay device loaded properly, anchor solid.
+- **C**onnections: Rope through the right harness points, belay device loaded properly, carabiners locked, anchor solid.
 - **K**nots: Figure eight dressed, stopper knot on rope end if needed.
 {{< /drg/checklist >}}
 

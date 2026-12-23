@@ -85,7 +85,7 @@ Throughout every climb, use the verbal signals you learned in [Req 5](/merit-bad
 3. You: **"Climbing."**
 4. Belayer: **"Climb on."**
 
-During the climb, call for **"Slack!"** or **"Take!"** as needed. If you fall, shout **"Falling!"** When you reach the top and are ready to descend: **"Take!"** followed by **"Lower!"**
+During the climb, call **"Slack."** when you need rope and **"Up rope."** when there is too much. Call **"Tension."** when you want the rope held tight. If you fall, shout **"Falling!"** When you reach the top and are ready to come down, call **"Ready to lower."** Your belayer answers **"Lowering."** Once you are safe on the ground, finish with **"Off belay."** and **"Belay off."**
 
 {{< drg/image src="images/hips-close-or-out.avif" alt="Two climbers from the side. The first has hips close to the wall, a straight arm and weight over the feet. The second has hips far from the wall and a bent arm, so the arms carry the weight" caption="Keep your hips close and your arms straight, and let your legs do the work." >}}
 

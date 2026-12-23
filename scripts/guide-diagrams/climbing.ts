@@ -396,18 +396,26 @@ function threeStyles(): Diagram {
     label(26, 1006, "Belayer", 44, "start");
   const boulder =
     `<path d="M${wall} ${ground} L${wall} 560 Q${wall + 20} 470 ${w - 12} 460 L${w - 12} ${ground} Z" fill="${ROCK}" stroke="${INK}" stroke-width="4"/>` +
+    at(
+      188,
+      ground - 14,
+      stander([
+        [58, -150],
+        [62, -192],
+      ]),
+    ) +
     `<rect x="150" y="${ground - 42}" width="178" height="42" rx="8" fill="${GEAR}" stroke="${INK}" stroke-width="5"/>` +
     at(wall - 60, 740, wallClimber()) +
     at(
-      78,
+      54,
       ground,
       stander([
-        [80, -205],
-        [70, -245],
+        [62, -152],
+        [66, -194],
       ]),
     ) +
     label(170, 400, "No rope", 44) +
-    label(26, 1006, "Spotter", 44, "start") +
+    label(26, 1006, "Spotters", 44, "start") +
     label(330, 1006, "Pad", 44);
   return {
     width: 3 * w,
@@ -489,6 +497,6 @@ export const diagrams: Record<string, () => Diagram> = {
   "belay-pull-brake-under-slide": belayCycle,
   "helmet-and-harness-fit": helmetAndHarness,
   "hips-close-or-out": climbingPosition,
-  "top-rope-lead-bouldering": threeStyles,
+  "top-rope-lead-boulder-spotters": threeStyles,
   "rappel-position": rappelPosition,
 };
