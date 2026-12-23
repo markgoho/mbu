@@ -24,7 +24,7 @@ Globalization is the process by which economies, cultures, and populations aroun
 A hundred years ago, most products Americans used were made in America, by American workers. Today, a single product might be designed in California, manufactured in China, assembled in Mexico, and sold by a company headquartered in Ireland. The global economy is a web of connections that touches nearly every job and every industry.
 
 {{< drg/did-you-know >}}
-A typical smartphone contains materials from more than 30 different countries. The glass might come from Japan, the rare earth minerals from the Democratic Republic of Congo, and the chips from Taiwan — all assembled in China and sold worldwide.
+A typical smartphone contains materials from more than 30 different countries. The glass might come from Japan, the cobalt in the battery from the Democratic Republic of the Congo, and the chips from Taiwan — all assembled in China and sold worldwide.
 {{< /drg/did-you-know >}}
 
 ### How Globalization Affects American Workers
@@ -86,7 +86,7 @@ Globalization is not something that just happens — people make choices about h
 
 - **Trade agreements** attempt to balance free trade with labor protections
 - **Training and education programs** help workers develop new skills when their old jobs disappear
-- **Trade Adjustment Assistance (TAA)** is a federal program that provides support to workers who lose their jobs specifically because of foreign trade
+- **Trade Adjustment Assistance (TAA)** is a federal program that was set up to help workers who lose their jobs because of foreign trade. It stopped taking in new groups of workers on July 1, 2022. Check the Department of Labor's website to see whether Congress has restarted it
 - **Unions advocate** for fair trade policies that protect workers' rights both at home and abroad
 - Some companies adopt **fair trade practices** that guarantee minimum working conditions and wages for workers in developing countries
 

@@ -56,7 +56,7 @@ Labor lawyers specialize in the laws governing the relationship between employer
 - **Skills:** Legal research, writing, negotiation, public speaking, analytical thinking
 
 {{< drg/did-you-know >}}
-The Bureau of Labor Statistics projects steady demand for labor relations specialists and human resources managers in the coming years. As workplaces become more complex and labor law continues to evolve, the need for professionals who understand the employer-employee relationship keeps growing.
+The Bureau of Labor Statistics expects the number of labor relations specialists to grow about 2% from 2025 to 2035. That is slower than the average for all jobs, but it still means about 4,800 openings a year, mostly to replace people who leave.
 {{< /drg/did-you-know >}}
 
 #### Mediator or Arbitrator

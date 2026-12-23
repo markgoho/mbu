@@ -33,11 +33,11 @@ There are several key habits of historical thinking. **Sourcing** means asking w
 
 **Corroboration** is the practice of checking multiple sources against each other. If one account says a battle was a decisive victory and another says it was inconclusive, you need to dig deeper. **Close reading** means paying attention to word choice, tone, and what is *not* said. A political speech that talks about "freedom" without defining it might mean very different things to different audiences.
 
-You can practice these skills with any historical document — old newspapers, letters, photographs, maps, or government records. The Stanford History Education Group offers free resources for building historical thinking skills, including lessons built around primary sources.
+You can practice these skills with any historical document — old newspapers, letters, photographs, maps, or government records. The Digital Inquiry Group, which began as the Stanford History Education Group, offers free resources for building historical thinking skills, including lessons built around primary sources.
 
 {{< drg/external-link
-    title="Stanford History Education Group — Reading Like a Historian"
-    url="https://sheg.stanford.edu/history-lessons"
+    title="Digital Inquiry Group — Reading Like a Historian"
+    url="https://www.inquirygroup.org/history-lessons"
     description="Free history lessons built around primary source documents, designed to build critical historical thinking skills." >}}
 
 ## D. Preservation in Action: How Communities Save Their Heritage
