@@ -2,6 +2,17 @@
 
 A plan (`scripts/worksheet-plans/<slug>.ts`) says which answer space each requirement of a badge gets on its fillable PDF. The types are in `scripts/lib/worksheet-plan.ts`; use the short forms in `scripts/lib/worksheet-plan-fields.ts`. Read `geology.ts` and `personal-management.ts` before you write one. The repeated career and hobby requirements have shared entries: `careers()`, `threeCareers()`, `pickedCareer()` and `hobby()`.
 
+## Commands
+
+```bash
+bun run worksheets                         # Rebuild every PDF; commit them
+BADGE_SLUGS="camping" bun run worksheets   # One badge
+bun run check:worksheets                   # What CI runs: the committed PDFs match the badge data
+bun run worksheets --accept                # Record that the plans fit the current requirement text
+```
+
+When synced text changes under a plan, the check fails: review the plan first, then run `--accept`. A badge with no plan gets a guess from the requirement's verbs.
+
 ## Labels
 
 - The PDF prints the official text above your fields. Never copy requirement text into a plan.
