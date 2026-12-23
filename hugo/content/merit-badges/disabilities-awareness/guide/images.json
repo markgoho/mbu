@@ -11,15 +11,6 @@
       "v": "b5224c79"
     },
     {
-      "id": "ada-signing-historical",
-      "file": "_index.md",
-      "style": "comparison",
-      "description": "Split comparison image. Left side: a dim, sterile institutional hallway from the 1970s with cinderblock walls and fluorescent lighting, suggesting isolation and segregation. Right side: a bright, modern inclusive classroom with students of various abilities learning together — one student using a wheelchair at an accessible desk, another wearing hearing aids, all engaged with a teacher at a whiteboard. The contrast between institutional isolation and modern inclusion is stark.",
-      "width": 800,
-      "height": 447,
-      "v": "4b8cbd0a"
-    },
-    {
       "id": "disability-types-overview",
       "file": "_index.md",
       "style": "infographic",
@@ -27,15 +18,6 @@
       "width": 800,
       "height": 447,
       "v": "ae7426ea"
-    },
-    {
-      "id": "accommodation-vs-adaptation",
-      "file": "req1a.md",
-      "style": "infographic",
-      "description": "Two-column infographic. Left column header has an icon of a person adjusting their technique, labeled Adaptation, with three rows showing simple icons: headphones with a book for audiobooks, a hand tying a knot for modified technique, a swimmer with a different stroke. Right column header has an icon of a building being modified, labeled Accommodation, with three rows showing simple icons: extra time on a clock for test extensions, a reserved parking sign, and a desk at two heights for adjustable workspace. Clean modern layout with blue and green color scheme.",
-      "width": 800,
-      "height": 447,
-      "v": "510bae5a"
     },
     {
       "id": "person-first-language-examples",
@@ -46,12 +28,15 @@
       "v": "3054e5a7"
     },
     {
-      "id": "guiding-technique",
+      "id": "human-guide-grip",
       "file": "req1b.md",
-      "description": "A teenager in a clean Scout uniform walking alongside a person with a white cane on a sidewalk. The Scout is slightly ahead with their left arm bent at the elbow, and the person with the cane is lightly holding the Scout's elbow with their right hand, demonstrating the proper sighted guide technique. Both are walking confidently. Daytime, outdoor setting with trees in the background.",
-      "width": 800,
-      "height": 447,
-      "v": "003804db"
+      "style": "diagram",
+      "drawn": true,
+      "description": "Side view of two people walking. The person with a white cane walks half a step behind the guide and holds the guide's arm just above the elbow. The guide's arm hangs relaxed",
+      "value": "Shows who holds whom, where, and how far apart",
+      "width": 1240,
+      "height": 1000,
+      "v": "9465869a"
     },
     {
       "id": "disability-etiquette-conversation",
@@ -60,14 +45,6 @@
       "width": 800,
       "height": 447,
       "v": "e43b1202"
-    },
-    {
-      "id": "scout-visiting-agency",
-      "file": "req2.md",
-      "description": "A teenager in a clean Scout uniform sitting across a desk from a professional staff member at a disability services office. The Scout has a notebook open and is writing notes. The staff member is gesturing while explaining something. Behind them, informational brochures and posters about disability services are visible on the walls. Professional office lighting.",
-      "width": 800,
-      "height": 447,
-      "v": "06f7dad2"
     },
     {
       "id": "agency-programs-collage",
@@ -102,13 +79,15 @@
       "v": "35902b75"
     },
     {
-      "id": "accessibility-features-building",
+      "id": "ramp-one-in-twelve",
       "file": "req4-option-a.md",
       "style": "diagram",
-      "description": "A clean diagram of a building entrance showing key accessibility features. The diagram shows a front view of a building entrance with the following labeled elements in a simple line-art style: a wheelchair ramp with handrails on the left, stairs in the center, an automatic door opener button near the door, a tactile warning strip at the top of the stairs, an accessible parking sign in front, and a curb cut in the sidewalk. Clean white background with thin black lines and blue highlight labels.",
-      "width": 800,
-      "height": 447,
-      "v": "96bb23df"
+      "drawn": true,
+      "description": "An accessible entrance drawn to scale. A ramp 24 feet long climbs 2 feet, with handrails that run past both ends. A person using a wheelchair is on it. At the top is a flat landing, a wide door and a button that opens the door",
+      "value": "Shows how long a legal ramp really is, for spotting ramps that are too steep",
+      "width": 1310,
+      "height": 780,
+      "v": "64ca6506"
     },
     {
       "id": "sensory-friendly-space",
@@ -127,46 +106,12 @@
       "v": "57be098a"
     },
     {
-      "id": "advocacy-presentation",
-      "file": "req5.md",
-      "description": "A teenager in a clean Scout uniform giving a presentation to a group of younger Scouts in a well-lit meeting room. The presenter is standing confidently next to a colorful tri-fold poster board on a table. The poster has simple icons and large text about disability awareness topics. The audience of eight younger Scouts in uniforms is seated in chairs, engaged and watching. The room has a tile floor and fluorescent lights typical of a community center.",
-      "width": 800,
-      "height": 447,
-      "v": "d1f5f53c"
-    },
-    {
       "id": "scout-reflection-journal",
       "file": "req6.md",
       "description": "A teenager in a clean Scout uniform sitting alone on a wooden park bench, writing thoughtfully in a small journal or notebook. Late afternoon golden light filters through nearby trees. The Scout has a contemplative, focused expression and is clearly deep in thought. A peaceful park setting with green grass and a walking path visible in the background.",
       "width": 800,
       "height": 447,
       "v": "8956ca5a"
-    },
-    {
-      "id": "disability-professionals-collage",
-      "file": "req7.md",
-      "style": "comparison",
-      "description": "Split comparison image. Left side: a physical therapist in clinical attire helping a young person perform balance exercises on parallel bars in a modern rehabilitation gym with exercise equipment visible in the background. Right side: a special education teacher sitting one-on-one with a student at a desk with colorful adaptive learning materials, picture cards, and a tablet device. Both scenes show warm, professional interactions.",
-      "width": 800,
-      "height": 447,
-      "v": "6cdd660b"
-    },
-    {
-      "id": "career-exploration-scout",
-      "file": "req7.md",
-      "description": "A teenager in a clean Scout uniform visiting a prosthetics workshop. A prosthetist in a lab coat is showing the Scout a modern prosthetic hand, holding it so the Scout can see the mechanical components. The workshop has tools, prosthetic components, and plaster molds visible on shelves in the background. The Scout is taking notes in a small notebook with an expression of fascination.",
-      "width": 800,
-      "height": 447,
-      "v": "8f2db64f"
-    },
-    {
-      "id": "universal-design-examples",
-      "file": "extended-learning.md",
-      "style": "infographic",
-      "description": "Four-panel infographic showing universal design in everyday life. Panel 1: a lever-style door handle with a small hand icon showing easy grip. Panel 2: a TV screen with closed caption text visible at the bottom. Panel 3: two drinking fountains at different heights side by side. Panel 4: a sidewalk curb cut with textured warning strip. Each panel has a simple label below. Clean modern design with a consistent blue and white color scheme.",
-      "width": 800,
-      "height": 447,
-      "v": "7a2177eb"
     }
   ]
 }

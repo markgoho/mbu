@@ -18,7 +18,7 @@ You learned about accessibility and accommodation in this badge. Universal desig
 
 ### The Seven Principles
 
-Architect Ronald Mace coined the term "universal design" in 1997. His team at North Carolina State University developed seven principles that still guide designers, engineers, and architects today:
+Architect Ronald Mace coined the term "universal design" in the 1980s. In 1997 he and a team at North Carolina State University published seven principles that still guide designers, engineers, and architects today:
 
 1. **Equitable use** — The design is useful to people with diverse abilities. A power door opener benefits a person in a wheelchair, a parent carrying a child, and a delivery driver with full arms.
 
@@ -70,8 +70,6 @@ Good representation includes characters with disabilities who are:
 - **Played by actors with disabilities** — Increasingly, casting directors are hiring actors who actually have the disabilities their characters have
 - **Written with input from the disability community** — The best shows and movies consult people with disabilities during development
 - **Present in ordinary roles** — Not every character with a disability needs to be the "disability character." Sometimes a character just happens to use a wheelchair, and the story is about something else entirely
-
-{{< drg/image src="images/universal-design-examples.avif" alt="An infographic showing four examples of universal design: a lever door handle, closed captions on a TV screen, a two-height drinking fountain, and a sidewalk curb cut" >}}
 
 ## D. The Global Disability Rights Movement
 

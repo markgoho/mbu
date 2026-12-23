@@ -89,8 +89,6 @@ The requirement specifically asks about training, employment, and education oppo
 The unemployment rate for people with disabilities is roughly double the rate for people without disabilities. The gap is not because people with disabilities cannot work — it is because of barriers like inaccessible workplaces, employer bias, and lack of transportation.
 {{< /drg/did-you-know >}}
 
-{{< drg/image src="images/scout-visiting-agency.avif" alt="A Scout sitting across a desk from an agency staff member at a disability services organization, taking notes in a notebook" >}}
-
 ## After Your Visit
 
 When you return, organize your notes and prepare to discuss three key things with your counselor:
