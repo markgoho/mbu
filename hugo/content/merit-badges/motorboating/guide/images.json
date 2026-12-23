@@ -14,17 +14,6 @@
       "v": "74622c56"
     },
     {
-      "id": "boat-wake-and-passenger-positions",
-      "file": "req3.md",
-      "style": "diagram",
-      "verb_family": "describe",
-      "description": "Clean educational top-down diagram of a small runabout underway on open water, with passengers seated in stable positions, the operator at the helm with clear lookout zones, and wake spreading behind the boat toward nearby water users and a dock area. Use a simple self-structuring layout with short horizontal labels for safe seated positions, operator visibility, stern prop area, and wake impact zone. Minimal text, no branding.",
-      "value": "Shows how passenger placement, lookout zones, prop area, and wake spread relate spatially around one moving boat — relationships that are difficult to picture from prose alone",
-      "width": 800,
-      "height": 447,
-      "v": "636b2130"
-    },
-    {
       "id": "required-motorboat-safety-gear-layout",
       "file": "req4.md",
       "style": "annotated-photo",
@@ -36,26 +25,15 @@
       "v": "d7b6c6ee"
     },
     {
-      "id": "motorboat-course-handling-diagram",
+      "id": "boat-traffic-rules",
       "file": "req5.md",
       "style": "diagram",
-      "verb_family": "show",
-      "description": "Bird's-eye instructional diagram of a one-mile small-motorboat practice course with buoys and channel markers, showing overtaking a slower boat, meeting oncoming traffic, yielding right-of-way, making a controlled turn, reversing direction, and following navigation aids. Use clear path lines, simple boat icons, and very short horizontal labels only. Emphasize route geometry and decision points rather than scenery.",
-      "value": "Shows the spatial flow of a practice course with traffic interactions, turns, and navigation references — course geometry and sequencing that text alone is hard to visualize",
-      "width": 800,
-      "height": 447,
-      "v": "82264277"
-    },
-    {
-      "id": "boating-knots-reference-board",
-      "file": "req5.md",
-      "style": "annotated-photo",
-      "verb_family": "identify",
-      "description": "Straight-on photo of a simple practice board displaying five neatly tied boating knots in light rope against a plain background: cleating hitch on a cleat, bowline, clove hitch on a post, anchor bend on a ring, and sheet bend joining two ropes. Use one short horizontal label per knot only, with clean spacing and no extra decorations.",
-      "value": "Shows the finished shape of five boating knots side by side for visual identification and comparison — knot forms that are much easier to learn by sight than description alone",
-      "width": 800,
-      "height": 447,
-      "v": "d785cf6b"
+      "drawn": true,
+      "description": "Four views from above. Meeting: two boats head toward each other, and each turns to its right. Crossing: a boat with another boat coming from its right gives way and goes behind it, while the other keeps going. Passing: the faster boat goes around the slower one and keeps clear. Coming in from sea: green square marks are on the boat’s left and red pointed marks are on its right.",
+      "value": "Shows which boat moves and which way in each situation",
+      "width": 1280,
+      "height": 1360,
+      "v": "c41239c7"
     }
   ]
 }

@@ -54,6 +54,8 @@ Stopping is a skill, not an accident. Reduce power and use controlled strokes so
 
 A pivot turns the boat around efficiently. Use a combination of stroke length, pressure difference, and backing as needed to swing the bow. Then re-establish straight tracking on the way back instead of rushing the first few strokes.
 
+{{< drg/image src="images/rowboat-pivot-drawn.avif" alt="A rowboat from above, with the bow at the top and the rower facing the stern. The rower pulls the oar on the left and pushes the oar on the right, so the blades move in opposite directions. The bow swings to the right and the boat stays in place." caption="Pull one oar and push the other at the same time. Trade them to turn the other way." >}}
+
 {{< drg/checklist title="What Makes Straight Rowing Work" subtitle="Simple habits that improve control" >}}
 - **Stern lined up with a landmark behind you, and regular looks over your shoulder.**
 - **Even pressure on both oars whenever possible.**
@@ -61,8 +63,6 @@ A pivot turns the boat around efficiently. Use a combination of stroke length, p
 - **A calm stop before the pivot.**
 - **A deliberate first stroke after the turn.**
 {{< /drg/checklist >}}
-
-{{< drg/image src="images/rowboat-pivot-maneuver.avif" alt="Top-down diagram of a rowboat stopping, pivoting, and returning between marker buoys" >}}
 
 ## Requirement 4a3
 

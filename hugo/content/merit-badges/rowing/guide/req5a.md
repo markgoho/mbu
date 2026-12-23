@@ -42,15 +42,13 @@ Smooth position changes feel almost choreographed. That is the goal.
 
 ## Sculling Over the Stern or Side
 
-Here, **sculling** does not mean using two small oars in a racing shell. It means moving the boat with one oar worked in a controlled figure-eight style over the stern or alongside the hull. It is an older, useful technique for moving quietly in tight spaces.
+Here, **sculling** does not mean using two small oars in a racing shell. It means moving the boat with one oar that sweeps side to side, over the stern or over the side. It is an older, useful technique for moving quietly in tight spaces.
 
-Sculling works because the blade changes angle through the water and keeps producing useful pressure on each part of the motion. It takes touch more than strength. Too much force usually makes it worse.
+Sculling works because you tilt the blade the other way at the end of each sweep, so the same side of the blade pushes on the water both ways. Keep the hand and the blade moving in a straight line, not up and down. It takes touch more than strength. Too much force usually makes it worse.
 
 {{< drg/did-you-know >}}
 Many cultures developed single-oar sculling methods long before modern racing shells existed. It is one of the oldest efficient ways to move a small boat without switching sides every stroke.
 {{< /drg/did-you-know >}}
-
-{{< drg/image src="images/stern-sculling-motion.avif" alt="Diagram showing a single oar moving in a figure-eight sculling motion over the stern of a rowboat" >}}
 
 {{< drg/checklist title="Dockside Communication Script" subtitle="Simple phrases that keep the boat calm" >}}
 - **"Wait until I say move."** Prevents surprise shifts.

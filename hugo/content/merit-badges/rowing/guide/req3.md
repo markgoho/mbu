@@ -48,6 +48,8 @@ Then think about the activity. A bulky offshore jacket may float well but make r
 
 A properly fitted life jacket should feel secure, allow deep breathing, and stay put when lifted.
 
+{{< drg/image src="images/rowing-life-jacket-lift-test.avif" alt="A buddy stands behind a Scout and lifts both shoulders of the Scout’s buckled life jacket. The jacket stays below the chin." caption="Your buddy lifts both shoulders. A jacket that fits stays below your chin." >}}
+
 {{< drg/checklist title="Quick Fit Check" subtitle="Use this before every launch" >}}
 - **Correct size:** Read the inside label instead of guessing.
 - **All closures fastened:** Every buckle and zipper matters.

@@ -89,8 +89,6 @@ A tiny rigging change in a racing shell can affect how every stroke feels. At co
     title="An insider look at rowing equipment — World Rowing"
     url="https://www.youtube.com/watch?v=HYH1hANh1Ms" >}}
 
-{{< drg/image src="images/rowing-oarlock-comparison.avif" alt="Side-by-side diagram comparing a recreational oarlock and a competitive gate-and-pin rowing setup" >}}
-
 {{< drg/external-link
     title="World Rowing"
     url="https://worldrowing.com/"

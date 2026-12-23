@@ -151,8 +151,6 @@ Your wake affects other people. It can rock smaller boats, shove someone off bal
 - **Communicate before anyone reboards.** No sudden gear changes.
 {{< /drg/be-prepared >}}
 
-{{< drg/image src="images/boat-wake-and-passenger-positions.avif" alt="Diagram showing safe passenger positions, lookout zones, and wake spread around a moving motorboat" >}}
-
 {{< drg/external-link
     title="National Safe Boating Council"
     url="https://www.safeboatingcampaign.com/"

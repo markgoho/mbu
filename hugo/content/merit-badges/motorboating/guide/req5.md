@@ -90,6 +90,8 @@ A good course run looks smooth and predictable. Your counselor is watching for l
 
 Keep enough separation to avoid crowding other vessels. Yield when required. Pass in a way that is obvious, not surprising. Oncoming situations are easier when both operators can predict each other.
 
+{{< drg/image src="images/boat-traffic-rules.avif" alt="Four views from above. Meeting: two boats head toward each other, and each turns to its right. Crossing: a boat with another boat coming from its right gives way and goes behind it, while the other keeps going. Passing: the faster boat goes around the slower one and keeps clear. Coming in from sea: green square marks are on the boat’s left and red pointed marks are on its right." caption="Give way to a boat that comes from your right. Coming in from sea, keep the red marks on your right." >}}
+
 ### Making turns, reversing direction, and using navigation aids
 
 Turns should match conditions and passenger stability. Reversing direction takes awareness of traffic, wind, and wake. Navigation aids help you understand channels, hazards, or route guidance, but they only help if you notice them in time.
@@ -100,8 +102,6 @@ Turns should match conditions and passenger stability. Reversing direction takes
 - **Signal your intentions with obvious boat movement and proper spacing.**
 - **Do not force your way into a gap.** Wait for the clean opening.
 {{< /drg/be-prepared >}}
-
-{{< drg/image src="images/motorboat-course-handling-diagram.avif" alt="Bird's-eye diagram of a motorboat practice course with passing, yielding, turning, and navigation markers" >}}
 
 ## Requirement 5e
 
@@ -167,8 +167,6 @@ Boating knots are small skills with big consequences. A knot that slips at the w
 - **You dress the knot neatly**
 - **You can explain when to use it on a boat**
 {{< /drg/checklist >}}
-
-{{< drg/image src="images/boating-knots-reference-board.avif" alt="Practice board displaying five boating knots: cleating hitch, bowline, clove hitch, anchor bend, and sheet bend" >}}
 
 {{< drg/external-link
     title="Animated Knots — Boating Knots"
