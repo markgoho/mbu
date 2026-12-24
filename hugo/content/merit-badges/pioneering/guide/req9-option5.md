@@ -23,7 +23,7 @@ The tower is two trestles joined by spreaders and diagonal supports. The platfor
 - They have strong adult supervision and a site appropriate for height.
 
 {{< drg/safety-first >}}
-Height changes everything. Follow the Guide to Safe Scouting, your counselor's instructions, and all inspection limits exactly. Don't add extra height. If anyone's feet will be more than 6 feet up, the council must review the project first, and the climber must be on a top-rope belay. Set a limit on how many people can be on the platform.
+Height changes everything. Follow the *Pioneering* pamphlet, the Guide to Safe Scouting, your counselor's instructions, and all inspection limits exactly. Don't add extra height. If anyone's feet will be more than 6 feet up, the council must review the project first, and the climber must be on a top-rope belay. Set a limit on how many people can be on the platform.
 {{< /drg/safety-first >}}
 
 {{< drg/be-prepared title="The tower starts to sway during inspection" safety="true" >}}

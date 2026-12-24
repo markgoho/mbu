@@ -92,7 +92,7 @@ Snow camping is the ultimate test of your camping skills. Everything you have le
 
 **Key preparation:**
 - Cold-rated sleeping bag (0°F or lower recommended)
-- Four-season tent or snow shelter (quinzhee or snow trench). A night in a snow cave or igloo can meet this option, but it does not count toward your 20 nights
+- Four-season tent or snow shelter (such as a quinzhee). A night in a snow cave or igloo can meet this option, but it does not count toward your 20 nights
 - Insulated sleeping pad with a high R-value
 - Extra fuel — stoves consume more fuel in cold weather
 - Calorie-dense food — your body burns more energy staying warm

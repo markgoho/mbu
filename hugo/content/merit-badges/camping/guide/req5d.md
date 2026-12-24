@@ -23,7 +23,7 @@ The Scout Basic Essentials are the items that every Scout should carry on every 
 - **Water bottle:** Dehydration affects your energy, judgment, and physical performance. Carry at least one liter of water, and know where you can refill and treat more along your route.
 - **Flashlight or headlamp:** If your trip takes longer than expected and the sun goes down, you need a reliable light source. A headlamp is preferred because it keeps your hands free. Always carry extra batteries.
 - **Trail food:** High-energy snacks like trail mix, granola bars, jerky, or dried fruit. Food is fuel — when your energy drops, so does your ability to think clearly and move safely.
-- **Matches and fire starters:** The ability to start a fire can save your life in an emergency. Carry waterproof matches or a lighter, plus fire-starting material (cotton balls coated in petroleum jelly work well). Store them in a waterproof container.
+- **Matches and fire starters:** The ability to start a fire can save your life in an emergency. Carry waterproof matches or a lighter, plus solid fire starters made for the job, sold at camping stores. Scouting doesn't allow liquid fuels or chemicals for starting fires. Store everything in a waterproof container.
 - **Sun protection:** Sunscreen (SPF 30 or higher), sunglasses, and a hat. Sunburn and heat illness are preventable hazards that catch unprepared campers every season.
 - **Map and compass:** Your most reliable navigation tools. Electronics can fail — batteries die, screens break, signals disappear. A paper map and a compass always work.
 {{< /drg/checklist >}}

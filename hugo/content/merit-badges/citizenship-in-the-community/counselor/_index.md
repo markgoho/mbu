@@ -29,9 +29,9 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1).
 - **Out in the community, too.** When you approve an interview or a place to volunteer, ask which adult will be with the Scout.
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive.
 - **Keep your politics out.** You're judging whether the Scout can explain an opinion, not whether you share it. Don't say which side you'd take, or steer a Scout toward an issue, a movie or a cause.
 - **Privacy.** Requirement 2 measures from the Scout's home. You need the distances, not the address, and you don't need to keep the map. Never ask about anyone's citizenship or immigration status. This badge is about taking part in a community.
 

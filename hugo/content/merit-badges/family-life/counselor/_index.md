@@ -29,7 +29,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1).
 - **The family's business stays the family's.** Don't ask who lives at home or why, what the family earns, what was said in the family meeting, or about anyone's health, faith or habits. The Scout decides what to share.
 - **Every kind of family counts.** One parent, two homes, grandparents, foster parents, a youth home: the Scout says who their family is. Say "the people at home" until you know. Keep your own views on family and parenting out of it.
 
@@ -38,21 +38,21 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 This badge can bring it up. Listen, don't probe, and don't promise to keep it secret.
 
 - **The danger is now.** Call 911.
-- **Someone may be hurting them.** Follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council. If home is the worry and a parent is in the room, stay calm. Don't question or confront the parent. Bring the session to a calm close and report right away.
+- **Someone may be hurting them.** Follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council. If home is the worry and a parent is in the room, stay calm. Don't question or confront the parent. Bring the session to a calm close and report right away.
 - **They may hurt themselves.** Stay with them, tell the parent or guardian unless home is the danger, and call or text 988 together.
 
 ## What sets the schedule
 
 {{< mbc/qa >}}
 3: Ninety days of chores | Start this first. Nothing else takes as long.
-4: Your approval | The Scout's own project needs a yes from a parent or guardian **and** from you. A short message with an adult copied is enough. [Requirement 4](req4/#approving-the-project) lists what to check.
+4: Your approval | The Scout's own project needs a yes from a parent or guardian **and** from you. A short message with a parent or another registered leader copied is enough. [Requirement 4](req4/#approving-the-project) lists what to check.
 5 and 6: Everyone's calendar | The family project and the family meetings wait for a day when people are free, so they often slip. Ask about dates early.
 {{< /mbc/qa >}}
 
 ## A plan that works
 
 {{< mbc/timeline label="Suggested session plan" >}}
-Before you meet | Your first reply | Copy an adult. Check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge (7.0.0.3). Say they can bring a chore list (3) and a few points on what a family is (1), or start both with you. Tell the parent the badge talks about family and parenting, and ask if there's anything you should be careful with.
+Before you meet | Your first reply | Copy a parent or another registered leader. Check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge (7.0.0.3). Say they can bring a chore list (3) and a few points on what a family is (1), or start both with you. Tell the parent the badge talks about family and parenting, and ask if there's anything you should be careful with.
 First session | Start the clock | Look over the chore list and how the Scout will keep the record (3). Discuss requirement 1. Talk about how to run a family meeting (6a), and trade ideas for the two projects.
 Days 1–90 | Check in partway | Look at the record. Ask "Which chore is hardest to keep up, and why?" Offer to see whether all seven topics are on the agenda (6b) before the family meets. It's a good time for requirement 2 or 7, too. The rest happens at home.
 After day 90 | Final session | The effect of the chores (3), both projects (4, 5), the agenda if you haven't seen it (6b), and requirements 2 and 7 if you haven't had them yet.

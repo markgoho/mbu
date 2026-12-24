@@ -30,7 +30,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1).
-- **Messages and calls.** Copy an adult on every message (7.0.3.1). On video, cameras are on (7.0.4.12).
+- **Messages and calls.** Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12).
 - **If you go on the campout.** Registering only as a merit badge counselor doesn't make you one of the two leaders, and it isn't enough to stay overnight ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
 - **Allergies come first.** Before any menu is final, the Scout asks the people who'll eat it what they can't have. They need to know what to leave out, not anyone's medical history.
 - **Bodies and food are private.** Requirement 2 talks about calories and eating habits. Don't ask for a weight, comment on a body, or suggest a diet.
@@ -86,7 +86,7 @@ In all, the Scout plans 16 meals, and makes and serves nine of them plus two sna
 Before anything else, check that the Scout has talked with their unit leader, such as the Scoutmaster, about starting the badge. If not, that comes first (7.0.0.3, 7.0.3.0).
 
 {{< mbc/timeline label="Suggested session plan" >}}
-Before you meet | Your first reply | Copy an adult. Ask what they already cook, what they'd like to learn to make, and when the next campout and hike are. Suggest they start the five-day log (2c) and a draft of the home menus (4a).
+Before you meet | Your first reply | Copy a parent or another registered leader. Ask what they already cook, what they'd like to learn to make, and when the next campout and hike are. Suggest they start the five-day log (2c) and a draft of the home menus (4a).
 First session | Safety first | Requirement 1, because everything else depends on it. Have a clean towel handy (1b) and a food package with a label (1e). Then 3, and a first look at the home plan (4c).
 At home | Cook and log | The home meals, any time the family is free. The Scout keeps notes on each one.
 Second session | Food and plans | Requirement 2, with a Nutrition Facts label for 2e. Talk about the home meals (4f). Go over the camp plan (5c) and the trail plan (6c) while there's still time to change them.
@@ -136,7 +136,7 @@ The Scout is close to 18 | Partials end at 18 (7.0.3.3), and every Eagle require
 Money for food is tight | No requirement sets a budget, a store or a cut of meat. Beans, eggs, rice and what's already in the cupboard make fine menus. Price what's planned, and don't ask what the family spends.
 No adult at home to cook for | The adult can be any responsible one: a grandparent, a neighbor, a troop leader. It can be cooked in their kitchen. The usual rules about never being one-on-one still apply.
 Family, faith or culture shapes the menu | Any cuisine works, and so does a vegetarian, halal or kosher menu. If you don't know the food, let the Scout teach you. "Special needs" in 4a and 5a covers these too.
-A Scout says something worrying about food or home | Don't probe, and don't give advice on eating. If a Scout talks about skipping meals, making themselves sick, or hating their body, tell the parent or guardian so they can get help from a doctor. If what they say suggests abuse, neglect or that they aren't safe at home, don't promise to keep it secret, and follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+A Scout says something worrying about food or home | Don't probe, and don't give advice on eating. If a Scout talks about skipping meals, making themselves sick, or hating their body, tell the parent or guardian so they can get help from a doctor. If what they say suggests abuse, neglect or that they aren't safe at home, don't promise to keep it secret, and follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 {{< /mbc/qa >}}
 
 ## Different Scouts

@@ -72,6 +72,7 @@ The Experimental Aircraft Association's Young Eagles program has given free intr
 - **Who:** Ages 8–17
 - **Where:** EAA chapters across the country host Young Eagles rallies, usually at local general aviation airports
 - **How to sign up:** Visit eaa.org/eaa/youth/free-ye-flights to find an event near you
+- **Before you go:** For a Scouting flight, the **Flying Plan Checklist** has to be completed first, so talk to your unit leader. Ask what kind of airplane it is. Scouting doesn't allow flights in experimental aircraft, which include most home-built airplanes, or in ultralights.
 {{< /drg/be-prepared >}}
 
 {{< drg/be-prepared title="Visit a Flight Simulator Center" >}}

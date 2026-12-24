@@ -25,7 +25,7 @@ You can survey any one of these:
 - **A camp building** (your Scout camp's dining hall, shower house, or meeting lodge)
 
 {{< drg/safety-first >}}
-You must have **adult supervision** throughout your survey. Follow Scouting's Youth Protection guidelines — never go alone, stay with your group, and don't enter any area that feels unsafe. If you're surveying a neighborhood, stay on public sidewalks and don't enter private property without permission. This is an observation exercise, not an investigation.
+You must have **adult supervision** throughout your survey. Follow Scouting's safeguarding rules — never go alone, stay with your group, and don't enter any area that feels unsafe. If you're surveying a neighborhood, stay on public sidewalks and don't enter private property without permission. This is an observation exercise, not an investigation.
 {{< /drg/safety-first >}}
 
 ### Get Your Checklist

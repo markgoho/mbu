@@ -30,8 +30,8 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). If merit badge counselor is your only registration, you aren't one of those two: you need two **others** ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
-- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
-- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive, who heads your local council.
+- **Calls and messages.** On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)).
+- **If a Scout may not be safe.** Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive, who heads your local council.
 - **Health is private.** In 1c, use a made-up patient. Don't ask about the Scout's own conditions or medicines.
 - **You don't go camping as the counselor.** That registration alone doesn't let you stay overnight with a unit ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). No requirement needs you there.
 - **Stoves and fuel.** An adult who knows the equipment supervises any stove, and no flame ever goes in a tent ([Chemical Fuels and Equipment](https://www.scouting.org/health-and-safety/gss/gss06/)). For 8a and 8b the Scout only has to explain and discuss, so nothing needs lighting.

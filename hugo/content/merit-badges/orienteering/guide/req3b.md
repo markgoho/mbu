@@ -50,7 +50,7 @@ Taking the bearing is the easy part. Walking it through dense forest without dri
 
 ### Leapfrogging with a Buddy
 
-If you are orienteering with a partner (as required by Scouting America Youth Protection policies), send your buddy ahead along your bearing line. When they reach a landmark, walk to them and repeat. Two people leapfrogging stay on a straight line much better than one person walking alone.
+If you are orienteering with a partner (Scouting's buddy system calls for one when you're out of an adult leader's sight), send your buddy ahead along your bearing line. When they reach a landmark, walk to them and repeat. Two people leapfrogging stay on a straight line much better than one person walking alone.
 
 ### Aiming Off
 

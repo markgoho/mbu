@@ -62,7 +62,7 @@ Pay and openings change from place to place, so write down where each number cam
 
 ### Talk to Someone Who Does the Job
 
-With your parent's or guardian's permission, you can also interview a person in the field or visit a place where they work. Have a parent, guardian, or another adult leader with you or included in the call or messages.
+With your parent's or guardian's permission, you can also interview a person in the field or visit a place where they work. Have your parent or guardian with you, and include them in any call or messages. On a troop or patrol visit, two registered adult leaders have to be there.
 
 {{< drg/checklist title="Interview Questions" subtitle="Pick the ones you want to know about" >}}
 - [ ] What does a normal day look like?

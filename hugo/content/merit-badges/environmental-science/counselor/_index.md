@@ -30,7 +30,7 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 ## Watch-outs
 
 - **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). The same goes outdoors, and for any expert the Scout visits.
-- **Messages and calls.** Copy an adult on every message (7.0.3.1). On video, cameras are on (7.0.4.12).
+- **Messages and calls.** Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1; [Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12).
 - **Look, don't handle.** Requirements 5a and 7c are about pesticides and hazardous products. The Scout lists them. They don't open, mix, move or apply them, and nothing hazardous comes to a session.
 - **Outdoors, someone knows where they are.** Before 2a or 8b, the Scout gets the landowner's permission, tells an adult where and when, and thinks about taking a buddy. That's the pamphlet's advice. Ask about bee-sting allergies before 8b.
 - **Keep your politics out.** Climate, regulation and what a law costs can all come up. You're judging whether the Scout explained it, not whether you agree.

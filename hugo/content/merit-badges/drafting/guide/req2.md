@@ -136,7 +136,7 @@ If you choose the electrical option, start by finding a simple circuit schematic
 Talk with your counselor about which option fits your interests. Whichever you choose, your manual drawing for Requirement 2 should be on the formatted sheet you prepared in Requirement 1, with all title block information filled in.
 
 {{< drg/safety-first >}}
-If you measure a real room for an architectural drawing, be aware of your surroundings. Watch out for tripping hazards when stretching a tape measure across a floor, and never climb on furniture or ladders without an adult present.
+If you measure a real room for an architectural drawing, be aware of your surroundings. Watch out for tripping hazards when stretching a tape measure across a floor, and never climb on furniture. Don't use a ladder or step stool without an adult there. Scouts can't work 4 feet or more off the ground, so ask an adult to take any high measurement.
 {{< /drg/safety-first >}}
 
 In Requirement 3, you will create a similar drawing — but this time using CAD software instead of pencil and paper. Completing both gives you a direct comparison of manual and digital drafting.

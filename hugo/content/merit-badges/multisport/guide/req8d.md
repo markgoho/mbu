@@ -29,6 +29,8 @@ A sanctioned event follows the rules and safety systems of an official governing
 
 {{< drg/safety-first >}}
 Do not sign up just because an event sounds exciting. Make sure the distance, conditions, and logistics fit your current ability and the adults supporting you.
+
+Check the swim, too. The Guide to Safe Scouting doesn't approve long-distance swimming races for Scouts BSA, and some triathlons include one. Ask your counselor which events can count before you sign up. A duathlon has no swim.
 {{< /drg/safety-first >}}
 
 The last option shows how volunteering can teach you a lot about the sport even before you race it yourself.

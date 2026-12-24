@@ -29,10 +29,10 @@ For the general rules (passed as written, no more and no less) see [Evaluating R
 
 ## Watch-outs
 
-- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy an adult on every message (7.0.3.1).
+- **Never one-on-one.** With one Scout, a parent or guardian is present, in person or on the call. With two or more Scouts, two registered leaders are present (7.0.3.1). Registering only as a merit badge counselor doesn't make you one of the two ([Guide to Safe Scouting](https://www.scouting.org/health-and-safety/gss/gss01/)). On video, cameras are on (7.0.4.12). Copy the Scout's parent or guardian, or another registered leader, on every message (7.0.3.1).
 - **Keep your politics out.** The news (5), the speech (6) and the letter (8) will all touch on politics. You're judging whether the Scout explained it, not whether you agree. Don't say which side you'd take, or steer a Scout toward an issue, a speech or a party.
 - **Privacy.** Never ask about anyone's citizenship or immigration status, how a family votes, or what it earns. The letter to Congress usually carries a home address: you don't need it, and you don't need to keep a copy.
-- **If a Scout may not be safe.** Requirements 2 and 5 ask how national issues touch the Scout's family, so something personal can come up. Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Youth Protection](https://www.scouting.org/training/youth-protection/): report it to the local authorities and the Scout executive.
+- **If a Scout may not be safe.** Requirements 2 and 5 ask how national issues touch the Scout's family, so something personal can come up. Don't probe, and don't promise to keep it secret. If what a Scout says suggests abuse or that they aren't safe, follow [Safeguarding Youth](https://www.scouting.org/health-and-safety/safeguarding-youth/): report it to the local authorities and the Scout executive.
 
 ## What the Scout chooses
 

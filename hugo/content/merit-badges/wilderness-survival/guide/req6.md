@@ -191,7 +191,7 @@ All friction methods share the same principle: create heat through sustained fri
 - Char cloth (cotton heated in a closed tin; make it outdoors with an adult)
 - Cotton lint from laundry
 - Jute twine
-- Petroleum jelly on cotton balls (burns long and hot)
+- Store-bought solid fire starters (Scouting allows ones made for this job, but no liquid fuels or chemicals)
 
 **Preparation matters:** Tinder should be loose and fluffy, not compressed. More surface area = easier ignition.
 

@@ -23,7 +23,7 @@ This is the heart of the Athletics merit badge. You will pick a sport or activit
 
 ### Step 1: Choose Your Activity (Req 3)
 
-The first question is simple: what athletic activity interests you? It could be one of the options listed in [Requirement 5](/merit-badges/athletics/guide/req5/) (sprinting, distance running, swimming, basketball, etc.), or it could be something else entirely — soccer, tennis, martial arts, wrestling, or any sport that involves physical training and measurable performance.
+The first question is simple: what athletic activity interests you? It could be one of the options listed in [Requirement 5](/merit-badges/athletics/guide/req5/) (sprinting, distance running, swimming, basketball, etc.), or it could be something else entirely — soccer, tennis, rowing, wrestling, or any sport that involves physical training and measurable performance. Don't pick boxing, karate, or another activity where people strike each other. Scouting doesn't allow those.
 
 {{< drg/tip >}}
 Pick something you are genuinely excited about. Three months is a long commitment, and you will stick with it more easily if you look forward to training. If you are unsure, try a few activities for a week or two before locking in your choice.

@@ -46,7 +46,7 @@ That matters because the best version of sport is not only about who finishes fi
 
 {{< drg/experience-card title="Volunteer at a Local Triathlon or Youth Race" details="Location: Your region | Highlights: See packet pickup, transition setup, course marshaling, and finish-line support from the inside." >}}
 
-{{< drg/experience-card title="Attend a Beginner-Friendly Triathlon Clinic" details="Location: Local clubs, YMCAs, and triathlon groups | Highlights: Practice transitions, open-water confidence, and beginner race skills in a supervised setting." >}}
+{{< drg/experience-card title="Attend a Beginner-Friendly Triathlon Clinic" details="Location: Local clubs, YMCAs, and triathlon groups | Highlights: Practice transitions, pool swimming, and beginner race skills in a supervised setting." >}}
 
 {{< drg/experience-card title="Visit an Open-Water Swim Venue or Safe Community Pool Program" details="Location: Local lakes, reservoirs, pools, or parks | Highlights: Learn how swim conditions, supervision, and site rules shape safe training." >}}
 

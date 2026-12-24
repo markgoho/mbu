@@ -70,7 +70,7 @@ This part asks a values question. Why should society care what happens after min
 
 There is also a fairness question. Communities that lived with the impacts of mining often expect something better than permanent damage after the resource is gone. Reclaimed land can become a visible sign that extraction was followed by responsibility.
 
-The Summit Bechtel Family National Scout Reserve, near West Virginia's New River Gorge, is a strong example. In the 1900s part of it was an underground coal mine. It shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
+The Summit Bechtel Family National Scout Reserve, near West Virginia's New River Gorge, is a strong example. Coal was once mined there, both underground and at the surface. It shows how land with a mining past can be transformed into a place for outdoor adventure, conservation, and Scouting programs. That transformation is not magic. It depends on planning, land shaping, cleanup, access design, and a new vision for how people and nature can use the landscape.
 
 {{< drg/did-you-know >}}
 A reclaimed site does not always return to one single use. The same former mine area might support habitat, stormwater management, trails, and educational programs all at once.
