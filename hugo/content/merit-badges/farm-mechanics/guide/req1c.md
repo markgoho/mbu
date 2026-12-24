@@ -159,7 +159,7 @@ For this requirement, you need to find a piece of farm equipment and identify al
 
 4. **Compare with a standard symbol reference:** The American National Standards Institute (ANSI) publishes standard symbols. You can find these online or in safety manuals. Check whether the symbols you found match the standard.
 
-5. **Be ready to explain:** Your counselor will want to hear you explain the meaning and importance of several of these symbols. Be able to say things like:
+5. **Be ready to explain:** Your counselor will want to hear you explain what **every** symbol you found means. Be able to say things like:
    - "This yellow and black rotating symbol warns me that the cooling fan rotates at high speed. I should never reach into this area while the engine is running."
    - "This yellow and black pinch point symbol warns me that the hydraulic cylinder can crush my hand. I need to keep hands away from this area when the cylinder is moving."
 

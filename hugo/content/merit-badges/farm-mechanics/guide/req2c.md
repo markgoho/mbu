@@ -25,7 +25,7 @@ But a tractor needs to do many different tasks at different speeds:
 
 - **Plowing:** Slow and powerful. You might travel 3 mph while pulling a heavy plow.
 - **Road travel:** Fast and efficient. You might cruise at 15 mph to get from one field to another.
-- **PTO work:** The power takeoff shaft (PTO) must rotate at a standardized speed (usually 540 RPM or 1,000 RPM) to power a combine, baler, or grain auger — regardless of ground speed.
+- **PTO work:** The power takeoff shaft (PTO) must rotate at a standardized speed (usually 540 RPM or 1,000 RPM) to power a baler, mower, or grain auger — regardless of ground speed.
 
 A transmission makes all of this possible by adjusting the gear ratio — the relationship between engine speed and output speed.
 
@@ -107,7 +107,7 @@ This transmission can change its ratio smoothly, without steps. In many cars, a 
 
 ## Power Takeoff (PTO) Systems
 
-Many farm implements (combines, balers, spreaders, augers) are powered by the tractor's PTO shaft — a rotating shaft that runs at a standardized speed.
+Many farm implements (balers, mowers, spreaders, augers) are powered by the tractor's PTO shaft — a rotating shaft that runs at a standardized speed. Most combines today are self-propelled, with their own engine.
 
 ### Standard PTO Speeds
 
@@ -122,10 +122,10 @@ The PTO shaft connects to the implement via a driveline (a shaft with universal 
 
 2. **Mechanical driveline:** A shaft with U-joints connects the tractor PTO to the implement.
 
-3. **Implement operation:** The implement's gears and belts convert PTO shaft rotation into the specific motion needed — a combine's auger spins, a baler's belts and pistons operate, a spreader's beater spins.
+3. **Implement operation:** The implement's gears and belts convert PTO shaft rotation into the specific motion needed — an auger's screw spins, a baler's belts and pistons operate, a spreader's beater spins.
 
 {{< drg/safety-first >}}
-The PTO shaft is one of the most dangerous parts of a tractor. It rotates at 540 or 1,000 RPM — fast enough to catch loose clothing, hair, or a hand in a fraction of a second. Before you go near the PTO shaft, disengage it, shut off the tractor, take the key, and wait until everything stops turning. Never step over a turning shaft. Never wear loose clothing or long sleeves when working around PTOs. Always use a PTO guard — if the guard is missing or broken, do not operate the equipment.
+The PTO shaft is one of the most dangerous parts of a tractor. It rotates at 540 or 1,000 RPM — fast enough to catch loose clothing, hair, or a hand in a fraction of a second. Before you go near the PTO shaft, disengage it, shut off the tractor, take the key, and wait until everything stops turning. Never step over a turning shaft. Never wear loose clothing around PTOs, and keep long sleeves buttoned at the cuffs. Always use a PTO guard — if the guard is missing or broken, do not operate the equipment.
 {{< /drg/safety-first >}}
 
 ## How Power Flows Through a Tractor
@@ -191,7 +191,7 @@ Chains require lubrication and tension adjustment.
 ### Gear Boxes & Reduction Systems
 
 Gearboxes with multiple gears allow further speed adjustment:
-- A combine's gearbox might reduce PTO shaft speed from 1,000 RPM down to 400 RPM for the threshing cylinder.
+- A rotary mower's gearbox can speed up a 540 RPM shaft so the blades spin faster than the PTO does.
 - A grain auger's gearbox might reduce input speed to match the auger's optimal operating speed.
 
 ### Fluid Couplings & Torque Converters
@@ -216,7 +216,7 @@ Choosing the right gear for the task is part of skilled farm equipment operation
 - Fuel-efficient cruising
 - Tractor moving 15–25 mph
 
-**PTO work (combine, baler):**
+**PTO work (mower, baler):**
 - Mid-range gear
 - Tractor moving 4–6 mph
 - PTO shaft at standardized 540 or 1,000 RPM
