@@ -27,7 +27,7 @@ You need your counselor's approval before attending, so start by identifying a f
 Most government meetings are listed on your city or county website with the date, time, location, and agenda. Check the agenda before you go so you know which issues will be discussed. If you can't get there in person, ask your counselor about watching the meeting live online. Watching a recording later isn't attending.
 {{< /drg/tip >}}
 
-Tell your parent or guardian which meeting you picked, and go with them or another trusted adult.
+Tell your parent or guardian which meeting you picked, and go with them or another adult they choose.
 
 ## Preparing for the Meeting
 

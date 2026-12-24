@@ -70,7 +70,7 @@ You do not need to interview a Fortune 500 CEO. A "business leader" can be anyon
 - A family member or family friend who holds a leadership role in a company
 - A manager or executive you connect with through your troop, school, or community
 
-Get your parent or guardian's permission before you contact anyone. Bring them or another trusted adult to the interview, or have them on the call. Never meet anyone alone.
+Get your parent or guardian's permission before you contact anyone. Bring them or another adult they choose to the interview, or have them on the call. Never meet anyone alone.
 
 ### Preparing for the Interview
 

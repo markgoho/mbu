@@ -28,7 +28,7 @@ This requirement gives you two valid ways to show academic progress. You must co
 - **What you will gain**: Req 1a helps you talk about consistency. Req 1b helps you explain how better habits led to better results.
 {{< /drg/checklist >}}
 
-A counselor is not looking for perfection. They are looking for proof that you understand your school performance and can explain it honestly.
+A counselor is not looking for perfection. The requirement asks you to **show** your grades, so your records are what count. Being able to talk about how you earned them is a bonus.
 
 | Option | Best fit for | Main evidence | What it shows |
 |---|---|---|---|

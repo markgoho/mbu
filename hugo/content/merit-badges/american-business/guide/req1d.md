@@ -35,7 +35,7 @@ Several major unions formed during this period:
 This era was marked by intense conflict. Strikes sometimes turned violent. The **Pullman Strike** of 1894 shut down railroad traffic across the country. The **Triangle Shirtwaist Factory fire** of 1911, which killed 146 workers (mostly young immigrant women), exposed horrific safety conditions and led to major reforms.
 
 {{< drg/did-you-know >}}
-The Triangle Shirtwaist Factory fire happened partly because the factory owners had locked the exit doors to prevent workers from taking breaks. This tragedy led to dozens of new workplace safety laws and helped build public support for unions.
+In the 1911 Triangle Shirtwaist Factory fire in New York, 146 workers died, many of them because an exit door was locked. The owners said they feared theft. This tragedy led to dozens of new workplace safety laws and helped build public support for unions.
 {{< /drg/did-you-know >}}
 
 ### Government Gets Involved (1930s–1940s)
@@ -49,7 +49,7 @@ These laws gave unions legal backing and led to a period of rapid growth. By the
 
 ### Modern Era (1950s–Today)
 
-Union membership has declined significantly since its peak. Today, about 10% of American workers are union members. Manufacturing has shrunk while service industries have grown. Some states have passed **right-to-work laws** that make union membership optional even in unionized workplaces.
+Union membership has declined significantly since its peak. Today, about 10% of American workers are union members. Manufacturing has shrunk while service industries have grown. Some states have passed **right-to-work laws** that ban contracts requiring every worker to pay union dues or fees, even in unionized workplaces.
 
 Despite declining membership, unions remain influential in many industries including education, public safety, healthcare, and transportation.
 

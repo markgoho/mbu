@@ -78,7 +78,7 @@ Reporters Without Borders publishes an annual World Press Freedom Index that ran
 
 {{< drg/requirement number="7c" />}}
 
-One of the best ways to learn about another culture is to talk to someone who grew up in it. This option asks you to have a real conversation with someone from another country. Meet in a public place or at home with a parent, guardian, or another trusted adult there. If you talk online, have an adult with you, and keep your address, school, and passwords private.
+One of the best ways to learn about another culture is to talk to someone who grew up in it. This option asks you to have a real conversation with someone from another country. Meet in a public place or at home with a parent, guardian, or another adult they choose there. If you talk online, have an adult with you, and keep your address, school, and passwords private.
 
 ### How to Find Someone
 

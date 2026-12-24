@@ -40,7 +40,7 @@ If you are not sure which option to choose, ask your counselor which contact is 
 
 ### Get permission first
 
-Get your parent's or guardian's permission before you contact anyone. Have them or another trusted adult with you for the interview, in person or on the call. Never meet the person alone.
+Get your parent's or guardian's permission before you contact anyone. Have them or another adult they choose with you for the interview, in person or on the call. Never meet the person alone.
 
 ### Prepare before the interview
 

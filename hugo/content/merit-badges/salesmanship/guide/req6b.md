@@ -12,7 +12,7 @@ next_title: "Explore Sales Careers"
 
 {{< drg/requirement number="6b" />}}
 
-This option flips the viewpoint. Instead of hearing from the person doing the selling, you hear from the person being approached by sales representatives. That helps you understand what buyers value, what annoys them, and what earns their trust. Get your parent's or guardian's permission first, and have them or another trusted adult with you for the interview.
+This option flips the viewpoint. Instead of hearing from the person doing the selling, you hear from the person being approached by sales representatives. That helps you understand what buyers value, what annoys them, and what earns their trust. Get your parent's or guardian's permission first, and have them or another adult they choose with you for the interview.
 
 ## Requirement 6b1
 

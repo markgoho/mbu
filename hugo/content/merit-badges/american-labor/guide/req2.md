@@ -37,7 +37,7 @@ Not sure where to find a local labor organization? Start by searching online for
 
 ### Preparing for Your Visit or Contact
 
-Whether you visit in person, attend a meeting, or reach out online, preparation makes a big difference. Bring your parent, guardian, or another trusted adult on any visit, meeting, or video call. Never meet anyone alone.
+Whether you visit in person, attend a meeting, or reach out online, preparation makes a big difference. Bring your parent, guardian, or another adult they choose on any visit, meeting, or video call. Never meet anyone alone.
 
 {{< drg/checklist title="Before You Go" subtitle="Steps to prepare for your visit or online contact" >}}
 - Get approval: Confirm with your parent or guardian AND your merit badge counselor before making contact.

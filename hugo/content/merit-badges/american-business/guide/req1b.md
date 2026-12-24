@@ -53,7 +53,7 @@ The requirement asks you to discuss three people who greatly influenced American
 
 ### Andrew Carnegie (1835–1919)
 
-Carnegie immigrated to the United States from Scotland as a poor child and eventually built the largest steel company in the world. He introduced the **Bessemer process** for making steel cheaply and efficiently, which made steel the building material of choice for bridges, railroads, and skyscrapers. Carnegie later sold his company for $480 million (roughly $17 billion today) and spent the rest of his life giving his fortune away — funding libraries, universities, and concert halls across the country. He believed in what he called the "Gospel of Wealth," the idea that the rich have a duty to use their money for the public good.
+Carnegie immigrated to the United States from Scotland as a poor child and eventually built the largest steel company in the world. He adopted the **Bessemer process**, an English invention for making steel cheaply and quickly, and it made steel the building material of choice for bridges, railroads, and skyscrapers. Carnegie later sold his company for $480 million (roughly $17 billion today) and spent the rest of his life giving his fortune away — funding libraries, universities, and concert halls across the country. He believed in what he called the "Gospel of Wealth," the idea that the rich have a duty to use their money for the public good.
 
 ### Madam C.J. Walker (1867–1919)
 
