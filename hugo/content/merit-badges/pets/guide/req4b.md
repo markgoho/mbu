@@ -69,7 +69,6 @@ These notes connect well with the observation skills you already used in [Req 1]
 {{< drg/video
     title="Easiest Way to Teach Your Dog to Roll Over (video)"
     url="https://www.youtube.com/watch?v=IsJ0VdeOJcg" >}}
-<!-- Official resource duplicate URL retained for verification: https://www.youtube.com/watch?v=IsJ0VdeOJcg%20 -->
 
 {{< drg/video
     title="Train Your Cat to Do Fun Tricks (video)"
