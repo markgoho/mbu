@@ -105,7 +105,7 @@ If you are not sure whether you found a frog or a toad, look at the skin, leg le
 
 ### Eyes, ears, and legs
 
-Lizards usually have movable eyelids and visible ear openings. Snakes do not have external ears, and they do not blink because their eyes are covered by a clear protective scale. Most lizards also have legs, while snakes do not.
+Lizards usually have movable eyelids and visible ear openings. Most geckos are an exception: a clear scale covers their eyes, too. Snakes do not have external ears, and they do not blink because their eyes are covered by a clear protective scale. Most lizards also have legs, while snakes do not.
 
 ### Tail and body structure
 

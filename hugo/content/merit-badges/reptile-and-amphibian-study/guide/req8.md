@@ -16,7 +16,7 @@ You complete exactly **one** option here. Both options teach close observation, 
 
 ## Your Options
 
-**[Req 8a — Care for a Captive Animal](/merit-badges/reptile-and-amphibian-study/guide/req8a/)**: Care for one or more reptiles or amphibians, or their eggs or larvae, for at least a month with your counselor's approval. This option is best if you already have access to an approved animal and can manage daily care responsibly. You will gain hands-on experience with habitat setup, feeding, humidity, temperature, and long-term observation.
+**[Req 8a — Care for a Captive Animal](/merit-badges/reptile-and-amphibian-study/guide/req8a/)**: Care for one or more reptiles or amphibians for at least a month, with your counselor's approval. Or keep eggs instead: reptile eggs from laying until they hatch, or amphibian eggs from laying until they become tadpoles or larvae. This option is best if you already have access to an approved animal and can manage daily care responsibly. You will gain hands-on experience with habitat setup, feeding, humidity, temperature, and long-term observation.
 
 **[Req 8b — Study an Animal in Captivity](/merit-badges/reptile-and-amphibian-study/guide/req8b/)**: Visit the same reptile or amphibian weekly for three months at a zoo, aquarium, classroom, rescue, or nature center. This option is best if you cannot keep an animal yourself but can return to the same specimen regularly. You will gain strong observation skills and learn from professional caretakers.
 
