@@ -98,8 +98,8 @@ Backcountry cooking is about efficiency: maximum calories, minimum weight, and f
 **Breakfast — Instant Oatmeal with Trail Mix**
 Boil water, pour over instant oatmeal, stir in a handful of trail mix or dried fruit and a spoonful of peanut butter. Ready in under five minutes and packed with carbohydrates and healthy fats for the morning's hike.
 
-**Lunch — No-Cook Trail Lunch**
-Many backpackers skip cooking at lunch to save time and fuel. Tortillas with peanut butter and honey, hard cheese, summer sausage, crackers, and dried fruit make a satisfying meal with zero stove time. Save your fuel for dinner.
+**Lunch — Ramen with Peanut Butter**
+Boil water, cook the noodles for about three minutes, and stir in the seasoning and a spoonful of peanut butter. Add dried vegetables with the noodles if you like. Many backpackers eat a cold lunch to save time and fuel, but a cold meal doesn't count here: the requirement asks for three meals made **using a stove**. Check everyone's food allergies before you plan any menu.
 
 **Dinner — Freeze-Dried Backpacking Meal**
 Boil two cups of water, pour into the freeze-dried meal pouch, seal, and wait 10–15 minutes. Freeze-dried meals are lightweight, calorie-dense, and come in dozens of flavors. Add extra calories with a side of instant mashed potatoes or ramen.

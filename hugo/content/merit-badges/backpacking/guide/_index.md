@@ -43,7 +43,7 @@ Backpacking takes many forms. Understanding the different styles will help you d
 
 ### Weekend Backpacking
 
-This is where most backpackers start. You head out on a Friday or Saturday, hike to a campsite, spend one or two nights, and hike back out. Weekend trips are perfect for building skills, testing gear, and getting comfortable sleeping under the stars. Most of your Backpacking merit badge treks will be this style.
+This is where most backpackers start. You head out on a Friday or Saturday, hike to a campsite, spend one or two nights, and hike back out. Weekend trips are perfect for building skills, testing gear, and getting comfortable sleeping under the stars. For requirement 10, each trek has to last at least three days, so plan on two nights at two different campsites.
 
 {{< drg/safety-first >}}
 Even on a short weekend trip, always file a trip plan with a responsible adult who is not going on the trek. Include your trailhead, route, campsites, and expected return time.
@@ -84,7 +84,7 @@ In the desert, water is life. Plan your route around reliable water sources and 
 With base camp backpacking, you hike to a central location, set up camp, and then take day hikes to explore the surrounding area. This style lets you cover more ground without carrying your full pack every day. It is a great strategy for exploring areas with lots of side trails, peaks, or lakes.
 
 {{< drg/tip >}}
-Base camp backpacking is a smart strategy for your merit badge treks. Set up camp at a central location, then use day hikes to explore nearby peaks, lakes, or viewpoints without hauling your full pack.
+A trek from one base camp doesn't meet requirement 10 or 11. Requirement 10 asks for at least two different campsites on each trek, and requirement 11 asks for at least three.
 {{< /drg/tip >}}
 
 {{< drg/image src="images/base-camp-far-from-lake.avif" alt="Three Scouts sit on a log and read a map. Behind them, two tents stand among pine trees and a mountain lake lies far below" caption="Camp at least 200 feet from the lake, and walk down to it for the day." >}}
