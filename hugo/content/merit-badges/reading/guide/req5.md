@@ -47,8 +47,13 @@ What did you understand after reading both that you would not have understood fr
     title="Summarizing Main Ideas (video)"
     url="https://youtu.be/LbO3lRXT0ww?si=GDgqXvC8Jw_0S09p" >}}
 
+{{< drg/external-link
+    title="Youth Read Sacred Texts (video)"
+    url="https://youtu.be/d54LzFqZnOI"
+    description="A video from the official resources for this requirement, about young people reading religious texts. It opens on YouTube." >}}
+
 {{< drg/tip >}}
-Do not choose two sources that simply repeat each other word for word. A better match is two sources on the same topic that come at it from different angles.
+Your two sources can be about the same topic or two different ones. If you pick one topic, look for sources that come at it from different angles instead of repeating each other.
 {{< /drg/tip >}}
 
 {{< drg/safety-first >}}
