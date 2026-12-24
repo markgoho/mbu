@@ -31,7 +31,7 @@ Start with the basics:
 
 As you gather events, include enough detail to make each one meaningful. Instead of writing only "2018 — moved," write "2018 — moved from Ohio to North Carolina because Dad started a new job." That added reason makes the later biography much easier to write.
 
-Try to use at least a few different kinds of sources. You might ask a relative, look at old photos, check school programs, read obituary details, or examine records already gathered in [Req 1](/merit-badges/genealogy/guide/req1/). When information comes from memory, write it down carefully and confirm it later if you can.
+Try to use at least a few different kinds of sources. You might ask a relative, look at old photos, check school programs, read obituary details, or look at family records such as certificates and letters. When information comes from memory, write it down carefully and confirm it later if you can.
 
 {{< drg/video
     title="Avoid mistakes by using my 2nd most important genealogy tip - it's all about timelines"

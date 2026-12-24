@@ -39,15 +39,11 @@ Photography also helped archives copy fragile materials. Later, microfilming bec
 
 That matters because many original records are too fragile, too rare, or too valuable for heavy handling. Photography and microfilm helped save access to records that may have been damaged, worn out, or destroyed later.
 
-{{< drg/video
-    title="Getting Involved: Quick Name Review"
-    url="https://www.youtube.com/watch?v=tP-m8IWX6vU" >}}
-
 ## Requirement 8c: Record Indexing
 
 Indexing is one of the quiet heroes of genealogy. An **index** is a searchable guide to records. Instead of reading every page of a 500-page book or every image in a census reel, you can search a name, place, or date and jump to likely matches.
 
-Indexing usually happens when volunteers or staff read records and enter key details into a searchable system. That system might include names, dates, locations, relationships, or document numbers. Once indexed, the records become much easier to find.
+For years, volunteers and staff read records and typed key details into a searchable system. Now computers do much of the first pass. At FamilySearch, [artificial intelligence makes the first index, and volunteers check it for mistakes](https://www.familysearch.org/en/blog/upcoming-changes-to-familysearch-indexing). The index might include names, dates, locations, relationships, or document numbers. Once indexed, the records become much easier to find.
 
 Indexing has influenced genealogy by making large collections practical for beginners and experts alike. It saves time, helps researchers spot patterns across thousands of records, and opens access to people who cannot travel to the archive.
 
