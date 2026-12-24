@@ -20,12 +20,12 @@ This requirement brings safety down to the equipment and crew level. A good life
 
 A water-sports life jacket is not just something you wear because the rule says so. It keeps your airway above water after a fall, adds visibility during pickup, and gives you flotation if you are stunned, tired, or fighting cold-water shock.
 
-The Water Sports merit badge pamphlet explains that properly fitted U.S. Coast Guard-approved life jackets must be worn in boating activity, and that towed riders must wear one marked for waterskiing. It also notes that Type III life jackets are the usual choice for waterskiing and wakeboarding.
+The Water Sports merit badge pamphlet explains that properly fitted U.S. Coast Guard-approved life jackets must be worn in boating activity, and that towed riders must wear one marked for waterskiing. Older labels list the activities a jacket is for. Newer labels may only show what it is *not* for. It also notes that Type III life jackets are the usual choice for waterskiing and wakeboarding.
 
 ### What makes a good water-sports life jacket
 
 - **U.S. Coast Guard approved**
-- **Marked for waterskiing.** Some approved life jackets have a label that says they are *not* for waterskiing or wakeboarding
+- **Right for waterskiing.** Read the label. Some approved life jackets say they are *not* for waterskiing or wakeboarding
 - **Snug fit** so it does not ride up
 - **Secure closures** such as zippers, buckles, and side straps
 - **Freedom of movement** so the rider can start, hold the handle, and recover safely
