@@ -71,7 +71,7 @@ Key measures include:
 - stop at a safe distance when the red lights flash and the stop arm is out
 - never pass a stopped school bus illegally
 - watch carefully for children crossing in front of or behind the bus
-- stay stopped until the signals stop and the path is clearly safe
+- stay stopped until the red lights stop flashing, the stop arm folds in, and the bus starts to move, then check that no children are near the road
 
 Different states have specific rules about divided and undivided roads, so learn your local law too.
 

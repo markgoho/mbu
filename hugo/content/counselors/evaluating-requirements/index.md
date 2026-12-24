@@ -75,7 +75,7 @@ Nothing about how many warning signs, and nothing about vocabulary.
 {{< mbc/qa >}}
 Correct but short? | Yes. Short isn't the same as incomplete.
 Rough, in their own words? | Yes. Requirements ask for understanding, not polish.
-Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, telling, showing or demonstrating, and you can't require one (7.0.4.8).
+Brought a worksheet for a "discuss" requirement? | No. A worksheet can't replace discussing, telling, showing or demonstrating, and you can't require one (7.0.4.8). For *explain*, a full answer in the Scout's own words counts, wherever it's written (5.0.8.0). A few words in a blank don't.
 Sent a video of a *demonstrate* requirement? | Yes, when doing it in front of you isn't possible. It has to be safe to do and to film, done correctly, and you have to be able to see every essential part (5.0.8.0). The Guide doesn't say this about *show*, so there it's your call.
 Had help from AI or a grammar checker? | Fine for written work, if the Scout tells you about it and the final result is their own original work (5.0.8.0). Ask everyone: "Did you use any tools? What did they do, and what did you do?"
 Went to a meeting online? | Only if you approved it beforehand. For "attend a meeting," the Guide strongly recommends going in person and says online "should be extremely rare" (5.0.8.0).

@@ -26,7 +26,7 @@ Start with open-ended questions so the person can explain what they really see:
 
 ### Set it up safely
 
-Get your parent or guardian's permission before you contact anyone. Meet in a public place such as the station or office, and bring a parent, guardian, or another trusted adult so you are never alone with the person you interview. A phone or video call works too, with a parent or guardian taking part.
+Get your parent or guardian's permission before you contact anyone. Meet in a public place such as the station or office, and bring your parent or guardian, so you are never alone with the person you interview. If neither can come, two registered Scout leaders need to be there. A phone or video call works too, with a parent or guardian taking part.
 
 ### How to prepare
 
