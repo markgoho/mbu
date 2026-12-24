@@ -61,7 +61,7 @@ The requirement says "at least five." Choose chores that are real, regular tasks
 Pick chores from different categories so your 90-day experience is well-rounded. If all five chores are kitchen tasks, you'll miss the chance to show you can contribute in multiple ways. Talk to your parent or guardian about which chores would be most helpful.
 {{< /drg/tip >}}
 
-Some chores can hurt you. Have an adult show you how first. The American Academy of Pediatrics says to be at least 12 to use a push mower and 16 to use a riding mower. Wear closed shoes and eye protection, and keep younger children indoors while you mow. Never mix cleaning products: bleach mixed with ammonia or an acid makes a poisonous gas.
+Some chores can hurt you. Have an adult show you how first. Scouting's tool rules allow lawn mowers and string trimmers only if you are 14, or 13 and have finished eighth grade, and riding mowers are for adults only. Wear closed shoes and eye protection, and keep younger children indoors while you mow. Never mix cleaning products: bleach mixed with ammonia or an acid makes a poisonous gas.
 
 ### Tracking Your Chores for 90 Days
 
