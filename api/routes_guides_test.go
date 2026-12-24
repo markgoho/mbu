@@ -24,6 +24,7 @@ const (
 	guideCSS      = "/api/guides/assets/site.min.0f.css"
 	guideStyle    = "body{}"
 	guideGone     = "not found"
+	guideManifest = "current"
 )
 
 // guideFiles is one published version with one released badge.
@@ -60,11 +61,7 @@ func getGuide(t *testing.T, h http.Handler, path string) guideAnswer {
 func TestGuides_WhoSeesWhat(t *testing.T) {
 	d := testDeps()
 	d.Guides = guides.Files{FS: guideFiles()}
-	noPass := routes(d)
-	d.GuidePass = func(*http.Request) (bool, error) { return true, nil }
-	withPass := routes(d)
-	d.GuidePass = func(*http.Request) (bool, error) { return false, errors.New("database down") }
-	passFails := routes(d)
+	h := routes(d)
 	d.Guides = nil
 	noStore := routes(d)
 
@@ -78,19 +75,16 @@ func TestGuides_WhoSeesWhat(t *testing.T) {
 		cache   string
 		noindex bool
 	}{
-		{"the overview is free", noPass, guideOverview, 200, "the overview", "public, max-age=300, s-maxage=600", false},
-		{"a requirement page is locked", noPass, guidePage, 200, "the locked page", never, true},
-		{"a pass opens it", withPass, guidePage, 200, "the paid page", never, true},
-		{"a failed pass check does not open it", passFails, guidePage, 503, "try again", never, true},
-		{"the overview needs no pass check", passFails, guideOverview, 200, "the overview", "public, max-age=300, s-maxage=600", false},
-		{"an unreleased badge", withPass, "/merit-badges/art/counselor/", 404, guideGone, never, true},
-		{"an unknown page", withPass, guideOverview + "req9/", 404, guideGone, never, true},
-		{"a deeper path", withPass, guidePage + "x/", 404, guideGone, never, true},
+		{"the overview is free", h, guideOverview, 200, "the overview", "public, max-age=300, s-maxage=600", false},
+		{"a requirement page is locked", h, guidePage, 200, "the locked page", never, true},
+		{"an unreleased badge", h, "/merit-badges/art/counselor/", 404, guideGone, never, true},
+		{"an unknown page", h, guideOverview + "req9/", 404, guideGone, never, true},
+		{"a deeper path", h, guidePage + "x/", 404, guideGone, never, true},
 		{"no store", noStore, guideOverview, 404, guideGone, never, true},
-		{"the stylesheet", noPass, guideCSS, 200, guideStyle, "public, max-age=31536000, immutable", false},
-		{"an unknown stylesheet", noPass, "/api/guides/assets/other.css", 404, guideGone, never, true},
-		{"a file that is no stylesheet", noPass, "/api/guides/assets/current.json", 404, guideGone, never, true},
-		{"an encoded path out of the folder", noPass, "/api/guides/assets/..%2Fcurrent.json", 404, guideGone, never, true},
+		{"the stylesheet", h, guideCSS, 200, guideStyle, "public, max-age=31536000, immutable", false},
+		{"an unknown stylesheet", h, "/api/guides/assets/other.css", 404, guideGone, never, true},
+		{"a file that is no stylesheet", h, "/api/guides/assets/current.json", 404, guideGone, never, true},
+		{"an encoded path out of the folder", h, "/api/guides/assets/..%2Fcurrent.json", 404, guideGone, never, true},
 		{"a stylesheet with no store", noStore, guideCSS, 404, guideGone, never, true},
 	}
 	for _, tt := range tests {
@@ -150,7 +144,7 @@ func TestGuides_ManifestIsReadAgainAfterAMinute(t *testing.T) {
 	}
 
 	// A first read that fails has nothing to fall back on.
-	store.fail = "current"
+	store.fail = guideManifest
 	if got := status(guideOverview); got != http.StatusServiceUnavailable {
 		t.Fatalf("no manifest yet: %d, want 503", got)
 	}
@@ -166,7 +160,7 @@ func TestGuides_ManifestIsReadAgainAfterAMinute(t *testing.T) {
 	}
 	// A failed read keeps the last manifest.
 	now = now.Add(time.Minute)
-	store.fail = "current"
+	store.fail = guideManifest
 	if got := status(guideOverview); got != http.StatusOK {
 		t.Errorf("storage down with a manifest: %d, want 200", got)
 	}

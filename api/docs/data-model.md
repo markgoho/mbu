@@ -43,7 +43,7 @@ Use the terms in [`../CONTEXT.md`](../CONTEXT.md). The DDL blocks below are the 
 
 ## Tables
 
-Thirteen tables. The tree of ownership is: `users` → `scouts`, `idempotency_keys`; `universities` → `periods`, `classes`, `role_grants`; `classes` → `class_periods`, `class_counselors`, `registrations`, `registration_mail_outbox`. `rate_limit_buckets` and `sessions` belong to nothing. `idempotency_keys` and `rate_limit_buckets` come from #247 (they are not domain tables, see [their section](#idempotency_keys-and-rate_limit_buckets)), and `registration_mail_outbox` comes from #257 (see [its section](#emaillog-and-the-mail-outbox)).
+Fifteen tables. The tree of ownership is: `users` → `scouts`, `idempotency_keys`; `universities` → `periods`, `classes`, `role_grants`; `classes` → `class_periods`, `class_counselors`, `registrations`, `registration_mail_outbox`. `guide_passes` → `guide_devices`. `rate_limit_buckets` and `sessions` belong to nothing. `idempotency_keys` and `rate_limit_buckets` come from #247 (they are not domain tables, see [their section](#idempotency_keys-and-rate_limit_buckets)), and `registration_mail_outbox` comes from #257 (see [its section](#emaillog-and-the-mail-outbox)).
 
 ### `users`
 
@@ -469,6 +469,13 @@ CREATE INDEX sessions_expires_at_idx ON sessions (expires_at);
 - `uid` has no foreign key: `POST /api/session` mints the row before the app bootstraps the `users` row. Account deletion deletes the rows of the uid in code (`authn.EndAllSessions`).
 - `created_at` is `clock.Now(ctx)` at the mint, and `expires_at` that plus `authn.SessionLifetime` (one week). A request past half the lifetime moves `expires_at`. A session ends `authn.MaxSessionAge` (30 days) after `created_at`, renewed or not. A lookup skips an expired row; each mint deletes all expired rows first (`sessions_expires_at_idx`). No `updated_at`: renewal moves `expires_at` and nothing else.
 
+### `guide_passes` and `guide_devices`
+
+Source: none. The pass to the paid counselor guides of merit-badge.university ([ADR 0009](adr/0009-guide-pass-sold-through-stripe.md)). Migration `00008` holds the DDL and the reason for each constraint. They have no link to `users`: a buyer has no account.
+
+- `guide_passes`: one row for each paid Stripe Checkout Session, unique by `stripe_session_id`. `email` is lowercased. A pass is live when `starts_at <= now < ends_at` and `revoked_at` is `NULL`. `revoked_reason` is `refunded` or `dispute_lost`.
+- `guide_devices`: one row for each browser a pass opens the guides in. `token_hash` is the SHA-256 (hex) of the token in the `__session` cookie. A pass keeps its five newest rows. Deleting a pass deletes its devices (`CASCADE`).
+
 ## Denormalized fields: join or point-in-time record
 
 Rule 3: a field that exists only because Firestore cannot join is removed, and the query joins. A field that records a fact at one time stays.
@@ -688,6 +695,7 @@ Rule 8. "Database" means a foreign-key cascade. "Code" means work that Go must d
 | `registrations.scout_id` | `scouts.id` | `CASCADE` | Erasure. See "Scout delete" below. |
 | `idempotency_keys.uid` | `users.uid` | `CASCADE` | Erasure: a stored response can hold the account's personal data. |
 | `sessions.uid` | — | no foreign key | A session exists before the `users` row. Account deletion deletes the sessions in code, after the Firebase Auth user. |
+| `guide_devices.pass_id` | `guide_passes.id` | `CASCADE` | A device means nothing without its pass. |
 | `registration_mail_outbox.to_parent_uid`, `scout_id` | — | no foreign key | A promotion writes its row while it holds the Class lock. A foreign key check would then take a `KEY SHARE` lock on the promoted Scout and its Parent, against the lock order (Scout, then Class) of a Scout or account delete that waits for the same Class: a deadlock. So erasure is in code: the Scout delete deletes the rows of the Scout, the account delete the rows of the Parent, in their transactions. The audit record of a Scout lives as long as its Registrations. |
 | `registration_mail_outbox (university_id, class_id)` | `classes (university_id, id)` | `CASCADE` | The mail goes with its Class and University, as the Registrations do. |
 | `universities.created_by_uid`, `*_by_uid` | — | no foreign key | An audit record outlives the account. The review queue `LEFT JOIN`s `users` and shows `''` for a deleted account, as the TypeScript does. |

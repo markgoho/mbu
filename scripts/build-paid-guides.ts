@@ -31,6 +31,7 @@ import { join, relative, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import {
   lockedPage,
+  pageOf,
   paidGuideLinks,
   parseReleased,
   useOwnStylesheet,
@@ -87,7 +88,7 @@ async function build(): Promise<void> {
       const text = await Bun.file(join(source, file)).text();
       await Bun.write(
         join(locked, badge, "counselor", file),
-        lockedPage(text, YAML.parse),
+        lockedPage(text, badge, pageOf(file), YAML.parse),
       );
     }
   }

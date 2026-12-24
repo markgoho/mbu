@@ -16,6 +16,7 @@ import (
 	"mbu/api/internal/authn"
 	"mbu/api/internal/clientip"
 	"mbu/api/internal/clock"
+	"mbu/api/internal/guidepass"
 	"mbu/api/internal/guides"
 	"mbu/api/internal/internalauth"
 	"mbu/api/internal/mail"
@@ -176,6 +177,42 @@ func guideStore(ctx context.Context, getenv func(string) string, opts ...option.
 	return nil, nil //nolint:nilnil // no store is a valid state: routes() then serves no guide
 }
 
+// The refusals of guideStripe.
+var (
+	errStripeIncomplete = errors.New("STRIPE_SECRET_KEY is set, so STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID must be too")
+	errStripeTestKey    = errors.New("GUIDES_BUCKET is set, so STRIPE_SECRET_KEY must be a live key")
+)
+
+// guideStripe builds the seller of the guide pass (ADR 0009) from
+// STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET and STRIPE_GUIDES_PRICE_ID.
+// With no key nothing is for sale. A key without the other two stops
+// startup: a buyer could pay and get nothing. So does a test key next to
+// the real guides: Stripe's test card would open them for free.
+func guideStripe(getenv func(string) string) (*guidepass.Stripe, error) {
+	key := strings.TrimSpace(getenv("STRIPE_SECRET_KEY"))
+	if key == "" {
+		return nil, nil //nolint:nilnil // no seller is a valid state: every requirement page stays locked
+	}
+	webhookSecret := strings.TrimSpace(getenv("STRIPE_WEBHOOK_SECRET"))
+	priceID := strings.TrimSpace(getenv("STRIPE_GUIDES_PRICE_ID"))
+	if webhookSecret == "" || priceID == "" {
+		return nil, errStripeIncomplete
+	}
+	if strings.TrimSpace(getenv("GUIDES_BUCKET")) != "" && !guidepass.Live(key) {
+		return nil, errStripeTestKey
+	}
+	return guidepass.NewStripe(key, webhookSecret, priceID), nil
+}
+
+// siteOrigin reads SITE_ORIGIN, the public site that Stripe sends a buyer
+// back to. Unset, it is the real one.
+func siteOrigin(getenv func(string) string) string {
+	if origin := strings.TrimSuffix(strings.TrimSpace(getenv("SITE_ORIGIN")), "/"); origin != "" {
+		return origin
+	}
+	return "https://merit-badge.university"
+}
+
 func main() {
 	// coverage:ignore reason: reads the real environment, not exercised by unit tests; firebaseProjectID is
 	projectID, err := firebaseProjectID(os.Getenv)
@@ -218,6 +255,13 @@ func main() {
 		log.Fatalf("config: %v", err)
 	}
 
+	// coverage:ignore reason: reads the real environment, not exercised by unit tests; guideStripe is
+	stripe, err := guideStripe(os.Getenv)
+	if err != nil {
+		// coverage:ignore reason: reads the real environment, not exercised by unit tests; guideStripe is
+		log.Fatalf("config: %v", err)
+	}
+
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	deps := Deps{
 		Verifier:        verifier,
@@ -229,6 +273,8 @@ func main() {
 		InternalAuth:    internalGuard(os.Getenv, internalauth.GoogleValidator),
 		Mail:            mailSender(os.Getenv, log.Printf),
 		Guides:          guideFiles,
+		Stripe:          stripe,
+		SiteOrigin:      siteOrigin(os.Getenv),
 	}
 	// coverage:ignore reason: wires the real Deps main() serves from; routes() is exercised by main_test.go
 	port := resolvePort(os.Getenv)

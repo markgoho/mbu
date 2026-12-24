@@ -163,7 +163,7 @@ func TestAppRoleHasDataPrivilegesOnEachTable(t *testing.T) {
 	defer rows.Close()
 
 	want := []string{
-		"class_counselors", "class_periods", "classes", "idempotency_keys", "periods",
+		"class_counselors", "class_periods", "classes", "guide_devices", "guide_passes", "idempotency_keys", "periods",
 		"rate_limit_buckets", "registration_mail_outbox", "registrations", "role_grants", "scouts", "sessions", "universities", "users",
 	}
 	var got []string

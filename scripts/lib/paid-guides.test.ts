@@ -2,6 +2,7 @@ import { YAML } from "bun";
 import { describe, expect, test } from "bun:test";
 import {
   lockedPage,
+  pageOf,
   paidGuideLinks,
   parseReleased,
   useOwnStylesheet,
@@ -35,15 +36,30 @@ SECRET body
 `;
 
   test("keeps the title and drops everything else the guide says", () => {
-    const locked = lockedPage(page, YAML.parse);
+    const locked = lockedPage(page, "chess", "req1", YAML.parse);
     expect(locked).toContain("A title");
     expect(locked).toContain("paid guides");
     expect(locked).not.toContain("SECRET");
   });
 
-  test("refuses a page with no front matter", () => {
-    expect(() => lockedPage("SECRET", YAML.parse)).toThrow("no front matter");
+  test("has the button that sells the pass for this page", () => {
+    const locked = lockedPage(page, "chess", "req1", YAML.parse);
+    expect(locked).toContain('action="/api/guides/checkout"');
+    expect(locked).toContain('name="badge" value="chess"');
+    expect(locked).toContain('name="page" value="req1"');
   });
+
+  test("refuses a page with no front matter", () => {
+    expect(() => lockedPage("SECRET", "chess", "req1", YAML.parse)).toThrow(
+      "no front matter",
+    );
+  });
+});
+
+test("pageOf names the page of a guide file", () => {
+  expect(
+    ["_index.md", "req1/index.md", "req1/_index.md", "req2.md"].map(pageOf),
+  ).toEqual(["", "req1", "req1", "req2"]);
 });
 
 test("useOwnStylesheet rewrites quoted and minified addresses", () => {

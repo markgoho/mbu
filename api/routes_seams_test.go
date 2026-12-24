@@ -166,5 +166,5 @@ func TestRateLimitedRoute_PeerRuleCapsADirectCallerThatForgesTheKey(t *testing.T
 // okHandler answers 200 with a small JSON body: the handler behind each
 // test route of this file.
 var okHandler = http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
-	apierr.WriteJSON(w, http.StatusOK, map[string]string{"status": "ok"})
+	apierr.WriteJSON(w, http.StatusOK, map[string]string{keyStatus: "ok"})
 })
