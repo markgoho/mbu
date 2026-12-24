@@ -78,7 +78,7 @@ If a customer gives you feedback, write it down soon afterward. That makes it mu
 Get your parent's or guardian's permission before you offer a service or accept a job. Start with neighbors your family knows, and take a parent or a buddy when you go door-to-door. Tell your parent or guardian where you will be and when you will finish, and do not go into a customer's home without a parent, guardian, or another trusted adult. Choose a service you can do safely, with the right tools, clothing, and adult guidance when needed. Do not take on work that is beyond your age, ability, or counselor approval.
 
 {{< drg/safety-first >}}
-Use tools and cleaning supplies the right way. The American Academy of Pediatrics says to be at least 12 to use a push mower and 16 to use a riding mower. Do not mow on steep unsafe ground, handle chemicals carelessly, or take on animal care tasks you do not understand well enough to do safely.
+Use tools and cleaning supplies the right way. Scouting's tool rules allow lawn mowers and string trimmers only if you are 14, or 13 and have finished eighth grade, and riding mowers are for adults only. Do not mow on steep unsafe ground, handle chemicals carelessly, or take on animal care tasks you do not understand well enough to do safely.
 {{< /drg/safety-first >}}
 
 ### What to discuss with your counselor
