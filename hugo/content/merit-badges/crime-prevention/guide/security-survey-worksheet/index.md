@@ -31,7 +31,7 @@ group_title: "Printable Worksheet"
   </div>
 
   <div class="req-worksheet__field">
-    <span class="req-worksheet__label">Location Surveyed</span>
+    <span class="req-worksheet__label">Place Surveyed (for a home, leave off the address)</span>
     <span class="req-worksheet__line"></span>
   </div>
 

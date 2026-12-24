@@ -106,7 +106,7 @@ Learn to identify potentially dangerous situations before they escalate. Anyone 
 
 - Trusting your instincts — if something feels wrong, it probably is
 - Being aware of your surroundings, especially in unfamiliar places
-- Knowing the warning signs of predatory behavior (excessive friendliness from strangers, attempts to isolate you, offering gifts or special attention)
+- Knowing the warning signs of predatory behavior in anyone, whether you know them or not (attempts to get you alone, gifts or special attention, asking you to keep secrets, ignoring your boundaries)
 - Understanding that danger can come from people you know, not just strangers
 
 ### Respond

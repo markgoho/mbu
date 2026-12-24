@@ -87,14 +87,14 @@ Be specific. "The lighting is bad" isn't helpful. "The light above the side entr
 
 {{< drg/checklist title="Survey Best Practices" subtitle="Tips for a thorough security assessment" >}}
 - Walk the entire perimeter before going inside
-- Take photos (with permission) to document vulnerabilities
+- Take photos only with permission, and never post or send them: a picture of a weak lock is useful to a burglar. A sketch or a note works just as well
 - Note both strengths and weaknesses — what's already working well?
 - Think like a criminal — if you wanted to break in, where would you try?
 - Check every door and window, not just the obvious ones
 - Look at the location from across the street — what's visible to passersby?
 {{< /drg/checklist >}}
 
-You'll use the results of this survey to build your crime prevention lesson in Req 4c, so keep your notes organized and complete.
+You'll use the results of this survey to build your crime prevention lesson in Req 4c, so keep your notes organized and complete. If you surveyed a home, keep them private. A list of its weak spots shouldn't be posted online or left lying around.
 
 {{< drg/external-link
     title="Home Security Checklist — National Crime Prevention Council"

@@ -73,9 +73,9 @@ A good answer to your counselor sounds like this: “I would start with my own s
 {{< /drg/tip >}}
 
 {{< drg/external-link
-    title="NASBLA — State Boating Laws"
-    url="https://www.nasbla.org/education/boating-laws"
-    description="A national starting point for finding boating-law information and education requirements by state." >}}
+    title="NASBLA — State Boating Contacts"
+    url="https://www.nasbla.org/about-nasbla/boating-contacts"
+    description="Find the agency that sets the boating laws and education rules in each state." >}}
 
 ## Requirement 4c
 
@@ -251,7 +251,7 @@ A good explanation should include these ideas:
 - choose a suitable spot with enough depth and swinging room
 - lower, do not throw, the anchor
 - head slowly into the wind or current, stop, and lower it from the bow, never the stern
-- let out about 7 feet of line for every foot of depth in moderate weather
+- let out about 7 feet of line for every foot of depth in moderate weather. Measure depth from the bow down to the bottom, not just the water: if the bow is 3 feet above water that is 10 feet deep, that is 13 feet, so let out about 91 feet
 - back down gently to set it
 - check landmarks or references to confirm you are not dragging
 - raise and stow the anchor carefully before getting underway

@@ -61,7 +61,7 @@ A pop-up message or phone call claiming your computer has a virus. The "tech sup
 A person builds a fake relationship online, then invents a crisis (medical emergency, legal trouble, travel problem) and asks for money. These scams increasingly target young people through social media and gaming platforms.
 
 {{< drg/did-you-know >}}
-The FBI's Internet Crime Complaint Center (IC3) received over 880,000 complaints in 2023, with reported losses exceeding $12.5 billion. The actual number is likely much higher, because many victims are too embarrassed to report being scammed.
+The FBI's Internet Crime Complaint Center (IC3) received just over 1 million complaints in 2025, with reported losses of about $20.9 billion. The actual number is likely much higher, because many victims are too embarrassed to report being scammed.
 {{< /drg/did-you-know >}}
 
 ## Requirement 9c: Online Security Practices
@@ -70,7 +70,7 @@ Think of online security like locking your doors — it won't stop every determi
 
 ### Password Security
 
-- Use **strong, unique passwords** for every account — at least 12 characters mixing uppercase, lowercase, numbers, and symbols
+- Use **strong, unique passwords** for every account — at least 16 characters. A few unrelated words strung together works well
 - Never reuse passwords across sites — if one account is breached, all accounts with the same password become vulnerable
 - Use a **password manager** (like Bitwarden, 1Password, or the one built into your browser) to generate and store complex passwords
 - Never share your passwords with friends — even close friends
