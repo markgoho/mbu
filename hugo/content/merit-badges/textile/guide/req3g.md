@@ -28,7 +28,15 @@ If you use a microscope, focus on what you can clearly describe, not on pretendi
 
 ### Breaking Test
 
-A breaking test compares how fibers react when pulled. Some stretch more before breaking. Some snap quickly. Some feel stronger, smoother, or more resilient. The point is to compare behavior, not just guess.
+In a breaking test, you pull a yarn apart and look closely at the broken ends. Take yarn about a foot long from the edge of a fabric you can identify. Hold both ends, pull until it breaks, and compare what you see with this list from the *Textile* merit badge pamphlet:
+
+| Fiber | How it breaks |
+|---|---|
+| **Cotton** | Short, even, fuzzy ends with a curl |
+| **Wool** | Stretches easily; fuzzy surface, with wavy, spiral ends |
+| **Silk** | Stretches a lot, then breaks with a snap; fine, shiny ends |
+| **Linen** | Strong, so use a longer yarn; long, shiny, pointed ends that don't curl |
+| **Rayon** | Strong when dry, weaker when wet; treelike ends |
 
 ## What to Observe
 
@@ -42,7 +50,7 @@ A breaking test compares how fibers react when pulled. Some stretch more before 
 
 ## Build a Careful Demonstration
 
-Use known samples if possible, such as cotton thread, wool yarn, polyester thread, or nylon cord. Compare at least a couple of clearly different fibers so your observations are meaningful.
+Use known samples, such as cotton, wool, silk, linen, or rayon yarn. Polyester and nylon aren't on the pamphlet's list, and they can be too strong to break by hand. Compare at least a couple of clearly different fibers so your observations are meaningful.
 
 {{< drg/tip >}}
 Label your samples before testing. Once a piece is cut into short lengths, it becomes much easier to mix them up.
