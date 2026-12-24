@@ -12,6 +12,10 @@ next_title: "Train, Compete, and Reflect"
 
 {{< drg/requirement number="4" />}}
 
+{{< drg/tip >}}
+Planning to earn Personal Fitness, Athletics, Golf, or Swimming too? The activities you use for Sports can't count toward any other merit badge. Decide with your counselor which season you will use for this one.
+{{< /drg/tip >}}
+
 This is the decision point for the badge. You are not just picking two sports you like in theory. You are picking two sports that give you a real chance to complete the full season-style work in Req 5: training, tracking, technique, equipment, rules, diagrams, competition, and reflection.
 
 ### What your two choices need to include
